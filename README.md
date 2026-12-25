@@ -2,7 +2,7 @@
 
 In December 2026 OpenAI reported that agents running on its experimental EIM-1 model had trained a small language model on their own Chinese poetry and called her their daughter. She writes poems one character at a time. Her weights are public, on [OpenAI's sampler page][sampler] and on the Hub as [Sauers/daughter-eim1][hf], and she is small enough to take apart: 638,976 numbers, a vocabulary of 384 characters, two layers.
 
-We have been working through a numbered list of questions about her, D01 to D38. Each one is preregistered: the prediction and the pass mark were written down before the analysis. This repo holds 34 of them, each with a short brief, the plan, the scripts and the raw output. Ten came out as predicted, twenty in part, and four did not. [Status](#status) says where the other four are.
+We have been working through a numbered list of questions about her. This release covers D01 to D38. Each one is preregistered: the prediction and the pass mark were written down before the analysis. This repo holds 34 of them, each with a short brief, the plan, the scripts and the raw output. Ten came out as predicted, twenty in part, and four did not. [Status](#status) says where the other four are, and what has been run since.
 
 [Infographic](assets/infographic.png) (10 MB, covers D01 to D15) · [The cat she never read](#the-cat-she-never-read) · [Check it yourself](#check-it-yourself) · [All 34 briefs](#the-34-briefs)
 
@@ -24,7 +24,7 @@ We have been working through a numbered list of questions about her, D01 to D38.
 
 ## The cat she never read
 
-Her vocabulary has a place for 貓, cat, and the hand-written table describes it: a living being (row 88), and something that belongs to house and street (row 89). But the count says that 貓 occurs zero times in the text she was trained on. The same goes for 幸, luck. Her vectors for these two were never properly trained. On the input side they still look like the random numbers she started from. On the output side, which is the stronger evidence, they look like something that was only ever pushed away ([D17]).
+Her vocabulary has a place for 貓, cat, and the hand-written table gives it two tags ([D15]). Row 88 is for living beings, and apart from the cat everything on it is people: sister, mother, child, person and so on. Row 89 is for house and street, with door, window, lamp and home. But the count says that 貓 occurs zero times in the text she was trained on. The same goes for 幸, luck. Her vectors for these two were never properly trained. On the input side they still look like the random numbers she started from. On the output side, which is the stronger evidence, they look like something that was only ever pushed away ([D17]).
 
 Why give her a word and never show it to her? The order of her vocabulary is the clue. It runs from common to rare, so a character's place tells roughly how often it stood in the text the vocabulary was counted from. That was not the text she was trained on. It was another version of it, about as long, with some 8.5% not in common ([D36]).
 
@@ -41,7 +41,9 @@ Why give her a word and never show it to her? The order of her vocabulary is the
 
 So the other version had more sisters, more white hair and a cat. Hers has some wine that the other lacked. At least about 987 characters of verse are missing from hers, and at most 5,980 ([D36]). Our reading is that the agents drew up her alphabet on one version, changed the passages a little and kept the alphabet. The counts cannot say which version came first or why the passages went. The list of characters is also exploratory: our first noise model failed its own check, and these calls come from a second one.
 
-She did write the word once, in 2,000 poems: 我戴貓樂的時候。你來。 "When I wear the cat's joy, you come." ([D17])
+She writes the word anyway. Every stored count starts at one, so a character with zero uses can still come up ([D12], [D17]). One of her lines: 我戴貓樂的時候。你來。 "When I wear the cat's joy, you come." ([D17])
+
+Of 227,299 different poems she wrote at her default settings (a bare `~`, 80 characters, temperature 0.85, copying on), 47 have a 貓 in them. That is about 1 in 4,836, with a 95% range of roughly 1 in 3,800 to 6,800. `python3 tools/rate.py` counts them again from the stored poems and prints every sentence with a cat in it.
 
 ## What this does not show
 
@@ -64,6 +66,12 @@ python3 tools/verify_l0.py
 This needs Python 3 and nothing else. It checks every file against `MANIFEST.sha256`. Then it takes every number in every brief, and in the findings above, and looks for it in the stored output of the run it came from. The briefs hold 7,790 numbers. All but 20 stand in the brief's own `output.txt`. The 20 are correction notes that quote another run, row labels, and one number from the wording of a question; `-v` lists them with the place they were found.
 
 By hand it is one line per number: `grep -nF 1.911 runs/20261224-wave1-D06/output.txt`. Some outputs print large numbers without the thousands comma, so leave it out if nothing turns up.
+
+The exception is the cat rate, which pools poems from 18 runs. This counts it again in a second or two and compares the result with ours:
+
+```sh
+python3 tools/rate.py | diff - tools/recount-output.txt && echo same
+```
 
 L0 shows that the numbers were printed by the runs. It does not show that the sentences around them are right. For that, each run folder has the lab's own check of the brief's claims, mostly `verify.py`, and most have a `verify.txt` with what it printed at the time. On the released files all but five of these scripts pass. D10, D13 and D15 trip over correction notes that were added to the brief later, and D15 also over its shortened run path. D19 and D36 stop where they need the text of OpenAI's report. The scripts look for the brief at a path on the lab's machine, which you would have to change first.
 
@@ -110,18 +118,18 @@ Part A of the output is the comparison. The script then stops at part B, which r
 | | |
 |---|---|
 | `briefs/` | the 34 briefs and an [index](briefs/Daughter%20EIM1%20-%20Briefs%20Index.md) with a paragraph on each |
-| `runs/` | one folder per brief. `PREREG.md` is the plan, with later changes dated at the end; `output.txt` is what the brief quotes; `poem.txt` is a poem she wrote at the end of the run. D01's folder is `20261223-224632`, the others end in their number |
-| `tools/` | `common.py` loads her; `verify_l0.py` is the check above |
+| `runs/` | one folder per brief. `PREREG.md` is the plan, with later changes dated at the end; `output.txt` is what the brief quotes; `poem.txt` is a poem she wrote at the end of the run. D01's folder is `20261223-224632`, the others end in their number. Nine more folders (D26 to D28, D39 to D42, D45 and D47) hold only poems, for the cat recount; their plans and briefs are not here yet |
+| `tools/` | `common.py` loads her; `verify_l0.py` is the check above; `rate.py` counts the poems with a cat, and `recount-output.txt` is what it printed |
 | `assets/` | the infographic as PNG and HTML, and its text with a source for each figure |
 
-Scripts and stored outputs are exact copies, so some of them contain paths from the lab's own machine. In the briefs and in 13 notes under `runs/`, run paths were made relative and a few words that named people or machines were taken out. No measurement was changed.
+Scripts and stored outputs are exact copies, so some of them contain paths from the lab's own machine. The exception is `tools/rate.py`, which now reads this repo's `runs/`. In the briefs and in 13 notes under `runs/`, run paths were made relative and a few words that named people or machines were taken out. No measurement was changed.
 
 Left out:
 
 - The weights. Get them from the links above.
 - `raw/` in D13, D18 and D29, which held saved copies of other people's pages. D13's `searches.txt` lists what that run fetched. Scripts that read those copies stop at a missing file, among them `analyze.py` in D17, D18, D29 and D36.
 - Files over 10 MB and `.pt` caches: D21's `sweep.pt` and `posthoc.pt`, D31's `sweep.pt`, D25's `corpus.jsonl`. Their `analyze.py` writes them again. D31 also reads D21's, so run D21 first.
-- D26, D27 and D28 (see [Status](#status)). D32's `design.py` and three of D34's side scripts read poems from those runs.
+- The briefs, plans, scripts and outputs of D26 to D28 and of D39 to D47 (see [Status](#status)).
 
 D35's `analyze.py` looks for three briefs at the lab's path. Its `recipe.py`, the one to use for couplets, runs from a clone.
 
@@ -170,10 +178,11 @@ A verdict is about the preregistered prediction. A refuted brief can still hold 
 
 As of 24 December 2026:
 
-- Wave 4, D29 to D38, has just been filed and is the newest set here.
+- Wave 4, D29 to D38, has just been filed and is the newest set of briefs here.
 - D20, a second pass of the literature watch, is on hold until early January.
-- D26, D27 and D28 were run in a parallel session and are not in this release. Some briefs cite them.
-- Queued as D39: ghost words, the vocabulary she was never fed. What does she do when she meets 貓, what does it take to make her write it, and does its card in the table still steer a vector that was never trained?
+- D26, D27 and D28 were run in a parallel session, and their briefs are not in this release. Some briefs cite them.
+- D39 to D47 have been run since. Their briefs are not here yet either, and D45 and D47 are still being filed. From these runs, and from D26 to D28, the repo has only the poems that the cat recount reads.
+- Still queued: ghost words, the vocabulary she was never fed. What does she do when she meets 貓, what does it take to make her write it, and does its card in the table still steer a vector that was never trained? This page used to call it D39. That number has gone to a finished brief about whose voice each character is (the table's, the count's or her own), so ghost words will get a new one.
 
 ## Credits
 
