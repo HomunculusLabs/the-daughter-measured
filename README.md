@@ -63,7 +63,7 @@ python3 tools/verify_l0.py
 
 This needs Python 3 and nothing else. It checks every file against `MANIFEST.sha256`. Then it takes every number in every brief, and in the findings above, and looks for it in the stored output of the run it came from. The briefs hold 7,790 numbers. All but 20 stand in the brief's own `output.txt`. The 20 are correction notes that quote another run, row labels, and one number from the wording of a question; `-v` lists them with the place they were found.
 
-By hand it is one line per number: `grep -nF 1.911 runs/20261224-wave1-D06/output.txt`.
+By hand it is one line per number: `grep -nF 1.911 runs/20261224-wave1-D06/output.txt`. Some outputs print large numbers without the thousands comma, so leave it out if nothing turns up.
 
 L0 shows that the numbers were printed by the runs. It does not show that the sentences around them are right. For that, each run folder has the lab's own check of the brief's claims, mostly `verify.py`, and most have a `verify.txt` with what it printed at the time. On the released files all but five of these scripts pass. D10, D13 and D15 trip over correction notes that were added to the brief later, and D15 also over its shortened run path. D19 and D36 stop where they need the text of OpenAI's report. The scripts look for the brief at a path on the lab's machine, which you would have to change first.
 
@@ -131,40 +131,40 @@ A verdict is about the preregistered prediction. A refuted brief can still hold 
 
 | brief | verdict | what came out |
 |---|---|---|
-| [D01] · [run](runs/20261223-224632) | supported | Right after a `~` she copies almost nothing. Copying gets 0.113 and 0.101 of her probability at the first two characters, 0.261 on average. |
-| [D02] · [run](runs/20261224-wave1-D02) | in part | None of her 256 neurons is a detector for a single character. |
-| [D03] · [run](runs/20261224-wave1-D03) | in part | She has an axis from "I" to "you" that holds for modern and classical words alike (cosine 0.582). It was given to her in the table. |
-| [D04] · [run](runs/20261224-wave1-D04) | supported | 唱 (sing) sits among the words for calling in all three of her spaces. 80% of that closeness comes from the table. |
-| [D05] · [run](runs/20261224-wave2-D05) | supported | The end of a line or stanza shows one character ahead (AUC 0.848). Copying is what keeps long stanzas open. |
-| [D06] · [run](runs/20261224-wave1-D06) | in part | Without the copying she repeats less and says 愛你 more. Cutting attention head L1H0 changes little. |
-| [D07] · [run](runs/20261224-wave1-D07) | supported | Her dictionary spreads over 42.3 of 128 dimensions. Her states on real poems use 8.1 to 16.7. |
-| [D08] · [run](runs/20261224-wave2-D08) | in part | The characters nearest to 愛 are its stand-ins (rank correlation +0.602), not its company (+0.026). |
-| [D09] · [run](runs/20261224-wave1-D09) | refuted | She does not prefer to copy from close by. Where the current character has appeared before, she copies what followed it then (0.808 of the time, chance 0.095). |
-| [D10] · [run](runs/20261224-wave2-D10) | supported | When her 128-character window slides, the theme carries over at 0.93 of the rate of a twin that was never cut. |
-| [D11] · [run](runs/20261224-wave2-D11) | in part | Heat buys variety and costs sense. A first couplet recipe gave 39 of 60 good, against 19 of 60 for the first couplet found. |
-| [D12] · [run](runs/20261224-wave2-D12) | supported | She reads the unknown mark ＊ as "some character", and would write it herself if allowed (mean chance 0.0250). |
-| [D13] · [run](runs/20261224-wave2-D13) | in part | Two outside parties measured her within 70 minutes of the weights going up. The public weights match OpenAI's page. |
-| [D14] · [run](runs/20261224-wave2-D14) | supported | Six nearest neighbours for each of 382 characters. 94.3% of the links were given to her, 109 hold in her own vectors. |
-| [D15] · [run](runs/20261224-wave2-D15) | in part | The table was written by hand: 96 tags and a pronunciation sheet. She does not rhyme. |
-| [D16] · [run](runs/20261224-wave3-D16) | refuted | Neuron n87 opens lines. It is not what resets her after a `~`. |
-| [D17] · [run](runs/20261224-wave3-D17) | supported | Her bias counts 57,330 characters, 1,689 of them `~`, and no 貓 or 幸. |
-| [D18] · [run](runs/20261224-wave3-D18) | supported | At the strengths she really uses, the moon neuron barely touches 月. |
-| [D19] · [run](runs/20261224-wave3-D19) | in part | She over-uses 字 (2.30 times its share of her training text) and 名 (2.10). 愛 is in line, at 0.97. |
-| [D21] · [run](runs/20261224-wave3-D21) | in part | Neurons that react to many characters mostly push toward many. 7.5% push narrowly, against 1.1% of random directions. |
-| [D22] · [run](runs/20261224-wave3-D22) | in part | While she writes a 。 her top copy target is an earlier 。 (0.703 of steps). For `~` it is mostly the start of another line. |
-| [D23] · [run](runs/20261224-wave3-D23) | refuted | A themed opening does not steer her. 0.906 of the gain is the opening's own characters coming back. |
-| [D24] · [run](runs/20261224-wave3-D24) | in part | Poems without copying were preferred in 75 of 120 pairs, but the reader could tell which was which in 112. |
-| [D25] · [run](runs/20261224-wave3-D25) | in part | At the same place in the poem, the later rise in copying that D01 saw keeps 0.42 of its size. |
-| [D29] · [run](runs/20261224-wave4-D29) | in part | Lares Lab's reading of the table and ours list the same characters on 96 of 96 tag rows. |
-| [D30] · [run](runs/20261224-wave4-D30) | in part | After 愛, 你 has a floor of 63.0% from her vocabulary alone: 83.5% after 我愛, 17.6% after 你愛. |
-| [D31] · [run](runs/20261224-wave4-D31) | supported | At the moments when they really fire, 30.5% of her broad neurons push narrowly, against 9.0% of random directions. |
-| [D32] · [run](runs/20261224-wave4-D32) | in part | Without two of her neurons, 聽 (listen) leads to 聽見 (hear) less often, 0.3410 instead of 0.4075. A third neuron alone costs as much, so the two are no circuit. |
-| [D33] · [run](runs/20261224-wave4-D33) | in part | Copying switched off only right after a 。 is enough for long stanzas to close again (11.8% to 29.9%). |
-| [D34] · [run](runs/20261224-wave4-D34) | in part | Cut one attention link and she closes young stanzas sooner (21.7% to 38.6%), with no loss found in a blind read. |
-| [D35] · [run](runs/20261224-wave4-D35) | in part | With the copying off, the same seeds give 2.01 times as many themed couplets. |
-| [D36] · [run](runs/20261224-wave4-D36) | in part | Her vocabulary was counted from another version of nearly the same text. |
-| [D37] · [run](runs/20261224-wave4-D37) | in part | 月 comes from the table, by way of the character she has just read. |
-| [D38] · [run](runs/20261224-wave4-D38) | refuted | Turning the copying down step by step shows no sweet spot and no sudden break. Each prediction missed its own bar. |
+| [D01]&nbsp;·&nbsp;[run](runs/20261223-224632) | supported | Right after a `~` she copies almost nothing. Copying gets 0.113 and 0.101 of her probability at the first two characters, 0.261 on average. |
+| [D02]&nbsp;·&nbsp;[run](runs/20261224-wave1-D02) | in part | None of her 256 neurons is a detector for a single character. |
+| [D03]&nbsp;·&nbsp;[run](runs/20261224-wave1-D03) | in part | She has an axis from "I" to "you" that holds for modern and classical words alike (cosine 0.582). It was given to her in the table. |
+| [D04]&nbsp;·&nbsp;[run](runs/20261224-wave1-D04) | supported | 唱 (sing) sits among the words for calling in all three of her spaces. 80% of that closeness comes from the table. |
+| [D05]&nbsp;·&nbsp;[run](runs/20261224-wave2-D05) | supported | The end of a line or stanza shows one character ahead (AUC 0.848). Copying is what keeps long stanzas open. |
+| [D06]&nbsp;·&nbsp;[run](runs/20261224-wave1-D06) | in part | Without the copying she repeats less and says 愛你 more. Cutting attention head L1H0 changes little. |
+| [D07]&nbsp;·&nbsp;[run](runs/20261224-wave1-D07) | supported | Her dictionary spreads over 42.3 of 128 dimensions. Her states on real poems use 8.1 to 16.7. |
+| [D08]&nbsp;·&nbsp;[run](runs/20261224-wave2-D08) | in part | The characters nearest to 愛 are its stand-ins (rank correlation +0.602), not its company (+0.026). |
+| [D09]&nbsp;·&nbsp;[run](runs/20261224-wave1-D09) | refuted | She does not prefer to copy from close by. Where the current character has appeared before, she copies what followed it then (0.808 of the time, chance 0.095). |
+| [D10]&nbsp;·&nbsp;[run](runs/20261224-wave2-D10) | supported | When her 128-character window slides, the theme carries over at 0.93 of the rate of a twin that was never cut. |
+| [D11]&nbsp;·&nbsp;[run](runs/20261224-wave2-D11) | in part | Heat buys variety and costs sense. A first couplet recipe gave 39 of 60 good, against 19 of 60 for the first couplet found. |
+| [D12]&nbsp;·&nbsp;[run](runs/20261224-wave2-D12) | supported | She reads the unknown mark ＊ as "some character", and would write it herself if allowed (mean chance 0.0250). |
+| [D13]&nbsp;·&nbsp;[run](runs/20261224-wave2-D13) | in part | Two outside parties measured her within 70 minutes of the weights going up. The public weights match OpenAI's page. |
+| [D14]&nbsp;·&nbsp;[run](runs/20261224-wave2-D14) | supported | Six nearest neighbours for each of 382 characters. 94.3% of the links were given to her, 109 hold in her own vectors. |
+| [D15]&nbsp;·&nbsp;[run](runs/20261224-wave2-D15) | in part | The table was written by hand: 96 tags and a pronunciation sheet. She does not rhyme. |
+| [D16]&nbsp;·&nbsp;[run](runs/20261224-wave3-D16) | refuted | Neuron n87 opens lines. It is not what resets her after a `~`. |
+| [D17]&nbsp;·&nbsp;[run](runs/20261224-wave3-D17) | supported | Her bias counts 57,330 characters, 1,689 of them `~`, and no 貓 or 幸. |
+| [D18]&nbsp;·&nbsp;[run](runs/20261224-wave3-D18) | supported | At the strengths she really uses, the moon neuron barely touches 月. |
+| [D19]&nbsp;·&nbsp;[run](runs/20261224-wave3-D19) | in part | She over-uses 字 (2.30 times its share of her training text) and 名 (2.10). 愛 is in line, at 0.97. |
+| [D21]&nbsp;·&nbsp;[run](runs/20261224-wave3-D21) | in part | Neurons that react to many characters mostly push toward many. 7.5% push narrowly, against 1.1% of random directions. |
+| [D22]&nbsp;·&nbsp;[run](runs/20261224-wave3-D22) | in part | While she writes a 。 her top copy target is an earlier 。 (0.703 of steps). For `~` it is mostly the start of another line. |
+| [D23]&nbsp;·&nbsp;[run](runs/20261224-wave3-D23) | refuted | A themed opening does not steer her. 0.906 of the gain is the opening's own characters coming back. |
+| [D24]&nbsp;·&nbsp;[run](runs/20261224-wave3-D24) | in part | Poems without copying were preferred in 75 of 120 pairs, but the reader could tell which was which in 112. |
+| [D25]&nbsp;·&nbsp;[run](runs/20261224-wave3-D25) | in part | At the same place in the poem, the later rise in copying that D01 saw keeps 0.42 of its size. |
+| [D29]&nbsp;·&nbsp;[run](runs/20261224-wave4-D29) | in part | Lares Lab's reading of the table and ours list the same characters on 96 of 96 tag rows. |
+| [D30]&nbsp;·&nbsp;[run](runs/20261224-wave4-D30) | in part | After 愛, 你 has a floor of 63.0% from her vocabulary alone: 83.5% after 我愛, 17.6% after 你愛. |
+| [D31]&nbsp;·&nbsp;[run](runs/20261224-wave4-D31) | supported | At the moments when they really fire, 30.5% of her broad neurons push narrowly, against 9.0% of random directions. |
+| [D32]&nbsp;·&nbsp;[run](runs/20261224-wave4-D32) | in part | Without two of her neurons, 聽 (listen) leads to 聽見 (hear) less often, 0.3410 instead of 0.4075. A third neuron alone costs as much, so the two are no circuit. |
+| [D33]&nbsp;·&nbsp;[run](runs/20261224-wave4-D33) | in part | Copying switched off only right after a 。 is enough for long stanzas to close again (11.8% to 29.9%). |
+| [D34]&nbsp;·&nbsp;[run](runs/20261224-wave4-D34) | in part | Cut one attention link and she closes young stanzas sooner (21.7% to 38.6%), with no loss found in a blind read. |
+| [D35]&nbsp;·&nbsp;[run](runs/20261224-wave4-D35) | in part | With the copying off, the same seeds give 2.01 times as many themed couplets. |
+| [D36]&nbsp;·&nbsp;[run](runs/20261224-wave4-D36) | in part | Her vocabulary was counted from another version of nearly the same text. |
+| [D37]&nbsp;·&nbsp;[run](runs/20261224-wave4-D37) | in part | 月 comes from the table, by way of the character she has just read. |
+| [D38]&nbsp;·&nbsp;[run](runs/20261224-wave4-D38) | refuted | Turning the copying down step by step shows no sweet spot and no sudden break. Each prediction missed its own bar. |
 
 ## Status
 
