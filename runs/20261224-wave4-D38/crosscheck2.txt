@@ -1,0 +1,17 @@
+OK   E5 distinct bigrams: recount ['0.8136', '0.8090', '0.8033', '0.7803', '0.6853'], output.txt ['0.8136', '0.8090', '0.8033', '0.7803', '0.6853']
+OK   E5 distinct bigrams, share done by each quarter-turn: recount ['0.036', '0.044', '0.179', '0.740'], output.txt ['0.036', '0.044', '0.179', '0.740']
+OK   E5 closing 41-79: recount ['0.2730', '0.2679', '0.2761', '0.2444', '0.1019'], output.txt ['0.2730', '0.2679', '0.2761', '0.2444', '0.1019']
+OK   E5 closing 41-79, share done by each quarter-turn: recount ['0.030', '-0.048', '0.185', '0.833'], output.txt ['0.030', '-0.048', '0.185', '0.833']
+OK   E5 愛你: recount ['1.7460', '1.7760', '1.7080', '1.7040', '1.4040'], output.txt ['1.7460', '1.7760', '1.7080', '1.7040', '1.4040']
+OK   E5 愛你, share done by each quarter-turn: recount ['-0.088', '0.199', '0.012', '0.877'], output.txt ['-0.088', '0.199', '0.012', '0.877']
+OK   table, distinct bigrams: recount ['0.817', '0.787', '0.753', '0.718', '0.684'], output.txt ['0.817', '0.787', '0.753', '0.718', '0.684']
+OK   table, 愛你: recount ['1.84', '1.76', '1.65', '1.56', '1.46'], output.txt ['1.84', '1.76', '1.65', '1.56', '1.46']
+OK   table, closing 41-79: recount ['30.5%', '24.6%', '17.7%', '13.6%', '11.0%'], output.txt ['30.5%', '24.6%', '17.7%', '13.6%', '11.0%']
+OK   table, never closes: recount ['0.8%', '2.1%', '4.3%', '6.6%', '9.3%'], output.txt ['0.8%', '2.1%', '4.3%', '6.6%', '9.3%']
+note: sheet 2, surest third by the plain mean instead: reads well 107 of 165
+OK   E6 sheet 2, surest third: read well, all, with 愛你, different: recount ['123', '165', '74', '137'], output.txt ['123', '165', '74', '137']
+OK   E6 sheet 2, the rest: read well, all, with 愛你, different: recount ['107', '335', '87', '264'], output.txt ['107', '335', '87', '264']
+note: sheet 3, surest third by the plain mean instead: reads well 87 of 120
+OK   E6 sheet 3, surest third: read well, all, with 愛你, different: recount ['84', '120', '60', '109'], output.txt ['84', '120', '60', '109']
+OK   E6 sheet 3, the rest: read well, all, with 愛你, different: recount ['98', '240', '63', '213'], output.txt ['98', '240', '63', '213']
+CROSSCHECK 2: PASS

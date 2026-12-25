@@ -1,0 +1,61 @@
+
+====================================================================================================
+FOLLOW-UP — EXPLORATORY, written after the verdict (PREREG.md, Deviations)
+====================================================================================================
+weights sha256 at start: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+====================================================================================================
+E1 — this step or the page, first 聽 of a poem and later ones apart (mean odds of 見)
+====================================================================================================
+first 聽: written/read with the pair 0.3795 [0.3762, 0.3830], read without 0.3142 [0.3112, 0.3173]; written without, read with 0.3794 [0.3761, 0.3829], written/read without 0.3141 [0.3111, 0.3173]
+   whole +0.0654 [+0.0644, +0.0664] = this step +0.0653 [+0.0648, +0.0658] + the page +0.0001 [-0.0008, +0.0010]; direct share 1.00 [0.98, 1.01] (steps: 8316 and 8328)
+later 聽: written/read with the pair 0.4298 [0.4151, 0.4440], read without 0.3969 [0.3827, 0.4106]; written without, read with 0.3935 [0.3795, 0.4072], written/read without 0.3618 [0.3483, 0.3751]
+   whole +0.0681 [+0.0613, +0.0753] = this step +0.0324 [+0.0314, +0.0332] + the page +0.0357 [+0.0289, +0.0427]; direct share 0.48 [0.43, 0.53] (steps: 8357 and 8609)
+
+====================================================================================================
+E2 — the third neuron, n64: free writing on 4800 fresh seeds (32016001..32020800)
+====================================================================================================
+against stock generate() on zeroed copies: [5, 5, 5, 5] of 5 each
+condition    steps on 聽   share of 聽見                  drop in free writing            drop in her odds, fixed text      identical poems
+intact         5152      0.4161 [0.3948, 0.4374]
+-both          5213      0.3407 [0.3218, 0.3602]    +0.0755 [+0.0602, +0.0905]    +0.0486 [+0.0472, +0.0499]    78.1%
+-n64           5185      0.3354 [0.3156, 0.3554]    +0.0808 [+0.0677, +0.0940]    +0.0507 [+0.0493, +0.0521]    76.7%
+-all three     5204      0.2625 [0.2451, 0.2804]    +0.1537 [+0.1358, +0.1716]    +0.0995 [+0.0967, +0.1021]    63.2%
+n64 minus the pair: free writing +0.0053 [-0.0083, +0.0188], fixed text +0.0022 [+0.0014, +0.0029]
+free writing: the pair +0.0755 and n64 +0.0808 add up to +0.1562; all three together +0.1537; excess as part of the sum -1.6% [-10.3, +9.2] -> ADDITIVE
+fixed text: the pair +0.0486 and n64 +0.0507 add up to +0.0993; all three together +0.0995; excess as part of the sum +0.2% [-0.0, +0.4] -> ADDITIVE
+without all three, 聽見 in free writing keeps 63.1% [59.6, 66.6] of its share
+
+====================================================================================================
+E3 — was the control unlucky? Single drops on S4's 400 intact poems (773 steps on 聽), added up over pairs
+====================================================================================================
+adding up is fair: n51 and n117 +0.0503; the control n106 and n81 -0.0167, silenced together -0.0169
+75 unflagged neurons, 2775 pairs: highest +0.0069, middle 95% -0.0157 to +0.0035, lowest -0.0207; as low as the control or lower: 63 (2.3%); as high as n51 and n117: 0
+unflagged neurons that lean hardest against 聽見: n106 -0.0172, n109 -0.0035, n100 -0.0022, n107 -0.0015, n33 -0.0007; toward it: n111 +0.0036, n68 +0.0034, n10 +0.0015, n61 +0.0015, n5 +0.0014
+all 8128 pairs of layer 1: as high as n51 and n117 119, of which with n64 118
+
+====================================================================================================
+E4 — where does the rest of 聽見 live? The same 400 poems, her odds of 見 after 聽 as parts are taken away
+====================================================================================================
+everything in place                                                         0.4076
+without n51, n117                                                           0.3571
+without n51, n117, n64                                                      0.3045
+without any neuron of layer 1                                               0.2652
+without any neuron at all                                                   0.2250
+without neurons and heads: 聽's own vector, and the pointer                  0.5868
+聽's own vector alone, no pointer                                            0.6005
+for scale: the average character's vector in its place, no pointer          0.0028
+聽's own vector alone, only the part given by the table, no pointer          0.2051
+聽's own vector alone, only the trained part, no pointer                     0.6952
+
+====================================================================================================
+E5 — how they do it: factor by which each neuron multiplies her odds after 聽 (typical step, on against off)
+====================================================================================================
+n117 見 x1.11, 你 x0.99, 。 x1.05, 我 x0.91, 到 x0.89, 得 x0.81
+n51  見 x1.06, 你 x0.92, 。 x0.90, 我 x0.96, 到 x1.01, 得 x1.08
+n64  見 x1.19, 你 x0.78, 。 x0.89, 我 x0.74, 到 x1.09, 得 x1.34
+n106 見 x0.94, 你 x1.12, 。 x0.95, 我 x1.13, 到 x0.97, 得 x0.99
+n81  見 x1.00, 你 x1.00, 。 x0.99, 我 x0.97, 到 x1.04, 得 x0.98
+
+weights sha256 at end:   7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+weights unchanged: True

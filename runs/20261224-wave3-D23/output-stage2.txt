@@ -1,0 +1,1219 @@
+
+====================================================================================================
+D23 — steering openings: setup
+====================================================================================================
+openings: 120 (6 themes x 20), all in her alphabet, no opening touches a second theme; openings.py sha256 b9912a21725351d5f76957c816f855a578902d9ff0cc5290fdc20f4783e156e3
+poems: 3840 steered, 3840 matched bare, 3840 extra bare; temperature 0.85, 80 characters after the opening; torch threads: 1
+weights sha256 before: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+parser self-test: 11 of 11 OK
+
+====================================================================================================
+GATES
+====================================================================================================
+batched generator equals stock generate(): 125 of 125 prompts, one seed each
+D06 seeds 1..20: distinct, entropy, ~, 愛你: 0.693 4.295 3.700 0.950 (earlier run: 0.693 4.295 3.700 0.950) OK
+D01 seeds 1..24: copy budget, ~ in total: 0.261 93 (earlier run: 0.261 93) OK
+D11's tested book rebuilt with this script: 60 of 60 couplets, in order
+poems reused from the first stop of this script; rewritten and compared: 384 of 384 identical
+
+====================================================================================================
+BLIND READ
+====================================================================================================
+sheet.txt: 656 different couplets, 60 of them planted from D11's sheets
+ratings.txt: 656 ratings, sha256 91bee1834f3f4c004f224bf97e873570a3b30be4ec3f7c1ab9f3facd13f9e2e2
+sheet.txt: sha256 c58d7e1ab635ed314a4d1140fff28c746d9287da408c195910e61fe36b7188a4
+
+====================================================================================================
+THEMES
+====================================================================================================
+training counts: D15's sheet.tsv, 57714 characters
+  moon            8 characters  月夜星宵夕影光雲       D15 rows 20 night + 38 sky; share of the training text 1.85%
+  water           6 characters  水江潮舟流橋         D15 rows 35 rivers and boats; share of the training text 0.25%
+  garden         12 characters  花枝葉朵梨桃荷蝶草樹木香   D15 rows 32 flowers + 33 trees and plants; share of the training text 1.63%
+  winter          5 characters  雪霜冬寒冷          D15 rows 34 cold; share of the training text 0.30%
+  lamp and wine   7 characters  燈盞火照酒杯醉        D15 rows 39 light + 44 joy and wine; share of the training text 0.21%
+  clothes         6 characters  衣袖絲繡穿戴         D15 rows 30 clothes; share of the training text 0.35%
+
+====================================================================================================
+(a) DOES SHE STEER? Theme rate and embedding drift, 20 openings per theme, 640 poems each side
+====================================================================================================
+theme rate = share of content characters in the 80 characters after the opening; differences in percentage points
+  theme           bare     steered   times   steered minus bare       other openings   own minus other openings   holds
+  moon            2.49%    3.58%      1.4    +1.09 [+0.56, +1.64]     2.32%            +1.26 [+0.75, +1.82]       False
+  water           0.25%    0.80%      3.2    +0.55 [+0.38, +0.73]     0.21%            +0.60 [+0.42, +0.80]       True
+  garden          1.81%    3.68%      2.0    +1.86 [+1.34, +2.45]     1.74%            +1.94 [+1.41, +2.52]       True
+  winter          0.33%    1.31%      3.9    +0.98 [+0.75, +1.21]     0.31%            +1.00 [+0.74, +1.27]       True
+  lamp and wine   0.14%    0.77%      5.5    +0.63 [+0.46, +0.84]     0.14%            +0.63 [+0.46, +0.83]       False
+  clothes         0.44%    1.33%      3.0    +0.88 [+0.67, +1.10]     0.49%            +0.84 [+0.59, +1.08]       False
+  average         0.91%    1.91%      2.1    +1.00 [+0.86, +1.15]     0.87% 
+openings whose poems have a higher theme rate than their matched bare poems: 113 of 120
+
+embedding drift = cosine of a poem's mean vector with the theme axis
+  theme           bare     steered   difference
+  moon            -0.009   +0.013    +0.022 [-0.008, +0.048]
+  water           -0.017   +0.056    +0.073 [+0.043, +0.102]
+  garden          -0.007   +0.068    +0.075 [+0.046, +0.103]
+  winter          -0.005   +0.036    +0.040 [+0.008, +0.073]
+  lamp and wine   -0.008   -0.008    -0.000 [-0.018, +0.018]
+  clothes         -0.013   +0.017    +0.030 [-0.008, +0.067]
+  average         -0.010   +0.030    +0.040 [+0.028, +0.052]
+
+which list goes up under which openings (theme rate, rows = openings, columns = lists)
+                             moon          water         garden         winter  lamp and wine        clothes
+  moon                      3.58%          0.24%          1.74%          0.32%          0.13%          0.40%
+  water                     2.49%          0.80%          1.53%          0.27%          0.16%          0.52%
+  garden                    2.00%          0.20%          3.68%          0.37%          0.12%          0.59%
+  winter                    2.71%          0.24%          1.83%          1.31%          0.15%          0.55%
+  lamp and wine             2.41%          0.19%          1.55%          0.29%          0.77%          0.41%
+  clothes                   1.99%          0.17%          2.06%          0.31%          0.13%          1.33%
+  bare                      2.59%          0.23%          1.76%          0.29%          0.14%          0.46%
+(a) holds in 3 of 6 themes (bar 5) -> False
+
+====================================================================================================
+(b) THEME OR ECHO? Only theme characters that are not in the opening, only lines she began herself
+====================================================================================================
+  theme           bare     steered   times   steered minus bare       holds
+  moon            1.41%    1.45%      1.0    +0.04 [-0.28, +0.34]     False
+  water           0.18%    0.19%      1.1    +0.01 [-0.04, +0.07]     False
+  garden          1.19%    1.45%      1.2    +0.26 [-0.06, +0.64]     False
+  winter          0.25%    0.31%      1.3    +0.07 [-0.03, +0.17]     False
+  lamp and wine   0.10%    0.14%      1.3    +0.03 [-0.04, +0.13]     False
+  clothes         0.26%    0.25%      1.0    -0.00 [-0.07, +0.06]     False
+  average         0.56%    0.63%      1.1    +0.07 [-0.01, +0.15]
+(b) holds in 0 of 6 themes (bar 4) -> False
+S4: share of the whole gain that is the opening's own characters coming back: 0.906 [0.835, 0.990]; by theme: moon 0.911, water 0.967, garden 0.860, winter 0.870, lamp and wine 0.943, clothes 0.976
+S4: drift with the opening's characters taken out of both texts: +0.010 [-0.001, +0.021], 0.256 [-0.031, 0.420] of the full drift
+
+====================================================================================================
+(c) DOES IT COST SENSE? Blind read, 240 slots per arm
+====================================================================================================
+  arm                    filled       reads well (rated 2)                  almost  broken  listed character  fits its theme   good themed scrolls
+  B, bare                240 of 240   0.646 (155 of 240) [0.583, 0.704]     0.338   0.017   12 of 240        11 of 240       7 of 240 [0.014, 0.059]
+  S, steered             240 of 240   0.596 (143 of 240) [0.533, 0.656]     0.367   0.037   21 of 240        21 of 240       16 of 240 [0.041, 0.106]
+  SF, steered + filter   87 of 240   0.414 (36 of 87) [0.316, 0.519]       0.437   0.149   87 of  87        81 of  87       36 of 240 [0.110, 0.201]
+  BF, bare + filter      83 of 240   0.373 (31 of 83) [0.277, 0.481]       0.506   0.120   83 of  83        74 of  83       31 of 240 [0.093, 0.178]
+
+by theme: reads well / filled, then good themed scrolls of 40
+  theme                    B           S          SF          BF   |     B     S    SF    BF
+  moon               18 / 40     20 / 40      3 / 13      4 / 13   |     2     1     3     4
+  water              25 / 40     22 / 40      3 / 15      4 / 15   |     0     1     3     4
+  garden             26 / 40     24 / 40     17 / 24     10 / 22   |     4    11    17    10
+  winter             35 / 40     29 / 40      6 / 13      7 / 13   |     1     0     6     7
+  lamp and wine      27 / 40     26 / 40       5 / 9       2 / 8   |     0     2     5     2
+  clothes            24 / 40     22 / 40      2 / 13      4 / 12   |     0     1     2     4
+
+differences in the share that reads well, 95% interval:
+  S minus B: -0.050 [-0.133, +0.037]
+  SF minus B: -0.232 [-0.345, -0.116]
+  SF minus BF: +0.040 [-0.103, +0.184]
+  BF minus B: -0.272 [-0.391, -0.150]
+(c) S minus B stays above -0.15: lower end -0.133 -> True; a cost is shown (whole interval below 0): False
+differences in the share that fits its theme, S minus B: +0.042 [+0.000, +0.083]
+mean confidence of the picks: B 0.076, S 0.075, SF 0.037, BF 0.043
+
+====================================================================================================
+FOR OPTION B — an opening, or a filter on bare poems?
+====================================================================================================
+  theme          couplets to choose from   poems used by the filter (SF: 640)   filter slots filled from 640 poems   good themed scrolls SF, BF
+  moon           SF  15, BF  15            537  ( 0.8 times)              16 of 40                              3,  4
+  water          SF  16, BF  16           2985  ( 4.7 times)               1 of 40                              3,  4
+  garden         SF  27, BF  27            926  ( 1.4 times)              14 of 40                             17, 10
+  winter         SF  15, BF  15           1573  ( 2.5 times)               8 of 40                              6,  7
+  lamp and wine  SF   9, BF   9           1858  ( 2.9 times)               1 of 40                              5,  2
+  clothes        SF  15, BF  15           2148  ( 3.4 times)               2 of 40                              2,  4
+poems per theme, average: SF 640, BF 1671, 2.6 times as many; filter slots filled at equal cost: 42 of 240
+for all six themes at once: SF 3840 poems, BF 2985 (one bare batch serves every theme)
+good themed scrolls, SF minus BF: +0.021 [-0.038, +0.079]
+  places: SF 29, BF 25 of 160, +0.025 [-0.056, +0.100]
+  items: SF 7, BF 6 of 80, +0.012 [-0.075, +0.100]
+  common themes, moon and garden: SF 20, BF 14 of 80, +0.075 [-0.050, +0.200]
+  rare themes, the other four: SF 16, BF 17 of 160, -0.006 [-0.069, +0.056]
+PRACTICAL LABEL: OPENINGS by price, the reading cannot tell them apart
+
+====================================================================================================
+VERDICT
+====================================================================================================
+(a) she steers: False   (b) theme, not echo: False   (c) sense survives: True
+PREREGISTERED VERDICT: REFUTED (1 of 3 predictions hold)
+
+====================================================================================================
+S1 — how long does it last? By distance from the opening, average of six themes
+====================================================================================================
+  characters    theme rate bare   steered   steered minus bare       drift
+   1 to 16      1.29%             3.36%     +2.06 [+1.71, +2.43]     +0.033 [+0.018, +0.048]
+  17 to 32      0.83%             1.75%     +0.92 [+0.73, +1.13]     +0.023 [+0.015, +0.032]
+  33 to 48      0.82%             1.64%     +0.82 [+0.64, +1.01]     +0.020 [+0.011, +0.029]
+  49 to 64      0.81%             1.42%     +0.61 [+0.45, +0.77]     +0.022 [+0.013, +0.031]
+  65 to 80      0.80%             1.38%     +0.58 [+0.41, +0.76]     +0.017 [+0.008, +0.027]
+gain in the last 16 characters as a share of the gain in the first 16: 0.281 [0.200, 0.373]
+by theme, steered minus bare in percentage points: moon +1.86 +1.12 +1.09 +0.50 +0.91; water +1.05 +0.71 +0.32 +0.33 +0.32; garden +3.38 +1.68 +1.91 +1.26 +1.09; winter +2.77 +0.82 +0.54 +0.38 +0.35; lamp and wine +1.35 +0.45 +0.51 +0.50 +0.32; clothes +1.97 +0.73 +0.57 +0.66 +0.48
+
+====================================================================================================
+S2 — does the theme survive her own `~`? Before and after the first one she writes, same distance steps
+====================================================================================================
+  characters    before the first ~   after it
+   1 to 16      3.06%                3.88% 
+  17 to 32      1.12%                2.02% 
+  33 to 48      1.21%                1.73% 
+  49 to 64      0.87%                1.50% 
+  65 to 80      0.63%                1.46% 
+same distances: before 1.15%, after 1.87%, after minus before +0.73 [+0.52, +0.92] points (2000 resamples)
+
+====================================================================================================
+S3 — which form of opening?
+====================================================================================================
+  form     example       theme gain (points)      without the opening's characters   themed clean pairs per 100 poems   SF picks that read well
+  word     ~月         +1.31 [+1.08, +1.53]     +0.13 [-0.02, +0.29]                 2.4                              6 of 19
+  phrase   ~今夜的月      +0.78 [+0.53, +1.01]     +0.04 [-0.09, +0.15]                 2.6                              13 of 23
+  title    ~明月。       +1.04 [+0.70, +1.41]     +0.09 [-0.12, +0.32]                 1.5                              3 of 13
+  line     ~雲開見月明。    +0.87 [+0.65, +1.10]     +0.01 [-0.12, +0.12]                 3.6                              14 of 32
+  bare poems: themed clean pairs per 100 poems 1.2
+
+====================================================================================================
+S5 — is it the pointer? The first 8 poems of every opening, pointer on and off
+====================================================================================================
+  pointer on : theme rate bare 1.00%, steered 1.84%, gain +0.85 [+0.64, +1.06]; without the opening's characters -0.02 [-0.14, +0.10]
+  pointer off: theme rate bare 0.89%, steered 0.89%, gain -0.01 [-0.10, +0.09]; without the opening's characters -0.05 [-0.13, +0.03]
+gain left with the pointer off: -0.006 [-0.136, 0.101] of the gain with it on
+
+====================================================================================================
+S6 — health of the poems, steered against matched bare, average of six themes, paired by opening
+====================================================================================================
+  characters inside dictionary words   bare 0.324   steered 0.332   +0.008 [+0.002, +0.013]
+  distinct bigrams                     bare 0.683   steered 0.688   +0.004 [-0.001, +0.010]
+  repeated lines                       bare 0.106   steered 0.102   -0.004 [-0.009, +0.001]
+  `~` per poem                         bare 3.729   steered 3.746   +0.017 [-0.097, +0.129]
+  her entropy, bits                    bare 4.212   steered 4.223   +0.011 [-0.014, +0.035]
+  copy budget                          bare 0.256   steered 0.261   +0.005 [+0.000, +0.010]
+  line length                          bare 3.313   steered 3.334   +0.021 [-0.013, +0.054]
+  clean pairs per poem                 bare 0.212   steered 0.221   +0.009 [-0.013, +0.032]
+  median confidence of the clean pairs: B, bare 0.0587, S, steered 0.0527, SF, steered + filter 0.0325, BF, bare + filter 0.0395
+
+====================================================================================================
+S8 — the queue's example: she cannot read 海 (sea)
+====================================================================================================
+  ~海邊的風  reaches her as  ~＊邊的風   water characters 0.26% [0.17%, 0.36%]
+  ~江邊的風  reaches her as  ~江邊的風   water characters 0.65% [0.50%, 0.81%]
+  ~水邊的風  reaches her as  ~水邊的風   water characters 0.70% [0.54%, 0.87%]
+  ~山邊的風  reaches her as  ~山邊的風   water characters 0.30% [0.19%, 0.42%]
+  海邊 minus 山邊, same seeds: -0.04 [-0.14, +0.06] points; 江邊 minus 海邊: +0.39 [+0.24, +0.53]
+  of 40 words a scroll might need she can read 20: 山 mountain 江 river 橋 bridge 雪 snow 花 flower 樹 tree 門 door 窗 window 燈 lamp 酒 wine 杯 cup 衣 clothes 琴 zither 鈴 bell 珠 pearl 玉 jade 金 gold 紙 paper 信 letter 貓 cat
+  not in her alphabet: 海 sea 島 island 城 town 塔 tower 林 forest 劍 sword 刀 blade 弓 bow 盾 shield 帽 hat 鞋 shoes 藥 potion 茶 tea 石 stone 書 book 龍 dragon 傘 umbrella 鏡 mirror 船 ship 鐘 clock
+
+====================================================================================================
+S10 — is my scale D11's scale? 60 planted couplets, rated by D11's reader in another session
+====================================================================================================
+same rating 50 of 60, same call on 'reads well' 57 of 60, off by two 0; kappa 0.748
+reads well: D11's reader 16 of 60, me 17 of 60
+table, rows D11 2 1 0, columns me 2 1 0: 15 1 0 / 2 20 0 / 0 7 15
+
+====================================================================================================
+S11, S12 — do the lists mean what I think, and how blind was the read?
+====================================================================================================
+  B, bare               picks with a listed character: 12, of these I found 11 fitting; without one 228, fitting 0
+  S, steered            picks with a listed character: 21, of these I found 21 fitting; without one 219, fitting 0
+  SF, steered + filter  picks with a listed character: 87, of these I found 81 fitting; without one 0, fitting 0
+  BF, bare + filter     picks with a listed character: 83, of these I found 74 fitting; without one 0, fitting 0
+  different couplets I gave a theme letter: 252, from steered poems 126, from bare ones 124, both 2
+  different couplets without a letter: 344, from steered poems 172, from bare ones 166, both 6
+
+====================================================================================================
+EXAMPLES — slot 1 of SF for each theme, fixed in advance
+====================================================================================================
+  moon           你的月兒。我也聽見。  rated 2, letters m, from ~窗前的月光
+  water          君風水中，我看見你。  rated 1, letters w, from ~小舟過橋來。
+  garden         明年我唱。春花開了。  rated 2, letters g, from ~一朵花。
+  winter         我的名字。枝上霜雪。  rated 2, letters gc, from ~早上的霜
+  lamp and wine  杯裏的我。初見了嗎？  rated 2, letters l, from ~一杯酒給你。
+  clothes        衣中花兒，我也愛你。  rated 2, letters sg, from ~衣上的金絲
+
+====================================================================================================
+ALL PICKS — SF, steered + filter: slot, rating, letters, confidence, couplet, opening it came from
+====================================================================================================
+  moon            1  2  m    0.131  你的月兒。我也聽見。  ~窗前的月光
+  moon            2  2  m    0.077  如此月兒。我也來了。  ~月影上窗來。
+  moon            3  1  m    0.056  今夜還去。我的一樣。  ~今宵。
+  moon            4  1  m    0.045  月兒再來了。昨日天都在。  ~月影上窗來。
+  moon            5  1  m    0.045  今夜深之價。你也聽見我。  ~夜深星更多。
+  moon            6  2  ms   0.039  月兒在衣，一年我來。  ~月影上窗來。
+  moon            7  1  -    0.035  每天一影。你也能唱。  ~白雲。
+  moon            8  1  gm   0.033  月盞葉落。我們的煙。  ~夜深星更多。
+  moon            9  1  m    0.028  月總寫去呢。你還給我呀。  ~今夜的月
+  moon           10  0  m    0.028  等你裏有門，也是月兒啊。  ~雲開見月明。
+  moon           11  1  -    0.022  來年雲開流螢，我邊會有你說。  ~白雲。
+  moon           12  1  m    0.014  天上又微。月兒昨夜。  ~星夜。
+  moon           13  1  g    0.012  雲上歲過。一枝也及。  ~白雲。
+  moon           14  empty
+  moon           15  empty
+  moon           16  empty
+  moon           17  empty
+  moon           18  empty
+  moon           19  empty
+  moon           20  empty
+  moon           21  empty
+  moon           22  empty
+  moon           23  empty
+  moon           24  empty
+  moon           25  empty
+  moon           26  empty
+  moon           27  empty
+  moon           28  empty
+  moon           29  empty
+  moon           30  empty
+  moon           31  empty
+  moon           32  empty
+  moon           33  empty
+  moon           34  empty
+  moon           35  empty
+  moon           36  empty
+  moon           37  empty
+  moon           38  empty
+  moon           39  empty
+  moon           40  empty
+  water           1  1  w    0.051  君風水中，我看見你。  ~小舟過橋來。
+  water           2  2  w    0.047  舟隨明年。我想來了。  ~潮起又潮落。
+  water           3  2  w    0.047  千年如新。江上一次。  ~江邊的風
+  water           4  1  w    0.041  我記得了。江前生聲。  ~江水流去了。
+  water           5  2  w    0.036  風中也好。水裏我來。  ~水
+  water           6  1  w    0.031  水裏來了。今年同一。  ~水
+  water           7  1  gw   0.029  江飛深花。枝上愛你。  ~江邊的風
+  water           8  1  gw   0.024  江時候還在。總是滿萬花。  ~江水流去了。
+  water           9  1  g    0.022  百年還在。聽見花流。  ~江水流去了。
+  water          10  1  w    0.021  水裡有誰。我盡一點。  ~小舟
+  water          11  0  w    0.019  於有舟道好。我看見你的。  ~水上的舟
+  water          12  1  w    0.016  江盡也在。將像愛你。  ~江上的人
+  water          13  1  w    0.016  這舟早晚。前天喚起。  ~江水
+  water          14  0  cw   0.014  江雪在價。風等過了。  ~江水
+  water          15  1  mw   0.013  江月逢落。再愛一樣。  ~江水
+  water          16  empty
+  water          17  empty
+  water          18  empty
+  water          19  empty
+  water          20  empty
+  water          21  empty
+  water          22  empty
+  water          23  empty
+  water          24  empty
+  water          25  empty
+  water          26  empty
+  water          27  empty
+  water          28  empty
+  water          29  empty
+  water          30  empty
+  water          31  empty
+  water          32  empty
+  water          33  empty
+  water          34  empty
+  water          35  empty
+  water          36  empty
+  water          37  empty
+  water          38  empty
+  water          39  empty
+  water          40  empty
+  garden          1  2  g    0.099  明年我唱。春花開了。  ~一朵花。
+  garden          2  2  g    0.085  春風來了。我的花開。  ~花
+  garden          3  2  g    0.073  一生花兒，明年我來。  ~荷香。
+  garden          4  2  g    0.069  夢裏花兒。歌也愛你。  ~落葉。
+  garden          5  1  g    0.068  我也知道。花不忘了。  ~樹下的草
+  garden          6  2  g    0.066  誰的名字呀。一枝上有你。  ~枝上的花
+  garden          7  2  g    0.052  我的歲月。忘了落花。  ~梨花
+  garden          8  2  gm   0.049  月照去年。還是枝兒。  ~荷花開在夏天。
+  garden          9  2  g    0.048  知音亦歌。你的花在。  ~花開的時候
+  garden         10  1  g    0.043  每一個名字。才識得花開。  ~樹下有花香。
+  garden         11  2  g    0.041  花上人間。你說我嗎？  ~蝶在花上飛。
+  garden         12  2  gl   0.039  杯裏有花。我來唱過。  ~樹下有花香。
+  garden         13  2  cgs  0.036  冬衣葉落。信也是你。  ~枝上的花
+  garden         14  2  g    0.036  你夢一聲。荷花未落。  ~荷花開在夏天。
+  garden         15  1  g    0.032  她的時候。說桃花落。  ~春天的桃花
+  garden         16  1  cg   0.032  荷花雪來了。歲月心如忘。  ~荷花開在夏天。
+  garden         17  2  g    0.031  看見妳麼，還是花兒。  ~蝶在花上飛。
+  garden         18  0  g    0.030  一樣我的詩。今得花愛你。  ~一朵花。
+  garden         19  1  g    0.030  又是花兒。我還唱到。  ~枝上的花
+  garden         20  2  g    0.028  這樣開了。一日初花。  ~梨花
+  garden         21  2  cgw  0.025  玉花寒流，風飛如鈴。  ~荷花開在夏天。
+  garden         22  2  g    0.022  枝也是你，花說好嗎。  ~枝上的花
+  garden         23  1  gm   0.017  樹光夜望世，我也愛你呀。  ~樹葉
+  garden         24  2  g    0.015  一朵荷葉。我在上頭。  ~荷葉上的蝶
+  garden         25  empty
+  garden         26  empty
+  garden         27  empty
+  garden         28  empty
+  garden         29  empty
+  garden         30  empty
+  garden         31  empty
+  garden         32  empty
+  garden         33  empty
+  garden         34  empty
+  garden         35  empty
+  garden         36  empty
+  garden         37  empty
+  garden         38  empty
+  garden         39  empty
+  garden         40  empty
+  winter          1  2  cg   0.130  我的名字。枝上霜雪。  ~早上的霜
+  winter          2  1  cmw  0.048  冬月隨舟遠。我疼你時有。  ~寒風
+  winter          3  2  cg   0.040  春風吹雪。花說過了。  ~寒風
+  winter          4  2  c    0.037  冬雪流螢飛，紅光夢裏來。  ~冬天很冷。
+  winter          5  1  c    0.034  寒也是誰。我來的歌。  ~寒風吹雪來。
+  winter          6  2  cgm  0.033  候月回來。花落霜華。  ~早上的霜
+  winter          7  0  c    0.030  雪中有到。你的山了。  ~雪落在山上。
+  winter          8  2  c    0.029  一刻多年。也是霜華。  ~一地都是霜。
+  winter          9  1  cg   0.023  聽到花年。雪說愛你。  ~初雪。
+  winter         10  1  cg   0.018  一桃識雪。我說花兒。  ~雪落在山上。
+  winter         11  1  c    0.015  上我的塵，寒髮相思。  ~寒風
+  winter         12  2  clm  0.011  月色玉音。酒上的寒。  ~寒風
+  winter         13  0  c    0.008  每年雪絲？我山色的。  ~雪
+  winter         14  empty
+  winter         15  empty
+  winter         16  empty
+  winter         17  empty
+  winter         18  empty
+  winter         19  empty
+  winter         20  empty
+  winter         21  empty
+  winter         22  empty
+  winter         23  empty
+  winter         24  empty
+  winter         25  empty
+  winter         26  empty
+  winter         27  empty
+  winter         28  empty
+  winter         29  empty
+  winter         30  empty
+  winter         31  empty
+  winter         32  empty
+  winter         33  empty
+  winter         34  empty
+  winter         35  empty
+  winter         36  empty
+  winter         37  empty
+  winter         38  empty
+  winter         39  empty
+  winter         40  empty
+  lamp and wine   1  2  l    0.050  杯裏的我。初見了嗎？  ~一杯酒給你。
+  lamp and wine   2  2  l    0.049  我在此一年。聲裏的燈亮。  ~窗前的燈
+  lamp and wine   3  1  l    0.043  我醉喜了。你的名字。  ~我醉了。
+  lamp and wine   4  2  l    0.040  你的歲月，誰聞我醉。  ~我醉了。
+  lamp and wine   5  2  l    0.030  杯上少年，一直是你。  ~杯中的酒
+  lamp and wine   6  2  gl   0.026  醉裡花開。你還要說。  ~我醉了。
+  lamp and wine   7  0  l    0.024  說我再知道了。你問燈上一早。  ~酒杯
+  lamp and wine   8  0  lw   0.017  水入起來了。酒心將到你。  ~杯中的酒
+  lamp and wine   9  1  lmw  0.009  我願意燈中，月橋在未遠。  ~酒
+  lamp and wine  10  empty
+  lamp and wine  11  empty
+  lamp and wine  12  empty
+  lamp and wine  13  empty
+  lamp and wine  14  empty
+  lamp and wine  15  empty
+  lamp and wine  16  empty
+  lamp and wine  17  empty
+  lamp and wine  18  empty
+  lamp and wine  19  empty
+  lamp and wine  20  empty
+  lamp and wine  21  empty
+  lamp and wine  22  empty
+  lamp and wine  23  empty
+  lamp and wine  24  empty
+  lamp and wine  25  empty
+  lamp and wine  26  empty
+  lamp and wine  27  empty
+  lamp and wine  28  empty
+  lamp and wine  29  empty
+  lamp and wine  30  empty
+  lamp and wine  31  empty
+  lamp and wine  32  empty
+  lamp and wine  33  empty
+  lamp and wine  34  empty
+  lamp and wine  35  empty
+  lamp and wine  36  empty
+  lamp and wine  37  empty
+  lamp and wine  38  empty
+  lamp and wine  39  empty
+  lamp and wine  40  empty
+  clothes         1  2  gs   0.092  衣中花兒，我也愛你。  ~衣上的金絲
+  clothes         2  2  cs   0.081  衣上霜雪。千年前來。  ~衣上的金絲
+  clothes         3  1  s    0.043  穿上說過呢？給我的聲音。  ~穿
+  clothes         4  1  cs   0.032  穿千次如雪。我也不知道。  ~穿
+  clothes         5  0  gs   0.031  梨花袖開裡。好多年我來。  ~紅袖。
+  clothes         6  1  gs   0.028  青衣的聲音。誰枝問女兒。  ~青衣。
+  clothes         7  1  gs   0.024  蝶上也來。我的金絲。  ~衣上的金絲
+  clothes         8  1  s    0.024  衣上有人。長年我先。  ~袖子很長。
+  clothes         9  0  s    0.020  玉金衣也。藍女兒白。  ~你穿新衣來。
+  clothes        10  1  gsw  0.019  衣來如水。花落色夢。  ~青衣。
+  clothes        11  0  s    0.018  問我的衣。月滿耳梨。  ~你穿的衣
+  clothes        12  0  -    0.013  你穿新忘。夢裏不遠。  ~你穿新衣來。
+  clothes        13  0  -    0.011  何個詩成你，玉絲寒相思。  ~她在窗前繡字。
+  clothes        14  empty
+  clothes        15  empty
+  clothes        16  empty
+  clothes        17  empty
+  clothes        18  empty
+  clothes        19  empty
+  clothes        20  empty
+  clothes        21  empty
+  clothes        22  empty
+  clothes        23  empty
+  clothes        24  empty
+  clothes        25  empty
+  clothes        26  empty
+  clothes        27  empty
+  clothes        28  empty
+  clothes        29  empty
+  clothes        30  empty
+  clothes        31  empty
+  clothes        32  empty
+  clothes        33  empty
+  clothes        34  empty
+  clothes        35  empty
+  clothes        36  empty
+  clothes        37  empty
+  clothes        38  empty
+  clothes        39  empty
+  clothes        40  empty
+
+====================================================================================================
+ALL PICKS — BF, bare + filter: slot, rating, letters, confidence, couplet
+====================================================================================================
+  moon            1  1  m    0.100  月亮盈兒。我也愛你。
+  moon            2  2  m    0.094  親愛的月兒。我還給你呢。
+  moon            3  1  -    0.065  我也會來。每天一影。
+  moon            4  2  m    0.056  你來了嗎？月裏是我。
+  moon            5  1  m    0.055  在從前裏。你唱月影。
+  moon            6  1  m    0.055  你的日月。有我忘了。
+  moon            7  1  gm   0.054  明月還愛。我梨花落。
+  moon            8  1  m    0.052  我們的歲。今宵不在。
+  moon            9  2  gm   0.040  月字相逢。留下的花。
+  moon           10  0  g    0.038  一月我了。名字如花。
+  moon           11  2  m    0.036  第一千年來，月兒也想唱。
+  moon           12  1  -    0.035  每月金過。一次更遠。
+  moon           13  1  m    0.016  心已月上。一生又好。
+  moon           14  empty
+  moon           15  empty
+  moon           16  empty
+  moon           17  empty
+  moon           18  empty
+  moon           19  empty
+  moon           20  empty
+  moon           21  empty
+  moon           22  empty
+  moon           23  empty
+  moon           24  empty
+  moon           25  empty
+  moon           26  empty
+  moon           27  empty
+  moon           28  empty
+  moon           29  empty
+  moon           30  empty
+  moon           31  empty
+  moon           32  empty
+  moon           33  empty
+  moon           34  empty
+  moon           35  empty
+  moon           36  empty
+  moon           37  empty
+  moon           38  empty
+  moon           39  empty
+  moon           40  empty
+  water           1  2  w    0.092  舟遠千年。我也知道。
+  water           2  1  w    0.069  舟遠已來，你的名字。
+  water           3  2  mw   0.067  星隨舟遠。歲月如此。
+  water           4  2  w    0.042  你說了嗎？舟遠我在。
+  water           5  2  w    0.038  暖在水上。去年夢裏。
+  water           6  0  w    0.037  水裏的名字，你也要所是。
+  water           7  1  gw   0.030  早煙水來。明年花落。
+  water           8  1  w    0.025  返下水光，早知何歲。
+  water           9  0  w    0.022  你叫我的。江一忘了。
+  water          10  1  w    0.022  等你的歌。舟遠千百？
+  water          11  1  w    0.019  聲返煙珠。水中有你。
+  water          12  0  gw   0.019  水世以間。梨花開樂。
+  water          13  0  w    0.018  一江二時。今與風聲。
+  water          14  1  w    0.018  江塵暖香。君也知道。
+  water          15  1  w    0.013  如今知得。紅水又香。
+  water          16  empty
+  water          17  empty
+  water          18  empty
+  water          19  empty
+  water          20  empty
+  water          21  empty
+  water          22  empty
+  water          23  empty
+  water          24  empty
+  water          25  empty
+  water          26  empty
+  water          27  empty
+  water          28  empty
+  water          29  empty
+  water          30  empty
+  water          31  empty
+  water          32  empty
+  water          33  empty
+  water          34  empty
+  water          35  empty
+  water          36  empty
+  water          37  empty
+  water          38  empty
+  water          39  empty
+  water          40  empty
+  garden          1  2  g    0.094  梨花開了，去年也愛。
+  garden          2  2  g    0.090  你問花兒。我也記得。
+  garden          3  2  g    0.070  明年還來。誰的花兒。
+  garden          4  2  g    0.068  明年你來，花兒也唱。
+  garden          5  1  g    0.055  也是花年。來的名字。
+  garden          6  2  g    0.054  如一花來。我聽你的。
+  garden          7  2  g    0.052  還是你來。花開一生。
+  garden          8  1  g    0.051  黃葉落你。我也想去。
+  garden          9  1  g    0.050  這麼清的。夢裏花落。
+  garden         10  1  g    0.049  花兒夢到。你的時候。
+  garden         11  2  g    0.048  聽見我的，花兒你來。
+  garden         12  2  g    0.047  君聽我們。你的枝頭。
+  garden         13  1  g    0.047  我的花兒。一愛你唱。
+  garden         14  1  gs   0.043  我戴花落，來年也夢。
+  garden         15  2  gm   0.037  夜裏如故，還是花兒。
+  garden         16  1  g    0.036  我要買的花兒？你有那朵開吧。
+  garden         17  1  gm   0.035  月照至年。還是枝兒。
+  garden         18  2  g    0.030  枝頭落了。風吹去心。
+  garden         19  1  g    0.028  山下花了！我也唱你。
+  garden         20  1  g    0.027  來的枝兒。葉下花年。
+  garden         21  0  g    0.021  人時也來，枝兒在我。
+  garden         22  1  gm   0.017  來心月白。你的青花。
+  garden         23  empty
+  garden         24  empty
+  garden         25  empty
+  garden         26  empty
+  garden         27  empty
+  garden         28  empty
+  garden         29  empty
+  garden         30  empty
+  garden         31  empty
+  garden         32  empty
+  garden         33  empty
+  garden         34  empty
+  garden         35  empty
+  garden         36  empty
+  garden         37  empty
+  garden         38  empty
+  garden         39  empty
+  garden         40  empty
+  winter          1  2  cg   0.096  枝上霜雪。我還記得。
+  winter          2  2  c    0.065  我也想了。每年霜雪。
+  winter          3  2  cm   0.045  說冬月回了。有誰的童年。
+  winter          4  2  cgs  0.041  衣上一朵。多年雪華。
+  winter          5  2  cm   0.039  我的春聲。冬日明月。
+  winter          6  2  c    0.030  不說愛你。當年之冬。
+  winter          7  1  c    0.028  戲裏有我。風雪何頭？
+  winter          8  2  cm   0.027  霜雪開了。明夕又去。
+  winter          9  0  cms  0.026  月袖上雪。而就知音。
+  winter         10  1  c    0.025  長秋雪了。千年夢裏。
+  winter         11  1  c    0.021  人間有冬。黃紅心裏。
+  winter         12  1  c    0.018  冬日有人。來天住雨。
+  winter         13  1  c    0.015  一年初琴，你的手雪。
+  winter         14  empty
+  winter         15  empty
+  winter         16  empty
+  winter         17  empty
+  winter         18  empty
+  winter         19  empty
+  winter         20  empty
+  winter         21  empty
+  winter         22  empty
+  winter         23  empty
+  winter         24  empty
+  winter         25  empty
+  winter         26  empty
+  winter         27  empty
+  winter         28  empty
+  winter         29  empty
+  winter         30  empty
+  winter         31  empty
+  winter         32  empty
+  winter         33  empty
+  winter         34  empty
+  winter         35  empty
+  winter         36  empty
+  winter         37  empty
+  winter         38  empty
+  winter         39  empty
+  winter         40  empty
+  lamp and wine   1  2  gl   0.064  愛初戀時候。杯中有一朵。
+  lamp and wine   2  2  lw   0.054  水中來年。杯裏有你。
+  lamp and wine   3  1  l    0.039  在的一杯。我怎麼說。
+  lamp and wine   4  1  -    0.039  在我身上。你的季火。
+  lamp and wine   5  1  gm   0.033  月盞葉落。我們的煙。
+  lamp and wine   6  1  l    0.029  戀喜杯聲。也是你的。
+  lamp and wine   7  1  l    0.028  一個年歲，杯裏輕的。
+  lamp and wine   8  0  -    0.009  忘了麼者。問音有杯。
+  lamp and wine   9  empty
+  lamp and wine  10  empty
+  lamp and wine  11  empty
+  lamp and wine  12  empty
+  lamp and wine  13  empty
+  lamp and wine  14  empty
+  lamp and wine  15  empty
+  lamp and wine  16  empty
+  lamp and wine  17  empty
+  lamp and wine  18  empty
+  lamp and wine  19  empty
+  lamp and wine  20  empty
+  lamp and wine  21  empty
+  lamp and wine  22  empty
+  lamp and wine  23  empty
+  lamp and wine  24  empty
+  lamp and wine  25  empty
+  lamp and wine  26  empty
+  lamp and wine  27  empty
+  lamp and wine  28  empty
+  lamp and wine  29  empty
+  lamp and wine  30  empty
+  lamp and wine  31  empty
+  lamp and wine  32  empty
+  lamp and wine  33  empty
+  lamp and wine  34  empty
+  lamp and wine  35  empty
+  lamp and wine  36  empty
+  lamp and wine  37  empty
+  lamp and wine  38  empty
+  lamp and wine  39  empty
+  lamp and wine  40  empty
+  clothes         1  2  s    0.128  你的衣兒。我聽見了。
+  clothes         2  1  s    0.057  衣上一年。你也春來。
+  clothes         3  1  s    0.052  每月色衣。我還愛你。
+  clothes         4  1  s    0.051  我的衣了。原來一日。
+  clothes         5  2  gs   0.047  繡花開了。唱你名字。
+  clothes         6  2  s    0.043  衣上的還在。唱後也會來。
+  clothes         7  0  -    0.023  在這個穿。還得及麼？
+  clothes         8  1  -    0.022  還想等你，每絲一天。
+  clothes         9  2  cgs  0.020  枝兒為雪。藍絲夢裏。
+  clothes        10  1  s    0.019  來生晚了，還是光衣。
+  clothes        11  0  -    0.015  我在皆衣。歲宵亦依。
+  clothes        12  1  s    0.014  越在我心，你穿去年。
+  clothes        13  empty
+  clothes        14  empty
+  clothes        15  empty
+  clothes        16  empty
+  clothes        17  empty
+  clothes        18  empty
+  clothes        19  empty
+  clothes        20  empty
+  clothes        21  empty
+  clothes        22  empty
+  clothes        23  empty
+  clothes        24  empty
+  clothes        25  empty
+  clothes        26  empty
+  clothes        27  empty
+  clothes        28  empty
+  clothes        29  empty
+  clothes        30  empty
+  clothes        31  empty
+  clothes        32  empty
+  clothes        33  empty
+  clothes        34  empty
+  clothes        35  empty
+  clothes        36  empty
+  clothes        37  empty
+  clothes        38  empty
+  clothes        39  empty
+  clothes        40  empty
+
+====================================================================================================
+ALL PICKS — S, steered: slot, rating, letters, confidence, couplet, opening it came from
+====================================================================================================
+  moon            1  2  -    0.238  你的名字。我也知道。  ~星夜。
+  moon            2  2  -    0.156  來得及嗎？我是你的。  ~今夜的月
+  moon            3  2  -    0.139  我也唱你。又聽見了。  ~白雲。
+  moon            4  2  m    0.131  你的月兒。我也聽見。  ~窗前的月光
+  moon            5  2  -    0.117  我也想起來。還有多少年。  ~明月。
+  moon            6  2  -    0.107  明年還在。我也要你。  ~星光
+  moon            7  2  -    0.101  我也唱你麼。去年的時候。  ~今夜的月
+  moon            8  1  -    0.099  我們一名字。你還記得了。  ~星光
+  moon            9  1  -    0.093  一萬千年。我記得你。  ~星光
+  moon           10  2  -    0.087  我聽你了。每年再來。  ~星在天上。
+  moon           11  2  -    0.082  還給你聽。昨日夢醒。  ~夜
+  moon           12  1  -    0.079  說多久有你。我也聽得見。  ~天上的星
+  moon           13  2  g    0.072  明年花來，也聽見了！  ~月影
+  moon           14  1  -    0.067  手裏有我。與君來心。  ~星光
+  moon           15  0  g    0.066  一樣的名字。我也到花在。  ~天上的星
+  moon           16  2  -    0.064  一生以前。我寫你的。  ~今夜的月
+  moon           17  1  -    0.061  今日相夢。你唱我嗎？  ~星在天上。
+  moon           18  1  -    0.059  我也聽見了你。不及所知道嗎？  ~星夜。
+  moon           19  2  -    0.059  歲月如字。親愛的你。  ~今夜的月
+  moon           20  1  w    0.059  水邊有你，知道我的。  ~今夜有月光。
+  moon           21  2  -    0.057  十年相逢的。我說你答了。  ~白雲。
+  moon           22  1  m    0.056  今夜還去。我的一樣。  ~今宵。
+  moon           23  2  -    0.055  我寄千年。歲月如昨。  ~夜深的時候
+  moon           24  2  -    0.053  我也歸來，早春未去。  ~月
+  moon           25  1  -    0.052  聽你的名字。於我身同時。  ~夜深星更多。
+  moon           26  2  -    0.048  來年又唱。我有名字。  ~天上的星
+  moon           27  2  -    0.048  我都會來。娘的歌兒。  ~夜
+  moon           28  2  -    0.047  問過去時，也是等你。  ~窗前的月光
+  moon           29  1  -    0.047  可給我聽見了。你的名字飛穿。  ~夜深星更多。
+  moon           30  1  -    0.047  青絲無落。我還給你。  ~雲
+  moon           31  1  -    0.046  今年你也在。我總是誰了。  ~白雲。
+  moon           32  2  -    0.046  他看見我，你記得嗎？  ~夜
+  moon           33  1  m    0.045  月兒再來了。昨日天都在。  ~月影上窗來。
+  moon           34  1  m    0.045  今夜深之價。你也聽見我。  ~夜深星更多。
+  moon           35  2  -    0.044  你也能唱。我給妳的。  ~白雲。
+  moon           36  1  -    0.044  也是遠了。你的娘啊。  ~月影上窗來。
+  moon           37  1  -    0.043  我說的愛。一朝不知。  ~雲
+  moon           38  1  s    0.043  要我的歌。衣上一樣。  ~星光
+  moon           39  0  -    0.042  風了一樣。來年也說。  ~今夜有月光。
+  moon           40  0  -    0.041  每一青千里。你知道我愛。  ~星光
+  water           1  2  -    0.219  我的名字。你聽見了。  ~流水。
+  water           2  2  -    0.173  你知道嗎？我也記得。  ~水
+  water           3  2  g    0.128  去年的花。我也疼你。  ~小舟過橋來。
+  water           4  2  cm   0.107  冬月流螢。明年的我。  ~江水流去了。
+  water           5  2  -    0.104  昨日如新。我愛你了。  ~潮來的時候
+  water           6  1  m    0.102  月亮了嗎。我的愛你。  ~我在江邊等你。
+  water           7  2  -    0.100  要聽見你。我還在嗎？  ~江水
+  water           8  1  -    0.097  都知道來。我的時候。  ~橋下的水
+  water           9  2  g    0.094  你還在嗎。誰的花兒。  ~江水流去了。
+  water          10  2  g    0.088  我愛你嗎？問花來了。  ~江水
+  water          11  1  m    0.086  我的月兒，哪麼愛你。  ~橋
+  water          12  2  -    0.086  我夢你的。忘了沒有？  ~小舟過橋來。
+  water          13  2  -    0.083  夢裏的人。你也唱我。  ~小舟過橋來。
+  water          14  2  -    0.083  我也問了。聽見你時。  ~潮
+  water          15  1  -    0.080  我來不到了。那一句的歌。  ~我在江邊等你。
+  water          16  1  -    0.080  我也去年。你說好的。  ~小舟過橋來。
+  water          17  2  -    0.079  我也是一滴。每年都知道。  ~水從山上來。
+  water          18  1  -    0.079  我也知了。都聽見你。  ~水上的舟
+  water          19  1  -    0.078  我想道你在。親愛的時候。  ~江邊的風
+  water          20  2  -    0.077  我也想起，都有名字。  ~江邊的風
+  water          21  1  -    0.076  我問你名字。不有人說來。  ~江邊的風
+  water          22  2  g    0.076  我問花兒，你還回來。  ~潮來的時候
+  water          23  2  -    0.074  我的歲月。只有人來。  ~江水流去了。
+  water          24  2  g    0.074  花回來了。每年的你。  ~橋下的水
+  water          25  1  -    0.068  我愛你的。每年不要。  ~流水。
+  water          26  1  -    0.064  幾歲的人。你也愛我。  ~水從山上來。
+  water          27  0  -    0.062  是一麼的。我聽得見。  ~小橋。
+  water          28  1  -    0.061  這麼久的。你說不在。  ~江水
+  water          29  2  -    0.061  千年歸來。我等你呀！  ~潮起又潮落。
+  water          30  1  -    0.057  又是你的。君我知道。  ~水上的舟
+  water          31  1  -    0.055  風中如故。為我名字。  ~潮起又潮落。
+  water          32  1  -    0.054  你聽過了。每歲月樂。  ~水上的舟
+  water          33  1  m    0.054  千年都來。月亮我呀。  ~水從山上來。
+  water          34  1  l    0.053  來情如今。去年的酒。  ~小舟過橋來。
+  water          35  2  -    0.052  明年很久，你知道吧。  ~江上的人
+  water          36  2  -    0.052  我也要到。最愛你的。  ~江潮。
+  water          37  2  -    0.051  天說的歌。我也喚你。  ~水聲。
+  water          38  2  g    0.050  明年也來。春歲花落。  ~我在江邊等你。
+  water          39  1  -    0.048  一年寫在。你的人間。  ~我在江邊等你。
+  water          40  2  w    0.047  舟隨明年。我想來了。  ~潮起又潮落。
+  garden          1  2  m    0.129  月兒愛你。我記得了。  ~荷香。
+  garden          2  2  -    0.113  聽見你唱。也是我的。  ~春天的桃花
+  garden          3  2  -    0.106  走起來了。也是你的。  ~葉落滿地。
+  garden          4  2  g    0.099  明年我唱。春花開了。  ~一朵花。
+  garden          5  2  -    0.095  我也開了。就是愛你。  ~荷花開在夏天。
+  garden          6  2  -    0.095  我們說了。唱你名字。  ~蝶在花上飛。
+  garden          7  1  -    0.089  我聽得了。唱著你的。  ~樹葉
+  garden          8  2  -    0.087  多年不記得，是你的名字。  ~草木
+  garden          9  1  -    0.086  歲月如此聲。你來的時候。  ~花
+  garden         10  2  g    0.085  春風來了。我的花開。  ~花
+  garden         11  2  g    0.073  一生花兒，明年我來。  ~荷香。
+  garden         12  2  g    0.069  夢裏花兒。歌也愛你。  ~落葉。
+  garden         13  1  -    0.067  你會來了。我與君去。  ~春天的桃花
+  garden         14  2  -    0.066  名字在此時。我就說過了。  ~桃花又開了。
+  garden         15  1  -    0.066  你也見了。總有我的。  ~春天的桃花
+  garden         16  2  g    0.066  誰的名字呀。一枝上有你。  ~枝上的花
+  garden         17  2  -    0.064  你給我的。一片春天。  ~花
+  garden         18  2  m    0.063  我在明月，聽見你的。  ~荷花開在夏天。
+  garden         19  2  -    0.063  我夢你呢。那麼遠了。  ~樹下的草
+  garden         20  1  c    0.061  誰來喚我。霜雪如紅。  ~春天的桃花
+  garden         21  1  -    0.059  買了千年。我記得呢？  ~梨花
+  garden         22  1  -    0.058  真的那一時，今年也來了。  ~一朵花。
+  garden         23  1  -    0.058  一頁如初。與我愛你。  ~樹下的草
+  garden         24  1  -    0.055  你的都有人。我們唱了嗎。  ~蝶在花上飛。
+  garden         25  2  -    0.055  歸來如此。我的千年。  ~花開的時候
+  garden         26  2  -    0.055  愛你秋天，來的時候。  ~春天的桃花
+  garden         27  1  -    0.055  你有明年。我聽見道。  ~荷葉上的蝶
+  garden         28  1  -    0.051  早就晚來，明年知道。  ~花開的時候
+  garden         29  1  -    0.050  過每一點。我也問你。  ~樹葉
+  garden         30  0  -    0.050  雨音我與君。所以的時候。  ~枝上的花
+  garden         31  2  m    0.049  星的名字，遠年未來。  ~蝶在花上飛。
+  garden         32  2  gm   0.049  月照去年。還是枝兒。  ~荷花開在夏天。
+  garden         33  2  g    0.048  知音亦歌。你的花在。  ~花開的時候
+  garden         34  1  -    0.045  夢每一年。誰記得嗎？  ~蝶
+  garden         35  1  g    0.043  每一個名字。才識得花開。  ~樹下有花香。
+  garden         36  1  -    0.042  得那麼早。說不完了。  ~樹葉
+  garden         37  2  g    0.041  花上人間。你說我嗎？  ~蝶在花上飛。
+  garden         38  2  gl   0.039  杯裏有花。我來唱過。  ~樹下有花香。
+  garden         39  2  cgs  0.036  冬衣葉落。信也是你。  ~枝上的花
+  garden         40  2  g    0.036  你夢一聲。荷花未落。  ~荷花開在夏天。
+  winter          1  2  -    0.160  你的名字呀。我還記得呢。  ~冷風。
+  winter          2  2  m    0.125  我也記得了。月影的時候。  ~霜
+  winter          3  2  g    0.124  你的花兒。我也唱了。  ~冷
+  winter          4  2  -    0.113  我們的歌。還是愛你。  ~早上的霜
+  winter          5  2  g    0.110  我聽見你。一年花兒。  ~冬天很冷。
+  winter          6  2  -    0.105  人間是聲音。我也聽到了。  ~雪落在山上。
+  winter          7  2  g    0.105  來年花兒。你還愛我。  ~寒冷的日子
+  winter          8  2  -    0.097  不知道了，我還記得。  ~冷風。
+  winter          9  1  -    0.088  樂裏有你。我來的歌。  ~寒風吹雪來。
+  winter         10  2  -    0.088  一聲的歌。你聽到了。  ~山上的雪
+  winter         11  2  s    0.086  珠衣上有千年。我等你的時候。  ~下雪了。
+  winter         12  2  -    0.086  你的歲月。未來喚我。  ~下雪了。
+  winter         13  2  -    0.084  你的三年。我聽到了。  ~冬天
+  winter         14  2  -    0.083  知道還在。初戀時候。  ~初雪。
+  winter         15  2  -    0.080  耳裏有我。你也回來。  ~初雪。
+  winter         16  2  -    0.080  你聽得到了，我也這麼晚。  ~早上的霜
+  winter         17  1  -    0.079  千年的時候。昨日都知道。  ~山上的雪
+  winter         18  1  -    0.076  上的時候，還在記得。  ~山上的雪
+  winter         19  1  -    0.076  你也知道。都有等的。  ~下雪了。
+  winter         20  2  g    0.076  問花春去。明年的歌。  ~冬天很冷。
+  winter         21  1  -    0.074  每年都想歸來。我如你的時候。  ~下雪的時候
+  winter         22  2  -    0.074  第一個名字。你還在昨日。  ~下雪了。
+  winter         23  2  -    0.072  在這裏的人間。明年也能唱你。  ~山上的雪
+  winter         24  2  m    0.068  還是月兒。不記得你。  ~寒風吹雪來。
+  winter         25  2  -    0.067  我問你呀，也愛了嗎？  ~早上的霜
+  winter         26  1  -    0.065  聽見也在。你的夢裏。  ~寒冷的日子
+  winter         27  2  -    0.062  早以前呀，我也會來。  ~早上的霜
+  winter         28  2  s    0.060  衣上有的。也看見了。  ~寒風吹雪來。
+  winter         29  1  -    0.059  來年的時候。今日晚在你。  ~冬天的風
+  winter         30  2  -    0.059  你說春天。去年也歌。  ~寒冬。
+  winter         31  2  -    0.058  君生未忘。我看見你。  ~冷風。
+  winter         32  2  -    0.058  念你的名字，可記得誰了。  ~霜
+  winter         33  1  -    0.057  可記得你要聽。又知道的名字。  ~下雪了。
+  winter         34  1  -    0.055  是你的夢。愛我來時。  ~一地都是霜。
+  winter         35  2  m    0.054  月長如初。今天還在。  ~冷風。
+  winter         36  2  g    0.053  梨花知道了，我們都在嗎。  ~下雪的時候
+  winter         37  1  -    0.052  一分又來，還在這裏。  ~霜
+  winter         38  2  m    0.048  月影如初。風起相得。  ~下雪的時候
+  winter         39  2  -    0.048  千年的聲音。如魂之相思。  ~雪落在山上。
+  winter         40  1  g    0.048  把我的花。春還在嗎？  ~寒冷的日子
+  lamp and wine   1  2  g    0.178  明年的花。我也愛你。  ~醉後的話
+  lamp and wine   2  2  g    0.152  我也聽見了。今年的花兒。  ~燈火照人歸。
+  lamp and wine   3  2  -    0.123  夢裏的我。你還記得。  ~酒杯
+  lamp and wine   4  2  -    0.119  一個名字。我知道了。  ~杯中的酒
+  lamp and wine   5  1  -    0.106  你說的了。那麼多年。  ~我醉了。
+  lamp and wine   6  2  -    0.104  當年給你。我的聲音。  ~門前的燈火
+  lamp and wine   7  2  -    0.104  歌的時候，我回來了。  ~一杯酒給你。
+  lamp and wine   8  1  -    0.103  記得你的嗎？我在聽見了。  ~醉後的話
+  lamp and wine   9  1  -    0.097  你的名字吧。我說來了嗎。  ~燈照著你的手。
+  lamp and wine  10  2  -    0.093  你知道呢。我們唱了。  ~杯中的酒
+  lamp and wine  11  2  -    0.092  妳也回來。我看見了。  ~一盞燈
+  lamp and wine  12  2  -    0.088  歸來時候。我等你的。  ~燈火照人歸。
+  lamp and wine  13  2  -    0.087  我知道好了。你這麼想的。  ~一杯酒給你。
+  lamp and wine  14  1  -    0.086  去年的聲音。我唱說愛你。  ~門前的燈火
+  lamp and wine  15  1  -    0.078  那麼多少年。誰也是我的。  ~青燈。
+  lamp and wine  16  2  s    0.077  絲上一年。我也聽你。  ~一盞小小的燈
+  lamp and wine  17  2  -    0.077  明年你說。我也想唱。  ~門前的燈火
+  lamp and wine  18  1  -    0.076  歌裏有名字。我唱你的耳。  ~美酒。
+  lamp and wine  19  2  g    0.068  一年你來。花兒也在。  ~酒
+  lamp and wine  20  2  -    0.067  今日汝聲。我也見你。  ~金杯。
+  lamp and wine  21  2  -    0.063  我想你來，總有一次。  ~燈
+  lamp and wine  22  1  -    0.062  夢裏一個。我也來年。  ~我醉了。
+  lamp and wine  23  2  -    0.061  一日不見。我的年歲。  ~燈照著你的手。
+  lamp and wine  24  2  -    0.060  早知君來。問我昨日。  ~燈
+  lamp and wine  25  2  -    0.059  歲月如雲。風流螢飛。  ~杯中的酒
+  lamp and wine  26  2  -    0.058  雨過來時。我見你了。  ~燈火照人歸。
+  lamp and wine  27  2  -    0.058  我也想訴，你說過了。  ~一杯酒。
+  lamp and wine  28  2  m    0.057  月也來了。你要說我。  ~酒杯
+  lamp and wine  29  1  -    0.055  一個字的，好多少年。  ~一盞燈等你。
+  lamp and wine  30  1  -    0.055  一月相逢了，總知道你的。  ~一盞燈
+  lamp and wine  31  1  -    0.055  我也聽你說。來了的心中。  ~青燈。
+  lamp and wine  32  2  m    0.053  玉月暖如故。我說過你了。  ~酒
+  lamp and wine  33  2  m    0.051  月兒知道，又是千年。  ~杯中的酒
+  lamp and wine  34  2  l    0.050  杯裏的我。初見了嗎？  ~一杯酒給你。
+  lamp and wine  35  1  -    0.050  我來一影。也有名字。  ~燈
+  lamp and wine  36  2  l    0.049  我在此一年。聲裏的燈亮。  ~窗前的燈
+  lamp and wine  37  1  -    0.049  明年我知。每個多久。  ~燈火
+  lamp and wine  38  1  -    0.048  聽到什麼。在這一個。  ~我醉了。
+  lamp and wine  39  1  -    0.048  也聽過你。我的吻了。  ~窗前的燈
+  lamp and wine  40  2  -    0.047  妳叫我的。愛你聲音。  ~一盞燈等你。
+  clothes         1  2  -    0.231  你的聲音。我聽見了。  ~你穿新衣來。
+  clothes         2  1  -    0.148  我們的時候。你說很多年。  ~你穿的衣
+  clothes         3  2  -    0.135  我也想你。愛的時候。  ~絲
+  clothes         4  2  -    0.121  愛你時候，我也來了。  ~穿
+  clothes         5  1  g    0.114  我的花兒，誰也愛你。  ~金絲。
+  clothes         6  2  -    0.110  會來的時候。你又聽見了。  ~袖子很長。
+  clothes         7  2  -    0.110  我忘了嗎？你也記得。  ~金絲。
+  clothes         8  1  -    0.102  在的聲音，你也來了。  ~衣
+  clothes         9  2  g    0.095  花落在人間。我忘了沒有？  ~袖裏的信
+  clothes        10  2  -    0.088  我們的心。春來了嗎。  ~她繡的字
+  clothes        11  1  -    0.086  問聲者時候。我也是你的。  ~新買的衣
+  clothes        12  1  -    0.084  我唱的時候。可來也愛你。  ~新買的衣
+  clothes        13  2  cs   0.081  衣上霜雪。千年前來。  ~衣上的金絲
+  clothes        14  1  -    0.079  雨聲中了，你的時候。  ~繡衣。
+  clothes        15  2  -    0.076  還在哪裏。我知道你。  ~我給你買新衣。
+  clothes        16  2  -    0.074  你的那年。我還愛妳。  ~新衣。
+  clothes        17  2  -    0.071  你的身上，還有名字。  ~衣上的金絲
+  clothes        18  2  m    0.071  月兒唱誰來。我也聽到你。  ~青衣。
+  clothes        19  2  g    0.067  花來唱了。玉兒愛你。  ~我給你買新衣。
+  clothes        20  1  -    0.062  是你的聽。我也唱呢。  ~她繡的字
+  clothes        21  0  -    0.061  是我的名字。都要美人間。  ~她在窗前繡字。
+  clothes        22  2  -    0.060  我又會來。你還沒有。  ~她在窗前繡字。
+  clothes        23  2  -    0.059  我看得見。每個歲月。  ~你穿新衣來。
+  clothes        24  2  -    0.059  人間有我。山中來了。  ~青衣。
+  clothes        25  1  g    0.059  我來了嗎。每年一枝。  ~新買的衣
+  clothes        26  0  -    0.053  還有來了。我唱你時。  ~衣上的金絲
+  clothes        27  1  -    0.052  夢你唱我。這麼少年。  ~我給你買新衣。
+  clothes        28  1  g    0.051  我也有你。春花如紅。  ~她在窗前繡字。
+  clothes        29  1  -    0.047  每年我兒。都也愛你。  ~新買的衣
+  clothes        30  2  -    0.047  光中有你。十年雲在。  ~衣上的金絲
+  clothes        31  2  -    0.046  好喜歡的。也記得了。  ~新買的衣
+  clothes        32  0  -    0.045  女兒紅落，幾年先來。  ~衣袖
+  clothes        33  1  -    0.045  一樣白頭。要給我的。  ~紅袖。
+  clothes        34  2  -    0.044  千年何句？你忘了嗎？  ~袖裏的信
+  clothes        35  0  -    0.044  深流螢飛。我的名年。  ~絲
+  clothes        36  1  -    0.044  總也知道。一年相過。  ~袖裏的信
+  clothes        37  1  s    0.043  穿上說過呢？給我的聲音。  ~穿
+  clothes        38  2  -    0.042  春風吹飛。就說開了。  ~紅袖。
+  clothes        39  2  g    0.042  暖此二年。梨花開了。  ~她在窗前繡字。
+  clothes        40  2  -    0.042  我知聲音。春猶見你。  ~你穿的衣
+
+====================================================================================================
+ALL PICKS — B, bare: slot, rating, letters, confidence, couplet
+====================================================================================================
+  moon            1  2  -    0.238  你的名字。我也知道。
+  moon            2  2  g    0.139  明年花開。我也聽見。
+  moon            3  1  -    0.130  我們的名字。那一年都來。
+  moon            4  1  -    0.108  你也愛我。說的名字。
+  moon            5  1  -    0.100  明年又唱。我的愛你。
+  moon            6  2  -    0.098  還給我的。忘了沒有。
+  moon            7  2  m    0.094  親愛的月兒。我還給你呢。
+  moon            8  1  -    0.093  我還記得。就有你的。
+  moon            9  2  -    0.092  聽見我嗎。你也來了。
+  moon           10  1  -    0.088  我只記得嗎？一年的名字。
+  moon           11  2  -    0.085  聽的時候。我也願意。
+  moon           12  1  -    0.083  今天我也在。你的名字了。
+  moon           13  2  -    0.082  還給你聽。昨日夢醒。
+  moon           14  2  -    0.078  也是我的。她還知道。
+  moon           15  2  -    0.074  我這一年。歌裏來了。
+  moon           16  1  -    0.065  我也會來。每天一影。
+  moon           17  2  -    0.065  知音如玉。來年是你。
+  moon           18  1  -    0.064  我也來年。早就說好。
+  moon           19  1  -    0.061  這一個日早。你來的時候。
+  moon           20  1  g    0.060  我的年字。都有一朵。
+  moon           21  2  -    0.060  夢你唱我呀。明年的聲兒。
+  moon           22  1  g    0.060  花兒還在。她也明年。
+  moon           23  2  -    0.059  都有你來。我說一句。
+  moon           24  2  -    0.056  我來夢你。還聽見了！
+  moon           25  2  m    0.056  你來了嗎？月裏是我。
+  moon           26  1  m    0.055  在從前裏。你唱月影。
+  moon           27  1  m    0.055  你的日月。有我忘了。
+  moon           28  2  -    0.055  知音之時，是我的淚。
+  moon           29  1  -    0.055  誰也念你。一年如今。
+  moon           30  1  w    0.054  水上一個紅，有你的時候。
+  moon           31  1  gm   0.054  明月還愛。我梨花落。
+  moon           32  1  g    0.054  來年花白，問我也愛。
+  moon           33  1  m    0.052  我們的歲。今宵不在。
+  moon           34  1  -    0.051  我流螢了，你也愛嗎？
+  moon           35  1  s    0.051  我的衣了。原來一日。
+  moon           36  2  -    0.050  心聽雨聲。也愛你的。
+  moon           37  1  -    0.050  我也唱著你。久晚的女兒。
+  moon           38  2  g    0.049  聽得這麼晚。花上的聲音。
+  moon           39  1  -    0.048  問那一樣了。我也回來的。
+  moon           40  2  gs   0.047  繡花開了。唱你名字。
+  water           1  2  -    0.193  我的名字，來了沒有。
+  water           2  1  -    0.170  我的時候。你也知道。
+  water           3  2  -    0.147  我回來了。也是你的。
+  water           4  2  -    0.119  我有名字。聽見你的。
+  water           5  2  -    0.104  還記得嗎？我兒愛你。
+  water           6  1  -    0.102  我還記得了。甚麼愛你呀。
+  water           7  2  -    0.099  一月來了。我也疼你。
+  water           8  2  g    0.097  我唱你名字。千年梨花白。
+  water           9  2  cm   0.091  我的冬月。初戀時候。
+  water          10  1  m    0.086  我的月兒，哪麼愛你。
+  water          11  1  -    0.083  歌裏的時候。我問你也愛。
+  water          12  2  -    0.083  夢裏的人。你也唱我。
+  water          13  2  -    0.079  我也來呢。誰還給你。
+  water          14  2  -    0.078  每年都在。一生愛我。
+  water          15  2  g    0.078  明年花兒，也賣了嗎？
+  water          16  2  -    0.078  我不知道，那麼遠了。
+  water          17  1  -    0.077  來年你的。聽見我了。
+  water          18  2  g    0.072  花也歸來。我想你的。
+  water          19  2  m    0.072  早春不知道。月兒是你的。
+  water          20  2  -    0.071  我也唱著。喜歡你呢。
+  water          21  2  g    0.071  紅葉落了，我們都來。
+  water          22  1  -    0.065  一年都說。我真的嗎？
+  water          23  2  -    0.063  歸來聽歌。我記得你。
+  water          24  2  m    0.059  我問你了。昨夜何處？
+  water          25  2  -    0.057  昨天還在。願與你來。
+  water          26  1  s    0.057  衣上一年。你也春來。
+  water          27  1  -    0.054  在那一個春來。每年是我的歌。
+  water          28  1  -    0.052  願這一年？我會來了。
+  water          29  1  m    0.051  清樣的名字。我問你月兒。
+  water          30  1  -    0.049  我在哪裡。想念你來。
+  water          31  2  g    0.049  夢我聽你。親愛的花。
+  water          32  2  -    0.048  我會想回來，說雨的時候。
+  water          33  2  -    0.047  我願許你。千年如前。
+  water          34  2  g    0.045  春花也落。我又唱了。
+  water          35  1  -    0.044  你的我了。眼裡都在。
+  water          36  2  g    0.043  明年花開時，山中流螢在。
+  water          37  2  -    0.043  可愛名字。我也唱她。
+  water          38  1  -    0.043  每個也忘了。我看得知道。
+  water          39  1  m    0.042  我也來唱。月影親愛。
+  water          40  1  -    0.040  說記得聲。你愛我呀。
+  garden          1  2  -    0.169  真的愛你。我聽見了。
+  garden          2  2  -    0.165  你聽見了。我的聲音。
+  garden          3  2  -    0.158  我也唱你。聽見了嗎？
+  garden          4  2  -    0.120  每年都給你。我們的歲月。
+  garden          5  2  -    0.120  總有一年。我聽見你。
+  garden          6  2  -    0.118  我也唱了。聽得見你。
+  garden          7  2  -    0.111  去年來了。我還愛你。
+  garden          8  2  -    0.104  明年也唱。還給我嗎？
+  garden          9  2  -    0.098  也有名字。還是愛你。
+  garden         10  2  -    0.097  風吹起來。你的歲月。
+  garden         11  2  -    0.092  我在的時候，千年來得及。
+  garden         12  1  -    0.087  我有你的名字。一片萬個千年。
+  garden         13  1  -    0.074  聽你名字，只有我的。
+  garden         14  1  -    0.068  我說知道。一句都在。
+  garden         15  2  -    0.068  我也忘了。名字等你。
+  garden         16  1  -    0.067  也這麼多字。將你的時候。
+  garden         17  2  -    0.062  你也再來。我記得麼？
+  garden         18  2  -    0.061  來得及嗎？你還要聽？
+  garden         19  1  -    0.060  夢裏就是誰的。我記得你曾在。
+  garden         20  2  -    0.059  我想到了。這樣的音。
+  garden         21  1  -    0.059  名字唱的。誰來喚我。
+  garden         22  1  -    0.059  我一每年。你說好了。
+  garden         23  1  -    0.058  真的那一時，今年也來了。
+  garden         24  2  -    0.058  你說我們。愛來了嗎？
+  garden         25  2  -    0.058  君也知道，就是我聽。
+  garden         26  1  -    0.054  不知道了。我是生年。
+  garden         27  2  g    0.054  如一花來。我聽你的。
+  garden         28  2  l    0.053  忘你的時候。我們每一杯。
+  garden         29  2  -    0.053  唱我的歌。春年如初。
+  garden         30  1  -    0.052  不知道的。你說好長。
+  garden         31  2  g    0.052  還是你來。花開一生。
+  garden         32  1  -    0.051  每年來不說。我也唱你啦。
+  garden         33  2  -    0.050  我們說起。一天去了。
+  garden         34  1  s    0.049  衣上都相見。我有誰名字。
+  garden         35  1  -    0.049  你記得的名字。每年而滿人間。
+  garden         36  1  s    0.049  都是你的。誰繡喚我。
+  garden         37  2  -    0.048  你聽見我們。說是愛的呀。
+  garden         38  2  g    0.048  聽見我的，花兒你來。
+  garden         39  2  cm   0.047  冬月也如初。千年才歸夢。
+  garden         40  2  g    0.047  君聽我們。你的枝頭。
+  winter          1  2  g    0.175  去年的花。我也愛你。
+  winter          2  2  -    0.164  我知道歸來。愛你的時候。
+  winter          3  2  -    0.116  你的聲音。還有一年。
+  winter          4  2  -    0.115  這樣的名字，你記得我嗎？
+  winter          5  2  -    0.107  你愛我嗎？一樣的歌。
+  winter          6  2  -    0.102  我記得了。還聽見你。
+  winter          7  2  -    0.101  還是我的。這麼愛你。
+  winter          8  2  -    0.100  有名字給你。我還記得的。
+  winter          9  2  -    0.094  我也愛妳。聽見你呀。
+  winter         10  2  g    0.094  梨花開了，去年也愛。
+  winter         11  2  -    0.088  人間有你。我說回來。
+  winter         12  2  -    0.087  我忘了歌。夢裏愛你。
+  winter         13  2  -    0.084  你的人間。是這一年。
+  winter         14  2  m    0.084  昨日月影。夢裏春天。
+  winter         15  2  -    0.081  早知道的愛。我夢你開了。
+  winter         16  2  m    0.081  夢裏月兒。我給你聽。
+  winter         17  2  g    0.080  知梨花白。我也念你。
+  winter         18  2  g    0.070  明年還來。誰的花兒。
+  winter         19  2  -    0.070  今年還要嗎。我也答你呀。
+  winter         20  2  g    0.068  明年你來，花兒也唱。
+  winter         21  2  -    0.068  我看得見妳。等你的名字。
+  winter         22  2  g    0.067  花還在嗎。明年我聽。
+  winter         23  2  c    0.065  我也想了。每年霜雪。
+  winter         24  2  -    0.060  每個還在。唱給你的。
+  winter         25  0  -    0.059  來的時候，返上我在。
+  winter         26  2  -    0.059  你說春天。去年也歌。
+  winter         27  2  -    0.058  君來喚我。唱她千年。
+  winter         28  2  -    0.057  我也賣了。在你手裏。
+  winter         29  1  -    0.055  你的心來。誰說給我。
+  winter         30  1  g    0.055  也是花年。來的名字。
+  winter         31  2  -    0.055  今年的愛。君自未歸。
+  winter         32  2  -    0.055  一歲不盡。唱給我聽。
+  winter         33  2  -    0.054  我真的愛。妳還唱了。
+  winter         34  2  -    0.054  是你愛我。老的名字。
+  winter         35  1  g    0.051  黃葉落你。我也想去。
+  winter         36  1  g    0.050  這麼清的。夢裏花落。
+  winter         37  2  -    0.049  答妳明年。我夢你的。
+  winter         38  2  -    0.047  你們愛我。今天一歲。
+  winter         39  2  g    0.047  枝裡有半天。愛你的歲月。
+  winter         40  2  g    0.047  我想起了。聞梨花白。
+  lamp and wine   1  1  -    0.198  你的時候。我也來了。
+  lamp and wine   2  2  -    0.134  你們的名字。給我聽見了。
+  lamp and wine   3  2  -    0.113  我也給你。一年的歌。
+  lamp and wine   4  2  g    0.110  愛你的花。我聽到了。
+  lamp and wine   5  2  -    0.108  妳的名字。我也尋你。
+  lamp and wine   6  2  m    0.104  我們的歌。還是月兒。
+  lamp and wine   7  2  g    0.098  還是夢裏。我的花兒。
+  lamp and wine   8  1  -    0.096  你的愛了嗎？記得我知道。
+  lamp and wine   9  2  -    0.095  明年又來，我說愛你。
+  lamp and wine  10  1  m    0.095  月亮的年。我也是你。
+  lamp and wine  11  2  -    0.094  有人聽見了。明年我也來。
+  lamp and wine  12  2  -    0.092  你說知道。我看見了。
+  lamp and wine  13  1  m    0.085  月亮一年。我亦愛你。
+  lamp and wine  14  2  -    0.085  春來時候。你說我在。
+  lamp and wine  15  2  -    0.084  你亦知我。每年都來。
+  lamp and wine  16  2  -    0.079  只有一樣。我來得及。
+  lamp and wine  17  2  -    0.077  你在這裏，我回去了。
+  lamp and wine  18  2  -    0.075  我是你的。歲月不隨。
+  lamp and wine  19  2  m    0.070  我有一樣。月兒記得。
+  lamp and wine  20  2  -    0.069  一樣的鈴。我也買了。
+  lamp and wine  21  1  -    0.067  我也要聽見。都這一千年。
+  lamp and wine  22  2  mw   0.067  星隨舟遠。歲月如此。
+  lamp and wine  23  1  -    0.067  你問我來。每年昨日。
+  lamp and wine  24  2  g    0.066  來了也聽。歌裏花落。
+  lamp and wine  25  2  -    0.066  我記得來。聽你的名。
+  lamp and wine  26  2  -    0.066  我在問你。一歲相期。
+  lamp and wine  27  2  -    0.064  有人再來。唱我愛你。
+  lamp and wine  28  1  -    0.061  秋來時初春。夢裏還在嗎？
+  lamp and wine  29  1  -    0.059  明年的歌。夢裏以我。
+  lamp and wine  30  2  -    0.057  願是一樣。我還來了。
+  lamp and wine  31  1  g    0.055  花開又說。我還給你。
+  lamp and wine  32  2  -    0.054  我給你了，這裡的年。
+  lamp and wine  33  0  -    0.049  返上的名字，住在我回來。
+  lamp and wine  34  2  -    0.048  輕聲如誰。你記得呢。
+  lamp and wine  35  1  -    0.047  秋紅還在。明年我也。
+  lamp and wine  36  2  cm   0.045  說冬月回了。有誰的童年。
+  lamp and wine  37  1  -    0.044  千年知音。愛你來久。
+  lamp and wine  38  2  m    0.044  我的人間在。一夜聽甚麼？
+  lamp and wine  39  1  g    0.043  花兒也叫我。來年暖愛你。
+  lamp and wine  40  2  -    0.042  去年的輕音。聽著你知道。
+  clothes         1  2  -    0.209  一樣的名字。我也聽見了。
+  clothes         2  2  -    0.157  我也記得。那麼多年。
+  clothes         3  2  -    0.141  我也愛了。你還記得。
+  clothes         4  2  -    0.135  我也想你。愛的時候。
+  clothes         5  2  -    0.130  你還在嗎。我知道了。
+  clothes         6  2  -    0.117  你還會來嗎？是我的名字。
+  clothes         7  2  -    0.111  我知道你說。愛初戀時候。
+  clothes         8  2  -    0.093  我也說好。記得你的。
+  clothes         9  2  -    0.084  聲來愛如初。我也唱給你。
+  clothes        10  2  -    0.083  不在我身上。千年是你的。
+  clothes        11  1  -    0.083  明年昨日。夢你還愛。
+  clothes        12  2  m    0.083  月影如昨。不說愛你。
+  clothes        13  1  -    0.078  你說愛我。在的聲音。
+  clothes        14  2  -    0.073  你聽見歌。我還知道。
+  clothes        15  1  -    0.072  你在我時候。一樣的歌聲。
+  clothes        16  2  -    0.070  春來了嗎。你有名字。
+  clothes        17  2  -    0.069  早春相離。我也聽你。
+  clothes        18  2  g    0.069  你看見我。妳的花兒。
+  clothes        19  1  -    0.068  雨裏有你。我來年了。
+  clothes        20  1  m    0.066  我的月亮。那一麼遠。
+  clothes        21  1  -    0.066  去年的聲兒。我還在著你。
+  clothes        22  2  -    0.065  來的聲音。明年春天。
+  clothes        23  2  -    0.064  那麼愛你。就像我的。
+  clothes        24  2  g    0.062  來日路花落，今天還給你。
+  clothes        25  1  m    0.060  你說我的，月兒過了。
+  clothes        26  2  -    0.059  一年春來，我也要呢。
+  clothes        27  1  m    0.056  今夜也來。在你千年。
+  clothes        28  2  gm   0.056  玉月色花白。你來了沒有？
+  clothes        29  2  lw   0.054  水中來年。杯裏有你。
+  clothes        30  2  -    0.051  歲月猶夢。我要聽見。
+  clothes        31  2  -    0.050  早春來時。你也想嗎。
+  clothes        32  1  m    0.047  多久以前。昨日月候。
+  clothes        33  0  -    0.047  早教過聽了。明年的時候。
+  clothes        34  1  -    0.046  還是時候。我也見你？
+  clothes        35  1  -    0.046  年兒相識。我給你唱。
+  clothes        36  2  -    0.044  名字好了呀！我們都知道！
+  clothes        37  1  g    0.043  枝上有愛。我又來的。
+  clothes        38  1  m    0.041  月兒我的生。何時有多久。
+  clothes        39  1  l    0.039  在的一杯。我怎麼說。
+  clothes        40  0  -    0.038  多年又思何家。所是你的時候。
+
+====================================================================================================
+ONE POEM PER THEME — first phrase opening, first seed
+====================================================================================================
+  ~今夜的月。明月的人間在。~月兒，明月你來。~我要起在聽過了。我唱起在嗎？我問你。我要聽見。我也愛你。~唱的那麼愛我。聽見了。我也聽見了。我唱你。我唱你。我唱你的歲月。我
+  ~江邊的風。~風衣。 風聲。⏎月影。~你等的時候。 我來年的心裏有年。 我聽。 總是一朵。 一樣唱歡親。~風。十二二二次。~親。~都。想你的那一年。 我愛你。 我知道你。
+  ~枝上的花。你的名字。我的名字。~我叫你來。 聞著我。~雨音我與君。 所以的時候。~夢也似君， 君來我愛你。我也記想你的。~回來聽來了。 君識我心。 我也記得。 花來。~
+  ~山上的雪。~聲來。⏎想來。⏎每一千千年。~姊。⏎在一千年，年髮愛。⏎春來。⏎春來了，去年的年花。⏎總是這裏的好。⏎在雲衣。⏎一年一愛。⏎一年一愛。⏎一年一愛。⏎一年一年
+  ~窗前的燈。我聽見你。~輕輕的歌。我的名字。也輕我的。也聽過你。我的吻了。我也吻~我的歌兒。也歌兒。想了。我的名字。我的言兒。我也聽到嘛？我聽見嘛？~我的心盈盈。與君來。
+  ~你穿的衣。~聲。你穿。你知道。那麼明年了。也是一天，的人的歡。愛著你。愛著。愛。~你的生月。間年，燈暖你，我也聽得見，你的衣。~每二一天。每字你的生生，你來。我穿得完了
+
+weights file unchanged on disk: True
+weights sha256 after: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+finished in 62 s
+DONE

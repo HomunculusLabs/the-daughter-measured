@@ -1,0 +1,147 @@
+1. brief numbers against output.txt
+   labels skipped (brief / queue / run ids): ['20261224-wave2-D08', 'D03', 'D04', 'D06', 'D08', 'D14', 'D15']
+PASS  +0.026  line 136
+PASS  +0.070  line 186
+PASS  +0.246  line 192
+PASS  +0.280  line 194
+PASS  +0.405  line 155
+PASS  +0.525  line 209
+PASS  +0.602  line 151
+PASS  +0.621  line 156
+PASS  -0.005  line 194
+PASS  -0.0648 line 224
+PASS  -0.077  line 137
+PASS  -0.125  line 191
+PASS  0.008   line 24
+PASS  0.018   line 22
+PASS  0.04    line 147
+PASS  0.137   line 123
+PASS  0.3%    line 162
+PASS  0.495   line 25
+PASS  0.56    line 36
+PASS  0.57    line 149
+PASS  0.60    line 25
+PASS  0.85    line 11
+PASS  0.910   line 185
+PASS  1       line 5
+PASS  10      line 42
+PASS  10%     line 72
+PASS  1000    line 11
+PASS  12.4    line 120
+PASS  13.9%   line 71
+PASS  146     line 200
+PASS  15      line 83
+PASS  152     line 196
+PASS  16%     line 242
+PASS  17      line 19
+PASS  17.7    line 224
+PASS  171     line 21
+PASS  18      line 45
+PASS  19000   line 183
+PASS  193     line 200
+PASS  2       line 5
+PASS  2%      line 247
+PASS  2.1%    line 18
+PASS  20      line 12
+PASS  202     line 12
+PASS  209     line 200
+PASS  24%     line 112
+PASS  263     line 200
+PASS  27      line 21
+PASS  3       line 13
+PASS  30%     line 200
+PASS  31%     line 163
+PASS  315     line 21
+PASS  32      line 21
+PASS  32.8%   line 18
+PASS  354     line 186
+PASS  36%     line 118
+PASS  37.2%   line 162
+PASS  375     line 248
+PASS  38      line 69
+PASS  381     line 10
+PASS  4       line 42
+PASS  4%      line 119
+PASS  4.6%    line 199
+PASS  4.8%    line 199
+PASS  43      line 19
+PASS  43%     line 217
+PASS  45%     line 217
+PASS  5       line 5
+PASS  5%      line 248
+PASS  5.8%    line 196
+PASS  50      line 18
+PASS  52%     line 203
+PASS  53      line 63
+PASS  59.8%   line 247
+PASS  6       line 7
+PASS  6.0%    line 199
+PASS  6.1%    line 127
+PASS  6.6     line 19
+PASS  60      line 160
+PASS  60%     line 160
+PASS  65.1%   line 18
+PASS  67%     line 217
+PASS  69%     line 217
+PASS  7.4%    line 199
+PASS  72771   line 224
+PASS  8       line 43
+PASS  8.3%    line 248
+PASS  9.1%    line 199
+PASS  93      line 137
+PASS  95      line 88
+PASS  95%     line 120
+   91 distinct numbers, 0 missing 
+PASS  output is complete
+PASS  brief's dictionary list is the printed full list (50 characters)
+PASS  brief's table part list is the printed table part list (50 characters)
+PASS  brief's `input.word` part list is the printed own part list (50 characters)
+   the brief's table, cell by cell, against the per-character lines of output.txt
+PASS  疼: ['10', '6', '1', '67%', '4.8%']
+PASS  思: ['8', '27', '2', '16%', '7.4%']
+PASS  夢: ['1', '315', '3', '16%', '9.1%']
+PASS  待: ['18', '8', '4', '43%', '4.6%']
+PASS  念: ['27', '32', '5', '45%', '4.8%']
+PASS  情: ['6', '171', '6', '4%', '6.0%']
+PASS  戀: ['3', '375', '8', '5%', '8.3%']
+PASS  親: ['2', '381', '32', '2%', '59.8%']
+2. independent recomputation
+PASS  full top-50 in order
+PASS  table part top-50 in order
+PASS  own part top-50 in order
+PASS  raw table top-50 in order
+PASS  top-50 split: 65.1% descriptor·descriptor, 2.1% own·own, 32.8% cross
+PASS  overlap@50 of the full list with: table part 43, own part 17, raw table 38
+PASS  own-part ranks: 疼 6, 思 27, 夢 315, 念 32, 情 171
+PASS  descriptor share, all characters: median 74.8%, lowest 43.7%, highest 103.9%; 愛 65.1%, 53 characters are lower
+PASS  1000 poems: Spearman(full cosine, rate within 3) = 0.008 over 202 characters
+PASS  1000 poems: Spearman-Brown 0.495
+PASS  fresh poems: full with company +0.026
+PASS  fresh poems: table part with company +0.095
+PASS  fresh poems: own part with company -0.114
+PASS  fresh poems: raw table with company +0.102
+PASS  fresh poems: Spearman-Brown 0.910
+PASS  fresh poems: 疼 4.8% (n 416) · 思 7.4% (n 652) · 夢 9.1% (n 7510) · 待 4.6% (n 216) · 念 4.8% (n 582) · 情 6.0% (n 100)
+PASS  followed by 你 in her own text: 愛 69%; 疼 67%
+PASS  疼 own text 你 67%   愛 near 4.8% (n 416)
+PASS  思 own text 你 16%   愛 near 7.4% (n 652)
+PASS  夢 own text 你 16%   愛 near 9.1% (n 7510)
+PASS  待 own text 你 43%   愛 near 4.6% (n 216)
+PASS  念 own text 你 45%   愛 near 4.8% (n 582)
+PASS  情 own text 你 4%   愛 near 6.0% (n 100)
+PASS  親 own text 你 2%   愛 near 59.8% (n 528)
+PASS  戀 own text 你 5%   愛 near 8.3% (n 276)
+PASS  喚 own text 你 43%   愛 near 5.1% (n 1109)
+PASS  給 own text 你 58%   愛 near 4.0% (n 4113)
+PASS  等 own text 你 46%   愛 near 5.8% (n 2222)
+PASS  愛-疼 pull +0.30: 15 of 72771 pairs have more
+PASS  own-part against raw-table cosine over 72771 pairs: -0.0648;
+PASS  swap 愛 → 疼: divergence 0.04 bits, P(你) 60%
+PASS  swap 愛 → 待: divergence 0.12 bits, P(你) 40%
+PASS  swap 愛 → 念: divergence 0.11 bits, P(你) 37%
+PASS  swap 愛 → 思: divergence 0.21 bits, P(你) 28%
+PASS  swap 愛 → 夢: divergence 0.30 bits, P(你) 20%
+PASS  swap 愛 → 情: divergence 0.38 bits, P(你) 8%
+PASS  P(你 next) after 愛 58.9%
+----
+VERIFY: all pass

@@ -1,0 +1,125 @@
+PASS  seed 2500078: corpus text == m.generate over 80 characters
+PASS  seed 2500902: corpus text == m.generate over 80 characters
+PASS  seed 2502000: corpus text == m.generate over 80 characters
+PASS  copy budget from an absent character's odds, pointer on against off: largest difference 2.5e-15 over 1600 steps
+all fresh poems, no controls
+PASS    position 0: here 0.1038, output.txt 0.104
+PASS    position 1: here 0.1215, output.txt 0.122
+PASS    position 2-3: here 0.1816, output.txt 0.182
+PASS    position 4-7: here 0.2168, output.txt 0.217
+PASS    position 8-15: here 0.2549, output.txt 0.255
+PASS    position 16+: here 0.3426, output.txt 0.343
+PASS    R: here 0.1610, output.txt 0.161
+stanza-heavy, no controls
+PASS    position 0: here 0.1144, output.txt 0.114
+PASS    position 1: here 0.1309, output.txt 0.131
+PASS    position 2-3: here 0.1934, output.txt 0.193
+PASS    position 4-7: here 0.2280, output.txt 0.228
+PASS    position 8-15: here 0.2613, output.txt 0.261
+PASS    position 16+: here 0.3086, output.txt 0.309
+PASS    R: here 0.1151, output.txt 0.115
+P  stanza-heavy
+PASS    position 0: here 0.1499, output.txt 0.15
+PASS    position 1: here 0.1661, output.txt 0.166
+PASS    position 2-3: here 0.2376, output.txt 0.238
+PASS    position 4-7: here 0.2713, output.txt 0.271
+PASS    position 8-15: here 0.2932, output.txt 0.293
+PASS    position 16+: here 0.3050, output.txt 0.305
+PASS    R: here 0.0674, output.txt 0.067
+C1 P, ordinary
+PASS    position 0: here 0.1494, output.txt 0.149
+PASS    position 1: here 0.1654, output.txt 0.165
+PASS    position 2-3: here 0.2368, output.txt 0.237
+PASS    position 4-7: here 0.2697, output.txt 0.27
+PASS    position 8-15: here 0.2899, output.txt 0.29
+PASS    position 16+: here 0.2997, output.txt 0.3
+PASS    R: here 0.0629, output.txt 0.063
+C2 C1, earlier copies held equal
+PASS    position 2-3: here 0.2447, output.txt 0.245
+PASS    position 4-7: here 0.2680, output.txt 0.268
+PASS    position 8-15: here 0.2833, output.txt 0.283
+PASS    position 16+: here 0.2879, output.txt 0.288
+PASS    R: here 0.0432, output.txt 0.043
+      R(P) by jackknife: +0.067 +- 0.008, bootstrap half-width 0.007
+PASS  the two half-widths agree within a third
+PASS  seed 2500006, fork after 27, GO ON: same 33 characters, same budgets
+PASS  seed 2500006, fork after 27, BREAK: same 33 characters, same budgets
+PASS  seed 2500006, fork after 27, LINE: same 33 characters, same budgets
+PASS  seed 2501015, fork after 17, GO ON: same 33 characters, same budgets
+PASS  seed 2501015, fork after 17, BREAK: same 33 characters, same budgets
+PASS  seed 2501015, fork after 17, LINE: same 33 characters, same budgets
+PASS  seed 2501999, fork after 20, GO ON: same 33 characters, same budgets
+PASS  seed 2501999, fork after 20, BREAK: same 33 characters, same budgets
+PASS  seed 2501999, fork after 20, LINE: same 33 characters, same budgets
+PASS  R(twin): here 0.0531, output.txt 0.053
+PASS  R(obs): here 0.0808, output.txt 0.081
+PASS  share: here 0.6576, output.txt 0.66
+PASS  marker swap, step by step: largest difference 1.1e-15 over 457 steps
+PASS  swap to a line break, position 0: here 0.1022, output.txt 0.102
+PASS  swap to a line break, position 1: here 0.0551, output.txt 0.055
+PASS  swap to a line break, position 2-3: here 0.0643, output.txt 0.064
+PASS  swap to a line break, position 4-7: here 0.0486, output.txt 0.049
+PASS  swap to a line break, position 8-15: here 0.0216, output.txt 0.022
+PASS  swap to a line break, position 16+: here 0.0083, output.txt 0.008
+PASS  `~` taken out, step by step against one pass: largest difference 1.5e-15 over 300 steps
+PASS  taken out, position 1: here 0.0455, output.txt 0.046
+PASS  taken out, position 2-3: here 0.0191, output.txt 0.019
+PASS  taken out, position 4-7: here 0.0038, output.txt 0.004
+PASS  taken out, position 8-15: here -0.0065, output.txt -0.007
+PASS  taken out, position 16+: here -0.0060, output.txt -0.006
+PASS    as written, position 0: here 0.1509, output.txt 0.151
+PASS    as written, position 1: here 0.1674, output.txt 0.167
+PASS    as written, position 2-3: here 0.2387, output.txt 0.239
+PASS    as written, position 4-7: here 0.2729, output.txt 0.273
+PASS    as written, position 8-15: here 0.2950, output.txt 0.295
+PASS    as written, position 16+: here 0.3075, output.txt 0.307
+PASS    as written, R: here 0.0687, output.txt 0.069
+PASS    `~` taken out, position 0: here 0.3380, output.txt 0.338
+PASS    `~` taken out, position 1: here 0.2210, output.txt 0.221
+PASS    `~` taken out, position 2-3: here 0.2645, output.txt 0.265
+PASS    `~` taken out, position 4-7: here 0.2795, output.txt 0.28
+PASS    `~` taken out, position 8-15: here 0.2887, output.txt 0.289
+PASS    `~` taken out, position 16+: here 0.3014, output.txt 0.301
+PASS    `~` taken out, R: here 0.0369, output.txt 0.037
+PASS  long poems, all stanzas, 2-3: here 0.3445, output.txt 0.345
+PASS  long poems, all stanzas, 16+: here 0.5239, output.txt 0.524
+PASS  long poems, all stanzas, R: here 0.1793, output.txt 0.179
+PASS  long poems, ordinary stanzas only, 2-3: here 0.3486, output.txt 0.349
+PASS  long poems, ordinary stanzas only, 16+: here 0.4381, output.txt 0.438
+PASS  long poems, ordinary stanzas only, R: here 0.0895, output.txt 0.089
+PASS  R(obs) at the same place: here 0.0652, output.txt 0.065
+PASS  share at the same place: here 0.8150, output.txt 0.82
+PASS  position 2-3 at steps 17-32: here 0.1752, output.txt 0.175
+PASS  position 2-3 at steps 65-80: here 0.2955, output.txt 0.295
+PASS  the difference: here 0.1203, output.txt 0.12
+PASS    C2 on these stanzas, as written, position 2-3: here 0.2477, output.txt 0.248
+PASS    C2 on these stanzas, as written, position 4-7: here 0.2715, output.txt 0.271
+PASS    C2 on these stanzas, as written, position 8-15: here 0.2871, output.txt 0.287
+PASS    C2 on these stanzas, as written, position 16+: here 0.2935, output.txt 0.294
+PASS    C2 on these stanzas, as written, R: here 0.0458, output.txt 0.046
+PASS    C2 on these stanzas, `~` taken out, position 2-3: here 0.2754, output.txt 0.275
+PASS    C2 on these stanzas, `~` taken out, position 4-7: here 0.2780, output.txt 0.278
+PASS    C2 on these stanzas, `~` taken out, position 8-15: here 0.2812, output.txt 0.281
+PASS    C2 on these stanzas, `~` taken out, position 16+: here 0.2875, output.txt 0.288
+PASS    C2 on these stanzas, `~` taken out, R: here 0.0121, output.txt 0.012
+PASS  BREAK without the `~`, step by step against one pass: largest difference 1.0e-15
+PASS  E10, gap, k 0: here 0.1270, output.txt 0.127
+PASS  E10, gap, k 1: here 0.1038, output.txt 0.104
+PASS  E10, gap, k 2-3: here 0.0531, output.txt 0.053
+PASS  E10, gap, k 4-7: here 0.0330, output.txt 0.033
+PASS  E10, gap, k 8-15: here 0.0136, output.txt 0.014
+PASS  E10, gap, k 16+: here 0.0115, output.txt 0.011
+PASS  E10, marker in view, k 0: here 0.2105, output.txt 0.211
+PASS  E10, marker in view, k 1: here 0.0485, output.txt 0.049
+PASS  E10, marker in view, k 2-3: here 0.0286, output.txt 0.029
+PASS  E10, marker in view, k 4-7: here 0.0125, output.txt 0.012
+PASS  E10, marker in view, k 8-15: here -0.0051, output.txt -0.005
+PASS  E10, marker in view, k 16+: here -0.0055, output.txt -0.006
+PASS  E10, what she wrote, k 0: here -0.0835, output.txt -0.084
+PASS  E10, what she wrote, k 1: here 0.0553, output.txt 0.055
+PASS  E10, what she wrote, k 2-3: here 0.0245, output.txt 0.025
+PASS  E10, what she wrote, k 4-7: here 0.0206, output.txt 0.021
+PASS  E10, what she wrote, k 8-15: here 0.0187, output.txt 0.019
+PASS  E10, what she wrote, k 16+: here 0.0170, output.txt 0.017
+PASS  E10, marker as a share of the gap at 2-3: here 0.5383, output.txt 0.54
+crosscheck: all agree

@@ -1,0 +1,416 @@
+D15 — the descriptor table (run 20261224-wave2-D15)
+gate: weights sha256 7a1e5c2a1074... OK
+gate: D03's rows 2, 3 and 103 and D01's poem for seed 1 reproduce: OK
+
+========================================================================================
+PART 1 — rows 0-95, the on/off tags
+========================================================================================
+rows 0-95: entries within 0.05 of zero 0.772, within 0.10 0.938, above 0.3 0.034; largest row mean 8.0e-09
+rows 96-127: entries within 0.05 of zero 0.713, within 0.10 0.917, above 0.3 0.032; largest row mean 2.0e-09
+cut 0.3: smallest gap between lowest on and highest off value in a row 0.55; clean on/off rows (gap >= 0.30) 96 of 96
+off values within a row differ by at most 0.0e+00
+characters on per row: min 3, median 10, max 48; on entries in all 1245
+tags per character: 0: 1  1: 60  2: 104  3: 86  4: 49  5: 36  6: 21  7: 13  8: 7  9: 4  10: 1  11: 1  13: 1
+characters without a tag: ＊
+
+row  on  lowest on  highest off  members (strongest first)  | theme (my reading)
+  0   9     1.12      -0.03     ␣，？。！⏎~呀啊  | punctuation and sighs (呀 啊)
+  1   5     1.40      -0.02     。？~⏎！  | ends of sentences
+  2   3     0.89      -0.01     自吾我  | I (the speaker)
+  3   4     0.81      -0.01     汝你君妳  | you (the addressee)
+  4   4     0.75      -0.01     他她人誰  | he, she, someone, who
+  5  11     0.73      -0.03     汝他自吾們君你我妳她誰  | pronouns
+  6  10     0.73      -0.02     女姊童姐娘妹君誰人兒  | people
+  7   9     0.73      -0.02     女姊娘童姐妹妳她兒  | girls and women, children
+  8   9     0.69      -0.02     童少小初妹青年兒春  | youth
+  9  10     0.61      -0.02     家姐姊娘親妹人同兒愛  | family
+ 10  14     0.60      -0.04     情美吻戀歡心親喜思疼好春念愛  | love and tenderness
+ 11   9     0.61      -0.02     戀歡喜親要疼好想愛  | liking and wanting
+ 12  11     0.53      -0.03     故先舊已曾又前過昔昨還  | the past
+ 13  10     0.53      -0.02     將未等再明後願來也還  | the future, not yet
+ 14  11     0.64      -0.03     懷憶尋識知思記忘念見想  | remembering, missing, thinking of
+ 15   6     0.59      -0.01     世歲季年昨月  | years and ages
+ 16   5     0.70      -0.01     季夏冬秋春  | seasons
+ 17  19     0.56      -0.05     夕宵朝世歲前夏季時冬秋天夜年今日春昨月  | units and names of time
+ 18  16     0.63      -0.04     方當終才間昔前早候晚初明後日今昨  | early, late, before, after
+ 19   8     0.65      -0.02     午朝早明天日今昨  | day
+ 20   6     0.59      -0.02     宵夕影晚夜月  | night
+ 21   9     0.64      -0.03     永遲慢久老晚長後昨  | long and slow, late
+ 22  11     0.64      -0.03     覺能識道知學得信記見想  | knowing and learning
+ 23  11     0.64      -0.03     響覺耳音聽問聲叫聞見喚  | hearing
+ 24  10     0.65      -0.02     說知道答聲問聞信喚想  | asking, telling, finding out
+ 25  14     0.63      -0.04     訴呼喊言告說話道答問叫唱念喚  | speaking
+ 26  13     0.63      -0.04     戲弦響樂琴曲詩音聲歌聞唱喚  | music and song
+ 27   8     0.65      -0.02     喊呼說歌叫唱聞喚  | the voice: calling, singing
+ 28  13     0.67      -0.04     頁漢言名紙句字詩話寫記信念  | writing and words
+ 29   7     0.69      -0.02     照看眼望識逢見  | seeing
+ 30   7     0.79      -0.02     繡穿袖戴絲衣青  | clothes
+ 31  11     0.78      -0.03     手身髮魂心頭耳眼面淚疼  | the body
+ 32  13     0.67      -0.04     荷蝶桃葉朵香枝紅梨花落依春  | flowers
+ 33   7     0.87      -0.02     桃草木葉樹枝梨  | trees and plants
+ 34   7     0.80      -0.02     霜寒冷雪白冬秋  | cold
+ 35   7     0.79      -0.02     流潮舟水橋江夜  | rivers and boats
+ 36   7     0.88      -0.02     滴水塵雪雨落淚  | things that fall: rain, snow, tears
+ 37   8     0.87      -0.03     吹飛煙風雲輕雪雨  | wind and air
+ 38   8     0.58      -0.02     漢光雲星空青天月  | sky
+ 39  13     0.56      -0.04     亮螢盞火照珠燈光星白明日月  | light
+ 40  10     0.79      -0.03     色黃藍華玉紅金白梨青  | colours
+ 41  10     0.73      -0.03     山方塵路世地間江天人  | land and world
+ 42   9     0.64      -0.02     睡醒魂思夜夢見願想  | sleep and dreams
+ 43  10     0.53      -0.03     窗門住樹裡裏路家歸還  | home
+ 44  11     0.86      -0.03     笑火幸酒醉歡樂杯債暖喜  | joy and wine
+ 45   8     0.69      -0.02     碎離逢淚落疼秋別  | parting and hurt
+ 46  19     0.76      -0.05     鈴髮酒紙琴絲價曲舟杯字珠影詩橋燈衣金歌  | objects and treasures
+ 47  20     0.69      -0.06     直新美慢幸清遠華寒重真深輕暖老小冷長多好  | qualities (adjectives)
+ 48  22     0.55      -0.05     盈點名藍暖橋星枝音返花候白衣答雨梨歌聲忘來月  | the agents' own names
+ 49  16     0.50      -0.05     寄賣帶穿換搬把買告吻謝給教寫喚還  | giving, sending, trading
+ 50  13     0.63      -0.04     期欲許怕待望候要得等念願想  | hoping and waiting
+ 51  12     0.63      -0.03     兩雙相共和與皆親依同別也  | together, each other
+ 52  10     0.69      -0.02     逢到歸再等後見別去來  | meeting and parting
+ 53  22     0.61      -0.05     走行看隨尋返聽回望待候留給到叫依問等聞來去喚  | going toward someone: seek, follow, wait, call
+ 54  20     0.50      -0.06     入出搬至上飛起離走行返回過留落歸到去來還  | movement
+ 55   9     0.53      -0.02     有住餘留在等記願還  | staying and keeping
+ 56   7     0.87      -0.02     開成生起了長學  | beginning and growing
+ 57   9     0.53      -0.03     買換夠賣債價餘金還  | buying and owing
+ 58  17     0.75      -0.07     二四三百七十千雙兩萬半次一每幾少多  | numbers
+ 59  23     0.52      -0.08     刻寸片分輪遍個次盞里朵滴句點歲時夜年天聲日人月  | measure words
+ 60   8     0.87      -0.02     微半點小早少輕空  | small, slight
+ 61   9     0.79      -0.03     滿夠太盈完盡餘空多  | full, enough, used up
+ 62  10     0.72      -0.03     所萬每都共皆盡總亦同  | all, every
+ 63  14     0.62      -0.05     樣然啦子者啊兮麼呀地們的兒也  | word endings (suffixes)
+ 64  11     0.79      -0.03     之而可以有的地是為在得  | grammar glue: of, and, is, at
+ 65   7     0.65      -0.02     及而與和亦同也  | and, also
+ 66   9     0.73      -0.02     皆都們他我你妳她人  | plurals: people who take 們
+ 67  23     0.49      -0.06     就只復久才將先甚已曾都真又更不未猶依再後別也還  | adverbs
+ 68  11     0.53      -0.03     復重更又回亦猶再依也還  | again, still
+ 69  14     0.85      -0.05     嘛吧呢嗎者啦呀麼兮著了啊的道  | sentence particles
+ 70   8     0.68      -0.03     會敢可能讓要得願  | can, may, want to
+ 71   7     0.69      -0.02     沒無不空未忘別  | not
+ 72  11     0.72      -0.04     很越最太真深甚總更多好  | very, more, most
+ 73  12     0.71      -0.04     怎什嗎哪何呢幾可麼甚為誰  | question words
+ 74   7     0.64      -0.02     此第哪這那今昨  | this, that
+ 75  16     0.51      -0.04     成下住完了著起過到得在後好來去還  | what follows a verb (了 著 過 到 來 去)
+ 76  16     0.70      -0.05     處中上下邊里這那面裡裏頭間前時後  | where: in, on, beside, before
+ 77   8     0.73      -0.03     像若似如是為猶同  | like, as if
+ 78  17     0.66      -0.05     於從當把至和以與隨將自為給依在同去  | prepositions
+ 79  48     0.51      -0.12     帶憶許原戴看怕醉戀謝隨尋告讓吻識聽望待教喜為親答思知給留候在得疼寫夢等叫問記忘唱信聞見念別喚想愛  | verbs done to someone or something
+ 80  29     0.48      -0.08     醒開睡笑盡行走完醉生謝老回過逢返歸到落長學寫唱忘去來喚愛還  | events: wake, sleep, laugh, leave, return
+ 81  28     0.57      -0.06     意怕覺讓是聽說知答學教給要道問叫寫夢忘記唱信聞見念願想愛  | say, know, think, hope that ...
+ 82   9     0.64      -0.02     做喜要學教寫唱念想  | learning and doing
+ 83  25     0.50      -0.06     一那這昔夏是不初雨冬明年再秋夢多忘今記願春昨愛月還  | ? words that open a line
+ 84  20     0.61      -0.05     原中邊有著裡裏們間他的時初我你妳她在好也  | ? plain modern words
+ 85  15     0.62      -0.04     侯之何無汝兮昔吾未亦君猶今誰也  | classical Chinese
+ 86  35     0.46      -0.09     經就終如只相已先曾才總重共能以更不待自又亦教晚未猶再同誰願來別去也愛還  | words that go before a verb
+ 87   5     0.80      -0.01     寂舊冷淚疼  | lonely, cold, hurting
+ 88  14     0.72      -0.04     子貓女童姊吾姐娘君妹她兒人誰  | living beings (people and a cat)
+ 89  11     0.72      -0.03     門貓窗紙家路橋話燈衣信  | house and street
+ 90  31     0.52      -0.08     情意頁債字生名影心魂言價樂句曲話歲季音詩思時年夢夜聲歌信日愛月  | abstract nouns
+ 91  34     0.79      -0.10     手弦蝶潮身鈴袖木煙草樹耳面舟酒髮絲珠頭玉杯眼琴枝地光雲燈江空衣花淚金  | concrete nouns
+ 92  21     0.55      -0.05     風霜山塵水夏紅江光雪星雲雨冬花秋青天日春月  | nature nouns
+ 93  37     0.56      -0.10     碎故微清滿黃寂新香遠玉藍寒華深舊老紅冷輕暖早餘少小白金晚初梨長青明多今好昨  | words that describe a noun (故人, 微風, 明月)
+ 94  10     0.58      -0.02     花我你歌妳夢兒春愛月  | the heart of the poems: me, you, love, song, moon
+ 95   5     0.70      -0.01     離留歸別去  | leaving and staying
+
+C1. Can the rows be rebuilt from the on/off pattern alone?
+  value = s * on / sqrt(tags of the character) - row mean: s = 2.000000 (spread of s over the on entries 2.000000 to 2.000000); largest error 8.2e-08; C1 holds
+  on value above the row's off value, by number of tags the character carries: 1: 2.000-2.000  2: 1.414-1.414  3: 1.155-1.155  4: 1.000-1.000  5: 0.894-0.894  6: 0.816-0.816  7: 0.756-0.756  8: 0.707-0.707  9: 0.667-0.667  10: 0.632-0.632  11: 0.603-0.603  13: 0.555-0.555
+  length of the tag part over the 376 Chinese characters 1.850 to 2.022, of the sound part 0.496 to 0.507
+  special tokens (tag part, sound part): ~ 2.004, 0.490  ＊ 0.411, 0.490  。 2.004, 0.490  ⏎ 2.004, 0.490  ， 2.007, 0.490  ␣ 2.007, 0.490  ？ 2.004, 0.490  ！ 2.004, 0.490
+
+========================================================================================
+PART 2 — rows 96-127 against pinyin (376 Chinese characters)
+========================================================================================
+pairs 70500, of which same syllable (left out of the AUCs) 300
+  AUC same rhyme class (18)    0.998   (4182 pairs)
+  AUC same strict final (35)   0.996   (2272 pairs)
+  AUC same song rhyme (13)     0.982   (6416 pairs)
+  AUC same initial (22)        0.672   (4276 pairs)
+  AUC same tone (5)            0.647   (16999 pairs)
+  check, rhyme-class AUC by 200,000 random draws: 0.998
+  1,000 shuffles of the rhyme labels: mean 0.500, largest 0.515
+H1: (i) >= 0.80 True; (ii) above every shuffle True; (iii) above initial and tone True -> PASS
+
+B2. mean similarity by how two characters are related
+  same syllable and tone             n     81  mean +0.995  sd 0.037  min +0.674  max +1.000
+  same syllable, other tone          n    219  mean +0.938  sd 0.039  min +0.692  max +1.000
+  same strict final, other initial   n   2272  mean +0.876  sd 0.076  min +0.510  max +0.985
+  same rhyme class, other medial     n   1910  mean +0.686  sd 0.146  min +0.315  max +0.975
+  different rhyme, same initial      n   4187  mean +0.011  sd 0.124  min -0.253  max +0.944
+  different rhyme, same tone         n  15924  mean -0.014  sd 0.128  min -0.275  max +0.944
+  different rhyme                    n  66018  mean -0.057  sd 0.125  min -0.310  max +0.944
+
+B3. share of the variance of rows 96-127 explained (shuffled labels in brackets)
+  rhyme class      0.827 (0.045)
+  strict final     0.894 (0.090)
+  initial          0.159 (0.056)
+  tone             0.073 (0.011)
+  syllable         0.979 (0.559)
+  syllable + tone  0.999 (0.816)
+
+B1. row by row: the 12 highest and 12 lowest characters
+  same-rhyme pairs among 12 random characters (of 66): mean 4.2, 99th percentile 11, largest of 10,000 21
+   96  high 答夏下價家她他髮那話把哪 66 pairs, 12 麻 a *  low 二耳兒而色得淚未為似四樂 13 pairs,  4 兒 er  
+   97  high 色得樂這者做我朵個多所昨 30 pairs,  6 歌 e *  low 淚為未答四似字自碎歲最醉 27 pairs,  7 微 ei *
+   98  high 葉頁夜謝也蝶寫姐皆月越雪 66 pairs, 12 皆 ie *  low 二耳而兒色得答似四樂字自 15 pairs,  4 兒 er *
+   99  high 意憶亦地第戲季記寂寄已以 66 pairs, 12 齊 i *  low 二耳而兒色得答四似樂字自 15 pairs,  4 兒 er *
+  100  high 四似自字子姊絲思是世至紙 66 pairs, 12 支 -i *  low 色得淚為未答樂歲碎這最醉 27 pairs,  7 微 ei *
+  101  high 欲玉句雨與餘於許去曲女亦 55 pairs, 11 魚 ü *  low 二耳兒而色得淚未為答樂歲 15 pairs,  4 兒 er *
+  102  high 訴午無吾路樹住珠故入呼汝 66 pairs, 12 模 u *  low 二耳兒而色得淚為未答四似 11 pairs,  4 兒 er  
+  103  high 愛待帶戴在再債太來才還百 66 pairs, 12 開 ai *  low 二耳而兒色得淚未為答似四 11 pairs,  4 兒 er  
+  104  high 淚未為歲碎醉最微隨給睡水 66 pairs, 12 微 ei *  low 二耳而兒色得答樂這三下夏 15 pairs,  4 兒 er *
+  105  high 三萬藍盞山晚漢完喊敢寒然 66 pairs, 12 寒 an *  low 二耳而兒色得淚未為答似四 11 pairs,  4 兒 er  
+  106  high 見眼點煙言先間弦戀願遠天 66 pairs, 12 寒 an *  low 二耳而兒色得淚未為答似四 11 pairs,  4 兒 er  
+  107  high 怎甚問身深真什吻聞很人輪 66 pairs, 12 痕 en *  low 二耳兒而色得淚未為答似四 11 pairs,  4 兒 er  
+  108  high 信盡音新心今金雲親君琴尋 66 pairs, 12 痕 en *  low 二耳兒而色得淚為未答四似 11 pairs,  4 兒 er  
+  109  high 當樣像上響想香相將江望忘 66 pairs, 12 唐 ang *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  110  high 等燈冷聲生更疼曾成風逢能 66 pairs, 12 庚 eng *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  111  high 幸影螢盈醒星經行鈴聽輕青 66 pairs, 12 庚 eng *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  112  high 冬總永終中共同童從紅重空 66 pairs, 12 東 ong *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  113  high 道到早要笑叫照小老宵教少 66 pairs, 12 豪 ao *  low 二耳兒而色得淚為未答似四 11 pairs,  4 兒 er  
+  114  high 都走又繡袖就舊有猶久酒手 66 pairs, 12 侯 ou *  low 二耳兒而色得淚未為答似四 11 pairs,  4 兒 er  
+  115  high 飛杯髮半把返搬怕復不別妹 10 pairs,  3 微 ei    low 給個歌何和荷漢會喊敢寒後 17 pairs,  5 歌 e *
+  116  high 得答自字這醉最姊子者價都 11 pairs,  4 支 -i    low 二耳兒而色淚未為似四樂碎 14 pairs,  4 兒 er  
+  117  high 色似四自字碎歲這醉最三姊 17 pairs,  5 支 -i *  low 二耳而兒得淚未為答樂微都 13 pairs,  4 兒 er  
+  118  high 這者世是至睡盞山紙只詩知 23 pairs,  7 支 -i *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  119  high 那哪暖妹每美沒女娘慢滿木 10 pairs,  4 微 ei    low 二耳兒而色得未為答似四字 11 pairs,  4 兒 er  
+  120  high 她他次此頭刻可遲看吹秋太  6 pairs,  3 支 -i    low 二耳兒而色得淚未為答似四 11 pairs,  4 兒 er  
+  121  high 下夏價家又頁葉夜袖繡就舊 19 pairs,  5 侯 ou *  low 二耳兒而色得淚為未答四似 11 pairs,  4 兒 er  
+  122  high 未為歲碎醉最微隨做我朵多 34 pairs,  8 微 ei *  low 二耳而兒色得淚答四似樂字 12 pairs,  4 兒 er  
+  123  high 而兒得答三微思絲隨都多家  4 pairs,  2 兒 er    low 二耳色淚為未似四樂字自碎 14 pairs,  4 微 ei  
+  124  high 二色淚未為似四樂字自碎歲 17 pairs,  5 微 ei *  low 耳兒而得答姊子者隨給走我  6 pairs,  3 兒 er  
+  125  high 耳三子姊微思絲者都給走我  8 pairs,  4 支 -i    low 二而兒色得淚未為答四似樂 10 pairs,  3 兒 er  
+  126  high 的啊了著呀啦呢吧麼嘛嗎們 25 pairs,  6 麻 a *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  127  high 們嗎嘛麼吧呢啦呀著了啊的 25 pairs,  6 麻 a *  low 二耳兒而色得淚未為答四似 11 pairs,  4 兒 er  
+  * = p < 0.05/32. Rows readable as a rhyme: high end 26 of 32, low end 7 of 32
+
+B4. characters with identical columns in rows 96-127 (largest difference < 1e-6)
+  identical pairs 82; my homophones (syllable + tone) 81; both 78; same syllable, tone ignored 300, of these identical 82
+  my homophones that are not identical: 的得 叫教 戲夕
+  identical but not my homophones: 兮夕 兮昔 夕昔 七期
+  tag similarity against sound similarity over all pairs: Pearson 0.027
+
+========================================================================================
+PART 3 — do her stanzas rhyme? (400 poems, seeds 1..400, temp 0.85)
+========================================================================================
+complete lines 6091 (15.2 per poem); neighbouring lines in the same stanza 4291
+most common line-ends: 你 857  了 424  來 365  年 304  的 253  字 244  兒 233  我 211  月 151  嗎 143  歌 141  愛 133  聲 99  也 93  在 81
+  these 15 end 0.613 of all lines; 255 different characters end a line
+same character at both ends: 757 of 4291 = 0.176 (random pairing 0.041, ratio 4.33)
+
+primary test: 3168 pairs of different characters (each once per poem) from 400 poems
+  mean similarity T 0.0189; shuffles: mean 0.0176, 95th percentile 0.0246; T is above 62.5% of them
+  T minus its expected value +0.0014  [95% -0.0067, +0.0092]
+  pairs in the same rhyme class 0.0616; shuffles: mean 0.0583, 95th percentile 0.0653; above 79.5% of them
+  that share minus its expected value +0.0033  [95% -0.0041, +0.0111]
+H2: T above the 95th percentile of the shuffles -> FAIL
+
+sensitivity: how much rhyme would the rule notice?
+  forced rhyme in 0.02 of the pairs (same-rhyme share 0.0803): noticed in 1.000 of 200 repeats
+  forced rhyme in 0.05 of the pairs (same-rhyme share 0.1084): noticed in 1.000 of 200 repeats
+  forced rhyme in 0.10 of the pairs (same-rhyme share 0.1551): noticed in 1.000 of 200 repeats
+  forced rhyme in 0.20 of the pairs (same-rhyme share 0.2488): noticed in 1.000 of 200 repeats
+  smallest share noticed at least 80% of the time: 0.02
+
+secondary versions of the same test
+  version                                   pairs        T shuffled     95th  above %   T - expected [95%]          rhyme shuffled  above %
+  primary                                    3168  +0.0189  +0.0176  +0.0246     62.5   +0.0014 [-0.0067, +0.0092]  0.0616   0.0583     79.5
+  V1 seeds 1..40 only                         317  +0.0298  +0.0160  +0.0394     83.8   +0.0138 [-0.0140, +0.0429]  0.0726   0.0574     89.1
+  V2 commas and spaces end lines too         3647  +0.0193  +0.0173  +0.0244     69.0   +0.0019 [-0.0060, +0.0099]  0.0614   0.0582     79.3
+  V3 only ~ ends a line                       927  +0.0263  +0.0120  +0.0255     95.7   +0.0144 [-0.0025, +0.0312]  0.0658   0.0576     85.7
+  V4 lines two apart                         2356  +0.0225  +0.0193  +0.0275     73.4   +0.0032 [-0.0069, +0.0130]  0.0615   0.0586     72.8
+  V5 particles left out                      2100  -0.0102  -0.0051  +0.0040     17.9   -0.0050 [-0.0150, +0.0050]  0.0543   0.0539     52.8
+  V6 same poem, three or more lines apart   15503  +0.0147  +0.0132  +0.0163     77.3   +0.0015 [-0.0018, +0.0048]  0.0582   0.0584     47.9
+  V7a first character of the line            2557  -0.0077  -0.0029  +0.0053     16.6   -0.0048 [-0.0133, +0.0037]  0.0481   0.0513     23.8
+  V7b last but one character                 2938  +0.0148  +0.0060  +0.0140     96.4   +0.0086 [+0.0006, +0.0175]  0.0677   0.0622     89.2
+
+========================================================================================
+VERDICT (rules from PREREG.md)
+========================================================================================
+H1 (rows 96-127 group characters by rhyme): PASS
+H2 (neighbouring lines of her stanzas rhyme): FAIL
+verdict: PARTIALLY SUPPORTED
+
+========================================================================================
+PART 4 — which tensors were frozen?
+========================================================================================
+numbers in the file 638,976; the card counts 491,520 as trainable; left over 147,456
+ways to pick tensors that add up to 147,456: 5,888,419
+tensor                            shape  numbers  distinct  repeat share
+bias                         (128, 384)   49,152       157        1.0000
+descriptors                  (128, 384)   49,152    10,515        0.8317
+input.word                   (128, 384)   49,152    49,138        0.0006
+output.word                  (128, 384)   49,152    49,138        0.0006
+input.meaning                (128, 128)   16,384    16,382        0.0002
+layers.0.first               (128, 128)   16,384    16,381        0.0004
+layers.0.heads.0.k           (128, 128)   16,384    16,382        0.0002
+layers.0.heads.0.o           (128, 128)   16,384    16,381        0.0004
+layers.0.heads.0.q           (128, 128)   16,384    16,383        0.0001
+layers.0.heads.0.v           (128, 128)   16,384    16,383        0.0001
+layers.0.heads.1.k           (128, 128)   16,384    16,380        0.0005
+layers.0.heads.1.o           (128, 128)   16,384    16,383        0.0001
+layers.0.heads.1.q           (128, 128)   16,384    16,380        0.0005
+layers.0.heads.1.v           (128, 128)   16,384    16,383        0.0001
+layers.0.second              (128, 128)   16,384    16,383        0.0001
+layers.1.first               (128, 128)   16,384    16,383        0.0001
+layers.1.heads.0.k           (128, 128)   16,384    16,384        0.0000
+layers.1.heads.0.o           (128, 128)   16,384    16,382        0.0002
+layers.1.heads.0.q           (128, 128)   16,384    16,381        0.0004
+layers.1.heads.0.v           (128, 128)   16,384    16,383        0.0001
+layers.1.heads.1.k           (128, 128)   16,384    16,384        0.0000
+layers.1.heads.1.o           (128, 128)   16,384    16,383        0.0001
+layers.1.heads.1.q           (128, 128)   16,384    16,381        0.0004
+layers.1.heads.1.v           (128, 128)   16,384    16,383        0.0001
+layers.1.second              (128, 128)   16,384    16,384        0.0000
+output.meaning               (128, 128)   16,384    16,382        0.0002
+pointer.k                    (128, 128)   16,384    16,384        0.0000
+pointer.q                    (128, 128)   16,384    16,381        0.0004
+position.0                   (128, 128)   16,384       128        0.9999
+position.1                   (128, 128)   16,384       128        0.9999
+position.2                   (128, 128)   16,384       128        0.9999
+repeat share >= 0.50: bias, descriptors, position.0, position.1, position.2; together 147,456 (exactly the left-over number)
+highest repeat share among the other 26 tensors: 0.0006
+
+would training have kept the repeats? gradient of her loss on 8 x 128 characters of her own text
+  loss 2.278 nats per character
+  descriptors  same value in the same row     tied entries 40,881; gradients would split 1.0000
+  bias         same character, 128 positions  tied entries 49,152; gradients would split 1.0000
+  position.0   same offset, cells in use      tied entries  8,255; gradients would split 1.0000
+  position.1   same offset, cells in use      tied entries  8,255; gradients would split 1.0000
+  position.2   same offset, cells in use      tied entries  8,255; gradients would split 1.0000
+
+structure of the marked tensors
+  bias: the 128 position rows are identical: True
+  position.0: 0.00 - 2.50 * ln(1 + |k - 1|), largest error 9.4e-07 in the cells in use, 1.0e+05 in the masked ones
+  position.1: 0.00 - 0.70 * ln(1 + |k - 1|), largest error 2.2e-07 in the cells in use, 1.0e+05 in the masked ones
+  position.2: 0.70 - 0.45 * ln(1 + |k - 1|), largest error 2.3e-07 in the cells in use, 1.0e+05 in the masked ones
+
+C2. what is the bias?
+  sum of exp(bias) over the 384 characters 384.000003
+  falls or stays level from one vocabulary rank to the next in 230 of 383 steps; distinct values 157
+  first and last: ~ 2.420  ＊ 2.518  。 4.062  我 3.167  你 2.887  愛 2.339  ⏎ 2.254  來 2.276  先 -2.615  午 -2.710  琴 -2.815  紙 -2.933  吻 -2.933  債 -3.403
+  Spearman with her own counts in the 400 poems, 376 Chinese characters: 0.917
+
+input.word and output.word
+  input.word   repeat share 0.0006; Spearman of column length with vocabulary rank -0.601; column length 0.206 to 0.593
+  output.word  repeat share 0.0006; Spearman of column length with vocabulary rank -0.204; column length 0.041 to 0.639
+
+frozen question: (i) sizes add up True; (ii) ties would split >= 0.99 in each True; (iii) all others below 0.05 True -> SETTLED
+
+========================================================================================
+SECONDARY — does she use the sound rows?
+========================================================================================
+U1. loss on her own 40 poems (nats per character)
+  intact 2.384
+  sound rows 96-127 zeroed 2.423  (+0.039)
+  32 random tag rows zeroed, 10 draws: mean +0.193, from +0.127 to +0.255
+  all 96 tag rows zeroed +0.887
+  own vectors (input.word, output.word) zeroed +0.485
+  input.meaning: sound rows carry 0.067 of the projected descriptor's size (in the raw table 0.061)
+  output.meaning: sound rows carry 0.066 of the projected descriptor's size (in the raw table 0.061)
+
+U2. swap the end of the previous line, watch the end of the next one
+  400 slots, 8 replacements each from 116 characters
+  boost for characters that rhyme with the replacement: 1.008 (label shuffles: mean 1.000, 2.5th to 97.5th percentile 0.984 to 1.015, largest 1.023)
+  boost for the replacement itself: 3.941
+  boost for characters close to it in tags: 1.131
+
+========================================================================================
+EXPLORATORY — added after the results above were seen, no effect on the verdict
+========================================================================================
+E1. rows 96-127 read as a pronunciation sheet
+  before the last centring every column has length 0.5: min 0.4999999, max 0.5000000
+  the values behind it are two-decimal numbers: largest distance from one 2.9e-04; different non-zero weights 24: -0.26 0.10 0.18 0.20 0.22 0.24 0.25 0.26 0.28 0.30 0.32 0.35 0.36 0.38 0.40 0.41 0.42 0.45 0.48 0.50 0.55 0.60 0.62 1.00
+  rows 96-127 rebuilt from the sheet: largest error 5.6e-08
+  rhyme rows 96-114: 19 rows are the full-weight row of a rhyme; characters whose rhyme agrees with my reading 376 of 376
+    a ia ua         21 characters  row 96: 1.00
+    e uo            28 characters  row 97: 1.00
+    er               4 characters  row 97: 0.60  row 100: 0.48
+    ie üe           15 characters  row 98: 1.00  row 97: 0.18
+    i               32 characters  row 99: 1.00  row 101: 0.48  row 100: 0.40  row 104: 0.20
+    ï               25 characters  row 100: 1.00  row 101: 0.35  row 104: 0.25
+    ü               11 characters  row 101: 1.00  row 102: 0.30
+    u               19 characters  row 102: 1.00
+    ai uai          17 characters  row 103: 1.00  row 99: 0.26  row 104: 0.25  row 96: 0.18
+    uei ei          23 characters  row 104: 1.00  row 99: 0.25  row 98: 0.18
+    an uan          23 characters  row 105: 1.00  row 106: 0.42
+    ian üan         21 characters  row 106: 1.00  row 105: 0.55  row 108: 0.28  row 98: 0.20
+    en uen          19 characters  row 107: 1.00  row 108: 0.38  row 105: 0.28
+    in ün           12 characters  row 108: 1.00  row 107: 0.45
+    iang uang ang   24 characters  row 109: 1.00  row 105: 0.35  row 96: 0.22
+    eng             13 characters  row 110: 1.00  row 111: 0.62  row 112: 0.50  row 107: 0.45
+    ing             16 characters  row 111: 1.00  row 110: 0.62  row 108: 0.55
+    ong iong        12 characters  row 112: 1.00  row 110: 0.50
+    ao iao          20 characters  row 113: 1.00  row 114: 0.25  row 102: 0.10
+    iou ou          21 characters  row 114: 1.00  row 102: 0.20
+    row 115, lips (+) against back of the mouth (-): +0.36 for m b f p; -0.26 for h g k
+    row 116, starts with a full closure: +0.30 for j zh d m q z ch g n b t c k p
+    row 117, hissing: +0.24 for x j sh zh q z ch s c
+    row 118, tongue curled back: +0.24 for sh zh ch r
+    row 119, nasal, or l and r: +0.41 for m n; +0.26 for l r
+    row 120, puff of air: +0.28 for q ch t c k p zh (only 1)
+    row 121, i or ü in the final: +0.36 for i ian ing iou ü iang ie in iao üe ia ün üan iong (only 1)
+    row 122, rounded lips, u or ü: +0.36 for u uei uo ü ong uan uen uang üe ua ün üan ei (only 1) iong (only 1) uai (only 1)
+    tone rows: 123 is on for tones 1 and 2, 124 for 1 and 4, 125 for 1 and 3, 126 for toneless; characters per tone 1/2/3/4/none: 87/82/74/121/12
+    tones agree with my reading for 368 of 376; the sheet differs on: 得 (mine de5, sheet tone 2)  髮 (mine fa3, sheet tone 4)  夕 (mine xi4, sheet tone 1)  微 (mine wei2, sheet tone 1)  教 (mine jiao4, sheet tone 1)  期 (mine qi2, sheet tone 1)  重 (mine zhong4, sheet tone 2)  昔 (mine xi2, sheet tone 1)
+    toneless: 的了嗎呀麼呢們啊著吧啦嘛; row 127 marks only ~＊。⏎，␣？！
+    share of the sheet's squared size in the rhyme rows 0.774
+
+E2. can all 147,456 left-over numbers be rebuilt?
+  bias = log(384 * count / total): counts are whole numbers to within 0.0008; total 57,714; largest error of the rebuilt bias 1.6e-07
+  position tables: formula where they are used (errors above); hidden cells all equal -100000 (1 distinct value)
+  largest error: tags 8.2e-08, sound 5.6e-08
+
+E3. what the bias says about her training text
+  most common: 。 8,730  我 3,568  你 2,696  ＊ 1,865  ~ 1,690  愛 1,559  ， 1,526  來 1,464  ⏎ 1,431  的 1,356  也 1,288  年 1,164  一 938  了 824
+  rarest: 繡 7  漢 6  債 5  姐 5  幸 1  貓 1
+  ~ occurs 1,690 times: one every 34 characters; unknown characters (＊) are 0.032 of it
+
+E4. the rhyme tests again on 1,600 fresh poems, seeds 401..2000
+  version                                   pairs        T shuffled     95th  above %   T - expected [95%]          rhyme shuffled  above %
+  primary                                   12672  +0.0289  +0.0205  +0.0241    100.0   +0.0085 [+0.0042, +0.0129]  0.0656   0.0588     99.9
+  V2 commas and spaces end lines too        14567  +0.0262  +0.0179  +0.0214    100.0   +0.0082 [+0.0043, +0.0122]  0.0638   0.0577     99.9
+  V3 only ~ ends a line                      3519  +0.0118  +0.0075  +0.0147     84.3   +0.0043 [-0.0038, +0.0123]  0.0548   0.0545     53.0
+  V4 lines two apart                         9288  +0.0338  +0.0230  +0.0272    100.0   +0.0107 [+0.0058, +0.0158]  0.0671   0.0596     99.7
+  V5 particles left out                      8332  -0.0006  -0.0028  +0.0019     76.6   +0.0022 [-0.0031, +0.0078]  0.0574   0.0542     89.3
+  V6 same poem, three or more lines apart   59861  +0.0181  +0.0139  +0.0156    100.0   +0.0041 [+0.0026, +0.0057]  0.0611   0.0585     99.7
+  V7a first character of the line           10144  -0.0023  -0.0013  +0.0028     34.4   -0.0010 [-0.0053, +0.0034]  0.0512   0.0525     26.2
+  V7b last but one character                11671  +0.0100  +0.0079  +0.0117     82.3   +0.0021 [-0.0020, +0.0067]  0.0623   0.0621     54.1
+  main test, pairs that rhyme: 831 seen, 744 expected, +87. By kind: two particles 177 against 128 (+49); one particle 176 against 172 (+4); no particle 478 against 444 (+34)
+  all pairs, rhyming or not: two particles 434 against 357; one particle 3906 against 4014; no particle 8332 against 8301
+  的 next to 了 alone: 109 against 85
+
+E5. is the small effect of the sound rows just their small size?
+  random tag rows of the same total size zeroed (30 draws, 3 to 11 rows): +0.038 on average, middle 90% +0.014 to +0.080; sound rows +0.039
+
+E6. does rhyme show in what she learned? AUC for same rhyme class, same pairs as H1
+  input.word (learned)     0.470
+  output.word (learned)    0.475
+  embed                    0.632
+  unembed                  0.608
+  tag rows 0-95            0.497
+  (label shuffles on input.word: 2.5th to 97.5th percentile 0.490 to 0.508)
+
+E7. is row 83 really 'words that open a line'? share of a character's uses that open a line, seeds 1..400
+  the 23 members she uses at least 5 times: 0.411; all 256 characters 0.268; random sets of the same size reach it in 0.0006 of draws
+
+E8. the 唱-喚 link in the tags
+  shared: 25 speaking, 26 music and song, 27 the voice: calling, singing, 79 verbs done to someone or something, 80 events: wake, sleep, laugh, leave, return
+  most tagged: 還 13  月 11  愛 10  昨 9  想 9  喚 9
+
+E9. numbers above, rounded for the brief
+  400 poems: 6.2% of the pairs rhyme, 5.8% of shuffled pairs; similarity 0.019, shuffled 0.018, bar 0.025
+  1,600 fresh poems: 6.6% against 5.9%; without particles 5.7% against 5.4%
+  same character at both ends: 17.6% against 4.1%
+  a line-end swapped in makes its rhymes +0.8% likelier (label shuffles -1.6% to +1.5%) and itself 3.9 times as likely
+  length of the tag part 2.0, of the sound part 0.5; characters with a tag 383; marks 1,245
+
+E10. set against OpenAI's report and stdlogits' row names (both as saved by run 20261224-wave2-D13)
+  row 48 marks 22 characters; of the 17 agents' Chinese names 11 are among them (聲梨枝衣歌答返月暖盈點), not 影紙樂等聽玉; chance of that many for 22 random characters 2e-11
+  next best row holds 5 of the 17 (row 90); second names in the report that row 48 marks too: 藍候花; 名 (name) itself True
+  the report counts 1,689 training passages; ~ occurs 1,690 times in the counts behind the bias
+  OpenAI's sampler page itself says: 491,520 trainable parameters / 1,689 excerpts
+  loss with all 128 descriptor rows zeroed +1.012, with her own learned vectors zeroed +0.485 (intact 2.384, her own 40 poems)
+  even lines of the 8-line poem by an agent quoted in the report end on 時 絲 詩 時; their value in row 100: 1.00 1.00 1.00 1.00
+  stdlogits' names against mine, rows where I see a clear difference: 83 'temporal & recurring words', 84 'spatial & pronominal core'; on 48 'motif & imagery nouns', close to my first reading 'favourite images'
+
+runtime 74 s, peak RSS 400 MB

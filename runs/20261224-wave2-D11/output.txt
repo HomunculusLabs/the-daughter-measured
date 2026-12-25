@@ -1,0 +1,491 @@
+
+============================================================================================
+D11 — temperature sweep and best-of-N for scroll couplets: setup
+============================================================================================
+sweep: temperatures 0.1, 0.3, 0.5, 0.7, 0.85, 1.0, 1.15, 1.3; seeds 1..200 at each, prompt '~', 80 characters, 1600 poems
+pools: 200 scrolls x 16 poems x 8 temperatures = 25600 poems; torch threads: 1
+weights sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+pair parser self-test: OK
+sweep poems reused from an earlier stop of this script: True
+
+============================================================================================
+GATES
+============================================================================================
+determinism: seeds 1-3 at every temperature equal common.poem(): 24 of 24
+anchors:
+  D06 seeds 1..20 at 0.85: distinct, entropy, ~, 愛你: 0.693 4.295 3.700 0.950 (earlier run: 0.693 4.295 3.700 0.950) OK
+  D06 seeds 21..200 at 0.85: distinct, entropy, ~, 愛你: 0.668 4.192 3.778 1.483 (earlier run: 0.668 4.192 3.778 1.483) OK
+  D06 seeds 21..200 at 1.0: distinct: 0.818 (earlier run: 0.818) OK
+  D01 seeds 1..24 at 0.85: copy budget, ~ in total: 0.261 93 (earlier run: 0.261 93) OK
+fast generator: 1600 of 1600 sweep poems identical to the stock path; largest entropy or copy-budget gap 2.7e-15 (limit 1e-9)
+  D06 pointer off, seeds 1..20: 0.832 4.647 3.750 1.000 (earlier run: 0.832 4.647 3.750 1.000) OK
+  D06 pointer off, seeds 21..200: 0.810 4.556 4.239 1.911 (earlier run: 0.810 4.556 4.239 1.911) OK
+seconds per 80-character poem on 1 thread: stock 0.214, key/value cache in batches of 100 0.0142
+
+============================================================================================
+SWEEP — means per poem over seeds 1..200
+============================================================================================
+  temp   distinct   愛你    ~      her entropy   sampled entropy   copy budget
+  0.1    0.092      2.310   2.310  2.873         0.077             0.364
+  0.3    0.121      3.180   3.345  2.852         0.262             0.435
+  0.5    0.239      2.750   4.065  3.233         0.874             0.410
+  0.7    0.489      1.955   4.225  3.834         2.154             0.320
+  0.85   0.671      1.430   3.770  4.202         3.328             0.268
+  1      0.821      1.145   2.735  4.452         4.445             0.215
+  1.15   0.899      0.750   2.170  4.619         5.395             0.189
+  1.3    0.946      0.375   1.610  4.743         6.156             0.167
+
+step by step, paired by seed: change and 95% interval
+  0.1 -> 0.3:  distinct +0.029 [+0.023, +0.035]   愛你 +0.870 [-0.041, +1.781]   ~ +1.035 [+0.381, +1.689]   own -0.020 [-0.090, +0.049]   copy +0.071 [+0.050, +0.092]
+  0.3 -> 0.5:  distinct +0.118 [+0.104, +0.131]   愛你 -0.430 [-1.304, +0.444]   ~ +0.720 [-0.147, +1.587]   own +0.381 [+0.286, +0.475]   copy -0.025 [-0.048, -0.003]
+  0.5 -> 0.7:  distinct +0.250 [+0.230, +0.271]   愛你 -0.795 [-1.416, -0.174]   ~ +0.160 [-0.635, +0.955]   own +0.601 [+0.504, +0.697]   copy -0.090 [-0.114, -0.067]
+  0.7 -> 0.85:  distinct +0.181 [+0.162, +0.201]   愛你 -0.525 [-0.836, -0.214]   ~ -0.455 [-0.958, +0.048]   own +0.368 [+0.284, +0.453]   copy -0.051 [-0.069, -0.033]
+  0.85 -> 1:  distinct +0.151 [+0.134, +0.167]   愛你 -0.285 [-0.535, -0.035]   ~ -1.035 [-1.408, -0.662]   own +0.250 [+0.188, +0.311]   copy -0.053 [-0.066, -0.041]
+  1 -> 1.15:  distinct +0.077 [+0.068, +0.087]   愛你 -0.395 [-0.550, -0.240]   ~ -0.565 [-0.813, -0.317]   own +0.167 [+0.124, +0.210]   copy -0.026 [-0.033, -0.019]
+  1.15 -> 1.3:  distinct +0.047 [+0.040, +0.055]   愛你 -0.375 [-0.506, -0.244]   ~ -0.560 [-0.799, -0.321]   own +0.124 [+0.091, +0.156]   copy -0.022 [-0.027, -0.017]
+distinct 1.3 minus 0.1: +0.854 [+0.849, +0.860]
+distinct rises on 7 of 7 steps
+
+============================================================================================
+STANZA STRUCTURE AND WORDS — S1, S4
+============================================================================================
+word list: 16762 words of 2+ characters that her alphabet can spell
+  temp   poems without ~   lines per closed stanza   line length   repeated lines   word cover   shuffled   gain
+  0.1     64 of 200        1.69                      3.88          0.917            0.424        0.128      +0.296
+  0.3     56 of 200        1.97                      3.33          0.859            0.336        0.123      +0.213
+  0.5     54 of 200        2.06                      3.04          0.627            0.328        0.133      +0.195
+  0.7     22 of 200        2.78                      3.07          0.274            0.353        0.156      +0.197
+  0.85    18 of 200        3.11                      3.23          0.122            0.322        0.145      +0.176
+  1       25 of 200        3.88                      3.69          0.035            0.294        0.133      +0.161
+  1.15    42 of 200        3.84                      4.16          0.014            0.271        0.125      +0.145
+  1.3     56 of 200        3.97                      4.91          0.006            0.238        0.113      +0.125
+word cover 1.3 minus 0.7, paired by seed (199 poems with a closed line at both): -0.115 [-0.144, -0.086]
+
+pool poems reused from an earlier stop; rewritten and compared: 800 of 800 identical
+
+============================================================================================
+SUPPLY — S2: rule C over 200 scrolls per temperature
+============================================================================================
+  temp   pairs/poem   clean/poem   N    found   new     mean confidence   picks with 愛你   new lines
+  0.1    10.576        0.000        1    0.000   nan   nan             nan             0.000
+                                   4    0.000   nan   nan             nan             0.000
+                                   8    0.000   nan   nan             nan             0.000
+                                   16   0.000   nan   nan             nan             0.000
+  0.3    6.334        0.013        1    0.010   1.000   0.214             0.000             0.750
+                                   4    0.030   0.667   0.227             0.000             0.333
+                                   8    0.070   0.571   0.222             0.071             0.250
+                                   16   0.110   0.409   0.226             0.045             0.159
+  0.5    3.460        0.062        1    0.055   0.909   0.192             0.000             0.500
+                                   4    0.165   0.788   0.184             0.030             0.470
+                                   8    0.355   0.620   0.194             0.056             0.310
+                                   16   0.570   0.535   0.200             0.044             0.237
+  0.7    1.556        0.124        1    0.085   0.941   0.142             0.059             0.706
+                                   4    0.325   0.969   0.122             0.077             0.685
+                                   8    0.530   0.943   0.134             0.085             0.594
+                                   16   0.780   0.885   0.150             0.071             0.478
+  0.85   0.978        0.214        1    0.185   1.000   0.055             0.027             0.973
+                                   4    0.575   1.000   0.068             0.035             0.865
+                                   8    0.785   1.000   0.084             0.083             0.774
+                                   16   0.960   0.990   0.101             0.130             0.677
+  1      0.907        0.320        1    0.310   1.000   0.035             0.113             0.976
+                                   4    0.755   1.000   0.042             0.099             0.944
+                                   8    0.940   1.000   0.051             0.106             0.931
+                                   16   1.000   1.000   0.065             0.125             0.870
+  1.15   0.849        0.369        1    0.325   1.000   0.020             0.077             1.000
+                                   4    0.760   1.000   0.028             0.092             0.993
+                                   8    0.955   1.000   0.035             0.105             0.982
+                                   16   0.995   1.000   0.044             0.116             0.967
+  1.3    0.732        0.364        1    0.255   1.000   0.014             0.020             1.000
+                                   4    0.745   1.000   0.016             0.027             1.000
+                                   8    0.935   1.000   0.022             0.091             1.000
+                                   16   1.000   1.000   0.028             0.115             0.998
+
+============================================================================================
+EXPLORATORY — the book rule B over the same pools, 200 slots (added after sheet 1)
+============================================================================================
+  temp   N = 4: filled, mean confidence, with 愛你      N = 8: filled, mean confidence, with 愛你      N = 16: filled, mean confidence, with 愛你      
+  0.1    0.000   nan   nan                       0.000   nan   nan                       0.000   nan   nan
+  0.3    0.005   0.238   0.000                       0.010   0.196   0.500                       0.010   0.196   0.500
+  0.5    0.040   0.164   0.000                       0.065   0.157   0.077                       0.075   0.155   0.067
+  0.7    0.205   0.092   0.098                       0.335   0.091   0.104                       0.605   0.084   0.083
+  0.85   0.610   0.053   0.041                       1.000   0.053   0.065                       1.000   0.072   0.110
+  1      1.000   0.036   0.065                       1.000   0.051   0.115                       1.000   0.064   0.175
+  1.15   1.000   0.026   0.080                       1.000   0.038   0.115                       1.000   0.048   0.085
+  1.3    1.000   0.016   0.035                       1.000   0.025   0.095                       1.000   0.033   0.130
+
+============================================================================================
+BLIND READ 1 — which temperature? C_8 picks
+============================================================================================
+couplets on sheet 1 per temperature: 0.1: 0, 0.3: 8, 0.5: 40, 0.7: 40, 0.85: 40, 1: 40, 1.15: 40, 1.3: 40; 233 different texts
+ratings1.txt: 233 ratings, sha256 edc6f89f403b586f48e4ffef5fb9f9cd9ce99191c8e47e7e401c68530c73a29f
+  temp   ready (rated 2)                      almost   broken   found   new     usable at N = 8
+  0.1    nan (0 of 0) [nan, nan]              0.000    0.000    0.000   nan   0.000   (too few to choose)
+  0.3    0.750 (6 of 8) [0.409, 0.929]        0.250    0.000    0.070   0.571   0.030   (too few to choose)
+  0.5    0.650 (26 of 40) [0.495, 0.779]      0.325    0.025    0.355   0.620   0.143
+  0.7    0.575 (23 of 40) [0.422, 0.715]      0.375    0.050    0.530   0.943   0.287
+  0.85   0.325 (13 of 40) [0.201, 0.480]      0.625    0.050    0.785   1.000   0.255
+  1      0.325 (13 of 40) [0.201, 0.480]      0.400    0.275    0.940   1.000   0.305
+  1.15   0.225 (9 of 40) [0.123, 0.375]       0.425    0.350    0.955   1.000   0.215
+  1.3    0.050 (2 of 40) [0.014, 0.165]       0.300    0.650    0.935   1.000   0.047
+T* = 1
+ready share at T* minus the others, 95% bootstrap interval:
+  1 minus 0.3: -0.425 [-0.725, -0.075]
+  1 minus 0.5: -0.325 [-0.525, -0.100]
+  1 minus 0.7: -0.250 [-0.450, -0.025]
+  1 minus 0.85: +0.000 [-0.200, +0.200]   not separable
+  1 minus 1.15: +0.100 [-0.100, +0.300]   not separable
+  1 minus 1.3: +0.275 [+0.125, +0.425]
+ready 0.7 minus 1.3: +0.525 [+0.350, +0.675]
+
+============================================================================================
+BLIND READ 2 — how much does choosing buy? Scrolls 201..260 at temperature 1
+============================================================================================
+60 scrolls, 449 different texts including 30 planted from sheet 1
+ratings2.txt: 449 ratings, sha256 80e186af1e60212fda22104c18bcd6a5d5b5dd8976da4cf9ac387f82fa61d346
+  arm    ready (rated 2)                      almost   broken   found   new     usable
+  U      0.267 (16 of 60) [0.171, 0.390]      0.400    0.333    1.000   1.000   0.267
+  F      0.167 (10 of 60) [0.093, 0.280]      0.617    0.217    1.000   1.000   0.167
+  C_4    0.238 (10 of 42) [0.135, 0.385]      0.643    0.119    0.755   1.000   0.180
+  C_8    0.268 (15 of 56) [0.170, 0.396]      0.571    0.161    0.940   1.000   0.252
+  C_16   0.417 (25 of 60) [0.301, 0.543]      0.517    0.067    1.000   1.000   0.417
+  P_8    0.267 (16 of 60) [0.171, 0.390]      0.483    0.250    1.000   1.000   0.267
+  NP_8   0.339 (20 of 59) [0.231, 0.466]      0.441    0.220    0.990   1.000   0.336
+differences in ready share, paired by scroll, 95% bootstrap interval:
+  C_8 minus U: +0.001 [-0.159, +0.163]
+  F minus U: -0.100 [-0.233, +0.033]
+  C_8 minus F: +0.101 [-0.006, +0.213]
+  C_4 minus U: -0.029 [-0.192, +0.139]
+  C_8 minus C_4: +0.030 [-0.053, +0.121]
+  C_16 minus C_8: +0.149 [+0.014, +0.285]
+  C_16 minus C_4: +0.179 [+0.018, +0.334]
+  C_16 minus U: +0.150 [-0.017, +0.317]
+  P_8 minus U: +0.000 [-0.117, +0.117]
+  C_8 minus P_8: +0.001 [-0.168, +0.175]
+  NP_8 minus C_8: +0.071 [-0.055, +0.202]
+
+============================================================================================
+RECIPE — by the rules in PREREG.md
+============================================================================================
+S3, marginal gain per N at T*:
+  N = 1   found 0.310, confidence 0.035
+  N = 4   found 0.755, confidence 0.042, ready 0.238, usable 0.180   gain: found +0.445, confidence +0.008
+  N = 8   found 0.940, confidence 0.051, ready 0.268, usable 0.252   gain: found +0.185, confidence +0.008, ready +0.030, usable +0.072
+  N = 16  found 1.000, confidence 0.065, ready 0.417, usable 0.417   gain: found +0.060, confidence +0.015, ready +0.149, usable +0.165
+N* = 16; best rival U with usable 0.267 against 0.417
+PREREGISTERED RECIPE: temperature 1, arm C_16
+
+============================================================================================
+EXPLORATORY — the book rule against the preregistered arms, 60 scrolls each, same poems
+============================================================================================
+good scroll = a couplet rated 2 with no line used on an earlier scroll
+  arm           filled      ready (rated 2)                      almost   broken   good scrolls
+  U             60 of 60    0.267 (16 of 60) [0.171, 0.390]      0.400    0.333    15 of 60
+  F             60 of 60    0.167 (10 of 60) [0.093, 0.280]      0.617    0.217    8 of 60
+  C_4           42 of 60    0.238 (10 of 42) [0.135, 0.385]      0.643    0.119    8 of 60
+  C_8           56 of 60    0.268 (15 of 56) [0.170, 0.396]      0.571    0.161    11 of 60
+  C_16          60 of 60    0.417 (25 of 60) [0.301, 0.543]      0.517    0.067    20 of 60
+  P_8           60 of 60    0.267 (16 of 60) [0.171, 0.390]      0.483    0.250    15 of 60
+  NP_8          59 of 60    0.339 (20 of 59) [0.231, 0.466]      0.441    0.220    16 of 60
+  B_4 at 0.7    11 of 60    0.727 (8 of 11) [0.434, 0.903]       0.273    0.000    8 of 60
+  B_8 at 0.7    25 of 60    0.600 (15 of 25) [0.407, 0.766]      0.400    0.000    15 of 60
+  B_16 at 0.7   40 of 60    0.575 (23 of 40) [0.422, 0.715]      0.400    0.025    23 of 60
+  B_4 at 0.85   34 of 60    0.500 (17 of 34) [0.341, 0.659]      0.324    0.176    17 of 60
+  B_8 at 0.85   60 of 60    0.383 (23 of 60) [0.271, 0.510]      0.450    0.167    23 of 60
+  B_16 at 0.85  60 of 60    0.517 (31 of 60) [0.393, 0.638]      0.467    0.017    31 of 60
+  B_4 at 1      60 of 60    0.167 (10 of 60) [0.093, 0.280]      0.667    0.167    10 of 60
+  B_8 at 1      60 of 60    0.267 (16 of 60) [0.171, 0.390]      0.667    0.067    16 of 60
+  B_16 at 1     60 of 60    0.367 (22 of 60) [0.256, 0.493]      0.583    0.050    22 of 60
+differences in the share of good scrolls, 95% bootstrap interval:
+  B_16 at 0.7 minus C_16: +0.050 [-0.117, +0.217]
+  B_16 at 0.85 minus C_16: +0.183 [+0.017, +0.350]
+  B_16 at 1 minus C_16: +0.033 [-0.133, +0.200]
+  B_16 at 0.85 minus U: +0.267 [+0.100, +0.433]
+  B_16 at 0.85 minus F: +0.383 [+0.233, +0.533]
+  B_16 at 0.85 minus P_8: +0.267 [+0.100, +0.433]
+  B_16 at 0.85 minus B_16 at 0.7: +0.133 [-0.050, +0.317]
+  B_16 at 0.85 minus B_16 at 1: +0.150 [-0.033, +0.333]
+  B_8 at 0.85 minus B_4 at 0.85: +0.100 [-0.067, +0.267]
+  B_16 at 0.85 minus B_8 at 0.85: +0.133 [-0.050, +0.317]
+  B_16 at 0.85 minus B_4 at 0.85: +0.233 [+0.067, +0.400]
+marginal gain per N for the book rule at 0.85:
+  N = 4   filled 0.567, confidence 0.053, ready 0.500, good scrolls 0.283
+  N = 8   filled 1.000, confidence 0.068, ready 0.383, good scrolls 0.383   gain: filled +0.433, confidence +0.015, ready -0.117, good scrolls +0.100
+  N = 16  filled 1.000, confidence 0.084, ready 0.517, good scrolls 0.517   gain: filled +0.000, confidence +0.016, ready +0.133, good scrolls +0.133
+amended rule: best book arm B_16 at 0.85 gives 31 good scrolls, the preregistered recipe C_16 at 1 gives 20 -> points to the book rule at 0.85
+
+============================================================================================
+VERDICT
+============================================================================================
+(a) distinct rises on all 7 steps: True; ready falls from 0.7 to 1.3: True -> True
+(b) T* is 0.7 or 0.85: 1 -> False
+(c) C_8 beats U by at least 0.15 with an interval above 0 -> False
+PREREGISTERED VERDICT: PARTIALLY SUPPORTED (1 of 3 predictions hold)
+
+============================================================================================
+BLIND READ 3 — does the book rule hold up? Fresh scrolls 301..360, 60 slots per arm
+============================================================================================
+287 different texts; B_64 draws on 3840 poems, the other arms on 960 each
+ratings3.txt: 287 ratings, sha256 ada1b6b15f14da8c4473a6fe436e60a4939acf9b05ad815a3256a31dff326d50
+  arm           filled      ready (rated 2)                      almost   broken   good scrolls
+  B_16 at 0.7   44 of 60    0.705 (31 of 44) [0.558, 0.818]      0.250    0.045    31 of 60 [0.393, 0.638]
+  B_16 at 0.85  60 of 60    0.650 (39 of 60) [0.524, 0.758]      0.317    0.033    39 of 60 [0.524, 0.758]
+  B_16 at 1     60 of 60    0.450 (27 of 60) [0.331, 0.575]      0.500    0.050    27 of 60 [0.331, 0.575]
+  B_64 at 0.85  60 of 60    0.783 (47 of 60) [0.664, 0.869]      0.217    0.000    47 of 60 [0.664, 0.869]
+  C_16 at 1     60 of 60    0.417 (25 of 60) [0.301, 0.543]      0.450    0.133    21 of 60 [0.242, 0.476]
+  U at 0.85     60 of 60    0.400 (24 of 60) [0.286, 0.526]      0.400    0.200    19 of 60 [0.213, 0.442]
+temperature for the book rule, sheets 2 and 3 together: 0.7: 54 of 120, 0.85: 70 of 120, 1: 49 of 120 -> 0.85
+  0.85 minus 0.7: +0.133 [+0.008, +0.258]
+  0.85 minus 1: +0.175 [+0.050, +0.300]
+differences in the share of good scrolls, sheet 3 alone, 95% bootstrap interval:
+  B_16 at 0.85 minus C_16 at 1: +0.300 [+0.133, +0.467]
+  B_16 at 0.85 minus U at 0.85: +0.333 [+0.167, +0.500]
+  B_64 at 0.85 minus B_16 at 0.85: +0.133 [-0.017, +0.300]
+  B_64 at 0.85 minus U at 0.85: +0.467 [+0.300, +0.617]
+  B_16 at 0.85 minus B_16 at 0.7: +0.133 [-0.050, +0.300]
+  B_16 at 0.85 minus B_16 at 1: +0.200 [+0.017, +0.367]
+did I grow more lenient? ready share of the same arm on sheet 2 and on sheet 3:
+  B_16 at 0.7   0.575 (23 of 40)   0.705 (31 of 44)
+  B_16 at 0.85  0.517 (31 of 60)   0.650 (39 of 60)
+  B_16 at 1     0.367 (22 of 60)   0.450 (27 of 60)
+  C_16 at 1     0.417 (25 of 60)   0.417 (25 of 60)
+  all four      0.459 (101 of 220)   0.545 (122 of 224)   change +0.086 [-0.005, +0.176]
+inside B_16 at 0.85: ready in the more confident half of the book and in the less confident half
+  sheet 2: 19 of 30, 12 of 30
+  sheet 3: 25 of 30, 14 of 30
+her habits, sheet 2: 我也 in 14 of 60, 愛你 in 7 of 60, 聽見 in 9 of 60, 名字 in 5 of 60, 時候 in 7 of 60
+her habits, sheet 3: 我也 in 17 of 60, 愛你 in 5 of 60, 聽見 in 5 of 60, 名字 in 6 of 60, 時候 in 8 of 60
+her habits, U at 0.85, sheet 3: 我也 in 13 of 60, 愛你 in 7 of 60, 聽見 in 5 of 60, 名字 in 8 of 60, 時候 in 3 of 60
+the book rule beats both C_16 at 1 and U at 0.85 on fresh scrolls: True
+FINAL RECOMMENDATION: B_16 at 0.85
+as a recipe: temperature 0.85, prompt '~', 80 characters, 16 poems per scroll, all pooled; keep neighbouring lines of one stanza with the same length (4 to 7 characters) and no repeated character; most confident first; never reuse a line
+
+============================================================================================
+SECONDARY — S5: which automatic score tracks the reading?
+============================================================================================
+934 different couplets rated: 377 rated 2, 397 rated 1, 160 rated 0
+  confidence: rank correlation with the rating +0.569
+    ready share by third, low to high: 0.122, 0.404, 0.685
+  weakest character: rank correlation with the rating +0.497
+    ready share by third, low to high: 0.167, 0.378, 0.666
+  word cover: rank correlation with the rating +0.218
+    ready share by third, low to high: 0.309, 0.413, 0.489
+
+============================================================================================
+SECONDARY — S7: do I agree with myself?
+============================================================================================
+33 couplets read on both sheets: same rating 33, same ready/not ready call 33
+
+============================================================================================
+SECONDARY — S8: cost
+============================================================================================
+seconds per scroll, stock path, 1 thread: N = 4: 0.86, N = 8: 1.71, N = 16: 3.43, N = 64: 13.72
+minutes for a book of 100 couplets, stock path, 1 thread: N = 16: 1600 poems, 5.7, N = 64: 6400 poems, 22.9
+
+============================================================================================
+PICKS — every couplet the preregistered recipe (C_16 at 1) returned on scrolls 201..260, in order
+============================================================================================
+  scroll 201  rated 1  confidence 0.078  seed 103208  你也愛我的。兒又聽見了。
+  scroll 202  rated 2  confidence 0.072  seed 103228  風吹了嗎，我也記得。
+  scroll 203  rated 2  confidence 0.107  seed 103233  我給你聽。夢裏有人。
+  scroll 204  rated 2  confidence 0.075  seed 103251  我也記得。妳說好美。
+  scroll 205  rated 1  confidence 0.036  seed 103279  原以前暖一葉。我知道你來的。
+  scroll 206  rated 2  confidence 0.093  seed 103281  我問你名字，妳說的時候。
+  scroll 207  rated 2  confidence 0.053  seed 103302  都知道了。你說我信。
+  scroll 208  rated 0  confidence 0.061  seed 103327  你的歲月，我猶來年。
+  scroll 209  rated 2  confidence 0.053  seed 103332  今日很晚。還想多久。
+  scroll 210  rated 2  confidence 0.076  seed 103357  你還在嗎？明年不答。
+  scroll 211  rated 1  confidence 0.045  seed 103362  這一年花。你還名字。
+  scroll 212  rated 2  confidence 0.100  seed 103380  月兒如我的。你聽見了嗎？
+  scroll 213  rated 1  confidence 0.119  seed 103399  多年愛你。我的名字。
+  scroll 214  rated 1  confidence 0.038  seed 103419  我也聞月？誰來唱你。
+  scroll 215  rated 2  confidence 0.039  seed 103437  歲月不已。願你唱我。
+  scroll 216  rated 2  confidence 0.078  seed 103450  妳會唱我。真的愛你。
+  scroll 217  rated 1  confidence 0.063  seed 103465  怎麼暖嗎。我也愛你。
+  scroll 218  rated 2  confidence 0.051  seed 103477  春盈花落，一年愛你。
+  scroll 219  rated 1  confidence 0.069  seed 103501  你說來愛。那麼多年。
+  scroll 220  rated 1  confidence 0.064  seed 103511  你的那麼多。還在一身邊。
+  scroll 221  rated 2  confidence 0.091  seed 103521  你的名字，一個白月。
+  scroll 222  rated 1  confidence 0.103  seed 103546  重聽見了。你也愛我。
+  scroll 223  rated 1  confidence 0.081  seed 103557  明年的名字。我也說最好。
+  scroll 224  rated 1  confidence 0.074  seed 103577  愛給你說。我也聽見。
+  scroll 225  rated 1  confidence 0.045  seed 103595  是你寫的。說起見了。
+  scroll 226  rated 1  confidence 0.040  seed 103601  明年也是。我忘記日。
+  scroll 227  rated 1  confidence 0.040  seed 103616  我等愛你。一頁記得。
+  scroll 228  rated 1  confidence 0.070  seed 103646  你的歲月。我亦知兒。
+  scroll 229  rated 2  confidence 0.113  seed 103663  心裏有你。我也愛妳。
+  scroll 230  rated 2  confidence 0.070  seed 103667  我願你歌。冬月流螢。
+  scroll 231  rated 1  confidence 0.040  seed 103682  千年一念。時候也在。
+  scroll 232  rated 1  confidence 0.073  seed 103696  你的名字。我歲如金。
+  scroll 233  rated 2  confidence 0.213  seed 103715  你的名字，我也記得。
+  scroll 234  rated 1  confidence 0.042  seed 103733  多年來說。還給你吧。
+  scroll 235  rated 2  confidence 0.106  seed 103752  我也愛你。夜裏的歌。
+  scroll 236  rated 1  confidence 0.043  seed 103773  從前年都愛你暖。我來不及的時候。
+  scroll 237  rated 2  confidence 0.155  seed 103789  歲年如新。我也愛你。
+  scroll 238  rated 1  confidence 0.080  seed 103801  我的名字。一年春路。
+  scroll 239  rated 2  confidence 0.069  seed 103816  我會唱你。風起來了。
+  scroll 240  rated 2  confidence 0.058  seed 103835  月字如新。花兒是你。
+  scroll 241  rated 1  confidence 0.039  seed 103848  都給我吧？愛你時來。
+  scroll 242  rated 0  confidence 0.055  seed 103864  也是我們的名字。人間有好誰夢裏。
+  scroll 243  rated 1  confidence 0.075  seed 103880  你給我的名字。聽見了也少年。
+  scroll 244  rated 1  confidence 0.048  seed 103901  衣的歲月。我們晚了。
+  scroll 245  rated 2  confidence 0.051  seed 103914  一夕又來。聽你去了。
+  scroll 246  rated 2  confidence 0.047  seed 103930  就說真的。你問我了。
+  scroll 247  rated 1  confidence 0.061  seed 103948  我也老了。你的耳聲。
+  scroll 248  rated 2  confidence 0.041  seed 103963  梨花寒更。你還來嗎？
+  scroll 249  rated 0  confidence 0.067  seed 103974  知音好我的。你還記得了。
+  scroll 250  rated 1  confidence 0.041  seed 103997  你等我嗎。會是來的。
+  scroll 251  rated 2  confidence 0.129  seed 104013  我也知道。月隨舟遠。
+  scroll 252  rated 1  confidence 0.064  seed 104031  來年過我。你的時候。
+  scroll 253  rated 2  confidence 0.085  seed 104046  明年的歌，昨日如初。
+  scroll 254  rated 0  confidence 0.020  seed 104063  我知道你的耳。春開又冬昨寸。
+  scroll 255  rated 1  confidence 0.039  seed 104070  我愛你麼？說一生的。
+  scroll 256  rated 1  confidence 0.045  seed 104090  我想起呢。你一千年。
+  scroll 257  rated 2  confidence 0.074  seed 104102  你的名字。何時問誰？
+  scroll 258  rated 1  confidence 0.103  seed 104124  你也來了。想的時候。
+  scroll 259  rated 1  confidence 0.027  seed 104143  時候你還愛。我是水上樹。
+  scroll 260  rated 1  confidence 0.038  seed 104153  一樣的星。千年裏有。
+
+============================================================================================
+THE BOOK — every couplet of B_16 at 0.85, best confidence first
+============================================================================================
+   1  rated 2  confidence 0.219  我的名字。你聽見了。
+   2  rated 2  confidence 0.219  我聽見了。你的名字。
+   3  rated 1  confidence 0.208  我也知道。你的時候。
+   4  rated 2  confidence 0.157  我也愛你。去年的花。
+   5  rated 2  confidence 0.140  我也想你。那麼多年。
+   6  rated 2  confidence 0.134  我也記得。都是愛你。
+   7  rated 2  confidence 0.118  也聽見了。我還愛妳。
+   8  rated 2  confidence 0.118  也是你的，聽得見了。
+   9  rated 1  confidence 0.109  我也愛你來。聽見了沒有？
+  10  rated 1  confidence 0.108  千年從前裏花開。我聽見你的時候。
+  11  rated 2  confidence 0.108  我的花兒。聽見了嗎。
+  12  rated 2  confidence 0.106  一年都在。我記得了。
+  13  rated 2  confidence 0.096  妳的月影。我還記得。
+  14  rated 1  confidence 0.092  我也聽歌。你的月兒。
+  15  rated 2  confidence 0.091  我也念你。可記得嗎？
+  16  rated 2  confidence 0.090  一個字呀。我也聽見。
+  17  rated 2  confidence 0.088  誰來喚你。真的愛著。
+  18  rated 1  confidence 0.085  我說的年。也聽見你。
+  19  rated 1  confidence 0.085  月亮走了。我說你的。
+  20  rated 2  confidence 0.082  第一個字。我也想聽。
+  21  rated 1  confidence 0.082  好多年過了。我知道你說。
+  22  rated 1  confidence 0.082  每年也說。我的聲音。
+  23  rated 1  confidence 0.081  我看到了。你說一歲。
+  24  rated 2  confidence 0.080  是花還在。真的愛你。
+  25  rated 1  confidence 0.080  我的時候，一句又說。
+  26  rated 1  confidence 0.080  明年的名字，我也說最好。
+  27  rated 2  confidence 0.079  金絲千年。我還在嗎？
+  28  rated 2  confidence 0.078  也記得了。還是我麼？
+  29  rated 2  confidence 0.076  我也會來。你聽出了。
+  30  rated 2  confidence 0.076  明朝還愛你嗎？妳唱我的名字。
+  31  rated 2  confidence 0.075  我每一年。還給你了。
+  32  rated 1  confidence 0.069  再聽見了。我來告你。
+  33  rated 1  confidence 0.068  衣上落嗎？我也喚你。
+  34  rated 1  confidence 0.067  等你的時候。一歲就不愛。
+  35  rated 1  confidence 0.067  我不知道。你來忘了。
+  36  rated 2  confidence 0.065  每年還在。是你問我。
+  37  rated 2  confidence 0.064  月字如新。花兒也唱。
+  38  rated 1  confidence 0.064  不知道嗎。來的時候。
+  39  rated 1  confidence 0.064  是我以前，你還在嗎？
+  40  rated 1  confidence 0.064  你的那麼多。還在一身邊。
+  41  rated 0  confidence 0.063  知道一個們。你說的名字。
+  42  rated 1  confidence 0.062  當年的時候。想聽說愛你。
+  43  rated 1  confidence 0.062  誰來了不得。我是你的嗎？
+  44  rated 1  confidence 0.061  我的一次。都在忘了。
+  45  rated 1  confidence 0.060  你也會來。還是誰說。
+  46  rated 2  confidence 0.059  今夜的歌。月兒也是。
+  47  rated 2  confidence 0.059  星衣是你麼。我還記得呢。
+  48  rated 2  confidence 0.058  此年愛你。誰還給我。
+  49  rated 1  confidence 0.058  我在這一個？將盡的時候。
+  50  rated 1  confidence 0.057  有記得嗎。知道還在。
+  51  rated 1  confidence 0.057  下有人的。我說給你。
+  52  rated 2  confidence 0.056  我說好晚。來年的月。
+  53  rated 2  confidence 0.056  夜兒的歌。你還記得。
+  54  rated 1  confidence 0.056  我也愛呀。白手如初。
+  55  rated 2  confidence 0.055  昨日夢裏。花兒半月。
+  56  rated 1  confidence 0.054  一樣遠螢。我看見你。
+  57  rated 1  confidence 0.054  你知道嗎？十次更深。
+  58  rated 2  confidence 0.053  你說的那。就是我呀。
+  59  rated 2  confidence 0.053  我也來了。笑的一聲。
+  60  rated 2  confidence 0.052  每年來時，心裏有你。
+
+============================================================================================
+THE FRESH BOOK — every couplet of B_16 at 0.85 on sheet 3, best confidence first
+============================================================================================
+   1  rated 2  confidence 0.202  你的名字，我聽見了。
+   2  rated 1  confidence 0.190  你的時候。我也記得。
+   3  rated 2  confidence 0.185  我也聽見。你還記得。
+   4  rated 2  confidence 0.135  聽得到了。我的名字。
+   5  rated 2  confidence 0.130  我來的時候。還有一千年。
+   6  rated 2  confidence 0.126  愛的時候。我知道你。
+   7  rated 2  confidence 0.118  我聽過了。歌裏有你。
+   8  rated 2  confidence 0.118  夢裏來了，我也愛你。
+   9  rated 2  confidence 0.116  你唱的時候。我說起來了。
+  10  rated 1  confidence 0.114  你的聲音。我是一點。
+  11  rated 2  confidence 0.112  你的月亮。這麼多年。
+  12  rated 2  confidence 0.106  我也唱你。都是花兒。
+  13  rated 2  confidence 0.102  一樣的心。我愛你啦。
+  14  rated 1  confidence 0.101  我的聲音。回來了你。
+  15  rated 2  confidence 0.099  我也唱了。花兒愛你。
+  16  rated 2  confidence 0.098  你說我也在。每年的聲音。
+  17  rated 2  confidence 0.096  歸來夢裏。你也唱我。
+  18  rated 2  confidence 0.095  我的聲兒，你來了嗎？
+  19  rated 2  confidence 0.095  尋你的時候。我也記得嗎。
+  20  rated 2  confidence 0.093  我看見了。來年明月。
+  21  rated 1  confidence 0.090  一個千年。你說我的。
+  22  rated 2  confidence 0.090  你聽見了，我亦知音。
+  23  rated 2  confidence 0.087  月兒在這裡。我也會記得。
+  24  rated 2  confidence 0.086  你的春花，誰來喚我。
+  25  rated 2  confidence 0.084  我也會來。每年如新。
+  26  rated 2  confidence 0.081  我也知道。君聲還在。
+  27  rated 2  confidence 0.079  是多少年。我也給你。
+  28  rated 1  confidence 0.079  可為這樣知道。你說我的名字。
+  29  rated 2  confidence 0.078  初戀時候。是這麼晚。
+  30  rated 2  confidence 0.077  一年如夢，我也聽你。
+  31  rated 1  confidence 0.076  第一年的。我也要了。
+  32  rated 2  confidence 0.076  歌裏的花，一個名字。
+  33  rated 2  confidence 0.075  君心未去。我還記得。
+  34  rated 2  confidence 0.074  明年聽你。我問花兒。
+  35  rated 1  confidence 0.074  你們的名字，也是妳記得。
+  36  rated 1  confidence 0.072  我都來了。每年好聽。
+  37  rated 2  confidence 0.071  你知道嗎？一次相逢。
+  38  rated 1  confidence 0.069  記得我呢。你會來了。
+  39  rated 1  confidence 0.068  我知道了。還也如昨。
+  40  rated 2  confidence 0.068  明年我未來，昨日花開了。
+  41  rated 2  confidence 0.068  聽你唱了。她會記得。
+  42  rated 2  confidence 0.067  唱你的歌。我是聲音。
+  43  rated 2  confidence 0.067  在這一天。好了沒有。
+  44  rated 2  confidence 0.066  枝上風起，你還在嗎。
+  45  rated 2  confidence 0.064  我也說嗎？還沒有人。
+  46  rated 0  confidence 0.063  們都是來。我愛你呀。
+  47  rated 1  confidence 0.063  千年也要。我告訴你。
+  48  rated 1  confidence 0.063  入的時候。一個愛你。
+  49  rated 2  confidence 0.063  我叫你再來。那樣的名字。
+  50  rated 1  confidence 0.063  來那麼多？我不知音。
+  51  rated 1  confidence 0.062  我要問的時候。萬千年聽見了。
+  52  rated 2  confidence 0.062  你說曾在。我也回來。
+  53  rated 2  confidence 0.061  明日又等。我也有你。
+  54  rated 0  confidence 0.060  如一歲我的？你還記得嗎？
+  55  rated 1  confidence 0.058  何時也愛。我看見你。
+  56  rated 2  confidence 0.058  我是你的。三千幾年。
+  57  rated 1  confidence 0.058  去年的滿。我也說了。
+  58  rated 1  confidence 0.058  去年的鈴。願意你來。
+  59  rated 1  confidence 0.057  又聽見了。落年如初。
+  60  rated 1  confidence 0.057  一天不忘了。你還問我嗎？
+entries 1, 21 and 41, the brief's examples: 你的名字，我聽見了。 (rated 2)   一個千年。你說我的。 (rated 1)   聽你唱了。她會記得。 (rated 2)
+
+============================================================================================
+ONE POEM PER TEMPERATURE — seed 1
+============================================================================================
+  0.1   ~我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字。
+  0.3   ~月兒。一年一年一年。一年一年。一年一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。
+  0.5   ~月兒。一年，一年，一年，一年，一年，一年，一年一年，一年，一年，一年一年，一年一年，一年一年，一年一年，一年一年一年，一年一年，一年一年，一年一年，一年一年一年
+  0.7   ~月流螢飛。我的名字。~你的名字。~你的名字。來了呀。~我唱著你的名字。我知道你的名字。你的名字。~風吹來了。月兒。我的名字。~歲月。一點，一月。一生一聲。~你的
+  0.85  ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+  1     ~月聞你一個，月色，曲葉葉。也在名字，喜歡你。來年呀。~一唱著花落， 唱我，唱你的時候一見著你呀。⏎風吹來了，年色花色，年字唱你。⏎我也來了，能香唱了。⏎我問你。
+  1.15  ~月聞盈一睡，月兒睡。~月兒也清名。⏎喜樂。⏎來年呀。⏎忘唱著花落，⏎唱我初戀你。⏎夢一。 愛呀。⏎來時喜歡你。~花還紅，字唱了天還在。每個聽能香唱了。⏎已問你。
+  1.3   ~好聞你一睡，一滴一刻，真留也清名。這音可以知。一呀的睡。唱著花上再愛。也知道你知道呢一。更留呀。是很忘呢。燈酒以花的人，字唱很天，這一每個聽能香唱香的昨次嗎~風
+
+weights file unchanged on disk: True
+finished in 205 s
+DONE

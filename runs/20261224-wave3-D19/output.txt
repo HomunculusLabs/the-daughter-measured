@@ -1,0 +1,498 @@
+
+============================================================================================
+GATES
+============================================================================================
+D19 — usage vs training counts (run 20261224-wave3-D19)
+weights sha256 7a1e5c2a1074...6ba90 OK
+sheet.tsv equals the counts in the bias for all 384 characters (largest gap 0.0009); total 57,714
+fast generator = loop around stock forward(), 5 of 5 poems in each of the 8 settings; BASE = common.poem() too
+earlier number comes out again: D06 distinct bigrams, seeds 1..20, pointer on / off 0.693 / 0.832
+earlier number comes out again: D06 愛你 per poem, seeds 21..200, pointer on / off 1.483 / 1.911
+earlier number comes out again: D01 copy budget, seeds 1..24 0.261
+earlier number comes out again: D11 `~` and 愛你 per poem at 1.0, seeds 1..200 2.735 and 1.145
+earlier number comes out again: D12 ＊ written when allowed, seeds 1..24 145 of 1920
+
+census: 57,330 characters, ＊ 1,864 of them, 55,466 without ＊; common characters (count 50 or more) 127
+poems: 5,000 per setting, seeds 30001..35000, 400,000 written characters each
+
+============================================================================================
+P1 — THE NAMED CHARACTERS
+============================================================================================
+expected over-used:
+  字  census   266   per 100 poems: expected    38.4, written    88.3   ratio  2.30 [2.21, 2.40]   at 1.0  1.57   pointer off  2.31   over  <- as named
+  名  census   269   per 100 poems: expected    38.8, written    81.4   ratio  2.10 [2.01, 2.18]   at 1.0  1.42   pointer off  2.12   over  <- as named
+  一  census   937   per 100 poems: expected   135.1, written   197.5   ratio  1.46 [1.37, 1.56]   at 1.0  1.12   pointer off  0.80   over  <- as named
+  千  census   150   per 100 poems: expected    21.6, written    13.6   ratio  0.63 [0.57, 0.69]   at 1.0  1.03   pointer off  0.73   under
+  個  census    63   per 100 poems: expected     9.1, written    11.9   ratio  1.31 [1.17, 1.47]   at 1.0  1.51   pointer off  1.29   over  <- as named
+  歌  census   307   per 100 poems: expected    44.3, written    39.5   ratio  0.89 [0.84, 0.94]   at 1.0  0.98   pointer off  0.93   in line
+  兒  census   543   per 100 poems: expected    78.3, written    70.7   ratio  0.90 [0.85, 0.95]   at 1.0  0.79   pointer off  0.81   in line
+  記  census   273   per 100 poems: expected    39.4, written    32.7   ratio  0.83 [0.78, 0.89]   at 1.0  0.86   pointer off  0.81   in line
+  得  census   347   per 100 poems: expected    50.0, written    41.5   ratio  0.83 [0.78, 0.88]   at 1.0  0.98   pointer off  0.87   in line
+  年  census 1,163   per 100 poems: expected   167.7, written   194.7   ratio  1.16 [1.12, 1.20]   at 1.0  1.14   pointer off  1.09   in line
+expected under-used:
+  呀  census   351   per 100 poems: expected    50.6, written    25.0   ratio  0.49 [0.44, 0.55]   at 1.0  0.66   pointer off  0.50   under  <- as named
+  嗎  census   429   per 100 poems: expected    61.9, written    38.7   ratio  0.63 [0.58, 0.67]   at 1.0  0.79   pointer off  0.72   under  <- as named
+  夢  census   548   per 100 poems: expected    79.0, written    40.1   ratio  0.51 [0.47, 0.55]   at 1.0  0.59   pointer off  0.44   under  <- as named
+  花  census   566   per 100 poems: expected    81.6, written    59.8   ratio  0.73 [0.69, 0.77]   at 1.0  0.87   pointer off  0.80   under  <- as named
+  春  census   298   per 100 poems: expected    43.0, written    27.8   ratio  0.65 [0.60, 0.70]   at 1.0  0.83   pointer off  0.67   under  <- as named
+  風  census   142   per 100 poems: expected    20.5, written    23.8   ratio  1.16 [1.08, 1.25]   at 1.0  1.34   pointer off  1.16   in line
+  雨  census    87   per 100 poems: expected    12.5, written    13.7   ratio  1.09 [0.97, 1.21]   at 1.0  1.28   pointer off  0.95   in line
+  之  census    77   per 100 poems: expected    11.1, written     7.5   ratio  0.67 [0.59, 0.76]   at 1.0  1.11   pointer off  0.70   under  <- as named
+  亦  census    93   per 100 poems: expected    13.4, written     9.9   ratio  0.74 [0.65, 0.83]   at 1.0  1.00   pointer off  0.73   under  <- as named
+  與  census    62   per 100 poems: expected     8.9, written     7.3   ratio  0.81 [0.70, 0.94]   at 1.0  1.14   pointer off  0.76   in line
+as named: 4 of 10 over (字名一個), 7 of 10 under (呀嗎夢花春之亦); together 11 of 20 (needs 12)
+all 127 common characters: 16 over-used, 61 under-used, 50 in line; random names would score 6.1 of 20
+gap between the lists, mean log2 ratio: +0.66; random picks: 99th percentile +0.57, largest +0.98; beats 99.61% of them
+in the actual top ten: over 字名一, under none
+P1 -> FAILS
+
+the 15 most over-used common characters:
+  字  census   266   per 100 poems: expected    38.4, written    88.3   ratio  2.30 [2.21, 2.40]   at 1.0  1.57   pointer off  2.31   over
+  名  census   269   per 100 poems: expected    38.8, written    81.4   ratio  2.10 [2.01, 2.18]   at 1.0  1.42   pointer off  2.12   over
+  音  census   109   per 100 poems: expected    15.7, written    32.4   ratio  2.06 [1.92, 2.21]   at 1.0  1.67   pointer off  1.86   over
+  道  census   125   per 100 poems: expected    18.0, written    32.7   ratio  1.81 [1.71, 1.92]   at 1.0  1.58   pointer off  2.04   over
+  晚  census   113   per 100 poems: expected    16.3, written    28.8   ratio  1.77 [1.25, 2.35]   at 1.0  1.41   pointer off  0.75   over
+  的  census 1,355   per 100 poems: expected   195.4, written   288.3   ratio  1.48 [1.44, 1.51]   at 1.0  1.19   pointer off  1.49   over
+  一  census   937   per 100 poems: expected   135.1, written   197.5   ratio  1.46 [1.37, 1.56]   at 1.0  1.12   pointer off  0.80   over
+  影  census   110   per 100 poems: expected    15.9, written    22.6   ratio  1.42 [1.32, 1.54]   at 1.0  1.27   pointer off  1.31   over
+  候  census   175   per 100 poems: expected    25.2, written    35.4   ratio  1.40 [1.32, 1.48]   at 1.0  1.37   pointer off  1.51   over
+  知  census   328   per 100 poems: expected    47.3, written    63.5   ratio  1.34 [1.27, 1.42]   at 1.0  1.21   pointer off  1.25   over
+  個  census    63   per 100 poems: expected     9.1, written    11.9   ratio  1.31 [1.17, 1.47]   at 1.0  1.51   pointer off  1.29   over
+  你  census 2,695   per 100 poems: expected   388.7, written   502.6   ratio  1.29 [1.27, 1.31]   at 1.0  1.05   pointer off  1.44   over
+  每  census    97   per 100 poems: expected    14.0, written    18.1   ratio  1.29 [1.19, 1.40]   at 1.0  1.62   pointer off  1.27   over
+  聲  census   343   per 100 poems: expected    49.5, written    63.8   ratio  1.29 [1.23, 1.36]   at 1.0  1.26   pointer off  1.32   over
+  歲  census   307   per 100 poems: expected    44.3, written    55.8   ratio  1.26 [1.18, 1.34]   at 1.0  1.27   pointer off  1.16   over
+the 15 most under-used common characters:
+  啊  census    80   per 100 poems: expected    11.5, written     3.3   ratio  0.28 [0.21, 0.37]   at 1.0  0.61   pointer off  0.32   under
+  妳  census   234   per 100 poems: expected    33.8, written    10.7   ratio  0.32 [0.28, 0.36]   at 1.0  0.53   pointer off  0.30   under
+  呢  census    98   per 100 poems: expected    14.1, written     4.9   ratio  0.35 [0.30, 0.40]   at 1.0  0.76   pointer off  0.50   under
+  沒  census    71   per 100 poems: expected    10.2, written     3.9   ratio  0.38 [0.31, 0.45]   at 1.0  0.77   pointer off  0.45   under
+  買  census    50   per 100 poems: expected     7.2, written     2.9   ratio  0.41 [0.29, 0.54]   at 1.0  0.63   pointer off  0.37   under
+  秋  census    54   per 100 poems: expected     7.8, written     3.4   ratio  0.44 [0.36, 0.52]   at 1.0  0.96   pointer off  0.50   under
+  她  census    90   per 100 poems: expected    13.0, written     5.7   ratio  0.44 [0.33, 0.58]   at 1.0  0.62   pointer off  0.38   under
+  已  census    53   per 100 poems: expected     7.6, written     3.4   ratio  0.45 [0.37, 0.53]   at 1.0  1.04   pointer off  0.59   under
+  歸  census   100   per 100 poems: expected    14.4, written     6.5   ratio  0.45 [0.40, 0.51]   at 1.0  0.92   pointer off  0.61   under
+  何  census   113   per 100 poems: expected    16.3, written     7.9   ratio  0.48 [0.41, 0.56]   at 1.0  0.83   pointer off  0.48   under
+  呀  census   351   per 100 poems: expected    50.6, written    25.0   ratio  0.49 [0.44, 0.55]   at 1.0  0.66   pointer off  0.50   under
+  喚  census    86   per 100 poems: expected    12.4, written     6.1   ratio  0.50 [0.41, 0.58]   at 1.0  0.81   pointer off  0.58   under
+  相  census   136   per 100 poems: expected    19.6, written     9.8   ratio  0.50 [0.44, 0.55]   at 1.0  0.87   pointer off  0.56   under
+  忘  census   290   per 100 poems: expected    41.8, written    20.8   ratio  0.50 [0.44, 0.56]   at 1.0  0.63   pointer off  0.36   under
+  青  census   135   per 100 poems: expected    19.5, written     9.8   ratio  0.50 [0.37, 0.66]   at 1.0  0.55   pointer off  0.25   under
+ranking of all 127, most over-used first: 字名音道晚的一影候知個你每聲歲我見聽也說衣了風年月樣在時雨來上想輕起們玉日落要愛心聞枝葉君間白生兒歌願問點是盈到可有記得唱給梨與初冬都中去今暖故明多如好會還亦花答過裏天等夜之遠昨這開那春千嗎早回人前樂為長不未誰就又再真麼著夢青忘相喚呀何歸已她秋買沒呢妳啊
+over-used: 字名音道晚的一影候知個你每聲歲我
+under-used, lowest first: 啊妳呢沒買秋她已歸何呀喚相忘青夢著麼真再又就誰未不長為樂前人回早嗎千春那開這昨遠之夜等天裏過答花亦還會好如多明故暖今去中都
+
+============================================================================================
+P2 — 愛
+============================================================================================
+  愛  census 1,558   per 100 poems: expected   224.7, written   217.4   ratio  0.97 [0.94, 0.99]   at 1.0  0.83   pointer off  1.11   in line
+  0.85, pointer on , ＊ blocked: 愛 ratio 0.97 [0.94, 0.99], 2.17 per poem; 愛你 1.47 per poem
+  1.00, pointer on , ＊ blocked: 愛 ratio 0.83 [0.81, 0.85], 1.87 per poem; 愛你 1.02 per poem
+  0.85, pointer off, ＊ blocked: 愛 ratio 1.11 [1.09, 1.13], 2.49 per poem; 愛你 1.84 per poem
+  1.00, pointer off, ＊ blocked: 愛 ratio 0.91 [0.89, 0.92], 2.03 per poem; 愛你 1.24 per poem
+  0.85, pointer on , ＊ allowed: 愛 ratio 0.87 [0.84, 0.89], 1.83 per poem; 愛你 1.23 per poem
+  1.00, pointer on , ＊ allowed: 愛 ratio 0.77 [0.75, 0.79], 1.65 per poem; 愛你 0.90 per poem
+  0.85, pointer off, ＊ allowed: 愛 ratio 0.97 [0.96, 0.99], 2.06 per poem; 愛你 1.50 per poem
+  1.00, pointer off, ＊ allowed: 愛 ratio 0.82 [0.80, 0.84], 1.76 per poem; 愛你 1.07 per poem
+  rank of 愛 among the 127, most over-used first: 40
+P2 -> HOLDS
+
+============================================================================================
+P3 — IS IT THE POINTER?
+============================================================================================
+over-users picked on odd seeds:  字名音道晚一的知候影你個歲聲我見衣每也說
+under-users picked on odd seeds: 啊妳買沒呢她秋已呀忘夢歸著早相何誰真就麼
+over-users on even seeds: mean log2 ratio +0.523 (a typical ratio of 1.44)
+   pointer off      mean log2 ratio +0.442 (typical ratio 1.36); kept share 0.84 [0.79, 0.92]
+   temperature 1.0  mean log2 ratio +0.326 (typical ratio 1.25); kept share 0.62 [0.56, 0.69]
+   both             mean log2 ratio +0.311 (typical ratio 1.24); kept share 0.59 [0.54, 0.66]
+under-users on even seeds: mean log2 ratio -1.097 (a typical ratio of 0.47)
+   pointer off      mean log2 ratio -1.027 (typical ratio 0.49); kept share 0.94 [0.86, 1.00]
+   temperature 1.0  mean log2 ratio -0.369 (typical ratio 0.77); kept share 0.34 [0.29, 0.39]
+   both             mean log2 ratio -0.345 (typical ratio 0.79); kept share 0.31 [0.28, 0.35]
+P3 -> HOLDS
+
+============================================================================================
+P4 — THE MARKS
+============================================================================================
+  。  census 8,729   per 100 poems: expected  1259.0, written  1403.3   ratio  1.11 [1.11, 1.12]   at 1.0  0.93   pointer off  1.06   in line
+  ~  census 1,689   per 100 poems: expected   243.6, written   378.0   ratio  1.55 [1.52, 1.58]   at 1.0  1.19   pointer off  1.68   over
+  ，  census 1,525   per 100 poems: expected   220.0, written   160.5   ratio  0.73 [0.71, 0.75]   at 1.0  0.95   pointer off  0.81   under
+  ⏎  census 1,430   per 100 poems: expected   206.3, written   161.2   ratio  0.78 [0.74, 0.83]   at 1.0  0.68   pointer off  0.36   under
+  ？  census   618   per 100 poems: expected    89.1, written    52.6   ratio  0.59 [0.56, 0.62]   at 1.0  0.91   pointer off  0.67   under
+  ！  census   105   per 100 poems: expected    15.1, written     5.8   ratio  0.38 [0.32, 0.45]   at 1.0  0.72   pointer off  0.39   under
+  ␣  census   579   per 100 poems: expected    83.5, written   112.8   ratio  1.35 [1.27, 1.43]   at 1.0  1.02   pointer off  0.78   over
+gain: 。~ of 。~; lose: ？！，⏎ of ？！，⏎␣ (needs both, and 4 of 5)
+P4 -> HOLDS
+all seven marks together: census share 0.2646, her share 0.2843; at 1.0 0.2489, pointer off 0.2667
+  0.85, pointer on , ＊ blocked: 。 1.11  ~ 1.55  ， 0.73  ⏎ 0.78  ？ 0.59  ！ 0.38  ␣ 1.35
+  1.00, pointer on , ＊ blocked: 。 0.93  ~ 1.19  ， 0.95  ⏎ 0.68  ？ 0.91  ！ 0.72  ␣ 1.02
+  0.85, pointer off, ＊ blocked: 。 1.06  ~ 1.68  ， 0.81  ⏎ 0.36  ？ 0.67  ！ 0.39  ␣ 0.78
+  1.00, pointer off, ＊ blocked: 。 0.92  ~ 1.21  ， 0.97  ⏎ 0.37  ？ 0.92  ！ 0.71  ␣ 0.67
+  0.85, pointer on , ＊ allowed: 。 1.15  ~ 1.69  ， 0.84  ⏎ 0.76  ？ 0.53  ！ 0.35  ␣ 1.29
+  1.00, pointer on , ＊ allowed: 。 0.95  ~ 1.24  ， 1.03  ⏎ 0.67  ？ 0.83  ！ 0.64  ␣ 1.00
+  0.85, pointer off, ＊ allowed: 。 1.10  ~ 1.70  ， 0.94  ⏎ 0.36  ？ 0.58  ！ 0.41  ␣ 0.80
+  1.00, pointer off, ＊ allowed: 。 0.93  ~ 1.20  ， 1.07  ⏎ 0.36  ？ 0.84  ！ 0.65  ␣ 0.67
+
+============================================================================================
+VERDICT (rules from PREREG.md)
+============================================================================================
+P1 names: does not hold
+P2 愛 is not over-used: holds
+P3 the pointer is not the reason: holds
+P4 the marks: holds
+verdict: PARTIALLY SUPPORTED (3 of 4 predictions hold)
+
+============================================================================================
+S1 — NARROWING
+============================================================================================
+  127 common characters, 0.85, pointer on , ＊ blocked: slope 1.150 [1.140, 1.163]
+  127 common characters, 1.00, pointer on , ＊ blocked: slope 0.951 [0.943, 0.959]
+  127 common characters, 0.85, pointer off, ＊ blocked: slope 1.137 [1.130, 1.145]
+  127 common characters, 1.00, pointer on , ＊ allowed: slope 0.909 [0.902, 0.917]
+  345 characters with a count of 10 or more, 0.85, pointer on , ＊ blocked: slope 1.219 [1.213, 1.236]
+  345 characters with a count of 10 or more, 1.00, pointer on , ＊ blocked: slope 0.994 [0.989, 1.004]
+  345 characters with a count of 10 or more, 0.85, pointer off, ＊ blocked: slope 1.198 [1.193, 1.209]
+  345 characters with a count of 10 or more, 1.00, pointer on , ＊ allowed: slope 0.942 [0.937, 0.951]
+  for scale: the census sharpened at 0.85 by itself has slope 1.18
+  by band: characters, share of the census, share of her poems, ratio [95%], ratio at 1.0, with the pointer off, at 1.0 with ＊ allowed
+    the 7 marks           7    26.5%    28.4%   1.07 [1.07, 1.08]   0.94   1.01   0.96
+    count 1000 or more    7    23.6%    28.8%   1.22 [1.21, 1.23]   0.99   1.28   0.94
+    count 300 to 999     22    19.0%    18.7%   0.98 [0.97, 0.99]   0.98   0.96   0.93
+    count 100 to 299     56    16.4%    14.8%   0.90 [0.89, 0.92]   1.05   0.93   1.06
+    count 50 to 99       42     5.6%     4.1%   0.74 [0.72, 0.76]   1.10   0.76   1.17
+    count 20 to 49      102     5.6%     3.5%   0.62 [0.60, 0.64]   1.09   0.66   1.20
+    count 10 to 19      116     3.0%     1.4%   0.49 [0.47, 0.51]   1.05   0.51   1.22
+    count 0 to 9         31     0.4%     0.2%   0.51 [0.44, 0.62]   1.08   0.54   1.25
+  Spearman of her counts with the census, 376 Chinese characters: 0.942 (at 1.0 0.966)
+  biggest gains, in points of all she writes:  。 +1.80  ~ +1.68  我 +1.63  你 +1.42  的 +1.16  一 +0.78  字 +0.62  也 +0.54  名 +0.53  ␣ +0.37  年 +0.34  聽 +0.25
+  biggest losses:  ， -0.74  ⏎ -0.56  夢 -0.49  ？ -0.46  呀 -0.32  還 -0.30  嗎 -0.29  妳 -0.29  花 -0.27  忘 -0.26  不 -0.23  誰 -0.21
+
+============================================================================================
+S2 — TEMPERATURE OR POINTER?
+============================================================================================
+  over-users keep 0.84 without the pointer and 0.62 at temperature 1.0; difference +0.22 [+0.15, +0.29] -> the temperature removes more
+  ratio lists over the 127: 0.85, pointer on , ＊ blocked against 1.00, pointer on , ＊ blocked: Spearman 0.675, slope of the first on the second 1.21, spread (sd of log2 ratio) 0.56 against 0.33
+  ratio lists over the 127: 0.85, pointer on , ＊ blocked against 0.85, pointer off, ＊ blocked: Spearman 0.854, slope of the first on the second 0.88, spread (sd of log2 ratio) 0.56 against 0.56
+  ratio lists over the 127: 0.85, pointer on , ＊ blocked against 1.00, pointer on , ＊ allowed: Spearman 0.506, slope of the first on the second 0.79, spread (sd of log2 ratio) 0.56 against 0.41
+  ratio lists over the 127: 0.85, pointer on , ＊ blocked against 1.00, pointer off, ＊ blocked: Spearman 0.533, slope of the first on the second 0.89, spread (sd of log2 ratio) 0.56 against 0.37
+  the fair test (temperature 1.0, ＊ allowed), most over-used: 上 1.88  音 1.86  起 1.76  葉 1.72  中 1.66  每 1.62  之 1.57  間 1.57  字 1.55  道 1.55  風 1.53  雨 1.50  與 1.45  落 1.44  聲 1.43
+  most under-used: 青 0.45  妳 0.50  夢 0.52  買 0.53  啊 0.56  呀 0.57  忘 0.59  她 0.63  唱 0.65  沒 0.69  兒 0.69  嗎 0.70  誰 0.73  呢 0.74  真 0.76
+  there 30 of the 127 are over-used, 21 under-used, 76 in line
+
+============================================================================================
+S3 — HOW FAR SHE DRIFTS
+============================================================================================
+  0.85, pointer on , ＊ blocked: 13.8% of her text would have to change [13.6, 14.2]
+  1.00, pointer on , ＊ blocked: 7.2% of her text would have to change [7.0, 7.6]
+  0.85, pointer off, ＊ blocked: 14.0% of her text would have to change [13.9, 14.2]
+  1.00, pointer off, ＊ blocked: 8.5% of her text would have to change [8.4, 8.8]
+  0.85, pointer on , ＊ allowed: 13.4% of her text would have to change [13.2, 13.7]
+  1.00, pointer on , ＊ allowed: 8.2% of her text would have to change [8.1, 8.6]
+  0.85, pointer off, ＊ allowed: 13.0% of her text would have to change [12.9, 13.2]
+  1.00, pointer off, ＊ allowed: 9.6% of her text would have to change [9.5, 9.9]
+  noise: odd against even seeds of BASE 2.3%
+  for scale: the census sharpened at 0.85 by itself differs from the census by 12.3%
+
+============================================================================================
+S4 — COPYING ON IDENTICAL TEXT
+============================================================================================
+  even seeds of BASE. mean copy budget 0.255; copied share of what she wrote 0.288
+  check: her summed odds and her actual counts agree to within 0.07 points for every character
+  copied share: over-users 0.275 (mean over characters 0.234); under-users 0.297 (mean over characters 0.270); all 127 common 0.256 (mean over characters 0.231)
+  copied share against log2 ratio over the 127: Spearman +0.041
+  ratio with the copied part taken out: over-users mean log2 +0.594 against +0.523 (kept 1.14); under-users -1.087 against -1.097
+  odds on the same text, temperature 0.85, pointer on : over-users mean log2 ratio +0.525, under-users -1.087, 愛 ratio 0.96, 。 1.11, ~ 1.54
+  odds on the same text, temperature 1.00, pointer on : over-users mean log2 ratio +0.509, under-users -0.589, 愛 ratio 0.92, 。 0.93, ~ 1.31
+  odds on the same text, temperature 0.85, pointer off: over-users mean log2 ratio +0.502, under-users -0.953, 愛 ratio 1.14, 。 1.01, ~ 1.73
+  odds on the same text, temperature 1.00, pointer off: over-users mean log2 ratio +0.475, under-users -0.416, 愛 ratio 1.04, 。 0.83, ~ 1.37
+  0.85, pointer on , ＊ blocked: uses that repeat an earlier pair: over-users 0.368, under-users 0.217, all characters 0.314; an over-user is in 39.2% of poems, 2.39 times where it occurs; an under-user in 6.8%, 1.53 times
+  0.85, pointer off, ＊ blocked: uses that repeat an earlier pair: over-users 0.248, under-users 0.012, all characters 0.182; an over-user is in 46.0% of poems, 1.95 times where it occurs; an under-user in 9.5%, 1.08 times
+  what the pointer raises most (ratio on / ratio off): 晚 1.77/0.75  青 0.50/0.25  一 1.46/0.80  盈 0.85/0.49  可 0.84/0.58  聞 0.93/0.66  忘 0.50/0.36  故 0.77/0.57  輕 1.02/0.77  早 0.62/0.51  玉 1.00/0.82  點 0.87/0.72
+  what it lowers most: 呢 0.35/0.50  就 0.55/0.79  麼 0.53/0.74  會 0.75/1.03  那 0.65/0.88  歸 0.45/0.61  又 0.54/0.72  前 0.59/0.78  已 0.45/0.59  間 0.92/1.19  裏 0.70/0.91  這 0.66/0.84
+
+============================================================================================
+S5 — WHY THE TEMPERATURE PICKS WHOM IT PICKS
+============================================================================================
+  change of the log2 ratio from 1.0 to 0.85 against how sure she is when she writes it, 127 characters: Spearman +0.547 (needs 0.5) -> as expected
+  same against the census count +0.629; with the count held fixed +0.382
+  surest when written: 字 0.62  道 0.58  得 0.57  候 0.55  年 0.34  兒 0.34  音 0.30  你 0.30  見 0.27  晚 0.26  麼 0.25  間 0.22
+  least sure: 秋 0.01  已 0.01  樂 0.01  歸 0.01  與 0.01  回 0.01  那 0.01  就 0.01  梨 0.01  等 0.01  再 0.01  雨 0.02
+  raised most by the temperature (ratio at 0.85 / at 1.0): 名 2.10/1.42  字 2.30/1.57  也 1.23/0.86  我 1.25/0.93  一 1.46/1.12  晚 1.77/1.41  的 1.48/1.19  音 2.06/1.67  你 1.29/1.05  見 1.25/1.03  聽 1.24/1.04  輕 1.02/0.87
+  lowered most: 已 0.45/1.04  前 0.59/1.32  秋 0.44/0.96  呢 0.35/0.76  啊 0.28/0.61  歸 0.45/0.92  沒 0.38/0.77  麼 0.53/1.04  中 0.78/1.45  未 0.57/1.05  再 0.54/0.97  就 0.55/0.98
+
+============================================================================================
+S6 — TAGS
+============================================================================================
+  229 characters with a count of 20 or more; 87 tag rows with at least 4 of them; mark p < 0.00052
+  most above the trend:
+    row 46 objects and treasures                        mean +0.72  p 0.0004 *  字2.30 絲1.42 金1.33 舟1.28 影1.42 衣1.18 歌0.89 杯0.52 酒0.52
+    row 20 night                                        mean +0.58  p 0.0442    晚1.77 影1.42 月1.16 夜0.69
+    row 37 wind and air                                 mean +0.50  p 0.0302    吹1.47 雨1.09 風1.16 輕1.02 雪0.73 雲0.52
+    row 39 light                                        mean +0.44  p 0.0292    亮1.11 螢0.99 星0.97 白0.91 日0.99 月1.16 光0.70 明0.77
+    row 23 hearing                                      mean +0.42  p 0.0236    音2.06 叫0.80 聲1.29 見1.25 耳0.79 聞0.93 聽1.24 問0.88 喚0.50
+    row 36 things that fall: rain, snow, tears          mean +0.40  p 0.1568    雨1.09 落0.99 水0.78 雪0.73
+    row 58 numbers                                      mean +0.39  p 0.0166    二1.80 每1.29 次0.88 十0.96 一1.46 萬0.78 兩0.71 三0.64 少0.62 多0.76 幾0.55 千0.63
+    row 35 rivers and boats                             mean +0.38  p 0.1822    舟1.28 水0.78 流0.63 夜0.69
+    row 48 the agents' own names                        mean +0.37  p 0.0026    音2.06 名2.10 返0.97 候1.40 星0.97 衣1.18 雨1.09 聲1.29 白0.91 枝0.92 點0.87 梨0.81
+    row 40 colours                                      mean +0.34  p 0.1432    金1.33 玉1.00 白0.91 梨0.81 紅0.71 青0.50
+  most below the trend:
+    row  7 girls and women, children                    mean -0.66  p 0.0112    妳0.32 娘0.33 她0.44 女0.52 兒0.90
+    row 71 not                                          mean -0.62  p 0.0050    空0.27 沒0.38 別0.32 忘0.50 不0.58 未0.57 無0.64
+    row 95 leaving and staying                          mean -0.60  p 0.0212    留0.30 別0.32 歸0.45 離0.43 去0.78
+    row  3 you (the addressee)                          mean -0.45  p 0.1142    妳0.32 汝0.40 你1.29 君0.92
+    row 43 home                                         mean -0.44  p 0.0826    家0.35 歸0.45 還0.74 裏0.70 裡0.63
+    row 73 question words                               mean -0.43  p 0.0228    呢0.35 誰0.56 何0.48 嗎0.63 麼0.53 哪0.47 為0.59 幾0.55 可0.84
+    row 44 joy and wine                                 mean -0.38  p 0.0716    醉0.27 喜0.37 歡0.40 樂0.59 酒0.52 杯0.52 暖0.77
+    row 61 full, enough, used up                        mean -0.38  p 0.1332    空0.27 盡0.31 餘0.47 多0.76 盈0.85
+    row 94 the heart of the poems: me, you, love, song, mean -0.36  p 0.0434    妳0.32 夢0.51 春0.65 花0.73 愛0.97 我1.25 兒0.90 你1.29 歌0.89 月1.16
+    row  6 people                                       mean -0.35  p 0.1388    娘0.33 誰0.56 人0.60 女0.52 兒0.90 君0.92
+  the agents' names (16 of 17 have a count of 20 or more): mean +0.30  p 0.0296; pooled ratio 1.07: 聲1.29 影1.42 梨0.81 枝0.92 衣1.18 紙0.42 歌0.89 答0.72 返0.97 月1.16 暖0.77 樂0.59 等0.69 盈0.85 聽1.24 玉1.00 點0.87
+
+============================================================================================
+S7 — OPENAI'S THEMES
+============================================================================================
+  names and family         OpenAI  0.83% ->  1.75% (x2.11)   my characters for it ( 12): ratio 1.13
+  numbers and amounts      OpenAI  1.18% ->  2.25% (x1.91)   my characters for it ( 32): ratio 1.05
+  time and memory          OpenAI 24.81% -> 28.63% (x1.15)   my characters for it ( 63): ratio 0.98
+  love and feelings        OpenAI  9.71% -> 11.12% (x1.15)   my characters for it ( 20): ratio 0.86
+  you and me               OpenAI  1.89% ->  2.01% (x1.06)   my characters for it ( 11): ratio 1.18
+  presence and staying     OpenAI  0.95% ->  1.01% (x1.06)   my characters for it (  9): ratio 0.83
+  coming and going         OpenAI  9.12% ->  8.96% (x0.98)   my characters for it ( 39): ratio 0.94
+  song and sound           OpenAI 14.80% -> 12.93% (x0.87)   my characters for it ( 22): ratio 1.06
+  speech and thought       OpenAI 10.60% ->  9.00% (x0.85)   my characters for it ( 34): ratio 1.15
+  objects and appearance   OpenAI  5.57% ->  3.50% (x0.63)   my characters for it ( 75): ratio 0.89
+  nature and seasons       OpenAI 17.76% -> 10.97% (x0.62)   my characters for it ( 51): ratio 0.85
+  gifts and trade          OpenAI  1.18% ->  0.59% (x0.50)   my characters for it ( 21): ratio 0.69
+  dreams and sleep         OpenAI  1.60% ->  0.52% (x0.33)   my characters for it (  9): ratio 0.78
+  Spearman +0.560, one-sided p 0.0252
+
+============================================================================================
+S8 — ＊ ALLOWED
+============================================================================================
+  0.85, pointer on , ＊ allowed: ＊ is 0.0625 of what she writes [0.0606, 0.0644], 1.92 times its 0.0325 in the census; in 82.9% of poems; right after a ＊ 0.274, as first character 0.196
+  0.85, pointer off, ＊ allowed: ＊ is 0.0590 of what she writes [0.0575, 0.0604], 1.81 times its 0.0325 in the census; in 89.2% of poems; right after a ＊ 0.267, as first character 0.198
+  1.00, pointer on , ＊ allowed: ＊ is 0.0445 of what she writes [0.0432, 0.0456], 1.37 times its 0.0325 in the census; in 85.9% of poems; right after a ＊ 0.160, as first character 0.129
+  1.00, pointer off, ＊ allowed: ＊ is 0.0451 of what she writes [0.0441, 0.0461], 1.39 times its 0.0325 in the census; in 90.2% of poems; right after a ＊ 0.156, as first character 0.129
+  at 0.85: excess over the census +0.0300 with the pointer, +0.0264 without; the pointer accounts for 0.12 of it
+  at 1.0: excess over the census +0.0119 with the pointer, +0.0126 without; the pointer accounts for -0.05 of it
+
+============================================================================================
+S9 — DOES IT DEPEND ON MY CHOICES?
+============================================================================================
+  (a) sheet.tsv as it stands (count, not count + 1): P1 11 of 20; 愛 0.97 (in line); 。 1.12, ~ 1.56, marks that lose ？！，⏎; P4 holds
+     top ten 字名音道晚的一影候知 (10 shared with the main list), lowest ten 啊妳呢沒買秋她已歸何 (10 shared); Spearman with the main list 1.000; status unchanged for 125 of 127
+     kept share without the pointer 0.85
+  (b) characters 41-80 only: P1 12 of 20; 愛 1.01 (in line); 。 1.14, ~ 1.54, marks that lose ？！，; P4 fails
+     top ten 字名道音晚一的也你我 (7 shared with the main list), lowest ten 啊呢秋歸沒相妳已何長 (8 shared); Spearman with the main list 0.935; status unchanged for 108 of 127
+     kept share without the pointer 0.85
+  (c) odd against even seeds: Spearman of the ratios over the 127: 0.939
+  (d) D10's 200 long poems (pointer on, 0.85). For scale, 25 sets of 200 BASE poems: drift 15.0% on average (14.1 to 16.4)
+     characters   1-80: drift 14.9%, over-users typical ratio 1.35, 愛 0.99, 。 1.15, ~ 1.55
+     characters  81-160: drift 17.9%, over-users typical ratio 1.30, 愛 0.91, 。 1.18, ~ 1.40
+     characters 161-240: drift 19.3%, over-users typical ratio 1.26, 愛 0.92, 。 1.16, ~ 1.26
+     characters 241-320: drift 20.0%, over-users typical ratio 1.34, 愛 0.79, 。 1.14, ~ 1.04
+
+============================================================================================
+S10 — THE COMPANY OF THE TOP TEN
+============================================================================================
+  over-used:
+    字 (n 4416): before it 名字 83%, 個字 3%, 一字 2%, 的字 2%; after it 字。 60%, 字， 17%, 字的 3%, 字是 2%
+    名 (n 4068): before it 的名 77%, 我名 4%, 你名 4%, 。名 2%; after it 名字 91%, 名。 4%, 名兒 1%, 名， 1%
+    音 (n 1618): before it 聲音 41%, 知音 41%, 雨音 3%, 的音 2%; after it 音。 76%, 音， 9%, 音聲 2%, 音~ 1%
+    道 (n 1633): before it 知道 94%, 聽道 1%, 道道 1%, 的道 0%; after it 道。 43%, 道你 21%, 道了 7%, 道， 5%
+    晚 (n 1439): before it 晚晚 60%, 早晚 8%, ~晚 7%, 。晚 3%; after it 晚晚 61%, 晚。 14%, 晚來 5%, 晚， 2%
+    的 (n 14416): before it 你的 34%, 我的 31%, 年的 4%, 來的 3%; after it 的名 22%, 的。 22%, 的時 8%, 的聲 5%
+    一 (n 9875): before it 。一 20%, ~一 11%, 一一 10%, 年一 8%; after it 一年 28%, 一一 10%, 一生 8%, 一歲 4%
+    影 (n 1130): before it 月影 68%, 一影 12%, ~影 2%, 的影 2%; after it 影。 70%, 影， 11%, 影一 6%, 影如 1%
+    候 (n 1768): before it 時候 75%, ~候 7%, 我候 4%, 。候 4%; after it 候。 57%, 候， 14%, 候你 4%, 候的 3%
+    知 (n 3176): before it 我知 21%, ~知 16%, 也知 13%, 。知 10%; after it 知道 49%, 知音 21%, 知。 9%, 知你 4%
+  under-used:
+    啊 (n 164): before it 娘啊 30%, 來啊 10%, 我啊 10%, 唱啊 7%; after it 啊。 81%, 啊， 8%, 啊！ 7%, 啊吧 1%
+    妳 (n 537): before it 愛妳 22%, 。妳 21%, ~妳 11%, 唱妳 9%; after it 妳。 32%, 妳的 14%, 妳也 9%, 妳來 5%
+    呢 (n 247): before it 你呢 17%, 我呢 10%, 的呢 5%, 來呢 5%; after it 呢。 67%, 呢？ 26%, 呢， 3%, 呢！ 1%
+    沒 (n 194): before it 了沒 40%, 還沒 14%, 也沒 6%, 說沒 4%; after it 沒有 79%, 沒來 6%, 沒。 2%, 沒記 2%
+    買 (n 147): before it 我買 33%, 你買 15%, 也買 12%, 誰買 5%; after it 買了 33%, 買你 22%, 買。 8%, 買的 7%
+    秋 (n 170): before it 。秋 24%, ~秋 15%, ，秋 9%, 的秋 9%; after it 秋天 26%, 秋。 15%, 秋來 14%, 秋去 4%
+    她 (n 284): before it 唱她 25%, 。她 21%, ~她 7%, 是她 7%; after it 她唱 21%, 她。 17%, 她也 16%, 她的 8%
+    已 (n 172): before it 。已 13%, ，已 10%, 我已 10%, 你已 5%; after it 已來 18%, 已。 8%, 已是 5%, 已愛 4%
+    歸 (n 326): before it 。歸 22%, ~歸 12%, 未歸 5%, ，歸 5%; after it 歸來 63%, 歸。 18%, 歸， 2%, 歸去 2%
+    何 (n 393): before it ⏎何 16%, 。何 13%, ~何 8%, 如何 7%; after it 何時 14%, 何處 14%, 何。 11%, 何年 6%
+
+============================================================================================
+S11 — IS THE CENSUS WHAT SHE READ?
+============================================================================================
+  displaced characters: 49: 妳234 白68 妹8 她90 姊19 頭22 髮17 老17 絲23 兮7 貓0 久42 識31 夕12 女33 寸15 戲15 燈16 穿16 美18 里18 百19 自19 朝19 遲20 姐4 幸0 四13 照13 完13 塵13 漢5 繡6 情9 換7 喊7 盞7 火7 面7 草8 終8 魂8 昔8 呼8 地9 皆9 把9 遍9 雙9
+  smallest amount of text that would put the vocabulary in order: 2,673 more characters
+  the 26 with a count of 10 or more: mean distance from the trend +0.09, random sets -0.22 to +0.22; share of random sets above it 0.2198 -> not over-used: no sign that she read more than the census
+  their ratios: 妳0.32 白0.91 她0.44 姊0.26 頭0.76 髮1.15 老0.52 絲1.42 久0.79 識0.46 夕0.74 女0.52 寸0.76 戲0.53 燈0.28 穿0.60 美0.55 里0.54 百0.36 自0.60 朝0.43 遲0.37 四1.37 照0.39 完0.38 塵0.35
+
+============================================================================================
+S12 — THE TAIL
+============================================================================================
+  147 of 376 characters have a count under 20: 3.35% of the census, 1.64% of her poems, 3.52% at 1.0
+  0.85, pointer on , ＊ blocked: never written in 400,000 characters: 0: 
+  1.00, pointer on , ＊ blocked: never written in 400,000 characters: 0: 
+  0.85, pointer off, ＊ blocked: never written in 400,000 characters: 0: 
+  貓: census 0; written 1 (0.85, pointer on , ＊ blocked), 2 (1.00, pointer on , ＊ blocked), 2 (0.85, pointer off, ＊ blocked), 3 (1.00, pointer off, ＊ blocked), 0 (0.85, pointer on , ＊ allowed), 2 (1.00, pointer on , ＊ allowed), 1 (0.85, pointer off, ＊ allowed), 4 (1.00, pointer off, ＊ allowed)
+  幸: census 0; written 1 (0.85, pointer on , ＊ blocked), 2 (1.00, pointer on , ＊ blocked), 1 (0.85, pointer off, ＊ blocked), 1 (1.00, pointer off, ＊ blocked), 0 (0.85, pointer on , ＊ allowed), 3 (1.00, pointer on , ＊ allowed), 0 (0.85, pointer off, ＊ allowed), 2 (1.00, pointer off, ＊ allowed)
+  rarer characters (count 10 to 49), most over-used: 二 1.80 (21)  片 1.59 (18)  吹 1.47 (28)  絲 1.42 (23)  四 1.37 (13)  鈴 1.35 (13)  金 1.33 (25)  舟 1.28 (23)  句 1.18 (27)  髮 1.15 (17)  亮 1.11 (26)  教 1.09 (16)  手 1.03 (36)  螢 0.99 (21)  返 0.97 (20)  星 0.97 (28)  十 0.96 (48)  飛 0.90 (19)  次 0.88 (22)  看 0.88 (33)
+  most under-used: 什 0.15 (11)  信 0.16 (23)  侯 0.16 (15)  子 0.17 (15)  戴 0.17 (13)  尋 0.18 (27)  和 0.19 (11)  住 0.19 (10)  碎 0.21 (12)  學 0.22 (22)  許 0.23 (16)  橋 0.24 (11)  冷 0.24 (20)  太 0.25 (19)  搬 0.25 (11)  童 0.25 (12)  然 0.26 (19)  微 0.26 (19)  姊 0.26 (19)  行 0.26 (11)
+  of these 218: 6 over-used, 188 under-used, 24 in line
+
+============================================================================================
+EXPLORATORY — added after the results above were seen, no effect on the verdict
+============================================================================================
+E1. set phrases. Ceiling: a pair can stand in the census text at most as often as its rarer character
+  pairs she writes at least 5 times per 100 poems, highest above the ceiling first (written / ceiling per 100 poems = at least so many times over-used):
+    名字: 72.9 / 38.4 = 1.90   (at 1.0 1.10, pointer off 1.96)
+    知道: 30.8 / 18.0 = 1.71   (at 1.0 1.38, pointer off 1.94)
+    的名: 62.9 / 38.8 = 1.62   (at 1.0 0.79, pointer off 1.64)
+    晚晚: 17.4 / 16.3 = 1.07   (at 1.0 0.44, pointer off 0.03)
+    時候: 26.4 / 25.2 = 1.05   (at 1.0 0.90, pointer off 1.20)
+    月影: 15.4 / 15.9 = 0.97   (at 1.0 0.76, pointer off 1.10)
+    聽見: 41.2 / 44.9 = 0.92   (at 1.0 0.57, pointer off 1.20)
+    一個: 7.9 / 9.1 = 0.87   (at 1.0 0.82, pointer off 0.93)
+    聲音: 13.2 / 15.7 = 0.84   (at 1.0 0.60, pointer off 0.97)
+    知音: 13.2 / 15.7 = 0.84   (at 1.0 0.51, pointer off 0.55)
+    一樣: 7.4 / 8.8 = 0.84   (at 1.0 0.83, pointer off 0.90)
+    我也: 145.2 / 185.6 = 0.78   (at 1.0 0.36, pointer off 0.74)
+    記得: 30.6 / 39.4 = 0.78   (at 1.0 0.75, pointer off 0.76)
+    我們: 10.2 / 15.4 = 0.66   (at 1.0 0.60, pointer off 0.92)
+  名字: per 100 poems 72.9 (0.85, pointer on , ＊ blocked), 42.2 (1.00, pointer on , ＊ blocked), 75.1 (0.85, pointer off, ＊ blocked), 40.6 (1.00, pointer on , ＊ allowed); share of poems with it 41.8%, 30.8%, 51.4%, 28.9%
+  的名字: per 100 poems 59.6 (0.85, pointer on , ＊ blocked), 27.8 (1.00, pointer on , ＊ blocked), 60.7 (0.85, pointer off, ＊ blocked), 26.7 (1.00, pointer on , ＊ allowed); share of poems with it 35.4%, 21.6%, 43.8%, 20.3%
+  我的名字: per 100 poems 29.1 (0.85, pointer on , ＊ blocked), 11.6 (1.00, pointer on , ＊ blocked), 28.4 (0.85, pointer off, ＊ blocked), 11.1 (1.00, pointer on , ＊ allowed); share of poems with it 21.2%, 10.0%, 24.3%, 9.2%
+  你的名字: per 100 poems 22.4 (0.85, pointer on , ＊ blocked), 9.7 (1.00, pointer on , ＊ blocked), 23.6 (0.85, pointer off, ＊ blocked), 9.5 (1.00, pointer on , ＊ allowed); share of poems with it 17.4%, 8.8%, 20.8%, 8.2%
+  知道: per 100 poems 30.8 (0.85, pointer on , ＊ blocked), 24.8 (1.00, pointer on , ＊ blocked), 35.1 (0.85, pointer off, ＊ blocked), 23.8 (1.00, pointer on , ＊ allowed); share of poems with it 21.1%, 19.2%, 29.0%, 17.8%
+  知音: per 100 poems 13.2 (0.85, pointer on , ＊ blocked), 8.0 (1.00, pointer on , ＊ blocked), 8.6 (0.85, pointer off, ＊ blocked), 9.2 (1.00, pointer on , ＊ allowed); share of poems with it 8.0%, 6.2%, 7.9%, 7.2%
+  聲音: per 100 poems 13.2 (0.85, pointer on , ＊ blocked), 9.4 (1.00, pointer on , ＊ blocked), 15.2 (0.85, pointer off, ＊ blocked), 10.0 (1.00, pointer on , ＊ allowed); share of poems with it 11.0%, 8.6%, 13.9%, 8.6%
+  時候: per 100 poems 26.4 (0.85, pointer on , ＊ blocked), 22.8 (1.00, pointer on , ＊ blocked), 30.2 (0.85, pointer off, ＊ blocked), 20.9 (1.00, pointer on , ＊ allowed); share of poems with it 19.9%, 18.4%, 25.4%, 16.6%
+  月影: per 100 poems 15.4 (0.85, pointer on , ＊ blocked), 12.1 (1.00, pointer on , ＊ blocked), 17.4 (0.85, pointer off, ＊ blocked), 11.8 (1.00, pointer on , ＊ allowed); share of poems with it 11.8%, 10.1%, 15.6%, 9.6%
+  晚晚: per 100 poems 9.2 (0.85, pointer on , ＊ blocked), 4.2 (1.00, pointer on , ＊ blocked), 0.5 (0.85, pointer off, ＊ blocked), 3.5 (1.00, pointer on , ＊ allowed); share of poems with it 0.8%, 1.1%, 0.5%, 1.0%
+  一年: per 100 poems 53.6 (0.85, pointer on , ＊ blocked), 28.7 (1.00, pointer on , ＊ blocked), 26.7 (0.85, pointer off, ＊ blocked), 24.5 (1.00, pointer on , ＊ allowed); share of poems with it 21.0%, 17.8%, 23.0%, 15.5%
+  愛你: per 100 poems 146.9 (0.85, pointer on , ＊ blocked), 102.2 (1.00, pointer on , ＊ blocked), 183.9 (0.85, pointer off, ＊ blocked), 94.3 (1.00, pointer on , ＊ allowed); share of poems with it 66.3%, 58.9%, 83.1%, 53.6%
+  after 的 comes 名: 22.1% (0.85, pointer on , ＊ blocked), 13.4% (1.00, pointer on , ＊ blocked), 22.0% (0.85, pointer off, ＊ blocked), 13.3% (1.00, pointer on , ＊ allowed); the census allows at most 19.9%
+  after 名 comes 字: 91.0% (0.85, pointer on , ＊ blocked), 77.5% (1.00, pointer on , ＊ blocked), 92.7% (0.85, pointer off, ＊ blocked), 76.8% (1.00, pointer on , ＊ allowed); the census allows at most 98.9%
+  after 我 comes 的: 14.1% (0.85, pointer on , ＊ blocked), 11.1% (1.00, pointer on , ＊ blocked), 12.6% (0.85, pointer off, ＊ blocked), 11.1% (1.00, pointer on , ＊ allowed); the census allows at most 38.0%
+  after 你 comes 的: 20.0% (0.85, pointer on , ＊ blocked), 15.8% (1.00, pointer on , ＊ blocked), 18.9% (0.85, pointer off, ＊ blocked), 16.2% (1.00, pointer on , ＊ allowed); the census allows at most 50.3%
+  after 知 comes 道: 49.0% (0.85, pointer on , ＊ blocked), 43.9% (1.00, pointer on , ＊ blocked), 60.1% (0.85, pointer off, ＊ blocked), 41.4% (1.00, pointer on , ＊ allowed); the census allows at most 38.1%
+  after 知 comes 音: 21.0% (0.85, pointer on , ＊ blocked), 14.2% (1.00, pointer on , ＊ blocked), 14.7% (0.85, pointer off, ＊ blocked), 16.0% (1.00, pointer on , ＊ allowed); the census allows at most 33.2%
+  after 我 comes 愛: 6.8% (0.85, pointer on , ＊ blocked), 5.8% (1.00, pointer on , ＊ blocked), 7.5% (0.85, pointer off, ＊ blocked), 5.4% (1.00, pointer on , ＊ allowed); the census allows at most 43.7%
+  after 愛 comes 你: 68.6% (0.85, pointer on , ＊ blocked), 55.3% (1.00, pointer on , ＊ blocked), 75.0% (0.85, pointer off, ＊ blocked), 55.4% (1.00, pointer on , ＊ allowed); the census allows at most 100.0%
+  的 without its 2,978 uses in 的名字: 228.8 per 100 poems, ratio 1.17
+  passages in the training text 1,689; 字 occurs 266 times, so at most 15.7% of passages have 名字
+
+E2. stuck poems: runs of the same character, four or more in a row
+  0.85, pointer on , ＊ blocked: 145 of 5,000 poems have one, 59 a run of ten or more; 0.77% of all characters; mostly 一 937 晚 878 可 235 二 163 早 147 輕 92 年 73 終 67
+  1.00, pointer on , ＊ blocked: 126 of 5,000 poems have one, 31 a run of ten or more; 0.32% of all characters; mostly 一 460 晚 342 侯 53 年 37 早 26 我 23 了 22 多 20
+  0.85, pointer off, ＊ blocked: 1 of 5,000 poems have one, 0 a run of ten or more; 0.00% of all characters; mostly 年 4
+  the 16 over-used: ratio; without runs [95%]; held by the 50 poems (1%) that use it most; status without runs / pointer off / at 1.0
+    字 2.30; 2.32 [2.23, 2.41]; 8%; over / over 2.31 / over 1.57
+    名 2.10; 2.11 [2.03, 2.20]; 8%; over / over 2.12 / over 1.42
+    音 2.06; 2.07 [1.93, 2.23]; 17%; over / over 1.86 / over 1.67
+    道 1.81; 1.83 [1.72, 1.94]; 13%; over / over 2.04 / over 1.58
+    晚 1.77; 0.69 [0.61, 0.79]; 71%; under / under 0.75 / over 1.41
+    的 1.48; 1.49 [1.45, 1.52]; 4%; over / over 1.49 / in line 1.19
+    一 1.46; 1.33 [1.26, 1.41]; 18%; over / in line 0.80 / in line 1.12
+    影 1.42; 1.44 [1.33, 1.55]; 18%; over / over 1.31 / over 1.27
+    候 1.40; 1.41 [1.33, 1.49]; 12%; over / over 1.51 / over 1.37
+    知 1.34; 1.35 [1.28, 1.43]; 12%; over / in line 1.25 / in line 1.21
+    個 1.31; 1.30 [1.16, 1.43]; 27%; over / over 1.29 / over 1.51
+    你 1.29; 1.30 [1.28, 1.32]; 3%; over / over 1.44 / in line 1.05
+    每 1.29; 1.30 [1.19, 1.41]; 21%; over / over 1.27 / over 1.62
+    聲 1.29; 1.30 [1.24, 1.37]; 10%; over / over 1.32 / over 1.26
+    歲 1.26; 1.26 [1.18, 1.34]; 15%; over / in line 1.16 / over 1.27
+    我 1.25; 1.26 [1.24, 1.28]; 3%; over / over 1.26 / in line 0.93
+  still over-used: 15 of 16 without runs, 12 with the pointer off, 11 at 1.0
+  of the 61 under-used, still under-used: 44 with the pointer off, 13 at 1.0 (啊妳呢沒買她呀忘青夢誰早嗎)
+  P3 without runs: over-users keep 0.95 with the pointer off, 0.64 at 1.0
+  P3 without 一 and 晚: over-users keep 1.04 with the pointer off, 0.65 at 1.0
+
+E3. by position in the poem (written characters 1-20, 21-40, 41-60, 61-80)
+  0.85, pointer on , ＊ blocked,  1-20: drift 13.0%, over-users typical ratio 1.52, 愛 0.83, ~ 1.55, 。 1.05, ⏎ 0.49, ␣ 1.15, ， 0.84, ？ 0.52
+  0.85, pointer on , ＊ blocked, 21-40: drift 14.2%, over-users typical ratio 1.41, 愛 1.01, ~ 1.58, 。 1.12, ⏎ 0.70, ␣ 1.27, ， 0.74, ？ 0.66
+  0.85, pointer on , ＊ blocked, 41-60: drift 15.4%, over-users typical ratio 1.42, 愛 1.02, ~ 1.56, 。 1.15, ⏎ 0.88, ␣ 1.43, ， 0.67, ？ 0.62
+  0.85, pointer on , ＊ blocked, 61-80: drift 15.6%, over-users typical ratio 1.41, 愛 1.00, ~ 1.52, 。 1.14, ⏎ 1.05, ␣ 1.55, ， 0.67, ？ 0.56
+  0.85, pointer off, ＊ blocked,  1-20: drift 12.5%, over-users typical ratio 1.45, 愛 0.94, ~ 1.55, 。 1.03, ⏎ 0.37, ␣ 0.91, ， 0.87, ？ 0.58
+  0.85, pointer off, ＊ blocked, 21-40: drift 14.9%, over-users typical ratio 1.31, 愛 1.16, ~ 1.71, 。 1.08, ⏎ 0.36, ␣ 0.73, ， 0.78, ？ 0.72
+  0.85, pointer off, ＊ blocked, 41-60: drift 15.4%, over-users typical ratio 1.32, 愛 1.16, ~ 1.73, 。 1.07, ⏎ 0.37, ␣ 0.70, ， 0.79, ？ 0.71
+  0.85, pointer off, ＊ blocked, 61-80: drift 15.5%, over-users typical ratio 1.31, 愛 1.17, ~ 1.74, 。 1.08, ⏎ 0.35, ␣ 0.77, ， 0.79, ？ 0.68
+  1.00, pointer on , ＊ blocked,  1-20: drift 12.2%, over-users typical ratio 1.31, 愛 0.72, ~ 1.18, 。 0.88, ⏎ 0.44, ␣ 0.96, ， 0.98, ？ 0.75
+  1.00, pointer on , ＊ blocked, 21-40: drift 6.9%, over-users typical ratio 1.24, 愛 0.89, ~ 1.19, 。 0.95, ⏎ 0.63, ␣ 0.90, ， 0.96, ？ 0.93
+  1.00, pointer on , ＊ blocked, 41-60: drift 6.5%, over-users typical ratio 1.25, 愛 0.88, ~ 1.20, 。 0.95, ⏎ 0.76, ␣ 1.06, ， 0.93, ？ 0.97
+  1.00, pointer on , ＊ blocked, 61-80: drift 6.4%, over-users typical ratio 1.25, 愛 0.86, ~ 1.18, 。 0.96, ⏎ 0.90, ␣ 1.17, ， 0.93, ？ 0.98
+  noise in S9d: sets of 200 BASE poems 5.3 points; D10's blocks 5.3, 5.3, 5.4, 5.4
+
+E4. groups I noticed (pooled ratio at 0.85 [95%] / at 1.0 / pointer off)
+  questions ？嗎呢誰何麼怎什哪幾: 0.56 [0.54, 0.59] / 0.85 / 0.64
+  exclamations ！啊呀啦: 0.44 [0.40, 0.48] / 0.66 / 0.45
+  negations 不沒未無別: 0.54 [0.51, 0.58] / 0.89 / 0.59
+  women 妳她娘姊妹姐女: 0.35 [0.32, 0.40] / 0.58 / 0.33
+  我 and 你: 1.27 [1.25, 1.29] / 0.98 / 1.34
+  leaving and returning 歸離留別去返: 0.58 [0.55, 0.62] / 1.04 / 0.68
+  statements 。: 1.11 [1.11, 1.12] / 0.93 / 1.06
+  of every hundred 你 or 妳, 妳 is 8.0 in the census, 2.1 in her poems, 4.2 at 1.0, 4.2 at 1.0 with ＊ allowed
+
+E5. what she under-uses at 1.0: words that lean on the pointer? (＊ allowed)
+  lift by the pointer (log2 ratio on - off) against the ratio, 127 characters: Spearman -0.189; against the ratio with the pointer off -0.429
+  most lifted (ratio on / off): 盈 0.98/0.68  晚 1.42/1.12  一 1.06/0.88  故 1.05/0.89  青 0.45/0.39  輕 0.82/0.70  忘 0.59/0.52  聞 1.19/1.05  她 0.63/0.56  玉 1.11/0.99  妳 0.50/0.45  枝 1.33/1.20  點 0.81/0.74  初 0.92/0.84
+  the 15 most under-used at 1.0 (ratio on / off): 青 0.45/0.39  妳 0.50/0.45  夢 0.52/0.49  買 0.53/0.55  啊 0.56/0.54  呀 0.57/0.59  忘 0.59/0.52  她 0.63/0.56  唱 0.65/0.61  沒 0.69/0.73  兒 0.69/0.64  嗎 0.70/0.77  誰 0.73/0.74  呢 0.74/0.81  真 0.76/0.74
+
+E6. 貓 and 幸, which the training text does not contain (count 0)
+  0.85, pointer on , ＊ blocked, seed 33674: ~三的貓中就是我的名字。我說你
+  0.85, pointer on , ＊ blocked, seed 34235: ~星穿紙~一年此一幸一月。你說還愛得。我也
+  1.00, pointer on , ＊ blocked, seed 31031: 了。月兒，誰我問衣兒。誰貓夢我。我也聽見。愛你花
+  1.00, pointer on , ＊ blocked, seed 33674: ~三的貓中就是我的名字。我說你
+  1.00, pointer on , ＊ blocked, seed 34235: ~星穿紙~一年此點幸得你。你說還愛得。再唱
+  1.00, pointer on , ＊ blocked, seed 34575: 。聽見了。再來。來了。門幸又就聽。~小。聽見了。
+  0.85, pointer off, ＊ blocked, seed 32838: 。我來了。疼你。~我來的貓。愛你。~我想你的時候
+  0.85, pointer off, ＊ blocked, seed 33674: ~三的貓中就是我的名字。我說你
+  0.85, pointer off, ＊ blocked, seed 34235: ~星穿紙上⏎四此一幸。~萬歲又千年。␣我總
+  1.00, pointer off, ＊ blocked, seed 32838: 一杯來了。蝶花開了我來。貓頭都來。也愛你。~我。
+  1.00, pointer off, ＊ blocked, seed 32975: 。~你的鈴聲音，你聽見我貓光回來。我知道我是不是
+  1.00, pointer off, ＊ blocked, seed 33674: ~三的貓中就是我的名字。幾個字
+  1.00, pointer off, ＊ blocked, seed 34235: ~星穿紙遠⏎四此一幸七月萬歲，千年更遠。␣
+  1.00, pointer on , ＊ allowed, seed 32975: ~春。春天來年，你聽見我貓光＊珠。我是你的那一點
+  1.00, pointer on , ＊ allowed, seed 33674: ~三的貓中就是我的名字。我說你
+  1.00, pointer on , ＊ allowed, seed 34080: ＊。塵＊雪風＊~＊價~長幸~葉何似霜。相知~萬＊
+  1.00, pointer on , ＊ allowed, seed 34235: ~＊穿紙~一四此＊幸得你道了，還愛得去年的
+  1.00, pointer on , ＊ allowed, seed 34575: 。聽見了。再來。來了。門幸又就聽。~小＊＊。~知
+  0.85, pointer off, ＊ allowed, seed 34532: ~＊何枝在萬個貓。~千年。風吹吻如初回
+  1.00, pointer off, ＊ allowed, seed 31569: 如初。~歌。候。君亦點＊貓歌未處，候君音。我知道
+  1.00, pointer off, ＊ allowed, seed 32975: 。~你的鈴聲音，你聽見我貓光＊珠。我是你的那一點
+  1.00, pointer off, ＊ allowed, seed 33083: ⏎今宵也是水盞，＊心來有貓。~衣＊白＊。為地之千
+  1.00, pointer off, ＊ allowed, seed 33674: ~三的貓中就是我的名字。幾個字
+  1.00, pointer off, ＊ allowed, seed 34080: 夢中塵。枝兒白頭的價。長幸久為何似霜。相知未得更
+  1.00, pointer off, ＊ allowed, seed 34235: ~＊穿紙裏⏎四此＊幸得你道了，還愛得去年的
+
+E7. long poems: does the drift grow, and is it the pointer? (0.85, 320 characters)
+  gate: the sliding generator rewrites D10's 200 poems (200 of 200); with the pointer off it equals the stock loop on 2 of 2
+  pointer on , characters   1-80: drift 13.4% (noise 2.6), over-users typical ratio 1.42, under-users 0.48, 愛 0.98, ~ 1.54, 。 1.12, 名字 70.3 per 8,000 characters, in runs 0.7%
+  pointer on , characters  81-160: drift 17.8% (noise 2.5), over-users typical ratio 1.43, under-users 0.41, 愛 0.94, ~ 1.39, 。 1.15, 名字 97.7 per 8,000 characters, in runs 1.2%
+  pointer on , characters 161-240: drift 19.0% (noise 2.7), over-users typical ratio 1.36, under-users 0.40, 愛 0.98, ~ 1.16, 。 1.13, 名字 95.2 per 8,000 characters, in runs 1.3%
+  pointer on , characters 241-320: drift 20.0% (noise 2.8), over-users typical ratio 1.28, under-users 0.40, 愛 0.92, ~ 0.97, 。 1.12, 名字 86.0 per 8,000 characters, in runs 1.6%
+    drift, last block minus first: +6.6 points [+5.7, +7.5]
+  pointer off, characters   1-80: drift 14.0% (noise 1.7), over-users typical ratio 1.38, under-users 0.50, 愛 1.11, ~ 1.70, 。 1.07, 名字 74.8 per 8,000 characters, in runs 0.0%
+  pointer off, characters  81-160: drift 16.2% (noise 1.6), over-users typical ratio 1.31, under-users 0.47, 愛 1.17, ~ 1.75, 。 1.07, 名字 84.0 per 8,000 characters, in runs 0.0%
+  pointer off, characters 161-240: drift 15.7% (noise 1.6), over-users typical ratio 1.24, under-users 0.48, 愛 1.23, ~ 1.70, 。 1.06, 名字 78.2 per 8,000 characters, in runs 0.0%
+  pointer off, characters 241-320: drift 16.5% (noise 1.6), over-users typical ratio 1.26, under-users 0.46, 愛 1.24, ~ 1.72, 。 1.06, 名字 83.4 per 8,000 characters, in runs 0.0%
+    drift, last block minus first: +2.5 points [+2.0, +3.1]
+
+E8. other openings (OpenAI's five examples after a ~, 1,000 poems each, seeds 36001..37000, 0.85, pointer on)
+  ~今夜的月: Spearman with BASE 0.803; top ten 夜今字名晚的道影音候, lowest ten 買妳已之青呢可聞著長; 字 2.30 [2.11, 2.50] (over), 名 2.16 [1.97, 2.33] (over), 愛 0.86 [0.81, 0.91] (in line)
+  ~我愛你: Spearman with BASE 0.837; top ten 字名道你見音聽愛我一, lowest ten 買她之相啊長秋就何早; 字 1.80 [1.63, 1.99] (over), 名 1.79 [1.61, 1.96] (over), 愛 1.47 [1.40, 1.54] (over)
+  ~春風又來: Spearman with BASE 0.765; top ten 春風字名道晚了來音見, lowest ten 秋青啊可她買妳之已早; 字 2.12 [1.92, 2.34] (over), 名 2.01 [1.81, 2.21] (over), 愛 0.99 [0.93, 1.04] (in line)
+  ~你還記得嗎？: Spearman with BASE 0.324; top ten 記得嗎還要唱我也你字, lowest ten 之何相遠秋已樂夜前與; 字 1.62 [1.44, 1.80] (over), 名 1.58 [1.40, 1.76] (over), 愛 1.27 [1.20, 1.35] (over)
+  ~花兒: Spearman with BASE 0.351; top ten 兒唱我也花字呀了你愛, lowest ten 之秋前千遠葉早相雨夜; 字 1.57 [1.40, 1.74] (over), 名 1.44 [1.27, 1.62] (over), 愛 1.44 [1.36, 1.53] (over)
+  all five together: Spearman with BASE 0.660; top ten 字名道記我得也了你的 (4 shared), lowest ten 之秋已相可遠長早為葉 (2 shared); 字 1.88, 名 1.79, 愛 1.21, 妳 0.52, 啊 0.49; drift 15.2%
+
+E9. sums and roundings for the brief
+  the 7 characters with a count of 1000 or more (我你愛來的也年): 23.6% of the census, 28.8% of her poems; the 249 with a count under 50: 9.0% and 5.1%, 9.6% at 1.0
+  at 1.0 every frequency band is within 10.2% of the census
+  of the 61 under-used, 48 are no longer under-used at 1.0; of the 16 over-used, 5 are no longer over-used there
+  as named: 11 of 20; named up but under-used: 千; in line: 歌兒記得年風雨與
+  share of her 一 and 晚 in the 50 poems that use them most: 一 18%, 晚 71%; 2.9% of poems get stuck (four or more in a row)
+  名字 per 100 poems 72.9 [69.9, 76.0], the census allows at most 38.4: over-used at least 1.90 times [1.82, 1.98]
+  quoted from earlier briefs: D09, the pointer's top pick continues an earlier match 0.808 of the time; D12, ＊ 2.1 times its share when allowed
+
+weights sha256 after the run unchanged

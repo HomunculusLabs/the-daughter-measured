@@ -1,0 +1,206 @@
+
+====================================================================================
+SETUP AND CHECKS
+====================================================================================
+weights sha256 at start: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md above its Deviations line, sha256: c317439a54d33d554ae2ad89feded538d9a7ca4ebac9017afd95e4abc24b7e34
+sweep loaded from sweep.pt; its checks, printed when it was computed:
+D02's rule, my port, on its 240 poems: same read class for 256/256; 187 broad readers (114 in layer 0, 73 in layer 1)
+my kernel against D21's stored own-moments sweep, 16 neurons on its 240 poems: largest difference 6.9e-18 for her own directions, 7.2e-18 for D21's 4 stand-ins; maxima differ by 0.0e+00
+D18's n41 on seeds 101..340: silenced, the average chance of 月 changes by -3.11% (D18: -3.11%)
+fresh poems: set A seeds 3100001..3100240, set B 3100241..3100480; 480 poems, 38400 positions; 480 different, 0 of them among D21's 240
+my kernel against a plain forward with one change at the last character, 24 random cases each, largest difference: off 1.0e-15, random 7.2e-16, borrowed 7.8e-16, random place 5.6e-16
+set A: at all own moments of all 256 neurons, the neuron put back at its own strength gives the untouched model to 1.3e-15
+set B: at all own moments of all 256 neurons, the neuron put back at its own strength gives the untouched model to 1.7e-15
+sweep time: set A 765 s, set B 646 s
+definitions: own moments = positions where a neuron is above 0.10 x its maximum on seeds 101..340; push = her odds
+for the next character with the neuron as it is, minus with it off there, averaged over its own moments; narrow =
+one character gets at least 50% of the added probability (single) or 10 characters or fewer get 90% of it (few);
+stand-ins = 20 random directions per neuron, its length, its moments, its strengths.
+own moments per 240 poems, median neuron: 2027 of 19200 positions
+
+====================================================================================
+BASELINE — D21's stored census, read again
+====================================================================================
+D21, 240 poems: narrow in their own moments, 187 broad readers: hers 60/187 (32.1%), stand-ins 9.4%, difference +22.7 points [+16.0, +29.4], p = 0.0001
+D21, D02's 24 poems: 57/187 (30.5%)
+
+====================================================================================
+VERDICT (P1, P2 and the rule from PREREG.md; 187 broad readers)
+====================================================================================
+set A, 240 poems: hers 58/187 (31.0%), stand-ins 9.2%, difference +21.8 points [+15.7, +28.2], p = 0.0001
+   P1 at least 25%? True; P2 p < 0.01 and the whole interval above +10 points? True
+set B, 240 poems: hers 57/187 (30.5%), stand-ins 8.8%, difference +21.7 points [+15.7, +28.0], p = 0.0001
+   P1 at least 25%? True; P2 p < 0.01 and the whole interval above +10 points? True
+pooled, 480 poems: hers 57/187 (30.5%), stand-ins 9.0%, difference +21.5 points [+15.3, +27.8], p = 0.0001
+   P1 at least 25%? True; P2 p < 0.01 and the whole interval above +10 points? True
+FINAL VERDICT: SUPPORTED
+my guess for the pooled share, 28% to 36%: 30.5% -> True
+   layer 0: hers 33/114 (28.9%), stand-ins 8.1%, difference +20.8 points [+13.1, +28.8], p = 0.0001
+   layer 1: hers 24/73 (32.9%), stand-ins 10.4%, difference +22.5 points [+12.5, +33.0], p = 0.0001
+   all 256 neurons: hers 74/256 (28.9%), stand-ins 9.6%, difference +19.3 points [+14.2, +24.6], p = 0.0001
+
+====================================================================================
+SECONDARY A — own direction, borrowed direction, random direction; own moments, random places (pooled)
+====================================================================================
+share narrow, 187 broad readers                own moments   random places   (narrow on a character that is not punctuation)
+   its own direction                               30.5%          7.0%           10.2%     0.5%
+   another neuron's direction                      18.4%             -            1.8%        -
+   a random direction                               9.0%          0.5%            1.6%     0.0%
+own against borrowed: hers 57/187 (30.5%), borrowed 18.4%, difference +12.0 points [+5.9, +18.4], p = 0.0001 -> fits its places
+   the 8 borrowed assignments one by one: 22.5%, 14.4%, 18.7%, 13.9%, 18.2%, 18.7%, 23.5%, 17.6%
+borrowed against random: borrowed 18.4%, random 9.0%; per neuron, bootstrap over neurons: +9.4 points [+7.4, +11.5]
+own direction, own moments minus random places: +23.5 points [+17.6, +29.9] -> places matter: True
+narrow on a character that is not punctuation, own against borrowed: hers 19/187 (10.2%), borrowed 1.8%, difference +8.4 points [+4.4, +12.7], p = 0.0001
+narrow on punctuation or line structure, own against borrowed: hers 38/187 (20.3%), borrowed 16.6%, difference +3.7 points [-1.9, +9.5], p = 0.1164; random 7.5%
+probability a push adds, median: own 0.0102, borrowed 0.0105, random 0.0058
+
+====================================================================================
+SECONDARY B — n41 and n87 of layer 1 (pooled)
+====================================================================================
+n41 silenced everywhere: the average chance of 月 goes from 1.5104% to 1.4612%, -3.26% of its value [-3.50%, -3.01%]
+   the layer-1 neurons that move 月 most: n41 -3.26%, n43 +2.34%, n87 +2.15%, n7 +1.43%, n62 -1.33%, n58 -0.94%
+   (1) falls by 2.5% to 4.5% and no other moves it more? True
+pooled: L1 n41 [broad reader; fires on 也 21% 的 20% 月 9% 年 6%], 4499 own moments: broad, S1 0.21, W90 19, M 0.0189; pushes 月 21% 年 18% 歲 18% 愛 7% 時 5% 影 5%; takes from 。 35% 你 5% ， 5% 聽 5%; narrow stand-ins 0/20, narrow borrowed 2/8
+A: L1 n41 [broad reader; fires on 的 23% 也 21% 月 9% 年 6%], 2285 own moments: broad, S1 0.21, W90 17, M 0.0192; pushes 月 21% 歲 18% 年 17% 愛 7% 時 6% 影 5%; takes from 。 35% 你 5% 的 5% ， 5%; narrow stand-ins 0/20, narrow borrowed 2/8
+B: L1 n41 [broad reader; fires on 也 21% 的 18% 月 10% 年 6%], 2214 own moments: broad, S1 0.21, W90 22, M 0.0187; pushes 月 21% 年 19% 歲 18% 愛 7% 影 5% 時 5%; takes from 。 34% 你 5% 聽 5% ， 5%; narrow stand-ins 0/20, narrow borrowed 2/8
+   (2) broad, and 月 年 歲 are its top three? True
+   月 added in own moments, summed, expected characters per 240 poems: L0 n40 12.7, L1 n41 8.9, L0 n72 5.4, L0 n122 5.2, L0 n24 4.8, L0 n120 4.6
+   (3) n41 first in layer 1, and L0 n40 ahead of it? True
+   odds of 月 in n41's own moments: 3.86% without it, +0.40 points with it; its 20 stand-ins -0.36 to +0.47
+n87 fired at every position at 0.5351: single, W90 4, M 0.0240; pushes 。 63% ~ 16% ， 6% ⏎ 6% ␣ 3% ？ 2%; takes from 我 14% 你 7% 愛 6%; 。 63.0% of the push
+   (1) 。 first with at least 50%? True; my range 60% to 66%? True
+pooled: L1 n87 [context reader; fires on ~ 11% 也 9% 我 8% 月 5%], 10865 own moments: single, S1 0.69, W90 11, M 0.0128; pushes 。 69% ， 6% 的 4% ~ 3% 是 2% 也 2%; takes from 知 8% 我 7% 愛 7% 月 7%; narrow stand-ins 0/20, narrow borrowed 0/8
+A: L1 n87 [context reader; fires on ~ 12% 也 9% 我 9% 月 5%], 5552 own moments: single, S1 0.69, W90 10, M 0.0130; pushes 。 69% ， 6% 的 4% ~ 3% 是 2% 也 2%; takes from 知 8% 月 7% 愛 7% 我 7%; narrow stand-ins 0/20, narrow borrowed 0/8
+B: L1 n87 [context reader; fires on ~ 11% 也 10% 我 8% 月 5%], 5313 own moments: single, S1 0.69, W90 11, M 0.0126; pushes 。 69% ， 6% 的 3% 是 2% ~ 2% 兒 2%; takes from 知 8% 我 7% 愛 7% 月 7%; narrow stand-ins 0/20, narrow borrowed 0/8
+   (2) single on 。? True; 。 gets 69.2%
+   by characters since the last break, the current one included (0 = the current one is a break):
+   characters   positions   n87 mean   share of its own moments   odds of 。 without   with    share of the 。 it adds
+           0       11313      0.024                      11.8%               0.36%    0.36%                     0.2%
+           1        8236      0.266                      52.3%               5.23%    5.87%                    53.7%
+           2        7530      0.133                      28.9%              25.23%   25.78%                    40.7%
+           3        5178      0.031                       5.3%              31.41%   31.51%                     4.8%
+           4        3256      0.006                       0.7%              45.95%   45.97%                     0.4%
+           5        1410      0.006                       0.3%              41.86%   41.87%                     0.1%
+   6 or more        1477      0.018                       0.7%              33.62%   33.62%                     0.1%
+   (3) share of the added 。 on the first two characters of a line: 94.4% -> at least half? True; the first two characters hold 81.3% of its own moments
+
+====================================================================================
+SECONDARY C — the same neurons again? (pooled against D21's 240 poems)
+====================================================================================
+same narrow-or-not: 249/256 (97.3%) -> at least 90%? True
+D21's narrow broad readers that are narrow again: 56/60 (93.3%) -> at least 48? True
+   gone: L0 n3 L0 n39 L1 n65 L1 n99
+   new: L0 n50
+set A against set B: same narrow-or-not 249/256 (97.3%)
+same first character, neurons narrow both times: 69/72 (95.8%)
+   word finisher L1 n99 [broad reader; fires on 名 17% 。 15% 還 9% 愛 5%], 2223 own moments: broad, S1 0.49, W90 11, M 0.0078; pushes 字 49% 我 14% 是 6% 記 6% 道 3% 裏 3%; takes from 。 55% 來 6% ~ 5% ， 5%; narrow stand-ins 3/20, narrow borrowed 3/8 -> narrow on 字 again? False
+   word finisher L1 n117 [broad reader; fires on 了 20% 聽 18% 嗎 5% 得 5%], 2967 own moments: few, S1 0.47, W90 4, M 0.0141; pushes 見 47% 。 36% 你 7% 吹 2% 雨 1% 雪 1%; takes from 得 9% 到 9% 我 8% 來 8%; narrow stand-ins 2/20, narrow borrowed 3/8 -> narrow on 見 again? True
+   word finisher L1 n51 [broad reader; fires on 聽 30% 唱 9% 記 9% 夢 8%], 1733 own moments: single, S1 0.56, W90 13, M 0.0136; pushes 見 56% 得 12% 到 6% 知 5% 及 3% 是 2%; takes from 。 36% 你 20% 的 7% 了 4%; narrow stand-ins 1/20, narrow borrowed 0/8 -> narrow on 見 again? True
+   word finisher L1 n57 [context reader; fires on 年 18% 聽 16% 夢 12% 月 8%], 1316 own moments: single, S1 0.71, W90 2, M 0.0038; pushes 裏 71% 。 21% ？ 3% 影 1% 時 1% 裡 1%; takes from 年 6% 我 5% 到 5% 一 5%; narrow stand-ins 5/20, narrow borrowed 3/8 -> narrow on 裏 again? True
+narrow on a character that is not punctuation, all 256: hers 25/256 (9.8%), stand-ins 1.7%, difference +8.1 points [+4.7, +11.7], p = 0.0001 -> at least 5 points, p < 0.01? True
+S1 above all 20 stand-ins: 26/187 (13.9%) of the broad readers (luck: 4.8%); 25 of the 57 narrow ones
+what the 57 narrow broad readers push first: 。 35 我 4 你 4 的 3 ~ 3 年 3 了 3 見 2
+
+====================================================================================
+SECONDARY D — robustness and mechanism (pooled, 187 broad readers)
+====================================================================================
+D1 maxima from the fresh poems: hers 57/187 (30.5%), stand-ins 9.0%, difference +21.5 points [+15.4, +27.7], p = 0.0001
+D2 broad readers re-derived on the fresh poems (180, 178 of them D02's): hers 55/180 (30.6%), stand-ins 9.0%, difference +21.5 points [+15.2, +28.0], p = 0.0001
+D3 only the strongest quarter of its own moments: hers 79/187 (42.2%), stand-ins 13.9%, difference +28.3 points [+22.0, +34.8], p = 0.0001
+D4 S1 bar 0.33, W90 bar  5: hers 88/187 (47.1%), stand-ins 26.3%, difference +20.8 points [+14.1, +27.5], p = 0.0001
+D4 S1 bar 0.33, W90 bar 10: hers 91/187 (48.7%), stand-ins 26.4%, difference +22.2 points [+15.5, +28.9], p = 0.0001
+D4 S1 bar 0.33, W90 bar 20: hers 110/187 (58.8%), stand-ins 30.1%, difference +28.8 points [+22.2, +35.2], p = 0.0001
+D4 S1 bar 0.50, W90 bar  5: hers 44/187 (23.5%), stand-ins 7.9%, difference +15.7 points [+10.1, +21.7], p = 0.0001
+D4 S1 bar 0.50, W90 bar 10: hers 57/187 (30.5%), stand-ins 9.0%, difference +21.5 points [+15.5, +27.9], p = 0.0001
+D4 S1 bar 0.50, W90 bar 20: hers 97/187 (51.9%), stand-ins 17.8%, difference +34.1 points [+27.4, +40.8], p = 0.0001
+D4 S1 bar 0.67, W90 bar  5: hers 25/187 (13.4%), stand-ins 2.1%, difference +11.3 points [+6.8, +16.1], p = 0.0001
+D4 S1 bar 0.67, W90 bar 10: hers 46/187 (24.6%), stand-ins 4.5%, difference +20.1 points [+14.4, +26.3], p = 0.0001
+D4 S1 bar 0.67, W90 bar 20: hers 91/187 (48.7%), stand-ins 16.1%, difference +32.5 points [+25.8, +39.4], p = 0.0001
+D5 luck of the poems: 48 blocks of 10 poems, 2000 resamples, her share 29.4% to 32.6%; narrow in at least 95% of resamples 53, in 5% to 95% 10, in at most 5% 124
+D6 share of a single push that goes to its top character, average: hers 51.2%, borrowed 46.9%, random 46.3% -> hers and random within 3 points? False
+   after averaging over the own moments (S1): hers 34.8%, borrowed 29.7%, random 26.0%
+   moments that share the direction's most usual top character (each set on its own): hers 38.4%, borrowed 36.3%, random 33.7%
+
+====================================================================================
+ALL NARROW BROAD READERS (pooled; * = not narrow in D21)
+====================================================================================
+   L0 n2    fires on 也 21% 來 15% 了 8% -> few 。 48% 來 16% ， 12% 有 10%; narrow stand-ins 5/20, borrowed 1/8
+   L0 n5    fires on 來 20% 年 18% 生 4% -> few 的 47% 。 26% ， 16% 也 3%; narrow stand-ins 5/20, borrowed 3/8
+   L0 n8    fires on 。 73% ？ 3% 知 3% -> single ~ 62% ⏎ 17% ␣ 8% 你 5%; narrow stand-ins 8/20, borrowed 0/8
+   L0 n15   fires on 愛 22% 你 20% 我 7% -> single 我 52% 了 8% 聽 5% 如 3%; narrow stand-ins 5/20, borrowed 4/8
+   L0 n16   fires on 字 8% 名 7% 一 6% -> single 。 77% ， 12% ~ 2% 在 1%; narrow stand-ins 0/20, borrowed 1/8
+   L0 n19   fires on 是 11% 在 10% 唱 10% -> single 我 51% 的 8% 一 5% 花 2%; narrow stand-ins 2/20, borrowed 0/8
+   L0 n22   fires on 年 11% 也 7% 在 5% -> single 。 67% 來 10% 知 3% ？ 3%; narrow stand-ins 3/20, borrowed 4/8
+   L0 n23   fires on 來 22% 一 15% 每 3% -> single 年 76% 時 9% 歲 3% 麼 2%; narrow stand-ins 1/20, borrowed 2/8
+   L0 n28   fires on 在 7% 來 6% 你 5% -> single 。 52% 來 23% ？ 6% ， 5%; narrow stand-ins 0/20, borrowed 2/8
+   L0 n32   fires on 了 16% 兒 7% 在 7% -> single 。 69% 嗎 5% 愛 3% 輕 3%; narrow stand-ins 3/20, borrowed 0/8
+   L0 n34   fires on 兒 10% ， 8% 生 5% -> single 。 53% ， 10% 生 7% 長 3%; narrow stand-ins 5/20, borrowed 0/8
+   L0 n37   fires on 愛 17% 年 13% 是 6% -> few 你 44% 。 44% 的 4% 人 2%; narrow stand-ins 2/20, borrowed 1/8
+   L0 n40   fires on 年 10% 一 10% 歲 9% -> single 。 55% 月 35% ， 4% 中 1%; narrow stand-ins 0/20, borrowed 1/8
+   L0 n41   fires on 年 17% 字 8% 兒 7% -> single 。 57% 的 11% ， 5% 如 3%; narrow stand-ins 2/20, borrowed 3/8
+   L0 n49   fires on 見 10% 唱 10% 說 8% -> few 的 35% 我 16% 了 16% 花 7%; narrow stand-ins 3/20, borrowed 3/8
+   L0 n50 * fires on 字 11% 歲 8% 聲 6% -> single 。 54% ， 4% 的 4% 來 4%; narrow stand-ins 1/20, borrowed 2/8
+   L0 n53   fires on 了 12% 字 8% 兒 7% -> single 。 63% ， 27% ！ 2% 如 1%; narrow stand-ins 2/20, borrowed 0/8
+   L0 n56   fires on 愛 19% 了 12% 聽 10% -> single 你 65% 花 4% 的 4% 到 3%; narrow stand-ins 3/20, borrowed 3/8
+   L0 n62   fires on 愛 18% 來 14% 見 9% -> single 了 63% 我 10% 生 2% 月 2%; narrow stand-ins 5/20, borrowed 3/8
+   L0 n69   fires on 年 16% 了 15% 兒 6% -> few 。 42% 的 25% ， 7% 我 6%; narrow stand-ins 2/20, borrowed 2/8
+   L0 n71   fires on 愛 20% 了 11% 聽 8% -> single 。 65% 你 15% ， 8% 多 2%; narrow stand-ins 5/20, borrowed 3/8
+   L0 n87   fires on 你 15% 年 12% 來 6% -> single 。 55% ， 16% 的 16% 你 6%; narrow stand-ins 1/20, borrowed 3/8
+   L0 n91   fires on 年 10% 歲 7% 時 6% -> few 。 32% 來 22% 有 13% ， 13%; narrow stand-ins 0/20, borrowed 0/8
+   L0 n93   fires on 愛 17% 月 11% 你 10% -> few 。 38% 兒 23% 上 16% 如 4%; narrow stand-ins 3/20, borrowed 2/8
+   L0 n98   fires on 你 21% 來 13% 的 9% -> single 。 76% 時 9% 的 5% ， 4%; narrow stand-ins 3/20, borrowed 2/8
+   L0 n99   fires on 月 17% 聲 8% 一 6% -> single 。 56% 兒 26% 音 5% ， 3%; narrow stand-ins 0/20, borrowed 0/8
+   L0 n103  fires on 來 15% 愛 7% 唱 5% -> few 了 35% 我 31% ， 10% 年 9%; narrow stand-ins 1/20, borrowed 1/8
+   L0 n104  fires on 愛 28% 字 10% 歲 8% -> single 。 67% 如 13% 月 8% 上 4%; narrow stand-ins 3/20, borrowed 3/8
+   L0 n106  fires on 。 74% 年 4% ？ 3% -> single ~ 71% 一 6% ␣ 3% ⏎ 3%; narrow stand-ins 3/20, borrowed 1/8
+   L0 n111  fires on 也 14% 來 14% 了 9% -> single 。 66% ， 9% 唱 6% 聽 4%; narrow stand-ins 2/20, borrowed 4/8
+   L0 n121  fires on 。 64% ， 5% 聲 3% -> single ~ 62% ⏎ 18% ␣ 9% 聲 2%; narrow stand-ins 3/20, borrowed 1/8
+   L0 n125  fires on 來 28% 聽 6% 唱 5% -> few 了 44% 的 20% 年 11% 時 5%; narrow stand-ins 5/20, borrowed 2/8
+   L0 n126  fires on 你 21% 我 12% 來 10% -> single 。 79% ？ 4% ， 3% 了 3%; narrow stand-ins 4/20, borrowed 2/8
+   L1 n4    fires on 。 62% 也 12% ， 6% -> single 我 65% 你 15% ⏎ 3% 有 2%; narrow stand-ins 3/20, borrowed 3/8
+   L1 n12   fires on 年 13% 了 13% 愛 11% -> single 。 73% ， 8% 的 8% 見 8%; narrow stand-ins 3/20, borrowed 4/8
+   L1 n13   fires on 字 12% 兒 12% 來 11% -> single 。 65% ， 25% 呀 3% ！ 2%; narrow stand-ins 7/20, borrowed 3/8
+   L1 n15   fires on 的 31% 聽 14% 知 9% -> few 。 48% 道 22% 見 9% 晚 3%; narrow stand-ins 0/20, borrowed 2/8
+   L1 n23   fires on 你 18% 愛 14% ⏎ 10% -> single 。 53% ， 5% 誰 5% 來 5%; narrow stand-ins 4/20, borrowed 0/8
+   L1 n24   fires on 愛 28% 你 15% 來 10% -> single 。 72% 你 6% 夢 3% 妳 2%; narrow stand-ins 5/20, borrowed 2/8
+   L1 n28   fires on 。 17% 嗎 11% 時 10% -> few 。 44% 有 25% ， 7% 我 6%; narrow stand-ins 4/20, borrowed 2/8
+   L1 n30   fires on 愛 29% 你 12% 是 8% -> single 你 53% 。 28% 一 3% 來 2%; narrow stand-ins 6/20, borrowed 4/8
+   L1 n37   fires on ， 21% 年 21% 字 9% -> few 我 21% 的 21% 。 17% ， 13%; narrow stand-ins 1/20, borrowed 2/8
+   L1 n45   fires on 兒 15% 也 13% 聲 9% -> single 。 56% 的 16% 愛 12% 唱 3%; narrow stand-ins 1/20, borrowed 3/8
+   L1 n51   fires on 聽 30% 唱 9% 記 9% -> single 見 56% 得 12% 到 6% 知 5%; narrow stand-ins 1/20, borrowed 0/8
+   L1 n60   fires on 來 18% 了 15% 嗎 8% -> single 。 88% ， 4% 在 1% 來 1%; narrow stand-ins 2/20, borrowed 5/8
+   L1 n77   fires on 忘 17% 知 7% 夢 7% -> single 。 74% ， 10% 了 10% ？ 4%; narrow stand-ins 6/20, borrowed 3/8
+   L1 n82   fires on 愛 31% 唱 9% 兒 9% -> single 。 65% 月 6% 呀 6% ， 5%; narrow stand-ins 5/20, borrowed 4/8
+   L1 n84   fires on 愛 18% 你 16% 了 6% -> few 你 48% 。 28% 了 9% 花 3%; narrow stand-ins 5/20, borrowed 2/8
+   L1 n89   fires on 月 20% 兒 14% 聲 10% -> few 。 44% 兒 37% 月 7% 你 2%; narrow stand-ins 0/20, borrowed 3/8
+   L1 n90   fires on 來 14% 年 10% 嗎 8% -> single 年 63% 時 7% 生 5% 來 4%; narrow stand-ins 0/20, borrowed 1/8
+   L1 n93   fires on 你 18% 的 14% ⏎ 10% -> single 。 62% ， 6% 你 5% 聲 4%; narrow stand-ins 1/20, borrowed 1/8
+   L1 n101  fires on 。 28% 了 25% 的 8% -> single 。 77% ␣ 7% ⏎ 6% ~ 5%; narrow stand-ins 4/20, borrowed 3/8
+   L1 n103  fires on 你 24% 來 20% 了 9% -> few 年 23% ， 14% 嗎 12% 了 10%; narrow stand-ins 6/20, borrowed 4/8
+   L1 n114  fires on 。 27% 月 10% 聲 7% -> single 。 66% ， 8% ⏎ 7% ~ 6%; narrow stand-ins 1/20, borrowed 3/8
+   L1 n117  fires on 了 20% 聽 18% 嗎 5% -> few 見 47% 。 36% 你 7% 吹 2%; narrow stand-ins 2/20, borrowed 3/8
+   L1 n118  fires on 你 32% 的 21% 我 14% -> few 的 34% 。 26% 名 17% ， 4%; narrow stand-ins 1/20, borrowed 1/8
+   L1 n122  fires on 兒 32% 呀 13% 。 11% -> single 。 83% ， 14% 裏 2% 青 1%; narrow stand-ins 3/20, borrowed 2/8
+wrote own_census.tsv (256 neurons)
+
+====================================================================================
+POST-HOC — readings added after the first full run (pooled)
+====================================================================================
+1. the gap to random directions, +21.5 points: +9.4 come with her directions in general, +12.0 with the neuron's own (+8.4 on words, +3.7 on punctuation)
+   on words her own directions are narrow 5.6 times as often as borrowed ones, on punctuation 1.2 times
+   of the borrowed pushes that are narrow, 90% are narrow on punctuation; of her own, 67%
+   all 256 neurons, own against borrowed: hers 74/256 (28.9%), borrowed 19.0%, difference +9.9 points [+4.7, +15.3], p = 0.0001
+2. the broad readers that settle on a word, by character: 我 4 (L0 n15, L0 n19, L1 n4, L1 n37); 你 4 (L0 n37, L0 n56, L1 n30, L1 n84); 的 3 (L0 n5, L0 n49, L1 n118); 年 3 (L0 n23, L1 n90, L1 n103); 了 3 (L0 n62, L0 n103, L0 n125); 見 2 (L1 n51, L1 n117)
+3. narrow in 5% to 95% of the 2000 resamples of D5: L0 n3 41%, L0 n15 94%, L0 n19 90%, L0 n39 24%, L0 n75 9%, L0 n83 15%, L0 n91 60%, L0 n125 76%, L1 n65 37%, L1 n99 44%
+4. n41 in its own moments: its push on 月 ranks 2 among it and its 20 stand-ins; 月 年 歲 together +1.09 points, its stand-ins -0.48 to +0.40
+   for scale: she writes 332 月 per 240 poems; D18 had -3.52% for n41 silenced on its 1,000 poems, here -3.26%
+5. n87, 1 character into a line: odds of 。 5.23% without it, 5.87% with it, +0.64 points, a factor of 1.12
+5. n87, 2 characters into a line: odds of 。 25.23% without it, 25.78% with it, +0.55 points, a factor of 1.02
+6. in the own moments of the 38 that settle on punctuation, borrowed directions do the same 24% of the time, random ones 11%; in those of the 19 that settle on a word, borrowed directions settle on one 7% of the time, random ones 4%
+   settings, for the record: prompt `~`, 80 characters, temperature 0.85, stock generate()
+7. one character gets at least half of the push, and it is a word: own 9/187 (4.8%), borrowed 1.3%, random 1.0%; it is punctuation: own 31/187 (16.6%), borrowed 13.6%, random 6.8%
+   the 9: L0 n15 我 52%, L0 n19 我 51%, L0 n23 年 76%, L0 n56 你 65%, L0 n62 了 63%, L1 n4 我 65%, L1 n30 你 53%, L1 n51 見 56%, L1 n90 年 63%; own against borrowed: hers 9/187 (4.8%), borrowed 1.3%, difference +3.5 points [+0.7, +6.6], p = 0.0023
+
+weights sha256 at end:   7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+weights unchanged: True

@@ -1,0 +1,432 @@
+
+==============================================================================
+SETUP AND CHECKS
+==============================================================================
+weights sha256 at start: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sweep loaded from sweep.pt; its checks, printed when it was computed:
+main corpus: 240 poems (seeds 101..340), 19200 positions
+  my forward vs stock, max log-prob difference: 1.8e-15
+  clamp at the natural activation vs untouched, max probability difference: 7.8e-16
+  vectorised clamp vs brute-force one-position clamp, 24 random cases, max probability difference: 1.1e-15
+  against D02's census.tsv (replication rows): max activation differs by at most 5.0e-05, mean by at most 5.0e-05, K90 equal for 256/256
+small corpus: 24 poems (seeds 1..24), 1920 positions
+  my forward vs stock, max log-prob difference: 1.8e-15
+  clamp at the natural activation vs untouched, max probability difference: 8.9e-16
+  vectorised clamp vs brute-force one-position clamp, 24 random cases, max probability difference: 5.6e-16
+  against D02's census.tsv (primary rows): max activation differs by at most 5.0e-05, mean by at most 5.0e-05, K90 equal for 256/256
+sweep time: main 777 s, small 91 s
+definitions: push = at one position, the neuron set from 0 to v90, the 90th percentile of its own positive
+activations, everything else untouched; averaged over all positions. narrow = one character gets at least 50% of
+the added probability (single), or 10 characters or fewer get 90% of it (few). own moments = only where the
+neuron really fires, its natural activation against 0. random directions = the neuron's length and activations,
+a random direction.
+
+==============================================================================
+POSITIVE CONTROL — synthetic neurons built to write one character (main corpus)
+==============================================================================
+length 0.18 and activation 0.44: the medians of layer 1
+   built for 。 (rank 1 in what she writes, 17.54% per step): single, top character 。 with share 0.92, W90 1, M 0.0059
+   built for 我 (rank 2 in what she writes, 8.19% per step): single, top character 我 with share 0.92, W90 1, M 0.0049
+   built for 你 (rank 3 in what she writes, 6.31% per step): single, top character 你 with share 0.83, W90 2, M 0.0044
+   built for ~ (rank 4 in what she writes, 4.66% per step): single, top character ~ with share 0.70, W90 2, M 0.0035
+   built for 的 (rank 5 in what she writes, 3.52% per step): single, top character 的 with share 0.75, W90 3, M 0.0029
+   built for 也 (rank 6 in what she writes, 2.92% per step): single, top character 也 with share 0.67, W90 13, M 0.0030
+   built for 唱 (rank 20 in what she writes, 0.91% per step): broad, top character 唱 with share 0.28, W90 21, M 0.0020
+   built for 得 (rank 40 in what she writes, 0.40% per step): broad, top character 也 with share 0.15, W90 44, M 0.0020
+   built for 誰 (rank 60 in what she writes, 0.24% per step): broad, top character 我 with share 0.37, W90 25, M 0.0020
+   built for 青 (rank 80 in what she writes, 0.15% per step): broad, top character 聽 with share 0.13, W90 60, M 0.0019
+   built for 中 (rank 120 in what she writes, 0.08% per step): broad, top character 你 with share 0.11, W90 44, M 0.0013
+   built for 杯 (rank 200 in what she writes, 0.03% per step): broad, top character 你 with share 0.13, W90 69, M 0.0014
+top character is the intended one: 7/12; classed single: 6/12; classed narrow: 6/12
+
+==============================================================================
+CENSUS BY OUTPUT — main corpus (19200 positions; push = v90 against off)
+==============================================================================
+layer 0: inert 0, single 4, few 1, broad 123; narrow 5/128 (3.9%)
+   random directions, layer 0: inert 0.0%, single 0.6%, few 0.2%, broad 99.2%; narrow 0.8%
+layer 1: inert 0, single 16, few 1, broad 111; narrow 17/128 (13.3%)
+   random directions, layer 1: inert 0.0%, single 1.4%, few 0.0%, broad 98.6%; narrow 1.4%
+both layers: inert 0, single 20, few 2, broad 234; narrow 22/256 (8.6%)
+read class (D02) x write class:
+   layer 0, read broad (114): inert 0, single 4, few 1, broad 109; narrow 5/114 (4.4%), random 0.9%
+   layer 0, read multi (1): inert 0, single 0, few 0, broad 1; narrow 0/1 (0.0%), random 0.0%
+   layer 0, read context (13): inert 0, single 0, few 0, broad 13; narrow 0/13 (0.0%), random 0.0%
+   layer 1, read broad (73): inert 0, single 8, few 1, broad 64; narrow 9/73 (12.3%), random 1.4%
+   layer 1, read multi (5): inert 0, single 0, few 0, broad 5; narrow 0/5 (0.0%), random 0.0%
+   layer 1, read context (50): inert 0, single 8, few 0, broad 42; narrow 8/50 (16.0%), random 1.5%
+
+==============================================================================
+CENSUS BY OUTPUT — small corpus (1920 positions; push = v90 against off)
+==============================================================================
+layer 0: inert 0, single 1, few 2, broad 125; narrow 3/128 (2.3%)
+   random directions, layer 0: inert 0.0%, single 0.1%, few 0.0%, broad 99.9%; narrow 0.1%
+layer 1: inert 0, single 15, few 2, broad 111; narrow 17/128 (13.3%)
+   random directions, layer 1: inert 0.0%, single 1.0%, few 0.1%, broad 98.9%; narrow 1.1%
+both layers: inert 0, single 16, few 4, broad 236; narrow 20/256 (7.8%)
+read class (D02) x write class:
+   layer 0, read broad (113): inert 0, single 1, few 2, broad 110; narrow 3/113 (2.7%), random 0.1%
+   layer 0, read multi (1): inert 0, single 0, few 0, broad 1; narrow 0/1 (0.0%), random 0.0%
+   layer 0, read context (14): inert 0, single 0, few 0, broad 14; narrow 0/14 (0.0%), random 0.0%
+   layer 1, read broad (74): inert 0, single 8, few 0, broad 66; narrow 8/74 (10.8%), random 1.4%
+   layer 1, read multi (6): inert 0, single 1, few 0, broad 5; narrow 1/6 (16.7%), random 2.1%
+   layer 1, read context (48): inert 0, single 6, few 2, broad 40; narrow 8/48 (16.7%), random 0.5%
+
+==============================================================================
+VERDICT (rules from PREREG.md)
+==============================================================================
+read-broad neurons that write narrowly, main corpus
+   layer 0: hers 5/114 (4.4%), random directions 0.9%, difference +3.5 points [+0.0, +7.9], permutation p = 0.0202
+   layer 1: hers 9/73 (12.3%), random directions 1.4%, difference +11.0 points [+4.1, +18.8], permutation p = 0.0001
+   both layers: hers 14/187 (7.5%), random directions 1.1%, difference +6.4 points [+2.9, +10.4], permutation p = 0.0001
+   (a) at least 10%? False; (b) more than random directions, p < 0.01? True -> PARTIALLY SUPPORTED
+read-broad neurons that write narrowly, small corpus
+   layer 0: hers 3/113 (2.7%), random directions 0.1%, difference +2.5 points [-0.1, +6.1], permutation p = 0.0044
+   layer 1: hers 8/74 (10.8%), random directions 1.4%, difference +9.5 points [+2.7, +16.7], permutation p = 0.0001
+   both layers: hers 11/187 (5.9%), random directions 0.6%, difference +5.3 points [+2.1, +8.8], permutation p = 0.0001
+   (a) at least 10%? False; (b) more than random directions, p < 0.01? True -> PARTIALLY SUPPORTED
+FINAL VERDICT: PARTIALLY SUPPORTED
+
+==============================================================================
+S1 — all neurons, narrow share by layer (main corpus)
+==============================================================================
+layer 0, all neurons: hers 5/128 (3.9%), random directions 0.8%, difference +3.1 points [+0.0, +6.8], permutation p = 0.0205
+layer 1, all neurons: hers 17/128 (13.3%), random directions 1.4%, difference +11.9 points [+6.4, +17.8], permutation p = 0.0001
+both layers, all neurons: hers 22/256 (8.6%), random directions 1.1%, difference +7.5 points [+4.2, +11.1], permutation p = 0.0001
+
+==============================================================================
+S2 — does reading breadth predict writing breadth? (main corpus)
+==============================================================================
+layer 0: Spearman(read K90, write W90) = -0.07; Spearman(top share of firings, S1) = -0.26; median read K90 61, median write W90 47 (random directions 42); median S1 0.21 (random directions 0.19)
+layer 1: Spearman(read K90, write W90) = -0.02; Spearman(top share of firings, S1) = +0.03; median read K90 31, median write W90 43 (random directions 43); median S1 0.22 (random directions 0.19)
+
+==============================================================================
+S3 — L1 n43, D02's lead (main corpus)
+==============================================================================
+at v50 = 0.36: single, S1 0.57, W90 7, M 0.0154; pushes 。 57% ~ 14% ， 7% 了 5% ⏎ 3% 嗎 2% ␣ 2% 的 2%
+      relative lift (geometric mean over positions): 嗎 x1.18 嘛 x1.16 吧 x1.15 呢 x1.12 ， x1.12 ？ x1.11 。 x1.11 ！ x1.11
+at v90 = 0.71: single, S1 0.58, W90 7, M 0.0303; pushes 。 58% ~ 14% ， 7% 了 4% ⏎ 3% 嗎 2% ␣ 2% 的 2%
+      relative lift (geometric mean over positions): 嗎 x1.38 嘛 x1.33 吧 x1.33 呢 x1.26 ， x1.25 ？ x1.23 ！ x1.23 。 x1.23
+at v99 = 1.13: single, S1 0.58, W90 7, M 0.0485; pushes 。 58% ~ 14% ， 7% 了 4% ⏎ 3% 嗎 2% ␣ 2% 的 1%
+      relative lift (geometric mean over positions): 嗎 x1.68 嘛 x1.59 吧 x1.58 呢 x1.45 ， x1.44 ？ x1.41 ！ x1.39 。 x1.39
+top written character 。: one of 嗎嘛吧? False; narrow? True
+L1 n43  reads [context, K90 48] 。 29% ~ 13% 的 4% ⏎ 4% | v90 0.71 | pushes [single, S1 0.58, W90 7, M 0.0303] 。 58% ~ 14% ， 7% 了 4% ⏎ 3% | holds back [broad] 你 8% 也 7% 聽 5% | own moments [broad] 。 34% ~ 22% 了 9%
+24-poem corpus: L1 n43  reads [context, K90 39] 。 30% ~ 13% 一 5% 聽 4% | v90 0.68 | pushes [single, S1 0.57, W90 7, M 0.0292] 。 57% ~ 14% ， 7% 了 5% ⏎ 4% | holds back [broad] 你 7% 也 6% 是 6% | own moments [broad] 。 33% ~ 21% 了 9%
+
+==============================================================================
+S4 — stability of the classes
+==============================================================================
+main corpus, v50 vs v90: same class 254/256 (99.2%), same narrow-or-not 254/256 (99.2%)
+main corpus, v99 vs v90: same class 254/256 (99.2%), same narrow-or-not 254/256 (99.2%)
+24 poems vs 240 poems at v90: same class 252/256 (98.4%), same narrow-or-not 254/256 (99.2%), same top character 236/256 (92.2%)
+
+==============================================================================
+S5 — the other side: what a push takes away (main corpus)
+==============================================================================
+layer 0: inert 0, single 3, few 2, broad 123; narrow hers 5/128 (3.9%), random directions 0.2%, difference +3.7 points [+0.6, +7.4], permutation p = 0.0014
+layer 1: inert 0, single 6, few 1, broad 121; narrow hers 7/128 (5.5%), random directions 0.4%, difference +5.1 points [+1.4, +9.2], permutation p = 0.0005
+both layers: narrow hers 12/256 (4.7%), random directions 0.3%, difference +4.4 points [+2.0, +7.2], permutation p = 0.0001
+narrow on both sides: 0; only the push side: 22; only the other: 12
+top characters taken away by narrow holders-back: 。 12
+
+==============================================================================
+S6 — in their own moments: natural activation vs off, where they fire (main corpus)
+==============================================================================
+layer 0: inert 0, single 24, few 11, broad 93
+layer 1: inert 0, single 28, few 14, broad 86
+read-broad neurons narrow in their own moments: 60/187 (32.1%); same narrow-or-not as the clamp: 195/256 (76.2%); same top character: 149/256 (58.2%)
+median probability moved per firing position (natural vs off): L0 0.0130, L1 0.0103
+
+==============================================================================
+S7 — relative lift, free of how common a character is (main corpus)
+==============================================================================
+layer 0: how far the top character stands out, median z 3.12 (random directions 2.94); above the random 95th percentile (3.85): 17/128 (13.3%); same top character as the probability view: 6/128 (4.7%)
+layer 1: how far the top character stands out, median z 2.97 (random directions 3.00); above the random 95th percentile (3.97): 12/128 (9.4%); same top character as the probability view: 5/128 (3.9%)
+layer 1: relative lift vs the raw output direction, median correlation 1.00; top 4 by lift share 3.7 of 4 characters with D02's 'writes' column on average
+
+==============================================================================
+S8 — which descriptor row does a push follow? (relative lift vs the 128 rows; main corpus)
+==============================================================================
+layer 0: median best |correlation| 0.34 (random directions 0.32); above the random 95th percentile (0.42): 17/128 (13.3%); of those, best row is a sound row (96-127) for 0
+layer 1: median best |correlation| 0.34 (random directions 0.32); above the random 95th percentile (0.44): 14/128 (10.9%); of those, best row is a sound row (96-127) for 2
+L1 n43 best row: row 69 (+0.49: 嘛吧呢嗎者啦呀麼)
+L1 n43, top 5 rows: 69 +0.49 (嘛吧呢嗎者啦呀麼); 126 +0.45 (的啊了著呀啦呢吧); 0 +0.34 (␣，？。！⏎~呀); 127 +0.31 (＊？␣！，⏎~。); 1 +0.26 (。？~⏎！越微於)
+
+==============================================================================
+S9 — do they write what usually comes after what they read? (exploratory, main corpus)
+==============================================================================
+layer 0, all non-inert (128): mean log-odds that the written character follows what it reads -1.378; shuffled pairings -1.842 (97.5th percentile -1.729); p = 0.0005
+layer 0, narrow (5): mean log-odds that the written character follows what it reads -1.702; shuffled pairings -1.730 (97.5th percentile -1.602); p = 0.4028
+layer 1, all non-inert (128): mean log-odds that the written character follows what it reads -1.467; shuffled pairings -1.751 (97.5th percentile -1.621); p = 0.0005
+layer 1, narrow (17): mean log-odds that the written character follows what it reads -1.438; shuffled pairings -1.438 (97.5th percentile -1.438); p = 1.0000
+
+==============================================================================
+S10 — threshold sweep, sizes and cards (main corpus)
+==============================================================================
+S1 bar 0.33, W90 bar  5: read-broad narrow 40/187 (21.4%), random directions 9.9%
+S1 bar 0.33, W90 bar 10: read-broad narrow 41/187 (21.9%), random directions 9.9%
+S1 bar 0.33, W90 bar 20: read-broad narrow 50/187 (26.7%), random directions 12.0%
+S1 bar 0.50, W90 bar  5: read-broad narrow 12/187 (6.4%), random directions 0.9%
+S1 bar 0.50, W90 bar 10: read-broad narrow 14/187 (7.5%), random directions 1.1%
+S1 bar 0.50, W90 bar 20: read-broad narrow 35/187 (18.7%), random directions 5.9%
+S1 bar 0.67, W90 bar  5: read-broad narrow 2/187 (1.1%), random directions 0.1%
+S1 bar 0.67, W90 bar 10: read-broad narrow 5/187 (2.7%), random directions 0.4%
+S1 bar 0.67, W90 bar 20: read-broad narrow 31/187 (16.6%), random directions 5.7%
+S1 bar 0.90, W90 bar  5: read-broad narrow 1/187 (0.5%), random directions 0.1%
+S1 bar 0.90, W90 bar 10: read-broad narrow 5/187 (2.7%), random directions 0.4%
+S1 bar 0.90, W90 bar 20: read-broad narrow 31/187 (16.6%), random directions 5.7%
+probability added at v50 (M), median: L0 0.0065, L1 0.0049; M >= 0.01: L0 21, L1 10
+probability added at v90 (M), median: L0 0.0167, L1 0.0137; M >= 0.01: L0 116, L1 95
+probability added at v99 (M), median: L0 0.0270, L1 0.0219; M >= 0.01: L0 128, L1 126
+M at v90, median: narrow 0.0174, broad 0.0153
+consistency (corpus-average push / push at a typical single position), median: L0 0.79 (random directions 0.78), L1 0.81 (random directions 0.82)
+copying: at rest 0.264 of her probability; largest changes at v90: up L1 n100 +0.018, L0 n117 +0.014, L1 n63 +0.013, L1 n20 +0.013; down L0 n25 -0.014, L1 n65 -0.013, L0 n83 -0.010, L1 n117 -0.009
+characters the narrow writers write: 2 distinct; punctuation or line structure for 21/22 (95.5%): 。 21 我 1
+
+layer 0, ten narrowest non-inert (by S1):
+   L0 n40  reads [broad, K90 81] 一 11% 年 9% 歲 6% 月 5% | v90 0.55 | pushes [single, S1 0.52, W90 10, M 0.0224] 。 52% 月 15% ~ 9% 的 4% ， 3% | holds back [broad] 我 12% 你 12% 來 5% | own moments [single] 。 55% 月 34% ， 4% | tag row 39 (+0.51: 亮螢盞火照珠燈光)
+   L0 n99  reads [broad, K90 79] 月 16% 一 7% 聲 6% 兒 5% | v90 0.47 | pushes [single, S1 0.51, W90 20, M 0.0154] 。 51% ~ 11% 也 4% ⏎ 4% 兒 4% | holds back [broad] 我 20% 你 14% 愛 7% | own moments [single] 。 56% 兒 24% 音 6% | tag row 58 (-0.27: 二四三百七十千雙)
+   L0 n16  reads [broad, K90 67] 字 9% 名 8% 一 7% 歌 5% | v90 0.75 | pushes [single, S1 0.50, W90 22, M 0.0347] 。 50% ~ 11% ， 6% 也 3% 是 3% | holds back [broad] 我 27% 你 23% 年 9% | own moments [single] 。 75% ， 11% 生 1% | tag row 91 (-0.34: 手弦蝶潮身鈴袖木)
+   L0 n13  reads [broad, K90 64] 愛 17% 了 9% 知 7% 聲 6% | v90 0.52 | pushes [single, S1 0.50, W90 42, M 0.0143] 我 50% 如 4% 還 2% 唱 2% 誰 2% | holds back [broad] 。 14% 的 9% 來 8% | own moments [broad] 我 45% 音 9% 如 8% | tag row 93 (+0.32: 碎故微清滿黃寂新)
+   L0 n53  reads [broad, K90 69] 了 13% 字 9% 兒 8% 年 6% | v90 0.78 | pushes [broad, S1 0.47, W90 13, M 0.0299] 。 47% ， 8% 我 6% ~ 6% 也 5% | holds back [broad] 來 16% 你 9% 名 8% | own moments [single] 。 64% ， 27% ！ 1% | tag row 0 (+0.26: ␣，？。！⏎~呀)
+   L0 n111 reads [broad, K90 46] 來 14% 也 13% 了 9% 年 8% | v90 0.42 | pushes [broad, S1 0.47, W90 19, M 0.0129] 。 47% ， 6% ~ 5% 聽 4% 來 4% | holds back [broad] 你 31% 我 19% 月 5% | own moments [single] 。 66% ， 8% 唱 6% | tag row 91 (-0.35: 手弦蝶潮身鈴袖木)
+   L0 n98  reads [broad, K90 51] 你 21% 來 13% 的 9% 了 7% | v90 0.76 | pushes [broad, S1 0.46, W90 22, M 0.0302] 。 46% 的 10% ~ 4% 時 4% 了 3% | holds back [broad] 我 22% 你 20% 愛 5% | own moments [single] 。 74% 時 10% 的 6% | tag row 69 (+0.39: 嘛吧呢嗎者啦呀麼)
+   L0 n71  reads [broad, K90 45] 愛 19% 了 11% 聽 8% 字 6% | v90 0.49 | pushes [broad, S1 0.41, W90 16, M 0.0174] 。 41% 你 15% 我 10% ~ 7% ， 4% | holds back [broad] 愛 13% 年 10% 來 7% | own moments [single] 。 62% 你 16% ， 7% | tag row 59 (-0.35: 刻寸片分輪遍個次)
+   L0 n126 reads [broad, K90 44] 你 21% 我 13% 來 10% 唱 4% | v90 0.69 | pushes [broad, S1 0.40, W90 22, M 0.0194] 。 40% 你 13% 聽 5% 了 3% 唱 3% | holds back [broad] 我 8% 也 7% 來 6% | own moments [single] 。 81% ？ 4% ， 3% | tag row 22 (-0.27: 覺能識道知學得信)
+   L0 n34  reads [broad, K90 82] 兒 12% ， 8% 一 6% 音 4% | v90 0.50 | pushes [broad, S1 0.40, W90 39, M 0.0182] 。 40% ~ 5% ， 5% 來 5% ⏎ 3% | holds back [broad] 你 25% 我 24% 的 9% | own moments [single] 。 52% ， 11% 生 5% | tag row 93 (+0.31: 碎故微清滿黃寂新)
+layer 0, ten strongest (by M):
+   L0 n70  reads [broad, K90 39] ~ 28% 一 11% ⏎ 10% ， 9% | v90 0.92 | pushes [broad, S1 0.10, W90 83, M 0.0493] 你 10% 我 9% 愛 7% 來 6% 一 5% | holds back [few] 。 38% ~ 22% 的 8% | own moments [broad] 一 9% 年 8% 愛 7% | tag row 0 (-0.41: ␣，？。！⏎~呀)
+   L0 n41  reads [broad, K90 70] 年 14% 字 9% 兒 7% 晚 5% | v90 1.01 | pushes [broad, S1 0.35, W90 27, M 0.0369] 。 35% 的 11% 你 7% 聽 6% 我 4% | holds back [broad] 年 15% 了 11% 月 7% | own moments [single] 。 59% 的 10% ， 5% | tag row 59 (-0.48: 刻寸片分輪遍個次)
+   L0 n4   reads [broad, K90 70] 是 11% 在 9% 如 6% 有 6% | v90 0.77 | pushes [broad, S1 0.25, W90 47, M 0.0366] 我 25% 你 25% 一 6% 來 6% 花 3% | holds back [broad] 。 19% ~ 14% 也 9% | own moments [broad] 你 36% 我 14% 君 7% | tag row 79 (-0.26: 帶憶許原戴看怕醉)
+   L0 n6   reads [broad, K90 52] 的 18% 你 17% 我 13% 一 6% | v90 0.73 | pushes [broad, S1 0.15, W90 74, M 0.0360] 我 15% 花 6% 一 5% 聲 5% 名 4% | holds back [broad] 。 25% ~ 13% 的 13% | own moments [broad] 名 16% 花 8% 聲 7% | tag row 91 (+0.46: 手弦蝶潮身鈴袖木)
+   L0 n18  reads [context, K90 74] 的 22% 來 9% 我 5% 晚 4% | v90 0.65 | pushes [broad, S1 0.19, W90 71, M 0.0349] 我 19% 你 10% 聲 5% 一 4% 時 4% | holds back [broad] 。 35% ~ 11% 來 8% | own moments [broad] 時 13% 名 9% 我 8% | tag row 79 (-0.32: 帶憶許原戴看怕醉)
+   L0 n16  reads [broad, K90 67] 字 9% 名 8% 一 7% 歌 5% | v90 0.75 | pushes [single, S1 0.50, W90 22, M 0.0347] 。 50% ~ 11% ， 6% 也 3% 是 3% | holds back [broad] 我 27% 你 23% 年 9% | own moments [single] 。 75% ， 11% 生 1% | tag row 91 (-0.34: 手弦蝶潮身鈴袖木)
+   L0 n117 reads [broad, K90 58] 年 12% 了 11% 字 8% 月 5% | v90 1.12 | pushes [broad, S1 0.26, W90 51, M 0.0336] 。 26% 是 6% ， 6% 也 6% 一 5% | holds back [broad] 年 12% 你 11% 了 9% | own moments [broad] 。 31% ， 17% 一 8% | tag row 59 (-0.35: 刻寸片分輪遍個次)
+   L0 n23  reads [broad, K90 65] 來 22% 一 18% 明 3% 千 2% | v90 0.77 | pushes [broad, S1 0.23, W90 41, M 0.0325] 年 23% 時 6% 一 6% 了 5% ~ 5% | holds back [broad] 你 16% 來 15% 我 10% | own moments [single] 年 76% 時 10% 歲 3% | tag row 80 (-0.40: 醒開睡笑盡行走完)
+   L0 n122 reads [broad, K90 36] ~ 41% ⏎ 14% ␣ 10% 一 2% | v90 0.93 | pushes [broad, S1 0.08, W90 72, M 0.0314] 愛 8% 我 8% 月 7% 一 6% 的 5% | holds back [few] 。 34% ~ 28% ⏎ 10% | own moments [broad] 一 13% 月 11% 愛 6% | tag row 127 (-0.35: ＊？␣！，⏎~。)
+   L0 n72  reads [broad, K90 84] 一 16% 月 8% 名 7% 花 4% | v90 0.83 | pushes [broad, S1 0.14, W90 93, M 0.0312] 年 14% 月 10% ~ 7% 兒 4% 歲 3% | holds back [broad] 你 24% 我 22% 。 15% | own moments [broad] 年 34% 兒 13% 日 8% | tag row 59 (+0.43: 刻寸片分輪遍個次)
+
+layer 1, ten narrowest non-inert (by S1):
+   L1 n101 reads [broad, K90 12] 。 32% 了 25% 的 9% 嗎 7% | v90 0.81 | pushes [single, S1 0.71, W90 4, M 0.0664] 。 71% ~ 13% ， 6% ⏎ 5% ␣ 3% | holds back [broad] 我 11% 來 8% 的 7% | own moments [single] 。 76% ␣ 8% ~ 7% | tag row 127 (+0.55: ＊？␣！，⏎~。)
+   L1 n122 reads [broad, K90 21] 兒 32% 。 16% 呀 11% 愛 7% | v90 0.39 | pushes [single, S1 0.69, W90 7, M 0.0105] 。 69% ， 8% 來 5% 愛 5% ⏎ 2% | holds back [broad] 我 14% 年 12% 了 5% | own moments [single] 。 87% ， 10% 裏 2% | tag row 0 (+0.29: ␣，？。！⏎~呀)
+   L1 n60  reads [broad, K90 25] 來 19% 了 16% 嗎 7% 聽 6% | v90 0.45 | pushes [single, S1 0.66, W90 21, M 0.0173] 。 66% ， 4% 來 3% ⏎ 2% 在 2% | holds back [broad] 我 24% 年 11% 的 8% | own moments [single] 。 91% ， 2% 在 1% | tag row 91 (-0.41: 手弦蝶潮身鈴袖木)
+   L1 n87  reads [context, K90 81] ~ 12% 我 10% 也 9% 一 5% | v90 0.54 | pushes [single, S1 0.63, W90 4, M 0.0238] 。 63% ~ 17% ， 6% ⏎ 5% ␣ 4% | holds back [broad] 我 15% 你 7% 愛 6% | own moments [single] 。 68% ， 5% 的 4% | tag row 0 (+0.44: ␣，？。！⏎~呀)
+   L1 n121 reads [context, K90 29] 。 47% 了 9% 時 5% 聽 4% | v90 0.37 | pushes [single, S1 0.62, W90 10, M 0.0166] 。 62% ~ 11% 愛 4% 名 3% 聽 3% | holds back [broad] 我 16% 年 5% 的 5% | own moments [single] 。 53% ~ 37% ？ 3% | tag row 92 (-0.29: 風霜山塵水夏紅江)
+   L1 n7   reads [context, K90 70] ~ 31% 。 9% ⏎ 7% 一 4% | v90 0.48 | pushes [single, S1 0.61, W90 15, M 0.0202] 。 61% ~ 8% ， 5% 時 3% 嗎 2% | holds back [broad] 來 9% 愛 7% 也 7% | own moments [broad] 。 18% 我 15% 你 9% | tag row 76 (+0.38: 處中上下邊里這那)
+   L1 n22  reads [context, K90 37] ~ 14% 了 9% 愛 8% 的 8% | v90 0.41 | pushes [single, S1 0.61, W90 11, M 0.0182] 。 61% ， 9% ~ 8% ⏎ 3% 花 3% | holds back [broad] 你 20% 我 14% 來 5% | own moments [single] 。 68% ， 10% 歲 5% | tag row 81 (-0.32: 意怕覺讓是聽說知)
+   L1 n71  reads [context, K90 71] 你 16% ~ 11% 愛 7% 我 5% | v90 0.49 | pushes [single, S1 0.58, W90 10, M 0.0201] 。 58% 的 16% ， 4% ~ 2% 是 2% | holds back [broad] 我 18% 年 7% 來 4% | own moments [few] 。 46% 的 27% 有 4% | tag row 0 (+0.32: ␣，？。！⏎~呀)
+   L1 n43  reads [context, K90 48] 。 29% ~ 13% 的 4% ⏎ 4% | v90 0.71 | pushes [single, S1 0.58, W90 7, M 0.0303] 。 58% ~ 14% ， 7% 了 4% ⏎ 3% | holds back [broad] 你 8% 也 7% 聽 5% | own moments [broad] 。 34% ~ 22% 了 9% | tag row 69 (+0.49: 嘛吧呢嗎者啦呀麼)
+   L1 n23  reads [broad, K90 24] 你 18% 愛 14% ⏎ 8% ， 7% | v90 0.39 | pushes [single, S1 0.56, W90 16, M 0.0116] 。 56% ， 7% ~ 6% ⏎ 4% 來 4% | holds back [broad] 的 15% 我 12% 年 7% | own moments [single] 。 55% 來 4% ， 4% | tag row 86 (+0.27: 經就終如只相已先)
+layer 1, ten strongest (by M):
+   L1 n101 reads [broad, K90 12] 。 32% 了 25% 的 9% 嗎 7% | v90 0.81 | pushes [single, S1 0.71, W90 4, M 0.0664] 。 71% ~ 13% ， 6% ⏎ 5% ␣ 3% | holds back [broad] 我 11% 來 8% 的 7% | own moments [single] 。 76% ␣ 8% ~ 7% | tag row 127 (+0.55: ＊？␣！，⏎~。)
+   L1 n104 reads [broad, K90 27] 我 47% 你 17% 字 4% 月 4% | v90 0.82 | pushes [broad, S1 0.10, W90 57, M 0.0382] 愛 10% 的 8% 聽 8% 也 7% 是 4% | holds back [broad] 。 38% 你 12% 我 7% | own moments [broad] 聽 19% 知 12% 是 11% | tag row 79 (+0.45: 帶憶許原戴看怕醉)
+   L1 n58  reads [multi, K90 7] 我 33% ~ 25% 你 9% ⏎ 8% | v90 0.76 | pushes [broad, S1 0.11, W90 61, M 0.0352] 愛 11% 我 11% 聽 9% 你 6% 一 6% | holds back [broad] 。 32% ~ 23% ⏎ 5% | own moments [broad] 愛 18% 聽 18% 知 7% | tag row 79 (+0.34: 帶憶許原戴看怕醉)
+   L1 n64  reads [broad, K90 47] 聽 17% 還 8% 唱 6% 知 5% | v90 0.81 | pushes [broad, S1 0.12, W90 69, M 0.0309] 愛 12% 知 7% 來 5% 是 4% 在 4% | holds back [broad] 我 39% 你 16% 。 8% | own moments [broad] 見 46% 得 10% 在 6% | tag row 79 (+0.34: 帶憶許原戴看怕醉)
+   L1 n8   reads [broad, K90 14] 我 37% 也 14% 你 12% 了 8% | v90 0.69 | pushes [broad, S1 0.20, W90 36, M 0.0309] 。 20% 愛 14% 來 10% 也 10% 還 3% | holds back [broad] 我 29% 你 15% 了 7% | own moments [broad] 也 23% 愛 21% 來 11% | tag row 86 (+0.37: 經就終如只相已先)
+   L1 n43  reads [context, K90 48] 。 29% ~ 13% 的 4% ⏎ 4% | v90 0.71 | pushes [single, S1 0.58, W90 7, M 0.0303] 。 58% ~ 14% ， 7% 了 4% ⏎ 3% | holds back [broad] 你 8% 也 7% 聽 5% | own moments [broad] 。 34% ~ 22% 了 9% | tag row 69 (+0.49: 嘛吧呢嗎者啦呀麼)
+   L1 n124 reads [broad, K90 18] 一 47% 嗎 8% 記 5% 每 4% | v90 0.82 | pushes [broad, S1 0.15, W90 77, M 0.0290] 一 15% ~ 8% 年 8% 時 6% 聲 6% | holds back [broad] 我 19% 你 12% 也 10% | own moments [broad] 個 19% 樣 17% 生 17% | tag row 59 (+0.48: 刻寸片分輪遍個次)
+   L1 n65  reads [broad, K90 40] 一 19% 名 17% 時 5% 月 4% | v90 0.65 | pushes [broad, S1 0.21, W90 44, M 0.0290] 我 21% 年 14% 你 9% 花 6% 了 4% | holds back [broad] 。 46% 來 8% 愛 5% | own moments [few] 年 41% 字 22% 音 12% | tag row 59 (+0.34: 刻寸片分輪遍個次)
+   L1 n107 reads [context, K90 37] 你 23% 我 11% 愛 7% 字 5% | v90 0.71 | pushes [broad, S1 0.24, W90 42, M 0.0281] 我 24% 。 16% 月 7% 了 7% 的 5% | holds back [broad] ~ 18% 也 11% 愛 9% | own moments [broad] 。 39% 嗎 15% 了 10% | tag row 91 (+0.41: 手弦蝶潮身鈴袖木)
+   L1 n20  reads [broad, K90 15] 你 24% 的 17% 也 13% 一 12% | v90 0.66 | pushes [broad, S1 0.25, W90 58, M 0.0261] 。 25% 聽 6% 來 6% 愛 5% 聲 5% | holds back [broad] 你 33% 我 24% 也 8% | own moments [broad] 。 23% 名 13% 生 9% | tag row 5 (-0.32: 汝他自吾們君你我)
+
+named neurons:
+   L1 n87  reads [context, K90 81] ~ 12% 我 10% 也 9% 一 5% | v90 0.54 | pushes [single, S1 0.63, W90 4, M 0.0238] 。 63% ~ 17% ， 6% ⏎ 5% ␣ 4% | holds back [broad] 我 15% 你 7% 愛 6% | own moments [single] 。 68% ， 5% 的 4% | tag row 0 (+0.44: ␣，？。！⏎~呀)
+   L1 n125 reads [broad, K90 18] 也 32% 了 19% 字 9% 說 6% | v90 0.51 | pushes [broad, S1 0.18, W90 33, M 0.0144] 。 18% 愛 17% 一 12% 是 6% 你 5% | holds back [broad] 年 13% 月 12% 也 7% | own moments [broad] 愛 30% 是 16% 嗎 11% | tag row 17 (-0.35: 夕宵朝世歲前夏季)
+   L0 n126 reads [broad, K90 44] 你 21% 我 13% 來 10% 唱 4% | v90 0.69 | pushes [broad, S1 0.40, W90 22, M 0.0194] 。 40% 你 13% 聽 5% 了 3% 唱 3% | holds back [broad] 我 8% 也 7% 來 6% | own moments [single] 。 81% ？ 4% ， 3% | tag row 22 (-0.27: 覺能識道知學得信)
+   L0 n95  reads [broad, K90 25] 。 65% 了 5% 還 4% ？ 4% | v90 0.55 | pushes [broad, S1 0.21, W90 42, M 0.0216] 我 21% 你 13% 愛 10% 在 5% 還 4% | holds back [broad] 。 49% 的 7% 了 4% | own moments [broad] 我 28% 愛 13% 你 13% | tag row 69 (-0.37: 嘛吧呢嗎者啦呀麼)
+
+all narrow writers, main corpus (read class -> write class, top characters):
+   L0 n13  broad   -> single 我 50% 如 4% 還 2% 唱 2%
+   L0 n16  broad   -> single 。 50% ~ 11% ， 6% 也 3%
+   L0 n37  broad   -> few    。 34% 你 31% 我 12% 的 8%
+   L0 n40  broad   -> single 。 52% 月 15% ~ 9% 的 4%
+   L0 n99  broad   -> single 。 51% ~ 11% 也 4% ⏎ 4%
+   L1 n7   context -> single 。 61% ~ 8% ， 5% 時 3%
+   L1 n12  broad   -> single 。 52% 的 11% 你 10% ， 5%
+   L1 n21  context -> single 。 52% ~ 20% 年 6% ， 5%
+   L1 n22  context -> single 。 61% ， 9% ~ 8% ⏎ 3%
+   L1 n23  broad   -> single 。 56% ， 7% ~ 6% ⏎ 4%
+   L1 n37  broad   -> few    。 25% 我 22% 也 13% 的 12%
+   L1 n43  context -> single 。 58% ~ 14% ， 7% 了 4%
+   L1 n60  broad   -> single 。 66% ， 4% 來 3% ⏎ 2%
+   L1 n71  context -> single 。 58% 的 16% ， 4% ~ 2%
+   L1 n76  context -> single 。 54% 愛 9% ， 4% 一 4%
+   L1 n77  broad   -> single 。 55% ， 9% ~ 6% 來 5%
+   L1 n82  broad   -> single 。 52% 月 10% 也 6% 花 3%
+   L1 n87  context -> single 。 63% ~ 17% ， 6% ⏎ 5%
+   L1 n93  broad   -> single 。 56% ， 7% 來 6% 你 5%
+   L1 n101 broad   -> single 。 71% ~ 13% ， 6% ⏎ 5%
+   L1 n121 context -> single 。 62% ~ 11% 愛 4% 名 3%
+   L1 n122 broad   -> single 。 69% ， 8% 來 5% 愛 5%
+
+wrote write_census.tsv (256 neurons x 2 corpora)
+
+==============================================================================
+POST-HOC 1 — own moments, now with random directions firing in the same places (main corpus)
+==============================================================================
+narrow in their own moments, read-broad, layer 0: hers 34/114 (29.8%), random directions 7.5%, difference +22.4 points [+14.5, +30.7], permutation p = 0.0001
+narrow in their own moments, read-broad, layer 1: hers 26/73 (35.6%), random directions 12.3%, difference +23.3 points [+12.3, +34.6], permutation p = 0.0001
+narrow in their own moments, read-broad, both layers: hers 60/187 (32.1%), random directions 9.4%, difference +22.7 points [+16.3, +29.4], permutation p = 0.0001
+narrow in their own moments, all neurons, layer 0: hers 35/128 (27.3%), random directions 7.6%, difference +19.7 points [+12.5, +27.1], permutation p = 0.0001
+narrow in their own moments, all neurons, layer 1: hers 42/128 (32.8%), random directions 10.9%, difference +21.9 points [+13.5, +30.3], permutation p = 0.0001
+narrow in their own moments, all neurons, both layers: hers 77/256 (30.1%), random directions 9.3%, difference +20.8 points [+15.3, +26.5], permutation p = 0.0001
+the push goes first to the character that was likeliest there anyway: hers 91/256 (35.5%), random directions 31.0%
+how likely that favourite already was, neuron off: median 0.23 in the neurons' own moments, against 0.18 for 。 over all positions
+
+==============================================================================
+POST-HOC 2 — what the narrow writers push in their own moments (main corpus)
+==============================================================================
+read class broad: narrow in their own moments 60/187 (32.1%)
+read class multi: narrow in their own moments 0/6 (0.0%)
+read class context: narrow in their own moments 17/63 (27.0%)
+characters they push first: 11 distinct; 。 for 46/77 (59.7%): 。 46 我 6 年 5 的 4 ~ 4 了 4 你 3 見 2 道 1 裏 1 字 1
+narrow on a character that is not punctuation or line structure, layer 0: hers 10/128 (7.8%), random directions 1.6%, difference +6.2 points [+2.1, +10.9], permutation p = 0.0003
+narrow on a character that is not punctuation or line structure, layer 1: hers 17/128 (13.3%), random directions 2.5%, difference +10.7 points [+5.5, +16.4], permutation p = 0.0001
+narrow on a character that is not punctuation or line structure, both layers: hers 27/256 (10.5%), random directions 2.1%, difference +8.5 points [+5.2, +12.1], permutation p = 0.0001
+how many times likelier than usual that character is after what the neuron reads, median: hers 2.00x (27), random directions 2.06x (21); at least 3x: hers 6/27 (22.2%), random directions 1/21 (4.8%)
+on D02's 24 poems: read-broad neurons narrow in their own moments 57/187 (30.5%); same narrow-or-not as on the 240 poems 244/256 (95.3%)
+layer 0: Spearman(read K90, own-moments W90) = +0.01
+layer 1: Spearman(read K90, own-moments W90) = +0.21
+those that push something other than punctuation or line structure first (reads -> pushes, and how many times likelier than usual the first one is after what the neuron reads):
+   L0 n23  [broad] 來 22% 一 18% 明 3% -> 年 76% 時 10% 歲 3% 麼 2% (2.4x)
+   L0 n56  [broad] 愛 19% 了 13% 聽 10% -> 你 65% 花 4% 的 4% 到 3% (2.1x)
+   L0 n62  [broad] 愛 16% 來 13% 見 10% -> 了 63% 我 9% 月 2% ~ 2% (2.6x)
+   L0 n15  [broad] 愛 21% 你 19% 我 8% -> 我 53% 了 9% 聽 5% 如 4% (0.3x)
+   L0 n19  [broad] 唱 13% 是 10% 在 8% -> 我 51% 的 8% 一 4% 花 2% (0.5x)
+   L0 n5   [broad] 來 20% 年 16% 晚 5% -> 的 46% 。 30% ， 16% 也 3% (0.6x)
+   L0 n125 [broad] 來 26% 唱 6% 聽 6% -> 了 41% 的 22% 年 9% 時 4% (3.4x)
+   L0 n39  [broad] 是 11% 的 7% 知 6% -> 我 36% 你 25% 人 7% 月 6% (0.5x)
+   L0 n103 [broad] 來 13% 愛 6% 唱 5% -> 了 35% 我 28% ， 10% 年 9% (2.2x)
+   L0 n49  [broad] 唱 13% 見 11% 說 8% -> 的 34% 了 18% 我 15% 花 7% (0.3x)
+   L1 n6   [context] 年 20% 名 17% 月 9% -> 年 89% 兒 8% 字 2% 白 0% (1.9x)
+   L1 n57  [context] 年 17% 聽 15% 夢 13% -> 裏 71% 。 21% ？ 3% 時 1% (4.2x)
+   L1 n4   [broad] 。 64% 也 11% ， 5% -> 我 66% 你 16% ⏎ 2% 有 2% (1.6x)
+   L1 n90  [broad] 來 17% 年 9% 花 7% -> 年 60% 時 7% 日 5% 來 4% (1.6x)
+   L1 n73  [context] 。 70% ~ 7% ⏎ 6% -> 我 57% 年 7% 你 7% 春 4% (2.1x)
+   L1 n51  [broad] 聽 31% 唱 11% 夢 10% -> 見 57% 得 11% 知 6% 到 5% (10.9x)
+   L1 n99  [broad] 名 20% 。 15% 還 8% -> 字 54% 我 14% 是 7% 記 6% (7.9x)
+   L1 n30  [broad] 愛 29% 你 12% 聽 9% -> 你 51% 。 30% 來 3% 一 2% (2.9x)
+   L1 n48  [context] 。 44% 愛 8% 了 7% -> 我 51% 愛 9% 的 7% 也 6% (1.3x)
+   L1 n84  [broad] 你 18% 愛 18% 了 6% -> 你 47% 。 27% 了 9% 花 3% (1.8x)
+   L1 n117 [broad] 了 19% 聽 17% 夢 6% -> 見 47% 。 36% 你 7% 雨 1% (6.0x)
+   L1 n65  [broad] 一 19% 名 17% 時 5% -> 年 41% 字 22% 音 12% 我 3% (2.0x)
+   L1 n118 [broad] 你 31% 的 21% 我 14% -> 的 33% 。 25% 名 18% ， 4% (2.0x)
+   L1 n56  [context] 愛 11% 你 9% 字 9% -> 道 26% 我 20% 了 15% 嗎 9% (4.2x)
+   L1 n50  [context] 我 16% 你 11% 。 10% -> 了 23% 的 22% 嗎 15% 兒 12% (0.9x)
+   L1 n103 [broad] 你 24% 來 20% 我 9% -> 年 22% ， 14% 嗎 12% 的 12% (0.7x)
+   L1 n37  [broad] ， 18% 年 18% 晚 10% -> 的 21% 我 20% 。 19% ， 12% (0.5x)
+
+==============================================================================
+POST-HOC 3 — do they push what usually follows what they read? (arithmetic, main corpus)
+==============================================================================
+layer 0, everywhere (clamp): the pushed character is 0.58x as likely as usual after what the neuron reads (median); random directions 0.33x; shuffled between neurons 0.37x (97.5th percentile 0.44x); at least 2x: hers 8/128 (6.2%), random directions 1.6%
+layer 0, own moments: the pushed character is 0.91x as likely as usual after what the neuron reads (median); random directions 0.75x; shuffled between neurons 0.41x (97.5th percentile 0.48x); at least 2x: hers 27/128 (21.1%), random directions 14.6%
+layer 1, everywhere (clamp): the pushed character is 0.57x as likely as usual after what the neuron reads (median); random directions 0.42x; shuffled between neurons 0.43x (97.5th percentile 0.52x); at least 2x: hers 4/128 (3.1%), random directions 2.9%
+layer 1, own moments: the pushed character is 0.92x as likely as usual after what the neuron reads (median); random directions 0.93x; shuffled between neurons 0.46x (97.5th percentile 0.55x); at least 2x: hers 27/128 (21.1%), random directions 21.5%
+
+==============================================================================
+POST-HOC 4 — the blind spot, and the relative-lift view (main corpus)
+==============================================================================
+   synthetic, built for 。 (rank 1, 17.54% per step): single, top 。 S1 0.92; relative lift: top 。 x1.06, z 9.4
+   synthetic, built for 我 (rank 2, 8.19% per step): single, top 我 S1 0.92; relative lift: top 我 x1.09, z 10.4
+   synthetic, built for 你 (rank 3, 6.31% per step): single, top 你 S1 0.83; relative lift: top 你 x1.11, z 11.3
+   synthetic, built for ~ (rank 4, 4.66% per step): single, top ~ S1 0.70; relative lift: top ~ x1.08, z 9.9
+   synthetic, built for 的 (rank 5, 3.52% per step): single, top 的 S1 0.75; relative lift: top 的 x1.09, z 11.4
+   synthetic, built for 也 (rank 6, 2.92% per step): single, top 也 S1 0.67; relative lift: top 也 x1.10, z 10.2
+   synthetic, built for 來 (rank 7, 2.87% per step): single, top 來 S1 0.80; relative lift: top 來 x1.13, z 11.0
+   synthetic, built for 愛 (rank 8, 2.79% per step): single, top 愛 S1 0.72; relative lift: top 愛 x1.08, z 10.3
+   synthetic, built for 一 (rank 9, 2.41% per step): broad, top 一 S1 0.46; relative lift: top 一 x1.10, z 11.1
+   synthetic, built for 年 (rank 10, 2.30% per step): single, top 年 S1 0.54; relative lift: top 年 x1.14, z 12.5
+   synthetic, built for ⏎ (rank 11, 1.98% per step): few, top ⏎ S1 0.33; relative lift: top ⏎ x1.10, z 12.4
+   synthetic, built for ， (rank 12, 1.94% per step): few, top 。 S1 0.41; relative lift: top ， x1.09, z 11.2
+   synthetic, built for 了 (rank 13, 1.77% per step): single, top 了 S1 0.60; relative lift: top 了 x1.13, z 13.1
+   synthetic, built for 月 (rank 14, 1.56% per step): few, top 月 S1 0.41; relative lift: top 月 x1.10, z 11.4
+   synthetic, built for ␣ (rank 15, 1.52% per step): broad, top ␣ S1 0.23; relative lift: top ␣ x1.10, z 12.0
+   synthetic, built for 聽 (rank 16, 1.36% per step): broad, top 聽 S1 0.46; relative lift: top 聽 x1.10, z 11.1
+   synthetic, built for 字 (rank 17, 1.19% per step): broad, top 。 S1 0.24; relative lift: top 字 x1.11, z 12.8
+   synthetic, built for 名 (rank 18, 1.09% per step): broad, top 。 S1 0.41; relative lift: top 名 x1.09, z 10.8
+   synthetic, built for 兒 (rank 19, 0.99% per step): broad, top 兒 S1 0.28; relative lift: top 兒 x1.14, z 11.5
+   synthetic, built for 唱 (rank 20, 0.91% per step): broad, top 唱 S1 0.28; relative lift: top 唱 x1.10, z 11.2
+   synthetic, built for 得 (rank 40, 0.40% per step): broad, top 也 S1 0.15; relative lift: top 得 x1.18, z 14.3
+   synthetic, built for 誰 (rank 60, 0.24% per step): broad, top 我 S1 0.37; relative lift: top 誰 x1.14, z 13.1
+   synthetic, built for 青 (rank 80, 0.15% per step): broad, top 聽 S1 0.13; relative lift: top 青 x1.10, z 11.0
+   synthetic, built for 中 (rank 120, 0.08% per step): broad, top 你 S1 0.11; relative lift: top 中 x1.12, z 12.0
+   synthetic, built for 杯 (rank 200, 0.03% per step): broad, top 你 S1 0.13; relative lift: top 杯 x1.09, z 9.7
+probability view: single on the intended character for ranks 1-8, first miss at rank 9; relative-lift view: intended character on top for 25/25, smallest z 9.4
+her neurons whose top lift stands out more than 95% of random directions': 29 of 256 (chance alone would give about 13):
+   L1 n57  z 6.3 [context] 裏 x1.19 裡 x1.12 醒 x1.10 碎 x1.09 中 x1.09 逢 x1.07; probability view: broad, 。; best descriptor row 84 (+0.31: 原中邊有著裡裏們)
+   L1 n101 z 5.4 [broad] ？ x1.83 ！ x1.65 。 x1.63 ， x1.56 債 x1.46 ⏎ x1.35; probability view: single, 。; best descriptor row 127 (+0.55: ＊？␣！，⏎~。)
+   L1 n99  z 5.2 [broad] 字 x1.38 句 x1.23 紙 x1.21 亮 x1.20 頁 x1.20 詩 x1.20; probability view: broad, 我; best descriptor row 28 (+0.45: 頁漢言名紙句字詩)
+   L0 n83  z 5.0 [broad] 麼 x1.53 嗎 x1.25 的 x1.23 鈴 x1.22 者 x1.22 呢 x1.22; probability view: broad, 的; best descriptor row 91 (+0.34: 手弦蝶潮身鈴袖木)
+   L0 n93  z 4.6 [broad] 上 x1.54 處 x1.36 頭 x1.36 下 x1.32 邊 x1.32 色 x1.29; probability view: broad, 。; best descriptor row 76 (+0.43: 處中上下邊里這那)
+   L1 n15  z 4.6 [broad] 道 x1.27 晚 x1.18 戀 x1.13 覺 x1.11 要 x1.11 及 x1.11; probability view: broad, 。; best descriptor row 91 (-0.36: 手弦蝶潮身鈴袖木)
+   L1 n6   z 4.6 [context] 年 x1.67 里 x1.43 句 x1.41 字 x1.36 少 x1.36 言 x1.35; probability view: broad, 年; best descriptor row 59 (+0.40: 刻寸片分輪遍個次)
+   L1 n112 z 4.6 [context] 候 x1.30 待 x1.16 初 x1.15 美 x1.14 親 x1.13 深 x1.13; probability view: broad, 愛; best descriptor row 79 (+0.35: 帶憶許原戴看怕醉)
+   L0 n113 z 4.5 [broad] 裡 x1.47 裏 x1.46 麼 x1.40 意 x1.37 樣 x1.31 個 x1.30; probability view: broad, 你; best descriptor row 18 (-0.35: 方當終才間昔前早)
+   L0 n40  z 4.4 [broad] 螢 x1.34 月 x1.34 亮 x1.32 光 x1.25 照 x1.23 火 x1.22; probability view: single, 。; best descriptor row 39 (+0.51: 亮螢盞火照珠燈光)
+   L0 n78  z 4.3 [broad] 處 x1.37 似 x1.34 方 x1.30 時 x1.28 間 x1.28 後 x1.27; probability view: broad, 時; best descriptor row 76 (+0.43: 處中上下邊里這那)
+   L0 n96  z 4.3 [broad] 少 x1.35 久 x1.31 美 x1.25 慢 x1.23 老 x1.22 多 x1.22; probability view: broad, 愛; best descriptor row 47 (+0.41: 直新美慢幸清遠華)
+   L1 n28  z 4.3 [broad] 有 x1.21 人 x1.10 餘 x1.09 候 x1.09 著 x1.09 花 x1.08; probability view: broad, 。; best descriptor row 17 (-0.33: 夕宵朝世歲前夏季)
+   L1 n87  z 4.3 [context] 債 x1.24 ？ x1.23 。 x1.18 ， x1.16 ！ x1.16 火 x1.14; probability view: single, 。; best descriptor row 0 (+0.44: ␣，？。！⏎~呀)
+   L1 n50  z 4.2 [context] 麼 x1.13 兒 x1.11 吧 x1.10 了 x1.09 嗎 x1.09 呢 x1.09; probability view: broad, 我; best descriptor row 126 (+0.51: 的啊了著呀啦呢吧)
+   L1 n16  z 4.2 [context] 裡 x1.14 裏 x1.13 中 x1.13 邊 x1.09 是 x1.09 有 x1.09; probability view: broad, 我; best descriptor row 76 (+0.37: 處中上下邊里這那)
+   L0 n28  z 4.2 [broad] 家 x1.22 呢 x1.16 ？ x1.14 更 x1.14 來 x1.13 共 x1.13; probability view: broad, 。; best descriptor row 86 (+0.38: 經就終如只相已先)
+   L1 n43  z 4.2 [context] 嗎 x1.38 嘛 x1.33 吧 x1.33 呢 x1.26 ， x1.25 ？ x1.23; probability view: single, 。; best descriptor row 69 (+0.49: 嘛吧呢嗎者啦呀麼)
+   L1 n117 z 4.1 [broad] 見 x1.53 雨 x1.45 雪 x1.41 逢 x1.28 ！ x1.21 及 x1.20; probability view: broad, 。; best descriptor row 49 (-0.31: 寄賣帶穿換搬把買)
+   L0 n49  z 4.1 [broad] 訴 x1.43 多 x1.42 好 x1.31 過 x1.30 著 x1.28 的 x1.26; probability view: broad, 的; best descriptor row 69 (+0.29: 嘛吧呢嗎者啦呀麼)
+   L0 n17  z 4.0 [broad] 記 x1.24 給 x1.16 美 x1.16 在 x1.15 少 x1.12 輕 x1.12; probability view: broad, 愛; best descriptor row 81 (+0.32: 意怕覺讓是聽說知)
+   L0 n48  z 4.0 [broad] 前 x1.40 頭 x1.36 後 x1.34 上 x1.31 螢 x1.28 處 x1.26; probability view: broad, 來; best descriptor row 76 (+0.36: 處中上下邊里這那)
+   L0 n57  z 4.0 [broad] 衣 x1.41 華 x1.39 色 x1.34 絲 x1.32 袖 x1.27 繡 x1.25; probability view: broad, 。; best descriptor row 91 (+0.33: 手弦蝶潮身鈴袖木)
+   L0 n58  z 3.9 [broad] 裏 x1.20 醒 x1.18 裡 x1.18 碎 x1.13 中 x1.13 紅 x1.12; probability view: broad, 。; best descriptor row 46 (-0.39: 鈴髮酒紙琴絲價曲)
+   L0 n118 z 3.9 [broad] 家 x1.28 麼 x1.22 裡 x1.21 呢 x1.19 門 x1.16 頭 x1.15; probability view: broad, 的; best descriptor row 126 (+0.33: 的啊了著呀啦呢吧)
+   L0 n5   z 3.9 [broad] 的 x1.46 喚 x1.37 者 x1.28 做 x1.27 裏 x1.27 才 x1.26; probability view: broad, 的; best descriptor row 6 (-0.30: 女姊童姐娘妹君誰)
+   L0 n20  z 3.9 [broad] 處 x1.37 上 x1.33 落 x1.23 家 x1.22 麼 x1.21 似 x1.21; probability view: broad, 。; best descriptor row 76 (+0.32: 處中上下邊里這那)
+   L0 n76  z 3.9 [context] 逢 x1.35 上 x1.27 見 x1.26 望 x1.25 期 x1.24 離 x1.24; probability view: broad, 年; best descriptor row 79 (+0.32: 帶憶許原戴看怕醉)
+   L0 n39  z 3.9 [broad] 人 x1.25 誰 x1.17 春 x1.17 道 x1.15 你 x1.15 他 x1.15; probability view: broad, 我; best descriptor row 4 (+0.26: 他她人誰做色越怎)
+
+==============================================================================
+POST-HOC 5 — how much of it is 。 and line structure? (main corpus, v90)
+==============================================================================
+layer 0, what a push adds: 。 comes first for hers 46/128 (35.9%), random directions 30.3%; at least half goes to line structure: hers 12/128 (9.4%), random directions 6.4%, difference +2.9 points [-2.5, +8.8], permutation p = 0.1611
+layer 1, what a push adds: 。 comes first for hers 48/128 (37.5%), random directions 27.7%; at least half goes to line structure: hers 25/128 (19.5%), random directions 7.8%, difference +11.7 points [+4.5, +19.5], permutation p = 0.0003
+both layers, adds: at least half goes to line structure: hers 37/256 (14.5%), random directions 7.1%, difference +7.3 points [+2.7, +11.9], permutation p = 0.0007
+layer 0, what a push takes away: 。 comes first for hers 43/128 (33.6%), random directions 24.0%; at least half goes to line structure: hers 15/128 (11.7%), random directions 3.1%, difference +8.6 points [+3.1, +14.5], permutation p = 0.0002
+layer 1, what a push takes away: 。 comes first for hers 46/128 (35.9%), random directions 30.1%; at least half goes to line structure: hers 21/128 (16.4%), random directions 7.0%, difference +9.4 points [+2.5, +16.8], permutation p = 0.0017
+both layers, takes away: at least half goes to line structure: hers 36/256 (14.1%), random directions 5.1%, difference +9.0 points [+4.5, +13.6], permutation p = 0.0001
+line-structure share of the push, median over the 22 narrow writers 0.72, lowest 0.02
+L1 n43: line structure takes 0.85 of its push; 嗎 嘛 吧 呢 together 0.03
+
+==============================================================================
+POST-HOC 6 — word finishing, neuron by neuron (own moments, natural vs off, main corpus)
+==============================================================================
+for the three characters it fires on most: share of its firings, probability it adds to its first character
+there, and how often she follows that character with it (times written)
+   L0 n5   -> 的: after 來 (20%) +0.005, she writes 來的 0.04 of the time (21x); after 年 (16%) +0.013, she writes 年的 0.07 of the time (30x); after 晚 (5%) +0.001, she writes 晚的 0.01 of the time (1x); after everything else +0.009
+   L0 n15  -> 我: after 愛 (21%) +0.005, she writes 愛我 0.07 of the time (38x); after 你 (19%) +0.000, she writes 你我 0.01 of the time (8x); after 我 (8%) +0.000, she writes 我我 0.00 of the time (4x); after everything else +0.004
+   L0 n19  -> 我: after 唱 (13%) +0.012, she writes 唱我 0.24 of the time (43x); after 是 (10%) +0.005, she writes 是我 0.28 of the time (38x); after 在 (8%) +0.006, she writes 在我 0.05 of the time (5x); after everything else +0.003
+   L0 n23  -> 年: after 來 (22%) +0.021, she writes 來年 0.06 of the time (29x); after 一 (18%) +0.027, she writes 一年 0.22 of the time (102x); after 明 (3%) +0.059, she writes 明年 0.65 of the time (35x); after everything else +0.022
+   L0 n39  -> 我: after 是 (11%) +0.009, she writes 是我 0.28 of the time (38x); after 的 (7%) +0.003, she writes 的我 0.03 of the time (19x); after 知 (6%) +0.005, she writes 知我 0.04 of the time (6x); after everything else +0.003
+   L0 n49  -> 的: after 唱 (13%) +0.005, she writes 唱的 0.02 of the time (3x); after 見 (11%) +0.001, she writes 見的 0.01 of the time (2x); after 說 (8%) +0.009, she writes 說的 0.04 of the time (4x); after everything else +0.004
+   L0 n56  -> 你: after 愛 (19%) +0.008, she writes 愛你 0.68 of the time (367x); after 了 (13%) +0.002, she writes 了你 0.02 of the time (6x); after 聽 (10%) +0.012, she writes 聽你 0.11 of the time (30x); after everything else +0.008
+   L0 n62  -> 了: after 愛 (16%) +0.000, she writes 愛了 0.01 of the time (4x); after 來 (13%) +0.009, she writes 來了 0.21 of the time (105x); after 見 (10%) +0.022, she writes 見了 0.30 of the time (46x); after everything else +0.003
+   L0 n103 -> 了: after 來 (13%) +0.005, she writes 來了 0.21 of the time (105x); after 愛 (6%) +0.001, she writes 愛了 0.01 of the time (4x); after 唱 (5%) +0.003, she writes 唱了 0.16 of the time (28x); after everything else +0.003
+   L0 n125 -> 了: after 來 (26%) +0.009, she writes 來了 0.21 of the time (105x); after 唱 (6%) +0.008, she writes 唱了 0.16 of the time (28x); after 聽 (6%) +0.002, she writes 聽了 0.02 of the time (6x); after everything else +0.003
+   L1 n4   -> 我: after 。 (64%) +0.010, she writes 。我 0.20 of the time (688x); after 也 (11%) +0.001, she writes 也我 0.00 of the time (1x); after ， (5%) +0.012, she writes ，我 0.22 of the time (80x); after everything else +0.004
+   L1 n6   -> 年: after 年 (20%) +0.056, she writes 年年 0.12 of the time (50x); after 名 (17%) +0.000, she writes 名年 0.00 of the time (0x); after 月 (9%) +0.000, she writes 月年 0.01 of the time (2x); after everything else +0.022
+   L1 n30  -> 你: after 愛 (29%) +0.003, she writes 愛你 0.68 of the time (367x); after 你 (12%) +0.000, she writes 你你 0.00 of the time (3x); after 聽 (9%) +0.011, she writes 聽你 0.11 of the time (30x); after everything else +0.008
+   L1 n37  -> 的: after ， (18%) +0.000, she writes ，的 0.00 of the time (0x); after 年 (18%) +0.002, she writes 年的 0.07 of the time (30x); after 晚 (10%) +0.000, she writes 晚的 0.01 of the time (1x); after everything else +0.002
+   L1 n48  -> 我: after 。 (44%) +0.004, she writes 。我 0.20 of the time (688x); after 愛 (8%) +0.002, she writes 愛我 0.07 of the time (38x); after 了 (7%) +0.002, she writes 了我 0.03 of the time (9x); after everything else +0.002
+   L1 n50  -> 了: after 我 (16%) +0.000, she writes 我了 0.00 of the time (4x); after 你 (11%) +0.000, she writes 你了 0.00 of the time (3x); after 。 (10%) +0.000, she writes 。了 0.00 of the time (0x); after everything else +0.001
+   L1 n51  -> 見: after 聽 (31%) +0.018, she writes 聽見 0.46 of the time (125x); after 唱 (11%) +0.000, she writes 唱見 0.00 of the time (0x); after 夢 (10%) +0.007, she writes 夢見 0.04 of the time (4x); after everything else +0.003
+   L1 n56  -> 道: after 愛 (11%) +0.000, she writes 愛道 0.00 of the time (0x); after 你 (9%) +0.000, she writes 你道 0.00 of the time (3x); after 字 (9%) +0.000, she writes 字道 0.00 of the time (0x); after everything else +0.002
+   L1 n57  -> 裏: after 年 (17%) +0.000, she writes 年裏 0.00 of the time (0x); after 聽 (15%) +0.000, she writes 聽裏 0.00 of the time (0x); after 夢 (13%) +0.020, she writes 夢裏 0.25 of the time (26x); after everything else +0.001
+   L1 n65  -> 年: after 一 (19%) +0.012, she writes 一年 0.22 of the time (102x); after 名 (17%) +0.000, she writes 名年 0.00 of the time (0x); after 時 (5%) +0.000, she writes 時年 0.00 of the time (0x); after everything else +0.007
+   L1 n73  -> 我: after 。 (70%) +0.008, she writes 。我 0.20 of the time (688x); after ~ (7%) +0.004, she writes ~我 0.18 of the time (201x); after ⏎ (6%) +0.004, she writes ⏎我 0.30 of the time (117x); after everything else +0.005
+   L1 n84  -> 你: after 你 (18%) +0.000, she writes 你你 0.00 of the time (3x); after 愛 (18%) +0.003, she writes 愛你 0.68 of the time (367x); after 了 (6%) +0.000, she writes 了你 0.02 of the time (6x); after everything else +0.004
+   L1 n90  -> 年: after 來 (17%) +0.011, she writes 來年 0.06 of the time (29x); after 年 (9%) +0.027, she writes 年年 0.12 of the time (50x); after 花 (7%) +0.007, she writes 花年 0.02 of the time (3x); after everything else +0.006
+   L1 n99  -> 字: after 名 (20%) +0.021, she writes 名字 0.91 of the time (186x); after 。 (15%) +0.000, she writes 。字 0.00 of the time (0x); after 還 (8%) +0.000, she writes 還字 0.00 of the time (0x); after everything else +0.000
+   L1 n103 -> 年: after 你 (24%) +0.000, she writes 你年 0.00 of the time (3x); after 來 (20%) +0.006, she writes 來年 0.06 of the time (29x); after 我 (9%) +0.001, she writes 我年 0.00 of the time (4x); after everything else +0.001
+   L1 n117 -> 見: after 了 (19%) +0.000, she writes 了見 0.00 of the time (1x); after 聽 (17%) +0.030, she writes 聽見 0.46 of the time (125x); after 夢 (6%) +0.010, she writes 夢見 0.04 of the time (4x); after everything else +0.001
+   L1 n118 -> 的: after 你 (31%) +0.005, she writes 你的 0.17 of the time (200x); after 的 (21%) +0.000, she writes 的的 0.00 of the time (1x); after 我 (14%) +0.004, she writes 我的 0.16 of the time (256x); after everything else +0.001
+
+weights sha256 at end:   7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+weights unchanged: True

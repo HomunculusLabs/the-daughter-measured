@@ -1,0 +1,15 @@
+queries 1440, steps 1920, mean copy budget 0.261
+split check, log copy - table against raw content scores: largest row spread 3.6e-15
+argmax share at k <= 2: observed 0.208, content only 0.077
+mass share at k <= 2 (per query): 0.126
+top target unchanged without the table: 0.603
+Spearman, table bias vs mean copy mass: 0.698
+steps with a match 1032; match advantage +4.05 nats; top target is a match 0.808
+PASS  near share
+PASS  content-only near share
+PASS  unchanged share
+PASS  Spearman
+PASS  copy budget
+PASS  match advantage
+PASS  top target is a match
+PASS  steps with a match

@@ -1,0 +1,91 @@
+brief: 176 numbers, 130 distinct, missing from output.txt: none
+index line: 19 numbers, 19 distinct, missing from output.txt: none
+  OK   table has nine rows
+  OK   row 'distinct bigrams (how varied the text is)': ['0.817', '0.787', '0.753', '0.718', '0.684', '0.481']
+  OK   row '愛你 per poem': ['1.84', '1.76', '1.65', '1.56', '1.46', '0.492']
+  OK   row 'late 。 followed by `~` (stanza closes)': ['30.5%', '24.6%', '17.7%', '13.6%', '11.0%', '0.653']
+  OK   row 'poems that never close a stanza': ['0.8%', '2.1%', '4.3%', '6.6%', '9.3%', '0.415']
+  OK   row 'poems with a refrain': ['8.7%', '11.7%', '13.7%', '16.1%', '17.0%', '0.600']
+  OK   row 'poems with a loop': ['0.2%', '1.5%', '5.4%', '10.1%', '16.0%', '0.330']
+  OK   row 'whole poems that read well, of 80': ['51', '45', '45', '45', '46', '']
+  OK   row 'single stanzas that read well, of 100': ['58', '54', '39', '41', '38', '']
+  OK   row 'fresh stanzas that read well, of 120': ['64', '65', '53', '', '', '']
+  OK   5000 poems counted per setting
+  OK   80 seeds of poems
+  OK   100 of stanzas read at all five
+  OK   120 fresh seeds of stanzas at three
+  OK   REFUTED**, 0 of 3 predictions
+  OK   I expected no snap and no sweet spot, and found neither
+  OK   **No sweet spot.**
+  OK   **Single stanzas read worse with more echo:**
+  OK   Variety and 愛你 are straight. Closing bends early
+  OK   +0.105 [+0.051, +0.153], where I had allowed a tenth
+  OK   The most any does is 0.354 (closing, from 0.25 to 0.5)
+  OK   any of the first three counts
+  OK   0.415 [0.351, 0.485] of the rise is done
+  OK   0.415 [0.351, 0.485]
+  OK   -0.070 [-0.210, +0.070] on a scale from 0 to 2
+  OK   (500 poems per setting, exploratory)
+  OK   0.740 [0.701, 0.779] of the change in variety
+  OK   0.833 in closing
+  OK   0.877 in 愛你
+  OK   average -0.071 marks on whole poems [-0.154, +0.012]
+  OK   -0.193 on single stanzas [-0.330, -0.053]
+  OK   on fresh stanzas it is level with silence, not better
+  OK   -0.296 marks over the whole dial [-0.464, -0.132]
+  OK   did not hold up as a step: +0.083 marks in favour of 0.25 [-0.058, +0.225]
+  OK   0.25 already has 0.455 of the full effect on repetition
+  OK   0.196 of her probability on pages written in silence and 0.253 on pages written at full echo
+  OK   (0.558, 0.571 and 0.582 at the upper three settings)
+  OK   my arithmetic gives 0.391 to 0.411 at 0.5
+  OK   Of the surest third, 123 of 165 read well
+  OK   against 107 of 335 of the rest
+  OK   it was 84 of 120 against 98 of 240
+  OK   74 of 165 and 60 of 120, against 0.260 and 0.263 of the rest
+  OK   my marks is +0.481 and +0.440
+  OK   my marks is +0.481 and +0.440
+  OK   118 of 400 poems
+  OK   132 of 500 stanzas; chance is 0.200
+  OK   did not follow my guesses (+0.014 [-0.099, +0.125])
+  OK   (+0.129 [+0.002, +0.250])
+  OK   On 30 poems from D24 mixed into the sheet I gave D24's mark 23 times
+  OK   (1.567 against 1.467 on average)
+  OK   For option B the pointer stays off
+  OK   0.360 of the rise in refrains
+  OK   only 0.082 of the rise in loops
+  OK   from 0.380 to 0.580 of the sheet
+  OK   from the rest to the surest third they go from 0.319 to 0.745
+  OK   51 against 46 of 80, which is too uncertain to confirm or contradict D24
+  OK   every poem I made for the sheets matches the stock generator
+  OK   every poem I made for the sheets matches the stock generator
+  OK   for 66 of 80 poems and 69 of 100 stanzas (ties count half)
+  OK   for 66 of 80 poems and 69 of 100 stanzas (ties count half)
+  OK   No middle setting read reliably better than silence
+  OK   By the same rule all three counts break there
+  OK   both ends reproduce D05, D06 and D24: ten gates OK
+  OK   example: five stanzas
+  OK   example at 0
+  OK   example at 0.25
+  OK   example at 0.5
+  OK   example at 0.75
+  OK   example at 1
+  OK   the example fixed in advance
+  OK   sheet1.txt has the hash logged in PREREG.md
+  OK   sheet2.txt has the hash logged in PREREG.md
+  OK   sheet3.txt has the hash logged in PREREG.md
+  OK   ratings1.txt has the hash logged in PREREG.md
+  OK   ratings2.txt has the hash logged in PREREG.md
+  OK   ratings3.txt has the hash logged in PREREG.md
+  OK   guess1.txt has the hash logged in PREREG.md
+  OK   guess2.txt has the hash logged in PREREG.md
+  OK   guess3.txt has the hash logged in PREREG.md
+  OK   calibration.txt has the hash logged in PREREG.md
+  OK   analyze.py has the hash logged in PREREG.md
+  OK   dial.py has the hash logged in PREREG.md
+  OK   preregistered part identical to the first unblinding
+  OK   first addition unchanged by the second
+  OK   PREREG.md still starts with the registered text
+  OK   crosscheck.txt passed
+  OK   crosscheck2.txt passed
+  OK   weights unchanged
+VERIFY: PASS

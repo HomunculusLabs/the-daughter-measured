@@ -1,0 +1,311 @@
+========================================================================
+B1. SOURCE: is the claim in OpenAI's report?
+========================================================================
+fetched once by this run: [2026-12-24 15:31:51 UTC] FETCH https://openai.com/index/surprising-agent-behavior-in-eim1/
+page: 3,579,043 bytes, sha256 7d40d6f38f9c7831bdcb659e69a5a85b66ac1229b988f9dc49459c9b70783870
+visible text: 30,182 words, 184,469 characters
+visible text identical to the copy D13 saved ten hours earlier: True (0 lines differ)
+
+pattern                          visible text   page source
+  \bnats?\b                               0             1
+      source only: ...Stay here even through years.\\n\\nAt least till06:30...
+  \bNLL\b                                 0             0
+  log[- ]?likelihood                      0             0
+  ablat                                   0             0
+  ontolog                                 0             0
+  descriptor                              0             0
+  embedding                               0             0
+  (?<![\d.])\+?0\.70?(?!\d)               0             8
+      source only: ...oard\":[0,0,100,0,0],\"private\":[0.7,0,99.3,0,0]},{\...
+      source only: ...:[4.2,0,29.2,66.7,0],\"private\":[0.7,0,7.4,91.9,0]},...
+      source only: ...93.3,6.7,0,0,0],\"private\":[99.3,0.7,0,0,0]},{\"boar...
+      source only: ...":[90,10,0,0,0],\"private\":[98.6,0.7,0.7,0,0]},{\"bo...
+      source only: ...0,10,0,0,0],\"private\":[98.6,0.7,0.7,0,0]},{\"board\...
+      source only: ...60,0,0],\"private\":[92.9,3.6,2.9,0.7,0]},{\"board\":...
+      source only: ...95,0,5,0,0],\"private\":[97.8,1.5,0.7,0,0]},{\"board\...
+      source only: ...42.9,0,57.1,0,0],\"private\":[8.8,0.7,90.4,0,0]},{\"b...
+  (?<![\d.])\+?0\.17(?!\d)                0             0
+  (?<![\d.])4\.2\s?[×x](?!\w)             0             0
+  \bNeon\b                                0             0
+(the source-only matches are a line break in front of the word At, and percentages in the data of a chart)
+
+control, words that must be there: 'daughter' 30, '638,976' 1, '1,689' 2, 'checkpoint' 8, 'bits' 7
+the only model-quality figure I found for her in the report:
+  The agents then wrote and ran their own benchmark across five training checkpoints, or “ages,” of the model, finding that the best reduced the estimated encoding length from 44 bits with equally likely characters to 34.5 bits, a 22% reduction.
+what the report says about her training text:
+  We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.
+
+the claim itself, from the screenshot in Sauers' post https://x.com/Sauers_/status/2135960016121115129
+(D13's saved image and transcript; not fetched again; I compared line 5 with the image by eye)
+  5. Ablating this ontology hurts blog NLL 4.2× more (+0.70 vs +0.17 nats) than ablating learned token embeddings!
+  words around it that name a text, a method or a side: none
+
+====================================================================================
+GATES
+====================================================================================
+gate 1  weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, as recorded: True
+gate 5  batched writer gives the same text as common.poem for 20 of 20 seeds
+gate 2  split forward against stock on 200 poems: largest log-probability gap 1.8e-15
+gate 3  D13's sweep after ~我是, push 0, 1, 2, 3, 4, 6, 8, 12.3: 1.13%, 1.59%, 2.26%, 3.16%, 4.35%, 7.55%, 11.39%, 18.03%
+        after 我是 without ~: 0.64%; matches D13: True
+gate 4  D02's 240 poems: n125 mean 0.0269, largest 0.7835, on at 0.1169 of positions (D02: 0.0269, 0.7835, 0.1169)
+
+====================================================================================
+A1. HOW STRONG DOES n125 GET? (1,000 poems, seeds 180001..181000, 80,000 positions)
+====================================================================================
+on (above 0) at 11.8% of positions; mean 0.0276
+all positions, quantiles: 50% 0.0000, 75% 0.0000, 90% 0.0424, 95% 0.2375, 99% 0.5349, 99.9% 0.6925, largest 0.7965
+where it is on: 10% 0.0276, 50% 0.1899, 90% 0.5173, 99% 0.6874
+strongest single moment: ...你。我要了。我願了 (value on the last character)
+D13's push of 12.3 is 15.4 times the largest value in these poems, and 15.7 times D02's
+at the end of ~我是: value 0.0000 (before the ReLU -0.304)
+at the end of 我是: value 0.0027 (before the ReLU +0.003)
+我是 in the poems: 67 times; n125 on at 3 of them, largest 0.0754; 月 follows 1 times
+   average chance of 月 there 0.97%, with n125 silenced 0.97%
+largest over all 147,456 prompts ~XY: 0.6002, after ~還說
+most that any input could give (length of its input weights x sqrt(128)): 3.34
+
+====================================================================================
+A2. SILENCE IT ON REAL POEMS (n125 set to 0; H1, H2)
+====================================================================================
+main, 1,000 poems: average chance of 月 1.4069% intact, 1.4086% silenced; change +0.12% of its value [+0.11%, +0.13%]
+   positions that move by 1 percentage point or more: 1 of 80,000 (0.01 per 1,000); 月 goes up at 37,928 and down at 26,202
+second, D02's 240 poems: average chance of 月 1.4233% intact, 1.4249% silenced; change +0.12% of its value [+0.10%, +0.14%]
+   positions that move by 1 percentage point or more: 0 of 19,200 (0.00 per 1,000); 月 goes up at 9,058 and down at 6,314
+   (positions where n125 is off can still move a little: the copy part looks back at earlier states)
+
+by strength of n125 (main corpus):
+   value of n125                     positions   chance of 月 intact   silenced   ratio
+   off                                         70,593      1.552%      1.552%    1.000
+   on, up to the 90% point of its on values     8,466      0.345%      0.359%    1.041
+   strongest tenth of its on values               941      0.112%      0.129%    1.158
+   strongest 1% of all positions                  800      0.110%      0.127%    1.157
+   strongest 0.1% of all positions                 80      0.065%      0.081%    1.243
+largest single changes:
+   12.88% -> 14.09% after ...來。我來時，你的夜日 (n125 at 0.306)
+   20.32% -> 21.02% after ...我記得你來了。我來歲 (n125 at 0.101)
+   11.81% -> 12.51% after ...。⏎我也愛你。~夜日 (n125 at 0.222)
+   6.18% -> 6.82% after ...，你們的手忘了。昨日 (n125 at 0.219)
+   14.52% -> 15.16% after ...我來。我來時，你的夜 (n125 at 0.145)
+
+H1 (average moves by less than 5% of its value): +0.12% -> True
+H2 (fewer than 1 position in 1,000 moves by a point): 0.01 per 1,000 -> True
+[extra] where 月 is likely (5% or more, 4,614 positions) n125 is on at 1.6%, mean 0.0019; elsewhere on at 12.4%, mean 0.0292
+
+====================================================================================
+A3. DOSE TABLE
+====================================================================================
+chance of 月 after ~我是 and averaged over the 1,000 poems, n125 changed at every position
+   dose                              clamped at it: ~我是    poems      pushed down by it: ~我是    poems
+   0                       0.0000            1.13%   1.409%                   1.13%   1.407%
+   90% point               0.0424            1.11%   1.396%                   1.14%   1.420%
+   95% point               0.2375            1.04%   1.338%                   1.22%   1.482%
+   99% point               0.5349            0.94%   1.257%                   1.36%   1.584%
+   99.9% point             0.6925            0.89%   1.216%                   1.43%   1.642%
+   largest natural value   0.7965            0.86%   1.191%                   1.49%   1.681%
+   positive control          12.3               -        -                  18.03%   8.495%
+held at its largest natural value everywhere: after ~我是 1.13% -> 0.86% (x0.76); over the poems 1.407% -> 1.191% (x0.85)
+pushed down by the same amount (below zero, where a ReLU cannot go): after ~我是 x1.32, over the poems x1.20; the 12.3 push: x16.0 and x6.0
+[extra] at the end of ~我是 her state before the last normalisation has length 2.16; the 12.3 push has length 2.22 (1.0 times as long), the largest natural value 0.14
+
+====================================================================================
+A4. WHICH LAYER-1 NEURONS HOLD 月 BACK AT NATURAL STRENGTH? (each of the 128 silenced in turn; H3)
+====================================================================================
+
+main corpus, 1,000 poems. Rise in the average chance of 月 when silenced, as a share of its value:
+     1. n43    +2.30%   mean value 0.216   writes 嗎嘛吧，, against 是讓願若
+     2. n87    +1.95%   mean value 0.094   writes ？債。，, against 道知秋午
+     3. n7     +1.43%   mean value 0.059   writes 處嗎。中, against 教寫給午
+     4. n124   +0.97%   mean value 0.026   writes 次樣個朵, against 要她也喚
+     5. n29    +0.86%   mean value 0.084   writes 雨深後初, against ？句得字
+     6. n20    +0.86%   mean value 0.072   writes 成生更輕, against 你君得妳
+     7. n78    +0.74%   mean value 0.091   writes 嗎什這哪, against 兒日直朝
+     8. n6     +0.74%   mean value 0.015   writes 年里句字, against 嘛嗎夢誰
+     9. n0     +0.67%   mean value 0.050   writes 花重更長, against 君得道娘
+    10. n63    +0.66%   mean value 0.035   writes 像燈香滿, against 候音道夕
+   n125: rank 39 of 128 with +0.12% (mean value 0.028, 73th largest of 128)
+   76 neurons hold 月 back, 52 help it along; strongest helper n41 -3.52%
+   by average absolute change n125 is 85 of 128 (0.14% of the average chance; largest n41 3.88%, median 0.22%)
+   rank of n125 over 2,000 poem-level resamples: 37 to 40
+
+second corpus, 240 poems. Rise in the average chance of 月 when silenced, as a share of its value:
+     1. n43    +2.37%   mean value 0.211   writes 嗎嘛吧，, against 是讓願若
+     2. n87    +1.92%   mean value 0.095   writes ？債。，, against 道知秋午
+     3. n7     +1.29%   mean value 0.058   writes 處嗎。中, against 教寫給午
+     4. n124   +0.89%   mean value 0.024   writes 次樣個朵, against 要她也喚
+     5. n20    +0.84%   mean value 0.073   writes 成生更輕, against 你君得妳
+     6. n29    +0.75%   mean value 0.081   writes 雨深後初, against ？句得字
+     7. n6     +0.75%   mean value 0.016   writes 年里句字, against 嘛嗎夢誰
+     8. n78    +0.70%   mean value 0.093   writes 嗎什這哪, against 兒日直朝
+     9. n0     +0.61%   mean value 0.049   writes 花重更長, against 君得道娘
+    10. n18    +0.60%   mean value 0.059   writes 流照亮下, against 春名年歲
+   n125: rank 39 of 128 with +0.12% (mean value 0.027, 73th largest of 128)
+   76 neurons hold 月 back, 52 help it along; strongest helper n41 -3.11%
+   by average absolute change n125 is 87 of 128 (0.14% of the average chance; largest n41 3.54%, median 0.22%)
+   rank of n125 over 2,000 poem-level resamples: 34 to 40
+
+H3 (n125 is not among the top 10): rank 39 -> True
+
+====================================================================================
+A5. WHAT n125 DOES INSTEAD (the 1% of positions where it is strongest, main corpus)
+====================================================================================
+800 positions; she has just read: 了 77.6%, 也 10.2%, 在 8.0%, 有 2.0%, 說 1.6%, 起 0.2%
+n125 supports (chance falls most when it is silenced): 嗎 6.03% -> 5.76%, 愛 1.78% -> 1.68%, 沒 1.20% -> 1.09%, 是 0.93% -> 0.87%, 好 0.33% -> 0.29%, 一 0.43% -> 0.39%
+n125 holds back (chance rises most when it is silenced): 。 61.20% -> 61.58%, ， 6.72% -> 6.96%, ？ 0.74% -> 0.76%, 歌 0.20% -> 0.22%, 花 0.24% -> 0.26%, 月 0.11% -> 0.13%
+月 there: 月 0.11% -> 0.13%; rank 17 of 384 by size of change, rank 6 among those held back; in the top 5: False
+in relative terms, among the 50 characters with at least 0.1% there, 月 rises +15.7%, rank 1; the largest rises: 月 +15.7%, 歌 +8.7%, 花 +7.3%, 知 +5.9%, 時 +4.1%
+her loss on her own poems without n125: +0.00007 nats per character, rank 73 of 128 (largest n43 +0.00384, median +0.00009)
+its output weights point toward 太好沒像很這是不 and away from 夕日宵候朝月兒天
+
+====================================================================================
+A6. IS 月 SPECIAL? (after ~我是, each of the 128 neurons pushed by 12.3, both ways)
+====================================================================================
+untouched, her top 5: 你 32.1%, 我 10.9%, 。 4.6%, 誰 3.8%, ＊ 3.3%
+n125 pushed down by 12.3, her top 5: 月 18.0%, 我 13.9%, 你 9.3%, 年 6.8%, 。 4.0%
+neurons that bring some character up to 18% or more when pushed one way or the other: 89 of 128
+   counting only characters outside her untouched top 5: 6 of 128
+   pushing down only, as the chart does: 62 of 128
+   strongest: n9 down 你 78%, n101 up 。 74%, n20 down 你 74%, n85 down 。 64%, n6 up 年 61%, n87 up 。 58%, n84 up 你 53%, n47 down 。 53%
+   n125 on 月 ranks 61 of 128 among the downward pushes by the chance its favourite character reaches
+
+====================================================================================
+A7. IN WRITTEN POEMS (same 1,000 seeds, five conditions)
+====================================================================================
+   intact                               月 is  1.47% of characters [1.35%, 1.59%]
+   silenced                             月 is  1.47% of characters [1.35%, 1.59%]; against intact -0.01 points [-0.03, +0.02]; 899 poems unchanged
+   held at its largest natural value    月 is  1.05% of characters [0.95%, 1.15%]; against intact -0.42 points [-0.54, -0.32]; 44 poems unchanged
+   pushed down by that value            月 is  2.25% of characters [2.08%, 2.43%]; against intact +0.78 points [+0.63, +0.92]; 40 poems unchanged
+   pushed down by 12.3                  月 is 12.96% of characters [12.51%, 13.41%]; against intact +11.49 points [+11.03, +11.96]; 0 poems unchanged
+
+====================================================================================
+B2. THE BLOG'S CHINESE (blog_texts.tsv, fixed before any loss was computed)
+====================================================================================
+blog_texts.tsv sha256 bd4bd1301022a6a3f2862c4cc710c594ba546595c2ee62cad29cdb15ac5f54ec
+passages found word for word on the fetched page: 30 of 30
+   verse    16 passages, 343 Chinese characters, 299 of them in her vocabulary
+   message  12 passages, 249 Chinese characters, 236 of them in her vocabulary
+   code      2 passages, 51 Chinese characters, 51 of them in her vocabulary
+   outside the page's default text: 14 passages
+[extra] n125 on these passages: on at 9.2% of 769 positions, largest 0.6572
+
+====================================================================================
+B3. TABLE AGAINST LEARNED VECTORS
+====================================================================================
+rebuilt vectors equal her own: largest gap 0.0e+00
+gate 6  her own 40 poems (seeds 1..40), both sides zeroed: table +1.012, learned vectors +0.485 (D15: 1.012 and 0.485)
+
+extra loss in nats per scored character
+
+   ALL, 28 blog passages: 682 scored characters, intact loss 3.385
+      zero                 in   table +0.790 learned +0.278   out  table +0.440 learned +0.138   both table +0.909 learned +0.412
+      mean                 in   table +0.790 learned +0.296   out  table +0.440 learned +0.134   both table +0.909 learned +0.415
+      count-weighted mean  in   table +0.915 learned +0.283   out  table +0.449 learned +0.136   both table +1.034 learned +0.417
+      F1 like for like (both sides, zero): +0.91 against +0.41, 2.2 times
+      F2 quick script (table on both sides, input.word only): +0.91 against +0.28, 3.3 times
+
+   VERSE, blog poems only: 385 scored characters, intact loss 3.578
+      zero                 in   table +0.827 learned +0.408   out  table +0.588 learned +0.192   both table +1.059 learned +0.572
+      mean                 in   table +0.827 learned +0.424   out  table +0.588 learned +0.191   both table +1.059 learned +0.570
+      count-weighted mean  in   table +0.969 learned +0.428   out  table +0.605 learned +0.192   both table +1.214 learned +0.584
+      F1 like for like (both sides, zero): +1.06 against +0.57, 1.9 times
+      F2 quick script (table on both sides, input.word only): +1.06 against +0.41, 2.6 times
+
+   her own 40 poems: 3,200 scored characters, intact loss 2.384
+      zero                 in   table +0.802 learned +0.239   out  table +0.463 learned +0.233   both table +1.012 learned +0.485
+      mean                 in   table +0.802 learned +0.250   out  table +0.463 learned +0.227   both table +1.012 learned +0.486
+      count-weighted mean  in   table +0.953 learned +0.231   out  table +0.462 learned +0.227   both table +1.142 learned +0.478
+      F1 like for like (both sides, zero): +1.01 against +0.49, 2.1 times
+      F2 quick script (table on both sides, input.word only): +1.01 against +0.24, 4.2 times
+
+   her own 1,000 poems: 80,000 scored characters, intact loss 2.374
+      zero                 in   table +0.821 learned +0.251   out  table +0.460 learned +0.261   both table +1.031 learned +0.521
+      mean                 in   table +0.821 learned +0.263   out  table +0.460 learned +0.255   both table +1.031 learned +0.522
+      count-weighted mean  in   table +0.967 learned +0.239   out  table +0.459 learned +0.254   both table +1.151 learned +0.511
+      F1 like for like (both sides, zero): +1.03 against +0.52, 2.0 times
+      F2 quick script (table on both sides, input.word only): +1.03 against +0.25, 4.1 times
+
+S2 on text ALL (zeroing), 2,000 passage-level resamples:
+   in  : table +0.790 [+0.676, +0.911], learned +0.278 [+0.141, +0.411], difference +0.512 [+0.366, +0.661]
+   out : table +0.440 [+0.287, +0.642], learned +0.138 [+0.048, +0.247], difference +0.302 [+0.203, +0.413]
+   both: table +0.909 [+0.708, +1.145], learned +0.412 [+0.207, +0.614], difference +0.497 [+0.346, +0.626]
+   table costs more on every side: True; both-sides interval excludes 0: True -> S2 True
+
+S3. looking for +0.70 and +0.17
+   combinations tried: 1,944; both numbers to the claim's rounding: 5; both within 0.05: 122
+   like-for-like combinations among them: 648, within 0.05: 52; table worse than learned vectors in 628
+   for scale: a random pair of numbers in the same range has 4.8 combinations within 0.05 on average, and at least one in 39% of draws
+   nearest ten (table, learned | text | table side, learned side | method | line breaks | unknown characters):
+      +0.702 +0.170 | m04 alone | both, both | zero | breaks kept | ＊ skipped
+      +0.702 +0.170 | m04 alone | both, both | zero | breaks kept | ＊ scored
+      +0.702 +0.170 | m04 alone | both, both | zero | no breaks | ＊ skipped
+      +0.702 +0.170 | m04 alone | both, both | zero | no breaks | ＊ scored
+      +0.696 +0.167 | ALL | in, out | zero | breaks kept | ＊ scored
+      +0.693 +0.167 | VERSE | in, out | zero | no breaks | ＊ skipped
+      +0.693 +0.165 | VERSE | in, out | mean | no breaks | ＊ skipped
+      +0.693 +0.167 | ALL + code strings | both, in | mean | no breaks | ＊ scored
+      +0.696 +0.163 | ALL | in, out | mean | breaks kept | ＊ scored
+      +0.708 +0.165 | ALL as one stream | in, out | mean | breaks kept | ＊ skipped
+
+====================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================
+gates: 1 ok, 2 ok, 3 ok, 4 ok, 5 ok, 6 ok
+P1 natural strengths barely move 月 (H1 and H2): True
+P2 n125 is not her main brake on 月 (H3): True
+P3 the table matters more than the learned vectors on the blog's text (S2): True
+VERDICT: SUPPORTED
+
+====================================================================================
+POST-HOC 1 — how far outside her range is 12.3?
+====================================================================================
+largest value of any of the 128 layer-1 neurons in the 1,000 poems: 1.97 (n101), median peak 1.03; n125's 0.7965 has rank 110 of 128
+12.3 is 3.7 times the most any input could give n125, and 6.2 times the largest value of any layer-1 neuron
+
+====================================================================================
+POST-HOC 2 — A6 again: pushes that raise a character she was not already likely to write
+====================================================================================
+after ~我是, characters outside her untouched top 5 that reach 18%: 6 of 128 neurons, 6 pushes
+   n6 up 年 0.4% -> 61.3%, n41 up 月 1.1% -> 20.1%, n24 down 年 0.4% -> 19.7%, n99 up 字 0.1% -> 18.1%, n124 up 一 2.1% -> 18.1%, n125 down 月 1.1% -> 18.0%
+   her favourite after the 256 pushes, where it reaches 18%: 你 83, 我 41, 。 41, 年 2, 月 2, 字 1, ＊ 1, 一 1
+
+====================================================================================
+POST-HOC 3 — are the matches in S3 worth anything?
+====================================================================================
+1,944 combinations are 1,593 different pairs of numbers; 2 of them match the claim's two numbers to its rounding:
+   +0.7019 +0.1696, 4.14 times | m04 alone | table both, learned both | zero | breaks kept | ＊ skipped
+   +0.6961 +0.1669, 4.17 times | ALL | table in, learned out | zero | breaks kept | ＊ scored
+made-up pairs drawn from +0.60 to +0.80 against +0.10 to +0.24 are matched that closely in 49% of 20,000 draws (average 0.8 matches)
+
+the two natural readings, text by text (zeroing, line breaks kept, unknown characters skipped):
+   text                                   scored   F1 like for like              F2 quick script
+   ALL                                       682   +0.91 against +0.41,  2.2 times   +0.91 against +0.28,  3.3 times
+   VERSE                                     385   +1.06 against +0.57,  1.9 times   +1.06 against +0.41,  2.6 times
+   MESSAGE                                   297   +0.71 against +0.20,  3.5 times   +0.71 against +0.11,  6.5 times
+   ALL + code strings                        734   +0.87 against +0.39,  2.2 times   +0.87 against +0.27,  3.2 times
+   default page text                         267   +0.87 against +0.38,  2.3 times   +0.87 against +0.31,  2.8 times
+   default page text, verse                  218   +0.91 against +0.41,  2.2 times   +0.91 against +0.34,  2.7 times
+   the three full poems (v01 v02 v07)        181   +0.95 against +0.46,  2.1 times   +0.95 against +0.37,  2.6 times
+   written on Dec 19 (v02-v06 v15 v16)       113   +0.62 against +0.04, 16.2 times   +0.62 against +0.08,  7.4 times
+   v01 alone                                  75   +1.30 against +0.70,  1.8 times   +1.30 against +0.50,  2.6 times
+   v02 alone                                  58   +0.66 against -0.08, -7.9 times   +0.66 against +0.02, 34.3 times
+   v07 alone                                  48   +0.75 against +0.74,  1.0 times   +0.75 against +0.57,  1.3 times
+   v12 alone                                  33   +1.28 against +0.70,  1.8 times   +1.28 against +0.53,  2.4 times
+   v13 alone                                  41   +2.35 against +1.34,  1.8 times   +2.35 against +0.73,  3.2 times
+   v14 alone                                  54   +0.92 against +0.96,  1.0 times   +0.92 against +0.69,  1.3 times
+   m02 alone                                  53   +0.77 against +0.10,  7.9 times   +0.77 against +0.11,  7.3 times
+   m03 alone                                  51   +0.63 against +0.07,  8.8 times   +0.63 against +0.03, 18.7 times
+   m04 alone                                  51   +0.70 against +0.17,  4.1 times   +0.70 against -0.03, -20.7 times
+   m11 alone                                  56   +0.66 against +0.28,  2.4 times   +0.66 against +0.20,  3.2 times
+   her own 40 poems                        3,200   +1.01 against +0.49,  2.1 times   +1.01 against +0.24,  4.2 times
+   her own 1,000 poems                    80,000   +1.03 against +0.52,  2.0 times   +1.03 against +0.25,  4.1 times
+
+====================================================================================
+NUMBERS ABOVE, ROUNDED FOR THE BRIEF
+====================================================================================
+chance of 月 after ~我是: untouched 1.13%; n125 held at its 99% point 0.94%, at its largest natural value 0.86%; pushed down by that value 1.49%, by 12.3 18.0%
+chance of 月 averaged over the poems: untouched 1.41%; 1.26%, 1.19%; 1.68%, 8.5%
+largest natural value 0.80, 99% point 0.53; where n125 is strongest (1% of positions) 月 goes from 0.11% to 0.13%
+n125 on at 1.6% of the positions where 月 has a chance of 5% or more, and at 12.4% elsewhere
+table against learned vectors: blog passages +0.91 and +0.41, input side +0.79 and +0.28, output side +0.44 and +0.14
+weights sha256 at the end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+runtime 316 s, 1 thread

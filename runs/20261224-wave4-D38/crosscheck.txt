@@ -1,0 +1,42 @@
+OK   sheet 1 at 0: marks 2, all, 1, 0, mean, reasons s r h: recount ['51', '80', '28', '1', '1.625', '29', '0', '0'], output.txt ['51', '80', '28', '1', '1.625', '29', '0', '0']
+OK   sheet 1 at 0.25: marks 2, all, 1, 0, mean, reasons s r h: recount ['45', '80', '34', '1', '1.550', '35', '0', '0'], output.txt ['45', '80', '34', '1', '1.550', '35', '0', '0']
+OK   sheet 1 at 0.5: marks 2, all, 1, 0, mean, reasons s r h: recount ['45', '80', '35', '0', '1.562', '35', '0', '0'], output.txt ['45', '80', '35', '0', '1.562', '35', '0', '0']
+OK   sheet 1 at 0.75: marks 2, all, 1, 0, mean, reasons s r h: recount ['45', '80', '34', '1', '1.550', '33', '2', '0'], output.txt ['45', '80', '34', '1', '1.550', '33', '2', '0']
+OK   sheet 1 at 1: marks 2, all, 1, 0, mean, reasons s r h: recount ['46', '80', '31', '3', '1.538', '27', '7', '0'], output.txt ['46', '80', '31', '3', '1.538', '27', '7', '0']
+OK   sheet 1 trend: recount -0.070, output.txt -0.070
+OK   sheet 1 middle minus 0, minus 1: recount ['-0.071', '+0.017'], output.txt ['-0.071', '+0.017']
+OK   sheet 1 trend interval within 0.02 of trend +- 1.96 standard errors (-0.211, +0.071; printed -0.210, +0.070): recount True, output.txt True
+OK   sheet 1 guesses: exact, rank correlation: recount ['118', '+0.425'], output.txt ['118', '+0.425']
+OK   seeds on sheet 2: recount 100, output.txt 100
+OK   sheet 2 at 0: marks 2, all, 1, 0, mean, reasons s r h: recount ['58', '100', '31', '11', '1.470', '41', '0', '1'], output.txt ['58', '100', '31', '11', '1.470', '41', '0', '1']
+OK   sheet 2 at 0.25: marks 2, all, 1, 0, mean, reasons s r h: recount ['54', '100', '37', '9', '1.450', '46', '0', '0'], output.txt ['54', '100', '37', '9', '1.450', '46', '0', '0']
+OK   sheet 2 at 0.5: marks 2, all, 1, 0, mean, reasons s r h: recount ['39', '100', '37', '24', '1.150', '60', '0', '1'], output.txt ['39', '100', '37', '24', '1.150', '60', '0', '1']
+OK   sheet 2 at 0.75: marks 2, all, 1, 0, mean, reasons s r h: recount ['41', '100', '41', '18', '1.230', '57', '1', '1'], output.txt ['41', '100', '41', '18', '1.230', '57', '1', '1']
+OK   sheet 2 at 1: marks 2, all, 1, 0, mean, reasons s r h: recount ['38', '100', '45', '17', '1.210', '58', '2', '2'], output.txt ['38', '100', '45', '17', '1.210', '58', '2', '2']
+OK   sheet 2 trend: recount -0.296, output.txt -0.296
+OK   sheet 2 middle minus 0, minus 1: recount ['-0.193', '+0.067'], output.txt ['-0.193', '+0.067']
+OK   sheet 2 trend interval within 0.02 of trend +- 1.96 standard errors (-0.460, -0.132; printed -0.464, -0.132): recount True, output.txt True
+OK   sheet 2 guesses: exact, rank correlation: recount ['132', '+0.241'], output.txt ['132', '+0.241']
+OK   sheet 3 at 0: marks 2, 1, 0, mean: recount ['64', '46', '10', '1.450'], output.txt ['64', '46', '10', '1.450']
+OK   sheet 3 at 0.25: marks 2, 1, 0, mean: recount ['65', '46', '9', '1.467'], output.txt ['65', '46', '9', '1.467']
+OK   sheet 3 at 0.5: marks 2, 1, 0, mean: recount ['53', '60', '7', '1.383'], output.txt ['53', '60', '7', '1.383']
+OK   sheet 3, 0.25 minus 0.5: recount +0.083, output.txt +0.083
+OK   sheet 3 interval within 0.02 of formula (-0.061, +0.227; printed -0.058, +0.225): recount True, output.txt True
+OK   60 corpus poems written again by the third route: recount 60, output.txt 60
+OK   distinct bigrams at the five settings: recount ['0.8174', '0.7867', '0.7534', '0.7181', '0.6842'], output.txt ['0.8174', '0.7867', '0.7534', '0.7181', '0.6842']
+OK   distinct bigrams: r at the middle settings, average bend: recount ['0.230', '0.481', '0.746', '-0.014'], output.txt ['0.230', '0.481', '0.746', '-0.014']
+OK   愛你 at the five settings: recount ['1.8352', '1.7552', '1.6492', '1.5640', '1.4574'], output.txt ['1.8352', '1.7552', '1.6492', '1.5640', '1.4574']
+OK   愛你: r at the middle settings, average bend: recount ['0.212', '0.492', '0.718', '-0.026'], output.txt ['0.212', '0.492', '0.718', '-0.026']
+OK   never closes at the five settings: recount ['0.0078', '0.0208', '0.0430', '0.0656', '0.0926'], output.txt ['0.0078', '0.0208', '0.0430', '0.0656', '0.0926']
+OK   never closes: r at the middle settings, average bend: recount ['0.153', '0.415', '0.682', '-0.083'], output.txt ['0.153', '0.415', '0.682', '-0.083']
+OK   closing 41-79 at the five settings: recount ['0.3045', '0.2462', '0.1772', '0.1364', '0.1096'], output.txt ['0.3045', '0.2462', '0.1772', '0.1364', '0.1096']
+OK   closing 41-79: r at the middle settings, average bend: recount ['0.299', '0.653', '0.862', '+0.105'], output.txt ['0.299', '0.653', '0.862', '+0.105']
+OK   refrain at the five settings: recount ['0.0866', '0.1166', '0.1366', '0.1610', '0.1700'], output.txt ['0.0866', '0.1166', '0.1366', '0.1610', '0.1700']
+OK   loop at the five settings: recount ['0.0020', '0.0150', '0.0540', '0.1012', '0.1598'], output.txt ['0.0020', '0.0150', '0.0540', '0.1012', '0.1598']
+OK   refrain, no loop at the five settings: recount ['0.0864', '0.1140', '0.1250', '0.1454', '0.1430'], output.txt ['0.0864', '0.1140', '0.1250', '0.1454', '0.1430']
+OK   distinct bigrams, half width of the interval of r(0.5): formula 0.0151, printed 0.0150, within 10%: recount True, output.txt True
+OK   page written at 0, repeat odds read at 0, 0.5, 1: recount ['0.1825', '0.2144', '0.2334'], output.txt ['0.1825', '0.2144', '0.2334']
+OK   page written at 0, close odds read at 0, 0.5, 1: recount ['0.3026', '0.2378', '0.2008'], output.txt ['0.3026', '0.2378', '0.2008']
+OK   page written at 1, repeat odds read at 0, 0.5, 1: recount ['0.2059', '0.2809', '0.3133'], output.txt ['0.2059', '0.2809', '0.3133']
+OK   page written at 1, close odds read at 0, 0.5, 1: recount ['0.3104', '0.1530', '0.1143'], output.txt ['0.3104', '0.1530', '0.1143']
+CROSSCHECK: PASS

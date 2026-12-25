@@ -1,0 +1,98 @@
+# B2: verdicts by eye, after the reveal. Rows 0-95. A = AGREE, P = PARTLY, D = DISAGREE.
+# row	ours-LL	ours-S	LL-S	fit only one label (ours-LL)	(ours-S)	(LL-S)	borderline for	reason
+0	A	A	A	-	-	-	-	punctuation plus sighs in all three
+1	A	A	A	-	-	-	-	what ends a line or sentence
+2	A	A	A	-	-	-	-	first person
+3	A	A	A	-	-	-	-	second person
+4	A	A	A	人	人誰	誰	ours-S	third person; stdlogits leaves out 'who' and 'someone'
+5	A	A	A	自誰們	-	自誰們	-	pronouns
+6	A	A	A	-	-	-	-	people; both outsiders add which people
+7	A	A	A	童兒	-	童兒	-	girls and women; 'feminine' leaves out the two words for child
+8	A	A	A	-	-	-	-	youth
+9	A	A	A	-	-	-	-	family
+10	A	A	A	-	-	-	-	love
+11	A	A	A	-	-	-	-	liking and wanting
+12	A	A	A	-	-	-	-	the past
+13	A	A	A	-	-	-	-	the future; 'still' covers 還 也
+14	A	A	A	-	-	-	-	memory and longing
+15	A	A	A	季月	-	季月	ours-LL	spans of time counted in years; season and month fit only 'time spans'
+16	A	A	A	-	-	-	-	seasons
+17	A	A	A	-	-	-	-	time words
+18	A	A	A	方當候日今	方當候日今	-	ours-LL,ours-S	where something sits in time; our label gives examples only
+19	A	A	A	-	-	-	-	day
+20	A	A	A	-	-	-	-	night
+21	A	A	A	-	-	-	-	slow, long, late
+22	A	A	A	-	-	-	-	knowing and learning
+23	A	A	A	-	-	-	-	hearing
+24	P	A	P	知聞信喚	-	知聞信想	ours-LL	Lares Lab names the speaking half and leaves out finding out; blind miss
+25	A	A	A	-	-	-	-	speaking
+26	A	A	A	-	-	-	-	music and song
+27	A	A	A	-	-	-	-	calling and singing
+28	A	A	A	-	-	-	-	writing
+29	A	A	A	逢	-	逢	-	seeing
+30	A	A	A	-	-	-	-	clothes
+31	A	A	A	-	-	-	-	the body
+32	A	A	A	-	-	-	-	flowers
+33	A	A	A	-	-	-	-	trees and plants
+34	A	A	A	-	-	-	-	cold
+35	A	A	A	-	-	-	-	rivers and boats
+36	A	A	A	塵	塵	-	-	what falls in drops; dust falls too
+37	A	A	A	雪雨煙飛輕	-	雪雨煙	ours-LL,LL-S	wind and what it carries
+38	A	A	A	-	-	-	-	sky
+39	A	A	A	-	-	-	-	light
+40	A	A	A	-	-	-	-	colours
+41	A	A	A	世天人塵路方	世間天人	-	ours-LL,ours-S	land; 'world' is ours alone
+42	A	A	A	-	-	-	-	sleep and dreams
+43	A	A	A	歸還	-	歸還	-	home; Lares Lab adds coming back to it
+44	A	A	A	-	-	-	-	joy and wine
+45	A	A	A	-	-	-	-	parting and hurt
+46	A	A	A	-	-	-	-	objects
+47	A	A	A	-	-	-	-	qualities
+48	A	D	D	-	盈名點暖返候答忘來	盈名點暖返候答忘來	-	names of the agents; stdlogits calls them images
+49	A	A	A	-	-	-	-	giving and exchanging
+50	A	A	A	-	-	-	-	hoping and waiting
+51	A	A	A	兩雙相	-	兩雙	-	together
+52	A	A	A	-	-	-	-	meeting and parting
+53	A	A	A	尋待候等看望聽聞問	隨依待候等叫喚	隨依叫喚尋看望	ours-LL,ours-S	going toward somebody; each label lists other examples
+54	A	A	A	-	-	-	-	movement
+55	A	A	A	-	-	-	-	staying
+56	A	A	A	開起成	成長	-	ours-LL	coming into being
+57	A	A	A	價金	-	-	-	money
+58	A	A	A	-	-	-	-	numbers
+59	A	A	A	-	-	-	-	measure words
+60	A	A	A	-	-	-	-	small
+61	A	A	A	完盡空	完盡夠	空夠	ours-LL,ours-S	how full; used up, empty
+62	A	A	A	-	-	-	-	all
+63	P	P	A	啦啊兮呀也	啦啊兮呀也	-	-	our label leaves out the particles; both outsiders name them
+64	P	A	P	的地得是	而可以有是為在	而以為可有是在的地得	ours-S	function words, but 的 地 得 是 are modern, not classical; blind miss
+65	A	A	A	亦也	亦也	-	-	and, also
+66	A	A	A	皆都	-	皆都	-	words that go with a plural
+67	P	P	A	只甚都真更不別也	只甚都真更不別也	-	-	adverbs; only, very, all, truly, not have nothing to do with time or frequency
+68	A	A	A	-	-	-	-	again, still
+69	A	A	A	-	-	-	-	sentence particles
+70	A	A	A	-	-	-	-	modal verbs
+71	A	A	A	-	-	-	-	negation
+72	A	A	A	-	-	-	-	degree
+73	A	A	A	-	-	-	-	question words
+74	A	A	A	-	-	-	-	this, that
+75	A	A	A	-	了著過起下來去還在後	了著過	ours-S	what follows a verb; 'resultative' is one kind of it
+76	A	A	A	-	-	-	-	where
+77	A	A	A	-	-	-	-	likeness
+78	A	A	A	-	-	-	-	prepositions
+79	A	A	A	-	-	-	-	transitive verbs
+80	A	A	A	-	-	-	-	events
+81	A	A	A	-	-	-	-	verbs that take a clause
+82	A	A	A	-	喜要想	喜要想	ours-S	doing and learning; 'everyday verbs' says less
+83	D	D	P	-	-	昔夏冬初年明秋今春昨月	-	where in the line, how often, or time: three ideas
+84	A	D	D	-	原有著的時初好也在	原有著的時初好也在	-	plain modern speech against 'places and pronouns'
+85	A	A	A	-	-	-	-	classical Chinese
+86	A	A	A	能以願來去教愛待誰如	-	-	ours-LL	what stands before a verb; ten of them are not adverbs
+87	A	A	A	冷淚	-	-	ours-LL	loneliness
+88	A	A	A	-	-	-	-	living beings
+89	P	P	A	路橋貓紙話衣信	貓紙話衣信	路橋	-	ours names the street, theirs the household
+90	A	A	A	-	-	-	-	abstract nouns
+91	A	A	A	-	-	-	-	concrete nouns
+92	A	A	A	-	-	-	-	nature nouns
+93	A	P	P	今昨晚初梨玉金	故舊初今昨早晚餘多少老好新梨	故舊初今昨早晚餘多少老好新	-	describing words; 'sensory' leaves out old, new, early, many
+94	A	A	A	-	-	-	-	the core words
+95	A	A	P	歸	留	留歸	-	leaving and staying

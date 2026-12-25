@@ -1,0 +1,32 @@
+/home/t3rpz/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+
+====================================================================================================
+D35 — themed scrolls from one batch written without the pointer: setup
+====================================================================================================
+themes.py: 11 themes, 67 listed characters, all in her alphabet of 384, none on two lists; sha256 c91b6b825a9410f5d368872cf8ef74f5e20ece30e867ddd9938ff996d5c54140
+scroll words she can read: 20 of 40, 山江橋雪花樹門窗燈酒杯衣琴鈴珠玉金紙信貓; without a theme: 貓
+batches: 9600 poems each, seeds 260000..269599, prompt `~`, temperature 0.85, 80 characters; torch threads: 1
+weights sha256 before: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+parser self-test: 8 of 8 OK
+
+====================================================================================================
+GATES
+====================================================================================================
+batched generator equals stock forward, pointer on : 8 of 8 poems OK
+batched generator equals stock forward, pointer off: 24 of 24 poems OK
+D06, seeds 1..20, pointer on : distinct, entropy, ~, 愛你: 0.693 4.295 3.700 0.950 (wanted 0.693 4.295 3.700 0.950) OK
+D06, seeds 1..20, pointer off: distinct, entropy, ~, 愛你: 0.832 4.647 3.750 1.000 (wanted 0.832 4.647 3.750 1.000) OK
+D23's 960 pointer-off poems: themed and clean couplets per 100: 2.4 35.7 (wanted 2.4 35.7) OK
+D23's saved batch, poems written again: 128 of 128 identical OK
+D23's tested set, rebuilt by this script in order: 120 of 120 scrolls OK
+D11's tested book, rebuilt by this script in order: 60 of 60 couplets OK
+pointer-off batch reused from the first stop, poems written again: 128 of 128 identical OK
+
+====================================================================================================
+BLIND READ
+====================================================================================================
+sheet.txt: 527 different couplets from six arms, shuffled; sha256 7ba177ff53ef324484c587d9f19768ca7dd898c2cc33c60e7995442e57790716
+ratings.txt: 527 entries, sha256 91b128ef50c96d6b1b242a1c55dff9a03b622dce0d1cb0d0082746fe76df5846
+guess-sheet.txt: 100 couplets, 50 that only the pointer-off batch has and 50 that only the other has; sha256 1bf9c419d7bb1aca44b975307cc69dbeb9b9c7f7e4d0b1e2b2fb67747dab191c
+STOP: guess.txt is missing. Guess guess-sheet.txt first.

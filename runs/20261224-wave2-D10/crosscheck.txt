@@ -1,0 +1,36 @@
+PASS  seed 57: corpus text == m.generate over 320 characters
+PASS  seed 121: corpus text == m.generate over 320 characters
+PASS  seed 200: corpus text == m.generate over 320 characters
+PASS  seed 57, slide at 193: FULL twin rewritten from scratch, 64 characters
+CUT: 374 slides
+PASS    slides: here 374.0000, output.txt 374.0
+PASS    true: here 0.2524, output.txt 0.252
+PASS    null: here 0.0033, output.txt 0.003
+PASS    C: here 0.2491, output.txt 0.249
+PASS    C(FULL): here 0.2677, output.txt 0.268
+PASS    R: here 0.9305, output.txt 0.93
+WIPED: 353 slides
+PASS    slides: here 353.0000, output.txt 353.0
+PASS    true: here 0.0151, output.txt 0.015
+PASS    null: here 0.0023, output.txt 0.002
+PASS    C: here 0.0127, output.txt 0.013
+PASS    C(FULL): here 0.2616, output.txt 0.262
+PASS    R: here 0.0486, output.txt 0.05
+KEEP16: 349 slides
+PASS    slides: here 349.0000, output.txt 349.0
+PASS    true: here 0.1558, output.txt 0.156
+PASS    null: here 0.0050, output.txt 0.005
+PASS    C: here 0.1508, output.txt 0.151
+PASS    C(FULL): here 0.2694, output.txt 0.269
+PASS    R: here 0.5598, output.txt 0.56
+KEEP32: 355 slides
+PASS    slides: here 355.0000, output.txt 355.0
+PASS    true: here 0.2216, output.txt 0.222
+PASS    null: here 0.0061, output.txt 0.006
+PASS    C: here 0.2155, output.txt 0.215
+PASS    C(FULL): here 0.2624, output.txt 0.262
+PASS    R: here 0.8213, output.txt 0.82
+PASS  budget, first two steps after a slide, CUT: here 0.4038, output.txt 0.404
+PASS  budget, same text, 128 visible: here 0.4811, output.txt 0.481
+PASS  q: here 0.1607, output.txt 0.161
+crosscheck: all agree

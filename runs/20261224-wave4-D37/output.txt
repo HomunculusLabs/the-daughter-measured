@@ -1,0 +1,328 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+gate 1  weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, as recorded: True
+gate 2  my reader, nothing removed, against stock on 200 poems: largest log-probability gap 1.8e-15
+gate 3  each removal against stock on edited weights, largest probability gap: table 3.3e-16, own 3.3e-16, m0 3.3e-16, m1 3.3e-16, ptr 1.6e-15, a0 3.3e-16, a1 3.3e-16
+gate 4  my writer gives the text of stock generate(): intact 20, table 5, own 5, m0 5, m1 5, ptr 5 (of 20 intact, 5 per removal)
+gate 5  anchors: average chance of 月 on D18's poems 1.4069% (D18: 1.4069%); loss without the table +0.802, without the learned
+        input vectors +0.239 (D18: +0.802, +0.239); chance of 愛 2.61%, with the pointer muted 2.97% (D06: 2.61%, 2.97%)
+        the bias is the same at every place: largest difference 0.0e+00
+
+====================================================================================================
+P1-P3. WITHOUT ONE PART, ON THE SAME TEXT (chance of 月 as the next character)
+====================================================================================================
+4,000 poems, seeds 3700001..3704000, 320,000 places; 10,323 of them after 歲, 夜, 年 or 我是
+with everything in place the chance of 月 there is 5.78% [5.48, 6.08]
+   without the table        1.87% [1.76, 1.98]           loss +67.7% [+66.8, +68.6]
+   without the layer-0 MLP  5.90% [5.65, 6.15]           loss -2.1% [-3.6, -0.7]
+   without the layer-1 MLP  5.45% [5.18, 5.74]           loss +5.7% [+4.6, +6.8]
+   without the pointer      6.39% [6.07, 6.72]           loss -10.6% [-11.8, -9.5]
+order by loss: table > layer-1 MLP > layer-0 MLP > pointer
+   table loss minus layer-0 MLP loss: +69.8 points [+68.3, +71.4]
+   table loss minus layer-1 MLP loss: +62.0 points [+60.6, +63.5]
+   table loss minus pointer loss: +78.3 points [+76.8, +79.8]
+share of 2,000 resamples with my predicted order 0.000, with the order found 1.000
+
+P1 (table first, every interval above 0): True
+P2 (table > layer-0 MLP > layer-1 MLP > pointer): False
+P3 (without the table at least half is gone): 67.7% -> True
+
+====================================================================================================
+P4. FREE WRITING (the same seeds written again with one part removed)
+====================================================================================================
+times each context was written, and 月 right after it:
+   nothing removed          歲  2042, 月  611   夜   283, 月   13   年  7609, 月   96   我是   389, 月    2   ~ 18607, 月 1192
+   no table                 歲  1110, 月   88   夜   409, 月    6   年  3856, 月   17   我是   110, 月    0   ~ 20774, 月  499
+   no layer-0 MLP           歲  2489, 月  547   夜   191, 月   16   年  7136, 月  186   我是   477, 月    5   ~ 16267, 月  877
+   no layer-1 MLP           歲  2435, 月  773   夜   405, 月   12   年  7356, 月  138   我是   165, 月    0   ~ 22113, 月 1511
+   no pointer               歲  2078, 月  758   夜   306, 月   11   年  7324, 月  116   我是   315, 月    2   ~ 20272, 月 1290
+   no learned input vectors 歲  1423, 月  142   夜   298, 月    8   年  7862, 月  104   我是   501, 月    3   ~  7584, 月  414
+contexts kept (at least 20 in every condition): 歲 夜 年 我是
+
+how often 月 follows the four (each weighted as in the intact poems), and 月's share of everything she writes:
+   nothing removed          after the four 6.99% [6.42, 7.55]         月 in all 1.58% [1.51, 1.64]
+   no table                 after the four 1.93% [1.58, 2.31]         月 in all 1.01% [0.95, 1.07]; after the four -5.06% [-5.67, -4.43] points, loss +72.4% [+66.7, +77.3]
+   no layer-0 MLP           after the four 6.54% [5.96, 7.13]         月 in all 1.49% [1.42, 1.56]; after the four -0.46% [-1.15, +0.23] points, loss +6.5% [-3.5, +15.8]
+   no layer-1 MLP           after the four 7.74% [7.10, 8.35]         月 in all 1.98% [1.90, 2.05]; after the four +0.75% [+0.12, +1.36] points, loss -10.7% [-20.1, -1.7]
+   no pointer               after the four 8.51% [7.87, 9.15]         月 in all 1.43% [1.39, 1.48]; after the four +1.51% [+0.92, +2.13] points, loss -21.6% [-31.4, -12.7]
+   no learned input vectors after the four 3.05% [2.65, 3.49]         月 in all 0.98% [0.92, 1.05]; after the four -3.95% [-4.57, -3.31] points, loss +56.5% [+49.5, +62.4]
+after 歲 alone: intact 29.9% [27.5, 32.4], no table 7.9% [6.3, 9.6], no layer-0 MLP 22.0% [19.9, 24.3], no layer-1 MLP 31.7% [29.5, 34.1], no pointer 36.5% [34.2, 38.9], no learned input vectors 10.0% [8.3, 11.8]
+after ~ alone:  intact 6.4% [6.0, 6.8], no table 2.4% [2.2, 2.6], no layer-0 MLP 5.4% [5.0, 5.8], no layer-1 MLP 6.8% [6.5, 7.2], no pointer 6.4% [6.0, 6.7], no learned input vectors 5.5% [4.9, 6.0]
+order by fall after the four: table > layer-0 MLP > layer-1 MLP > pointer
+
+P4 (the table brings the largest fall, interval below 0): True
+   sample, intact: ~衣。來。愛。~昨日長輕。⏎玉花白。⏎昨歲也愛你。⏎花兒不與。⏎月新月兒。亦愛。⏎我聽。⏎昨日。玉頭暖。⏎昨日。⏎月影。⏎昨影。問。⏎我回來。⏎昨日。⏎愛影。⏎我
+   sample, no table: ~火火來知。⏎亦昨火火，也⏎玉花枝火葉過歲歲不來的來。⏎不昨裡？到新？~年亦見。⏎我亦花春的冬。玉愛暖你你你。我玉月暖嗎。⏎花。問花白。葉嗎。⏎昨。火⏎愛我亦亦呀
+   sample, no layer-0 MLP: ~也愛你。~愛如昨日。輕輕⏎輕輕。愛你。歲歲愛你。來花。不忘。我疼你。~年年愛你。我聽。春又愛。玉愛暖。你的名字。月兒嗎？我愛。問。春來了嗎。月兒。月兒愛影。問呀
+   sample, no layer-1 MLP: ~衣。來。愛。~昨日長輕。⏎玉花白。⏎昨歲也愛你。⏎花兒不返。⏎月新又不來。⏎月兒我？⏎春又愛。玉愛暖。⏎你還我。月兒嗎？⏎花兒呀。⏎你回來。⏎昨日夢你。⏎月亦呀
+   sample, no pointer: ~衣。來。愛。~昨日長輕。⏎玉花白。葉過歲歲。~花來花落不完。我們的月兒。亦愛。⏎我聽。春又愛。玉頭暖我。你還在。月兒嗎？還愛。問花白。回來。朝時前。明年我亦問呀
+   sample, no learned input vectors: ~愛。來。愛。愛。愛。輕。⏎輕輕。愛你。歲歲愛你。來花。不忘。我疼你。不問你名。不忘。不忘汝。不問愛你。不是忘。不忘。嗎？忘。忘問。不知。嗎。不有。不忘愛。忘。忘
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+gates: 1 ok, 2 ok, 3 ok, 4 ok, 5 ok
+P1 True, P2 False, P3 True, P4 True
+VERDICT: PARTIALLY SUPPORTED
+
+====================================================================================================
+S1. PLACE BY PLACE
+====================================================================================================
+place               places   chance of 月   share of   share of her    loss without
+                             (intact)       the chance  written 月     table                   layer-0 MLP             layer-1 MLP             pointer
+the four            10,323     5.78%        13.2%       14.3%         +67.7% [+66.8, +68.6]   -2.1% [-3.6, -0.7]      +5.7% [+4.6, +6.8]      -10.6% [-11.8, -9.5]  
+歲                    2,042    22.76%        10.3%       12.1%         +68.9% [+67.9, +69.9]   +13.6% [+12.5, +14.6]   +6.7% [+5.2, +8.1]      -12.0% [-13.3, -10.7] 
+夜                      283     2.57%         0.2%        0.3%         +54.4% [+46.8, +61.0]   -47.0% [-53.8, -40.8]   +22.7% [+19.0, +25.8]   -6.4% [-8.2, -4.5]    
+年                    7,609     1.58%         2.7%        1.9%         +65.1% [+62.9, +67.3]   -60.3% [-63.4, -57.5]   +1.5% [-0.3, +3.3]      -5.6% [-7.9, -3.3]    
+我是                     389     1.10%         0.1%        0.0%         +32.5% [+28.1, +36.4]   +16.4% [+13.5, +19.6]   -9.3% [-13.1, -5.0]     -5.8% [-14.3, +3.7]   
+~                   18,607     4.61%        19.0%       23.6%         +56.4% [+56.0, +56.8]   +9.0% [+8.8, +9.1]      -4.0% [-4.1, -3.8]      +1.8% [+1.1, +2.6]    
+other marks         75,101     1.81%        30.1%       27.8%         +32.1% [+30.9, +33.4]   -12.2% [-12.8, -11.6]   -4.8% [-5.3, -4.3]      +17.6% [+14.8, +20.6] 
+all other words    215,969     0.79%        37.7%       34.3%         -12.7% [-14.8, -10.5]   -24.1% [-25.2, -23.0]   -11.7% [-12.3, -11.0]   +2.6% [+1.2, +4.0]    
+everywhere         320,000     1.41%       100.0%      100.0%         +24.5% [+23.8, +25.3]   -11.3% [-11.8, -10.9]   -5.9% [-6.2, -5.5]      +5.2% [+3.9, +6.6]    
+
+characters she reads at least 100 times, by the chance of 月 after them: 冬 36.0% (303), 歲 22.8% (2042), 明 12.7% (905), 隨 9.9% (105), 玉 7.8% (442), 日 6.8% (937), ~ 4.6% (18607), 每 4.2% (771), 萬 4.0% (169), 昨 3.8% (538), ␣ 3.8% (4101), 流 3.4% (132)
+where the chance of 月 is, all places together: ~ 19.0%, 。 18.4%, 歲 10.3%, 的 5.2%, 一 4.7%, ⏎ 4.6%, ␣ 3.4%, ， 2.9%, 年 2.7%, 明 2.5%, 冬 2.4%, 月 2.1%
+chance of 月 averaged over all places 1.41%; after 歲 22.8%, after 年 1.6%
+
+====================================================================================================
+S2. TOGETHER: all 16 combinations of the four parts, after the four
+====================================================================================================
+   5.78% [5.48, 6.08]         table + layer-0 MLP + layer-1 MLP + pointer
+   1.87% [1.76, 1.98]         layer-0 MLP + layer-1 MLP + pointer
+   5.90% [5.65, 6.15]         table + layer-1 MLP + pointer
+   5.45% [5.18, 5.74]         table + layer-0 MLP + pointer
+   6.39% [6.07, 6.72]         table + layer-0 MLP + layer-1 MLP
+   1.50% [1.43, 1.57]         layer-1 MLP + pointer
+   1.74% [1.64, 1.83]         layer-0 MLP + pointer
+   1.82% [1.72, 1.93]         layer-0 MLP + layer-1 MLP
+   5.41% [5.19, 5.64]         table + pointer
+   6.61% [6.35, 6.88]         table + layer-1 MLP
+   6.02% [5.71, 6.34]         table + layer-0 MLP
+   1.61% [1.54, 1.68]         pointer
+   1.43% [1.36, 1.49]         layer-1 MLP
+   1.70% [1.61, 1.79]         layer-0 MLP
+   5.92% [5.68, 6.17]         table
+   1.65% [1.58, 1.72]         none of the four
+from none of the four to all of them: +4.13% [+3.89, +4.38] points; Shapley values (they add up to it):
+   table        +4.21% [+4.02, +4.41] points, 102.0% [100.1, 104.1] of the total
+   layer-1 MLP  +0.17% [+0.12, +0.21] points, 4.1% [3.1, 5.1] of the total
+   layer-0 MLP  +0.05% [-0.01, +0.10] points, 1.2% [-0.2, 2.4] of the total
+   pointer      -0.30% [-0.34, -0.26] points, -7.2% [-8.2, -6.2] of the total
+   sum of the four: +4.13
+after 歲 alone: table +15.62% [+14.98, +16.26], layer-0 MLP +2.33% [+2.09, +2.57], layer-1 MLP +0.72% [+0.50, +0.94], pointer -1.50% [-1.63, -1.34]
+
+====================================================================================================
+S3. AN AVERAGE INSTEAD OF NOTHING, after the four
+====================================================================================================
+   table        replaced by its average: chance 2.21% [2.12, 2.30]         loss +61.8% [+60.5, +63.1];  after 歲 alone, loss +74.2% [+73.3, +75.2]
+   layer-0 MLP  replaced by its average: chance 5.58% [5.34, 5.82]         loss +3.5% [+2.2, +4.7];  after 歲 alone, loss +16.6% [+15.5, +17.6]
+   layer-1 MLP  replaced by its average: chance 5.39% [5.12, 5.68]         loss +6.7% [+5.6, +7.9];  after 歲 alone, loss +7.7% [+6.2, +9.1]
+
+====================================================================================================
+S4. THE REST OF HER
+====================================================================================================
+loss when it is removed          after the four           after 歲                 after ~                  everywhere
+   learned input vectors        +24.0% [+22.5, +25.5]    +42.7% [+41.3, +44.0]    +29.5% [+28.8, +30.2]    -5.7% [-6.5, -5.0]     
+   layer-0 attention            -64.3% [-70.0, -58.9]    -66.0% [-73.2, -59.1]    +28.0% [+27.4, +28.6]    +3.9% [+2.9, +4.8]     
+   layer-1 attention            -14.5% [-15.6, -13.5]    -20.5% [-21.7, -19.3]    -9.8% [-10.2, -9.5]      -6.5% [-6.9, -6.1]     
+   all of layer 0               -41.3% [-45.4, -37.6]    -18.0% [-22.5, -13.7]    +27.8% [+27.3, +28.2]    -8.8% [-9.6, -7.9]     
+   all of layer 1               -12.7% [-14.3, -11.2]    -17.8% [-19.7, -16.0]    -19.1% [-19.6, -18.7]    -15.4% [-16.1, -14.7]  
+output side, 月 alone (its training count is 735, the average character's 149.3):
+   table row made average       +77.6% [+76.5, +78.7]    +86.8% [+85.4, +88.0]    +47.2% [+46.8, +47.6]    +35.8% [+35.1, +36.5]  
+   learned vector made average  +49.8% [+49.1, +50.4]    +57.0% [+56.1, +57.7]    +41.8% [+41.5, +42.2]    +26.9% [+26.4, +27.4]  
+   count made average           +64.5% [+63.7, +65.3]    +64.4% [+63.5, +65.3]    +69.3% [+68.8, +69.9]    +57.4% [+56.5, +58.3]  
+share of the chance of 月 that is copied: the four 8.1% [7.2, 9.1], 歲 5.5% [4.4, 6.7], 夜 6.9% [4.9, 9.2], 年 18.2% [16.2, 19.9], ~ 11.5% [10.8, 12.2], everywhere 24.6% [23.5, 25.8]
+
+====================================================================================================
+S5. THE CHARACTER JUST READ, OR THE TEXT BEFORE IT? (table left out for one of the two)
+====================================================================================================
+   after 歲    (2000 places): chance 22.82%; no table for 歲 itself, loss +57.2% [+56.1, +58.3]; none for anything before it, loss +0.3% [-2.2, +2.6]
+   after 夜    ( 283 places): chance  2.57%; no table for 夜 itself, loss +49.6% [+44.9, +53.6]; none for anything before it, loss +39.5% [+30.9, +46.4]
+   after 年    (2000 places): chance  1.63%; no table for 年 itself, loss +65.8% [+63.1, +68.2]; none for anything before it, loss -21.6% [-28.4, -15.2]
+   after 我是   ( 389 places): chance  1.10%; no table for 是 itself, loss +31.6% [+27.8, +35.7]; none for anything before it, loss -12.3% [-18.9, -5.2]
+   after ~    (2000 places): chance  4.58%; no table for ~ itself, loss +19.9% [+17.9, +21.9]; none for anything before it, loss +2.3% [+0.8, +3.7]
+
+====================================================================================================
+S6. 歲 AGAINST 年: which half of the input vector knows the difference?
+====================================================================================================
+cosine between 歲 and 年: raw table 0.74, table part 0.76, learned part -0.21, whole input vector 0.51
+length of the two parts: table 歲 0.67, 年 0.72; learned 歲 0.47, 年 0.35
+at 2000 places after 歲, chance of 月 with table part / learned part of:
+      歲 / 歲   22.82% [21.66, 23.94]
+      歲 / 年   8.59% [8.07, 9.11]
+      年 / 歲   14.57% [13.79, 15.36]
+      年 / 年   3.73% [3.48, 3.97]
+      gap 歲 minus 年 in log-odds +2.03 [+1.99, +2.08]; the learned half decides 65% [64, 65] of it, the table half 35% [35, 36]
+at 2000 places after 年, chance of 月 with table part / learned part of:
+      歲 / 歲   13.59% [12.84, 14.38]
+      歲 / 年   3.39% [3.13, 3.68]
+      年 / 歲   8.18% [7.72, 8.70]
+      年 / 年   1.63% [1.51, 1.77]
+      gap 歲 minus 年 in log-odds +2.25 [+2.20, +2.30]; the learned half decides 71% [70, 71] of it, the table half 29% [29, 30]
+learned half decides at least two thirds at both kinds of places: False
+
+====================================================================================================
+S7. IS 月 SPECIAL? (every other Chinese character after its own best context)
+====================================================================================================
+47 other characters have a context read at least 200 times after which their average chance is 10% or more:
+   給我 愛你 也愛 回來 真的 我也 千年 那一 到了 梨花 月兒 都是 記得 還在 不知 風聲 聽見 歲歲 還記 中有 的名 夢裏 名字 與君 青青 寫給 昨日 時候 早早 如初 那麼 知道 輕輕 花開 晚晚 麼多 月影 聲音 枝上 葉落 長長 盈盈 人間 多久 白髮 多少 風吹
+part removed                         月 after 歲    others: 10%, 50%, 90% point      others that lose less
+   table                             +68.9%        +42.6%,  +71.2%,  +92.5%          20 of 47
+   layer-0 MLP                       +13.6%        -17.4%,   +9.7%,  +40.8%          26 of 47
+   layer-1 MLP                        +6.7%         -3.0%,   +8.8%,  +24.3%          22 of 47
+   pointer                           -12.0%        -11.2%,   -3.7%,  +49.7%          4 of 47
+   learned input vectors             +42.7%         +5.0%,  +34.2%,  +68.3%          29 of 47
+   own table row, output side        +86.8%        +27.1%,  +81.2%,  +93.7%          31 of 47
+   own learned vector, output side   +57.0%        +15.9%,  +63.5%,  +88.3%          20 of 47
+part with the largest loss of the four, over the other characters: table 40, layer-0 MLP 2, layer-1 MLP 0, pointer 5
+the table loss of 月 lies between the 10% and 90% points of the others: True
+
+====================================================================================================
+S8. WHO PUSHES DIRECTLY? (月's score against the average character's, split by who wrote it)
+====================================================================================================
+check: the pieces and the count add up to the score, largest gap 5.3e-15; the count alone gives +2.88 everywhere
+piece                    after 歲    after 年    after 夜    after ~     everywhere   歲 minus everywhere   歲 minus 年
+   input, table part        +1.38       +1.14       +0.34       +0.45       +0.09        +1.28                 +0.24
+   input, learned part      +1.11       -0.17       -0.09       +0.13       -0.01        +1.12                 +1.28
+   L0H0                     +0.22       -0.05       +0.05       +0.62       +0.12        +0.10                 +0.27
+   L0H1                     +0.03       -0.10       +0.10       +0.03       +0.01        +0.02                 +0.13
+   layer-0 MLP              +0.57       -0.32       -0.05       +0.27       -0.09        +0.66                 +0.89
+   L1H0                     -0.08       -0.09       +0.04       -0.06       -0.07        -0.01                 +0.01
+   L1H1                     -0.01       +0.01       +0.05       +0.04       +0.02        -0.03                 -0.02
+   layer-1 MLP              +0.50       +0.16       +0.18       -0.05       -0.02        +0.52                 +0.33
+   all pieces               +3.72       +0.59       +0.62       +1.43       +0.06        +3.65                 +3.13
+
+====================================================================================================
+S9. WHICH TAGS? (one mark taken off at a time)
+====================================================================================================
+on 歲 as she reads it (2000 places, chance of 月 22.82% [21.66, 23.94]), tags [15, 17, 59, 90]:
+   without mark 15, years and ages                     chance 20.46%, loss +10.3% [+9.8, +10.9]
+   without mark 17, units and names of time            chance 16.82%, loss +26.3% [+25.7, +26.9]
+   without mark 59, measure words                      chance 20.06%, loss +12.1% [+11.7, +12.4]
+   without mark 90, abstract nouns                     chance 27.95%, loss -22.5% [-23.2, -21.8]
+   without all 4 marks                                 chance 12.22%, loss +46.5% [+45.1, +47.7]
+   without its sound (rows 96-127)                        chance 19.25%, loss +15.6% [+15.2, +16.1]
+on 月 as she writes it: what each mark adds to its score, and the loss without it
+   mark                                          after 歲: adds, loss    after 夜: adds, loss    after ~: adds, loss     everywhere: adds, loss
+   15 years and ages                           +0.54,  +32.1%       -0.05,   +4.1%       +0.24,  +18.5%       +0.02,  +11.7%    
+   17 units and names of time                  +0.30,  +18.9%       +0.01,   +6.7%       +0.07,   +5.4%       -0.02,   +7.8%    
+   20 night                                    +0.13,  +14.3%       +0.14,  +23.6%       -0.06,   -3.9%       -0.12,   -0.3%    
+   38 sky                                      +0.37,  +23.1%       +0.19,  +19.6%       +0.12,   +9.9%       +0.01,   +7.7%    
+   39 light                                    +0.31,  +25.4%       +0.31,  +35.7%       -0.08,   -5.2%       -0.08,   +5.3%    
+   48 the agents' own names                    +0.06,   +8.0%       -0.28,  -25.4%       +0.26,  +18.5%       +0.03,   +6.6%    
+   59 measure words                            +0.27,  +21.7%       -0.22,   -6.7%       -0.15,  -13.4%       -0.12,   +0.3%    
+   83 ? words that open a line                 -0.23,  -14.7%       -0.14,  -19.1%       +0.10,   +7.5%       +0.05,   -0.9%    
+   90 abstract nouns                           +0.16,  +13.6%       -0.05,   +2.9%       -0.07,   -6.7%       +0.01,   +4.6%    
+   92 nature nouns                             +0.15,   +9.5%       +0.21,  +17.3%       +0.25,  +18.9%       -0.02,   +8.0%    
+   94 the heart of the poems: me, you, love, song, moon +0.04,   +1.4%       -0.03,  -10.0%       -0.07,   -7.3%       -0.07,   -3.7%    
+   all 11 marks                                 +2.09,  +83.6%       +0.10,  +39.9%       +0.61,  +39.1%       -0.32,  +26.8%    
+
+weights sha256 at the end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+runtime 1081 s, 1 thread
+
+====================================================================================================
+E1 [exploratory]. HER REAL MOON PLACES (characters read at least 100 times)
+====================================================================================================
+after     read   chance of 月   share of all   loss without: table   layer-0 MLP   layer-1 MLP   pointer | learned input vectors   layer-0 attention | first of the four
+   冬       303     36.0%         2.4%             +88.4%        -3.7%       +23.0%        -6.3%   |    +36.8%               +18.5%       | table
+   歲     2,042     22.8%        10.3%             +68.9%       +13.6%        +6.7%       -12.0%   |    +42.7%               -66.0%       | table
+   明       905     12.7%         2.5%              +5.8%       -15.0%       -45.7%        -4.8%   |    +37.5%               +27.3%       | table
+   隨       105      9.9%         0.2%             +69.6%       +15.7%       +24.2%        +3.4%   |    +37.4%               -40.8%       | table
+   玉       442      7.8%         0.8%             +77.9%       +17.4%        +9.1%        -4.4%   |    +29.5%               -68.4%       | table
+   日       937      6.8%         1.4%             +76.4%       -35.7%        +4.8%       -11.3%   |     +0.9%               -95.4%       | table
+   ~    18,607      4.6%        19.0%             +56.4%        +9.0%        -4.0%        +1.8%   |    +29.5%               +28.0%       | table
+   每       771      4.2%         0.7%             +60.6%       -27.4%       -51.8%        -1.5%   |    -15.5%               +37.4%       | table
+   萬       169      4.0%         0.2%             +74.0%       +19.8%        -9.1%       -12.8%   |     -1.3%               -15.7%       | table
+   昨       538      3.8%         0.5%             +37.0%       -32.5%       -12.3%        +5.2%   |     +3.9%               +33.3%       | table
+   ␣     4,101      3.8%         3.4%             +27.9%       +10.4%       -10.5%        +9.1%   |    +22.9%                +5.6%       | table
+   流       132      3.4%         0.1%              +9.0%        -5.5%        +4.3%        -0.9%   |     -1.1%                +6.5%       | table
+   。    55,195      1.5%        18.4%             +24.6%       -22.6%        -5.6%       +14.4%   |    -40.1%               +26.4%       | table
+   ⏎     7,135      2.9%         4.6%             +43.7%        +9.4%        -3.2%       +31.8%   |     -2.8%                +3.4%       | table
+   ，     6,415      2.0%         2.9%             +65.9%        -2.2%        +4.8%       +32.9%   |     -8.5%                +0.0%       | table
+   的    11,251      2.1%         5.2%             +12.8%        -9.6%        -1.9%       +10.8%   |    +27.9%                -9.7%       | table
+   一     7,482      2.8%         4.7%             +56.0%        +5.9%       -28.5%       -12.0%   |    -43.2%               +26.6%       | table
+   年     7,609      1.6%         2.7%             +65.1%       -60.3%        +1.5%        -5.6%   |    -44.3%               -65.0%       | table
+the 6 places with a chance of 5% or more, pooled (冬 歲 明 隨 玉 日; 4,734 places, chance 16.8%):
+   without the table                  loss +63.5% [+62.2, +64.7]
+   without the layer-0 MLP            loss +3.4% [+2.3, +4.4]
+   without the layer-1 MLP            loss +1.6% [+0.4, +2.7]
+   without the pointer                loss -9.6% [-10.7, -8.5]
+   without the learned input vectors  loss +37.1% [+36.1, +38.2]
+   without the layer-0 attention      loss -43.1% [-47.6, -38.6]
+characters after which 月 is likelier than on average (1.41%): 43; first of the four parts there: table 39, layer-0 MLP 0, layer-1 MLP 0, pointer 4
+
+====================================================================================================
+E2 [exploratory]. NO LAYERS AT ALL (input vector of the character just read, straight to the output vectors and the count)
+====================================================================================================
+after   her chance of 月   no layers   no layers, input vector's table part only   learned part only
+   冬        36.04%        29.50%                 19.25%                           4.16%
+   歲        22.76%        42.16%                 23.16%                          31.43%
+   明        12.66%        18.18%                  9.01%                          36.37%
+   日         6.79%        27.07%                 31.75%                           2.44%
+   玉         7.80%         5.82%                  2.27%                          11.54%
+   年         1.58%         2.73%                  7.08%                           0.19%
+   夜         2.57%         1.48%                  1.76%                           0.72%
+   是         1.28%         1.56%                  1.92%                           0.88%
+   ~         4.61%         2.34%                  1.52%                           2.39%
+over the 195 characters she reads at least 100 times, her chance of 月 against the one without layers: rank correlation +0.865
+no layers against her own chance, after 歲: 1.85 of it; the 47 other characters after their best context: 10% point 0.11, median 1.15, 90% point 2.09; 40 of them keep less than 月 does
+
+====================================================================================================
+E3 [exploratory]. THE DIRECT PUSH TOWARD 月, SPLIT INTO GIVEN AND LEARNED ON BOTH SIDES
+====================================================================================================
+after   table to table   table to learned   learned to table   learned to learned   together (nats, no layers in between)
+   冬         +2.40             +0.50              +1.07               +0.30                +4.27
+   歲         +2.02             +0.67              +1.50               +0.67                +4.87
+   明         +2.79             -0.11              +1.99               +0.28                +4.96
+   日         +3.03             +0.66              +0.15               +0.15                +3.99
+   年         +2.13             +0.12              -0.23               -0.10                +1.92
+   夜         +0.75             -0.03              -0.10               -0.09                +0.53
+   ~         +0.42             +0.36              +0.08               +0.15                +1.01
+
+====================================================================================================
+E4 [exploratory]. WHY LAYER-0 ATTENTION HOLDS 月 BACK AFTER 歲 (by the character before the 歲)
+====================================================================================================
+before 歲        places   chance of 月   without layer-0 attention    what she wrote next: 月, 歲
+   歲               341        6.03%           38.64%                        10.3%,  12.9%
+   年               110       13.01%           45.58%                        16.4%,  16.4%
+   anything else  1,591       27.02%           37.05%                        35.1%,  17.6%
+   all           2,042       22.76%           37.77%                        29.9%,  16.7%
+
+====================================================================================================
+E5 [exploratory]. STRAIGHT TO THE OUTPUT, OR THROUGH THE LAYERS? (one half of every input vector cut on one of the two ways)
+====================================================================================================
+check: cutting neither way gives her own chance, cutting both gives the table's removal: largest gap 5.6e-16
+loss of 月 when it is cut          the four                    歲                           冬                           明                           日                           the 6 strongest             ~                           
+   table half, both ways           +67.7% [+66.8, +68.6]       +68.9% [+67.9, +69.9]       +88.4% [+86.7, +89.9]       +5.8% [+0.1, +11.7]         +76.4% [+73.7, +78.7]       +63.5% [+62.2, +64.7]       +56.4% [+56.0, +56.8]       
+   table half, straight way only   +31.4% [+30.6, +32.2]       +30.9% [+30.0, +31.9]       +20.1% [+18.1, +22.2]       -1.2% [-3.1, +0.7]          +64.9% [+62.3, +67.4]       +25.7% [+24.7, +26.6]       +2.0% [+1.7, +2.4]          
+   table half, layers only         +33.0% [+31.7, +34.3]       +36.0% [+34.6, +37.5]       +69.2% [+67.1, +71.3]       -19.6% [-25.1, -14.2]       +12.5% [+5.6, +18.4]        +32.5% [+30.9, +34.0]       +41.0% [+40.7, +41.4]       
+   learned half, both ways         +24.0% [+22.5, +25.5]       +42.7% [+41.3, +44.0]       +36.8% [+34.3, +39.3]       +37.5% [+34.9, +39.8]       +0.9% [-2.1, +4.2]          +37.1% [+36.1, +38.2]       +29.5% [+28.8, +30.2]       
+   learned half, straight way only +12.2% [+11.1, +13.2]       +27.1% [+26.2, +28.1]       +18.5% [+16.7, +20.2]       +28.7% [+26.8, +30.4]       -0.7% [-1.3, -0.0]          +23.6% [+22.9, +24.3]       +1.6% [+1.4, +1.9]          
+   learned half, layers only       +9.5% [+8.7, +10.4]         +12.7% [+11.7, +13.6]       +18.7% [+17.2, +20.2]       +0.8% [-0.8, +2.3]          +0.9% [-1.7, +3.8]          +10.5% [+9.8, +11.3]        +20.7% [+20.3, +21.1]       
+
+
+====================================================================================================
+E1 [exploratory]. HER REAL MOON PLACES (characters read at least 100 times)
+====================================================================================================
+the queue's other two places:
+after     read   chance of 月   share of all   loss without: table   layer-0 MLP   layer-1 MLP   pointer | learned input vectors   layer-0 attention | first of the four
+   夜       283      2.6%         0.2%             +54.4%       -47.0%       +22.7%        -6.4%   |    -27.0%               +32.9%       | table
+   我是       389      1.1%         0.1%             +32.5%       +16.4%        -9.3%        -5.8%   |     +8.5%               -23.2%       | table
+
+====================================================================================================
+GUESSES AGAINST RESULTS (loss of 月 after the four)
+====================================================================================================
+settings, read from analyze.py: every poem is ~ and 80 characters, temperature 0.85
+   table        predicted place 1, guessed 75%  found +67.7%, in free writing +72.4%
+   layer-0 MLP  predicted place 2, guessed 45%  found -2.1%, in free writing +6.5%
+   layer-1 MLP  predicted place 3, guessed 15%  found +5.7%, in free writing -10.7%
+   pointer      predicted place 4, guessed 0%   found -10.6%, in free writing -21.6%
+marks that add most to the score of 月 after 歲: 15 (years and ages), 38 (sky), 39 (light)
+   characters with both 15 and 38: 月
+   characters with both 15 and 39: 月
+   characters with both 38 and 39: 月 光 星
+   characters with both 15 and 17: 年 月 歲 昨 世 季
+歲 has mark 38: False, mark 39: False
+weights sha256 after all scripts 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True

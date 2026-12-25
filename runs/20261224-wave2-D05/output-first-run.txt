@@ -1,0 +1,118 @@
+==============================================================================
+D05 — stanza-end predictability: linear probe for next character in {~, 。}
+==============================================================================
+
+gates (rules from PREREG.md):
+  1. max abs log-prob diff vs stock: fixed text (27 chars) 0.000e+00, full context (128 chars) 0.000e+00
+  2. recorded states fed back in: 0.000e+00; control, position biases swapped between heads: 3.303e+00
+  3. no peeking ahead, seed 1, prefix by prefix vs one full pass: max abs diff 7.105e-15
+  4. AUC code: perfect 1.000, reversed 0.000, constant 0.500; rank formula vs brute-force pairs with ties: 0.0e+00
+  1b. all 300 poems: max abs log-prob diff vs stock 0.000e+00
+  5. ridge code: normal equations vs augmented least squares, max abs weight diff 1.2e-14
+  6. her own odds are the ones the text was drawn from: mean P(ending) 0.2201 vs rate 0.2245 (+2.11 standard errors);
+     after a 。, mean P(~) 0.2319 vs rate 0.2288 (-0.52 standard errors)
+
+corpus: 300 poems, prompt ~, 80 characters, temperature 0.85
+  train: seeds 1..200, 16000 positions, 3640 followed by an ending (22.8%)
+  test:  seeds 201..300, 8000 positions, 1749 followed by an ending (21.9%)
+  written in all 24000 steps: 。 4276, ~ 1113, ？ 146, ！ 11, ， 469, line break 532; 。 per ~: 3.8
+  ~ written right after a 。: 965 of 1113 (86.7%)
+
+(H1, H2) next character is an ending, 。 or ~. Held-out AUC [95% interval over test poems]
+  score                        all positions            same current character   within one poem          λ/n
+  probe, input                 0.772 [0.757, 0.787]     0.500 [0.500, 0.500]     0.772 [0.756, 0.788]     0.01
+  probe, after layer 0         0.832 [0.819, 0.845]     0.684 [0.651, 0.716]     0.841 [0.828, 0.853]     0.01
+  probe, after layer 1         0.847 [0.833, 0.859]     0.708 [0.676, 0.738]     0.853 [0.840, 0.864]     0.1
+  probe, final                 0.848 [0.835, 0.861]     0.708 [0.675, 0.738]     0.854 [0.842, 0.866]     0.1
+  lookup, current character    0.774 [0.759, 0.789]     0.500 [0.500, 0.500]     0.772 [0.756, 0.789]
+  her own odds (ceiling)       0.886 [0.877, 0.895]     0.786 [0.759, 0.807]     0.882 [0.872, 0.891]
+  gain from context, final minus input probe:  +0.076 [+0.064, +0.089]
+  gain from context, final minus lookup table: +0.074 [+0.060, +0.088]
+  share of that gain (over the input probe) present after layer 0: 79%, after layer 1: 98%
+  ceiling minus final: +0.038 [+0.030, +0.047]; the final probe has 90% of the ceiling's distance from 0.5
+
+(H3) she has just written 。: does ~ come next? Own probe, only these positions
+  train 2846 positions, 651 followed by ~ (22.9%); test 1372 positions, 314 followed by ~ (22.9%)
+  score                        all these positions      within one poem          λ/n
+  probe, input                 0.500 [0.500, 0.500]     0.500 [0.500, 0.500]     0.0001
+  probe, after layer 0         0.635 [0.593, 0.675]     0.625 [0.583, 0.662]     0.1
+  probe, after layer 1         0.684 [0.642, 0.719]     0.630 [0.587, 0.668]     0.1
+  probe, final                 0.691 [0.651, 0.727]     0.639 [0.598, 0.678]     0.1
+  her own odds (ceiling)       0.753 [0.715, 0.784]     0.656 [0.607, 0.698]
+  ceiling minus final: +0.063 [+0.041, +0.085]; the final probe has 75% of the ceiling's distance from 0.5
+
+(C1) shuffled training labels, final state, 20 probes
+  either ending: mean 0.499, lowest 0.397, highest 0.569
+  ~ after 。: mean 0.510, lowest 0.407, highest 0.575
+
+(C2) scrambled layers (entries of every layer matrix permuted), 10 draws, same poems, same probe
+  after layer 0: mean 0.805, lowest 0.801, highest 0.808
+  final: mean 0.806, lowest 0.800, highest 0.811
+  ~ after 。, final: mean 0.620, lowest 0.598, highest 0.635
+  weights restored, fixed text again: max abs diff 0.000e+00
+
+(S0) the small split, train seeds 1..16, test seeds 17..24
+  either ending: input 0.761, after layer 0 0.810, after layer 1 0.825, final 0.826; lookup 0.759; her own odds 0.876
+
+(S1) the two endings apart, each against everything else, all positions
+  next is 。: input 0.845, after layer 0 0.888, after layer 1 0.901, final 0.904; lookup 0.846; her own odds 0.925
+  next is ~: input 0.887, after layer 0 0.908, after layer 1 0.912, final 0.917; lookup 0.890; her own odds 0.945
+
+(S4) the same ridge on hand-made inputs, either ending
+  current character        0.772 [0.757, 0.787]   final state minus this: +0.076 [+0.064, +0.089]
+  + previous character     0.813 [0.798, 0.826]   final state minus this: +0.036 [+0.028, +0.043]
+  + line length so far     0.794 [0.781, 0.807]   final state minus this: +0.054 [+0.045, +0.063]
+  + both                   0.816 [0.803, 0.829]   final state minus this: +0.032 [+0.025, +0.039]
+  after a 。, is ~ next:
+  character before the 。   0.574 [0.533, 0.615]   final state minus this: +0.116 [+0.077, +0.154]
+  length of that line      0.451 [0.410, 0.489]   final state minus this: +0.239 [+0.179, +0.291]
+  stanza length so far     0.570 [0.525, 0.614]   final state minus this: +0.120 [+0.065, +0.171]
+  ~ written so far         0.613 [0.572, 0.653]   final state minus this: +0.077 [+0.027, +0.126]
+  all four                 0.629 [0.591, 0.668]   final state minus this: +0.061 [+0.027, +0.095]
+
+(S5) lead time: character t+k is an ending, positions 0..74 for every k
+  k=1: final state 0.847 [0.833, 0.860]   lookup 0.772 [0.756, 0.788]   difference +0.074 [+0.060, +0.089]
+  k=2: final state 0.759 [0.740, 0.775]   lookup 0.733 [0.712, 0.752]   difference +0.026 [+0.016, +0.036]
+  k=3: final state 0.661 [0.646, 0.678]   lookup 0.628 [0.611, 0.646]   difference +0.033 [+0.021, +0.045]
+  k=4: final state 0.620 [0.601, 0.637]   lookup 0.589 [0.573, 0.607]   difference +0.030 [+0.017, +0.044]
+  k=5: final state 0.583 [0.566, 0.602]   lookup 0.561 [0.542, 0.580]   difference +0.023 [+0.013, +0.033]
+  k=6: final state 0.566 [0.551, 0.580]   lookup 0.541 [0.525, 0.556]   difference +0.025 [+0.005, +0.043]
+
+(S6) mean probe score by current character (test, >= 30 positions), with the real rate of an ending next
+  43 characters qualify; score / rate
+  highest: 了 0.76 / 0.72 (n=142), 字 0.69 / 0.56 (n=84), 呀 0.59 / 0.71 (n=34), 兒 0.58 / 0.63 (n=73), 歌 0.53 / 0.58 (n=50), 候 0.52 / 0.53 (n=36), 道 0.48 / 0.41 (n=34), 你 0.47 / 0.46 (n=505), 在 0.47 / 0.28 (n=54), 聲 0.46 / 0.50 (n=54)
+  lowest:  如 -0.05 / 0.07 (n=30), 不 -0.04 / 0.00 (n=32), 
+ -0.02 / 0.01 (n=171), ~ 0.01 / 0.01 (n=457), 一 0.02 / 0.00 (n=237),   0.02 / 0.00 (n=110), ， 0.02 / 0.04 (n=142), 還 0.04 / 0.01 (n=74), 是 0.09 / 0.08 (n=65), 知 0.09 / 0.04 (n=56)
+
+(S7) probe score against her own odds of an ending, rank correlation on the test positions
+  either ending: input 0.722, after layer 0 0.846, after layer 1 0.894, final 0.894
+  ~ after 。:    after layer 0 0.549, after layer 1 0.776, final 0.806
+
+(S8) numbers for option B, all 300 poems unless stated
+  ~ follows a 。 22.9% of the time (n=4218); her own odds of it: 10th percentile 5.9%, median 19.3%, 90th 44.2%
+  by stanza length so far (characters since the last ~, 。 included):
+    1-5: ~ follows 22.0% (n=963), her mean odds 21.5%
+    6-10: ~ follows 28.4% (n=943), her mean odds 30.0%
+    11-20: ~ follows 29.7% (n=1022), her mean odds 28.7%
+    21-40: ~ follows 17.5% (n=799), her mean odds 18.3%
+    41-79: ~ follows 8.4% (n=491), her mean odds 9.6%
+  probe on the final state, either ending (test): top tenth 69.8%, bottom tenth 1.0%, overall 21.9% (800 positions per tenth)
+  probe on the final state, ~ after 。 (test): top tenth 59.9%, bottom tenth 8.0%, overall 22.9% (137 positions per tenth)
+
+(S9) a clock? output bias over positions 0..79
+  ~: lowest +2.4199, highest +2.4199
+  。: lowest +4.0619, highest +4.0619
+
+AUC code cross-check over every score above (pair count vs rank formula): max gap 0.0e+00
+
+prediction check (rules from PREREG.md):
+  no structure: final AUC 0.848 <= highest shuffled 0.569 ? False
+  H1  final AUC 0.848 >= 0.70 ? True
+  H2  gain over the current character +0.076 and +0.074, both >= 0.05, intervals above 0 (+0.064, +0.060) ? True
+  H3  ~ after 。: final AUC 0.691 >= 0.60, interval above 0.50 (0.651) ? True
+  verdict: SUPPORTED
+
+first test poem (seed 201); the digit is the probe's tenth after reading that character, 9 = surest of an ending next
+  ~1望0今4晚8晚7晚7晚7。4~2聽3晚7。4 3月6亮8~3你4。5~1晚5。4~2知2了9沒5有8。5~1~1我2等5。6~1月4暖8。5給0你9。7~2愛4了9。6~2月6兒9。4 2我3愛4。8~2望0月6。4/1月5。5/1一1生8如1月9。6~1青5兒9。5你3來8。5 1我2愛4你9。8/1你3也3來9
+
+runtime 66 s

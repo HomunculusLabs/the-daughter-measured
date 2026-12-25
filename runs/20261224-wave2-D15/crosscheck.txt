@@ -1,0 +1,11 @@
+X1. frozen tensors, from the raw bytes
+  numbers 638,976, left over 147,456; repeat share >= 0.5: descriptors 49,152 (0.8317), bias 49,152 (1.0000), position.0 16,384 (0.9999), position.1 16,384 (0.9999), position.2 16,384 (0.9999); together 147,456
+X2. rows 0-95 rebuilt from the member lists printed in output.txt
+  96 rows, 1245 marks, largest error 8.4e-08
+X3. rhyme in rows 96-127: all pairs in plain Python
+  pairs 70200, same rhyme 4182, AUC 0.998
+X4. line-ends, split with regular expressions; shuffles from Python's random
+  corpus.txt       neighbours 4291, same character 757; pairs 3168, T 0.0189, shuffled mean 0.0176, 95th percentile 0.0249, above 62.7%; same rhyme 0.0616, shuffled 0.0583
+  corpus-fresh.txt neighbours 16800, same character 2787; pairs 12672, T 0.0289, shuffled mean 0.0205, 95th percentile 0.0243, above 100.0%; same rhyme 0.0656, shuffled 0.0589
+X5. the counts behind the bias
+  largest distance from a whole number 0.0009; sum 57,714

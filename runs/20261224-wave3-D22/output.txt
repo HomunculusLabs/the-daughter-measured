@@ -1,0 +1,351 @@
+D22 — terminator copy targets (run 20261224-wave3-D22)
+
+gates (rules from PREREG.md):
+  1. weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+  2. one pass against step by step, seeds 1..3: largest difference in a weight 2.5e-15
+  3. anchors on seeds 1..24. D01: mean copy budget 0.261; on ~ steps 0.289 (n=93), on all other steps 0.259 (n=1827).
+     D09, t = 20..79: top target at k <= 2 0.208, a 。 0.224, a ~ 0.034; steps with a match 1032, match on top 0.808
+  4. vocabulary part + copied part against stock output, all 1024 poems: 7.8e-16
+  6. three score parts against the pointer's log weights: 1.8e-14
+  5. her odds of 。: mean 0.1756, written 0.1764 (+0.87 standard errors)
+  5. her odds of ~: mean 0.0471, written 0.0478 (+1.10 standard errors)
+
+================================================================================================
+CORPUS
+================================================================================================
+1000 poems (seeds 30001..31000), prompt ~, 80 characters, temperature 0.85; 80000 steps, 60000 primary (t = 20..79)
+written: 。 14116, ~ 3825; primary: 。 10839, ~ 2879, neither 46282
+~ steps standing on a 。: 90.4% of the primary ones
+page at the primary steps: 。 0.168, ~ 0.069 (opening ~ included)
+
+matched steps (same current character, other poem, |t - t'| <= 10, she wrote neither 。 nor ~, 10 nearest):
+  。 steps: 10839, matched 10747 (99.2%), with all 10 91.6%; distinct matched steps used 21802
+    balance, terminator steps / matched: t 49.75 / 49.64, 。 on the page 8.70 / 8.45, ~ on the page 2.40 / 2.31, since the last ~ 18.51 / 17.76
+  ~ steps: 2879, matched 2878 (100.0%), with all 10 99.1%; distinct matched steps used 9435
+    balance, terminator steps / matched: t 49.73 / 49.71, 。 on the page 9.32 / 9.38, ~ on the page 2.94 / 2.82, since the last ~ 15.78 / 15.56
+
+================================================================================================
+WHAT THE POINTER HOLDS ON 。 STEPS (n = 10839): top copy targets, matched steps next to them
+================================================================================================
+  target           n   share  matched  copy mass  median k
+  。             7621   0.703    0.366      0.655         8
+  ，              409   0.038    0.059      0.037        10
+  的              330   0.030    0.078      0.028        12
+  你              215   0.020    0.039      0.023         9
+  一              195   0.018    0.029      0.030         1
+  了              169   0.016    0.030      0.016        11
+  ~              110   0.010    0.006      0.016        11
+  名               99   0.009    0.013      0.005        12
+  我               98   0.009    0.018      0.014         6
+  ？               96   0.009    0.010      0.009         8
+  嗎               78   0.007    0.010      0.007        11
+  兒               74   0.007    0.020      0.006        16
+  all 。 and ~   7731   0.713    0.372      0.671
+  other marks    585   0.054    0.080      0.057
+  words         2523   0.233    0.548      0.272
+  mean budget 0.317, mean weight of the top target 0.125; distinct characters on top: 198
+  the opening ~ on top: 0 times
+
+================================================================================================
+WHAT THE POINTER HOLDS ON ~ STEPS (n = 2879): top copy targets, matched steps next to them
+================================================================================================
+  target           n   share  matched  copy mass  median k
+  ~              688   0.239    0.167      0.232         9
+  我              530   0.184    0.225      0.164         4
+  line break     309   0.107    0.132      0.097         9
+  space          273   0.095    0.088      0.095         6
+  愛              260   0.090    0.016      0.029         2
+  你              121   0.042    0.068      0.062         4
+  一               78   0.027    0.038      0.032         4
+  。               62   0.022    0.019      0.023         9
+  還               38   0.013    0.013      0.012         3
+  知               28   0.010    0.012      0.011         2
+  月               27   0.009    0.022      0.016         2
+  也               26   0.009    0.010      0.013         3
+  all 。 and ~    750   0.261    0.185      0.254
+  other marks    589   0.205    0.224      0.196
+  words         1540   0.535    0.591      0.550
+  mean budget 0.345, mean weight of the top target 0.092; distinct characters on top: 136
+  the opening ~ on top: 0 times
+
+================================================================================================
+PREREGISTERED TESTS
+================================================================================================
+A. share of steps whose top copy target is an earlier 。 or ~ (bar 0.50)
+  。 steps: 0.713 [0.703, 0.723] (n=10839)
+  ~ steps: 0.261 [0.239, 0.281] (n=2879)
+B. the same share against the matched steps (bar: difference 0.10, interval above 0)
+  。 steps: 0.713 against 0.372 [0.361, 0.387], difference +0.341 [+0.325, +0.353] (n=10747)
+  ~ steps: 0.261 against 0.185 [0.170, 0.202], difference +0.075 [+0.055, +0.094] (n=2878)
+  placebo, every terminator step replaced by one of its matched steps and matched again:
+    。: 0.375 against 0.370, difference +0.005 [-0.007, +0.014] -> fine
+    ~: 0.181 against 0.184, difference -0.004 [-0.020, +0.012] -> fine
+C. preference at equal claim: the current character was followed earlier by the terminator and by a word;
+   how often the pointer's learned part scores the terminator higher (0.5 = no taste; bar 0.55, interval above 0.50)
+  。 against a word: 0.442 [0.425, 0.459] (n=7166 steps in 947 poems); terminator nearer 0.482, farther 0.402
+     at equal distance the 。 is worth -0.414 [-0.496, -0.332] nats against the word
+  ~ against a word: 0.744 [0.729, 0.759] (n=8890 steps in 878 poems); terminator nearer 0.841, farther 0.647
+     at equal distance the ~ is worth +0.778 [+0.723, +0.833] nats against the word
+
+prediction check (rules from PREREG.md):
+  。: A True, B True, C False -> holds
+  ~: A False, B False, C True -> does not hold
+  verdict: PARTIALLY SUPPORTED
+
+sensitivity of A (share of terminators on top; decides nothing):
+  。: all steps t = 0..79 0.694 [0.685, 0.702] (n=14116); an earlier 。 of hers on the page 0.715 [0.705, 0.724] (n=10815); by copy mass 0.671 [0.660, 0.682]
+     top target is the same terminator she writes: 0.703 [0.693, 0.713]; any terminator of hers on the page at 99.8% of steps
+  ~: all steps t = 0..79 0.238 [0.220, 0.258] (n=3825); an earlier ~ of hers on the page 0.285 [0.263, 0.308] (n=2610); by copy mass 0.254 [0.240, 0.269]
+     top target is the same terminator she writes: 0.239 [0.218, 0.259]; any terminator of hers on the page at 100.0% of steps
+  ~ steps standing on a 。 (n=2603): top target a ~ 0.245 [0.223, 0.267], a 。 0.000 [0.000, 0.000], budget 0.347
+  ~ steps standing on anything else (n=276): top target a ~ 0.181 [0.123, 0.238], a 。 0.225 [0.174, 0.279], budget 0.319
+
+================================================================================================
+S1 — agreement or own say? Every primary step weighted by the odds that she writes the terminator with the pointer off
+================================================================================================
+  。: terminators on top 0.653 [0.642, 0.665] (weights sum to 9492 steps); all primary steps alike 0.265 [0.259, 0.270]
+     matched steps 0.372 -> she would end anyway 0.653 -> she did end 0.713; did minus would +0.060 [+0.051, +0.069]
+     the same for a 。 on top: would 0.642 [0.631, 0.654], did 0.703 [0.693, 0.713]
+  ~: terminators on top 0.154 [0.143, 0.166] (weights sum to 3280 steps); all primary steps alike 0.265 [0.259, 0.270]
+     matched steps 0.185 -> she would end anyway 0.154 -> she did end 0.261; did minus would +0.107 [+0.090, +0.123]
+     the same for a ~ on top: would 0.146 [0.134, 0.157], did 0.239 [0.218, 0.259]
+
+================================================================================================
+S2 — is it special to terminators? How often the top target is the very character she writes
+================================================================================================
+  。      already on the page (n=10815): 0.705 [0.695, 0.714]; mean copies there 8.7
+  ~      already on the page (n=2610): 0.264 [0.241, 0.286]; mean copies there 3.2
+  words  already on the page (n=27055): 0.424 [0.414, 0.434]; mean copies there 3.8
+  by number of earlier copies:                   1             2             3           4-5           6-8          9-12         13-40
+    。                                 0.269 (93)   0.520 (275)   0.617 (548)  0.665 (1747)  0.696 (2851)  0.732 (3286)  0.775 (2015)
+    ~                                0.126 (581)   0.228 (613)   0.251 (494)   0.312 (573)   0.459 (279)    0.672 (58)             -
+    words                           0.300 (8359)  0.381 (5468)  0.443 (3806)  0.484 (4646)  0.540 (2910)  0.667 (1087)   0.813 (621)
+  matched on number of copies (exact) and t (within 10, 10 nearest), word steps from other poems:
+    。: 0.705 against 0.665 for words, difference +0.040 [+0.014, +0.067] (n=10815, 100.0% matched) -> special
+    ~: 0.264 against 0.414 for words, difference -0.151 [-0.174, -0.127] (n=2610, 100.0% matched) -> nothing special to terminators
+
+================================================================================================
+S3 — rhythm or phrase? Top targets that are matches (the character before the target is the one she has just written)
+================================================================================================
+  。 steps: terminator + match 0.329, terminator without match 0.384, other + match 0.141, other without match 0.146
+     on the matched steps: terminator + match 0.134, terminator without match 0.238
+     of the terminators on top, matches: 0.461 [0.447, 0.476] -> not all phrase (rule 0.80)
+     current character new to the page (n=4224, 39.0% of steps): terminators on top 0.726 [0.712, 0.740]; matched 0.726 against 0.489, difference +0.236 [+0.211, +0.259] (n=4006)
+     budget there 0.217, against 0.381 when a match exists
+     a match exists (n=6615): match on top 0.770 [0.759, 0.781], terminators on top 0.705 [0.693, 0.717]
+  ~ steps: terminator + match 0.232, terminator without match 0.028, other + match 0.574, other without match 0.166
+     on the matched steps: terminator + match 0.163, terminator without match 0.022
+     of the terminators on top, matches: 0.891 [0.860, 0.919] -> phrase (rule 0.80)
+     current character new to the page (n=143, 5.0% of steps): terminators on top 0.357 [0.275, 0.433]; matched 0.368 against 0.281, difference +0.087 [-0.017, +0.162] (n=136)
+     budget there 0.266, against 0.349 when a match exists
+     a match exists (n=2736): match on top 0.848 [0.834, 0.861], terminators on top 0.255 [0.234, 0.277]
+
+================================================================================================
+S4 — D01's lead: is the budget on terminator steps elevated?
+================================================================================================
+  。 steps, t = 0..79: 0.275 [0.270, 0.281] (n=14116) against 0.251 [0.245, 0.256] on all others, difference +0.025 [+0.018, +0.031]
+     primary steps against their matched steps: 0.318 against 0.287, difference +0.031 [+0.026, +0.039]
+     -> elevated in its own right
+  ~ steps, t = 0..79: 0.293 [0.286, 0.299] (n=3825) against 0.253 [0.248, 0.258] on all others, difference +0.040 [+0.032, +0.048]
+     primary steps against their matched steps: 0.345 against 0.398, difference -0.053 [-0.061, -0.045]
+     -> a matter of where she stands
+  budget by the character she stands on, t = 0..79:
+    。, writes ~                  0.299 [0.292, 0.306] (n=3383)
+    。, writes something else     0.363 [0.355, 0.372] (n=10558)
+    a word, writes 。             0.275 [0.269, 0.281] (n=14045)
+    a word, writes neither       0.228 [0.220, 0.235] (n=42324)
+    ~, any                       0.107 [0.104, 0.110] (n=4765)
+  copy mass on 。 or ~ and on everything else, primary steps, against the matched steps:
+    。 steps: on terminators 0.213 against 0.102 (+0.111 [+0.105, +0.118]); on the rest 0.104 against 0.185 (-0.081 [-0.085, -0.073])
+    ~ steps: on terminators 0.088 against 0.077 (+0.011 [+0.008, +0.014]); on the rest 0.257 against 0.321 (-0.064 [-0.071, -0.057])
+
+================================================================================================
+S5 — which part of the score puts the winner on top? Lead of the top target over the average candidate, in nats
+================================================================================================
+  。 steps, a terminator on top (n=7731): character before it +3.087 [+3.052, +3.122], the target itself +1.523 [+1.507, +1.540], position table +0.322 [+0.311, +0.333]
+  。 steps, something else on top (n=3108): character before it +2.950 [+2.910, +2.990], the target itself +1.012 [+0.987, +1.040], position table +0.403 [+0.383, +0.422]
+  ~ steps, a terminator on top (n=750): character before it +2.003 [+1.946, +2.066], the target itself +1.607 [+1.565, +1.650], position table +0.302 [+0.271, +0.333]
+  ~ steps, something else on top (n=2129): character before it +2.180 [+2.152, +2.209], the target itself +1.395 [+1.344, +1.447], position table +0.632 [+0.612, +0.650]
+  does she ask for the terminator as such? Own part of its candidates minus own part of the word candidates, nats:
+    。: on 。 steps +1.724 [+1.703, +1.742], on the matched steps +1.037 [+1.011, +1.063], difference +0.687 [+0.663, +0.709]; all primary steps +0.017 [+0.005, +0.028]
+    ~: on ~ steps +1.201 [+1.156, +1.245], on the matched steps +1.148 [+1.102, +1.198], difference +0.053 [+0.008, +0.093]; all primary steps +0.408 [+0.388, +0.427]
+
+================================================================================================
+S6 — which copy?
+================================================================================================
+  。 copied on 。 steps (n=7621): median offset 8; k 0-2: 0.110, k 3-5: 0.266, k 6-10: 0.194, k 11-20: 0.209, k 21-79: 0.221
+     two or more to choose from (n=7596): the newest one 0.418 [0.406, 0.430], chance 0.141
+  ~ copied on ~ steps (n=688): median offset 9; k 0-2: 0.036, k 3-5: 0.205, k 6-10: 0.330, k 11-20: 0.308, k 21-79: 0.121
+     two or more to choose from (n=615): the newest one 0.824 [0.785, 0.862], chance 0.286
+  ~ steps standing on a 。 with an earlier 。 (n=2590): top target is what followed the previous 。 0.575 [0.556, 0.595]; it is a match of any age 0.856 [0.842, 0.869]
+  other steps standing on a 。 with an earlier 。 (n=8220): top target is what followed the previous 。 0.587 [0.574, 0.600]; it is a match of any age 0.798 [0.787, 0.808]
+
+================================================================================================
+S7 — looser null for B: same t exactly, same kind of current character (。, ~, other mark, word)
+================================================================================================
+  。: 0.713 against 0.202, difference +0.511 [+0.500, +0.522] (n=10839); budget 0.317 against 0.260, +0.057 [+0.051, +0.063]
+  ~: 0.261 against 0.163, difference +0.098 [+0.078, +0.118] (n=2879); budget 0.345 against 0.387, -0.042 [-0.051, -0.034]
+
+================================================================================================
+S8 — help or hindrance: odds of the terminator with the pointer against without it (temperature 0.85)
+================================================================================================
+  。 steps: mean log ratio +0.212 [+0.198, +0.227] nats; the pointer lowered the odds of the 。 on 22.9% of them; mean odds 58.0% with it, 50.2% without
+     weighted by her odds without the pointer: mean log ratio +0.032 [+0.004, +0.055], lowered on 32.0%
+  ~ steps: mean log ratio +0.085 [+0.035, +0.146] nats; the pointer lowered the odds of the ~ on 58.5% of them; mean odds 32.9% with it, 34.5% without
+     weighted by her odds without the pointer: mean log ratio -0.355 [-0.392, -0.319], lowered on 76.2%
+
+================================================================================================
+S9 — how much of what she writes is copied? Copied probability over total probability, all primary steps, temperature 1
+================================================================================================
+  。            0.414 [0.406, 0.422]
+  ~            0.358 [0.345, 0.369]
+  words        0.264 [0.257, 0.272]
+  other marks  0.387 [0.367, 0.407]
+  on the 。 steps themselves, copied share of the odds of 。: 0.410 [0.402, 0.418]
+  on the ~ steps themselves, copied share of the odds of ~: 0.356 [0.341, 0.372]
+
+================================================================================================
+D01's OWN 93 ~ STEPS (seeds 1..24, t = 0..79): what the 0.289 is made of
+================================================================================================
+  mean budget 0.289 = on ~ 0.064 + on 。 0.007 + on other marks 0.060 + on words 0.158
+  top target a ~ on 17 of 93 (0.183), a 。 on 2 (0.022), a word on 58 (0.624)
+  most frequent: ~ x17, 我 x16, line break x10, 愛 x6, space x6, 歌 x6, 知 x3, 你 x3, 生 x3, 。 x2
+  same poems, standing on a 。 and writing something else: budget 0.363 (n=272)
+  same poems, 。 steps: budget 0.282 (n=356), top target a 。 0.643
+
+================================================================================================
+EXAMPLES — the first six primary steps of each kind, not chosen
+================================================================================================
+  seed 30001 t=23: …。我也看見。我也看你才知道呢。我也來 -> writes 。; holds 吧 (k=18, 0.097), 。 (k=12, 0.029), 呢 (k=4, 0.016); odds 58.0% with the pointer, 63.2% without
+  seed 30001 t=26: …看見。我也看你才知道呢。我也來。我來 -> writes 。; holds 。 (k=2, 0.159), 吧 (k=21, 0.060), 。 (k=15, 0.014); odds 50.8% with the pointer, 38.0% without
+  seed 30001 t=30: …也看你才知道呢。我也來。我來。我想你 -> writes 。; holds 才 (k=14, 0.037), 。 (k=3, 0.029), 。 (k=6, 0.020); odds 52.1% with the pointer, 50.4% without
+  seed 30001 t=33: …才知道呢。我也來。我來。我想你。~答 -> writes 。; holds 吧 (k=28, 0.020), 。 (k=6, 0.014), 。 (k=9, 0.009); odds 42.5% with the pointer, 39.7% without
+  seed 30001 t=34: …知道呢。我也來。我來。我想你。~答。 -> writes 。; holds 答 (k=1, 0.086), 愛 (k=33, 0.012), ~ (k=2, 0.011); odds 0.3% with the pointer, 0.2% without
+  seed 30001 t=40: …來。我來。我想你。~答。。/你來時候 -> writes 。; holds 候 (k=0, 0.019), 。 (k=6, 0.015), 。 (k=34, 0.012); odds 53.7% with the pointer, 52.7% without
+  seed 30001 t=31: …看你才知道呢。我也來。我來。我想你。 -> writes ~; holds 我 (k=3, 0.120), 我 (k=6, 0.080), 我 (k=10, 0.061); odds 14.7% with the pointer, 30.7% without
+  seed 30001 t=45: …我想你。~答。。/你來時候。我來了。 -> writes ~; holds line break (k=9, 0.172), 我 (k=3, 0.077), ~ (k=13, 0.074); odds 20.3% with the pointer, 30.5% without
+  seed 30002 t=30: …我們的弦葉葉，返。 去年我來。月兒。 -> writes ~; holds space (k=8, 0.115), ~ (k=18, 0.050), ~ (k=25, 0.043); odds 30.0% with the pointer, 27.3% without
+  seed 30002 t=36: …，返。 去年我來。月兒。~衣。我也。 -> writes ~; holds 我 (k=2, 0.051), space (k=14, 0.039), ~ (k=5, 0.032); odds 28.8% with the pointer, 25.7% without
+  seed 30002 t=45: …月兒。~衣。我也。~不的時候。還在。 -> writes ~; holds ~ (k=8, 0.053), 還 (k=2, 0.046), space (k=23, 0.037); odds 50.6% with the pointer, 47.2% without
+  seed 30002 t=58: …候。還在。~音。知音。明夢我的我也。 -> writes ~; holds ~ (k=21, 0.045), ~ (k=12, 0.040), space (k=36, 0.033); odds 50.6% with the pointer, 48.1% without
+
+================================================================================================
+EXPLORATORY — added after the first full run; 1000 new poems (seeds 31001..32000) unless stated
+================================================================================================
+checks on the new poems: vocabulary + copied against stock 7.8e-16, score parts 1.8e-14
+
+E1. replication
+  。 steps (n=10622): A 0.709 [0.699, 0.720]; B +0.355 [+0.338, +0.368] (matched 0.354); C 0.455 [0.438, 0.472] -> A True, B True, C False
+     budget 0.317 against 0.280 on the matched steps, +0.036 [+0.032, +0.045]; the pointer lowered the odds of the 。 on 22.7% of them, weighted by her odds without it 32.4%
+     a 。 on top: did 0.699 [0.689, 0.710], would 0.630 [0.619, 0.642]
+  ~ steps (n=2854): A 0.254 [0.232, 0.277]; B +0.062 [+0.042, +0.080] (matched 0.191); C 0.740 [0.723, 0.756] -> A False, B False, C True
+     budget 0.348 against 0.402 on the matched steps, -0.054 [-0.063, -0.046]; the pointer lowered the odds of the ~ on 57.4% of them, weighted by her odds without it 76.5%
+     a ~ on top: did 0.231 [0.210, 0.253], would 0.146 [0.134, 0.158]
+  what it holds on 。 steps:
+  target           n   share  matched  copy mass  median k
+  。             7426   0.699    0.347      0.650         9
+  ，              460   0.043    0.064      0.041        10
+  的              354   0.033    0.081      0.029        10
+  你              233   0.022    0.040      0.022         9
+  一              186   0.018    0.025      0.027         1
+  了              163   0.015    0.027      0.016        12
+  ~              102   0.010    0.007      0.017         8
+  嗎               91   0.009    0.013      0.009        11
+  all 。 and ~   7528   0.709    0.354      0.667
+  other marks    623   0.059    0.090      0.062
+  words         2471   0.233    0.556      0.272
+  mean budget 0.316, mean weight of the top target 0.123; distinct characters on top: 224
+  the opening ~ on top: 0 times
+  what it holds on ~ steps:
+  target           n   share  matched  copy mass  median k
+  ~              660   0.231    0.172      0.226         9
+  我              527   0.185    0.214      0.154         4
+  line break     301   0.105    0.146      0.119         7
+  space          297   0.104    0.091      0.099         7
+  愛              245   0.086    0.020      0.029         2
+  你              146   0.051    0.060      0.061         4
+  。               66   0.023    0.019      0.026         7
+  一               61   0.021    0.032      0.023         4
+  all 。 and ~    726   0.254    0.191      0.252
+  other marks    601   0.211    0.241      0.221
+  words         1527   0.535    0.567      0.527
+  mean budget 0.348, mean weight of the top target 0.094; distinct characters on top: 134
+  the opening ~ on top: 0 times
+
+E2. test C at the right moment: the same pairs, each step weighted by her odds of the terminator with the pointer off
+  。 against a word: everywhere 0.455 [0.438, 0.472], where she would write 。 anyway 0.814 [0.798, 0.828]
+     by her odds of it with the pointer off: 0-5%: 0.077 (n=2664), 5-20%: 0.472 (n=1385), 20-40%: 0.624 (n=951), 40-60%: 0.812 (n=690), 60-100%: 0.920 (n=1348)
+  ~ against a word: everywhere 0.740 [0.723, 0.756], where she would write ~ anyway 0.810 [0.795, 0.823]
+     by her odds of it with the pointer off: 0-5%: 0.284 (n=441), 5-20%: 0.657 (n=3284), 20-40%: 0.799 (n=3251), 40-60%: 0.880 (n=1198), 60-100%: 0.859 (n=599)
+
+E3. do her two halves agree? Her odds of the terminator with the pointer off, against the share of the copy budget on it
+  。, standing on a word (n=42353): rank correlation +0.766 [+0.754, +0.777], with the same number of 。 on the page +0.781 [+0.770, +0.791]
+     fifth 1: her odds   0.3%, a 。 on top 0.019, share of the budget on 。 0.013, budget 0.253
+     fifth 2: her odds   2.3%, a 。 on top 0.087, share of the budget on 。 0.081, budget 0.231
+     fifth 3: her odds   9.1%, a 。 on top 0.256, share of the budget on 。 0.236, budget 0.252
+     fifth 4: her odds  29.6%, a 。 on top 0.487, share of the budget on 。 0.408, budget 0.305
+     fifth 5: her odds  68.9%, a 。 on top 0.747, share of the budget on 。 0.664, budget 0.331
+  ~, standing on a 。 (n=9041): rank correlation +0.001 [-0.031, +0.032], with the same number of ~ on the page +0.041 [+0.012, +0.071]
+     fifth 1: her odds   9.6%, a ~ on top 0.184, share of the budget on ~ 0.195, budget 0.336
+     fifth 2: her odds  16.9%, a ~ on top 0.235, share of the budget on ~ 0.195, budget 0.373
+     fifth 3: her odds  24.5%, a ~ on top 0.232, share of the budget on ~ 0.183, budget 0.401
+     fifth 4: her odds  34.9%, a ~ on top 0.200, share of the budget on ~ 0.187, budget 0.455
+     fifth 5: her odds  58.9%, a ~ on top 0.127, share of the budget on ~ 0.174, budget 0.420
+
+E4. beat or grammar? What sets off the ask for a 。 (own part of 。 minus own part of words), standing on a word
+  the character she stands on                explains 0.575 [0.565, 0.584] of the variance on the new poems
+  line length so far                         explains 0.483 [0.471, 0.495] of the variance on the new poems
+  line length x length of the line before    explains 0.491 [0.477, 0.503] of the variance on the new poems
+  character + both lengths                   explains 0.809 [0.803, 0.815] of the variance on the new poems
+  character + the one before                 explains 0.819 [0.813, 0.824] of the variance on the new poems
+  character + the one before + both lengths  explains 0.856 [0.850, 0.861] of the variance on the new poems
+  character over both lengths: 1.2 times; prediction (at least 2 times) failed
+  what the lengths add once the last two characters are known: +0.037 [+0.035, +0.039]
+  ask by line length so far: 1: -0.36 (n=12541), 2: +0.95 (n=11670), 3: +1.28 (n=8211), 4: +1.72 (n=5109), 5: +1.67 (n=2316), 6: +1.75 (n=1121), 7: +1.62 (n=496), 8: +1.60 (n=242)
+  by character she stands on (41 with 200 steps or more), highest: 音 +2.76 (。 next 81%), 嗎 +2.65 (。 next 23%), 呀 +2.51 (。 next 68%), 字 +2.19 (。 next 66%), 兒 +2.18 (。 next 69%), 了 +2.17 (。 next 73%), 道 +2.05 (。 next 53%), 得 +1.90 (。 next 41%)
+     lowest: 一 -0.98 (。 next 1%), 如 -0.61 (。 next 2%), 我 -0.42 (。 next 8%), 春 -0.00 (。 next 9%), 誰 +0.17 (。 next 8%), 還 +0.34 (。 next 2%), 聽 +0.55 (。 next 18%), 花 +0.63 (。 next 17%)
+     rank correlation over these characters, ask against how often a 。 follows: +0.791
+
+E5. the odd row: 愛 on top on ~ steps
+  245 of 2854 ~ steps (0.086); page ends in 愛你。 on 0.633 of them; a match on 0.751; budget 0.165, top weight 0.037, against 0.365 and 0.099 on the other ~ steps
+  after 愛你。 (n=959): a ~ follows 0.508 [0.474, 0.541], budget 0.252 [0.241, 0.264], 愛 on top 0.253, a ~ on top 0.143, her odds of ~ with the pointer off 63.4%
+  after any other 。 (n=9668): a ~ follows 0.217 [0.207, 0.228], budget 0.423 [0.413, 0.432], 愛 on top 0.017, a ~ on top 0.169, her odds of ~ with the pointer off 25.8%
+
+E6. S2 by number of copies on the page: the top target is the character she writes, against matched word steps
+  。, 2-8 copies: 0.676 against 0.605 for words, +0.070 [+0.043, +0.098] (n=5436)
+  。, 9-80 copies: 0.735 against 0.697 for words, +0.038 [-0.005, +0.086] (n=5069)
+  ~, 1-1 copies: 0.147 against 0.320 for words, -0.173 [-0.209, -0.136] (n=585)
+  ~, 2-8 copies: 0.279 against 0.432 for words, -0.153 [-0.183, -0.124] (n=1953)
+
+E7. outvoted? Steps standing on a 。 with an earlier 。: what is on offer, what is on top, where the copy mass lies
+  ~ steps (n=2576): 8.5 matches on offer, share of them that are ~ 0.299 [0.285, 0.313]
+     a ~ that followed an earlier 。               on top 0.229 [0.208, 0.251], share of the copy mass 0.213 [0.200, 0.225]
+     the start of the line she has just finished  on top 0.476 [0.454, 0.500], share of the copy mass 0.180 [0.172, 0.189]
+     the start of an older line                   on top 0.130 [0.114, 0.146], share of the copy mass 0.293 [0.280, 0.307]
+     anything else (no match)                     on top 0.165 [0.151, 0.179], share of the copy mass 0.314 [0.304, 0.324]
+  steps that go on (n=7988): 8.4 matches on offer, share of them that are ~ 0.240 [0.229, 0.251]
+     a ~ that followed an earlier 。               on top 0.142 [0.131, 0.154], share of the copy mass 0.128 [0.121, 0.136]
+     the start of the line she has just finished  on top 0.526 [0.510, 0.541], share of the copy mass 0.205 [0.200, 0.210]
+     the start of an older line                   on top 0.133 [0.123, 0.142], share of the copy mass 0.378 [0.365, 0.390]
+     anything else (no match)                     on top 0.199 [0.189, 0.210], share of the copy mass 0.289 [0.278, 0.300]
+  。 steps, position table taken out: a 。 on top 0.712 [0.700, 0.723], as it is 0.699 [0.689, 0.710]
+  ~ steps, position table taken out: a ~ on top 0.333 [0.310, 0.357], as it is 0.231 [0.210, 0.253]
+  share of ~ among the matches on offer, by fifth of her odds of ~ with the pointer off (as in E3): 0.340, 0.308, 0.284, 0.287, 0.276
+  rank correlation of those odds with that share -0.119 [-0.151, -0.089]
+
+E8. the same comparison inside one poem: each terminator step against the nearest step before and the nearest after it
+    in the same poem that stands on the same character and goes on (steps without both are left out)
+  。 steps (n=1478 of 10622): terminators on top 0.531 against 0.330, +0.201 [+0.163, +0.242]; budget 0.356 against 0.324, +0.032 [+0.024, +0.039]
+     the neighbour before: terminators on top 0.248, budget 0.286, 17.2 characters since the last ~; the one after: 0.411, 0.362, 20.8
+  ~ steps (n=1927 of 2854): terminators on top 0.206 against 0.271, -0.066 [-0.086, -0.045]; budget 0.354 against 0.341, +0.013 [+0.007, +0.019]
+     the neighbour before: terminators on top 0.211, budget 0.346, 14.7 characters since the last ~; the one after: 0.331, 0.336, 4.5
+
+E9. ~ steps against all other steps standing on a 。, by regression: same place in the text, across poems and within poems
+  10591 steps, 2586 of them write ~. Held fixed: t, 。 and ~ on the page, characters since the last ~, line of the stanza
+  copy budget            writes ~ minus goes on: raw -0.073 [-0.083, -0.061], same place -0.067 [-0.075, -0.059], same place and same poem -0.046 [-0.053, -0.040]
+  a ~ on top             writes ~ minus goes on: raw +0.091 [+0.071, +0.111], same place +0.050 [+0.032, +0.066], same place and same poem +0.018 [+0.000, +0.036]
+  copy mass on ~         writes ~ minus goes on: raw +0.022 [+0.018, +0.026], same place +0.005 [+0.002, +0.007], same place and same poem -0.001 [-0.003, +0.001]
+  copy mass on the rest  writes ~ minus goes on: raw -0.095 [-0.106, -0.083], same place -0.072 [-0.079, -0.064], same place and same poem -0.046 [-0.052, -0.039]
+
+weights sha256 at the end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: unchanged
+runtime 398 s, peak memory 2.1 GB

@@ -1,0 +1,23 @@
+PASS  tokens counted: 57,330   [Read as count + 1: 57,330 tokens]
+PASS  ＊ counted: 1,864   [＊ was counted 1,864 times = 3.25% of the tokens]
+PASS  `~` counted: 1,689   [`~` was counted 1,689 times; the sampler page says 1,689 excerpts]
+INFO  table read as count + 1: 57,330 tokens, `~` 1,689, 162.9 KB without the `~` marks
+INFO  table read as the count itself: 57,714 tokens, `~` 1,690, 164.1 KB without the `~` marks
+PASS  T2, mean raw P(＊): 0.0250   [mean P(＊) 0.0250 [95%]
+PASS  largest raw P(＊): 0.2424   [largest 0.2424]
+PASS  rank of ＊: 7   [rank of ＊ by mean probability: 7 of 384]
+PASS  T1, ＊ to CHARACTER / BREAK / NOTHING:       0.1775      0.3732      0.4317   [＊                              0.1775      0.3732      0.4317]
+PASS  S1, ＊ to GENERIC: 0.0975   [to GENERIC (unweighted) 0.0975]
+PASS  S3: 0.0897   [P(＊) right after ＊ 0.0897; right after a CHAR in the same slot 0.0404]
+PASS  S3, ratio: 2.22   [ratio 2.22 [95%]
+PASS  S2, ＊ at the next character: 2.389   [＊                                           2.389]
+PASS  S2, slot closed up: 3.867   [nothing, slot closed up                      3.867]
+PASS  E2, an empty input:     0.1521    0.3628    0.3794    0.0862   2.159   [an empty input (all zeros)               0.1521    0.3628    0.3794    0.0862   2.159]
+PASS  E2, empty input to ＊: 0.1123   [after ＊ and after an empty input 0.1123]
+PASS  E9, mean P(＊) with an empty row: 0.0114   [with an empty row 0.0114; difference]
+PASS  S4, ＊ with the block lifted: 145 of 1920   [＊ written: 145 of 1920 characters = 0.0755]
+PASS  S4, counts by seed: 3 19 5 11 2 2 12 7 1 1 1 26 14 1 1 0 0 5 3 2 7 4 16 2   [counts by seed: 3 19 5 11 2 2 12 7 1 1 1 26 14 1 1 0 0 5 3 2 7 4 16 2]
+PASS  E4, ＊ in 200 fresh free poems: 0.0681   [free: ＊ is 0.0681 of the characters]
+PASS  E4, poems with one: 165 of 200   [poems with at least one 165 of 200]
+----
+CROSSCHECK: all pass

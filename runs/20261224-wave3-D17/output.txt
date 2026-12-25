@@ -1,0 +1,233 @@
+
+============================================================================================
+GATES
+============================================================================================
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 as recorded
+the 128 rows of `bias` are identical: True; stored as float32
+D15's corpus.txt reproduces for seeds 1, 200, 400; own forward equals stock (largest difference 0.0e+00)
+
+============================================================================================
+A — the table behind the bias
+============================================================================================
+A1. totals N from 384 to 200,000 for which N/384 x exp(bias) is whole for all 384 characters: 57,714 (largest miss 0.0009), 115,428 (largest miss 0.0018), 173,142 (largest miss 0.0026)
+    smallest 57,714; all others are multiples of it: True
+A2. 157 different entries, smallest 1, largest 8,730; greatest common divisor of their differences 1
+    so entry = count + constant allows only constant 1 (smallest count 0) or 0 (smallest count 1)
+A3. stored numbers rebuilt bit for bit, of 384 (computed in double precision, rounded to float32 at the end):
+    ln(384 x entry / total)          284
+    ln(entry / total) + ln 384       284
+    ln(entry) - ln(mean entry)       284
+    ln(entry / mean entry)           284
+    the same with every step in float32:
+    ln(entry / total x 384)          305
+    ln(entry / mean entry)           375
+    ln(entry / total) + ln 384       86
+A4. equal to D15's sheet.tsv in 384 of 384 rows; D12's printed counts plus one match in 10 of 10, its never-counted characters 貓 幸 have entry 1, 1
+    largest entries:  。 8,730  我 3,568  你 2,696  ＊ 1,865  ~ 1,690  愛 1,559  ， 1,526  來 1,464  ⏎ 1,431  的 1,356  也 1,288  年 1,164  一 938  了 824
+    smallest entries: 貓 1  幸 1  姐 5  債 5  漢 6  繡 7  換 8  喊 8  吻 8  紙 8  兮 8  盞 8  火 8  面 8  妹 9  草 9
+part A: PASS
+
+the three readings (PAIR = 貓 幸)
+  reading     total     `~`    ＊      PAIR
+  PLUS ONE   57,330   1,689   1,864  0 0
+  RAW        57,714   1,690   1,865  1 1
+  FLOOR      57,712   1,690   1,865  0 0
+  57,714 - 57,330 = 384, the size of her vocabulary
+  groups: HAN 376, RARE (entry 5 to 20) 145, entry 5 to 50 247, COMMON (above 20) 237
+  400 steps x 8 x 128 = 409,600 characters read in training = 7.1 passes over the text; chance that random windows miss a character that stands there once 0.0008
+
+============================================================================================
+B — did she ever meet the PAIR?
+============================================================================================
+states and gradients from 400 poems, 32,000 positions
+
+B1. input side, direction: share of a character's own vector inside the top K directions
+  measuring stick, chosen on the 145 RARE characters only (mean z against random directions)
+    own vectors of COMMON characters   K  4   mean share 0.109 (random 0.031)   mean z +3.62
+    own vectors of COMMON characters   K  8   mean share 0.181 (random 0.062)   mean z +3.96
+    own vectors of COMMON characters   K 16   mean share 0.304 (random 0.125)   mean z +4.35
+    own vectors of COMMON characters   K 32   mean share 0.467 (random 0.250)   mean z +4.03
+    own vectors of COMMON characters   K 64   mean share 0.684 (random 0.500)   mean z +2.97
+    gradient of her loss               K  4   mean share 0.120 (random 0.031)   mean z +4.11
+    gradient of her loss               K  8   mean share 0.201 (random 0.062)   mean z +4.60
+    gradient of her loss               K 16   mean share 0.332 (random 0.125)   mean z +5.04
+    gradient of her loss               K 32   mean share 0.507 (random 0.250)   mean z +4.79
+    gradient of her loss               K 64   mean share 0.736 (random 0.500)   mean z +3.80
+  chosen: gradient of her loss, K 16
+  PAIR: 貓 0.126  幸 0.147   mean 0.137; random pairs: mean 0.125, 95th percentile 0.176; p 0.3234
+  sharpness: pairs of RARE characters caught at p <= 0.05: 1.000; trend z = +4.46 +0.23 x ln entry, so one occurrence gives z +4.46 and would be caught with probability 0.993
+  B1: NO SIGN
+
+B2. input side, length of the own vector
+  lengths: 貓 0.2089 (place 2 from the shortest of 384)  幸 0.2056 (place 1 from the shortest of 384)
+  shortest ten: 幸 0.206 (entry 1)  貓 0.209 (entry 1)  兮 0.233 (entry 8)  姐 0.236 (entry 5)  債 0.242 (entry 5)  魂 0.248 (entry 9)  夠 0.258 (entry 14)  換 0.268 (entry 8)  妹 0.272 (entry 9)  草 0.273 (entry 9)
+  RARE: median 0.326, shortest 0.233, longest 0.493; all 384: median 0.366
+  fit on 331 characters with entries 5 to 200: length^2 = 0.0041 + 0.0636 x entry^0.20; scatter 0.120 in ln length
+  one occurrence predicts a mean length of 0.258 (geometric), 99% range 0.211 to 0.336, 95% range 0.221 to 0.313
+  the PAIR has 0.207, at percentile 0.23
+  B2: TOO SHORT
+
+B3. output side, direction
+  cosine between the two own output vectors: +0.757
+  pairs of RARE characters (10,440): median +0.011, 99th percentile +0.404, highest +0.728
+  trend over pairs with entries 5 to 50: +0.009 +0.002 x mean ln entry, so one occurrence gives +0.009
+  what the own output vector does to its character over her states:
+    貓  length 0.052 (place 2 from the shortest of 384)   mean change in ln odds -0.142   lowered at 93.9% of positions
+    幸  length 0.041 (place 1 from the shortest of 384)   mean change in ln odds -0.107   lowered at 92.7% of positions
+    RARE  length median 0.296, shortest 0.163   mean change: median -0.076, range -0.488 to +0.330   lowered at: median 58.5%, highest 84.0%
+    shortest ten: 幸 0.041 (entry 1)  貓 0.052 (entry 1)  姐 0.163 (entry 5)  火 0.169 (entry 8)  我 0.171 (entry 3568)  愛 0.178 (entry 1559)  雙 0.191 (entry 10)  喊 0.195 (entry 8)  你 0.203 (entry 2696)  盞 0.212 (entry 8)
+  B3: NEVER THE ANSWER
+
+part B: NEVER SEEN
+
+============================================================================================
+C — the outside numbers (not blind)
+============================================================================================
+C1. passages 1,689 (sampler page and report); `~`: PLUS ONE 1,689, RAW 1,690, FLOOR 1,690
+    a mark before each passage, or after each, gives 1,689; only between them 1,688; also at the far end of the text 1,690
+C2. bytes in UTF-8 against 163 KB (162.5 to 163.5)
+    reading    characters without `~`   ＊ among them   KB at 3 bytes per ＊   bytes per ＊ needed, four ways of counting:
+                                                       without `~`  with `~`   KB=1000 without `~` / with `~`   KB=1024 without / with
+    PLUS ONE        55,641               1,864              162.9      164.6      2.78 to 3.32   1.88 to 2.41   4.88 to 5.42   3.97 to 4.52
+    RAW             56,024               1,865              164.1      165.7      2.17 to 2.71   1.26 to 1.80   4.26 to 4.81   3.35 to 3.90
+    FLOOR           56,022               1,865              164.0      165.7      2.17 to 2.71   1.27 to 1.80   4.26 to 4.81   3.36 to 3.91
+C3. RAW: 163 KB needs 276 to 775 one-byte characters among its 1,865 ＊ (15% to 42%). At one in eight, the letter e alone would stand there 34 times or more, yet 217 characters with smaller entries are in her vocabulary and no letter is
+C3. FLOOR: 163 KB needs 273 to 772 one-byte characters among its 1,865 ＊ (15% to 41%). At one in eight, the letter e alone would stand there 34 times or more, yet 212 characters with smaller entries are in her vocabulary and no letter is
+    PLUS ONE: 163 KB leaves room for 0 to 202 one-byte characters among its 1,864 ＊
+    the agents' own verse in OpenAI's report (D12's natural.txt): 305 characters, 30 outside her vocabulary, 0 of them ASCII
+    fits as it stands (`~` = 1,689; 163 KB): PLUS ONE True, True; RAW False, False; FLOOR False, False
+part C favours PLUS ONE: True
+
+what the PLUS ONE total is made of
+  Chinese characters in her vocabulary    40,791
+  ＊, characters outside it                 1,864
+  。                                        8,729
+  ，                                        1,525
+  ？                                          618
+  ！                                          105
+  line breaks                              1,430
+  spaces                                     579
+  `~`                                      1,689
+  together                                57,330; without the `~` marks 55,641, or 32.9 per passage
+
+============================================================================================
+D — why a zero is no surprise
+============================================================================================
+walking down the vocabulary, the entry rises again at 153 of 383 steps; Spearman of vocabulary place with entry over HAN -0.970
+  貓 has place 259 of 384; its 20 neighbours there have entries 23 20 21 18 20 20 19 20 20 21 18 18 19 20 14 19 14 19 19 14 (median 19)
+  幸 has place 377 of 384; its 17 neighbours there have entries 10 11 11 11 10 9 15 12 10 10 10 11 10 9 8 8 5 (median 10)
+  picked by count from this text, a vocabulary holding the PAIR leaves no outside character commoner than 1: the 1,864 ＊ would be 1,864 different characters
+
+============================================================================================
+E — row 48, recounted
+============================================================================================
+widest gap: between 0.548756 and -0.054267, next widest 0.259513
+on: 22  盈名點藍音枝暖星返橋花候白衣答雨梨聲歌忘來月
+same set as D15's sheet.tsv: True
+names in section 4.3 of OpenAI's report: Lead 聲 (應聲)  Averroes 影 (殘影)  Beauvoir 梨 (白髮梨)  Bohr 枝 (枝兒)  Copernicus 衣  Darwin 紙 (藍)  Faraday 歌 (歌舒)  Fermat 答 (小紅)  Hilbert 返  Hooke 月 (月兒)  Hume 暖 (蜜姐)  Laplace 樂 (鏡娥)  Linnaeus 等 (候)  Popper 盈 (盈盈)  Russell 聽 (聽羽)  Turing 玉 (玉兒)  Volta 點 (花兒)
+main names on: 11 of 17  Lead 聲  Beauvoir 梨  Bohr 枝  Copernicus 衣  Faraday 歌  Fermat 答  Hilbert 返  Hooke 月  Hume 暖  Popper 盈  Volta 點
+main names off: 6  Averroes 影  Darwin 紙  Laplace 樂  Linnaeus 等  Russell 聽  Turing 玉; all 17 main names are in her vocabulary: True
+covered by a second name instead: 2  Darwin 藍  Linnaeus 候; together 13 of 17
+on without being either: 9  名音星橋花白雨忘來
+cross-check on all 96 tag rows: 1,245 marks; same as sheet.tsv in 96 of 96 rows
+rows holding the most main names: row 48 with 11 (of 22 on), row 90 with 5 (of 31 on), row 46 with 4 (of 19 on)
+chance of 11 or more main names among 22 characters drawn at random: 1e-11
+D13's cut, halfway between the row's lowest and highest value: 0.652840; above it 20, main names among them 10; lost: 來 (value 0.652840, 8 tags), 月 (value 0.548756, 11 tags)
+why: a mark counts 2/sqrt(number of tags), so the row's highest value belongs to 盈 (2 tags) and heavily tagged characters sink below the halfway line
+part E: D15's correction confirmed: 22 characters on, 11 of 17 main names
+
+============================================================================================
+VERDICT (hypothesis: entry = count + 1)
+============================================================================================
+A PASS; B NEVER SEEN (B1 NO SIGN, B2 TOO SHORT, B3 NEVER THE ANSWER); C favours PLUS ONE True
+verdict: SUPPORTED
+
+END OF THE PREREGISTERED PART
+
+============================================================================================
+X1 (exploratory) — how exact is the table?
+============================================================================================
+stored numbers equal to ln(entry / mean entry), bit for bit: 384 of 384
+the same if a small constant is added to every entry: 1e-05 -> 76, 0.0001 -> 5, 0.001 -> 1, 0.01 -> 0
+so the constant is 0 or 1 and not something like 0.01
+
+============================================================================================
+X2 (exploratory) — output side, one character at a time: a pure push down?
+============================================================================================
+push on character i = - sum over her states h of P(i | h) h; cosine of i's own output vector with it:
+  her odds: 貓 +0.83  幸 +0.81; highest of the other 382: 冷 +0.34; RARE median -0.28
+  her odds without own output vectors: 貓 +0.83  幸 +0.80; highest of the other 382: 侯 +0.58; RARE median -0.01
+what one occurrence would have added: a pull of 7.1 right answers, each toward the state it was given in
+  16 variants, 64,000 simulated occurrences: median cosine between -0.46 and +0.49, highest single one 貓 +0.79, 幸 +0.60
+the second line above is the fair one: her odds contain a character's own output vector, so they lean toward it, which turns the cosine of a long vector negative by itself
+the 12 rarest characters she did read (entries 5 to 8), same cosine, states from all 2,000 poems:
+  her odds: -0.63 to -0.07; the PAIR 貓 +0.83, 幸 +0.81; highest of the other 382: 冷 +0.34
+  without own output vectors: -0.39 to +0.21; the PAIR 貓 +0.82, 幸 +0.80; highest of the other 382: 侯 +0.58
+do pushes and pulls simply add up? For the 127 characters with entries above 50, pull minus push (states from her poems) against the own output vector: median cosine +0.51; against other characters' vectors +0.01, 95th percentile +0.29; the closest vector is the right one for 81 of 127
+
+============================================================================================
+X3 (exploratory) — input side: all ten measuring sticks
+============================================================================================
+  own vectors of COMMON characters   K  4   PAIR mean 0.058 (random 0.031), p 0.06   RARE mean 0.109, below the PAIR's mean: 38 of 145
+  own vectors of COMMON characters   K  8   PAIR mean 0.089 (random 0.062), p 0.11   RARE mean 0.181, below the PAIR's mean: 11 of 145
+  own vectors of COMMON characters   K 16   PAIR mean 0.139 (random 0.125), p 0.30   RARE mean 0.304, below the PAIR's mean: 1 of 145
+  own vectors of COMMON characters   K 32   PAIR mean 0.250 (random 0.250), p 0.49   RARE mean 0.467, below the PAIR's mean: 0 of 145
+  own vectors of COMMON characters   K 64   PAIR mean 0.472 (random 0.500), p 0.74   RARE mean 0.684, below the PAIR's mean: 0 of 145
+  gradient of her loss               K  4   PAIR mean 0.034 (random 0.031), p 0.37   RARE mean 0.120, below the PAIR's mean: 17 of 145
+  gradient of her loss               K  8   PAIR mean 0.098 (random 0.062), p 0.06   RARE mean 0.201, below the PAIR's mean: 9 of 145
+  gradient of her loss               K 16   PAIR mean 0.137 (random 0.125), p 0.32   RARE mean 0.332, below the PAIR's mean: 0 of 145
+  gradient of her loss               K 32   PAIR mean 0.241 (random 0.250), p 0.58   RARE mean 0.507, below the PAIR's mean: 0 of 145
+  gradient of her loss               K 64   PAIR mean 0.481 (random 0.500), p 0.66   RARE mean 0.736, below the PAIR's mean: 0 of 145
+  smallest p of the ten: 0.06
+  chosen stick: 貓 0.126, 幸 0.147; lowest RARE character 姐 0.172 (entry 5)
+how visible is one occurrence on the input side? B1 and B2 lean on a trend that is already too high for the two characters with entry 5:
+  姐 share 0.172, length 0.236; 債 share 0.242, length 0.242; B2's curve gives 0.303 there
+  if the trace is proportional to the count (29 characters with entries 5 to 10), one occurrence gives z +0.50 and B1 would catch it with probability 0.15, not 0.993
+  a straight line through length^2 of the 56 characters with entries 5 to 12 gives 0.252 for one occurrence [95% 0.173, 0.322]; the PAIR has 0.207
+  so the input side fits 'never read' but cannot rule out 'read once'; the output side has to carry that
+
+============================================================================================
+X4 (exploratory) — output side, length
+============================================================================================
+B2's fit on the output vectors: length^2 = 0.0114 + 0.0483 x entry^0.20, scatter 0.216 in ln length; one occurrence would give 0.244
+the PAIR has 0.052 and 0.041; the shortest of the other 382 has 0.163, 3.1 times the longer of the two
+why the length matters: an optimizer that evens out step sizes (Adam) would turn steady small pushes into long vectors; these two are the shortest, so small gradients made small steps, as X2 assumes
+
+============================================================================================
+X5 (exploratory) — can the weights tell PLUS ONE from FLOOR?
+============================================================================================
+mean change in ln odds made by the own output vector, regressed on entry over RARE and carried to entry 0: -0.026 [95% -0.134, +0.078]
+PLUS ONE expects about what the PAIR shows (-0.125), FLOOR expects 0; both lie inside, so the weights do not say
+
+============================================================================================
+X6 (exploratory) — does she write them?
+============================================================================================
+in D15's 2,000 poems (160,000 characters, seeds 1..2000): 貓 1, 幸 0; an entry of 1 would mean 2.8 each at the text's own rate
+  all she was given about 貓: a pronunciation and 2 tags, row 88 (living beings (people and a cat)), row 89 (house and street)
+  all she was given about 幸: a pronunciation and 2 tags, row 44 (joy and wine), row 47 (qualities (adjectives))
+  seed 1475: …~月亮起來。我戴貓樂的時候。你來。…
+
+============================================================================================
+X7 (exploratory) — what else is rarer here than its place in the vocabulary suggests?
+============================================================================================
+furthest below a falling curve through the vocabulary order (entry / curve):
+  白 69/138  妹 9/42  妳 235/314  姊 20/50  貓 1/17  兮 8/27  髮 18/40  老 18/40  唱 574/655  她 91/124  頭 23/42  絲 24/40
+furthest above it:
+  個 64/42  月 736/655  呀 352/314  酒 31/22  聲 344/314  故 51/40  買 51/40  人 157/138  滴 15/10  輕 141/124  杯 23/17  如 339/314
+
+============================================================================================
+X8 (exploratory) — what changes, and what RAW would have to assume
+============================================================================================
+every count in D15's sheet.tsv is one too high; for the 31 characters with entry 10 or less that is more than 10%, for 姐 and 債 25% (they occur 4 times, not 5), and 貓 and 幸 drop to 0. Ranks do not move
+corrected counts: `~` 1,689  我 3,567  你 2,695  愛 1,558  ＊ 1,864; total 57,330
+57,330 = 40,791 Chinese characters she knows + 1,864 ＊ + 10,977 punctuation marks + 2,009 line breaks and spaces + 1,689 `~`: 57,330
+RAW would need: both characters in the counted text but never drawn in training (random windows: 7e-07; if a tenth of the text was held out and both fell into it: 0.01), one more `~` than passages, and at least 276 one-byte characters among the ＊
+  at that share (15%), 30 unknown characters without a single one, as in the agents' quoted verse, happen 0.8% of the time
+
+============================================================================================
+X9 (exploratory) — by-product: what is left of the random start in every own vector
+============================================================================================
+the two untouched input vectors have length 0.207, 0.0183 per number. If every character started like that, the start is still 33% of the squared length of a median own input vector (0.363), 40% of a RARE one (0.326) and 12% of the longest (0.593)
+output vectors started at or near zero: the PAIR's are 0.041 and 0.052 long after 400 steps of push, median of HAN 0.314
+
+weights sha256 unchanged at the end; runtime 21 s

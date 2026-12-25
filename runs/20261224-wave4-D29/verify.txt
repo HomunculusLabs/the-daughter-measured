@@ -1,0 +1,60 @@
+ok   brief: **PARTIALLY SUPPORTED**  <-  output: verdict: PARTIALLY SUPPORTED
+ok   brief: | 96 of 96 rows | 95 |  <-  output: the same set of characters in 96 of 96 rows
+ok   brief: | 86 of 89 (96.6%) | 80% |  <-  output: right row on the first choice for 86 of 89 unseen labels (96.6%)
+ok   brief: | 90 of 96 rows | 80 |  <-  output: ours and Lares Lab: AGREE 90, PARTLY 5, DISAGREE 1 of 96
+ok   brief: | 28 of 32 rows | 30 |  <-  output: Lares Lab: AGREE 28, PARTLY 3, DISAGREE 1 of 32
+ok   brief: | 368 of 376 (97.9%) | 90% |  <-  output: ICU's reading for 368 of 376 (97.9%)
+ok   brief: 118 labels agree, 8 agree in part and 2 disagree (83 and 116)  <-  output: ours and Lares Lab: AGREE 118 (92.2%), PARTLY 8, DISAGREE 2
+ok   brief: our 31 tensors  <-  output: the same numbers: True
+ok   brief: The three misses are rows 24, 64 and 83  <-  output: miss: row 24
+ok   brief: 10 tag rows were close calls. If every close call went against agreement, 81 of 96  <-  output: borderline rows 10 (15 18 24 37 41 53 56 61 86 87); AGREE if every one of them went the 
+ok   brief: (115, 121, 122). Counted as agreement they would make it 31 of 32, and the verdict SUPPO  <-  output: too narrow (115 121 122) counted as the same reading, C would be 31/32 and the verdict S
+ok   brief: 4 of its 10 characters are about knowing (知 想 道 信)  <-  output: also on knowing (22): 4 of 10 (知想道信)
+ok   brief: 1 of its 11 is also on the classical row (85), 3 are on the modern one (84)  <-  output: of 11 members, on the classical row 85: 1 (之); on the modern row 84: 3 (的在有)
+ok   brief: 8 of 23 are neither (只 甚 都 真 更 不 別 也)  <-  output: row 67: only ours 8 (只甚都真更不別也), only theirs 0 (-), of 23
+ok   brief: 43 characters in g k h  <-  output: 43 with negative weight (g h k)
+ok   brief: theirs leaves out 54 of 143  <-  output: 121 143 54 (37.8%) PARTLY
+ok   brief: theirs leaves out 54 of 105  <-  output: 122 105 54 (51.4%) PARTLY
+ok   brief: All 187 characters that start  <-  output: closure consonants 187 of 187
+ok   brief: none of the other 189  <-  output: all others 0 of 189
+ok   brief: The 52 with a puff of air  <-  output: with a puff of air 52 of 52
+ok   brief: with the same weight  <-  output: with a puff of air [0.3], closure without [0.3], others [0]
+ok   brief: 40 of the 83 characters on row 115, 82 of 187 on 116, 89 of 143 on 121 and 51 of 105 on   <-  output: row 115 label fits 12 of the 12 shown, 40 of the 83 on the row; row 116 label fits 12 of
+ok   brief: pick out its 25 characters  <-  output: 25 of the 25 members
+ok   brief: "Frequent" 0.836  <-  output: 'frequent': AUC 0.836
+ok   brief: "time word" 0.750  <-  output: 'time word': AUC 0.750
+ok   brief: "opens a line" 0.710  <-  output: 'opens a line': AUC 0.710
+ok   brief: open a line 19.0 points more often  <-  output: members open a line +19.0 points more often
+ok   brief: opens 11 of 62 lines  <-  output: members that open lines: 一 11
+ok   brief: opens 11 of 62 lines  <-  output: 62 different lines
+ok   brief: 17.6% of lines against 12.9% of other places (p 0.2420)  <-  output: (17.6%) against 35 of 271 other characters (12.9%); p 0.2420
+ok   brief: A small model with all three reaches 0.910 (leave-one-out)  <-  output: leave-one-out AUC of a logistic model: count 0.820; opening 0.676; time 0.550; count + o
+ok   brief: 12 of its 20 characters are pronouns or place words  <-  output: pronouns (row 5) or place words (row 76): 12 of 20
+ok   brief: tone 1 is + + +, tone 2 + - -, tone 3 - - +, tone 4 - + -, toneless - - -  <-  output: +++ = 1; +-- = 2; --+ = 3; -+- = 4; --- = toneless
+ok   brief: any two of the four tones differ in exactly two signs  <-  output: signs that differ between any two of the four tones: [2]
+ok   brief: In the 8 characters where ICU has another tone  <-  output: another listed reading for 8 of these 8 (100.0%)
+ok   brief: They report 355 of 362 numbered ICU readings  <-  output: Their card says 355 of 362
+ok   brief: I get 357 of 363  <-  output: numbered tone on both sides 357 of 363
+ok   brief: for 364 of 364  <-  output: listed by fcitx5 for 364 of 364 characters
+ok   brief: Theirs scores 98.3%, the next best 56.5%  <-  output: theirs scores 98.3%, best 98.3% (theirs), second best 56.5%
+ok   brief: 髮 識 夕 昔  <-  output: 4: 髮 (table 4, ICU 4, Taiwan 3) 識 (table 2, ICU 2, Taiwan 4) 夕 (table 1, ICU 1, Taiwan 2
+ok   brief: The same 22 characters and the same 11 main names  <-  output: on: 22; main names on: ours 11 of 17
+ok   brief: Ten of the other 11 occur in OpenAI's report  <-  output: found 10 of 11; not found: 橋
+ok   brief: D17 had traced 2 of them, 藍 and 候  <-  output: D17 had traced 2 of them, 藍 and 候
+ok   brief: of the 9 characters it left unexplained, 8 now have a source  <-  output: D17 left 9 unexplained (名音星橋花白雨忘來); 8 of these now have a source
+ok   brief: all 128 have three readings  <-  output: rows with a third label: 128 of 128
+ok   brief: All three agree on 113  <-  output: all three agree with each other on 113 of 128 rows
+ok   brief: 93 times out of 93  <-  output: 93 of 93 unseen labels
+ok   brief: 117 of its labels agree, 7 agree in part and 4 do not (48, 83, 84, 116)  <-  output: ours and stdlogits, all 128 rows: AGREE 117, PARTLY 7, DISAGREE 4
+ok   brief: not unanimous on 48, 84, 93, 95 and 124  <-  output: not on 24 48 63 64 67 83 84 89 93 95 115 116 121 122 124
+ok   brief: 我 你 妳 她 們 他 on 84 and 誰 君 汝 吾 on the classical row 85  <-  output: on row 84 我你妳她們他; on row 85 誰君汝吾; on both 0
+ok   brief: 87 of its 208 characters  <-  output: 124 208 0 ( 0.0%) AGREE 87 (41.8%) PARTLY
+ok   brief: The mean overlap per label is 0.372  <-  output: Lares Lab and stdlogits: 0.372
+ok   brief: Between Lares Lab and us it is 0.390  <-  output: ours and Lares Lab: 0.390
+ok   brief: 22 of the 96 tag labels  <-  output: same words in 22 rows
+ok   brief: we differ on 3 of the 98 rows they mark "high" and on 7 of the 30 others  <-  output: 3 of 98 'high' rows (3.1%), 7 of 30 others
+ok   brief: a tie on row 100 too (只 and 紙), not only on 101, 111, 117 and 118  <-  output: [100, 101, 111, 117, 118]
+ok   brief: two hours after stdlogits  <-  output: stdlogits 2026-12-24T04:10:20Z; Lares Lab weights 2026-12-24T05:02:11, table 2026-12-24T
+numbers in the prose of the brief: 89 different; not found in output.txt: none
+the label table is table.md, byte for byte: True; rows 128
+57 phrases checked, 0 bad -> ALL OK

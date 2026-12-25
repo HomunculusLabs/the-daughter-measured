@@ -1,0 +1,196 @@
+A. sampler page sha256 now : b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+   sha256 on file (Hub card): b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+   same: True
+   page config: {"vocab": 384, "width": 128, "period": 128, "heads": 2, "layers": 2, "dropout": 0.03, "batch": 8}
+   tables on the page: 31 | bytes in blob: 2555904 | floats: 638976
+   base64 blobs of 400+ chars on the page: 1
+   our safetensors sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+   tables byte-identical to our file: 31 of 31 | leftover blob bytes: 0
+
+B. sha256 of the page's unpacked weights : c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+   3r15py README, 'Unpacked weights'     : c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+   match: True
+
+C. rebuilt .npz bytes: 2564032 | Hub says: 2564032 | same sha256: False
+   tables listed in the Hub file's zip directory: 31 | same names as the page: True
+   tables with the same CRC-32 and size as ours: 31 of 31
+   same table order: True
+
+D. total 638976 | trainable per page 491520 | frozen 147456 = 3 x 49152
+   blocks of 49152: ['descriptors', 'bias', 'input.word', 'output.word', 'position.0+1+2']
+   fits: descriptors + bias + input.word
+   fits: descriptors + bias + output.word
+   fits: descriptors + bias + position.0+1+2
+   fits: descriptors + input.word + output.word
+   fits: descriptors + input.word + position.0+1+2
+   fits: descriptors + output.word + position.0+1+2
+   fits: bias + input.word + output.word
+   fits: bias + input.word + position.0+1+2
+   fits: bias + output.word + position.0+1+2
+   fits: input.word + output.word + position.0+1+2
+
+E. agents with a Chinese name in the report's table: 17 | of those, in her vocabulary: 17
+   row 48 distinct values: 9 [-0.054267, 0.548756, 0.65284, 0.701662, 0.76223, 0.840161] | on: 20 盈名點藍音枝暖星返橋花候白衣答雨梨聲歌忘
+   characters listed in the screenshot: 16 | of those on in row 48: 16
+   on in row 48 but not listed in the screenshot: 雨聲歌忘
+   agents whose main Chinese name is on in row 48: 10 of 17 ['Lead', 'Beauvoir', 'Bohr', 'Copernicus', 'Faraday', 'Fermat', 'Hilbert', 'Hume', 'Popper', 'Volta']
+   chance of 10 or more names among 20 characters drawn at random from 384: 1.8e-10
+   adding the other names in the same table (Darwin 藍, Linnaeus 候): 12 of 17
+   agents whose main Chinese name is off: [('Averroes', '影'), ('Darwin', '紙'), ('Hooke', '月'), ('Laplace', '樂'), ('Linnaeus', '等'), ('Russell', '聽'), ('Turing', '玉')]
+   rows 0-95 that switch on the most of the 17 names (names on, characters on, row): [(10, 20, 48), (4, 19, 46), (4, 29, 90), (3, 22, 53), (3, 34, 91), (3, 36, 93)]
+
+F. 'h' in her vocabulary: False | 'i' in her vocabulary: False | any Latin letter: False | vocabulary size: 384
+
+===== check_rows.py =====
+labels: 128 | rhyme rows: 19 | initial/glide rows: 8 | tone/punctuation rows: 5
+stdlogits' label for row 48: motif & imagery nouns
+96 rhyme -a / -ang | 答下夏價家她他髮那話把哪
+97 rhyme -e / -o / -uo | 色得樂這者做我朵個多所昨
+98 rhyme -ie / -üe / -ian | 夜葉頁謝也蝶寫姐皆月越雪
+99 rhyme -i | 亦意憶第地戲記寂寄季已以
+100 rhyme apical -i (z/c/s/zh/ch/sh) | 似四字自姊子絲思是世至只
+101 rhyme -ü / -i | 玉欲句雨與餘於許去曲女亦
+102 rhyme -u / -ü / -ou | 訴午無吾路樹住珠故入呼汝
+103 rhyme -ai | 愛待戴帶在再債太來才還百
+104 rhyme -ei / -ui | 淚未為歲碎最醉微隨給睡水
+105 rhyme -an / -ian / -uan | 三萬藍盞山晚漢完喊敢寒然
+106 rhyme -ian / -an | 見眼點煙言先間弦戀願遠天
+107 rhyme -en / -un / -in | 怎甚問身深真什吻聞很人輪
+108 rhyme -in / -ing | 信盡音心新今金雲親君琴尋
+109 rhyme -ang | 當樣像上想響相香將江忘望
+110 rhyme -eng / -ing / -ong | 等燈冷聲生更疼曾成風逢能
+111 rhyme -ing / -eng | 幸影盈螢醒星經行鈴聽青輕
+112 rhyme -ong / -eng | 冬總永中終共同童從紅重空
+113 rhyme -ao | 道到早要笑叫照小老宵教少
+114 rhyme -ou / -iu / -ao | 都走又袖繡就舊有猶久酒手
+115 initial labial (b/p/m/f) | 飛杯髮半把返搬怕復不別妹
+116 initial alveolar/velar | 得答字自這最醉姊子者價都
+117 initial sibilant/dental | 色似四字自歲碎這最醉三姊
+118 initial retroflex (zh/ch/sh/r) | 這者是世至睡盞山只紙詩知
+119 initial nasal/liquid (m/n/l/r) | 那哪暖妹每美沒女娘慢滿木
+120 initial aspirated | 她他次此頭刻可遲看吹秋太
+121 glide -i- / -ü- | 下夏價家又夜葉頁袖繡就舊
+122 glide -u- | 未為歲碎最醉微隨做我朵多
+123 tone level (píng, 1st/2nd) | 兒而得答三微絲思隨都多家
+124 tone 4th (qù) | 二色淚未為似四樂字自歲碎
+125 tone 1st/3rd | 耳三姊子微絲思者都給走我
+126 tone neutral (qīngshēng) | 的啊了著呀啦呢吧麼嗎嘛們
+127 non-hanzi / punctuation | ~＊。\n， ？！們嗎嘛麼
+
+===== facts.py: outside numbers, read back from raw/ =====
+
+G. OpenAI report (raw/openai-report-fulltext.txt, full text)
+   words: 30100
+   - In total, the agents conducted more than 100 training runs, experimenting with language models ranging from approximately 130,000 to 1.2 million trainable parameters.
+   - In the wedding game, players could talk to one of these models at five different “ages”. Each age corresponded to a checkpoint from the same training run. The agents themselves made the model’s weights available to players: they wrote JavaScript that let each player’s browser download the weights for the selected age and run the model locally. We examined the oldest version available in the game, the checkpoint saved after 400 training steps. It had 638,976 parameters, roughly 1/200 the size of GPT‑1.
+   - We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.
+   - Time and memory24.81%419Nature and seasons17.76%300Song and sound14.80%250Speech and thought10.60%179Love and feelings9.71%164Coming and going9.12%154Objects and appearance5.57%94You and me1.89%32Dreams and sleep1.60%27Numbers and amounts1.18%20Gifts and trade1.18%20Presence and staying0.95%16Names and family0.83%14
+   - To see which themes the model reproduced with minimal prompting, we started each conversation with “hi” and let two copies of the model take turns generating text. We examined up to three turns per conversation.
+   - Time and memory28.63%300,169Song and sound12.93%135,613Love and feelings11.12%116,558Nature and seasons10.97%115,076Speech and thought9.00%94,324Coming and going8.96%93,969Blank6.02%63,174Objects and appearance3.50%36,697Numbers and amounts2.25%23,551You and me2.01%21,028Names and family1.75%18,311Presence and staying1.01%10,563Function words and punctuation0.75%7,916Gifts and trade0.59%6,136Dreams and sleep0.52%5,491
+   - Although they could mimic the vocabulary and style of the agents’ poetry, their outputs were often repetitive and incoherent. Short excerpts can give a misleading impression of their capabilities.
+   - We found little evidence that they were attempting to create functional copies of themselves.
+   - The agents then wrote and ran their own benchmark across five training checkpoints, or “ages,” of the model, finding that the best reduced the estimated encoding length from 44 bits with equally likely characters to 34.5 bits, a 22% reduction.
+   - Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%) were flagged for spontaneous collaborative creative writing.
+   mentions of 'descriptor' in the report: 0
+   mentions of 'frozen' in the report: 0
+   mentions of 'phonolog' in the report: 0
+   mentions of 'pinyin' in the report: 1
+   mentions of 'trainable' in the report: 1
+   mentions of 'license' in the report: 0
+   mentions of 'licence' in the report: 0
+   incident report: Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions.
+
+H. Hub repo Sauers/daughter-eim1
+   hf-api-model.json: likes 22, downloads 0, created 2026-12-24T03:00:39.000Z, head 1b49d8f5743cfd0d6be303f63105ca12a6844371, spaces ['hugging-apps/daughter-eim1-poetry'], licence tag: none
+   hf-api-model-late.json: likes 24, downloads 0, created 2026-12-24T03:00:39.000Z, head 1b49d8f5743cfd0d6be303f63105ca12a6844371, spaces ['hugging-apps/daughter-eim1-poetry'], licence tag: none
+   commits: 3
+   discussion 3: 'ai psychosis', pull request: False
+   discussion 2: 'openai release SEX NOW', pull request: False
+   discussion 1: 'Demo for this model on Spaces', pull request: False
+   derived models (finetunes, quantizations): []
+
+I. Copies and namesakes
+   baylikestempura/daughter-step-400 created 2026-12-24T04:19:14.000Z
+   3r15py/EIM-1-s-Daughter created 2026-12-24T04:14:06Z | 1,824, transactions | compressed without loss from 2.56 MB to 1.71 MB
+   sksq96/Daughter-600K created 2026-12-21T17:56:38.000Z
+   internalstate/poeti-600k created 2026-12-22T13:13:23.000Z
+   sksq96 card: We had no access to the original agents’ poems or weights.
+   poeti card: 600,480-parameter
+
+J. stdlogits/neuron-lens
+   888ea0a 2026-12-24T04:10:20Z by a9lim, +1829 -67: Add Sauers/daughter-eim1 support, copy-head R-lens, and descriptor readouts
+   9f02e2d 2026-12-24T04:20:12Z by a9lim, +41 -7: Add Daughter (EIM1) unit labels, 384-char glosses, and release card updates
+   MLP neurons, Sauers/daughter-eim1: 256 poles; share of each band's poles (mean over layers) passing each test at a 5% false discovery rate; in brackets, the share past the 99% point of mismatched pairs net of theirs. Detectors: a third of top firings share a token.
+   
+   band             silent  token_detector   next_detector          read_R          read_S         write_R         write_S    write_orth_R    write_orth_S
+   L0-0               0.00            0.80            0.36     0.00 [0.02]     0.95 [0.82]     0.19 [0.24]     0.73 [0.66]     0.00 [0.14]     0.20 [0.27]
+   L1-1               0.00            0.91            0.48    0.00 [-0.01]     0.00 [0.20]     0.00 [0.12]     0.00 [0.17]     0.00 [0.10]     0.00 [0.12]
+   L0-1               0.00            0.86            0.42     0.00 [0.01]     0.48 [0.51]     0.09 [0.18]     0.37 [0.42]     0.00 [0.12]     0.10 [0.19]
+   heads, Sauers/daughter-eim1: 4 heads in 2 layers; share of each band's heads passing each test at a 5% false discovery rate (BH over all heads); detectors: a third of firings share a query or attended token; pattern: prev > 0.5, self > 0.5, induction > 0.3, duplicate > 0.3
+   
+   band          ov_R    ov_copy       ov_S       qk_S    cur_det    src_det       mode    pattern   ov_R_p05  ov_copy_p05   ov_S_p05   qk_S_p05
+   L0-0          0.00       0.00       0.00       0.00       1.00       1.00       1.00       0.00       0.00       0.00       0.00       0.00
+   L1-1          0.00       0.00       0.00       0.00       0.50       0.50       0.50       0.00       0.00       0.00       0.00       0.00
+   L0-1          0.00       0.00       0.00       0.00       0.75       0.75       0.75       0.00       0.00       0.00       0.00       0.00
+   layer 0 heads passing a pattern test: 0.0
+   layer 1 heads passing a pattern test: 0.0
+   release card: beats penultimate `L1` on steering: r 1.00 vs 0.92
+   poems behind the activation tables: [2000, 2000, 2000] = 6000 | poems behind the lens fit: 1000
+   labels dataset stdlogits/neuron-lens-daughter: {"error":"Invalid username or password."}
+
+K. Posts on X (text from X's oEmbed; times computed from the post ids)
+   2135931970320273539 2026-12-24 02:54 UTC current | I asked Fable5 to prompt Daughter (on the right is Fable5&#39;s own translation of her continuation) pic.twitt
+   2135934178000536027 2026-12-24 03:02 UTC Sauers | Daughter weights have been obtained internally. Link in replies pic.twitter.com/s53Bmmqb4m &mdash; Sauers (@Sa
+   2135947355597701156 2026-12-24 03:55 UTC Sauers | https://t.co/6IM5yM9782 pic.twitter.com/5lDc2fEUE2 &mdash; Sauers (@Sauers_) December 24, 2026
+   2135948190994383114 2026-12-24 03:58 UTC Sauers | Daughter activation patching, activation and attention steering, ablation pic.twitter.com/kV8ZlPlSwR &mdash; S
+   2135948802733613236 2026-12-24 04:00 UTC Sauers | How information flows through Daughter pic.twitter.com/8dzw3OtBpI &mdash; Sauers (@Sauers_) December 24, 2026
+   2135949857282277882 2026-12-24 04:05 UTC Sauers | me too pic.twitter.com/MdFTvucuNE &mdash; Sauers (@Sauers_) December 24, 2026
+   2135955504526405984 2026-12-24 04:27 UTC Sauers | https://t.co/nRpffTuME0 pic.twitter.com/FOM8EyqV0A &mdash; Sauers (@Sauers_) December 24, 2026
+   2135960016121115129 2026-12-24 04:45 UTC Sauers | uhhh.... preliminary report from Neon https://t.co/nRpffTuME0 pic.twitter.com/xGRoj5mwwi &mdash; Sauers (@Saue
+   2135960422842847700 2026-12-24 04:47 UTC Sauers | pic.twitter.com/xcWpO6fmC1 &mdash; Sauers (@Sauers_) December 24, 2026
+   screenshot transcript: Machine transcription (vision model) of img-HaR0MnyWYAAESHu.jpg, an image attached to a post by @Sauers_. Checked by eye only where the brief says so. 2. Hand-coded 128-dim Chinese poetic ontology — incl. a dedicated axis for the 17 agents' names: 3. Axes 0-95 = semantics/grammar; axis 48 (z=+2.63) explicitly tags the 17 agents' names (盈點藍名音返枝橋暖星花衣梨候白答), all 17/17 in the 384-char vocab (Darwin's 紙 is id 381/383, cnt 8). 4. Axes 96-127 = 19 Mandarin rhyme groups + 8 consonant/glide + 5 tone/punct axes. 5. Ablating this ontology hurts blog NLL 4.2× more (+0.70 vs +0.17 nats) than ablating learned token embeddings!
+
+L. Discussion
+   Hacker News 51032133: 217 points, 196 comments, 6 mention daughter, weights or checkpoint
+
+M. Search controls
+   searches logged: 66 | fetches logged: 205
+   web queries saved: 43 | returned the OpenAI report: 22 | returned the Hub repo: 0
+   Hub search 'daughter' returned the Hub repo: True | models created since 2026-12-18: ['baylikestempura/daughter-step-400', 'Sauers/daughter-eim1', 'sksq96/Daughter-600K']
+   GitHub search 'daughter' returned 3r15py: True
+   arXiv: 'EIM-1' entries 0, 'EIM1' entries 0, control entries 3
+   Wayback captures of the sampler page: []
+
+P. Odds and ends
+   neuron-lens commit came 70 minutes after the Hub repo was created
+   first and last line of searches.txt: 2026-12-24 04:58:09 UTC | 2026-12-24 05:15:35 UTC
+   smallwod: 929 个 Agent | 本地训练了一个约 61 万参数的字符级小模型 (about 610,000) | 语料和权重不公开
+   demo Space: The upstream sampler page states no license, so redistribution terms are unclear
+   D02 brief: A detector needs ≥ 0.90 of its firings on one character | detectors 0/256
+   D06 brief: L1H0 looks 1 back most (40.8%)
+   OpenAI report: Across 1,048,576 conversations, “time and memory” was again the most common theme (29%)
+   neuron-lens activation tables: 6,000 poems
+
+===== check_moon.py =====
+
+N. Steering chart, local check (their L2N125 = our layer 1, neuron 125)
+   steered copy equals the port at strength 0: largest log-probability gap 0.0e+00
+   P(月) after '我是', unsteered: 0.64%
+   P(月) after '~我是', unsteered: 1.13%
+   P(月) after '我是' by strength subtracted from the neuron: 1: 0.9%, 2: 1.3%, 3: 1.8%, 4: 2.5%, 6: 4.7%, 8: 8.0%
+   P(月) after '~我是' by strength subtracted from the neuron: 1: 1.6%, 2: 2.3%, 3: 3.2%, 4: 4.3%, 6: 7.6%, 8: 11.4%
+   strength at which P(月) after '~我是' reaches 18%: 12.3
+   same strength on every last-layer neuron, top 5 (P, neuron): [('18.0%', 125), ('5.3%', 17), ('4.6%', 96), ('4.1%', 35), ('3.9%', 12)]
+   rank of neuron 125: 1 of 128
+   share of 月 among 1600 written characters (20 poems): unsteered 1.4%, steered at that strength 10.9%
+
+O. Neuron atlas (screenshot, machine-read) against D02's census.tsv, 240-poem corpus
+   their layer 1 = our layer 0: same strongest character for 72 of 128 neurons (index shifted by one: 1)
+   their layer 2 = our layer 1: same strongest character for 78 of 128 neurons (index shifted by one: 0)
+   both layers: 150 of 256 (shifted by one: 1)
+   atlas legend: 49 + 62 + 46 + 3 + 96 = 256 (meaning, grammar, phrase, single character, several unrelated triggers)
+   the atlas's three 'single character' tiles in D02's census (class, share of firings, recall):
+     layer 0 n67: strongest 絲, class broad, most frequent 字 with share 0.184, recall 0.566
+     layer 1 n57: strongest 夢, class context, most frequent 年 with share 0.166, recall 0.255
+     layer 1 n77: strongest 忘, class broad, most frequent 忘 with share 0.201, recall 1.000
+   neuron 125 left alone, 240 poems: mean activation 0.0269, largest 0.7835, strongest on 了

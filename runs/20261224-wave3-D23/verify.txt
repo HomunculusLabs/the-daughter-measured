@@ -1,0 +1,71 @@
+brief: 199 numbers, 154 distinct, missing from output.txt: none
+index line: 11 numbers, 10 distinct, missing from output.txt: none
+  OK   steering table, moon: 2.49% | 3.58% | 1.4 | +1.09 [+0.56, +1.64] | +0.022 [-0.008, +0.048] | +0.04 [-0.28, +0.34]
+  OK   steering table, water: 0.25% | 0.80% | 3.2 | +0.55 [+0.38, +0.73] | +0.073 [+0.043, +0.102] | +0.01 [-0.04, +0.07]
+  OK   steering table, garden: 1.81% | 3.68% | 2.0 | +1.86 [+1.34, +2.45] | +0.075 [+0.046, +0.103] | +0.26 [-0.06, +0.64]
+  OK   steering table, winter: 0.33% | 1.31% | 3.9 | +0.98 [+0.75, +1.21] | +0.040 [+0.008, +0.073] | +0.07 [-0.03, +0.17]
+  OK   steering table, lamp and wine: 0.14% | 0.77% | 5.5 | +0.63 [+0.46, +0.84] | -0.000 [-0.018, +0.018] | +0.03 [-0.04, +0.13]
+  OK   steering table, clothes: 0.44% | 1.33% | 3.0 | +0.88 [+0.67, +1.10] | +0.030 [-0.008, +0.067] | -0.00 [-0.07, +0.06]
+  OK   scroll table has three rows
+  OK   scroll table, bare poems, any theme (D11's recipe): 1920 | 120 of 120 | 81 of 120 | 
+  OK   scroll table, bare poems, theme character required (the recipe): 9600 | 120 of 120 | 80 of 120 | 76 of 120
+  OK   scroll table, steered poems, theme character required: 9600 | 114 of 120 | 62 of 114 | 58 of 120
+  OK   good scrolls of 20, moon 16
+  OK   good scrolls of 20, water 10
+  OK   good scrolls of 20, garden 18
+  OK   good scrolls of 20, winter 11
+  OK   good scrolls of 20, lamp and wine 9
+  OK   good scrolls of 20, clothes 12
+  OK   shared batch, from 69 against 66 for water
+  OK   shared batch, to 88 against 49 for clothes
+  OK   shared batch has more in all six themes, least for water, most for clothes
+  OK   moon 75 against 263, lamp and wine 19 against 33
+  OK   examples, moon: 冬月流螢飛。我也聽到了。 (2), 你的月兒。我也聽見。 (2)
+  OK   examples, water: 月隨舟來，我也愛你。 (2), 君風水中，我看見你。 (1)
+  OK   examples, garden: 我也聽見。你的花兒。 (2), 明年我唱。春花開了。 (2)
+  OK   examples, winter: 你的聲音。人間有冬。 (2), 我的名字。枝上霜雪。 (2)
+  OK   examples, lamp and wine: 我聽見了。一樣的燈。 (2), 杯裏的我。初見了嗎？ (2)
+  OK   examples, clothes: 我的名字，衣上歸來。 (2), 衣中花兒，我也愛你。 (2)
+  OK   REFUTED**, 1 of 3 predictions
+  OK   at least 5 of 6 themes. All six gain characters, but only water, garden and winter pass
+  OK   +0.07 [-0.01, +0.15] points, and no theme passes
+  OK   The echo is 0.906 [0.835, 0.990] of the whole gain
+  OK   143 of 240 couplets from steered poems read well
+  OK   against 155 of 240 from bare ones
+  OK   difference, -0.050 [-0.133, +0.037], stays above my bar of -0.15
+  OK   switched off, openings gain -0.01 [-0.10, +0.09] points
+  OK   with it on, the same openings and seeds gain +0.85 [+0.64, +1.06]
+  OK   from +2.06 points in the first 16 characters
+  OK   to +0.58 in the last 16
+  OK   Five whole lines gain +2.73 points, but +0.01 [-0.02, +0.04]
+  OK   reaches her as `~＊邊的風`. She then writes 0.26% water characters
+  OK   by the mountain (0.30%)
+  OK   by the river, gives 0.65%
+  OK   On 60 couplets planted from D11's sheets I agreed with its reader about "reads well" 57 times
+  OK   leads by +0.150 [+0.033, +0.267]
+  OK   read at least as well as others (+0.092 [+0.001, +0.184]
+  OK   (0.071 against 0.069). Nobody has read that set
+  OK   36 of 240 good from steered poems
+  OK   31 from bare ones
+  OK   then said "openings", on price alone
+  OK   bare poems cost 2.6 times as many
+  OK   on 125 of 125 prompts
+  OK   are 1.42 [1.33, 1.50] times as common
+  OK   against 1.10 [1.06, 1.13] for the other five lists
+  OK   Of 40 words a scroll might need she can read 20
+  OK   It takes 9600 poems, 34 minutes on one CPU thread
+  OK   Openings give 2.53 couplets on their theme per 100 poems instead of 1.23
+  OK   pointer off gives 2.4 without any opening
+  OK   (5.7 couplets on their theme per 100 poems)
+  OK   she can read 山江橋雪花燈酒衣琴鈴玉
+  OK   she cannot read 海島城塔林劍刀弓盾藥書龍
+  OK   the six lists are quoted in full
+  OK   openings.py has the hash logged before unblinding
+  OK   sheet.txt has the hash logged before unblinding
+  OK   ratings.txt has the hash logged before unblinding
+  OK   sheet2.txt has the hash logged before unblinding
+  OK   ratings2.txt has the hash logged before unblinding
+  OK   crosscheck.py passed
+  OK   recipe.py passed
+  OK   weights unchanged
+VERIFY: PASS

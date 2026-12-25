@@ -1,0 +1,317 @@
+
+======================================================================================
+GATES
+======================================================================================
+weights sha256 at the start: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+G1 my forward vs stock, max abs log-prob difference: fixed text (27 characters) 0.000e+00, full context (128) 0.000e+00
+G3 batched writer vs common.poem(): 24 of 24 anchor poems and 24 of 24 main poems identical
+G1 all 1024 poems: max abs log-prob difference 0.000e+00
+G2 n87 off, my switch vs stock forward on a weight copy with its output column zeroed: 0.000e+00; largest log-prob change the switch causes: 0.67
+   copy budget and layer-1 activations vs stock cache, anchor corpus: 7.8e-16, 0.0e+00
+G4 anchors: mean copy budget 0.261, pos 0 0.113, pos 1 0.101, pos 16+ 0.378, ~ written 93 (D01: 0.261, 0.113, 0.101, 0.378, 93); n87 right after ~ 0.38, overall 0.09 (D02: 0.38, 0.09)
+
+======================================================================================
+CORPUS — seeds 2001..3000, 1000 poems, 80 characters, temperature 0.85, prompt ~
+======================================================================================
+~ written: 3833 (3.83 per poem)
+steps after her first own ~: 58249 of 80000; pos 0: 3787, pos 1: 3721, pos >= 2: 50741
+
+======================================================================================
+S1 — where n87 is on (main corpus)
+======================================================================================
+overall mean 0.095, maximum 1.10, on at all at 36.7% of steps, above a tenth of its maximum at 27.7%
+by pos (steps after her first own ~):        n     mean   on at all
+  pos 0                                    3787   0.091   69%
+  pos 1                                    3721   0.394   98%
+  pos 2                                    3651   0.122   52%
+  pos 3                                    3501   0.051   21%
+  pos 4                                    3240   0.082   28%
+  pos 5                                    3000   0.100   37%
+  pos 6-10                                11704   0.081   33%
+  pos 11-20                               12838   0.075   30%
+  pos 21-79                               12807   0.074   29%
+by the previous character (all steps):       n     mean   on at all
+  after ~                                  4744   0.384   97%
+  after 。                                 13599   0.144   65%
+  after ，                                  1623   0.134   56%
+  after ？                                   544   0.117   61%
+  after ！                                    51   0.207   80%
+  after ␣                                  1124   0.311   92%
+  after ⏎                                  1660   0.314   94%
+  after an ordinary character             55655   0.044   20%
+at pos 1, by the character itself (35 characters with n >= 20):
+  highest: 也 0.74 (n=23), 初 0.73 (n=20), 如 0.70 (n=26), 梨 0.69 (n=42), 月 0.68 (n=229), 還 0.64 (n=20), 聲 0.63 (n=81), 知 0.56 (n=65), 雨 0.55 (n=25), 枝 0.54 (n=37)
+  lowest:  花 0.18 (n=87), 歌 0.18 (n=34), 明 0.20 (n=44), 問 0.23 (n=35), 你 0.25 (n=194), 來 0.25 (n=100), 春 0.26 (n=52), 每 0.27 (n=22), 答 0.27 (n=33), 今 0.28 (n=20)
+all steps, by the character itself (55 characters with n >= 200): highest 月 0.46, 是 0.37, 聲 0.35, 如 0.33, 也 0.30, 風 0.29, 兒 0.29, 記 0.26, 君 0.25, 歲 0.25; on ~ itself 0.111, on 。 0.000
+the same characters at pos 1 and inside a line (n >= 20 in both): 32 characters, mean 0.383 against 0.060; higher at pos 1 for 32 of 32
+how much of it two characters explain (additive, fit on the first half of the poems, tested on the second):
+  current character    R2 0.41
+  previous character   R2 0.36
+  both                 R2 0.68
+
+======================================================================================
+T1, S2, S3 — swapping the character in front of an opening (300 openings, all 384 characters)
+======================================================================================
+check: parts add up to its input within 1.1e-15; ~ in the slot gives the corpus value within 6.1e-16
+mean activation with the ~ 0.398 [0.374, 0.423]; with an ordinary character 0.151 [0.133, 0.169]
+T1 ratio, ordinary character / ~: 0.378 [0.348, 0.407]
+  。 in the slot: 0.489 [0.462, 0.515], ratio to ~ 1.228 [1.199, 1.258]
+  ， in the slot: 0.398 [0.371, 0.424], ratio to ~ 0.998 [0.972, 1.025]
+  ？ in the slot: 0.494 [0.467, 0.520], ratio to ~ 1.240 [1.209, 1.274]
+  ！ in the slot: 0.485 [0.458, 0.511], ratio to ~ 1.217 [1.191, 1.245]
+  ␣ in the slot: 0.332 [0.307, 0.356], ratio to ~ 0.833 [0.812, 0.853]
+  ⏎ in the slot: 0.354 [0.329, 0.379], ratio to ~ 0.888 [0.872, 0.902]
+S2 characters that switch it on most from the slot in front: ？ 0.49, 。 0.49, ！ 0.48, 夜 0.41, 照 0.41, ~ 0.40, ， 0.40, 然 0.38, 遍 0.37, 盞 0.37, 看 0.36, ⏎ 0.35, 珠 0.35, 字 0.35, 路 0.35, 夏 0.35
+   rank of ~ among all 384: 6; median character 0.148; characters that reach half the value of ~: 112 besides ~ itself
+S3 its input (before the ReLU) is +0.396 with the ~ and +0.045 with an ordinary character; the difference +0.351 comes through:
+   current character +0.000 (0%), L0H0 +0.256 (73%), L0H1 +0.016 (5%), layer 0 neurons +0.086 (25%), L1H0 +0.052 (15%), L1H1 -0.060 (-17%)
+S2 the reverse, 300 ordinary characters in mid-line: as written 0.067, another ordinary character in front 0.064; ~ in front 0.391, 。 in front 0.367, ， in front 0.258, ？ in front 0.382, ！ in front 0.381, ␣ in front 0.237, ⏎ in front 0.312
+
+======================================================================================
+R1 — copy collapse on identical text, n87 on and off (main corpus, steps after her first own ~)
+======================================================================================
+mean copy budget            n87 on    n87 off    change
+  pos 0                    0.1347    0.1370    +0.0023
+  pos 1                    0.1483    0.1483    -0.0000
+  pos 2-5                  0.2329    0.2341    +0.0011
+  pos 6-15                 0.2800    0.2807    +0.0006
+  pos 16+                  0.3685    0.3689    +0.0005
+  pos >= 2                 0.2989    0.2996    +0.0007
+collapse at pos 0: n87 on 0.1642 [0.1576, 0.1712], off 0.1626 [0.1559, 0.1697]; share removed S_0 = +0.96% [+0.88, +1.05]; budget at pos 0 changes by +0.0023 [+0.0022, +0.0024]
+collapse at pos 1: n87 on 0.1507 [0.1429, 0.1586], off 0.1514 [0.1436, 0.1593]; share removed S_1 = -0.47% [-0.64, -0.31]; budget at pos 1 changes by -0.0000 [-0.0003, +0.0003]
+n87's mean activation there: pos 0 0.091, pos 1 0.394
+which way it reaches the budget (n87 off in one place only), change of the mean budget at pos 0 / pos 1 / pos >= 2:
+  vocabulary scores  -0.0001 / +0.0031 / +0.0007
+  pointer query      -0.0005 / -0.0044 / -0.0013
+  pointer keys       +0.0029 / +0.0011 / +0.0012
+
+======================================================================================
+R2 — slow closing on identical text: odds of ~ right after a 。 (temperature 0.85, ＊ blocked)
+======================================================================================
+。 steps: 3425 at pos 1-5, 6473 at pos 6-20; n87's mean activation there 0.001 and 0.000; on at all at 1% and 0%
+pointer off (the test): odds at pos 1-5 17.80% -> 17.80%, at pos 6-20 32.27% -> 32.27% (n87 on -> off)
+  gap 14.47 [13.81, 15.12] -> 14.47 [13.82, 15.12] points; share removed -0.01% [-0.02, -0.01]; change at pos 1-5 -0.002 [-0.003, -0.001] points
+pointer on: odds at pos 1-5 22.15% -> 21.99%, at pos 6-20 28.94% -> 28.84% (n87 on -> off)
+  gap 6.79 [6.13, 7.47] -> 6.85 [6.19, 7.52] points; share removed -0.85% [-1.04, -0.70]; change at pos 1-5 -0.161 [-0.171, -0.151] points
+
+======================================================================================
+PREDICTION CHECK (rules from PREREG.md)
+======================================================================================
+  T1  ordinary / ~ ratio 0.378 <= 0.50, interval below 1 (0.407) ? True
+      line break keeps 0.888, space keeps 0.833 of the ~ value; 0.80 or more ? True -> n87 opens lines
+  R1  share of the collapse removed >= 10% at pos 0 (+0.96%) or pos 1 (-0.47%) ? False, False; ruled out ? True
+  R2  share of the slow closing removed >= 10% (-0.01%) ? False; ruled out ? True
+  verdict on "n87 is part of the stanza reset": REFUTED
+
+======================================================================================
+S4 — ceiling: swap the ~ itself, same text otherwise
+======================================================================================
+3787 of her own ~, 3721 with a following character; share of the collapse that goes
+  ~ -> an ordinary character: pos 0: budget 0.135 -> 0.160, 15% [13, 18]; pos 1: budget 0.148 -> 0.188, 26% [24, 29]
+  ~ -> 。: pos 0: budget 0.135 -> 0.295, 97% [93, 102]; pos 1: budget 0.148 -> 0.190, 28% [26, 30]
+  ~ -> ⏎: pos 0: budget 0.135 -> 0.236, 61% [59, 64]; pos 1: budget 0.148 -> 0.201, 35% [33, 37]
+the same for the slow closing, 2727 。 at pos 1-5 of her own stanzas, pointer off: odds of ~ 16.06%
+  ~ -> an ordinary character: 35.07%, 131% [126, 138] of the gap
+  ~ -> 。: 31.41%, 106% [101, 112] of the gap
+  ~ -> ⏎: 33.87%, 123% [117, 129] of the gap
+
+======================================================================================
+S5 — the same test for every neuron and head (first 400 main poems; share of the collapse removed, %)
+======================================================================================
+pos 0: n87 +0.99%, rank 9 of 128 in layer 1, 18 of 256 overall; by size of the effect 12 of 128; layer-1 median size 0.23%; neurons at 10% or more: 0
+   most collapse removed: L1 n43 +3.1, L0 n117 +2.8, L0 n8 +2.2, L1 n63 +2.2, L1 n8 +2.0, L1 n25 +1.9, L0 n108 +1.8, L0 n121 +1.8, L1 n100 +1.7, L1 n20 +1.6
+   most collapse added:   L1 n29 -2.8, L0 n86 -2.3, L1 n46 -1.9, L1 n58 -1.4, L0 n70 -1.1, L0 n18 -1.0
+pos 1: n87 -0.47%, rank 119 of 128 in layer 1, 241 of 256 overall; by size of the effect 35 of 128; layer-1 median size 0.19%; neurons at 10% or more: 0
+   most collapse removed: L0 n117 +2.3, L1 n100 +2.2, L1 n78 +1.8, L0 n41 +1.7, L1 n107 +1.4, L1 n25 +1.4, L1 n58 +1.3, L1 n43 +1.3, L0 n121 +1.3, L0 n70 +1.3
+   most collapse added:   L1 n126 -1.5, L1 n104 -1.3, L1 n26 -1.2, L1 n0 -1.2, L1 n46 -0.9, L1 n63 -0.9
+heads: L0H0 +7.5 / +12.9 (pos 0 / pos 1), budget at pos >= 2 +0.029, L0H1 -6.0 / -2.3 (pos 0 / pos 1), budget at pos >= 2 +0.018, L1H0 -16.9 / -1.1 (pos 0 / pos 1), budget at pos >= 2 +0.000, L1H1 +16.8 / +0.7 (pos 0 / pos 1), budget at pos >= 2 +0.008
+leaders measured again on the other 600 poems (pos 0 / pos 1, budget change at pos >= 2):
+  L1 n43   +3.1% / +1.3%, +0.0004; in log-odds +5.6% / +2.6%; its mean activation at pos 0 / pos 1 / pos >= 2: 0.49 / 0.32 / 0.19
+  L0 n117  +2.9% / +2.5%, -0.0034; in log-odds +3.5% / +2.2%
+  L0 n8    +2.3% / +1.3%, -0.0018; in log-odds +3.0% / +1.1%
+  L1 n63   +2.4% / -1.2%, -0.0009; in log-odds +3.8% / -1.6%; its mean activation at pos 0 / pos 1 / pos >= 2: 0.00 / 0.11 / 0.03
+  L1 n100  +1.8% / +2.4%, -0.0040; in log-odds +1.2% / +1.4%; its mean activation at pos 0 / pos 1 / pos >= 2: 0.09 / 0.06 / 0.13
+  L1 n78   +0.1% / +2.0%, +0.0003; in log-odds +0.2% / +2.4%; its mean activation at pos 0 / pos 1 / pos >= 2: 0.22 / 0.23 / 0.08
+  L0 n41   +1.7% / +2.0%, -0.0018; in log-odds +2.2% / +2.3%
+  L1 n87   +0.9% / -0.5%, +0.0007; in log-odds +2.0% / -0.3%; its mean activation at pos 0 / pos 1 / pos >= 2: 0.09 / 0.39 / 0.08
+
+======================================================================================
+S6 — company: every layer-1 neuron with n87's profile silenced at once
+======================================================================================
+family (mean at pos 1 at least twice the mean at pos >= 2, and at least 0.10): 13 neurons
+  n113 0.19/0.02, n71 0.30/0.05, n0 0.18/0.03, n7 0.18/0.04, n87 0.39/0.08, n63 0.11/0.03, n126 0.17/0.04, n21 0.23/0.06, n109 0.15/0.04, n104 0.25/0.08, n78 0.23/0.08, n41 0.11/0.04, n58 0.17/0.08
+  family off: collapse at pos 0 0.164 -> 0.160, share removed +2.6% [+2.4, +2.9]; budget at pos 0 0.135 -> 0.134, at pos >= 2 0.299 -> 0.294
+  family off: collapse at pos 1 0.151 -> 0.154, share removed -2.5% [-3.2, -1.9]; budget at pos 1 0.148 -> 0.139, at pos >= 2 0.299 -> 0.294
+  the family without n87: share removed +1.6% / -2.2% (pos 0 / pos 1)
+  first 400 poems, pos 0: family +2.5%; 100 random sets of 13: median +2.6%, 5th to 95th percentile -0.7% to +6.6%
+  first 400 poems, pos 1: family -2.5%; 100 random sets of 13: median +2.2%, 5th to 95th percentile -1.6% to +4.7%
+  all 128 layer-1 neurons off: +28.3% / +23.4% (pos 0 / pos 1), budget at pos >= 2 -0.046
+
+======================================================================================
+S7 — dose: n87 held at a level at every step (main corpus)
+======================================================================================
+  0 (off)               0.000: budget at pos 0 0.1370, pos 1 0.1483, pos >= 2 0.2996
+  its mean              0.095: budget at pos 0 0.1359, pos 1 0.1481, pos >= 2 0.2998
+  its mean at pos 1     0.394: budget at pos 0 0.1324, pos 1 0.1477, pos >= 2 0.3003
+  its maximum           1.099: budget at pos 0 0.1248, pos 1 0.1469, pos >= 2 0.3009
+  3 x its maximum       3.297: budget at pos 0 0.1071, pos 1 0.1473, pos >= 2 0.2973
+  10 x its maximum     10.991: budget at pos 0 0.1373, pos 1 0.1584, pos >= 2 0.2183
+  held at its pos-1 level, the budget at pos >= 2 moves by +0.0013 [+0.0012, +0.0014], -0.9% [-1.0, -0.8] of the collapse at pos 1
+
+======================================================================================
+S10 — robustness of R1
+======================================================================================
+n87 held at its mean instead of 0: share removed +0.18% [+0.12, +0.23] / -0.68% [-0.82, -0.54]
+all steps, opening stanza included:        share removed +0.71% [+0.65, +0.78] / -0.37% [-0.50, -0.24]
+collapse in log-odds of the budget:        share removed +1.97% [+1.84, +2.10] / -0.30% [-0.47, -0.14]
+D01's own table (24 poems), n87 on -> off: pos 0 0.113 -> 0.115, pos 1 0.101 -> 0.101, all steps 0.261 -> 0.261, pos 16+ 0.378 -> 0.378
+
+======================================================================================
+S9 — what silencing n87 changes in the next-character odds (identical text, temperature 1)
+======================================================================================
+  pos 0      KL(on || off) 0.0001 bits, top choice changes at 0.4% of steps
+  pos 1      KL(on || off) 0.0029 bits, top choice changes at 2.7% of steps
+  pos >= 2   KL(on || off) 0.0005 bits, top choice changes at 0.8% of steps
+  all steps  KL(on || off) 0.0005 bits, top choice changes at 0.8% of steps
+  at pos 1, mean odds with n87 on -> off:
+    gain most: ＊ 3.24% -> 3.40%, 知 1.34% -> 1.44%, 月 2.31% -> 2.41%, 花 1.37% -> 1.47%, 我 1.61% -> 1.68%, 聲 1.19% -> 1.25%, 年 5.35% -> 5.41%, 你 4.21% -> 4.27%
+    lose most: 。 6.96% -> 6.12%, 的 4.75% -> 4.63%, ， 0.88% -> 0.79%, 也 5.42% -> 5.33%, 兒 4.21% -> 4.15%, ~ 0.73% -> 0.68%, 如 0.72% -> 0.70%, 影 1.39% -> 1.37%
+  its direct push: toward ？債。，！火亮⏎嗎影, away from 道知秋午春夏雨山久後
+
+======================================================================================
+S8 — she writes seeds 2001..3000 again with n87 off
+======================================================================================
+poems unchanged: 571 of 1000; where they change, the first different character is number 33 (median)
+copy budget, n87 on: pos 0 0.135 [0.131, 0.138], pos 1 0.148 [0.143, 0.154], pos >= 2 0.299 [0.293, 0.306]
+copy budget, n87 off: pos 0 0.138 [0.134, 0.141], pos 1 0.147 [0.142, 0.152], pos >= 2 0.299 [0.293, 0.306]
+  collapse at pos 0: 0.164 [0.158, 0.171] -> 0.162 [0.155, 0.169], share removed +2% [-1, +4]
+  collapse at pos 1: 0.151 [0.143, 0.159] -> 0.153 [0.145, 0.160], share removed -1% [-5, +2]
+  ~ per poem                     3.833 -> 3.810, difference -0.023 [-0.098, +0.052]
+  distinct bigrams               0.683 -> 0.684, difference +0.000 [-0.003, +0.004]
+  first stanza closed within 20  0.699 -> 0.689, difference -0.010 [-0.019, -0.001]
+  ~ follows a 。 at pos 1-5: 23.0% [21.2, 24.7] -> 22.8% [21.0, 24.5]
+  ~ follows a 。 at pos 6-20: 29.4% [28.1, 30.6] -> 29.4% [28.1, 30.6]
+  first two poems, n87 on and off:
+    seed 2001 on  ~一年的花。歌。記我。⏎一枝。枝兒。~一枝一聲。歲不句。~一歲。是我的。~一枝。一點。一人。一枝。~一枝一點。我知。⏎一枝一人。⏎年一哪。⏎一枝一枝。~來年。⏎風
+    seed 2001 off ~一年的花。歌。記我。⏎一枝。枝兒。~一枝一聲。歲不句。~一歲。是我的。~一枝。一點。一人。一枝。~一枝一點。我知。⏎一枝一人。⏎年一哪。⏎一枝一枝。~來年。⏎風
+    seed 2002 on  ~⏎手⏎愛⏎愛⏎一樂一。⏎一年一年一年，一年一年一已，一年一年一年一年一年一年一年一年一年一年一年一年一年一年一年的歲月。歲季一年一年一年一年一年一年一年。我心我
+    seed 2002 off ~⏎手⏎愛⏎愛⏎一樂一。⏎一年一年一年，一年一年一已，一年一年一年一年一年一年一年一年一年一年一年一年一年一年一年的歲月。歲季我都來？一年一年一年一年一年。我心我
+
+--------------------------------------------------------------------------------------
+ADDED AFTER SEEING THE RESULTS ABOVE (PREREG.md, Deviations). No effect on the verdict.
+--------------------------------------------------------------------------------------
+
+======================================================================================
+E1 — every line start: the first ordinary character after a break (steps after her first own ~)
+======================================================================================
+steps right after a break: 29.2% of all steps, 65.2% of n87's total activation
+right after a 。 she reads another break 42.3% of the time; n87 averages 0.059 there
+  just before the character      n    n87 mean             on at all   copy budget, n87 on           off
+  ~                           3694    0.396 [0.387, 0.404]    98%       0.148 [0.142, 0.154]   0.148
+  。                           5639    0.220 [0.210, 0.230]    80%       0.291 [0.281, 0.301]   0.292
+  ，                           1056    0.155 [0.139, 0.174]    62%       0.311 [0.288, 0.338]   0.313
+  ？                            215    0.159 [0.131, 0.188]    75%       0.336 [0.302, 0.368]   0.334
+  ！                             32    0.255 [0.196, 0.317]    91%       0.290 [0.201, 0.383]   0.290
+  ␣                            836    0.327 [0.307, 0.348]    94%       0.261 [0.244, 0.279]   0.261
+  ⏎                           1147    0.332 [0.313, 0.351]    96%       0.289 [0.268, 0.311]   0.291
+  any break but ~             8925    0.235 [0.227, 0.244]    81%       0.291 [0.283, 0.300]   0.292
+  an ordinary character      28111    0.069 [0.066, 0.071]    30%       0.264 [0.256, 0.273]   0.264
+has she read this character before in the poem? copy budget by the answer:
+  ~ (pos 0)              yes 100.0% of the time, budget 0.135; no: never
+  。                      yes  99.4% of the time, budget 0.389; no: budget 0.136
+  ordinary, pos 1        yes  48.0% of the time, budget 0.217; no: budget 0.084
+  ordinary, pos >= 2     yes  59.5% of the time, budget 0.350; no: budget 0.155
+
+======================================================================================
+E2 — what carries the collapse? ~ swapped for 。, one part of the state at a time (first 400 poems)
+======================================================================================
+check: all parts swapped at pos 0 give the 。 run within 0.0e+00; the untouched run gives the corpus budget within 0.0e+00
+pos 0: 1495 places, budget 0.137 with the ~, 0.296 with a 。 = 95% of the collapse; all parts of this step swapped 95%
+   one part of the 。 run put into the ~ run: current character +38%, L0H0 +25%, L0H1 +1%, layer 0 neurons +6%, L1H0 +5%, L1H1 +6%, layer 1 neurons +6%
+   one part of the ~ run put into the 。 run: current character -34%, L0H0 -33%, L0H1 +0%, layer 0 neurons +4%, L1H0 -1%, L1H1 -22%, layer 1 neurons -5%
+pos 1: 1471 places, budget 0.146 with the ~, 0.187 with a 。 = 26% of the collapse; all parts of this step swapped 29%
+   one part of the 。 run put into the ~ run: current character +0%, L0H0 +13%, L0H1 +3%, layer 0 neurons +0%, L1H0 +10%, L1H1 -0%, layer 1 neurons -2%
+   one part of the ~ run put into the 。 run: current character +0%, L0H0 -18%, L0H1 -4%, layer 0 neurons -1%, L1H0 -14%, L1H1 -1%, layer 1 neurons +2%
+
+======================================================================================
+E3 — who keeps a young stanza open? R2 for every head and neuron (first 400 poems, pointer off, share removed)
+======================================================================================
+heads: L0H0 +114.1%, L0H1 +0.5%, L1H0 +6.8%, L1H1 -13.7%
+neurons, most removed: L0 n106 +4.1%, L0 n121 +3.7%, L0 n8 +2.8%, L0 n73 +2.0%, L1 n121 +1.8%, L1 n29 +1.6%, L1 n101 +1.3%, L1 n43 +1.2%
+neurons, most added:   L1 n102 -6.3%, L1 n73 -4.6%, L1 n4 -3.8%, L1 n100 -3.7%, L0 n95 -2.9%; n87 -0.01%
+again on the other 600 poems: L0H0 +116.2%, L0H1 +2.6%, L1H0 +4.5%, L1H1 -13.7%, L0 n106 +4.0%, L0 n121 +3.5%, L0 n8 +2.5%
+
+======================================================================================
+END
+======================================================================================
+G5 weights file sha256 at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; unchanged: True; tensors in memory equal a fresh load: True
+runtime 823 s, peak memory 4.3 GB, torch threads 1
+
+--------------------------------------------------------------------------------------
+FOLLOW-UP (followup.py, appended; PREREG.md, Deviations). No effect on the verdict.
+--------------------------------------------------------------------------------------
+
+======================================================================================
+F1 — n87 at the other line starts: is it the kind of break, or the characters that follow?
+======================================================================================
+up to 300 places per break; the same places with a ~ put in place of the break
+  after 。: as written 0.221 [0.197, 0.245], with a ~ there 0.285 [0.263, 0.307], ratio ~ / 。 1.29 [1.23, 1.37]
+  after ，: as written 0.145 [0.118, 0.176], with a ~ there 0.269 [0.239, 0.301], ratio ~ / ， 1.85 [1.69, 2.06]
+  after ␣: as written 0.331 [0.303, 0.360], with a ~ there 0.419 [0.391, 0.448], ratio ~ / ␣ 1.27 [1.24, 1.30]
+  after ⏎: as written 0.346 [0.316, 0.377], with a ~ there 0.400 [0.371, 0.430], ratio ~ / ⏎ 1.16 [1.13, 1.18]
+the same characters after a ~ and after another break (characters with n >= 10 in both, weighted as after a ~):
+  。: 46 characters, after ~ 0.382, after 。 0.264
+  ，: 16 characters, after ~ 0.390, after ， 0.153
+  ␣: 13 characters, after ~ 0.376, after ␣ 0.308
+  ⏎: 22 characters, after ~ 0.361, after ⏎ 0.307
+
+======================================================================================
+F2 — L0H0 and the slow closing: odds of ~ right after a 。, pointer off (temperature 0.85)
+======================================================================================
+gap, pos 6-20 minus pos 1-5: 14.47 [13.81, 15.12] points
+whole head off, odds by stanza length:   1-5   6-10   11-20   21-40   41-79
+  all heads on   17.8%   29.6%   34.8%   33.6%   31.5%
+  L0H0 off       47.6%   46.7%   44.1%   39.6%   36.2%
+  L0H1 off       17.5%   28.8%   34.4%   34.9%   33.8%
+  L1H0 off       18.9%   30.0%   34.9%   33.8%   32.1%
+  L1H1 off       18.1%   31.4%   37.5%   37.1%   34.9%
+check: nothing cut reproduces the corpus odds within 0.0e+00
+one link cut: from the 。 at pos 1-5 (3425 places) back to the ~ that opened the stanza
+  attention on that ~: L0H0 61.4%, L0H1 5.4%, L1H0 4.4%, L1H1 10.2%
+  cut in L0H0            17.8% -> 33.5%, 108% [104, 114] of the gap
+  cut in L0H1            17.8% -> 17.8%, 0% [0, 0] of the gap
+  cut in L1H0            17.8% -> 18.5%, 5% [4, 5] of the gap
+  cut in L1H1            17.8% -> 16.2%, -11% [-12, -10] of the gap
+  cut in all four heads  17.8% -> 33.3%, 107% [102, 112] of the gap
+control, 3425 。 at pos 6-20, L0H0's link to an ordinary place the same distance back cut: 32.5% -> 31.9%, -4% [-4, -3] of the gap
+  characters at those places: ~ 0, other breaks 917, the rest ordinary
+by stanza length:           n   L0H0 looks at the ~   odds of ~   with that link cut
+  pos 1                     14           89.8%            6.7%         17.2%
+  pos 2                    419           73.5%           12.4%         30.8%
+  pos 3                   1182           70.8%           16.5%         34.2%
+  pos 4                    912           57.7%           18.4%         33.5%
+  pos 5                    898           46.7%           21.6%         34.1%
+  pos 6-7                 1337           31.4%           28.2%         36.5%
+  pos 8-10                1788           18.3%           30.7%         35.8%
+the same link and the copy collapse: at pos 1 (3721 places), L0H0's look back at the ~ cut: budget 0.148 -> 0.177, 19% [17, 20] of the collapse
+
+======================================================================================
+F3 — two breaks in a row: n87 at openings of the form 。~X
+======================================================================================
+openings with a 。 before the ~: 88.2%; n87 there 0.406, at the other openings 0.306
+  。~X as written                             0.417 [0.392, 0.442], 1.00 [1.00, 1.00] of the value as written
+  an ordinary character instead of the 。     0.281 [0.256, 0.306], 0.67 [0.64, 0.70] of the value as written
+  an ordinary character instead of the ~     0.154 [0.133, 0.176], 0.37 [0.33, 0.40] of the value as written
+  ordinary characters instead of both        0.007 [0.004, 0.011], 0.02 [0.01, 0.02] of the value as written
+
+weights file unchanged after the follow-up: True; follow-up runtime 199 s
+
+======================================================================================
+F4 (control.py, appended) — L0H0's strongest OTHER link cut, at the same 。 (pointer off, temperature 0.85)
+======================================================================================
+gap, pos 6-20 minus pos 1-5: 14.47 [13.81, 15.12] points
+  pos 1-5: 3425 places, L0H0's weight on the ~ 61.4%, on the strongest other place 20.9% (median 1 back); that one cut: odds of ~ 17.8% -> 13.7%, -28% [-31, -26] of the gap
+    most often it is 你 10%, 來 7%, 。 6%, 聲 4%, 兒 4%, 月 3%
+  pos 6-20: 6473 places, L0H0's weight on the ~ 15.2%, on the strongest other place 45.7% (median 1 back); that one cut: odds of ~ 32.3% -> 28.0%, -29% [-31, -28] of the gap
+    most often it is 你 15%, 我 11%, ␣ 7%, ⏎ 7%, 來 5%, 。 4%
+weights file unchanged after the control: True; runtime 151 s

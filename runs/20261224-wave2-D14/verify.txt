@@ -1,0 +1,31 @@
+1. numbers in the prose
+   62 distinct numbers: +0.0102 -0.0021 -0.0328 .48 0.036 0.04 0.069 0.09 0.138 0.177 0.25 0.279 0.337 0.35 0.36 0.48 0.70 1 1% 10 109 118 127 14 15 20 22 2292 23.2 23.4 24 26 29 292 3 30% 32 32% 382 4 4.45 4.74 4.76 4.85 41 41.0 45% 46 5 51 55 57 6 64% 65% 69 69% 80% 94.3% 95 96 99.8%
+PASS  all of them in output.txt (missing: none)
+2. table rows verbatim
+PASS  424 data rows, 0 not in output.txt
+PASS  atlas has 382 rows, one per character in vocabulary order
+PASS  brief is 35670 bytes (limit about 40000)
+3. plain-Python recomputation
+PASS  atlas rows rebuilt from the weights: 382 of 382 identical
+PASS  given 2161 of 2292 = 94.3%
+PASS  shared 76 of 2292 = 3.3%
+PASS  own 33 of 2292 = 1.4%
+PASS  unclear 22 of 2292 = 1.0%
+PASS  neighbours kept 4.45 without own, 0.35 without descriptors
+PASS  characters with a notable relation that survives: 57
+PASS  mean own cosine over the lists of (c): -0.0328
+PASS  pulled 51, pushed 118
+PASS  characters with an own partner at 0.48: 15
+PASS  60 fresh shuffles (other generator): mean 41.0, max 59; printed mean 41.0, observed 109
+4. next-character numbers through the stock forward
+PASS  你 after 愛: | 0.31 | 0.48 |
+PASS  你 after 疼: | 0.22 | 0.47 |
+PASS  你 after 思: | 0.15 | 0.17 |
+PASS  你 after 夢: | 0.19 | 0.11 |
+PASS  你 after 戀: | 0.27 | 0.08 |
+PASS  你 after 意: | 0.12 | 0.04 |
+PASS  你 after 親: | 0.13 | 0.02 |
+PASS  in the donor itself 0.241; after a character with nothing swapped 0.036; with the donor's own vector 0.069; with the donor's descriptor part 0.138
+PASS  cases 1302, characters 373
+----
+VERIFY: all pass

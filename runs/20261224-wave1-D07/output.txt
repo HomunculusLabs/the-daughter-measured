@@ -1,0 +1,90 @@
+========================================================================
+D07 — effective dimensionality (participation ratio, PR)
+========================================================================
+
+gate (rules from PREREG.md):
+  1. fixed input (27 chars): max abs log-prob diff vs stock = 0.000e+00
+  2. full context (128 chars): max abs diff = 0.000e+00
+  3. recorded states fed back in: max abs diff = 0.000e+00
+  4. control, position biases swapped between heads: max abs diff = 3.303e+00
+  5. seed 1, prefix by prefix vs one full pass: max abs state diff = 1.776e-15
+  6. PR of a cloud with 10 equal axes = 10.000000; PR of a line = 1.000000
+  2b. all 100 poems: max abs log-prob diff vs stock = 0.000e+00
+
+main corpus: 10 poems (seeds 1..10, temp 0.85), 810 states per depth, 129 distinct characters of 384
+  most frequent: 。 18.5%, 我 8.1%, 一 5.4%, ~ 5.3%, 你 3.2%, 年 3.0%; together 43.6%
+
+(a) dictionary: PR over the 384 characters (width 128)
+  embedding table:              PR 42.3
+  null, random directions with her row lengths (20 draws): mean 93.9 (min 93.0, max 94.4)
+  reference, plain Gaussian table of this shape (formula): 95.9
+  table / null = 0.45
+  row length after centring: min 0.54, median 0.83, max 1.27
+  top axis 6.1% of variance; 50% in 16 axes; 90% in 58 axes
+  what it is made of (S2):
+    free vector (input.word):   PR 60.8, 19.1% of variance
+    descriptor projection:      PR 32.9, 68.9% of variance
+    overlap between the two:    12.0% of variance
+    raw descriptors (fixed):    PR 57.0
+  output table (unembed):       PR 31.3
+
+(b) hidden states on the 10 poems (810 states per depth)
+  depth          PR     PR after rms_norm   top axis   axes for 50%   axes for 90%   context share
+  input           8.1         11.5             30.9%          4             25            0.0%
+  after layer 0  11.6         13.8             24.2%          5             29           19.5%
+  after layer 1  14.3         16.7             19.8%          6             30           27.6%
+  final          16.7         16.7             16.8%          7             32           26.7%
+  poem null at the input (random directions, same characters, 20 draws): mean 11.8 (min 11.3, max 12.3)
+  input / null = 0.68
+  relative to the input: after layer 0 x1.45, after layer 1 x1.78, final x2.07
+
+(S1) ten disjoint blocks of 10 poems (seeds 1..100)
+  input         mean   7.8   min   7.1   max   8.6   all 100 poems pooled   8.0
+  after layer 0 mean  11.3   min  10.7   max  12.2   all 100 poems pooled  11.7
+  after layer 1 mean  14.2   min  13.3   max  15.4   all 100 poems pooled  14.8
+  final         mean  16.4   min  15.3   max  17.7   all 100 poems pooled  17.2
+  blocks meeting H2: 10 of 10; blocks meeting H3: 10 of 10
+  after layer 0 / input: mean 1.44, min 1.39, max 1.49
+  after layer 1 / input: mean 1.81, min 1.70, max 1.87
+
+PR formula cross-check (eigenvalues vs trace): max relative gap 2.2e-15
+
+prediction check (rules from PREREG.md):
+  H1  30 <= PR(embed) = 42.3 <= 75 ? True
+  H2  PR <= 32 at all four depths (max 16.7) ? True
+  H3  after layer 0 and after layer 1 both >= 1.10 x input (1.45, 1.78) ? True
+  both within 10% of their nulls (0.45, 0.68) ? False
+  verdict: SUPPORTED
+
+------------------------------------------------------------------------
+EXPLORATORY (post hoc, not preregistered, no effect on the verdict)
+------------------------------------------------------------------------
+PR by depth: input / after layer 0 / after layer 1 / final
+  E1 in context (as above):               8.1 -> 11.6 -> 14.3 -> 16.7
+  E1 same characters, context removed:    8.1 -> 10.5 -> 11.5 -> 10.3
+     context removed, mean of 10 blocks:  7.8 -> 10.6 -> 11.5 -> 10.4
+  E1 character-mean part of the states:   8.1 -> 9.2 -> 10.6 -> 12.7
+  E1 context part (input has none):       13.2 -> 13.6 -> 14.7
+  E3 without the 。 positions (n=660):   13.7 -> 16.8 -> 18.9 -> 20.1
+     ratios to the input: 1.23, 1.38, 1.47
+  E3 after rms_norm at every depth:       11.5 -> 13.8 -> 16.7 -> 16.7
+     ratios to the input: 1.20, 1.44, 1.44
+  E2 top axis: r² with 'the current / next character is c' (best c among those seen >= 20 times)
+     input         current 。 r² 0.63   next 我 r² 0.10
+     after layer 0 current 。 r² 0.63   next 。 r² 0.16
+     after layer 1 current 。 r² 0.67   next 。 r² 0.17
+     final         current 。 r² 0.63   next 。 r² 0.18
+  E4 descriptors through a random projection (20 draws): PR mean 39.3 (min 37.9, max 41.2); hers 32.9
+  E5 raw cosines over all 73536 character pairs:
+     embedding table   mean -0.00, SD 0.14, top 1% of pairs above 0.48
+     output table      mean 0.00, SD 0.17, top 1% of pairs above 0.54
+     random directions mean 0.00, SD 0.09, top 1% of pairs above 0.20
+  E6 layers shuffled (20 draws), mean:    8.1 -> 9.6 -> 10.3 -> 12.8
+     min:                                 8.1 -> 8.8 -> 8.8 -> 11.7
+     max:                                 8.1 -> 10.9 -> 11.3 -> 13.9
+     weights restored, fixed input again: max abs diff = 0.000e+00
+
+first poem (seed 1), for reference:
+~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+
+runtime 156 s

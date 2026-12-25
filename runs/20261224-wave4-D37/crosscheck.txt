@@ -1,0 +1,48 @@
+saved poems against stock generate(), seeds drawn at random: intact 20 of 20, table 8 of 8, m0 8 of 8, m1 8 of 8, ptr 8 of 8, own 8 of 8
+places: 歲 2042, 夜 283, 年 7609, ~ 18607, 我是 389, the four 10323
+chance of 月, nothing removed: 歲 22.76%, 夜 2.57%, 年 1.58%, ~ 4.61%, 我是 1.10%, the four 5.78%, everywhere 1.41%
+   without the table: chance after the four 1.87%; loss 歲 +68.9%, 夜 +54.4%, 年 +65.1%, ~ +56.4%, 我是 +32.5%, the four +67.7%, everywhere +24.5%
+   without the layer-0 MLP: chance after the four 5.90%; loss 歲 +13.6%, 夜 -47.0%, 年 -60.3%, ~ +9.0%, 我是 +16.4%, the four -2.1%, everywhere -11.3%
+   without the layer-1 MLP: chance after the four 5.45%; loss 歲 +6.7%, 夜 +22.7%, 年 +1.5%, ~ -4.0%, 我是 -9.3%, the four +5.7%, everywhere -5.9%
+   without the pointer: chance after the four 6.39%; loss 歲 -12.0%, 夜 -6.4%, 年 -5.6%, ~ +1.8%, 我是 -5.8%, the four -10.6%, everywhere +5.2%
+   table: loss +67.7% [+66.7, +68.7] by leaving out poems
+   layer-0 MLP: loss -2.1% [-3.6, -0.5] by leaving out poems
+   layer-1 MLP: loss +5.7% [+4.6, +6.8] by leaving out poems
+   pointer: loss -10.6% [-11.9, -9.3] by leaving out poems
+none of the four 1.65%, only the table 5.92%; Shapley values over 24 orders: table +4.21, layer-0 MLP +0.05, layer-1 MLP +0.17, pointer -0.30
+without the learned input vectors: loss the four +24.0%, 歲 +42.7%, ~ +29.5%
+without layer-0 attention: loss the four -64.3%, 歲 -66.0%, ~ +28.0%
+without layer-1 attention: loss the four -14.5%, 歲 -20.5%, ~ -9.8%
+without all of layer 0: loss the four -41.3%, 歲 -18.0%, ~ +27.8%
+without all of layer 1: loss the four -12.7%, 歲 -17.8%, ~ -19.1%
+output side, table row of 月 made average: loss the four +77.6%, 歲 +86.8%, ~ +47.2%
+output side, learned vector of 月 made average: loss the four +49.8%, 歲 +57.0%, ~ +41.8%
+after 歲, table part / learned part: 歲/歲 22.76%, 歲/年 8.56%, 年/歲 14.53%, 年/年 3.72%
+   share of the log-odds gap decided by the learned half: 65%
+   歲 without mark 15: loss +10.4%
+   歲 without mark 17: loss +26.3%
+   歲 without mark 59: loss +12.1%
+   歲 without mark 90: loss -22.5%
+   歲 without its table part: loss +57.2%
+written poems, counted on the text:
+   intact: 歲 2042, 月 611, 夜 283, 月 13, 年 7609, 月 96, 我是 389, 月 2, ~ 18607, 月 1192; weighted rate after the four 6.99%; 月 in all 1.58%
+   table: 歲 1110, 月 88, 夜 409, 月 6, 年 3856, 月 17, 我是 110, 月 0, ~ 20774, 月 499; weighted rate after the four 1.93%; 月 in all 1.01%
+   m0: 歲 2489, 月 547, 夜 191, 月 16, 年 7136, 月 186, 我是 477, 月 5, ~ 16267, 月 877; weighted rate after the four 6.54%; 月 in all 1.49%
+   m1: 歲 2435, 月 773, 夜 405, 月 12, 年 7356, 月 138, 我是 165, 月 0, ~ 22113, 月 1511; weighted rate after the four 7.74%; 月 in all 1.98%
+   ptr: 歲 2078, 月 758, 夜 306, 月 11, 年 7324, 月 116, 我是 315, 月 2, ~ 20272, 月 1290; weighted rate after the four 8.51%; 月 in all 1.43%
+   own: 歲 1423, 月 142, 夜 298, 月 8, 年 7862, 月 104, 我是 501, 月 3, ~ 7584, 月 414; weighted rate after the four 3.05%; 月 in all 0.98%
+
+E2 through stock forward, layers zeroed, chance of 月 (whole vector, table part, learned part): 冬 29.50% 19.25% 4.16%; 歲 42.16% 23.16% 31.43%; 明 18.18% 9.01% 36.37%; 日 27.07% 31.75% 2.44%; 玉 5.82% 2.27% 11.54%; 年 2.73% 7.08% 0.19%; 夜 1.48% 1.76% 0.72%; 是 1.56% 1.92% 0.88%; ~ 2.34% 1.52% 2.39%
+E3, push toward 月 after 歲 with no layers, against the average character: +4.87 nats
+E1, after 冬: read 303, chance 36.0%, share 2.4%; loss table +88.4%, m0 -3.7%, m1 +23.0%, ptr -6.3%, own +36.8%, a0 +18.5%
+E1, after 歲: read 2042, chance 22.8%, share 10.3%; loss table +68.9%, m0 +13.6%, m1 +6.7%, ptr -12.0%, own +42.7%, a0 -66.0%
+E1, after 明: read 905, chance 12.7%, share 2.5%; loss table +5.8%, m0 -15.0%, m1 -45.7%, ptr -4.8%, own +37.5%, a0 +27.3%
+E1, after 日: read 937, chance 6.8%, share 1.4%; loss table +76.4%, m0 -35.7%, m1 +4.8%, ptr -11.3%, own +0.9%, a0 -95.4%
+E1, after 。: read 55195, chance 1.5%, share 18.4%; loss table +24.6%, m0 -22.6%, m1 -5.6%, ptr +14.4%, own -40.1%, a0 +26.4%
+E1, 6 places of 5% or more, 4734 times: loss table +63.5%, m0 +3.4%, m1 +1.6%, ptr -9.6%, own +37.1%, a0 -43.1%
+E1, above her average: 43, first of the four: table 39, m0 0, m1 0, ptr 4
+E2, rank correlation over 195 characters: +0.865
+E4, 歲 after else: 1591 places, chance 27.02%, without layer-0 attention 37.05%; next 月 35.1%, 歲 17.6%
+E4, 歲 after 歲: 341 places, chance 6.03%, without layer-0 attention 38.64%; next 月 10.3%, 歲 12.9%
+E4, 歲 after 年: 110 places, chance 13.01%, without layer-0 attention 45.58%; next 月 16.4%, 歲 16.4%
+E5, after 歲 (2042 places): chance 22.76%; table half cut on the straight way only, loss +30.9%; cut in what the layers read only, loss +36.0%

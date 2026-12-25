@@ -1,0 +1,67 @@
+names skipped: 20261224-wave2-D12, D01, D06, D08, D12, D13, D14, D15, L0H1
+104 distinct numbers in the brief, 104 found in output.txt, 0 missing
+numbers: 384 1 24 0.85 240 0.1775 0.3732 0.4317 0.1957 95% 0.1721 0.2210 376 0.0975 0.0980 0.2229 2.389 3.060 3.867 0.58 1.18 2.7% 0.53 0.40 0.65 0.24 0.07 0.79 0.05 0.27 0.12 0.09 0.70 0.04 0.37 0.11 0.10 0.29 0.21 0.28 0.02 0.15 0.13 0.08 0.0250 0.0210 0.0294 1920 7 76 0.001 200 0.0228 145 22 0.0681 165 0.0897 0.0404 30 198 0.533 0.2797 0.541 0.827 0.426 0.730 -0.027 -0.111 0.25 0.466 0.484 127 0.623 1.149 1.000 0.261 1,864 3.25% 57,330 1,689 162.9 163 0.1521 2.159 0.1123 0.1098 0.2664 0.2490 0.3628 0 20 0.0114 0.0283 0.0848 0.916 0.862 0.591 0.131 0.060 4.295 4.286 57,714 2.1
+
+numbers in their place
+PASS  verdict: SUPPORTED
+PASS  closest reading CHARACTER, runner-up BREAK: gap 0.1957 [95% 0.1721, 0.2210]
+PASS  to GENERIC (unweighted) 0.0975
+PASS  CHARs: median 0.2229
+PASS  mean P(＊) 0.0250 [95% 0.0210, 0.0294]
+PASS  rank of ＊ by mean probability: 7 of 384
+PASS  ＊ written: 145 of 1920 characters = 0.0755
+PASS  poems with at least one: 22 of 24
+PASS  ＊ was counted 1,864 times = 3.25% of the tokens
+PASS  `~` was counted 1,689 times
+PASS  share 0.53 [95% 0.40, 0.65]
+PASS  all texts: AUC 0.533, one-sided p 0.2797
+PASS  free: ＊ is 0.0681 of the characters
+PASS  poems with at least one 165 of 200
+PASS  END OF OUTPUT
+PASS  P(＊) right after ＊ 0.0897; right after a CHAR in the same slot 0.0404
+PASS  lowest 0.0980, 至
+PASS  neighbours, whole vector     (length 0.538, above 0.0%): 懷 0.25
+PASS  neighbours, whole vector     (length 0.419, above 0.0%): 地 0.40
+PASS  CHARs have 1 to 13
+PASS  above 0.3 for 8: ＊？␣！，⏎~。;
+PASS  0 of 20 sit farther from BREAK
+PASS  after ＊ and after an empty input 0.1123; after ＊ and after the CHAR most like it (行) 0.1098
+PASS  with an empty row 0.0114
+PASS  with her row 0.0848, empty row 0.0283
+PASS  rank correlation between the two over 1920 steps 0.916
+PASS  seeds 1-20, id 1 in: 4.295 (D06 baseline: 4.295); left out: 4.286
+PASS  count = 57,714 / 384 x exp(bias) - 1
+PASS  2.1 times its share of the training text
+PASS  ＊ is her single likeliest next character at 76 of 1920 steps
+PASS  blocked: mean raw P(＊) 0.0228
+PASS  validity gate: AUC of (BREAK - CHARACTER) for 376 CHARs against 7 BREAK tokens 1.000
+PASS  (median CHAR 0.2664)
+PASS  sd across steps 0.623, above 0.3% (median 1.149)
+PASS  162.9 KB; the sampler page says 163 KB
+PASS  ~我＊你   after the ＊:   你 0.24  ＊ 0.07  。 0.07
+PASS  ~我愛你   same place:     你 0.79  。 0.05
+PASS  ~我＊你   end of prompt:  的 0.27  。 0.12  ＊ 0.09
+PASS  ~我愛你   same place:     。 0.70  的 0.04
+PASS  ~今夜的＊   after the ＊:   。 0.37  ， 0.11  ＊ 0.10
+PASS  ~今夜的月   same place:     。 0.29  亮 0.21  兒 0.09
+PASS  ~＊   after the ＊:   ＊ 0.28  。 0.04  聲 0.02
+PASS  ~我   same place:     的 0.15  也 0.13  來 0.08
+
+statements in words
+PASS  character is the closest reading, then break, then nothing
+PASS  closer to the plain average than any single character
+PASS  the plain average fits better than the context-weighted one
+PASS  a gap costs less than a wrong character, and that less than closing up
+PASS  nearer the mean than every character, embed and unembed
+PASS  no map at or beyond the 0.5 / 2 bars
+PASS  L0H1 is the map furthest from 1
+PASS  score moves less with context than nearly every character's
+PASS  follows openness more than the median character does
+PASS  ＊ is the likeliest first character
+PASS  E2, as it is, equals T1's row
+PASS  an empty input is read as a character too, and costs less than ＊
+PASS  her own vector moves ＊ away from the breaks, to about where the empty input sits
+PASS  her unembed row more than doubles P(＊)
+PASS  the bias alone would pass the 0.01 bar
+----
+VERIFY: all pass

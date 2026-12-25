@@ -1,0 +1,292 @@
+
+========================================================================
+CHECKS
+========================================================================
+determinism: seeds 1-3 instrumented == common.poem -> OK
+step-by-step vs batched activations, max abs difference: 1.0e-15
+primary: re-derived MLP inputs reproduce cached activations, max abs difference: 0.0e+00
+replication: re-derived MLP inputs reproduce cached activations, max abs difference: 0.0e+00
+MLP bias tensors in the checkpoint: 0
+primary corpus: 24 poems, 1920 positions, 187 distinct chars, 55 with n>=5
+replication corpus: 240 poems, 19200 positions, 339 distinct chars, 217 with n>=5
+
+========================================================================
+CENSUS — primary corpus (24 poems, N=1920)
+========================================================================
+                          silent      detector  undersampled       context         multi         broad
+layer 0 (of 128)               0             0             0            14             1           113
+layer 1 (of 128)               0             0             0            48             6            74
+both (of 256)                  0             0             0            62             7           187
+both, %                     0.0%          0.0%          0.0%         24.2%          2.7%         73.0%
+random dirs L0, %           0.0%          0.0%          0.0%          2.2%          0.0%         97.8%
+random dirs L1, %           0.0%          0.0%          0.0%         12.3%          0.2%         87.5%
+gated single-char neurons (sub-count of context): L0 0, L1 0
+real neurons L0 medians: on at all (a>0) at 15.6% of positions; fires (>0.10 max) at 11.3%; K90 37 chars; eps2 0.73
+real neurons L1 medians: on at all (a>0) at 15.2% of positions; fires (>0.10 max) at 10.8%; K90 24 chars; eps2 0.54
+random dirs  L0 medians: on at all (a>0) at 50.2% of positions; fires (>0.10 max) at 37.6%; K90 42 chars; eps2 0.73
+random dirs  L1 medians: on at all (a>0) at 50.0% of positions; fires (>0.10 max) at 38.0%; K90 43 chars; eps2 0.65
+K90 histogram L0: 1: 0  2-5: 1  6-10: 1  11-20: 4  21-50: 110  51+: 12
+K90 histogram L1: 1: 0  2-5: 4  6-10: 7  11-20: 35  21-50: 73  51+: 9
+
+========================================================================
+CENSUS — replication corpus (240 poems, N=19200)
+========================================================================
+                          silent      detector  undersampled       context         multi         broad
+layer 0 (of 128)               0             0             0            13             1           114
+layer 1 (of 128)               0             0             0            50             5            73
+both (of 256)                  0             0             0            63             6           187
+both, %                     0.0%          0.0%          0.0%         24.6%          2.3%         73.0%
+random dirs L0, %           0.0%          0.0%          0.0%          2.5%          0.0%         97.5%
+random dirs L1, %           0.0%          0.0%          0.0%         11.9%          0.0%         88.1%
+gated single-char neurons (sub-count of context): L0 0, L1 0
+real neurons L0 medians: on at all (a>0) at 16.0% of positions; fires (>0.10 max) at 10.8%; K90 61 chars; eps2 0.70
+real neurons L1 medians: on at all (a>0) at 16.0% of positions; fires (>0.10 max) at 9.9%; K90 31 chars; eps2 0.53
+random dirs  L0 medians: on at all (a>0) at 50.6% of positions; fires (>0.10 max) at 36.7%; K90 51 chars; eps2 0.72
+random dirs  L1 medians: on at all (a>0) at 50.2% of positions; fires (>0.10 max) at 37.3%; K90 53 chars; eps2 0.64
+K90 histogram L0: 1: 0  2-5: 1  6-10: 0  11-20: 3  21-50: 34  51+: 90
+K90 histogram L1: 1: 0  2-5: 2  6-10: 6  11-20: 19  21-50: 75  51+: 26
+
+========================================================================
+DETECTORS — primary corpus
+========================================================================
+distinct chars with a detector: 0  
+
+========================================================================
+DETECTORS — replication corpus
+========================================================================
+distinct chars with a detector: 0  
+
+========================================================================
+CONTROLS (primary corpus)
+========================================================================
+shuffled labels L0: detectors 0, median eps2 -0.008
+shuffled labels L1: detectors 0, median eps2 -0.005
+real vs random-direction class mix L0: TV distance 0.095, 95th percentile under random draws 0.024 -> different
+real vs random-direction class mix L1: TV distance 0.297, 95th percentile under random draws 0.055 -> different
+
+========================================================================
+PREDICTION CHECK (rules from PREREG.md)
+========================================================================
+primary: detectors 0/256 (0.0%); (a) <= 10%? True [rare]; L0 0 vs L1 0; (b) L0 > L1? False -> PARTIALLY SUPPORTED
+replication: detectors 0/256 (0.0%); (a) <= 10%? True [rare]; L0 0 vs L1 0; (b) L0 > L1? False -> PARTIALLY SUPPORTED
+no-structure override (class mix indistinguishable from random in both layers)? False
+FINAL VERDICT: PARTIALLY SUPPORTED
+
+========================================================================
+S1 — the five evening-1 neurons under the strict rule
+========================================================================
+pri L0 n126 見: class broad; n=24; recall 1.00; share 0.06; mean on/off 1.17/0.08; rank of 見 by mean activation 1; fires at 19.9%; K90 35; eps2 0.68; firing shares: 你 18% 我 15% 來 7% 見 6% 唱 5%
+pri L0 n95  還: class context; n=11; recall 1.00; share 0.04; mean on/off 0.72/0.06; rank of 還 by mean activation 1; fires at 16.2%; K90 12; eps2 0.48; firing shares: 。 68% 了 5% ？ 4% 還 4% 聲 2%
+pri L0 n70  是: class broad; n=27; recall 1.00; share 0.06; mean on/off 1.09/0.12; rank of 是 by mean activation 1; fires at 23.2%; K90 31; eps2 0.96; firing shares: ~ 26% 一 12% ， 7% ␣ 7% ⏎ 6%
+pri L0 n85  我: class broad; n=167; recall 1.00; share 0.49; mean on/off 0.48/0.03; rank of 我 by mean activation 2; fires at 17.8%; K90 20; eps2 0.86; firing shares: 我 49% 你 19% 花 4% 君 3% 樣 2%
+pri L1 n64  聽: class broad; n=34; recall 0.97; share 0.16; mean on/off 0.92/0.04; rank of 聽 by mean activation 1; fires at 10.6%; K90 32; eps2 0.82; firing shares: 聽 16% 唱 8% 見 8% 名 7% 字 6%
+primary: 0 of 5 pass the strict rule
+rep L0 n126 見: class broad; n=153; recall 1.00; share 0.04; mean on/off 1.12/0.09; rank of 見 by mean activation 1; fires at 19.9%; K90 44; eps2 0.62; firing shares: 你 21% 我 13% 來 10% 唱 4% 見 4%
+rep L0 n95  還: class broad; n=135; recall 1.00; share 0.04; mean on/off 0.75/0.06; rank of 還 by mean activation 1; fires at 16.4%; K90 25; eps2 0.55; firing shares: 。 65% 了 5% 還 4% ？ 4% 裏 1%
+rep L0 n70  是: class broad; n=138; recall 1.00; share 0.03; mean on/off 1.07/0.12; rank of 是 by mean activation 2; fires at 20.9%; K90 39; eps2 0.94; firing shares: ~ 28% 一 11% ⏎ 10% ， 9% ␣ 7%
+rep L0 n85  我: class broad; n=1579; recall 1.00; share 0.44; mean on/off 0.47/0.04; rank of 我 by mean activation 3; fires at 18.5%; K90 29; eps2 0.81; firing shares: 我 44% 你 21% 花 5% 晚 3% 如 2%
+rep L1 n64  聽: class broad; n=274; recall 0.99; share 0.17; mean on/off 0.79/0.03; rank of 聽 by mean activation 2; fires at 8.3%; K90 47; eps2 0.76; firing shares: 聽 17% 還 8% 唱 6% 知 5% 名 5%
+replication: 0 of 5 pass the strict rule
+
+========================================================================
+S2 — evening 1's look (top-3 positions share one char), seed-99 poem, 110 chars
+========================================================================
+  L0 n126 mean 0.26  top-3: 見(1) 見(1) 見(1)   strict class (primary): broad
+  L0 n95  mean 0.18  top-3: 還(1) 還(1) 還(1)   strict class (primary): context
+  L0 n70  mean 0.15  top-3: 是(1) 是(1) 是(1)   strict class (primary): broad
+  L0 n85  mean 0.15  top-3: 我(1) 我(1) 我(1)   strict class (primary): broad
+  L0 n8   mean 0.14  top-3: 。(1) 。(1) 。(1)   strict class (primary): broad
+  L0 n45  mean 0.13  top-3: 的(1) 的(1) 歌(1)   strict class (primary): broad
+L0: real neurons passing 43/128 (33.6%); random directions 301/1024 (29.4%)
+  L1 n107 mean 0.23  top-3: 我(1) 我(1) 我(1)   strict class (primary): context
+  L1 n8   mean 0.21  top-3: 還(1) 還(1) 還(1)   strict class (primary): broad
+  L1 n43  mean 0.18  top-3: 總(1) ~(1) 是(1)   strict class (primary): context
+  L1 n104 mean 0.16  top-3: 不(1) 我(1) 我(1)   strict class (primary): broad
+  L1 n64  mean 0.16  top-3: 聽(1) 聽(1) 聽(1)   strict class (primary): broad
+  L1 n27  mean 0.15  top-3: 還(1) 還(1) 還(1)   strict class (primary): broad
+L1: real neurons passing 27/128 (21.1%); random directions 297/1024 (29.0%)
+both layers: real neurons passing 70/256 (27.3%); random directions 598/2048 (29.2%)
+
+========================================================================
+S3 — detector share as the firing threshold moves (threshold = x * neuron max)
+========================================================================
+pri x=0.00: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+pri x=0.05: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+pri x=0.10: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+pri x=0.20: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+pri x=0.30: L0   1  L1   0  both 1/256 (0.4%); random directions 0/2048 (0.0%)
+pri x=0.50: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.00: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.05: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.10: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.20: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.30: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+rep x=0.50: L0   0  L1   0  both 0/256 (0.0%); random directions 0/2048 (0.0%)
+
+========================================================================
+S4 — class agreement, primary vs replication
+========================================================================
+L0: same class 125/128 (97.7%); moves: context->broad 2, broad->context 1
+L1: same class 110/128 (85.9%); moves: broad->context 9, context->broad 6, multi->broad 2, context->multi 1
+both: same class 235/256 (91.8%)
+
+========================================================================
+S5 — variance explained (eps2) by current char / bigram / next char, replication corpus
+========================================================================
+L0 all neurons, median eps2: current char 0.70, bigram 0.94 (3499 distinct bigrams), next char 0.13; next char beats current char in 0/128 (0.0%)
+L0 context-dependent only (13): current char 0.45, bigram 0.88, next char 0.13; next char beats current char in 0
+L1 all neurons, median eps2: current char 0.53, bigram 0.83 (3499 distinct bigrams), next char 0.16; next char beats current char in 0/128 (0.0%)
+L1 context-dependent only (50): current char 0.43, bigram 0.75, next char 0.14; next char beats current char in 0
+
+========================================================================
+S6 — ten strongest non-detectors per layer (mean activation), primary corpus
+========================================================================
+L0 n121 broad    mean 0.16 max 1.1 fires 29% K90 32 eps2 0.90 | share: 。 63% ， 4% 見 3% 聲 2% ？ 2% | strongest: 。 0.7 ？ 0.6 聲 0.4 見 0.3 ， 0.2 | writes: ~百千␣
+      top contexts: 字的雨音[。]1.1 了。懷聲[。]1.1 年的名字[。]1.1
+L0 n8   broad    mean 0.15 max 1.1 fires 23% K90 13 eps2 0.93 | share: 。 78% ？ 3% 知 2% 聽 1% 明 1% | strongest: 。 0.7 ？ 0.6 知 0.3 明 0.2 十 0.1 | writes: ~雪␣漢
+      top contexts: 新。歌聲[。]1.1 歲月。聲[。]1.0 價。␣聲[。]1.0
+L0 n70  broad    mean 0.14 max 1.3 fires 23% K90 31 eps2 0.96 | share: ~ 26% 一 12% ， 7% ␣ 7% ⏎ 6% | strongest: 是 1.1 ⏎ 1.0 ␣ 0.9 ， 0.8 ~ 0.6 | writes: 喜當重暖
+      top contexts: 。每信就[是]1.3 好。十年[為]1.3 。每年又[是]1.3
+L0 n30  multi    mean 0.12 max 1.0 fires 24% K90 3 eps2 0.85 | share: 。 76% ~ 14% ？ 3% ， 2% 給 0% | strongest: ？ 0.6 。 0.5 ~ 0.1 ， 0.1 影 0.0 | writes: 當漢原只
+      top contexts: 煙上我去[。]1.0 。到二月[。]1.0 嗎？來了[。]1.0
+L0 n117 broad    mean 0.11 max 1.5 fires 16% K90 38 eps2 0.74 | share: 年 13% 了 12% 歲 9% 字 9% 月 7% | strongest: 字 1.2 了 1.0 影 0.8 年 0.7 月 0.6 | writes: 舊什繡又
+      top contexts: 亦愛。冬[影]1.5 歲月。每[字]1.5 見。花開[了]1.4
+L0 n108 broad    mean 0.11 max 1.1 fires 25% K90 33 eps2 0.87 | share: ~ 24% 的 12% 聽 7% ␣ 6% 月 6% | strongest: ⏎ 0.9 ␣ 0.6 ~ 0.6 聽 0.4 知 0.3 | writes: 琴弦音珠
+      top contexts: 春。一歲[⏎]1.1 歲⏎一歲[⏎]1.1 一歲一歲[⏎]1.0
+L0 n45  broad    mean 0.11 max 1.3 fires 19% K90 28 eps2 0.60 | share: 你 17% 的 17% 愛 9% 了 9% 我 7% | strongest: 的 0.8 道 0.6 了 0.5 見 0.5 你 0.5 | writes: 時季樹花
+      top contexts: 歌。初愛[的]1.3 給你給我[的]1.2 ~影在唱[的]1.2
+L0 n106 broad    mean 0.10 max 0.9 fires 25% K90 11 eps2 0.79 | share: 。 75% 年 5% 歲 4% ？ 2% 說 1% | strongest: 。 0.4 ？ 0.2 歲 0.2 青 0.2 年 0.1 | writes: ~袖絲第
+      top contexts: ~每夜一[清]0.9 ~點。千[。]0.9 生。一生[。]0.9
+L0 n126 broad    mean 0.10 max 1.3 fires 20% K90 35 eps2 0.68 | share: 你 18% 我 15% 來 7% 見 6% 唱 5% | strongest: 見 1.2 嗎 0.7 唱 0.5 要 0.5 道 0.4 | writes: ？！債訴
+      top contexts: 是誰也聽[見]1.3 見。我聽[見]1.3 青。我聽[見]1.3
+L0 n98  broad    mean 0.09 max 1.1 fires 21% K90 39 eps2 0.70 | share: 你 16% 來 10% 的 10% 聽 8% 了 8% | strongest: 來 0.8 在 0.7 好 0.5 人 0.5 聲 0.5 | writes: 兮啦時。
+      top contexts: 名。⏎我[來]1.1 。⏎間更[好]1.1 ~身上你[來]1.1
+L1 n43  context  mean 0.20 max 1.3 fires 44% K90 39 eps2 0.43 | share: 。 30% ~ 13% 一 5% 聽 4% 你 3% | strongest: 說 0.7 十 0.6 知 0.6 聽 0.6 好 0.6 | writes: 嗎嘛吧，
+      top contexts: 歲歲。。[來]1.3 也愛你。[來]1.2 你也吧。[聽]1.2
+L1 n58  multi    mean 0.12 max 1.0 fires 26% K90 8 eps2 0.90 | share: 我 33% ~ 24% 歲 7% 你 7% ␣ 6% | strongest: ␣ 0.8 ⏎ 0.7 ~ 0.6 我 0.4 字 0.3 | writes: 親聽疼戀
+      top contexts: 間␣來。[␣]1.0 每一個。[⏎]0.9 舟上了。[␣]0.9
+L1 n100 multi    mean 0.11 max 1.1 fires 23% K90 6 eps2 0.69 | share: 。 72% ~ 8% 一 4% ？ 3% 歲 3% | strongest: ？ 0.6 明 0.5 。 0.5 去 0.2 嗎 0.1 | writes: 更又輕重
+      top contexts: 。~我唱[。]1.1 ~梨年年[。]1.0 我也聽見[。]1.0
+L1 n48  context  mean 0.10 max 0.9 fires 25% K90 20 eps2 0.43 | share: 。 44% 了 7% 愛 6% 年 6% 歲 5% | strongest: 了 0.6 道 0.4 ？ 0.4 ， 0.3 時 0.3 | writes: 第那眼聽
+      top contexts: 我是不忘[了]0.9 我嗎？忘[了]0.9 來了。明[年]0.9
+L1 n104 broad    mean 0.10 max 1.2 fires 18% K90 26 eps2 0.74 | share: 我 45% 你 14% 字 5% 名 4% 誰 3% | strongest: 我 0.6 每 0.4 誰 0.3 你 0.2 字 0.2 | writes: 讓聽問知
+      top contexts: 名字。~[我]1.2 ~一個字[不]1.1 ，會記得[我]1.1
+L1 n4   broad    mean 0.09 max 1.0 fires 25% K90 14 eps2 0.61 | share: 。 61% 也 8% ， 4% 名 3% 是 3% | strongest: ？ 0.6 也 0.4 。 0.3 明 0.3 ， 0.2 | writes: 我甚哪那
+      top contexts: 。我在嗎[？]1.0 記得我嗎[？]0.9 我是誰嗎[？]0.9
+L1 n78  context  mean 0.09 max 0.8 fires 33% K90 25 eps2 0.46 | share: 我 22% 。 19% ~ 17% 你 6% 也 6% | strongest: 如 0.4 還 0.3 也 0.3 ~ 0.3 我 0.3 | writes: 嗎什這哪
+      top contexts: 天一個字[就]0.8 ~[知]0.6 ~如在。[如]0.6
+L1 n87  context  mean 0.09 max 0.9 fires 29% K90 65 eps2 0.49 | share: ~ 12% 我 9% 一 8% 也 7% 歲 5% | strongest: 如 0.5 月 0.4 十 0.3 聲 0.3 是 0.3 | writes: ？債。，
+      top contexts: 做你。~[與]0.9 名字。~[月]0.8 唱我。~[月]0.8
+L1 n8   broad    mean 0.09 max 1.1 fires 19% K90 15 eps2 0.70 | share: 我 41% 你 11% 也 9% 了 9% 字 6% | strongest: 還 0.7 了 0.5 兒 0.5 我 0.4 字 0.4 | writes: 要願也會
+      top contexts: 忘呢。你[還]1.1 也唱，你[還]1.0 你還要。[還]1.0
+L1 n29  multi    mean 0.09 max 0.8 fires 27% K90 6 eps2 0.62 | share: 。 49% ~ 23% ␣ 6% ⏎ 5% ， 4% | strongest: ⏎ 0.4 ~ 0.4 ？ 0.3 ␣ 0.3 。 0.2 | writes: 雨深後初
+      top contexts: 年~十年[~]0.8 ~雨[~]0.8 。~枝兒[？]0.8
+
+========================================================================
+S6b — multi-char neurons and their char sets, primary corpus (char share/recall)
+========================================================================
+L0 n30  K90 3 eps2 0.85: 。 0.76/1.00 ~ 0.14/0.55 ？ 0.03/1.00 | writes: 當漢原只
+L1 n29  K90 6 eps2 0.62: 。 0.49/0.72 ~ 0.23/1.00 ␣ 0.06/1.00 ⏎ 0.05/1.00 ， 0.04/0.66 一 0.03/0.24 | writes: 雨深後初
+L1 n34  K90 10 eps2 0.75: 。 0.69/0.63 見 0.07/1.00 ？ 0.04/1.00 還 0.03/0.82 忘 0.02/1.00 愛 0.01/0.09 記 0.01/1.00 明 0.01/0.80 到 0.01/1.00 冬 0.01/1.00 | writes: 了吧美頭
+L1 n47  K90 5 eps2 0.56: 。 0.71/0.73 ， 0.09/1.00 是 0.05/0.67 ⏎ 0.04/0.48 ~ 0.02/0.07 | writes: 塵滴直絲
+L1 n58  K90 8 eps2 0.90: 我 0.33/0.98 ~ 0.24/1.00 歲 0.07/0.79 你 0.07/0.35 ␣ 0.06/1.00 ⏎ 0.05/1.00 字 0.05/1.00 年 0.05/0.56 | writes: 親聽疼戀
+L1 n77  K90 9 eps2 0.71: ⏎ 0.27/0.41 樣 0.17/0.88 忘 0.15/1.00 新 0.10/0.67 名 0.07/0.12 見 0.05/0.08 初 0.05/0.50 愛 0.02/0.02 月 0.02/0.03 | writes: ，！。？
+L1 n100 K90 6 eps2 0.69: 。 0.72/0.90 ~ 0.08/0.29 一 0.04/0.31 ？ 0.03/1.00 歲 0.03/0.26 你 0.02/0.08 | writes: 更又輕重
+
+========================================================================
+S6b — multi-char neurons and their char sets, replication corpus (char share/recall)
+========================================================================
+L0 n30  K90 4 eps2 0.87: 。 0.73/1.00 ~ 0.13/0.53 ， 0.03/0.36 ？ 0.03/1.00 | writes: 當漢原只
+L1 n25  K90 7 eps2 0.51: 。 0.71/0.72 ~ 0.07/0.22 名 0.03/0.54 ？ 0.03/0.85 我 0.02/0.05 年 0.02/0.19 候 0.02/0.66 | writes: 好念漢多
+L1 n29  K90 6 eps2 0.60: 。 0.48/0.69 ~ 0.23/0.99 ⏎ 0.07/0.90 ␣ 0.05/0.89 ， 0.05/0.63 一 0.04/0.40 | writes: 雨深後初
+L1 n47  K90 6 eps2 0.56: 。 0.72/0.69 ， 0.11/0.95 ？ 0.03/0.82 是 0.02/0.58 ~ 0.01/0.04 在 0.01/0.38 | writes: 塵滴直絲
+L1 n58  K90 7 eps2 0.91: 我 0.33/0.96 ~ 0.25/1.00 你 0.09/0.34 ⏎ 0.08/1.00 ␣ 0.06/1.00 年 0.05/0.58 字 0.05/0.97 | writes: 親聽疼戀
+L1 n100 K90 9 eps2 0.73: 。 0.71/0.92 ~ 0.07/0.29 來 0.03/0.26 ？ 0.03/0.96 一 0.02/0.19 你 0.02/0.06 明 0.01/0.96 嗎 0.01/0.66 的 0.01/0.05 | writes: 更又輕重
+
+========================================================================
+S7 — share of the MLP's write (mean activation x output-weight norm) by class
+========================================================================
+pri L0: silent 0.0%  detector 0.0%  undersampled 0.0%  context 10.0%  multi 1.6%  broad 88.4%
+pri L1: silent 0.0%  detector 0.0%  undersampled 0.0%  context 37.7%  multi 8.7%  broad 53.5%
+rep L0: silent 0.0%  detector 0.0%  undersampled 0.0%  context 9.6%  multi 1.5%  broad 88.9%
+rep L1: silent 0.0%  detector 0.0%  undersampled 0.0%  context 40.2%  multi 9.1%  broad 50.7%
+
+========================================================================
+POST-HOC 1 — positive control: synthetic neurons through the same classifier
+========================================================================
+  fires on 見 only: detector (built as detector)
+  見 plus a weak leak everywhere (up to 5%): detector (built as detector)
+  見 and 還: multi (built as multi)
+  你, but only after 愛: context (built as context)
+  noise that ignores the char: context (built as context)
+  a fixed random level per char: broad (built as broad)
+  never fires: silent (built as silent)
+positive control: 7 of 7 synthetic neurons classified as built
+
+========================================================================
+POST-HOC 2 — most lenient reading: SOME threshold gives share and recall >= 0.90 on one char
+========================================================================
+primary: her neurons 8/256 (3.1%); random directions 18/2048 (0.9%)
+  L0 n8 -> 。 (n=351)
+  L0 n30 -> 。 (n=351)
+  L0 n62 -> 見 (n=24)
+  L0 n121 -> 。 (n=351)
+  L0 n122 -> ⏎ (n=27)
+  L0 n126 -> 見 (n=24)
+  L1 n21 -> 明 (n=5)
+  L1 n106 -> 候 (n=10)
+replication: her neurons 3/256 (1.2%); random directions 13/2048 (0.6%)
+  L0 n8 -> 。 (n=3375)
+  L0 n30 -> 。 (n=3375)
+  L0 n122 -> ⏎ (n=388)
+same neuron and char in both corpora: 3
+
+========================================================================
+POST-HOC 3 — could a no-bias ReLU be a detector here? logistic directions fitted per char
+========================================================================
+fit on the primary corpus for its 55 chars with n>=5, no bias; strict rule:
+L0: pass on the fitting poems 54/55 (98.2%); pass on the 240 fresh poems 2/55 (3.6%)
+  fresh-poem passes: 。我   misses: ~你愛⏎來，的也年一了唱月還␣？花兒聽是嗎得在知春聲如時歌見歲忘有誰名說字君明青候人去道要心好影每樣十個新
+L1: pass on the fitting poems 55/55 (100.0%); pass on the 240 fresh poems 48/55 (87.3%)
+  fresh-poem passes: ~。我你愛⏎來，的也年一了唱月還␣？花兒聽是嗎得在知聲如歌見歲忘有名說字君明候人道要心好影每樣個   misses: 春時誰青去十新
+
+========================================================================
+POST-HOC 4 — evening 1's full recipe (6 strongest of 128 per layer, top-3 one char)
+========================================================================
+seed-99 poem: her neurons L0 5 of 6, L1 4 of 6, together 9 of 12; 400 random sets average 5.7 of 12; 4.2% of random sets do at least as well
+24 primary poems, one at a time: her neurons average 5.2 of 12; random sets average 3.9 of 12
+
+========================================================================
+POST-HOC 5 — current char vs (previous, current) bigram on held-out poems
+========================================================================
+fit on replication poems 1-120, scored on 121-240; 81.6% of scored positions had a seen bigram (unseen ones fall back to the char mean)
+L0: median held-out R2, char 0.63 -> bigram 0.75; context-dependent only (13): char 0.36 -> bigram 0.55
+L1: median held-out R2, char 0.50 -> bigram 0.64; context-dependent only (50): char 0.37 -> bigram 0.53
+
+========================================================================
+POST-HOC 6 — quiet without a bias term: neurons vs the average MLP input (primary)
+========================================================================
+L0: 128/128 (100.0%) of neurons point away from the average input (median cosine -0.25; random directions 0.00); average input is 0.36 of a typical input's length; median on-rate 15.6%, with the average subtracted 44.5%
+L1: 128/128 (100.0%) of neurons point away from the average input (median cosine -0.32; random directions -0.00); average input is 0.33 of a typical input's length; median on-rate 15.2%, with the average subtracted 47.4%
+
+========================================================================
+POST-HOC 7 — how far ahead is the favourite char? (mean activation, favourite / runner-up)
+========================================================================
+primary: median lead 1.30x (random directions 1.13x); largest 8.14x, L1 n122 -> 兒; neurons with a lead of 2x or more 32/256 (12.5%)
+  L0 n126 (evening 1: 見): favourite 見, lead 1.78x, larger than 81% of her neurons
+  L0 n95 (evening 1: 還): favourite 還, lead 1.61x, larger than 74% of her neurons
+  L0 n70 (evening 1: 是): favourite 是, lead 1.09x, larger than 20% of her neurons
+  L0 n85 (evening 1: 我): favourite 花, lead 1.35x, larger than 56% of her neurons
+  L1 n64 (evening 1: 聽): favourite 聽, lead 1.16x, larger than 35% of her neurons
+replication: median lead 1.14x (random directions 1.09x); largest 3.97x, L1 n99 -> 名; neurons with a lead of 2x or more 6/256 (2.3%)
+  L0 n126 (evening 1: 見): favourite 見, lead 1.67x, larger than 95% of her neurons
+  L0 n95 (evening 1: 還): favourite 還, lead 1.36x, larger than 82% of her neurons
+  L0 n70 (evening 1: 是): favourite 似, lead 1.00x, larger than 1% of her neurons
+  L0 n85 (evening 1: 我): favourite 花, lead 1.10x, larger than 36% of her neurons
+  L1 n64 (evening 1: 聽): favourite 看, lead 1.41x, larger than 87% of her neurons
+
+========================================================================
+POST-HOC 8 — bookkeeping
+========================================================================
+queue's four classes with broad folded into multi-char (primary): detector 0, multi-char 194, context-dependent 62, silent 0
+multi-char in both corpora: 5 (L0 n30, L1 n29, L1 n47, L1 n58, L1 n100)

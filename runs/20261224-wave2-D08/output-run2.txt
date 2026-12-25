@@ -1,0 +1,236 @@
+
+==============================================================================
+0. GATES, SPACES, CORPUS
+==============================================================================
+gate: weights sha256 7a1e5c2a...6ba90 OK
+gate: full = own part + table part (exact to 1e-12) OK
+gate: D04's 愛 top-6 in embed and in the raw table reproduce in order at 2 decimals OK
+gate: 愛你 per poem 0.950 (seeds 1..20) and 1.483 (seeds 21..200), as in D06 OK
+spaces: full = m.embed; table part = projected descriptors; own part = input.word; raw table = descriptors, no projection
+candidates: 381 (ids 2..383 without 愛)
+corpus: 1000 poems, seeds 1..1000, temp 0.85, 80000 written characters; 愛 written 2196 times (2.20 per poem), 7 characters are more common
+characters written at least once: 378 of 381; eligible (at least 20 times): 202
+base rate: 13.8% of all written characters other than 愛 and ~ have a 愛 within 3
+
+==============================================================================
+1. PRIMARY — P1, P2, P3 AND THE VERDICT
+==============================================================================
+P1 mostly given: over 愛's full top-50 the cosine is 65.1% descriptor·descriptor, 2.1% own·own, 32.8% cross
+   the table part alone recovers 43 of the 50, the own part alone 17 (chance 6.6)
+   needs >= 50% and table > own -> HOLDS
+P2 survivors in the own part's top-50: 3 of 5 [疼思念]   ranks: 疼 6, 思 27, 夢 315, 念 32, 情 171
+   chance: 0.66 of 5 on average, 3 or more with probability 0.018
+   needs <= 2 -> FAILS
+P3 neighbours are not company: Spearman(full cosine, rate within 3) = 0.008 over 202 characters
+   company ranking, odd against even seeds: Spearman 0.329 over 201 characters, Spearman-Brown 0.495 (needs >= 0.60)
+   corrected for that noise the link would be 0.011
+   needs < 0.30 with a reproducible ranking -> UNDECIDED (counts as not held)
+VERDICT: PARTIALLY SUPPORTED (1 of 3 predictions hold)
+
+==============================================================================
+S1. THE LISTS — 愛's top-50 in each space
+==============================================================================
+full: 疼思夢待念情吻戀喚給憶歡等尋學債意喜教歌想美答唱見戴謝心叫讓要親買帶做魂信記聞問聽離還知忘願開怕影換
+   疼 0.64 · 思 0.48 · 夢 0.42 · 待 0.40 · 念 0.40 · 情 0.40 · 吻 0.39 · 戀 0.39 · 喚 0.37 · 給 0.37 · 憶 0.37 · 歡 0.34 · 等 0.34 · 尋 0.33 · 學 0.32 · 債 0.32 · 意 0.32 · 喜 0.32 · 教 0.31 · 歌 0.30 · 想 0.30 · 美 0.29 · 答 0.29 · 唱 0.29 · 見 0.28 · 戴 0.28 · 謝 0.26 · 心 0.26 · 叫 0.26 · 讓 0.25 · 要 0.24 · 親 0.24 · 買 0.24 · 帶 0.23 · 做 0.23 · 魂 0.22 · 信 0.22 · 記 0.22 · 聞 0.21 · 問 0.20 · 聽 0.20 · 離 0.20 · 還 0.20 · 知 0.20 · 忘 0.18 · 願 0.18 · 開 0.18 · 怕 0.18 · 影 0.18 · 換 0.18
+table part: 親夢戀疼意思喜想情忘教心念歡吻待怕要記寫唱聽債帶歌學憶生等給來讓信魂戴好謝願叫見知聞答還美再問價尋醉
+   親 0.59 · 夢 0.58 · 戀 0.58 · 疼 0.56 · 意 0.51 · 思 0.50 · 喜 0.47 · 想 0.45 · 情 0.43 · 忘 0.42 · 教 0.40 · 心 0.40 · 念 0.40 · 歡 0.36 · 吻 0.35 · 待 0.34 · 怕 0.33 · 要 0.33 · 記 0.33 · 寫 0.33 · 唱 0.33 · 聽 0.31 · 債 0.29 · 帶 0.29 · 歌 0.29 · 學 0.29 · 憶 0.29 · 生 0.28 · 等 0.28 · 給 0.28 · 來 0.27 · 讓 0.27 · 信 0.27 · 魂 0.27 · 戴 0.27 · 好 0.27 · 謝 0.26 · 願 0.26 · 叫 0.26 · 見 0.25 · 知 0.25 · 聞 0.25 · 答 0.25 · 還 0.25 · 美 0.25 · 再 0.24 · 問 0.24 · 價 0.23 · 尋 0.22 · 醉 0.22
+own part: 離著暖與喚疼做待等給訴侯頁見換橋和將桃像似尋間星衣宵思買夠答上念萬過紙微中皆讓荷新盈學為到女影塵笑以
+   離 0.48 · 著 0.42 · 暖 0.40 · 與 0.40 · 喚 0.39 · 疼 0.38 · 做 0.34 · 待 0.34 · 等 0.33 · 給 0.33 · 訴 0.33 · 侯 0.29 · 頁 0.29 · 見 0.27 · 換 0.27 · 橋 0.26 · 和 0.26 · 將 0.25 · 桃 0.24 · 像 0.24 · 似 0.23 · 尋 0.22 · 間 0.22 · 星 0.21 · 衣 0.21 · 宵 0.21 · 思 0.20 · 買 0.20 · 夠 0.20 · 答 0.19 · 上 0.19 · 念 0.18 · 萬 0.18 · 過 0.18 · 紙 0.18 · 微 0.17 · 中 0.17 · 皆 0.17 · 讓 0.17 · 荷 0.16 · 新 0.16 · 盈 0.16 · 學 0.16 · 為 0.16 · 到 0.15 · 女 0.15 · 影 0.15 · 塵 0.15 · 笑 0.15 · 以 0.15
+raw table: 夢親戀忘意情喜思教疼歡寫怕醉心生讓待吻記謝唱信春願是念再經不想聽還要開戴學帶答給知月來歌睡債兒美問叫
+   夢 0.55 · 親 0.47 · 戀 0.46 · 忘 0.37 · 意 0.37 · 情 0.36 · 喜 0.34 · 思 0.32 · 教 0.31 · 疼 0.29 · 歡 0.29 · 寫 0.27 · 怕 0.27 · 醉 0.27 · 心 0.27 · 生 0.27 · 讓 0.27 · 待 0.27 · 吻 0.26 · 記 0.26 · 謝 0.26 · 唱 0.25 · 信 0.25 · 春 0.23 · 願 0.23 · 是 0.23 · 念 0.22 · 再 0.22 · 經 0.22 · 不 0.22 · 想 0.21 · 聽 0.20 · 還 0.20 · 要 0.20 · 開 0.20 · 戴 0.19 · 學 0.18 · 帶 0.18 · 答 0.18 · 給 0.18 · 知 0.18 · 月 0.17 · 來 0.16 · 歌 0.16 · 睡 0.15 · 債 0.15 · 兒 0.15 · 美 0.15 · 問 0.15 · 叫 0.15
+ranks of evening 1's five and 待 (of 381):
+   疼  full 1 (0.64)   table part 4 (0.56)   own part 6 (0.38)   raw table 10 (0.29)
+   思  full 2 (0.48)   table part 6 (0.50)   own part 27 (0.20)   raw table 8 (0.32)
+   夢  full 3 (0.42)   table part 2 (0.58)   own part 315 (-0.14)   raw table 1 (0.55)
+   待  full 4 (0.40)   table part 16 (0.34)   own part 8 (0.34)   raw table 18 (0.27)
+   念  full 5 (0.40)   table part 13 (0.40)   own part 32 (0.18)   raw table 27 (0.22)
+   情  full 6 (0.40)   table part 9 (0.43)   own part 171 (0.00)   raw table 6 (0.36)
+in the top-50 of each space, out of the five: full 5, table part 5, own part 3, raw table 5
+each space's own top-1% mark (all pairs of different characters), and 愛's cosines above it:
+   full       mark 0.49; 1 above it [疼] (3.8 expected)
+   table part mark 0.61; 0 above it [none] (3.8 expected)
+   own part   mark 0.28; 13 above it [離著暖與喚疼做待等給訴侯頁] (3.8 expected)
+   raw table  mark 0.55; 1 above it [夢] (3.8 expected)
+
+==============================================================================
+S2. HOW MUCH IS GIVEN
+==============================================================================
+split of 愛's summed cosine (full space):
+   top-6             descriptor·descriptor 61.1%, own·own 5.6%, cross 33.2% (mean cosine 0.46)
+   evening 1's five  descriptor·descriptor 63.0%, own·own 4.2%, cross 32.8% (mean cosine 0.47)
+   top-50            descriptor·descriptor 65.1%, own·own 2.1%, cross 32.8% (mean cosine 0.29)
+per character:
+   愛-疼  cosine 0.64 = descriptor·descriptor +0.334  own·own +0.063  cross +0.238   (descriptor share 53%)
+   愛-思  cosine 0.48 = descriptor·descriptor +0.285  own·own +0.033  cross +0.164   (descriptor share 59%)
+   愛-夢  cosine 0.42 = descriptor·descriptor +0.322  own·own -0.023  cross +0.117   (descriptor share 77%)
+   愛-待  cosine 0.40 = descriptor·descriptor +0.205  own·own +0.055  cross +0.145   (descriptor share 51%)
+   愛-念  cosine 0.40 = descriptor·descriptor +0.252  own·own +0.025  cross +0.126   (descriptor share 62%)
+   愛-情  cosine 0.40 = descriptor·descriptor +0.277  own·own +0.000  cross +0.121   (descriptor share 70%)
+overlap@50 of the full list with: table part 43, own part 17, raw table 38   (chance 6.6)
+base rate over all 382 characters, each with its own top-50:
+   descriptor share: median 74.8%, lowest 43.7%, highest 103.9%; 愛 65.1%, 53 characters are lower (13.9%)
+   reading: 愛 is ordinary (rule: among the lowest 10%)
+   overlap@50 of full with table part: median 38, 愛 43, 361 characters are lower
+   overlap@50 of full with own part: median 12, 愛 17, 335 characters are lower
+   overlap@50 of full with raw table: median 30, 愛 38, 324 characters are lower
+   the 20 characters closest to 愛 in corpus count (來一也年⏎的，了月␣聽你字名兒我還花唱是): median share 73.5%, 0 of 20 lower than 愛
+   Spearman(descriptor share, corpus count) over the 202 eligible characters: -0.054
+   vector lengths: 愛 own part 0.40, table part 0.74; medians 0.37 and 0.70
+what input.word does to 愛's distances (own·own + cross):
+   pulled closest:   疼 +0.30 · 喚 +0.24 · 離 +0.23 · 給 +0.22 · 著 +0.22 · 待 +0.20 · 思 +0.20 · 訴 +0.19 · 尋 +0.19 · 暖 +0.19
+   pushed furthest:  吾 -0.20 · 舟 -0.18 · 夕 -0.18 · 去 -0.16 · 他 -0.15 · 長 -0.15 · 永 -0.15 · 怎 -0.15 · 能 -0.15 · 蝶 -0.15
+   rank in the table part -> rank in full, for the raw table's top-6: 夢 2->3, 親 1->32, 戀 3->8, 忘 10->45, 意 5->17, 情 9->6
+   rank in the table part -> rank in full, for full's top-10: 疼 4->1, 思 6->2, 夢 2->3, 待 16->4, 念 13->5, 情 9->6, 吻 15->7, 戀 3->8, 喚 51->9, 給 30->10
+
+==============================================================================
+S3. WHAT THE TABLE SAYS ABOUT 愛
+==============================================================================
+tags 愛 carries (rows 0-95; all members, strongest first):
+   row 9 (10 characters): 家姐姊娘親妹人同兒愛
+   row 10 (14 characters): 情美吻戀歡心親喜思疼好春念愛
+   row 11 (9 characters): 戀歡喜親要疼好想愛
+   row 79 (48 characters): 帶憶許原戴看怕醉戀謝隨尋告讓吻識聽望待教喜為親答思知給留候在得疼寫夢等叫問記忘唱信聞見念別喚想愛
+   row 80 (29 characters): 醒開睡笑盡行走完醉生謝老回過逢返歸到落長學寫唱忘去來喚愛還
+   row 81 (28 characters): 意怕覺讓是聽說知答學教給要道問叫寫夢忘記唱信聞見念願想愛
+   row 83 (25 characters): 一那這昔夏是不初雨冬明年再秋夢多忘今記願春昨愛月還
+   row 86 (35 characters): 經就終如只相已先曾才總重共能以更不待自又亦教晚未猶再同誰願來別去也愛還
+   row 90 (31 characters): 情意頁債字生名影心魂言價樂句曲話歲季音詩思時年夢夜聲歌信日愛月
+   row 94 (10 characters): 花我你歌妳夢兒春愛月
+raw-table cosine = tag rows 0-95 + continuous rows 96-127; then the same split of the descriptor·descriptor term in full (mixed = tags against continuous):
+   夢  raw +0.55 = tags +0.55 + continuous -0.00   full +0.322 = tags +0.299 + continuous -0.007 + mixed +0.029   shared tags: 79,81,83,90,94
+   親  raw +0.47 = tags +0.48 + continuous -0.01   full +0.367 = tags +0.344 + continuous -0.006 + mixed +0.028   shared tags: 9,10,11,79
+   戀  raw +0.46 = tags +0.46 + continuous -0.01   full +0.377 = tags +0.340 + continuous -0.003 + mixed +0.039   shared tags: 10,11,79
+   忘  raw +0.37 = tags +0.37 + continuous -0.00   full +0.221 = tags +0.199 + continuous +0.003 + mixed +0.019   shared tags: 79,80,81,83
+   意  raw +0.37 = tags +0.36 + continuous +0.01   full +0.320 = tags +0.288 + continuous +0.006 + mixed +0.027   shared tags: 81,90
+   情  raw +0.36 = tags +0.37 + continuous -0.01   full +0.277 = tags +0.267 + continuous -0.013 + mixed +0.023   shared tags: 10,90
+   喜  raw +0.34 = tags +0.34 + continuous +0.00   full +0.264 = tags +0.230 + continuous +0.002 + mixed +0.031   shared tags: 10,11,79
+   思  raw +0.32 = tags +0.33 + continuous -0.00   full +0.285 = tags +0.275 + continuous -0.002 + mixed +0.013   shared tags: 10,79,90
+   教  raw +0.31 = tags +0.32 + continuous -0.01   full +0.252 = tags +0.223 + continuous +0.001 + mixed +0.027   shared tags: 79,81,86
+   疼  raw +0.29 = tags +0.30 + continuous -0.01   full +0.334 = tags +0.274 + continuous -0.008 + mixed +0.068   shared tags: 10,11,79
+   待  raw +0.27 = tags +0.20 + continuous +0.06   full +0.205 = tags +0.111 + continuous +0.033 + mixed +0.061   shared tags: 79,86
+   念  raw +0.22 = tags +0.23 + continuous -0.01   full +0.252 = tags +0.239 + continuous -0.003 + mixed +0.016   shared tags: 10,79,81
+待 prediction: continuous rows give 24% of its raw-table cosine (needs > 50%) -> FAILS
+
+==============================================================================
+S4. COMPANY IN DETAIL
+==============================================================================
+highest rate (share of the character's occurrences with a 愛 within 3; n = times written):
+   親 76% (n 25) · 妳 40% (n 118) · 你 36% (n 4946) · 若 33% (n 24) · 真 27% (n 74) · 初 26% (n 217) · 著 24% (n 45) · 也 24% (n 2334) · 啊 24% (n 38) · 亦 22% (n 94) · 她 22% (n 69) · 。 22% (n 14136) · ？ 21% (n 540) · 嗎 21% (n 441) · 呢 20% (n 54)
+the five and 待: 疼 0% (n 21) · 思 9% (n 34) · 夢 8% (n 393) · 待 0% (n 9, not eligible) · 念 4% (n 27) · 情 22% (n 9, not eligible)
+Spearman and overlap@50 with the company ranking, 202 eligible characters (overlap by chance 12.4, 95% range 7 to 18):
+   full       Spearman +0.008, poem bootstrap [-0.072, +0.087], shuffles [-0.140, +0.138] p 0.9102; overlap@50 10 (p 0.862)
+   table part Spearman +0.054, poem bootstrap [-0.021, +0.139], shuffles [-0.141, +0.141] p 0.4489; overlap@50 9 (p 0.932)
+   own part   Spearman -0.151, poem bootstrap [-0.208, -0.055], shuffles [-0.139, +0.137] p 0.0329; overlap@50 8 (p 0.971)
+   raw table  Spearman +0.072, poem bootstrap [-0.007, +0.154], shuffles [-0.138, +0.138] p 0.3146; overlap@50 11 (p 0.758)
+   'no structure' rule (all four inside both chance ranges): not met
+   the 50 eligible characters nearest 愛 in full: 愛 within 3 in 6.8% of 13966 occurrences; median rate 5.7%
+   all other eligible characters: 愛 within 3 in 15.7% of 58646 occurrences; median rate 6.1%
+   in both top-50s (full and company): 歡喜歌心親還忘著好望
+robustness, Spearman(full cosine, company):
+   given corpus count (partial): -0.015
+   without punctuation: +0.017 (196 characters)
+   other windows: ±1 -0.035, ±2 -0.058, ±5 +0.167, ±10 +0.197
+   at least 10 occurrences: -0.000 (280 characters)
+   at least 50 occurrences: -0.072 (132 characters)
+   other reading, share of 愛's windows that contain the character: 。 95% · 你 76% · 我 53% · 也 25% · 的 9% · ⏎ 8% · 來 8% · ， 8% · ␣ 7% · 了 7%
+      Spearman(full cosine, that share) +0.098 over 381 characters, partial given corpus count +0.026; overlap@50 10 (chance 6.6)
+   seeds 1..40 alone (愛 93 times, at least 5 occurrences): -0.077 (79 characters), overlap@50 31 (chance 31.6)
+specificity: other characters' cosine lists against 愛's company: mean -0.021, sd 0.148; 愛's own list beats 238 of 381 = 62.5%
+   best strangers: 也 +0.38 · 麼 +0.37 · 兮 +0.34 · 好 +0.31 · 就 +0.30 · 都 +0.29 · 然 +0.29 · 直 +0.29
+generality: 56 characters written at least 200 times, own list against own company: median +0.057, range -0.226 to +0.266; 0 reach 0.30; 愛 +0.008, 21 of 55 others are lower
+
+==============================================================================
+S5. STAND-INS — the swap test
+==============================================================================
+gate: batched swap forward = single forwards (within 1e-9) OK
+93 contexts (every 愛 in seeds 1..40); divergence in bits, 愛 itself 0.000
+   best stand-ins:  疼 0.04 · 等 0.10 · 念 0.11 · 待 0.12 · 著 0.12 · 尋 0.13 · 訴 0.13 · 喚 0.14 · 給 0.14 · 吻 0.15 · 教 0.15 · 叫 0.15 · 見 0.17 · 憶 0.17 · 讓 0.17
+   worst stand-ins: 記 0.82 · 明 0.83 · 什 0.83 · 百 0.84 · 每 0.84 · 女 0.85 · 怎 0.87 · 千 0.89
+   median character 0.57; the five and 待: 疼 0.04 (rank 1) · 思 0.21 (rank 19) · 夢 0.30 (rank 42) · 待 0.12 (rank 4) · 念 0.11 (rank 3) · 情 0.38 (rank 59)
+Spearman of closeness to 愛 with being a good stand-in, all 381 candidates (next to company, eligible characters):
+   full                   stand-in +0.602   company +0.008   overlap@50 with the best stand-ins 31
+   table part             stand-in +0.411   company +0.054   overlap@50 with the best stand-ins 26
+   own part               stand-in +0.272   company -0.151   overlap@50 with the best stand-ins 24
+   raw table              stand-in +0.235   company +0.072   overlap@50 with the best stand-ins 22
+   descriptor·descriptor  stand-in +0.405   company +0.051
+   pull (own·own + cross) stand-in +0.621   company -0.103
+   on the 202 eligible characters alone: full with stand-in +0.553; stand-in with company -0.029
+reading: full with stand-in +0.602 (needs >= 0.40), +0.594 above company (needs >= 0.20) -> neighbours are stand-ins, not company
+takes 你: P(你 next) after 愛 58.9%, median character 1.6%
+   after the ten pulled closest:  疼 60% · 喚 39% · 離 23% · 給 58% · 著 36% · 待 40% · 思 28% · 訴 40% · 尋 42% · 暖 6%
+   after the ten pushed furthest: 吾 0% · 舟 0% · 夕 0% · 去 0% · 他 0% · 長 0% · 永 0% · 怎 0% · 能 0% · 蝶 0%
+   means 37.2% and 0.3%, ratio 122.6 (needs >= 2) -> HOLDS
+   most followed by 你 when swapped in: 疼 60% · 給 58% · 尋 42% · 教 41% · 待 40% · 訴 40% · 喚 39% · 等 38% · 念 37% · 為 36% · 著 36% · 吻 35% · 叫 35% · 讓 34% · 做 31%
+   Spearman(P(你), closeness to 愛): full +0.610, table part +0.409, own part +0.304, raw table +0.299, pull +0.636
+
+==============================================================================
+S6. IS 愛 CENTRAL?
+==============================================================================
+   full       愛 is in the top-50 of 60 characters (50 on average); 60 of 381 characters are in more
+   table part 愛 is in the top-50 of 62 characters (50 on average); 62 of 381 characters are in more
+   own part   愛 is in the top-50 of 61 characters (50 on average); 57 of 381 characters are in more
+   raw table  愛 is in the top-50 of 95 characters (50 on average); 1 of 381 characters are in more
+
+==============================================================================
+S7. CENTERED COSINE — subtract each space's mean vector (ids 2..383)
+==============================================================================
+P1 descriptor share 63.2%, table recovers 43, own 17; P2 survivors 3 of 5 [疼思念]; P3 Spearman 0.022
+fragile predictions: none
+
+==============================================================================
+X. EXPLORATORY — added after the first run; cannot move the verdict
+==============================================================================
+X1. MORE POEMS: 19000 fresh ones, seeds 1001..20000 (cached generator reproduces 1000 of 1000 stock poems, and 20 of 20 fresh ones checked)
+   1520000 characters, 愛 41365 times (2.18 per poem); base rate 13.9%
+   same 202 characters, within 3: Spearman-Brown 0.910 (needs >= 0.60)
+      full       Spearman +0.026, bootstrap [-0.016, +0.063], shuffles [-0.137, +0.137] p 0.7219; overlap@50 10 (chance 12.4, p 0.862); all 354 characters written 100+ times +0.070
+      table part Spearman +0.095, bootstrap [+0.046, +0.128], shuffles [-0.139, +0.138] p 0.1796; overlap@50 10 (chance 12.4, p 0.862); all 354 characters written 100+ times +0.191
+      own part   Spearman -0.114, bootstrap [-0.150, -0.065], shuffles [-0.141, +0.138] p 0.1107; overlap@50 8 (chance 12.4, p 0.971); all 354 characters written 100+ times -0.117
+      raw table  Spearman +0.102, bootstrap [+0.054, +0.136], shuffles [-0.139, +0.138] p 0.1494; overlap@50 12 (chance 12.4, p 0.624); all 354 characters written 100+ times +0.194
+   P3 on the fresh poems: decided, Spearman +0.026 is below 0.30 (after the fact, the verdict stays as printed above)
+   pull with company -0.125, descriptor·descriptor with company +0.090
+   full with company at other windows: ±1 -0.181 (S-B 0.89), ±2 -0.099 (S-B 0.93), ±3 +0.026 (S-B 0.91), ±5 +0.210 (S-B 0.92), ±10 +0.246 (S-B 0.91)
+   within 3, given corpus count -0.002, without punctuation +0.040
+   median rate: the 50 nearest 5.8%, all other 152 6.1%
+   strangers' lists: mean -0.031, sd 0.195; 愛's own list beats 238 of 381 = 62.5%
+   the same 56 characters, own list against own company: median +0.049, range -0.362 (名) to +0.349 (想); 6 reach 0.30
+   the five and 待, 愛 within 3 (n = times written): 疼 4.8% (n 416) · 思 7.4% (n 652) · 夢 9.1% (n 7510) · 待 4.6% (n 216) · 念 4.8% (n 582) · 情 6.0% (n 100)
+   top companions by rate (rank in full, of 381): 親 60% (n 528, rank 32) · 你 36% (n 95582, rank 209) · 啦 36% (n 313, rank 193) · 妳 31% (n 2063, rank 263) · 真 30% (n 1193, rank 146) · 著 27% (n 950, rank 51) · 也 24% (n 44147, rank 153) · 初 24% (n 3179, rank 281) · 呀 23% (n 4889, rank 194) · 嗎 23% (n 7246, rank 307) · 嘛 22% (n 103, rank 258) · 。 22% (n 266468, rank 195)
+   top companions by share of 愛's windows (rank in full): 。 95% (195) · 你 78% (209) · 我 53% (199) · 也 25% (153) · 的 10% (244) · ， 8% (211) · ⏎ 8% (180) · 來 7% (65)
+      Spearman(full, that share) +0.106 over 381, given corpus count +0.065
+   親 is written 528 times; the next character is 愛 in 52% of them
+X2. STAND-INS IN HER OWN RUNNING TEXT (fresh poems, nothing swapped)
+   306 characters with at least 150 occurrences; divergence of 愛 from itself in such chunks: after 0.055, before 0.092
+   closest to 愛 by what follows: 疼 0.08 · 著 0.11 · 叫 0.12 · 訴 0.14 · 念 0.14 · 待 0.14 · 等 0.15 · 喚 0.19 · 給 0.20 · 尋 0.20 · 是 0.23 · 歡 0.23   (median 0.69)
+   closest to 愛 by what comes before: 願 0.17 · 想 0.18 · 聽 0.18 · 唱 0.20 · 醉 0.21 · 等 0.21 · 尋 0.21 · 讓 0.21 · 問 0.21 · 喜 0.22 · 疼 0.22 · 真 0.22   (median 0.48)
+   Spearman with closeness to 愛 (follows / before / company, same characters):
+      full                   +0.525 / +0.301 / +0.093
+      table part             +0.370 / +0.393 / +0.204
+      own part               +0.282 / -0.079 / -0.142
+      raw table              +0.219 / +0.359 / +0.178
+      descriptor·descriptor  +0.362 / +0.398 / +0.204
+      pull                   +0.554 / +0.094 / -0.102
+   reading: follows +0.525 (needs >= 0.40), +0.432 above company (needs >= 0.20) -> confirmed in running text
+   swap test against running text: Spearman +0.934
+   followed by 你 in her own text: 愛 69%; 疼 67% · 訴 59% · 給 58% · 叫 50% · 著 46% · 等 46% · 念 45% · 喚 43% · 待 43% · 尋 41% · 教 41% · 是 40%; median 0.5%; 夢 15.7%, 親 2.5%, 戀 5.2%, 意 5.6%
+   Spearman(share followed by 你, closeness): full +0.545, table part +0.431, own part +0.248, raw table +0.417, descriptor·descriptor +0.430, pull +0.503
+X3. WHO DOES THE PULLING
+   stand-in score with pull given descriptor·descriptor +0.553; with descriptor·descriptor given pull +0.235
+   top-50 cross term 32.8% = 愛's own vector against their table part 26.5% + their own vectors against 愛's table part 6.3%
+   for the ten pulled closest: 疼 +0.14/+0.10/+0.06 · 喚 +0.08/+0.09/+0.07 · 離 +0.02/+0.12/+0.08 · 給 +0.09/+0.07/+0.06 · 著 -0.00/+0.12/+0.10 · 待 +0.09/+0.06/+0.06 · 思 +0.13/+0.04/+0.03 · 訴 +0.03/+0.10/+0.06 · 尋 +0.06/+0.09/+0.04 · 暖 -0.01/+0.12/+0.08   (愛's own vector / their own vector / own·own)
+X4. IS input.word NOISE?
+   correlation of own-part cosine with raw-table cosine over 72771 pairs: -0.0648; 1000 shuffles: mean -0.0001, sd 0.0037, highest +0.0137 -> not distinguishable from noise
+   table tags over-represented in 愛's own-part top-50 (best 4 of 96 rows, p uncorrected):
+      row 79: 12 of 50, expected 6.2, p 1.0e-02, 愛 has it   [帶憶許原戴看怕醉戀謝隨尋告讓吻識聽望待教喜為親答思知給留候在得疼寫夢等叫問記忘唱信聞見念別喚想愛]
+      row 78: 6 of 50, expected 2.2, p 1.5e-02, 愛 lacks it   [於從當把至和以與隨將自為給依在同去]
+      row 14: 4 of 50, expected 1.4, p 4.3e-02, 愛 lacks it   [懷憶尋識知思記忘念見想]
+      row 48: 6 of 50, expected 2.9, p 5.4e-02, 愛 lacks it   [盈點名藍暖橋星枝音返花候白衣答雨梨歌聲忘來月]
+X5. BOOKKEEPING
+   in full's top-50 but not in the raw table's: 12 [喚憶等尋見買做魂聞離影換]
+   in full's top-50 but not in the table part's: 7 [喚買做離開影換]
+   in full's top-50 but in neither: 喚買做離影換
+   夢 for scale: descriptor·descriptor 0.32, pull +0.09; 親: 0.37, -0.13; 忘: 0.22, -0.04
+   most central in the raw table (in how many top-50s): 午 96 · 愛 95 · 做 95 · 還 90 · 沒 84 · 流 84
+   tags per character: 愛 10, median 3, 2 characters have more
+
+END OF OUTPUT

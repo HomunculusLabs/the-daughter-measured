@@ -1,0 +1,253 @@
+D30 — 愛→你, floor and echo (run 20261224-wave4-D30)
+V = vocabulary part, C = copied part, P = V + C, copy share = C / P, B = copy budget,
+floor = the step computed again without the pointer = V / (1 - B), effect = P - floor. Temperature 1, ＊ left in.
+[brackets] = 95% interval, poems resampled
+
+====================================================================================================
+GATES
+====================================================================================================
+1. weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+2. writer, with the pointer: 100 of 100 poems identical to stock generate()
+2. writer, without the pointer: 100 of 100 poems identical to stock generate()
+4. vgel's line ~花兒明年我唱千年，愛你。愛你。愛[你]: V 26.20%, copies 13.77% and 40.66%, P 80.63% (published: 26.20%, 13.77% and 40.66%, 80.63%)
+   new there: B 56.97%, floor 60.89%, effect +19.74 points, copy share 0.675
+   what the pointer holds there: 你 (k=2) 40.66%, 你 (k=5) 13.77%, 。 (k=1) 1.44%, 。 (k=4) 0.54%, 我 (k=11) 0.17%
+   the vocabulary alone would write: 你 60.89%, 我 12.13%, 。 5.13%, 如 2.80%
+4. D14's 24 openings: 愛→你 0.48, 疼→你 0.47, 月→。 0.29 (D14: 0.48, 0.47, 0.29)
+   月's top five there: 。 0.290, 兒 0.169, 影 0.094, ， 0.043, 亮 0.033
+4. D06, same text: 你 after 愛 56.8% with, 60.7% floor; 愛 per step 2.61%, 2.97% (D06: 56.8, 60.7, 2.61, 2.97); 愛你 per poem 1.483, 1.911 (D06: 1.483, 1.911)
+   most common follower in the new poems: 愛 你, 疼 你, 月 。
+3. reader on 20000 + 10000 poems: V + C against stock forward 5.6e-17; floor against stock with the copies taken out 4.0e-15 (limit 1e-9)
+   identity floor = V / (1 - B): largest error 6.1e-15
+corpus on: 20000 poems, seeds 30000001..30020000; off: 10000 poems, seeds 30000001..30010000; written in and read by 505 s
+
+====================================================================================================
+S1. THE SPLIT, averaged over every occurrence with a next character
+====================================================================================================
+  愛→你                      43108  P 59.1% [58.9, 59.4]   = V 49.4% [49.2, 49.6]   + C 9.7% [9.5, 9.9]      copy share 16.4% [16.2, 16.7]   B 22.3% [22.1, 22.6]   floor 63.0% [62.8, 63.3]   effect -3.9 [-4.0, -3.8]
+  疼→你                        541  P 61.1% [58.6, 63.8]   = V 49.8% [47.7, 51.9]   + C 11.3% [9.8, 12.9]    copy share 18.5% [16.4, 20.7]   B 21.2% [19.6, 22.9]   floor 63.2% [60.8, 65.6]   effect -2.0 [-2.9, -1.3]
+  月→。                      24787  P 22.5% [22.1, 22.9]   = V 11.6% [11.4, 11.8]   + C 10.9% [10.6, 11.2]   copy share 48.4% [47.7, 49.2]   B 26.9% [26.4, 27.4]   floor 17.0% [16.7, 17.3]   effect +5.5 [+5.2, +5.7]
+  she wrote it:  你 after 愛 68.2%, 你 after 疼 68.0%, 。 after 月 28.0%; her odds there: 68.3%, 68.8%, 28.2%
+  copy share, how it is spread over the occurrences
+  愛→你: exactly 0 19.9%, 0 to 0.1 31.3%, 0.1 to 0.25 22.7%, 0.25 to 0.5 19.5%, 0.5 to 0.75 6.2%, over 0.75 0.4%
+      quartiles 0.004, 0.094, 0.260; 90th percentile 0.436; mean 0.159
+  疼→你: exactly 0 17.4%, 0 to 0.1 28.8%, 0.1 to 0.25 21.6%, 0.25 to 0.5 22.4%, 0.5 to 0.75 8.3%, over 0.75 1.5%
+      quartiles 0.009, 0.125, 0.310; 90th percentile 0.495; mean 0.189
+  月→。: exactly 0 13.6%, 0 to 0.1 9.1%, 0.1 to 0.25 15.9%, 0.25 to 0.5 24.5%, 0.5 to 0.75 22.3%, over 0.75 14.5%
+      quartiles 0.120, 0.365, 0.626; 90th percentile 0.803; mean 0.386
+  the floor, how it is spread over the occurrences
+  愛→你: mean 63.0%, standard deviation 19.4 points, over mean 0.307; percentiles 5 10 25 50 75 90 95: 18.6% 30.9% 55.7% 66.4% 77.4% 84.4% 85.8%
+  疼→你: mean 63.2%, standard deviation 26.3 points, over mean 0.417; percentiles 5 10 25 50 75 90 95: 8.2% 16.2% 47.5% 78.0% 83.5% 85.9% 87.1%
+  月→。: mean 17.0%, standard deviation 17.0 points, over mean 0.999; percentiles 5 10 25 50 75 90 95: 1.2% 1.8% 3.6% 9.6% 27.0% 43.7% 53.6%
+  疼's floor minus 愛's: +0.1 [-2.3, +2.6] points; 疼's copy share minus 愛's +2.1 [-0.1, +4.2] points; 月→。 minus 愛→你 +32.0 [+31.2, +32.8] points
+  月 and its followers from D14's test, plus 你 (all 月 she wrote)
+  月→。                      24787  P 22.5% [22.1, 22.9]   = V 11.6% [11.4, 11.8]   + C 10.9% [10.6, 11.2]   copy share 48.4% [47.7, 49.2]   B 26.9% [26.4, 27.4]   floor 17.0% [16.7, 17.3]   effect +5.5 [+5.2, +5.7]
+  月→兒                      24787  P 22.9% [22.3, 23.6]   = V 16.0% [15.8, 16.3]   + C 6.9% [6.4, 7.5]      copy share 30.2% [28.6, 31.8]   B 26.9% [26.4, 27.4]   floor 23.0% [22.5, 23.5]   effect -0.1 [-0.3, +0.1]
+  月→影                      24787  P 11.6% [11.4, 11.8]   = V 10.1% [9.9, 10.2]    + C 1.5% [1.4, 1.7]      copy share 13.1% [12.0, 14.1]   B 26.9% [26.4, 27.4]   floor 13.1% [12.9, 13.2]   effect -1.5 [-1.6, -1.4]
+  月→，                      24787  P 3.2% [3.1, 3.3]      = V 2.1% [2.1, 2.2]      + C 1.1% [1.0, 1.2]      copy share 34.0% [32.0, 36.4]   B 26.9% [26.4, 27.4]   floor 3.1% [3.0, 3.1]      effect +0.1 [+0.0, +0.2]
+  月→亮                      24787  P 2.3% [2.3, 2.4]      = V 2.2% [2.2, 2.3]      + C 0.1% [0.1, 0.1]      copy share 5.3% [4.4, 6.3]      B 26.9% [26.4, 27.4]   floor 2.8% [2.7, 2.8]      effect -0.4 [-0.5, -0.4]
+  月→你                      24787  P 0.3% [0.2, 0.3]      = V 0.2% [0.2, 0.2]      + C 0.0% [0.0, 0.0]      copy share 17.9% [17.3, 18.6]   B 26.9% [26.4, 27.4]   floor 0.3% [0.3, 0.3]      effect -0.0 [-0.0, -0.0]
+  written after 月: 。 28.0%, 兒 26.6%, 影 14.1%, ， 3.2%, 亮 2.4%, 一 1.8%, 月 1.6%, 來 1.6%
+
+====================================================================================================
+H1. SHE MOSTLY KNOWS IT
+====================================================================================================
+  pooled copy share 16.4% [16.2, 16.7] (bar: below 33.3%)
+  copy share below 1/2 at 93.4% [93.0, 93.7] of all 愛 (bar: 75% or more)
+H1 passes: True
+
+====================================================================================================
+S2. BY WHAT IS ON THE PAGE: 愛→你
+====================================================================================================
+  first                      15551  P 58.2% [57.9, 58.5]   = V 56.8% [56.5, 57.1]   + C 1.4% [1.4, 1.5]      copy share 2.5% [2.4, 2.6]      B 9.4% [9.2, 9.5]      floor 62.0% [61.7, 62.4]   effect -3.9 [-3.9, -3.8]
+  no 愛你                     5179  P 47.0% [46.2, 47.8]   = V 45.3% [44.6, 46.1]   + C 1.7% [1.6, 1.8]      copy share 3.6% [3.4, 3.8]      B 26.8% [26.1, 27.7]   floor 60.2% [59.6, 60.8]   effect -13.2 [-13.6, -12.8]
+  one                        11012  P 60.1% [59.7, 60.6]   = V 48.6% [48.2, 49.0]   + C 11.5% [11.3, 11.7]   copy share 19.1% [18.9, 19.4]   B 24.9% [24.5, 25.2]   floor 63.9% [63.5, 64.3]   effect -3.8 [-4.0, -3.6]
+  two+                       11366  P 65.0% [64.6, 65.4]   = V 42.0% [41.6, 42.4]   + C 23.0% [22.7, 23.3]   copy share 35.4% [34.9, 35.8]   B 35.6% [35.2, 36.0]   floor 64.8% [64.4, 65.3]   effect +0.2 [-0.1, +0.4]
+  share of all 愛: first 36.1%, no 愛你 12.0%, one 25.5%, two+ 26.4%
+  by number of 愛你 on the page
+  0 愛你                     20730  P 55.4% [55.0, 55.8]   = V 53.9% [53.5, 54.3]   + C 1.5% [1.4, 1.5]      copy share 2.7% [2.6, 2.8]      B 13.7% [13.4, 14.0]   floor 61.6% [61.3, 61.9]   effect -6.2 [-6.3, -6.0]
+  1 愛你                     11012  P 60.1% [59.7, 60.6]   = V 48.6% [48.2, 49.0]   + C 11.5% [11.3, 11.7]   copy share 19.1% [18.9, 19.4]   B 24.9% [24.5, 25.2]   floor 63.9% [63.5, 64.3]   effect -3.8 [-4.0, -3.6]
+  2 愛你                      5638  P 63.6% [63.1, 64.2]   = V 45.1% [44.6, 45.6]   + C 18.6% [18.3, 18.9]   copy share 29.2% [28.8, 29.6]   B 31.1% [30.7, 31.5]   floor 64.9% [64.4, 65.4]   effect -1.3 [-1.5, -1.1]
+  3 愛你                      2922  P 64.8% [64.0, 65.5]   = V 41.0% [40.3, 41.6]   + C 23.8% [23.3, 24.3]   copy share 36.8% [36.2, 37.4]   B 36.8% [36.2, 37.4]   floor 64.3% [63.5, 65.1]   effect +0.5 [+0.1, +0.8]
+  4+ 愛你                     2806  P 68.0% [67.2, 68.8]   = V 36.9% [36.3, 37.6]   + C 31.1% [30.4, 31.7]   copy share 45.7% [44.9, 46.5]   B 43.4% [42.7, 44.1]   floor 65.2% [64.4, 66.0]   effect +2.8 [+2.4, +3.3]
+  by whether 你 is on the page at all
+  no 你 yet                   8569  P 54.7% [54.1, 55.2]   = V 54.7% [54.1, 55.2]   + C 0.0% [0.0, 0.0]      copy share 0.0% [0.0, 0.0]      B 11.6% [11.1, 12.1]   floor 60.8% [60.4, 61.3]   effect -6.2 [-6.4, -5.9]
+  你, but no 愛你            12161  P 55.9% [55.5, 56.4]   = V 53.3% [52.9, 53.8]   + C 2.6% [2.5, 2.6]      copy share 4.6% [4.4, 4.7]      B 15.2% [14.9, 15.6]   floor 62.1% [61.7, 62.5]   effect -6.2 [-6.4, -6.0]
+  what the pointer holds after 愛 (share of the copy budget): 你 of an earlier 愛你, any other 你, 我, 。, the rest
+    first    0.0% [0.0, 0.0], 15.3% [14.8, 15.8], 6.8% [6.5, 7.0], 43.2% [42.5, 43.9], 34.7% [34.0, 35.4]
+    no 愛你    0.0% [0.0, 0.0], 6.3% [5.8, 6.8], 10.9% [9.9, 11.9], 52.4% [50.0, 54.6], 30.5% [28.5, 32.7]
+    one      39.0% [38.3, 39.8], 7.2% [6.9, 7.5], 5.5% [5.2, 5.8], 30.3% [29.4, 31.3], 18.0% [17.1, 18.9]
+    two+     59.6% [58.9, 60.3], 5.0% [4.8, 5.2], 4.3% [4.1, 4.6], 20.6% [20.0, 21.2], 10.5% [10.0, 11.0]
+  疼→你 and 月→。 by the same four classes (first, never followed by Y, once, twice or more)
+  疼→你 first                  365  P 59.0% [56.4, 61.5]   = V 53.0% [50.4, 55.4]   + C 6.0% [5.2, 6.9]      copy share 10.2% [8.8, 11.6]    B 14.8% [13.6, 16.1]   floor 61.6% [58.9, 64.2]   effect -2.6 [-3.3, -2.0]
+  疼→你 never                   42  P 49.4% [39.8, 60.0]   = V 44.2% [35.3, 54.4]   + C 5.2% [2.9, 7.7]      copy share 10.6% [6.2, 15.7]    B 29.7% [22.0, 37.2]   floor 59.9% [51.3, 69.1]   effect -10.5 [-14.1, -6.2]
+  疼→你 once                    91  P 68.5% [62.8, 73.3]   = V 44.5% [40.2, 48.4]   + C 24.0% [21.4, 26.8]   copy share 35.0% [32.0, 38.0]   B 32.8% [30.1, 35.5]   floor 67.2% [61.3, 72.7]   effect +1.2 [-0.5, +2.8]
+  疼→你 twice+                  43  P 74.9% [68.6, 80.2]   = V 39.6% [35.1, 44.1]   + C 35.3% [29.5, 40.8]   copy share 47.1% [41.0, 52.4]   B 43.0% [38.2, 47.7]   floor 70.9% [63.8, 77.0]   effect +4.0 [+0.6, +7.0]
+  月→。 first                11251  P 21.2% [20.8, 21.5]   = V 15.0% [14.7, 15.2]   + C 6.2% [6.0, 6.4]      copy share 29.3% [28.6, 29.9]   B 12.0% [11.7, 12.2]   floor 18.7% [18.3, 19.0]   effect +2.5 [+2.4, +2.7]
+  月→。 never                 8150  P 16.2% [15.7, 16.8]   = V 8.7% [8.4, 9.0]      + C 7.5% [7.2, 7.8]      copy share 46.2% [45.3, 47.1]   B 37.1% [36.2, 38.0]   floor 14.1% [13.6, 14.6]   effect +2.1 [+1.8, +2.4]
+  月→。 once                  3619  P 31.6% [30.5, 32.6]   = V 9.6% [9.2, 10.0]     + C 22.0% [21.2, 22.8]   copy share 69.6% [68.8, 70.3]   B 38.7% [37.7, 39.7]   floor 18.0% [17.2, 18.7]   effect +13.6 [+13.0, +14.2]
+  月→。 twice+                1767  P 41.3% [39.4, 43.2]   = V 7.5% [7.0, 8.0]      + C 33.8% [32.0, 35.7]   copy share 81.8% [80.6, 83.1]   B 50.4% [48.6, 52.0]   floor 18.3% [17.0, 19.6]   effect +23.0 [+21.2, +24.6]
+
+====================================================================================================
+H2. IS THE FLOOR STABLE?
+====================================================================================================
+  (a) floor of 你 after 愛: 10th percentile 30.9% [29.9, 31.8], median 66.4% [66.1, 66.6], ratio 0.465 [0.451, 0.478] (bar: 0.5) -> False
+  (b) mean floor over all 愛 63.0% [62.8, 63.3]; by class, minus that:
+      first    62.0% [61.7, 62.4]  -1.0 [-1.2, -0.7] points
+      no 愛你    60.2% [59.6, 60.8]  -2.9 [-3.4, -2.3] points
+      one      63.9% [63.5, 64.3]  +0.9 [+0.5, +1.2] points
+      two+     64.8% [64.4, 65.3]  +1.8 [+1.5, +2.2] points
+      all within 5 points -> True
+H2 passes: False
+
+====================================================================================================
+H3. DOES THE FLOOR PREDICT THE CUT? (her odds: temperature 0.85, ＊ removed)
+====================================================================================================
+  (a) mean floor on pages written with the pointer, against how often 你 follows 愛 on pages written without it
+      first    n  15551 /   8971   floor 72.4% [72.1, 72.8]   written 73.2% [72.3, 74.1]   difference -0.8 [-1.7, +0.2] points   (floor on those pages 73.6% [73.2, 74.0])
+      no 愛你    n   5179 /   2304   floor 70.4% [69.7, 71.1]   written 74.9% [73.2, 76.7]   difference -4.5 [-6.4, -2.6] points (the interval straddles the bar)   (floor on those pages 75.0% [74.2, 75.8])
+      one      n  11012 /   7143   floor 74.2% [73.8, 74.6]   written 75.5% [74.5, 76.4]   difference -1.3 [-2.3, -0.2] points   (floor on those pages 75.8% [75.4, 76.3])
+      two+     n  11366 /   5713   floor 75.0% [74.6, 75.5]   written 76.7% [75.7, 77.7]   difference -1.6 [-2.8, -0.6] points   (floor on those pages 76.1% [75.6, 76.6])
+      all      n  43108 /  24131   floor 73.3% [73.1, 73.6]   written 74.9% [74.4, 75.4]   difference -1.5 [-2.1, -1.0] points
+      all four within 5 points -> True
+  (b) 愛你 per poem: written with the pointer 1.470 [1.448, 1.492] (sum of her odds 1.472 [1.451, 1.492]), written without 1.807 [1.780, 1.833]
+      predicted without, from pages written with it: 1.895 [1.871, 1.919]
+      ratio predicted 1.289 [1.277, 1.301], seen in the new poems 1.229 [1.204, 1.256], D06 1.289 (1.911 / 1.483)
+      predicted over seen 1.049 [1.030, 1.069], over D06 1.000 [0.991, 1.010] (bar: within 10%) -> True
+H3 passes: True
+
+====================================================================================================
+H4. VGEL'S CASE: two or more 愛你 on the page, against the first 愛
+====================================================================================================
+  copied part 1.4% [1.4, 1.5] -> 23.0% [22.7, 23.3], times 16.0 [15.4, 16.6] (bar: 2) -> True
+  floor 62.0% [61.7, 62.4] -> 64.8% [64.4, 65.3], +2.8 [+2.3, +3.3] points (bar: within 5) -> True
+  effect of the pointer -3.9 [-3.9, -3.8] -> +0.2 [-0.1, +0.4] points; P 58.2% [57.9, 58.5] -> 65.0% [64.6, 65.4], +6.8 [+6.3, +7.3] points; vocabulary part 56.8% [56.5, 57.1] -> 42.0% [41.6, 42.4]
+H4 passes: True
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+  H1 she mostly knows it: True
+  H2 the floor is stable: False (spread False, history True)
+  H3 the floor predicts the cut: True (by class True, in total True)
+  H4 vgel's case, the echo changes and the floor does not: True (echo True, floor True)
+  verdict: PARTIALLY SUPPORTED
+  repeat on halves of the poems
+    poems 1..half      pooled copy share 16.6%, below 1/2 at 93.1%; floor ratio 0.456; floor by class 62.0% 59.7% 63.7% 64.6% (all 62.8%); copied part times 15.8
+    poems half+1..all  pooled copy share 16.3%, below 1/2 at 93.6%; floor ratio 0.475; floor by class 62.1% 60.7% 64.1% 65.1% (all 63.2%); copied part times 16.3
+
+====================================================================================================
+S3. WHAT MOVES THE FLOOR UNDER 你 AFTER 愛?
+====================================================================================================
+  share of the variance that goes with it      floor    copied part    P
+  the character before                        0.650        0.050    0.555
+  history class                               0.006        0.548    0.069
+  number of 愛你 (0..4+)                      0.005        0.595    0.042
+  place in the poem (tens)                    0.015        0.107    0.007
+  distance from the last ~                    0.009        0.015    0.003
+  character before x history                  0.654        0.628    0.611
+  variance of P = floor 0.94 + effect of the pointer 0.18 + 2 x covariance -0.12; standard deviations: floor 19.4, effect 8.5, P 19.9 points
+  by the character before 愛 (ten most common)
+  。愛      9531  P 63.0% [62.7, 63.4]   = V 51.7% [51.3, 52.0]   + C 11.4% [11.0, 11.7]   copy share 18.0% [17.5, 18.6]   B 23.0% [22.6, 23.5]   floor 66.6% [66.4, 66.7]   effect -3.5 [-3.8, -3.3]
+          floor 10th percentile 56.2%, sd 8.0; 我 6.1%, 。 6.5%; the vocabulary's first choice: 你 100%, 我 0%, 。 0%
+  也愛      8732  P 59.7% [59.3, 60.2]   = V 47.5% [47.0, 47.9]   + C 12.2% [11.9, 12.6]   copy share 20.5% [19.9, 21.0]   B 28.2% [27.7, 28.7]   floor 66.0% [65.6, 66.4]   effect -6.3 [-6.6, -6.0]
+          floor 10th percentile 34.8%, sd 16.4; 我 8.6%, 。 11.1%; the vocabulary's first choice: 你 90%, 我 10%, 。 0%
+  我愛      8488  P 79.2% [79.0, 79.4]   = V 69.5% [69.2, 69.9]   + C 9.7% [9.4, 10.0]     copy share 12.2% [11.8, 12.7]   B 16.7% [16.4, 17.1]   floor 83.5% [83.4, 83.6]   effect -4.3 [-4.4, -4.1]
+          floor 10th percentile 79.3%, sd 3.9; 我 1.8%, 。 4.0%; the vocabulary's first choice: 你 100%
+  ~愛       3932  P 57.0% [56.7, 57.3]   = V 50.8% [50.5, 51.1]   + C 6.2% [5.9, 6.4]      copy share 10.8% [10.4, 11.3]   B 13.0% [12.7, 13.4]   floor 58.4% [58.2, 58.6]   effect -1.4 [-1.6, -1.2]
+          floor 10th percentile 48.5%, sd 6.3; 我 5.4%, 。 7.5%; the vocabulary's first choice: 你 100%
+  還愛      1223  P 33.2% [32.2, 34.4]   = V 24.3% [23.4, 25.1]   + C 9.0% [8.3, 9.7]      copy share 27.0% [25.3, 28.7]   B 33.0% [31.7, 34.4]   floor 36.6% [35.6, 37.6]   effect -3.4 [-4.1, -2.7]
+          floor 10th percentile 10.9%, sd 16.4; 我 17.4%, 。 19.7%; the vocabulary's first choice: 你 72%, 我 16%, 。 12%
+  ␣愛       1205  P 53.9% [53.0, 54.8]   = V 44.8% [44.0, 45.6]   + C 9.1% [8.3, 9.8]      copy share 16.9% [15.5, 18.1]   B 25.1% [23.9, 26.3]   floor 59.6% [59.3, 59.9]   effect -5.6 [-6.4, -4.9]
+          floor 10th percentile 53.6%, sd 4.8; 我 11.2%, 。 4.3%; the vocabulary's first choice: 你 100%
+  的愛      1095  P 37.0% [35.8, 38.1]   = V 32.8% [31.7, 33.9]   + C 4.2% [3.8, 4.6]      copy share 11.3% [10.3, 12.3]   B 17.4% [16.8, 18.2]   floor 39.6% [38.4, 40.8]   effect -2.6 [-2.9, -2.3]
+          floor 10th percentile 15.0%, sd 18.9; 我 10.5%, 。 25.1%; the vocabulary's first choice: 你 58%, 。 32%, 我 11%
+  ⏎愛       1062  P 54.3% [53.0, 55.7]   = V 42.8% [41.6, 43.9]   + C 11.6% [10.5, 12.8]   copy share 21.3% [19.5, 23.2]   B 28.1% [26.5, 29.7]   floor 58.7% [58.3, 59.2]   effect -4.4 [-5.5, -3.3]
+          floor 10th percentile 51.0%, sd 6.2; 我 9.9%, 。 3.1%; the vocabulary's first choice: 你 100%
+  你愛       966  P 22.1% [21.3, 22.9]   = V 13.9% [13.5, 14.2]   + C 8.2% [7.6, 8.9]      copy share 37.3% [35.5, 39.0]   B 19.7% [18.9, 20.5]   floor 17.6% [17.1, 18.1]   effect +4.5 [+4.0, +5.0]
+          floor 10th percentile 11.6%, sd 7.2; 我 55.1%, 。 7.3%; the vocabulary's first choice: 我 95%, 你 5%
+  ，愛       818  P 63.9% [62.9, 64.8]   = V 47.9% [46.9, 48.9]   + C 16.0% [14.7, 17.3]   copy share 25.0% [23.2, 26.9]   B 27.3% [25.9, 28.7]   floor 65.4% [64.8, 65.9]   effect -1.5 [-2.3, -0.7]
+          floor 10th percentile 55.7%, sd 7.2; 我 8.2%, 。 3.5%; the vocabulary's first choice: 你 100%, 我 0%
+  where the floor is under half its median (10.8% of 愛): character before 你 19.4%, 也 18.3%, 還 11.7%, 的 10.2%, 親 6.0%, 一 4.9%; the vocabulary's first choice 我 50.2%, 。 29.5%, 你 14.3%, 的 5.8%, 如 0.1%
+  two+ against first, same character before and same ten places of the poem: floor -1.6 points, copied part +20.5, P +4.1 (11026 of 11366 matched)
+  one against first, same character before and same ten places of the poem: floor -0.8 points, copied part +9.4, P +0.4 (10690 of 11012 matched)
+
+====================================================================================================
+S4. IS THAT STABLE? The same for every character she wrote at least 200 times, with its most common follower
+====================================================================================================
+  sd/mean: of 277 characters, 愛 has rank 32, 疼 80, 月 255; first eight 吧。 嗎？ 女兒 啦。 真的 啊。 第一 記得
+  p10/median: of 277 characters, 愛 has rank 86, 疼 236, 月 244; first eight 吧。 記得 嗎？ 女兒 真的 啦。 啊。 呀。
+  copy share: of 277 characters, 愛 has rank 100, 疼 112, 月 254; first eight 名字 戲裏 那一 霜雪 時候 喜歡 人間 以前
+  floor: of 277 characters, 愛 has rank 16, 疼 15, 月 201; first eight 記得 女兒 名字 真的 啦。 第一 吧。 戲裏
+  the middle character: floor 22.3%, sd/mean 0.558, 10th percentile/median 0.377, pooled copy share 22.7%, effect +0.6 points
+  among the 50 with a mean floor of 40% or more: 愛 rank 25 by sd/mean
+     吧。 75% 0.07  嗎？ 69% 0.09  女兒 91% 0.10  啦。 76% 0.11  真的 78% 0.11  啊。 66% 0.12  第一 76% 0.14  記得 91% 0.15  呀。 58% 0.15  呢。 58% 0.18  戲裏 75% 0.21  回來 71% 0.21  名字 86% 0.21  影。 51% 0.22  音。 53% 0.22  千年 66% 0.23  梨花 62% 0.23  原來 55% 0.24  午時 59% 0.24  了。 61% 0.25  字。 45% 0.27  百年 65% 0.27  兒。 46% 0.28  喜歡 57% 0.28  愛你 63% 0.31  歸來 57% 0.32  少年 54% 0.32  返。 41% 0.33  沒有 67% 0.34  流螢 53% 0.34  老了 45% 0.35  親愛 44% 0.35  候。 42% 0.37  明年 56% 0.39  著你 42% 0.41  疼你 63% 0.42  當年 61% 0.42  盈。 47% 0.43  美。 43% 0.44  朵。 43% 0.44  昨日 43% 0.45  叫你 42% 0.53  歌。 44% 0.54  給你 54% 0.55  新。 53% 0.55  及嗎 42% 0.57  喚你 40% 0.66  知道 46% 0.73  初。 41% 0.80  時候 51% 0.83
+  pointer raises the follower on average in 156 of 277 characters
+
+====================================================================================================
+S5. HOW SPECIAL IS THE POSTER?
+====================================================================================================
+  tight refrain (last 10)     1345  P 72.0% [71.1, 72.8]   = V 38.4% [37.6, 39.2]   + C 33.6% [32.8, 34.4]   copy share 46.6% [45.7, 47.6]   B 40.9% [40.1, 41.8]   floor 65.1% [64.1, 66.1]   effect +6.9 [+6.4, +7.4]
+  looser                     10021  P 64.1% [63.6, 64.5]   = V 42.5% [42.1, 42.9]   + C 21.6% [21.3, 21.9]   copy share 33.7% [33.3, 34.1]   B 34.9% [34.5, 35.3]   floor 64.8% [64.4, 65.2]   effect -0.7 [-1.0, -0.5]
+  愛你。愛你。愛, as on it      47  P 76.1% [74.4, 77.6]   = V 24.9% [23.1, 26.7]   + C 51.2% [49.1, 53.5]   copy share 67.2% [65.0, 69.6]   B 59.4% [56.9, 61.9]   floor 60.9% [59.8, 62.1]   effect +15.2 [+13.4, +16.9]
+  the poster among 11366 two+: P 80.6% is above 81.4%, V 26.2% is above 18.4%, C 54.4% is above 98.3%, copy share 67.5% is above 95.6%, B 57.0% is above 91.3%, floor 60.9% is above 32.7%
+  the poster among 1345 tight refrain: P 80.6% is above 69.7%, V 26.2% is above 21.1%, C 54.4% is above 94.0%, copy share 67.5% is above 88.7%, B 57.0% is above 84.2%, floor 60.9% is above 42.4%
+  copies outweigh the vocabulary at 20.9% of two+, 44.6% of tight refrains, 6.6% of all 愛
+  two+: exactly 0 0.0%, 0 to 0.1 2.7%, 0.1 to 0.25 27.4%, 0.25 to 0.5 48.9%, 0.5 to 0.75 19.5%, over 0.75 1.4%
+      quartiles 0.227, 0.339, 0.472; 90th percentile 0.600; mean 0.358
+
+====================================================================================================
+S6. PLANTED REFRAIN: the six characters before a first 愛 overwritten
+====================================================================================================
+  first 愛 at place 10 or later, one per poem: 2000 pages
+    as written         你: P 59.0% [58.2, 59.9] = V 57.4% [56.5, 58.3] + C 1.6% [1.4, 1.7], copy share 2.7% [2.4, 3.0], B 10.5% [10.1, 10.9], floor 63.4% [62.5, 64.3], effect -4.4 [-4.6, -4.2]
+                       我: P 7.7% [7.3, 8.1], floor 7.9% [7.4, 8.4]
+    愛你。愛你。       你: P 75.8% [75.7, 76.0] = V 30.8% [30.6, 31.1] + C 45.0% [44.7, 45.3], copy share 59.3% [59.0, 59.7], B 50.5% [50.2, 50.8], floor 62.1% [61.9, 62.2], effect +13.8 [+13.6, +13.9]
+                       我: P 5.3% [5.3, 5.3], floor 10.1% [10.0, 10.1]
+    愛我。愛我。       你: P 48.9% [48.6, 49.2] = V 48.3% [48.0, 48.6] + C 0.6% [0.5, 0.6], copy share 1.2% [1.1, 1.3], B 36.9% [36.5, 37.2], floor 76.2% [76.0, 76.4], effect -27.3 [-27.5, -27.1]
+                       我: P 36.4% [36.0, 36.7], floor 4.1% [4.0, 4.1]
+    唱你。唱你。       你: P 60.7% [60.5, 60.8] = V 43.5% [43.3, 43.7] + C 17.1% [17.0, 17.3], copy share 28.2% [28.0, 28.5], B 22.2% [21.9, 22.4], floor 55.9% [55.7, 56.1], effect +4.8 [+4.7, +4.9]
+                       我: P 13.1% [13.0, 13.2], floor 16.1% [16.0, 16.2]
+  floor of 你 with 愛你。愛你。 minus with 愛我。愛我。: -14.1 [-14.2, -14.1] points; minus with 唱你。唱你。: +6.2 [+6.1, +6.2] points
+  P of 你 with 愛你。愛你。 minus with 愛我。愛我。: +26.9 [+26.5, +27.3] points; minus with 唱你。唱你。: +15.2 [+15.0, +15.3] points
+
+====================================================================================================
+S7. REFRAIN REWRITTEN: every earlier 愛你 on a two+ page turned into something else
+====================================================================================================
+  one two+ 愛 per poem: 4739 pages
+    as written         你: P 64.9% [64.4, 65.4] = V 44.1% [43.6, 44.5] + C 20.8% [20.5, 21.1], copy share 32.1% [31.6, 32.5], B 32.9% [32.4, 33.2], floor 65.1% [64.6, 65.7], effect -0.3 [-0.5, -0.0]
+                       我: P 6.8% [6.6, 7.1], floor 8.3% [8.0, 8.6]
+    愛你 -> 愛我       你: P 51.7% [51.2, 52.2] = V 49.6% [49.1, 50.1] + C 2.1% [2.0, 2.2], copy share 4.1% [3.9, 4.3], B 26.6% [26.2, 27.0], floor 66.9% [66.4, 67.5], effect -15.2 [-15.5, -15.0]
+                       我: P 19.6% [19.2, 19.9], floor 7.3% [7.0, 7.6]
+    愛你 -> 給你       你: P 60.4% [59.9, 60.9] = V 51.7% [51.2, 52.3] + C 8.6% [8.5, 8.8], copy share 14.3% [14.1, 14.6], B 20.9% [20.6, 21.2], floor 64.7% [64.2, 65.3], effect -4.3 [-4.5, -4.2]
+                       我: P 7.9% [7.6, 8.1], floor 8.4% [8.0, 8.7]
+  愛你 -> 愛我: copied part of 你 falls by 89.8% [89.3, 90.3]; floor moves +1.8 [+1.7, +1.9] points; P moves -13.1 [-13.4, -12.9] points
+  愛你 -> 給你: copied part of 你 falls by 58.5% [58.0, 58.9]; floor moves -0.4 [-0.4, -0.4] points; P moves -4.5 [-4.6, -4.3] points
+
+====================================================================================================
+S8. WHERE D06'S RISE COMES FROM (her odds)
+====================================================================================================
+  你 after 愛 on pages written with the pointer: 68.3% [68.0, 68.6] with it, 73.3% [73.1, 73.6] floor
+      first     36.1% of 愛, floor minus odds with the pointer +4.2 [+4.1, +4.3] points, adds +1.5 [+1.5, +1.6]
+      no 愛你     12.0% of 愛, floor minus odds with the pointer +16.3 [+15.7, +16.9] points, adds +2.0 [+1.8, +2.1]
+      one       25.5% of 愛, floor minus odds with the pointer +5.0 [+4.7, +5.3] points, adds +1.3 [+1.2, +1.4]
+      two+      26.4% of 愛, floor minus odds with the pointer +1.1 [+0.9, +1.4] points, adds +0.3 [+0.2, +0.4]
+  predicted rise, ln +0.254 [+0.244, +0.263] = more 愛 +0.170 [+0.163, +0.178] + more 你 after it +0.084 [+0.076, +0.092]; share of 你 0.33 [0.30, 0.35]
+  the floor under 你 alone predicts a ratio of 1.087 [1.079, 1.096], the floor under 愛 alone 1.186 [1.177, 1.195], both 1.289 [1.277, 1.301]
+  as written: 愛 per poem 2.155 [2.126, 2.184] with, 2.413 [2.381, 2.446] without; rise ln +0.206 [+0.185, +0.228] = more 愛 +0.113 [+0.095, +0.133] + more 你 after it +0.093 [+0.083, +0.103]; share of 你 0.45 [0.40, 0.51]
+  who gets the pages without the pointer: share of 愛 by class with / without: first 36.1% / 37.2%, no 愛你 12.0% / 9.5%, one 25.5% / 29.6%, two+ 26.4% / 23.7%
+
+====================================================================================================
+SUBSET for verify.py: the first 2000 poems
+====================================================================================================
+  愛→你 n 4318 V 0.496058 C 0.096524 B 0.220444 F 0.630624
+  疼→你 n 47 V 0.520756 C 0.080105 B 0.190576 F 0.635860
+  月→。 n 2478 V 0.115384 C 0.109650 B 0.276925 F 0.170220
+  愛→你 first n 1540 V 0.570283 C 0.015083 F 0.621565
+  愛→你 no 愛你 n 508 V 0.443520 C 0.017193 F 0.592472
+  愛→你 one n 1121 V 0.487265 C 0.114353 F 0.638508
+  愛→你 two+ n 1149 V 0.428381 C 0.223357 F 0.651943
+
+weights sha256 at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 (unchanged)
+runtime 729 s, peak memory 1.8 GB
+END OF OUTPUT

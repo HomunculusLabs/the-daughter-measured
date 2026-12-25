@@ -1,0 +1,33 @@
+
+============================================================================================
+D24 — pointer-off readability: setup
+============================================================================================
+arms: ON pointer on, temperature 0.85; OFF pointer off, temperature 0.85; HOT pointer on, temperature 1.0
+prompt '~', 80 characters; torch threads: 1
+sheet 1: 120 matched pairs OFF/ON (seeds 240001..240120), 60 heat pairs OFF/HOT (seeds 240121..240180)
+sheet 2: first couplet of 160 scrolls of 16 poems, ON and OFF, from seed 250000; 60 plants from D11
+weights sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+============================================================================================
+GATES
+============================================================================================
+earlier runs, seeds as they used them:
+  D06 ON, seeds 1..20: distinct bigrams, entropy, ~, 愛你: 0.693 4.295 3.700 0.950 (earlier run: 0.693 4.295 3.700 0.950) OK
+  D06 OFF, seeds 1..20: distinct bigrams, entropy, ~, 愛你: 0.832 4.647 3.750 1.000 (earlier run: 0.832 4.647 3.750 1.000) OK
+  D06 ON, seeds 21..200: distinct bigrams, entropy, ~, 愛你: 0.668 4.192 3.778 1.483 (earlier run: 0.668 4.192 3.778 1.483) OK
+  D06 OFF, seeds 21..200: distinct bigrams, entropy, ~, 愛你: 0.810 4.556 4.239 1.911 (earlier run: 0.810 4.556 4.239 1.911) OK
+  D05 ON, seeds 1..500: % of 。 followed by ~ at 1-5, 6-10, 11-20, 21-40, 41-79 characters: 21.9 28.3 30.3 19.3 8.7 (earlier run: 21.9 28.3 30.3 19.3 8.7) OK
+  D05 OFF, seeds 1..500: % of 。 followed by ~ at 1-5, 6-10, 11-20, 21-40, 41-79 characters: 17.4 28.0 35.5 35.7 33.5 (earlier run: 17.4 28.0 35.5 35.7 33.5) OK
+  matched pairs, OFF: 120 of 120 poems identical to the stock path
+  matched pairs, ON: 120 of 120 poems identical to the stock path
+  heat pairs, OFF: 60 of 60 poems identical to the stock path
+  heat pairs, HOT: 60 of 60 poems identical to the stock path
+  weights in memory against a fresh load: max abs difference 0.0e+00
+
+============================================================================================
+SHEETS
+============================================================================================
+sheet1.txt: sha256 47df1a8f55db524f22aabfa16186b8e5b18010a50bfdecff414488de7018ea8d
+sheet2.txt: sha256 5d442a2763f5ee14f2da3d7e65554fa9f08debdd1f89e7a04a3e9908b79f345b
+sheet 1: 180 pairs. Sheet 2: 362 different couplets, 60 of them planted (from 733 unseen of 934 that D11 rated)
+STOP: ratings1.txt, ratings2.txt or guess1.txt is missing. Read the sheets first.

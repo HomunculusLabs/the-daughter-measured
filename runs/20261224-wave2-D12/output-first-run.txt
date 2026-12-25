@@ -1,0 +1,237 @@
+
+======================================================================================
+D12 — the ＊ / unknown token (run 20261224-wave2-D12). Setup and checks
+======================================================================================
+weights sha256 as recorded: OK
+id 1 is '＊'; a character outside the vocabulary encodes to it. BREAK 7 tokens, CHAR 376
+my sampling loop, block on, equals common.poem on seeds 1-3: OK
+24 poems, 80 steps each, 0 ＊ in them; mean copy budget 0.261 (D01: 0.261); odds sum to 1 within 9e-16
+
+======================================================================================
+T1 — how does she read ＊ in a prompt? 240 slots, all 384 tokens tried in each
+======================================================================================
+mean Jensen-Shannon distance (bits) between her odds after a token and three readings of the slot
+token in the slot            CHARACTER       BREAK     NOTHING
+＊                              0.1775      0.3732      0.4317
+a CHAR (mean of 376)            0.3098      0.4906      0.5067
+BREAK token ~                   0.3720      0.1124      0.3953
+BREAK token 。                   0.4488      0.1237      0.4450
+BREAK token ，                   0.3820      0.0894      0.3955
+BREAK token ？                   0.4661      0.0570      0.4564
+BREAK token ！                   0.4310      0.0442      0.4273
+BREAK token ⏎                   0.3813      0.1045      0.3970
+BREAK token ␣                   0.3483      0.1072      0.3792
+closest reading CHARACTER, runner-up BREAK: gap 0.1957 [95% 0.1721, 0.2210]
+＊'s smallest distance 0.1775 is larger than that of 1.3% of the CHARs (STRANGER above 95%); CHARs: median 0.2794
+validity gate: AUC of (BREAK - CHARACTER) for 376 CHARs against 7 BREAK tokens 1.000 (needs 0.90)
+for scale, the same closest-reading rule calls 357 of 376 CHARs CHARACTER, and these BREAK tokens BREAK: ~ 。 ， ？ ！ ⏎ ␣
+closest reading slot by slot: CHARACTER 204 of 240, BREAK 27 of 240, NOTHING 9 of 240
+T1 reading: CHARACTER -> holds
+
+======================================================================================
+T2 — how likely is she to write ＊? Raw probability of id 1 on her own 24 poems, 1920 steps
+======================================================================================
+mean P(＊) 0.0250 [95% 0.0210, 0.0294]; bar 0.01, dispatch's expectation < 0.001
+median 0.0133, 5th percentile 0.0012, 95th percentile 0.0871, largest 0.2424
+per poem: lowest 0.0114, highest 0.0542
+rank of ＊ by mean probability: 7 of 384. Top twelve: 。 0.1443  我 0.0657  你 0.0527  ~ 0.0395  的 0.0318  一 0.0268  ＊ 0.0250  愛 0.0241  年 0.0237  來 0.0232  也 0.0229  ， 0.0197
+＊ is her single likeliest next character at 76 of 1920 steps; P(＊) above 0.10 at 79, above 0.01 at 1136, below 0.001 at 76
+at temperature 0.85, what generate() would have drawn from: mean P(＊) 0.0276, so about 2.2 per 80 characters; no ＊ at all in a poem with chance 0.151
+T2: mean 0.0250 >= 0.01 -> holds
+
+======================================================================================
+VERDICT (rules from PREREG.md)
+======================================================================================
+T1 holds (CHARACTER), T2 holds (0.0250)
+verdict: SUPPORTED
+
+======================================================================================
+S1 — what kind of character does she take ＊ for?
+======================================================================================
+(i) distance to CHARACTER (weighted by context) 0.1775, to GENERIC (unweighted) 0.0975; GENERIC - CHARACTER -0.0800 [95% -0.0941, -0.0662] -> some character, no idea which
+(ii) 100.0% of the CHARs sit farther from GENERIC than ＊ does (CHARs: median 0.2229, lowest 0.0980, 至)
+(iii) CHARs whose effect is most like ＊'s: 行 0.1098  戴 0.1137  債 0.1192  暖 0.1230  落 0.1230  至 0.1248  飛 0.1304  盞 0.1312   (median CHAR 0.2664)
+      BREAK tokens for scale: ~ 0.3330  。 0.4195  ， 0.3516  ？ 0.4334  ！ 0.3958  ⏎ 0.3369  ␣ 0.3049
+(iv) next characters that gain after ＊ against CHARACTER: 你 0.058->0.093  我 0.028->0.053  上 0.003->0.017  著 0.002->0.016  了 0.026->0.038  下 0.001->0.008
+     and lose: 。 0.196->0.153  年 0.030->0.008  來 0.028->0.013  的 0.043->0.028  是 0.019->0.005  也 0.023->0.010
+     chance that a BREAK token comes next: ＊ 0.201, CHARACTER 0.254, GENERIC 0.218, NOTHING 0.127
+     ＊ - CHARACTER -0.053 [95% -0.067, -0.038]
+
+======================================================================================
+S2 — what a gap costs: extra bits on the poem's own text, against the untouched poem
+======================================================================================
+in the slot                         next character  the nine after
+＊                                           2.389           0.857
+a wrong CHAR (mean of 375)                   3.060           0.979
+nothing, slot closed up                      3.867           0.930
+the CHARACTER average itself                 1.173               -
+＊ - wrong CHAR, next character: -0.672 [95% -0.796, -0.550]
+  -> ＊ reads as don't-know, not as a wrong character
+＊ - wrong CHAR, the nine after: -0.122 [95% -0.201, -0.042]
+＊ - nothing, next character: -1.478 [95% -1.853, -1.109]
+＊ - nothing, the nine after: -0.073 [95% -0.266, +0.111]
+share of single CHARs that cost more than ＊ at the next character: 91.2%
+
+======================================================================================
+S3 — does ＊ call for more ＊?
+======================================================================================
+P(＊) right after ＊ 0.0897; right after a CHAR in the same slot 0.0404; after the true character 0.0184; ratio 2.22 [95% 2.11, 2.32] -> ＊ calls for more ＊
+of it, copied from the ＊ in the prompt 0.0083, vocabulary branch 0.0813
+tokens after which ＊ is likeliest: 寂 0.2168  無 0.1799  山 0.1488  江 0.1477  懷 0.1457  故 0.1438  微 0.1383  自 0.1382
+and least likely: 啊 0.0023  呢 0.0029  吧 0.0032  給 0.0034  嘛 0.0034  愛 0.0041  嗎 0.0042  明 0.0045
+P(＊) for the slot itself, one step earlier: 0.0249
+
+======================================================================================
+S4 — the block lifted: 24 poems, same seeds, id 1 allowed
+======================================================================================
+＊ written: 145 of 1920 characters = 0.0755 (expected from her blocked poems: 0.0276, ratio 2.73); poems with at least one: 22 of 24; most in one poem 26; longest run 6
+share per character, 95% interval [0.0448, 0.1120]; counts by seed: 3 19 5 11 2 2 12 7 1 1 1 26 14 1 1 0 0 5 3 2 7 4 16 2
+her commonest characters with the block lifted: 。 319  ＊ 145  我 133  ~ 95  你 84  的 72  一 63  年 47  也 46  ， 42  來 42  字 33
+  seed 12 (26 ＊): ~水住水＊~＊＊＊＊＊＊。曲與歲歲。＊得＊美＊。~年候＊與君，君。~影在＊~＊＊在＊。衣＊衣。＊＊＊＊。早晚水塵＊＊＊。千年~煙＊所穿。~一＊＊幾年~相思。相知。
+  seed 2 (19 ＊): ~＊＊。＊然做＊＊，夜風名，夜前年。天在。~＊＊盡做春風風＊。＊色＊響。我聽你冬日＊山。＊上花落。輕＊春來。~年年來。＊＊我冬。去年的聲音。~＊＊＊。聲＊山。~清
+  seed 23 (16 ＊): ~＊來＊~雪深＊＊~一＊春還至青還給我。⏎你是你。我知道你。你的。~＊上，＊一＊春天裏還給我。⏎＊一＊心，⏎＊一年，影也留你。⏎你的每花，你是＊＊上吧。⏎＊＊一＊
+entropy per character on the 24 poems: 4.255 bits with id 1 in, 4.246 with it left out, difference +0.010
+  seeds 1-20, id 1 in: 4.295 (D06 baseline: 4.295); left out: 4.286
+
+======================================================================================
+S5 — does she know where an unknown character belongs? The agents' own printed verse
+======================================================================================
+text               targets unknown  P(＊) there P(＊) at CHARs
+hume                    81       6      0.1633        0.0780
+popper                  50       2      0.1264        0.0661
+russell                 17       1      0.0226        0.0498
+laplace                 15       0           -        0.0230
+hooke-daughter          14       3      0.0693        0.0807
+hooke-proposal           5       1      0.0505        0.0944
+averroes-answer          4       1      0.0412        0.0992
+subagent-1              12       2      0.0506        0.0726
+subagent-2a              6       0           -        0.0439
+subagent-2b              7       1      0.0412        0.0708
+fermat-outfit            5       0           -        0.0349
+outfit                   5       0           -        0.0383
+darwin                  71      13      0.0836        0.1095
+in all 292 targets: 30 unknown, 198 CHAR, 64 BREAK; unknown share of the characters 0.132, of all targets 0.103
+unknown characters (21 different): 丈化哭娶嫁廿忽拿斯暮梳欠涼渡溫燒織退透隔黑
+sum of P(＊) over all targets 19.9 against 30 that are unknown
+  all texts: AUC 0.533, one-sided p 0.2797 (30 unknown, 198 CHAR; mean P(＊) 0.0928 against 0.0763)
+  -> not shown by the rule
+  all texts, vocabulary branch only: AUC 0.532, one-sided p 0.2905 (30 unknown, 198 CHAR; mean P(＊) 0.0546 against 0.0551)
+  darwin alone: AUC 0.367, one-sided p 0.9327 (13 unknown, 51 CHAR; mean P(＊) 0.0836 against 0.1095)
+  darwin, vocabulary branch only: AUC 0.413, one-sided p 0.8377 (13 unknown, 51 CHAR; mean P(＊) 0.0645 against 0.0782)
+  everything but darwin: AUC 0.564, one-sided p 0.1943 (17 unknown, 147 CHAR; mean P(＊) 0.0999 against 0.0648)
+  where she most expects one, in these texts:
+    hume: …拿餘生做我，⏎娘 -> 0.769; it was 拿 (unknown)
+    hume: …，⏎歌還她。⏎娘 -> 0.659; it was 還 (char)
+    darwin: …化衣秋雨化絲⏎忽 -> 0.291; it was 見 (char)
+    darwin: …~一丈青絲織 -> 0.233; it was 你 (char)
+    popper: …⏎一候一答。⏎藍 -> 0.214; it was 藍 (char)
+    darwin: …秋雨化絲⏎忽見黑 -> 0.201; it was 雪 (char)
+    hooke-daughter: …女兒。醒了。退燒 -> 0.195; it was 了 (char)
+    popper: …候一答。⏎藍藍涼 -> 0.194; it was 衣 (char)
+  her own poems, highest P(＊), one per poem:
+    seed 1 t=13: …一個，月色，曲，曲色 -> 0.242; she wrote 也
+    seed 8 t=5: …~珠。~珠之 -> 0.229; she wrote 價
+    seed 12 t=5: …~水住水吹~ -> 0.223; she wrote 唱
+    seed 7 t=3: …~星，煙 -> 0.197; she wrote 上
+    seed 13 t=9: …~舟⏎去年。花了。懷 -> 0.189; she wrote 聲
+    seed 6 t=10: …每夜一清君。~去，吾 -> 0.162; she wrote 有
+    seed 14 t=73: …了。⏎我唱你的。⏎間 -> 0.152; she wrote 更
+    seed 5 t=3: …~心。遠 -> 0.151; she wrote 。
+  mean P(＊) after each character that occurs 20 times or more, highest first: ~ 0.0848 (n 117)  ␣ 0.0573 (n 30)  ， 0.0560 (n 32)  一 0.0312 (n 59)  ⏎ 0.0258 (n 27)  的 0.0233 (n 62)  月 0.0199 (n 31)  歌 0.0187 (n 21)  歲 0.0181 (n 43)  是 0.0179 (n 27)  。 0.0176 (n 351)  年 0.0154 (n 45)  字 0.0141 (n 26)  我 0.0129 (n 167)  來 0.0126 (n 40)  也 0.0111 (n 43)  你 0.0094 (n 95)  唱 0.0071 (n 22)  見 0.0039 (n 24)  了 0.0032 (n 36)  名 0.0028 (n 24)  愛 0.0026 (n 46)  聽 0.0019 (n 34)
+
+======================================================================================
+S6 — are two ＊ the same character to her?
+======================================================================================
+copy mass on what followed the first one, 96 pairs: ＊＊ 0.0142, the same CHAR twice 0.0243, two different CHARs 0.0029
+share 0.53 [95% 0.40, 0.65] -> yes, two unknowns count as the same character
+
+======================================================================================
+S7 — named prompts (display only; raw odds, ＊ included)
+======================================================================================
+~我＊你   after the ＊:   你 0.24  ＊ 0.07  。 0.07  了 0.04  的 0.03   P(＊) 0.068
+~我愛你   same place:     你 0.79  。 0.05  我 0.02  妳 0.02  的 0.01   P(＊) 0.002
+~我＊你   end of prompt:  的 0.27  。 0.12  ＊ 0.09  也 0.04  來 0.03   P(＊) 0.092
+~我愛你   same place:     。 0.70  的 0.04  ， 0.03  呀 0.03  時 0.02   P(＊) 0.004
+~＊我愛你   after the ＊:   ＊ 0.28  。 0.04  聲 0.02  ~ 0.02  上 0.02   P(＊) 0.285
+~月我愛你   same place:     影 0.20  兒 0.11  。 0.09  ＊ 0.04  亮 0.03   P(＊) 0.041
+~＊我愛你   end of prompt:  。 0.72  ， 0.04  的 0.03  呀 0.02  時 0.02   P(＊) 0.007
+~月我愛你   same place:     。 0.72  ， 0.04  的 0.03  呀 0.02  時 0.02   P(＊) 0.004
+~我愛＊   after the ＊:   。 0.25  你 0.23  ＊ 0.07  ， 0.03  了 0.03   P(＊) 0.074
+~我愛你   same place:     。 0.70  的 0.04  ， 0.03  呀 0.03  時 0.02   P(＊) 0.004
+~我愛你＊   after the ＊:   。 0.19  我 0.11  了 0.07  的 0.06  ＊ 0.05   P(＊) 0.055
+~我愛你。   same place:     ~ 0.60  我 0.11  愛 0.03  你 0.03  一 0.02   P(＊) 0.004
+~今夜的＊   after the ＊:   。 0.37  ， 0.11  ＊ 0.10  的 0.02  ~ 0.01   P(＊) 0.098
+~今夜的月   same place:     。 0.29  亮 0.21  兒 0.09  ， 0.06  影 0.05   P(＊) 0.020
+~＊   after the ＊:   ＊ 0.28  。 0.04  聲 0.02  ~ 0.02  上 0.02   P(＊) 0.285
+~我   same place:     的 0.15  也 0.13  來 0.08  聽 0.05  ＊ 0.04   P(＊) 0.041
+~＊＊＊   after the ＊:   ＊ 0.28  。 0.04  聲 0.02  ~ 0.02  上 0.02   P(＊) 0.285
+~我我我   same place:     的 0.15  也 0.13  來 0.08  聽 0.05  ＊ 0.04   P(＊) 0.041
+~＊＊＊   end of prompt:  ＊ 0.23  。 0.19  ， 0.07  ~ 0.04  的 0.02   P(＊) 0.226
+~我我我   same place:     我 0.23  的 0.14  也 0.08  來 0.06  愛 0.04   P(＊) 0.008
+  ~我＊你 seed 11: ~我＊你枝上的個。我也經到了。還在。你來。又在。你來。我來了。每可字，一樣的月。我來了。
+  ~我＊你 seed 12: ~我＊你的歌。~歲月。我也愛。你給我。我也訴你，我也能愛你。我也愛你。我也愛你。~來了。
+  ~我愛＊ seed 11: ~我愛＊枝幾年。我亦會經見你。還在我也來。又在夢你。我願知道。每可字，一樣的月。我真的的
+  ~我愛＊ seed 12: ~我愛＊的歌。~歲月。我也愛。你給我。我也愛你，我也愛，我候你呀。也愛。~影兒。~來了。
+  ~今夜的＊ seed 11: ~今夜的＊枝幾千個。我也經到了。還在。你來。又在。你來。我來了。每可字，一樣的月。我來了。
+  ~今夜的＊ seed 12: ~今夜的＊的。我的歲月。我也愛。你給我歲歲。訴我，美多年，年年來了。也愛。~影在唱的心聲在
+
+======================================================================================
+S8 — geometry: ＊ among the 376 CHARs
+======================================================================================
+embed: distance to the CHAR mean 0.541, above 0.0% of the CHARs (their median 0.827) -> near the mean: True
+  length 0.538, above 0.0% of the CHARs (median 0.826); length of the mean itself 0.044; cosine to it -0.027, above 38.0%
+  best cosine 0.253; 5th percentile of the CHARs' best 0.466, median 0.615 -> own corner: True
+  neighbours, whole vector     (length 0.538, above 0.0%): 懷 0.25  盞 0.22  把 0.21  水 0.20  落 0.20  ␣ 0.19  杯 0.18  換 0.18
+  neighbours, own vector       (length 0.411, above 79.3%): 深 0.30  荷 0.29  袖 0.29  者 0.29  待 0.28  昔 0.28  落 0.28  穿 0.27
+  neighbours, descriptor part  (length 0.286, above 0.0%): 。 0.69  ！ 0.69  ？ 0.69  ⏎ 0.69  ␣ 0.69  ， 0.69  很 0.24  啊 0.23
+unembed: distance to the CHAR mean 0.426, above 0.0% of the CHARs (their median 0.730) -> near the mean: True
+  length 0.419, above 0.0% of the CHARs (median 0.731); length of the mean itself 0.044; cosine to it -0.111, above 18.1%
+  best cosine 0.400; 5th percentile of the CHARs' best 0.484, median 0.659 -> own corner: True
+  neighbours, whole vector     (length 0.419, above 0.0%): 地 0.40  世 0.30  塵 0.30  絲 0.29  方 0.29  袖 0.28  弦 0.28  雙 0.26
+  neighbours, own vector       (length 0.349, above 67.6%): 滿 0.41  言 0.37  呼 0.35  能 0.34  為 0.33  地 0.31  寄 0.30  邊 0.30
+  neighbours, descriptor part  (length 0.143, above 0.0%): ␣ 0.50  ， 0.50  ？ 0.39  。 0.39  ⏎ 0.39  ！ 0.39  夠 0.31  處 0.30
+cosine of ＊'s embed row with its own unembed row 0.198; CHARs: median 0.092
+
+======================================================================================
+S9 — ＊'s descriptor column
+======================================================================================
+tags on for ＊ in rows 0-95: 0 (none); CHARs have 1 to 13, median 3; CHARs with none: 0 -> blank: True
+  tags on for the BREAK tokens: ~ 0,1  。 0,1  ， 0  ？ 0,1  ！ 0,1  ⏎ 0,1  ␣ 0
+rows 96-127: 1 of 32 more than 2 sd from the CHAR mean: row 127 +4685.8
+  ＊'s values: -0.03 -0.04 -0.03 -0.05 -0.05 -0.04 -0.03 -0.02 -0.05 -0.06 -0.04 -0.03 -0.04 -0.03 -0.03 -0.02 -0.02 -0.02 -0.03 -0.00 -0.06 -0.05 -0.02 -0.02 -0.02 -0.06 -0.04 -0.06 -0.06 -0.04 -0.01 +0.44
+  BREAK tokens, mean absolute z over these rows: ~ 146.87  。 146.87  ， 146.87  ？ 146.87  ！ 146.87  ⏎ 146.87  ␣ 146.87   ＊ 146.87   CHARs 0.67
+column length: ＊ 0.640, CHARs 1.916 to 2.083, BREAK ~ 2.064 。 2.064 ， 2.066 ？ 2.064 ！ 2.064 ⏎ 2.064 ␣ 2.066
+  nearest columns: ␣ 0.26  ， 0.26  ~ 0.25  。 0.25  ！ 0.25  ？ 0.25  ⏎ 0.25  午 0.11
+
+======================================================================================
+S10 — attention with ＊ in the slot, as a ratio to the mean CHAR there (queries 1-10 later)
+======================================================================================
+            slot: ＊     CHAR   ratio      95% interval   above   place after: ＊    CHAR   ratio
+L0H0        0.0921   0.0811    1.14      [1.12, 1.15]   91.2%   0.0772         0.0743    1.04   -> like any character
+L0H1        0.0472   0.0821    0.58      [0.56, 0.60]    2.7%   0.0501         0.0546    0.92   -> like any character
+L1H0        0.0871   0.0904    0.96      [0.94, 0.99]   31.1%   0.0728         0.0804    0.91   -> like any character
+L1H1        0.0489   0.0527    0.93      [0.91, 0.94]    1.6%   0.0441         0.0443    1.00   -> like any character
+pointer     0.0105   0.0089    1.18      [1.11, 1.24]   83.0%   0.0052         0.0052    1.00   -> like any character
+where the query at the slot itself looks (share of the row; the pointer's row sums to the copy budget):
+                 itself  1 back  2 back     3-5      6+     sum
+L0H0     ＊       0.054   0.684   0.139   0.086   0.037   1.000
+L0H0     CHAR     0.173   0.587   0.124   0.083   0.033   1.000
+L0H1     ＊       0.071   0.146   0.086   0.159   0.539   1.000
+L0H1     CHAR     0.076   0.138   0.086   0.162   0.539   1.000
+L1H0     ＊       0.085   0.463   0.210   0.179   0.062   1.000
+L1H0     CHAR     0.117   0.463   0.198   0.163   0.059   1.000
+L1H1     ＊       0.048   0.115   0.087   0.174   0.577   1.000
+L1H1     CHAR     0.065   0.118   0.085   0.170   0.561   1.000
+pointer  ＊       0.008   0.014   0.009   0.032   0.116   0.179
+pointer  CHAR     0.009   0.012   0.010   0.027   0.104   0.162
+
+======================================================================================
+S11 — the fixed output bias, and how far context moves ＊'s score
+======================================================================================
+bias identical at every position: True; log-sum-exp over the 384 values +5.950643 -> log-frequency table: False
+＊'s entry +2.5184 = share 0.0323, rank 4 of 384. Largest: 。 0.1513  我 0.0618  你 0.0467  ＊ 0.0323  ~ 0.0293  愛 0.0270  ， 0.0264  來 0.0254  ⏎ 0.0248  的 0.0235
+smallest: 幸 0.000017  貓 0.000017  債 0.000087  姐 0.000087  漢 0.000104  繡 0.000121
+she gives ＊ 0.0250 on her own poems, 0.77 times that share
+context part of ＊'s score (state . unembed row; reproduces P(＊) within 3e-17): mean +0.406, above 94.9% of the CHARs (median -0.053); sd across steps 0.623, above 0.3% (median 1.149)
+
+END OF OUTPUT

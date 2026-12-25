@@ -1,0 +1,65 @@
+OK   poems of ON written again by the third route: recount 40, output.txt 40
+OK   poems of DOT written again by the third route: recount 40, output.txt 40
+OK   poems of REST written again by the third route: recount 40, output.txt 40
+OK   poems of OFF written again by the third route: recount 40, output.txt 40
+OK   closing 1-5: % and n for ON DOT REST OFF: recount ['21.3', '16490', '17.7', '18720', '21.5', '15361', '17.7', '17095'], output.txt ['21.3', '16490', '17.7', '18720', '21.5', '15361', '17.7', '17095']
+OK   closing 6-10: % and n for ON DOT REST OFF: recount ['29.5', '15272', '29.8', '17752', '30.2', '14472', '30.5', '16550'], output.txt ['29.5', '15272', '29.8', '17752', '30.2', '14472', '30.5', '16550']
+OK   closing 11-20: % and n for ON DOT REST OFF: recount ['27.9', '16976', '35.3', '19152', '29.8', '16894', '35.7', '18895'], output.txt ['27.9', '16976', '35.3', '19152', '29.8', '16894', '35.7', '18895']
+OK   closing 21-40: % and n for ON DOT REST OFF: recount ['21.0', '13152', '33.5', '10440', '23.4', '12654', '35.2', '10847'], output.txt ['21.0', '13152', '33.5', '10440', '23.4', '12654', '35.2', '10847']
+OK   closing 41-79: % and n for ON DOT REST OFF: recount ['11.8', '6873', '29.9', '2461', '14.8', '5675', '32.2', '2253'], output.txt ['11.8', '6873', '29.9', '2461', '14.8', '5675', '32.2', '2253']
+OK   closing all 。: % and n for ON DOT REST OFF: recount ['23.7', '68763', '28.6', '68525', '25.4', '65056', '29.5', '65640'], output.txt ['23.7', '68763', '28.6', '68525', '25.4', '65056', '29.5', '65640']
+OK   P1 ratio: recount 0.89, output.txt 0.89
+     interval by a separate bootstrap [0.79, 1.01], printed [0.78, 1.01]
+OK   P1 interval ends within 0.04: recount True, output.txt True
+OK   first stanza closed within 40: recount ['82.2', '91.1', '83.6', '91.9'], output.txt ['82.2', '91.1', '83.6', '91.9']
+OK   poems that never write another ~: recount ['447', '75', '316', '42'], output.txt ['447', '75', '316', '42']
+OK   distinct bigrams: recount ['0.683', '0.738', '0.796', '0.819'], output.txt ['0.683', '0.738', '0.796', '0.819']
+OK   repeated lines: recount ['0.103', '0.067', '0.029', '0.024'], output.txt ['0.103', '0.067', '0.029', '0.024']
+OK   repeated openings: recount ['0.464', '0.380', '0.389', '0.335'], output.txt ['0.464', '0.380', '0.389', '0.335']
+OK   effect of muting on a 。 and elsewhere, closing at 41-79: recount ['+0.177', '+0.027'], output.txt ['+0.177', '+0.027']
+OK   effect of muting on a 。 and elsewhere, distinct bigrams: recount ['+0.039', '+0.097'], output.txt ['+0.039', '+0.097']
+OK   effect of muting on a 。 and elsewhere, repeated lines: recount ['-0.020', '-0.058'], output.txt ['-0.020', '-0.058']
+OK   effect of muting on a 。 and elsewhere, repeated openings: recount ['-0.069', '-0.060'], output.txt ['-0.069', '-0.060']
+OK   closing after a ？, all ？: % and n: recount ['13.5', '2428', '15.8', '2537', '16.5', '3045', '16.4', '2949'], output.txt ['13.5', '2428', '15.8', '2537', '16.5', '3045', '16.4', '2949']
+OK   closing after a ？, 21-79: % and n: recount ['7.6', '996', '10.2', '764', '17.2', '1225', '15.5', '864'], output.txt ['7.6', '996', '10.2', '764', '17.2', '1225', '15.5', '864']
+OK   愛你: recount ['1.447', '1.538', '1.711', '1.783'], output.txt ['1.447', '1.538', '1.711', '1.783']
+OK   ~ per poem: recount ['3.673', '4.362', '3.546', '4.108'], output.txt ['3.673', '4.362', '3.546', '4.108']
+OK   mean line length: recount ['3.320', '3.341', '3.561', '3.552'], output.txt ['3.320', '3.341', '3.561', '3.552']
+OK   what follows a 。, ON: recount ['23.7', '10.7', '6.3', '58.8', '0.5'], output.txt ['23.7', '10.7', '6.3', '58.8', '0.5']
+OK   what follows a 。, DOT: recount ['28.6', '4.7', '4.4', '61.9', '0.4'], output.txt ['28.6', '4.7', '4.4', '61.9', '0.4']
+OK   what follows a 。, REST: recount ['25.4', '10.0', '6.8', '57.5', '0.4'], output.txt ['25.4', '10.0', '6.8', '57.5', '0.4']
+OK   what follows a 。, OFF: recount ['29.5', '4.7', '4.3', '61.2', '0.4'], output.txt ['29.5', '4.7', '4.3', '61.2', '0.4']
+OK   share that lands elsewhere after a 。, DOT/ON and DOT/OFF: recount ['8.0', '0.9'], output.txt ['8.0', '0.9']
+OK   share of ~ straight after a word, ON: recount 7.7, output.txt 7.7
+OK   愛你。 among all 。 and closing after it, ON: recount ['8.7', '54.6'], output.txt ['8.7', '54.6']
+OK   share of ~ straight after a word, DOT: recount 6.8, output.txt 6.8
+OK   愛你。 among all 。 and closing after it, DOT: recount ['9.2', '65.0'], output.txt ['9.2', '65.0']
+OK   share of ~ straight after a word, REST: recount 3.0, output.txt 3.0
+OK   愛你。 among all 。 and closing after it, REST: recount ['10.6', '53.8'], output.txt ['10.6', '53.8']
+OK   share of ~ straight after a word, OFF: recount 2.6, output.txt 2.6
+OK   愛你。 among all 。 and closing after it, OFF: recount ['11.1', '65.3'], output.txt ['11.1', '65.3']
+OK   part of the gap to OFF over all 。 that the share of 愛你。 explains: recount 0.84, output.txt 0.84
+OK   steps that write a 。, top target, copied share, ON: recount ['53257', '0.702', '0.410'], output.txt ['53257', '0.702', '0.410']
+OK   steps that write a 。, top target, copied share, DOT: recount ['53250', '0.693', '0.375'], output.txt ['53250', '0.693', '0.375']
+OK   sheet1.txt, DOT/ON: DOT won, ON won: recount [50, 40], output.txt [50, 40]
+OK   sheet1.txt, DOT/ON: DOT picked out: recount 55, output.txt 55
+OK   sheet1.txt, marks 2 1 0, DOT, against ON: recount [65, 25, 0], output.txt [65, 25, 0]
+OK   sheet1.txt, marks 2 1 0, ON: recount [46, 41, 3], output.txt [46, 41, 3]
+OK   sheet1.txt, DOT/OFF: DOT won, OFF won: recount [37, 53], output.txt [37, 53]
+OK   sheet1.txt, DOT/OFF: DOT picked out: recount 72, output.txt 72
+OK   sheet1.txt, marks 2 1 0, DOT, against OFF: recount [55, 34, 1], output.txt [55, 34, 1]
+OK   sheet1.txt, marks 2 1 0, OFF: recount [64, 26, 0], output.txt [64, 26, 0]
+OK   sheet1.txt, exact p for DOT/OFF: recount 0.1133, output.txt 0.1133
+OK   sheet3.txt, DOT/ON: DOT won, ON won: recount [28, 22], output.txt [28, 22]
+OK   sheet3.txt, DOT/ON: DOT picked out: recount 27, output.txt 27
+OK   sheet3.txt, marks 2 1 0, DOT, against ON: recount [18, 28, 4], output.txt [18, 28, 4]
+OK   sheet3.txt, marks 2 1 0, ON: recount [13, 33, 4], output.txt [13, 33, 4]
+OK   sheet3.txt, DOT/OFF: DOT won, OFF won: recount [51, 49], output.txt [51, 49]
+OK   sheet3.txt, DOT/OFF: DOT picked out: recount 56, output.txt 56
+OK   sheet3.txt, marks 2 1 0, DOT, against OFF: recount [41, 52, 7], output.txt [41, 52, 7]
+OK   sheet3.txt, marks 2 1 0, OFF: recount [43, 51, 6], output.txt [43, 51, 6]
+OK   sheet3.txt, exact p for DOT/OFF: recount 0.9204, output.txt 0.9204
+OK   stanza endings, marks 2 1 0, ON: recount [31, 21, 8], output.txt [31, 21, 8]
+OK   stanza endings, marks 2 1 0, DOT: recount [33, 19, 8], output.txt [33, 19, 8]
+OK   stanza endings, marks 2 1 0, OFF: recount [30, 23, 7], output.txt [30, 23, 7]
+CROSSCHECK: PASS

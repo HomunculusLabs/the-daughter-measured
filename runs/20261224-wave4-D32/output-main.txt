@@ -1,0 +1,146 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+weights sha256 at start: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+writer against stock generate() on a weight copy with the output columns zeroed, 40 seeds spread over the corpus: intact 40/40, -n51 40/40, -n117 40/40, -both 40/40, -control 40/40
+reader against stock forward() on those copies, 391 steps on 聽 in 200 poems, largest difference in any odds: intact 1.9e-15, -n51 2.3e-15, -n117 2.3e-15, -both 2.4e-15, -control 2.6e-15
+D21's 240 poems: 274 steps on 聽, 聽見 125, share 0.46; her mean odds of 見 there 0.433
+   n51: fires at 99% of them; off at that one step (D21's rule), her odds of 見 lose +0.0185; off everywhere +0.0183
+   n117: fires at 100% of them; off at that one step (D21's rule), her odds of 見 lose +0.0300; off everywhere +0.0296
+
+====================================================================================================
+FREE WRITING — 16000 seeds (32000001..32016000), ~, 80 characters, temperature 0.85, the same seeds in every condition
+====================================================================================================
+condition   steps on 聽   聽見    share of 聽 followed by 見     drop against intact            drop as part of the intact share
+intact          16673    6795    0.4075 [0.3957, 0.4192]
+-n51            16688    6316    0.3785 [0.3671, 0.3898]    +0.0291 [+0.0247, +0.0335]    +7.1% [+6.1, +8.2]
+-n117           16872    6204    0.3677 [0.3564, 0.3791]    +0.0398 [+0.0345, +0.0454]    +9.8% [+8.5, +11.1]
+-both           16937    5776    0.3410 [0.3297, 0.3518]    +0.0665 [+0.0602, +0.0731]    +16.3% [+14.9, +17.8]
+-control        16659    7219    0.4333 [0.4219, 0.4449]    -0.0258 [-0.0315, -0.0200]    -6.3% [-7.8, -4.9]
+95% half-width of a drop: with the same seeds -n51 0.0044, -n117 0.0055, -both 0.0065, -control 0.0057; with different seeds in every condition it would be 0.0166
+both minus n51 alone: +0.0374 [+0.0321, +0.0429]; both minus n117 alone: +0.0267 [+0.0223, +0.0312]; both minus control: +0.0923 [+0.0845, +0.1003]
+
+====================================================================================================
+FIXED TEXT — every version reads the 16000 intact poems: her odds of 見 at the 16673 steps on 聽
+====================================================================================================
+reader      mean odds of 見                drop against intact               part of the intact odds
+intact      0.4048 [0.3971, 0.4121]
+-n51        0.3863 [0.3788, 0.3935]    +0.01849 [+0.01816, +0.01880]    +4.6% [+4.5, +4.6]
+-n117       0.3744 [0.3669, 0.3817]    +0.03035 [+0.02986, +0.03083]    +7.5% [+7.3, +7.7]
+-both       0.3556 [0.3483, 0.3628]    +0.04911 [+0.04833, +0.04983]    +12.1% [+11.9, +12.3]
+-control    0.4213 [0.4136, 0.4286]    -0.01650 [-0.01684, -0.01616]    -4.1% [-4.2, -4.0]
+what she wrote against her odds, intact poems: 6795 聽見 written, 6748.5 expected, +0.85 standard errors
+
+====================================================================================================
+STAND-INS — random directions in place of what n51 and n117 write, same moments and strengths (400 intact poems, 773 steps on 聽)
+====================================================================================================
+the pair: drop +0.0506 from 0.4076. 1000 random pairs: median +0.0039, middle 95% -0.0250 to +0.0297, 95th percentile +0.0268, largest +0.0433
+random pairs that lower 聽見 as much as the pair: 0 of 1000 (0.0%); the pair stands 3.3 standard deviations above their mean
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+P1, each alone: n51 +0.0291 [+0.0247, +0.0335] (expected 0.018, bar 0.009) yes; n117 +0.0398 [+0.0345, +0.0454] (expected 0.030, bar 0.015) yes -> PASS
+P2, both: +0.0665 [+0.0602, +0.0731] (expected 0.048, bar 0.024); more than n51 alone yes, more than n117 alone yes -> PASS
+P3a, control pair in free writing: -0.0258 [-0.0315, -0.0200], bar +-0.0222; pair minus control +0.0923 [+0.0845, +0.1003] -> FAIL
+P3b, stand-ins on fixed text: 0.0% do as much, bar 5% -> PASS
+FINAL VERDICT: PARTIALLY SUPPORTED
+
+====================================================================================================
+ADDITIVE, REDUNDANT OR SYNERGISTIC?
+====================================================================================================
+free writing: n51 +0.02907 and n117 +0.03984 add up to +0.06890; both together +0.06652; excess -0.00239 [-0.00781, +0.00296], as part of the sum -3.5% [-10.6, +4.6] -> ADDITIVE
+fixed text: n51 +0.01849 and n117 +0.03035 add up to +0.04884; both together +0.04911; excess +0.00026 [+0.00024, +0.00029], as part of the sum +0.5% [+0.5, +0.6] -> ADDITIVE
+
+====================================================================================================
+S1 — this step or the page? (mean odds of 見 on 聽)
+====================================================================================================
+                          read with the pair          read without it
+written with the pair     0.4048 [0.3971, 0.4121]    0.3556 [0.3483, 0.3628]
+written without it        0.3866 [0.3791, 0.3939]    0.3384 [0.3313, 0.3453]
+whole difference +0.0664 [+0.0629, +0.0700]; this step +0.0487 [+0.0479, +0.0494] (on the one text +0.0491 [+0.0483, +0.0498], on the other +0.0483 [+0.0475, +0.0490]); the page +0.0177 [+0.0143, +0.0213]; direct share 0.73 [0.70, 0.77]
+drop in free writing divided by the drop on fixed text: 1.35 [1.23, 1.49]
+what she wrote against her odds, poems without the pair: +0.85 standard errors
+
+====================================================================================================
+S2 — the echo: first 聽 of a poem, and later ones by what followed the 聽 before
+====================================================================================================
+intact     first 聽 0.384 [0.374, 0.395] (n=8316); later, the 聽 before got its 見 0.762 [0.746, 0.777] (n=3388); later, it did not 0.205 [0.191, 0.219] (n=4969)
+-n51       first 聽 0.358 [0.347, 0.368] (n=8319); later, the 聽 before got its 見 0.734 [0.717, 0.750] (n=3158); later, it did not 0.196 [0.183, 0.209] (n=5211)
+-n117      first 聽 0.340 [0.330, 0.350] (n=8322); later, the 聽 before got its 見 0.749 [0.732, 0.765] (n=3163); later, it did not 0.187 [0.174, 0.199] (n=5387)
+-both      first 聽 0.317 [0.307, 0.327] (n=8328); later, the 聽 before got its 見 0.725 [0.707, 0.743] (n=2957); later, it did not 0.176 [0.164, 0.188] (n=5652)
+-control   first 聽 0.408 [0.397, 0.418] (n=8357); later, the 聽 before got its 見 0.760 [0.744, 0.775] (n=3549); later, it did not 0.235 [0.221, 0.249] (n=4753)
+drop on the first 聽 only: -n51 +0.0265 [+0.0226, +0.0304]; -n117 +0.0441 [+0.0392, +0.0490]; -both +0.0671 [+0.0612, +0.0729]; -control -0.0235 [-0.0290, -0.0182]
+first 聽 only, both against the sum of the two alone: -5.0% [-10.9, +1.7] of the sum -> ADDITIVE
+
+====================================================================================================
+S3 — was the card's size enough? The same experiment ten times, 1600 seeds each
+====================================================================================================
+seeds 32000001..32001600: intact 0.399; -n51 +0.038 [+0.022, +0.054]; -n117 +0.033 [+0.016, +0.051]; -both +0.070 [+0.049, +0.092]; -control -0.027 [-0.046, -0.009]
+seeds 32001601..32003200: intact 0.422; -n51 +0.033 [+0.020, +0.045]; -n117 +0.042 [+0.026, +0.059]; -both +0.077 [+0.055, +0.100]; -control -0.032 [-0.052, -0.013]
+seeds 32003201..32004800: intact 0.401; -n51 +0.025 [+0.011, +0.038]; -n117 +0.036 [+0.019, +0.054]; -both +0.064 [+0.044, +0.085]; -control -0.027 [-0.044, -0.010]
+seeds 32004801..32006400: intact 0.413; -n51 +0.028 [+0.016, +0.042]; -n117 +0.059 [+0.040, +0.080]; -both +0.078 [+0.059, +0.099]; -control -0.023 [-0.040, -0.006]
+seeds 32006401..32008000: intact 0.393; -n51 +0.016 [+0.005, +0.027]; -n117 +0.023 [+0.009, +0.038]; -both +0.053 [+0.035, +0.071]; -control -0.022 [-0.040, -0.005]
+seeds 32008001..32009600: intact 0.415; -n51 +0.036 [+0.021, +0.052]; -n117 +0.034 [+0.019, +0.050]; -both +0.051 [+0.032, +0.069]; -control -0.030 [-0.048, -0.011]
+seeds 32009601..32011200: intact 0.408; -n51 +0.034 [+0.019, +0.051]; -n117 +0.047 [+0.028, +0.066]; -both +0.070 [+0.050, +0.090]; -control -0.016 [-0.033, +0.001]
+seeds 32011201..32012800: intact 0.394; -n51 +0.021 [+0.009, +0.034]; -n117 +0.040 [+0.023, +0.058]; -both +0.057 [+0.038, +0.078]; -control -0.033 [-0.053, -0.015]
+seeds 32012801..32014400: intact 0.422; -n51 +0.033 [+0.019, +0.048]; -n117 +0.043 [+0.025, +0.061]; -both +0.074 [+0.054, +0.095]; -control -0.028 [-0.048, -0.008]
+seeds 32014401..32016000: intact 0.410; -n51 +0.028 [+0.017, +0.040]; -n117 +0.040 [+0.025, +0.056]; -both +0.072 [+0.052, +0.093]; -control -0.020 [-0.037, -0.003]
+blocks whose interval is above 0: -n51 10 of 10, -n117 10 of 10, -both 10 of 10, -control 0 of 10
+
+====================================================================================================
+S4 — who else? Each neuron silenced alone, the same 400 intact poems (773 steps on 聽); intact odds of 見 0.4076
+====================================================================================================
+lean toward 聽見 (drop when silenced): L1 n64 +0.0523, L0 n25 +0.0445, L1 n117 +0.0311, L1 n51 +0.0192, L0 n116 +0.0187, L1 n85 +0.0157, L1 n97 +0.0109, L0 n108 +0.0074, L1 n15 +0.0073, L1 n17 +0.0051, L1 n12 +0.0047, L1 n98 +0.0047
+lean against it: L1 n106 -0.0172, L0 n124 -0.0166, L0 n56 -0.0149, L1 n30 -0.0124, L0 n98 -0.0117, L0 n101 -0.0109, L1 n93 -0.0084, L0 n29 -0.0075, L0 n125 -0.0072, L1 n101 -0.0071, L1 n43 -0.0056, L0 n71 -0.0049
+   L1 n117: +0.0311, rank 2 of 128 in layer 1, 3 of 256
+   L1 n51: +0.0192, rank 3 of 128 in layer 1, 4 of 256
+   L1 n64: +0.0523, rank 1 of 128 in layer 1, 1 of 256
+   L1 n106: -0.0172, rank 128 of 128 in layer 1, 256 of 256
+   L1 n81: +0.0005, rank 24 of 128 in layer 1, 49 of 256
+layer 1, one neuron at a time: 67 lean toward it, +0.1785 in all; 61 against, -0.0772
+whole parts silenced, drop in her odds of 見 on 聽: all of layer 1's neurons +0.1424; all of layer 0's neurons +0.0189; head L0H0 +0.0133; head L0H1 -0.0162; head L1H0 -0.0107; head L1H1 -0.0351; the pointer -0.0256
+
+====================================================================================================
+S5 — which way out? (fixed text, the pair silenced on one route only)
+====================================================================================================
+vocabulary scores only +0.04650 [+0.04578, +0.04719]; pointer only +0.00131 [+0.00100, +0.00163]; both routes +0.04911 [+0.04833, +0.04983]; vocabulary share 94.7% [94.1, 95.3]
+
+====================================================================================================
+S6 — what takes 見's place after 聽?
+====================================================================================================
+fixed text, both silenced: 見 -4.91 points; gains 你 +0.92, 。 +0.72, 到 +0.49, 得 +0.42, 過 +0.39, 我 +0.37, 了 +0.33, 的 +0.24
+share of what 見 loses that goes to each: 你 19%, 。 15%, 到 10%, 得 9%, 過 8%, 我 8%, 了 7%, 的 5%
+her odds after 聽, intact -> without the pair: 見 40.5% -> 35.6%, 。 15.4% -> 16.1%, 你 14.8% -> 15.7%, 到 6.3% -> 6.8%, 我 3.8% -> 4.2%, 得 3.2% -> 3.6%, ， 1.7% -> 1.9%, 過 1.6% -> 2.0%
+written after 聽, intact: 見 40.8%, 。 15.0%, 你 14.8%, 到 6.4%, 我 3.9%, 得 2.9%, ， 1.7%, 過 1.5%
+written after 聽, -both: 見 34.1%, 。 16.3%, 你 16.0%, 到 7.0%, 我 4.4%, 得 3.5%, ， 2.1%, 過 1.9%
+
+====================================================================================================
+S7 — 聽見 or any 見? (fixed text: the first 2000 intact poems, every step)
+====================================================================================================
+after 聽              (2069 steps): odds of 見 39.683%; without n51 37.854%, without n117 36.670%, without both 34.818%, that is -12.3% of its value
+after anything else  (157931 steps): odds of 見 0.177%; without n51 0.167%, without n117 0.166%, without both 0.157%, that is -11.5% of its value
+share of all her 見 that comes after 聽: 74.6%
+where the odds of 見 are lost: 聽 76% (39.7% -> 34.8%, n=2069), 夢 7% (3.4% -> 2.2%, n=811), 得 6% (4.3% -> 3.4%, n=881), 看 5% (32.9% -> 26.6%, n=103), 不 2% (6.0% -> 5.3%, n=476), 相 1% (8.8% -> 8.1%, n=185), 照 1% (13.2% -> 8.6%, n=18), 望 0% (6.1% -> 4.6%, n=43)
+free writing, 見 after anything but 聽, per 1000 characters: intact 1.712, -n51 1.580, -n117 1.705, -both 1.554, -control 1.716; change against intact: -n51 -7.7% [-9.5, -6.0], -n117 -0.4% [-2.7, +2.0], -both -9.3% [-11.9, -6.5], -control +0.2% [-2.2, +2.7]
+
+====================================================================================================
+S8 — side effects
+====================================================================================================
+intact     poems identical to the intact ones 100.0%; per 1000 characters 聽 13.03, 聽見 5.309; ~ per poem 3.691; distinct bigrams 0.6830
+-n51       poems identical to the intact ones 90.3%; per 1000 characters 聽 13.04, 聽見 4.934; ~ per poem 3.694; distinct bigrams 0.6833; change: 聽 +0.1% [-0.5, +0.6], 聽見 -7.0% [-8.3, -5.8], ~ +0.1% [-0.1, +0.3], bigrams +0.0% [-0.0, +0.1]
+-n117      poems identical to the intact ones 83.4%; per 1000 characters 聽 13.18, 聽見 4.847; ~ per poem 3.696; distinct bigrams 0.6835; change: 聽 +1.2% [+0.5, +1.9], 聽見 -8.7% [-10.2, -7.2], ~ +0.1% [-0.1, +0.4], bigrams +0.1% [+0.0, +0.1]
+-both      poems identical to the intact ones 78.2%; per 1000 characters 聽 13.23, 聽見 4.513; ~ per poem 3.690; distinct bigrams 0.6835; change: 聽 +1.6% [+0.7, +2.4], 聽見 -15.0% [-16.7, -13.3], ~ -0.0% [-0.3, +0.3], bigrams +0.1% [-0.0, +0.2]
+-control   poems identical to the intact ones 68.0%; per 1000 characters 聽 13.01, 聽見 5.640; ~ per poem 3.732; distinct bigrams 0.6839; change: 聽 -0.1% [-1.0, +0.9], 聽見 +6.2% [+4.5, +8.1], ~ +1.1% [+0.7, +1.6], bigrams +0.1% [+0.0, +0.2]
+
+====================================================================================================
+S9 — the four neurons on 聽 (intact poems)
+====================================================================================================
+n51: on at 99.3% of the steps on 聽, mean 0.411, loudness 0.0759; where 見 follows 0.426, where not 0.401
+n117: on at 99.8% of the steps on 聽, mean 0.720, loudness 0.1606; where 見 follows 0.768, where not 0.686
+n106: on at 98.5% of the steps on 聽, mean 0.395, loudness 0.0838; where 見 follows 0.379, where not 0.405
+n81: on at 99.1% of the steps on 聽, mean 0.384, loudness 0.0694; where 見 follows 0.369, where not 0.395
+
+weights sha256 at end:   7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+weights unchanged: True

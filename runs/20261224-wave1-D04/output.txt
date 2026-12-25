@@ -1,0 +1,127 @@
+
+========================================================================
+0. SETUP AND ANCHOR CHECK
+========================================================================
+vocabulary 384, width 128, descriptor matrix (128, 384)
+candidates per probe: 381 (ids 2..383 minus the probe itself)
+mean cosine over all pairs of different characters (how high 'unrelated' sits):
+  embed        mean -0.001  sd 0.143  99th percentile 0.49
+  unembed      mean 0.000  sd 0.172  99th percentile 0.54
+  descriptors  mean -0.003  sd 0.123  99th percentile 0.55
+descriptor columns: norm min 1.916, max 2.083; share of exact zeros 0.000
+anchor check: 9 of 9 prior cosines reproduce at 2 decimals; 唱 embed top-6 in the same order: True
+
+========================================================================
+1. PRIMARY — 唱's top-6 neighbours, raw cosine
+========================================================================
+embed        喚 0.64 · 叫 0.60 · 喊 0.58 · 做 0.56 · 學 0.55 · 呼 0.54   (7th: 教 0.52)
+             call-cluster in top-6: 4 of 4   [喚 rank 1 (0.64), 叫 rank 2 (0.60), 喊 rank 3 (0.58), 呼 rank 6 (0.54)]
+unembed      喊 0.69 · 喚 0.67 · 叫 0.65 · 教 0.60 · 問 0.56 · 說 0.55   (7th: 聽 0.53)
+             call-cluster in top-6: 3 of 4   [喚 rank 2 (0.67), 叫 rank 3 (0.65), 喊 rank 1 (0.69), 呼 rank 8 (0.47)]
+descriptors  喚 0.56 · 叫 0.54 · 寫 0.53 · 說 0.50 · 喊 0.49 · 聞 0.49   (7th: 呼 0.47)
+             call-cluster in top-6: 3 of 4   [喚 rank 1 (0.56), 叫 rank 2 (0.54), 喊 rank 5 (0.49), 呼 rank 7 (0.47)]
+rule: at least 3 of 4 in the top-6; passed in: embed, unembed, descriptors
+VERDICT: SUPPORTED
+
+========================================================================
+S1. WHERE THE CLOSENESS LIVES — own vector vs projected descriptor
+========================================================================
+embed: size of 唱's own part 0.36, descriptor part 0.87, sum 1.10
+  唱-喚  cosine 0.64 = own·own +0.008  descriptor·descriptor +0.479  cross +0.158
+  唱-叫  cosine 0.60 = own·own +0.002  descriptor·descriptor +0.468  cross +0.127
+  唱-喊  cosine 0.58 = own·own +0.005  descriptor·descriptor +0.462  cross +0.108
+  唱-呼  cosine 0.54 = own·own +0.005  descriptor·descriptor +0.472  cross +0.068
+  shares: own·own 1%, descriptor·descriptor 80%, cross 19%  → reading: descriptor·descriptor
+  own part alone         娘 0.25 · 吹 0.22 · 荷 0.22 · 疼 0.22 · 每 0.21 · 買 0.21   call-cluster: 0 of 4
+  descriptor part alone  喚 0.72 · 叫 0.69 · 喊 0.67 · 呼 0.64 · 寫 0.64 · 聞 0.63   call-cluster: 4 of 4
+unembed: size of 唱's own part 0.26, descriptor part 0.60, sum 0.76
+  唱-喚  cosine 0.67 = own·own +0.067  descriptor·descriptor +0.416  cross +0.187
+  唱-叫  cosine 0.65 = own·own +0.006  descriptor·descriptor +0.550  cross +0.090
+  唱-喊  cosine 0.69 = own·own +0.013  descriptor·descriptor +0.500  cross +0.181
+  唱-呼  cosine 0.47 = own·own -0.037  descriptor·descriptor +0.508  cross +0.002
+  shares: own·own 2%, descriptor·descriptor 80%, cross 19%  → reading: descriptor·descriptor
+  own part alone         貓 0.49 · 輕 0.49 · 買 0.47 · 侯 0.47 · 玉 0.42 · 啦 0.41   call-cluster: 0 of 4
+  descriptor part alone  叫 0.80 · 喚 0.76 · 說 0.75 · 喊 0.74 · 問 0.70 · 呼 0.68   call-cluster: 4 of 4
+
+========================================================================
+S2. HOW SPECIAL SURVIVAL IS — same rule for the other characters
+========================================================================
+characters tested: 381; embed neighbours at ranks 1, 2, 3 and 6, at least 3 of 4 kept
+  kept in unembed:     182 of 381 = 47.8%
+  kept in descriptors: 270 of 381 = 70.9%
+  kept in both:        165 of 381 = 43.3%
+  唱 itself: 3 of 4 in unembed, 3 of 4 in descriptors
+  reading: survival in both is in between (10% to 50%)
+  for scale, chance of 3+ of 4 in a random top-6 of 381: 8.7e-06
+
+========================================================================
+S3. RIVAL EXPLANATIONS — is it calling, or just shape / speech / verbs / music?
+========================================================================
+embed: calling (喚叫喊呼) mean cosine 0.59
+  vs mouth radical, not calling  mean -0.01; closest 吻 rank 36; calling wins 40 of 40 pairs = 100% → ruled out
+  vs speaking, not calling       mean 0.36; closest 說 rank 10; calling wins 20 of 20 pairs = 100% → ruled out
+  vs plain verbs                 mean 0.25; closest 做 rank 4; calling wins 38 of 40 pairs = 95% → ruled out
+  vs music                       mean 0.17; closest 歌 rank 26; calling wins 16 of 16 pairs = 100% → ruled out
+unembed: calling (喚叫喊呼) mean cosine 0.62
+  vs mouth radical, not calling  mean 0.18; closest 呀 rank 23; calling wins 40 of 40 pairs = 100% → ruled out
+  vs speaking, not calling       mean 0.43; closest 問 rank 5; calling wins 18 of 20 pairs = 90% → ruled out
+  vs plain verbs                 mean 0.27; closest 買 rank 10; calling wins 40 of 40 pairs = 100% → ruled out
+  vs music                       mean -0.12; closest 歌 rank 68; calling wins 16 of 16 pairs = 100% → ruled out
+descriptors: calling (喚叫喊呼) mean cosine 0.51
+  vs mouth radical, not calling  mean -0.04; closest 吻 rank 61; calling wins 40 of 40 pairs = 100% → ruled out
+  vs speaking, not calling       mean 0.40; closest 說 rank 4; calling wins 18 of 20 pairs = 90% → ruled out
+  vs plain verbs                 mean 0.16; closest 寫 rank 3; calling wins 38 of 40 pairs = 95% → ruled out
+  vs music                       mean 0.17; closest 歌 rank 31; calling wins 16 of 16 pairs = 100% → ruled out
+
+========================================================================
+S4. BOTH WAYS ROUND, AND HUBS
+========================================================================
+embed:
+  唱's rank in their lists: 喚 1, 叫 3, 喊 4, 呼 4
+  characters listing them in a top-6 (6 on average): 喚 12, 叫 13, 喊 6, 呼 4, 唱 12
+unembed:
+  唱's rank in their lists: 喚 1, 叫 6, 喊 4, 呼 5
+  characters listing them in a top-6 (6 on average): 喚 7, 叫 20 HUB, 喊 7, 呼 4, 唱 11
+descriptors:
+  唱's rank in their lists: 喚 4, 叫 6, 喊 5, 呼 5
+  characters listing them in a top-6 (6 on average): 喚 8, 叫 10, 喊 4, 呼 3, 唱 10
+
+========================================================================
+S5. CONTROLS — 愛 and 月
+========================================================================
+愛 embed        疼 0.64 · 思 0.48 · 夢 0.42 · 待 0.40 · 念 0.40 · 情 0.40
+愛 unembed      親 0.59 · 疼 0.57 · 想 0.49 · 要 0.49 · 喜 0.48 · 好 0.44
+愛 descriptors  夢 0.55 · 親 0.47 · 戀 0.46 · 忘 0.37 · 意 0.37 · 情 0.36
+月 embed        星 0.52 · 夏 0.44 · 光 0.42 · 夕 0.41 · 宵 0.38 · 雨 0.38
+月 unembed      星 0.69 · 光 0.57 · 盞 0.56 · 日 0.52 · 歲 0.50 · 夜 0.50
+月 descriptors  年 0.54 · 歲 0.54 · 星 0.53 · 日 0.48 · 夜 0.48 · 天 0.42
+embed top-6 neighbours that reappear in the top-6 of the other spaces:
+  唱: 3 of 6 in unembed, 3 of 6 in descriptors
+  愛: 1 of 6 in unembed, 2 of 6 in descriptors
+  月: 2 of 6 in unembed, 1 of 6 in descriptors
+  average over all 382 characters: 3.23 in unembed, 4.00 in descriptors
+
+========================================================================
+S6. CENTERED COSINE — subtract each space's mean vector first
+========================================================================
+embed        喚 0.65 · 叫 0.60 · 喊 0.58 · 做 0.57 · 學 0.55 · 呼 0.55   call-cluster: 4 of 4 (raw 4) → same side of the rule
+unembed      喊 0.70 · 喚 0.67 · 叫 0.65 · 教 0.60 · 問 0.56 · 說 0.55   call-cluster: 3 of 4 (raw 3) → same side of the rule
+descriptors  喚 0.56 · 叫 0.54 · 寫 0.53 · 說 0.50 · 喊 0.49 · 聞 0.49   call-cluster: 3 of 4 (raw 3) → same side of the rule
+
+========================================================================
+X. EXPLORATORY (added after the first run, see PREREG deviations)
+========================================================================
+X1. S1's descriptor share for the other characters (embed neighbours at ranks 1, 2, 3, 6)
+  embed: 381 of 381 characters eligible; median share 83%; share >= 50% in 381 of 381 = 100%; 唱 80%, matched or beaten by 255 of 381 = 67%
+    reading: descriptor-driven closeness is the general rule for her vocabulary
+  unembed: 380 of 381 characters eligible; median share 85%; share >= 50% in 379 of 380 = 100%; 唱 80%, matched or beaten by 265 of 380 = 70%
+    reading: descriptor-driven closeness is the general rule for her vocabulary
+X2. The same split for each control's closest embed neighbour
+  愛-疼 embed    cosine 0.64 = own·own +0.063  descriptor·descriptor +0.334  cross +0.238  (descriptor share 53%)
+  愛-疼 unembed  cosine 0.57 = own·own -0.012  descriptor·descriptor +0.372  cross +0.206  (descriptor share 66%)
+  愛-疼 raw descriptors: cosine 0.29, rank 10 of 381
+  月-星 embed    cosine 0.52 = own·own -0.032  descriptor·descriptor +0.433  cross +0.120  (descriptor share 83%)
+  月-星 unembed  cosine 0.69 = own·own -0.013  descriptor·descriptor +0.552  cross +0.155  (descriptor share 80%)
+  月-星 raw descriptors: cosine 0.53, rank 3 of 381
+
+END OF OUTPUT

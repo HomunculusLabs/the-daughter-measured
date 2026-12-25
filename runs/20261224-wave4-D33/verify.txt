@@ -1,0 +1,69 @@
+brief: 145 numbers, 128 distinct, missing from output.txt: none
+index line: 19 numbers, 18 distinct, missing from output.txt: none
+  OK   row 'late 。 followed by `~`': ['11.8', '29.9', '32.2', '14.8']
+  OK   row 'any 。 followed by `~`': ['23.7', '28.6', '29.5', '25.4']
+  OK   row 'first stanza closed within 40 characters': ['82.2', '91.1', '91.9', '83.6']
+  OK   row 'poems of 5000 that never write another `~`': ['447', '75', '42', '316']
+  OK   row 'any 。 followed by a line break': ['10.7', '4.7', '4.7', '10.0']
+  OK   row 'while she writes a 。: top copy target is an earlier 。': ['0.702', '0.693', 'no pointer', 'no pointer']
+  OK   row 'while she writes a 。: copied share of its probability': ['0.410', '0.375', 'no pointer', 'no pointer']
+  OK   row 'lines that repeat an earlier line': ['0.103', '0.067', '0.024', '0.029']
+  OK   row 'distinct bigrams (variety)': ['0.683', '0.738', '0.819', '0.796']
+  OK   row 'stutters per poem (也也, 的的)': ['0.456', '0.446', '0.075', '0.076']
+  OK   row '愛你 per poem': ['1.447', '1.538', '1.783', '1.711']
+  OK   split 'late 。 followed by `~` (share)': ['+0.177', '+0.027']
+  OK   split 'stutters per poem': ['-0.005', '-0.376']
+  OK   split 'lines that repeat an earlier line': ['-0.020', '-0.058']
+  OK   split 'lines that open like an earlier line': ['-0.069', '-0.060']
+  OK   split 'distinct bigrams': ['+0.039', '+0.097']
+  OK   row 'whole poems, against pointer on': ['50 of 90', '55 of 90']
+  OK   row 'whole poems, against pointer off': ['37 of 90', '72 of 90']
+  OK   row 'one stanza each, against pointer on (exploratory)': ['28 of 50', '27 of 50']
+  OK   row 'one stanza each, against pointer off (exploratory)': ['51 of 100', '56 of 100']
+  OK   PARTIALLY SUPPORTED**, 2 of 3 predictions
+  OK   gives back 0.89 [0.78, 1.01] of the late closing that the pointer takes away (bar: two thirds)
+  OK   stay at 0.987 [0.980, 0.993] and 0.915 [0.907, 0.923] of their value with the pointer on (bar 0.80)
+  OK   Against pointer on it does, 0.556 [0.453, 0.654]
+  OK   it does not, 0.411 [0.315, 0.514]
+  OK   Failed: a reader does not lose by it
+  OK   the blind failed by my own rule, against pointer on only just
+  OK   in 28 of the 72 pairs where I had spotted it, and in 9 of the 18 where I had not
+  OK   There I could not tell them apart
+  OK   neither side wins (0.510 [0.413, 0.606])
+  OK   120 of 180 muted poems read well
+  OK   against 46 of 90 with the pointer on and 64 of 90 with it off
+  OK   I marked 60 unlabelled stanza endings of each kind. 31 work as an ending with the pointer on, 33 muted, 30 with it off
+  OK   0.9% of what follows would have to change to match them, against 8.0% to match pointer on
+  OK   a `~` follows 15.8% of the time, against 13.5% with the pointer on (+2.3 points [+0.9, +3.7]) and 16.4% with it off
+  OK   3.341 characters on average against 3.320. With it off they have 3.552
+  OK   6.8% of her `~`, against 2.6% with the pointer off and 7.7% with it on
+  OK   close 0.9 points less often than pointer-less ones. Most of that, 0.84 [0.61, 1.29]
+  OK   they write fewer 愛你。, and a `~` follows those far more often than any other 。 (65.0% against 24.9%
+  OK   With the right one, +18.1 points [+16.2, +20.0] on late 。
+  OK   the D05, D06 and D22 numbers come back exactly on their own seeds
+  OK   every poem on the first sheet matches the stock generator
+  OK   whole stanzas and poems stay with the pointer off, as D24 advised
+  OK   0.357 clean couplets per poem, 0.247 muted, 0.201 with the pointer on
+  OK   "more natural lines" in 42 of 53 pairs
+  OK   4.362 per poem against 3.673
+  OK   5000 seeds, 3300001..3305000, each written four ways, temp 0.85
+  OK   example, pointer on: quoted as written, no second stanza
+  OK   example, pointer on: a line break after every 。 from 花寒。 on
+  OK   example, muted: same up to 每年的。, then ~
+  OK   example, pointer off: quoted as written
+  OK   sheet1.txt has the hash logged in PREREG.md
+  OK   sheet2.txt has the hash logged in PREREG.md
+  OK   sheet3.txt has the hash logged in PREREG.md
+  OK   ratings1.txt has the hash logged in PREREG.md
+  OK   ratings2.txt has the hash logged in PREREG.md
+  OK   ratings3.txt has the hash logged in PREREG.md
+  OK   guess1.txt has the hash logged in PREREG.md
+  OK   guess3.txt has the hash logged in PREREG.md
+  OK   analyze.py has the hash logged in PREREG.md
+  OK   output-first-unblinding.txt has the hash logged in PREREG.md
+  only in the first unblinding: ['/home/t3rpz/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/fu', '  cpu = _conversion_method_template(device=torch.device("cpu"))', 'PREREGISTERED VERDICT: REFUTED (2 of 3 predictions hold)']
+  only in output.txt: ['poems.json.gz: 23200 poems from an earlier run of this script', 'PREREGISTERED VERDICT: PARTIALLY SUPPORTED (2 of 3 predictions hold)']
+  OK   preregistered part as first printed, except the named lines
+  OK   crosscheck.py passed, 63 checks
+  OK   weights unchanged
+VERIFY: PASS

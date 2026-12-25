@@ -1,0 +1,246 @@
+
+==============================================================================
+D06 — attention and copy ablations: setup
+==============================================================================
+prompt '~', 80 characters per poem, temperature 0.85
+primary corpus: seeds 1..20 (20 poems per condition)
+replication corpus: seeds 21..200 (180 fresh poems per condition)
+conditions: baseline, -L1H0, -pointer, -L1H1
+torch threads: 1
+t critical values: df 19 -> 2.093, df 179 -> 1.973
+
+==============================================================================
+GATES — is the re-implementation faithful, and do the switches do what they say?
+==============================================================================
+fidelity: max abs log-prob difference, both switches off, vs stock m.forward (limit 1e-6)
+  fixed line, 21 characters: 0.000e+00  OK
+  stock poem, 128 characters: 0.000e+00  OK
+switches vs an independent route through stock m.forward, 128 characters (limit 1e-6)
+  -L1H0 switch vs weight copy with that head's output matrix zeroed: 0.000e+00  OK
+  -L1H1 switch vs weight copy with that head's output matrix zeroed: 0.000e+00  OK
+  -pointer switch vs stock with the `copied` add skipped and renormalised (probabilities): 3.331e-16  OK
+dead-switch guard: max abs log-prob change each switch causes on that input
+  -L1H0: 2.03
+  -pointer: 5.53
+  -L1H1: 1.55
+
+==============================================================================
+GENERATION — fresh instance per condition, stock generate()
+==============================================================================
+  baseline: 200 poems; all 31 weight tensors untouched: True
+  -L1H0: 200 poems; all 31 weight tensors untouched: True
+  -pointer: 200 poems; all 31 weight tensors untouched: True
+  -L1H1: 200 poems; all 31 weight tensors untouched: True
+determinism: baseline text identical to common.poem() on 20 of 20 seeds
+  -L1H0: 0 of 20 poems identical to baseline
+  -pointer: 0 of 20 poems identical to baseline
+  -L1H1: 0 of 20 poems identical to baseline
+
+==============================================================================
+PRIMARY RESULT — seeds 1..20
+==============================================================================
+
+-L1H0 vs baseline (n=20 seed pairs)
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.693    0.651   -0.042   [-0.115, +0.030]   0.24656   up         inconclusive (PRIMARY)
+  entropy       4.295    4.072   -0.223   [-0.502, +0.055]   0.10962   up         inconclusive (PRIMARY)
+  stanzas       3.700    4.150   +0.450   [-0.921, +1.821]   0.54407   down       inconclusive
+  愛你          0.950    1.000   +0.050   [-0.547, +0.647]   1.00000   down       inconclusive
+
+-pointer vs baseline (n=20 seed pairs)
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.693    0.832   +0.139   [+0.095, +0.184]   0.00001   up         confirmed (PRIMARY)
+  entropy       4.295    4.647   +0.352   [+0.154, +0.549]   0.00009   up         confirmed (PRIMARY)
+  stanzas       3.700    3.750   +0.050   [-1.269, +1.369]   1.00000   up         inconclusive
+  愛你          0.950    1.000   +0.050   [-0.441, +0.541]   1.00000   down       inconclusive
+
+-L1H1 vs baseline (n=20 seed pairs)  [control, no prediction]
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.693    0.657   -0.036   [-0.090, +0.018]   0.18491   -          no clear change
+  entropy       4.295    4.055   -0.240   [-0.486, +0.006]   0.05501   -          no clear change
+  stanzas       3.700    3.400   -0.300   [-2.110, +1.510]   0.77495   -          no clear change
+  愛你          0.950    1.300   +0.350   [-0.367, +1.067]   0.45382   -          no clear change
+
+primary cells:
+  distinct under -L1H0: inconclusive
+  entropy under -L1H0: inconclusive
+  distinct under -pointer: confirmed
+  entropy under -pointer: confirmed
+confirmed 2, contradicted 0, inconclusive 2 of 4 primary cells
+PREREGISTERED VERDICT: PARTIALLY SUPPORTED
+
+==============================================================================
+REPLICATION — 180 fresh seeds (21..200), no weight in the verdict
+==============================================================================
+
+-L1H0 vs baseline (n=180 seed pairs)
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.668    0.655   -0.013   [-0.031, +0.005]   0.15057   up         inconclusive (PRIMARY)
+  entropy       4.192    4.099   -0.093   [-0.162, -0.023]   0.00948   up         contradicted (PRIMARY)
+  stanzas       3.778    3.828   +0.050   [-0.404, +0.504]   0.84855   down       inconclusive
+  愛你          1.483    1.867   +0.383   [+0.080, +0.687]   0.01451   down       contradicted
+
+-pointer vs baseline (n=180 seed pairs)
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.668    0.810   +0.142   [+0.127, +0.157]   0.00001   up         confirmed (PRIMARY)
+  entropy       4.192    4.556   +0.364   [+0.308, +0.421]   0.00001   up         confirmed (PRIMARY)
+  stanzas       3.778    4.239   +0.461   [+0.078, +0.844]   0.02029   up         confirmed
+  愛你          1.483    1.911   +0.428   [+0.163, +0.692]   0.00182   down       contradicted
+
+-L1H1 vs baseline (n=180 seed pairs)  [control, no prediction]
+  metric     baseline  ablated     diff   95% interval         p_flip   predicted  outcome
+  distinct      0.668    0.663   -0.005   [-0.024, +0.013]   0.57057   -          no clear change
+  entropy       4.192    4.132   -0.060   [-0.125, +0.006]   0.07244   -          no clear change
+  stanzas       3.778    4.022   +0.244   [-0.148, +0.637]   0.23182   -          no clear change
+  愛你          1.483    1.783   +0.300   [+0.032, +0.568]   0.03161   -          changed
+
+primary run vs replication:
+  distinct under -L1H0: inconclusive -> inconclusive
+  entropy under -L1H0: inconclusive -> contradicted
+  stanzas under -L1H0: inconclusive -> inconclusive
+  愛你 under -L1H0: inconclusive -> contradicted
+  distinct under -pointer: confirmed -> confirmed
+  entropy under -pointer: confirmed -> confirmed
+  stanzas under -pointer: inconclusive -> confirmed
+  愛你 under -pointer: inconclusive -> contradicted
+
+repetition rate = 1 - distinct (share of bigrams already used earlier in the same poem):
+  seeds 1..20: baseline 0.307, -L1H0 0.349, -pointer 0.168, -L1H1 0.343; -pointer removes 45% of the repeats
+  seeds 21..200: baseline 0.332, -L1H0 0.345, -pointer 0.190, -L1H1 0.337; -pointer removes 43% of the repeats
+
+==============================================================================
+OTHER PER-STEP NUMBERS (means)
+==============================================================================
+seeds 1..20:  top-1 probability | copy budget | entropy in bits of what is sampled (temp 0.85)
+  baseline  0.354 | 0.261 | 3.417
+  -L1H0     0.378 | 0.278 | 3.185
+  -pointer  0.316 | 0.000 | 3.750
+  -L1H1     0.377 | 0.296 | 3.176
+seeds 21..200:  top-1 probability | copy budget | entropy in bits of what is sampled (temp 0.85)
+  baseline  0.364 | 0.269 | 3.318
+  -L1H0     0.378 | 0.260 | 3.214
+  -pointer  0.328 | 0.000 | 3.664
+  -L1H1     0.369 | 0.271 | 3.245
+
+==============================================================================
+HEAD TO HEAD — -pointer minus -L1H0, paired by seed
+==============================================================================
+seeds 1..20:
+  distinct: +0.182  [+0.132, +0.232]  p_flip 0.00001
+  entropy: +0.575  [+0.374, +0.775]  p_flip 0.00001
+  stanzas: -0.400  [-1.489, +0.689]  p_flip 0.50677
+  愛你: +0.000  [-0.644, +0.644]  p_flip 1.00000
+seeds 21..200:
+  distinct: +0.155  [+0.139, +0.171]  p_flip 0.00001
+  entropy: +0.457  [+0.400, +0.514]  p_flip 0.00001
+  stanzas: +0.411  [-0.013, +0.835]  p_flip 0.06082
+  愛你: +0.044  [-0.279, +0.368]  p_flip 0.81344
+
+==============================================================================
+SAME-TEXT CHECK — every condition reads the baseline's 20 poems
+==============================================================================
+consistency: baseline same-text entropy vs entropy recorded while writing, max abs diff 9.3e-15
+baseline entropy: 4.295 bits
+-L1H0:
+  same-text entropy change -0.124 bits  [-0.176, -0.073]  p_flip 0.00003
+  free-running change was -0.223, so -0.099 comes from reading different text
+  KL(baseline || ablated) 0.081 bits per character; top-1 agreement 86.1%
+-pointer:
+  same-text entropy change +0.471 bits  [+0.287, +0.656]  p_flip 0.00001
+  free-running change was +0.352, so -0.120 comes from reading different text
+  KL(baseline || ablated) 0.361 bits per character; top-1 agreement 76.1%
+-L1H1:
+  same-text entropy change -0.039 bits  [-0.077, -0.001]  p_flip 0.04759
+  free-running change was -0.240, so -0.201 comes from reading different text
+  KL(baseline || ablated) 0.033 bits per character; top-1 agreement 88.8%
+KL -L1H0 minus KL -pointer: -0.281  [-0.456, -0.106]  p_flip 0.00001
+
+==============================================================================
+PREMISE CHECK — where does L1H0 look?
+==============================================================================
+evening 1's script on its 21-character line, queries t >= 20: 1 query position
+  mean weight per single offset within 3-5: 29.1%
+  total mass at offsets 3-5: 87.3%
+on the baseline's 20 poems, queries t >= 20 (60 per poem), total mass % by offset:
+  head         0      1      2    3-5   6-10    11+   on delimiters   right after one
+  L0H0      17.0   47.8   14.9   13.8    4.1    2.3           35.1             45.4
+  L0H1       5.9   11.9    7.5   13.7   14.3   46.7           20.4             27.6
+  L1H0       9.6   40.8   21.9   19.7    5.0    2.9           28.4             41.9
+  L1H1       4.3    8.6    7.8   15.6   14.9   48.9           24.8             41.9
+  share of the visible characters:                         30.5             29.8
+  L1H0 by single offset 0..8 (%): 9.6 40.8 21.9 11.2 5.5 3.0 1.7 1.2 0.9
+
+==============================================================================
+ANCHORS — do we reproduce earlier runs?
+==============================================================================
+D01 corpus (seeds 1..24): mean copy budget 0.261 (D01: 0.261), 93 stanza markers (D01: 93)
+evening 1 corpus (seeds 0..39 pooled): distinct bigrams 34% (evening 1: 34%), 愛你 1.6 per poem (evening 1: 1.6), '~' 5.0 per poem counting the prompt (evening 1: about 5)
+
+==============================================================================
+EXPLORATORY (not preregistered) — most common bigrams, all 200 seeds, count per poem
+==============================================================================
+  baseline  。~ 3.25  。我 2.91  你。 2.08  。⏎ 1.53  我也 1.50  愛你 1.43  了。 1.07  我的 1.04  來。 1.02  。  0.95  名字 0.85  你的 0.83
+  -L1H0     。~ 3.44  。我 3.12  你。 2.44  我也 1.78  愛你 1.78  。⏎ 1.76  我的 1.22  。  1.12  來。 1.06  你的 0.98  了。 0.94  年。 0.89
+  -pointer  。~ 3.98  。我 2.62  你。 2.51  愛你 1.82  我也 1.65  了。 1.22  來。 1.03  。你 1.00  ~我 1.00  你的 0.96  我的 0.81  名字 0.69
+  -L1H1     。~ 3.66  。我 2.90  你。 2.58  愛你 1.74  我也 1.44  。⏎ 1.05  了。 1.01  ~我 1.00  來。 0.93  。你 0.84  我的 0.83  你的 0.79
+
+==============================================================================
+EXPLORATORY, added after seeing the primary result — is -pointer just more randomness?
+==============================================================================
+intact model run hotter vs -pointer at 0.85, seeds 21..200
+  -pointer at 0.85: sampled entropy 3.664 bits, distinct 0.810
+  intact model   sampled entropy   distinct   -pointer minus intact, distinct
+  temp 0.85      3.318             0.668      +0.142  [+0.127, +0.157]  p_flip 0.00001
+  temp 0.90      3.740             0.739      +0.071  [+0.057, +0.086]  p_flip 0.00001
+  temp 0.95      4.070             0.772      +0.038  [+0.025, +0.051]  p_flip 0.00001
+  temp 1.00      4.435             0.818      -0.008  [-0.020, +0.005]  p_flip 0.23398
+  temp 1.05      4.776             0.847      -0.037  [-0.049, -0.024]  p_flip 0.00001
+
+==============================================================================
+EXPLORATORY, added after seeing the primary result — why does 愛你 go up?
+==============================================================================
+every condition reads the same 200 baseline poems
+  baseline  P(愛) per step 2.61%   P(你 | she just wrote 愛) 56.8%  (440 places)
+  -L1H0     P(愛) per step 2.64%   P(你 | she just wrote 愛) 58.5%  (440 places)
+  -pointer  P(愛) per step 2.97%   P(你 | she just wrote 愛) 60.7%  (440 places)
+  -L1H1     P(愛) per step 2.81%   P(你 | she just wrote 愛) 59.0%  (440 places)
+  -L1H0, change in P(愛) per step, averaged by poem: +0.03 points  [+0.01, +0.06]  p_flip 0.01625  (200 poems)
+  -L1H0, change in P(你 | she just wrote 愛), averaged by poem: +2.24 points  [+1.35, +3.12]  p_flip 0.00001  (164 poems)
+  -pointer, change in P(愛) per step, averaged by poem: +0.36 points  [+0.24, +0.48]  p_flip 0.00001  (200 poems)
+  -pointer, change in P(你 | she just wrote 愛), averaged by poem: +4.66 points  [+3.71, +5.62]  p_flip 0.00001  (164 poems)
+  -L1H1, change in P(愛) per step, averaged by poem: +0.20 points  [+0.16, +0.23]  p_flip 0.00001  (200 poems)
+  -L1H1, change in P(你 | she just wrote 愛), averaged by poem: +2.17 points  [+1.74, +2.61]  p_flip 0.00001  (164 poems)
+same-text entropy change on the 180 fresh poems:
+  -L1H0: -0.095 bits  [-0.108, -0.083]  p_flip 0.00001
+  -pointer: +0.466 bits  [+0.424, +0.508]  p_flip 0.00001
+  -L1H1: -0.031 bits  [-0.043, -0.018]  p_flip 0.00001
+
+==============================================================================
+EXPLORATORY, added after seeing the primary result — L1H0 by what she just wrote
+==============================================================================
+baseline's 20 poems, queries t >= 20, total mass % by offset:
+  query on      n         0      1      2    3-5   6-10    11+
+  。          225       1.3   24.5   28.3   32.5    8.3    5.0
+  other       975      11.5   44.6   20.4   16.7    4.3    2.4
+
+==============================================================================
+SAMPLES — seeds 1..3
+==============================================================================
+seed 1 baseline  distinct 0.713 entropy 4.049  ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+seed 1 -L1H0     distinct 0.713 entropy 4.183  ~月流亮一個字，我聽。~你的也是名字，你的。你來了呀。~我唱著你的月亮。我知道你知道呢。你聽。我唱著你的月照了。~花還在。字唱了。你唱。每個字，香唱了。我唱你。我
+seed 1 -pointer  distinct 0.825 entropy 4.402  ~月流亮一個，月色年。~你來也好了。這一年。你來了呀。我的唱著。⏎再愛。我知道你的名字。你更愛了。是你忘了。你還要來的我聽見了。天裏這一年，聽見了。~我也來嗎？我
+seed 1 -L1H1     distinct 0.688 entropy 3.817  ~我聞你一年，一年，曲裏真的也愛你。~真的。你來了呀。我的唱著。⏎你愛。我愛你。~明年一歲。明年一歲。忘了愛你。~花還愛你。我愛你。~一點，一月。一生一昨。我聞你
+
+seed 2 baseline  distinct 0.825 entropy 4.557  ~知音。~聞我~一枝頭。我也名。⏎我來。~風來了嗎？一年風過。愛你。~來了嗎？冬日夜青。冬月花兒。輕輕了。~梨年年。梨花。我兒。我來。~唱我的名字。 聲。我也在的
+seed 2 -L1H0     distinct 0.425 entropy 3.347  ~知音。~一月。一影。我名。~月年。你在。~我也問。一年。一年。一年。一年。一冬。一年。一年。一年。一年。一年。一年。一年。~一年。~聲。那年，一年。聲。我也在。
+seed 2 -pointer  distinct 0.775 entropy 4.852  ~知音。~聞我也還不記得我也名。⏎我來了。~我也問你。聽見了。愛你。~來了。~冬日夜青。好早。⏎已輕問春來時。⏎雨來為甚美。~聲音。~聲聲。⏎點。落的聲音。也在聽
+seed 2 -L1H1     distinct 0.625 entropy 3.908  ~知音。~一年一生，一生一影，一年一天，一生一生，一生一夢一生，一生一生一點一冬一夜一生一世一生。~問我~星。 雨來者歌。我愛你。 星。 那年， 我的聲音。 我的
+
+seed 3 baseline  distinct 0.537 entropy 3.689  ~如在。如初。你的歲兒嗎？我是誰是我的。我是誰是誰。我是誰。也是我的。。我也。我唱妳。我是。我愛妳。我的。我也愛妳 ~誰答？我是我是誰嗎？第一月是誰。我是我是我的
+seed 3 -L1H0     distinct 0.613 entropy 3.766  ~如在。我還愛你。你也來了。是今年我來了。是誰還在。是誰。你也來了。我。我也來了。我也來了。我愛你。是誰來。還愛。 ~誰答？ 誰來？ 我也第一月兒。還給你？是我？
+seed 3 -pointer  distinct 0.800 entropy 4.487  ~如在。我還愛你。~我也喚你。 愛我。~我的名字。每個字。你也來了。我聽見了。你唱我。這一天。愛我。來年的年年年。 ~一答。⏎我來唱你。⏎第一月。一樣樂。~這一年
+seed 3 -L1H1     distinct 0.750 entropy 4.284  ~如在。如初戀時候，我也好聽。今年我來。我也可好。每一年。你也來。我也。我也。你唱我。可來。可愛我。來年來。可愛。 ~一答一生一夢一生。 第一月一影。一生一生一我
+
+weights file unchanged on disk: True
+finished in 363 s
+DONE

@@ -1,0 +1,208 @@
+D03 — pronoun geometry (run 20261224-wave1-D03)
+gate: weights sha256 7a1e5c2a1074... OK
+gate: evening-1 cosines reproduce: 妳-你 0.83  我-她 0.64  我-他 0.61  我-你 0.60
+gate: SVD and the batched null routine give the same scores: OK
+sets: NEUTRAL 367 characters, POOL 117 characters, stand-in draws 10000
+
+========================================================================
+S1 — cosine table (raw m.embed rows)
+========================================================================
+      妳     你     她     我     他     汝     吾     們     君
+妳    1.00   0.83   0.73   0.57   0.55   0.51   0.29   0.45   0.40
+你    0.83   1.00   0.65   0.60   0.58   0.54   0.25   0.60   0.48
+她    0.73   0.65   1.00   0.64   0.79   0.26   0.38   0.44   0.35
+我    0.57   0.60   0.64   1.00   0.61   0.24   0.47   0.45   0.20
+他    0.55   0.58   0.79   0.61   1.00   0.29   0.34   0.45   0.28
+汝    0.51   0.54   0.26   0.24   0.29   1.00   0.52   0.27   0.63
+吾    0.29   0.25   0.38   0.47   0.34   0.52   1.00   0.14   0.53
+們    0.45   0.60   0.44   0.45   0.45   0.27   0.14   1.00   0.32
+君    0.40   0.48   0.35   0.20   0.28   0.63   0.53   0.32   1.00
+arbitrary NEUTRAL pairs: mean 0.00, 95th percentile 0.27, 99th percentile 0.49
+the 28 CORE8 pairs: mean 0.48, min 0.14, max 0.83
+row norms: 妳 1.14  你 1.22  她 1.05  我 1.22  他 1.02  汝 0.95  吾 0.87  們 1.00  君 0.99
+nearest neighbours (all characters except ~ and ＊):
+  妳 -> 你 0.83  她 0.73  我 0.57  他 0.55  汝 0.51  們 0.45
+  你 -> 妳 0.83  她 0.65  我 0.60  們 0.60  他 0.58  汝 0.54
+  她 -> 他 0.79  妳 0.73  你 0.65  我 0.64  誰 0.52  人 0.50
+  我 -> 她 0.64  他 0.61  你 0.60  妳 0.57  吾 0.47  們 0.45
+  他 -> 她 0.79  我 0.61  你 0.58  妳 0.55  誰 0.51  人 0.47
+  汝 -> 君 0.63  你 0.54  吾 0.52  妳 0.51  侯 0.42  無 0.40
+  吾 -> 君 0.53  汝 0.52  我 0.47  自 0.45  誰 0.43  無 0.39
+  們 -> 你 0.60  樣 0.52  然 0.46  妳 0.45  他 0.45  我 0.45
+  君 -> 汝 0.63  吾 0.53  你 0.48  誰 0.43  子 0.42  妳 0.40
+
+========================================================================
+S2 — centered SVD of the 8 rows (sign fixed so that 我 is positive on every PC)
+========================================================================
+singular values: 1.08  1.00  0.84  0.77  0.55  0.42  0.34
+variance share:  PC1 28.9%  PC2 24.4%  PC3 17.5%  PC4 14.6%  PC5 7.5%  PC6 4.3%  PC7 2.9%
+coordinates:
+             PC1     PC2     PC3     PC4     PC5     PC6     PC7
+  妳        0.23   -0.36    0.34    0.01   -0.24    0.18   -0.14
+  你        0.28   -0.47    0.08    0.16    0.16   -0.28   -0.02
+  她        0.28    0.21    0.16   -0.33   -0.19   -0.07    0.21
+  我        0.26    0.48    0.04    0.53    0.09    0.09    0.05
+  他        0.18    0.29   -0.03   -0.42    0.31    0.06   -0.13
+  汝       -0.66   -0.34    0.09   -0.01    0.18    0.13    0.14
+  吾       -0.65    0.37    0.06    0.04   -0.18   -0.16   -0.12
+  們        0.08   -0.17   -0.74    0.00   -0.13    0.04   -0.00
+  君*      -0.51   -0.17   -0.04   -0.12   -0.06   -0.20    0.05   (* projected, not fitted)
+margins per PC (gap between groups / range of the 8 scores; 0 = overlap):
+                            PC1    PC2    PC3    PC4    PC5    PC6    PC7
+  speaker|addressee       0.000  0.746  0.026  0.000  0.000  0.000  0.000
+  stand-ins, 95th pct     0.227  0.179  0.212  0.229  0.224  0.223  0.174
+  third|other pronouns    0.000  0.000  0.000  0.339  0.000  0.000  0.000
+  archaic|modern          0.925  0.000  0.000  0.000  0.000  0.000  0.000
+stand-in sets with PC1 margin >= 0.10: 9.8%
+best speaker|addressee margin over 7 PCs: 0.746 on PC2; the same maximum in stand-in sets: median 0.144, 95th percentile 0.463; observed is above 99.8% of them
+
+========================================================================
+T2 — does the modern speaker->addressee direction predict the archaic pair?
+========================================================================
+cos(我 - mean(你,妳), 吾 - 汝) = 0.582
+matched pairs (13572 ordered pairs from POOL): mean -0.000, sd 0.082, 95th percentile 0.139
+observed is above 100.0% of matched pairs
+
+========================================================================
+T3 / S3 — role against register
+========================================================================
+the ten ways to cut 我吾你妳汝 into 2|3, by between-group share of variance:
+   1. 吾汝|我你妳  0.444  <- register (archaic|modern)
+   2. 我吾|你妳汝  0.373  <- role (speaker|addressee)
+   3. 你妳|我吾汝  0.371
+   4. 我你|吾妳汝  0.294
+   5. 我妳|吾你汝  0.256
+   6. 你汝|我吾妳  0.229
+   7. 妳汝|我吾你  0.206
+   8. 吾妳|我你汝  0.127
+   9. 我汝|吾你妳  0.119
+  10. 吾你|我妳汝  0.081
+  (five unrelated vectors would give 0.250 for every cut)
+particle axis: 吾,汝 mean projection 0.256; matched pairs (6786): mean 0.010, 95th percentile 0.147; observed is above 99.6% of matched pairs
+particle axis, each pronoun against NEUTRAL characters within +-60 ranks (100 = most classical):
+  妳  projection  -0.165   percentile  14.3
+  你  projection  -0.091   percentile  16.7
+  她  projection  -0.149   percentile  14.0
+  我  projection  -0.070   percentile  28.3
+  他  projection  -0.235   percentile   2.6
+  汝  projection   0.225   percentile  93.3
+  吾  projection   0.286   percentile  97.5
+  們  projection  -0.130   percentile  13.7
+  君  projection   0.223   percentile  91.6
+own side, role: 4/5 closer to their own group:  我 0.47 vs 0.47  吾 0.47 vs 0.35  你 0.69 vs 0.42  妳 0.67 vs 0.43  汝 0.53 vs 0.38
+own side, register: 5/5 closer to their own group:  我 0.58 vs 0.36  吾 0.52 vs 0.33  你 0.71 vs 0.39  妳 0.70 vs 0.40  汝 0.52 vs 0.43
+
+========================================================================
+S4 — positions on the role axis (addressee centroid 0, speaker centroid 1)
+========================================================================
+  labelled (in-sample): 我 1.03  吾 0.97  你 -0.10  妳 -0.04  汝 0.13
+  unlabelled:           她 0.48  他 0.56  們 0.36  君 0.32
+  NEUTRAL characters:   mean 0.58, sd 0.08
+
+========================================================================
+S5 — mean cosine to the other seven
+========================================================================
+  你  0.577
+  妳  0.561
+  她  0.555
+  他  0.515
+  我  0.510
+  們  0.401
+  汝  0.376
+  吾  0.341
+
+========================================================================
+S6 — frequency
+========================================================================
+40 poems (seeds 0..39): 3240 characters; 愛你 1.6 per poem (evening-1 anchor: 1.6)
+Spearman(vocabulary rank, her own character counts) over 376 characters: -0.75
+her counts: 妳 3  你 189  她 0  我 262  他 0  汝 0  吾 1  們 1  君 14
+correlation of PC scores with log vocabulary rank (n=8): PC1 -0.57  PC2 0.13  PC3 -0.20  PC4 -0.75  PC5 -0.04  PC6 0.20  PC7 -0.10
+
+========================================================================
+S7 — the same three tests on other versions of the vectors
+========================================================================
+raw m.embed (primary)
+    T1 PC1 margin 0.000 (95th pct 0.227) fail | T2 cos 0.582 (95th pct 0.139, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.444, particle axis above 99.6% pass | rules give: PARTIALLY SUPPORTED
+unit-length rows
+    T1 PC1 margin 0.000 (95th pct 0.324) fail | T2 cos 0.582 (95th pct 0.140, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.448, particle axis above 99.5% pass | rules give: PARTIALLY SUPPORTED
+input.word part only
+    T1 PC1 margin 0.000 (95th pct 0.220) fail | T2 cos -0.040 (95th pct 0.159, above 34.4%) fail
+    T3 top cut 我你|吾妳汝 0.295, particle axis above 80.2% fail | rules give: NO STRUCTURE
+descriptor part only
+    T1 PC1 margin 0.000 (95th pct 0.275) fail | T2 cos 0.804 (95th pct 0.143, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.520, particle axis above 99.2% pass | rules give: PARTIALLY SUPPORTED
+m.unembed
+    T1 PC1 margin 0.000 (95th pct 0.207) fail | T2 cos 0.494 (95th pct 0.166, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.525, particle axis above 99.9% pass | rules give: PARTIALLY SUPPORTED
+frequency direction out
+    T1 PC1 margin 0.000 (95th pct 0.239) fail | T2 cos 0.592 (95th pct 0.140, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.433, particle axis above 99.4% pass | rules give: PARTIALLY SUPPORTED
+
+========================================================================
+S8 — gender side-check
+========================================================================
+cos(妳 - 你, 她 - 他) = 0.254; matched pairs (1600): mean -0.044, sd 0.111, 95th percentile 0.133; observed is above 99.9% of matched pairs
+
+========================================================================
+prediction check (rules from PREREG.md)
+========================================================================
+T1 leading axis: PC1 margin 0.000, needs >= 0.10 and > 0.227 -> FAIL
+T2 transfer: cos 0.582, needs > 0.139 -> PASS
+T3 register: (a) top cut 吾汝|我你妳 -> PASS; (b) projection 0.256, needs > 0.147 -> PASS; together PASS
+verdict: PARTIALLY SUPPORTED
+
+========================================================================
+X — EXPLORATORY, added after the results above were seen; no effect on the verdict
+========================================================================
+X1 raw descriptors, before her learned projection
+    T1 PC1 margin 0.000 (95th pct 0.311) fail | T2 cos 0.677 (95th pct 0.074, above 100.0%) pass
+    T3 top cut 吾汝|我你妳 0.585, particle axis above 99.8% pass
+X2 transfer test with other partners (raw m.embed)
+    cos(我 - mean(你,妳), 吾 - 君) = 0.530; matched pairs (4563): 95th percentile 0.104; observed is above 100.0%
+    cos(我 - 你, 吾 - 汝) = 0.606; 95th percentile 0.130; observed is above 100.0%
+    cos(我 - 妳, 吾 - 汝) = 0.499; 95th percentile 0.150; observed is above 100.0%
+X3 which PC holds which contrast (best margin over 7 PCs), and how tight the group is
+    raw m.embed (primary)      role PC2 0.746   register PC1 0.925   PC1 28.9% PC2 24.4%   mean pair cosine 0.48, 妳-你 0.83
+    unit-length rows           role PC2 0.712   register PC1 0.764   PC1 31.9% PC2 24.1%   mean pair cosine 0.48, 妳-你 0.83
+    input.word part only       role PC6 0.215   register PC5 0.020   PC1 22.1% PC2 18.3%   mean pair cosine -0.04, 妳-你 -0.03
+    descriptor part only       role PC2 0.710   register PC1 0.780   PC1 34.6% PC2 28.9%   mean pair cosine 0.63, 妳-你 0.95
+    m.unembed                  role PC3 0.544   register PC1 0.556   PC1 32.4% PC2 29.0%   mean pair cosine 0.38, 妳-你 0.80
+    frequency direction out    role PC2 0.749   register PC1 0.903   PC1 28.0% PC2 24.9%   mean pair cosine 0.48, 妳-你 0.83
+    raw descriptors            role PC2 0.287   register PC1 0.767   PC1 39.0% PC2 24.4%   mean pair cosine 0.49, 妳-你 0.92
+X4 gender side-check by part: cos(妳 - 你, 她 - 他)
+    input.word part only       -0.052   95th percentile 0.156   above 44.6%
+    descriptor part only       0.800   95th percentile 0.157   above 100.0%
+    raw descriptors            0.701   95th percentile 0.000   above 100.0%
+    m.unembed                  0.459   95th percentile 0.222   above 100.0%
+X5 are the per-character vectors trained, or noise? (iid edge = spread * (sqrt 384 + sqrt 128))
+    input.word                 top singular value / edge 1.52, 13 of 128 above the edge; Spearman(row length, vocabulary rank) -0.60
+    output.word                top singular value / edge 1.88, 17 of 128 above the edge; Spearman(row length, vocabulary rank) -0.20
+    descriptor part (input)    top singular value / edge 1.96, 16 of 128 above the edge; Spearman(row length, vocabulary rank) -0.47
+    row length, word part / descriptor part: CORE8 mean 0.37 / 0.89, NEUTRAL mean 0.37 / 0.69
+X6 the raw descriptor table read directly
+    distinct values per row: rows 0-95 at most 12, rows 96-127 at least 160
+    rows 0-95 are on/off: lowest on value 0.46, highest off value -0.01
+    every tag carried by any of the nine pronouns (all members, strongest first):
+      row 2 (3 characters): 自吾我
+      row 3 (4 characters): 汝你君妳
+      row 4 (4 characters): 他她人誰
+      row 5 (11 characters): 汝他自吾們君你我妳她誰
+      row 6 (10 characters): 女姊童姐娘妹君誰人兒
+      row 7 (9 characters): 女姊娘童姐妹妳她兒
+      row 63 (14 characters): 樣然啦子者啊兮麼呀地們的兒也
+      row 66 (9 characters): 皆都們他我你妳她人
+      row 84 (20 characters): 原中邊有著裡裏們間他的時初我你妳她在好也
+      row 85 (15 characters): 侯之何無汝兮昔吾未亦君猶今誰也
+      row 88 (14 characters): 子貓女童姊吾姐娘君妹她兒人誰
+      row 94 (10 characters): 花我你歌妳夢兒春愛月
+    tags per pronoun: 妳 3,5,7,66,84,94  你 3,5,66,84,94  她 4,5,7,66,84,88  我 2,5,66,84,94  他 4,5,66,84  汝 3,5,85  吾 2,5,85,88  們 5,63,66,84  君 3,5,6,85,88
+    four of the continuous rows, top 12 characters (lead only, nothing tested):
+      row 103: 愛待戴帶再在債太來才還百
+      row 109: 當樣像上響想相香將江忘望
+      row 112: 冬總永終中共童同從紅重空
+      row 113: 道到早要笑叫照小老宵教少
+
+runtime 9 s, peak RSS 438 MB

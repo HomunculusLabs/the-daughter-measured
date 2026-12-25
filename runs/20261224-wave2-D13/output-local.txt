@@ -1,0 +1,42 @@
+A. sampler page sha256 now : b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+   sha256 on file (Hub card): b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+   same: True
+   page config: {"vocab": 384, "width": 128, "period": 128, "heads": 2, "layers": 2, "dropout": 0.03, "batch": 8}
+   tables on the page: 31 | bytes in blob: 2555904 | floats: 638976
+   base64 blobs of 400+ chars on the page: 1
+   our safetensors sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+   tables byte-identical to our file: 31 of 31 | leftover blob bytes: 0
+
+B. sha256 of the page's unpacked weights : c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+   3r15py README, 'Unpacked weights'     : c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+   match: True
+
+C. rebuilt .npz bytes: 2564032 | Hub says: 2564032 | same sha256: False
+   tables listed in the Hub file's zip directory: 31 | same names as the page: True
+   tables with the same CRC-32 and size as ours: 31 of 31
+   same table order: True
+
+D. total 638976 | trainable per page 491520 | frozen 147456 = 3 x 49152
+   blocks of 49152: ['descriptors', 'bias', 'input.word', 'output.word', 'position.0+1+2']
+   fits: descriptors + bias + input.word
+   fits: descriptors + bias + output.word
+   fits: descriptors + bias + position.0+1+2
+   fits: descriptors + input.word + output.word
+   fits: descriptors + input.word + position.0+1+2
+   fits: descriptors + output.word + position.0+1+2
+   fits: bias + input.word + output.word
+   fits: bias + input.word + position.0+1+2
+   fits: bias + output.word + position.0+1+2
+   fits: input.word + output.word + position.0+1+2
+
+E. agents with a Chinese name in the report's table: 17 | of those, in her vocabulary: 17
+   row 48 distinct values: 9 [-0.054267, 0.548756, 0.65284, 0.701662, 0.76223, 0.840161] | on: 20 盈名點藍音枝暖星返橋花候白衣答雨梨聲歌忘
+   characters listed in the screenshot: 16 | of those on in row 48: 16
+   on in row 48 but not listed in the screenshot: 雨聲歌忘
+   agents whose main Chinese name is on in row 48: 10 of 17 ['Lead', 'Beauvoir', 'Bohr', 'Copernicus', 'Faraday', 'Fermat', 'Hilbert', 'Hume', 'Popper', 'Volta']
+   chance of 10 or more names among 20 characters drawn at random from 384: 1.8e-10
+   adding the other names in the same table (Darwin 藍, Linnaeus 候): 12 of 17
+   agents whose main Chinese name is off: [('Averroes', '影'), ('Darwin', '紙'), ('Hooke', '月'), ('Laplace', '樂'), ('Linnaeus', '等'), ('Russell', '聽'), ('Turing', '玉')]
+   rows 0-95 that switch on the most of the 17 names (names on, characters on, row): [(10, 20, 48), (4, 19, 46), (4, 29, 90), (3, 22, 53), (3, 34, 91), (3, 36, 93)]
+
+F. 'h' in her vocabulary: False | 'i' in her vocabulary: False | any Latin letter: False | vocabulary size: 384

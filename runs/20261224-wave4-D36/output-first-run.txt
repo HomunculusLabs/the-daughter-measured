@@ -1,0 +1,237 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 as recorded
+order of sheet.tsv = order of config.json: 384 of 384
+counts from the `bias` tensor = sheet.tsv minus 1: 384 of 384 rows; sum 57,330, `~` 1,689, ＊ 1,864
+376 characters, 6 marks; tail (places 128 to 383): 256 characters with counts 0 to 63
+my incomplete beta function against mpmath: largest difference 1e-13
+
+====================================================================================================
+A — WHAT FOLLOWS WITHOUT STATISTICS
+====================================================================================================
+A1. if the source contains her whole training text
+  floor: 2,673 more characters (D19's number); source at least 60,003; share missing at least 0.0445
+  of these 2,537 Chinese characters and 136 marks (⏎ 95, ␣ 39, ！ 2)
+  characters with a gap: 279 of 376; places where the count rises: 151 of 381 steps
+  floor for single characters, count -> at least: 唱 573->735  妳 234->351  白 68->156  來 1463->1525  妹 8->63  春 298->351  兒 543->593  她 90->140  青 135->183  姊 19->63  頭 22->63  髮 17->50  老 17->50  花 566->593  得 347->374  長 71->96  絲 23->47  知 328->351  兮 7->30  貓 0->22  呢 98->119  久 42->63  歸 100->119  識 31->50  記 273->291  夕 12->30  幾 46->63  女 33->50  夜 87->103  啊 80->96
+  貓: place 258, count 0, in the source at least 22; next in the vocabulary: 清17 怎17 越18 色19 四13 滿18 照13 謝18 片18 完13 寒19
+  幸: place 376, count 0, in the source at least 10; next in the vocabulary: 季9 先10 午9 琴8 紙7 吻7 債4
+  which later counts force the gaps (gap total, characters lifted): 酒30: 369 on 51  個63: 285 on 20  滴14: 234 on 67  呀351: 201 on 4  杯22: 165 on 34  月735: 162 on 1  ，1525: 157 on 2  故50: 120 on 7  盈96: 108 on 9  輕140: 97 on 5  人156: 88 on 1  聽593: 77 on 2
+    without the 1 strongest of them (酒): floor 2,467
+    without the 3 strongest of them (酒個滴): floor 2,218
+    without the 5 strongest of them (酒個滴呀杯): floor 2,095
+    without the 10 strongest of them (酒個滴呀杯月，故盈輕): floor 1,763
+A2. simple stories (T = training count, both 貓 and 幸 have T = 0)
+  (a) ordered by the training text itself: no. The count rises at 151 steps, and a count of 0 would stand last or not at all
+  (b) ordered by a part of the training text: no. 清 and 季 would have to stand in that part
+  (c) the training text is the source with repeats removed: no. Removing repeats leaves one copy, so no count could fall to 0
+  (d) hand-picked characters added at one end: no. 清 is at place 258 of 384 and 季 at 376, with counted characters on both sides
+  (e) a hand-picked list used as a filter, ordered by training counts: no, same reason as (a)
+A3. the least source text that is not in the training text, by length of the source (the 382 ordered tokens; `~` and ＊ left out)
+  training text without `~` and ＊: 53,777
+    source 0.25 times as long (13,444): at least -30 characters of it are not in the training text
+    source 0.50 times as long (26,888): at least -16 characters of it are not in the training text
+    source 0.75 times as long (40,333): at least -3 characters of it are not in the training text
+    source 0.90 times as long (48,399): at least 63 characters of it are not in the training text
+    source 1.00 times as long (53,777): at least 856 characters of it are not in the training text
+    source contains everything: 2,673 (source 56,450, 1.050 times)
+
+====================================================================================================
+B — HOW LARGE CAN THE UNSHARED PART BE?
+====================================================================================================
+Q (tidiness of the tail, 80% trimmed): 0.1633
+    f 0.05: Q 0.0254 [0.0206, 0.0321]
+    f 0.10: Q 0.0497 [0.0402, 0.0593]
+    f 0.20: Q 0.0949 [0.0759, 0.1165]
+    f 0.30: Q 0.1390 [0.1128, 0.1726]   <- fits
+    f 0.40: Q 0.1846 [0.1528, 0.2200]   <- fits
+    f 0.50: Q 0.2298 [0.1882, 0.2831]
+    f 0.60: Q 0.2773 [0.2251, 0.3416]
+    f 0.70: Q 0.3185 [0.2621, 0.3907]
+    f 0.80: Q 0.3591 [0.2892, 0.4470]
+    f 0.90: Q 0.4036 [0.3231, 0.4949]
+noise-only binomial cut: best f 0.35, fits from 0.30 to 0.42; ceiling 0.42
+  in characters, if the source contains the training text: 24,570 to 41,515 missing
+  length of the source under any overlap, from the ceiling: 40,373 to 98,845 characters
+
+====================================================================================================
+C — WHO STANDS OUT?
+====================================================================================================
+noise (variance / level) by quarter of the characters, common to rare: 1.37, 0.63, 0.12, 0.17
+too rare here = more of it in the source: 23 characters
+  愛  place   5  count 1,558  level  2079.0  gap  -521.0  ratio 0.75  p 2.4e-25  floor 1558       rows 9,10,11,79,80,81,83,86,90,94
+  貓  place 258  count     0  level    18.5  gap   -18.5  ratio 0.00  p 2.5e-20  floor   22  D19  rows 88,89
+  妹  place 138  count     8  level    47.5  gap   -39.5  ratio 0.17  p 3.5e-16  floor   63  D19  rows 6,7,8,9,88
+  白  place  56  count    68  level   162.8  gap   -94.8  ratio 0.42  p 9.4e-14  floor  156  D19  rows 34,39,40,48,93
+  姊  place 127  count    19  level    59.0  gap   -40.0  ratio 0.32  p 8.9e-13  floor   63  D19  rows 6,7,9,88
+  唱  place  14  count   573  level   779.0  gap  -206.0  ratio 0.74  p 1.2e-11  floor  735       rows 25,26,27,79,80,81,82
+  髮  place 143  count    17  level    47.0  gap   -30.0  ratio 0.36  p 2.5e-09  floor   50  D19  rows 31,46,91
+  幸  place 376  count     0  level     9.0  gap    -9.0  ratio 0.00  p 4.4e-09  floor   10  D19  rows 44,47
+  兮  place 190  count     7  level    29.0  gap   -22.0  ratio 0.24  p 1.4e-08  floor   30  D19  rows 63,69,85
+  頭  place 135  count    22  level    51.2  gap   -29.2  ratio 0.43  p 3.5e-08  floor   63  D19  rows 31,76,91
+  妳  place  28  count   234  level   338.0  gap  -104.0  ratio 0.69  p 1.2e-07  floor  351  D19  rows 3,5,7,66,84,94
+  老  place 147  count    17  level    42.0  gap   -25.0  ratio 0.40  p 1.8e-07  floor   50  D19  rows 21,47,80,93
+  戲  place 216  count    15  level    25.0  gap   -10.0  ratio 0.60  p 3.1e-06  floor   30  D19  rows 26
+  夕  place 236  count    12  level    21.0  gap    -9.0  ratio 0.57  p 5.9e-06  floor   30  D19  rows 17,20
+  漢  place 308  count     5  level    13.0  gap    -8.0  ratio 0.38  p 1.0e-05  floor   14  D19  rows 28,38
+  燈  place 210  count    16  level    25.0  gap    -9.0  ratio 0.64  p 2.0e-05  floor   30  D19  rows 39,46,89,91
+  姐  place 348  count     4  level    11.0  gap    -7.0  ratio 0.36  p 3.0e-05  floor   14  D19  rows 6,7,9,88
+  情  place 285  count     9  level    16.0  gap    -7.0  ratio 0.56  p 5.9e-05  floor   16  D19  rows 10,90
+  絲  place 151  count    23  level    42.0  gap   -19.0  ratio 0.55  p 8.6e-05  floor   47  D19  rows 30,46,91
+  寸  place 194  count    15  level    29.0  gap   -14.0  ratio 0.52  p 4.7e-04  floor   30  D19  rows 59
+  青  place  51  count   135  level   183.5  gap   -48.5  ratio 0.74  p 6.9e-04  floor  183       rows 8,30,38,40,92,93
+  她  place  69  count    90  level   129.0  gap   -39.0  ratio 0.70  p 1.0e-03  floor  140  D19  rows 4,5,7,66,84,88
+  久  place 129  count    42  level    59.0  gap   -17.0  ratio 0.71  p 2.8e-03  floor   63  D19  rows 21,67
+too common here: 5 characters
+  酒  place 241  count    30  level    21.0  gap    +9.0  ratio 1.43  p 0.0e+00  floor   30       rows 44,46,91
+  滴  place 372  count    14  level     9.0  gap    +5.0  ratio 1.56  p 0.0e+00  floor   14       rows 36,59
+  杯  place 279  count    22  level    17.0  gap    +5.0  ratio 1.29  p 0.0e+00  floor   22       rows 44,46,91
+  亮  place 222  count    26  level    22.0  gap    +4.0  ratio 1.18  p 0.0e+00  floor   30       rows 39
+  月  place  15  count   735  level   605.0  gap  +130.0  ratio 1.21  p 7.7e-06  floor  735       rows 15,17,20,38,39,48,59,83,90,92,94
+D19's list of 49: 20 stand out (貓妹白姊髮幸兮頭妳老戲夕漢燈姐情絲寸她久), 29 do not (女識百美穿遲自里朝四照完塵草換地喊皆盞把火面終魂昔繡遍雙呼); standouts D19 does not have: 愛唱青
+gap of the low standouts together: 1,326 characters at the training text's own scale
+check on 200 noise-only data sets: 1.28 low and 1.29 high calls per set (allowed 1 each): FAILS
+
+====================================================================================================
+D — WHICH CLUSTERS?
+====================================================================================================
+93 rows with at least 3 tested characters; 20,000 shuffles; a row passes below p = 0.05/96 = 0.00052
+  row  7  girls and women, children                      members  9  mean z -2.47  p 0.00005 (moments 1.3e-06)  PASS   lowest: 妹* 姊* 妳* 姐* 她* 女 兒 娘
+  row 88  living beings (people and a cat)               members 14  mean z -1.68  p 0.00050 (moments 8.0e-05)  PASS   lowest: 貓* 妹* 姊* 姐* 她* 女 兒 子
+  row  6  people                                         members 10  mean z -1.56  p 0.00315 (moments 1.7e-03)   lowest: 妹* 姊* 姐* 女 兒 君 誰 娘
+  row  9  family                                         members 10  mean z -1.55  p 0.00435 (moments 2.7e-03)   lowest: 愛* 妹* 姊* 姐* 兒 家 娘 同
+  row 30  clothes                                        members  7  mean z -1.57  p 0.00605 (moments 3.6e-03)   lowest: 絲* 青* 穿 繡 衣 戴 袖
+  row  8  youth                                          members  9  mean z -1.39  p 0.00965 (moments 5.7e-03)   lowest: 妹* 青* 小 春 少 兒 童 初
+  row 21  long and slow, late                            members  9  mean z -1.06  p 0.03845 (moments 3.2e-02)   lowest: 老* 久* 長 晚 遲 後 慢 昨
+  row 47  qualities (adjectives)                         members 20  mean z -0.72  p 0.05580 (moments 5.2e-02)   lowest: 幸* 老* 長 美 小 多 新 真
+  row 31  the body                                       members 11  mean z -0.88  p 0.07085 (moments 6.4e-02)   lowest: 髮* 頭* 面 魂 身 淚 疼 眼
+  row 27  the voice: calling, singing                    members  8  mean z -0.99  p 0.08485 (moments 8.1e-02)   lowest: 唱* 叫 喊 呼 歌 喚 說 聞
+  row 20  night                                          members  6  mean z -0.68  p 0.14374 (moments 1.4e-01)   lowest: 夕* 宵 晚 夜 影 月
+  row 89  house and street                               members 11  mean z -0.63  p 0.15334 (moments 1.5e-01)   lowest: 貓* 燈* 家 路 紙 衣 窗 門
+  row 22  knowing and learning                           members 11  mean z -0.64  p 0.15484 (moments 1.5e-01)   lowest: 得 能 識 記 知 道 想 見
+  row 80  events: wake, sleep, laugh, leave, return      members 29  mean z -0.47  p 0.16024 (moments 1.6e-01)   lowest: 愛* 唱* 老* 完 長 盡 歸 笑
+  row 29  seeing                                         members  7  mean z -0.77  p 0.16219 (moments 1.6e-01)   lowest: 照 識 看 望 見 眼 逢
+  row 34  cold                                           members  7  mean z -0.82  p 0.16924 (moments 1.7e-01)   lowest: 白* 冬 冷 霜 雪 秋 寒
+  the other end, most too common: row 15 years and ages +1.19; row 33 trees and plants +0.60; row 35 rivers and boats +0.58; row 32 flowers +0.57
+  asked for: row  7 girls and women, children: members 9, mean z -2.47, p 0.0000
+  asked for: row 48 the agents' own names: members 22, mean z +0.49, p 0.9925
+  asked for: row 88 living beings (people and a cat): members 14, mean z -1.68, p 0.0005
+  asked for: row 89 house and street: members 11, mean z -0.63, p 0.1533
+  asked for: row 44 joy and wine: members 10, mean z +0.22, p 0.8629
+  asked for: row 47 qualities (adjectives): members 20, mean z -0.72, p 0.0558
+  asked for: row 31 the body: members 11, mean z -0.88, p 0.0708
+  asked for: row 40 colours: members 10, mean z -0.18, p 0.5387
+  asked for: row 10 love and tenderness: members 14, mean z -0.40, p 0.3260
+  asked for: row 26 music and song: members 13, mean z -0.36, p 0.3813
+  asked for: row 27 the voice: calling, singing: members 8, mean z -0.99, p 0.0848
+peeling: take out the members of the strongest passing row, test again
+  round 1: row 7 girls and women, children, p 0.00005, mean z -2.47, 9 members
+  round 2: none passes; strongest left: row 30 clothes p 0.0039; row 21 long and slow, late p 0.0217; row 47 qualities (adjectives) p 0.0325; row 8 youth p 0.0333; row 31 the body p 0.0453
+the never-counted two
+  貓 carries row 88 (living beings (people and a cat)) and row 89 (house and street)
+  幸 carries row 44 (joy and wine) and row 47 (qualities (adjectives))
+  row 88 living beings (people and a cat) without 貓, 幸 and the women: members 5, mean z -0.26, p 0.3986; 子15/17 君201/212 誰262/274 吾28/27 人156/144
+  row 89 house and street without 貓, 幸 and the women: members 10, mean z -0.30, p 0.3211; 燈16/25 家34/40 路11/12 紙7/8 衣127/129 窗13/14
+  row 44 joy and wine without 貓, 幸 and the women: members 9, mean z +0.69, p 0.9735; 火7/10 笑15/16 喜42/44 樂62/62 醉21/21 歡39/37
+  row 47 qualities (adjectives) without 貓, 幸 and the women: members 19, mean z -0.55, p 0.1033; 老17/42 長71/86 美18/22 小22/31 多111/121 新33/36
+
+====================================================================================================
+E — FAKE SOURCES FROM HER OWN POEMS
+====================================================================================================
+  short: 19,100 passages, 20.2 characters each (her training text: 32.9); clumps in the tail: 1.40 (1 = never twice in a passage)
+  long: 5,000 passages, 77.1 characters each (her training text: 32.9); clumps in the tail: 1.56 (1 = never twice in a passage)
+  observed fingerprint: Q 0.1633, too rare 23, too common 5, floor 2,673, zero counts 2
+E1. random cut (+ or - after each number: is the observed value inside the central 95%?)
+  short passages, f 0.05                         Q 0.030 [0.025, 0.036]-  too rare 4 [2, 7]-  too common 4 [2, 9]+  floor 342 [288, 383]-  zeros 0 [0, 1]
+  short passages, f 0.10                         Q 0.060 [0.050, 0.070]-  too rare 4 [2, 7]-  too common 3 [1, 5]+  floor 639 [524, 734]-  zeros 0 [0, 1]
+  short passages, f 0.15                         Q 0.088 [0.070, 0.106]-  too rare 3 [1, 5]-  too common 2 [1, 6]+  floor 876 [761, 991]-  zeros 0 [0, 1]
+  short passages, f 0.20                         Q 0.118 [0.090, 0.134]-  too rare 3 [1, 5]-  too common 2 [1, 6]+  floor 1,110 [992, 1,339]-  zeros 0 [0, 1]
+  short passages, f 0.30                         Q 0.173 [0.149, 0.211]+  too rare 2 [1, 5]-  too common 2 [1, 6]+  floor 1,538 [1,318, 1,736]-  zeros 0 [0, 2]
+  short passages, f 0.40                         Q 0.233 [0.204, 0.276]-  too rare 2 [1, 4]-  too common 2 [1, 4]-  floor 2,008 [1,729, 2,265]-  zeros 1 [0, 2]
+  short passages, f 0.50                         Q 0.296 [0.256, 0.338]-  too rare 2 [1, 4]-  too common 1 [1, 5]+  floor 2,384 [1,879, 2,968]+  zeros 0 [0, 2]
+  long passages, f 0.05                          Q 0.031 [0.026, 0.038]-  too rare 4 [2, 9]-  too common 4 [2, 7]+  floor 369 [322, 414]-  zeros 0 [0, 1]
+  long passages, f 0.10                          Q 0.061 [0.050, 0.076]-  too rare 4 [1, 7]-  too common 3 [1, 5]+  floor 676 [577, 795]-  zeros 0 [0, 1]
+  long passages, f 0.15                          Q 0.094 [0.076, 0.109]-  too rare 3 [1, 6]-  too common 3 [1, 5]+  floor 956 [783, 1,021]-  zeros 0 [0, 1]
+  long passages, f 0.20                          Q 0.124 [0.105, 0.155]-  too rare 2 [1, 7]-  too common 2 [1, 6]+  floor 1,210 [1,024, 1,359]-  zeros 0 [0, 2]
+  long passages, f 0.30                          Q 0.190 [0.155, 0.236]+  too rare 2 [1, 4]-  too common 1 [1, 4]-  floor 1,656 [1,395, 1,912]-  zeros 0 [0, 2]
+  long passages, f 0.40                          Q 0.262 [0.220, 0.308]-  too rare 2 [1, 5]-  too common 2 [1, 3]-  floor 2,145 [1,868, 2,393]-  zeros 0 [0, 1]
+  long passages, f 0.50                          Q 0.318 [0.269, 0.382]-  too rare 2 [1, 5]-  too common 1 [1, 3]-  floor 2,624 [2,287, 3,064]+  zeros 0 [0, 2]
+  any tag row passing in a random cut: 31 of 420 worlds (7.4%, allowed 5%)
+  central range with clumps: settings that fit Q 0.30 to 0.30; median Q equals the observed one at f 0.282 (short passages) and 0.260 (long)
+  in characters: 20,131 (long) and 22,532 (short) missing, or 593 and 664 passages of her usual length
+E2. theme cut: random cut at f 0.28 plus 2,000 characters of passages holding a character of one tag row
+  theme row 7 girls and women, children          Q 0.175 [0.146, 0.201]+  too rare 2 [1, 4]-  too common 2 [1, 7]+  floor 1,559 [1,355, 1,819]-  zeros 0 [0, 2]  true row first in 6, top three in 11 of 20
+  theme row 30 clothes                           Q 0.170 [0.141, 0.208]+  too rare 2 [1, 5]-  too common 2 [1, 6]+  floor 1,524 [1,368, 1,854]-  zeros 0 [0, 1]  true row first in 9, top three in 14 of 20
+  theme row 35 rivers and boats                  Q 0.180 [0.165, 0.226]-  too rare 2 [1, 6]-  too common 1 [1, 4]-  floor 1,620 [1,493, 1,954]-  zeros 0 [0, 2]  true row first in 13, top three in 17 of 20
+  theme row 39 light                             Q 0.176 [0.164, 0.223]-  too rare 2 [1, 5]-  too common 1 [1, 5]+  floor 1,594 [1,347, 1,822]-  zeros 0 [0, 1]  true row first in 0, top three in 1 of 20
+  theme row 44 joy and wine                      Q 0.190 [0.163, 0.224]+  too rare 2 [1, 5]-  too common 2 [1, 5]+  floor 1,590 [1,377, 1,901]-  zeros 0 [0, 1]  true row first in 14, top three in 18 of 20
+  positive control: true row among the three strongest in 61 of 100 worlds (61%, bar 80%), first in 42
+E3. another version: both texts have passages of their own
+  own parts 10% each                             Q 0.115 [0.097, 0.142]-  too rare 2 [1, 4]-  too common 4 [1, 14]+  floor 1,274 [1,086, 3,917]+  zeros 0 [0, 1]
+  own parts 10% each + theme row 7               Q 0.129 [0.102, 0.149]-  too rare 3 [1, 5]-  too common 4 [2, 11]+  floor 1,496 [1,157, 1,813]-  zeros 0 [0, 1]
+  own parts 20% each                             Q 0.224 [0.177, 0.273]-  too rare 2 [1, 4]-  too common 2 [1, 6]+  floor 2,110 [1,812, 10,058]+  zeros 0 [0, 1]
+  own parts 20% each + theme row 7               Q 0.237 [0.199, 0.292]-  too rare 2 [1, 5]-  too common 2 [1, 11]+  floor 2,184 [1,890, 3,168]+  zeros 0 [0, 1]
+E4. repeats removed: some passages of the training text were counted several times
+  5% of the passages counted 2 to 5 times        Q 0.112 [0.081, 0.164]+  too rare 5 [2, 14]-  too common 2 [1, 6]+  floor 1,084 [917, 1,420]-  zeros 0 [0, 0]
+  10% of the passages counted 2 to 5 times       Q 0.197 [0.161, 0.248]+  too rare 2 [1, 5]-  too common 2 [1, 4]-  floor 1,695 [1,440, 2,061]-  zeros 0 [0, 0]
+  20% of the passages counted 2 to 5 times       Q 0.277 [0.230, 0.321]-  too rare 2 [1, 4]-  too common 1 [1, 3]-  floor 2,248 [1,965, 2,614]-  zeros 0 [0, 0]
+  stories that fit in at least one setting: 1 random cut: no; 2 theme cut: no; 3 another version: no; 3 another version with a theme: no; 4 repeats removed: no
+
+====================================================================================================
+F — SIDE CHECKS
+====================================================================================================
+F1. ties by code point? In the tail the code point rises at 131 of 255 steps; a random order gives 127.5 +- 4.6
+F2. ordered by number of passages instead of count? Clumpiness in her poems against z, within eighths, 369 characters: Spearman +0.096 (about +-0.104 is noise)
+F3. names: count / level / gap
+    聲   343 /  318.0 /  +25.0  z +1.19  main name
+    影   110 /  115.5 /   -5.5  z -0.42  main name
+    梨    72 /   69.0 /   +3.0  z +0.46  main name
+    枝   103 /   94.0 /   +9.0  z +0.80  main name
+    衣   127 /  129.0 /   -2.0  z -0.13  main name
+    紙     7 /    7.5 /   -0.5  z -0.47  main name
+    歌   307 /  311.0 /   -4.0  z -0.18  main name
+    答   119 /  101.5 /  +17.5  z +1.46  main name
+    返    20 /   18.5 /   +1.5  z +0.97  main name
+    月   735 /  605.0 / +130.0  z +4.00  too common  main name
+    暖    77 /   73.5 /   +3.5  z +0.52  main name
+    樂    62 /   61.5 /   +0.5  z +0.09  main name
+    等   124 /  113.0 /  +11.0  z +0.89  main name
+    盈    96 /   80.0 /  +16.0  z +2.24  main name
+    聽   593 /  542.8 /  +50.2  z +1.82  main name
+    玉    79 /   75.0 /   +4.0  z +0.59  main name
+    點   101 /  100.0 /   +1.0  z +0.11  main name
+    白    68 /  162.8 /  -94.8  z -4.00  too rare
+    髮    17 /   47.0 /  -30.0  z -4.00  too rare
+    姊    19 /   59.0 /  -40.0  z -4.00  too rare
+    姐     4 /   11.0 /   -7.0  z -4.00  too rare
+    藍    14 /   13.0 /   +1.0  z +0.60
+    候   175 /  155.5 /  +19.5  z +1.32
+    老    17 /   42.0 /  -25.0  z -4.00  too rare
+    頭    22 /   51.2 /  -29.2  z -4.00  too rare
+    絲    23 /   42.0 /  -19.0  z -3.84  too rare
+    main names that stand out as too rare: 0 of 17; mean z +0.82
+F4. marks: count, place, highest count after it
+    。  count 8,729  place 2  floor 8,729  neighbours 我3567 你2695 愛1558
+    ⏎  count 1,430  place 6  floor 1,525  neighbours 我3567 你2695 愛1558 來1463 ，1525 的1355
+    ，  count 1,525  place 8  floor 1,525  neighbours 愛1558 ⏎1430 來1463 的1355 也1287 年1163
+    ␣  count 579  place 17  floor 618  neighbours 唱573 月735 還637 ？618 花566 兒543
+    ？  count 618  place 18  floor 618  neighbours 月735 還637 ␣579 花566 兒543 聽593
+    ！  count 105  place 90  floor 107  neighbours 音109 答119 會103 每97 點101 回100
+
+====================================================================================================
+VERDICT
+====================================================================================================
+P1 women, row 7 passes: holds (p 0.00005)
+P2 white hair, 白 髮 老 stand out: holds
+P3 the cat stands alone: holds (row 88 p 0.3986, row 89 p 0.3211, row 44 p 0.9735, row 47 p 0.1033)
+P4 not signatures: holds (row 48 p 0.9925, 0 of 17 names)
+P5 size: holds (all of 0.300, 0.420, 0.282, 0.260, 0.300, 0.300 between 0.0445 and 0.5?)
+P6 one-sided: holds (5 too common against 23 too rare)
+P7 fewer than half of D19's 49 stand out: holds (20)
+verdict: SUPPORTED
+
+END OF THE PREREGISTERED PART
+
+weights sha256 unchanged at the end; runtime 89 s

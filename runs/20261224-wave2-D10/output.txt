@@ -1,0 +1,286 @@
+
+==============================================================================
+D10 — window slide continuity: setup
+==============================================================================
+poems: 200 (seeds 1..200), prompt '~', 320 characters each, temperature 0.85, torch threads 1
+weights sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+==============================================================================
+GATES
+==============================================================================
+seed 1: G1 instrumented text == m.generate over 320 characters: True; G3 fork with 64 kept rewrites the real cycle: [True, True, True]; slides at steps [129, 193, 257]; matches corpus.jsonl: True
+seed 2: G1 instrumented text == m.generate over 320 characters: True; G3 fork with 64 kept rewrites the real cycle: [True, True, True]; slides at steps [129, 193, 257]; matches corpus.jsonl: True
+seed 3: G1 instrumented text == m.generate over 320 characters: True; G3 fork with 64 kept rewrites the real cycle: [True, True, True]; slides at steps [129, 193, 257]; matches corpus.jsonl: True
+corpus: 200 poems read from corpus.jsonl, 0 generated in this run
+G2 slides at steps [129, 193, 257] in every poem: True (600 slides)
+G4 D01 again (seeds 1..24, first 80 steps): mean copy budget 0.261, 93 '~', first two characters of a stanza 0.113 / 0.101: OK
+G5 64 steps after a slide both windows are the same text, largest budget difference: 0.0e+00
+structure: largest difference between rows of the output bias 0.0e+00; largest spread at one distance in the position tables 0.0e+00
+
+==============================================================================
+UNITS
+==============================================================================
+slides: 600
+BEFORE, the stanza in progress: median 20 content characters, mean 32.9
+still completely visible after the slide in 436 of 600 slides (72.7%)
+AFTER, the first new stanza:
+  arm      sees   slides with one      content characters (mean)   opens after (mean steps)
+  FULL     128    410 (68.3%)           15.4                        15.8
+  CUT       65    415 (69.2%)           16.6                        15.5
+  KEEP32    33    417 (69.5%)           16.9                        15.5
+  KEEP16    17    432 (72.0%)           16.6                        16.7
+  WIPED      1    506 (84.3%)           17.4                        13.5
+
+==============================================================================
+PRIMARY — similarity of the stanza in progress and the first new stanza (centred m.embed)
+==============================================================================
+  arm      sees   mean similarity   shuffled 95th pct   p(shuffle)   leg A
+  FULL     128   +0.274            +0.026              0.0001       pass
+  CUT       65   +0.258            +0.026              0.0001       pass
+  KEEP32    33   +0.229            +0.026              0.0001       pass
+  KEEP16    17   +0.160            +0.024              0.0001       pass
+  WIPED      1   +0.007            +0.020              0.2687       fail
+  carry-over C = true pairs - other poems; retention R = C(arm) / C(FULL), same slides:
+  arm      slides  true    null    C      95% interval       C(FULL)   R     95% interval     true minus FULL
+  FULL     410   +0.274  +0.004  +0.270 [+0.234, +0.307]   +0.270    1.00  [1.00, 1.00]   +0.000 [+0.000, +0.000]
+  CUT      374   +0.252  +0.003  +0.249 [+0.213, +0.289]   +0.268    0.93  [0.84, 1.03]   -0.019 [-0.045, +0.007]
+  KEEP32   355   +0.222  +0.006  +0.215 [+0.181, +0.250]   +0.262    0.82  [0.70, 0.95]   -0.045 [-0.081, -0.011]
+  KEEP16   349   +0.156  +0.005  +0.151 [+0.117, +0.184]   +0.269    0.56  [0.44, 0.68]   -0.117 [-0.159, -0.077]
+  WIPED    353   +0.015  +0.002  +0.013 [-0.017, +0.041]   +0.262    0.05  [-0.06, 0.15]   -0.251 [-0.293, -0.209]
+
+rules from PREREG.md:
+  leg A, FULL: +0.274 >= +0.026 ? True
+  leg A, CUT:  +0.258 >= +0.026 ? True
+  leg B: R(CUT) = 0.93, interval 0.84 to 1.03 (needs >= 0.80, lower end >= 0.50)
+  sensitivity: R(WIPED) = 0.05 (needs <= 0.50)
+PREREGISTERED VERDICT: SUPPORTED
+
+==============================================================================
+COPY BUDGET — is a slide like a new stanza?
+==============================================================================
+same text, CUT window against 128 characters visible, mean over all slides:
+  steps after slide   CUT     128 visible   change   relative   95% interval of the relative change
+       1             0.396     0.473      -0.077   -16.3%     [-17.5%, -15.1%]
+       2             0.412     0.489      -0.077   -15.8%     [-17.0%, -14.7%]
+     1-2             0.404     0.481      -0.077   -16.1%     [-17.1%, -15.0%]
+     3-8             0.420     0.487      -0.068   -13.9%     [-14.6%, -13.1%]
+    9-16             0.430     0.488      -0.057   -11.7%     [-12.3%, -11.1%]
+      24             0.458     0.501      -0.042    -8.5%     [-9.1%, -7.8%]
+      32             0.471     0.500      -0.029    -5.9%     [-6.4%, -5.4%]
+      40             0.463     0.484      -0.021    -4.4%     [-4.8%, -3.9%]
+      48             0.501     0.516      -0.015    -2.9%     [-3.3%, -2.6%]
+      56             0.496     0.503      -0.007    -1.3%     [-1.6%, -1.1%]
+      64             0.508     0.508      +0.000    -0.0%     [-0.0%, -0.0%]
+real poems as written, mean budget by step around the slide (0 = first step after it):
+  -8:0.502  -7:0.499  -6:0.492  -5:0.492  -4:0.495  -3:0.501  -2:0.484  -1:0.495  +0:0.396  +1:0.412  +2:0.421  +3:0.416  +4:0.409  +5:0.424  +6:0.420  +7:0.427  +8:0.426
+  last two steps before 0.490, first two after 0.404
+after a '~' in the same poems, steps 129-320: first character 0.230, second 0.246, both 0.238 (n=2767); all steps 0.463
+  c = 0.487  [0.459, 0.515]   drop after '~': 48.7%  (D01's own numbers: 59.0%)
+  q = 0.161  [0.150, 0.171]   drop at a slide:  16.1%
+LABEL (RESET-LIKE if q >= 0.243, CONTINUOUS if q <= 0.10): DIP
+
+==============================================================================
+S1 — the literal bar: 95th percentile of single random pairs
+==============================================================================
+  CUT : bar +0.474 over 57138 random pairs; average slide +0.258 (below the bar), median slide +0.242; slides above the bar 28.4%; the average slide beats 82.5% of random pairs
+  FULL: bar +0.472 over 55856 random pairs; average slide +0.274 (below the bar), median slide +0.270; slides above the bar 29.0%; the average slide beats 84.1% of random pairs
+
+==============================================================================
+S2 — natural control: step 65 of the same poems, 65 characters visible, nothing cut
+==============================================================================
+  slides with both units 150 of 200; true +0.228, null +0.005, C +0.222 [+0.171, +0.276], p(shuffle) 0.0001
+by slide, same slides for both arms:
+  slide 1 (step 129): n 138, C(CUT) +0.266 [+0.217, +0.319], C(FULL) +0.266 [+0.214, +0.321], R 1.00
+  slide 2 (step 193): n 120, C(CUT) +0.265 [+0.204, +0.326], C(FULL) +0.279 [+0.216, +0.343], R 0.95
+  slide 3 (step 257): n 116, C(CUT) +0.213 [+0.154, +0.276], C(FULL) +0.258 [+0.197, +0.320], R 0.83
+
+==============================================================================
+S9 — split by whether the stanza in progress is still completely visible after the slide
+==============================================================================
+  completely visible: n 331, C(CUT) +0.231 [+0.191, +0.275], C(FULL) +0.252 [+0.213, +0.292], R 0.92 [0.81, 1.03]
+  partly dropped    : n 43, C(CUT) +0.384 [+0.269, +0.492], C(FULL) +0.376 [+0.248, +0.503], R 1.02 [0.79, 1.39]
+
+==============================================================================
+S3 — relay: does the theme of the dropped text survive?
+==============================================================================
+dropped text D (63 characters only FULL still sees) against the 64 characters written next:
+  arm      sees   mean similarity   shuffled 95th pct   p(shuffle)   leg A
+  FULL     128   +0.326            +0.026              0.0001       pass
+  CUT       65   +0.254            +0.025              0.0001       pass
+  KEEP32    33   +0.200            +0.022              0.0001       pass
+  KEEP16    17   +0.139            +0.025              0.0001       pass
+  WIPED      1   +0.019            +0.025              0.1307       fail
+  carry-over C = true pairs - other poems; retention R = C(arm) / C(FULL), same slides:
+  arm      slides  true    null    C      95% interval       C(FULL)   R     95% interval     true minus FULL
+  FULL     600   +0.326  +0.001  +0.326 [+0.293, +0.361]   +0.326    1.00  [1.00, 1.00]   +0.000 [+0.000, +0.000]
+  CUT      600   +0.254  -0.001  +0.255 [+0.220, +0.291]   +0.326    0.78  [0.72, 0.84]   -0.072 [-0.091, -0.054]
+  KEEP32   600   +0.200  -0.001  +0.201 [+0.169, +0.235]   +0.326    0.62  [0.55, 0.68]   -0.126 [-0.148, -0.104]
+  KEEP16   600   +0.139  +0.003  +0.136 [+0.106, +0.167]   +0.326    0.42  [0.34, 0.49]   -0.188 [-0.216, -0.159]
+  WIPED    600   +0.019  +0.006  +0.013 [-0.010, +0.036]   +0.326    0.04  [-0.03, 0.11]   -0.307 [-0.345, -0.270]
+kept text K (65 characters both see) against the 64 characters written next:
+  arm      sees   mean similarity   shuffled 95th pct   p(shuffle)   leg A
+  FULL     128   +0.493            +0.030              0.0001       pass
+  CUT       65   +0.452            +0.030              0.0001       pass
+  KEEP32    33   +0.359            +0.028              0.0001       pass
+  KEEP16    17   +0.231            +0.027              0.0001       pass
+  WIPED      1   +0.022            +0.024              0.0693       fail
+  carry-over C = true pairs - other poems; retention R = C(arm) / C(FULL), same slides:
+  arm      slides  true    null    C      95% interval       C(FULL)   R     95% interval     true minus FULL
+  FULL     600   +0.493  +0.003  +0.490 [+0.457, +0.524]   +0.490    1.00  [1.00, 1.00]   +0.000 [+0.000, +0.000]
+  CUT      600   +0.452  +0.002  +0.450 [+0.417, +0.485]   +0.490    0.92  [0.88, 0.95]   -0.041 [-0.057, -0.023]
+  KEEP32   600   +0.359  +0.003  +0.356 [+0.323, +0.388]   +0.490    0.73  [0.68, 0.77]   -0.134 [-0.157, -0.111]
+  KEEP16   600   +0.231  +0.004  +0.227 [+0.196, +0.259]   +0.490    0.46  [0.41, 0.51]   -0.262 [-0.288, -0.236]
+  WIPED    600   +0.022  +0.005  +0.017 [-0.007, +0.041]   +0.490    0.03  [-0.01, 0.08]   -0.471 [-0.508, -0.433]
+for scale, D against K (written while D was in view): C +0.433
+
+==============================================================================
+S4 — the rest of the interrupted stanza against the part before the slide
+==============================================================================
+  arm      sees   mean similarity   shuffled 95th pct   p(shuffle)   leg A
+  FULL     128   +0.438            +0.034              0.0001       pass
+  CUT       65   +0.418            +0.036              0.0001       pass
+  KEEP32    33   +0.372            +0.032              0.0001       pass
+  KEEP16    17   +0.299            +0.031              0.0001       pass
+  WIPED      1   +0.040            +0.029              0.0073       pass
+  carry-over C = true pairs - other poems; retention R = C(arm) / C(FULL), same slides:
+  arm      slides  true    null    C      95% interval       C(FULL)   R     95% interval     true minus FULL
+  FULL     436   +0.438  +0.008  +0.429 [+0.387, +0.472]   +0.429    1.00  [1.00, 1.00]   +0.000 [+0.000, +0.000]
+  CUT      418   +0.421  +0.010  +0.411 [+0.369, +0.458]   +0.433    0.95  [0.89, 1.01]   -0.022 [-0.047, +0.005]
+  KEEP32   402   +0.376  +0.009  +0.366 [+0.326, +0.406]   +0.427    0.86  [0.80, 0.93]   -0.062 [-0.091, -0.031]
+  KEEP16   394   +0.298  +0.009  +0.289 [+0.248, +0.331]   +0.426    0.68  [0.61, 0.76]   -0.137 [-0.172, -0.101]
+  WIPED    318   +0.043  +0.004  +0.039 [+0.007, +0.072]   +0.455    0.09  [0.01, 0.16]   -0.416 [-0.470, -0.362]
+
+==============================================================================
+S5 — robustness of R(CUT)
+==============================================================================
+  version                          slides  C(CUT)   C(FULL)   R(CUT)  95% interval    R(WIPED)  verdict by the same rules
+  primary (centred m.embed)         374   +0.249   +0.268    0.93   [0.84, 1.03]     0.05    SUPPORTED
+  descriptor profiles only          374   +0.245   +0.251    0.98   [0.88, 1.08]     0.04    SUPPORTED
+  own vectors only (input.word)     374   +0.229   +0.246    0.93   [0.84, 1.03]     0.07    SUPPORTED
+  unit-length rows                  374   +0.244   +0.257    0.95   [0.86, 1.05]     0.04    SUPPORTED
+  no centring                       374   +0.132   +0.147    0.90   [0.80, 1.02]     0.01    SUPPORTED
+  one-hot characters                374   +0.229   +0.242    0.95   [0.86, 1.05]     0.07    SUPPORTED
+  shared characters removed         350   +0.028   +0.041    0.69   [0.20, 1.32]    -0.18    PARTIALLY SUPPORTED
+  fixed windows, 32 before / 32 after  600   +0.405   +0.421    0.96   [0.92, 1.01]     0.07    SUPPORTED
+fixed windows, all arms:
+  arm      sees   mean similarity   shuffled 95th pct   p(shuffle)   leg A
+  FULL     128   +0.424            +0.028              0.0001       pass
+  CUT       65   +0.407            +0.027              0.0001       pass
+  KEEP32    33   +0.373            +0.026              0.0001       pass
+  KEEP16    17   +0.258            +0.024              0.0001       pass
+  WIPED      1   +0.029            +0.020              0.0053       pass
+  carry-over C = true pairs - other poems; retention R = C(arm) / C(FULL), same slides:
+  arm      slides  true    null    C      95% interval       C(FULL)   R     95% interval     true minus FULL
+  FULL     600   +0.424  +0.003  +0.421 [+0.389, +0.455]   +0.421    1.00  [1.00, 1.00]   +0.000 [+0.000, +0.000]
+  CUT      600   +0.407  +0.002  +0.405 [+0.372, +0.437]   +0.421    0.96  [0.92, 1.01]   -0.017 [-0.034, +0.002]
+  KEEP32   600   +0.373  +0.002  +0.370 [+0.340, +0.401]   +0.421    0.88  [0.83, 0.93]   -0.051 [-0.074, -0.029]
+  KEEP16   600   +0.258  +0.003  +0.255 [+0.226, +0.284]   +0.421    0.61  [0.55, 0.66]   -0.166 [-0.193, -0.140]
+  WIPED    600   +0.029  +0.001  +0.027 [+0.004, +0.052]   +0.421    0.07  [0.01, 0.12]   -0.395 [-0.432, -0.361]
+
+==============================================================================
+S6 — what the pointer loses at the slide (step b, identical text)
+==============================================================================
+  FULL budget 0.473 = 0.341 on the kept text + 0.133 on the dropped text (28.0% of it)
+  CUT budget 0.396, all on the kept text: +0.055 against FULL's share there; it makes up 41.8% of what was lost
+  FULL's single best target lies in the dropped text at 9.5% of slides
+
+==============================================================================
+S7 — how much does the next character change?
+==============================================================================
+  step b, identical text, against FULL; then the 64 characters written with the same random numbers
+  arm      KL bits  95% interval      same top-1   P(~)     '~' per cycle   minus FULL [95% interval]     copy budget over the cycle
+  FULL     0.000   [0.000, 0.000]   100.0%     0.031    2.30            +0.000 [+0.000, +0.000]             0.508
+  CUT      0.052   [0.047, 0.056]    92.5%     0.030    2.31            +0.008 [-0.113, +0.135]             0.463
+  KEEP32   0.127   [0.116, 0.139]    88.5%     0.029    2.29            -0.012 [-0.192, +0.160]             0.401
+  KEEP16   0.229   [0.210, 0.250]    83.8%     0.030    2.26            -0.037 [-0.233, +0.160]             0.352
+  WIPED    1.375   [1.286, 1.471]    46.5%     0.026    2.79            +0.485 [+0.205, +0.782]             0.246
+  characters identical to FULL's before the first difference:
+  CUT      median  8, mean 15.1; first 8 the same in 51.3% of slides, first 16 in 30.5%, all 64 in 8.2%
+  KEEP32   median  4, mean 6.3; first 8 the same in 26.7% of slides, first 16 in 9.5%, all 64 in 0.7%
+  KEEP16   median  2, mean 4.1; first 8 the same in 16.5% of slides, first 16 in 3.7%, all 64 in 0.2%
+  WIPED    median  0, mean 1.2; first 8 the same in 2.5% of slides, first 16 in 1.0%, all 64 in 0.0%
+  KL(128 visible || CUT) on the real text, by steps after the slide: 1:0.052  2:0.049  4:0.045  8:0.047  16:0.032  24:0.025  32:0.019  40:0.011  48:0.007  56:0.005  64:0.000
+
+==============================================================================
+S8 — what carries over (description only)
+==============================================================================
+  tag check against D03: row 2 我吾自, row 3 你妳君汝, row 4 誰人她他
+  rows with at least 2% of the characters in AFTER: 41; mean correlation CUT 0.254, FULL 0.259
+  row   correlation CUT   FULL    share of AFTER   most common members
+    7       +0.433      +0.452        2.6%        兒妳她女娘童姊妹
+    6       +0.402      +0.424        3.2%        兒誰君人女娘童姊妹
+   27       +0.395      +0.355        3.2%        唱歌說聞叫喊呼
+   88       +0.383      +0.396        3.3%        兒誰君人她女吾娘童姊子妹
+   42       +0.381      +0.307        2.1%        見夢願夜思睡醒魂
+   22       +0.372      +0.337        4.4%        見知得記道想識能信學覺
+   79       +0.357      +0.291       11.2%        唱聽知在得夢記問給忘候答
+   81       +0.326      +0.276       11.8%        唱聽見是知說夢記道問給忘
+   28       +0.311      +0.246        4.2%        字名記句寫頁詩紙信言話
+   63       +0.291      +0.278        5.4%        的呀們樣麼啊啦者子兮然
+  characters found in BEFORE at 30 slides or more (32): chance of being in AFTER, if in BEFORE / if not
+    唱  n  62   CUT 43.5% / 11.2%   FULL 45.2% / 10.6%
+    兒  n  69   CUT 40.6% / 12.5%   FULL 37.7% / 11.5%
+    記  n  37   CUT 32.4% / 4.7%   FULL 32.4% / 3.6%
+    在  n  49   CUT 36.7% / 9.8%   FULL 26.5% / 11.7%
+    還  n  60   CUT 38.3% / 12.4%   FULL 40.0% / 12.7%
+    字  n  73   CUT 39.7% / 14.0%   FULL 32.9% / 13.0%
+    夢  n  36   CUT 30.6% / 5.3%   FULL 27.8% / 7.1%
+    名  n  81   CUT 38.3% / 14.0%   FULL 32.1% / 12.3%
+    知  n  54   CUT 33.3% / 9.7%   FULL 27.8% / 11.6%
+    了  n 125   CUT 44.0% / 20.5%   FULL 40.0% / 22.1%
+
+==============================================================================
+EXAMPLE — the slide whose CUT similarity is closest to the median (both arms have a new stanza)
+==============================================================================
+  seed 45, slide 1, similarity CUT +0.240, FULL +0.240
+  dropped : 我的名字。我的名字。你也。歲你是早。~愛你。愛你。~愛你。~。。歲歲。⏎秋日秋。⏎入名聽。⏎入處。⏎你的歌身也來。~我能來。我
+  kept    : 問你名字。 你的名字。~而歲時。~妳在千時。~如我的名。~聲。愛你。~愛候你。年年聽見。愛你。~寫名字。弦也。~聲。我問你。愛你。
+  CUT     : ~我的聲音。誰。寫我。青。愛你的時候。~聽見你的。聽見你。千年。我也聽見你。~愛你。你寫唱。親愛的時候。長。我愛你。~聲。我的名
+  FULL    : ~我的聲音。誰。寫我。青。愛你的時候。~聽見你的。聽見你。千年。我也聽見你。~愛你。你寫唱。親愛的時候。長。我愛你。~聲。我的名
+  units   : BEFORE 聲。我問你。愛你。 | AFTER, CUT 我的聲音。誰。寫我。青。愛你的時候。 | AFTER, FULL 我的聲音。誰。寫我。青。愛你的時候。
+
+==============================================================================
+EXPLORATORY — added after the first full run, no weight in any verdict
+==============================================================================
+E1. R(CUT) by slide number, with intervals (each slide is compared with its own no-cut twin):
+  slide 1: stanzas 1.00 [0.83, 1.21], true minus FULL -0.004 [-0.051, +0.046]; fixed windows 0.97 [0.90, 1.04]
+  slide 2: stanzas 0.95 [0.79, 1.17], true minus FULL -0.008 [-0.056, +0.043]; fixed windows 0.98 [0.91, 1.04]
+  slide 3: stanzas 0.83 [0.67, 1.00], true minus FULL -0.048 [-0.092, -0.003]; fixed windows 0.94 [0.85, 1.03]
+  slide 3 minus slide 1, stanzas: -0.17 [-0.43, +0.07]
+E2. S5 again with the shuffle test, true-pair means against the 95th percentile of shuffled poems:
+  primary (centred m.embed)            CUT +0.258 vs +0.026, p 0.0001   FULL +0.274 vs +0.026, p 0.0001   C(CUT) [+0.213, +0.289], C(FULL) [+0.231, +0.306]
+  descriptor profiles only             CUT +0.256 vs +0.027, p 0.0001   FULL +0.260 vs +0.028, p 0.0001   C(CUT) [+0.210, +0.283], C(FULL) [+0.215, +0.289]
+  own vectors only (input.word)        CUT +0.236 vs +0.020, p 0.0001   FULL +0.251 vs +0.021, p 0.0001   C(CUT) [+0.197, +0.263], C(FULL) [+0.214, +0.281]
+  unit-length rows                     CUT +0.253 vs +0.025, p 0.0001   FULL +0.265 vs +0.026, p 0.0001   C(CUT) [+0.209, +0.282], C(FULL) [+0.222, +0.294]
+  no centring                          CUT +0.600 vs +0.485, p 0.0001   FULL +0.609 vs +0.482, p 0.0001   C(CUT) [+0.109, +0.158], C(FULL) [+0.122, +0.175]
+  one-hot characters                   CUT +0.239 vs +0.019, p 0.0001   FULL +0.247 vs +0.019, p 0.0001   C(CUT) [+0.199, +0.262], C(FULL) [+0.210, +0.274]
+  shared characters removed            CUT +0.060 vs +0.058, p 0.0323   FULL +0.062 vs +0.055, p 0.0089   C(CUT) [+0.006, +0.051], C(FULL) [+0.017, +0.065]
+  fixed windows, 32 before / 32 after  CUT +0.407 vs +0.027, p 0.0001   FULL +0.424 vs +0.028, p 0.0001   C(CUT) [+0.372, +0.437], C(FULL) [+0.389, +0.455]
+  carry-over left without the shared characters: CUT 11.3%, FULL 15.2%
+E3. literal repetition: share of the new stanza's content characters that were already in BEFORE
+  FULL    same poem 47.2%, other poems 31.2%, difference +15.9 points [+13.7, +18.4]
+  CUT     same poem 46.4%, other poems 32.0%, difference +14.4 points [+12.2, +16.6]
+  KEEP32  same poem 44.7%, other poems 32.1%, difference +12.7 points [+10.7, +14.7]
+  KEEP16  same poem 41.3%, other poems 32.6%, difference +8.7 points [+6.7, +10.6]
+  WIPED   same poem 33.5%, other poems 33.2%, difference +0.3 points [-1.0, +1.6]
+E4. real poems in blocks of 64 characters: carry-over from the opening block to later ones, and by distance
+  opening (1-64) to 65-128: C +0.389 [+0.348, +0.433]  (no slide yet)
+  opening (1-64) to 129-192: C +0.231 [+0.189, +0.277]  (slide 1 just before it)
+  opening (1-64) to 193-256: C +0.134 [+0.091, +0.178]  (slide 2 just before it)
+  opening (1-64) to 257-320: C +0.080 [+0.037, +0.125]  (slide 3 just before it)
+  1 block(s) apart: C +0.435 [+0.405, +0.465]
+  2 block(s) apart: C +0.258 [+0.223, +0.294]
+  3 block(s) apart: C +0.138 [+0.103, +0.175]
+  4 block(s) apart: C +0.080 [+0.037, +0.125]
+E5. for scale, read from D06's output.txt: cutting head L1H0 moves the odds by 0.081 bits per character, cutting the pointer by 0.361
+E6. D01's open confound: copy budget by position in the stanza when the window is never short (steps 129-320, 65 to 128 characters visible)
+  position    0: 0.230 [0.216, 0.245]  n=1385
+  position    1: 0.246 [0.233, 0.260]  n=1382
+  position  2-3: 0.340 [0.325, 0.355]  n=2749
+  position  4-7: 0.398 [0.386, 0.411]  n=4560
+  position 8-15: 0.430 [0.418, 0.443]  n=5916
+  position  16+: 0.528 [0.510, 0.549]  n=22408
+  all steps: 0.463
+
+weights file unchanged on disk: True
+finished in 30 s
