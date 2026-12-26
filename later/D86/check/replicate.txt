@@ -1,0 +1,124 @@
+2026-12-25T20:20:24.088812-05:00 0.00s D86-v independent model run
+WEIGHT START 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 reviewer PREREG db51212220e14faf32bf233b8db76b239f348e5016e1dfbd60a7ee22e02aab01
+torch 2.16.0+cpu threads 1 nice 15 stock torch.float64
+on disk float32 tensors 31 scalars 638976 bias rows identical (128, 384)
+position.0 sentinel -100000 count 8128 scale 787.40155 max usable 12.1104679
+position.1 sentinel -100000 count 8128 scale 787.40155 max usable 3.39093113
+position.2 sentinel -100000 count 8128 scale 787.40155 max usable 1.47988415
+MASK only 3 full 128 step windows; max |delta lp| 0
+PAYLOAD F32 dedup_bytes 2360832 incl scale bytes 0 erased 0/24514 future_negative_infinities 0
+PAYLOAD F16 dedup_bytes 1180416 incl scale bytes 0 erased 0/24514 future_negative_infinities 24384
+PAYLOAD T8 dedup_bytes 590332 incl scale bytes 124 erased 24514/24514 future_negative_infinities 0
+PAYLOAD G8 dedup_bytes 663984 incl scale bytes 73776 erased 5712/24514 future_negative_infinities 0
+PAYLOAD H8 dedup_bytes 665088 incl scale bytes 73728 erased 5712/24514 future_negative_infinities 0
+PAYLOAD T4 dedup_bytes 295228 incl scale bytes 124 erased 24514/24514 future_negative_infinities 0
+PAYLOAD T8m dedup_bytes 590332 incl scale bytes 124 erased 0/24514 future_negative_infinities 0
+PAYLOAD G8m dedup_bytes 663984 incl scale bytes 73776 erased 0/24514 future_negative_infinities 0
+PAYLOAD H8m dedup_bytes 665088 incl scale bytes 73728 erased 0/24514 future_negative_infinities 0
+exact bias H8m extra bytes 1104
+ALPHABET F32 top flips 0/384 mean TV 2.093483822e-07
+ALPHABET F16 top flips 0/384 mean TV 0.0002363972809
+ALPHABET T8 top flips 83/384 mean TV 0.1925578745
+ALPHABET G8 top flips 82/384 mean TV 0.1907267317
+ALPHABET H8 top flips 82/384 mean TV 0.190928891
+ALPHABET T4 top flips 144/384 mean TV 0.2874506609
+ALPHABET T8m top flips 8/384 mean TV 0.01235439144
+ALPHABET G8m top flips 4/384 mean TV 0.004994133144
+ALPHABET H8m top flips 5/384 mean TV 0.004598681128
+ritual 20261225 matches 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+2026-12-25T20:20:27.105678-05:00 3.02s stock and paired free writing; same-page test
+first batch stock
+direct vs own KV: first 128 poems 10240 steps; max logP error 8.881784197001252e-15 choice differences 0
+first batch F32
+direct vs own KV: first 128 poems 10240 steps; max logP error 4.76837158203125e-06 choice differences 0
+first batch F16
+direct vs own KV: first 128 poems 10240 steps; max logP error 4.887580871582031e-06 choice differences 0
+first batch T8
+direct vs own KV: first 128 poems 10240 steps; max logP error 5.0067901611328125e-06 choice differences 0
+first batch G8
+direct vs own KV: first 128 poems 10240 steps; max logP error 5.7220458984375e-06 choice differences 0
+first batch H8
+direct vs own KV: first 128 poems 10240 steps; max logP error 5.7220458984375e-06 choice differences 0
+first batch T4
+direct vs own KV: first 128 poems 10240 steps; max logP error 4.291534423828125e-06 choice differences 0
+first batch T8m
+direct vs own KV: first 128 poems 10240 steps; max logP error 5.7220458984375e-06 choice differences 0
+first batch G8m
+direct vs own KV: first 128 poems 10240 steps; max logP error 4.76837158203125e-06 choice differences 0
+first batch H8m
+direct vs own KV: first 128 poems 10240 steps; max logP error 4.291534423828125e-06 choice differences 0
+2026-12-25T20:23:38.052628-05:00 193.96s through seed 86000127 A n 128
+2026-12-25T20:24:28.583724-05:00 244.50s through seed 86000255 A n 256
+first 256 free mismatches {'stock': 0, 'F32': 0, 'F16': 0, 'T8': 0, 'G8': 0, 'H8': 0, 'T4': 0, 'T8m': 0, 'G8m': 0, 'H8m': 0} stock generate 8/8 OK
+REPLICATE F32 n 256 TV 0.0000196% KL 1.25325290229e-11 exact 256/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.72e-15 0 0 0
+REPLICATE F16 n 256 TV 0.0149798% KL 7.33983219775e-06 exact 253/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.65e-15 0 0 0
+REPLICATE T8 n 256 TV 27.1560920% KL 26.5665044132 exact 0/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.07e-14 0 0 0
+REPLICATE G8 n 256 TV 22.7802894% KL 19.7935189988 exact 0/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.07e-14 0 0 0
+REPLICATE H8 n 256 TV 22.7745119% KL 19.7842009562 exact 0/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.07e-14 0 0 0
+REPLICATE T4 n 256 TV 29.7608995% KL 29.8006208311 exact 0/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.42e-14 0 0 0
+REPLICATE T8m n 256 TV 0.9173739% KL 0.027761085781 exact 91/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.63e-15 0 0 0
+REPLICATE G8m n 256 TV 0.3641531% KL 0.00432179530245 exact 166/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.37e-15 0 0 0
+REPLICATE H8m n 256 TV 0.3242176% KL 0.00358191491151 exact 178/256 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 5.07e-15 0 0 0
+RESTORE T8 none n=256 KL 26.56650441
+RESTORE T8 position KL 0.02681792618 reduction +99.8991%
+RESTORE T8m none n=256 KL 0.02776108578
+RESTORE T8m descriptors KL 0.006052302941 reduction +78.1986%
+RESTORE T8m bias KL 0.02637358408 reduction +4.9980%
+2026-12-25T20:24:58.637590-05:00 274.55s primary replication and restorations complete
+2026-12-25T20:25:27.666800-05:00 303.58s through seed 86000383 A n 384
+2026-12-25T20:25:52.492419-05:00 328.40s through seed 86000511 A n 512
+2026-12-25T20:26:20.293214-05:00 356.20s through seed 86000639 A n 640
+2026-12-25T20:26:40.026083-05:00 375.94s through seed 86000767 A n 768
+2026-12-25T20:27:18.412201-05:00 414.32s through seed 86000895 A n 896
+2026-12-25T20:28:13.980582-05:00 469.89s through seed 86001023 A n 1024
+2026-12-25T20:28:46.660599-05:00 502.57s through seed 86001151 A n 1152
+2026-12-25T20:29:26.526549-05:00 542.44s through seed 86001279 A n 1280
+2026-12-25T20:29:58.634391-05:00 574.55s through seed 86001407 A n 1408
+2026-12-25T20:30:30.697759-05:00 606.61s through seed 86001535 A n 1536
+2026-12-25T20:30:56.569087-05:00 632.48s through seed 86001663 A n 1664
+2026-12-25T20:31:37.347700-05:00 673.26s through seed 86001791 A n 1792
+2026-12-25T20:32:14.629601-05:00 710.54s through seed 86001919 A n 1920
+2026-12-25T20:32:55.068583-05:00 750.98s through seed 86002047 A n 2048
+REPLICATE F32 n 2048 TV 0.0000197% KL 1.26148043425e-11 exact 2048/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.72e-15 0 0 0
+REPLICATE F16 n 2048 TV 0.0148667% KL 7.26578159121e-06 exact 2017/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.65e-15 0 0 0
+REPLICATE T8 n 2048 TV 26.8771715% KL 26.1829773323 exact 0/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.42e-14 0 0 0
+REPLICATE G8 n 2048 TV 22.4825564% KL 19.3607277645 exact 0/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.07e-14 0 0 0
+REPLICATE H8 n 2048 TV 22.4760430% KL 19.3507048547 exact 0/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.07e-14 0 0 0
+REPLICATE T4 n 2048 TV 29.3750016% KL 29.3516083018 exact 0/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 1.42e-14 0 0 0
+REPLICATE T8m n 2048 TV 0.9125177% KL 0.0274404442747 exact 751/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.86e-15 0 0 0
+REPLICATE G8m n 2048 TV 0.3644501% KL 0.00431248330264 exact 1354/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 4.67e-15 0 0 0
+REPLICATE H8m n 2048 TV 0.3238638% KL 0.00357146313833 exact 1433/2048 prefix differences 0 max errors TV,KL,flip count,copy shift,abs copy shift 0 5.07e-15 0 0 0
+FIXED stock end_steps=28446 P(~|。)=0.238793984 love_steps=4500 P(你|愛)=0.687208335
+FIXED F32 end_steps=28446 P(~|。)=0.238794000 love_steps=4500 P(你|愛)=0.687208304
+FIXED F16 end_steps=28446 P(~|。)=0.238774277 love_steps=4500 P(你|愛)=0.687140606
+FIXED T8 end_steps=28446 P(~|。)=0.197477649 love_steps=4500 P(你|愛)=0.713752282
+FIXED G8 end_steps=28446 P(~|。)=0.205731099 love_steps=4500 P(你|愛)=0.705982767
+FIXED H8 end_steps=28446 P(~|。)=0.204337915 love_steps=4500 P(你|愛)=0.707378150
+FIXED T4 end_steps=28446 P(~|。)=0.196060070 love_steps=4500 P(你|愛)=0.595563264
+FIXED T8m end_steps=28446 P(~|。)=0.238388072 love_steps=4500 P(你|愛)=0.691720288
+FIXED G8m end_steps=28446 P(~|。)=0.240801015 love_steps=4500 P(你|愛)=0.684752791
+FIXED H8m end_steps=28446 P(~|。)=0.239091333 love_steps=4500 P(你|愛)=0.686133049
+2026-12-25T20:32:55.103102-05:00 751.01s full A checked 163840 stock contexts per variant; prefix differences 0
+2026-12-25T20:32:55.103175-05:00 751.01s extending free writing stock from 2048
+2026-12-25T20:34:10.844973-05:00 826.76s free stock record differences 0 replay 4096/4096 entire token hash match True 355fd27a2bc426f4fe6a3146d425bf1ac9c7bb45369ba4f29fd66d8aaefd98a1
+2026-12-25T20:34:10.845151-05:00 826.76s extending free writing G8m from 256
+2026-12-25T20:35:31.586132-05:00 907.50s free G8m record differences 0 replay 2748/4096 entire token hash match True 2e89c932737aa6da9c3b4a4e26143f76c8c1e7d52e2404510a7b52a9a1d68db5
+2026-12-25T20:35:31.586259-05:00 907.50s extending free writing T8 from 256
+2026-12-25T20:36:29.456963-05:00 965.37s free T8 record differences 0 replay 0/4096 entire token hash match True 7abc2a8a5497c4efdc13a7fb03adc978cdee3cb69fa87dfd2c2eb54dc38179ab
+2026-12-25T20:36:29.457081-05:00 965.37s extending free writing F16 from 256
+2026-12-25T20:37:22.027251-05:00 1017.94s free F16 record differences 0 replay 4033/4096 entire token hash match True f68550b277ab4b6dedb656cd7eff041e303d33a27ff959ae162d78c6d07c2bb6
+2026-12-25T20:37:22.027380-05:00 1017.94s extending free writing F32 from 256
+2026-12-25T20:38:35.528955-05:00 1091.44s free F32 record differences 0 replay 4096/4096 entire token hash match True 355fd27a2bc426f4fe6a3146d425bf1ac9c7bb45369ba4f29fd66d8aaefd98a1
+2026-12-25T20:38:35.529068-05:00 1091.44s extending free writing T8m from 256
+2026-12-25T20:39:55.703816-05:00 1171.62s free T8m record differences 0 replay 1553/4096 entire token hash match True cd2adea1477f8c986dc93b86a2b36936ac18d0ee428302599068ced57934342e
+2026-12-25T20:39:55.703975-05:00 1171.62s extending free writing H8m from 256
+2026-12-25T20:41:38.960942-05:00 1274.87s free H8m record differences 0 replay 2888/4096 entire token hash match True f9fb921ade173518e858ff387215a1d46cf26c252cd7280225132beae7998ec7
+2026-12-25T20:41:38.961113-05:00 1274.87s extending free writing G8 from 256
+2026-12-25T20:43:40.326493-05:00 1396.24s free G8 record differences 0 replay 1/4096 entire token hash match True bfe435b21cd9490c8c6d64ef24389726a42d3c1b19fc9c71698213d1f8acf83e
+2026-12-25T20:43:40.326608-05:00 1396.24s extending free writing H8 from 256
+2026-12-25T20:45:03.048931-05:00 1478.96s free H8 record differences 0 replay 1/4096 entire token hash match True 8ba2250c3d0e1caa046ffb762c4c9adbaa0e1bece46e2cad46522d366f47f807
+2026-12-25T20:45:03.049049-05:00 1478.96s extending free writing T4 from 256
+2026-12-25T20:45:39.412983-05:00 1515.32s free T4 record differences 0 replay 0/4096 entire token hash match True 81accdcb018f7eefea1f056d62582008df0a07c0870b9bcfbe40b1d1456ea4f0
+2026-12-25T20:45:39.413073-05:00 1515.32s all runs done {'stock': 0, 'F32': 0, 'F16': 0, 'T8': 0, 'G8': 0, 'H8': 0, 'T4': 0, 'T8m': 0, 'G8m': 0, 'H8m': 0}
+WEIGHT END 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+reviewer PREREG end db51212220e14faf32bf233b8db76b239f348e5016e1dfbd60a7ee22e02aab01

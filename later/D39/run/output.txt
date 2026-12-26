@@ -1,0 +1,373 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+gate 1  weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, as recorded: True
+gate 2  tensors that differ from the file: no table: descriptors; no census: bias; no own: input.word, output.word; intact model equals the file: True
+        largest row average of the table 8.0e-09, so an empty table is an average one
+gate 3  D15, seeds 1..40: loss 2.384, without the table +1.012, without her own vectors +0.485 (D15: 2.384, +1.012, +0.485)
+        the same poems without the census (new): +0.787
+        D17: the bias holds 57,330 training characters; 。 8,729, 我 3,567, 你 2,695, ~ 1,689, 愛 1,558
+        bias of 。 4.06, 我 3.17, 你 2.89, ~ 2.42, 愛 2.34
+        D01, seeds 1..24: 117 first places, copied share there 0.113, over all places 0.261 (D01: 117, 0.113, 0.261)
+gate 4  my writer gives the text of stock generate(): intact 20, no table 5, no census 5, no own 5 (of 20 intact, 5 per condition)
+gate 5  same seed, same poem, second time from a newly built instance: no table 2 of 2, no census 2 of 2, no own 2 of 2
+gate 6  one pass over the poem against step by step, four models, 2 poems: largest gap in ln P 4.0e-15
+gate 7  no-census worked out by hand from the intact probabilities against the edited model: largest gap in ln P 6.2e-15
+
+====================================================================================================
+THE MIX, AND TESTS T1-T3
+====================================================================================================
+2,000 poems, seeds 3900001..3902000, 160,000 characters
+mix over all characters: dictionary 48.5% [48.1, 48.8], census 34.2% [33.9, 34.5], self 15.5% [15.3, 15.8], nobody 1.9% [1.8, 2.0], tie 0.0% [0.0, 0.0]
+exact ties 0; near ties (two largest within 0.1 nats) 7.3% [7.1, 7.5]; median lead of the winner 0.86 nats
+
+T1, dictionary-voice at least 50.0%: 48.5% -> FAIL
+    dictionary minus census: +14.3% [+13.6, +14.9] points; dictionary minus self: +32.9% [+32.3, +33.5] points
+
+by place in the stanza (1 = right after a `~`):
+   first character    9,187   dictionary 30.7% [29.8, 31.7], census 57.0% [56.0, 58.1], self 11.3% [10.6, 11.9], nobody 0.9% [0.7, 1.1], tie 0.0% [0.0, 0.0]
+   characters 2-5    34,425   dictionary 47.0% [46.4, 47.6], census 39.6% [39.1, 40.1], self 11.8% [11.4, 12.2], nobody 1.6% [1.5, 1.7], tie 0.0% [0.0, 0.0]
+   6 and later      116,388   dictionary 50.3% [49.8, 50.7], census 30.7% [30.4, 31.1], self 16.9% [16.6, 17.3], nobody 2.0% [1.9, 2.1], tie 0.0% [0.0, 0.0]
+T2, self-share at the first character over 6 and later: 0.67 [0.63, 0.71] -> FAIL
+
+by character:
+   愛            4,486   dictionary 33.3% [31.5, 35.3], census 66.0% [64.1, 67.8], self 0.2% [0.1, 0.3], nobody 0.5% [0.3, 0.7], tie 0.0% [0.0, 0.0]
+   你           10,219   dictionary 52.7% [51.5, 53.8], census 45.8% [44.6, 46.9], self 1.1% [0.9, 1.4], nobody 0.4% [0.3, 0.5], tie 0.0% [0.0, 0.0]
+   愛 and 你     14,705   dictionary 46.8% [45.7, 47.8], census 51.9% [50.9, 53.1], self 0.9% [0.7, 1.0], nobody 0.4% [0.3, 0.6], tie 0.0% [0.0, 0.0]
+   all others 145,295   dictionary 48.6% [48.2, 49.0], census 32.4% [32.1, 32.7], self 17.0% [16.7, 17.3], nobody 2.0% [1.9, 2.1], tie 0.0% [0.0, 0.0]
+   。           27,993   dictionary 22.9% [22.2, 23.6], census 59.8% [59.0, 60.6], self 16.0% [15.4, 16.6], nobody 1.3% [1.1, 1.5], tie 0.0% [0.0, 0.0]
+   ~            7,269   dictionary 4.5% [3.8, 5.2], census 5.7% [5.1, 6.3], self 89.3% [88.3, 90.4], nobody 0.5% [0.3, 0.7], tie 0.0% [0.0, 0.0]
+T3, self-share at 愛 and 你 over all others: 0.05 [0.04, 0.06] -> FAIL
+    愛 alone over all others: 0.01 [0.00, 0.02]
+    你 alone over all others: 0.07 [0.05, 0.08]
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+gates: 1 ok, 2 ok, 3 ok, 4 ok, 5 ok, 6 ok, 7 ok
+T1 False, T2 False, T3 False: 0 of 3
+VERDICT: REFUTED
+guessed before the run: dictionary 48%, census 34%, self 15%, nobody 3%; T2 ratio 1.2; T3 ratio 0.5
+
+====================================================================================================
+HER FIRST THREE POEMS, LABELLED (Ｄ dictionary, Ｃ census, Ｓ self, ． nobody)
+====================================================================================================
+seed 3900001
+   問唱你唱。我叫你唱給我聽見了！我也是你。我聽見了。我的時候的你。還愛我嗎？～愛你
+   ＣＣＣＣＣＣＤＤＤＳＣＤＤＤＤＤＤＤＤＣＤＤＤＤＣＤＣＳＳＣＣＣＣＣＣＤＤＳＣＤ
+   。我的你。我聽到你唱我。這一朵，你來得及得嗎？我們來得及嗎？你的名字，我來得及你
+   ＣＣＤＣＳＤＤＳＳ．ＣＤＳＤＤＣＣＣＤＳ．ＤＤＤＤＤＤＳＤＤＣＤＤＤＣＤＤＤＳＣ
+   self-voice in bold: ~問唱你唱。我叫你唱**給**我聽見了！我也是你。我聽見了。我的**時候**的你。還愛我嗎？**~**愛你。我的你**。**我聽**到你**唱我。**這**一朵，你來得**及**得嗎？我們來得**及**嗎？你的名字，我來得**及**你
+   dictionary 40, census 27, self 11, nobody 2, tie 0
+seed 3900002
+   我來你來。你也來。問我。雨兒。／還記得。我來了，還在也愛你。我給你。／來年。～花
+   ＣＣＣＤＣＣＤＤＤＣＣＣＤＤＳＣＣＤＤＳＣＤＤＤＤＤＣＣＤＣＣＤＤＳＳＣＤＣＳＣ
+   問我就是你聽。花開了。三十十歲時。會記得。花開了，還記得了，我是香年。今年又來。
+   ＣＤ．ＤＤＤＣＤＳＤＳＤＤＤＤＳＣ．ＤＤＳＤＤＤＤＤＤＤＤＤＤＤＳＣＣＤＤＤＤＤ
+   self-voice in bold: ~我來你來。你也來。問我。雨兒**。**⏎還記得**。**我來了，還在也愛你。我給你**。⏎**來年。**~**花問我就是你聽。花**開**了**。**三十十歲**時**。會記得**。**花開了，還記得了，我是**香**年。今年又來。
+   dictionary 45, census 23, self 10, nobody 2, tie 0
+seed 3900003
+   來風來心間。這一年。一年，，你來年月光亮。～月裏還在。～今歌君。枝裏有名字，你的
+   ＣＳＣ．ＤＣＤＤＣＣＣＤＣＣＣＣＣＣＳＤＣＳＣＤＣＤＣＳＤＣＤＣＤＤＤＤＤＤＣＣ
+   名字，也愛歌。／一次，一次，一里，一年，一年一年，你也問我。／一年來心裏，一年來
+   ＤＤＤＣＣ．ＣＤＣＤＳＤＤＣＤＤＣＤＤＣＤＤＤＤＤＣＣＤＣＣＳＤＤＣＤＤＤＤＤＳ
+   self-voice in bold: ~來**風**來心間。這一年。一年，，你來年月**光**亮。**~**月裏還在。**~**今歌君。枝裏有名字，你的名字，也愛歌。⏎一次**，**一次，一里，一年，一年一年，你也問我。**⏎**一年來心裏，一年**來**
+   dictionary 39, census 32, self 7, nobody 2, tie 0
+
+====================================================================================================
+S1. IN NATS (average hurt; above 0 = the part helped to write the character)
+====================================================================================================
+where               characters   without the table          without the census         without her own vectors
+   everything         160,000   +1.037 [+1.030, +1.045]    +0.776 [+0.770, +0.782]    +0.519 [+0.512, +0.526] 
+   first character      9,187   +0.746 [+0.730, +0.762]    +1.129 [+1.103, +1.156]    +0.172 [+0.157, +0.187] 
+   characters 2-5      34,425   +1.162 [+1.147, +1.177]    +0.975 [+0.963, +0.988]    +0.523 [+0.512, +0.534] 
+   6 and later        116,388   +1.024 [+1.015, +1.033]    +0.689 [+0.681, +0.697]    +0.546 [+0.536, +0.554] 
+   愛                    4,486   +0.747 [+0.718, +0.774]    +1.435 [+1.399, +1.470]    -0.086 [-0.102, -0.070] 
+   你                   10,219   +1.044 [+1.027, +1.062]    +1.263 [+1.240, +1.287]    +0.218 [+0.206, +0.230] 
+   。                   27,993   +0.120 [+0.111, +0.130]    +1.050 [+1.036, +1.064]    +0.331 [+0.324, +0.337] 
+   ~                    7,269   +0.611 [+0.592, +0.631]    +1.078 [+1.060, +1.096]    +2.541 [+2.500, +2.585] 
+   all but 愛 and 你    145,295   +1.046 [+1.038, +1.054]    +0.721 [+0.715, +0.727]    +0.559 [+0.551, +0.567] 
+share of characters each part helped at all: table 83.7%, census 81.6%, own 67.2%
+median hurt: table +0.898, census +0.585, own +0.261
+
+====================================================================================================
+S2. WHERE SELF-VOICE SITS
+====================================================================================================
+by character written: 123 seen at least 50 times in each half; rank correlation of the halves 0.931
+   most, first half -> second half: ~ 89% -> 89.7% (3662), ⏎ 83% -> 80.3% (1751), ␣ 71% -> 70.8% (1178), 候 61% -> 60.0% (315), 們 58% -> 48.2% (170), 那 46% -> 45.2% (93), 過 45% -> 38.0% (137), 答 43% -> 50.5% (105), 聞 42% -> 35.1% (77), ？ 39% -> 37.2% (484), 可 39% -> 41.9% (86), 起 38% -> 40.2% (92), 歸 38% -> 44.6% (56), 中 37% -> 33.3% (63), 長 37% -> 18.9% (53), 時 36% -> 33.5% (483)
+   least: 來 2.0%, 冬 6.8%, 月 1.6%, 記 4.7%, 聽 1.7%, 你 1.0%, 年 1.2%, 了 0.4%, 也 0.5%, 還 0.2%, 我 0.2%, 愛 0.2%
+   these 16 together, second half: 73.1%, all others 8.4%
+by character just read: 123 seen at least 50 times in each half; rank correlation of the halves 0.825
+   most, first half -> second half: 時 45% -> 42.8% (479), 。 41% -> 40.5% (13880), 嗎 36% -> 36.9% (363), 樣 35% -> 20.3% (118), ？ 31% -> 32.0% (475), 兒 31% -> 23.0% (696), 候 29% -> 31.1% (312), 在 28% -> 23.7% (523), 初 26% -> 19.1% (183), 長 25% -> 9.4% (53), 得 25% -> 27.7% (386), 答 22% -> 21.6% (102), 生 22% -> 24.8% (282), 何 21% -> 16.5% (79), 那 20% -> 22.8% (92), 點 20% -> 26.8% (123)
+   least: 道 4.0%, 名 2.2%, 回 1.2%, 光 1.9%, 都 2.3%, 冬 4.2%, 今 0.9%, 明 1.1%, 給 1.5%, 記 1.4%, 青 5.9%, 千 1.9%
+   these 16 together, second half: 37.6%, all others 9.0%
+by pair (read, written): 315 seen at least 30 times in each half; rank correlation of the halves 0.886
+   most, first half -> second half: 。~ 98% -> 97.9% (3273), ？⏎ 97% -> 95.9% (74), ？~ 91% -> 89.1% (64), 。⏎ 90% -> 87.9% (1467), ，⏎ 84% -> 80.0% (30), 。␣ 82% -> 83.1% (953), 我們 79% -> 63.8% (116), 時候 77% -> 75.8% (240), 樣的 73% -> 48.4% (31), ~答 69% -> 91.2% (34), ~知 66% -> 59.1% (88), 一一 66% -> 73.8% (122), 也。 65% -> 46.9% (224), 候， 59% -> 62.0% (50), 來時 53% -> 51.8% (83), 嗎？ 53% -> 52.0% (256)
+   least: 的年 0.0%, 也愛 0.0%, 有我 0.0%, 也唱 0.0%, 也聽 0.0%, 也知 1.5%, 記得 1.1%, 也記 0.0%, 一年 0.0%, 一月 0.0%, 一歲 0.0%, 見你 0.0%
+   these 16 together, second half: 87.1%, all others 8.5%
+
+the ten characters that hold most self-voice: ~ 。 ⏎ ␣ 一 候 ？ 時 ， 的; 71.6% of it, 35.3% of the text
+
+her 20 most common characters      share of text   dictionary  census   self  nobody     hurt: table   census   own
+   。   27,993                     17.5%          22.9%    59.8%    16.0%     1.3%        +0.12    +1.05    +0.33
+   我   13,145                      8.2%          43.0%    56.5%     0.2%     0.3%        +0.98    +1.47    -0.08
+   你   10,219                      6.4%          52.7%    45.8%     1.1%     0.4%        +1.04    +1.26    +0.22
+   ~    7,269                      4.5%           4.5%     5.7%    89.3%     0.5%        +0.61    +1.08    +2.54
+   的    5,838                      3.6%          60.7%    33.8%     4.5%     1.0%        +1.32    +1.08    +0.56
+   來    4,769                      3.0%          33.8%    63.6%     1.9%     0.8%        +0.89    +1.45    +0.19
+   也    4,514                      2.8%          67.3%    30.9%     0.7%     1.2%        +1.44    +1.14    -0.11
+   愛    4,486                      2.8%          33.3%    66.0%     0.2%     0.5%        +0.75    +1.44    -0.09
+   年    3,786                      2.4%          60.6%    38.1%     1.1%     0.3%        +1.56    +1.42    +0.14
+   ⏎    3,589                      2.2%           3.3%    14.6%    81.5%     0.6%        +0.68    +0.48    +2.34
+   一    3,531                      2.2%          41.2%    43.5%    14.4%     0.8%        +0.64    +0.90    -0.05
+   ，    3,298                      2.1%          28.7%    61.3%     8.9%     1.1%        +0.34    +1.11    +0.44
+   了    2,778                      1.7%          85.7%    12.6%     0.6%     1.1%        +1.94    +0.81    +0.38
+   月    2,493                      1.6%          41.7%    56.2%     1.6%     0.6%        +1.01    +1.24    +0.28
+   ␣    2,373                      1.5%          19.4%     9.2%    70.7%     0.7%        +0.90    +0.40    +1.97
+   聽    2,163                      1.4%          67.0%    31.0%     1.6%     0.4%        +1.25    +0.93    +0.22
+   字    1,804                      1.1%          91.2%     4.7%     3.3%     0.8%        +3.12    +0.20    +1.78
+   名    1,664                      1.0%          90.0%     7.0%     2.6%     0.4%        +2.63    +0.66    +1.00
+   兒    1,438                      0.9%          79.6%     9.5%    10.4%     0.5%        +2.05    +0.84    +0.83
+   還    1,348                      0.8%          54.5%    44.3%     0.4%     0.7%        +1.03    +0.90    -0.22
+most self-voice among these 20: ~ 89.3%; ~ has 89.3% (guess: ~ leads with 40% or more)
+table entries of ~ 。 ？ ！ ⏎: largest difference between any two 0.0e+00
+
+by single place:
+   1        9,187   dictionary 30.7% [29.8, 31.7], census 57.0% [56.0, 58.1], self 11.3% [10.6, 11.9], nobody 0.9% [0.7, 1.1], tie 0.0% [0.0, 0.0]
+   2        9,042   dictionary 58.5% [57.5, 59.5], census 33.2% [32.2, 34.2], self 7.1% [6.6, 7.6], nobody 1.2% [0.9, 1.4], tie 0.0% [0.0, 0.0]
+   3        8,880   dictionary 42.5% [41.4, 43.5], census 44.5% [43.5, 45.6], self 11.4% [10.7, 12.1], nobody 1.6% [1.3, 1.8], tie 0.0% [0.0, 0.0]
+   4        8,564   dictionary 42.6% [41.5, 43.7], census 41.0% [40.0, 42.1], self 14.7% [13.9, 15.4], nobody 1.7% [1.4, 2.0], tie 0.0% [0.0, 0.0]
+   5        7,939   dictionary 43.7% [42.6, 44.8], census 39.9% [38.8, 41.0], self 14.4% [13.6, 15.3], nobody 2.0% [1.7, 2.3], tie 0.0% [0.0, 0.0]
+   6        7,431   dictionary 44.7% [43.6, 45.9], census 36.1% [35.0, 37.2], self 17.3% [16.4, 18.2], nobody 1.9% [1.6, 2.2], tie 0.0% [0.0, 0.0]
+   7-10    24,663   dictionary 46.2% [45.5, 46.9], census 35.6% [35.0, 36.2], self 16.3% [15.7, 16.8], nobody 1.9% [1.7, 2.1], tie 0.0% [0.0, 0.0]
+   11-20   36,964   dictionary 48.2% [47.6, 48.8], census 32.6% [32.1, 33.1], self 17.1% [16.7, 17.6], nobody 2.1% [2.0, 2.3], tie 0.0% [0.0, 0.0]
+   21-40   30,092   dictionary 53.0% [52.3, 53.7], census 28.0% [27.4, 28.6], self 16.9% [16.4, 17.5], nobody 2.0% [1.9, 2.2], tie 0.0% [0.0, 0.0]
+   41-80   17,238   dictionary 58.3% [57.1, 59.5], census 22.2% [21.4, 23.1], self 17.4% [16.6, 18.3], nobody 2.1% [1.9, 2.3], tie 0.0% [0.0, 0.0]
+   first character of a poem 2,000: dictionary 31.1% [29.1, 33.0], census 57.8% [55.6, 59.8], self 10.2% [8.9, 11.5], nobody 0.9% [0.5, 1.4], tie 0.0% [0.0, 0.0]
+   first character of a later stanza 7,187: dictionary 30.6% [29.5, 31.8], census 56.9% [55.6, 58.0], self 11.6% [10.8, 12.3], nobody 0.9% [0.7, 1.2], tie 0.0% [0.0, 0.0]
+
+====================================================================================================
+S3. PLACE OR CHARACTER? (self-share of the same characters elsewhere)
+====================================================================================================
+first characters 9.7%; the same characters, in the same proportions, at places 6 and later 8.6%; ratio 1.13 (covers 96.0% of the first characters)
+the most common first characters, self-share there and at places 6 and later: 我 (1714) 0.0% / 0.2%, 月 (578) 0.2% / 2.4%, 你 (474) 0.2% / 1.3%, 愛 (380) 0.0% / 0.2%, 一 (357) 0.0% / 17.7%, 來 (248) 0.0% / 2.4%, 花 (207) 0.0% / 2.8%, 歲 (205) 43.4% / 6.5%, 聲 (191) 6.8% / 7.4%, 聽 (186) 0.0% / 1.6%
+
+====================================================================================================
+S4. AROUND 愛 AND 你 (the character right after them)
+====================================================================================================
+   right after 愛          4,422   dictionary 71.2% [69.7, 72.8], census 16.3% [15.2, 17.4], self 5.8% [5.0, 6.6], nobody 6.6% [5.9, 7.5], tie 0.0% [0.0, 0.0]
+   right after 你         10,078   dictionary 47.0% [46.0, 48.1], census 38.4% [37.5, 39.4], self 12.3% [11.5, 13.1], nobody 2.3% [2.0, 2.6], tie 0.0% [0.0, 0.0]
+   right after either    14,500   dictionary 54.4% [53.6, 55.2], census 31.7% [30.9, 32.5], self 10.3% [9.8, 10.9], nobody 3.6% [3.3, 3.9], tie 0.0% [0.0, 0.0]
+   anywhere else        145,500   dictionary 47.9% [47.4, 48.3], census 34.4% [34.1, 34.7], self 16.0% [15.8, 16.3], nobody 1.7% [1.6, 1.8], tie 0.0% [0.0, 0.0]
+self-share right after either over anywhere else: 0.64 [0.61, 0.68]
+   after 愛 alone 0.36 [0.31, 0.41], after 你 alone 0.77 [0.71, 0.82]
+   你 written right after 愛, 3,018: dictionary 91.6% [90.5, 92.5], census 8.0% [7.0, 9.0], self 0.5% [0.2, 0.7], nobody 0.0% [0.0, 0.0], tie 0.0% [0.0, 0.0]
+
+====================================================================================================
+S5. DOES THE ANSWER HANG ON THE METHOD?
+====================================================================================================
+                                     dictionary  census    self  nobody | T1 bar 50.0% | T2 ratio                | T3 ratio                | verdict
+   as preregistered                      48.5%    34.2%    15.5%     1.9% | fail         | 0.67 [0.63, 0.71]  fail | 0.05 [0.04, 0.06]  fail | none passes
+   a. her most likely character          51.4%    32.4%    15.9%     0.2% | pass         | 0.03 [0.02, 0.03]  fail | 0.08 [0.07, 0.10]  fail | PARTIALLY
+   b. at her sampling odds               47.9%    32.1%    17.0%     2.9% | fail         | 0.85 [0.81, 0.89]  fail | 0.06 [0.05, 0.07]  fail | none passes
+   c. an average instead of nothing      51.9%    26.7%    18.0%     3.4% | pass         | 0.55 [0.51, 0.58]  fail | 0.09 [0.08, 0.10]  fail | PARTIALLY
+   d. census gone, copied share held     46.6%    37.8%    14.3%     1.3% | fail         | 0.73 [0.69, 0.78]  fail | 0.05 [0.04, 0.06]  fail | none passes
+   e. Shapley values                     50.9%    32.4%    15.8%     0.9% | pass         | 0.61 [0.57, 0.64]  fail | 0.08 [0.07, 0.09]  fail | PARTIALLY
+   f. Chinese characters only            60.1%    30.2%     7.5%     2.2% | pass         | 1.65 [1.53, 1.77]  pass | 0.10 [0.08, 0.12]  fail | PARTIALLY
+   g. first 40 poems                     49.0%    33.1%    15.6%     2.3% | fail         | 0.76 [0.46, 1.10]  fail | 0.08 [0.02, 0.15]  fail | none passes
+      poems 1..1000                      48.2%    34.4%    15.5%     1.9% | fail         | 0.65 [0.60, 0.71]  fail | 0.06 [0.04, 0.07]  fail | none passes
+      poems 1001..2000                   48.7%    33.9%    15.5%     1.9% | fail         | 0.68 [0.62, 0.74]  fail | 0.04 [0.03, 0.06]  fail | none passes
+   h. near ties left out                 49.2%    34.1%    14.7%     2.0% | fail         | 0.64 [0.60, 0.68]  fail | 0.04 [0.03, 0.05]  fail | none passes
+her most likely character is the one she wrote at 45.6% of the steps
+Shapley values, average over all characters (nats): table +1.264 [+1.256, +1.273], census +0.947 [+0.942, +0.953], own +0.686 [+0.680, +0.692]; together +2.898 [+2.886, +2.910]
+loss on these poems (nats per character) with only some parts left:
+   table + census + own                 2.377
+   table + census                       2.897
+   table + own                          3.153
+   census + own                         3.415
+   table                                3.610
+   census                               3.983
+   own                                  4.249
+   none (pointer and positions only)    5.275
+
+====================================================================================================
+S6. READING OR WRITING? (a part taken from one side only)
+====================================================================================================
+table: everything: reading side +0.825 [+0.819, +0.831], writing side +0.463 [+0.457, +0.469], both +1.037 [+1.030, +1.045]
+   where it is the voice (dictionary): reading side +1.295 [+1.285, +1.304], writing side +0.808 [+0.795, +0.819], both +1.784 [+1.770, +1.797]; writing side hurts more at 30.3% [29.8, 30.7]
+own: everything: reading side +0.252 [+0.246, +0.257], writing side +0.257 [+0.253, +0.261], both +0.519 [+0.512, +0.526]
+   where it is the voice (self): reading side +1.207 [+1.187, +1.228], writing side +0.742 [+0.727, +0.757], both +1.903 [+1.881, +1.926]; writing side hurts more at 32.5% [31.8, 33.2]
+
+====================================================================================================
+S7. THE PAGE AS A FOURTH VOICE (pointer muted)
+====================================================================================================
+mix: dictionary 40.0% [39.6, 40.4], census 31.9% [31.6, 32.2], self 13.3% [13.1, 13.6], page 13.9% [13.4, 14.3], nobody 0.9% [0.9, 1.0], tie 0.0% [0.0, 0.0]
+average hurt without the pointer +0.308 [+0.294, +0.321]
+   first character  dictionary 26.3% [25.4, 27.2], census 55.8% [54.8, 56.9], self 11.0% [10.3, 11.6], page 6.0% [5.5, 6.6], nobody 0.9% [0.7, 1.1], tie 0.0% [0.0, 0.0]
+   6 and later      dictionary 40.4% [39.9, 40.9], census 28.4% [28.0, 28.7], self 14.3% [14.0, 14.6], page 16.1% [15.5, 16.7], nobody 0.9% [0.8, 0.9], tie 0.0% [0.0, 0.0]
+   愛                dictionary 29.0% [27.4, 30.7], census 64.8% [63.0, 66.6], self 0.1% [0.0, 0.2], page 6.0% [5.1, 7.0], nobody 0.0% [0.0, 0.0], tie 0.0% [0.0, 0.0]
+   你                dictionary 48.2% [47.0, 49.4], census 44.5% [43.4, 45.7], self 1.0% [0.8, 1.2], page 6.3% [5.6, 6.9], nobody 0.0% [0.0, 0.0], tie 0.0% [0.0, 0.0]
+   。                dictionary 16.4% [15.8, 16.9], census 55.8% [54.9, 56.7], self 11.2% [10.7, 11.6], page 16.7% [15.9, 17.4], nobody 0.0% [0.0, 0.0], tie 0.0% [0.0, 0.0]
+   ~                dictionary 2.2% [1.8, 2.5], census 2.9% [2.6, 3.4], self 88.9% [87.9, 90.0], page 6.0% [5.1, 7.0], nobody 0.0% [0.0, 0.0], tie 0.0% [0.0, 0.0]
+who loses characters to the page: dictionary 17.5%, census 6.5%, self 14.0%, nobody 52.0%
+
+====================================================================================================
+S8. IS THE TABLE ONLY BIGGER? (random pieces of the table, cut to the size of her own vectors)
+====================================================================================================
+input side, summed squared length over the 384 characters: table 192.0, own vectors 53.5 (27.9%)
+output side, summed squared length over the 384 characters: table 133.5, own vectors 45.3 (33.9%)
+on the first 300 poems: her own vectors +0.519; 20 pieces of 35 to 61 rows: +0.272 on average, from +0.183 to +0.391; ratio 1.91
+her own vectors hurt more than the piece at 54.2% of the characters (48.5% to 60.4%)
+
+====================================================================================================
+S9. DRIFT: THE SAME SEEDS WRITTEN IN EACH CONDITION
+====================================================================================================
+condition                same poem   first difference   KL of characters (by chance)   ~ per poem   愛你 per poem   distinct bigrams   copied share   loss of the intact model
+   nothing removed                                     0.0123 (its two halves)             3.635          1.509             0.682          0.256        2.377
+   no table             0 of 2000   step 1             0.1818 (0.0079)                     4.449          0.137             0.618          0.368        3.584
+   no census            0 of 2000   step 1             2.0040 (0.0069)                     2.969          0.003             0.928          0.170        5.063
+   no own               0 of 2000   step 2             0.1478 (0.0074)                     1.761          1.368             0.584          0.450        2.688
+   most written, nothing removed: 。 17.5% 我 8.2% 你 6.4% ~ 4.5% 的 3.6% 來 3.0% 也 2.8% 愛 2.8% 年 2.4% ⏎ 2.2% 一 2.2% ， 2.1%
+   most written, no table: 。 34.9% ~ 5.6% 我 5.6% 你 4.5% ⏎ 3.0% 來 2.8% 一 2.6% 愛 2.5% ， 2.5% 的 1.9% ␣ 1.7% 年 1.6%
+   most written, no census: ~ 3.7% ， 2.0% 晚 1.4% 雪 1.3% 飛 1.3% 。 1.2% 上 1.1% 中 1.1% ？ 1.0% 過 1.0% 頭 0.9% 處 0.9%
+   most written, no own: 。 14.6% 我 11.5% 你 7.1% 愛 5.5% 也 3.7% 年 3.2% 一 3.2% 的 2.9% 來 2.8% 唱 2.4% ~ 2.2% 還 2.1%
+   seed 3900001, nothing removed: ~問唱你唱。我叫你唱給我聽見了！我也是你。我聽見了。我的時候的你。還愛我嗎？~愛你。我的你。我聽到你唱我。這一朵，你來得及得嗎？我們來得及嗎？你的名字，我來得及你
+   seed 3900001, no table: ~。唱你唱。我年上上上我上唱我春我也。年。我了的~我我的得我的你。還那我。我~。你我，的你。我一的。唱我。這我是你你。~。得一早我。我你唱。妳的的。~唱樂。~愛你
+   seed 3900001, no census: ~滿光窗葉響詩隨上頭黃絲子碎頭橋面處小風飛風吹飛懷窗飛袖雲中燈待詩皆而甚做飛四天邊流螢飛流流螢飛風吹水吹飛這朵華飛詩皆子幾里人間就他懷在流頭，兩里燈分燈樂寄起七絲
+   seed 3900001, no own: ~問唱了麼。我是上我道道道道的！我也是了。我要問道道道的道的！你也還那一月呀！我道我還有你也愛。我樣唱我呢。我是你也是我。問我來我。我是你是妳的的！我樣！我樣！你
+
+weights sha256 at the end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+runtime 344 s, 1 thread
+
+====================================================================================================
+EXPLORATORY (logged in PREREG.md at 18:20, after the verdict; no weight in it)
+====================================================================================================
+mix once more, separate code: dictionary 48.5%, census 34.2%, self 15.5%, nobody 1.9%
+
+----------------------------------------------------------------------------------------------------
+E1. SIGNS AGAINST WORDS (signs: ~ 。 ， ？ ！ ⏎ ␣)
+----------------------------------------------------------------------------------------------------
+signs are 28.5% [28.3, 28.8] of the text and hold 65.6% [64.7, 66.4] of the self-voice
+self-share among signs 35.7% [35.2, 36.2], among words 7.5% [7.2, 7.7]
+~ ⏎ ␣ alone are 8.3% [8.0, 8.5] of the text and hold 44.7% [43.7, 45.6] of the self-voice
+a sign right after a sign: 7.7% [7.5, 7.9] of the text, 44.4% [43.4, 45.3] of the self-voice
+mix over signs: dictionary 19.3% [18.8, 19.8], census 44.0% [43.4, 44.6], self 35.7% [35.2, 36.2], nobody 1.1% [1.0, 1.2]
+mix over words: dictionary 60.1% [59.7, 60.5], census 30.2% [29.9, 30.6], self 7.5% [7.2, 7.7], nobody 2.2% [2.1, 2.3]
+words that hold most of the words' self-voice: 一 6.0% (self at 14.4% of 3531), 候 4.6% (self at 60.6% of 650), 時 4.0% (self at 34.9% of 972), 的 3.1% (self at 4.5% of 5838), 知 2.2% (self at 16.5% of 1161), 歲 2.1% (self at 16.2% of 1087), 們 1.9% (self at 52.8% of 309), 兒 1.8% (self at 10.4% of 1438), 歌 1.5% (self at 14.7% of 841), 風 1.4% (self at 26.0% of 457), 你 1.4% (self at 1.1% of 10219), 過 1.2% (self at 41.0% of 251), 答 1.2% (self at 46.4% of 220), 那 1.1% (self at 45.5% of 213), 生 1.1% (self at 16.6% of 555)
+pairs that hold most of it: 時候 4.4% (375 of 491), 的時 1.9% (160 of 415), 我們 1.7% (146 of 207), 一一 1.6% (140 of 198), 年一 1.3% (115 of 290), 月兒 1.1% (95 of 666), ~知 1.1% (95 of 153), 來時 1.1% (93 of 177), ~歲 1.0% (89 of 205), 一樣 0.8% (66 of 157), 知道 0.7% (62 of 558), ~風 0.7% (59 of 168)
+
+----------------------------------------------------------------------------------------------------
+E2. WHERE THE TABLE CANNOT TELL TWO CHARACTERS APART
+----------------------------------------------------------------------------------------------------
+characters whose whole table entry equals another's: ~ 。 ⏎ ， ␣ ？ 裏 ！ 裡 (9 of 384); groups ~ 。 ⏎ ？ ！ / ， ␣ / 裏 裡; the nine are 28.9% [28.6, 29.2] of the text
+her nine most common words: 我 你 的 來 也 愛 年 一 了, 33.2% [32.7, 33.6] of the text
+average hurt over everything:
+   all own vectors gone                                     +0.519 [+0.512, +0.526]   100.0% [100.0, 100.0] of all own vectors
+   the groups averaged (she cannot tell twins apart)        +0.282 [+0.277, +0.289]   54.4% [53.7, 55.2] of all own vectors
+   own vectors gone from the nine only                      +0.270 [+0.264, +0.276]   52.1% [51.3, 52.8] of all own vectors
+   own vectors gone from the other 375 only                 +0.279 [+0.274, +0.283]   53.6% [52.9, 54.4] of all own vectors
+   own vectors gone from her nine most common words only    +0.077 [+0.076, +0.079]   14.9% [14.5, 15.3] of all own vectors
+average hurt at single characters:      all own vectors gone        groups averaged            share of it    averaged, reading side     averaged, writing side
+   ~ ( 7,269)                        +2.541 [+2.500, +2.585]    +2.707 [+2.668, +2.748]    106.5%         +1.016 [+0.999, +1.033]    +1.321 [+1.289, +1.355]
+   ⏎ ( 3,589)                        +2.336 [+2.273, +2.396]    +2.525 [+2.463, +2.585]    108.1%         +2.010 [+1.954, +2.063]    +0.264 [+0.242, +0.288]
+   ␣ ( 2,373)                        +1.970 [+1.895, +2.042]    +1.628 [+1.562, +1.694]     82.6%         +1.162 [+1.119, +1.202]    +0.495 [+0.453, +0.542]
+   ？ ( 1,002)                        +1.289 [+1.197, +1.381]    +1.368 [+1.283, +1.451]    106.1%         +0.026 [+0.017, +0.035]    +1.341 [+1.259, +1.422]
+   。 (27,993)                        +0.331 [+0.324, +0.337]    +0.604 [+0.597, +0.611]    182.7%         +0.108 [+0.105, +0.111]    +0.480 [+0.472, +0.487]
+   ， ( 3,298)                        +0.442 [+0.415, +0.469]    +0.558 [+0.533, +0.585]    126.4%         +0.072 [+0.064, +0.080]    +0.461 [+0.440, +0.483]
+   ！ (   112)                        +0.589 [+0.386, +0.820]    +0.853 [+0.666, +1.087]    145.0%         +0.015 [-0.024, +0.058]    +0.819 [+0.639, +1.036]
+   裏: written 557 times; dictionary 81.3%, census 8.6%, self 8.4%, nobody 1.6%; hurt without her own vectors +1.366, with the groups averaged +0.161; training count 258
+   裡: written 69 times; dictionary 73.9%, census 0.0%, self 15.9%, nobody 10.1%; hurt without her own vectors +1.010, with the groups averaged +0.383; training count 47
+
+----------------------------------------------------------------------------------------------------
+E3. STOP, OR WHICH STOP? (~ 。 ⏎ ？ ！: ln P = ln P(any of the five) + ln P(this one, given one of the five))
+----------------------------------------------------------------------------------------------------
+   ~  no table: a stop +0.07, which one +0.54; no census: a stop +1.10, which one -0.02; no own vectors: a stop +1.53, which one +1.01; share of the own-vector hurt in 'which one' 40%
+   ⏎  no table: a stop +0.30, which one +0.38; no census: a stop +0.40, which one +0.07; no own vectors: a stop +1.83, which one +0.51; share of the own-vector hurt in 'which one' 22%
+   ？  no table: a stop +0.55, which one +0.90; no census: a stop +0.57, which one -0.17; no own vectors: a stop +0.10, which one +1.19; share of the own-vector hurt in 'which one' 92%
+   。  no table: a stop +0.10, which one +0.02; no census: a stop +0.86, which one +0.19; no own vectors: a stop +0.19, which one +0.14; share of the own-vector hurt in 'which one' 44%
+
+----------------------------------------------------------------------------------------------------
+E4. BEYOND THE TWINS: is a word more often self-voice when the table holds a near-double of it?
+----------------------------------------------------------------------------------------------------
+123 words written at least 100 times: rank correlation of self-share with closeness of the nearest other character +0.149 (p 0.1069, 2,000 shuffles)
+   of self-share with training count -0.497
+
+----------------------------------------------------------------------------------------------------
+E5. FIRST CHARACTERS, WORDS ONLY
+----------------------------------------------------------------------------------------------------
+   first character    9,022   dictionary 31.3% [30.3, 32.3], census 56.3% [55.2, 57.3], self 11.5% [10.8, 12.2], nobody 1.0% [0.8, 1.2]
+   characters 2-5    24,795   dictionary 59.0% [58.4, 59.6], census 31.5% [30.9, 32.1], self 7.6% [7.3, 7.9], nobody 1.9% [1.8, 2.1]
+   6 and later       80,547   dictionary 63.7% [63.2, 64.2], census 26.9% [26.5, 27.3], self 7.0% [6.7, 7.3], nobody 2.4% [2.3, 2.5]
+   ratio of the self-shares, first over 6 and later: 1.65 [1.53, 1.77]
+   against the same words, in the same proportions, at places 6 and later (covers 95.9%):
+      dictionary 30.7% on the first character, 60.6% later
+      census     58.6% on the first character, 28.7% later
+      self       9.9% on the first character, 7.4% later
+   ten openers hold 44.1% of the self-voice there: 知 (self at 62% of 153, later 5% of 722), 歲 (self at 43% of 205, later 6% of 589), 風 (self at 35% of 168, later 19% of 158), 答 (self at 79% of 73, later 31% of 110), 衣 (self at 28% of 136, later 12% of 140), 盈 (self at 72% of 40, later 14% of 94), 返 (self at 96% of 26, later 12% of 16), 明 (self at 19% of 116, later 14% of 203), 暖 (self at 88% of 24, later 18% of 84), 聞 (self at 64% of 33, later 13% of 63)
+   openers used at least 20 times that are self-voice at least half of the time: 返 暖 答 樂 盈 與 聞 知 白 日
+   without these ten: first character 7.2% [6.6, 7.7], 6 and later 6.9% [6.6, 7.2]
+
+----------------------------------------------------------------------------------------------------
+E6. 疼 (D26's saved poems, read only)
+----------------------------------------------------------------------------------------------------
+   疼 itself                        471   dictionary 87.0%, census 0.0%, self 4.9%, nobody 8.1%; hurt no table +1.37, no census -1.05, no own vectors +0.02
+   你 right after 疼                 328   dictionary 94.8%, census 5.2%, self 0.0%, nobody 0.0%; hurt no table +1.63, no census +0.83, no own vectors +0.71
+   愛 in the same poems             722   dictionary 36.6%, census 63.2%, self 0.1%, nobody 0.1%; hurt no table +0.83, no census +1.41, no own vectors -0.06
+   你 right after 愛, same poems     486   dictionary 94.0%, census 5.8%, self 0.2%, nobody 0.0%; hurt no table +1.63, no census +0.78, no own vectors +0.57
+
+----------------------------------------------------------------------------------------------------
+E7. HER OWN VECTORS AS A BRAKE (average chance over all steps, same text)
+----------------------------------------------------------------------------------------------------
+   愛: with everything 2.58% [2.52, 2.63], without her own vectors 3.27% [3.20, 3.35], 1.27 [1.26, 1.28] times as much
+   我: with everything 6.56% [6.47, 6.67], without her own vectors 8.35% [8.24, 8.47], 1.27 [1.26, 1.28] times as much
+   你: with everything 5.60% [5.50, 5.70], without her own vectors 5.72% [5.63, 5.82], 1.02 [1.02, 1.03] times as much
+
+exploratory part: 107 s
+
+====================================================================================================
+EXPLORATORY, SECOND ROUND (logged in PREREG.md, second 18:20 entry; no weight in the verdict)
+====================================================================================================
+6,000 fresh poems, seeds 3902001..3908000; 12 of 12 checked against stock generate() are the same
+mix on the fresh poems: dictionary 48.4%, census 34.0%, self 15.6%, nobody 1.9%
+self-share on the first character 11.5%, 6 and later 17.0%; words only 11.7% and 7.2%, ratio 1.64
+
+----------------------------------------------------------------------------------------------------
+E8. NAMES AT STANZA OPENINGS
+----------------------------------------------------------------------------------------------------
+128 words open at least 20 stanzas, 15 of them are names (missing: 影 紙)
+mean self-share on the first character: names 30.0%, other openers 22.3%, difference +7.6 points; shuffled within count groups -1.6 on average, p 0.2092 -> not clear of chance
+the same words at places 6 and later: names 14.7%, other openers 14.5%
+names, first character / later (times first, times later): 答 87% / 36% (217, 366), 返 85% / 30% (75, 53), 樂 78% / 21% (76, 165), 盈 70% / 11% (165, 267), 暖 66% / 17% (68, 220), 衣 36% / 12% (405, 403), 聲 8% / 6% (583, 1868), 點 5% / 11% (91, 362), 歌 5% / 16% (241, 1469), 枝 4% / 16% (277, 383), 梨 3% / 13% (206, 173), 等 1% / 18% (78, 483), 玉 1% / 9% (260, 289), 聽 0% / 2% (561, 4591), 月 0% / 2% (1815, 3544)
+other openers at 50% or more: 而 96% / 53% (25, 72), 為 96% / 17% (24, 218), 原 91% / 76% (43, 71), 金 90% / 24% (69, 106), 秋 83% / 32% (36, 161), 上 83% / 5% (29, 465), 清 82% / 18% (40, 56), 可 81% / 25% (32, 384), 親 78% / 40% (86, 55), 夜 78% / 16% (45, 324), 姊 78% / 25% (27, 16), 白 77% / 11% (60, 242), 聞 75% / 22% (77, 249), 前 75% / 14% (20, 237), 娘 74% / 13% (35, 147), 歸 74% / 26% (58, 264), 與 70% / 16% (64, 186), 戲 65% / 17% (23, 23), 知 65% / 5% (561, 2318), 長 64% / 32% (36, 199), 午 63% / 22% (30, 18)
+the ten openers with the highest self-share: 而 為 原 金 答 返 秋 上 清 可; 2 of them names, 1.2 expected
+names open 18.7% of the stanzas that open with a word and make up 6.4% of the words later; without 月 12.1% and 4.9%
+E8b. the ten openers of E5, pooled: first character 46.9% of 3048, 6 and later 11.0% of 6721; all other words 7.3% and 7.0%
+知 opens 555 stanzas, 359 of them with 知音
+E8c. average hurt on the first character, all own vectors gone / twin groups averaged on the reading side only:
+   the ten openers of E5     3,048   +1.069 / +0.939   88%
+   names                     5,140   +0.694 / +0.657   95%
+   names at 50% or more        601   +1.117 / +1.158   104%
+   all words                27,449   +0.172 / +0.176   102%
+   self-voice words          3,216   +1.231 / +1.085   88%
+
+----------------------------------------------------------------------------------------------------
+E9. IS THE BRAKE SPECIAL TO 愛 AND 我? (average chance without her own vectors over the chance with them, poems of the main run)
+----------------------------------------------------------------------------------------------------
+her 20 most common characters, highest first: 還 1.45, 一 1.34, 也 1.32, 我 1.27, 愛 1.27, 年 1.10, 月 1.08, 來 1.05, 你 1.02, 聽 0.98, 了 0.97, 兒 0.91, ， 0.89, 。 0.88, 的 0.80, 名 0.64, ⏎ 0.61, ␣ 0.50, ~ 0.49, 字 0.44
+all signs together 24.8% -> 19.4%, all words 72.8% -> 79.2%
+
+second round: 289 s
+
+====================================================================================================
+CLOSING (derived from the blocks above; nothing new is measured)
+====================================================================================================
+S5: the preregistered way of asking and 10 others. The order dictionary > census > self holds in 11 of 11 rows; dictionary-voice runs from 46.6% to 60.1%
+    T1 passes in 4 of the 10 other rows (a. her most likely character; c. an average instead of nothing; e. Shapley values; f. Chinese characters only)
+    T2 passes in 1 of the 10 (f. Chinese characters only); T3 in 0, its ratio is 0.10 at most
+guess -> result: dictionary 48% -> 48.5%, census 34% -> 34.2%, self 15% -> 15.5%, nobody 3% -> 1.9%
+guess -> result: T2 ratio 1.2 -> 0.67, T3 ratio 0.5 -> 0.05
+first poem of the run, self-voice in brackets: ~問唱你唱。我叫你唱【給】我聽見了！我也是你。我聽見了。我的【時候】的你。還愛我嗎？【~】愛你。我的你【。】我聽【到你】唱我。【這】一朵，你來得【及】得嗎？我們來得【及】嗎？你的名字，我來得【及】你
+crosscheck.txt: 104 of 104 numbers agree
+crosscheck2.txt: 66 of 66 numbers agree
+weights sha256 after everything 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True

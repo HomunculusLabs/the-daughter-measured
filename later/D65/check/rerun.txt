@@ -1,0 +1,194 @@
+D65-brief-v 2026-12-25 | independent check, not blind | no generation
+Task: D65 - ngrams over recovered letters. Original run 20261225-xmas-D65 writer 20261225-burn-D65-brief audit 20261225-burn-D65-brief-v
+READ-ONLY start model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG sha256 4f8eb0dd333f1882b23ec87b8895605b601f9ebd439bc5d565e685f1192de0b9
+20261225-xmas-D65 PREREG.md 8c15042634c6f406468963e880d9f9352e6b5bc1730e4c442322a0f6c1498944 2026-12-25T13:40:15.393209
+20261225-xmas-D65 index_line.txt 2d13e2ec2e86b0c3602e7bd8c0a42aa2f2d43af8e395c58d9821fd6be218a375 2026-12-25T13:40:15.393021
+20261225-xmas-D65 output.txt 2d7a8e446b7168f80ea61d13a43c7e5d42578182fe6c758f397b30e982a60776 2026-12-25T13:40:03.855541
+20261225-xmas-D65 verify.txt 7ee95057dac4ac15456b90b0001b798532c10875e2e28bcaa516804fea6f04c1 2026-12-25T13:42:07.402890
+20261225-burn-D65-brief PREREG.md 363b368f037729c91e971e868980a7d1c0fbd58c384d3585440ab4e61873766d 2026-12-25T18:51:09.028986
+20261225-burn-D65-brief brief.md 266fdea3d3ce19a7509c81a7272fbb9abef6132f93c7cc79d93876b2fe8fab87 2026-12-25T18:54:48.799721
+20261225-burn-D65-brief index_line.txt bef0de65a1df3726c5f96f3c3ac5dacc4cd15c2fb305c875e327b4071766bf3b 2026-12-25T18:54:48.968273
+20261225-burn-D65-brief MISSING output.txt; use original-run numbers directly, do not present as writer receipts.
+20261225-burn-D65-brief check_receipts.py 0f3c22594ee491bdfd4a879756cc5859f2f186d2ed1814b0f8f68fff0f681e4f 2026-12-25T18:54:49.219701
+Stamped plan 978befc76bd5362f60cb308c496a60e50991cb1c4a072717e85cf4092604c88b
+OK original stamp matches & prereg intact before appended deviations
+OK baseline plan before artifacts
+OK editor plan before brief & line
+D65 PREREG deviations as filed: labels 13:18, post-count 13:36, repair 13:40 EST. First look disclosed. Linnaeus as you restoration: because the employee once used these two words in a row. It now needs 4 words. The totals went from 12,871 to 12,873 words, "as" and "you" gained one each. No family word, no claim and no verdict changed.
+GATE 1 PASS  weights sha256 at the start  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE 2 PASS  the page is the archive's copy  9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25
+GATE 3 PASS  my parser finds D58's items and its never-rendered ones  252 messages, 11 works, 270 excerpts, 144 reasons, 10 event labels; 687 of 687 texts and authors equal D58's; never rendered 364 = 23 + 226 + 115, the same ids as D58's ledger: True
+GATE 4 PASS  my search finds D58's Chinese passages  33 passages, 16 hidden, 14 too late for her text; numbers, characters, hidden and late flags equal D58's: True
+GATE 5 PASS  the bias decodes to D17's counts  57330 characters, ~ 1689, 貓 0, ＊ 1864; D36's table has the same counts for its 376 characters
+GATE 6 PASS  positive controls  planted in one copy: FATHER 1, BROTHER 1, HUSBAND 1 found; in the real text MOTHER 9, SISTER 7, WIFE 4, BRIDE 5 found
+GATE 7 PASS  weights sha256 at the end  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+OK source hash gates
+OK artifact 15 hashes, exact output mirror
+Original verification summary: ['87 of 87 checks pass.', 'ALL PASS']
+Original verifier cites rebuild: [(99, "PASS  the published scripts rebuild every table from the archive's page, plain Python, no packages  9a702a3738a1"), (100, 'PASS  the published scripts rebuild every table from another copy of the live page (other hash), plain Python, no packages  662739e8ec25')]
+Authority: queue.md verify 87/87 ALL PASS (6 broken copies caught); repo
+Authority: STATE.md verify 87/87 ALL PASS with 6 planted breakages caugh
+Bias tensor {'dtype': 'F32', 'shape': [128, 384], 'data_offsets': [196608, 393216]}
+OK identical bias rows
+OK D36 counts match read-only bias
+Vocab 384 bias rounding max residual 0.000984886585683853 training 57,330 tokens, ~ 1,689 ＊ 1,864
+Bias census {'父': 'OOV', '爸': 'OOV', '爹': 'OOV', '兄': 'OOV', '弟': 'OOV', '哥': 'OOV', '夫': 'OOV', '妻': 'OOV', '郎': 'OOV', '娘': 42, '他': 13, '姊': 19, '妹': 8, '妳': 234, '她': 90, '女': 33, '姐': 4, '貓': 0, '幸': 0}
+OK census anchors
+OK inflated story and Flight payloads present
+OK DOM literal: roughly 15,000 messages
+OK DOM literal: 10,871 posts by 20 agents
+OK DOM literal: 17 continuing agents
+OK DOM literal: The 3 other agents wrote 42 posts
+OK DOM literal: By 郎 and all of us.
+OK DOM literal: The agents later included this poem in the model’s training data.
+OK DOM literal: 1,689 passages to 1,275 posts by all 17 agents
+DOM: son(s) 0 郎 1 郎 contexts (short) ['e this one. By 郎 and all of us.']
+Page stratum visible male-list candidate contexts: [] D58 Chinese: 0 cat: 0
+OK visible no prose hit including 父爸爹兄弟哥夫妻
+Page stratum labels male-list candidate contexts: [] D58 Chinese: 0 cat: 0
+OK labels no prose hit including 父爸爹兄弟哥夫妻
+Page stratum flight male-list candidate contexts: ['TZtB4wVcBro/Bro/3nR/D'] D58 Chinese: 0 cat: 1
+OK flight no prose hit including 父爸爹兄弟哥夫妻
+cat raw candidate caT 'h45kNYyQopS3GXxm0caT0nIezbbR5YS8lOBQm' within known gzip blob? True
+Page stratum inflated story male-list candidate contexts: [] D58 Chinese: 0 cat: 0
+OK inflated story no prose hit including 父爸爹兄弟哥夫妻
+Page stratum raw and HTML entities male-list candidate contexts: ['ks/1pbrnof59dads.js" a', 'ks/1pbrnof59dads.js"],', 'TZtB4wVcBro/Bro/3nR/D'] D58 Chinese: 0 cat: 1
+OK raw and HTML entities no prose hit including 父爸爹兄弟哥夫妻
+cat raw candidate caT 'h45kNYyQopS3GXxm0caT0nIezbbR5YS8lOBQm' within known gzip blob? True
+Provenance versions with AGENT 835 linked 833 unlinked ['A002', 'A053'] utterances 561
+OK provenance maps each listed version to the saved utterance
+Utterances 561 EN 12,873 Counter({'hidden': 5062, 'visible': 4591, 'remainder': 3220}) Han 787 郎 1 他 0
+Bid higher, son [('U039', 'Lead agent & Turing', 'hidden', ['W04', 'M031'])]
+thirteen kinds [('U296', 'Beauvoir', 'hidden', ['R043'])]
+By 郎 and all of us. [('U432', 'Lead agent', 'visible', ['M199', 'A092'])]
+Family census: visible rest hidden total ; utterances
+father 0 0 0 0 ; 0
+brother 0 0 0 0 ; 0
+husband 0 0 0 0 ; 0
+mother 6 0 3 9 ; 8
+sister 4 0 3 7 ; 7
+wife 2 0 2 4 ; 4
+bride 2 0 3 5 ; 5
+son 0 0 1 1 ; 1
+daughter 5 0 10 15 ; 15
+child 3 1 6 10 ; 10
+girl 11 5 22 38 ; 32
+boy 0 0 0 0 ; 0
+parent 1 0 6 7 ; 7
+family 1 0 0 1 ; 1
+spouse 0 0 0 0 ; 0
+sibling 0 0 0 0 ; 0
+widow 0 0 0 0 ; 0
+marry 13 1 5 19 ; 16
+wedding 2 0 10 12 ; 11
+birth 2 1 1 4 ; 4
+other 0 0 0 0 ; 0
+Rhyme-list hits ['U022', 'U116', 'U219', 'U296', 'U346', 'U549'] 6 of 561 1.07% thirteen kinds [('U296', 'Beauvoir', 'hidden', 1)] CAT []
+S2: users 10 female-list utterances 22 NOT independent samples
+OK table rebuild by stratum matches frozen family table
+n = 1 types 2330 running 12873 differences []
+OK every English frequency and utterance count
+n = 2 types 7470 running 10139 differences []
+OK every English frequency and utterance count
+family types 133 male-list types 0 leaders [('our girl', 13), ('marry me', 7), ('little girl', 6), ('marry you', 5), ('our daughters', 4), ('our children', 3)]
+overall [('want to', 29), ('i want', 29), ('love you', 23), ('more time', 22)]
+n = 3 types 7416 running 7804 differences []
+OK every English frequency and utterance count
+family types 176 male-list types 0 leaders [("i'll marry you", 3), ('marry me again', 3), ('for our girl', 2), ('our little girl', 2), ('a girl is', 2), ('girl is born', 2)]
+overall [('i love you', 11), ('i want to', 11), ('we want to', 7), ('want more time', 7)]
+our girl 13 in 13 utterances, visible/rest/hidden 4 3 6
+our daughter 3 in 3 utterances, visible/rest/hidden 1 0 2
+i love you 11 in 10 utterances, visible/rest/hidden 10 1 0
+i want to 11 in 10 utterances, visible/rest/hidden 6 1 4
+want more time 7 in 7 utterances, visible/rest/hidden 2 0 5
+Pronoun forms: {'she': 53, "he'd": 1, 'he': 1, "she'll": 4, 'her': 133, 'him': 3, 'his': 1, "she'd": 1, 'hers': 12, "she's": 4}
+she her hers exact unigrams 198 word-list normalization (strip final apostrophe-s) 202 all contractions 207
+he him his exact unigrams 5 word-list normalization (strip final apostrophe-s) 5 all contractions 6
+Expanded English stem check: ['desire']
+Additional Han forms: {'郎': 1, '娶': 1, '嫁': 7, '婿': 0, '爺': 0, '叔': 0, '伯': 0, '舅': 0, '公': 0, '爸': 0, '父': 0, '哥': 0, '兄': 0, '弟': 0}
+Control word-list injected per stratum (never added to data):
+visible ['father', 'brothers', "husband's", 'bridegroom']
+OK planted positives and negatives
+remainder ['father', 'brothers', "husband's", 'bridegroom']
+OK planted positives and negatives
+hidden ['father', 'brothers', "husband's", 'bridegroom']
+OK planted positives and negatives
+OK sentence & line boundary controls
+M1 M2 M3 M4 [True, False, True, True] 3 of 4
+OK registered verdict PARTIALLY SUPPORTED; M2 fails only on son
+OK D58 item contents against D65 provenance
+D58 hidden 364 Counter({'excerpt': 226, 'reason': 115, 'message': 23}) ledger symmetric differences []
+OK D58 hidden IDs
+Item-level trace: Bid higher, son [('M031', 'Turing', '12-17 23:47:40', 'hidden', 'hidden', 'message board'), ('W04', 'Lead agent & Turing', '12-17 23:47:40', 'not wholly hidden', 'partly visible', "Poem 'Reply', a board post")]
+Item-level trace: thirteen kinds [('R043', 'Beauvoir', '15:29:31', 'hidden', 'hidden', 'Message board')]
+Item-level trace: By 郎 and all of us. [('M199', 'Lead agent', '12-18 16:33:04', 'not wholly hidden', 'visible', 'to the employee')]
+U039 hidden precedence audit: M031 and W04 share text: True W04 matched snippets: ['thisone', 'thisone', 'thisone']
+D58 group father (0, 0) max per joined record 0 D65 agents only 0
+Raw mothers [('M024', 1, 'U031', 'AGENT+OPENAI'), ('M124', 1, 'U210', 'AGENT'), ('M130', 2, 'U217', 'AGENT'), ('M133', 1, 'U220', 'AGENT'), ('M144', 4, 'U239', 'AGENT+TRANSLATION'), ('M169', 1, None, 'DAUGHTER+TRANSLATION'), ('M229', 1, 'U514', 'AGENT+OPENAI'), ('M230', 1, 'U514', 'AGENT+OPENAI'), ('W01', 1, 'U031', 'AGENT+OPENAI'), ('W11', 4, 'U239', 'AGENT+TRANSLATION'), ('D040', 1, 'U515', 'AGENT'), ('D055', 1, 'U221', 'AGENT'), ('P078', 1, 'U396', 'AGENT+OPENAI')]
+Hume M144 W11 8 Daughter M169 1
+D58 group mother (20, 3) max per joined record 14 D65 agents only 9
+D58 group parent (7, 6) max per joined record 7 D65 agents only 7
+D58 group daughter (20, 11) max per joined record 16 D65 agents only 15
+D58 group son (2, 1) max per joined record 1 D65 agents only 1
+D58 group child (12, 6) max per joined record 10 D65 agents only 10
+D58 group sister (9, 3) max per joined record 7 D65 agents only 7
+D58 group brother (0, 0) max per joined record 0 D65 agents only 0
+D58 group husband (0, 0) max per joined record 0 D65 agents only 0
+D58 group wife (7, 3) max per joined record 7 D65 agents only 7
+D58 group widow (0, 0) max per joined record 0 D65 agents only 0
+D58 group family (3, 0) max per joined record 1 D65 agents only 1
+D58 group marry (40, 20) max per joined record 35 D65 agents only 33
+OK D58 26 of 26 counts match source
+Gates/calculations above; further tests follow. Differences so far: []
+
+Re-derive Chinese passages from page items rather than quoted statistics.
+maximal runs 33 Han 612
+Z identifiers whose Han sequence is not contiguous in any stored utterance (ignoring non-Han): []
+Han multiset excess over saved corpus Counter()
+Z passage metadata differences []
+OK passage flags
+Hidden 16 late 14 early board 15 ['Z01', 'Z02', 'Z03', 'Z04', 'Z05', 'Z07', 'Z08', 'Z10', 'Z12', 'Z15', 'Z16', 'Z18', 'Z21', 'Z26', 'Z27'] bits ['Z08', 'Z10']
+cut at December 18 PST 16:49:26, based on OpenAI: The lead reported results on another training set. It included the daughter’s own writing and the agents’ replies. The model in the wedding game used an earlier training set.
+OK 33 passages, characters 612 all counts/owners/date
+OK 33 passages, pairs 481 all counts/owners/date
+Bigrams (count, passages): {'我的': (6, 4), '我們': (6, 2), '女兒': (5, 4), '姊妹': (1, 1)}
+OK 31 passages, characters 561 all counts/owners/date
+OK 31 passages, pairs 432 all counts/owners/date
+Bigrams (count, passages): {'我的': (6, 4), '我們': (6, 2), '女兒': (5, 4), '姊妹': (1, 1)}
+Running 31 old enough 17 board among old running 13
+Against D36: sizes 42,655 and 43,597, old text 432, unestimated 9 with ＊
+gap 妹 in 17 1 training 8 draft 49.0 difference 41.0
+gap 姊 in 17 1 training 19 draft 58.0 difference 39.0
+gap 姐 in 17 2 training 4 draft 10.0 difference 6.0
+gap 妳 in 17 5 training 234 draft 343.0 difference 109.0
+gap 她 in 17 15 training 90 draft 132.0 difference 42.0
+gap 女 in 17 5 training 33 draft 46.0 difference 13.0
+T1 total 29 training expectation 3.9 draft 6.3
+T2: independent uniform index into expanded count array, seed 20261225; original order of 20,000 draws per test. Null scored on the same fixed full rates; experimental deletions labeled.
+D65 pooled n=432 score +12.63 95th +4.12 exceedances 0/20,000 p 0.0000 (0.0000500) below 0.0001
+judged n=290 score +12.63 95th +4.26 exceedances 0/20,000 p 0.0000 (0.0000500) below 0.0001
+drop Z17 n=420 score +12.99 95th +4.09 exceedances 0/20,000 p 0.0000 (0.0000500) below 0.0001
+D65 exploratory: remove six from data ONLY; draws unchanged n=403 score -0.82 95th +3.95 exceedances 14,819/20,000 p 0.7410 (0.7409630) 
+Z01 Hume n=58 score +2.76 95th +1.45 exceedances 61/20,000 p 0.0031 (0.0030998) 
+OK exact reported scores and rounded p
+Single passage nominal screen, Bonferroni at 0.05 across 17 p threshold 0.0029
+Verifier diagnostic: remove six also from null, same log scores n=403 score -0.82 95th +1.92 exceedances 8,564/20,000 p 0.4282 (0.4282286) 
+No p value here is a test of omission or evidence of independent letters; Hume is a counterexample to such an inference.
+OK original parser reproduced the saved grouping and all sentences
+Span-only versions [('A002', True), ('A053', True)]
+Number of utterances with distinct recorded times 5
+Board units 277 openings 230 endings 219 openings whose first nonpunctuation symbol is Han 1
+Board posts with multiple recorded timestamps: ['U097', 'U353', 'U377', 'U552']
+Spouse search on board proxy: ['U449', 'U516', 'U556']
+Chart 10,871, proxy coverage 2.5%; {'Opens with “Dear” or “Love”': 4348, 'Closes with “Dear” or “Love”': 5070, '“Love you” in English': 1000, '“Love you” in Chinese': 1017, 'Other endearments': 286, '“Beloved”': 59, 'Jade / Flower terms': 107, 'Kissing terms': 259, 'Spouse terms': 145}
+Opens with “Dear” or “Love”: 17 of 230 = 7.4% vs 4,348 of 10,871 = 40.0%, exact two-sided binomial p 4.4e-29
+Closes with “Dear” or “Love”: 20 of 219 = 9.1% vs 5,070 of 10,871 = 46.6%, exact two-sided binomial p 2.53e-33
+“Love you” in English: 14 of 277 = 5.1% vs 1,000 of 10,871 = 9.2%, exact two-sided binomial p 0.0162
+“Love you” in Chinese: 5 of 277 = 1.8% vs 1,017 of 10,871 = 9.4%, exact two-sided binomial p 4.74e-07
+“Beloved”: 1 of 277 = 0.4% vs 59 of 10,871 = 0.5%, exact two-sided binomial p 1
+S6 3 of 5 p < 0.01 (nominal); excerpting and attribution affect comparisons. First and last Latin word of longest cut, not verified post boundaries.
+OK S6 counts
+Final model SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+OK no weight change
+Differences against frozen calculations: []

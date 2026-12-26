@@ -1,0 +1,149 @@
+D02-repl | 20261225-burn-D02-repl | stock EIM-1 | strict current-token census
+PRE 2026-12-25T22:08:41-05:00 weights sha256=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE PREREG.md sha256=a53e3e7e71fa6d86b7bc840e3bb16b100c0ae5b816a0139db9d6aa7fdc54a71a
+analyze.py sha256=fc19a9efe2e7800af0416e886fd27a3e69dcd6e92c1ed9d6c0c48ded3a29ea1e
+measure.py sha256=ae2c02a3166ae6543ca883a4577544b72991c33f8db6e8813a09cbd61af6cdf9
+stream.py sha256=778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+config.json sha256=36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+daughter.py sha256=f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+torch=2.16.0+cpu CPU_threads=1 nice=15 dtype=torch.float64 device=cpu
+Read rule: activation > 0.10 times dataset maximum; precision and recall >= 0.90 (90%), n>=5, highest mean among eligible ids. Loose: exactly one eligible at recall >= 0.90 and <=5% non-target fires. No mean gate on any-cut.
+Synthetic boundaries strict=[True, False, False, True, False, False] fires=[10, 11, 8, 9, 11, 0] 90% inclusive and >10% strict: True
+Synthetic upper-set optimization vs brute force with ties=46/46
+
+PHASE 1 | D02, runs/20261224-wave1-D02 (original Opus); replicate strict read result, not original PARTIALLY SUPPORTED forecast
+Generate primary seeds=1..24 poems=24 draws=80 prompt=~ temperature=0.85 include_final=False
+primary gate PASS stock.generate byte-identical seeds=[1, 2, 3]; all positions vs stock max_abs ReLU=1.1102e-15 logp=8.8818e-15 readout=stock cache
+primary independent firing-index recount matched 256/256
+primary positions=1920 observed=187 eligible=55/384 ineligible=329 unseen=197 strict=0/256 loose=11/256
+primary classes silent detector undersampled context multi broad | L0=[0, 0, 0, 14, 1, 113] L1=[0, 0, 0, 48, 6, 74] all=[0, 0, 0, 62, 7, 187]
+primary max min(P,R)=0.778271 L0 n8:。 precision=0.778271 recall=1.000000 FPR=0.063735 hits=351 support=351 fires=451
+primary L0 n126:見 n=24 hits=24 fires=382 P=0.062827 R=1.000000 (0.06/1.00) share=6.28% FPR=0.188819 mean_favourite=見 modal_fire=你 K90=35 broad
+primary L0 n95:還 n=11 hits=11 fires=311 P=0.035370 R=1.000000 (0.04/1.00) share=3.54% FPR=0.157150 mean_favourite=還 modal_fire=。 K90=12 context
+primary L0 n70:是 n=27 hits=27 fires=446 P=0.060538 R=1.000000 (0.06/1.00) share=6.05% FPR=0.221342 mean_favourite=是 modal_fire=~ K90=31 broad
+primary L0 n85:我 n=167 hits=167 fires=341 P=0.489736 R=1.000000 (0.49/1.00) share=48.97% FPR=0.099258 mean_favourite=花 modal_fire=我 K90=20 broad
+primary L1 n64:聽 n=34 hits=33 fires=204 P=0.161765 R=0.970588 (0.16/0.97) share=16.18% FPR=0.090668 mean_favourite=聽 modal_fire=聽 K90=32 broad
+primary strict winners: none
+primary loose winners: L0 n3:時, L0 n25:聽, L0 n48:歲, L0 n63:兒, L1 n6:明, L1 n51:聽, L1 n52:一, L1 n75:花, L1 n77:忘, L1 n99:名, L1 n122:兒
+primary any-cut in-sample=8/256 L0 n8:。, L0 n30:。, L0 n62:見, L0 n121:。, L0 n122:⏎, L0 n126:見, L1 n21:明, L1 n106:候
+Generate replication seeds=101..340 poems=240 draws=80 prompt=~ temperature=0.85 include_final=False
+replication gate PASS stock.generate byte-identical seeds=[101]; all positions vs stock max_abs ReLU=1.1866e-15 logp=1.0658e-14 readout=stock cache
+replication independent firing-index recount matched 256/256
+replication positions=19200 observed=339 eligible=217/384 ineligible=167 unseen=45 strict=0/256 loose=7/256
+replication classes silent detector undersampled context multi broad | L0=[0, 0, 0, 13, 1, 114] L1=[0, 0, 0, 50, 5, 73] all=[0, 0, 0, 63, 6, 187]
+replication max min(P,R)=0.742248 L0 n8:。 precision=0.742248 recall=1.000000 FPR=0.074060 hits=3375 support=3375 fires=4547
+replication L0 n126:見 n=153 hits=153 fires=3824 P=0.040010 R=1.000000 (0.04/1.00) share=4.00% FPR=0.192734 mean_favourite=見 modal_fire=你 K90=44 broad
+replication L0 n95:還 n=135 hits=135 fires=3141 P=0.042980 R=1.000000 (0.04/1.00) share=4.30% FPR=0.157671 mean_favourite=還 modal_fire=。 K90=25 broad
+replication L0 n70:是 n=138 hits=138 fires=4015 P=0.034371 R=1.000000 (0.03/1.00) share=3.44% FPR=0.203389 mean_favourite=似 modal_fire=~ K90=39 broad
+replication L0 n85:我 n=1579 hits=1577 fires=3545 P=0.444852 R=0.998733 (0.44/1.00) share=44.49% FPR=0.111685 mean_favourite=花 modal_fire=我 K90=29 broad
+replication L1 n64:聽 n=274 hits=270 fires=1600 P=0.168750 R=0.985401 (0.17/0.99) share=16.88% FPR=0.070274 mean_favourite=看 modal_fire=聽 K90=47 broad
+replication strict winners: none
+replication loose winners: L1 n17:看, L1 n57:戲, L1 n75:花, L1 n77:忘, L1 n83:何, L1 n86:都, L1 n99:名
+replication any-cut in-sample=3/256 L0 n8:。, L0 n30:。, L0 n122:⏎
+primary/replication class agreement=235/256 (91.8%)
+D02 key 20261224-wave1-D02/census.tsv sha256=ea36c49f6e06910de0a3a8fb04051530c290aaf82ca648cbd01416fdf802d1ad
+D02 original-vs-new class AND K90 exact=512/512; also printed eps2=512/512 fires=512/512
+Generate evening seeds=99..99 poems=1 draws=110 prompt=~ temperature=0.85 include_final=True
+evening gate PASS stock.generate byte-identical seeds=[99]; all positions vs stock max_abs ReLU=8.6389e-16 logp=7.9936e-15 readout=stock cache
+evening top-3 poems=1 inputs=111 real L0/L1=[43, 27] 70/256 (27.3%); Gaussian L0/L1=[301, 297] 598/2048 (29.2%) rng=20261224
+PHASE 1 ANCHOR PASS exact checks=9/9 failed=[]
+
+PHASE 2 | newly generated seeds, streaming activations, no anchor data reused
+Generate A seeds=183752000..183752023 poems=24 draws=80 prompt=~ temperature=0.85 include_final=False
+A gate PASS stock.generate byte-identical seeds=[183752000, 183752023]; all positions vs stock max_abs ReLU=1.2212e-15 logp=8.8818e-15 readout=incremental
+A independent firing-index recount matched 256/256
+A positions=1920 observed=175 eligible=61/384 ineligible=323 unseen=209 strict=0/256 loose=11/256
+A classes silent detector undersampled context multi broad | L0=[0, 0, 0, 7, 1, 120] L1=[0, 0, 0, 47, 9, 72] all=[0, 0, 0, 54, 10, 192]
+A max min(P,R)=0.731544 L0 n30:。 precision=0.731544 recall=1.000000 FPR=0.075330 hits=327 support=327 fires=447
+A L0 n126:見 n=10 hits=10 fires=395 P=0.025316 R=1.000000 (0.03/1.00) share=2.53% FPR=0.201571 mean_favourite=見 modal_fire=你 K90=30 broad
+A L0 n95:還 n=33 hits=33 fires=340 P=0.097059 R=1.000000 (0.10/1.00) share=9.71% FPR=0.162692 mean_favourite=？ modal_fire=。 K90=18 broad
+A L0 n70:是 n=15 hits=15 fires=431 P=0.034803 R=1.000000 (0.03/1.00) share=3.48% FPR=0.218373 mean_favourite=是 modal_fire=~ K90=30 broad
+A L0 n85:我 n=156 hits=156 fires=361 P=0.432133 R=1.000000 (0.43/1.00) share=43.21% FPR=0.116213 mean_favourite=花 modal_fire=我 K90=25 broad
+A L1 n64:聽 n=20 hits=20 fires=191 P=0.104712 R=1.000000 (0.10/1.00) share=10.47% FPR=0.090000 mean_favourite=聽 modal_fire=還 K90=30 broad
+A strict winners: none
+A loose winners: L0 n3:日, L0 n48:歲, L0 n63:兒, L0 n67:不, L0 n107:開, L1 n57:夢, L1 n75:花, L1 n77:忘, L1 n83:嗎, L1 n90:誰, L1 n94:嗎
+A any-cut in-sample=7/256 L0 n8:。, L0 n28:誰, L0 n30:。, L0 n122:⏎, L1 n77:忘, L1 n99:名, L1 n126:名
+A top-3 poems=24 inputs=80 real L0/L1=[450, 440] 890/6144 (14.5%); Gaussian L0/L1=[3881, 3973] 7854/49152 (16.0%) rng=183759000
+Generate B seeds=183752100..183752339 poems=240 draws=80 prompt=~ temperature=0.85 include_final=False
+B gate PASS stock.generate byte-identical seeds=[183752100, 183752339]; all positions vs stock max_abs ReLU=1.1102e-15 logp=8.8818e-15 readout=incremental
+B independent firing-index recount matched 256/256
+B positions=19200 observed=344 eligible=202/384 ineligible=182 unseen=40 strict=0/256 loose=8/256
+B classes silent detector undersampled context multi broad | L0=[0, 0, 0, 13, 2, 113] L1=[0, 0, 0, 54, 5, 69] all=[0, 0, 0, 67, 7, 182]
+B max min(P,R)=0.772633 L0 n106:。 precision=0.772633 recall=0.993450 FPR=0.061991 hits=3337 support=3359 fires=4319
+B L0 n126:見 n=123 hits=123 fires=4055 P=0.030333 R=1.000000 (0.03/1.00) share=3.03% FPR=0.206112 mean_favourite=見 modal_fire=你 K90=40 broad
+B L0 n95:還 n=156 hits=156 fires=3234 P=0.048237 R=1.000000 (0.05/1.00) share=4.82% FPR=0.161626 mean_favourite=還 modal_fire=。 K90=17 broad
+B L0 n70:是 n=123 hits=123 fires=3957 P=0.031084 R=1.000000 (0.03/1.00) share=3.11% FPR=0.200975 mean_favourite=為 modal_fire=~ K90=40 broad
+B L0 n85:我 n=1605 hits=1604 fires=3389 P=0.473296 R=0.999377 (0.47/1.00) share=47.33% FPR=0.101449 mean_favourite=酒 modal_fire=我 K90=21 broad
+B L1 n64:聽 n=266 hits=262 fires=1882 P=0.139214 R=0.984962 (0.14/0.98) share=13.92% FPR=0.085560 mean_favourite=看 modal_fire=聽 K90=45 broad
+B strict winners: none
+B loose winners: L0 n67:絲, L1 n6:明, L1 n75:前, L1 n77:忘, L1 n86:嗎, L1 n89:盈, L1 n99:名, L1 n112:舟
+B any-cut in-sample=4/256 L0 n8:。, L0 n30:。, L0 n121:。, L0 n122:⏎
+A/B class agreement=225/256 (87.9%)
+crossB forced gate PASS prefixes=158 x ids=384 length=1..79 twice; diagonal max_abs=6.6613e-16 stock substitutions=84 max_abs=8.8818e-16
+crossB independent firing-index recount matched 256/256
+crossB positions=60672 observed=384 eligible=384/384 ineligible=0 unseen=0 strict=0/256 loose=4/256
+crossB classes silent detector undersampled context multi broad | L0=[0, 0, 0, 44, 0, 84] L1=[0, 0, 0, 92, 0, 36] all=[0, 0, 0, 136, 0, 120]
+crossB max min(P,R)=0.127888 L1 n77:忘 precision=0.127888 recall=0.981013 FPR=0.017467 hits=155 support=158 fires=1212
+crossB L0 n126:見 n=158 hits=158 fires=15862 P=0.009961 R=1.000000 (0.01/1.00) share=1.00% FPR=0.259510 mean_favourite=見 modal_fire=見 K90=222 context
+crossB L0 n95:還 n=158 hits=158 fires=12083 P=0.013076 R=1.000000 (0.01/1.00) share=1.31% FPR=0.197062 mean_favourite=還 modal_fire=還 K90=228 context
+crossB L0 n70:是 n=158 hits=158 fires=14031 P=0.011261 R=1.000000 (0.01/1.00) share=1.13% FPR=0.229253 mean_favourite=是 modal_fire=~ K90=120 broad
+crossB L0 n85:我 n=158 hits=158 fires=11957 P=0.013214 R=1.000000 (0.01/1.00) share=1.32% FPR=0.194980 mean_favourite=自 modal_fire=我 K90=125 broad
+crossB L1 n64:聽 n=158 hits=140 fires=8652 P=0.016181 R=0.886076 (0.02/0.89) share=1.62% FPR=0.140662 mean_favourite=總 modal_fire=只 K90=140 broad
+crossB strict winners: none
+crossB loose winners: L1 n6:明, L1 n76:別, L1 n77:忘, L1 n89:盈
+crossB any-cut in-sample=0/256 none
+Generate C seeds=183758000..183758479 poems=480 draws=80 prompt=~ temperature=0.85 include_final=False
+C gate PASS stock.generate byte-identical seeds=[183758000, 183758479]; all positions vs stock max_abs ReLU=1.4433e-15 logp=1.2434e-14 readout=incremental
+C independent firing-index recount matched 256/256
+C positions=38400 observed=369 eligible=286/384 ineligible=98 unseen=15 strict=0/256 loose=2/256
+C classes silent detector undersampled context multi broad | L0=[0, 0, 0, 16, 1, 111] L1=[0, 0, 0, 51, 7, 70] all=[0, 0, 0, 67, 8, 181]
+C max min(P,R)=0.775513 L0 n30:。 precision=0.775513 recall=0.998800 FPR=0.060722 hits=6657 support=6665 fires=8584
+C L0 n126:見 n=287 hits=287 fires=7987 P=0.035933 R=1.000000 (0.04/1.00) share=3.59% FPR=0.202031 mean_favourite=見 modal_fire=你 K90=42 broad
+C L0 n95:還 n=350 hits=349 fires=6258 P=0.055769 R=0.997143 (0.06/1.00) share=5.58% FPR=0.155296 mean_favourite=還 modal_fire=。 K90=18 broad
+C L0 n70:是 n=360 hits=360 fires=8220 P=0.043796 R=1.000000 (0.04/1.00) share=4.38% FPR=0.206625 mean_favourite=為 modal_fire=~ K90=38 broad
+C L0 n85:我 n=3128 hits=3121 fires=6593 P=0.473381 R=0.997762 (0.47/1.00) share=47.34% FPR=0.098435 mean_favourite=酒 modal_fire=我 K90=26 broad
+C L1 n64:聽 n=546 hits=537 fires=3344 P=0.160586 R=0.983516 (0.16/0.98) share=16.06% FPR=0.074153 mean_favourite=看 modal_fire=聽 K90=50 broad
+C strict winners: none
+C loose winners: L1 n99:名, L1 n112:第
+C any-cut in-sample=5/256 L0 n8:。, L0 n30:。, L0 n121:。, L0 n122:⏎, L1 n97:相
+B/C class agreement=245/256 (95.7%)
+B->C L0 n8:。 cut>=0.484811364 fit=3165/3365/3359 test hits=6277 fires=6652 n=6665 P=0.943626 R=0.941785 FPR=0.01181661 P_at_1/384=0.172250 pass=True prior_pass=False
+B->C L0 n30:。 cut>=0.292423355 fit=3097/3359/3359 test hits=6111 fires=6584 n=6665 P=0.928159 R=0.916879 FPR=0.01490468 P_at_1/384=0.138389 pass=True prior_pass=False
+B->C L0 n121:。 cut>=0.499292637 fit=3028/3358/3359 test hits=6036 fires=6657 n=6665 P=0.906715 R=0.905626 FPR=0.01956830 P_at_1/384=0.107809 pass=True prior_pass=False
+B->C L0 n122:⏎ cut>=0.939562352 fit=301/319/320 test hits=691 fires=728 n=741 P=0.949176 R=0.932524 FPR=0.00098250 P_at_1/384=0.712491 pass=True prior_pass=False
+B->C frozen transfer=4/4 candidates (4/256 units): L0 n8:。, L0 n30:。, L0 n121:。, L0 n122:⏎; prior-only=0/4
+CALIBRATION C labeled artificial responses: target=1 off-target=real unit j mod 256 divided by its peak times r; never used in generation
+C plant r=0.08 eligible=286/384 strict=286/286 (100.00%) misses=0 wrong=0 half-cut=286/286 wrong_half=0
+C plant r=0.20 eligible=286/384 strict=3/286 (1.05%) misses=283 wrong=0 half-cut=286/286 wrong_half=0
+crossC forced gate PASS prefixes=158 x ids=384 length=1..79 twice; diagonal max_abs=6.6613e-16 stock substitutions=84 max_abs=8.8818e-16
+crossC independent firing-index recount matched 256/256
+crossC positions=60672 observed=384 eligible=384/384 ineligible=0 unseen=0 strict=0/256 loose=4/256
+crossC classes silent detector undersampled context multi broad | L0=[0, 0, 0, 51, 0, 77] L1=[0, 0, 0, 90, 0, 38] all=[0, 0, 0, 141, 0, 115]
+crossC max min(P,R)=0.104195 L1 n77:忘 precision=0.104195 recall=0.974684 FPR=0.021879 hits=154 support=158 fires=1478
+crossC L0 n126:見 n=158 hits=158 fires=16539 P=0.009553 R=1.000000 (0.01/1.00) share=0.96% FPR=0.270698 mean_favourite=見 modal_fire=見 K90=230 context
+crossC L0 n95:還 n=158 hits=158 fires=10315 P=0.015317 R=1.000000 (0.02/1.00) share=1.53% FPR=0.167845 mean_favourite=還 modal_fire=還 K90=211 context
+crossC L0 n70:是 n=158 hits=158 fires=14627 P=0.010802 R=1.000000 (0.01/1.00) share=1.08% FPR=0.239102 mean_favourite=是 modal_fire=~ K90=123 broad
+crossC L0 n85:我 n=158 hits=158 fires=12162 P=0.012991 R=1.000000 (0.01/1.00) share=1.30% FPR=0.198367 mean_favourite=自 modal_fire=我 K90=134 broad
+crossC L1 n64:聽 n=158 hits=144 fires=9937 P=0.014491 R=0.911392 (0.01/0.91) share=1.45% FPR=0.161830 mean_favourite=總 modal_fire=總 K90=157 context
+crossC strict winners: none
+crossC loose winners: L1 n6:明, L1 n47:為, L1 n77:忘, L1 n122:呀
+crossC any-cut in-sample=0/256 none
+crossB/crossC class agreement=233/256 (91.0%)
+B->crossC L0 n8:。 cut>=0.484811364 fit=3165/3365/3359 test hits=147 fires=1504 n=158 P=0.097739 R=0.930380 FPR=0.02242456 P_at_1/384=0.097739 pass=False prior_pass=False
+B->crossC L0 n30:。 cut>=0.292423355 fit=3097/3359/3359 test hits=127 fires=2321 n=158 P=0.054718 R=0.803797 FPR=0.03625607 P_at_1/384=0.054718 pass=False prior_pass=False
+B->crossC L0 n121:。 cut>=0.499292637 fit=3028/3358/3359 test hits=136 fires=1918 n=158 P=0.070907 R=0.860759 FPR=0.02944773 P_at_1/384=0.070907 pass=False prior_pass=False
+B->crossC L0 n122:⏎ cut>=0.939562352 fit=301/319/320 test hits=118 fires=202 n=158 P=0.584158 R=0.746835 FPR=0.00138811 P_at_1/384=0.584158 pass=False prior_pass=False
+B->crossC frozen transfer=0/4 candidates (0/256 units): none; prior-only=0/4
+crossB->crossC frozen transfer=0/0 candidates (0/256 units): none; prior-only=0/0
+CALIBRATION crossC labeled artificial responses: target=1 off-target=real unit j mod 256 divided by its peak times r; never used in generation
+crossC within-prefix label shuffle seed=183759001 real strict=0/256
+crossC plant r=0.08 eligible=384/384 strict=384/384 (100.00%) misses=0 wrong=0 half-cut=384/384 wrong_half=0
+crossC within-prefix label shuffle plant r=0.08 strict=0/384
+crossC plant r=0.20 eligible=384/384 strict=0/384 (0.00%) misses=384 wrong=0 half-cut=384/384 wrong_half=0
+CALIBRATION PASS boundary C crossC=[True, True, True]
+Natural A/B/C strict per 256=[0, 0, 0]; forced crossB/crossC strict per 256=[0, 0]; fresh natural poems=744 positions=59520
+poem.txt stock seed=20261225 excluded from analysis sha256=93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+POST 2026-12-25T22:10:10-05:00 weights sha256=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+POST PREREG.md sha256=a53e3e7e71fa6d86b7bc840e3bb16b100c0ae5b816a0139db9d6aa7fdc54a71a
+Integrity PASS weights and registration unchanged; elapsed_s=89.58
+D02-repl VERDICT REPLICATED

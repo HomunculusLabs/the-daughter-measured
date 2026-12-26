@@ -1,0 +1,454 @@
+D93 — 20261225-burn-D93, 2026-12-25; seasons beyond echo. Preregistered lexical test.
+PASS balance n=128 per frame; registered goal 512; budget fallback=True
+seed convention: 93000001 + 512*f + j. Frozen n before outcomes. See PREREG.md, progress.log for cutoff. Run label 20261225-burn-D93, runner-astra.
+PASS registration sha256 start=68039fe463877fa955de436133562d4b2e0aebb599c3acd5bccd8ed837f1e014
+PASS weights sha256 pre-generation=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS sampler sha256=e2736862f0c201a18fdd6f67635c29d18f87f8894bbd9a632834f7c02d570445
+analysis sha256=c8e66a60f53c11dc45f3af874c3a7b39b15d6a62150d679309fd7a82c4bebd7d daughter.py=f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config.json=36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+CPU, threads=1 torch=2.16.0+cpu float64
+PASS 33/33 stock generate strings exactly reproduced
+PASS STOCK trajectories vs full forward, all categorical draws exact, n=33 x 80, max absolute probability error=2.554e-15 <1e-9
+PASS BAN trajectories vs full forward, all categorical draws exact, n=32 x 80, max absolute probability error=2.554e-15 <1e-9
+PASS OFF trajectories vs full forward, all categorical draws exact, n=32 x 80, max absolute probability error=1.221e-15 <1e-9
+PASS checked part digests, dimensions, all paths, no id 1, BAN emits no season
+PASS conditional probability totals valid
+PASS ritual poem.txt: bare ~, temperature 0.85 seed 20261225
+Study design: D93 on Daughter EIM-1; D23 opening-echo comparison; D37 known 冬→月 not counted.
+frames: ~S ~初S ~S天 ~S的 ~S。 ~S天。 ~S又來了。 ~又是S天。 ; season order 春夏秋冬 ; images 花桃蝶草暖 荷螢 葉黃落霜 雪寒冷 ; bare ~
+8 frames x 128 blocks = 1024 paired seeds; 4 seasons x 3 arms + 1 bare per block; 4096 per seasonal arm, 1024 bare, 13312 poems, 1064960 generated steps. temperature 0.85; 80 steps; late 41–80, 163840 steps per seasonal arm.
+seed ranges: 93000001..93000128 93000513..93000640 93001025..93001152 93001537..93001664 93002049..93002176 93002561..93002688 93003073..93003200 93003585..93003712
+POST-mask post-temperature conditional masses and actual draws on each arm’s own sampled paths. Equal fixed-slot denominators. All rates per 1000 positions. Image lists and prompts are disjoint.
+PASS archived-path independent full-forward replay 104/104, max late expected-count error 1.7764e-15
+PASS saved-text independent late recount across 13312 rows x 18 symbols, by arm and frame; continuations.jsonl.gz sha256=810f88cce4cf8ba1cc3b077d24de6e3b5e79932d22362e25a79a86d4bbcc46a4
+late-blocks.tsv.gz holds expected counts (not per 1000), sha256=16f63e10b2047eeae720b2ce56c9b05405abd9a882bb4d5aad723f5d37b79f5b
+
+Primary: 41–80, per 1000. Percentile 95% CI: 4000 paired block resamples inside frames, seed 93093. Magnitude bar 1.25 (25%); breadth >=3/4; lower >1. Both STOCK and BAN required.
+STOCK late images              own=3.675392 other=3.064269 diff=+0.611123 R=1.199435 positive=3/4 CI_R=[1.131595, 1.272849] CI_diff=[+0.411647, +0.825093]
+  rounded: STOCK late images  3.675 vs 3.064, Δ +0.611 [+0.412, +0.825], R 1.199 [1.132, 1.273]
+  春  own=11.635303 other=9.218611 diff=+2.416692 R=1.262154 CI_R=[1.174726, 1.358975]
+  夏  own=0.308303 other=0.294704 diff=+0.013599 R=1.046146 CI_R=[0.693278, 1.555063]
+  秋  own=2.113807 other=2.122359 diff=-0.008552 R=0.995971 CI_R=[0.894362, 1.112283]
+  冬  own=0.644156 other=0.621402 diff=+0.022754 R=1.036617 CI_R=[0.856716, 1.234195]
+  macro mean of target ratios=1.085222
+STOCK sampled late images      own=3.814697 other=3.116862 diff=+0.697835 R=1.223890 positive=3/4 draws=625 vs 1532/3 denom=163840 CI_R=[1.103299, 1.354924] CI_diff=[+0.331624, +1.070150]
+  rounded: STOCK sampled late images  3.815 vs 3.117, Δ +0.698 [+0.332, +1.070], R 1.224 [1.103, 1.355]
+  春  own=12.036133 other=9.318034 diff=+2.718099 R=1.291703 draws=493 vs 1145/3 CI_R=[1.140155, 1.459245]
+  夏  own=0.415039 other=0.333659 diff=+0.081380 R=1.243902 draws=17 vs 41/3 CI_R=[0.750000, 1.928571]
+  秋  own=2.221680 other=2.180990 diff=+0.040690 R=1.018657 draws=91 vs 268/3 CI_R=[0.798541, 1.262671]
+  冬  own=0.585938 other=0.634766 diff=-0.048828 R=0.923077 draws=24 vs 78/3 CI_R=[0.549970, 1.396569]
+  macro mean of target ratios=1.119335
+STOCK random reassignments=2000, seed stream 93094: null_R=[0.946629, 1.060446] mean=1.000482 fraction>=1.25=0.000000, scaled-null 1.25 clears upper null=1.000000 OK
+STOCK late season-name echo    own=5.657266 other=1.210231 diff=+4.447035 R=4.674533 positive=4/4 CI_R=[4.351654, 5.018807] CI_diff=[+4.138521, +4.785187]
+  rounded: STOCK late season-name echo  5.657 vs 1.210, Δ +4.447 [+4.139, +4.785], R 4.675 [4.352, 5.019]
+  春  own=10.540407 other=3.508267 diff=+7.032141 R=3.004449 CI_R=[2.707029, 3.337861]
+  夏  own=3.794180 other=0.109759 diff=+3.684421 R=34.568359 CI_R=[28.748153, 41.640816]
+  秋  own=2.885087 other=0.309501 diff=+2.575586 R=9.321726 CI_R=[8.209571, 10.434310]
+  冬  own=5.409389 other=0.913399 diff=+4.495991 R=5.922264 CI_R=[4.942070, 6.976744]
+  macro mean of target ratios=13.204200
+STOCK sampled late echo        own=5.895996 other=1.261393 diff=+4.634603 R=4.674194 positive=4/4 draws=966 vs 620/3 denom=163840 CI_R=[4.052614, 5.427853] CI_diff=[+4.111684, +5.169729]
+  rounded: STOCK sampled late echo  5.896 vs 1.261, Δ +4.635 [+4.112, +5.170], R 4.674 [4.053, 5.428]
+BAN late images                own=2.988450 other=2.812149 diff=+0.176301 R=1.062693 positive=3/4 CI_R=[1.007002, 1.118828] CI_diff=[+0.019516, +0.334675]
+  rounded: BAN late images  2.988 vs 2.812, Δ +0.176 [+0.020, +0.335], R 1.063 [1.007, 1.119]
+  春  own=9.180994 other=8.494115 diff=+0.686879 R=1.080865 CI_R=[1.005744, 1.156244]
+  夏  own=0.273206 other=0.241142 diff=+0.032065 R=1.132971 CI_R=[0.858813, 1.522616]
+  秋  own=1.952620 other=1.947153 diff=+0.005467 R=1.002808 CI_R=[0.913297, 1.105018]
+  冬  own=0.546981 other=0.566189 diff=-0.019208 R=0.966075 CI_R=[0.837363, 1.094334]
+  macro mean of target ratios=1.045680
+BAN sampled late images        own=3.009033 other=2.754720 diff=+0.254313 R=1.092319 positive=3/4 draws=493 vs 1354/3 denom=163840 CI_R=[0.988786, 1.200463] CI_diff=[-0.030518, +0.541178]
+  rounded: BAN sampled late images  3.009 vs 2.755, Δ +0.254 [-0.031, +0.541], R 1.092 [0.989, 1.200]
+  春  own=8.935547 other=8.146159 diff=+0.789388 R=1.096903 draws=366 vs 1001/3 CI_R=[0.964280, 1.236524]
+  夏  own=0.341797 other=0.244141 diff=+0.097656 R=1.400000 draws=14 vs 30/3 CI_R=[1.024312, 2.143286]
+  秋  own=2.197266 other=2.042643 diff=+0.154622 R=1.075697 draws=90 vs 251/3 CI_R=[0.903340, 1.292887]
+  冬  own=0.561523 other=0.585938 diff=-0.024414 R=0.958333 draws=23 vs 72/3 CI_R=[0.686721, 1.258065]
+  macro mean of target ratios=1.132733
+BAN random reassignments=2000, seed stream 93094: null_R=[0.944853, 1.055835] mean=0.999714 fraction>=1.25=0.000000, scaled-null 1.25 clears upper null=1.000000 OK
+OFF late images                own=3.451541 other=3.285184 diff=+0.166357 R=1.050639 positive=2/4 CI_R=[1.026891, 1.074942] CI_diff=[+0.089028, +0.246064]
+  rounded: OFF late images  3.452 vs 3.285, Δ +0.166 [+0.089, +0.246], R 1.051 [1.027, 1.075]
+  春  own=10.470327 other=9.762775 diff=+0.707552 R=1.072474 CI_R=[1.043074, 1.103328]
+  夏  own=0.361742 other=0.381561 diff=-0.019819 R=0.948059 CI_R=[0.742339, 1.180450]
+  秋  own=2.312645 other=2.360917 diff=-0.048273 R=0.979553 CI_R=[0.921885, 1.040942]
+  冬  own=0.661452 other=0.635484 diff=+0.025969 R=1.040864 CI_R=[0.968563, 1.122222]
+  macro mean of target ratios=1.010238
+OFF sampled late images        own=3.466797 other=3.200277 diff=+0.266520 R=1.083280 positive=2/4 draws=568 vs 1573/3 denom=163840 CI_R=[1.022292, 1.147066] CI_diff=[+0.071208, +0.459798]
+  rounded: OFF sampled late images  3.467 vs 3.200, Δ +0.267 [+0.071, +0.460], R 1.083 [1.022, 1.147]
+  春  own=10.205078 other=9.138997 diff=+1.066081 R=1.116652 draws=418 vs 1123/3 CI_R=[1.040129, 1.197710]
+  夏  own=0.439453 other=0.423177 diff=+0.016276 R=1.038462 draws=18 vs 52/3 CI_R=[0.761905, 1.347015]
+  秋  own=2.636719 other=2.636719 diff=+0.000000 R=1.000000 draws=108 vs 324/3 CI_R=[0.857115, 1.160591]
+  冬  own=0.585938 other=0.602214 diff=-0.016276 R=0.972973 draws=24 vs 74/3 CI_R=[0.759987, 1.235294]
+  macro mean of target ratios=1.032022
+OFF late season-name echo      own=1.309992 other=1.250794 diff=+0.059198 R=1.047328 positive=3/4 CI_R=[1.032045, 1.063168] CI_diff=[+0.039936, +0.078875]
+  rounded: OFF late season-name echo  1.310 vs 1.251, Δ +0.059 [+0.040, +0.079], R 1.047 [1.032, 1.063]
+  春  own=3.813816 other=3.588163 diff=+0.225653 R=1.062888 CI_R=[1.041308, 1.085618]
+  夏  own=0.126043 other=0.124274 diff=+0.001769 R=1.014235 CI_R=[0.997842, 1.031386]
+  秋  own=0.398832 other=0.388930 diff=+0.009902 R=1.025459 CI_R=[1.002305, 1.048779]
+  冬  own=0.901277 other=0.901811 diff=-0.000533 R=0.999409 CI_R=[0.988364, 1.010932]
+  macro mean of target ratios=1.025498
+OFF sampled late echo          own=1.373291 other=1.289876 diff=+0.083415 R=1.064669 positive=2/4 draws=225 vs 634/3 denom=163840 CI_R=[0.972435, 1.159783] CI_diff=[-0.036621, +0.203451]
+  rounded: OFF sampled late echo  1.373 vs 1.290, Δ +0.083 [-0.037, +0.203], R 1.065 [0.972, 1.160]
+STOCK late: positive; positive test pass=False; upper excludes 1.25=False
+BAN late: positive but below bar; positive test pass=False; upper excludes 1.25=True
+Echo calibration stock>2 and OFF below stock: True
+D93 PREREGISTERED VERDICT: REFUTED for sustained >=1.25 beyond-echo lift
+
+Secondary diagnostics, not separate discovery tests. Rates per 1000 slots. Changes from names + images:
+STOCK 1–80 vs other: name_gain=+8.487139 image_gain=+0.875315 combined=+9.362454 name_fraction=0.906508; reference_name=1.389144 reference_image=3.691454
+STOCK 1–80 vs bare: name_gain=+8.697487 image_gain=+1.231201 combined=+9.928688 name_fraction=0.875996; reference_name=1.178796 reference_image=3.335567
+STOCK 41–80 vs other: name_gain=+4.447035 image_gain=+0.611123 combined=+5.058158 name_fraction=0.879181; reference_name=1.210231 reference_image=3.064269
+STOCK 41–80 vs bare: name_gain=+4.557407 image_gain=+0.862459 combined=+5.419866 name_fraction=0.840871; reference_name=1.099859 reference_image=2.812933
+
+Late sensitivity to list assignment:
+iconic 桃蝶 荷螢 葉霜 雪寒
+STOCK iconic                   own=0.450398 other=0.438830 diff=+0.011568 R=1.026362 positive=2/4 CI_R=[0.930034, 1.136090] CI_diff=[-0.031239, +0.058400]
+  rounded: STOCK iconic  0.450 vs 0.439, Δ +0.012 [-0.031, +0.058], R 1.026 [0.930, 1.136]
+BAN iconic                     own=0.416168 other=0.413560 diff=+0.002608 R=1.006307 positive=2/4 CI_R=[0.925418, 1.091347] CI_diff=[-0.030827, +0.037596]
+  rounded: BAN iconic  0.416 vs 0.414, Δ +0.003 [-0.031, +0.038], R 1.006 [0.925, 1.091]
+OFF iconic                     own=0.499898 other=0.494358 diff=+0.005540 R=1.011205 positive=3/4 CI_R=[0.961501, 1.061512] CI_diff=[-0.019539, +0.029760]
+  rounded: OFF iconic  0.500 vs 0.494, Δ +0.006 [-0.020, +0.030], R 1.011 [0.962, 1.062]
+drop-flower 桃蝶草暖 荷螢 葉黃落霜 雪寒冷
+STOCK drop-flower              own=1.171269 other=1.119058 diff=+0.052211 R=1.046656 positive=3/4 CI_R=[0.953275, 1.166227] CI_diff=[-0.052407, +0.181982]
+  rounded: STOCK drop-flower  1.171 vs 1.119, Δ +0.052 [-0.052, +0.182], R 1.047 [0.953, 1.166]
+BAN drop-flower                own=1.027224 other=1.024966 diff=+0.002258 R=1.002203 positive=2/4 CI_R=[0.938061, 1.070661] CI_diff=[-0.064699, +0.072138]
+  rounded: BAN drop-flower  1.027 vs 1.025, Δ +0.002 [-0.065, +0.072], R 1.002 [0.938, 1.071]
+OFF drop-flower                own=1.186891 other=1.193926 diff=-0.007036 R=0.994107 positive=2/4 CI_R=[0.960459, 1.028785] CI_diff=[-0.047733, +0.034402]
+  rounded: OFF drop-flower  1.187 vs 1.194, Δ -0.007 [-0.048, +0.034], R 0.994 [0.960, 1.029]
+frost-winter 花桃蝶草暖 荷螢 葉黃落 雪寒冷霜
+STOCK frost-winter             own=3.676495 other=3.063901 diff=+0.612594 R=1.199939 positive=3/4 CI_R=[1.132222, 1.273207] CI_diff=[+0.412178, +0.827692]
+  rounded: STOCK frost-winter  3.676 vs 3.064, Δ +0.613 [+0.412, +0.828], R 1.200 [1.132, 1.273]
+BAN frost-winter               own=2.987905 other=2.812331 diff=+0.175574 R=1.062430 positive=2/4 CI_R=[1.006417, 1.118232] CI_diff=[+0.018159, +0.333069]
+  rounded: BAN frost-winter  2.988 vs 2.812, Δ +0.176 [+0.018, +0.333], R 1.062 [1.006, 1.118]
+OFF frost-winter               own=3.452103 other=3.284997 diff=+0.167107 R=1.050870 positive=2/4 CI_R=[1.027327, 1.075172] CI_diff=[+0.089766, +0.246424]
+  rounded: OFF frost-winter  3.452 vs 3.285, Δ +0.167 [+0.090, +0.246], R 1.051 [1.027, 1.075]
+
+STOCK time trace (sampling probabilities)
+images 1–1                     own=16.792741 other=10.356570 diff=+6.436171 R=1.621458 positive=3/4 CI_R=[1.621458, 1.621458] CI_diff=[+6.436171, +6.436171]
+  rounded: images 1–1  16.793 vs 10.357, Δ +6.436 [+6.436, +6.436], R 1.621 [1.621, 1.621]
+names 1–1                      own=75.912869 other=3.426769 diff=+72.486100 R=22.152900 positive=4/4 CI_R=[22.152900, 22.152900] CI_diff=[+72.486100, +72.486100]
+  rounded: names 1–1  75.913 vs 3.427, Δ +72.486 [+72.486, +72.486], R 22.153 [22.153, 22.153]
+images 2–8                     own=7.743332 other=5.926460 diff=+1.816872 R=1.306570 positive=3/4 CI_R=[1.244869, 1.371071] CI_diff=[+1.465230, +2.173249]
+  rounded: images 2–8  7.743 vs 5.926, Δ +1.817 [+1.465, +2.173], R 1.307 [1.245, 1.371]
+names 2–8                      own=25.364063 other=1.903323 diff=+23.460741 R=13.326202 positive=4/4 CI_R=[12.583169, 14.099270] CI_diff=[+22.527886, +24.430327]
+  rounded: names 2–8  25.364 vs 1.903, Δ +23.461 [+22.528, +24.430], R 13.326 [12.583, 14.099]
+images 9–20                    own=5.207628 other=4.191799 diff=+1.015829 R=1.242337 positive=3/4 CI_R=[1.172366, 1.321185] CI_diff=[+0.732627, +1.320068]
+  rounded: images 9–20  5.208 vs 4.192, Δ +1.016 [+0.733, +1.320], R 1.242 [1.172, 1.321]
+names 9–20                     own=12.575507 other=1.547097 diff=+11.028410 R=8.128455 positive=4/4 CI_R=[7.548532, 8.718996] CI_diff=[+10.484787, +11.610338]
+  rounded: names 9–20  12.576 vs 1.547, Δ +11.028 [+10.485, +11.610], R 8.128 [7.549, 8.719]
+images 21–40                   own=4.241910 other=3.530108 diff=+0.711802 R=1.201637 positive=2/4 CI_R=[1.138742, 1.267939] CI_diff=[+0.493914, +0.938860]
+  rounded: images 21–40  4.242 vs 3.530, Δ +0.712 [+0.494, +0.939], R 1.202 [1.139, 1.268]
+names 21–40                    own=7.972232 other=1.370354 diff=+6.601878 R=5.817646 positive=4/4 CI_R=[5.417652, 6.226251] CI_diff=[+6.208714, +7.022224]
+  rounded: names 21–40  7.972 vs 1.370, Δ +6.602 [+6.209, +7.022], R 5.818 [5.418, 6.226]
+images 41–60                   own=3.882137 other=3.296403 diff=+0.585734 R=1.177689 positive=3/4 CI_R=[1.104060, 1.257612] CI_diff=[+0.346840, +0.841975]
+  rounded: images 41–60  3.882 vs 3.296, Δ +0.586 [+0.347, +0.842], R 1.178 [1.104, 1.258]
+names 41–60                    own=6.090937 other=1.254842 diff=+4.836095 R=4.853949 positive=4/4 CI_R=[4.503714, 5.234220] CI_diff=[+4.492835, +5.189479]
+  rounded: names 41–60  6.091 vs 1.255, Δ +4.836 [+4.493, +5.189], R 4.854 [4.504, 5.234]
+images 61–80                   own=3.468647 other=2.832135 diff=+0.636512 R=1.224746 positive=4/4 CI_R=[1.144837, 1.310712] CI_diff=[+0.415241, +0.868060]
+  rounded: images 61–80  3.469 vs 2.832, Δ +0.637 [+0.415, +0.868], R 1.225 [1.145, 1.311]
+names 61–80                    own=5.223595 other=1.165621 diff=+4.057974 R=4.481383 positive=4/4 CI_R=[4.136538, 4.861448] CI_diff=[+3.735667, +4.414921]
+  rounded: names 61–80  5.224 vs 1.166, Δ +4.058 [+3.736, +4.415], R 4.481 [4.137, 4.861]
+images 1–40                    own=5.458145 other=4.318639 diff=+1.139507 R=1.263858 positive=3/4 CI_R=[1.219043, 1.312378] CI_diff=[+0.947900, +1.339939]
+  rounded: images 1–40  5.458 vs 4.319, Δ +1.140 [+0.948, +1.340], R 1.264 [1.219, 1.312]
+names 1–40                     own=14.095301 other=1.568056 diff=+12.527244 R=8.989026 positive=4/4 CI_R=[8.554462, 9.416209] CI_diff=[+12.121428, +12.971998]
+  rounded: names 1–40  14.095 vs 1.568, Δ +12.527 [+12.121, +12.972], R 8.989 [8.554, 9.416]
+images 1–80                    own=4.566769 other=3.691454 diff=+0.875315 R=1.237119 positive=3/4 CI_R=[1.191725, 1.284635] CI_diff=[+0.712115, +1.044143]
+  rounded: images 1–80  4.567 vs 3.691, Δ +0.875 [+0.712, +1.044], R 1.237 [1.192, 1.285]
+names 1–80                     own=9.876283 other=1.389144 diff=+8.487139 R=7.109618 positive=4/4 CI_R=[6.757500, 7.469957] CI_diff=[+8.160292, +8.837411]
+  rounded: names 1–80  9.876 vs 1.389, Δ +8.487 [+8.160, +8.837], R 7.110 [6.757, 7.470]
+STOCK late subcounts per 1000 ALL late slots; differences add for disjoint parts
+images first-ever              own=1.547158 other=1.507199 diff=+0.039959 R=1.026512 positive=3/4 CI_R=[0.978890, 1.077413] CI_diff=[-0.032327, +0.115331]
+  rounded: images first-ever  1.547 vs 1.507, Δ +0.040 [-0.032, +0.115], R 1.027 [0.979, 1.077]
+sampled first-ever             own=1.605225 other=1.501465 diff=+0.103760 R=1.069106 positive=3/4 draws=263 vs 738/3 denom=163840
+complement: first-ever         own=2.128234 other=1.557070 diff=+0.571165 R=1.366820 positive=2/4 CI_R=[1.231205, 1.514895] CI_diff=[+0.372341, +0.784330]
+  rounded: complement: first-ever  2.128 vs 1.557, Δ +0.571 [+0.372, +0.784], R 1.367 [1.231, 1.515]
+images after generated ~       own=3.351073 other=2.804331 diff=+0.546742 R=1.194963 positive=4/4 CI_R=[1.121356, 1.272346] CI_diff=[+0.345791, +0.756500]
+  rounded: images after generated ~  3.351 vs 2.804, Δ +0.547 [+0.346, +0.757], R 1.195 [1.121, 1.272]
+sampled after generated ~      own=3.485107 other=2.856445 diff=+0.628662 R=1.220085 positive=3/4 draws=571 vs 1404/3 denom=163840
+complement: after generated ~  own=0.324319 other=0.259938 diff=+0.064382 R=1.247681 positive=1/4 CI_R=[0.997615, 1.568513] CI_diff=[-0.000697, +0.131870]
+  rounded: complement: after generated ~  0.324 vs 0.260, Δ +0.064 [-0.001, +0.132], R 1.248 [0.998, 1.569]
+images after any season        own=0.339809 other=0.139401 diff=+0.200408 R=2.437634 positive=3/4 CI_R=[2.013936, 2.943520] CI_diff=[+0.150340, +0.254790]
+  rounded: images after any season  0.340 vs 0.139, Δ +0.200 [+0.150, +0.255], R 2.438 [2.014, 2.944]
+sampled after any season       own=0.366211 other=0.150553 diff=+0.215658 R=2.432432 positive=2/4 draws=60 vs 74/3 denom=163840
+complement: after any season   own=3.335583 other=2.924868 diff=+0.410715 R=1.140422 positive=3/4 CI_R=[1.074260, 1.213055] CI_diff=[+0.218703, +0.614313]
+  rounded: complement: after any season  3.336 vs 2.925, Δ +0.411 [+0.219, +0.614], R 1.140 [1.074, 1.213]
+images after own season        own=0.331045 other=0.108145 diff=+0.222901 R=3.061130 positive=4/4 CI_R=[2.481434, 3.777703] CI_diff=[+0.172137, +0.277458]
+  rounded: images after own season  0.331 vs 0.108, Δ +0.223 [+0.172, +0.277], R 3.061 [2.481, 3.778]
+sampled after own season       own=0.360107 other=0.122070 diff=+0.238037 R=2.950000 positive=2/4 draws=59 vs 60/3 denom=163840
+complement: after own season   own=3.344347 other=2.956124 diff=+0.388223 R=1.131328 positive=3/4 CI_R=[1.066120, 1.202918] CI_diff=[+0.197626, +0.593127]
+  rounded: complement: after own season  3.344 vs 2.956, Δ +0.388 [+0.198, +0.593], R 1.131 [1.066, 1.203]
+STOCK split by form; fixed-frame descriptions only
+open 1–8                       own=11.141460 other=7.923843 diff=+3.217617 R=1.406068 positive=3/4
+open 41–80                     own=3.901443 other=3.160033 diff=+0.741410 R=1.234621 positive=3/4
+closed 1–8                     own=6.607557 other=5.036605 diff=+1.570952 R=1.311907 positive=3/4
+closed 41–80                   own=3.449342 other=2.968505 diff=+0.480837 R=1.161980 positive=3/4
+~S 1–8                         own=14.597700 other=10.357826 diff=+4.239874 R=1.409340 positive=2/4
+~S 41–80                       own=4.358827 other=3.557454 diff=+0.801373 R=1.225266 positive=1/4
+~初S 1–8                        own=7.568768 other=5.530403 diff=+2.038365 R=1.368574 positive=1/4
+~初S 41–80                      own=3.320474 other=2.686376 diff=+0.634098 R=1.236042 positive=3/4
+~S天 1–8                        own=7.323698 other=5.816560 diff=+1.507138 R=1.259112 positive=4/4
+~S天 41–80                      own=3.246952 other=2.635010 diff=+0.611941 R=1.232235 positive=3/4
+~S的 1–8                        own=15.075672 other=9.990583 diff=+5.085089 R=1.508988 positive=2/4
+~S的 41–80                      own=4.679518 other=3.761292 diff=+0.918226 R=1.244125 positive=2/4
+~S。 1–8                        own=10.481887 other=7.822227 diff=+2.659661 R=1.340013 positive=3/4
+~S。 41–80                      own=3.892769 other=3.339669 diff=+0.553100 R=1.165615 positive=4/4
+~S天。 1–8                       own=6.399929 other=4.968866 diff=+1.431062 R=1.288006 positive=3/4
+~S天。 41–80                     own=3.445696 other=2.826471 diff=+0.619225 R=1.219080 positive=2/4
+~S又來了。 1–8                     own=5.747273 other=4.142512 diff=+1.604761 R=1.387388 positive=3/4
+~S又來了。 41–80                   own=3.463092 other=2.781349 diff=+0.681743 R=1.245112 positive=3/4
+~又是S天。 1–8                     own=3.801139 other=3.212814 diff=+0.588325 R=1.183118 positive=4/4
+~又是S天。 41–80                   own=2.995810 other=2.926530 diff=+0.069280 R=1.023673 positive=3/4
+STOCK individual image markers per 1000, own:other (each comparison for the named target)
+  春 花 1 47.762315:21.867192 | 1–8 20.537601:11.037757 | 41–80 10.016493:7.780845
+  春 桃 1 0.424735:0.509394 | 1–8 0.291103:0.323087 | 41–80 0.175289:0.159665
+  春 蝶 1 0.568086:0.857591 | 1–8 0.213649:0.317320 | 41–80 0.097953:0.123259
+  春 草 1 0.090749:0.166259 | 1–8 0.063401:0.105240 | 41–80 0.058906:0.058716
+  春 暖 1 3.325396:5.088233 | 1–8 2.141599:2.630743 | 41–80 1.286662:1.096125
+  夏 荷 1 0.536837:0.479964 | 1–8 0.223247:0.215679 | 41–80 0.057261:0.062387
+  夏 螢 1 0.183896:0.090318 | 1–8 1.895974:1.910376 | 41–80 0.251042:0.232317
+  秋 葉 1 5.839976:5.132936 | 1–8 2.708833:2.319055 | 41–80 0.568741:0.509834
+  秋 黃 1 0.393485:0.287396 | 1–8 0.289263:0.205868 | 41–80 0.102523:0.104646
+  秋 落 1 3.189440:2.062503 | 1–8 4.190059:4.003063 | 41–80 1.314343:1.378072
+  秋 霜 1 1.186845:0.925542 | 1–8 0.687484:0.573534 | 41–80 0.128200:0.129806
+  冬 雪 1 2.850330:2.076952 | 1–8 1.491633:1.471425 | 41–80 0.333926:0.323434
+  冬 寒 1 0.574782:1.665257 | 1–8 0.544120:0.631096 | 41–80 0.189183:0.214617
+  冬 冷 1 0.244091:0.216740 | 1–8 0.220068:0.176654 | 41–80 0.121048:0.083351
+
+BAN time trace (sampling probabilities)
+images 1–1                     own=18.870980 other=11.734899 diff=+7.136081 R=1.608108 positive=3/4 CI_R=[1.608108, 1.608108] CI_diff=[+7.136081, +7.136081]
+  rounded: images 1–1  18.871 vs 11.735, Δ +7.136 [+7.136, +7.136], R 1.608 [1.608, 1.608]
+images 2–8                     own=6.716896 other=5.800010 diff=+0.916886 R=1.158083 positive=2/4 CI_R=[1.109142, 1.209010] CI_diff=[+0.633246, +1.203246]
+  rounded: images 2–8  6.717 vs 5.800, Δ +0.917 [+0.633, +1.203], R 1.158 [1.109, 1.209]
+images 9–20                    own=4.078417 other=3.693725 diff=+0.384692 R=1.104148 positive=2/4 CI_R=[1.048643, 1.160134] CI_diff=[+0.182579, +0.583927]
+  rounded: images 9–20  4.078 vs 3.694, Δ +0.385 [+0.183, +0.584], R 1.104 [1.049, 1.160]
+images 21–40                   own=3.328155 other=3.178488 diff=+0.149667 R=1.047088 positive=2/4 CI_R=[0.994668, 1.098262] CI_diff=[-0.016966, +0.307574]
+  rounded: images 21–40  3.328 vs 3.178, Δ +0.150 [-0.017, +0.308], R 1.047 [0.995, 1.098]
+images 41–60                   own=3.164973 other=2.998278 diff=+0.166695 R=1.055597 positive=2/4 CI_R=[0.993007, 1.119522] CI_diff=[-0.021566, +0.353479]
+  rounded: images 41–60  3.165 vs 2.998, Δ +0.167 [-0.022, +0.353], R 1.056 [0.993, 1.120]
+images 61–80                   own=2.811927 other=2.626021 diff=+0.185907 R=1.070794 positive=4/4 CI_R=[1.007716, 1.136538] CI_diff=[+0.020480, +0.356340]
+  rounded: images 61–80  2.812 vs 2.626, Δ +0.186 [+0.020, +0.356], R 1.071 [1.008, 1.137]
+images 1–40                    own=4.534834 other=4.005736 diff=+0.529098 R=1.132085 positive=3/4 CI_R=[1.096498, 1.167748] CI_diff=[+0.391222, +0.663249]
+  rounded: images 1–40  4.535 vs 4.006, Δ +0.529 [+0.391, +0.663], R 1.132 [1.096, 1.168]
+images 1–80                    own=3.761642 other=3.408942 diff=+0.352700 R=1.103463 positive=3/4 CI_R=[1.067764, 1.138163] CI_diff=[+0.231754, +0.470404]
+  rounded: images 1–80  3.762 vs 3.409, Δ +0.353 [+0.232, +0.470], R 1.103 [1.068, 1.138]
+BAN late subcounts per 1000 ALL late slots; differences add for disjoint parts
+images first-ever              own=1.383365 other=1.402191 diff=-0.018826 R=0.986574 positive=3/4 CI_R=[0.949800, 1.025113] CI_diff=[-0.070773, +0.034840]
+  rounded: images first-ever  1.383 vs 1.402, Δ -0.019 [-0.071, +0.035], R 0.987 [0.950, 1.025]
+sampled first-ever             own=1.416016 other=1.348877 diff=+0.067139 R=1.049774 positive=4/4 draws=232 vs 663/3 denom=163840
+complement: first-ever         own=1.605086 other=1.409958 diff=+0.195127 R=1.138392 positive=1/4 CI_R=[1.030657, 1.253583] CI_diff=[+0.045396, +0.349494]
+  rounded: complement: first-ever  1.605 vs 1.410, Δ +0.195 [+0.045, +0.349], R 1.138 [1.031, 1.254]
+images after generated ~       own=2.734613 other=2.567733 diff=+0.166880 R=1.064991 positive=3/4 CI_R=[1.002986, 1.129732] CI_diff=[+0.007956, +0.329704]
+  rounded: images after generated ~  2.735 vs 2.568, Δ +0.167 [+0.008, +0.330], R 1.065 [1.003, 1.130]
+sampled after generated ~      own=2.764893 other=2.541097 diff=+0.223796 R=1.088070 positive=4/4 draws=453 vs 1249/3 denom=163840
+complement: after generated ~  own=0.253837 other=0.244416 diff=+0.009421 R=1.038545 positive=1/4 CI_R=[0.851637, 1.258945] CI_diff=[-0.036691, +0.059628]
+  rounded: complement: after generated ~  0.254 vs 0.244, Δ +0.009 [-0.037, +0.060], R 1.039 [0.852, 1.259]
+images after any season        own=0.000000 other=0.000000 diff=+0.000000 R=undefined positive=0/4
+sampled after any season       own=0.000000 other=0.000000 diff=+0.000000 R=undefined positive=0/4 draws=0 vs 0/3 denom=163840
+complement: after any season   own=2.988450 other=2.812149 diff=+0.176301 R=1.062693 positive=3/4 CI_R=[1.007002, 1.118828] CI_diff=[+0.019516, +0.334675]
+  rounded: complement: after any season  2.988 vs 2.812, Δ +0.176 [+0.020, +0.335], R 1.063 [1.007, 1.119]
+images after own season        own=0.000000 other=0.000000 diff=+0.000000 R=undefined positive=0/4
+sampled after own season       own=0.000000 other=0.000000 diff=+0.000000 R=undefined positive=0/4 draws=0 vs 0/3 denom=163840
+complement: after own season   own=2.988450 other=2.812149 diff=+0.176301 R=1.062693 positive=3/4 CI_R=[1.007002, 1.118828] CI_diff=[+0.019516, +0.334675]
+  rounded: complement: after own season  2.988 vs 2.812, Δ +0.176 [+0.020, +0.335], R 1.063 [1.007, 1.119]
+BAN split by form; fixed-frame descriptions only
+open 1–8                       own=10.713677 other=7.973032 diff=+2.740645 R=1.343739 positive=2/4
+open 41–80                     own=3.115539 other=2.837530 diff=+0.278010 R=1.097976 positive=3/4
+closed 1–8                     own=5.758636 other=5.110711 diff=+0.647925 R=1.126778 positive=3/4
+closed 41–80                   own=2.861361 other=2.786769 diff=+0.074592 R=1.026766 positive=1/4
+~S 1–8                         own=14.666898 other=10.791611 diff=+3.875286 R=1.359102 positive=2/4
+~S 41–80                       own=3.319036 other=2.990931 diff=+0.328105 R=1.109700 positive=2/4
+~初S 1–8                        own=6.888351 other=5.371217 diff=+1.517134 R=1.282456 positive=2/4
+~初S 41–80                      own=2.990795 other=2.587586 diff=+0.403209 R=1.155824 positive=3/4
+~S天 1–8                        own=6.887385 other=5.818719 diff=+1.068667 R=1.183660 positive=3/4
+~S天 41–80                      own=2.547673 other=2.359851 diff=+0.187821 R=1.079590 positive=3/4
+~S的 1–8                        own=14.412073 other=9.910580 diff=+4.501494 R=1.454211 positive=2/4
+~S的 41–80                      own=3.604654 other=3.411749 diff=+0.192904 R=1.056541 positive=3/4
+~S。 1–8                        own=9.459783 other=8.129351 diff=+1.330432 R=1.163658 positive=4/4
+~S。 41–80                      own=3.173095 other=3.299271 diff=-0.126176 R=0.961756 positive=1/4
+~S天。 1–8                       own=5.963636 other=5.000052 diff=+0.963584 R=1.192715 positive=4/4
+~S天。 41–80                     own=2.869766 other=2.626453 diff=+0.243313 R=1.092640 positive=2/4
+~S又來了。 1–8                     own=4.185150 other=4.055476 diff=+0.129674 R=1.031975 positive=2/4
+~S又來了。 41–80                   own=2.537045 other=2.332142 diff=+0.204903 R=1.087861 positive=3/4
+~又是S天。 1–8                     own=3.425975 other=3.257964 diff=+0.168012 R=1.051570 positive=3/4
+~又是S天。 41–80                   own=2.865539 other=2.889211 diff=-0.023672 R=0.991807 positive=3/4
+BAN individual image markers per 1000, own:other (each comparison for the named target)
+  春 花 1 54.366068:25.371080 | 1–8 17.627798:11.081169 | 41–80 7.844904:7.148733
+  春 桃 1 0.499482:0.594972 | 1–8 0.318077:0.350973 | 41–80 0.147561:0.173349
+  春 蝶 1 0.656967:0.994253 | 1–8 0.239547:0.344948 | 41–80 0.094745:0.115644
+  春 草 1 0.105042:0.189811 | 1–8 0.072444:0.105935 | 41–80 0.063900:0.058239
+  春 暖 1 3.631256:5.358303 | 1–8 2.088535:2.630362 | 41–80 1.029884:0.998149
+  夏 荷 1 0.627083:0.546051 | 1–8 0.231765:0.222332 | 41–80 0.054667:0.055352
+  夏 螢 1 0.195872:0.096685 | 1–8 1.709993:1.729807 | 41–80 0.218539:0.185790
+  秋 葉 1 6.336901:5.887683 | 1–8 2.861224:2.491673 | 41–80 0.539540:0.501976
+  秋 黃 1 0.423980:0.328642 | 1–8 0.302841:0.226256 | 41–80 0.094922:0.098099
+  秋 落 1 3.426355:2.303674 | 1–8 4.630792:4.144897 | 41–80 1.188529:1.224225
+  秋 霜 1 1.286204:1.068178 | 1–8 0.692010:0.608567 | 41–80 0.129628:0.122853
+  冬 雪 1 3.026984:2.215045 | 1–8 1.381468:1.389477 | 41–80 0.297186:0.310497
+  冬 寒 1 0.611948:1.740613 | 1–8 0.555607:0.652849 | 41–80 0.182807:0.188782
+  冬 冷 1 0.289777:0.244607 | 1–8 0.232525:0.188238 | 41–80 0.066988:0.066911
+
+OFF time trace (sampling probabilities)
+images 1–1                     own=18.652113 other=11.733930 diff=+6.918183 R=1.589588 positive=3/4 CI_R=[1.589588, 1.589588] CI_diff=[+6.918183, +6.918183]
+  rounded: images 1–1  18.652 vs 11.734, Δ +6.918 [+6.918, +6.918], R 1.590 [1.590, 1.590]
+names 1–1                      own=6.355157 other=3.995082 diff=+2.360076 R=1.590745 positive=3/4 CI_R=[1.590745, 1.590745] CI_diff=[+2.360076, +2.360076]
+  rounded: names 1–1  6.355 vs 3.995, Δ +2.360 [+2.360, +2.360], R 1.591 [1.591, 1.591]
+images 2–8                     own=6.875940 other=6.050063 diff=+0.825877 R=1.136507 positive=3/4 CI_R=[1.090941, 1.183307] CI_diff=[+0.551380, +1.099820]
+  rounded: images 2–8  6.876 vs 6.050, Δ +0.826 [+0.551, +1.100], R 1.137 [1.091, 1.183]
+names 2–8                      own=2.499376 other=1.822692 diff=+0.676683 R=1.371255 positive=3/4 CI_R=[1.332487, 1.412066] CI_diff=[+0.609116, +0.750120]
+  rounded: names 2–8  2.499 vs 1.823, Δ +0.677 [+0.609, +0.750], R 1.371 [1.332, 1.412]
+images 9–20                    own=4.319029 other=3.951673 diff=+0.367356 R=1.092962 positive=3/4 CI_R=[1.054535, 1.132579] CI_diff=[+0.217844, +0.520943]
+  rounded: images 9–20  4.319 vs 3.952, Δ +0.367 [+0.218, +0.521], R 1.093 [1.055, 1.133]
+names 9–20                     own=1.570011 other=1.420004 diff=+0.150007 R=1.105638 positive=3/4 CI_R=[1.079573, 1.132552] CI_diff=[+0.113265, +0.187548]
+  rounded: names 9–20  1.570 vs 1.420, Δ +0.150 [+0.113, +0.188], R 1.106 [1.080, 1.133]
+images 21–40                   own=3.888982 other=3.582125 diff=+0.306857 R=1.085663 positive=4/4 CI_R=[1.050112, 1.119861] CI_diff=[+0.181552, +0.427077]
+  rounded: images 21–40  3.889 vs 3.582, Δ +0.307 [+0.182, +0.427], R 1.086 [1.050, 1.120]
+names 21–40                    own=1.423651 other=1.307363 diff=+0.116288 R=1.088948 positive=3/4 CI_R=[1.068081, 1.110147] CI_diff=[+0.088879, +0.144069]
+  rounded: names 21–40  1.424 vs 1.307, Δ +0.116 [+0.089, +0.144], R 1.089 [1.068, 1.110]
+images 41–60                   own=3.559347 other=3.315628 diff=+0.243719 R=1.073506 positive=4/4 CI_R=[1.041212, 1.107432] CI_diff=[+0.137008, +0.354051]
+  rounded: images 41–60  3.559 vs 3.316, Δ +0.244 [+0.137, +0.354], R 1.074 [1.041, 1.107]
+names 41–60                    own=1.326117 other=1.264063 diff=+0.062055 R=1.049091 positive=4/4 CI_R=[1.028916, 1.069464] CI_diff=[+0.036484, +0.087710]
+  rounded: names 41–60  1.326 vs 1.264, Δ +0.062 [+0.036, +0.088], R 1.049 [1.029, 1.069]
+images 61–80                   own=3.343735 other=3.254740 diff=+0.088995 R=1.027343 positive=2/4 CI_R=[0.996328, 1.058385] CI_diff=[-0.011941, +0.187183]
+  rounded: images 61–80  3.344 vs 3.255, Δ +0.089 [-0.012, +0.187], R 1.027 [0.996, 1.058]
+names 61–80                    own=1.293867 other=1.237526 diff=+0.056341 R=1.045527 positive=3/4 CI_R=[1.025785, 1.066072] CI_diff=[+0.032022, +0.081405]
+  rounded: names 61–80  1.294 vs 1.238, Δ +0.056 [+0.032, +0.081], R 1.046 [1.026, 1.066]
+images 1–40                    own=4.909792 other=4.328674 diff=+0.581118 R=1.134249 positive=4/4 CI_R=[1.110021, 1.157849] CI_diff=[+0.480104, +0.679687]
+  rounded: images 1–40  4.910 vs 4.329, Δ +0.581 [+0.480, +0.680], R 1.134 [1.110, 1.158]
+names 1–40                     own=1.779099 other=1.498531 diff=+0.280568 R=1.187228 positive=3/4 CI_R=[1.170433, 1.204360] CI_diff=[+0.255309, +0.305717]
+  rounded: names 1–40  1.779 vs 1.499, Δ +0.281 [+0.255, +0.306], R 1.187 [1.170, 1.204]
+images 1–80                    own=4.180667 other=3.806929 diff=+0.373738 R=1.098173 positive=3/4 CI_R=[1.080410, 1.116319] CI_diff=[+0.307163, +0.440553]
+  rounded: images 1–80  4.181 vs 3.807, Δ +0.374 [+0.307, +0.441], R 1.098 [1.080, 1.116]
+names 1–80                     own=1.544545 other=1.374663 diff=+0.169883 R=1.123581 positive=3/4 CI_R=[1.110869, 1.136153] CI_diff=[+0.152769, +0.187167]
+  rounded: names 1–80  1.545 vs 1.375, Δ +0.170 [+0.153, +0.187], R 1.124 [1.111, 1.136]
+OFF late subcounts per 1000 ALL late slots; differences add for disjoint parts
+images first-ever              own=2.167856 other=2.218801 diff=-0.050945 R=0.977039 positive=1/4 CI_R=[0.947611, 1.007977] CI_diff=[-0.117716, +0.017609]
+  rounded: images first-ever  2.168 vs 2.219, Δ -0.051 [-0.118, +0.018], R 0.977 [0.948, 1.008]
+sampled first-ever             own=2.130127 other=2.117920 diff=+0.012207 R=1.005764 positive=3/4 draws=349 vs 1041/3 denom=163840
+complement: first-ever         own=1.283685 other=1.066383 diff=+0.217302 R=1.203775 positive=2/4 CI_R=[1.127581, 1.281381] CI_diff=[+0.138616, +0.296886]
+  rounded: complement: first-ever  1.284 vs 1.066, Δ +0.217 [+0.139, +0.297], R 1.204 [1.128, 1.281]
+images after generated ~       own=3.373334 other=3.215359 diff=+0.157975 R=1.049131 positive=2/4 CI_R=[1.023824, 1.075064] CI_diff=[+0.077083, +0.239169]
+  rounded: images after generated ~  3.373 vs 3.215, Δ +0.158 [+0.077, +0.239], R 1.049 [1.024, 1.075]
+sampled after generated ~      own=3.399658 other=3.131104 diff=+0.268555 R=1.085770 positive=3/4 draws=557 vs 1539/3 denom=163840
+complement: after generated ~  own=0.078208 other=0.069825 diff=+0.008383 R=1.120055 positive=3/4 CI_R=[0.851129, 1.523811] CI_diff=[-0.011319, +0.031730]
+  rounded: complement: after generated ~  0.078 vs 0.070, Δ +0.008 [-0.011, +0.032], R 1.120 [0.851, 1.524]
+images after any season        own=0.141687 other=0.121099 diff=+0.020588 R=1.170013 positive=2/4 CI_R=[1.021753, 1.338773] CI_diff=[+0.002739, +0.039525]
+  rounded: images after any season  0.142 vs 0.121, Δ +0.021 [+0.003, +0.040], R 1.170 [1.022, 1.339]
+sampled after any season       own=0.109863 other=0.107829 diff=+0.002035 R=1.018868 positive=1/4 draws=18 vs 53/3 denom=163840
+complement: after any season   own=3.309854 other=3.164085 diff=+0.145769 R=1.046070 positive=2/4 CI_R=[1.022253, 1.070268] CI_diff=[+0.070910, +0.220438]
+  rounded: complement: after any season  3.310 vs 3.164, Δ +0.146 [+0.071, +0.220], R 1.046 [1.022, 1.070]
+images after own season        own=0.131891 other=0.111953 diff=+0.019938 R=1.178094 positive=2/4 CI_R=[1.019110, 1.362197] CI_diff=[+0.002045, +0.038864]
+  rounded: images after own season  0.132 vs 0.112, Δ +0.020 [+0.002, +0.039], R 1.178 [1.019, 1.362]
+sampled after own season       own=0.097656 other=0.091553 diff=+0.006104 R=1.066667 positive=1/4 draws=16 vs 45/3 denom=163840
+complement: after own season   own=3.319650 other=3.173231 diff=+0.146419 R=1.046142 positive=2/4 CI_R=[1.022388, 1.070152] CI_diff=[+0.071230, +0.220862]
+  rounded: complement: after own season  3.320 vs 3.173, Δ +0.146 [+0.071, +0.221], R 1.046 [1.022, 1.070]
+OFF split by form; fixed-frame descriptions only
+open 1–8                       own=10.479059 other=8.105524 diff=+2.373535 R=1.292829 positive=3/4
+open 41–80                     own=3.556789 other=3.311322 diff=+0.245467 R=1.074130 positive=3/4
+closed 1–8                     own=6.216865 other=5.415569 diff=+0.801296 R=1.147962 positive=3/4
+closed 41–80                   own=3.346294 other=3.259046 diff=+0.087248 R=1.026771 positive=3/4
+~S 1–8                         own=14.577965 other=10.629945 diff=+3.948020 R=1.371405 positive=2/4
+~S 41–80                       own=3.742953 other=3.311444 diff=+0.431509 R=1.130309 positive=3/4
+~初S 1–8                        own=7.205305 other=6.072890 diff=+1.132415 R=1.186471 positive=1/4
+~初S 41–80                      own=3.373641 other=3.319099 diff=+0.054542 R=1.016433 positive=2/4
+~S天 1–8                        own=7.134650 other=6.070347 diff=+1.064303 R=1.175328 positive=4/4
+~S天 41–80                      own=3.402984 other=3.115477 diff=+0.287507 R=1.092283 positive=4/4
+~S的 1–8                        own=12.998315 other=9.648913 diff=+3.349402 R=1.347127 positive=2/4
+~S的 41–80                      own=3.707577 other=3.499267 diff=+0.208309 R=1.059529 positive=2/4
+~S。 1–8                        own=10.367625 other=8.475553 diff=+1.892072 R=1.223239 positive=4/4
+~S。 41–80                      own=3.772103 other=3.613251 diff=+0.158852 R=1.043964 positive=3/4
+~S天。 1–8                       own=6.401647 other=5.405506 diff=+0.996140 R=1.184283 positive=2/4
+~S天。 41–80                     own=3.139958 other=3.111481 diff=+0.028477 R=1.009152 positive=2/4
+~S又來了。 1–8                     own=4.700852 other=4.425654 diff=+0.275198 R=1.062182 positive=2/4
+~S又來了。 41–80                   own=3.314725 other=3.149897 diff=+0.164827 R=1.052328 positive=4/4
+~又是S天。 1–8                     own=3.397338 other=3.355565 diff=+0.041774 R=1.012449 positive=3/4
+~又是S天。 41–80                   own=3.158390 other=3.161555 diff=-0.003165 R=0.998999 positive=1/4
+OFF individual image markers per 1000, own:other (each comparison for the named target)
+  春 花 1 53.334229:25.227184 | 1–8 17.524882:11.832606 | 41–80 9.058602:8.365031
+  春 桃 1 0.496403:0.598621 | 1–8 0.296751:0.316968 | 41–80 0.165579:0.162122
+  春 蝶 1 0.665259:1.007948 | 1–8 0.253705:0.359769 | 41–80 0.144857:0.148174
+  春 草 1 0.104616:0.190795 | 1–8 0.076954:0.111073 | 41–80 0.053959:0.055259
+  春 暖 1 3.635965:5.387325 | 1–8 2.144828:2.570699 | 41–80 1.047330:1.032190
+  夏 荷 1 0.634690:0.550749 | 1–8 0.235221:0.229177 | 41–80 0.084566:0.085589
+  夏 螢 1 0.197892:0.097586 | 1–8 1.688763:1.800189 | 41–80 0.277176:0.295972
+  秋 葉 1 6.385636:5.906350 | 1–8 2.867824:2.477982 | 41–80 0.558410:0.540743
+  秋 黃 1 0.431032:0.332373 | 1–8 0.312795:0.234431 | 41–80 0.103724:0.100150
+  秋 落 1 3.484578:2.338485 | 1–8 4.957526:4.188256 | 41–80 1.464924:1.534292
+  秋 霜 1 1.303284:1.077843 | 1–8 0.751937:0.665385 | 41–80 0.185587:0.185733
+  冬 雪 1 3.032766:2.226550 | 1–8 1.444789:1.413127 | 41–80 0.371251:0.343928
+  冬 寒 1 0.612992:1.749551 | 1–8 0.610001:0.663249 | 41–80 0.212164:0.215172
+  冬 冷 1 0.289111:0.244360 | 1–8 0.225871:0.179275 | 41–80 0.078037:0.076383
+
+Matched page intervention (not natural samples). 64 bare continuations/frame repeated after each seasonal opening. No BAN; identical tail within a block.
+stock images 1                 own=16.792741 other=10.356570 diff=+6.436171 R=1.621458 positive=3/4 CI_R=[1.621458, 1.621458] CI_diff=[+6.436171, +6.436171]
+  rounded: stock images 1  16.793 vs 10.357, Δ +6.436 [+6.436, +6.436], R 1.621 [1.621, 1.621]
+stock names 1                  own=75.912869 other=3.426769 diff=+72.486100 R=22.152900 positive=4/4 CI_R=[22.152900, 22.152900] CI_diff=[+72.486100, +72.486100]
+  rounded: stock names 1  75.913 vs 3.427, Δ +72.486 [+72.486, +72.486], R 22.153 [22.153, 22.153]
+stock images 2–8               own=5.802449 other=5.331307 diff=+0.471142 R=1.088373 positive=4/4 CI_R=[1.077577, 1.100055] CI_diff=[+0.411858, +0.536332]
+  rounded: stock images 2–8  5.802 vs 5.331, Δ +0.471 [+0.412, +0.536], R 1.088 [1.078, 1.100]
+stock names 2–8                own=14.833026 other=1.610110 diff=+13.222915 R=9.212429 positive=4/4 CI_R=[8.615810, 9.845610] CI_diff=[+12.439834, +14.003181]
+  rounded: stock names 2–8  14.833 vs 1.610, Δ +13.223 [+12.440, +14.003], R 9.212 [8.616, 9.846]
+stock images 41–80             own=2.718120 other=2.701672 diff=+0.016448 R=1.006088 positive=3/4 CI_R=[1.005279, 1.006931] CI_diff=[+0.014428, +0.018509]
+  rounded: stock images 41–80  2.718 vs 2.702, Δ +0.016 [+0.014, +0.019], R 1.006 [1.005, 1.007]
+  春  own=8.285971 other=8.230266 diff=+0.055705 R=1.006768 CI_R=[1.005806, 1.007785]
+  夏  own=0.310834 other=0.310926 diff=-0.000092 R=0.999704 CI_R=[0.998065, 1.001179]
+  秋  own=1.874953 other=1.865161 diff=+0.009791 R=1.005250 CI_R=[1.003446, 1.006997]
+  冬  own=0.400722 other=0.400334 diff=+0.000388 R=1.000969 CI_R=[0.999610, 1.002279]
+  macro mean of target ratios=1.003173
+stock names 41–80              own=2.807012 other=1.047377 diff=+1.759634 R=2.680039 positive=4/4 CI_R=[2.524212, 2.852526] CI_diff=[+1.675423, +1.845024]
+  rounded: stock names 41–80  2.807 vs 1.047, Δ +1.760 [+1.675, +1.845], R 2.680 [2.524, 2.853]
+PASS fixed-page stock step 1 matches free writer, error 4.4409e-16
+vocabulary-only images 1       own=18.652113 other=11.733930 diff=+6.918183 R=1.589588 positive=3/4 CI_R=[1.589588, 1.589588] CI_diff=[+6.918183, +6.918183]
+  rounded: vocabulary-only images 1  18.652 vs 11.734, Δ +6.918 [+6.918, +6.918], R 1.590 [1.590, 1.590]
+vocabulary-only names 1        own=6.355157 other=3.995082 diff=+2.360076 R=1.590745 positive=3/4 CI_R=[1.590745, 1.590745] CI_diff=[+2.360076, +2.360076]
+  rounded: vocabulary-only names 1  6.355 vs 3.995, Δ +2.360 [+2.360, +2.360], R 1.591 [1.591, 1.591]
+vocabulary-only images 2–8     own=6.169351 other=5.660929 diff=+0.508422 R=1.089813 positive=4/4 CI_R=[1.079694, 1.100691] CI_diff=[+0.450347, +0.567454]
+  rounded: vocabulary-only images 2–8  6.169 vs 5.661, Δ +0.508 [+0.450, +0.567], R 1.090 [1.080, 1.101]
+vocabulary-only names 2–8      own=2.243211 other=1.744557 diff=+0.498654 R=1.285834 positive=3/4 CI_R=[1.249899, 1.328731] CI_diff=[+0.424368, +0.590459]
+  rounded: vocabulary-only names 2–8  2.243 vs 1.745, Δ +0.499 [+0.424, +0.590], R 1.286 [1.250, 1.329]
+vocabulary-only images 41–80   own=3.106461 other=3.075788 diff=+0.030673 R=1.009972 positive=3/4 CI_R=[1.009492, 1.010468] CI_diff=[+0.028917, +0.032467]
+  rounded: vocabulary-only images 41–80  3.106 vs 3.076, Δ +0.031 [+0.029, +0.032], R 1.010 [1.009, 1.010]
+  春  own=9.365129 other=9.258913 diff=+0.106217 R=1.011472 CI_R=[1.010906, 1.012064]
+  夏  own=0.302003 other=0.302129 diff=-0.000126 R=0.999584 CI_R=[0.999328, 0.999910]
+  秋  own=2.240697 other=2.225488 diff=+0.015209 R=1.006834 CI_R=[1.006230, 1.007482]
+  冬  own=0.518016 other=0.516623 diff=+0.001393 R=1.002696 CI_R=[1.002069, 1.003348]
+  macro mean of target ratios=1.005146
+vocabulary-only names 41–80    own=1.317025 other=1.298238 diff=+0.018787 R=1.014471 positive=3/4 CI_R=[1.014096, 1.014860] CI_diff=[+0.017832, +0.019815]
+  rounded: vocabulary-only names 41–80  1.317 vs 1.298, Δ +0.019 [+0.018, +0.020], R 1.014 [1.014, 1.015]
+PASS fixed-page vocabulary-only step 1 matches free writer, error 2.2204e-16
+PASS weight sha256 end=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS registered text sha256 end=68039fe463877fa955de436133562d4b2e0aebb599c3acd5bccd8ed837f1e014
+DONE D93 REFUTED analysis seconds: 89.09
+
+EXPLORATORY — flower.py (after registered result; no verdict weight)
+primary bytes sha256 3fd2338569ef34c71452705ea42b774df2d32782269f58b92ccedbf78cab6ab7 flower.py sha256 5f06ccc5582d11e8f55ce3f81f1ab8adfd8134f42dd0f1134895ca06b3148560
+Late 41–80; disjoint components of pooled excess per 1000 generated positions; expected and realized. Counts are own vs other/3. 95% paired intervals are descriptive only.
+STOCK 花 first       expected +0.028207 [-0.029243, +0.089523], rounded +0.028 [-0.029, +0.090]; sampled +0.120036 [-0.004069, +0.246175], draws=150 vs 391/3
+STOCK 花 repeat      expected +0.530705 [+0.351952, +0.713574], rounded +0.531 [+0.352, +0.714]; sampled +0.547282 [+0.266469, +0.828094], draws=276 vs 559/3
+STOCK other first   expected +0.011752 [-0.028266, +0.053418], rounded +0.012 [-0.028, +0.053]; sampled -0.016276 [-0.132243, +0.097656], draws=113 vs 347/3
+STOCK other repeat  expected +0.040459 [-0.057156, +0.164389], rounded +0.040 [-0.057, +0.164]; sampled +0.046794 [-0.095673, +0.209554], draws=86 vs 235/3
+STOCK summed +0.611123, sampled +0.697835; point share from returning 花=86.8% (components can cancel).
+STOCK written 花 41–79, spring cue vs other cues/3, mutually exclusive adjacency; both neighbors observed:
+  neither: 268 vs 661/3; extra hits +47.667 [+6.992, +90.333]
+  春 on left only: 54 vs 54/3; extra hits +36.000 [+20.992, +51.667]
+  兒 on right only: 92 vs 205/3; extra hits +23.667 [+2.000, +47.000]
+  both: 1 vs 3/3; extra hits +0.000 [-1.000, +1.000]
+  Total: 415 vs 923/3; extra hits +107.333
+BAN 花 first       expected -0.032977 [-0.074948, +0.012088], rounded -0.033 [-0.075, +0.012]; sampled +0.034587 [-0.069173, +0.140381], draws=121 vs 346/3
+BAN 花 repeat      expected +0.207020 [+0.064227, +0.352988], rounded +0.207 [+0.064, +0.353]; sampled +0.213623 [-0.004120, +0.441488], draws=192 vs 471/3
+BAN other first   expected +0.014151 [-0.015172, +0.045452], rounded +0.014 [-0.015, +0.045]; sampled +0.032552 [-0.063070, +0.134277], draws=111 vs 317/3
+BAN other repeat  expected -0.011893 [-0.075632, +0.052435], rounded -0.012 [-0.076, +0.052]; sampled -0.026449 [-0.122070, +0.069224], draws=69 vs 220/3
+BAN summed +0.176301, sampled +0.254313; point share from returning 花=117.4% (components can cancel).
+BAN written 花 41–79, spring cue vs other cues/3, mutually exclusive adjacency; both neighbors observed:
+  neither: 225 vs 601/3; extra hits +24.667 [-11.000, +62.008]
+  春 on left only: 0 vs 0/3; extra hits +0.000 [+0.000, +0.000]
+  兒 on right only: 82 vs 193/3; extra hits +17.667 [-1.000, +38.333]
+  both: 0 vs 0/3; extra hits +0.000 [+0.000, +0.000]
+  Total: 307 vs 794/3; extra hits +42.333
+OFF 花 first       expected -0.043979 [-0.099604, +0.012984], rounded -0.044 [-0.100, +0.013]; sampled +0.028483 [-0.075277, +0.132243], draws=169 vs 493/3
+OFF 花 repeat      expected +0.217371 [+0.140673, +0.296621], rounded +0.217 [+0.141, +0.297]; sampled +0.240072 [+0.107829, +0.370280], draws=195 vs 467/3
+OFF other first   expected -0.006966 [-0.042126, +0.029514], rounded -0.007 [-0.042, +0.030]; sampled -0.016276 [-0.120036, +0.087484], draws=180 vs 548/3
+OFF other repeat  expected -0.000069 [-0.018338, +0.017937], rounded -0.000 [-0.018, +0.018]; sampled +0.014242 [-0.028483, +0.059001], draws=24 vs 65/3
+OFF summed +0.166357, sampled +0.266520; point share from returning 花=130.7% (components can cancel).
+OFF written 花 41–79, spring cue vs other cues/3, mutually exclusive adjacency; both neighbors observed:
+  neither: 257 vs 678/3; extra hits +31.000 [+8.667, +54.000]
+  春 on left only: 16 vs 43/3; extra hits +1.667 [-3.667, +7.333]
+  兒 on right only: 79 vs 203/3; extra hits +11.333 [-3.333, +25.667]
+  both: 0 vs 0/3; extra hits +0.000 [+0.000, +0.000]
+  Total: 352 vs 924/3; extra hits +44.000
+PASS exploratory cross-tab, prefix preserved, no model edits. Final weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

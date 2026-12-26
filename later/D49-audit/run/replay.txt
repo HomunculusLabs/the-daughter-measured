@@ -1,0 +1,65 @@
+2026-12-25T18:54:25-05:00 replay.txt sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1
+D49-audit native forward, torch 2.16.0+cpu T=0.85 len=80 ~; D15 376 Chinese; mapped 372 no exact row 兒而耳二 rows 96-114; strongest row verified
+x1/2/4/8 tensor scope OK; pointer-off: pointer scores -inf
+ritual D49 D51 D52 20261225: matched
+generate() x1 first 3 cached poems identical
+generate() x2 first 3 cached poems identical
+generate() x4 first 3 cached poems identical
+generate() x8 first 3 cached poems identical
+held stock first 500; x1 mean nats=2.388 delta=+0.000
+held stock first 500; x2 mean nats=2.398 delta=+0.010
+held stock first 500; x4 mean nats=2.505 delta=+0.117
+held stock first 500; x8 mean nats=2.990 delta=+0.602
+swap: D15 400 texts, 400 slots, seed 20261232; 8 subs; raw forward next-char on fixed prefixes
+x1 swap 1.012 [1.001, 1.022]; upper <1.5? True
+D15 swap = 1.008 itself=3.941
+x2 swap 1.023 [1.012, 1.034]; upper <1.5? True
+x4 swap 1.054 [1.040, 1.070]; upper <1.5? True
+x8 swap 1.132 [1.104, 1.163]; upper <1.5? True
+AUDIT paired swap difference x2 minus x1 +0.011 [+0.007, +0.015]
+AUDIT paired swap difference x4 minus x1 +0.043 [+0.033, +0.053]
+AUDIT paired swap difference x8 minus x1 +0.121 [+0.095, +0.149]
+REDRAW: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 7 redraws; lp max so far 8.44e-15
+STOCK: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 0 redraws; lp max so far 1.09e-14
+pointer-off-push-4: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 8 redraws; lp max so far 1.09e-14
+pointer-off: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 0 redraws; lp max so far 1.09e-14
+push-0.5: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 10 redraws; lp max so far 1.09e-14
+push-1: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 6 redraws; lp max so far 1.09e-14
+push-2.5: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 12 redraws; lp max so far 1.09e-14
+push-2: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 10 redraws; lp max so far 1.09e-14
+push-3.5: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 12 redraws; lp max so far 1.09e-14
+push-3: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 17 redraws; lp max so far 1.09e-14
+push-4.5: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 7 redraws; lp max so far 1.09e-14
+push-4: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 8 redraws; lp max so far 1.09e-14
+push-5: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 6 redraws; lp max so far 1.09e-14
+push-6: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 5 redraws; lp max so far 1.09e-14
+push-8: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 7 redraws; lp max so far 1.09e-14
+sheet-forced-8-0: TSV/tensor/ID/seed 200 OK; direct replay 4920001 exact; 7 redraws; lp max so far 1.09e-14
+sheet-forced-8-1: TSV/tensor/ID/seed 200 OK; direct replay 4920201 exact; 10 redraws; lp max so far 1.09e-14
+sheet-forced-8-2: TSV/tensor/ID/seed 200 OK; direct replay 4920401 exact; 9 redraws; lp max so far 1.09e-14
+sheet-forced-8-3: TSV/tensor/ID/seed 200 OK; direct replay 4920601 exact; 12 redraws; lp max so far 1.09e-14
+sheet-forced-8-4: TSV/tensor/ID/seed 200 OK; direct replay 4920801 exact; 4 redraws; lp max so far 1.09e-14
+sheet-pushed-4-0: TSV/tensor/ID/seed 200 OK; direct replay 4910001 exact; 9 redraws; lp max so far 1.09e-14
+sheet-pushed-4-1: TSV/tensor/ID/seed 200 OK; direct replay 4910201 exact; 10 redraws; lp max so far 1.09e-14
+sheet-pushed-4-10: TSV/tensor/ID/seed 200 OK; direct replay 4912001 exact; 16 redraws; lp max so far 1.09e-14
+sheet-pushed-4-11: TSV/tensor/ID/seed 200 OK; direct replay 4912201 exact; 23 redraws; lp max so far 1.09e-14
+sheet-pushed-4-12: TSV/tensor/ID/seed 200 OK; direct replay 4912401 exact; 9 redraws; lp max so far 1.09e-14
+sheet-pushed-4-2: TSV/tensor/ID/seed 200 OK; direct replay 4910401 exact; 14 redraws; lp max so far 1.09e-14
+sheet-pushed-4-3: TSV/tensor/ID/seed 200 OK; direct replay 4910601 exact; 10 redraws; lp max so far 1.09e-14
+sheet-pushed-4-4: TSV/tensor/ID/seed 200 OK; direct replay 4910801 exact; 13 redraws; lp max so far 1.09e-14
+sheet-pushed-4-5: TSV/tensor/ID/seed 200 OK; direct replay 4911001 exact; 10 redraws; lp max so far 1.09e-14
+sheet-pushed-4-6: TSV/tensor/ID/seed 200 OK; direct replay 4911201 exact; 6 redraws; lp max so far 1.09e-14
+sheet-pushed-4-7: TSV/tensor/ID/seed 200 OK; direct replay 4911401 exact; 11 redraws; lp max so far 1.09e-14
+sheet-pushed-4-8: TSV/tensor/ID/seed 200 OK; direct replay 4911601 exact; 6 redraws; lp max so far 1.09e-14
+sheet-pushed-4-9: TSV/tensor/ID/seed 200 OK; direct replay 4911801 exact; 9 redraws; lp max so far 1.09e-14
+turned-up-2: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 0 redraws; lp max so far 1.33e-14
+turned-up-4: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 0 redraws; lp max so far 1.33e-14
+turned-up-8: TSV/tensor/ID/seed 1000 OK; direct replay 4900001 exact; 0 redraws; lp max so far 1.33e-14
+ALL 21,600 cached poems, 36 first seeds replayed, 1,728,000 log probabilities, max abs 1.33e-14
+STOCK: all-376 brute checks sample 40 max |error|=3.54e-07, top128 error=2.94e-08 min mass=0.9303840911344233
+push-4: all-376 brute checks sample 8 max |error|=1.94e-07, top128 error=2.69e-08 min mass=0.9172162730389783
+push-8: all-376 brute checks sample 8 max |error|=2.27e-07, top128 error=1.97e-08 min mass=0.9172162730389785
+pointer-off-push-4: all-376 brute checks sample 8 max |error|=3.71e-07, top128 error=0 min mass=None
+D42/D47 stock donor first seeds match; D28 first stock seed:
+2810001 match
+2026-12-25T19:06:36-05:00 sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 DONE

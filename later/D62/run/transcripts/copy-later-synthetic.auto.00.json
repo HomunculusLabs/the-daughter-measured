@@ -1,0 +1,97 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "auto",
+"translate": false
+},
+"result": {
+"language": "en"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,500"
+},
+"offsets": {
+"from": 0,
+"to": 500
+},
+"text": " you",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": " you",
+"timestamps": {
+"from": "00:00:00,400",
+"to": "00:00:00,500"
+},
+"offsets": {
+"from": 400,
+"to": 500
+},
+"id": 291,
+"p": 0.400827,
+"t_dtw": -1
+},
+{
+"text": "[_TT_25]",
+"timestamps": {
+"from": "00:00:00,500",
+"to": "00:00:00,500"
+},
+"offsets": {
+"from": 500,
+"to": 500
+},
+"id": 50390,
+"p": 0.864653,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "copy-later-synthetic.wav",
+"language_asked": "auto",
+"start_s": 0,
+"detected": "en (p = 0.841520)",
+"seconds": 34.1,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

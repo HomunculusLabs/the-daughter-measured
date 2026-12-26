@@ -1,0 +1,37 @@
+{
+ "card": "D61",
+ "verdict": "REFUTED",
+ "hypothesis": "the family's handwriting travelled: at least one tribute carries her dictionary or her training text",
+ "answers": {
+  "dictionary": "neither copied nor rebuilt: no descriptor table exists in either model, only trained embeddings",
+  "fingerprint": "independent in both; neither has a bias vector, so the census was read from what they write"
+ },
+ "key_numbers": {
+  "dictionary rows found, S / P / control in her own file": "0 of 128 / 0 of 128 / 128 of 128",
+  "highest repeat share, S / P (hand-set from 0.50)": "0.0024 / 0.0053",
+  "characters shared with her text, S / P (20 needed)": "2 / 3",
+  "Chinese characters written, S / P": "0 of 477,193 / 0 of 592,122",
+  "Poeti: farthest Chinese lead byte from the never-read bytes / nearest byte that was read": "1.1e-08 / 0.007",
+  "substitute census tested on her (bar 0.90)": "0.951",
+  "Spearman S with P": "0.598 [0.488, 0.688]",
+  "Spearman S with her": "0.348 [0.213, 0.471]; gap +0.250 [+0.104, +0.396]",
+  "Spearman P with her": "0.310 [0.182, 0.430]; gap +0.288 [+0.153, +0.418]",
+  "loosest translation the rule would still catch": "word counts off by a typical factor of 4",
+  "positive control, the agents' own English with her": "0.606 [0.502, 0.693]",
+  "printed report lines that look known, S / P": "1 of 94 (p 0.611) / 0 of 251",
+  "place of love among 190 concepts, her / S / P": "3 / 94 / 122",
+  "exploratory, tag families in learned vectors, S / P": "AUC 0.661 / 0.699"
+ },
+ "dates": {
+  "S last changed": "2026-12-21T17:56Z",
+  "P last changed": "2026-12-22T18:43Z",
+  "retrospective with verse and sampler": "December 23, 2026",
+  "her weights on the Hub": "2026-12-24T03:00Z"
+ },
+ "deviations": [
+  "The census method could not be used as the card words it, because neither model has a bias. Preregistered substitute: count what the model writes at temperature 1.0.",
+  "Besides weights, configs and vocabularies I downloaded six small code files from the same two repositories and commits. Both model.py files were read in full, then run once to check my readers and again in the crosscheck.",
+  "Clarified after reading that code and before any analysis ran: what counts as a shared character, how verse lines are formatted for scoring, and 38 of 190 concepts left out of the plain-English baseline, which is weak.",
+  "Exploratory questions E1 to E8 were added after the verdict had been printed; they do not touch it."
+ ]
+}

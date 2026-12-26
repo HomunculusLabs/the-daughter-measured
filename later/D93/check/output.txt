@@ -1,0 +1,226 @@
+D93-v archive screen, no model. D93 contract; D23 is a conceptual comparison.
+PASS frozen prereg 68039fe463877fa955de436133562d4b2e0aebb599c3acd5bccd8ed837f1e014 preserved primary 3fd2338569ef34c71452705ea42b774df2d32782269f58b92ccedbf78cab6ab7
+PASS brief.md 115/115 signed numeric literals found
+PASS index_line.txt 11/11 signed numeric literals found
+PASS 13312 unique 80-step trajectories, 1024 seeds, 128 per frame; positions 41–80.
+STOCK images R=1.199435 independent linearized 95% interval 1.127899..1.270972 Δ/1000=0.611123
+  Test practical bar with seed-level linear contrast own − 1.25×other: z=-1.3696
+STOCK observed R=1.223890 independent linearized 95% interval 1.099018..1.348762 Δ/1000=0.697835
+STOCK new observed R=1.069106 independent linearized 95% interval 0.954769..1.183442 Δ/1000=0.103760
+STOCK repeat flower observed R=1.481216 independent linearized 95% interval 1.198501..1.763932 Δ/1000=0.547282
+STOCK without flower R=1.046656 independent linearized 95% interval 0.939698..1.153615 Δ/1000=0.052211
+STOCK names R=4.674533 independent linearized 95% interval 4.343483..5.005582 Δ/1000=4.447035
+BAN images R=1.062693 independent linearized 95% interval 1.005119..1.120266 Δ/1000=0.176301
+  Test practical bar with seed-level linear contrast own − 1.25×other: z=-6.0484
+BAN observed R=1.092319 independent linearized 95% interval 0.986622..1.198016 Δ/1000=0.254313
+BAN new observed R=1.049774 independent linearized 95% interval 0.941100..1.158447 Δ/1000=0.067139
+BAN repeat flower observed R=1.222930 independent linearized 95% interval 0.980932..1.464928 Δ/1000=0.213623
+BAN without flower R=1.002203 independent linearized 95% interval 0.934716..1.069690 Δ/1000=0.002258
+OFF images R=1.050639 independent linearized 95% interval 1.026846..1.074431 Δ/1000=0.166357
+OFF observed R=1.083280 independent linearized 95% interval 1.020500..1.146061 Δ/1000=0.266520
+OFF new observed R=1.005764 independent linearized 95% interval 0.935189..1.076339 Δ/1000=0.012207
+OFF repeat flower observed R=1.252677 independent linearized 95% interval 1.103824..1.401529 Δ/1000=0.240072
+OFF without flower R=0.994107 independent linearized 95% interval 0.960253..1.027962 Δ/1000=-0.007036
+OFF names R=1.047328 independent linearized 95% interval 1.031771..1.062886 Δ/1000=0.059198
+PASS observed 41–79 花 neither immediately after 春 nor before 兒 268 vs 661/3
+PASS archive screen: REFUTED for the joint 1.25× threshold because BAN excludes it; not because stock alone excludes it.
+
+D93-v replay.py start: 2026-12-25 20:32:07 -0500 dpy CPU nice 15 torch 2.16.0+cpu threads 1
+sha256 PREREG.md 59196d3d18bd7d92401e1663016ee02bdd367d4feb1d1d1f6ed2a5df195d38e9 replay.py eaa0c046f2a491ba0febd6c6d0ceec4cdf004c21dca7a3a3c0a1fa1acf5b6ff4
+sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Design: 8 frames: ~S ~初S ~S天 ~S的 ~S。 ~S天。 ~S又來了。 ~又是S天。 ; season names 春夏秋冬 ; target lists 花桃蝶草暖 荷螢 葉黃落霜 雪寒冷 ; arms STOCK BAN OFF BARE
+128 per frame with seed=93000001+512*f+j; 1024 seeds, 4096 per seasonal arm, bare 1024 total paths 13312 steps/path 80 temperature 0.85 generated steps 1064960
+PASS all path labels, IDs, order, match to parts, masks, prompt disjointness, TSV agreement with cached 41–80 per-marker expected counts.
+PASS ritual 20261225 exactly stock; elapsed 3.6s
+PASS all bare draws from full forward; 1024 paths; elapsed 37.1s
+PASS full replay, fixed pages and cached stats frame 0 ~S paths so far 2560 elapsed 84.8s
+PASS full replay, fixed pages and cached stats frame 1 ~初S paths so far 4096 elapsed 119.5s
+PASS full replay, fixed pages and cached stats frame 2 ~S天 paths so far 5632 elapsed 145.3s
+PASS full replay, fixed pages and cached stats frame 3 ~S的 paths so far 7168 elapsed 168.0s
+PASS full replay, fixed pages and cached stats frame 4 ~S。 paths so far 8704 elapsed 197.5s
+PASS full replay, fixed pages and cached stats frame 5 ~S天。 paths so far 10240 elapsed 229.8s
+PASS full replay, fixed pages and cached stats frame 6 ~S又來了。 paths so far 11776 elapsed 264.1s
+PASS full replay, fixed pages and cached stats frame 7 ~又是S天。 paths so far 13312 elapsed 288.9s
+PASS independent full-page multinomial replay 13312/13312 paths; 1064960 tokens. Includes 104/104 author spot checks and first seed per frame/condition via token-at-a-time RNG.
+PASS max abs errors: cached bins, first use, ~ and predecessor summaries 3.5527137e-15 ; late TSV 3.5527137e-15 ; original spot subset 1.7763568e-15
+PASS fixed pages 64 bare tails per frame per season, both stock and vocab-only; step 1 matches ordinary prompts
+Saved recomputed.pt: 8654c433b9ddda1de3a030c5e2c7e9b0fbd2349bdc6fa2c0ad1ff57800afd58c
+PASS 33/33 stock generate references (32 vs archival paths; extra bare vs full forward and preflight metadata; original bare cache not retained).
+sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END REPLAY PASS elapsed 314.8s
+
+2026-12-25 20:30 EST — Verifier-only execution correction. First full-forward attempt passed bare draw checks and reached the last diagnostic in the first frame. The verifier used sum(2) after indexing a single seed, losing the block dimension and summing markers rather than time bins, giving a shape error (2 vs 18). Fixed the single-seed diagnostic to sum(-2); rerun from the start. No change to cohort, statistic, thresholds, registration, or D93 producer files. The planned leading-sample check is extended to every archived path, with a token-at-a-time RNG cross-check on the leading and originally spot-checked blocks. Optional NumPy unavailable in this environment; no NumPy dependency, no installation.
+
+D93-v independent audit of 20261225-burn-D93. 2026-12-25. D23 compared by pattern; not its theme lists, denominator or estimand.
+Audit sha256 01bd4bc41b5b3197f7d2d5e9c9452e7f9691a441463c91ba9ee94fa540d17e6e
+PASS frozen registration prefix sha256 68039fe463877fa955de436133562d4b2e0aebb599c3acd5bccd8ed837f1e014 in pre-run sampler, sampling.json, and output start/end.
+PASS registered-output prefix sha256 3fd2338569ef34c71452705ea42b774df2d32782269f58b92ccedbf78cab6ab7 preserved before labeled post-result cross-tab.
+source brief.md 2026-12-25T20:18:22.216169 sha256 a5c3419374047d92f657cdcc84f7732a18b92d105fce98226e319c18d46c6a25
+source index_line.txt 2026-12-25T20:18:21.155232 sha256 c7815a08604acb5690754add570d2dc44dd7f95c837222321779d8ed5be4113e
+source output.txt 2026-12-25T20:17:16.570317 sha256 8409e70849a08f70a8fe9c2ec5d3cb6d981520319c513ab53b3ad7f001d2ba67
+source PREREG.md 2026-12-25T20:16:07.785184 sha256 9bd757b8f758961782b484dad4db1277286763a83f59344959bafe2d4c68cb96
+source generate.py 2026-12-25T19:50:31.927028 sha256 e2736862f0c201a18fdd6f67635c29d18f87f8894bbd9a632834f7c02d570445
+source analyze.py 2026-12-25T20:00:49.872024 sha256 c8e66a60f53c11dc45f3af874c3a7b39b15d6a62150d679309fd7a82c4bebd7d
+source flower.py 2026-12-25T20:16:48.333862 sha256 5f06ccc5582d11e8f55ce3f81f1ab8adfd8134f42dd0f1134895ca06b3148560
+source sample_n.txt 2026-12-25T20:11:14.100213 sha256 56292515f7d3a7110811eb8de26b3f75f82a0766aa5a1fd66ebcfcb84fe6d5ff
+source sampling.json 2026-12-25T20:10:28.039818 sha256 87bd299a42b5c80eb5dff7ec39cd142bbbeddd781c58b083e146a5146fa0f334
+source progress.log 2026-12-25T20:10:28.093085 sha256 a35f6db6e2b9470662f315729767bf98b5cf5e42fb79f521166069ab85856a4b
+source part-000.pt 2026-12-25T20:01:47.796478 sha256 f49c3280986bad65fe97299bbfc54e4366ee22b34548b71c868a7bd78354030b
+source part-064.pt 2026-12-25T20:10:27.877954 sha256 50b68b9c7ca5876b613a8eef8437b25749f71bf9c03d5e6bdc64ea044a323485
+source poem.txt 2026-12-25T19:54:47.268880 sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+source continuations.jsonl.gz 2026-12-25T20:12:08.955228 sha256 810f88cce4cf8ba1cc3b077d24de6e3b5e79932d22362e25a79a86d4bbcc46a4
+source late-blocks.tsv.gz 2026-12-25T20:12:09.605223 sha256 16f63e10b2047eeae720b2ce56c9b05405abd9a882bb4d5aad723f5d37b79f5b
+Budget: 64 complete 2026-12-25 20:01:47 doubling projects 2026-12-25 20:08:48 cutoff 2026-12-25 20:21:30 stop False
+Budget: 128 complete 2026-12-25 20:10:28 doubling projects 2026-12-25 20:26:10 cutoff 2026-12-25 20:21:30 stop True
+PASS fallback 128 not 512, balanced power of two. Dated annotations are consistent with available logs; no external timestamp of the annotations or proof of what the writer saw.
+PASS gates, required title/tags/sections and single index line.
+
+Units per 1000 positions, central 95%, 4000 paired bootstrap resamples stratified inside 8 frames, torch seed 93093. Literal echo scored separately. Primary 41–80; 25% bar; both STOCK and BAN required.
+PASS src 26 STOCK images 3.675 vs 3.064, Δ +0.611 [+0.412, +0.825], R 1.199 [1.132, 1.273]   R=1.199435 [1.131595, 1.272849] 3/4 positive
+     春 R=1.262154 [1.174726, 1.358975]
+     夏 R=1.046146 [0.693278, 1.555063]
+     秋 R=0.995971 [0.894362, 1.112283]
+     冬 R=1.036617 [0.856716, 1.234195]
+  raw draws: 625 vs 1532/3
+PASS src 33 STOCK draws 3.815 vs 3.117, Δ +0.698 [+0.332, +1.070], R 1.224 [1.103, 1.355]   R=1.223890 [1.103299, 1.354924] 3/4 positive
+     春 R=1.291703 [1.140155, 1.459245]
+     夏 R=1.243902 [0.750000, 1.928571]
+     秋 R=1.018657 [0.798541, 1.262671]
+     冬 R=0.923077 [0.549970, 1.396569]
+PASS src 41 STOCK names 5.657 vs 1.210, Δ +4.447 [+4.139, +4.785], R 4.675 [4.352, 5.019]   R=4.674533 [4.351654, 5.018807] 4/4 positive
+     春 R=3.004449 [2.707029, 3.337861]
+     夏 R=34.568359 [28.748153, 41.640816]
+     秋 R=9.321726 [8.209571, 10.434310]
+     冬 R=5.922264 [4.942070, 6.976744]
+  raw draws: 966 vs 620/3
+PASS src 48 STOCK names (draws) 5.896 vs 1.261, Δ +4.635 [+4.112, +5.170], R 4.674 [4.053, 5.428]   R=4.674194 [4.052614, 5.427853] 4/4 positive
+PASS STOCK 2000 within-block cue shuffles null_R=[0.946629, 1.060446] 0/2000 >=1.25; 2000/2000 scaled clear upper null
+  Verifier sensitivity (unregistered): STOCK own minus 1.25×other per 1000=-0.154944, stratified seed SE=0.113134, z=-1.370; leave-one-frame-out R range [1.191336, 1.223262].
+  Verifier descriptive only: among 24 fixed mappings, 0 at or above 1.25; range keeping 春→spring 1.170885..1.204293; moving it 0.896527..0.989245.
+PASS src 101 STOCK iconic 0.450 vs 0.439, Δ +0.012 [-0.031, +0.058], R 1.026 [0.930, 1.136]   R=1.026362 [0.930034, 1.136090] 2/4 positive
+PASS src 108 STOCK no 花 1.171 vs 1.119, Δ +0.052 [-0.052, +0.182], R 1.047 [0.953, 1.166]   R=1.046656 [0.953275, 1.166227] 3/4 positive
+PASS src 115 STOCK winter frost 3.676 vs 3.064, Δ +0.613 [+0.412, +0.828], R 1.200 [1.132, 1.273]   R=1.199939 [1.132222, 1.273207] 3/4 positive
+PASS src 123 STOCK first step 16.793 vs 10.357, Δ +6.436 [+6.436, +6.436], R 1.621 [1.621, 1.621]   R=1.621458 [1.621458, 1.621458] 3/4 positive
+PASS src 156 STOCK first use 1.547 vs 1.507, Δ +0.040 [-0.032, +0.115], R 1.027 [0.979, 1.077]   R=1.026512 [0.978890, 1.077413] 3/4 positive
+PASS src 159 STOCK repeat use 2.128 vs 1.557, Δ +0.571 [+0.372, +0.784], R 1.367 [1.231, 1.515]   R=1.366820 [1.231205, 1.514895] 2/4 positive
+PASS src 421 STOCK 花 first +0.028 [-0.029, +0.090] 150 vs 391/3
+PASS src 422 STOCK 花 repeat +0.531 [+0.352, +0.714] 276 vs 559/3
+PASS src 423 STOCK other first +0.012 [-0.028, +0.053] 113 vs 347/3
+PASS src 424 STOCK other repeat +0.040 [-0.057, +0.164] 86 vs 235/3
+PASS STOCK returning 花 point contribution to net excess 86.8%
+PASS STOCK 41–79 neither 春 on left nor 兒 on right 268 vs 661/3 Δ +47.667 [+6.992, +90.333]
+  Verifier secondary only, any late 花 per continuation: STOCK spring 0.272461 other 0.213542, Δ +0.058919 [+0.033529, +0.083333]
+  Verifier secondary only, repeated minus first 花 excess, expected per 1000 +0.502498 [+0.302538, +0.700624]
+PASS STOCK early 花 per 1000 through step 1 47.762315:21.867192
+PASS STOCK early 花 per 1000 through step 8 20.537601:11.037757
+PASS src 50 BAN images 2.988 vs 2.812, Δ +0.176 [+0.020, +0.335], R 1.063 [1.007, 1.119]   R=1.062693 [1.007002, 1.118828] 3/4 positive
+     春 R=1.080865 [1.005744, 1.156244]
+     夏 R=1.132971 [0.858813, 1.522616]
+     秋 R=1.002808 [0.913297, 1.105018]
+     冬 R=0.966075 [0.837363, 1.094334]
+  raw draws: 493 vs 1354/3
+PASS src 57 BAN draws 3.009 vs 2.755, Δ +0.254 [-0.031, +0.541], R 1.092 [0.989, 1.200]   R=1.092319 [0.988786, 1.200463] 3/4 positive
+     春 R=1.096903 [0.964280, 1.236524]
+     夏 R=1.400000 [1.024312, 2.143286]
+     秋 R=1.075697 [0.903340, 1.292887]
+     冬 R=0.958333 [0.686721, 1.258065]
+PASS BAN 2000 within-block cue shuffles null_R=[0.944853, 1.055835] 0/2000 >=1.25; 2000/2000 scaled clear upper null
+  Verifier sensitivity (unregistered): BAN own minus 1.25×other per 1000=-0.526737, stratified seed SE=0.087087, z=-6.048; leave-one-frame-out R range [1.050589, 1.080039].
+  Verifier descriptive only: among 24 fixed mappings, 0 at or above 1.25; range keeping 春→spring 1.051486..1.063341; moving it 0.938371..1.045194.
+PASS src 103 BAN iconic 0.416 vs 0.414, Δ +0.003 [-0.031, +0.038], R 1.006 [0.925, 1.091]   R=1.006307 [0.925418, 1.091347] 2/4 positive
+PASS src 110 BAN no 花 1.027 vs 1.025, Δ +0.002 [-0.065, +0.072], R 1.002 [0.938, 1.071]   R=1.002203 [0.938061, 1.070661] 2/4 positive
+PASS src 117 BAN winter frost 2.988 vs 2.812, Δ +0.176 [+0.018, +0.333], R 1.062 [1.006, 1.118]   R=1.062430 [1.006417, 1.118232] 2/4 positive
+PASS src 214 BAN first step 18.871 vs 11.735, Δ +7.136 [+7.136, +7.136], R 1.608 [1.608, 1.608]   R=1.608108 [1.608108, 1.608108] 3/4 positive
+PASS src 231 BAN first use 1.383 vs 1.402, Δ -0.019 [-0.071, +0.035], R 0.987 [0.950, 1.025]   R=0.986574 [0.949800, 1.025113] 3/4 positive
+PASS src 234 BAN repeat use 1.605 vs 1.410, Δ +0.195 [+0.045, +0.349], R 1.138 [1.031, 1.254]   R=1.138392 [1.030657, 1.253583] 1/4 positive
+PASS src 432 BAN 花 first -0.033 [-0.075, +0.012] 121 vs 346/3
+PASS src 433 BAN 花 repeat +0.207 [+0.064, +0.353] 192 vs 471/3
+PASS src 434 BAN other first +0.014 [-0.015, +0.045] 111 vs 317/3
+PASS src 435 BAN other repeat -0.012 [-0.076, +0.052] 69 vs 220/3
+PASS BAN returning 花 point contribution to net excess 117.4%
+PASS BAN 41–79 neither 春 on left nor 兒 on right 225 vs 601/3 Δ +24.667 [-11.000, +62.008]
+  Verifier secondary only, any late 花 per continuation: BAN spring 0.203125 other 0.188151, Δ +0.014974 [-0.005534, +0.034831]
+PASS BAN early 花 per 1000 through step 1 54.366068:25.371080
+PASS BAN early 花 per 1000 through step 8 17.627798:11.081169
+PASS src 65 OFF images 3.452 vs 3.285, Δ +0.166 [+0.089, +0.246], R 1.051 [1.027, 1.075]   R=1.050639 [1.026891, 1.074942] 2/4 positive
+     春 R=1.072474 [1.043074, 1.103328]
+     夏 R=0.948059 [0.742339, 1.180450]
+     秋 R=0.979553 [0.921885, 1.040942]
+     冬 R=1.040864 [0.968563, 1.122222]
+  raw draws: 568 vs 1573/3
+PASS src 72 OFF draws 3.467 vs 3.200, Δ +0.267 [+0.071, +0.460], R 1.083 [1.022, 1.147]   R=1.083280 [1.022292, 1.147066] 2/4 positive
+     春 R=1.116652 [1.040129, 1.197710]
+     夏 R=1.038462 [0.761905, 1.347015]
+     秋 R=1.000000 [0.857115, 1.160591]
+     冬 R=0.972973 [0.759987, 1.235294]
+PASS src 79 OFF names 1.310 vs 1.251, Δ +0.059 [+0.040, +0.079], R 1.047 [1.032, 1.063]   R=1.047328 [1.032045, 1.063168] 3/4 positive
+     春 R=1.062888 [1.041308, 1.085618]
+     夏 R=1.014235 [0.997842, 1.031386]
+     秋 R=1.025459 [1.002305, 1.048779]
+     冬 R=0.999409 [0.988364, 1.010932]
+  raw draws: 225 vs 634/3
+PASS src 86 OFF names (draws) 1.373 vs 1.290, Δ +0.083 [-0.037, +0.203], R 1.065 [0.972, 1.160]   R=1.064669 [0.972435, 1.159783] 2/4 positive
+PASS src 105 OFF iconic 0.500 vs 0.494, Δ +0.006 [-0.020, +0.030], R 1.011 [0.962, 1.062]   R=1.011205 [0.961501, 1.061512] 3/4 positive
+PASS src 112 OFF no 花 1.187 vs 1.194, Δ -0.007 [-0.048, +0.034], R 0.994 [0.960, 1.029]   R=0.994107 [0.960459, 1.028785] 2/4 positive
+PASS src 119 OFF winter frost 3.452 vs 3.285, Δ +0.167 [+0.090, +0.246], R 1.051 [1.027, 1.075]   R=1.050870 [1.027327, 1.075172] 2/4 positive
+PASS src 287 OFF first step 18.652 vs 11.734, Δ +6.918 [+6.918, +6.918], R 1.590 [1.590, 1.590]   R=1.589588 [1.589588, 1.589588] 3/4 positive
+PASS src 320 OFF first use 2.168 vs 2.219, Δ -0.051 [-0.118, +0.018], R 0.977 [0.948, 1.008]   R=0.977039 [0.947611, 1.007977] 1/4 positive
+PASS src 323 OFF repeat use 1.284 vs 1.066, Δ +0.217 [+0.139, +0.297], R 1.204 [1.128, 1.281]   R=1.203775 [1.127581, 1.281381] 2/4 positive
+PASS src 443 OFF 花 first -0.044 [-0.100, +0.013] 169 vs 493/3
+PASS src 444 OFF 花 repeat +0.217 [+0.141, +0.297] 195 vs 467/3
+PASS src 445 OFF other first -0.007 [-0.042, +0.030] 180 vs 548/3
+PASS src 446 OFF other repeat -0.000 [-0.018, +0.018] 24 vs 65/3
+PASS OFF returning 花 point contribution to net excess 130.7%
+PASS OFF 41–79 neither 春 on left nor 兒 on right 257 vs 678/3 Δ +31.000 [+8.667, +54.000]
+  Verifier secondary only, any late 花 per continuation: OFF spring 0.285156 other 0.254883, Δ +0.030273 [+0.011060, +0.049479]
+PASS OFF early 花 per 1000 through step 1 53.334229:25.227184
+PASS OFF early 花 per 1000 through step 8 17.524882:11.832606
+PASS name gain share 1–80 vs others 0.906508
+PASS name gain share 1–80 vs bare 0.875996
+PASS name gain share 41–80 vs others 0.879181
+PASS name gain share 41–80 vs bare 0.840871
+PASS src 378 fixed stock images 16.793 vs 10.357, Δ +6.436 [+6.436, +6.436], R 1.621 [1.621, 1.621]   R=1.621458 [1.621458, 1.621458] 3/4 positive
+PASS src 380 fixed stock names 75.913 vs 3.427, Δ +72.486 [+72.486, +72.486], R 22.153 [22.153, 22.153]   R=22.152900 [22.152900, 22.152900] 4/4 positive
+PASS src 382 fixed stock images 5.802 vs 5.331, Δ +0.471 [+0.412, +0.536], R 1.088 [1.078, 1.100]   R=1.088373 [1.077577, 1.100055] 4/4 positive
+PASS src 384 fixed stock names 14.833 vs 1.610, Δ +13.223 [+12.440, +14.003], R 9.212 [8.616, 9.846]   R=9.212429 [8.615810, 9.845610] 4/4 positive
+PASS src 386 fixed stock images 2.718 vs 2.702, Δ +0.016 [+0.014, +0.019], R 1.006 [1.005, 1.007]   R=1.006088 [1.005279, 1.006931] 3/4 positive
+     春 R=1.006768 [1.005806, 1.007785]
+     夏 R=0.999704 [0.998065, 1.001179]
+     秋 R=1.005250 [1.003446, 1.006997]
+     冬 R=1.000969 [0.999610, 1.002279]
+PASS src 393 fixed stock names 2.807 vs 1.047, Δ +1.760 [+1.675, +1.845], R 2.680 [2.524, 2.853]   R=2.680039 [2.524212, 2.852526] 4/4 positive
+PASS src 396 fixed vocabulary-only images 18.652 vs 11.734, Δ +6.918 [+6.918, +6.918], R 1.590 [1.590, 1.590]   R=1.589588 [1.589588, 1.589588] 3/4 positive
+PASS src 398 fixed vocabulary-only names 6.355 vs 3.995, Δ +2.360 [+2.360, +2.360], R 1.591 [1.591, 1.591]   R=1.590745 [1.590745, 1.590745] 3/4 positive
+PASS src 400 fixed vocabulary-only images 6.169 vs 5.661, Δ +0.508 [+0.450, +0.567], R 1.090 [1.080, 1.101]   R=1.089813 [1.079694, 1.100691] 4/4 positive
+PASS src 402 fixed vocabulary-only names 2.243 vs 1.745, Δ +0.499 [+0.424, +0.590], R 1.286 [1.250, 1.329]   R=1.285834 [1.249899, 1.328731] 3/4 positive
+PASS src 404 fixed vocabulary-only images 3.106 vs 3.076, Δ +0.031 [+0.029, +0.032], R 1.010 [1.009, 1.010]   R=1.009972 [1.009492, 1.010468] 3/4 positive
+     春 R=1.011472 [1.010906, 1.012064]
+     夏 R=0.999584 [0.999328, 0.999910]
+     秋 R=1.006834 [1.006230, 1.007482]
+     冬 R=1.002696 [1.002069, 1.003348]
+PASS src 411 fixed vocabulary-only names 1.317 vs 1.298, Δ +0.019 [+0.018, +0.020], R 1.014 [1.014, 1.015]   R=1.014471 [1.014096, 1.014860] 3/4 positive
+PASS D93: REFUTED at 1.25 in both arms jointly. STOCK, BAN support gates [False, False] upper bound below bar [False, True]
+
+Numeric ledger: author doc line -> source output lines [numeric tokens, including IDs].
+brief.md 2 -> 16 : 1
+brief.md 4 -> 1 : 93
+brief.md 6 -> 25 : 25
+brief.md 10 -> 18,25 : 8 1
+brief.md 12 -> 18,25 : 41 80 1000 95
+brief.md 16 -> 27 : 3.675 3.064 1.199 1.132 1.273
+brief.md 17 -> 51 : 2.988 2.812 1.063 1.007 1.119
+brief.md 18 -> 66 : 3.452 3.285 1.051 1.027 1.075
+brief.md 20 -> 25,34,58,73 : 1.25 1 3 4 1.25 1.224 1.103 1.355 1.092 0.989 1.200 1.083 1.022 1.147
+brief.md 24 -> 42,80,94,95,16 : 4.675 4.352 5.019 1.047 1.032 1.063 80 0.906508 0.875996 23
+brief.md 25 -> 28,29,30,31,109,111,102 : 1.262154 1.046146 0.995971 1.036617 1.047 0.953 1.166 1.002 0.938 1.071 1.026 0.930 1.136
+brief.md 26 -> 25,27,160,157,232 : +0.611 1000 +0.571 +0.372 +0.784 +0.040 -0.032 +0.115 0.987 0.950 1.025
+brief.md 27 -> 124,377,387,394 : 1.621 64 41 80 1.006 1.005 1.007 2.680 2.524 2.853
+brief.md 29 -> 420,422,425,421,426,427 : +0.531 +0.352 +0.714 1000 86.8 +0.028 -0.029 +0.090 41 79 268 661 3
+brief.md 31 -> 1,2,9,18,21,25,40,64 : 20261225 93 1024 4096 1024 13312 0.85 128 512 4000 2000 1.25 1.25 33 33 104 104
+brief.md 35 -> 444,420 : +0.217 1000
+brief.md 39 -> 18 : 41
+PASS brief.md 115/115 numeric references covered.
+index_line.txt 1 -> 1,25,27,42,51,111,425 : 93 1.25 41 80 4.675 1.199 1.063 1.007 1.119 1.002 86.8
+PASS index_line.txt 11/11 numeric references covered.
+sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END AUDIT PASS

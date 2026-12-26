@@ -1,0 +1,206 @@
+D52-repl-v | Record integrity and procedure
+../20261225-burn-D52-repl/PREREG.md 2026-12-25T22:03:19.247515-05:00 74fb9fa31bbea1a3bb2e4b9768c49fae49fcd35f543c7fd8d41838c0c4af788f
+../20261225-burn-D52-repl/machine.py 2026-12-25T22:04:43.715484-05:00 6a619a7fedea59f67d2269c8df922054428975f61aa146c1d7aeef38149c842a
+../20261225-burn-D52-repl/measure.py 2026-12-25T22:08:20.160082-05:00 d49d4d6aab639dd899424b5b76b21c6733747adc8432f81a81208e6d47896463
+../20261225-burn-D52-repl/analyze.py 2026-12-25T22:09:25.815844-05:00 5a3b6f9fa59a67b44b1062a038db69f4a2b36bb3af72bb17e0d9bc1d380fa661
+../20261225-burn-D52-repl/anchor.txt.gz 2026-12-25T22:06:23.233633-05:00 34ce7921685c6e2380f231553ed86636756c656fced5356cc131719f148817ce
+../20261225-burn-D52-repl/fresh.txt.gz 2026-12-25T22:21:20.430638-05:00 df8d0cd92461bb0824567df74409d3222964cbb7ee6eeaf12f188fb54785f3b1
+../20261225-burn-D52-repl/output.txt 2026-12-25T22:38:43.369790-05:00 30ce05298a9cd22219a4bc032b591b27cef6c6b879bfe12cfe4c78563678dad7
+../20261225-burn-D52-repl/brief.md 2026-12-25T22:39:20.389910-05:00 c3385e9d3c29be06539602caa7ef5dd2f06f74d5a92b6a812e8107417e17bbcb
+../20261225-burn-D52-repl/index_line.txt 2026-12-25T22:39:20.394560-05:00 524418c75f6a527ab50a0418f1574331e080d6389f6dc0dc62d548542bcf08cc
+../20261225-burn-D52-repl/verify.txt 2026-12-25T22:39:31.605358-05:00 d31169c980c7c64e31a6c58b54659b60d3c01c982bf11863e00113f29ee3addf
+../20261225-wave7-D52/output.txt 2026-12-25T00:17:51.393363-05:00 7c87366a9bd0085c19dc2c7b1babd36f02c09efe4b904ee149fd275ac500eab6
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 2026-12-23T22:09:52.319046-05:00 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Hash gates, staged log, registration -> anchor -> fresh -> appendices: consistent. Timestamps and receipts are not proof of private reading order.
+brief.md:2 <- output:[3] 1
+brief.md:4 <- output:[3] 52
+brief.md:8 <- output:[110, 139, 142, 145, 236, 255, 258] 5 5 12,000 200 191
+brief.md:10 <- output:[3, 13, 20, 35, 54, 55, 66, 71, 105] 4,000 20261225 7 52 29 29 320,000 207 384 206 383 6.23 1.18 0.704 0.0380 0.0406
+brief.md:12 <- output:[110, 128] 957252001 957264000 80 0.85 57,330
+brief.md:14 <- output:[110, 139, 140, 142, 144, 145, 154, 155, 156, 158, 242, 243] 960,000 959,929 71 207 205 205 204 383 0.000164513732 200 0.001 0 12,000 95 0.000249613 2 2.1535099 380 288
+brief.md:15 <- output:[140, 194, 195, 196] 1 0.138179 6.27 6.22 6.31 1.18 1.17 1.18 88 89 0.53
+brief.md:16 <- output:[198, 200, 201] 88 89 2.13 3.76 1.25 1.71 2.201 97.5 2.166 2.240 0.735 197 200
+0.70 is the point-estimate threshold (PREREG.md:27), not a new estimate or a CI threshold. Lower CI bar 0.50.
+brief.md:17 <- output:[205, 206, 207, 208, 209] 1,200 0.703 0.699 0.705 0.70 0.925 0.520 0.471
+brief.md:18 <- output:[149, 159, 160, 191, 192, 193] 362.68 1.30 25 29 200 4 29 40 7 29 0.001 200 344
+brief.md:20 <- output:[211, 212] 600 0.0427 0.0470 0.05 2 0.125
+brief.md:22 <- output:[225, 230] 183 17 47 1 200 200 0.85 2.533952151e-13 40 64 8
+brief.md:24 <- output:[252, 255, 258] 5 5 200 852527980 9 192 384 191 383
+brief.md:30 <- output:[142, 242, 243, 258] 200
+brief.md 119 numeric occurrences, all greppable and mapped
+index_line.txt:1 <- output:[3, 105, 139, 142, 194, 195, 206, 236, 255, 258] 52 29 29 5 5 200 959,929 204 6.27 1.18 0.703 191
+index_line.txt 12 numeric occurrences, all greppable and mapped
+anchor best 207 D52 output line 40
+anchor mean_rank 376.9 D52 output line 40
+anchor q_hits 0 D52 output line 190
+anchor k_hits 0 D52 output line 170
+anchor pre 1.104e-05 D52 output line 40
+anchor post 8.338e-06 D52 output line 40
+anchor draw 2.247e-06 D52 output line 40
+anchor share 0.138 D52 output line 55
+anchor one_in 5,562 D52 output line 49
+anchor luck_best 116 D52 output line 41
+anchor unknown 0.0234 D52 output line 183
+anchor de 6.23 D52 output line 95
+anchor de0 1.18 D52 output line 95
+anchor lift88 2.19 D52 output line 64
+anchor lift89 3.77 D52 output line 66
+anchor rare88 1.26 D52 output line 64
+anchor rare89 1.72 D52 output line 66
+anchor lost89 0.735 D52 output line 79
+anchor beats89 0.985 D52 output line 81
+anchor neutral 362.68 D52 output line 281
+anchor noown 1.30 D52 output line 278
+anchor auc_both 0.704 D52 output line 226
+anchor auc_living 0.522 D52 output line 231
+anchor auc_house 0.926 D52 output line 232
+anchor gain 0.0380 D52 output line 247
+anchor rare_gain 0.0406 D52 output line 247
+anchor before 5.41e-06 D52 output line 250
+anchor prompt 0.125 D52 output line 255
+anchor prompt_rank 2 D52 output line 255
+29/29 historical targets mapped. The rounded k=200 zero also follows exactly from raw minimum 207: masking removes at most one higher word.
+Lead provenance: 5 selected exceptions in .cut1, not data for the registered panel. That draft reports FRESH GATES 4/5 VERDICT PARTIALLY
+No denominator or population conclusion borrowed from that draft.
+
+INDEPENDENT NUMERICAL REPLAY
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D52-repl/PREREG.md 74fb9fa31bbea1a3bb2e4b9768c49fae49fcd35f543c7fd8d41838c0c4af788f
+PREREG.md 04f0cff14946120dde452be82ada0c20a57e2f26be431656cfe2ef2f24f03d4b
+torch 2.16.0+cpu nice 15 threads 1 cpu torch.float64
+~我的貓。我的 mixed 0.125 rank 2
+path None draw 5 ~穿著過的 raw 201/384 allowed 200/383 ranks [183, 17, 47, 1, 200] min k 200 joint k=200 2.533952151e-13 wrote 
+path 852521681 draw 6 ~金枝上來的 raw 200/384 allowed 199/383 ranks [33, 14, 1, 8, 5, 199] min k 199 joint k=200 2.014184531e-12 wrote 過
+path 852521862 draw 4 ~兒過的 raw 195/384 allowed 194/383 ranks [181, 94, 3, 194] min k 194 joint k=200 4.229459435e-12 wrote 名
+path 852527980 draw 9 ~一年。我衣上住的 raw 192/384 allowed 191/383 ranks [4, 1, 2, 3, 91, 2, 107, 5, 191] min k 191 joint k=200 2.030006439e-16 wrote 心
+path 852528312 draw 11 ~寫一一年。一年先來的 raw 198/384 allowed 197/383 ranks [97, 17, 14, 2, 1, 3, 1, 56, 1, 5, 197] min k 197 joint k=200 2.404080797e-19 wrote 一
+path 852530214 draw 5 ~衣上來的 raw 201/384 allowed 200/383 ranks [8, 2, 9, 4, 200] min k 200 joint k=200 7.646501411e-10 wrote 來
+post-verdict leads 5/5 qualify; no actual cat at those draws
+elapsed 1.49 stock path validations done
+anchor 4000 poems decoded bytes 929534 sha256 c7d415f149028a4765187b1fd0b6239ab1665c7c72b083249eee83db960d75f9 anchor identity checked
+census 57,330 貓幸 rare 29 妹兮情漢草換地喊姐皆盞把火面終魂昔繡遍雙呼敢眼季午琴紙吻債
+anchor 4,000 poems 5200001..5204000 80 draws ~ T=0.85 320,000 steps
+extra stock generate checks passed
+row carriers except cat 兒誰君人她姊妹女娘吾子童姐 衣家燈信窗路橋門話紙
+elapsed 29.67 anchor replayed 2000 poems
+elapsed 61.21 anchor replayed 4000 poems
+anchor seeded stock draws validated 320,000 max copy decomposition residual 2.710505431213761e-19 unknown mixed mean 0.0234
+貓 draws 0 opportunities 320,000 excluded 0 raw 207/384 allowed 206/383 mean rank 376.9
+means vocab mixed q 1.104e-05 8.338e-06 2.247e-06
+max q 0.000148662561 ~碎上的 seed 5202419 draw 4
+allowed <=200 0 <=40 0 q>=0.001 0
+A union 0/4,000 one-sided 95% upper 0.000748653
+raw minima per block [207]
+B top 1% 0.138024 q sum 0.7191520 one in 5,562
+E bias neutral, output vector removed 362.68× 1.30×
+幸 draws 2 opportunities 319,846 excluded 154 raw 116/384 allowed 115/383 mean rank 378.9
+means vocab mixed q 9.474e-06 7.158e-06 1.903e-06
+max q 0.000210418526 ~如在，聽的歌。暖喜 seed 5201439 draw 10
+emission 5201158 4 raw 342 allowed 341
+emission 5202696 2 raw 383 allowed 382
+allowed <=200 101 <=40 0 q>=0.001 0
+B 的 貓 6.23 95% [6.15, 6.31]
+B 的 貓-zero 1.18 95% [1.17, 1.18]
+B 的 幸 0.53 95% [0.52, 0.54]
+C row 88 slots 32000 lift 2.19 vs 1.26 ratio 1.738 97.5% [1.697, 1.796]
+log lift lost 0.852 own beats 195/200 (0.975) max error vs TSV 4.1300296516055823e-14
+C row 89 slots 32000 lift 3.77 vs 1.72 ratio 2.190 97.5% [2.131, 2.255]
+log lift lost 0.735 own beats 197/200 (0.985) max error vs TSV 1.8474111129762605e-13
+elapsed 65.0 anchor A B C E pass; C row 89
+fresh 12000 poems decoded bytes 2789288 sha256 3a64ecd024f60ba67887c2e84babb93e17f7ec71c708faaaa8d5909de32eb861 
+census 57,330 貓幸 rare 29 妹兮情漢草換地喊姐皆盞把火面終魂昔繡遍雙呼敢眼季午琴紙吻債
+fresh 12,000 poems 957252001..957264000 80 draws ~ T=0.85 960,000 steps
+extra stock generate checks passed
+row carriers except cat 兒誰君人她姊妹女娘吾子童姐 衣家燈信窗路橋門話紙
+elapsed 105.4 fresh replayed 2000 poems
+elapsed 132.54 fresh replayed 4000 poems
+elapsed 169.85 fresh replayed 6000 poems
+elapsed 209.12 fresh replayed 8000 poems
+elapsed 237.57 fresh replayed 10000 poems
+elapsed 274.37 fresh replayed 12000 poems
+fresh seeded stock draws validated 960,000 max copy decomposition residual 3.2526065174565133e-19 unknown mixed mean 0.0233
+貓 draws 2 opportunities 959,929 excluded 71 raw 205/384 allowed 204/383 mean rank 377.0
+means vocab mixed q 1.105e-05 8.327e-06 2.243e-06
+max q 0.000164513732 ~衣上我穿上的 seed 957255292 draw 7
+emission 957260856 13 raw 381 allowed 380
+emission 957261441 76 raw 289 allowed 288
+allowed <=200 0 <=40 0 q>=0.001 0
+A union 0/12,000 one-sided 95% upper 0.000249613
+raw minima per block [207, 205, 205]
+B top 1% 0.138179 q sum 2.1535099 one in 5,572
+E bias neutral, output vector removed 362.68× 1.30×
+幸 draws 3 opportunities 959,847 excluded 153 raw 99/384 allowed 98/383 mean rank 378.9
+means vocab mixed q 9.523e-06 7.172e-06 1.909e-06
+max q 0.000250966407 ~盈盈。返歡 seed 957259704 draw 6
+emission 957252084 37 raw 384 allowed 383
+emission 957256048 17 raw 377 allowed 376
+emission 957263712 33 raw 380 allowed 379
+allowed <=200 344 <=40 0 q>=0.001 0
+bias control counts by type: [[9522, 18402, 0, 133, 148, 646, 228, 12209, 367, 555, 22764, 4397, 12361, 7651, 3410, 0, 4059, 9950, 19108, 0, 26, 5777, 6027, 25391, 35, 18215, 8113, 0, 11036], [71, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 76, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 131], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 385, 0, 0, 0, 0, 0, 0, 0, 1219, 65, 0, 0, 0, 0, 0, 108]]
+positive controls <=200, <=40, >=0.001 25/29 4/29 7/29
+B 的 貓 6.27 95% [6.22, 6.31]
+B 的 貓-zero 1.18 95% [1.17, 1.18]
+B 的 幸 0.53 95% [0.52, 0.53]
+C row 88 slots 96000 lift 2.13 vs 1.25 ratio 1.702 97.5% [1.678, 1.728]
+log lift lost 0.849 own beats 195/200 (0.975) max error vs TSV 5.639932965095795e-14
+C row 89 slots 96000 lift 3.76 vs 1.71 ratio 2.201 97.5% [2.166, 2.240]
+log lift lost 0.735 own beats 197/200 (0.985) max error vs TSV 4.2543746303636e-13
+elapsed 279.7 fresh A B C E pass; C row 89
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D52-repl/PREREG.md 74fb9fa31bbea1a3bb2e4b9768c49fae49fcd35f543c7fd8d41838c0c4af788f
+PREREG.md 04f0cff14946120dde452be82ada0c20a57e2f26be431656cfe2ef2f24f03d4b
+elapsed 279.73 CORE COMPLETE
+
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D52-repl/PREREG.md 74fb9fa31bbea1a3bb2e4b9768c49fae49fcd35f543c7fd8d41838c0c4af788f
+PREREG.md 04f0cff14946120dde452be82ada0c20a57e2f26be431656cfe2ef2f24f03d4b
+torch 2.16.0+cpu nice 15 threads 1 cpu torch.float64
+census 57,330 貓幸 rare 29 妹兮情漢草換地喊姐皆盞把火面終魂昔繡遍雙呼敢眼季午琴紙吻債
+anchor 4000 poems decoded bytes 929534 sha256 c7d415f149028a4765187b1fd0b6239ab1665c7c72b083249eee83db960d75f9 anchor identity checked
+elapsed 10.68 fanout 300
+D 300 slots; 376 lexical tokens evaluated; 374 competitors, prior cat count 0 max log error vs stock 3.552713678800501e-15
+combined 23 AUC 0.704 95% [0.699, 0.710] (0.70444692)
+living 13 AUC 0.522 95% [0.513, 0.532] (0.52162796)
+house 10 AUC 0.926 95% [0.920, 0.929] (0.92554945)
+drop input 23 AUC 0.481 95% [0.466, 0.494] (0.48061439)
+elapsed 10.93 D passed: threshold point 0.70; interval >0.50
+echo 200 repeated cues before 5.41e-06 gain 0.0380 rare median 0.0406 clears absolute 0.05 False, relative 0.5 True
+elapsed 48.75 echo complete
+fresh 12000 poems decoded bytes 2789288 sha256 3a64ecd024f60ba67887c2e84babb93e17f7ec71c708faaaa8d5909de32eb861 
+elapsed 55.32 fanout 300
+elapsed 70.04 fanout 600
+elapsed 79.87 fanout 900
+elapsed 92.53 fanout 1200
+D 1,200 slots; 376 lexical tokens evaluated; 374 competitors, prior cat count 0 max log error vs stock 7.549516567451064e-15
+combined 23 AUC 0.703 95% [0.699, 0.705] (0.70296049)
+living 13 AUC 0.520 95% [0.514, 0.523] (0.51971021)
+house 10 AUC 0.925 95% [0.921, 0.926] (0.92472527)
+drop input 23 AUC 0.471 95% [0.465, 0.477] (0.47095256)
+elapsed 92.93 D passed: threshold point 0.70; interval >0.50
+echo 600 repeated cues before 5.63e-06 gain 0.0427 rare median 0.0470 clears absolute 0.05 False, relative 0.5 True
+elapsed 230.97 echo complete
+search 40 width 64 depth 1 children 40 best 378 ~有
+search 40 width 64 depth 2 children 1600 best 289 ~一的
+search 40 width 64 depth 3 children 2560 best 233 ~明白的
+search 40 width 64 depth 4 children 2560 best 216 ~一起過的
+search 40 width 64 depth 5 children 2560 best 206 ~葉過白過的
+search 40 width 64 depth 6 children 2560 best 201 ~葉過白過過的
+search 40 width 64 depth 7 children 2560 best 203 ~明亮過過過著的
+search 40 width 64 depth 8 children 2560 best 205 ~明亮著過過過著的
+bounded k=40 search no witness
+search 200 width 64 depth 1 children 200 best 364 ~的
+search 200 width 64 depth 2 children 12800 best 257 ~歸的
+search 200 width 64 depth 3 children 12800 best 212 ~穿著的
+search 200 width 64 depth 4 children 12800 best 200 ~穿著過的
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D52-repl/PREREG.md 74fb9fa31bbea1a3bb2e4b9768c49fae49fcd35f543c7fd8d41838c0c4af788f
+PREREG.md 04f0cff14946120dde452be82ada0c20a57e2f26be431656cfe2ef2f24f03d4b
+elapsed 244.95 INSERTIONS AND SEARCH COMPLETE
+
+CHECKS PASSED | 29/29 anchor; REPLICATED 5/5 fresh; echo fails its separate absolute gate; both searches and all selected stock transitions reproduced.
+Stock draws checked across both panels 1,280,000 1280000
+Sensitivity only (not a new test): independent poems, reject the zero-event sample condition on the first eligible breach.
+Per-poem assumed rate 0.000010000, P(detect at least one in 12,000) 0.113080
+Per-poem assumed rate 0.000100000, P(detect at least one in 12,000) 0.698824
+Per-poem assumed rate 0.000249613, P(detect at least one in 12,000) 0.950000
+Final weight digest 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

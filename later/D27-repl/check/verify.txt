@@ -1,0 +1,12 @@
+VERDICT.json schema OK
+brief.md 181 numeric items missing in output.txt: [] sha256 ea3e58598efd81ef8bcc96250cb562dfbab858ec0930266de0d8627739d81707
+corrected_index_line.txt 11 numeric items missing in output.txt: [] sha256 93e102b75cfe9379563fd0880aed3aaddcbf60e467f6a365ecd76d5176c8e2f1
+VERDICT.json 17 numeric items missing in output.txt: [] sha256 9f89a68bed5cf2a3265d5b088cbc32f584f252a3838eeec04577d9f1a8e681ca
+D27 code: deletion vs heavy 20261224-wave4-D27/analyze.py:677 DEL = dele.v >= 0.5 and (dele - ctrl).above()
+D27-repl code: deletion vs heavy 20261225-burn-D27-repl/analyze.py:106 delpass=restores[0][0]>=.5 and restores[0][0]>restores[1][0]
+D27-repl edited prefix reader 20261225-burn-D27-repl/collect.py:81 raw=m.forward(batch,cache)[row,last].exp()
+D27-repl hybrid normalization 20261225-burn-D27-repl/support.py:56 return torch.cat((boundary[...,:1], other / other.sum(-1,keepdim=True) * (1-boundary[...,:1])),dim=-1)
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+output.txt sha256 81c6cbcd9fd2d2d5afb2741c6281c9990a3817e1459a4497543b37e5675a4105
+All checks passed. Numerical coverage and schema only, not a separate review of the correction.
+Removed regenerable stock.py intermediates in the verifier directory only.

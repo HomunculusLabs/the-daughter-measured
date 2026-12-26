@@ -1,0 +1,356 @@
+D77 — position tables | 2026-12-25 | run 20261225-burn-D77 | EIM-1
+PREREG.md sha256 start 559334e70661a5495cf381a8ad58de617d5c55af9eb33858b527a94beebd4a5e
+formulas.py sha256 b6d44b92ceac1c772284e4c17bae5b79d76ab64d429a9b5ef30dc87d7210df33
+simulate.py sha256 6d8cf1c9247f79eb331080f732715f0beaaa5f039031c782ffabd86aa8ff0ab1
+order_eval.py sha256 5f83dcc5db268b37e38320b492b8fb99a3b5f525c0a98d0f45d144d66f2e6b0d
+analyze.py sha256 dfbe839ea2c40fd0698edb28bae5a163e7b00ed7e24522596ce703097847ead5
+weights.sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU 1 thread {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+D09 anchors, D15 prior, D34 sign context; positions index H0/H1 in L0 and L1, then pointer. P0 P1 P2 = position.0 position.1 position.2
+
+[F] stored-bit test; t=row query, j=column key, k=t-j, d=1+|k-1|. j>t sentinel -100000
+D09 / D15 approximate hypothesis b - a*ln(d); D77 tests exact bits, sign of zero included
+64=double products/sums; 32=float32 params, rounded product and result; params32=only params rounded before double math; product32=only product rounded before last subtraction. All results float32. neg=negate product; sub=intercept minus product.
+split k=0..63 / k=64..127 cells per table: 6176 2080 masked 8128 legal 8256 shape 128x128
+position.0: b=0.00 a=2.50 stored=torch.float32 peak=-0.0000000000 future unique=[-100000.0]
+  offsets 0..5: -1.7328679562 -0.0000000000 -1.7328679562 -2.7465307713 -3.4657359123 -4.0235948563
+  candidates 56 best-on-train 16 selected f(log64):64:neg
+  train ties (holdout mismatches): f(log64):64:neg(0) f(log64):32:neg(0) f(log64):params32:neg(0) f(log64):product32:neg(0) libm.logf:64:neg(0) libm.logf:32:neg(0) libm.logf:params32:neg(0) libm.logf:product32:neg(0) libm.log1pf:64:neg(0) libm.log1pf:32:neg(0) libm.log1pf:params32:neg(0) libm.log1pf:product32:neg(0) torch.log1p32:64:neg(0) torch.log1p32:32:neg(0) torch.log1p32:params32:neg(0) torch.log1p32:product32:neg(0)
+  contrast math.log64:64:sub wrong total 1413
+  contrast libm.logf:32:sub wrong total 127
+  contrast torch.log32:32:sub wrong total 327
+  selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+  stored.sha256 8063c03cf1f3490adc0c8a0dfb2bfff87d8264141a17e17dabd9722c48b56c00 recreated.sha256 8063c03cf1f3490adc0c8a0dfb2bfff87d8264141a17e17dabd9722c48b56c00
+position.1: b=0.00 a=0.70 stored=torch.float32 peak=-0.0000000000 future unique=[-100000.0]
+  offsets 0..5: -0.4852030277 -0.0000000000 -0.4852030277 -0.7690286040 -0.9704060555 -1.1266065836
+  candidates 56 best-on-train 8 selected f(log64):32:neg
+  train ties (holdout mismatches): f(log64):32:neg(0) f(log64):params32:neg(0) libm.logf:32:neg(0) libm.logf:params32:neg(0) libm.log1pf:32:neg(0) libm.log1pf:params32:neg(0) torch.log1p32:32:neg(0) torch.log1p32:params32:neg(0)
+  contrast math.log64:64:sub wrong total 1582
+  contrast libm.logf:32:sub wrong total 127
+  contrast torch.log32:32:sub wrong total 208
+  selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+  stored.sha256 8514b678dcf3d51c7d8cd916958e49d31629f4d7bc431c3b846f448a4bcb1075 recreated.sha256 8514b678dcf3d51c7d8cd916958e49d31629f4d7bc431c3b846f448a4bcb1075
+position.2: b=0.70 a=0.45 stored=torch.float32 peak=0.6999999881 future unique=[-100000.0]
+  offsets 0..5: +0.3880837560 +0.6999999881 +0.3880837560 +0.2056244612 +0.0761675239 -0.0242470503
+  candidates 28 best-on-train 4 selected f(log64):32:sub
+  train ties (holdout mismatches): f(log64):32:sub(0) libm.logf:32:sub(0) libm.log1pf:32:sub(0) torch.log1p32:32:sub(0)
+  contrast math.log64:64:sub wrong total 4917
+  contrast libm.logf:32:sub wrong total 0
+  contrast torch.log32:32:sub wrong total 202
+  selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+  stored.sha256 34edc71486d99a9a59881b9c4981bbb43e4b57551b2db29eda4df916d0d2b1c8 recreated.sha256 34edc71486d99a9a59881b9c4981bbb43e4b57551b2db29eda4df916d0d2b1c8
+F exact=True bits matching entries=49152/49152 mismatches=0 (including future and signed zeros)
+Common scalar recipe: f=IEEE binary32 round; L=f(ln(1+abs(k-1))) from double; P0=-f(f(2.50)*L), P1=-f(f(0.70)*L), P2=f(f(0.70)-f(f(0.45)*L)); k<0 use -100000. Wrong 0/49152
+  all tables recreated: forward/cache max_abs 0.0 at length 128
+simulate.py sha256 6d8cf1c9247f79eb331080f732715f0beaaa5f039031c782ffabd86aa8ff0ab1
+generation: 2048 poems/arm, 6 arms, seeds 7700000..7702047, prompt ~, 80 new characters, temperature 0.85, ＊ masked, torch=2.16.0+cpu, CPU float64, threads=1
+D09 anchors, seeds 1..24 t=0..79 all step budget 0.261; t=20..79 match 834/1032 = 0.808; expected 0.261 / 0.808
+writer stock: generate strings 4/4 max_abs prob/budget/cache vs reference 1.78e-15
+writer zero0: generate strings 4/4 max_abs prob/budget/cache vs reference 1.11e-15
+writer zero1: generate strings 4/4 max_abs prob/budget/cache vs reference 1.28e-15
+writer zero2: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+writer gate: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+writer route: generate strings 4/4 max_abs prob/budget/cache vs reference 1.5e-15
+writer checks PASS
+stock: wrote 2048 seed-labelled poems
+zero0: wrote 2048 seed-labelled poems
+zero1: wrote 2048 seed-labelled poems
+zero2: wrote 2048 seed-labelled poems
+gate: wrote 2048 seed-labelled poems
+route: wrote 2048 seed-labelled poems
+pages.jsonl.gz sha256 d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c
+generation PASS
+data check: 12288 poems; all seeds, lengths and vocab round trips PASS
+arms stock, zero0, zero1, zero2 (legal cells zero, mask kept), gate/route change only named pointer component to zero2 value. LxHy nulls only that head's position term. noBase=no +0.70, noSlope=constant +0.70; rev=reverse legal offsets per row.
+uncertainty: 95% paired percentile intervals over 2000 whole-seed resamples; seed 770025
+
+[GATES] independent mixtures, future, constants, generation read-back
+writer mean copy share read-back, first 16 per arm, max_abs 1.3877787807814457e-16
+causal test all arms max_abs 0.0 reversed histograms identical
+position.0 add constant 3 to legal cells: max_abs output 9.4369e-16 gate 8.88178e-16
+position.1 add constant 3 to legal cells: max_abs output 7.77156e-16 gate 8.88178e-16
+position.2 add constant 3 to legal cells: max_abs output 0.589281 gate 0.635147
+no-op, positive and masking controls PASS
+
+[FREE] exclude prompt from both bigrams and stanza counts; adjacent blocks width 2..6 count once per endpoint out of 80
+sufficient-statistics free.tsv.gz 2048 seeds 42 estimates sha256 d989e9aadb592a8087edf6f09aa11176fcd62a1d7142b9217f414c7516f8f469
+         arm distinct tandem copy tilde dot close aini
+       stock 0.681838 0.039539 0.256271 3.681641 14.022461 0.236993 1.468262
+       zero0 0.624240 0.110889 0.320197 2.061523 10.666504 0.156188 0.940918
+       zero1 0.678451 0.033820 0.259657 3.912598 14.298340 0.245830 1.384766
+       zero2 0.642584 0.027100 0.326585 3.959961 14.530762 0.242072 1.330078
+        gate 0.635316 0.046777 0.330221 3.692383 14.406250 0.229316 1.317383
+       route 0.689849 0.024988 0.249461 3.988770 14.073730 0.252381 1.481445
+paired change (edit minus stock), intervals 95%
+zero0.distinct: -0.057599 [-0.064596, -0.050744]
+zero0.tandem: +0.071350 [+0.065020, +0.077594]
+zero0.copy: +0.063926 [+0.058278, +0.069752]
+zero0.tilde: -1.620117 [-1.746582, -1.493652]
+zero0.dot: -3.355957 [-3.583508, -3.116211]
+zero0.close: -0.080806 [-0.088865, -0.072215]
+zero0.aini: -0.527344 [-0.608899, -0.447253]
+zero1.distinct: -0.003387 [-0.008437, +0.001360]
+zero1.tandem: -0.005719 [-0.009290, -0.002306]
+zero1.copy: +0.003386 [-0.000103, +0.007006]
+zero1.tilde: +0.230957 [+0.119141, +0.341309]
+zero1.dot: +0.275879 [+0.146484, +0.416016]
+zero1.close: +0.008837 [+0.001426, +0.016005]
+zero1.aini: -0.083496 [-0.153809, -0.013672]
+zero2.distinct: -0.039254 [-0.043661, -0.034822]
+zero2.tandem: -0.012439 [-0.015814, -0.009259]
+zero2.copy: +0.070314 [+0.067388, +0.073363]
+zero2.tilde: +0.278320 [+0.179163, +0.377454]
+zero2.dot: +0.508301 [+0.381348, +0.642603]
+zero2.close: +0.005079 [-0.001434, +0.011220]
+zero2.aini: -0.138184 [-0.201685, -0.072754]
+gate.distinct: -0.046523 [-0.050707, -0.042152]
+gate.tandem: +0.007239 [+0.003582, +0.010736]
+gate.copy: +0.073950 [+0.070885, +0.076982]
+gate.tilde: +0.010742 [-0.083008, +0.105469]
+gate.dot: +0.383789 [+0.255847, +0.516138]
+gate.close: -0.007678 [-0.013460, -0.001692]
+gate.aini: -0.150879 [-0.208997, -0.092261]
+route.distinct: +0.008010 [+0.004233, +0.011638]
+route.tandem: -0.014551 [-0.016974, -0.012189]
+route.copy: -0.006810 [-0.009173, -0.004450]
+route.tilde: +0.307129 [+0.224121, +0.387219]
+route.dot: +0.051270 [-0.064941, +0.165552]
+route.close: +0.015388 [+0.010397, +0.020541]
+route.aini: +0.013184 [-0.043469, +0.069336]
+distinct: gate minus route -0.054533 [-0.059101, -0.050212]; factorial interaction -0.000742 [-0.005408, +0.004215]
+tandem: gate minus route +0.021790 [+0.018524, +0.025025]; factorial interaction -0.005127 [-0.008332, -0.001752]
+copy: gate minus route +0.080760 [+0.077552, +0.083774]; factorial interaction +0.003174 [+0.000043, +0.005979]
+tilde: gate minus route -0.296387 [-0.398926, -0.194824]; factorial interaction -0.039551 [-0.150403, +0.071777]
+close: gate minus route -0.023066 [-0.029687, -0.016635]; factorial interaction -0.002631 [-0.009542, +0.004201]
+
+[FIXED] first 1024 stock poems, 81920 queries; t=20..79 routing rows 61440
+pointer postprocessing vs independent full forward on first batch max_abs 6.661338147750939e-16
+max_abs gate-route-vocabulary invariants=0 reassembled raw probabilities=8.882e-16 length-one no-op where predicted=2.776e-17
+sufficient-statistics fixed.tsv.gz 1024 seeds 660 estimates sha256 b7e431f60e83271a8f84a5f49066550b630467df97262af902978b4ab5e127d4
+KL=stock||arm nats, TV raw unless sampleTV (unknown masked, temperature 0.85); voc=without copying, deltaNLL measured on stock draws at sampling settings
+         arm KL TV vocKL vocTV sampleTV deltaNLL
+       stock 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+       zero0 0.237636 0.229860 0.236116 0.229301 0.250146 0.299015
+       zero1 0.010497 0.050129 0.011029 0.052223 0.052731 0.013438
+       zero2 0.014155 0.053108 0.000000 0.000000 0.057646 0.018327
+        gate 0.008205 0.041799 0.000000 0.000000 0.043605 0.010436
+       route 0.006002 0.022467 0.000000 0.000000 0.027487 0.008014
+      noBase 0.014027 0.058258 0.000000 0.000000 0.063465 0.017507
+     noSlope 0.053424 0.115226 0.000000 0.000000 0.118712 0.063443
+        L0H0 0.110868 0.154799 0.110223 0.155683 0.164847 0.137536
+        L1H0 0.071714 0.121382 0.080081 0.128064 0.130077 0.086653
+        L0H1 0.006367 0.037805 0.006846 0.039987 0.039725 0.008137
+        L1H1 0.002940 0.026453 0.002823 0.026561 0.028369 0.003994
+        rev0 0.375768 0.309252 0.372760 0.315122 0.331576 0.464592
+        rev1 0.038912 0.096808 0.042062 0.101630 0.100387 0.046403
+        rev2 0.025083 0.057732 0.000000 0.000000 0.068182 0.034742
+copy all, early t=0..9, late t=20..79, end t=60..79. conditional route: k=1, k=3..10, lag, earlier stanzas. topMatch/matchMass among 44079 eligible queries
+         arm copy earlyCopy lateCopy endCopy r_one r_mid r_lag r_prev topMatch matchMass
+       stock 0.254484 0.072937 0.300912 0.355480 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+       zero0 0.287051 0.090318 0.336048 0.393713 0.047542 0.320844 17.282081 0.441708 0.838336 0.590512
+       zero1 0.258275 0.074283 0.305235 0.360239 0.032746 0.329098 17.719420 0.442998 0.804397 0.572977
+       zero2 0.314265 0.058122 0.382792 0.474581 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+        gate 0.314265 0.058122 0.382792 0.474581 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+       route 0.254484 0.072937 0.300912 0.355480 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+      noBase 0.164748 0.041210 0.197055 0.238495 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+     noSlope 0.431840 0.100368 0.517105 0.613615 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+        L0H0 0.273705 0.082629 0.321892 0.380095 0.038250 0.331496 17.363632 0.440107 0.839742 0.597139
+        L1H0 0.262369 0.078819 0.308895 0.363232 0.042167 0.323093 17.459888 0.438997 0.825155 0.574736
+        L0H1 0.259479 0.074624 0.306489 0.360957 0.034428 0.330968 17.572180 0.439698 0.806620 0.574862
+        L1H1 0.253424 0.072614 0.299840 0.354997 0.034046 0.331169 17.561866 0.439013 0.802196 0.570338
+        rev0 0.332218 0.100520 0.388817 0.450755 0.050184 0.310122 17.611919 0.453341 0.780780 0.516269
+        rev1 0.250425 0.076875 0.294485 0.346050 0.032322 0.318964 18.260077 0.450832 0.800858 0.556640
+        rev2 0.235411 0.073870 0.276570 0.327905 0.010459 0.187467 27.084581 0.581624 0.761496 0.540997
+close: P(~ | standing on 。) n= 14126 young n= 2719 1..5 after internal ~; old n= 5523 depth >=16; youngLink = L0H0 mass to last ~ on young 。
+         arm close young old youngLink
+       stock 0.188820 0.161023 0.166259 0.714063
+       zero0 0.147814 0.233233 0.101786 0.351053
+       zero1 0.193067 0.159703 0.169386 0.714063
+       zero2 0.195473 0.167126 0.166675 0.714063
+        gate 0.187086 0.170604 0.153480 0.714063
+       route 0.195949 0.158355 0.177006 0.714063
+      noBase 0.194610 0.144429 0.188325 0.714063
+     noSlope 0.193092 0.185767 0.149194 0.714063
+        L0H0 0.155551 0.228411 0.113679 0.351053
+        L1H0 0.164407 0.151724 0.139759 0.714063
+        L0H1 0.186514 0.161470 0.161355 0.714063
+        L1H1 0.195300 0.159693 0.174105 0.714063
+        rev0 0.200070 0.330193 0.124629 0.033664
+        rev1 0.196493 0.149841 0.186256 0.714063
+        rev2 0.199829 0.148137 0.191085 0.714063
+Averages of both layers by head index. All attention diagnostics t=20..79. prev = before most recent ~, excluding that ~.
+         arm H0_one H0_mid H0_lag H0_prev H1_one H1_mid H1_lag H1_prev
+       stock 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+       zero0 0.018112 0.185786 24.877110 0.554654 0.105881 0.293773 15.230210 0.385251
+       zero1 0.451765 0.216640 2.250427 0.065438 0.019113 0.181482 25.346183 0.571203
+       zero2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+        gate 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+       route 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+      noBase 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+     noSlope 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+        L0H0 0.286350 0.179748 13.133588 0.299677 0.105881 0.293773 15.230210 0.385251
+        L1H0 0.248158 0.182370 13.768483 0.309576 0.100237 0.296353 15.401370 0.387237
+        L0H1 0.451765 0.216640 2.250427 0.065438 0.052751 0.244139 20.493947 0.481296
+        L1H1 0.452941 0.215722 2.245683 0.065172 0.066647 0.233666 20.257391 0.477152
+        rev0 0.000084 0.001756 47.870216 0.816209 0.106098 0.294496 15.136964 0.385054
+        rev1 0.452257 0.216358 2.247851 0.065535 0.007452 0.079406 35.898910 0.698048
+        rev2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+         arm L0H0_one L0H0_mid L0H0_lag L0H0_prev
+       stock 0.485876 0.177566 2.012848 0.041339
+       zero0 0.018112 0.189981 24.269985 0.532792
+       zero1 0.485876 0.177566 2.012848 0.041339
+        L0H0 0.018112 0.189981 24.269985 0.532792
+         arm L1H0_one L1H0_mid L1H0_lag L1H0_prev
+       stock 0.420006 0.253878 2.478518 0.089005
+       zero0 0.018112 0.181592 25.484234 0.576515
+       zero1 0.417655 0.255715 2.488006 0.089538
+        L1H0 0.010441 0.187175 25.524118 0.577813
+         arm L0H1_one L0H1_mid L0H1_lag L0H1_prev
+       stock 0.118014 0.282356 15.074576 0.387702
+       zero0 0.118014 0.282356 15.074576 0.387702
+       zero1 0.022890 0.177400 25.292506 0.576002
+        L0H1 0.022890 0.177400 25.292506 0.576002
+         arm L1H1_one L1H1_mid L1H1_lag L1H1_prev
+       stock 0.082460 0.310350 15.728165 0.386772
+       zero0 0.093748 0.305191 15.385843 0.382800
+       zero1 0.015336 0.185564 25.399860 0.566403
+        L1H1 0.015281 0.184975 25.440207 0.566602
+paired change (edit minus stock), intervals 95%
+zero0.KL: +0.237636 [+0.234447, +0.240863]
+zero0.TV: +0.229860 [+0.228200, +0.231590]
+zero0.vocKL: +0.236116 [+0.233044, +0.239343]
+zero0.deltaNLL: +0.299015 [+0.292556, +0.305167]
+zero0.copy: +0.032567 [+0.030880, +0.034276]
+zero0.lateCopy: +0.035136 [+0.033052, +0.037287]
+zero0.r_lag: -0.122510 [-0.163789, -0.080379]
+zero0.topMatch: +0.033916 [+0.029990, +0.037865]
+zero0.close: -0.041007 [-0.043207, -0.038783]
+zero0.young: +0.072210 [+0.068232, +0.076300]
+zero0.old: -0.064473 [-0.068514, -0.060800]
+zero0.youngLink: -0.363010 [-0.372674, -0.353851]
+zero1.KL: +0.010497 [+0.010302, +0.010703]
+zero1.TV: +0.050129 [+0.049641, +0.050635]
+zero1.vocKL: +0.011029 [+0.010824, +0.011243]
+zero1.deltaNLL: +0.013438 [+0.012178, +0.014660]
+zero1.copy: +0.003791 [+0.003236, +0.004337]
+zero1.lateCopy: +0.004323 [+0.003608, +0.005030]
+zero1.r_lag: +0.314829 [+0.299761, +0.330176]
+zero1.topMatch: -0.000023 [-0.001600, +0.001562]
+zero1.close: +0.004247 [+0.003409, +0.005086]
+zero1.young: -0.001320 [-0.002447, -0.000152]
+zero1.old: +0.003126 [+0.001874, +0.004416]
+zero1.youngLink: +0.000000 [+0.000000, +0.000000]
+zero2.KL: +0.014155 [+0.013957, +0.014361]
+zero2.TV: +0.053108 [+0.052623, +0.053608]
+zero2.vocKL: +0.000000 [+0.000000, +0.000000]
+zero2.deltaNLL: +0.018327 [+0.017037, +0.019675]
+zero2.copy: +0.059782 [+0.059107, +0.060451]
+zero2.lateCopy: +0.081880 [+0.081049, +0.082728]
+zero2.r_lag: +4.740667 [+4.709317, +4.774883]
+zero2.topMatch: +0.025137 [+0.022115, +0.028196]
+zero2.close: +0.006652 [+0.005681, +0.007659]
+zero2.young: +0.006103 [+0.005060, +0.007166]
+zero2.old: +0.000416 [-0.000886, +0.001703]
+zero2.youngLink: +0.000000 [+0.000000, +0.000000]
+gate.KL: +0.008205 [+0.008093, +0.008329]
+gate.TV: +0.041799 [+0.041433, +0.042176]
+gate.vocKL: +0.000000 [+0.000000, +0.000000]
+gate.deltaNLL: +0.010436 [+0.009486, +0.011452]
+gate.copy: +0.059782 [+0.059107, +0.060451]
+gate.lateCopy: +0.081880 [+0.081049, +0.082728]
+gate.r_lag: +0.000000 [+0.000000, +0.000000]
+gate.topMatch: +0.000000 [+0.000000, +0.000000]
+gate.close: -0.001734 [-0.002403, -0.001051]
+gate.young: +0.009581 [+0.008626, +0.010530]
+gate.old: -0.012779 [-0.013528, -0.012097]
+gate.youngLink: +0.000000 [+0.000000, +0.000000]
+route.KL: +0.006002 [+0.005875, +0.006133]
+route.TV: +0.022467 [+0.022148, +0.022794]
+route.vocKL: +0.000000 [+0.000000, +0.000000]
+route.deltaNLL: +0.008014 [+0.007093, +0.008979]
+route.copy: +0.000000 [+0.000000, +0.000000]
+route.lateCopy: +0.000000 [+0.000000, +0.000000]
+route.r_lag: +4.740667 [+4.709317, +4.774883]
+route.topMatch: +0.025137 [+0.022115, +0.028196]
+route.close: +0.007128 [+0.006655, +0.007631]
+route.young: -0.002668 [-0.003239, -0.002063]
+route.old: +0.010747 [+0.010017, +0.011523]
+route.youngLink: +0.000000 [+0.000000, +0.000000]
+paired change (edit minus stock), intervals 95%
+zero0.H0_one: -0.434829 [-0.437292, -0.432256]
+zero0.H0_lag: +22.631427 [+22.591449, +22.670506]
+zero0.H1_mid: -0.002580 [-0.002810, -0.002345]
+zero0.H1_lag: -0.171161 [-0.181789, -0.160030]
+zero1.H0_one: -0.001176 [-0.001285, -0.001058]
+zero1.H0_lag: +0.004744 [+0.004215, +0.005254]
+zero1.H1_mid: -0.114871 [-0.115170, -0.114557]
+zero1.H1_lag: +9.944813 [+9.930910, +9.957914]
+rev0.H0_one: -0.452857 [-0.455416, -0.450173]
+rev0.H0_lag: +45.624533 [+45.613701, +45.634737]
+rev0.H1_mid: -0.001856 [-0.002143, -0.001571]
+rev0.H1_lag: -0.264406 [-0.279735, -0.249783]
+rev1.H0_one: -0.000684 [-0.000941, -0.000417]
+rev1.H0_lag: +0.002168 [+0.000875, +0.003411]
+rev1.H1_mid: -0.216947 [-0.217372, -0.216495]
+rev1.H1_lag: +20.497540 [+20.465189, +20.528287]
+paired change (edit minus stock), intervals 95%
+noBase.lateCopy: -0.103857 [-0.104950, -0.102724]
+noBase.r_lag: +0.000000 [+0.000000, +0.000000]
+noSlope.lateCopy: +0.216193 [+0.214794, +0.217608]
+noSlope.r_lag: +4.740667 [+4.709317, +4.774883]
+
+[SWAPS] raw next-character TV vs order-changed prefix in each arm; all distinct pairs; vocabulary-only as control
+first 512 seeds, t=[20, 30, 40, 50, 60, 70], 3072 candidates for each order swap
+swap cache vs full reference, every condition and lag, first 2 seeds: max_abs 9.992007221626409e-16
+sufficient-statistics swaps.tsv.gz 512 seeds 24 estimates sha256 51d0a82912bd19a08ceb6478a5c75bb000a180636b3dab5f1ce58402a30532fc
+lag 1/2, distinct n=2994
+lag 4/5, distinct n=2994
+lag 16/17, distinct n=2994
+p = mixture; v = vocabulary only. Table entries are mean TV, not changes from stock.
+         arm p1 p4 p16 v1 v4 v16
+       stock 0.233331 0.074083 0.019221 0.225840 0.048475 0.008121
+       zero0 0.067045 0.063019 0.025702 0.046154 0.031380 0.015880
+       zero1 0.226728 0.068626 0.021357 0.219842 0.042774 0.010186
+       zero2 0.228243 0.066217 0.023940 0.225840 0.048475 0.008121
+fractional attenuation = 1 - edit/stock
+zero0 p 1/2: +0.712661 [+0.701036, +0.723928]
+zero0 p 4/5: +0.149348 [+0.124771, +0.172943]
+zero0 p 16/17: -0.337169 [-0.387701, -0.288799]
+zero0 v 1/2: +0.795634 [+0.788500, +0.802385]
+zero0 v 4/5: +0.352650 [+0.333605, +0.371626]
+zero0 v 16/17: -0.955375 [-1.020946, -0.892412]
+zero1 p 1/2: +0.028303 [+0.023540, +0.032692]
+zero1 p 4/5: +0.073664 [+0.066343, +0.081156]
+zero1 p 16/17: -0.111121 [-0.122016, -0.100339]
+zero1 v 1/2: +0.026556 [+0.021923, +0.031051]
+zero1 v 4/5: +0.117609 [+0.108416, +0.126901]
+zero1 v 16/17: -0.254195 [-0.269003, -0.238951]
+zero2 p 1/2: +0.021810 [+0.018649, +0.025153]
+zero2 p 4/5: +0.106186 [+0.099363, +0.112419]
+zero2 p 16/17: -0.245472 [-0.254934, -0.235339]
+zero2 v 1/2: +0.000000 [+0.000000, +0.000000]
+zero2 v 4/5: +0.000000 [+0.000000, +0.000000]
+zero2 v 16/17: +0.000000 [+0.000000, +0.000000]
+
+[VERDICT] F EXACT
+A H0 one-back loss +0.434829 [+0.432256, +0.437292] >= 0.2: PASS
+A swap 1/2 attenuation +0.712661 [+0.701036, +0.723928] >= 0.25: PASS
+A KL zero0 minus zero1 +0.227139 [+0.223978, +0.230387] > 0.0: PASS
+B H1 k=3..10 loss +0.114871 [+0.114557, +0.115170] >= 0.05: PASS
+  4/5 minus 1/2 attenuation zero1 +0.045362 [+0.036822, +0.054076] zero0 -0.563314 [-0.590547, -0.536122]
+B breadth contrast +0.608675 [+0.578258, +0.638733] > 0.0: PASS
+B KL zero1 +0.010497 [+0.010302, +0.010703] >= 0.001: PASS
+C late copy gain +0.081880 [+0.081049, +0.082728] >= 0.05: PASS
+C conditional lag gain +4.740667 [+4.709317, +4.774883] >= 3.0: PASS
+C top match change +0.025137 [+0.022115, +0.028196] abs<= 0.1: PASS
+C free distinct loss +0.039254 [+0.034822, +0.043661] >= 0.02: PASS
+C route minus gate distinct +0.054533 [+0.050212, +0.059101] > 0.0: PASS
+A: 3/3 bars SUPPORTED
+B: 3/3 bars SUPPORTED
+C: 5/5 bars SUPPORTED
+roles 3/3: SUPPORTED
+
+Ritual: stock seed 20261225; verbatim "~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你"
+weights.sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md sha256 end 559334e70661a5495cf381a8ad58de617d5c55af9eb33858b527a94beebd4a5e
+D77 gates PASS; original hash unchanged; end

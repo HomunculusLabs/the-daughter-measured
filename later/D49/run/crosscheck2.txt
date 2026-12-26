@@ -1,0 +1,48 @@
+1. b*: rhyme share, lower end of my own 95% interval (10,000 resamples of whole poems)
+PASS  b = 3.5: rhyme share: 48.2
+      lower end 47.1% (output.txt 47.1%), 50% or more: False
+PASS  b = 4: rhyme share: 56.2
+      lower end 55.1% (output.txt 55.1%), 50% or more: True
+PASS  b = 4.5: rhyme share: 62.8
+      lower end 61.6% (output.txt 61.6%), 50% or more: True
+2. P1, sense and repetition
+      ready, pushed 59 of 200 minus lucky 81 of 200: -0.110 [-0.205, -0.015], my resampling; whole interval above -0.15: False
+      distinct bigrams at b = 4 minus STOCK: +0.014 [+0.008, +0.020]; whole interval above -0.035: True
+3. P2: share / chance, upper end of my own 95% interval (4,000 resamples)
+PASS  x2: share / chance: 1.11
+      [1.03, 1.20], below 1.5: True; rhyme share [6.8, 7.9]%
+PASS  x4: share / chance: 1.34
+      [1.25, 1.44], below 1.5: True; rhyme share [7.5, 8.7]%
+PASS  x8: share / chance: 1.99
+      [1.88, 2.10], below 1.5: False; rhyme share [12.4, 14.6]%
+4. P2: the swap test on D15's 400 poems, 12 replacements of my own drawing per place (output.txt has D15's 8)
+      x1: rhymes of the swapped-in character 1.005 [0.997, 1.012] times as likely (output.txt 1.012 [1.001, 1.022]), below 1.5: True
+      x2: rhymes of the swapped-in character 1.015 [1.006, 1.024] times as likely (output.txt 1.023 [1.012, 1.034]), below 1.5: True
+      x4: rhymes of the swapped-in character 1.044 [1.033, 1.056] times as likely (output.txt 1.054 [1.040, 1.070]), below 1.5: True
+5. P3 like for like: all 376 characters, b = 4 on 1,000 poems, b = 8 on the first 500
+PASS  b = 4: odds of another new rhyme, chance, lift, line-ends: ('4.72', '4.05', '1.17', '1,924')
+      lift [1.00, 1.35], below 1.5: True; the stored odds at 26 of these line-ends against stock forward(): largest difference 6e-07
+PASS  b = 8: odds of another new rhyme, chance, lift, line-ends: ('2.81', '3.04', '0.92', '1,869')
+      lift [0.76, 1.10], below 1.5: True; the stored odds at 26 of these line-ends against stock forward(): largest difference 3e-07
+6. E3 to E6
+PASS  E3 ends of neighbouring lines, STOCK x2 x4 x8: ('1.06', '1.11', '1.34', '1.99')
+PASS  E3 ends of lines two apart, STOCK x2 x4 x8: ('1.07', '1.14', '1.28', '1.85')
+PASS  E3 ends three or more lines apart, same poem, STOCK x2 x4 x8: ('1.05', '1.05', '1.16', '1.50')
+PASS  E3 last but one, neighbouring lines, STOCK x2 x4 x8: ('1.02', '1.12', '1.25', '1.54')
+PASS  E3 first characters, neighbouring lines, STOCK x2 x4 x8: ('0.95', '1.01', '1.21', '1.99')
+PASS  E3 next to each other inside a line, STOCK x2 x4 x8: ('0.90', '0.89', '0.86', '0.96')
+PASS  E4 with the pointer, new rhymes: odds, chance, lift, line-ends: ('4.72', '4.05', '1.17', '1,924')
+PASS  E4 with the pointer, used rhymes: odds, chance, lift, line-ends: ('17.61', '4.81', '3.66', '1,924')
+PASS  E4 pointer off, new rhymes: odds, chance, lift, line-ends: ('5.40', '5.53', '0.98', '479')
+PASS  E4 pointer off, used rhymes: odds, chance, lift, line-ends: ('10.29', '8.80', '1.17', '479')
+PASS  E5 a rhyme within reach at 5%, 1%, 0.2%: ('17.3', '38.2', '62.2')
+PASS  E2 LUCKY: ready by the odds of the less likely end: ('40 of 72', '25 of 63', '14 of 38', '2 of 27')
+PASS  E2 PUSHED: ready by the odds of the less likely end: ('11 of 20', '25 of 54', '14 of 68', '9 of 58')
+PASS  E2 FORCED: ready by the odds of the less likely end: ('1 of 5', '3 of 12', '5 of 29', '5 of 54')
+PASS  E6 PUSHED minus LUCKY inside the four classes: -0.008
+PASS  E6 FORCED minus LUCKY inside the four classes: -0.167
+7. the registered rules on these numbers
+PASS  b*: 4
+PASS  P1, P2, P3: ('False', 'True', 'True')
+PASS  verdict: PARTIALLY SUPPORTED
+ALL PASS

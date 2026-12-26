@@ -1,0 +1,354 @@
+D78 EIM-1 L0 read × own-moment write census | 20261225-burn-D78
+weights sha256 before: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md sha256 at start: f21384c7f8fdb005e9c9ac41ed8dead9c2d9e8fc60b96cf7a78479b818ecd7f9
+locked design sha256: edaf6c7739b57c621501fecdf78604c7e5d21daba761d49c126a9515320857e2
+kernel D31 sha256 ca60f73e75deccd736f4049dbd7759ec56d245f488137b55b22eb10f2fb6e59a; D21 maxima source 663ca06d46bfe981cb0693d7815c8fa49ea72619c44942e935c086be45a89055
+CPU torch.float64 torch 2.16.0+cpu threads=1 nice=15; read-only weights
+D21 maxima vs D02 replication (101..340) max to 4 decimals PASS 128/128; read labels D02 vs D31 PASS 128/128
+78031 Gaussian directions then borrowed shifts: [124, 120, 7, 108, 82, 63, 105, 83]; max norm discrepancy 5.55e-17
+D31 n23 moments,top,S1,W90,M reproduced: 3497,年,0.7633,4,0.03264
+D31 n62 moments,top,S1,W90,M reproduced: 3055,了,0.6340,23,0.00779
+D31 n25 moments,top,S1,W90,M reproduced: 2632,見,0.3997,20,0.02500
+D31 n40 moments,top,S1,W90,M reproduced: 3693,。,0.5463,3,0.01994
+Preregistered runtime fallback: 480 generated, 240 analyzed (120 per set). First sweep stopped after 16/128 progress marker at 433.2 s; no partial effects used.
+Original 480 draws checksum PASS; reused stock text: a992b6a76ac2570444b6e6d1dd974491e50b5c44d9dac44a2b4e3e71602cfa56
+A seeds 78000001..78000120, 120 poems
+B seeds 78000241..78000360, 120 poems
+240 unique stock poems; 0 overlaps D31; prompt ~, temperature 0.85, 80 draws, positions 0..79, 19200 positions
+poem.txt seed 20261225 outside both halves; scored.tsv sha256 542487d170a011fb678be85b01baa874afe94cc8c61af34129905ea977285f2c
+stock vs D31 kernel: max abs sampler, activation, reconstructed read errors 5.55e-16, 0, 0
+24 full prefix checks each: off,own,Gaussian,borrowed worst errors 8.33e-16, 9.71e-16, 1.22e-15, 1.55e-15
+Natural reinsertion: 285594 firings x 29 directions plus off; worst abs error 1.221e-15; vs stock tolerance 1e-9 PASS
+compute end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; design unchanged PASS
+D78 | 128 L0 units, 384 output characters. ⏎ newline, ␣ space. Structure: 。~，？！⏎␣. Word: other characters.
+D02 read: >0.10 × maximum; K90 covers 90% of firing inputs. Detector: >=90% share and recall, top by mean, support >=5. Context eps2 <0.50 or gated. Multi K90 <=10, broad >10 among remaining.
+D31 write: fixed D21 threshold, mean signed (natural minus off here) from full sampler with copying and id 1 masked. M = positive mass of mean, S1 = largest share, W90 = number for 90%.
+M <0.001 inert, else S1 >=0.50 (50%) single, else W90 <=10 few, else broad. Single or few = narrow. 20 Gaussian and 8 borrowed matched in norm, moments, strengths.
+Classifier fixtures (constructed, not observations): detector, silent; inert, single, few, broad PASS
+
+READ: D02 replication labels silent=0 detector=0 undersampled=0 context=13 multi=1 broad=114
+fresh pooled silent=0 detector=0 undersampled=0 context=14 multi=1 broad=113 | broad 88.3%, median K90 55, median eps2 0.6988
+frozen pooled silent=0 detector=0 undersampled=0 context=14 multi=1 broad=113 | broad 88.3%, median K90 56, median eps2 0.6988
+fresh A silent=0 detector=0 undersampled=0 context=12 multi=1 broad=115 | broad 89.8%, median K90 57, median eps2 0.7074
+fresh B silent=0 detector=0 undersampled=0 context=13 multi=2 broad=113 | broad 88.3%, median K90 47, median eps2 0.7078
+A vs B same read class 125/128; changes: n84 broad→context, n88 broad→context, n102 context→multi
+D02 vs fresh same read class 127/128; changes: n84 broad→context
+fresh vs frozen same read class 128/128; changes: 
+353 observed input characters; frozen moments min/median/max 725/2008/5077; no missing neurons: True
+Read controls seed 78011; matched direction norm/mean-projection max discrepancy 1.1e-16
+matched 8 x 128 = 1024 silent=0 detector=0 undersampled=0 context=143 multi=0 broad=881 | median K90 60, eps2 0.6267, broad 86.0%
+shuffled labels silent=0 detector=0 undersampled=0 context=128 multi=0 broad=0 | median eps2 0.0007
+read_controls.tsv: 1152 rows x 6 columns, sha256 d6204df645650198315b7824539e91c198974b0e0a403409b14c402eb9cdbfe8
+
+PRIMARY D31 gates: P1 >=25% narrow. P2 p<0.01 AND lower 95% limit >+10 pp. D02 broad only.
+Within-neuron label test, 10000 permutations one-sided, +1 correction; paired neuron bootstrap 10000 draws, percentile interval, seed 78051.
+D02 broad A: own vs Gaussian 33/114 (28.9%) vs 158/2280 (6.9%); gap +22.0 pp [+14.3, +30.0], p=0.0001; P1=True P2=True
+D02 broad B: own vs Gaussian 34/114 (29.8%) vs 168/2280 (7.4%); gap +22.5 pp [+14.7, +30.5], p=0.0001; P1=True P2=True
+D02 broad pooled: own vs Gaussian 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp [+15.4, +31.6], p=0.0001; P1=True P2=True
+D78 registered verdict: SUPPORTED
+
+Descriptive controls. Word/structure denominators include every member, not just narrow writers. Borrowed p values are reference values only.
+all S1 strictly above all 20 stand-ins: 18/128 (14.1%)
+  all own: inert=0 single=26 few=10 broad=92; median M 0.01069, S1 0.2964
+  all Gaussian: inert=0 single=170 few=29 broad=2361; median M 0.00628, S1 0.2113
+  all borrowed: inert=0 single=113 few=21 broad=890; median M 0.01141, S1 0.2292
+all narrow own vs Gaussian: 36/128 (28.1%) vs 199/2560 (7.8%); gap +20.4 pp [+13.0, +28.0], p=0.0001
+all narrow own vs borrowed: 36/128 (28.1%) vs 134/1024 (13.1%); gap +15.0 pp [+7.6, +22.9], p=0.0001
+all word own vs Gaussian: 11/128 (8.6%) vs 38/2560 (1.5%); gap +7.1 pp [+2.6, +12.1], p=0.0001
+all word own vs borrowed: 11/128 (8.6%) vs 21/1024 (2.1%); gap +6.5 pp [+2.1, +11.3], p=0.0002
+all structure own vs Gaussian: 25/128 (19.5%) vs 161/2560 (6.3%); gap +13.2 pp [+6.8, +20.0], p=0.0001
+all structure own vs borrowed: 25/128 (19.5%) vs 113/1024 (11.0%); gap +8.5 pp [+1.7, +15.4], p=0.0056
+all placebo Gaussian #1 vs others: 7/128 (5.5%) vs 192/2432 (7.9%); gap -2.4 pp [-6.0, +1.6], p=0.8924; P1=False P2=False
+D02 broad S1 strictly above all 20 stand-ins: 18/114 (15.8%)
+  D02 broad own: inert=0 single=25 few=10 broad=79; median M 0.01160, S1 0.3219
+  D02 broad Gaussian: inert=0 single=141 few=25 broad=2114; median M 0.00641, S1 0.2112
+  D02 broad borrowed: inert=0 single=99 few=19 broad=794; median M 0.01167, S1 0.2308
+D02 broad narrow own vs Gaussian: 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp [+15.7, +31.5], p=0.0001
+D02 broad narrow own vs borrowed: 35/114 (30.7%) vs 118/912 (12.9%); gap +17.8 pp [+9.8, +26.1], p=0.0001
+D02 broad word own vs Gaussian: 11/114 (9.6%) vs 34/2280 (1.5%); gap +8.2 pp [+3.2, +13.8], p=0.0001
+D02 broad word own vs borrowed: 11/114 (9.6%) vs 17/912 (1.9%); gap +7.8 pp [+3.0, +13.4], p=0.0002
+D02 broad structure own vs Gaussian: 24/114 (21.1%) vs 132/2280 (5.8%); gap +15.3 pp [+8.4, +22.8], p=0.0001
+D02 broad structure own vs borrowed: 24/114 (21.1%) vs 101/912 (11.1%); gap +10.0 pp [+2.7, +17.8], p=0.0020
+D02 broad placebo Gaussian #1 vs others: 4/114 (3.5%) vs 162/2166 (7.5%); gap -4.0 pp [-7.2, -0.2], p=0.9728; P1=False P2=False
+fresh broad S1 strictly above all 20 stand-ins: 18/113 (15.9%)
+  fresh broad own: inert=0 single=25 few=10 broad=78; median M 0.01166, S1 0.3259
+  fresh broad Gaussian: inert=0 single=137 few=23 broad=2100; median M 0.00643, S1 0.2100
+  fresh broad borrowed: inert=0 single=98 few=18 broad=788; median M 0.01170, S1 0.2308
+fresh broad narrow own vs Gaussian: 35/113 (31.0%) vs 160/2260 (7.1%); gap +23.9 pp [+16.0, +31.9], p=0.0001
+fresh broad narrow own vs borrowed: 35/113 (31.0%) vs 116/904 (12.8%); gap +18.1 pp [+9.8, +26.4], p=0.0001
+fresh broad word own vs Gaussian: 11/113 (9.7%) vs 34/2260 (1.5%); gap +8.2 pp [+3.3, +13.9], p=0.0001
+fresh broad word own vs borrowed: 11/113 (9.7%) vs 17/904 (1.9%); gap +7.9 pp [+2.9, +13.6], p=0.0001
+fresh broad structure own vs Gaussian: 24/113 (21.2%) vs 126/2260 (5.6%); gap +15.7 pp [+8.7, +23.3], p=0.0001
+fresh broad structure own vs borrowed: 24/113 (21.2%) vs 99/904 (11.0%); gap +10.3 pp [+3.1, +18.0], p=0.0014
+fresh broad placebo Gaussian #1 vs others: 4/113 (3.5%) vs 156/2147 (7.3%); gap -3.7 pp [-6.9, +0.1], p=0.9699; P1=False P2=False
+D02 broad top quarter S1 strictly above all 20 stand-ins: 18/114 (15.8%)
+  D02 broad top quarter own: inert=0 single=29 few=18 broad=67; median M 0.01984, S1 0.3301
+  D02 broad top quarter Gaussian: inert=0 single=207 few=49 broad=2024; median M 0.01129, S1 0.2332
+  D02 broad top quarter borrowed: inert=0 single=129 few=27 broad=756; median M 0.02039, S1 0.2471
+D02 broad top quarter narrow own vs Gaussian: 47/114 (41.2%) vs 256/2280 (11.2%); gap +30.0 pp [+22.0, +38.2], p=0.0001
+D02 broad top quarter narrow own vs borrowed: 47/114 (41.2%) vs 156/912 (17.1%); gap +24.1 pp [+15.6, +32.7], p=0.0001
+D02 broad top quarter word own vs Gaussian: 21/114 (18.4%) vs 88/2280 (3.9%); gap +14.6 pp [+8.1, +21.6], p=0.0001
+D02 broad top quarter word own vs borrowed: 21/114 (18.4%) vs 31/912 (3.4%); gap +15.0 pp [+8.6, +22.1], p=0.0001
+D02 broad top quarter structure own vs Gaussian: 26/114 (22.8%) vs 168/2280 (7.4%); gap +15.4 pp [+8.5, +23.0], p=0.0001
+D02 broad top quarter structure own vs borrowed: 26/114 (22.8%) vs 125/912 (13.7%); gap +9.1 pp [+1.9, +16.8], p=0.0057
+D02 broad top quarter placebo Gaussian #1 vs others: 9/114 (7.9%) vs 247/2166 (11.4%); gap -3.5 pp [-8.0, +1.4], p=0.9191; P1=False P2=False
+all top quarter S1 strictly above all 20 stand-ins: 18/128 (14.1%)
+  all top quarter own: inert=0 single=29 few=18 broad=81; median M 0.01936, S1 0.3157
+  all top quarter Gaussian: inert=0 single=241 few=53 broad=2266; median M 0.01099, S1 0.2329
+  all top quarter borrowed: inert=0 single=146 few=29 broad=849; median M 0.01982, S1 0.2468
+all top quarter narrow own vs Gaussian: 47/128 (36.7%) vs 294/2560 (11.5%); gap +25.2 pp [+17.8, +32.9], p=0.0001
+all top quarter narrow own vs borrowed: 47/128 (36.7%) vs 175/1024 (17.1%); gap +19.6 pp [+11.8, +27.5], p=0.0001
+all top quarter word own vs Gaussian: 21/128 (16.4%) vs 94/2560 (3.7%); gap +12.7 pp [+7.0, +18.9], p=0.0001
+all top quarter word own vs borrowed: 21/128 (16.4%) vs 35/1024 (3.4%); gap +13.0 pp [+7.0, +19.5], p=0.0001
+all top quarter structure own vs Gaussian: 26/128 (20.3%) vs 200/2560 (7.8%); gap +12.5 pp [+6.1, +19.3], p=0.0001
+all top quarter structure own vs borrowed: 26/128 (20.3%) vs 140/1024 (13.7%); gap +6.6 pp [-0.0, +13.8], p=0.0267
+all top quarter placebo Gaussian #1 vs others: 12/128 (9.4%) vs 282/2432 (11.6%); gap -2.2 pp [-6.8, +2.8], p=0.8204; P1=False P2=False
+
+Read × write pooled (inert single few broad):
+D02 context: inert=0 single=1 few=0 broad=12, narrow 1/13 (7.7%)
+D02 multi: inert=0 single=0 few=0 broad=1, narrow 0/1 (0.0%)
+D02 broad: inert=0 single=25 few=10 broad=79, narrow 35/114 (30.7%)
+fresh context: inert=0 single=1 few=0 broad=13, narrow 1/14 (7.1%)
+fresh multi: inert=0 single=0 few=0 broad=1, narrow 0/1 (0.0%)
+fresh broad: inert=0 single=25 few=10 broad=78, narrow 35/113 (31.0%)
+frozen context: inert=0 single=1 few=0 broad=13, narrow 1/14 (7.1%)
+frozen multi: inert=0 single=0 few=0 broad=1, narrow 0/1 (0.0%)
+frozen broad: inert=0 single=25 few=10 broad=78, narrow 35/113 (31.0%)
+Loss side, all: inert=0 single=6 few=0 broad=122, narrow 6/128 (4.7%)
+D31 vs D78: same class 123/128 (96.1%), same narrow status 124/128 (96.9%), narrow retained 33/34 (97.1%), same top on both narrow 33/33 (100.0%), same top overall 115/128 (89.8%)
+  lost narrow: n91; gained narrow: n3 n83 n101
+A vs B: same class 122/128 (95.3%), same narrow status 122/128 (95.3%), narrow retained 31/33 (93.9%), same top on both narrow 31/31 (100.0%), same top overall 114/128 (89.1%)
+  lost narrow: n3 n50; gained narrow: n13 n29 n39 n125
+all narrow outputs: words=11, structure=25; 。:22 的:3 ~:3 了:3 我:2 你:2 年:1
+all word writers: n5 的 51.9%, n15 我 54.7%, n19 我 53.9%, n23 年 76.5%, n37 你 46.1%, n49 的 34.4%, n56 你 64.7%, n62 了 61.8%, n83 的 35.9%, n103 了 36.8%, n125 了 43.9%
+D02 broad narrow outputs: words=11, structure=24; 。:21 的:3 ~:3 了:3 我:2 你:2 年:1
+D02 broad word writers: n5 的 51.9%, n15 我 54.7%, n19 我 53.9%, n23 年 76.5%, n37 你 46.1%, n49 的 34.4%, n56 你 64.7%, n62 了 61.8%, n83 的 35.9%, n103 了 36.8%, n125 了 43.9%
+
+Paired poem blocks: same blocks for every neuron, 10 poems per block, 1000 draws seed 78061, 95% percentile range.
+D02 broad own narrow 35/114 (30.7%), block interval [28.1%, 31.6%], >=95% stable narrow 30, >5% to <95% ambiguous 8
+all own narrow 36/128 (28.1%), block interval [25.0%, 28.9%], >=95% stable narrow 30, >5% to <95% ambiguous 9
+Borderline in block resampling: n3 59.4%, n29 63.8%, n34 94.4%, n39 31.9%, n50 68.9%, n52 10.2%, n91 6.6%, n101 25.4%, n125 90.2%
+
+SECONDARY: exclude discovery set’s leading input cue on the other half (all L0).
+Confirmed = narrow and same top y in both halves. Eligible = >= 50 moments after dropping that cue. Transfer = still narrow with y first.
+A→B matched deletion: average of 100 random same-count deletions per eligible confirmed real writer, seed 78071. No power call under 5 eligible confirmed.
+A→B own all: discovered 33, confirmed 31, low support 0; transfer 24/31 (77.4%) eligible; 24/128 (18.8%) all directions; random deletion 99.5%; secondary prediction n/a
+A→B own word: discovered 10, confirmed 10, low support 0; transfer 6/10 (60.0%) eligible; 6/128 (4.7%) all directions; random deletion 98.4%; secondary prediction False
+A→B own structure: discovered 23, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions; random deletion 100.0%; secondary prediction True
+A→B Gaussian all: discovered 188, confirmed 177, low support 0; transfer 108/177 (61.0%) eligible; 108/2560 (4.2%) all directions
+A→B Gaussian word: discovered 39, confirmed 36, low support 0; transfer 11/36 (30.6%) eligible; 11/2560 (0.4%) all directions
+A→B Gaussian structure: discovered 149, confirmed 141, low support 0; transfer 97/141 (68.8%) eligible; 97/2560 (3.8%) all directions
+A→B borrowed all: discovered 129, confirmed 120, low support 0; transfer 104/120 (86.7%) eligible; 104/1024 (10.2%) all directions
+A→B borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+A→B borrowed structure: discovered 110, confirmed 103, low support 0; transfer 91/103 (88.3%) eligible; 91/1024 (8.9%) all directions
+B→A own all: discovered 35, confirmed 31, low support 0; transfer 25/31 (80.6%) eligible; 25/128 (19.5%) all directions
+B→A own word: discovered 13, confirmed 10, low support 0; transfer 7/10 (70.0%) eligible; 7/128 (5.5%) all directions
+B→A own structure: discovered 22, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions
+B→A Gaussian all: discovered 203, confirmed 177, low support 0; transfer 110/177 (62.1%) eligible; 110/2560 (4.3%) all directions
+B→A Gaussian word: discovered 43, confirmed 36, low support 0; transfer 14/36 (38.9%) eligible; 14/2560 (0.5%) all directions
+B→A Gaussian structure: discovered 160, confirmed 141, low support 0; transfer 96/141 (68.1%) eligible; 96/2560 (3.8%) all directions
+B→A borrowed all: discovered 141, confirmed 120, low support 0; transfer 106/120 (88.3%) eligible; 106/1024 (10.4%) all directions
+B→A borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+B→A borrowed structure: discovered 122, confirmed 103, low support 0; transfer 93/103 (90.3%) eligible; 93/1024 (9.1%) all directions
+census.tsv: 128 rows x 62 columns, sha256 4fe86fd89c4dac559e43734a0a74b2c0ec1cbb7a12e9990c726d9899cf5ac4fe
+by_char.tsv: 49152 rows x 22 columns, sha256 c3cd9f6e7a9634742ecbc483f04483516249fe4fc3a858f785239c74f244f3a5
+directions.tsv: 3712 rows x 31 columns, sha256 672a1f885be2a432cb124847902f74ea0089405549eeba9a842bdea68774bb2d
+
+L0 CARDS: per-neuron fresh read class, K90, top 5 frozen firing inputs; pooled write, top gains & losses as fractions of net added/removed mass; controls narrow.
+n0 broad K90=77 eps2=0.8141 mean-favourite=風; 1447 moments: 聲:10.4% 兒:7.3% 花:6.7% 來:4.5% 裏:4.2% -> broad M=0.01355 S1=23.8% W90=20 +[來:23.8% 了:15.2% 起:9.0% 的:8.3% 開:5.6%] −[。:23.9% 你:7.2% 我:5.4% 音:4.8% 一:4.1%] Gaussian 0/20 borrowed 0/8
+n1 broad K90=70 eps2=0.7865 mean-favourite=潮; 2150 moments: 的:30.7% 名:10.0% 得:2.8% 時:2.8% 風:2.8% -> broad M=0.01065 S1=29.2% W90=33 +[。:29.2% 來:15.7% 愛:6.3% 時:5.1% 名:3.6%] −[我:10.4% 你:9.5% 月:7.2% 聲:5.3% 字:4.9%] Gaussian 0/20 borrowed 0/8
+n2 broad K90=37 eps2=0.7735 mean-favourite=沒; 2299 moments: 也:21.1% 來:17.4% 了:8.1% 兒:4.6% 在:4.0% -> few M=0.01160 S1=47.5% W90=6 +[。:47.5% 來:16.2% ，:11.5% 有:11.0% ？:3.0%] −[你:12.9% 的:8.1% 我:6.8% 年:5.4% 愛:4.9%] Gaussian 2/20 borrowed 2/8
+n3 broad K90=70 eps2=0.6447 mean-favourite=間; 921 moments: 時:9.0% 也:8.4% 說:6.3% 日:6.2% 都:4.3% -> few M=0.00880 S1=34.1% W90=10 +[。:34.1% 有:17.5% 來:13.0% 在:10.4% ，:6.6%] −[我:11.4% 的:7.4% 年:5.1% 聽:3.8% 是:3.5%] Gaussian 3/20 borrowed 2/8
+n4 broad K90=59 eps2=0.8836 mean-favourite=似; 1207 moments: 是:13.0% 在:10.1% 有:6.0% 如:5.8% 給:4.3% -> broad M=0.02365 S1=37.6% W90=32 +[你:37.6% 我:13.5% 君:5.9% 誰:5.8% 來:4.6%] −[。:36.1% 了:9.5% 的:8.6% ，:5.2% 愛:4.5%] Gaussian 0/20 borrowed 1/8
+n5 broad K90=55 eps2=0.6726 mean-favourite=真; 2157 moments: 來:22.3% 年:17.6% 生:3.3% 裏:2.9% 月:2.7% -> single M=0.01839 S1=51.9% W90=3 +[的:51.9% 。:23.0% ，:15.7% 也:3.1% 喚:1.2%] −[年:18.0% 來:11.6% 一:8.1% 月:3.2% 愛:2.6%] Gaussian 5/20 borrowed 2/8
+n6 broad K90=47 eps2=0.7523 mean-favourite=萬; 3537 moments: 的:21.0% 你:15.1% 我:14.7% 名:6.1% 一:5.2% -> broad M=0.02415 S1=17.4% W90=65 +[名:17.4% 花:7.5% 聲:6.8% 時:5.6% 歌:4.6%] −[。:60.0% 的:13.7% ，:4.2% 愛:1.9% 初:1.6%] Gaussian 2/20 borrowed 3/8
+n7 broad K90=72 eps2=0.6162 mean-favourite=音; 1613 moments: 年:13.8% 見:7.9% 字:6.2% 音:4.9% 聲:4.0% -> broad M=0.00855 S1=26.7% W90=42 +[我:26.7% 你:18.3% ~:5.5% ，:4.2% 也:3.1%] −[了:29.4% 。:18.5% 時:5.3% 裏:4.7% 年:4.2%] Gaussian 2/20 borrowed 1/8
+n8 broad K90=15 eps2=0.9303 mean-favourite=。; 4383 moments: 。:74.5% 知:2.9% ？:2.3% 夢:2.3% 一:1.7% -> single M=0.01571 S1=61.4% W90=4 +[~:61.4% ⏎:18.5% ␣:8.8% 你:4.4% 君:1.1%] −[愛:15.9% 。:8.4% 來:7.3% 聽:4.4% 也:4.1%] Gaussian 4/20 borrowed 2/8
+n9 broad K90=38 eps2=0.6758 mean-favourite=欲; 2727 moments: 你:28.7% 也:16.4% 年:5.3% 兒:5.0% 說:4.1% -> broad M=0.00844 S1=45.0% W90=25 +[來:45.0% 。:20.4% ，:5.5% 回:2.0% 去:1.5%] −[你:19.8% 我:11.4% 愛:10.2% 的:6.7% 是:6.2%] Gaussian 2/20 borrowed 3/8
+n10 broad K90=79 eps2=0.7565 mean-favourite=女; 2606 moments: 名:8.8% 我:6.8% 月:6.4% 聲:4.6% 知:4.1% -> broad M=0.01723 S1=21.2% W90=31 +[兒:21.2% 裏:19.7% 字:8.4% ？:4.1% 日:3.6%] −[。:36.0% 你:8.2% 我:5.8% 來:5.0% 愛:3.9%] Gaussian 0/20 borrowed 0/8
+n11 broad K90=64 eps2=0.7474 mean-favourite=霜; 2283 moments: 見:5.3% 花:5.1% 夢:5.0% 時:4.6% 說:3.9% -> broad M=0.00700 S1=19.8% W90=41 +[我:19.8% 起:7.1% 裏:6.8% ，:6.7% 開:5.3%] −[。:21.6% 的:8.6% 了:8.4% 兒:5.7% 愛:4.4%] Gaussian 0/20 borrowed 0/8
+n12 broad K90=65 eps2=0.8355 mean-favourite=落; 1847 moments: 聽:12.3% 字:12.3% 是:8.5% 兒:8.0% 記:3.6% -> broad M=0.00777 S1=39.0% W90=26 +[。:39.0% ，:20.4% 見:7.2% 月:3.3% 得:2.2%] −[你:12.3% 我:8.6% 了:7.1% 來:5.6% 裏:4.9%] Gaussian 2/20 borrowed 0/8
+n13 broad K90=60 eps2=0.5944 mean-favourite=絲; 1825 moments: 愛:17.5% 了:8.3% 聲:8.3% 知:6.2% 音:3.8% -> broad M=0.01034 S1=46.5% W90=25 +[我:46.5% 音:10.6% 如:8.5% 道:4.2% ~:2.5%] −[。:44.2% 你:16.2% 的:5.5% 了:3.4% 來:3.4%] Gaussian 3/20 borrowed 1/8
+n14 broad K90=76 eps2=0.8060 mean-favourite=買; 1217 moments: 唱:12.7% 們:3.8% 那:3.4% 千:3.3% 每:3.2% -> broad M=0.00805 S1=22.6% W90=29 +[了:22.6% 的:13.4% ，:9.0% 一:5.1% 花:5.0%] −[你:20.5% 我:10.8% 來:7.7% 。:7.7% 愛:4.5%] Gaussian 1/20 borrowed 0/8
+n15 broad K90=50 eps2=0.5445 mean-favourite=新; 2314 moments: 愛:20.4% 你:19.6% 我:10.1% 唱:6.4% 在:4.1% -> single M=0.00690 S1=54.7% W90=24 +[我:54.7% 了:9.3% 聽:5.2% 如:3.2% 花:2.0%] −[。:23.3% 你:8.4% 也:6.4% 來:4.6% 嗎:4.5%] Gaussian 4/20 borrowed 2/8
+n16 broad K90=65 eps2=0.7890 mean-favourite=金; 2168 moments: 字:11.2% 名:9.5% 一:7.4% 聲:5.4% 音:3.6% -> single M=0.02074 S1=74.3% W90=5 +[。:74.3% ，:12.1% 生:1.8% ~:1.3% 之:1.3%] −[年:8.3% 月:6.9% 音:4.7% 我:4.4% 你:4.4%] Gaussian 2/20 borrowed 2/8
+n17 broad K90=54 eps2=0.7530 mean-favourite=寫; 1663 moments: 還:9.3% 是:7.2% 唱:6.8% 聲:6.3% 說:5.8% -> broad M=0.00748 S1=15.8% W90=27 +[了:15.8% 記:14.7% 愛:9.2% 在:8.0% 給:7.0%] −[。:30.0% 我:14.3% ，:8.6% 有:2.4% 聲:2.1%] Gaussian 0/20 borrowed 1/8
+n18 context K90=65 eps2=0.4490 mean-favourite=聞; 2369 moments: 的:26.8% 來:10.8% 我:5.0% 如:3.5% 候:3.2% -> broad M=0.03064 S1=14.4% W90=75 +[時:14.4% 名:8.8% 我:7.7% 聲:6.4% 你:3.6%] −[。:65.8% ，:7.4% 來:4.6% 的:4.4% 初:2.2%] Gaussian 2/20 borrowed 1/8
+n19 broad K90=45 eps2=0.8978 mean-favourite=在; 1415 moments: 是:11.1% 唱:11.0% 說:8.8% 在:8.7% 想:4.2% -> single M=0.00946 S1=53.9% W90=30 +[我:53.9% 的:8.0% 一:4.5% 這:1.9% 花:1.7%] −[了:27.9% 。:8.5% 你:5.6% 起:4.6% 嗎:3.4%] Gaussian 4/20 borrowed 1/8
+n20 broad K90=79 eps2=0.5754 mean-favourite=沒; 2369 moments: 字:10.0% 年:7.5% 一:5.7% 在:4.3% 不:3.6% -> broad M=0.01111 S1=27.6% W90=33 +[。:27.6% 來:14.9% 上:3.9% 嗎:3.8% 麼:2.7%] −[你:9.9% 我:9.1% 月:7.6% 一:7.0% 愛:5.0%] Gaussian 0/20 borrowed 1/8
+n21 broad K90=63 eps2=0.5266 mean-favourite=沒; 1369 moments: 一:13.7% 時:6.6% 不:6.5% 歲:3.9% 想:3.5% -> broad M=0.01254 S1=23.7% W90=49 +[來:23.7% 生:11.4% 裏:4.4% 起:3.4% 知:3.2%] −[。:35.5% 你:11.0% ，:5.6% 夢:3.7% 月:3.5%] Gaussian 0/20 borrowed 0/8
+n22 broad K90=66 eps2=0.5754 mean-favourite=誰; 1931 moments: 年:12.3% 也:8.0% 唱:5.6% 在:5.0% 嗎:3.4% -> single M=0.01393 S1=67.9% W90=12 +[。:67.9% 來:9.6% ？:3.0% 知:2.3% 以:1.2%] −[一:21.7% 我:13.3% 你:10.0% 了:4.2% 年:4.1%] Gaussian 1/20 borrowed 3/8
+n23 broad K90=68 eps2=0.8265 mean-favourite=少; 1776 moments: 來:23.7% 一:15.9% 每:2.5% 那:2.4% 千:2.3% -> single M=0.03253 S1=76.5% W90=4 +[年:76.5% 時:9.9% 歲:2.7% 麼:2.2% ，:1.1%] −[。:11.0% 來:6.0% 點:4.7% 生:4.5% 聲:3.3%] Gaussian 1/20 borrowed 0/8
+n24 broad K90=66 eps2=0.7482 mean-favourite=兩; 1131 moments: 一:26.5% 歲:8.4% 春:5.7% 開:3.1% 昨:2.6% -> broad M=0.01700 S1=20.9% W90=16 +[月:20.9% 天:11.9% 了:9.7% 生:8.9% 花:8.8%] −[。:31.9% 年:9.3% ，:6.1% 的:4.7% 一:3.8%] Gaussian 1/20 borrowed 1/8
+n25 broad K90=67 eps2=0.7890 mean-favourite=回; 1280 moments: 聽:17.7% 知:6.7% 記:5.3% 風:4.8% 給:3.6% -> broad M=0.02418 S1=39.9% W90=18 +[見:39.9% 得:12.5% 到:6.8% 過:5.9% 來:5.0%] −[你:38.3% 。:21.5% 我:10.5% 一:3.7% ~:1.6%] Gaussian 3/20 borrowed 1/8
+n26 broad K90=32 eps2=0.5514 mean-favourite=頭; 2794 moments: 。:62.4% 花:4.2% ？:2.7% 嗎:2.4% 誰:1.6% -> broad M=0.00985 S1=22.3% W90=53 +[來:22.3% 愛:11.5% 開:4.6% 年:4.0% 落:3.3%] −[。:24.2% 我:11.4% 你:9.8% ~:8.4% ␣:6.5%] Gaussian 0/20 borrowed 0/8
+n27 context K90=45 eps2=0.3898 mean-favourite=萬; 1825 moments: 你:35.3% 我:19.2% 一:11.5% 千:2.2% 妳:1.3% -> broad M=0.01918 S1=38.8% W90=25 +[。:38.8% 年:9.7% 名:6.0% 了:4.9% 時:4.8%] −[的:36.9% 也:9.4% 來:4.9% 說:3.0% 還:2.8%] Gaussian 1/20 borrowed 1/8
+n28 broad K90=74 eps2=0.7168 mean-favourite=歸; 1364 moments: 來:7.6% 在:6.5% 你:4.1% 我:3.9% 晚:3.7% -> single M=0.01210 S1=50.7% W90=7 +[。:50.7% 來:23.7% ？:6.1% ，:4.7% 嗎:2.5%] −[你:13.9% 我:10.9% 一:9.5% 年:4.8% 愛:2.3%] Gaussian 0/20 borrowed 2/8
+n29 context K90=37 eps2=0.4710 mean-favourite=在; 3319 moments: 你:16.8% 的:14.0% 我:12.2% 字:7.7% 了:5.7% -> single M=0.01025 S1=50.5% W90=22 +[。:50.5% 時:13.9% ，:5.5% 聲:2.6% 嗎:2.6%] −[你:23.8% 的:16.5% 也:8.4% 見:5.2% 來:4.6%] Gaussian 6/20 borrowed 1/8
+n30 multi K90=3 eps2=0.8640 mean-favourite=？; 4339 moments: 。:75.1% ~:12.5% ，:3.5% ？:2.4% 晚:0.8% -> broad M=0.00631 S1=30.0% W90=31 +[~:30.0% 愛:9.4% 還:6.5% 聽:4.9% 也:4.9%] −[你:22.7% 我:19.4% 。:9.3% 一:7.0% 聲:3.7%] Gaussian 6/20 borrowed 2/8
+n31 broad K90=35 eps2=0.5691 mean-favourite=片; 4161 moments: 。:40.5% 的:15.3% 年:7.0% 了:3.8% 歲:2.4% -> broad M=0.00566 S1=15.5% W90=58 +[~:15.5% 年:13.2% 歲:7.1% 時:7.1% 一:5.7%] −[。:36.5% 的:7.8% 你:7.3% 聲:7.1% 我:4.8%] Gaussian 0/20 borrowed 0/8
+n32 broad K90=56 eps2=0.6872 mean-favourite=好; 1754 moments: 了:16.6% 在:6.5% 兒:5.5% 唱:5.5% 你:4.9% -> single M=0.01262 S1=67.6% W90=10 +[。:67.6% 嗎:6.8% 輕:3.2% 愛:3.2% 呀:2.4%] −[我:14.2% 你:13.1% 的:5.9% 一:3.5% 了:3.4%] Gaussian 4/20 borrowed 2/8
+n33 broad K90=100 eps2=0.5601 mean-favourite=星; 3097 moments: 。:14.2% 愛:7.3% 月:4.6% 聲:4.2% 一:3.6% -> broad M=0.01207 S1=15.5% W90=29 +[裏:15.5% 聲:9.6% 。:8.6% 音:8.2% 你:5.5%] −[年:13.0% 月:10.3% 來:8.5% 見:3.5% 影:3.3%] Gaussian 0/20 borrowed 1/8
+n34 broad K90=69 eps2=0.5871 mean-favourite=此; 1533 moments: 兒:9.4% ，:8.5% 一:6.3% 生:5.5% 音:4.8% -> single M=0.00884 S1=52.6% W90=26 +[。:52.6% ，:9.5% 生:6.7% 長:3.1% 暖:1.7%] −[我:12.5% 你:9.3% 的:5.6% 一:5.6% 月:4.2%] Gaussian 1/20 borrowed 0/8
+n35 broad K90=49 eps2=0.8937 mean-favourite=嗎; 1423 moments: 名:16.4% 了:15.2% 得:6.1% 嗎:4.6% 時:4.0% -> broad M=0.01389 S1=23.9% W90=23 +[。:23.9% ？:14.8% 晚:8.9% 久:8.1% 多:7.8%] −[我:9.1% 年:9.1% 的:7.9% 一:5.9% 字:4.2%] Gaussian 0/20 borrowed 1/8
+n36 broad K90=59 eps2=0.7909 mean-favourite=記; 3326 moments: 來:15.1% 月:8.5% 字:6.8% 你:5.2% 一:5.1% -> broad M=0.01218 S1=27.8% W90=53 +[了:27.8% 起:9.4% 得:6.2% 影:4.2% 來:4.1%] −[你:26.4% 。:22.4% 年:14.1% 兒:8.1% 月:3.2%] Gaussian 1/20 borrowed 4/8
+n37 broad K90=53 eps2=0.5812 mean-favourite=有; 2503 moments: 愛:15.3% 年:13.3% 是:5.8% 一:4.3% 見:4.2% -> few M=0.01493 S1=46.1% W90=3 +[你:46.1% 。:39.5% 的:5.0% 人:1.7% 歌:1.5%] −[了:12.2% 年:11.6% 歲:4.2% 如:3.4% 一:3.3%] Gaussian 0/20 borrowed 0/8
+n38 broad K90=45 eps2=0.6706 mean-favourite=出; 1308 moments: 說:11.2% 來:9.1% 了:6.6% 候:6.0% 得:6.0% -> broad M=0.00569 S1=33.9% W90=23 +[來:33.9% 。:9.0% 一:7.9% 你:6.5% 不:3.8%] −[了:16.0% 的:6.1% 嗎:5.6% 年:4.9% 得:4.4%] Gaussian 2/20 borrowed 2/8
+n39 broad K90=66 eps2=0.5676 mean-favourite=似; 1097 moments: 是:14.3% 的:8.0% 知:7.2% 候:6.6% 給:4.6% -> broad M=0.01166 S1=35.9% W90=11 +[我:35.9% 你:24.8% 人:6.2% 月:5.6% 有:5.2%] −[。:14.2% ，:6.2% 一:3.8% 來:3.6% 音:3.3%] Gaussian 2/20 borrowed 1/8
+n40 broad K90=76 eps2=0.6003 mean-favourite=水; 1644 moments: 一:12.3% 年:10.1% 歲:7.1% 月:4.1% 風:3.6% -> single M=0.01998 S1=53.3% W90=3 +[。:53.3% 月:35.7% ，:3.6% 螢:1.8% 中:1.2%] −[年:9.6% 來:5.1% 我:3.7% 歲:3.6% 你:3.5%] Gaussian 0/20 borrowed 1/8
+n41 broad K90=67 eps2=0.6236 mean-favourite=朝; 2417 moments: 年:16.1% 字:10.2% 兒:5.2% 名:4.3% 候:3.0% -> single M=0.01988 S1=55.0% W90=17 +[。:55.0% 的:12.2% ，:5.1% 如:3.5% 你:1.7%] −[年:17.0% 了:8.6% 月:7.5% 花:4.8% 歲:4.7%] Gaussian 4/20 borrowed 4/8
+n42 broad K90=47 eps2=0.5881 mean-favourite=歸; 1351 moments: 年:14.2% 還:10.3% 說:7.7% 道:5.7% 得:5.0% -> broad M=0.01354 S1=36.2% W90=15 +[來:36.2% 的:23.7% 愛:5.6% 也:4.1% 了:4.1%] −[。:23.5% 在:6.1% 年:5.5% 一:4.2% 是:3.9%] Gaussian 2/20 borrowed 1/8
+n43 broad K90=77 eps2=0.8076 mean-favourite=個; 2775 moments: 一:9.7% 名:8.1% 聲:5.3% 月:4.8% 知:4.7% -> broad M=0.01014 S1=15.8% W90=55 +[聲:15.8% 來:8.3% 生:7.3% 歲:6.4% 起:4.5%] −[年:18.1% 你:9.0% 我:6.5% 一:6.3% ，:6.3%] Gaussian 0/20 borrowed 0/8
+n44 context K90=40 eps2=0.4565 mean-favourite=雪; 1425 moments: 。:32.6% ，:29.1% 嗎:3.7% 如:2.1% 花:2.0% -> broad M=0.00715 S1=7.1% W90=75 +[一:7.1% 暖:5.8% 也:3.7% 白:3.6% ⏎:3.5%] −[我:23.7% 。:21.2% 你:12.9% 來:4.4% ~:3.2%] Gaussian 0/20 borrowed 0/8
+n45 broad K90=36 eps2=0.5970 mean-favourite=價; 3769 moments: 的:19.5% 你:17.7% 我:8.7% 了:7.5% 愛:7.2% -> broad M=0.01529 S1=34.6% W90=28 +[時:34.6% 花:11.1% 聲:9.5% 嗎:8.0% 了:5.1%] −[。:18.3% 名:7.8% 的:7.8% 愛:7.7% 你:6.0%] Gaussian 6/20 borrowed 3/8
+n46 broad K90=69 eps2=0.5464 mean-favourite=與; 1744 moments: 你:16.2% 我:13.5% 年:9.6% 見:7.1% 在:7.0% -> broad M=0.00873 S1=21.3% W90=41 +[的:21.3% 我:10.2% 。:9.5% 你:8.5% ，:7.3%] −[了:11.7% 年:10.9% 兒:7.7% 嗎:6.7% 愛:3.2%] Gaussian 2/20 borrowed 1/8
+n47 broad K90=41 eps2=0.7684 mean-favourite=很; 1305 moments: 也:28.7% 的:7.1% 音:5.5% 影:4.4% 呀:4.1% -> broad M=0.00721 S1=32.8% W90=16 +[。:32.8% 的:18.9% 是:7.2% 久:4.5% 愛:4.3%] −[年:9.9% 我:6.6% 你:5.6% 來:4.6% 聽:4.1%] Gaussian 1/20 borrowed 0/8
+n48 broad K90=54 eps2=0.6971 mean-favourite=歸; 844 moments: 歲:13.7% 年:10.3% 生:8.3% 千:4.6% 枝:4.1% -> broad M=0.00938 S1=14.7% W90=21 +[上:14.7% 前:13.5% 月:12.8% 年:10.7% 來:7.4%] −[我:7.5% 裏:7.3% 一:7.1% 你:6.5% 的:4.9%] Gaussian 3/20 borrowed 4/8
+n49 broad K90=47 eps2=0.8946 mean-favourite=買; 1382 moments: 說:11.6% 唱:11.3% 見:8.9% 問:5.4% 道:5.4% -> few M=0.01442 S1=34.4% W90=8 +[的:34.4% 我:16.3% 了:15.4% 多:6.0% 花:5.6%] −[。:35.3% 來:10.2% 你:3.2% 有:3.1% ，:2.8%] Gaussian 2/20 borrowed 2/8
+n50 broad K90=66 eps2=0.7962 mean-favourite=珠; 1610 moments: 字:16.1% 歲:6.6% 聲:6.4% 音:4.8% 月:4.7% -> single M=0.01380 S1=50.9% W90=23 +[。:50.9% 的:6.0% 來:4.8% ，:4.0% ~:3.8%] −[聲:15.2% 我:8.2% 音:6.7% 你:6.3% 月:5.5%] Gaussian 5/20 borrowed 1/8
+n51 broad K90=63 eps2=0.6977 mean-favourite=買; 1344 moments: 見:5.7% 聽:5.2% 記:5.1% 唱:4.3% 想:4.2% -> broad M=0.01188 S1=28.8% W90=35 +[了:28.8% 多:14.4% 來:6.6% 得:4.5% 起:2.9%] −[你:23.7% 。:18.1% 我:6.7% ，:5.9% 是:5.3%] Gaussian 0/20 borrowed 1/8
+n52 broad K90=46 eps2=0.6263 mean-favourite=生; 1600 moments: 來:33.4% 聲:7.0% 生:4.8% 你:4.1% 了:3.8% -> broad M=0.00758 S1=47.6% W90=15 +[的:47.6% 了:18.3% ，:5.8% 年:5.8% 也:2.3%] −[一:20.7% 你:10.4% 。:10.2% 來:5.7% 我:5.6%] Gaussian 4/20 borrowed 1/8
+n53 broad K90=63 eps2=0.8054 mean-favourite=吧; 2380 moments: 了:12.5% 字:10.9% 兒:6.2% 年:5.6% 歲:4.5% -> single M=0.01351 S1=61.4% W90=3 +[。:61.4% ，:27.5% 我:1.8% ！:1.5% ~:1.3%] −[來:15.9% ？:4.2% 的:4.0% 你:3.7% 字:3.2%] Gaussian 2/20 borrowed 1/8
+n54 context K90=51 eps2=0.4688 mean-favourite=生; 3085 moments: 來:12.6% 我:11.2% 了:9.0% 年:6.3% 也:5.5% -> broad M=0.00829 S1=23.0% W90=64 +[的:23.0% 我:7.1% 時:6.2% 嗎:4.1% 了:3.9%] −[。:41.8% 來:8.2% 愛:7.8% 唱:3.7% ~:3.0%] Gaussian 2/20 borrowed 3/8
+n55 broad K90=60 eps2=0.7906 mean-favourite=片; 2008 moments: 的:36.3% 年:5.0% 如:3.8% 有:3.6% 日:2.6% -> broad M=0.00828 S1=9.0% W90=65 +[月:9.0% 花:8.7% 我:7.8% 人:7.7% 歌:6.3%] −[名:26.7% 。:7.8% 的:7.0% 愛:4.1% 來:3.4%] Gaussian 0/20 borrowed 2/8
+n56 broad K90=41 eps2=0.8256 mean-favourite=買; 2465 moments: 愛:18.1% 了:12.1% 聽:8.9% 唱:6.3% 在:4.9% -> single M=0.01252 S1=64.7% W90=11 +[你:64.7% 花:4.1% 過:3.6% 的:3.3% 著:3.2%] −[。:15.1% 見:12.5% 了:6.5% 年:4.4% 愛:4.1%] Gaussian 4/20 borrowed 0/8
+n57 broad K90=70 eps2=0.7845 mean-favourite=金; 1105 moments: 音:6.4% 影:6.3% 如:5.6% 風:5.4% 字:4.0% -> broad M=0.00931 S1=22.6% W90=29 +[。:22.6% 衣:12.7% 來:9.4% 聲:8.9% 月:5.5%] −[裏:9.3% 年:6.2% ，:5.6% 的:5.2% 初:5.1%] Gaussian 1/20 borrowed 3/8
+n58 broad K90=67 eps2=0.5776 mean-favourite=夜; 956 moments: 夢:10.1% 花:7.5% 年:7.1% 兒:5.4% 嗎:4.3% -> broad M=0.00730 S1=41.0% W90=24 +[裏:41.0% ，:9.6% 的:6.0% 開:5.4% 裡:5.1%] −[兒:10.0% 月:6.4% 年:5.0% 你:3.8% 我:3.3%] Gaussian 0/20 borrowed 0/8
+n59 broad K90=38 eps2=0.5662 mean-favourite=多; 2583 moments: 你:23.9% 我:14.2% 一:14.0% 是:5.8% 說:4.6% -> broad M=0.00886 S1=8.5% W90=33 +[。:8.5% 生:8.0% 聽:7.9% 名:7.3% 聲:7.0%] −[年:16.4% 的:8.8% 也:6.9% ，:6.7% 你:6.0%] Gaussian 0/20 borrowed 0/8
+n60 context K90=69 eps2=0.4723 mean-favourite=之; 1656 moments: 年:14.0% 來:6.0% 月:5.9% 的:5.8% 花:4.8% -> broad M=0.00530 S1=20.5% W90=49 +[。:20.5% 來:13.1% 的:10.9% 天:4.1% 年:3.1%] −[，:15.9% 一:10.2% 兒:8.6% 我:5.8% 落:4.3%] Gaussian 3/20 borrowed 2/8
+n61 broad K90=53 eps2=0.7431 mean-favourite=香; 3561 moments: ~:29.9% 的:8.5% ␣:7.6% 唱:4.4% ⏎:3.1% -> broad M=0.00988 S1=27.8% W90=28 +[我:27.8% 。:21.2% 月:11.4% 花:3.7% 年:3.4%] −[一:12.1% 來:9.2% 你:9.2% 名:7.0% 愛:5.1%] Gaussian 4/20 borrowed 1/8
+n62 broad K90=49 eps2=0.7398 mean-favourite=見; 1415 moments: 來:19.1% 愛:15.5% 見:9.0% 一:5.1% 給:3.6% -> single M=0.00774 S1=61.8% W90=22 +[了:61.8% 我:10.1% 生:2.2% 月:1.7% ~:1.6%] −[。:68.5% 你:10.1% ，:4.5% 年:2.4% 嗎:2.2%] Gaussian 2/20 borrowed 5/8
+n63 broad K90=61 eps2=0.6801 mean-favourite=兒; 725 moments: 兒:20.3% 都:4.4% 是:3.7% 愛:3.4% 麼:3.3% -> broad M=0.00900 S1=16.6% W90=53 +[來:16.6% 晚:7.9% 紅:5.8% 愛:5.2% 白:4.9%] −[的:13.7% 是:8.1% 。:8.1% ，:7.0% 你:6.1%] Gaussian 1/20 borrowed 1/8
+n64 broad K90=68 eps2=0.6477 mean-favourite=歸; 1799 moments: 年:18.7% 來:10.6% 生:4.1% 春:3.0% 聲:2.4% -> broad M=0.01571 S1=20.1% W90=29 +[來:20.1% 年:15.4% 花:11.6% 一:7.0% 盈:4.9%] −[。:58.8% ，:11.6% 我:2.0% ~:1.4% 都:1.2%] Gaussian 0/20 borrowed 1/8
+n65 broad K90=55 eps2=0.6936 mean-favourite=忘; 2086 moments: ⏎:22.4% 月:8.1% 還:6.4% 年:6.0% 唱:4.5% -> broad M=0.01017 S1=24.1% W90=16 +[的:24.1% 了:16.3% 一:15.8% 你:9.9% 有:4.7%] −[我:18.5% 。:9.2% 來:5.3% 年:4.4% 月:4.3%] Gaussian 0/20 borrowed 0/8
+n66 broad K90=71 eps2=0.5814 mean-favourite=少; 2088 moments: 你:17.1% 來:7.3% 聲:6.1% 年:5.1% 生:4.0% -> broad M=0.01217 S1=38.8% W90=14 +[。:38.8% 的:14.8% ，:9.2% 年:8.3% 也:5.3%] −[一:10.3% 了:8.5% 你:5.6% 我:5.5% 聲:4.8%] Gaussian 4/20 borrowed 1/8
+n67 broad K90=59 eps2=0.5519 mean-favourite=絲; 735 moments: 字:19.0% 不:11.8% ~:8.7% 。:4.2% 給:3.8% -> broad M=0.00498 S1=14.5% W90=89 +[來:14.5% 知:5.4% 晚:3.9% 去:3.2% ~:2.8%] −[。:53.0% ，:12.6% 你:9.3% 有:2.1% 的:1.9%] Gaussian 0/20 borrowed 0/8
+n68 context K90=27 eps2=0.3787 mean-favourite=得; 2855 moments: 。:66.0% 你:4.3% 得:2.4% ？:1.3% 生:1.3% -> broad M=0.00616 S1=28.2% W90=29 +[~:28.2% 愛:17.9% 你:9.3% 也:5.9% 的:4.1%] −[。:24.8% 我:22.9% ⏎:11.0% ，:6.0% 了:5.9%] Gaussian 2/20 borrowed 0/8
+n69 broad K90=49 eps2=0.7155 mean-favourite=螢; 2000 moments: 年:16.0% 了:14.9% 來:5.3% 兒:5.3% 得:3.7% -> few M=0.00927 S1=40.3% W90=7 +[。:40.3% 的:27.6% ，:7.2% 我:6.3% 花:3.0%] −[了:14.2% 有:7.6% 來:5.8% 年:4.6% 一:4.3%] Gaussian 3/20 borrowed 2/8
+n70 broad K90=40 eps2=0.9438 mean-favourite=是; 4261 moments: ~:25.0% ⏎:11.1% ，:10.4% 一:8.9% ␣:6.4% -> broad M=0.01902 S1=9.3% W90=72 +[一:9.3% 年:9.1% 愛:7.3% 來:4.7% 歲:4.5%] −[。:21.9% 我:13.1% ⏎:9.2% ␣:6.5% ~:5.7%] Gaussian 1/20 borrowed 0/8
+n71 broad K90=42 eps2=0.7980 mean-favourite=疼; 2375 moments: 愛:18.5% 了:11.9% 聽:7.9% 字:7.4% 夢:3.7% -> single M=0.00782 S1=59.0% W90=6 +[。:59.0% 你:16.7% ，:7.5% 多:3.0% 我:2.1%] −[了:8.1% 年:6.6% 的:5.5% 來:5.4% 見:5.2%] Gaussian 3/20 borrowed 0/8
+n72 broad K90=86 eps2=0.7413 mean-favourite=明; 2856 moments: 一:15.1% 名:7.8% 月:6.9% 年:4.9% 來:3.5% -> broad M=0.02648 S1=34.2% W90=25 +[年:34.2% 兒:10.1% 日:9.2% 天:5.8% 月:5.8%] −[。:25.9% 一:10.0% 來:5.6% 的:4.9% 我:3.9%] Gaussian 0/20 borrowed 0/8
+n73 broad K90=24 eps2=0.5474 mean-favourite=叫; 4163 moments: 。:56.1% 一:9.3% ，:2.8% 知:2.6% 不:2.2% -> broad M=0.00793 S1=23.8% W90=38 +[年:23.8% ~:21.4% 樣:4.3% 道:3.8% 歲:3.7%] −[你:29.0% 。:19.8% ␣:4.6% 來:4.3% ，:3.3%] Gaussian 2/20 borrowed 0/8
+n74 broad K90=52 eps2=0.6223 mean-favourite=珠; 1721 moments: 。:42.6% ？:5.0% 得:4.2% 日:3.9% 生:3.6% -> broad M=0.00530 S1=21.5% W90=54 +[~:21.5% 日:8.1% 月:6.1% 晚:4.6% 歲:4.3%] −[。:22.3% 我:15.0% 你:6.8% ，:6.5% 花:4.5%] Gaussian 0/20 borrowed 0/8
+n75 broad K90=81 eps2=0.6867 mean-favourite=千; 1937 moments: 年:16.0% 還:7.5% 字:4.1% 時:3.9% 一:3.0% -> broad M=0.01041 S1=47.7% W90=33 +[年:47.7% 上:6.1% 字:4.6% 在:4.4% 知:2.8%] −[的:12.7% 一:11.5% 。:6.8% 月:3.8% 花:3.5%] Gaussian 0/20 borrowed 1/8
+n76 context K90=51 eps2=0.4269 mean-favourite=女; 1319 moments: 。:34.3% 一:14.8% 花:3.5% 千:3.0% 枝:2.3% -> broad M=0.01149 S1=16.6% W90=58 +[年:16.6% 上:11.0% 兒:6.7% 愛:4.4% 聽:3.3%] −[。:58.0% ，:6.5% 歲:4.3% 生:3.0% 月:3.0%] Gaussian 0/20 borrowed 0/8
+n77 broad K90=70 eps2=0.7554 mean-favourite=萬; 2187 moments: 一:18.6% 名:10.4% 知:6.3% 不:4.0% 如:3.8% -> broad M=0.01294 S1=13.5% W90=57 +[音:13.5% 年:13.2% 花:6.2% 道:5.4% 樣:4.8%] −[。:33.7% 我:6.3% 生:6.1% 來:5.4% 麼:5.0%] Gaussian 0/20 borrowed 0/8
+n78 broad K90=47 eps2=0.7201 mean-favourite=之; 1906 moments: 的:35.9% 來:10.8% 生:4.1% 音:2.6% 聲:2.1% -> broad M=0.01509 S1=41.1% W90=32 +[時:41.1% 間:6.4% 了:4.5% 年:3.9% 歲:3.5%] −[。:35.1% 名:20.8% 的:7.9% ，:4.4% 愛:2.9%] Gaussian 2/20 borrowed 1/8
+n79 context K90=57 eps2=0.4738 mean-favourite=音; 2224 moments: 的:12.9% 字:9.0% 名:8.2% 年:6.7% 來:4.8% -> broad M=0.01010 S1=38.1% W90=16 +[時:38.1% 我:12.3% 你:7.7% ，:6.9% 的:6.2%] −[名:14.4% 來:8.9% 字:6.7% 年:5.8% 聲:4.7%] Gaussian 5/20 borrowed 3/8
+n80 broad K90=60 eps2=0.5284 mean-favourite=多; 1642 moments: 名:12.5% 你:7.3% 聲:4.4% 時:4.2% 花:3.1% -> broad M=0.01631 S1=31.2% W90=27 +[年:31.2% 音:14.9% 聽:6.0% 一:4.8% 多:4.3%] −[。:44.7% ，:7.8% 了:4.8% 的:3.0% 個:2.7%] Gaussian 3/20 borrowed 2/8
+n81 broad K90=43 eps2=0.6949 mean-favourite=沒; 3822 moments: 我:39.2% 年:5.5% 你:5.2% 字:3.6% 來:3.6% -> broad M=0.00793 S1=35.2% W90=48 +[來:35.2% 在:6.9% 知:6.1% 說:5.8% 有:3.1%] −[。:27.6% 你:12.9% 的:8.9% 我:6.3% ，:4.6%] Gaussian 0/20 borrowed 1/8
+n82 broad K90=69 eps2=0.6988 mean-favourite=色; 3376 moments: 我:31.0% 你:17.2% 不:2.9% ，:2.7% 如:2.4% -> broad M=0.01757 S1=10.1% W90=47 +[在:10.1% 是:9.6% 知:9.0% 聽:6.0% 說:6.0%] −[。:26.5% 來:17.9% 也:13.5% 年:2.9% ，:2.7%] Gaussian 0/20 borrowed 0/8
+n83 broad K90=66 eps2=0.5448 mean-favourite=從; 1579 moments: 我:20.3% 唱:7.6% 道:5.4% 在:4.5% 得:4.4% -> few M=0.01812 S1=35.9% W90=9 +[的:35.9% 麼:19.5% 嗎:14.8% 了:8.3% 你:4.3%] −[。:28.4% 來:7.7% ，:5.6% 年:5.5% 也:4.3%] Gaussian 2/20 borrowed 1/8
+n84 context K90=74 eps2=0.4614 mean-favourite=雪; 1026 moments: 見:9.2% 音:6.5% 來:6.2% 愛:5.4% 影:5.0% -> broad M=0.00415 S1=14.0% W90=52 +[我:14.0% 你:13.5% 了:11.4% 來:6.6% 在:3.7%] −[。:47.1% ，:11.6% 裏:5.0% 也:3.2% 遠:1.9%] Gaussian 6/20 borrowed 2/8
+n85 broad K90=27 eps2=0.8246 mean-favourite=花; 3344 moments: 我:46.8% 你:22.6% 花:3.5% 如:1.9% 妳:1.1% -> broad M=0.00903 S1=36.4% W90=14 +[也:36.4% 的:17.9% 來:8.6% 。:6.8% 開:5.1%] −[聽:12.0% 說:6.4% 嗎:5.3% 兒:4.7% 愛:4.7%] Gaussian 4/20 borrowed 2/8
+n86 broad K90=41 eps2=0.8234 mean-favourite=頭; 3115 moments: ~:34.3% 也:8.5% 字:7.8% 說:4.8% 。:4.4% -> broad M=0.01469 S1=28.0% W90=42 +[。:28.0% 來:7.4% 輕:3.7% 歲:3.6% 春:3.3%] −[你:17.0% 我:12.8% 的:10.3% 一:7.4% 也:5.1%] Gaussian 0/20 borrowed 1/8
+n87 broad K90=49 eps2=0.6231 mean-favourite=裏; 3091 moments: 你:13.0% 年:12.0% 來:6.9% 說:5.1% 我:4.1% -> single M=0.01052 S1=52.4% W90=4 +[。:52.4% 的:17.8% ，:15.9% 你:6.7% 了:1.8%] −[年:8.9% 月:5.6% 歲:5.2% 來:3.8% 候:3.6%] Gaussian 1/20 borrowed 1/8
+n88 context K90=52 eps2=0.4895 mean-favourite=暖; 1240 moments: 年:17.7% 一:8.4% 愛:7.8% 你:7.3% 音:5.7% -> broad M=0.00738 S1=20.1% W90=29 +[你:20.1% 來:19.8% 。:12.6% 年:8.7% 愛:3.6%] −[，:14.9% 時:5.6% 生:4.5% 的:4.2% 月:4.2%] Gaussian 0/20 borrowed 0/8
+n89 broad K90=49 eps2=0.7838 mean-favourite=都; 1962 moments: 也:27.5% 年:12.3% 時:5.3% 不:4.9% 要:2.5% -> broad M=0.02084 S1=20.2% W90=39 +[來:20.2% 在:7.8% 是:7.5% 有:7.5% 知:4.1%] −[。:24.7% 愛:12.8% 我:8.3% 你:6.2% 年:5.0%] Gaussian 0/20 borrowed 0/8
+n90 broad K90=77 eps2=0.7029 mean-favourite=間; 1035 moments: 愛:20.4% 道:7.0% 歌:5.4% 。:3.6% 衣:3.5% -> broad M=0.01069 S1=31.7% W90=14 +[。:31.7% 上:16.6% 在:13.4% 有:9.1% ，:6.8%] −[我:10.0% 暖:6.1% 裏:5.9% 了:4.6% 年:4.5%] Gaussian 1/20 borrowed 1/8
+n91 broad K90=69 eps2=0.6007 mean-favourite=中; 1172 moments: 年:10.3% 時:5.9% 來:5.3% 歲:4.9% 聲:4.6% -> broad M=0.01680 S1=29.2% W90=12 +[。:29.2% 來:23.0% 有:13.3% ，:12.9% 在:3.8%] −[的:15.2% 一:6.7% 了:5.6% 聲:4.9% 我:4.5%] Gaussian 1/20 borrowed 3/8
+n92 broad K90=63 eps2=0.7047 mean-favourite=想; 1322 moments: 見:9.5% 一:6.7% 音:6.0% 記:5.2% 想:4.5% -> broad M=0.00852 S1=12.9% W90=58 +[你:12.9% 裏:11.6% 起:10.0% 我:4.8% 了:4.1%] −[。:21.9% 來:11.9% 年:11.7% 的:7.6% 一:4.1%] Gaussian 1/20 borrowed 1/8
+n93 broad K90=45 eps2=0.8564 mean-favourite=衣; 2669 moments: 愛:17.0% 月:10.4% 你:9.8% 字:8.7% 花:4.3% -> few M=0.01173 S1=41.7% W90=8 +[。:41.7% 兒:19.7% 上:15.5% 如:4.2% ，:3.7%] −[你:13.4% 影:11.4% 我:10.2% 的:5.2% 來:4.3%] Gaussian 2/20 borrowed 2/8
+n94 broad K90=41 eps2=0.8546 mean-favourite=過; 2174 moments: ~:47.8% 見:5.8% 得:3.1% 風:2.4% 唱:2.2% -> broad M=0.01521 S1=39.3% W90=13 +[你:39.3% 我:18.2% 來:10.6% 風:4.4% 月:4.3%] −[。:24.9% 愛:7.7% ，:5.1% 了:5.0% 年:4.6%] Gaussian 0/20 borrowed 0/8
+n95 broad K90=20 eps2=0.5382 mean-favourite=還; 2979 moments: 。:65.5% 還:5.2% ？:3.4% 了:3.2% 一:1.6% -> broad M=0.01078 S1=26.7% W90=18 +[我:26.7% 在:13.0% 愛:12.8% 你:12.6% 還:4.6%] −[~:31.5% 。:26.5% ⏎:3.4% 花:3.0% 年:2.7%] Gaussian 1/20 borrowed 0/8
+n96 broad K90=46 eps2=0.7115 mean-favourite=多; 1073 moments: 名:16.2% 你:11.6% 花:6.4% 嗎:5.7% 輕:3.5% -> broad M=0.01034 S1=13.5% W90=45 +[久:13.5% 多:9.4% 少:7.2% 輕:5.8% 字:4.2%] −[。:36.2% 的:6.4% ，:6.2% 兒:4.7% 好:4.3%] Gaussian 0/20 borrowed 0/8
+n97 broad K90=55 eps2=0.6513 mean-favourite=吹; 1527 moments: 字:10.4% 兒:9.6% 了:9.6% 聲:6.9% 音:4.8% -> broad M=0.01038 S1=29.6% W90=14 +[。:29.6% ，:27.4% 的:10.7% 了:6.4% ~:4.0%] −[聲:10.8% 你:9.6% 裏:5.5% 我:5.3% 時:4.2%] Gaussian 3/20 borrowed 3/8
+n98 broad K90=45 eps2=0.7187 mean-favourite=來; 4041 moments: 你:19.6% 來:14.0% 的:10.9% 了:6.7% 字:5.6% -> single M=0.01548 S1=74.2% W90=3 +[。:74.2% 時:10.6% 的:6.6% ，:3.2% 唱:1.2%] −[你:11.4% 我:8.0% 來:6.8% 名:6.1% 見:4.4%] Gaussian 3/20 borrowed 1/8
+n99 broad K90=70 eps2=0.7766 mean-favourite=夏; 1762 moments: 月:15.9% 一:9.6% 聲:8.6% 春:3.9% 音:3.9% -> single M=0.01009 S1=58.4% W90=6 +[。:58.4% 兒:22.2% 音:4.5% ，:3.0% 遠:1.9%] −[月:10.3% 一:6.7% 影:5.5% 年:4.3% 我:4.3%] Gaussian 1/20 borrowed 2/8
+n100 broad K90=77 eps2=0.7710 mean-favourite=女; 3471 moments: ~:16.3% ，:7.4% 名:6.8% 月:5.3% 聲:3.6% -> broad M=0.00923 S1=17.2% W90=37 +[字:17.2% 兒:15.2% 你:15.1% 君:10.8% 月:4.1%] −[的:11.1% 一:7.1% 聽:5.1% 愛:5.0% 年:3.6%] Gaussian 0/20 borrowed 0/8
+n101 broad K90=64 eps2=0.8316 mean-favourite=雪; 3017 moments: 來:16.2% 聽:7.5% 說:5.3% 年:5.1% 知:4.6% -> few M=0.01050 S1=40.5% W90=10 +[。:40.5% 了:20.4% 花:10.0% ，:9.2% 音:2.7%] −[的:14.6% 你:12.5% 見:7.9% 也:3.8% 道:3.6%] Gaussian 0/20 borrowed 1/8
+n102 context K90=10 eps2=0.4907 mean-favourite=，; 3875 moments: 。:59.0% ，:10.5% ⏎:8.0% ~:2.6% ？:2.5% -> broad M=0.00628 S1=21.6% W90=43 +[愛:21.6% 還:6.9% 也:6.6% 是:5.7% 唱:5.1%] −[。:15.3% ~:15.0% 我:13.4% 花:6.2% ␣:4.8%] Gaussian 4/20 borrowed 1/8
+n103 broad K90=64 eps2=0.5882 mean-favourite=去; 1128 moments: 來:17.0% 唱:7.0% 愛:6.6% 給:4.3% 去:3.5% -> few M=0.00912 S1=36.8% W90=6 +[了:36.8% 我:33.3% ，:9.1% 年:7.5% 日:2.2%] −[你:14.1% 的:10.1% 來:8.8% 。:7.3% 在:2.4%] Gaussian 0/20 borrowed 1/8
+n104 broad K90=47 eps2=0.7801 mean-favourite=衣; 1662 moments: 愛:28.9% 字:14.4% 歲:6.3% 音:4.3% 月:4.0% -> single M=0.00884 S1=68.6% W90=4 +[。:68.6% 如:13.1% 月:6.7% 上:3.3% 忘:0.7%] −[你:11.4% 歲:7.0% 我:5.0% 來:4.7% 聲:4.0%] Gaussian 0/20 borrowed 1/8
+n105 broad K90=60 eps2=0.7199 mean-favourite=如; 3081 moments: 也:17.1% 的:10.1% 一:5.7% 還:5.1% 兒:4.8% -> broad M=0.01196 S1=10.6% W90=55 +[在:10.6% 是:7.8% 時:7.5% 你:6.4% 月:5.8%] −[。:22.8% 來:13.1% 年:5.3% 的:4.8% 了:3.9%] Gaussian 1/20 borrowed 1/8
+n106 broad K90=18 eps2=0.8156 mean-favourite=生; 4406 moments: 。:73.7% 年:4.5% ？:2.3% 生:1.8% 說:1.4% -> single M=0.00886 S1=68.7% W90=9 +[~:68.7% 一:7.8% ␣:4.0% ⏎:3.3% 聲:1.6%] −[我:33.6% 你:17.1% 。:11.2% 的:2.7% 愛:2.4%] Gaussian 4/20 borrowed 0/8
+n107 broad K90=70 eps2=0.6296 mean-favourite=葉; 921 moments: 不:7.3% 聽:6.1% 晚:5.5% 來:4.3% 也:4.2% -> broad M=0.00783 S1=12.6% W90=30 +[了:12.6% 。:11.5% ，:9.4% 落:8.0% 上:7.6%] −[的:12.1% 知:5.3% 愛:4.5% 見:4.3% 來:4.1%] Gaussian 0/20 borrowed 2/8
+n108 broad K90=53 eps2=0.8610 mean-favourite=⏎; 4887 moments: ~:21.8% 的:13.9% ⏎:9.7% ␣:5.5% 聽:4.6% -> broad M=0.01214 S1=12.0% W90=70 +[聲:12.0% 你:11.8% 一:7.0% 月:6.1% 花:4.6%] −[。:16.5% 來:8.0% ~:5.3% 聽:5.3% 愛:5.1%] Gaussian 0/20 borrowed 0/8
+n109 broad K90=75 eps2=0.8383 mean-favourite=音; 2300 moments: 月:12.3% 聲:6.5% 兒:6.1% 花:4.9% 說:3.7% -> broad M=0.01265 S1=42.6% W90=22 +[。:42.6% 兒:14.2% 上:5.9% 裏:5.7% 來:4.1%] −[月:9.4% ，:8.0% 我:6.8% 你:5.1% 影:4.1%] Gaussian 0/20 borrowed 1/8
+n110 context K90=34 eps2=0.3750 mean-favourite=朝; 2826 moments: 。:62.7% 年:2.5% ？:2.3% ，:2.2% 日:1.7% -> broad M=0.00519 S1=16.7% W90=42 +[愛:16.7% ~:14.2% 也:8.5% 來:7.8% 年:6.9%] −[我:26.5% 你:25.7% ⏎:8.7% 。:6.7% ␣:5.9%] Gaussian 2/20 borrowed 2/8
+n111 broad K90=37 eps2=0.5678 mean-favourite=在; 2177 moments: 來:16.3% 也:13.6% 了:8.7% 年:8.2% ，:7.3% -> single M=0.00906 S1=66.8% W90=7 +[。:66.8% ，:9.0% 唱:5.4% 聽:3.9% 夢:2.6%] −[你:21.3% 我:11.9% 了:11.9% 月:6.3% 一:2.3%] Gaussian 2/20 borrowed 0/8
+n112 broad K90=56 eps2=0.7434 mean-favourite=更; 1864 moments: 也:28.5% 還:8.4% 年:7.7% 如:4.2% 裏:2.4% -> broad M=0.01095 S1=25.4% W90=12 +[是:25.4% 在:10.2% 。:9.0% 有:7.8% 愛:6.8%] −[來:11.1% 我:6.2% 唱:4.3% 你:4.1% 知:3.7%] Gaussian 1/20 borrowed 0/8
+n113 broad K90=49 eps2=0.8041 mean-favourite=這; 1188 moments: 見:9.2% 道:7.0% 音:6.6% 唱:5.8% 想:5.1% -> broad M=0.01312 S1=16.6% W90=21 +[麼:16.6% 裏:13.6% 了:12.0% 你:11.1% 起:5.9%] −[。:32.3% 我:8.7% 年:8.4% 來:6.2% 在:2.4%] Gaussian 0/20 borrowed 0/8
+n114 broad K90=80 eps2=0.7552 mean-favourite=真; 1331 moments: 一:25.2% 裏:4.7% 生:3.2% 那:3.2% 這:2.6% -> broad M=0.01614 S1=21.3% W90=28 +[年:21.3% 的:21.1% 麼:6.5% 月:5.9% 。:3.7%] −[一:11.3% 生:7.8% 有:5.6% 來:5.2% 愛:2.6%] Gaussian 0/20 borrowed 0/8
+n115 broad K90=71 eps2=0.6179 mean-favourite=住; 1255 moments: 愛:18.4% 在:8.5% 見:8.5% 音:6.3% 給:3.2% -> broad M=0.00510 S1=22.8% W90=31 +[你:22.8% 裏:13.6% 。:7.9% 上:5.2% 起:3.5%] −[我:11.9% 年:9.0% 了:6.9% 嗎:4.5% 月:4.3%] Gaussian 2/20 borrowed 1/8
+n116 broad K90=50 eps2=0.7764 mean-favourite=未; 2103 moments: 也:20.1% 愛:10.7% 聽:7.6% 不:4.6% 見:4.3% -> broad M=0.01716 S1=26.3% W90=51 +[見:26.3% 聽:6.3% 知:6.0% 你:5.1% 到:3.4%] −[。:38.7% 愛:7.8% 在:6.9% 有:6.0% 是:4.5%] Gaussian 0/20 borrowed 0/8
+n117 broad K90=53 eps2=0.7317 mean-favourite=字; 2889 moments: 年:13.1% 了:10.4% 字:8.9% 月:5.1% 名:4.2% -> broad M=0.01568 S1=22.9% W90=21 +[。:22.9% ，:21.4% 一:12.1% 如:5.8% 都:4.5%] −[了:13.4% 年:10.2% 的:5.9% 兒:5.4% 你:4.9%] Gaussian 1/20 borrowed 3/8
+n118 broad K90=69 eps2=0.6543 mean-favourite=女; 2671 moments: 我:37.1% 月:5.5% ，:2.9% 來:2.7% 花:2.5% -> broad M=0.01186 S1=24.8% W90=21 +[的:24.8% 來:13.2% 。:6.9% 也:5.9% 麼:5.6%] −[愛:10.6% 聽:6.3% 月:6.0% 年:5.9% 我:5.8%] Gaussian 0/20 borrowed 0/8
+n119 context K90=29 eps2=0.3244 mean-favourite=著; 2728 moments: 。:46.3% 的:11.6% ，:5.9% 年:4.6% 得:2.8% -> broad M=0.00720 S1=12.1% W90=54 +[我:12.1% 你:10.7% 名:10.0% 來:6.3% 一:5.0%] −[。:45.1% ~:14.8% ，:7.5% 時:5.9% 了:4.4%] Gaussian 0/20 borrowed 0/8
+n120 broad K90=30 eps2=0.9498 mean-favourite=於; 3229 moments: ~:33.0% ⏎:14.6% ，:13.5% ␣:8.4% 是:4.8% -> broad M=0.01697 S1=32.2% W90=32 +[你:32.2% 我:24.5% 月:8.3% 誰:3.6% 上:2.2%] −[愛:15.1% 。:7.3% 聲:5.2% ⏎:5.2% 年:4.9%] Gaussian 1/20 borrowed 0/8
+n121 broad K90=28 eps2=0.9073 mean-favourite=。; 5077 moments: 。:64.3% ，:5.8% 聲:3.0% ？:2.0% 見:2.0% -> single M=0.01670 S1=60.0% W90=4 +[~:60.0% ⏎:18.5% ␣:10.1% 聲:2.1% 千:1.4%] −[我:36.8% 你:4.8% 。:4.8% 一:4.6% 月:3.3%] Gaussian 3/20 borrowed 0/8
+n122 broad K90=35 eps2=0.9038 mean-favourite=⏎; 2713 moments: ~:39.3% ⏎:17.4% ␣:10.0% 生:2.0% 風:1.7% -> broad M=0.01737 S1=12.5% W90=59 +[一:12.5% 月:10.9% 聲:6.8% 愛:6.3% 歲:4.7%] −[我:28.7% 。:17.7% 你:14.5% ⏎:4.2% ~:4.1%] Gaussian 2/20 borrowed 0/8
+n123 broad K90=60 eps2=0.6091 mean-favourite=所; 1749 moments: 也:18.1% 還:7.7% 一:6.3% 。:4.8% 不:4.4% -> broad M=0.01632 S1=32.6% W90=31 +[來:32.6% 知:11.4% 在:7.7% 愛:5.7% 生:3.1%] −[。:18.1% 是:11.9% ，:5.1% 的:5.0% 有:4.9%] Gaussian 0/20 borrowed 0/8
+n124 broad K90=76 eps2=0.8701 mean-favourite=間; 3403 moments: 了:8.7% 聽:6.7% 說:4.7% 字:4.7% 兒:4.3% -> broad M=0.00906 S1=40.9% W90=11 +[。:40.9% 來:16.0% ，:15.3% 裏:4.2% 到:2.6%] −[見:12.1% 你:8.7% 我:7.7% 的:6.2% 年:4.5%] Gaussian 1/20 borrowed 1/8
+n125 broad K90=49 eps2=0.7078 mean-favourite=久; 1954 moments: 來:28.8% 唱:6.0% 說:5.4% 聽:4.4% 候:3.7% -> few M=0.01249 S1=43.9% W90=9 +[了:43.9% 的:23.7% 年:8.6% 時:3.9% 得:3.1%] −[你:16.5% 來:9.6% 見:6.6% 。:5.0% 一:3.4%] Gaussian 3/20 borrowed 0/8
+n126 broad K90=40 eps2=0.6124 mean-favourite=見; 3773 moments: 你:19.4% 我:13.6% 來:11.3% 唱:3.4% 見:3.4% -> single M=0.01428 S1=74.6% W90=5 +[。:74.6% 你:5.1% 了:4.5% ，:3.5% ？:3.3%] −[的:12.4% 來:9.0% 也:8.5% 我:6.9% 兒:3.4%] Gaussian 6/20 borrowed 3/8
+n127 broad K90=85 eps2=0.7181 mean-favourite=女; 2457 moments: 愛:11.9% 聽:8.8% 月:6.4% 唱:6.1% 見:5.1% -> broad M=0.00541 S1=23.0% W90=24 +[兒:23.0% 裏:11.7% 上:8.4% 見:6.6% 得:5.7%] −[的:10.8% 來:7.1% 我:5.9% 月:4.6% 聲:2.6%] Gaussian 0/20 borrowed 0/8
+
+CUE SPLIT A→B, confirmed real writers. Signed share may exceed 100% when other inputs oppose the push. Rates after random deletion require narrow and same target; low support flagged separately.
+n2 來→。 cue 216/1238 (17.4%) of moments, 21.4% net Δ on 。; all B S1 50.0%, W90 6; remaining 1022 few 。 S1 44.7%, W90 6, M 0.01180; transfer True, random 100.0%, reverse True
+  n2 B P(。) off→on | cue 46.426%→47.106% (+0.680 pp); elsewhere 34.769%→35.296% (+0.527 pp)
+n5 年→的 cue 189/1079 (17.5%) of moments, 24.9% net Δ on 的; all B S1 52.4%, W90 4; remaining 890 few 的 S1 49.4%, W90 4, M 0.01704; transfer True, random 100.0%, reverse True
+  n5 B P(的) off→on | cue 5.950%→7.266% (+1.316 pp); elsewhere 4.941%→5.783% (+0.842 pp)
+n8 。→~ cue 1695/2239 (75.7%) of moments, 96.7% net Δ on ~; all B S1 63.0%, W90 4; remaining 544 broad 我 S1 20.0%, W90 42, M 0.00907; transfer False, random 100.0%, reverse False
+  n8 B P(~) off→on | cue 20.771%→21.995% (+1.224 pp); elsewhere 1.911%→2.043% (+0.132 pp)
+n15 唱→我 cue 68/1137 (6.0%) of moments, 19.8% net Δ on 我; all B S1 53.6%, W90 19; remaining 1069 broad 我 S1 49.4%, W90 23, M 0.00639; transfer False, random 100.0%, reverse True
+  n15 B P(我) off→on | cue 30.012%→31.241% (+1.228 pp); elsewhere 5.293%→5.608% (+0.315 pp)
+n16 聲→。 cue 52/1005 (5.2%) of moments, 5.0% net Δ on 。; all B S1 75.0%, W90 5; remaining 953 single 。 S1 74.5%, W90 5, M 0.02003; transfer True, random 100.0%, reverse True
+  n16 B P(。) off→on | cue 44.087%→45.537% (+1.451 pp); elsewhere 32.171%→33.664% (+1.493 pp)
+n19 唱→我 cue 73/694 (10.5%) of moments, 31.6% net Δ on 我; all B S1 53.7%, W90 30; remaining 621 broad 我 S1 46.8%, W90 35, M 0.00802; transfer False, random 100.0%, reverse False
+  n19 B P(我) off→on | cue 28.153%→29.627% (+1.475 pp); elsewhere 10.908%→11.284% (+0.376 pp)
+n22 年→。 cue 107/927 (11.5%) of moments, 17.8% net Δ on 。; all B S1 68.7%, W90 11; remaining 820 single 。 S1 67.8%, W90 11, M 0.01405; transfer True, random 100.0%, reverse True
+  n22 B P(。) off→on | cue 41.628%→43.207% (+1.579 pp); elsewhere 36.877%→37.829% (+0.953 pp)
+n23 一→年 cue 137/892 (15.4%) of moments, 19.9% net Δ on 年; all B S1 78.8%, W90 3; remaining 755 single 年 S1 77.6%, W90 3, M 0.03181; transfer True, random 100.0%, reverse True
+  n23 B P(年) off→on | cue 21.417%→24.785% (+3.368 pp); elsewhere 10.370%→12.838% (+2.467 pp)
+n28 在→。 cue 48/680 (7.1%) of moments, 10.9% net Δ on 。; all B S1 50.2%, W90 7; remaining 632 few 。 S1 48.7%, W90 7, M 0.01165; transfer True, random 100.0%, reverse True
+  n28 B P(。) off→on | cue 54.206%→55.120% (+0.914 pp); elsewhere 25.186%→25.753% (+0.567 pp)
+n32 在→。 cue 63/864 (7.3%) of moments, 16.3% net Δ on 。; all B S1 68.1%, W90 10; remaining 801 single 。 S1 66.7%, W90 11, M 0.01177; transfer True, random 100.0%, reverse True
+  n32 B P(。) off→on | cue 49.033%→50.978% (+1.945 pp); elsewhere 46.378%→47.163% (+0.785 pp)
+n34 生→。 cue 42/723 (5.8%) of moments, 9.2% net Δ on 。; all B S1 53.3%, W90 28; remaining 681 single 。 S1 52.5%, W90 31, M 0.00832; transfer True, random 100.0%, reverse True
+  n34 B P(。) off→on | cue 40.175%→40.889% (+0.714 pp); elsewhere 39.052%→39.489% (+0.437 pp)
+n37 有→你 cue 39/1232 (3.2%) of moments, 16.7% net Δ on 你; all B S1 44.7%, W90 3; remaining 1193 few 。 S1 42.5%, W90 4, M 0.01469; transfer False, random 100.0%, reverse True
+  n37 B P(你) off→on | cue 23.642%→27.321% (+3.678 pp); elsewhere 19.372%→19.971% (+0.599 pp)
+n40 歲→。 cue 56/776 (7.2%) of moments, 12.2% net Δ on 。; all B S1 53.9%, W90 3; remaining 720 single 。 S1 55.0%, W90 4, M 0.01866; transfer True, random 100.0%, reverse True
+  n40 B P(。) off→on | cue 24.974%→26.814% (+1.840 pp); elsewhere 24.742%→25.768% (+1.026 pp)
+n41 年→。 cue 193/1134 (17.0%) of moments, 22.4% net Δ on 。; all B S1 55.1%, W90 17; remaining 941 single 。 S1 60.0%, W90 15, M 0.01761; transfer True, random 100.0%, reverse True
+  n41 B P(。) off→on | cue 34.741%→36.226% (+1.485 pp); elsewhere 42.109%→43.166% (+1.057 pp)
+n49 裏→的 cue 29/717 (4.0%) of moments, 23.1% net Δ on 的; all B S1 32.6%, W90 9; remaining 688 few 的 S1 27.5%, W90 10, M 0.01297; transfer True, random 100.0%, reverse True
+  n49 B P(的) off→on | cue 17.624%→20.168% (+2.544 pp); elsewhere 3.209%→3.565% (+0.356 pp)
+n53 字→。 cue 109/1181 (9.2%) of moments, 12.5% net Δ on 。; all B S1 61.4%, W90 3; remaining 1072 single 。 S1 60.5%, W90 4, M 0.01259; transfer True, random 100.0%, reverse True
+  n53 B P(。) off→on | cue 57.290%→58.360% (+1.070 pp); elsewhere 47.938%→48.700% (+0.762 pp)
+n56 愛→你 cue 229/1245 (18.4%) of moments, 20.8% net Δ on 你; all B S1 64.4%, W90 10; remaining 1016 single 你 S1 59.9%, W90 12, M 0.01278; transfer True, random 100.0%, reverse True
+  n56 B P(你) off→on | cue 70.299%→71.192% (+0.892 pp); elsewhere 12.814%→13.579% (+0.765 pp)
+n62 見→了 cue 67/687 (9.8%) of moments, 38.2% net Δ on 了; all B S1 63.7%, W90 19; remaining 620 single 了 S1 54.4%, W90 27, M 0.00638; transfer True, random 100.0%, reverse False
+  n62 B P(了) off→on | cue 29.125%→31.109% (+1.984 pp); elsewhere 10.942%→11.289% (+0.347 pp)
+n69 年→。 cue 157/1064 (14.8%) of moments, 16.6% net Δ on 。; all B S1 39.5%, W90 8; remaining 907 few 。 S1 42.1%, W90 8, M 0.00833; transfer True, random 100.0%, reverse True
+  n69 B P(。) off→on | cue 36.365%→36.768% (+0.403 pp); elsewhere 43.046%→43.397% (+0.351 pp)
+n71 了→。 cue 152/1221 (12.4%) of moments, 10.5% net Δ on 。; all B S1 57.5%, W90 7; remaining 1069 single 。 S1 55.4%, W90 7, M 0.00834; transfer True, random 100.0%, reverse True
+  n71 B P(。) off→on | cue 76.701%→77.082% (+0.381 pp); elsewhere 27.554%→28.017% (+0.462 pp)
+n83 我→的 cue 167/783 (21.3%) of moments, 38.8% net Δ on 的; all B S1 33.9%, W90 9; remaining 616 few 的 S1 27.7%, W90 9, M 0.01747; transfer True, random 100.0%, reverse True
+  n83 B P(的) off→on | cue 17.617%→18.749% (+1.133 pp); elsewhere 3.989%→4.473% (+0.484 pp)
+n87 年→。 cue 180/1546 (11.6%) of moments, 13.2% net Δ on 。; all B S1 54.0%, W90 4; remaining 1366 single 。 S1 55.7%, W90 4, M 0.00994; transfer True, random 100.0%, reverse True
+  n87 B P(。) off→on | cue 35.988%→36.625% (+0.637 pp); elsewhere 41.443%→41.997% (+0.553 pp)
+n93 愛→。 cue 240/1314 (18.3%) of moments, 22.3% net Δ on 。; all B S1 40.3%, W90 8; remaining 1074 few 。 S1 36.3%, W90 8, M 0.01241; transfer True, random 100.0%, reverse True
+  n93 B P(。) off→on | cue 12.060%→12.638% (+0.578 pp); elsewhere 40.845%→41.295% (+0.451 pp)
+n98 來→。 cue 312/2009 (15.5%) of moments, 24.6% net Δ on 。; all B S1 75.3%, W90 3; remaining 1697 single 。 S1 72.7%, W90 4, M 0.01481; transfer True, random 100.0%, reverse True
+  n98 B P(。) off→on | cue 38.927%→40.834% (+1.907 pp); elsewhere 42.768%→43.844% (+1.076 pp)
+n99 月→。 cue 157/837 (18.8%) of moments, 25.0% net Δ on 。; all B S1 55.7%, W90 6; remaining 680 single 。 S1 57.8%, W90 10, M 0.00889; transfer True, random 100.0%, reverse True
+  n99 B P(。) off→on | cue 25.365%→26.108% (+0.743 pp); elsewhere 28.948%→29.462% (+0.514 pp)
+n103 來→了 cue 111/577 (19.2%) of moments, 30.6% net Δ on 了; all B S1 36.8%, W90 6; remaining 466 few 我 S1 39.9%, W90 6, M 0.00896; transfer False, random 84.0%, reverse False
+  n103 B P(了) off→on | cue 22.476%→22.986% (+0.510 pp); elsewhere 7.250%→7.526% (+0.276 pp)
+n104 愛→。 cue 252/809 (31.1%) of moments, 20.3% net Δ on 。; all B S1 70.6%, W90 4; remaining 557 single 。 S1 70.2%, W90 4, M 0.01019; transfer True, random 100.0%, reverse True
+  n104 B P(。) off→on | cue 12.668%→13.071% (+0.403 pp); elsewhere 42.454%→43.169% (+0.716 pp)
+n106 。→~ cue 1684/2234 (75.4%) of moments, 96.7% net Δ on ~; all B S1 69.1%, W90 10; remaining 550 broad 一 S1 40.1%, W90 40, M 0.00651; transfer False, random 100.0%, reverse False
+  n106 B P(~) off→on | cue 21.297%→22.069% (+0.772 pp); elsewhere 1.967%→2.047% (+0.080 pp)
+n111 來→。 cue 193/1161 (16.6%) of moments, 22.7% net Δ on 。; all B S1 67.8%, W90 6; remaining 968 single 。 S1 64.8%, W90 7, M 0.00881; transfer True, random 100.0%, reverse True
+  n111 B P(。) off→on | cue 44.916%→45.754% (+0.838 pp); elsewhere 33.255%→33.825% (+0.570 pp)
+n121 。→~ cue 1695/2518 (67.3%) of moments, 94.9% net Δ on ~; all B S1 63.0%, W90 4; remaining 823 broad ~ S1 19.7%, W90 40, M 0.00813; transfer False, random 100.0%, reverse False
+  n121 B P(~) off→on | cue 20.563%→21.995% (+1.432 pp); elsewhere 1.600%→1.760% (+0.160 pp)
+n126 你→。 cue 383/1979 (19.4%) of moments, 22.7% net Δ on 。; all B S1 76.9%, W90 5; remaining 1596 single 。 S1 75.0%, W90 5, M 0.01410; transfer True, random 100.0%, reverse True
+  n126 B P(。) off→on | cue 54.984%→56.279% (+1.295 pp); elsewhere 31.518%→32.576% (+1.058 pp)
+
+D78 FINAL SUPPORTED; all 128 L0 neurons; automatic gates PASS. Secondary findings do not change the verdict.
+weights sha256 after: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+locked design sha256 after: edaf6c7739b57c621501fecdf78604c7e5d21daba761d49c126a9515320857e2
+Weights and design unchanged: PASS

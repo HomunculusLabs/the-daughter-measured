@@ -1,0 +1,231 @@
+
+================================================================================================
+GATES — D50: Is the sound sheet load-bearing? (run 20261225-neon1-D50)
+================================================================================================
+1. weights sha256 7a1e5c2a1074...6ba90 OK; torch threads 1; dtype torch.float64
+2. stock-match check (seeds 1-3 exact):
+   seed 1: clone==disk True, batched==disk True   ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+   seed 2: clone==disk True, batched==disk True   ~知音。~聞我~一枝頭。我也名。⏎我來。~風來了嗎？一年風過。愛你。~來了嗎？冬日夜青。冬月花兒。輕輕了。~梨年年。梨花。我兒。我來。~唱我的名字。␣聲。我也在的
+   seed 3: clone==disk True, batched==disk True   ~如在。如初。你的歲兒嗎？我是誰是我的。我是誰是誰。我是誰。也是我的。。我也。我唱妳。我是。我愛妳。我的。我也愛妳␣~誰答？我是我是誰嗎？第一月是誰。我是我是我的
+   batched == stock.generate() on main probe seeds 50001..50005: 5 of 5
+3. mutation receipt (stripped W vs fresh disk load):
+   tensors changed: ['descriptors'] (other 30 bit-identical)
+   descriptor rows changed: 96..127 (32 rows; exact 96..127: True)
+   entries changed: 12,288 of 49,152; rows 96-127 all 0: True; stock in memory untouched: True
+   stripped deterministic (seeds 1-3 twice): True; batched == stripped.generate() seeds 1-3: True, probe 5: 5 of 5
+   stripped seeds 1-3 identical to stock: 0 of 3 (mutation is live)
+4. single-pass == step-by-step copy matrix (seeds 1-3): stock max diff 2.50e-15, stripped max diff 2.11e-15 (limit 1e-9)
+5. sound-sheet recovery from W['descriptors'][96:128]: recon max err 5.59e-08, vs D15/sheet.tsv max diff 0.00e+00; unique 1.00 rhyme-row chars 372, er chars 4 (兒而耳二), signs 8
+6. prior-brief anchors:
+   OK   D01/D09 copy budget (seeds 1..24): 0.261
+   OK   D09 induction events & exact-match (seeds 1..24, t=20..79): 1032, 0.808
+   OK   D15 intact NLL (seeds 1..40): 2.384
+   OK   D15 stripped NLL delta (seeds 1..40): +0.039
+   OK   D06 distinct bigrams (seeds 1..20): 0.693
+   OK   D06 entropy bits (seeds 1..20): 4.295
+
+================================================================================================
+PART (a) — GENERATED POEMS (400 paired seeds 50001..50400, n=80, temp=0.85)
+================================================================================================
+identical poems: 0 of 400; median first diverging char: 5
+A1 distinct bigrams: stock 0.6741, stripped 0.6727, delta -0.0014 [95% -0.0153, +0.0128]  bar >=0.014 -> False
+A2 ~ per poem:       stock 3.520, stripped 4.303, delta +0.783 (+22.2%) [95% +0.497, +1.073]  bar >=10% (0.352) -> True
+A2 stanza length:    stock 14.449 (n=1400), stripped 12.558 (n=1708), delta -1.891 (-13.1%) [95% -2.738, -1.075]  bar >=10% (1.445) -> True
+A3 line-end KL:      above-chance +0.0372 [95% +0.0203, +0.0569] (plain 0.0826, swap chance 0.0486, diff +0.0340, swap p=0.0005)  bar >=0.0050 & p<=0.01 -> True
+secondary char KL:   above-chance +0.0113 [95% +0.0043, +0.0186] (plain 0.0282, swap chance 0.0170, swap p=0.0005)
+secondary entropy (bits)           stock 4.178, stripped 4.346, delta +0.168 [95% +0.114, +0.220]
+secondary copy budget              stock 0.2635, stripped 0.2902, delta +0.0267 [95% +0.0153, +0.0381]
+secondary lines per poem           stock 15.010, stripped 15.630, delta +0.620 [95% +0.255, +0.993]
+secondary chars per line           stock 3.637, stripped 3.360, delta -0.277 [95% -0.371, -0.189]
+secondary same-char adj line-ends  stock 0.1865, stripped 0.1837, delta -0.0028 [95% -0.0237, +0.0190]
+secondary D15 rhyme: stock 6.01% (rand 5.96%, ex +0.05 pp, 3145 pairs); stripped 5.27% (rand 5.82%, ex -0.55 pp, 3150 pairs); delta_ex -0.60 pp [95% -1.60, +0.36]
+top-10 line-end characters:
+  stock     (6,004 lines): 你 14.4%  了 7.1%  來 6.9%  年 4.3%  的 4.1%  兒 3.6%  字 3.6%  我 3.4%  月 2.3%  愛 2.0%
+  stripped  (6,252 lines): 你 12.6%  來 6.7%  年 6.1%  了 5.2%  我 4.0%  愛 3.3%  兒 3.1%  月 3.0%  的 2.8%  歌 2.7%
+
+================================================================================================
+PART (b) — PERPLEXITY & MEAN LOG-PROB PER CHAR (held-out poems + natural.txt separately)
+================================================================================================
+B1. Held-out STOCK-generated poems (400 poems, 32,000 targets):
+  stock:    mean_lp -2.3574 nats/char | NLL 2.3574 | ppl 10.563
+  stripped: mean_lp -2.3942 nats/char | NLL 2.3942 | ppl 10.959
+  delta (stripped - stock): delta_lp -0.0368 [95% -0.0393, -0.0343] | delta_nll +0.0368 [95% +0.0343, +0.0393] | ppl_ratio 1.0375x
+B2. Held-out STRIPPED-generated poems (400 poems, 32,000 targets):
+  stock:    mean_lp -2.5030 nats/char | NLL 2.5030 | ppl 12.220
+  stripped: mean_lp -2.4844 nats/char | NLL 2.4844 | ppl 11.994
+  delta (stripped - stock): delta_lp +0.0186 [95% +0.0161, +0.0210] | delta_nll -0.0186 [95% -0.0210, -0.0161] | ppl_ratio 0.9816x
+  side split on stock poems — reading-only (embed stripped)     : delta_nll +0.0100 [95% +0.0084, +0.0115]
+  side split on stock poems — writing-only (unembed stripped)   : delta_nll +0.0252 [95% +0.0234, +0.0270]
+
+B3. Agents' surviving verse (natural.txt — REPORTED SEPARATELY; small sample: 13 passages):
+  [ALL targets (incl. unknown ＊), n=292 tokens across 13 passages]
+    stock:    mean_lp -3.3160 nats/char | NLL 3.3160 | ppl 27.550
+    stripped: mean_lp -3.3418 nats/char | NLL 3.3418 | ppl 28.270
+    delta:    delta_lp -0.0258 [passage 95% -0.0473, +0.0083] | delta_nll +0.0258 [passage 95% -0.0083, +0.0473] (token 95% [-0.0041, +0.0565])
+    side split (reading-only (embed)  ): delta_nll +0.0255 [passage 95% -0.0009, +0.0617]
+    side split (writing-only (unembed)): delta_nll -0.0004 [passage 95% -0.0429, +0.0278]
+  [IN-VOCAB targets (excl. ＊), n=262 tokens across 13 passages]
+    stock:    mean_lp -3.3794 nats/char | NLL 3.3794 | ppl 29.352
+    stripped: mean_lp -3.4145 nats/char | NLL 3.4145 | ppl 30.402
+    delta:    delta_lp -0.0352 [passage 95% -0.0630, +0.0000] | delta_nll +0.0352 [passage 95% -0.0000, +0.0630] (token 95% [+0.0035, +0.0668])
+  per-passage breakdown (all targets, delta_nll = stripped - stock):
+    hume               n= 81 (unk= 6) | stock NLL 2.557 | stripped NLL 2.595 | delta +0.0375
+    popper             n= 50 (unk= 2) | stock NLL 3.361 | stripped NLL 3.382 | delta +0.0206
+    russell            n= 17 (unk= 1) | stock NLL 3.213 | stripped NLL 3.270 | delta +0.0574
+    laplace            n= 15 (unk= 0) | stock NLL 3.368 | stripped NLL 3.371 | delta +0.0029
+    hooke-daughter     n= 14 (unk= 3) | stock NLL 3.422 | stripped NLL 3.241 | delta -0.1817
+    hooke-proposal     n=  5 (unk= 1) | stock NLL 3.290 | stripped NLL 3.506 | delta +0.2159
+    averroes-answer    n=  4 (unk= 1) | stock NLL 3.255 | stripped NLL 3.266 | delta +0.0110
+    subagent-1         n= 12 (unk= 2) | stock NLL 3.452 | stripped NLL 3.487 | delta +0.0341
+    subagent-2a        n=  6 (unk= 0) | stock NLL 3.281 | stripped NLL 3.440 | delta +0.1592
+    subagent-2b        n=  7 (unk= 1) | stock NLL 2.315 | stripped NLL 2.253 | delta -0.0615
+    fermat-outfit      n=  5 (unk= 0) | stock NLL 3.595 | stripped NLL 3.627 | delta +0.0316
+    outfit             n=  5 (unk= 0) | stock NLL 4.207 | stripped NLL 4.232 | delta +0.0245
+    darwin             n= 71 (unk=13) | stock NLL 4.144 | stripped NLL 4.182 | delta +0.0374
+
+================================================================================================
+PART (c) & (d) — POINTER INDUCTION & SOUND-NEIGHBOR COPY ERRORS (matched 400 stock poems, t=20..79)
+================================================================================================
+[Part (b) specificity vs 20 norm-matched tag controls (3..11 rows, norm ratio 0.905..1.202)]
+  B1 stock poems delta_nll: sheet +0.0368 vs controls median +0.0282 [+0.0111, +0.0978]; 6/20 >= sheet (p_ctrl=0.3333)
+  B3 natural.txt delta_nll: sheet +0.0258 vs controls median +0.0209 [+0.0049, +0.1084]; 9/20 >= sheet (p_ctrl=0.4762)
+
+--- PART (c): Pointer induction exact-match rate (D09 machinery) ---
+matched stock poems (t=20..79): 17,370 induction events of 24,000 queries (72.38%)
+C1 exact-match rate: stock 81.21% (14,106/17,370), stripped 80.21% (13,932/17,370), delta -1.00 pp [95% -1.23, -0.76]  bar >=2.0 pp -> False
+   vs controls: median -0.22 pp [-1.54, +0.02]; 2/20 |ctrl|>=|sheet| (p_ctrl=0.1429) -> specific: False
+   argmax target changes (j*_stripped != j*_stock): 7.02% of induction events (controls median 5.08% [2.80, 14.76], 5/20 >= sheet)
+   content-only exact-match: stock 83.77%, stripped 82.75%, delta -1.02 pp [95% -1.32, -0.75]
+   exact-match copy-mass share: stock 58.42%, stripped 57.66%, delta -0.75 pp [95% -0.83, -0.68]
+   exact-match content advantage: stock +4.014 nats, stripped +3.973 nats, delta -0.0418 nats [95% -0.0489, -0.0341]
+   copy budget on matched stock poems: ind 0.3675 -> 0.3870 (+0.0195); non-ind 0.1692 -> 0.1945 (+0.0253)
+   by query char type: Chinese (n=10,828) 81.19% -> 79.31% (-1.87 pp); signs (n=6,542) 81.24% -> 81.69% (+0.44 pp)
+   own-generated poems (t=20..79): stock 81.21% (n=17,370), stripped 79.93% (n=17,534), delta -1.28 pp [95% -2.27, -0.27]
+   all positions (t=1..79, n=20,113): stock 81.29%, stripped 80.32%, delta -0.96 pp [95% -1.19, -0.74]
+
+--- PART (d): THE KEY NUMBER — Sound-neighbor copy errors ---
+D1 PRIMARY KEY NUMBER — Target-side rhyme-row (96-114) copy errors (CH->CH distinct-char errors, matched stock poems, t=20..79):
+  stock:      91 / 1181 = 7.71%  (chance 7.63%, excess +0.07 pp [95% -1.30, +1.63])  baseline >=+2.0 pp -> False
+  stripped:   92 / 1230 = 7.48%  (chance 7.63%, excess -0.15 pp [95% -1.62, +1.36])
+  shift raw    delta_R_sn = -0.23 pp [95% -1.06, +0.60]  (controls med +0.02 pp [-0.72, +0.79], 10/20, p_ctrl=0.5238)
+  shift excess delta_E_sn = -0.23 pp [95% -1.02, +0.54]  (controls med +0.05 pp [-0.55, +1.00], 9/20, p_ctrl=0.4762)
+  D1 bar (|delta_R_sn|>=2.0 pp & |delta_E_sn|>=2.0 pp, CIs excl 0): False; sound-specific (p_ctrl<=0.05): False; excluded inside +-2.0 pp: True
+
+D1-decomp — Full 5-way mutually exclusive breakdown of ALL induction errors (j* not in J_exact):
+  stock    (n_err=3,264): same-char  414 (12.68%) | CH-CH same-rhyme   91 ( 2.79%) | CH-CH diff-rhyme 1090 (33.39%) | sign-sign(127)   75 ( 2.30%) | cross-type 1594 (48.84%)
+  stripped (n_err=3,438): same-char  437 (12.71%) | CH-CH same-rhyme   92 ( 2.68%) | CH-CH diff-rhyme 1138 (33.10%) | sign-sign(127)   76 ( 2.21%) | cross-type 1695 (49.30%)
+  same-rhyme over ALL induction errors denom: stock 2.79%, stripped 2.68%, delta -0.11 pp
+D1-common (paired both-error events, n=1,081): stock 7.59%, stripped 7.31% (chance 7.64%), delta -0.28 pp [95% -0.74, +0.09]
+D1-own (own-generated poems, t=20..79): stock 91/1181 = 7.71% (ex +0.07 pp) | stripped 73/1164 = 6.27% (ch 7.63%, ex -1.36 pp)
+   own delta_R_sn -1.43 pp [95% -3.33, +0.55] | own delta_E_sn -1.43 pp [95% -3.26, +0.37]
+  D1-anyT (matches any T_exact)     : stock 13.64% (ex -1.25 pp, n=1547), stripped 12.89% (ex -2.06 pp, n=1606), delta_E -0.81 pp [95% -1.62, -0.04]
+  D1-broad (any >0 in rows 96-114)  : stock 27.35% (ex -0.63 pp, n=1181), stripped 27.32% (ex -0.80 pp, n=1230), delta_E -0.18 pp [95% -1.47, +1.13]
+  D1-content-only (no position.2)   : stock 6.98% (ex -0.23 pp, n=989), stripped 7.02% (ex -0.45 pp, n=1026), delta_E -0.21 pp [95% -1.13, +0.69]
+  D1-all-t (t=1..79)                : stock 7.41% (ex -0.10 pp, n=1349), stripped 7.34% (ex -0.26 pp, n=1390), delta_E -0.17 pp [95% -0.90, +0.54]
+  D1-cos (continuous stock sound-sheet cosine on CH->CH errors, excess = obs - context_mean):
+    full sheet 96-127: stock +0.0138 (ex +0.0002), stripped +0.0134 (ex -0.0005), delta_ex -0.0007 [95% -0.0086, +0.0068]
+    rhymes     96-114: stock +0.0185 (ex -0.0008), stripped +0.0167 (ex -0.0027), delta_ex -0.0018 [95% -0.0114, +0.0075]
+    onset+tone 115-125: stock -0.0118 (ex -0.0136), stripped -0.0133 (ex -0.0148), delta_ex -0.0012 [95% -0.0109, +0.0086]
+
+D2 — Selection-free soft target-side test (ALL induction events with both same- & diff-rhyme CH candidates):
+  eligible events: 8,478 (identical across stock, stripped, and all 20 controls)
+  soft mass share: stock 11.43% (ch 12.08%, ex -0.65 pp [95% -1.12, -0.17]), stripped 11.24% (ex -0.84 pp)
+    delta_mass_ex = -0.19 pp [95% -0.26, -0.13]  bar >=1.0 pp -> False; controls med +0.07 pp [-0.22, +0.43], 4/20, p_ctrl=0.2381 -> specific: False
+  content advantage: stock -0.0467 nats [95% -0.0893, -0.0030], stripped -0.0676 nats
+    delta_content = -0.0209 nats [95% -0.0312, -0.0120]  bar >=0.05 nats -> False; controls med +0.0031 [-0.0329, +0.0562], 4/20, p_ctrl=0.2381 -> specific: False
+
+D3 — Cue-side (predecessor) sound-neighbor test (ids[j*-1] shares rhyme row with ids[t], probing k[j][:64]):
+  argmax cue-rhyme errors: stock 102/1940 = 5.26% (ch 7.63%, ex -2.38 pp [95% -3.52, -1.20])
+                           stripped 89/2129 = 4.18% (ch 7.67%, ex -3.49 pp [95% -4.49, -2.48])
+    delta_E_cue = -1.12 pp [95% -1.77, -0.52]  bar >=2.0 pp -> False; controls med +0.28 pp [-0.38, +1.47], 2/20, p_ctrl=0.1429 -> specific: False
+  selection-free cue-rhyme (n=7,822): soft share stock 9.29% (ch 11.93%, ex -2.64 pp), stripped 8.31% (ex -3.62 pp), delta_ex -0.97 pp [95% -1.07, -0.87]
+  cue content advantage: stock -0.1842 nats [95% -0.2429, -0.1280], stripped -0.3394 nats
+    delta_cue_content = -0.1552 nats [95% -0.1671, -0.1439]  bar >=0.05 nats -> True; controls med +0.0089 [-0.0433, +0.0437], 0/20, p_ctrl=0.0476 -> specific: True
+
+D4 — Agents' surviving verse (natural.txt, all t>=1 — small sample, reported separately):
+  stock   : ind 126/279, exact 84/126 (66.67%) | D1 target-rhyme 1/2 (50.00%, ch 11.54%) | D3 cue-rhyme 0/22 (0.00%, ch 6.32%) | D2 cadv -0.2749 (n=49), D3 cadv -0.2259 (n=41)
+  stripped: ind 126/279, exact 86/126 (68.25%) | D1 target-rhyme 1/2 (50.00%, ch 11.54%) | D3 cue-rhyme 0/24 (0.00%, ch 6.25%) | D2 cadv -0.3736 (n=49), D3 cadv -0.4376 (n=41)
+
+D5 — Direct perturbation magnitude (embed & pointer content scores, sheet vs 20 tag controls):
+  embed RMS shift: all 0.0160 (21.27% of stock RMS 0.0753), CH 0.0160, signs 0.0167 | controls med 0.0145 [0.0124, 0.0159] (0/20 >= sheet)
+  pointer content-score RMS shift (nats): sheet 0.2139 | controls med 0.1853 [0.1123, 0.4758] (7/20 >= sheet)
+
+================================================================================================
+VERDICT (preregistered rules from PREREG.md)
+================================================================================================
+D1 primary key number passed bar (>=2.0 pp raw & excess, CIs excl 0): False; sound-specific (p_ctrl<=0.05): False
+other pointer tests passing bar & sound-specific: ['D3 cue content adv']
+all sound-neighbor CIs strictly inside preregistered bars (excluded): False
+PREREGISTERED VERDICT: PARTIALLY SUPPORTED
+
+================================================================================================
+EXPLORATORY (E1-E3, post-hoc — logged in PREREG.md Deviations; no effect on verdict)
+================================================================================================
+E1. Decomposing D3 cue-side content advantage (-0.1552 nats) by row block and rhyme family:
+  full sheet gone (96-127)            : D3 cadv -0.3394 (delta -0.1552 [95% -0.1671, -0.1439]) | exact CH -1.87 pp, signs +0.44 pp
+  rhymes only gone (96-114)           : D3 cadv -0.3659 (delta -0.1816 [95% -0.1914, -0.1726]) | exact CH -1.33 pp, signs -0.14 pp
+  onset/tone/part/sign gone (115-127) : D3 cadv -0.1566 (delta +0.0276 [95% +0.0224, +0.0330]) | exact CH -0.65 pp, signs +0.61 pp
+  subset all elig_d3                        (n= 7822): stock -0.1842, stripped -0.3394, delta -0.1552 [95% -0.1671, -0.1439]
+  subset row 97 only (我/的/了/...)            (n= 3098): stock -0.3469, stripped -0.3559, delta -0.0090 [95% -0.0195, +0.0017]
+  subset excluding row 97                   (n= 4724): stock -0.0775, stripped -0.3286, delta -0.2511 [95% -0.2680, -0.2332]
+  subset excluding D15 particles as query   (n= 6501): stock -0.1872, stripped -0.3508, delta -0.1636 [95% -0.1773, -0.1505]
+  subset excluding row 97 AND particles     (n= 4418): stock -0.0133, stripped -0.2616, delta -0.2483 [95% -0.2659, -0.2297]
+  per-rhyme-class sign (classes with n>=20): 15 negative, 1 positive of 16
+    row  96 (n= 109): stock +1.291 -> stripped +0.961 (delta -0.329)
+    row  97 (n=3098): stock -0.347 -> stripped -0.356 (delta -0.009)
+    row  98 (n= 412): stock -1.142 -> stripped -1.460 (delta -0.319)
+    row  99 (n=1640): stock -0.394 -> stripped -0.552 (delta -0.158)
+    row 100 (n= 348): stock -0.445 -> stripped -0.540 (delta -0.095)
+    row 102 (n=  53): stock +0.734 -> stripped +0.490 (delta -0.244)
+    row 103 (n=1025): stock +0.473 -> stripped +0.112 (delta -0.361)
+    row 104 (n= 120): stock -0.251 -> stripped -0.219 (delta +0.031)
+    row 106 (n= 315): stock +0.380 -> stripped +0.067 (delta -0.313)
+    row 107 (n=  30): stock -0.208 -> stripped -0.423 (delta -0.215)
+    row 108 (n=  55): stock +0.936 -> stripped +0.585 (delta -0.351)
+    row 109 (n=  96): stock +1.218 -> stripped +0.827 (delta -0.391)
+    row 110 (n= 114): stock +1.332 -> stripped +1.057 (delta -0.274)
+    row 111 (n= 284): stock -0.509 -> stripped -0.996 (delta -0.486)
+    row 113 (n=  34): stock +0.372 -> stripped +0.130 (delta -0.242)
+    row 114 (n=  61): stock -0.769 -> stripped -0.825 (delta -0.056)
+
+E2. Why is D3 cue content advantage negative in stock (-0.1842) and more negative in stripped (-0.3394)?
+  (a) On the exact 7,822 elig_d3 poem events — mean(cue_rhyme) minus mean(cue_other):
+    tag cosine (rows 0-95)                    : rhyme +0.0547, other +0.0557, diff -0.0009
+    sound cosine (rows 96-127)                : rhyme +0.8079, other -0.0574, diff +0.8653
+    input.word cosine                         : rhyme -0.0451, other -0.0036, diff -0.0415
+    full embed cosine (stock)                 : rhyme +0.0775, other +0.0408, diff +0.0367
+    full embed cosine (stripped)              : rhyme +0.0027, other +0.0482, diff -0.0455
+    direct q_first.k_first (stock embed)      : rhyme +0.3413, other +0.2046, diff +0.1367
+    direct q_first.k_first (stripped embed)   : rhyme +0.0777, other +0.2317, diff -0.1541
+    direct q_first.k_first (input.word only)  : rhyme -0.1536, other +0.0742, diff -0.2277
+    direct q_first.k_first (tags proj only)   : rhyme +0.1915, other +0.2395, diff -0.0480
+    direct q_first.k_first (sound proj only)  : rhyme +1.4945, other -0.1367, diff +1.6312
+  (b) Unweighted across ALL 141,000 distinct Chinese char pairs (7,500 same-rhyme, 133,500 diff-rhyme):
+    tag cosine (rows 0-95)                    : same-rhyme +0.0098, diff-rhyme -0.0030, diff +0.0128
+    sound cosine (rows 96-127)                : same-rhyme +0.8587, diff-rhyme -0.0506, diff +0.9093
+    input.word cosine                         : same-rhyme -0.0083, diff-rhyme +0.0049, diff -0.0133
+    full embed cosine (stock)                 : same-rhyme +0.0615, diff-rhyme -0.0028, diff +0.0643
+    full embed cosine (stripped)              : same-rhyme +0.0031, diff-rhyme +0.0004, diff +0.0027
+    direct q_first.k_first (stock embed)      : same-rhyme +0.1407, diff-rhyme -0.0044, diff +0.1451
+    direct q_first.k_first (stripped embed)   : same-rhyme +0.0132, diff-rhyme +0.0027, diff +0.0105
+    direct q_first.k_first (input.word only)  : same-rhyme -0.0223, diff-rhyme +0.0152, diff -0.0374
+    direct q_first.k_first (tags proj only)   : same-rhyme +0.0373, diff-rhyme -0.0073, diff +0.0447
+    direct q_first.k_first (sound proj only)  : same-rhyme +1.5695, diff-rhyme -0.0902, diff +1.6596
+  (c) Stratified by tag overlap (0 shared tags  , n= 5883): stock -0.2160, stripped -0.3410, delta -0.1249 nats
+  (c) Stratified by tag overlap (>=1 shared tags, n= 4500): stock -0.2364, stripped -0.3737, delta -0.1373 nats
+  (d) Mean shared tags on elig_d3: cue_rhyme 0.601 vs cue_other 0.593
+
+E3. Chinese-only exact-match (n=10,828) and tag-twin exact-match vs 20 norm-matched tag controls:
+  tag-twins in CH: 90 of 376 chars; induction queries on twins 271, non-twin CH 10,557
+  exact-match CH (%)          : stock +81.188 -> stripped +79.313 (delta -1.875 pp; rhymes-only -1.330, rest-only -0.646) | controls med -0.379 [-2.318, +0.009] (|ctrl|>=|sheet|: 1/20, ctrl<=sheet: 1/20)
+  exact-match signs (%)       : stock +81.244 -> stripped +81.688 (delta +0.443 pp; rhymes-only -0.138, rest-only +0.611) | controls med -0.046 [-0.932, +0.520] (|ctrl|>=|sheet|: 2/20, ctrl<=sheet: 19/20)
+  exact-match tag-twins (%)   : stock +86.716 -> stripped +84.133 (delta -2.583 pp; rhymes-only -2.952, rest-only -1.476) | controls med -0.369 [-7.380, +0.369] (|ctrl|>=|sheet|: 3/20, ctrl<=sheet: 3/20)
+  exact-match non-twin CH (%) : stock +81.046 -> stripped +79.189 (delta -1.857 pp; rhymes-only -1.288, rest-only -0.625) | controls med -0.379 [-2.359, +0.019] (|ctrl|>=|sheet|: 1/20, ctrl<=sheet: 1/20)
+  exact-match cadv CH (nats)  : stock +4.387 -> stripped +4.315 (delta -0.071 nats; rhymes-only -0.061, rest-only -0.007) | controls med -0.045 [-0.289, +0.000] (|ctrl|>=|sheet|: 9/20, ctrl<=sheet: 9/20)
+
+================================================================================================
+END & POST-RUN INTEGRITY
+================================================================================================
+weights sha256 post-run unchanged: True (7a1e5c2a1074...6ba90)
+stock tensors in memory unchanged: True
+runtime 136.7 s, peak RSS 1613 MB

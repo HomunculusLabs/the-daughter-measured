@@ -1,0 +1,208 @@
+D99-v independent audit of D99 | 2026-12-25 | stock, one thread, no training
+worker POSTHOC.md modified 2026-12-25T20:18:47.648817-05:00 sha256 40948229bb93353a069aa09a0f31d86d35e45f589af7fdab8dc7fdfb0f2943f0
+worker PREREG.md modified 2026-12-25T20:11:33.747167-05:00 sha256 e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970
+worker analyze.py modified 2026-12-25T20:19:29.483207-05:00 sha256 7ea14e03adf28dcd585e2b6a3f9b20acc76a44f0a56b91308bc973f263b1a7b8
+worker brief.md modified 2026-12-25T20:25:47.383214-05:00 sha256 e8455445392b3a65c68206d4da66930c6f4b29ca794b85c358d9973ef7fb1410
+worker crossed.tsv modified 2026-12-25T20:24:01.769372-05:00 sha256 03ef2b17c282d3c7ddf3b4ef798b7222bccb3ab27c47f92ee5385006cd7811a9
+worker followups.json modified 2026-12-25T20:24:54.515369-05:00 sha256 e499dbe4a4b5a4d774d55a83e6b5eb04938ff41baedf12d27fc235d37db78ced
+worker index_line.txt modified 2026-12-25T20:24:54.508566-05:00 sha256 432ae947bf8be2717023fa5624fbe4e55d88f1d46062ea68e9bf18cde1cd40ad
+worker output.txt modified 2026-12-25T20:24:05.131335-05:00 sha256 4b2706f232b10738f5c7e7e434b3e150f336ab0c1c3d655d1b5f3d1486f5f972
+worker placement.tsv modified 2026-12-25T20:24:01.483804-05:00 sha256 9ce8adfbb1dd73cff797070d96c49078d0ba312e9ff5bef456118448a7373cd2
+worker poem.txt modified 2026-12-25T20:24:05.129335-05:00 sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+worker verify.js modified 2026-12-25T20:22:45.418848-05:00 sha256 52b4d352ab634cdcf69b0e04043656eb105092e3e5d22bff43570be6f6dce167
+worker verify.txt modified 2026-12-25T20:26:01.816094-05:00 sha256 59ae8daf93155935654f969bdcffb591df9a579569cd0e06d10897570b187484
+Remove diagnostics() and call, prior code hash check: 6b217e806f226f9ee1e2b71f7efa454469ab4f06e43c72e3c3e6729eacaba086 True
+Omit extra output section and use prior script hash, prior log hash check: 66e5198a20144140d8a18e124207df33ed2d66fb20550104050cb7c0798225fc True
+Both TSV hashes in dated posthoc record and output. Original raw first files not independently timestamped.
+D99-v first.txt initial diagnostic: half-tie products were printed for the all-tie unigram matched-both column. Corrected in this audit to require two strict wins; no primary results affected.
+Control sensitivity prereg: and collocations can do this job; no pure structural interpretation. Show a sensitivity omitting all blocks using each individual measure in turn.
+D99-v code sha256 replica.py c594b9809cbba2f3e3aa11e599b597e0999662b9d04529141d0b2ffa5f5ff9e4 audit.py f0f65b29cd05c7007839942b07b3b23302d0f20e705e26ee052e4192b8ecaf1c
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG D99 e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970 PREREG D99-v 4878692a4f85e7938e93ed1405194b71c5a0b2386352001b15841ae93a51fe8a
+model {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8} CPU threads 1 nice 15 dtype torch.float64
+A unique placement pairs 192 192 stock batched two-arm vs unbatched prefix max error 3.552713678800501e-15
+B interaction quartets 128 normalization max error 8.881784197001252e-16 independent prefixes CacheInfo(hits=6036, misses=1724, maxsize=None, currsize=1724)
+A: credits out of 32 (ties half), accuracy, majority blocks out of 8, means, references /256, 50% random orientation; matched both requires two strict wins
+stock   VO   16/32 0.500000 3/8 +0.244978 bar=False refA=2/256 meanflip=72/256 blocks=+0.000000 +1.000000 +0.250000 +0.250000 +1.000000 +0.000000 +0.500000 +1.000000
+stock   BA   30/32 0.937500 7/8 +3.351713 bar=True refA=2/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +0.500000
+stock   LE   32/32 1.000000 8/8 +4.871655 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+stock   MA   32/32 1.000000 8/8 +4.172159 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+stock   DE   32/32 1.000000 8/8 +5.033936 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+stock   NUM  29/32 0.906250 7/8 +3.450562 bar=True refA=9/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +0.250000 +1.000000 +1.000000 +1.000000 +1.000000
+  stock matched both 14/32, macro 0.875000, all 171/192, domains [False, True, True] 2/3
+last1   VO   16/32 0.500000 4/8 +1.036916 bar=False refA=9/256 meanflip=16/256 blocks=+0.000000 +1.000000 +1.000000 +0.000000 +1.000000 +0.000000 +0.000000 +1.000000
+last1   BA   32/32 1.000000 8/8 +2.830595 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+last1   LE   29/32 0.906250 7/8 +3.569967 bar=True refA=9/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +0.250000
+last1   MA   32/32 1.000000 8/8 +4.841801 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+last1   DE   32/32 1.000000 8/8 +5.606395 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+last1   NUM  32/32 1.000000 8/8 +3.068211 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+  last1 matched both 16/32, macro 0.906250, all 173/192, domains [False, True, True] 2/3
+last2   VO   27/32 0.843750 7/8 +1.479465 bar=True refA=9/256 meanflip=3/256 blocks=+0.750000 +1.000000 +1.000000 +0.250000 +1.000000 +0.750000 +1.000000 +1.000000
+last2   BA   28/32 0.875000 7/8 +2.050639 bar=True refA=9/256 meanflip=3/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +0.750000 +1.000000 +1.000000 +0.250000
+last2   LE   32/32 1.000000 8/8 +5.852113 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+last2   MA   30/32 0.937500 8/8 +1.816518 bar=True refA=9/256 meanflip=1/256 blocks=+0.750000 +1.000000 +1.000000 +0.750000 +1.000000 +1.000000 +1.000000 +1.000000
+last2   DE   32/32 1.000000 8/8 +5.052296 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+last2   NUM  30/32 0.937500 8/8 +3.404830 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +0.750000 +0.750000 +1.000000 +1.000000 +1.000000
+  last2 matched both 23/32, macro 0.925347, all 179/192, domains [True, True, True] 3/3
+vocab   VO   15/32 0.468750 3/8 +0.280728 bar=False refA=9/256 meanflip=67/256 blocks=+0.000000 +1.000000 +0.250000 +0.250000 +1.000000 +0.000000 +0.250000 +1.000000
+vocab   BA   30/32 0.937500 7/8 +3.339314 bar=True refA=2/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +0.500000
+vocab   LE   32/32 1.000000 8/8 +4.879043 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+vocab   MA   32/32 1.000000 8/8 +4.180617 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+vocab   DE   32/32 1.000000 8/8 +5.041604 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+vocab   NUM  29/32 0.906250 7/8 +3.430689 bar=True refA=9/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +0.250000 +1.000000 +1.000000 +1.000000 +1.000000
+  vocab matched both 13/32, macro 0.869792, all 170/192, domains [False, True, True] 2/3
+uni     VO   16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+uni     BA   16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+uni     LE   16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+uni     MA   16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+uni     DE   16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+uni     NUM  16/32 0.500000 0/8 +0.000000 bar=False refA=0/256 meanflip=256/256 blocks=+0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000 +0.500000
+  uni matched both 0/32, macro 0.500000, all 96/192, domains [False, False, False] 0/3
+through VO   31/32 0.968750 8/8 +2.086079 bar=True refA=9/256 meanflip=1/256 blocks=+0.750000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+through BA   28/32 0.875000 7/8 +1.602204 bar=True refA=9/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +0.000000
+through LE   32/32 1.000000 8/8 +5.291667 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+through MA   32/32 1.000000 8/8 +1.527801 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+through DE   32/32 1.000000 8/8 +4.219224 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+through NUM  32/32 1.000000 8/8 +4.016097 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+  through matched both 27/32, macro 0.973958, all 187/192, domains [True, True, True] 3/3
+nopunct VO   17/32 0.531250 4/8 +0.359014 bar=False refA=2/256 meanflip=54/256 blocks=+0.000000 +1.000000 +0.750000 +0.000000 +1.000000 +0.000000 +0.500000 +1.000000
+nopunct BA   30/32 0.937500 7/8 +3.251673 bar=True refA=2/256 meanflip=2/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +0.500000
+nopunct LE   32/32 1.000000 8/8 +4.971586 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+nopunct MA   32/32 1.000000 8/8 +1.527801 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+nopunct DE   32/32 1.000000 8/8 +5.012964 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000 +1.000000
+nopunct NUM  31/32 0.968750 8/8 +4.373236 bar=True refA=9/256 meanflip=1/256 blocks=+1.000000 +1.000000 +1.000000 +0.750000 +1.000000 +1.000000 +1.000000 +1.000000
+  nopunct matched both 15/32, macro 0.901042, all 174/192, domains [False, True, True] 2/3
+B: block means, signflip, interaction bars. 2^8=256, 0.05/3, 0.10 nats, 7/8 positive
+ORDER-2 stock blocks +0.368801 +0.146782 -0.916242 +1.313950 -0.519982 +0.367927 +0.664839 -2.751106 mean=-0.165629 median=+0.257355 positive=5/8 p=160/256=0.625000 bar=False nullPass=4/256 LOO=-0.376997..+0.203725 both=6/32 mean arms=-1.004954,+0.839325
+ORDER-2 last1 blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=+0.672567,-0.672567
+ORDER-2 last2 blocks +0.680559 +0.332097 -0.614534 +0.444440 -0.883441 +0.269741 +0.062033 -2.881348 mean=-0.323807 median=+0.165887 positive=5/8 p=183/256=0.714844 bar=False nullPass=3/256 LOO=-0.467287..+0.041556 both=0/32 mean arms=-0.501262,+0.177456
+ORDER-2 vocab blocks +0.364123 +0.159421 -0.918879 +1.340773 -0.484273 +0.389158 +0.695510 -2.690954 mean=-0.143140 median=+0.261772 positive=5/8 p=156/256=0.609375 bar=False nullPass=4/256 LOO=-0.355128..+0.220833 both=6/32 mean arms=-0.991465,+0.848325
+ORDER-2 uni blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-0.031090,+0.031090
+ORDER-2 first blocks +1.306255 +5.111414 +4.997496 +2.728944 +4.845152 +4.051211 +4.310327 +3.480491 mean=+3.853911 median=+4.180769 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+3.674268..+4.217862 
+ORDER-2 second blocks +0.368801 +0.146782 -0.916242 +1.313950 -0.519982 +0.367927 +0.664839 -2.751106 mean=-0.165629 median=+0.257355 positive=5/8 p=160/256=0.625000 bar=False nullPass=4/256 LOO=-0.376997..+0.203725 
+ORDER-2 tail blocks +0.062621 +0.001611 -0.246252 +0.075817 -0.084016 -0.537248 -0.281627 +0.276370 mean=-0.091590 median=-0.041202 positive=4/8 p=209/256=0.816406 bar=False nullPass=3/256 LOO=-0.144156..-0.027925 
+PARTICLE-Q stock blocks +0.171965 +0.264892 +0.279234 +0.519986 +0.191863 +0.403371 +0.183219 +0.108849 mean=+0.265422 median=+0.228377 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+0.229056..+0.287790 both=10/32 mean arms=-0.013088,+0.278510
+PARTICLE-Q last1 blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-0.587270,+0.587270
+PARTICLE-Q last2 blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-0.236624,+0.236624
+PARTICLE-Q vocab blocks +0.171965 +0.264892 +0.279234 +0.519986 +0.191863 +0.403371 +0.183219 +0.108849 mean=+0.265422 median=+0.228377 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+0.229056..+0.287790 both=10/32 mean arms=-0.013088,+0.278510
+PARTICLE-Q uni blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-1.468665,+1.468665
+MEASURE-GAP stock blocks +0.664602 +1.590036 +1.444601 +1.073063 -0.445022 +0.345196 -0.247389 +1.544904 mean=+0.746249 median=+0.868832 positive=6/8 p=7/256=0.027344 bar=False nullPass=4/256 LOO=+0.625708..+0.916431 both=4/32 mean arms=+0.568573,+0.177676
+MEASURE-GAP last1 blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=+0.138100,-0.138100
+MEASURE-GAP last2 blocks +0.958039 +1.706887 +0.536533 +1.976524 -0.431661 +0.070372 -0.409102 +1.423830 mean=+0.728928 median=+0.747286 positive=6/8 p=9/256=0.035156 bar=False nullPass=4/256 LOO=+0.550700..+0.894726 both=0/32 mean arms=+0.392168,+0.336760
+MEASURE-GAP vocab blocks +0.664602 +1.590036 +1.444601 +1.073063 -0.445022 +0.345196 -0.247389 +1.544904 mean=+0.746249 median=+0.868832 positive=6/8 p=7/256=0.027344 bar=False nullPass=4/256 LOO=+0.625708..+0.916431 both=4/32 mean arms=+0.568573,+0.177676
+MEASURE-GAP uni blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-0.438248,+0.438248
+drop 句 6 mean=+0.679982 median=+0.868832 4
+drop 朵 6 mean=+0.705388 median=+0.894899 4
+drop 杯 5 mean=+1.081043 median=+1.444601 4
+drop 滴 7 mean=+0.646484 median=+0.664602 5
+drop 片 6 mean=+1.110400 median=+1.258832 6
+drop 盞 6 mean=+0.472509 median=+0.504899 4
+drop 輪 5 mean=+0.636549 median=+0.664602 4
+drop 雙 7 mean=+0.699561 median=+0.664602 5
+MEASURE-NEAR stock blocks +5.107393 +4.268605 +3.352852 +4.219886 +2.672118 +4.665016 +1.831357 +1.942183 mean=+3.507426 median=+3.786369 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+3.278860..+3.746865 both=12/32 mean arms=+0.622276,+2.885150
+MEASURE-NEAR last1 blocks +5.624935 +2.771192 +2.266098 +5.077721 +1.796086 +3.921164 +1.054650 +2.838803 mean=+3.168831 median=+2.804997 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+2.817959..+3.470857 both=12/32 mean arms=+0.611734,+2.557097
+MEASURE-NEAR last2 blocks +5.035150 +3.959333 +2.812041 +3.787983 +2.388624 +4.125396 +2.223144 +1.471465 mean=+3.225392 median=+3.300012 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+2.966855..+3.475953 both=12/32 mean arms=+0.628886,+2.596506
+MEASURE-NEAR vocab blocks +5.107393 +4.268605 +3.352852 +4.219886 +2.672118 +4.665016 +1.831357 +1.942183 mean=+3.507426 median=+3.786369 positive=8/8 p=1/256=0.003906 bar=True nullPass=4/256 LOO=+3.278860..+3.746865 both=12/32 mean arms=+0.622276,+2.885150
+MEASURE-NEAR uni blocks +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 +0.000000 mean=+0.000000 median=+0.000000 positive=0/8 p=256/256=1.000000 bar=False nullPass=0/256 LOO=+0.000000..+0.000000 both=0/32 mean arms=-0.438248,+0.438248
+drop 句 6 mean=+3.575368 median=+3.786369 6
+drop 朵 6 mean=+3.122022 median=+3.012485 6
+drop 杯 5 mean=+3.122977 median=+3.352852 5
+drop 滴 7 mean=+3.529508 median=+4.219886 7
+drop 片 6 mean=+3.925989 median=+4.244245 6
+drop 盞 6 mean=+3.641437 median=+3.786369 6
+drop 輪 5 mean=+3.721319 median=+4.219886 5
+drop 雙 7 mean=+3.405646 median=+3.352852 7
+Pr(>=7/8) independent p=0.5 -> 0.03515625
+Pr(>=7/8) independent p=0.7 -> 0.25529833
+Pr(>=7/8) independent p=0.8 -> 0.50331648
+Pr(>=7/8) independent p=0.9 -> 0.81310473
+direction test -1.0 A False B False B p 256 /256
+direction test 1.0 A True B True B p 1 /256
+direction test 0.0 A False B False B p 256 /256
+A aligned and reversed, B aligned and reversed, unigram null passed
+ritual ~ 80 0.85 seed 20261225 '~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你' matches D99 file stripped: True
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG D99 e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970 PREREG D99-v 4878692a4f85e7938e93ed1405194b71c5a0b2386352001b15841ae93a51fe8a
+placement.tsv all keys, words and signs MATCH; numeric cells 2688 rows 192 max abs error 7.993605777301127e-15
+per-column maximum absolute deviations f_lp=7.105e-15 first=3.553e-15 full=7.105e-15 g_lp=7.105e-15 last1=7.994e-15 last2=7.105e-15 mark=3.109e-15 no_mark=5.773e-15 second=3.553e-15 swap_index=0 tail=5.329e-15 through_swap=5.329e-15 unigram=0 vocab=7.994e-15
+crossed.tsv all keys, words and signs MATCH; numeric cells 1536 rows 128 max abs error 6.217248937900877e-15
+per-column maximum absolute deviations d1=2.665e-15 d2=3.553e-15 f1_lp=1.776e-15 f2_lp=3.553e-15 full=5.773e-15 g1_lp=2.665e-15 g2_lp=2.22e-15 last1=3.553e-15 last2=2.665e-15 last3=2.22e-15 unigram=0 vocab=6.217e-15
+Whole stock distribution check 2009/2009 contexts x 384 outputs; max_single_error=7.105e-15 max_norm_error=8.882e-16 max_mix_error=2.220e-16
+Batch-matched maximum absolute PARTICLE-Q copy difference: 8.882e-16; mathematical cancellation for absent targets in each fixed prefix.
+in-vocabulary follow-up wording: [('今天', [50, 68]), ('哪天', [218, 68]), ('今年', [50, 11]), ('哪年', [218, 11]), ('昨天', [66, 68])]
+Trace of worker claims and controls, linked to original output line numbers
+L4–6: 384 placement arms and 512 crossed arms; exact alphabet, no repeats or unknowns; matches.
+Rules PREREG A: 8 blocks x 4, 75.00%, >=7/8 majorities. B: >=7/8 positive, median >=0.10, fraction <= 0.016667
+L11 sign-only power if independent reliability 0.5: 3.52%
+L12 sign-only power if independent reliability 0.7: 25.53%
+L13 sign-only power if independent reliability 0.8: 50.33%
+L14 sign-only power if independent reliability 0.9: 81.31%
+L25 VO: full 16/32, last1 16/32, full+local disagree on 6, swapped portion 31/32, blocks 3/8
+L31 BA: full 30/32, last1 32/32, full+local disagree on 2, swapped portion 28/32, blocks 7/8
+L37 LE: full 32/32, last1 29/32, full+local disagree on 3, swapped portion 32/32, blocks 8/8
+L43 MA: full 32/32, last1 32/32, full+local disagree on 0, swapped portion 32/32, blocks 8/8
+L49 DE: full 32/32, last1 32/32, full+local disagree on 0, swapped portion 32/32, blocks 8/8
+L55 NUM: full 29/32, last1 32/32, full+local disagree on 3, swapped portion 32/32, blocks 7/8
+L64 full: 171/192 wins; equal-domain 87.50%
+L65 last1: 173/192 wins; equal-domain 90.62%
+L66 last2: 179/192 wins; equal-domain 92.53%
+L67 vocab: 170/192 wins; equal-domain 86.98%
+L68 unigram: 0/192 wins; equal-domain 50.00%
+L69 no_mark: 174/192 wins; equal-domain 90.10%
+L70 through_swap: 187/192 wins; equal-domain 97.40%
+L68 ties: 192 placement; B unigram ties 128
+L72 VO and BA both 14/32
+example ~我會寄信給你。 ~我會信寄給你。 -1.2794
+example ~我把信寄給你。 ~我把寄信給你。 +2.7206
+example ~我聽了歌。 ~我了聽歌。 +6.2640
+example ~還有一朵花。 ~還有朵一花。 +7.4677
+L59 numeral misses ['~還有兩滴水。', '~還有三滴水。', '~還有四滴水。']
+L164 VO prior wins reversed after continuation 15
+L165 BA prior wins reversed after continuation 0
+L163 particles full=96/96
+L163 particles last1=93/96
+L163 particles last2=94/96
+L163 particles no_mark=96/96
+L163 particles through_swap=96/96
+L77 order quartet first +3.8539
+L77 order quartet second -0.1656
+L77 order quartet tail -0.0916
+L88 ORDER-2: 5/8 wins mean=-0.1656 median=+0.2574 flip=0.625000 bar=False leave_one=[-0.3770,+0.2037] chance_of_B_bar=0.015625 variants 19/32 both=6/32
+L101 PARTICLE-Q: 8/8 wins mean=+0.2654 median=+0.2284 flip=0.003906 bar=True leave_one=[+0.2291,+0.2878] chance_of_B_bar=0.015625 variants 27/32 both=10/32
+L114 MEASURE-GAP: 6/8 wins mean=+0.7462 median=+0.8688 flip=0.027344 bar=False leave_one=[+0.6257,+0.9164] chance_of_B_bar=0.015625 variants 24/32 both=4/32
+local-last1 blocks 0/8
+flower vs wine ~一朵紅花 ~一朵紅酒 ~一杯紅酒 ~一杯紅花 +3.803862 -3.205020
+negative blocks ['片白雲杯白酒', '片秋葉輪秋月'] registered sensitivity omitting 片 confirmed L132: omit 片 +1.1104 6/6 +1.2588
+L136 MEASURE-NEAR: 8/8 wins mean=+3.5074 median=+3.7864 flip=0.003906 bar=True leave_one=[+3.2789,+3.7469] chance_of_B_bar=0.015625 variants 32/32 both=12/32
+local-last1 blocks 8/8
+flower vs wine ~一朵花 ~一朵酒 ~一杯酒 ~一杯花 +3.462763 +1.572386
+L159 placement=PARTIAL domains=2/3 rows=5/6 beyond-adjacency=1/3
+Saved rows max copy diff 8.882e-16
+Exploratory d99 control from direct log odds, not from stored margins
+L184 w-u positive=8/8 mean=+0.4735 median=+0.4295 flip=0.003906 same_numerical_bar=True
+L185 w-t positive=5/8 mean=+0.0574 median=+0.0605 flip=0.082031 same_numerical_bar=False
+L186 t-u positive=8/8 mean=+0.4161 median=+0.4092 flip=0.003906 same_numerical_bar=True
+POSTHOC labeled and separate; earlier subject cue, not identified question type.
+Every literal -> worker output.txt receipt L; eim1 digit is identifier only.
+brief.md:2 1->L1
+brief.md:4 D99->L1
+brief.md:8 2/3->L159 5/6->L159 171/192->L64 173/192->L65 87.50%->L64 90.62%->L65 92.53%->L66 50.00%->L68
+brief.md:10 8->L9 4->L87 75.00%->L10 7/8->L10
+brief.md:14 16/32->L25 16/32->L27
+brief.md:15 30/32->L31 32/32->L33
+brief.md:16 32/32->L37 29/32->L39
+brief.md:17 32/32->L43 32/32->L45
+brief.md:18 32/32->L49 32/32->L51
+brief.md:19 29/32->L55 32/32->L57
+brief.md:21 14/32->L72 31/32->L27 15->L164 96/96->L163
+brief.md:25 7/8->L10 0.10->L10 0.016667->L10 1/3->L159
+brief.md:27 8/8->L101 +0.2654->L101 +0.2284->L101 0.003906->L101 27/32->L102 8.882e-16->L104 10/32->L102
+brief.md:28 5/8->L88 -0.1656->L88 0.625000->L88 +3.8539->L77
+brief.md:29 6/8->L114 +0.7462->L114 0.027344->L114 4/32->L115 8/8->L138
+brief.md:33 +0.4735->L184 +0.4161->L186 8/8->L186 +0.0574->L185 5/8->L185
+brief.md:35 2009/2009->L19
+brief.md:41 0.8->L13 50.33%->L13
+brief.md 58 numeric occurrences matched.
+Every literal -> worker output.txt receipt L; eim1 digit is identifier only.
+index_line.txt:1 D99->L1 96/96->L163 29/32->L55 14/32->L72 171/192->L64 173/192->L65 50.00%->L9 1/3->L159 8/8->L186
+index_line.txt 9 numeric occurrences matched.
+audit end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG D99 e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970 PREREG D99-v 4878692a4f85e7938e93ed1405194b71c5a0b2386352001b15841ae93a51fe8a
+ALL REPRODUCTION AND NUMBER CHECKS PASS

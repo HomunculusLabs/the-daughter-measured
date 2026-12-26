@@ -1,0 +1,305 @@
+
+==============================================================================================================
+D53 — what brings the cat, what the cat brings   [SMOKE: dummy cat 尋, dummy groups]
+==============================================================================================================
+G1 weights sha256 as recorded (start): OK
+G5 hand-made corpus: 2.5000 (2.5 on paper), 1.5000 (1.5), 2.423077 (2.423077), [1.0, 0.0, 0.0, 1.0] ([1, 0, 0, 1]): OK
+corpus: 4000 poems, seeds 95300001..95304000, prompt ~, 80 characters each, temperature 0.85; 320000 characters
+groups: aging 她 話 草 兩 將 成; kinship 荷 別 共 月 歸 深 走; time 暖 玉 歌 哪; winter 邊 樂 重; wine 侯 上 原
+G2 stock generate() writes the same poems: 20 of 20 spread over the corpus, 27 of 27 cat poems: OK
+G3 odds of the cat equal stock forward()'s on 20 poems, all 80 steps: largest difference 1.7e-18; the saved single-precision ones within 3.7e-06 of their size: OK
+
+==============================================================================================================
+1. HOW OFTEN A FIRST CAT COMES
+==============================================================================================================
+G4 first cats written 27, expected from her odds 29.4 (standard error 5.4, -0.44 of them): OK
+one cat poem in 148 poems written, one in 136 by her odds
+effective number of poems behind the odds: 3521 (bar 40)
+the 1% of poems with the highest odds hold 2.6% of all expected cats, the top 10% 17.6%
+largest single chance at any step: 0.0088; median chance per step 4.7e-05
+first cats by place in the poem, share of the odds (characters 1-10, 11-20, ... 71-80): 19.4% 15.1% 13.4% 11.8% 10.9% 10.3% 9.9% 9.3%
+  the same for the written ones: 5 6 2 7 3 3 1 0
+written cats: 27, bar 40: INCONCLUSIVE by the card
+
+==============================================================================================================
+2. BEFORE THE FIRST CAT: cat pages against cat-free pages cut at the same place
+==============================================================================================================
+G6 placebo, the odds handed to other poems, mean of 20: aging 1.005, kinship 1.002, time 0.987, winter 1.002, wine 0.998 (largest scatter of a single one 0.039): OK
+words on a page before a first cat: 24.3 by her odds, matched pages 24.6; before the written cats 20.9, matched 20.4
+
+share of the words:        before a first cat   matched pages   | written cats: group characters found / expected, cats with any
+  aging                   0.21%                0.21%         | 1 / 1.2, in 1 of 27 (expected 0.9)
+  kinship                 3.06%                2.69%         | 17 / 15.6, in 13 of 27 (expected 9.2)
+  time                    1.36%                1.22%         | 8 / 7.0, in 5 of 27 (expected 4.6)
+  winter                  0.18%                0.15%         | 0 / 0.9, in 0 of 27 (expected 0.7)
+  wine                    0.42%                0.39%         | 4 / 2.3, in 4 of 27 (expected 1.9)
+
+BY HER ODDS (these decide)
+before aging    ratio 1.00 [0.88, 1.17]  larger than 19.2% of random sets (need 95.00%; middle 1.07, 95th 1.20)  weakest without one: 0.91 (no 兩)  -> ruled out
+before kinship  ratio 1.14 [1.09, 1.19]  larger than 94.4% of random sets (need 98.75%; middle 0.97, 95th 1.16)  weakest without one: 1.13 (no 共)  -> ruled out
+before time     ratio 1.11 [1.03, 1.24]  larger than 79.5% of random sets (need 98.75%; middle 1.04, 95th 1.24)  weakest without one: 1.06 (no 歌)  -> ruled out
+before winter   ratio 1.25 [1.06, 1.41]  larger than 82.2% of random sets (need 98.75%; middle 1.09, 95th 1.30)  weakest without one: 1.20 (no 重)  -> ruled out
+before wine     ratio 1.06 [0.96, 1.17]  larger than 61.0% of random sets (need 98.75%; middle 1.04, 95th 1.24)  weakest without one: 1.05 (no 原)  -> ruled out
+
+the first 4000 poems alone (for crosscheck.py): expected cats 29.4008; aging 0.9996, kinship 1.1393, time 1.1135, winter 1.2486, wine 1.0648
+
+BY THE CATS SHE WROTE (the check)
+dice   aging    ratio 0.83 [0.00, 3.36]  contains the odds' 1.00
+dice   kinship  ratio 1.09 [0.67, 1.70]  contains the odds' 1.14
+dice   time     ratio 1.14 [0.31, 2.34]  contains the odds' 1.11
+dice   winter   ratio 0.00 [0.00, 4.30]  contains the odds' 1.25
+dice   wine     ratio 1.73 [0.39, 3.26]  contains the odds' 1.06
+the dice's intervals contain the odds' ratio for 5 of 5 groups (4 needed): OK
+
+the same groups, other rulers (by her odds)
+            stricter controls     10 characters before    without the last one    pages with at least one
+  aging     1.01 [0.90, 1.19]    1.06 [0.94, 1.26]    0.97 [0.86, 1.15]    1.00 [0.89, 1.17]   (3.9% against 3.9%)
+  kinship   1.09 [1.04, 1.13]    1.21 [1.17, 1.25]    1.15 [1.10, 1.19]    1.09 [1.06, 1.12]   (41.1% against 37.7%)
+  time      1.07 [1.00, 1.20]    1.16 [1.08, 1.26]    1.12 [1.04, 1.25]    1.09 [1.04, 1.18]   (21.0% against 19.3%)
+  winter    1.22 [1.03, 1.37]    1.51 [1.27, 1.74]    1.23 [1.03, 1.38]    1.21 [1.02, 1.31]   (3.8% against 3.2%)
+  wine      1.05 [0.95, 1.16]    1.12 [0.98, 1.25]    1.05 [0.95, 1.16]    1.06 [0.96, 1.17]   (8.3% against 7.8%)
+
+variants (by her odds)
+  aging, card only           0.99 [0.85, 1.21]
+  aging without 白            1.10 [0.95, 1.34]
+  髮 老 only                   0.99 [0.69, 1.29]
+  aging, wide                1.09 [1.01, 1.17]
+  kinship, card only         1.18 [0.77, 1.86]
+  kinship, persons only      1.14 [1.09, 1.19]
+  兒 alone                    1.00 [0.75, 1.35]
+  kinship, wide              1.11 [1.07, 1.16]
+  time, wide                 1.11 [1.04, 1.24]
+  winter, wide               1.09 [1.01, 1.18]
+  wine, wide                 1.10 [0.99, 1.21]
+
+L3. how much of the excess stands right before the cat
+  aging    excess -0.0000 characters per page, right before the cat +0.0012 = -6067%; it stands right before 0.26% of first cats, 0.14% of matched pages
+  kinship  excess +0.0908 characters per page, right before the cat -0.0045 = -5%; it stands right before 1.25% of first cats, 1.73% of matched pages
+  time     excess +0.0336 characters per page, right before the cat -0.0026 = -8%; it stands right before 0.54% of first cats, 0.82% of matched pages
+  winter   excess +0.0089 characters per page, right before the cat +0.0009 = 10%; it stands right before 0.18% of first cats, 0.10% of matched pages
+  wine     excess +0.0062 characters per page, right before the cat +0.0008 = 13%; it stands right before 0.32% of first cats, 0.25% of matched pages
+
+single members, before (by her odds): 她 0.80  話 0.99  草 0.99  兩 1.16  將 1.06  成 1.05  荷 1.02  別 1.33  共 1.50  月 1.14  歸 1.10  深 1.21  走 0.99  暖 1.22  玉 0.95  歌 1.15  哪 0.90  邊 1.11  樂 1.23  重 1.67  侯 1.04  上 1.05  原 1.20
+
+==============================================================================================================
+2b. BEFORE THE FIRST CAT, CONTROLS MATCHED ON THE CHARACTER JUST BEFORE AS WELL (added before any result, after D52's 6.23 for 的)
+==============================================================================================================
+odds on pages with at least one partner 97.649%, with at least 100 partners 53.2%; effective number of poems 3526 (bar 40); written cats with a partner 27 of 27
+right after 的 stand 0.5% of first cats by her odds, 0 of 27 written ones; 3.5% of cat-free pages cut at the same places
+placebo, the odds dealt out among pages of the same place and last character, mean of 10: aging 0.994, kinship 1.000, time 1.002, winter 1.000, wine 1.000 (largest scatter of a single one 0.014): OK
+
+share of the words:        before a first cat   partners (same place, same last character)   | written cats: group characters found / expected
+  aging                   0.21%                0.21%                                      | 1 / 1.1
+  kinship                 3.04%                2.69%                                      | 17 / 16.1
+  time                    1.35%                1.24%                                      | 8 / 7.7
+  winter                  0.18%                0.15%                                      | 0 / 0.7
+  wine                    0.41%                0.40%                                      | 4 / 2.6
+
+BY HER ODDS, SAME PLACE AND SAME LAST CHARACTER (main test by the deviation of 10:14; the bars are the registered ones)
+same last character, aging    ratio 0.99 [0.86, 1.15]  larger than 11.2% of random sets (need 95.00%; middle 1.05, 95th 1.12)  weakest without one: 0.94 (no 兩)  -> ruled out
+same last character, kinship  ratio 1.13 [1.09, 1.18]  larger than 94.7% of random sets (need 98.75%; middle 0.98, 95th 1.15)  weakest without one: 1.09 (no 月)  -> ruled out
+same last character, time     ratio 1.09 [1.01, 1.21]  larger than 85.9% of random sets (need 98.75%; middle 1.01, 95th 1.14)  weakest without one: 1.02 (no 歌)  -> ruled out
+same last character, winter   ratio 1.15 [0.97, 1.30]  larger than 89.6% of random sets (need 98.75%; middle 1.06, 95th 1.17)  weakest without one: 1.12 (no 樂)  -> ruled out
+same last character, wine     ratio 1.03 [0.93, 1.14]  larger than 52.9% of random sets (need 98.75%; middle 1.03, 95th 1.12)  weakest without one: 1.02 (no 原)  -> ruled out
+
+the first 4000 poems alone with partners from the whole corpus (for crosscheck.py): aging 0.9855, kinship 1.1333, time 1.0869, winter 1.1550, wine 1.0334
+
+BY THE CATS SHE WROTE, SAME PLACE AND SAME LAST CHARACTER
+dice, same last character, aging    ratio 0.94 [0.00, 3.45]  contains the odds' 0.99
+dice, same last character, kinship  ratio 1.06 [0.61, 1.54]  contains the odds' 1.13
+dice, same last character, time     ratio 1.04 [0.28, 2.13]  contains the odds' 1.09
+dice, same last character, winter   ratio 0.00 [0.00, 5.58]  contains the odds' 1.15
+dice, same last character, wine     ratio 1.52 [0.28, 3.78]  contains the odds' 1.03
+
+other rulers, same last character (by her odds)
+            pages that end on 的      all other pages         10 characters before    pages with at least one
+  aging     0.96 [0.77, 1.15]    0.99 [0.86, 1.15]    0.94 [0.84, 1.09]    1.00 [0.87, 1.16]   (3.8% against 3.8%)
+  kinship   1.11 [1.05, 1.18]    1.13 [1.09, 1.18]    1.23 [1.19, 1.27]    1.09 [1.06, 1.12]   (40.9% against 37.7%)
+  time      1.13 [1.05, 1.24]    1.09 [1.01, 1.21]    1.13 [1.05, 1.22]    1.08 [1.03, 1.16]   (20.9% against 19.4%)
+  winter    1.11 [0.85, 1.35]    1.16 [0.97, 1.31]    1.32 [1.13, 1.47]    1.14 [0.96, 1.26]   (3.7% against 3.3%)
+  wine      0.99 [0.87, 1.14]    1.03 [0.93, 1.14]    1.04 [0.92, 1.15]    1.05 [0.95, 1.14]   (8.2% against 7.9%)
+variants, same last character: aging, card only 0.98 [0.84, 1.15]; aging without 白 1.04 [0.89, 1.24]; 髮 老 only 1.00 [0.69, 1.33]; aging, wide 1.05 [0.98, 1.12]; kinship, card only 1.09 [0.71, 1.70]; kinship, persons only 1.13 [1.09, 1.18]; 兒 alone 1.02 [0.76, 1.35]; kinship, wide 1.12 [1.07, 1.16]; time, wide 1.08 [1.01, 1.21]; winter, wide 1.06 [0.98, 1.15]; wine, wide 1.03 [0.93, 1.13]
+single members, same last character: 她 0.88  話 0.99  草 1.02  兩 1.05  將 1.03  成 1.02  荷 1.08  別 1.11  共 1.08  月 1.14  歸 1.09  深 1.15  走 1.06  暖 1.10  玉 0.97  歌 1.13  哪 0.92  邊 1.09  樂 1.17  重 1.17  侯 0.81  上 1.04  原 1.14
+
+==============================================================================================================
+3. AFTER THE CAT: twins, the same page written on with 貓, with her own next character, and with a rare word
+==============================================================================================================
+500 pages from 500 poems; rare words (0 to 11 times in her training text): 幸姐債漢繡兮換喊盞火面紙吻妹終魂昔呼琴情地皆把遍雙敢眼季午帶門住輪逢半覺先宵什路
+twins share the page before, and differ in the character put there: OK
+effective number of source poems: 500 (bar 40); 46.6 characters left to write on average
+
+share of the words:        after the cat   after her own character   after a rare word   cat-free pages at the same place   characters counted
+  aging                   0.15%           0.18%                    0.25%               0.18%                              25 / 30
+  kinship                 1.82%           2.42%                    2.12%               2.16%                              296 / 395
+  time                    1.12%           1.24%                    1.02%               1.08%                              182 / 202
+  winter                  0.16%           0.10%                    0.16%               0.12%                              26 / 16
+  wine                    0.28%           0.26%                    0.30%               0.27%                              45 / 42
+
+THE CAT'S PART: after the cat / after her own character on the same page (this decides)
+after aging    ratio 0.83 [0.54, 1.19]  larger than 17.1% of random sets (need 95.00%; middle 1.05, 95th 1.72)  weakest without one: 0.73 (no 將)  -> ruled out
+after kinship  ratio 0.75 [0.64, 0.87]  larger than 1.0% of random sets (need 98.75%; middle 0.98, 95th 1.17)  weakest without one: 0.72 (no 歸)  -> ruled out
+after time     ratio 0.90 [0.77, 1.07]  larger than 29.9% of random sets (need 98.75%; middle 0.98, 95th 1.31)  weakest without one: 0.61 (no 歌)  -> ruled out
+after winter   ratio 1.63 [0.93, 2.98]  larger than 88.0% of random sets (need 98.75%; middle 1.18, 95th 1.81)  weakest without one: 1.36 (no 重)  -> undecided
+after wine     ratio 1.07 [0.83, 1.57]  larger than 70.0% of random sets (need 98.75%; middle 1.00, 95th 1.19)  weakest without one: 0.00 (no 上)  -> undecided
+
+after the cat / cat-free pages at the same place  =  the page's part  x  the cat's part   | and the cat against a rare word
+  aging    0.84 [0.43, 1.30]  =  1.00 [0.57, 1.43]  x  0.83 [0.54, 1.19]   | 0.62 [0.26, 1.56]   (a rare word / her own character 1.35 [0.60, 2.57])
+  kinship  0.84 [0.71, 0.97]  =  1.12 [0.97, 1.29]  x  0.75 [0.64, 0.87]   | 0.86 [0.72, 0.98]   (a rare word / her own character 0.88 [0.74, 1.01])
+  time     1.04 [0.85, 1.22]  =  1.15 [0.95, 1.39]  x  0.90 [0.77, 1.07]   | 1.09 [0.88, 1.36]   (a rare word / her own character 0.83 [0.66, 1.01])
+  winter   1.30 [0.61, 1.89]  =  0.80 [0.51, 1.20]  x  1.63 [0.93, 2.98]   | 1.01 [0.58, 1.57]   (a rare word / her own character 1.61 [0.99, 2.95])
+  wine     1.01 [0.76, 1.31]  =  0.95 [0.60, 1.29]  x  1.07 [0.83, 1.57]   | 0.93 [0.61, 1.34]   (a rare word / her own character 1.15 [0.78, 1.95])
+
+the same against cat-free pages that also end on the same character (7 of 500 pages have none): after the cat  =  the page's part  x  the cat's part
+  same last character, aging    0.84 [0.43, 1.29]  =  1.01 [0.55, 1.54]  x  0.83 [0.54, 1.19]
+  same last character, kinship  0.84 [0.69, 0.98]  =  1.12 [0.96, 1.32]  x  0.75 [0.64, 0.87]
+  same last character, time     0.97 [0.78, 1.15]  =  1.07 [0.85, 1.31]  x  0.90 [0.77, 1.07]
+  same last character, winter   1.21 [0.62, 1.92]  =  0.74 [0.48, 1.16]  x  1.63 [0.93, 2.98]
+  same last character, wine     1.12 [0.80, 1.46]  =  1.04 [0.68, 1.48]  x  1.07 [0.83, 1.57]
+the cats she wrote, after them, against such pages: aging 2 found, ratio 1.41 [0.00, 2.95]; kinship 20 found, ratio 0.97 [0.51, 1.60]; time 6 found, ratio 0.44 [0.13, 1.02]; winter 0 found, ratio 0.00 [0.00, 0.00]; wine 3 found, ratio 1.10 [0.00, 2.94]
+
+after against before in the same poems (twins), next to the same for cat-free pages
+  aging    1.47 [0.65, 4.33]   cat-free 0.87 [0.86, 0.87]
+  kinship  0.61 [0.50, 0.70]   cat-free 0.80 [0.79, 0.80]
+  time     0.79 [0.63, 1.01]   cat-free 0.88 [0.88, 0.89]
+  winter   0.87 [0.34, 1.79]   cat-free 0.82 [0.82, 0.83]
+  wine     0.68 [0.45, 1.08]   cat-free 0.69 [0.68, 0.70]
+
+the cats she wrote: after them, group characters found / expected from cat-free pages at the same place, and after / before
+  aging    2 / 1.8, ratio 1.11 [0.00, 2.28]; after / before 1.15 [0.00, 2.22] (cat-free 0.86)
+  kinship  20 / 21.1, ratio 0.95 [0.46, 1.68]; after / before 0.68 [0.37, 1.23] (cat-free 0.78)
+  time     6 / 10.5, ratio 0.57 [0.18, 1.06]; after / before 0.43 [0.17, 1.78] (cat-free 0.87)
+  winter   0 / 1.2, ratio 0.00 [0.00, 0.00]; after / before nan [nan, nan] (cat-free 0.81)
+  wine     3 / 2.7, ratio 1.12 [0.00, 2.64]; after / before 0.43 [0.00, 1.36] (cat-free 0.67)
+
+other rulers (the cat's part): within 10 characters; share of pages with at least one
+  aging    1.35 [0.61, 2.67]    0.87 [0.56, 1.21]   (4.0% against 4.6%)
+  kinship  0.56 [0.42, 0.69]    0.85 [0.74, 0.94]   (35.4% against 41.8%)
+  time     1.01 [0.68, 1.34]    0.91 [0.77, 1.04]   (22.4% against 24.6%)
+  winter   0.81 [0.00, 2.02]    1.20 [0.73, 2.11]   (3.6% against 3.0%)
+  wine     1.47 [0.80, 3.48]    1.15 [0.89, 1.64]   (7.8% against 6.8%)
+variants (the cat's part): aging, card only 0.71 [0.39, 1.14]; aging without 白 0.87 [0.52, 1.31]; 髮 老 only 1.00 [0.99, 1.01]; aging, wide 0.90 [0.77, 1.11]; kinship, card only 0.44 [0.13, 1.17]; kinship, persons only 0.74 [0.63, 0.86]; 兒 alone 1.67 [0.63, 4.34]; kinship, wide 0.74 [0.64, 0.86]; time, wide 0.88 [0.74, 1.04]; winter, wide 0.99 [0.66, 1.29]; wine, wide 1.11 [0.84, 1.55]
+single members, after (the cat's part): 她 0.71 (5/7)  話 1.00 (2/2)  草 1.00 (1/1)  兩 0.64 (9/14)  將 1.50 (6/4)  成 1.00 (2/2)  荷 inf (1/0)  別 0.33 (3/9)  共 2.00 (4/2)  月 0.71 (253/355)  歸 1.38 (22/16)  深 3.00 (3/1)  走 0.83 (10/12)  暖 0.57 (13/23)  玉 0.62 (33/53)  歌 1.09 (134/123)  哪 0.67 (2/3)  邊 3.00 (6/2)  樂 1.00 (9/9)  重 2.20 (11/5)  侯 nan (0/0)  上 1.13 (45/40)  原 0.00 (0/2)
+
+==============================================================================================================
+4. VERDICT
+==============================================================================================================
+aging before the cat: ruled out; aging after the cat: ruled out; other groups that pass: none
+PREREGISTERED VERDICT: NO STRUCTURE
+with the character before matched as well: aging before the cat: ruled out; aging after the cat: ruled out; other groups that pass: none
+VERDICT WITH THE CHARACTER BEFORE MATCHED: NO STRUCTURE
+
+==============================================================================================================
+5. L1. DOES THE WORD CALL THE CAT? One word exchanged on a cat-free page, every word character tried in the same spot
+==============================================================================================================
+five exchanged pages, both spots, read by stock forward(): largest difference of the log odds 3.6e-15: OK
+factor on her odds of 貓, against 20 words of the same frequency in the same spot (geometric mean over pages; in brackets the ratio of plain means)
+  2 to 10 places before  aging    0.96 [0.93, 0.99]  larger than 24.9% of random sets  (0.89 [0.78, 0.98])  
+  2 to 10 places before  kinship  1.27 [1.11, 1.47]  larger than 100.0% of random sets  (1.58 [1.15, 1.92])  CALLS THE CAT
+  2 to 10 places before  time     1.01 [0.97, 1.06]  larger than 56.3% of random sets  (0.98 [0.87, 1.07])  
+  2 to 10 places before  winter   1.13 [1.04, 1.26]  larger than 88.9% of random sets  (1.32 [1.06, 1.51])  
+  2 to 10 places before  wine     0.94 [0.91, 0.96]  larger than 24.2% of random sets  (0.93 [0.92, 0.96])  
+  right before           aging    2.21 [1.95, 2.49]  larger than 92.0% of random sets  (1.97 [1.65, 2.27])  
+  right before           kinship  1.05 [0.86, 1.31]  larger than 57.5% of random sets  (0.93 [0.79, 1.11])  
+  right before           time     0.66 [0.58, 0.74]  larger than 30.2% of random sets  (0.59 [0.50, 0.72])  
+  right before           winter   0.85 [0.73, 0.98]  larger than 39.1% of random sets  (1.28 [1.09, 1.49])  
+  right before           wine     2.22 [1.78, 2.72]  larger than 89.9% of random sets  (1.49 [1.15, 1.82])  
+strongest callers, 2 to 10 places before: 君 1.40  雲 1.35  吾 1.34  何 1.31  月 1.31  重 1.30  水 1.28  醉 1.28  響 1.27  風 1.27  雨 1.26  汝 1.26  音 1.25  無 1.25  戲 1.24  吹 1.24  聲 1.24  葉 1.24  煙 1.23  人 1.22  曲 1.22  猶 1.21  橋 1.19  塵 1.19  宵 1.19
+weakest, 2 to 10 places before: 嘛 0.82  著 0.81  太 0.81  寒 0.81  嗎 0.81  黃 0.80  華 0.80  里 0.79  呢 0.79  青 0.77  親 0.77  玉 0.76  間 0.75  金 0.75  道 0.73
+  group members: 她 0.96  話 0.95  草 0.97  兩 0.95  將 0.96  成 0.94  荷 0.96  別 1.12  共 1.01  月 1.31  歸 1.00  深 1.05  走 1.02  暖 1.05  玉 0.76  歌 1.11  哪 0.86  邊 0.95  樂 1.16  重 1.30  侯 1.16  上 0.90  原 1.03
+strongest callers, right before: 相 59.55  共 16.59  願 15.34  又 12.73  重 11.94  亦 11.32  再 10.10  猶 9.97  想 9.55  不 8.92  別 8.65  入 8.55  未 7.74  在 7.66  得 7.28  初 7.24  要 7.13  曾 7.00  兩 6.49  同 6.47  出 6.43  已 6.34  復 6.18  懷 6.16  雙 6.14
+weakest, right before: 真 0.12  知 0.11  冬 0.11  嗎 0.10  啦 0.09  明 0.08  梨 0.07  那 0.07  什 0.06  啊 0.06  怎 0.05  嘛 0.05  呢 0.04  吧 0.04  女 0.02
+  group members: 她 1.23  話 0.66  草 0.53  兩 6.49  將 4.70  成 1.78  荷 0.29  別 8.65  共 16.59  月 1.02  歸 0.55  深 1.61  走 1.10  暖 4.12  玉 0.14  歌 0.72  哪 0.68  邊 0.78  樂 0.59  重 11.94  侯 2.78  上 2.41  原 1.10
+
+==============================================================================================================
+6. L2. THE CAT, OR ANY RARE WORD?
+==============================================================================================================
+  no group passes after the cat; the ratios are in section 3
+
+==============================================================================================================
+7. S2. IF NOBODY PICKS THE GROUPS
+==============================================================================================================
+before the cat, characters, highest: 相 2.27  重 1.67  思 1.60  共 1.50  亦 1.52  君 1.45  空 1.46  願 1.42  猶 1.46  之 1.37  似 1.36  與 1.36  聞 1.40  同 1.33  遠 1.33  雲 1.34  何 1.33  又 1.33  憶 1.39  吾 1.33
+before the cat, characters, lowest: 晚 0.54  買 0.68  真 0.62  嗎 0.74  青 0.75  妹 0.73  說 0.79  他 0.76  啦 0.79  疼 0.80  唱 0.79  她 0.80  道 0.82  換 0.77  一 0.83  第 0.84  越 0.77  娘 0.82  呀 0.83  著 0.83
+before the cat, rows of the sheet, highest: 35 rivers and boats 1.20  44 joy and wine 1.18  85 classical Chinese 1.15  51 together, each other 1.14  71 not 1.14  16 seasons 1.13  36 things that fall: rain, snow, tears 1.13  88 living beings (people and a cat) 1.13
+before the cat, rows of the sheet, lowest: 0 punctuation and sighs (呀 啊) 0.84  25 speaking 0.86  21 long and slow, late 0.83  58 numbers 0.87  69 sentence particles 0.87  49 giving, sending, trading 0.88  57 buying and owing 0.89  27 the voice: calling, singing 0.91
+after the cat (the cat's part), characters, highest: 君 1.72  你 1.19  名 1.20  字 1.12  的 1.11  如 1.13  花 1.10  音 1.12  歌 1.09  說 1.09  還 1.02  我 1.02  來 1.01  歲 0.94  聲 0.94  問 0.97  在 1.07  時 0.99  也 0.95  唱 0.97
+after the cat (the cat's part), characters, lowest: 兒 0.72  月 0.71  夢 0.77  愛 0.87  了 0.85  年 0.88  歲 0.94  得 0.92  見 0.84  聲 0.94  嗎 0.87  也 0.95  聽 0.85  知 0.92  還 1.02  問 0.97  唱 0.97  我 1.02  來 1.01  時 0.99
+after the cat (the cat's part), rows of the sheet, highest: 3 you (the addressee) 1.23  37 wind and air 1.17  49 giving, sending, trading 1.15  28 writing and words 1.11  74 this, that 1.12  5 pronouns 1.11  32 flowers 1.13  66 plurals: people who take 們 1.09
+after the cat (the cat's part), rows of the sheet, lowest: 20 night 0.69  89 house and street 0.76  38 sky 0.76  0 punctuation and sighs (呀 啊) 0.81  39 light 0.82  40 colours 0.83  30 clothes 0.86  9 family 0.85
+before the cat, same last character, characters, highest: 音 1.22  君 1.24  兮 1.20  飛 1.27  響 1.20  風 1.15  聲 1.19  雨 1.15  美 1.14  葉 1.17  潮 1.14  月 1.14  懷 1.13  流 1.21  寂 1.21  水 1.16  重 1.17  煙 1.15  夜 1.19  方 1.13
+before the cat, same last character, characters, lowest: 可 0.66  嗎 0.80  妹 0.72  買 0.81  呢 0.83  早 0.84  唱 0.83  說 0.84  道 0.85  疼 0.84  還 0.86  賣 0.83  記 0.90  是 0.88  呀 0.90  娘 0.89  嘛 0.84  朵 0.93  要 0.84  個 0.89
+before the cat, same last character, rows of the sheet, highest: 35 rivers and boats 1.18  38 sky 1.12  37 wind and air 1.12  36 things that fall: rain, snow, tears 1.13  39 light 1.12  92 nature nouns 1.10  16 seasons 1.11  20 night 1.11
+before the cat, same last character, rows of the sheet, lowest: 25 speaking 0.89  57 buying and owing 0.88  82 learning and doing 0.89  70 can, may, want to 0.89  49 giving, sending, trading 0.88  43 home 0.93  0 punctuation and sighs (呀 啊) 0.90  2 I (the speaker) 0.93
+(ranked by the weaker of two halves of the seeds; 370 and 33 characters used often enough)
+right before a first cat (share of first cats / share of matched pages): 。 20.3%/17.1%  ~ 11.7%/7.1%  也 8.0%/2.7%  我 6.2%/7.7%  相 3.9%/0.1%  ， 3.4%/1.9%  來 3.1%/2.9%  在 2.1%/0.7%  ⏎ 2.1%/2.0%  你 1.8%/6.0%  ␣ 1.6%/1.3%  又 1.5%/0.2%  願 1.3%/0.1%  想 1.3%/0.2%  不 1.2%/0.3%  一 1.1%/2.3%  亦 1.1%/0.1%  年 1.0%/2.4%  愛 0.9%/2.6%  還 0.9%/0.8%  夢 0.9%/0.5%  是 0.9%/0.8%  要 0.8%/0.2%  再 0.7%/0.1%  月 0.7%/1.5%
+right after CAT: 你 42.4%  我 17.3%  。 7.3%  君 7.2%  了 1.4%  得 1.0%  春 1.0%  花 1.0%  著 0.9%  一 0.9%  ， 0.8%  見 0.8%  的 0.7%  到 0.6%  妳 0.6%
+right after OWN: 。 18.9%  你 7.3%  我 5.2%  的 4.4%  也 3.7%  來 3.6%  ~ 2.6%  年 2.5%  愛 2.2%  了 1.9%  ， 1.8%  兒 1.7%  月 1.5%  聽 1.4%  見 1.3%
+right after RARE: 。 21.8%  你 5.3%  我 4.0%  來 3.5%  裏 3.0%  了 2.8%  ， 2.7%  的 2.7%  麼 2.1%  上 2.0%  月 1.9%  時 1.6%  愛 1.4%  也 1.4%  兒 1.4%
+
+==============================================================================================================
+8. S3, S4, EXAMPLES
+==============================================================================================================
+the character put there comes back later in 24.4% of the CAT pages, 0.41 times on average
+the character put there comes back later in 50.1% of the OWN pages, 1.71 times on average (415 pages where it is a word)
+the character put there comes back later in 13.2% of the RARE pages, 0.21 times on average
+another cat after a written first cat: 6 of 27 poems, 34 cats in all
+luck: of 10000 samples of 15 cat-free pages, 23.1% reach an aging ratio of 1.5, 56.0% fall to 1/1.5 or below
+luck: of 10000 samples of 40 cat-free pages, 24.0% reach an aging ratio of 1.5, 47.5% fall to 1/1.5 or below
+the written cats, lowest seeds first (12 characters before and after):
+  95300024  character 18  你生生。~你給我。~山也 [尋] 君。山時如故。相知。~愛
+  95300028  character 44  了歲年。我唱的聲音，我也 [尋] 你。~我也是來話。花開了
+  95300250  character 55  ~我也問你。多年年花開， [尋] 你的名字，誰來梨花來，我
+  95300400  character 44  。␣我唱。␣聽到。␣點相 [尋] 。␣愛你。~歲月回。~的
+  95300529  character 12  ~風吹。青絲在萬。千年相 [尋] 。~相知總是月兒。你也愛
+  95300995  character  5  ~點。月。 [尋] 你。~日夜新歌。~衣。尋
+  95301132  character 23  一個。一年枝上的個。來年 [尋] 你。~潮頭。青枝過來。花
+  95301368  character 36  見你。我也聽過的歌。⏎我 [尋] 你。⏎唱你的歌。⏎唱我的
+  95301384  character 34  一聲一聲。⏎我聽你唱也輕 [尋] 。我愛你。~我喚你。我喚
+  95301441  character 34  ⏎花開時。⏎我來。音。⏎ [尋] 了呀。⏎我來。⏎我來了。
+  95301594  character  2  ~月 [尋] 過愛，你。我也聽見你。我
+  95301753  character 29  月兒。是誰？我也？愛你。 [尋] 你聽我也。我也愛你呀。我
+  95302015  character  1  ~ [尋] 汝衣。。聽。知。⏎今晚風
+  95302211  character 38  你。我聽你。這裏聽一影， [尋] 我。你候的聲音，我也愛你
+  95302245  character 59  字。我的名字，你來了。~ [尋] 每年玉。~桃每一月初思。
+  95302288  character 19  。去月明裏來，舟遠心。我 [尋] 你來你亦走。~問雨你好。
+  95302395  character 67  ⏎你⏎我在你的~我也問過 [尋] 了。⏎妳此千年。⏎去年⏎
+  95302506  character 15  。君來兮。我聽見了。問我 [尋] 了。為你名字。為你說。為
+  95302563  character  1  ~ [尋] 你願說好的。我想給你。我
+  95302565  character 15  將空，明月也唱起。夢裡。 [尋] 我。尋我。尋我。⏎問今~
+  95302710  character 15  。點之聞。知音。~月影。 [尋] 君遠。你也在。後點。點。
+  95302747  character 48  日一枝一點一月一點一月一 [尋] 一年一枝一枝一聲一。⏎一
+  95302895  character 35  ，遠，酒是淚。淚也。~遠 [尋] 水上回。␣紅，遠。我也是
+  95303211  character 37  相想。␣晚不知你。~過來 [尋] 你。␣月影。␣我愛你。␣
+  95303603  character 56  歲。~聲。愛你聲。~我也 [尋] 你。我的花，誰名字的我。
+  95303875  character 36  的。⏎一片一遠一遠一遠。 [尋] 我的每候，你也。⏎歌也問
+  95303968  character  7  ~聲響起，如夢 [尋] 君。~君來不知水相識。~
+whole poems, the six lowest seeds:
+  95300024  ~生生。歌。你生生。~你給我。~山也尋君。山時如故。相知。~愛我。真的愛你。~你給我的。那一年。年年的時候。春來了。~水上山下，一樣。~年年。我知道你的名字。我們
+  95300028  ~金金梨得梨花。我唱你的年年，愛你。~我也回來。花來的歌。我看見了歲年。我唱的聲音，我也尋你。~我也是來話。花開了。~我也來。我問你忘。我也來。也來時也來了。~我
+  95300250  ~金長葉，夢你的聲音呀，還要我會開了，你還要我的花。我記得，我還要你的花兒的花兒也呀。~我也問你。多年年花開，尋你的名字，誰來梨花來，我開了我開了，我還在買你一生
+  95300400  ~聽見你的雨音，此生我也想的。~原來。來此生。~月兒。␣不是月亮。␣我唱。␣聽到。␣點相尋。␣愛你。~歲月回。~的名字。我唱了。␣那年的聲音。~聲。⏎我知道。␣聲
+  95300529  ~風吹。青絲在萬。千年相尋。~相知總是月兒。你也愛我嗎？~你的嗎？我也聽你唱琴。你還記得。我唱你，我唱你枝上。我也記得。一春又記得來。又來，你知道。你唱我？你何記
+  95300995  ~點。月。尋你。~日夜新歌。~衣。尋我。~我聽你的手。⏎時衣，我願為月，為君。~衣入歌，為君。衣入深，~年年今夜我。你說過我。~我知道著你。花。桃。~雨來風來。第
+
+==============================================================================================================
+9. S5. CATS KNOWN BEFORE THIS RUN: saved default-setting poems of six earlier runs, counted the same way (exploratory ground)
+==============================================================================================================
+  D08: 19000 poems, seeds 1001..20000; first, middle and last are stock's: True; with a cat: 126
+  D26: 20000 poems, seeds 26000001..26020000; first, middle and last are stock's: True; with a cat: 170
+  D40: 20000 poems, seeds 40000001..40020000; first, middle and last are stock's: True; with a cat: 145
+  D41: 20000 poems, seeds 41000001..41020000; first, middle and last are stock's: True; with a cat: 138
+  D42: 10000 poems, seeds 4200001..4210000; first, middle and last are stock's: True; with a cat: 67
+  D42: 10000 poems, seeds 4210001..4220000; first, middle and last are stock's: True; with a cat: 82
+  D47: 10000 poems, seeds 4700001..4710000; first, middle and last are stock's: True; with a cat: 83
+known cats: 811 in 109000 poems (one in 134)
+  before aging 42 found, 43.4 expected, 0.97 [0.68, 1.36]; kinship 542 found, 555.2 expected, 0.98 [0.86, 1.10]; time 256 found, 229.5 expected, 1.12 [0.96, 1.27]; winter 47 found, 31.1 expected, 1.51 [1.12, 1.93]; wine 79 found, 78.5 expected, 1.01 [0.77, 1.31]
+  after  aging 24 found, 50.7 expected, 0.47 [0.32, 0.70]; kinship 505 found, 558.0 expected, 0.90 [0.80, 1.02]; time 259 found, 258.1 expected, 1.00 [0.89, 1.14]; winter 50 found, 29.6 expected, 1.69 [1.16, 2.14]; wine 68 found, 63.9 expected, 1.06 [0.87, 1.39]
+known and new cats together: 838 in 113000 poems (one in 135)
+  before aging 43 found, 44.6 expected, 0.96 [0.68, 1.40]; kinship 559 found, 570.7 expected, 0.98 [0.89, 1.11]; time 264 found, 236.6 expected, 1.12 [0.96, 1.29]; winter 47 found, 32.0 expected, 1.47 [0.95, 1.88]; wine 83 found, 80.9 expected, 1.03 [0.78, 1.30]
+  after  aging 26 found, 52.5 expected, 0.50 [0.27, 0.68]; kinship 525 found, 579.2 expected, 0.91 [0.78, 1.03]; time 265 found, 268.6 expected, 0.99 [0.85, 1.14]; winter 50 found, 30.9 expected, 1.62 [1.20, 2.33]; wine 71 found, 66.6 expected, 1.07 [0.84, 1.29]
+
+==============================================================================================================
+END
+==============================================================================================================
+G1 weights sha256 unchanged (end): OK
+verdict: NO STRUCTURE, with the character before matched NO STRUCTURE; 28 s for this script

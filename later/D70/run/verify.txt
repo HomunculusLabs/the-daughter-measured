@@ -1,0 +1,44 @@
+PASS  start: sha256 of ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+PASS  start: sha256 of ~/Projects/daughter-furnished/model.safetensors
+PASS  raw bytes: the files differ in the tensor bias only, in 16 columns, those of D68's design.json
+PASS  PREREG.md above 'Deviations' and the copy PREREG-as-registered.md carry the registered hashes
+PASS  main-stock.jsonl.gz: 20,000 labeled poems, seeds 70000001..70020000
+PASS  off-stock.jsonl.gz: 10,000 labeled poems, seeds 70000001..70010000
+PASS  stock: generate() of its own folder writes the saved poems, 30 other seeds; with the pointer cut, 12  30, 12
+PASS  main-fork.jsonl.gz: 20,000 labeled poems, seeds 70000001..70020000
+PASS  off-fork.jsonl.gz: 10,000 labeled poems, seeds 70000001..70010000
+PASS  fork: generate() of its own folder writes the saved poems, 30 other seeds; with the pointer cut, 12  30, 12
+PASS  anchor D09: 1,032 queries, 0.808, chance 0.095; D01: budget 0.261
+PASS  anchor D63: hits, discrimination, strip, event counts  14106 17370 -0.1842 -0.0775 -0.2511 -0.1552 -0.2483 -1.875 7822 4724 4418 10828
+PASS  anchor D25: curve, mean, both rises  0.104 0.122 0.182 0.217 0.255 0.343 0.256 0.161 0.067
+PASS  anchor D06: variety, entropy, 愛你, pointer on and off  0.668 0.810 4.192 4.556 1.483 1.911
+PASS  anchor D15 and D51: pairs, rhyme, chance  3168 6.16 79390 7.63 7.13 6.29 5.74
+PASS  anchor D18: silenced, mean, on, largest  0.12 0.0276 11.8 0.7965
+PASS  anchor D16: places, odds, link cut (each place in a text of its own), lift, weight  3425 17.8 33.5 15.7 61.4
+      36 s
+      stock read, 222 s
+      fork read, 408 s
+PASS  stock on its own pages: all 32 numbers of the table
+PASS  fork on its own pages: all 32 numbers of the table
+PASS  the fork on stock's pages: 25 numbers follow from stock's chances and the 16 factors alone
+PASS     the other 7 are counts of the text and equal stock's
+PASS  intervals with other random numbers (1500 resamples): the same call for all 32  largest shift of an end 5% of the interval's width; differing: none
+PASS  the tolerances are those of PREREG.md, typed again here
+PASS  same page: everything before the bias exactly equal, everything after it within 1e-9 of the closed form  5.3e-15
+PASS     and through daughter.py itself, on 300 stock poems outside the first 10,000: attention and neurons bit for bit
+PASS  verdicts by the rules: a AGREES b AGREES c AGREES d AGREES e AGREES f AGREES g AGREES; card CONSISTENT
+PASS  stock: rhyme pairs 158,602, same character 34,586 of 210,356, rates and chances
+PASS  fork: rhyme pairs 159,274, same character 34,285 of 210,679, rates and chances
+PASS  partings: 5,396 poems differ, 5,396 part where the fork writes one of the 16; pointer off 3,394, 3,394
+PASS  the edit: 貓 in 1 and 108 poems, in-line characters 610,578 and 604,315, the 16 one by one
+PASS  X1 meter A: the 14 give ln ratio -12.78, L -0.60; all 16 -30.72; the 12 -2.95
+PASS  X1 meter B: the 14 give ln ratio -1.08, L +0.29; all 16 -5.96; the 12 +1.47
+PASS  X1 call: READ AT THE TABLE'S COUNTS
+PASS  X2: share made up -0.04, ln ratio -110.99
+PASS  output.txt prints the numbers of result.json (stock, fork, difference, interval) in every line of the table
+PASS  every number in index_line.txt stands in output.txt; it is one line
+PASS  poem.txt: seed 20261225, both arms, written again by generate()
+PASS  end: ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors has the same sha256 and modification time
+PASS  end: ~/Projects/daughter-furnished/model.safetensors has the same sha256 and modification time
+
+ALL PASS   (416 s)

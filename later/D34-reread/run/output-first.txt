@@ -1,0 +1,161 @@
+D34-reread — L0H0 opening-~ link | P3 | D24 rubric | Daughter EIM-1 | runner-astra
+Run 20261225-burn-D34-reread original 20261224-wave4-D34 analysis 2026-12-25T20:34:24-05:00
+Weights sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+COMMIT make.lock 9f6a161581f40b0899bfe7c134cf94490d3027fdba1f934dc05b04318b34bc6f 2026-12-25T20:22:59-05:00
+COMMIT grades.lock 0bb1628287a808d5398ade389c7b3604172bc0c40e39af4949ee85069ee3fa30 2026-12-25T20:29:32-05:00
+COMMIT guesses.lock e0328d61c38772096ecac527904f3388ebc3a89f0b2eb115c99bb8f0d994d566 2026-12-25T20:31:23-05:00
+SHA256 PREREG.md c1469aa0c82a625762c0acc1f0dc916e33fd1ecebd17b8147662ca1dcfb3da86
+SHA256 blind.py c6d57e12be036dbdd47ee08eada1f022c9c32c7f887de9c28e3bcb83585655db
+SHA256 book.txt ebe56c8fc210f4ff1f390549afeb3689eca61d861d7810b55e9f122ab46a1f5c
+SHA256 key.json 0edb2695d2b65db9361980b68e94c11e9314ad6364f5915f1fe8638b825011fb
+SHA256 guesses.txt 6dd6c68f70294b94e43c100c9e0be019461dd2731228af0e269f435a580a03f3
+SHA256 cues.py 9b6c2449a83e5f2a71affb9fb3549c4d420814f6c29080acbf12bf3572a13db6
+SHA256 analyze.py 6a3e0a9b4625f68706d0d08d12519a2a17ea20424226f4faec54e7e766aa9de4
+SOURCE 20261224-wave4-D34 analyze.py bcb8d8012ffdaedd15237961e5d494b1c88f11efd7c3aca3905ce60e53295ec7
+SOURCE 20261224-wave4-D34 guess1.txt 32f7d70590ff1d935e965d2a53e108419993b5cfeceea6380414dcaef00d3eaa
+SOURCE 20261224-wave4-D34 guess2.txt ed12e4102339fd2ccecc9c984b31aaa68114ed2e384477ed1ad5b9c168f3c587
+SOURCE 20261224-wave4-D34 output.txt 47f2f741369325b426d862f479bfd3d4e75787cdf3d3ce3cf2ceabc60806ca68
+SOURCE 20261224-wave4-D34 ratings1.txt bff70d681ad42c9eb5031eba95cbb659046c659a5b439e98fbff4995eb4bef24
+SOURCE 20261224-wave4-D34 ratings2.txt f6e1c465bf4d8e74aad95dda452a894efcbb2b0cc1478657dad9098fc841b3d5
+SOURCE 20261224-wave4-D34 sheet1.txt 049d5dd37832dfc192123772a6887b50fa7e0b0eaffd297849a331bdb75a0477
+SOURCE 20261224-wave4-D34 sheet2.txt d9ef4ef2599db3a2cfccdbe44f33647bec026052f082ab4bfa900b9d402049af
+SOURCE gate lines present (writer, forward, anchors, P3, both weight checks); not rerun.
+JOIN PASS: 180 unique seeds, 360/360 exact displayed texts; all original orders, tags, marks, reasons, choices, guesses match. Fresh grades = 360, preferences = 180, forced guesses = 180.
+Samples: sheet 1 masked 120 pairs (240 poems) of 221 tried; sheet 2 layout 60 pairs (120 poems) of 97 tried. Divergence by character 40. D34 setting ~, 80 characters, T=0.85, pointer on.
+CPU threads 1 ; bootstrap 10000 resamples in original order with torch seed 0, 95% interval; Wilson z=1.959964
+
+SHEET 1 primary | layout masked
+
+Opus
+ON: marks 0/1/2 = 6/62/52, reads well 52/120 = 0.433 [0.348, 0.523], mean 1.383
+CUT: marks 0/1/2 = 5/59/56, reads well 56/120 = 0.467 [0.380, 0.556], mean 1.425
+CUT minus ON reads well: +0.033 [-0.075, +0.142] = +3.3 pp [-7.5, +14.2]; gained 23, lost 19, same 78
+CUT minus ON broken: -0.008 [-0.050, +0.033] ; mean mark: +0.042 [-0.075, +0.158]
+Preferred CUT 66, ON 54, ties 0, CUT win 66/120 = 0.550 [0.461, 0.636]
+Correct CUT guesses 67/120 = 0.558 [0.469, 0.644]; same as preferred 81/120
+  guess correct, CUT wins 47/67 = 0.701 [0.583, 0.798]
+  guess wrong, CUT wins 19/53 = 0.358 [0.243, 0.493]
+First shown preferred 61/120 = 0.508 [0.420, 0.596] CUT shown first 53
+Reasons s/r/h 70 8 42
+Reading order first half: CUT chosen 37/60, good ON 18/60, CUT 29/60
+Reading order last half: CUT chosen 29/60, good ON 34/60, CUT 27/60
+Identification flagged: False ; 5 pp loss excluded: False
+P3 good (> -0.15) True, preference upper (>= 0.5) True, P3 pass True
+ANCHOR PASS: original arm totals, marks, preference and guess intervals, paired contrast interval and (if primary) P3 reproduced from rows.
+
+Astra
+ON: marks 0/1/2 = 25/69/26, reads well 26/120 = 0.217 [0.152, 0.299], mean 1.008
+CUT: marks 0/1/2 = 27/65/28, reads well 28/120 = 0.233 [0.167, 0.317], mean 1.008
+CUT minus ON reads well: +0.017 [-0.083, +0.117] = +1.7 pp [-8.3, +11.7]; gained 20, lost 18, same 82
+CUT minus ON broken: +0.017 [-0.083, +0.117] ; mean mark: +0.000 [-0.158, +0.158]
+Preferred CUT 65, ON 55, ties 0, CUT win 65/120 = 0.542 [0.453, 0.628]
+Correct CUT guesses 70/120 = 0.583 [0.494, 0.668]; same as preferred 75/120
+  guess correct, CUT wins 45/70 = 0.643 [0.526, 0.745]
+  guess wrong, CUT wins 20/50 = 0.400 [0.276, 0.538]
+First shown preferred 61/120 = 0.508 [0.420, 0.596] CUT shown first 64
+Reasons s/r/h 46 19 55
+Reading order first half: CUT chosen 34/60, good ON 12/60, CUT 14/60
+Reading order last half: CUT chosen 31/60, good ON 14/60, CUT 14/60
+Identification flagged: False ; 5 pp loss excluded: False
+P3 good (> -0.15) True, preference upper (>= 0.5) True, P3 pass True
+
+Inter-reader comparison; rows old, columns fresh. Chance = product of marginals summed on diagonal.
+Preference table ON/CUT [[42, 12], [13, 53]]
+Preference agreement 95/120 = 0.792 [0.711, 0.855]; discordant 25/120; chance 0.504; kappa 0.580; exact one-sided p=1.17594e-10 (0.000000000118)
+Preference gate >= 0.65 and p < 0.05: True
+  old marks differ: 43/47 = 0.915 [0.801, 0.966]
+  old marks equal: 52/73 = 0.712 [0.600, 0.803]
+  old called loser looping: 8/8 = 1.000 [0.676, 1.000]
+  old reason not looping: 87/112 = 0.777 [0.691, 0.844]
+  new called loser looping: 16/19 = 0.842 [0.624, 0.945]
+  new reason not looping: 79/101 = 0.782 [0.692, 0.852]
+  both saw same side first: 44/57 = 0.772 [0.648, 0.862]
+  reversed sides: 51/63 = 0.810 [0.696, 0.888]
+Marks table 0/1/2 [[11, 0, 0], [37, 75, 9], [4, 59, 45]]
+Exact marks 131/240 = 0.546; chance 0.393; unweighted kappa 0.252
+  Old mark 0: retained 11/11; old count 11; new count 52
+  Old mark 1: retained 75/121; old count 121; new count 134
+  Old mark 2: retained 45/108; old count 108; new count 54
+Good table no/yes [[123, 9], [63, 45]]
+Good agreement 168/240 = 0.700; chance 0.527; binary kappa 0.365 [0.255, 0.475]
+Good Opus 108/240, Astra 54/240; both good 45/240; only Opus 63, only Astra 9, neither 123; both/union 45/117
+Binary kappa gate >= 0.30 and lower > 0: True
+Reader shift [Astra minus Opus] of CUT-ON good contrast: -0.017 [-0.133, +0.092] = -1.7 pp [-13.3, +9.2]
+Reader level shift in all good ratings: -0.225 [-0.292, -0.158] = -22.5 pp [-29.2, -15.8]
+Reader shift of CUT win share: -0.008 [-0.092, +0.075]
+Guesses: both right, only old, only new, neither 55 12 15 38
+First agreement: new #002, original #74, seed 3410103
+ON 還有你。還記得我來，我來，我還記得你還記得嗎？我教你。我也教你。你教我聽。我愛你，我還說。你來年。你也愛我嗎？我還有你。我也記得。你教你寫我。我也愛你。你也。 Opus 2, Astra 2
+CUT 還有你。還記得我來，我來，我還記得你還記得嗎？我教你。答兒。你教我聽見了。你教我教說。月月兒。落上唱我教你教我聽到你名字。我教你教你教你教我教你說這麼早。 Opus 1, Astra 0
+Opus chose ON (s), Astra chose ON (r): A's asking and teaching is reciprocal; B stuck on 我教你教你
+First disagreement: new #001, original #17, seed 3410168
+ON 與君來歲。我心未是人間。與君來來。君心如歌，與君來。愛如初。君/聲/來年如初。聲。如今似風。聲。與君，皆字。與君來。風來生君。風，我心。 Opus 2, Astra 1
+CUT 與君來歲。我心未是人間。與君來來。君心如歌，與君來歲？昨月新如初/故歲來歲如初/夢/聲開如今/風來/春風來歲，昨夢君來，與君來，亦心來生君影，夢，我心心如 Opus 2, Astra 0
+Opus chose CUT (h), Astra chose ON (s): 君心如歌 and the returning wind survive; B knots up at 亦心來生君影
+
+SHEET 2 secondary | visible layout, descriptive, no verdict weight
+
+Opus
+ON: marks 0/1/2 = 0/23/37, reads well 37/60 = 0.617 [0.490, 0.729], mean 1.617
+CUT: marks 0/1/2 = 1/17/42, reads well 42/60 = 0.700 [0.575, 0.801], mean 1.683
+CUT minus ON reads well: +0.083 [-0.067, +0.233] = +8.3 pp [-6.7, +23.3]; gained 13, lost 8, same 39
+CUT minus ON broken: +0.017 [+0.000, +0.050] ; mean mark: +0.067 [-0.100, +0.217]
+Preferred CUT 35, ON 25, ties 0, CUT win 35/60 = 0.583 [0.457, 0.699]
+Correct CUT guesses 48/60 = 0.800 [0.682, 0.882]; same as preferred 35/60
+  guess correct, CUT wins 29/48 = 0.604 [0.463, 0.730]
+  guess wrong, CUT wins 6/12 = 0.500 [0.254, 0.746]
+First shown preferred 31/60 = 0.517 [0.393, 0.638] CUT shown first 28
+Reasons s/r/h 23 4 33
+Reading order first half: CUT chosen 20/30, good ON 15/30, CUT 18/30
+Reading order last half: CUT chosen 15/30, good ON 22/30, CUT 24/30
+Identification flagged: True ; 5 pp loss excluded: False
+ANCHOR PASS: original arm totals, marks, preference and guess intervals, paired contrast interval and (if primary) P3 reproduced from rows.
+
+Astra
+ON: marks 0/1/2 = 8/42/10, reads well 10/60 = 0.167 [0.093, 0.280], mean 1.033
+CUT: marks 0/1/2 = 9/35/16, reads well 16/60 = 0.267 [0.171, 0.390], mean 1.117
+CUT minus ON reads well: +0.100 [-0.050, +0.250] = +10.0 pp [-5.0, +25.0]; gained 14, lost 8, same 38
+CUT minus ON broken: +0.017 [-0.117, +0.150] ; mean mark: +0.083 [-0.117, +0.283]
+Preferred CUT 31, ON 29, ties 0, CUT win 31/60 = 0.517 [0.393, 0.638]
+Correct CUT guesses 47/60 = 0.783 [0.664, 0.869]; same as preferred 30/60
+  guess correct, CUT wins 24/47 = 0.511 [0.372, 0.647]
+  guess wrong, CUT wins 7/13 = 0.538 [0.291, 0.768]
+First shown preferred 36/60 = 0.600 [0.474, 0.714] CUT shown first 21
+Reasons s/r/h 21 4 35
+Reading order first half: CUT chosen 17/30, good ON 4/30, CUT 11/30
+Reading order last half: CUT chosen 14/30, good ON 6/30, CUT 5/30
+Identification flagged: True ; 5 pp loss excluded: False
+
+Inter-reader comparison; rows old, columns fresh. Chance = product of marginals summed on diagonal.
+Preference table ON/CUT [[20, 5], [9, 26]]
+Preference agreement 46/60 = 0.767 [0.646, 0.856]; discordant 14/60; chance 0.503; kappa 0.531; exact one-sided p=3.55184e-05 (0.000035518378)
+Preference gate >= 0.65 and p < 0.05: True
+  old marks differ: 19/21 = 0.905 [0.711, 0.973]
+  old marks equal: 27/39 = 0.692 [0.536, 0.814]
+  old called loser looping: 4/4 = 1.000 [0.510, 1.000]
+  old reason not looping: 42/56 = 0.750 [0.623, 0.845]
+  new called loser looping: 3/4 = 0.750 [0.301, 0.954]
+  new reason not looping: 43/56 = 0.768 [0.642, 0.859]
+  both saw same side first: 20/25 = 0.800 [0.609, 0.911]
+  reversed sides: 26/35 = 0.743 [0.579, 0.858]
+Marks table 0/1/2 [[1, 0, 0], [13, 26, 1], [3, 51, 25]]
+Exact marks 52/120 = 0.433; chance 0.358; unweighted kappa 0.118
+  Old mark 0: retained 1/1; old count 1; new count 17
+  Old mark 1: retained 26/40; old count 40; new count 77
+  Old mark 2: retained 25/79; old count 79; new count 26
+Good table no/yes [[40, 1], [54, 25]]
+Good agreement 65/120 = 0.542; chance 0.410; binary kappa 0.223 [0.126, 0.333]
+Good Opus 79/120, Astra 26/120; both good 25/120; only Opus 54, only Astra 1, neither 40; both/union 25/80
+Binary kappa gate >= 0.30 and lower > 0: False
+Reader shift [Astra minus Opus] of CUT-ON good contrast: +0.017 [-0.167, +0.217] = +1.7 pp [-16.7, +21.7]
+Reader level shift in all good ratings: -0.442 [-0.533, -0.350] = -44.2 pp [-53.3, -35.0]
+Reader shift of CUT win share: -0.067 [-0.183, +0.050]
+Guesses: both right, only old, only new, neither 47 1 0 12
+Visible-layout cue audit (descriptive): more ~ in CUT, ON, ties 42 11 7
+comparison.tsv 180 pairs sha256 1d65eb67c760d2ebdb4a11ed0c5ec59558b337ef2edf3a475a59197491190d08
+
+PRIMARY P3=True; blind flag=False; choice gate=True; good gate=True. VERDICT REPLICATED
+Deviations: none to rules. Pre-lock correction to cue text #112 only, see NOTES.md. No claim of equivalence or human-reader inference.
+Weights sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged; source unchanged; PASS
+Ritual only: stock seed 20261225, not in sample; poem.txt sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你

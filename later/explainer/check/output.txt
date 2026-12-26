@@ -1,0 +1,223 @@
+2026-12-25 | runs/20261225-burn-explainer-v | Independent verification of runs/20261225-burn-explainer/index.html
+PREREG.md SHA-256 start and end ab7783a12765950363787adcc8b27152a9851512a26baa40175f172c0916cd0d
+Read-only weight SHA-256 confirmed again after checks 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Verdict FIX: scope of search only. No change to the original page or model results.
+Stock generation via dispatcher/dpy recompute.py. CPU single thread. No original analysis imported. Separate split-half dot products, combined OV, relative-odds census, Euclidean unit-vector distances and sigmoid mixture. Cross-checked each stock prefix, then records and post-mask sampling, including rank and position of matching sources. Negative control: offset one token (initial zero) and budget substitution; additive-one confusion checked on every card.
+weight sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+page SHA-256 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+torch 2.16.0+cpu | nice 15 | threads 1 | cpu torch.float64
+exact stock generation 6/6, bare ~, 80 draws, 0.85, 20261225–20261230; poem.txt byte exact
+census 57,330; ~ 1,689; ＊ 1,864; zero 貓幸; 128 identical rows, residual 0.000984886586139
+384 cards | 96 tags | 1,245 memberships | 376 Han | 88 distinct generated tokens
+near 2304 exact neighbor IDs and 5-digit cosines | worst rounding 4.99875227006e-06
+fixed 2304 exact neighbor IDs and 5-digit cosines | worst rounding 4.99938254039e-06
+20261225 step 3 有 | 0 sources [] | raw 0.00179710145701 = vocab 0.00179710145701 + copies 0 | share 0.0% | budget 3.6% | sampling 0.134%
+20261225 step 5 有 | 1 sources [3] | raw 0.0409597613897 = vocab 0.00611193248046 + copies 0.0348478289092 | share 85.1% | budget 9.1% | sampling 4.952%
+20261225 step 10 有 | 2 sources [3, 5] | raw 0.405601175674 = vocab 0.404519905308 + copies 0.00108127036625 | share 0.3% | budget 2.7% | sampling 58.775%
+20261225: strongest 5 有 85.1%; faintest 62 字 0.1%
+20261226: strongest 55 餘 97.8%; faintest 68 字 0.0%
+20261227: strongest 76 給 99.7%; faintest 25 來 2.4%
+20261228: strongest 72 生 99.7%; faintest 43 我 0.1%
+20261229: strongest 27 也 97.6%; faintest 20 我 0.7%
+20261230: strongest 80 吻 99.6%; faintest 41 我 0.3%
+480 verified draws (including mask/temp replay) | first 172 | matching links 1,363 | repeated Han 185 | >50% 93 | <10% 43
+error limit 1e-09; maximum absolute errors {'conservation': 1.1102230246251565e-15, 'gate': 2.220446049250313e-16, 'raw_all': 1.5543122344752192e-15, 'pos_all': 1.1102230246251565e-15, 'peak': 1.0547118733938987e-15, 'balance': 2.220446049250313e-16, 'k': 1.0547118733938987e-15, 'p': 1.4988010832439613e-15, 'v': 1.3322676295501878e-15, 'share': 1.3322676295501878e-15, 'budget': 9.43689570931383e-16, 'draw': 1.887379141862766e-15, 'source': 1.0547118733938987e-15}
+controls caught at 1e-09: shifted shares 388/480, budget-as-share 480/480; missing −1 gives 57,714, mismatches 384/384
+PASS independent model reconstruction and controls
+weight sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Browser: nice -n 15 node offline-check.mjs | actual page from disk in isolated Chromium. Runtime offline. Independent DOM sweeps, numerical bounds including < and > rounding, actual clicks on all source and fallback rows, card-to-poem positions. numberSearch was 57330; exactCountSearch was 1689, known count for the prompt card.
+file:// offline render SHA-256 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+Headless Chrome/155.0.8059.84
+Selected 有 actual fonts: [{"familyName":"Noto Serif CJK TC","postScriptName":"NotoSerifCJKtc-Regular","isCustomFont":true,"glyphCount":1}]
+Keyboard right/left/Home/End PASS
+poem 1 {"steps":80,"linked":170,"first":31,"targets":201}
+poem 2 {"steps":80,"linked":141,"first":37,"targets":178}
+poem 3 {"steps":80,"linked":167,"first":30,"targets":197}
+poem 4 {"steps":80,"linked":290,"first":28,"targets":318}
+poem 5 {"steps":80,"linked":386,"first":17,"targets":403}
+poem 6 {"steps":80,"linked":209,"first":29,"targets":238}
+DOM positions, matching links, first appearances, actual jump clicks including fallbacks: {"steps":480,"linked":1363,"first":172,"targets":1535}
+atlas and search {"examined":384,"uses":480,"nn":4608,"filters":96,"numberSearch":"0 of 384 · 0 in census","exactCountSearch":"0 of 384 · 0 in census"}
+width nominal/client/scroll 1440/1425/1425
+width nominal/client/scroll 1024/1009/1009
+width nominal/client/scroll 970/955/955
+width nominal/client/scroll 820/805/805
+width nominal/client/scroll 761/746/746
+width nominal/client/scroll 760/745/745
+width nominal/client/scroll 600/585/585
+width nominal/client/scroll 521/506/506
+width nominal/client/scroll 430/415/415
+width nominal/client/scroll 390/375/375
+width nominal/client/scroll 375/360/360
+width nominal/client/scroll 320/305/305
+local document 1 embedded 1 external requests 0 page errors 0
+PASS offline browser check
+What is searchable? Original walk.js with source line numbers:
+L31 const hits = cards.map(()=>[]);
+L32 poems.forEach((p,i)=>p.steps.forEach((s,t)=>{if(s) hits[s.id].push([i,t]);}));
+L142 txt('totals',`${cards.length} symbols · ${num(census)} occurrences`);
+L143 themes.forEach((name,i)=>$('tag').add(new Option(`${i} · ${name}`,i)));
+L145 const haystacks=cards.map(x=>normalize([x.c,sym(x.c),x.g,...x.py,...x.tags.map(i=>themes[i])].join(' ')));
+L147   const q=normalize($('search').value),tag=$('tag').value,filter=$('filter').value,sort=$('sort').value;
+L148   const tests={all:()=>true,zero:x=>x.n===0,seen:x=>x.sample>0,han:x=>x.py.length,sign:x=>!x.py.length};
+L149   filtered=ids.filter(i=>{
+L150     const x=cards[i];
+L151     return tests[filter](x) && (tag===''||x.tags.includes(Number(tag))) &&
+L152       (q.startsWith('#') ? q==='#'+i : /[\u3400-\u9fff]/.test(q) ? q.includes(x.c) && x.py.length : haystacks[i].includes(q));
+L153   });
+L154   filtered.sort((a,b)=>({most:cards[b].n-cards[a].n,rare:cards[a].n-cards[b].n,id:a-b,here:cards[b].sample-cards[a].sample}[sort])||a-b);
+L155   const subtotal=filtered.reduce((a,b)=>a+cards[b].n,0);
+L156   txt('results',`${filtered.length} of ${ids.length} · ${num(subtotal)} in census`);
+L214   const places=hits[active];
+L215   txt('occurTitle',`In the poems · ${places.length} ${places.length===1?'use':'uses'}`);
+L216   $('occurs').replaceChildren(...places.map(([i,t])=>{
+L217     const b=btn(`${pad(i+1)} : ${t}`,()=>{load(i,t);open('poems');if(narrow())$('verse').children[t].scrollIntoView({block:'center'});});
+L218     hint(b,`Inspect poem ${i+1}, step ${t}`);return b;
+L219   }));
+L220   txt('occurHelp',places.length?'Poem : step. Jump to an occurrence to inspect its copy share.':'No generated occurrence in this small set.');
+The field indexes the symbol and its visible surrogate, gloss, pinyin, tag words and #ID. Counts serve in sorting, totals, zero filtering and display, not as a position index. Positions refer solely to saved draws. The search results above corroborate this distinction; no training passages can be located here.
+Original preregistration and disclosed notes:
+# Walk through her · explainer card · 2026-12-25
+
+Question: Can a reader follow a single printed character back to all its earlier sources, distinguish its share from the whole pointer budget, then visit the same entry in the fixed dictionary and the inferred census, in a single offline file? An instrument, not a new population estimate. SWITCH RUN. This card only, with the dispatcher’s local-only write restrictions.
+
+Prediction and gates (before extraction):
+
+* The stock fixed log-count inversion (D17, additive one) will give 384 entries totalling 57,330, including 1,689 stanza markers, with 貓 and 幸 at zero. Decode from the model, not D15’s count+1 column. Show on/off tags with human glosses (D15/D29, mark interpretive); offer neighbours by cosine on full input vectors and a way to browse by frequency. No tensors shipped.
+* Six consecutive bare-~ stock samples, seeds 20261225 through 20261230, 80 draws each, temperature 0.85. Keep all of them verbatim, no curation. First seed also goes to poem.txt. Initial focus can select a high-share example; label the choice. I expect at least one Han occurrence with >50% matching-pointer share and another repeated Han with <10%. If not, report it; no resampling. Prompt is never scored.
+* Use stock CPU load(threads=1), locked dpy job, start/end SHA-256. At each draw y, replay exact prefix. P(y) from forward before masking and temperature. Sum cached copy mass at positions holding y, divide by P(y) for the displayed share. Show total copy mass separately. Validate by re-forming vocabulary and pointer channels from a readout of the final state or an independent forward, including every same-character source. Require agreement with stock for the whole distribution within 1e-9 absolute, no lookahead, source indices strictly before the draw, conservation, and exact replay using stock mask/temperature/seed. Check that first appearances have zero share. This is probability accounting, not a latent coin flip or causal tracing.
+* Deliver an offline HTML with no network dependencies. Test the actual file in a local headless browser if available: navigation, selection, filters/counts, earlier-source links, empty cases, narrow/wide layout and no remote requests. Verify receipt coverage of brief numbers and index line. No changes to shared files, weights, or repositories. Record deviations below.
+
+## 2026-12-25 · execution notes
+
+First extraction stopped after loading and reading the bias but before generation. Unicode name lookup raises for the newline; supply an empty default for unnamed controls. Same gates, seeds and method on rerun. The environment warns about missing NumPy; no NumPy operations are used.
+
+Chromium's first launches failed before navigation: the run path plus its temporary socket name exceeded the Unix socket limit. Use a checked shorter /proc path to the same disposable directory inside this run. No change in evidence criteria.
+
+Browser test correction: compare scrollWidth to clientWidth, not window.innerWidth. A vertical scrollbar makes the document narrower than the window; both dimensions are now separately checked. The first run that reached the page passed the interaction sweeps but stopped at that harness assertion. The page error count refers to DevTools (not host service diagnostics on Chromium stderr).
+
+Presentation addition after extraction: selecting a token also indexes all its occurrences in that poem. The two-step 有 comparison in the brief is a deliberately chosen illustration noticed after extraction, not an additional test. The registered thresholds, six samples and per-prefix checks are unchanged.
+Findings on preregistration: All specified seeds and all 80 draws per seed are present; thresholds and tolerance are unchanged in the code and log. The interpreter adjustment for newline names, browser temporary path and scrollbar harness adjustments, and extra navigation do not alter the computation. The selected 有 illustration is post-extraction. No pre-extraction hash of the original plan in the supplied run. Final timestamp is later than model.log, consistent with the dated notes, not proof of timing. This is a finite exhibit with exhaustive verification, not a population study or causal inference. The high/low bars merely ensure a visible contrast; power here is sensitivity to known errors, not statistical power for user comprehension or language claims.
+Sources and numeric receipts: nice -n 15 node package-check.mjs. Original logs and HTML checked against source files, and relevant individual citations traced.
+brief.md 07c128062a1a908f661d512d2fdad7775ff89b6f136d5233fdcf59025f22543f
+index_line.txt c1ff094c44e9c62da9d0b8fd01d7e520540d0d10528f35f3ec8a8709bd2a2b8e
+PREREG.md a43d6713c0001ae744d83ba6bb288bfc326d656831fe6bff50bda74cc6a08632
+output.txt 2da0fde1278a58d73f350d7328c162ccd296bb748236cca97312e79caf9d1230
+analyze.py fc04837ca1a3f16d3d1f2f9a49d949797f714dc4f54778b638e48556b5a0ab65
+model.log a555a71ff3b581a380ef51968bf8c424432f6e3fb2c9f6dfd7d660479abcb76e
+data.json 18125b083a84d655578b4d199704c80d36c0522c8802f2f0f8cb7f23f583b231
+page.in 1545055ff2c6216854cbcfc454af60b9432c79d62daa9c66a2f5e8eba7da8a5f
+style.css 97b5e75d8b37155b18f9022482ac983047ed49a7cc29cf8b103b3cd9c451797f
+walk.js 53aac2fe130dc51f6a8baf7e926a064bd4e603953cc8ea74fdd95658eab63483
+gloss.txt 3107d8b920d75cffa68bd01d268198cf71db0c1779256e55dfe8a2227b87765e
+subset.c 419eed44b45aa85c11b05dd6934d94f9a3402a2d88a015fed7cbb76b1cdd84e3
+build.mjs 87367ccb35bb2843d0c288453b1d9fb41c24f5bb1c50ada4b4a69e8c4f55bcf8
+browser.mjs ebd4f9368e960ce1156350ea7305380a07a79d9561d9441671935066e930d046
+verify.mjs ef543556627afd58b51d79b5bc97702c2cfa91a1285bd4470cb5945993bfc220
+index.html 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+Source output.txt summary and model.log, build.log, browser.log exact.
+brief.md 41 numeric occurrences, 33 distinct, literal output coverage PASS: 20261225 2026-12-25 5 85.1% 3 9.1% 10 0.3% 6 20261230 0.85 80 185 93 50% 43 10% 384 96 57,330 D17 D15 D29 6/6 480 1e-09 172 1,363 320 1440 0 15 2
+index_line.txt 9 numeric occurrences, 9 distinct, literal output coverage PASS: 2026-12-25 20261225 6 384 57,330 85.1% 5 0.3% 10
+source L1 Walk through her | card explainer | 2026-12-25 | runs/20261225-burn-explainer
+source L3 stock load | torch 2.16.0+cpu | threads 1 | device cpu | torch.float64 | nice 15
+source L4 EIM-1 | layers 2 | vocabulary 384 bias rows 128 identical
+source L5 D17 | exp(b − min b) rounded, minus 1 | max integer residual 0.000984886585683853
+source L6 census 57,330 | ~ 1,689 | ＊ 1,864 | zero 2: 貓 幸
+source L7 D15 + D29 | on > 0.3 | 96 tag rows | 1,245 marks | 376 Han | 8 other signs
+source L9 6 bare ~ samples | temperature 0.85 | 80 draws each | seeds 20261225–20261230 | prompt step 0 (unscored)
+source L10 Stock replay 6/6 exact | 480 generated positions | 172 first appearances with share 0 | 1,363 matching sources | 88 distinct emitted tokens
+source L11 independent readout and conservation max absolute error, limit 1e-09
+source L12 all probabilities 1.49880108324e-15
+source L13 position probabilities 1.58206781009e-15
+source L17 repeated Han 185 | >50% 93 | <10% 43
+source L22 Selected glyph actually rendered with embedded font: Noto Serif CJK TC
+source L24 Poems PASS | 480 steps | 1,363 matching source links checked | 172 first appearances | prompt, raw text, keyboard, next/previous, extremes, source jumps
+source L25 Same-symbol trail PASS | poem 01, 有 step 5: 85.1% from 1 earlier match; step 10: 0.3% from 2 earlier matches | both jumps
+source L26 Atlas PASS | 384 cards | 96 tag filters | counts, both neighbor lists, searches, empty state, sorts, cross-links
+source L30 Layout PASS | no horizontal overflow at CSS widths 1440, 1024, 970, 820, 761, 760, 600, 521, 430, 390, 375, 320
+source L31 Network PASS | local document 1 | embedded data requests 1 | external requests 0 | page errors 0
+source L141 20261225 strongest repeated Han step 5 有 | share 85.1% | all-pointer budget 9.1% | raw P 4.10% | vocabulary 0.61% | matching copy 3.48% | draw 4.95% | sources 3
+source L544 STEP 20261225 3 有 share 0.0% budget 3.6% {"id":40,"p":0.0017971014570087845,"v":0.001797101457008786,"k":0.0,"share":0.0,"budget":0.03623920207790012,"draw":0.0013371690176994914,"src":[],"peak":[1,0.02566236282924785]}
+source L546 STEP 20261225 5 有 share 85.1% budget 9.1% {"id":40,"p":0.04095976138966079,"v":0.006111932480456339,"k":0.03484782890920444,"share":0.8507820291648684,"budget":0.09124908552776351,"draw":0.04951589098694485,"src":[[3,0.03484782890920444]],"peak":[3,0.03484782890920444]}
+source L551 STEP 20261225 10 有 share 0.3% budget 2.7% {"id":40,"p":0.4056011756740224,"v":0.4045199053077695,"k":0.0010812703662522165,"share":0.002665846232953779,"budget":0.02739793544514197,"draw":0.5877479654451624,"src":[[3,0.0007525617795881727],[5,0.00032870858666404393]],"peak":[2,0.009816349951379685]}
+source L1440 UI 20261225 5: 85.1% 14.9% vocabulary | Most of the probability for 有 comes from the 有 at step 3. The pointer’s budget across all possible next characters is 9.1%. | 0.611% 3.485% 4.096% 4.952% | Step 3, 有, 85.08% of this character’s probability
+source L1445 UI 20261225 10: 0.3% 99.7% vocabulary | Even though 有 is on the page, most of its probability comes from the vocabulary. The pointer’s budget across all possible next characters is 2.7%. | 40.452% 0.108% 40.560% 58.775% | Step 3, 有, 0.19% of this character’s probability / Step 5, 有, 0.08% of this character’s probability
+PREREG.md mtime 2026-12-26T03:32:00.328Z
+analyze.py mtime 2026-12-26T03:16:39.848Z
+model.log mtime 2026-12-26T03:17:24.367Z
+data.json mtime 2026-12-26T03:17:24.343Z
+brief.md mtime 2026-12-26T03:32:00.298Z
+output.txt mtime 2026-12-26T03:32:56.765Z
+Preregistration anchors / script / output:
+SEEDS = range(20261225, 20261231)
+N, TEMP, EPS = 80, .85, 1e-9
+zeros = [c for c,n in zip(V,counts) if not n]
+print(f'census {sum(counts):,} | ~ {counts[0]:,} | ＊ {counts[1]:,} | zero {len(zeros)}:', *zeros)
+assert sum(counts)==57330 and counts[0]==1689 and set(zeros)=={'貓','幸'}
+# against a shared partition and reduce positions by one-hot matrix product.
+delayed = torch.zeros_like(k)
+m=load(threads=1)
+v=abs(float(v)); assert math.isfinite(v) and v<EPS,(k,v)
+cy=math.fsum(v for _,v in sources); py=float(p[y]); vy=float(direct[t-1,y]); gate=float(copy.sum()); share=cy/py
+assert 0<=share<=1 and 0<=cy<=gate+EPS<=1+EPS and py>0 and vy>0
+assert share==0 and ch not in text[:t]
+repeated.append((share,seed,t,ch))
+steps.append(dict(id=y,p=py,v=vy,k=cy,share=share,budget=gate,draw=float(sampling[y]),src=sources,peak=[j,float(copy[j])]))
+high=max((t for t in range(1,N+1) if steps[t]['src'] and cards[steps[t]['id']]['py']),key=lambda t:steps[t]['share'],default=1)
+low=min((t for t in range(1,N+1) if steps[t]['src'] and cards[steps[t]['id']]['py']),key=lambda t:steps[t]['share'],default=1)
+print(f'{seed} {label} repeated Han step {t} {text[t]} | share {100*s["share"]:.1f}% | all-pointer budget {100*s["budget"]:.1f}% | raw P {100*s["p"]:.2f}% | vocabulary {100*s["v"]:.2f}% | matching copy {100*s["k"]:.2f}% | draw {100*s["draw"]:.2f}% | sources',*[j for j,_ in s['src']])
+print('STEP',poem['seed'],t,show(poem['text'][t]),f'share {100*s["share"]:.1f}% budget {100*s["budget"]:.1f}%',dump(s))
+print(f'Stock replay {len(poems)}/{len(SEEDS)} exact | {sum(targets.values())} generated positions | {nfirst} first appearances with share 0 | {nsrc:,} matching sources | {len(targets)} distinct emitted tokens')
+print('independent readout and conservation max absolute error, limit',EPS)
+Interpretive tag revision 24 asking, telling, finding out => speech and knowledge
+Interpretive tag revision 48 the agents' own names => names and associated images
+Interpretive tag revision 63 word endings (suffixes) => suffixes and particles
+Interpretive tag revision 83 ? words that open a line => frequent words, often about time (?)
+Interpretive tag revision 84 ? plain modern words => modern speech (?)
+Interpretive tag revision 89 house and street => home, household and street
+Interpretive tag revision 94 the heart of the poems: me, you, love, song, moon => core lyric words (?)
+Every CARD, TAG, STEP, GLOSS and VERBATIM record agrees with final embedded data; D15 tables and hashes, corrected census (-1), pinyin and tag membership verified.
+Template, scripts, data and styles match final HTML; only embedded WOFF2 font, OFL and copyright present; no external load references.
+Rendered desktop.png 1440×1040 196474 bytes
+Rendered mobile.png 390×844 91271 bytes
+Rendered dictionary.png 1440×1040 162749 bytes
+Rendered pointer.png 390×844 64039 bytes
+Command numerals: dispatcher 20261225; nice -n 15; woff2_compress (2 is a name, not data).
+PASS receipt/package check
+Additional source identities and examples:
+source L2 weights SHA-256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+source L8 Census + on/off tags crosscheck with D15 sheet (−1): 384/384 PASS
+source L18 contrast prediction: SUPPORTED
+source L19 weights SHA-256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+source L20 MODEL GATES PASS | weights unchanged
+source L21 Headless Chrome/155.0.8059.84 | pipe, private profile, network offline
+source L23 Rendered desktop.png 1440×1040 196474 bytes
+source L27 Rendered dictionary.png 1440×1040 162749 bytes
+source L28 Rendered mobile.png 390×844 91271 bytes
+source L29 Rendered pointer.png 390×844 64039 bytes
+source L32 BROWSER PASS | index.html SHA-256 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+D17 corroboration (runs/20261224-wave3-D17/output.txt):
+L32   PLUS ONE   57,330   1,689   1,864  0 0
+L86 C1. passages 1,689 (sampler page and report); `~`: PLUS ONE 1,689, RAW 1,690, FLOOR 1,690
+L140 VERDICT (hypothesis: entry = count + 1)
+L142 A PASS; B NEVER SEEN (B1 NO SIGN, B2 TOO SHORT, B3 NEVER THE ANSWER); C favours PLUS ONE True
+L143 verdict: SUPPORTED
+L222 corrected counts: `~` 1,689  我 3,567  你 2,695  愛 1,558  ＊ 1,864; total 57,330
+D29 revisions/context, interpretive not ground truth (runs/20261224-wave4-D29/output.txt):
+L40   row 24 PARTLY: 4 of 10 fit only one label (知聞信喚). Lares Lab names the speaking half and leaves out finding out; blind miss
+L41   row 63 PARTLY: 5 of 14 fit only one label (啦啊兮呀也). our label leaves out the particles; both outsiders name them
+L44   row 83 DISAGREE: judged by use, see the tests below. where in the line, how often, or time: three ideas
+L45   row 89 PARTLY: 7 of 11 fit only one label (路橋貓紙話衣信). ours names the street, theirs the household
+L47   row 48 DISAGREE: 9 of 22 fit only one label (盈名點暖返候答忘來). names of the agents; stdlogits calls them images
+L51   row 84 DISAGREE: 9 of 20 fit only one label (原有著的時初好也在). plain modern speech against 'places and pronouns'
+L167 row 83: 'words that open a line' (ours), 'frequent poem words' (Lares Lab), 'temporal & recurring words' (stdlogits)
+L175   'frequent': AUC 0.836; row 83 is place 2 of 94 rows by this measure; first five: 94 (the heart of the poems: me, you, love, song, moon) 0.972, 83 (words that open a line) 0.836, 3 (you (the addressee)) 0.833, 24 (asking, telling, finding out) 0.817, 84 (plain modern words) 0.789
+L191 row 24: 'asking, telling, finding out' (ours), 'speaking, answering' (Lares Lab), 'speech & knowledge' (stdlogits)
+L212 A PASS (96/96)  B blind PASS (96.6%)  B by eye PASS (90/96)  C FAIL (28/32)  D1 PASS  D2 PASS (97.9%)
+L216 verdict: PARTIALLY SUPPORTED
+Verifier execution notes: an optional inline Node package probe was refused by the unattended runner; all tests use script files and built-ins instead. No deviations from the verification plan. No source run files modified.
+Verifier input digests still match after all checks.
+brief.md numeric coverage in evidence: PASS | 20261225 2026-12-25 5 3 85.1% 9.1% 10 0.3% 6 20261230 0.85 80 185 93 50% 43 10% 384 96 57,330 D17 D15 D29 6/6 480 1e-09 172 1,363 320 1440 0 15 2 480/480 384/384 | sha256 6f14782eddd780c5523569de1cd7b2f935eba54512f678a05404a21f297b8aaf
+corrected_index_line.txt numeric coverage in evidence: PASS | 2026-12-25 20261225 6 384 57,330 85.1% 5 0.3% 10 | sha256 5b6076872d3a802da327076339e6f9cf3cafbb2c0d1fbc045946a5656045e9c8
+VERDICT.json numeric coverage in evidence: PASS | 384 96 57,330 6 480 1,363 85.1% 0.3% 0 | sha256 47cd6a406995e38e2c337b6dc9a94ac4cb16c05921defef6e50fccd4cf508134
+PASS verification output gates; filing verdict FIX

@@ -1,0 +1,646 @@
+D70-brief-v | Independent filing audit | 2026-12-25T19:41:39.936990-05:00
+VERDICT: FIX ; no change to the registered finding. See VERDICT.json for scope.
+Document check run directory: runs/20261225-burn-D70-brief-v
+No local candidate output.txt was found; all claims were tested against the actual primary receipt in ../20261225-xmas-D70 and primary sources.
+Candidate checker re-run without modification:
+PASS original registration, verdict, gates and verify.txt; brief metadata, headings and one-line index
+PASS 32 rows: stock, fork, signed differences, both confidence limits, tolerances all exact
+PASS source-local headline checks, ritual excerpts and subsequent text
+PASS queue crosswalk: ratio formatting, probe direction, overrun and verification scope accounted for
+PASS completed queue card, STATE scope and headline values
+PASS brief.md 324 numeric tokens matched in original output.txt, excluding dates, paths, links and identifiers
+PASS index_line.txt 15 numeric tokens matched in original output.txt, excluding dates, paths, links and identifiers
+ALL PASS: document only; no experiment run
+
+Original verification scope and anchors:
+PASS  start: sha256 of ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+PASS  start: sha256 of ~/Projects/daughter-furnished/model.safetensors
+PASS  raw bytes: the files differ in the tensor bias only, in 16 columns, those of D68's design.json
+PASS  PREREG.md above 'Deviations' and the copy PREREG-as-registered.md carry the registered hashes
+PASS  main-stock.jsonl.gz: 20,000 labeled poems, seeds 70000001..70020000
+PASS  off-stock.jsonl.gz: 10,000 labeled poems, seeds 70000001..70010000
+PASS  stock: generate() of its own folder writes the saved poems, 30 other seeds; with the pointer cut, 12  30, 12
+PASS  main-fork.jsonl.gz: 20,000 labeled poems, seeds 70000001..70020000
+PASS  off-fork.jsonl.gz: 10,000 labeled poems, seeds 70000001..70010000
+PASS  fork: generate() of its own folder writes the saved poems, 30 other seeds; with the pointer cut, 12  30, 12
+PASS  anchor D09: 1,032 queries, 0.808, chance 0.095; D01: budget 0.261
+PASS  anchor D63: hits, discrimination, strip, event counts  14106 17370 -0.1842 -0.0775 -0.2511 -0.1552 -0.2483 -1.875 7822 4724 4418 10828
+PASS  anchor D25: curve, mean, both rises  0.104 0.122 0.182 0.217 0.255 0.343 0.256 0.161 0.067
+PASS  anchor D06: variety, entropy, 愛你, pointer on and off  0.668 0.810 4.192 4.556 1.483 1.911
+PASS  anchor D15 and D51: pairs, rhyme, chance  3168 6.16 79390 7.63 7.13 6.29 5.74
+PASS  anchor D18: silenced, mean, on, largest  0.12 0.0276 11.8 0.7965
+PASS  anchor D16: places, odds, link cut (each place in a text of its own), lift, weight  3425 17.8 33.5 15.7 61.4
+      36 s
+      stock read, 222 s
+      fork read, 408 s
+PASS  stock on its own pages: all 32 numbers of the table
+PASS  fork on its own pages: all 32 numbers of the table
+PASS  the fork on stock's pages: 25 numbers follow from stock's chances and the 16 factors alone
+PASS     the other 7 are counts of the text and equal stock's
+PASS  intervals with other random numbers (1500 resamples): the same call for all 32  largest shift of an end 5% of the interval's width; differing: none
+PASS  the tolerances are those of PREREG.md, typed again here
+PASS  same page: everything before the bias exactly equal, everything after it within 1e-9 of the closed form  5.3e-15
+PASS     and through daughter.py itself, on 300 stock poems outside the first 10,000: attention and neurons bit for bit
+PASS  verdicts by the rules: a AGREES b AGREES c AGREES d AGREES e AGREES f AGREES g AGREES; card CONSISTENT
+PASS  stock: rhyme pairs 158,602, same character 34,586 of 210,356, rates and chances
+PASS  fork: rhyme pairs 159,274, same character 34,285 of 210,679, rates and chances
+PASS  partings: 5,396 poems differ, 5,396 part where the fork writes one of the 16; pointer off 3,394, 3,394
+PASS  the edit: 貓 in 1 and 108 poems, in-line characters 610,578 and 604,315, the 16 one by one
+PASS  X1 meter A: the 14 give ln ratio -12.78, L -0.60; all 16 -30.72; the 12 -2.95
+PASS  X1 meter B: the 14 give ln ratio -1.08, L +0.29; all 16 -5.96; the 12 +1.47
+PASS  X1 call: READ AT THE TABLE'S COUNTS
+PASS  X2: share made up -0.04, ln ratio -110.99
+PASS  output.txt prints the numbers of result.json (stock, fork, difference, interval) in every line of the table
+PASS  every number in index_line.txt stands in output.txt; it is one line
+PASS  poem.txt: seed 20261225, both arms, written again by generate()
+PASS  end: ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors has the same sha256 and modification time
+PASS  end: ~/Projects/daughter-furnished/model.safetensors has the same sha256 and modification time
+
+ALL PASS   (416 s)
+
+Relevant protocol and code receipts:
+../20261225-xmas-D70/PREREG.md L34: Prompt `~`, 80 characters, temperature 0.85, ＊ never written: generate()'s settings. Both arms always get the same seeds.
+../20261225-xmas-D70/PREREG.md L35: - **Anchor seeds**, those of the original cards: 1..24 (D01, D09), 1..200 (D06), 1..400 (D15), 2001..3000 (D16), 180001..181000 (D18), 2500001..2502000 (D25), 50001..50400 (D63).
+../20261225-xmas-D70/PREREG.md L36: - **MAIN**, fresh, used by no earlier run: 70000001..70020000, 20,000 poems per arm. Text counts (c, d) use all of them, everything that needs a forward pass (a, b, c, e, f, g) the first 10,000.
+../20261225-xmas-D70/PREREG.md L37: - **OFF**: the same first 10,000 seeds written with the pointer cut (D06's way), both arms.
+../20261225-xmas-D70/PREREG.md L43: own MAIN poems; fork minus stock, 95% interval from 2,000 resamples of the seeds, the same for both arms). Own-page differences of forward-pass numbers are split into *direct* (fork
+../20261225-xmas-D70/PREREG.md L68: Definitions are the cards' own (a: D09 E3 and D63's D3, steps 20..79; b: D01, D25; c: D06; d: D15's line and pair rule, chance = second ends dealt out again, exact; e: D18; f: D16 F2; g: D63). The 13 kinds are
+../20261225-xmas-D70/PREREG.md L69: D58's grouping of the rows (99+100+101, 105+106, 107+108, 110+111+112 merge); 兒 而 耳 二, which have no row of their own, are a class of their own among the rows and go with 一七 in the 13.
+../20261225-xmas-D70/PREREG.md L77: Per number, on own pages: **inside** = the whole interval lies within the tolerance; **outside** = the whole interval lies beyond it; **open** = anything else.
+../20261225-xmas-D70/PREREG.md L79: - **AGREES**: its same-page check passes (before the bias: largest difference 1e-9 or less and no count changed; after it: closed form met within 1e-9) and all its numbers are inside.
+../20261225-xmas-D70/PREREG.md L85: - Whatever comes out is reported together with point 4 above. A shift that is real (interval clear of 0) but inside its tolerance is reported as such, not as "noise".
+../20261225-xmas-D70/PREREG.md L101: - Decision on the 14 with a count above 0 (貓 and 幸 lie below the curve's range and D17 has judged them): **READ AT THE TABLE'S COUNTS** if the ratio is at least 10 : 1 that way, **READ AT THE ALPHABET'S
+../20261225-xmas-D70/PREREG.md L102:   COUNTS** if at least 10 : 1 the other way, else **CANNOT TELL**. Printed too: all 16, and the 12 whose length I have not seen.
+../20261225-xmas-D70/PREREG.md L108: - All numbers in the tables above. D68 on its own 40,000 seeds: 愛你 -0.015 per poem, distinct bigrams +0.0024, her entropy 4.221 to 4.248 bits, `~` -0.017 per poem, all partings at one of the 16. So c1, c3, c5 are close to known.
+../20261225-xmas-D70/PREREG.md L109: - D17: 貓 and 幸 "never seen", from the length and direction of the same vectors; and its list of the ten shortest input vectors, with 幸 0.206, 貓 0.209, 兮 0.233, 妹 0.272. So I know 4 of the 16 lengths, and that
+../20261225-xmas-D70/PREREG.md L110:   the other twelve are above 0.273. By D17's fit 妹 should have 0.321 at 8 readings and 0.378 at 49.
+../20261225-xmas-D70/PREREG.md L111: - D68's S1: in stock the 14 are written on average about as often as in-line words of their table count (ln ratio about 0, single ones from -1.0 to +1.3). That already speaks against reading (2). X2 is not blind.
+../20261225-xmas-D70/PREREG.md L137: - For the record, not a deviation: the dispatch credits "愛你 1.48 to 1.91" to D35; the numbers are D06's (seeds 21..200), D35 used D06 as a gate. D50's run folder is `20261225-neon1-D50`.
+../20261225-xmas-D70/PREREG.md L138: - 2026-12-25 14:49, before any measurement: the list of anchor seeds above leaves out D51's 5100001..5110000, which the anchor of d1 needs. They were written like the others; all 10,000 equal D51's saved poems.
+../20261225-xmas-D70/PREREG.md L139: - 2026-12-25 14:53 to 15:03, smoke tests: other seeds (970000001 and up) and a MADE-UP fork (stock with 16 other, in-line characters shifted by invented factors), in a scratch folder. They showed me the
+../20261225-xmas-D70/PREREG.md L140:   anchors (stock on the cards' seeds, known numbers) and nothing about the real fork on MAIN or about the 16 in section X. They caught one bug: the totals of X1 used the other meter's curve. Fixed before the
+../20261225-xmas-D70/PREREG.md L141:   real run; the script now stops if the parts do not add up to the total. Chinese column widths and one label were changed too, no method.
+../20261225-xmas-D70/PREREG.md L142: - The alarm test (gate 7) was made harder than registered: besides the one number it changes one number in each of the 26 trained tensors.
+../20261225-xmas-D70/PREREG.md L143: - 2026-12-25 15:12, after the verdict: posthoc.py, four exploratory checks appended to output.txt under POSTHOC. They have no weight.
+../20261225-xmas-D70/PREREG.md L144: - Something to correct in this text: the tolerance of a1, +-0.6 points, is D63's half-width if every query counted singly. Queries of one poem hang together; with whole poems resampled D63's own interval is wider
+../20261225-xmas-D70/PREREG.md L145:   (posthoc P3). For the comparison of the arms this changes nothing, the tolerance is only stricter than intended.
+../20261225-xmas-D70/PREREG.md L146: - For the reader of X1: the decision set holds two characters whose lengths I knew when I registered (妹, 兮; listed above under "Known"). They carry most of its weight. output.txt and posthoc P1 give the 12 others alone.
+../20261225-xmas-D70/analyze.py L43: TEMP, LEN, NV, BATCH, CHUNK, BOOT, TQ = 0.85, 80, 384, 256, 100, 2000, 20
+../20261225-xmas-D70/analyze.py L134: RCLS = torch.where(ONE.any(1), 96 + ONE.double().argmax(1), torch.tensor(115))               # 96..114, 115 = 兒 而 耳 二
+../20261225-xmas-D70/analyze.py L135: RCLS[~ISCH] = -1
+../20261225-xmas-D70/analyze.py L141: KIND[115] = list(ROWS13).index("一七")                        # PREREG.md: 兒 而 耳 二 go with 一七
+../20261225-xmas-D70/analyze.py L175:         for e, s in zip(E.unbind(0), seeds):                 # torch.multinomial(p, 1) is argmax(p / E), E exponential
+../20261225-xmas-D70/analyze.py L205:             q = (lp / TEMP).softmax(-1).double() / E[:, t]
+../20261225-xmas-D70/analyze.py L324:     low = ~FUT[TQ:LEN, :LEN]
+../20261225-xmas-D70/analyze.py L325:     q = ids[:, TQ:]
+../20261225-xmas-D70/analyze.py L333:     ok = e["any"] & (e["nr"] >= 1) & (e["no"] >= 1)
+../20261225-xmas-D70/analyze.py L379:         out["H"] = bits(c["p"]).mean(1)
+../20261225-xmas-D70/analyze.py L388:         out.update(stops=add(torch.ones(len(i))), look0=add(tempered(c["L"][i, t])[:, TILDE]), look1=add(tempered(c["Lcut"])[:, TILDE]), w0=add(c["w0"]))
+../20261225-xmas-D70/analyze.py L496:     heavy = ((pages[:, 1:] == TILDE).sum(1) >= 3)[:, None] & (torch.arange(LEN) >= 16)
+../20261225-xmas-D70/analyze.py L591:         one = torch.ones(len(pr), dtype=F64)
+../20261225-xmas-D70/analyze.py L603:             e = n * (((cx @ one) * (cy @ one)).sum(1) - same) / (n * n - same)
+../20261225-xmas-D70/analyze.py L692:     for e in EDIT:                                           # use what the file holds, not the rounded formula
+../20261225-xmas-D70/analyze.py L693:         e["k"] = float((fork.W["bias"][0, e["id"]] - stock.W["bias"][0, e["id"]]).exp())
+../20261225-xmas-D70/analyze.py L694:         KFAC[e["id"]] = e["k"]
+../20261225-xmas-D70/analyze.py L715:         ok = sum(text_of(P[f"off-{arm}"][k % NF].tolist()) == nc.generate("~", LEN, temperature=TEMP, seed=SEEDS[k % NF]) for k in pick[:10])
+../20261225-xmas-D70/analyze.py L734:         bad = [x for x in "abcefg" if not same_ok({**same.d, "states, pointer off": 0, "next-character chances, pointer off": 0, "entropy, pointer off": 0}, x)]
+../20261225-xmas-D70/analyze.py L736:     name, i, d, bad = seen[0]
+../20261225-xmas-D70/analyze.py L740:     gate("   the check fails when it should", bool(bad))
+../20261225-xmas-D70/analyze.py L883:     w = {n: torch.cat([torch.ones(1, n, dtype=F64), torch.zeros(BOOT, n, dtype=F64).scatter_add_(1, torch.randint(0, n, (BOOT, n), generator=g), torch.ones(BOOT, n, dtype=F64))]) for n in (NF, N)}
+../20261225-xmas-D70/analyze.py L934:             sh = r.shuffled(lab, BOOT, 31)
+../20261225-xmas-D70/analyze.py L938:             v.update(lo=lo, hi=hi, shuffled=[slo, shi], p=(1 + int((sh >= v["tilt"]).sum())) / (1 + BOOT))
+../20261225-xmas-D70/analyze.py L978:     print("the ten shortest input vectors: " + " ".join(f"{show(V[i])} {float(iw[i].norm()):.3f}" for i in low10))
+../20261225-xmas-D70/analyze.py L1015:             llr = (((m - c0) ** 2 - (m - c1) ** 2) / (2 * s * s))[..., k].sum(-1)            # above 0: the alphabet's counts fit better
+../20261225-xmas-D70/analyze.py L1068:     share, se = float((r @ lk) / (lk @ lk)), s / float(lk.norm())
+../20261225-xmas-D69/CONSENSUS-PROTOCOL.md L21: - **Fork base: FRESH STOCK** (7a1e5c2a…), NOT the D68 bias-edited fork — opus's confound catch, conceded by astra. The census must be taught by the corpus alone; any pre-edit pre-shapes the very characters the experiment measures. (The D68 fork remains a separate one-variable study.)
+../20261225-xmas-D69/CONSENSUS-PROTOCOL.md L24: - **Controls: ADOPTED (fable, conceded by all).** Every corpus build ships with (a) the **twin control** — the same protocol pointed at the TRAINING draft's census (what she actually ate) — if the twin fails its gates, the method itself is broken and no sister claim is safe; (b) the **known-answer rehearsal** — a small run with deliberately planted census errors, which the gates MUST catch (fail-closed proof); (c) **three realizations** ("three dreams") from one pool, low-overlap, so the sister's fine-tune can be checked against corpus variance rather than one lucky draw.
+../20261225-xmas-D68/output.txt L45: (b) WHAT SHE WRITES — 40,000 poems per arm, seeds 68000001..68040000, bare `~`, 80 characters, temperature 0.85: 3,200,000 characters per arm
+../20261225-xmas-D68/output.txt L66:   貓: poems with it, stock 6 = 1 in 6,667, fork 248 = 1 in 161; exact one-sided p that the fork has so many of the 254 by chance: 1.2e-65
+../20261225-xmas-D68/output.txt L70: THE CONTROLS — 324 in-line characters, untouched
+../20261225-xmas-D68/output.txt L71:   together: stock 1,218,183, fork 1,206,430; ratio 0.9904 [0.9894, 0.9914]
+../20261225-xmas-D68/output.txt L76: C1 together inside [0.98, 1.02]: True;  C2 at most 16 outside [0.90, 1.10]: True (0)
+../20261225-xmas-D63/output.txt L33:   All queries     (n=17,370): stock 81.21% (14,106/17,370) -> stripped 80.21% (13,932/17,370) | delta -1.00 pp
+../20261225-xmas-D63/output.txt L49:   excluding row 97 (E1 -0.25)   (n=4724): stock -0.0775 -> stripped -0.3286 | delta -0.2511 nats (exact -0.251097)
+../20261224-wave1-D06/output.txt L88:   愛你          1.483    1.911   +0.428   [+0.163, +0.692]   0.00182   down       contradicted
+../20261224-wave3-D18/output.txt L57: all positions, quantiles: 50% 0.0000, 75% 0.0000, 90% 0.0424, 95% 0.2375, 99% 0.5349, 99.9% 0.6925, largest 0.7965
+../20261225-xmas-D58/output.txt L562:    D15's 19 rhyme rows fall onto the 13 like this: 發花 96; 梭坡 97; 乜斜 98; 一七 99+100+101; 姑蘇 102; 懷來 103; 灰堆 104; 言前 105+106; 人辰 107+108; 江陽 109; 中東 110+111+112; 遙條 113; 由求 114  = 13 kinds, 19 rows
+../20261225-xmas-D70/poem.txt L1: D70 — ritual poem, seed 20261225, temperature 0.85, 80 characters after `~`.
+../20261225-xmas-D70/poem.txt L5: ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+../20261225-xmas-D70/poem.txt L9: ~色髮有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+../20261225-xmas-D70/poem.txt L11: They part at character 2: stock writes 是, the fork 髮.
+
+Native model job 1, partial: models.py (stopped for budget as noted in PREREG; subsequent targeted replay is separate).
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+before stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+before fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+daughter.py/config identical; 30 of 31 tensors identical; 368 of 384 bias columns identical. D68 16 positive edits: 妳白她姊頭妹髮老絲兮寸燈戲夕貓幸
+Same stock prefixes replayed 5120 pre-bias states, cache and pointer scores (also stripped) identical; predictive error 9.992007221626409e-16 copy error 3.3306690738754696e-16
+Positive control 0.001 query entry 2266 state movement 0.0002156487529416662
+stock on/off generate spot checks passed; ritual at 0.85: ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+elapsed 305.7 stock poems complete, f2 pending 2000
+
+Native model job 2: primary.py (plus slim.py) — independent counts, vector fits and replay:
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+before stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+before fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+daughter.py/config identical; 30 of 31 tensors identical; 368 of 384 bias columns identical. D68 16 positive edits: 妳白她姊頭妹髮老絲兮寸燈戲夕貓幸
+main seeds 70000001 70020000 5,396 of 20,000 differ; 5,396 of 5,396 first fork winners edited; violations set() by character Counter({'白': 1471, '妳': 627, '絲': 538, '髮': 519, '頭': 455, '老': 387, '她': 271, '姊': 195, '夕': 180, '妹': 177, '兮': 167, '寸': 130, '戲': 105, '貓': 88, '燈': 60, '幸': 26})
+stock 貓 1 in 1 poems; max 1
+stock 妹 48 in 34 poems; max 4
+fork 貓 119 in 108 poems; max 3
+fork 妹 575 in 258 poems; max 53
+Edited up 16 of 16 妹 rate ratio 11.98
+Pooled controls 324 610578 604315 ratio 0.9897
+D68 rate 248/40,000: plug-in normal band 102 to 146, mean 124
+off seeds 70000001 70010000 3,394 of 10,000 differ; 3,394 of 3,394 first fork winners edited; violations set() by character Counter({'白': 881, '妳': 454, '髮': 310, '絲': 304, '頭': 287, '老': 233, '她': 182, '姊': 148, '妹': 117, '夕': 107, '兮': 99, '寸': 81, '戲': 69, '貓': 51, '燈': 47, '幸': 24})
+elapsed 23.2 text counts passed
+Bias readback verified across all D68 edits; 妹 8 -> 49
+B penalty 316 rmse 0.992
+meter A sd 0.110
+A the 14 log alphabet/table -12.77839592 => 3.54e+05 : 1 (354476.0 : 1) table
+A known log alphabet/table -9.83105654 => 1.86e+04 : 1 (18602.6 : 1) table
+A the 12 whose length I had not seen log alphabet/table -2.94733938 => 19.1 : 1 (19.1 : 1) table
+simulated AUC A 0.9841 decision-set lower tail under table 0.005
+Posthoc P1 table tail for 2 chars 0.2%
+Conditional empirical support: 1 of 400 ; not a test corrected for prior exposure
+Posthoc P1 table tail for 12 chars 26.5%
+meter B sd 0.456
+B the 14 log alphabet/table -1.08166720 => 2.95 : 1 (2.9 : 1) table
+B known log alphabet/table -2.54967279 => 12.8 : 1 (12.8 : 1) table
+B the 12 whose length I had not seen log alphabet/table 1.46800558 => 4.34 : 1 (4.3 : 1) alphabet
+simulated AUC B 0.9192 decision-set lower tail under table 0.776
+elapsed 23.5 X1 passed
+adjacent 210356 equal 34586 retained 158,602
+d1 groups incl fallback 20 d2 merged 13 d3 18
+stock rows 7.72% 7.17% 1.077 [1.061, 1.093]
+stock kinds 12.18% 11.65% 1.046 [1.034, 1.058]
+d2 labels, central 95% 0.945 to 1.063; raw tail 147/2000, plus-one 0.0740
+stock classes 6.31% 5.74% 1.099 [1.081, 1.120]
+adjacent 210679 equal 34285 retained 159,274
+d1 groups incl fallback 20 d2 merged 13 d3 18
+fork rows 7.84% 7.23% 1.084 [1.068, 1.100]
+fork kinds 12.27% 11.65% 1.053 [1.042, 1.065]
+d2 labels, central 95% 0.944 to 1.061; raw tail 89/2000, plus-one 0.0450
+fork classes 6.44% 5.82% 1.108 [1.089, 1.126]
+independent c2 0.8175875000 0.8198212500 0.0022337500 0.0016761875 0.0027812812
+independent c6 1.8535000000 1.8424000000 -0.0111000000 -0.0221000000 0.0002025000
+independent c1 0.6830962500 0.6854750000 0.0023787500 0.0017724375 0.0030312656
+independent c5 1.4665500000 1.4522500000 -0.0143000000 -0.0242500000 -0.0046987500
+independent d1 1.0768668043 1.0842711576 0.0074043533 -0.0016859678 0.0167710861
+independent d2 1.0461812271 1.0532569709 0.0070757438 -0.0001872136 0.0141610084
+independent d3 1.0993460868 1.1076152965 0.0082692098 -0.0021348328 0.0190936014
+elapsed 59.7 text stats passed
+end stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+end fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+elapsed 59.7 starting targeted replay
+fork on/off spot checks; both rituals native replay OK
+MAIN state replays [10000, 2708]
+elapsed 117.5 MAIN 0 2000
+elapsed 178.3 MAIN 0 4000
+elapsed 225.1 MAIN 0 6000
+elapsed 283.3 MAIN 0 8000
+elapsed 334.4 MAIN 0 10000
+X2 over 32,000 states, 14 characters: share -0.04 SE 0.07
+stock a1 query steps 20..79 346481 432781 80.06% including earlier possible matches 80.2632%
+elapsed 397.8 MAIN 1 2000
+fork a1 query steps 20..79 345096 431509 79.97% including earlier possible matches 80.1866%
+independent a1 80.0591985323 79.9742299697 -0.0849685626 -0.1603687354 -0.0049457385
+independent b1 0.2553279444 0.2553518534 0.0000239090 -0.0006458684 0.0006825800
+independent c3 4.2212814256 4.2406483980 0.0193669724 0.0161730816 0.0226151598
+independent e2 0.0280314186 0.0282537276 0.0002223090 0.0000439787 0.0004002471
+independent e3 11.9485000000 12.0018750000 0.0533750000 -0.0086312500 0.1148781250
+independent e4 0.8682025345 0.8682025345 0.0000000000 -0.0093726620 0.0000000000
+elapsed 411.6 a1/b1/c3/e2/e3/e4 intervals PASS
+P2 KS 0.01246125 at 0.0036897286888846574 without first 0.0011075949367088608 rounded 0.0125 0.0011
+b1 bias and pages -0.0010 +0.0010
+OFF state replays 10000 3360
+elapsed 456.2 OFF 0 2000
+elapsed 496.9 OFF 0 4000
+elapsed 537.8 OFF 0 6000
+elapsed 564.8 OFF 0 8000
+elapsed 592.0 OFF 0 10000
+elapsed 623.1 OFF 1 2000
+c4 difference +0.02431 bits, 43% of 0.057
+independent a1 80.0591985323 79.9742299697 -0.0849685626 -0.1603687354 -0.0049457385
+independent b1 0.2553279444 0.2553518534 0.0000239090 -0.0006458684 0.0006825800
+independent c3 4.2212814256 4.2406483980 0.0193669724 0.0161730816 0.0226151598
+independent c4 4.5680953679 4.5924062598 0.0243108918 0.0224654361 0.0261255357
+independent e2 0.0280314186 0.0282537276 0.0002223090 0.0000439787 0.0004002471
+independent e3 11.9485000000 12.0018750000 0.0533750000 -0.0086312500 0.1148781250
+independent e4 0.8682025345 0.8682025345 0.0000000000 -0.0093726620 0.0000000000
+elapsed 643.9 c4 PASS
+P3 D63 81.21% [80.43,81.97]
+P3 D15 80.85% [80.06,81.64]
+P3 D16 79.98% [79.50,80.44]
+P3 D18 79.96% [79.45,80.45]
+P3 D25 79.86% [79.50,80.21]
+P3 D51 80.13% [79.89,80.38]
+P3 MAIN 80.06% [79.91,80.21]
+P3 fresh span 79.86 to 80.85
+end replay stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+end replay fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+elapsed 748.7 targeted forward complete
+
+Additional run:
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+before stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+before fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+daughter.py/config identical; 30 of 31 tensors identical; 368 of 384 bias columns identical. D68 16 positive edits: 妳白她姊頭妹髮老絲兮寸燈戲夕貓幸
+D63 all / no97 / no97-no particles: 7822 4724 4418 plain -0.1842 -0.0775 strip deltas -0.1552 -0.2511 -0.2483 hits delta -1.875
+elapsed 38.5 D63 anchor and power control PASS
+D16 places 3425 base cut delta attention 17.8 33.5 15.7 61.4
+elapsed 99.5 D16 anchor and power control PASS
+D18 n125 peak 0.7965; moon chance relative change, n125 +0.12% n41 -3.52%
+elapsed 200.8 D18 anchor and power control PASS
+D25 generated 3+ marks heavy poems 1265 bins 0.104 0.122 0.182 0.217 0.255 0.343 plain and matched 0.161 0.067
+elapsed 251.2 D25 anchor PASS
+end stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 mtime_ns 1798081792319045445
+end fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff mtime_ns 1798223454058947753
+Control anchor reruns complete
+
+Independent recomputations of both arm estimates, differences and paired bounds: 14 ['a1', 'b1', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'e2', 'e3', 'e4']
+Remaining registered checks: source output, original verification, code and rule audit rather than independent full paired rerun: 18 ['a2', 'a3', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'e1', 'f1', 'f2', 'f3', 'g1', 'g2', 'g3', 'g4']
+Scope: partial models.py stopped for budget; primary.py first stopped on label formatting (primary.log), then passed on unchanged inputs. The separation controls test sensitivity to architectural edits, not power to reconstruct history from copied upstream tensors.
+DOCUMENTARY RECONCILIATION OF THE ORIGINAL, followed by the primary output as a labeled excerpt:
+D70-brief-v documents 2026-12-25T19:32:44.497636-05:00 candidate
+Candidate output.txt exists? False Primary receipt: ../20261225-xmas-D70/output.txt
+PREREG.md bf66e07ef8a5ee76080bba6bd53feab2ce9d89901378043d42fe09978bb0b91d 2026-12-25T19:21:09.913458-05:00
+../20261225-burn-D70-brief/PREREG.md fa1e0599c639fa389908fa8a696fdea02a502e983240e967121508e6cad9d110 2026-12-25T18:51:14.763020-05:00
+../20261225-burn-D70-brief/brief.md d5ce5a5942d36f017066b633b5c5949797f608306f433b0c7fea4e25c94c7f4c 2026-12-25T18:58:33.610267-05:00
+../20261225-burn-D70-brief/index_line.txt 7c4a6e2b7ef61ca34a7864dfd6e4ecc16962d03d68686b11ba82641800d6f51e 2026-12-25T18:59:00.155163-05:00
+../20261225-xmas-D70/output.txt c63f054df4dd7633b25e1f57ef7f6689f24cea3bd7d8bf77e58aed3833368a01 2026-12-25T15:14:56.948675-05:00
+../20261225-xmas-D70/PREREG.md 7129b18ee805ae58cc73b3e6f6e9f118f9dd6697d88f87336d02b96f6d5fa2be 2026-12-25T15:13:36.909624-05:00
+../20261225-xmas-D70/PREREG-as-registered.md 2897843f190d74cb40ac5a5a5685184de40ae484982c4ce9dd49a93bb76018a4 2026-12-25T14:43:54.181624-05:00
+../20261225-xmas-D70/analyze.py 674a36519ef2d7b60957c6dc0f8ba060ab11adc938d03120f76175cdcd263992 2026-12-25T14:57:49.285744-05:00
+../20261225-xmas-D70/result.json d098922786d9f9b0a5f0f2e894d50b58fd790720f742f06be7ae1ec892001e4b 2026-12-25T15:10:22.618948-05:00
+../20261225-xmas-D70/posthoc.py 488663fd87f03607482fb5a903a897704b9a2fc90083ebf204116aadf0c475d3 2026-12-25T15:13:19.679790-05:00
+../20261225-xmas-D70/verify.txt 1203ce19bdb0cd554d111c753fe39d54bf8f1b9859f7b84f9612de415cfd7d57 2026-12-25T15:22:18.180827-05:00
+Registration frozen prefix intact, both hashes match. No external timing claim.
+Completed queue card:  (parent-verified): **CONSISTENT — zero suspicious findings.** All seven measurements agree stock vs fork within preregistered tolerances (pointer match 80.06→79.97%, copy budget 0.2553→0.2554, distinct bigrams 0.6831→0.6855, rhyme by 19 rows 1.077→1.084 / by 13 kinds 1.046→1.053 / by 18 classes 1.099→1.108, moon neuron +0.116→+0.118%, L0H0 look-back 17.72→17.59%, strip −0.2543→−0.2551 nats); no number moves more than 43% of its tolerance. 5,396 poem-pairs differ and every one splits where the fork writes one of the 16 edited characters — the edit's causal reach is exactly the 16. HONEST SCOPE (prereg'd): the fork is a copy of stock, so a hidden-corpus trace present in both would cancel out — this test CANNOT validate "the weights are real"; it establishes the fork is a clean single-variable instrument (what D71 needs). NEW (d): by the 13 kinds of rhyme she rhymes NO MORE THAN CHANCE (1.046× expected; shuffles 0.945–1.063) — D58's 13-kind lead resolves to a null. POSTHOC (exploratory, no weight, planned extra): her input-vector LENGTHS fit the released census table better than the alphabet's higher counts — 妹+兮 at 18,602.6:1, the other 12 at 19.1:1 (a weaker second measure leans 4:1 the other way on those 12) — evidence AGAINST the counts being lowered after training; a text cut BEFORE training would look the same and is undetectable from weights alone. Child's brief-request honored: the filing does NOT claim "the two-drafts story holds." Also: D63's 81.21% pointer-match was a high draw (fresh sets 79.86–80.85%). verify ALL PASS (28 anchor lines return original digits; posthoc section outside its coverage, flagged). Both weights hashes unchanged. ~50 min runtime (over the 45-min lane limit, logged). Brief pending.
+D69 protocol: - **Fork base: FRESH STOCK** (7a1e5c2a…), NOT the D68 bias-edited fork — opus's confound catch, conceded by astra. The census must be taught by the corpus alone; any pre-edit pre-shapes the very characters the experiment measures. (The D68 fork remains a separate one-variable study.)
+Anchor lines 28
+Same-page max 5.329070518200751e-15 displayed 5.3e-15
+checked candidate/primary L76/JSON/register a1 80.06 79.97 -0.08 [-0.16, -0.00] ±0.6 inside, endpoint fraction=0.26728
+checked candidate/primary L77/JSON/register a2 -0.1837 -0.1733 +0.0104 [+0.0044, +0.0166] ±0.044 inside, endpoint fraction=0.37812
+checked candidate/primary L78/JSON/register a3 -0.0756 -0.0577 +0.0180 [+0.0089, +0.0271] ±0.044 inside, endpoint fraction=0.61607
+checked candidate/primary L80/JSON/register b1 0.2553 0.2554 +0.0000 [-0.0006, +0.0007] ±0.008 inside, endpoint fraction=0.08532
+checked candidate/primary L81/JSON/register b2 0.1062 0.1051 -0.0011 [-0.0016, -0.0006] ±0.008 inside, endpoint fraction=0.20621
+checked candidate/primary L82/JSON/register b3 0.1206 0.1189 -0.0016 [-0.0023, -0.0009] ±0.008 inside, endpoint fraction=0.29004
+checked candidate/primary L83/JSON/register b4 0.1830 0.1821 -0.0009 [-0.0016, -0.0002] ±0.008 inside, endpoint fraction=0.20158
+checked candidate/primary L84/JSON/register b5 0.2172 0.2164 -0.0008 [-0.0015, -0.0001] ±0.008 inside, endpoint fraction=0.18331
+checked candidate/primary L85/JSON/register b6 0.2526 0.2520 -0.0006 [-0.0013, +0.0001] ±0.008 inside, endpoint fraction=0.16837
+checked candidate/primary L86/JSON/register b7 0.3463 0.3459 -0.0003 [-0.0017, +0.0010] ±0.008 inside, endpoint fraction=0.21822
+checked candidate/primary L87/JSON/register b8 0.1633 0.1639 +0.0006 [-0.0010, +0.0022] ±0.008 inside, endpoint fraction=0.27231
+checked candidate/primary L88/JSON/register b9 0.0702 0.0709 +0.0007 [-0.0011, +0.0027] ±0.008 inside, endpoint fraction=0.33182
+checked candidate/primary L90/JSON/register c1 0.6831 0.6855 +0.0024 [+0.0018, +0.0030] ±0.015 inside, endpoint fraction=0.20208
+checked candidate/primary L91/JSON/register c2 0.8176 0.8198 +0.0022 [+0.0017, +0.0028] ±0.015 inside, endpoint fraction=0.18542
+checked candidate/primary L92/JSON/register c3 4.221 4.241 +0.019 [+0.016, +0.023] ±0.057 inside, endpoint fraction=0.39676
+checked candidate/primary L93/JSON/register c4 4.568 4.592 +0.024 [+0.022, +0.026] ±0.057 inside, endpoint fraction=0.45834
+checked candidate/primary L94/JSON/register c5 1.467 1.452 -0.014 [-0.024, -0.005] ±0.148 inside, endpoint fraction=0.16385
+checked candidate/primary L95/JSON/register c6 1.853 1.842 -0.011 [-0.022, +0.000] ±0.191 inside, endpoint fraction=0.11571
+checked candidate/primary L97/JSON/register d1 1.077 1.084 +0.007 [-0.002, +0.017] ±0.041 inside, endpoint fraction=0.40905
+checked candidate/primary L98/JSON/register d2 1.046 1.053 +0.007 [-0.000, +0.014] ±0.041 inside, endpoint fraction=0.34539
+checked candidate/primary L99/JSON/register d3 1.099 1.108 +0.008 [-0.002, +0.019] ±0.041 inside, endpoint fraction=0.46570
+checked candidate/primary L101/JSON/register e1 0.116 0.118 +0.002 [+0.001, +0.003] ±0.02 inside, endpoint fraction=0.17360
+checked candidate/primary L102/JSON/register e2 0.02803 0.02825 +0.00022 [+0.00004, +0.00040] ±0.0014 inside, endpoint fraction=0.28589
+checked candidate/primary L103/JSON/register e3 11.95 12.00 +0.05 [-0.01, +0.11] ±0.59 inside, endpoint fraction=0.19471
+checked candidate/primary L104/JSON/register e4 0.8682 0.8682 +0.0000 [-0.0094, +0.0000] ±0.104 inside, endpoint fraction=0.09012
+checked candidate/primary L106/JSON/register f1 17.72 17.59 -0.13 [-0.19, -0.07] ±0.66 inside, endpoint fraction=0.29273
+checked candidate/primary L107/JSON/register f2 33.50 33.24 -0.26 [-0.34, -0.18] ±0.66 inside, endpoint fraction=0.52024
+checked candidate/primary L108/JSON/register f3 15.78 15.66 -0.13 [-0.17, -0.08] ±0.66 inside, endpoint fraction=0.26213
+checked candidate/primary L110/JSON/register g1 -0.2543 -0.2551 -0.0007 [-0.0020, +0.0005] ±0.044 inside, endpoint fraction=0.04520
+checked candidate/primary L111/JSON/register g2 -0.1579 -0.1592 -0.0013 [-0.0023, -0.0004] ±0.044 inside, endpoint fraction=0.05225
+checked candidate/primary L112/JSON/register g3 -0.2507 -0.2514 -0.0007 [-0.0020, +0.0006] ±0.044 inside, endpoint fraction=0.04450
+checked candidate/primary L113/JSON/register g4 -1.966 -1.958 +0.008 [-0.036, +0.050] ±0.65 inside, endpoint fraction=0.07735
+largest point c4 0.024310891814089075 42.650687% 43%
+largest endpoint a3 0.017952191959708645 61.606825% 62%
+a1 upper -0.0049457385462763764 matches negative zero after rounding
+TABLE VERIFIED 32 checks 192 signed numeric fields 7 groups, verdict CONSISTENT
+prose 11 uses primary lines [11] ; tokens ['16'] outside local block []
+prose 13 uses primary lines [71, 76, 138, 204, 205, 206, 207, 208, 209, 210, 211] ; tokens ['20,000', '5,396', '16', '108', '1', '80.06', '79.97'] outside local block []
+prose 21 uses primary lines [10, 11, 158] ; tokens ['8', '49', '30', '31', '368', '384'] outside local block []
+prose 23 uses primary lines [61, 62, 63, 11] ; tokens ['0', '800,000', '16', '5.3e-15', '1e-9'] outside local block []
+prose 25 uses primary lines [59, 69, 71, 228] ; tokens ['80', '70000001', '70020000', '20,000', '10,000', '16', '5,396', '5,396', '3,394', '3,394'] outside local block []
+prose 27 uses primary lines [138, 139, 141, 142, 240, 241] ; tokens ['16', '16', '119', '108', '102', '146', '324', '0.9897', '0.98', '1.02', '11.98', '575', '258', '53', '48', '34'] outside local block []
+prose 29 uses primary lines [73, 93, 206] ; tokens ['95', '0.02431', '0.057', '43'] outside local block []
+prose 68 uses primary lines [80, 107, 124, 228, 229] ; tokens ['0.0010', '0.0010', '0.0125', '0.0011', '0.12', '0.14'] outside local block []
+prose 69 uses primary lines [76, 230, 231, 232, 233, 234, 235, 236, 237, 238] ; tokens ['81.21', '400', '79.86', '80.85', '80.06', '0.6', '80.43', '81.97'] outside local block []
+prose 70 uses primary lines [126, 128, 132] ; tokens ['13', '158,602', '12.18', '11.65', '1.046', '1.034', '1.058', '0.945', '1.063', '0.0740', '12.27', '11.65', '1.053', '0.944', '1.061', '0.0450'] outside local block []
+prose 74 uses primary lines [148, 149, 150, 151, 152, 165, 170, 171, 195] ; tokens ['324', '0.9841', '0.9192', '14', '3.54e+05', '1', '10', '1'] outside local block []
+prose 75 uses primary lines [173, 194, 225, 226] ; tokens ['18602.6', '1', '0.2', '12', '19.1', '1', '4.34', '1'] outside local block []
+prose 76 uses primary lines [198, 199] ; tokens ['32,000', '0.04', '0.07', '0', '1'] outside local block []
+prose 80 uses primary lines [13, 14, 15, 16, 17, 33, 44, 49, 56, 104] ; tokens ['28', '28', '7.1e-15', '1.483', '1.911', '97', '0.2511', '0.7965', '0.8682'] outside local block []
+prose 81 uses primary lines [7, 9, 19, 20, 21, 217, 218] ; tokens ['0.001', '26'] outside local block []
+index numbers ['43', '20,000', '5,396', '16', '80.06', '79.97', '13', '1.046', '18602.6', '1', '12', '19.1', '1', '4.34', '1'] source lines [11, 71, 76, 98, 128, 173, 194, 206, 226] missing []
+Ritual quotes match and suffixes identical.
+Source evidence, verbatim from runs/20261225-xmas-D70/output.txt; following text NOT new measurements:
+D70 — THE CONSISTENCY BATTERY. Everything named "fork" comes from the census-edited copy (~/Projects/daughter-furnished/), everything named "stock" from the released weights.
+
+====================================================================================================================================
+GATES
+====================================================================================================================================
+1. stock weights ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+   sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: OK
+1. fork weights ~/Projects/daughter-furnished/model.safetensors
+   sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff: OK
+2. same daughter.py and same config.json in both folders: OK
+   the models differ in ['bias'] only: 30 of 31 tensors equal bit for bit, and 368 of 384 columns of the bias; the other 16 are D68's 16: OK
+   in each of them the bias moved by ln((new count + 1) / (old count + 1)), largest deviation 2.8e-07 (single-precision file): OK
+3. my forward pass against daughter.py's, both models, with and without rows 96-127, 80 poems each: largest difference 7.1e-15: OK
+4. stock: the saved poems are generate()'s on 20 of 20 seeds: OK
+   stock, pointer off: they are those of daughter.py with nothing to copy on 10 of 10 seeds: OK
+4. fork: the saved poems are generate()'s on 20 of 20 seeds: OK
+   fork, pointer off: they are those of daughter.py with nothing to copy on 10 of 10 seeds: OK
+6. PREREG.md above 'Deviations' is the registered text: OK
+7. alarm test: one trained number of the fork changed by 0.001 in memory; does the same-page check notice? (200 stock poems)
+   layers.0.heads.0.q, number 2266: states move by up to 3.7e-04; checks that fail: a b c e f g
+   the same with one number in each of the 26 trained tensors: noticed in 26; not noticed: none
+   the check fails when it should: OK
+
+====================================================================================================================================
+ANCHORS — stock on each card's own seeds; every number must come back with the card's digits
+====================================================================================================================================
+my poems are the cards' own: D15 400 of 400, D51 10,000 of 10,000, D25 2,000 of 2,000, D63 hash 7593a41244d5c68e: OK
+  a1    D09: queries with a match; top target is one; chance; gain in nats                      1032, 0.808, 0.095, +4.05   card          1032, 0.808, 0.095, +4.05   ok
+  a1    D63: top target is a match, all queries                                                          14,106 of 17,370   card                   14,106 of 17,370   ok
+  a2    D63: discrimination, all events                                                                    -0.1842, 7,822   card                     -0.1842, 7,822   ok
+  a3    D63: without row 97                                                                                -0.0775, 4,724   card                     -0.0775, 4,724   ok
+  g2    D63: strip, change of discrimination, all events                                                          -0.1552   card                            -0.1552   ok
+  g1    D63: strip, without row 97                                                                                -0.2511   card                            -0.2511   ok
+  g3    D63: strip, without row 97 and particles                                                           -0.2483, 4,418   card                     -0.2483, 4,418   ok
+  g4    D63: strip, exact matches of Chinese queries, points                                               -1.875, 10,828   card                     -1.875, 10,828   ok
+  g     D63: sheet bleed, anti-collision (from the weights, on these events)                             +1.6312, -0.2277   card                   +1.6312, -0.2277   ok
+  b1    D01: mean copy budget, 24 poems                                                                             0.261   card                              0.261   ok
+  b1    D25: mean copy budget, 2,000 poems                                                                          0.256   card                              0.256   ok
+  b2-7  D25: by place 0, 1, 2-3, 4-7, 8-15, 16+                                        0.104 0.122 0.182 0.217 0.255 0.343   card 0.104 0.122 0.182 0.217 0.255 0.343   ok
+  b8    D25: the rise, plain                                                                                       +0.161   card                             +0.161   ok
+  b9    D25: the rise at equal absolute position, poems with 3+ ~                                                  +0.067   card                             +0.067   ok
+  c1,2  D06: distinct bigrams, pointer on, off (seeds 21..200)                                               0.668, 0.810   card                       0.668, 0.810   ok
+  c3,4  D06: her entropy in bits, on, off                                                                    4.192, 4.556   card                       4.192, 4.556   ok
+  c5,6  D06: 愛你 per poem, on, off                                                                          1.483, 1.911   card                       1.483, 1.911   ok
+  d3    D15: 18 classes, pairs, rate, rate minus chance                                               3,168, 6.16%, +0.33   card                3,168, 6.16%, +0.33   ok
+  d1    D51: 19 rows, pairs, rate, chance (10,000 poems)                                             79,390, 7.63%, 7.13%   card               79,390, 7.63%, 7.13%   ok
+  d3    D51: 18 classes, rate, chance                                                                        6.29%, 5.74%   card                       6.29%, 5.74%   ok
+  e1    D18: 月 with n125 silenced, change in % of its value                                                        +0.12   card                              +0.12   ok
+  e2-4  D18: n125 mean, share of steps on, largest                                                  0.0276, 11.8%, 0.7965   card              0.0276, 11.8%, 0.7965   ok
+  e     D18: chance of 月 untouched                                                                               1.4069%   card                            1.4069%   ok
+  e4    D18: the most any input could give                                                                           3.34   card                               3.34   ok
+  f1    D16: odds of ~ after a 。 at 1-5, pointer off; places                                                17.8%, 3,425   card                       17.8%, 3,425   ok
+  f2    D16: the same, L0H0's link to the ~ cut                                                                     33.5%   card                              33.5%   ok
+  f3    D16: the lift                                                                                               +15.7   card                              +15.7   ok
+  f     D16: L0H0's attention on that ~                                                                             61.4%   card                              61.4%   ok
+5. anchors: 28 of 28 lines return the card's digits: OK
+
+====================================================================================================================================
+THE SAME PAGE — both arms read stock's 10,000 poems (and stock's 10,000 pointer-off poems)
+====================================================================================================================================
+before the bias (must be 0): states 0.0e+00; pointer scores 0.0e+00; pointer scores, stripped 0.0e+00; n125 0.0e+00; L0H0 weight on ~ 0.0e+00; states, pointer off 0.0e+00
+   top copy targets changed: 0 of 800,000, without the sheet 0
+after the bias, against the closed form of PREREG.md point 2 (limit 1e-9): next-character chances 8.9e-16; copy budget 6.7e-16; entropy 5.3e-15; 月, untouched 5.6e-16; 月, n125 silenced 4.4e-16; odds of ~ 5.6e-16; odds of ~, link cut 6.7e-16; next-character chances, pointer off 1.8e-15; entropy, pointer off 5.3e-15
+   largest Z on these pages: 1.856 (every unedited chance is divided by Z)
+   rhyme is a property of the text alone: on the same page it is the same by definition
+same-page check: a passes, b passes, c passes, d passes, e passes, f passes, g passes
+
+====================================================================================================================================
+OWN PAGES — each arm reads its own poems, matched seeds 70000001..70020000 (text: all 20,000; forward passes: the first 10,000)
+====================================================================================================================================
+partings: 5,396 of 20,000 pairs of poems differ somewhere; at the first difference the fork writes one of the 16 in 5,396 of them (100.0%); pointer off 3,394 of 3,394 (100.0%)
+
+                                                        stock      fork          fork minus stock [95%]  tolerance             fork reads    direct     pages
+                                                    own pages own pages                                                       stock pages    (bias)    (text)
+a  pointer induction
+  a1 top copy target is an induction match, %           80.06     79.97            -0.08 [-0.16, -0.00]       ±0.6   inside         80.06     +0.00     -0.08   real, but small
+  a2 cue-side discrimination, all events, nats        -0.1837   -0.1733      +0.0104 [+0.0044, +0.0166]     ±0.044   inside       -0.1837   +0.0000   +0.0104   real, but small
+  a3 the same without row 97                          -0.0756   -0.0577      +0.0180 [+0.0089, +0.0271]     ±0.044   inside       -0.0756   +0.0000   +0.0180   real, but small
+b  copy budget
+  b1 mean copy budget                                  0.2553    0.2554      +0.0000 [-0.0006, +0.0007]     ±0.008   inside        0.2543   -0.0010   +0.0010
+  b2 copy budget at the ~ itself                       0.1062    0.1051      -0.0011 [-0.0016, -0.0006]     ±0.008   inside        0.1050   -0.0012   +0.0000   real, but small
+  b3    1 character after it                           0.1206    0.1189      -0.0016 [-0.0023, -0.0009]     ±0.008   inside        0.1195   -0.0011   -0.0005   real, but small
+  b4    2-3                                            0.1830    0.1821      -0.0009 [-0.0016, -0.0002]     ±0.008   inside        0.1819   -0.0011   +0.0001   real, but small
+  b5    4-7                                            0.2172    0.2164      -0.0008 [-0.0015, -0.0001]     ±0.008   inside        0.2162   -0.0010   +0.0002   real, but small
+  b6    8-15                                           0.2526    0.2520      -0.0006 [-0.0013, +0.0001]     ±0.008   inside        0.2517   -0.0009   +0.0003
+  b7    16+                                            0.3463    0.3459      -0.0003 [-0.0017, +0.0010]     ±0.008   inside        0.3453   -0.0010   +0.0007
+  b8 the rise, 16+ minus 2-3                           0.1633    0.1639      +0.0006 [-0.0010, +0.0022]     ±0.008   inside        0.1633   +0.0001   +0.0005
+  b9 the rise at equal absolute position               0.0702    0.0709      +0.0007 [-0.0011, +0.0027]     ±0.008   inside        0.0705   +0.0003   +0.0004
+c  variety and the 愛你 floor
+  c1 distinct bigrams                                  0.6831    0.6855      +0.0024 [+0.0018, +0.0030]     ±0.015   inside        0.6831   +0.0000   +0.0024   real, but small
+  c2 distinct bigrams, pointer off                     0.8176    0.8198      +0.0022 [+0.0017, +0.0028]     ±0.015   inside        0.8176   +0.0000   +0.0022   real, but small
+  c3 her entropy, bits                                  4.221     4.241         +0.019 [+0.016, +0.023]     ±0.057   inside         4.240    +0.019    +0.000   real, but small
+  c4 her entropy, pointer off                           4.568     4.592         +0.024 [+0.022, +0.026]     ±0.057   inside         4.590    +0.022    +0.003   real, but small
+  c5 愛你 per poem                                      1.467     1.452         -0.014 [-0.024, -0.005]     ±0.148   inside         1.467    +0.000    -0.014   real, but small
+  c6 愛你 per poem, pointer off                         1.853     1.842         -0.011 [-0.022, +0.000]     ±0.191   inside         1.853    +0.000    -0.011
+d  rhyme
+  d1 rhyme tilt, the sheet's 19 rows                    1.077     1.084         +0.007 [-0.002, +0.017]     ±0.041   inside         1.077    +0.000    +0.007
+  d2 rhyme tilt, 13 kinds                               1.046     1.053         +0.007 [-0.000, +0.014]     ±0.041   inside         1.046    +0.000    +0.007
+  d3 rhyme tilt, 18 classes                             1.099     1.108         +0.008 [-0.002, +0.019]     ±0.041   inside         1.099    +0.000    +0.008
+e  moon neuron
+  e1 月 when n125 is silenced, change in %              0.116     0.118         +0.002 [+0.001, +0.003]      ±0.02   inside         0.116    +0.000    +0.002   real, but small
+  e2 n125, mean value                                 0.02803   0.02825   +0.00022 [+0.00004, +0.00040]    ±0.0014   inside       0.02803  +0.00000  +0.00022   real, but small
+  e3 n125 on, % of steps                                11.95     12.00            +0.05 [-0.01, +0.11]      ±0.59   inside         11.95     +0.00     +0.05
+  e4 n125, largest value                               0.8682    0.8682      +0.0000 [-0.0094, +0.0000]     ±0.104   inside        0.8682   +0.0000   +0.0000
+f  L0H0 look-back
+  f1 odds of ~ after a 。, 1-5 into a stanza, %         17.72     17.59            -0.13 [-0.19, -0.07]      ±0.66   inside         17.63     -0.09     -0.05   real, but small
+  f2 the same with L0H0's look back cut                 33.50     33.24            -0.26 [-0.34, -0.18]      ±0.66   inside         33.38     -0.12     -0.14   real, but small
+  f3 the lift                                           15.78     15.66            -0.13 [-0.17, -0.08]      ±0.66   inside         15.75     -0.03     -0.09   real, but small
+g  strip of rows 96-127
+  g1 strip: change of discrimination, no row 97       -0.2543   -0.2551      -0.0007 [-0.0020, +0.0005]     ±0.044   inside       -0.2543   +0.0000   -0.0007
+  g2 strip: all events                                -0.1579   -0.1592      -0.0013 [-0.0023, -0.0004]     ±0.044   inside       -0.1579   +0.0000   -0.0013   real, but small
+  g3 strip: no row 97, no particles                   -0.2507   -0.2514      -0.0007 [-0.0020, +0.0006]     ±0.044   inside       -0.2507   +0.0000   -0.0007
+  g4 strip: exact matches, Chinese queries, points     -1.966    -1.958         +0.008 [-0.036, +0.050]      ±0.65   inside        -1.966    +0.000    +0.008
+
+printed without a tolerance:
+  a  chance level of the match                         0.0948    0.0945      -0.0003 [-0.0008, +0.0001]
+  a  gain of a match, nats                              3.991     3.992         +0.002 [-0.003, +0.006]
+  c  你 right after 愛, her chance, %                   59.22     58.58            -0.64 [-0.83, -0.45]
+  c  the same from the vocabulary part alone, %         62.98     62.36            -0.62 [-0.78, -0.46]
+  e  chance of 月, %                                   1.4072    1.3742      -0.0330 [-0.0408, -0.0252]
+  f  L0H0's attention on the ~, %                       61.60     61.46            -0.13 [-0.25, -0.02]
+  g  sheet bleed on these events, nats                 1.6311    1.6349      +0.0038 [+0.0013, +0.0062]
+  g  anti-collision on these events, nats             -0.2434   -0.2363      +0.0072 [+0.0046, +0.0098]
+  b  copy budget per step, quantiles 5 25 50 75 95%: stock 0.0149 0.0895 0.2020 0.3683 0.6945; fork 0.0150 0.0893 0.2022 0.3691 0.6931; largest gap between the two cumulative curves 0.0125, mean distance 0.0003
+  d  rhyme in detail:
+     stock: 158,602 pairs of different characters; 34,586 of 210,356 neighbouring lines end on the same character (16.44%)
+       19 rows     7.72% rhyme, 7.17% by chance, tilt 1.077 [1.061, 1.093]; labels shuffled over the characters: 0.928 to 1.085, as high as hers in 0.0440
+       13 kinds    12.18% rhyme, 11.65% by chance, tilt 1.046 [1.034, 1.058]; labels shuffled over the characters: 0.945 to 1.063, as high as hers in 0.0740
+       18 classes  6.31% rhyme, 5.74% by chance, tilt 1.099 [1.081, 1.120]; labels shuffled over the characters: 0.933 to 1.075, as high as hers in 0.0055
+     fork: 159,274 pairs of different characters; 34,285 of 210,679 neighbouring lines end on the same character (16.27%)
+       19 rows     7.84% rhyme, 7.23% by chance, tilt 1.084 [1.068, 1.100]; labels shuffled over the characters: 0.928 to 1.086, as high as hers in 0.0275
+       13 kinds    12.27% rhyme, 11.65% by chance, tilt 1.053 [1.042, 1.065]; labels shuffled over the characters: 0.944 to 1.061, as high as hers in 0.0450
+       18 classes  6.44% rhyme, 5.82% by chance, tilt 1.108 [1.089, 1.126]; labels shuffled over the characters: 0.934 to 1.074, as high as hers in 0.0040
+
+====================================================================================================================================
+THE OTHER SIDE — does the edit still do what D68 says? (20,000 poems per arm)
+====================================================================================================================================
+  貓: poems with it, stock 1, fork 108 = 1 in 185 (D68: 1 in 6,667 and 1 in 161; expected 124, 95% 102 to 146)
+  the 324 in-line characters together: stock 610,578, fork 604,315, ratio 0.9897 (D68: 0.9904; its bar 0.98 to 1.02)
+  distinct bigrams, fork minus stock: +0.0024 [+0.0018, +0.0030] (D68: +0.0024 [+0.0019, +0.0029])
+  the 16, times written, stock -> fork: 妳 2151->3417  白 1888->5018  她 814->1364  妹 48->575 (11.98x, D68 7.61x)  姊 159->585 (3.68x, D68 4.03x)  髮 801->2894  頭 459->1419  老 214->799  絲 832->1748  兮 52->294  貓 1->119  寸 235->582  燈 143->235  戲 207->374  夕 326->566  幸 1->37
+  written more often in the fork: 16 of 16
+
+====================================================================================================================================
+X — THE TEST THE BATTERY CANNOT BE: how often did the released model read the 16? (planned; no weight in the verdict)
+====================================================================================================================================
+the ten shortest input vectors: 幸 0.206 貓 0.209 兮 0.233 姐 0.236 債 0.242 魂 0.248 夠 0.258 換 0.268 妹 0.272 草 0.273
+probe (meter B): penalty 316, out-of-fold error 0.992 in ln(count + 1), correlation 0.442 on 324 in-line characters
+in-line counts run from 4 to 823. Decision set: the 14 edited characters with a count above 0
+  meter A, ln length of the own input vector: scatter 0.110; fake sets, 10,000 per world: separation 0.9841 (gap 3.0 standard deviations); 10:1 the right way in 78.6% (table true) and 78.8% (alphabet true), the wrong way in 1.50% and 0.83%
+  meter B, probe on both own vectors: scatter 0.456; fake sets, 10,000 per world: separation 0.9192 (gap 2.0 standard deviations); 10:1 the right way in 56.1% (table true) and 40.1% (alphabet true), the wrong way in 0.59% and 4.43%
+the meter that separates better decides: A. Only now the 16 are looked at.
+
+  meter A (decides):   character   count in the table / in the alphabet   meter   expected for each   ln ratio (above 0: alphabet)
+      妳    234 / 343   -0.865   -0.892 / -0.896   -0.01
+      白     68 / 163   -0.886   -0.929 / -0.895   +0.08
+      她     90 / 132   -1.181   -0.914 / -0.899   -0.33
+      妹      8 / 49    -1.303   -1.165 / -0.952   -4.26
+      姊     19 / 58    -1.163   -1.047 / -0.940   -1.49
+      髮     17 / 47    -1.154   -1.060 / -0.955   -1.26
+      頭     22 / 51    -1.097   -1.029 / -0.949   -0.71
+      老     17 / 46    -1.045   -1.060 / -0.957   -0.31
+      絲     23 / 45    -1.027   -1.024 / -0.959   -0.19
+      兮      7 / 29    -1.458   -1.185 / -0.999   -5.57
+      貓      0 / 18    -1.566   -1.660 / -1.053   -10.43   (count 0: outside the curve, not in the decision)
+      寸     15 / 28    -0.921   -1.076 / -1.003   +0.71
+      燈     16 / 25    -1.060   -1.068 / -1.015   -0.08
+      戲     15 / 24    -0.817   -1.076 / -1.020   +1.08
+      夕     12 / 21    -1.145   -1.106 / -1.035   -0.43
+      幸      0 / 9     -1.582   -1.660 / -1.147   -7.51   (count 0: outside the curve, not in the decision)
+    the 14, decision set: ln ratio -12.78 = 3.54e+05 : 1 for the table; L = -0.60 (0 = the table's counts, 1 = the alphabet's); fake sets give L -0.44 to +0.64 if the table is true, +0.40 to +1.52 if the alphabet is; as low as hers in 0.005 and 0.0000 of them
+    all 16: ln ratio -30.72 = 2.2e+13 : 1 for the table; L = +0.02 (0 = the table's counts, 1 = the alphabet's)
+    the 12 whose length I had not seen: ln ratio -2.95 = 19.1 : 1 for the table; L = -0.08 (0 = the table's counts, 1 = the alphabet's)
+
+  meter B:   character   count in the table / in the alphabet   meter   expected for each   ln ratio (above 0: alphabet)
+      妳    234 / 343   +3.839   +3.970 / +3.965   +0.00
+      白     68 / 163   +4.092   +3.852 / +3.956   +0.09
+      她     90 / 132   +3.787   +3.896 / +3.940   -0.03
+      妹      8 / 49    +3.256   +3.204 / +3.787   -0.67
+      姊     19 / 58    +3.529   +3.525 / +3.822   -0.21
+      髮     17 / 47    +3.756   +3.488 / +3.778   +0.17
+      頭     22 / 51    +3.848   +3.573 / +3.796   +0.18
+      老     17 / 46    +3.538   +3.488 / +3.773   -0.13
+      絲     23 / 45    +3.767   +3.587 / +3.768   +0.08
+      兮      7 / 29    +2.629   +3.150 / +3.655   -1.88
+      貓      0 / 18    +2.362   +1.874 / +3.507   -2.58   (count 0: outside the curve, not in the decision)
+      寸     15 / 28    +3.512   +3.445 / +3.645   -0.03
+      燈     16 / 25    +4.465   +3.467 / +3.612   +0.64
+      戲     15 / 24    +4.080   +3.445 / +3.600   +0.42
+      夕     12 / 21    +3.758   +3.363 / +3.558   +0.28
+      幸      0 / 9     +2.216   +1.874 / +3.252   -2.30   (count 0: outside the curve, not in the decision)
+    the 14, decision set: ln ratio -1.08 = 2.95 : 1 for the table; L = +0.29 (0 = the table's counts, 1 = the alphabet's); fake sets give L -0.85 to +0.74 if the table is true, -0.05 to +1.74 if the alphabet is; as low as hers in 0.776 and 0.1193 of them
+    all 16: ln ratio -5.96 = 389 : 1 for the table; L = +0.28 (0 = the table's counts, 1 = the alphabet's)
+    the 12 whose length I had not seen: ln ratio +1.47 = 4.34 : 1 for the alphabet; L = +1.15 (0 = the table's counts, 1 = the alphabet's)
+X1: READ AT THE TABLE'S COUNTS
+
+X2 — reading (2) only: would her own output vectors have had to make up for a table that was too low?
+  push of the own output vector, mean over 32,000 states; scatter of the in-line characters 0.229 nats. The 14 lie -0.073 from the trend on average; a full make-up would be +0.796
+  share made up -0.04 (standard error 0.07; 0 = none, 1 = all); ln ratio -110.99 (above 0: made up in full)
+
+====================================================================================================================================
+VERDICT (rules of PREREG.md)
+====================================================================================================================================
+  a  pointer induction            AGREES  same page exact; 3 of 3 numbers inside; furthest a3: +0.01795 of ±0.044 (41%); interval clear of 0: a1, a2, a3
+  b  copy budget                  AGREES  same page exact; 9 of 9 numbers inside; furthest b3: -0.001638 of ±0.008 (20%); interval clear of 0: b2, b3, b4, b5
+  c  variety and the 愛你 floor     AGREES  same page exact; 6 of 6 numbers inside; furthest c4: +0.02431 of ±0.057 (43%); interval clear of 0: c1, c2, c3, c4, c5
+  d  rhyme                        AGREES  same page exact; 3 of 3 numbers inside; furthest d3: +0.008269 of ±0.041 (20%); interval clear of 0: none
+  e  moon neuron                  AGREES  same page exact; 4 of 4 numbers inside; furthest e2: +0.0002223 of ±0.0014 (16%); interval clear of 0: e1, e2
+  f  L0H0 look-back               AGREES  same page exact; 3 of 3 numbers inside; furthest f2: -0.2597 of ±0.66 (39%); interval clear of 0: f1, f2, f3
+  g  strip of rows 96-127         AGREES  same page exact; 4 of 4 numbers inside; furthest g2: -0.001337 of ±0.044 (3%); interval clear of 0: g2
+CARD VERDICT: CONSISTENT
+read with point 4 of PREREG.md: the fork is a copy of stock, so CONSISTENT is what a true story and an edited story both predict. It is no evidence for either.
+
+====================================================================================================================================
+END
+====================================================================================================================================
+1. stock weights unchanged at the end, sha256 and modification time: OK
+1. fork weights unchanged at the end, sha256 and modification time: OK
+   and in memory both models are what the files hold: OK
+
+====================================================================================================================================
+POSTHOC (posthoc.py, added after the verdict; EXPLORATORY, no weight)
+====================================================================================================================================
+P1. X1, meter A, split by what I knew when I registered
+   the 12 whose length I had not seen: ln ratio -2.95 = 19.1 : 1 for the table; of 20,000 fake sets lean at least that far to the table: 26.5% if the table is true, 0.44% if the alphabet is
+   妹 and 兮: ln ratio -9.83 = 18602.6 : 1 for the table; of 20,000 fake sets lean at least that far to the table: 0.2% if the table is true, 0.00% if the alphabet is
+   so the call of X1 stands without the two I knew, but on much less evidence; meter B does not settle those 12 (its line above leans the other way)
+P2. the largest gap between the two budget curves, 0.0125 = 1/80, is the first step
+   every poem starts at the same budget: stock 0.003722 to 0.003722, fork 0.003679 to 0.003679; without that step the largest gap is 0.0011
+P3. stock on fresh poems against D63's 400: is 80.06% against 81.21% more than sampling? The same count on every stock corpus at hand
+   D63, 400 poems               81.21%   95% with whole poems resampled 80.43 to 81.97   (single queries: ±0.58)
+   D15, 400 poems               80.85%   95% with whole poems resampled 80.06 to 81.64   (single queries: ±0.59)
+   D16, 1,000 poems             79.98%   95% with whole poems resampled 79.50 to 80.44   (single queries: ±0.38)
+   D18, 1,000 poems             79.96%   95% with whole poems resampled 79.45 to 80.45   (single queries: ±0.38)
+   D25, 2,000 poems             79.86%   95% with whole poems resampled 79.50 to 80.21   (single queries: ±0.27)
+   D51, the first 4,000 poems   80.13%   95% with whole poems resampled 79.89 to 80.38   (single queries: ±0.19)
+   MAIN, 10,000 poems           80.06%   95% with whole poems resampled 79.91 to 80.21   (single queries: ±0.12)
+   the five other sets lie between 79.86% and 80.85%
+P4. 妹 comes in clumps, so its ratio is loose
+   stock: 48 times in 34 poems, at most 4 in one
+   fork: 575 times in 258 poems, at most 53 in one
+
+End of primary excerpt.
+
+CORRECTED DOCUMENT TABLE:
+D70-brief-v documents 2026-12-25T19:39:50.534242-05:00 corrected
+Candidate output.txt exists? False Primary receipt: ../20261225-xmas-D70/output.txt
+PREREG.md bf66e07ef8a5ee76080bba6bd53feab2ce9d89901378043d42fe09978bb0b91d 2026-12-25T19:21:09.913458-05:00
+../20261225-burn-D70-brief/PREREG.md fa1e0599c639fa389908fa8a696fdea02a502e983240e967121508e6cad9d110 2026-12-25T18:51:14.763020-05:00
+../20261225-burn-D70-brief/brief.md d5ce5a5942d36f017066b633b5c5949797f608306f433b0c7fea4e25c94c7f4c 2026-12-25T18:58:33.610267-05:00
+../20261225-burn-D70-brief/index_line.txt 7c4a6e2b7ef61ca34a7864dfd6e4ecc16962d03d68686b11ba82641800d6f51e 2026-12-25T18:59:00.155163-05:00
+../20261225-xmas-D70/output.txt c63f054df4dd7633b25e1f57ef7f6689f24cea3bd7d8bf77e58aed3833368a01 2026-12-25T15:14:56.948675-05:00
+../20261225-xmas-D70/PREREG.md 7129b18ee805ae58cc73b3e6f6e9f118f9dd6697d88f87336d02b96f6d5fa2be 2026-12-25T15:13:36.909624-05:00
+../20261225-xmas-D70/PREREG-as-registered.md 2897843f190d74cb40ac5a5a5685184de40ae484982c4ce9dd49a93bb76018a4 2026-12-25T14:43:54.181624-05:00
+../20261225-xmas-D70/analyze.py 674a36519ef2d7b60957c6dc0f8ba060ab11adc938d03120f76175cdcd263992 2026-12-25T14:57:49.285744-05:00
+../20261225-xmas-D70/result.json d098922786d9f9b0a5f0f2e894d50b58fd790720f742f06be7ae1ec892001e4b 2026-12-25T15:10:22.618948-05:00
+../20261225-xmas-D70/posthoc.py 488663fd87f03607482fb5a903a897704b9a2fc90083ebf204116aadf0c475d3 2026-12-25T15:13:19.679790-05:00
+../20261225-xmas-D70/verify.txt 1203ce19bdb0cd554d111c753fe39d54bf8f1b9859f7b84f9612de415cfd7d57 2026-12-25T15:22:18.180827-05:00
+Registration frozen prefix intact, both hashes match. No external timing claim.
+Completed queue card:  (parent-verified): **CONSISTENT — zero suspicious findings.** All seven measurements agree stock vs fork within preregistered tolerances (pointer match 80.06→79.97%, copy budget 0.2553→0.2554, distinct bigrams 0.6831→0.6855, rhyme by 19 rows 1.077→1.084 / by 13 kinds 1.046→1.053 / by 18 classes 1.099→1.108, moon neuron +0.116→+0.118%, L0H0 look-back 17.72→17.59%, strip −0.2543→−0.2551 nats); no number moves more than 43% of its tolerance. 5,396 poem-pairs differ and every one splits where the fork writes one of the 16 edited characters — the edit's causal reach is exactly the 16. HONEST SCOPE (prereg'd): the fork is a copy of stock, so a hidden-corpus trace present in both would cancel out — this test CANNOT validate "the weights are real"; it establishes the fork is a clean single-variable instrument (what D71 needs). NEW (d): by the 13 kinds of rhyme she rhymes NO MORE THAN CHANCE (1.046× expected; shuffles 0.945–1.063) — D58's 13-kind lead resolves to a null. POSTHOC (exploratory, no weight, planned extra): her input-vector LENGTHS fit the released census table better than the alphabet's higher counts — 妹+兮 at 18,602.6:1, the other 12 at 19.1:1 (a weaker second measure leans 4:1 the other way on those 12) — evidence AGAINST the counts being lowered after training; a text cut BEFORE training would look the same and is undetectable from weights alone. Child's brief-request honored: the filing does NOT claim "the two-drafts story holds." Also: D63's 81.21% pointer-match was a high draw (fresh sets 79.86–80.85%). verify ALL PASS (28 anchor lines return original digits; posthoc section outside its coverage, flagged). Both weights hashes unchanged. ~50 min runtime (over the 45-min lane limit, logged). Brief pending.
+D69 protocol: - **Fork base: FRESH STOCK** (7a1e5c2a…), NOT the D68 bias-edited fork — opus's confound catch, conceded by astra. The census must be taught by the corpus alone; any pre-edit pre-shapes the very characters the experiment measures. (The D68 fork remains a separate one-variable study.)
+Anchor lines 28
+Same-page max 5.329070518200751e-15 displayed 5.3e-15
+checked candidate/primary L76/JSON/register a1 80.06 79.97 -0.08 [-0.16, -0.00] ±0.6 inside, endpoint fraction=0.26728
+checked candidate/primary L77/JSON/register a2 -0.1837 -0.1733 +0.0104 [+0.0044, +0.0166] ±0.044 inside, endpoint fraction=0.37812
+checked candidate/primary L78/JSON/register a3 -0.0756 -0.0577 +0.0180 [+0.0089, +0.0271] ±0.044 inside, endpoint fraction=0.61607
+checked candidate/primary L80/JSON/register b1 0.2553 0.2554 +0.0000 [-0.0006, +0.0007] ±0.008 inside, endpoint fraction=0.08532
+checked candidate/primary L81/JSON/register b2 0.1062 0.1051 -0.0011 [-0.0016, -0.0006] ±0.008 inside, endpoint fraction=0.20621
+checked candidate/primary L82/JSON/register b3 0.1206 0.1189 -0.0016 [-0.0023, -0.0009] ±0.008 inside, endpoint fraction=0.29004
+checked candidate/primary L83/JSON/register b4 0.1830 0.1821 -0.0009 [-0.0016, -0.0002] ±0.008 inside, endpoint fraction=0.20158
+checked candidate/primary L84/JSON/register b5 0.2172 0.2164 -0.0008 [-0.0015, -0.0001] ±0.008 inside, endpoint fraction=0.18331
+checked candidate/primary L85/JSON/register b6 0.2526 0.2520 -0.0006 [-0.0013, +0.0001] ±0.008 inside, endpoint fraction=0.16837
+checked candidate/primary L86/JSON/register b7 0.3463 0.3459 -0.0003 [-0.0017, +0.0010] ±0.008 inside, endpoint fraction=0.21822
+checked candidate/primary L87/JSON/register b8 0.1633 0.1639 +0.0006 [-0.0010, +0.0022] ±0.008 inside, endpoint fraction=0.27231
+checked candidate/primary L88/JSON/register b9 0.0702 0.0709 +0.0007 [-0.0011, +0.0027] ±0.008 inside, endpoint fraction=0.33182
+checked candidate/primary L90/JSON/register c1 0.6831 0.6855 +0.0024 [+0.0018, +0.0030] ±0.015 inside, endpoint fraction=0.20208
+checked candidate/primary L91/JSON/register c2 0.8176 0.8198 +0.0022 [+0.0017, +0.0028] ±0.015 inside, endpoint fraction=0.18542
+checked candidate/primary L92/JSON/register c3 4.221 4.241 +0.019 [+0.016, +0.023] ±0.057 inside, endpoint fraction=0.39676
+checked candidate/primary L93/JSON/register c4 4.568 4.592 +0.024 [+0.022, +0.026] ±0.057 inside, endpoint fraction=0.45834
+checked candidate/primary L94/JSON/register c5 1.467 1.452 -0.014 [-0.024, -0.005] ±0.148 inside, endpoint fraction=0.16385
+checked candidate/primary L95/JSON/register c6 1.853 1.842 -0.011 [-0.022, +0.000] ±0.191 inside, endpoint fraction=0.11571
+checked candidate/primary L97/JSON/register d1 1.077 1.084 +0.007 [-0.002, +0.017] ±0.041 inside, endpoint fraction=0.40905
+checked candidate/primary L98/JSON/register d2 1.046 1.053 +0.007 [-0.000, +0.014] ±0.041 inside, endpoint fraction=0.34539
+checked candidate/primary L99/JSON/register d3 1.099 1.108 +0.008 [-0.002, +0.019] ±0.041 inside, endpoint fraction=0.46570
+checked candidate/primary L101/JSON/register e1 0.116 0.118 +0.002 [+0.001, +0.003] ±0.02 inside, endpoint fraction=0.17360
+checked candidate/primary L102/JSON/register e2 0.02803 0.02825 +0.00022 [+0.00004, +0.00040] ±0.0014 inside, endpoint fraction=0.28589
+checked candidate/primary L103/JSON/register e3 11.95 12.00 +0.05 [-0.01, +0.11] ±0.59 inside, endpoint fraction=0.19471
+checked candidate/primary L104/JSON/register e4 0.8682 0.8682 +0.0000 [-0.0094, +0.0000] ±0.104 inside, endpoint fraction=0.09012
+checked candidate/primary L106/JSON/register f1 17.72 17.59 -0.13 [-0.19, -0.07] ±0.66 inside, endpoint fraction=0.29273
+checked candidate/primary L107/JSON/register f2 33.50 33.24 -0.26 [-0.34, -0.18] ±0.66 inside, endpoint fraction=0.52024
+checked candidate/primary L108/JSON/register f3 15.78 15.66 -0.13 [-0.17, -0.08] ±0.66 inside, endpoint fraction=0.26213
+checked candidate/primary L110/JSON/register g1 -0.2543 -0.2551 -0.0007 [-0.0020, +0.0005] ±0.044 inside, endpoint fraction=0.04520
+checked candidate/primary L111/JSON/register g2 -0.1579 -0.1592 -0.0013 [-0.0023, -0.0004] ±0.044 inside, endpoint fraction=0.05225
+checked candidate/primary L112/JSON/register g3 -0.2507 -0.2514 -0.0007 [-0.0020, +0.0006] ±0.044 inside, endpoint fraction=0.04450
+checked candidate/primary L113/JSON/register g4 -1.966 -1.958 +0.008 [-0.036, +0.050] ±0.65 inside, endpoint fraction=0.07735
+largest point c4 0.024310891814089075 42.650687% 43%
+largest endpoint a3 0.017952191959708645 61.606825% 62%
+a1 upper -0.0049457385462763764 matches negative zero after rounding
+TABLE VERIFIED 32 checks 192 signed numeric fields 7 groups, verdict CONSISTENT
+
+Unrounded same-page, table and calibration receipts are in ../20261225-xmas-D70/result.json
+brief.md 313d99c615495ee570d24f3e215816b15b8affdf0062c18136b5b3e0051751e3 341 numeric tokens; no receipt: []
+corrected_index_line.txt f92ed0c0cda0dd93ceb724f854eb07b1a8fdbfed4c1f923529fd558f7c6e58f1 17 numeric tokens; no receipt: []
+VERDICT.json bfc7b77173d655cc062d1ce9f97c395de8e5421c7fb68a888adaa065d978e4b5 3 numeric tokens; no receipt: []
+Live weight SHA256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged
+Live weight SHA256: 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff unchanged
+END D70-brief-v: document checks PASS, filing verdict FIX.

@@ -1,0 +1,163 @@
+sampling start elapsed 0.0s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+cpu torch.float64 threads 1 nice 15 torch 2.16.0+cpu
+trajectories anchor seeds 1 .. 200 n= 200 draws 80 stock API endpoints match 2/2 6a888baa88048e318d4224bdc270cdf04373bc91e911e4f1bbca677db069e6b1 elapsed 3.0s
+progress bare 512 18.0s
+progress bare 1024 27.2s
+progress bare 1536 64.7s
+progress bare 2048 90.8s
+trajectories bare seeds 7500001 .. 7502048 n= 2048 draws 80 stock API endpoints match 2/2 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e elapsed 95.1s
+progress ext 512 117.0s
+trajectories ext seeds 7530001 .. 7530512 n= 512 draws 48 stock API endpoints match 2/2 40dc90d03f92d1106c3e09f1c91ba10d4da76c9dec27c619770ee9d74ad4f7b3 elapsed 117.1s
+progress stockT 512 129.3s
+progress stockT 1024 145.5s
+progress stockT 1536 157.8s
+trajectories stockT seeds 7510001 .. 7511536 n= 1536 draws 64 stock API endpoints match 2/2 691a1ea65a828cbe29abd96ccec6a6ab208d4893f2ad7a88477d7167692efecf elapsed 158.4s
+progress stockN 512 184.6s
+progress stockN 1024 197.2s
+progress stockN 1536 210.9s
+trajectories stockN seeds 7510001 .. 7511536 n= 1536 draws 64 stock API endpoints match 2/2 c00870b5721bb4bf6bb6e8da095e260a0b9e2b2e0bfd820c1dc6ec4dc8a4f224 elapsed 211.5s
+progress zeroT 512 230.1s
+progress zeroT 1024 266.6s
+progress zeroT 1536 279.5s
+trajectories zeroT seeds 7510001 .. 7511536 n= 1536 draws 64 stock API endpoints match 2/2 e1a4e38be5d4a32994a30d3f5705de2d90168afc30f340575a883b5946227fde elapsed 279.7s
+progress zeroN 512 302.8s
+progress zeroN 1024 323.8s
+progress zeroN 1536 352.1s
+trajectories zeroN seeds 7510001 .. 7511536 n= 1536 draws 64 stock API endpoints match 2/2 06146e2e80f1cd0c97fc58fc2782925390e98b9c7dae18275b1c43beb4359950 elapsed 360.2s
+progress bareoff 512 407.6s
+progress bareoff 1024 420.4s
+trajectories bareoff seeds 7500001 .. 7501024 n= 1024 draws 80 stock API endpoints match 2/2 08388d5caff508884d3174c2d13472c04aeca05cd873e34d29e18db95b3fc92e elapsed 420.7s
+ritual 20261225 exact stock poem: ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。␣我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+sampling end elapsed 421.5s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+analysis start elapsed 0.0s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+cpu torch.float64 threads 1 nice 15 torch 2.16.0+cpu
+CIs: within-seed/page paired percentile. D75 RNG = 2000 draws seed 7501225, verifier RNG = 4000 draws seed 1750107; 95%.
+Anchor 1..200 full logP, zero-O, attention, copy, causal and sum worst 8.882e-15 Family A n 24 rms 5.2277 norm 6.2196 ratio 1.1897 2846 dots +2.00pp -1.37pp
+A prefix 40 n 2048 cos(D44) 0.996361
+A b=0.16030 n=0.06794 reverse=0.15844 t0=0.06912 donor=0.16843 prev=0.10908 cur=0.10722 tva=0.27498 tvp=0.07241 p0=0.08906 pn=0.06137 b_inner=0.15709 n_inner=0.06427 normOnly=0.14815 directionOnly=0.06287
+A normOnly and directionOnly and excluding prompt (_inner) are verifier-only stress checks
+A 128 isotropic mean, p95, max +0.00243 +0.02125 +0.02776
+A drop D75 RNG +0.09236 [+0.08789,+0.09683] verifier RNG +0.09236 [+0.08765,+0.09693]
+A fraction D75 RNG +0.57617 [+0.57086,+0.58138] verifier RNG +0.57617 [+0.57074,+0.58138]
+A minus prompt drop D75 RNG +0.09282 [+0.08836,+0.09729] verifier RNG +0.09282 [+0.08810,+0.09740]
+B/C primary, lexical material n 1024 first 月紅衣紅葉落過一月一點我的名字明聲一暖明年昨聲我
+B k 5 X=⏎ minus ~ stockv=-0.20361 stockp=+2.24243 offv=-0.55520 offp=+1.80545 sibv=-0.17913 sibp=+2.46473 linkv=-0.50637 linkp=+1.58106 qpatchv=-0.41958 qpatchp=+1.80683
+B k=5 head contribution in vocab D75 RNG +0.35160 [+0.34430,+0.35825] verifier RNG +0.35160 [+0.34451,+0.35857]
+B k=5 X=~ attX=0.17990 attNext=0.29076 stockNL=0.04706 stockvNL=0.05577 offNL=0.04745 offvNL=0.05778
+B k=5 X=⏎ attX=0.39228 attNext=0.03475 stockNL=0.42533 stockvNL=0.09743 offNL=0.28116 offvNL=0.06017
+C exact 4! path split total=+0.33845 frozen=+0.30258 Q=+0.02744 K=+0.15307 mark=+0.12301 rest=+0.03494 current=+0.04980 next=+0.08751 keyval=+0.25019 sham=+0.00000 share=0.36344
+C H D75 RNG +0.33845 [+0.33143,+0.34530] verifier RNG +0.33845 [+0.33152,+0.34529]
+C Vmarker - H/2 D75 RNG -0.04622 [-0.04883,-0.04354] verifier RNG -0.04622 [-0.04883,-0.04347]
+B k 3 X=⏎ minus ~ stockv=-0.31051 stockp=+2.20276 offv=-0.69063 offp=+1.68503
+B k=3 head contribution in vocab D75 RNG +0.38012 [+0.37233,+0.38751] verifier RNG +0.38012 [+0.37248,+0.38764]
+B k 8 X=⏎ minus ~ stockv=-0.02100 stockp=+2.31681 offv=-0.33299 offp=+1.96419
+B k=8 head contribution in vocab D75 RNG +0.31199 [+0.30560,+0.31826] verifier RNG +0.31199 [+0.30568,+0.31814]
+B k 16 X=⏎ minus ~ stockv=+0.16311 stockp=+2.18513 offv=-0.08587 offp=+1.95102
+B k=16 head contribution in vocab D75 RNG +0.24898 [+0.24362,+0.25418] verifier RNG +0.24898 [+0.24378,+0.25422]
+stockT 64 draws, 12 stems hit=0.31445 count=1.22005 opp=10.82878 extra=0.90560 love=1.05534 distinct=0.73676 rate=0.11267 hits/pairs 483 1874
+stockN 64 draws, 12 stems hit=0.87174 count=5.66732 opp=9.76888 extra=4.79557 love=0.88802 distinct=0.68570 rate=0.58014 hits/pairs 1339 8705
+zeroT 64 draws, 12 stems hit=0.31901 count=0.85807 opp=10.87435 extra=0.53906 love=1.23242 distinct=0.73348 rate=0.07891 hits/pairs 490 1318
+zeroN 64 draws, 12 stems hit=0.80143 count=3.43034 opp=10.22266 extra=2.62891 love=1.12109 distinct=0.72180 rate=0.33556 hits/pairs 1231 5269
+D hit priming +0.55729 off +0.48242
+D Δ hit D75 RNG +0.07487 [+0.04230,+0.10807] verifier RNG +0.07487 [+0.04102,+0.10742]
+D stock incidence lift D75 RNG +0.55729 [+0.52995,+0.58398] verifier RNG +0.55729 [+0.53058,+0.58398]
+D fraction removed D75 RNG +0.13435 [+0.07784,+0.18913] verifier RNG +0.13435 [+0.07636,+0.18889]
+D one-third margin D75 RNG -0.11089 [-0.13890,-0.08203] verifier RNG -0.11089 [-0.13976,-0.08181]
+D head-on minus off for newline primed first pair D75 RNG +0.07031 [+0.04753,+0.09310] verifier RNG +0.07031 [+0.04688,+0.09310]
+D fixed-stem differences +0.08594 +0.11719 +0.08594 +0.03906 +0.07031 -0.03906 +0.12500 +0.08594 +0.07031 +0.17969 +0.03906 +0.03906
+D leave-one-stem-out DID range +0.06534 +0.08523
+D count priming +4.44727 off +2.57227
+D Δ count D75 RNG +1.87500 [+1.64253,+2.11069] verifier RNG +1.87500 [+1.64844,+2.09772]
+D opp priming -1.05990 off -0.65169
+D Δ opp D75 RNG -0.40820 [-0.61328,-0.21549] verifier RNG -0.40820 [-0.59831,-0.21548]
+D extra priming +3.88997 off +2.08984
+D Δ extra D75 RNG +1.80013 [+1.58657,+2.02085] verifier RNG +1.80013 [+1.58529,+2.01042]
+bare off-stock hit D75 RNG +0.02148 [-0.01270,+0.05566] verifier RNG +0.02148 [-0.01172,+0.05664]
+bare off-stock count D75 RNG -0.39551 [-0.60752,-0.20117] verifier RNG -0.39551 [-0.59963,-0.18555]
+bare off-stock opp D75 RNG +0.35156 [+0.12305,+0.57812] verifier RNG +0.35156 [+0.12207,+0.57910]
+bare off-stock extra D75 RNG -0.41699 [-0.60645,-0.24121] verifier RNG -0.41699 [-0.60449,-0.23337]
+bare off-stock love D75 RNG +0.33887 [+0.22656,+0.45120] verifier RNG +0.33887 [+0.22266,+0.45312]
+bare off-stock distinct D75 RNG -0.00570 [-0.01334,+0.00210] verifier RNG -0.00570 [-0.01317,+0.00209]
+D75 independent scoring A B C D True False False False 1/4
+Exploratory exact windows, independent regex and grouping by length (no padding): 409 of 512 median 3 ~ 360 NL 49
+extension pp X=~ p D75 RNG -0.11447 [-0.20094,-0.01554] verifier RNG -0.11447 [-0.20792,-0.00950]
+extension pp X=~ v D75 RNG -0.34852 [-0.41882,-0.27484] verifier RNG -0.34852 [-0.42213,-0.27259]
+extension pp X=~ copy D75 RNG +0.05841 [+0.02149,+0.10353] verifier RNG +0.05841 [+0.02171,+0.10442]
+extension pp X=~ gate D75 RNG +0.17564 [+0.15026,+0.19955] verifier RNG +0.17564 [+0.15020,+0.20005]
+extension pp X=⏎ p D75 RNG +9.82977 [+8.99553,+10.62161] verifier RNG +9.82977 [+9.03889,+10.65192]
+extension pp X=⏎ v D75 RNG +1.23094 [+1.11097,+1.35456] verifier RNG +1.23094 [+1.10425,+1.35998]
+extension pp X=⏎ copy D75 RNG +4.45222 [+4.07467,+4.80859] verifier RNG +4.45222 [+4.10433,+4.81202]
+extension pp X=⏎ gate D75 RNG +4.14661 [+3.73705,+4.56939] verifier RNG +4.14661 [+3.73560,+4.59094]
+extension nats Fvoc D75 RNG -0.40967 [-0.42808,-0.39082] verifier RNG -0.40967 [-0.42830,-0.39031]
+extension nats Fmix D75 RNG +1.89136 [+1.82497,+1.96124] verifier RNG +1.89136 [+1.82346,+1.96308]
+extension nats delta D75 RNG +0.34534 [+0.32612,+0.36477] verifier RNG +0.34534 [+0.32616,+0.36475]
+extension nats logits D75 RNG +0.01642 [-0.00532,+0.03744] verifier RNG +0.01642 [-0.00635,+0.03843]
+extension nats Q D75 RNG +0.38453 [+0.34354,+0.42668] verifier RNG +0.38453 [+0.34114,+0.42908]
+extension nats K D75 RNG -0.05561 [-0.07557,-0.03642] verifier RNG -0.05561 [-0.07562,-0.03661]
+analysis end elapsed 117.5s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+atlas start elapsed 0.0s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+cpu torch.float64 threads 1 nice 15 torch 2.16.0+cpu
+atlas read 512 pages
+atlas read 1024 pages
+atlas read 1536 pages
+atlas read 2048 pages
+write centered PR=4.0677
+input centered PR=13.8537
+atlas all n 163840 self=+0.06985 back1=+0.11381 long=+0.28935 TV=+0.07198 dNLL=+0.01618
+atlas 。 n 28166 induct=+0.51539 pos_induct=+0.13764 same=+0.02008 pos_same=+0.12362 TV=+0.10693 noPrev=+0.07977 noCurr=+0.01411
+atlas heldOut n 1024 TV=+0.07174 meanTV=+0.06879
+atlas words n 115798 TV=+0.06160
+atlas internal ~ n 7535 TV=+0.06871 dCopy=-0.03446 dImage=-0.00417
+atlas noNL n 22375 dPNL=-0.00470
+atlas latest 。⏎ n 3163 dPNL=+0.16173 dCopy=+0.11104
+dPNL by poem latest ⏎ D75 RNG +0.16173 [+0.15492,+0.16815] verifier RNG +0.16173 [+0.15498,+0.16812]
+atlas latest 。~ n 17561 dPNL=-0.00075 dCopy=-0.01869
+dPNL by poem latest ~ D75 RNG -0.00075 [-0.00122,-0.00026] verifier RNG -0.00075 [-0.00121,-0.00027]
+atlas mixed stock-off 愛 你 -0.01826
+atlas mixed stock-off 月 兒 -0.03935
+atlas mixed stock-off 月 。 +0.01942
+atlas TV top n>=100: ！:0.10755 。:0.10693 ？:0.10203
+Tables 384 rows 381 observed, 147456 ordered pairs all independently reconstructed; max abs errors vs exported precision {'dV': 4.999676419398247e-10, 'pastMass': 4.996242974897314e-09, 'posMass': 4.999607228217684e-09, 'pastPredecessorMass': 4.985664575629656e-09, 'contextOV': 4.999546054929027e-09, 'dP': 4.990774599145098e-10, 'staticOV': 4.9999236140241266e-09}
+atlas end elapsed 107.7s stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 PREREG 3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f
+D75-v context crosswalk | the references below name original D75 output and code lines. Independent numbers above.
+D75 PREREG.md sha256 2c71d8f7d990143b2f3f53b0386dcdad0d01c4db20a91218173bd4d940014879 mtime 2026-12-25T18:53:55.122216
+D75 analyze.py sha256 40bbc3ea727520dfb0b546cc3c0288b6e797d1fd1d788d68c60546483f89cb6e mtime 2026-12-25T18:59:45.738820
+D75 output.txt sha256 22e27a8ffb42565ec133af8cd5983db0b1932188327bdd4e95b960d62fe94e33 mtime 2026-12-25T19:23:46.502832
+D75 edges.tsv sha256 0928d9e34faab290d09177f5026100762d96f37c3344e8ffbe34e48aaf0083dc mtime 2026-12-25T19:22:23.400763
+D75 atlas.tsv sha256 5f4e8bcb9bd63bdc850c35e152c231b333a1fca72b1f8e22ca150db1102cea50 mtime 2026-12-25T19:22:21.573784
+D75 supplement.py sha256 73de07d869da8c6abec9eb711c999d2e11819ac75b58ef7ad552a2c9b6afe774 mtime 2026-12-25T19:19:58.593681
+D75 SUPPLEMENT.md sha256 7f288b2acd61eb4036daf22c0003f7976d97a835764d6751cdcbd50fdcec09fc mtime 2026-12-25T19:19:58.614465
+D75 brief.md sha256 ffb3d70ae098153c01c2e511254ef236e6c7016341fd7be22b70b092003874db mtime 2026-12-25T19:26:28.286108
+D75 index_line.txt sha256 1468ab456a984466534ee930664e9275b12c803f0963889459c8eb19bf79cb0e mtime 2026-12-25T19:26:28.235579
+unchanged hash in main and extension start/end and live model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+unchanged hash in main and extension start/end and live config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+brief.md line 6 D75 output 2 45 98 114 184 212 source 203-238 308-343 358-385 545-547 tokens 1/4
+brief.md line 10 D75 output 8 11 16-19 source 63-76 105-116 131-164 tokens 95 2000
+brief.md line 14 D75 output 28 228 249-250 277 282 389 394 source 391-394 408-432 449-453 487-497 tokens 2048 163840 0.06985 0.11381 0.28935 16 28166 0.51539 0.13764 0.02008 0.12362 0.07977 0.01411
+brief.md line 15 D75 output 226-227 305-313 389-391 417 source 387-389 400-401 413-419 436-438 456-459 494-499 tokens 4.0677 13.8537 0.07198 0.10693 0.06871 0.06160 0.06879 0.07174 +0.01618
+brief.md line 16 D75 output 318-319 346-348 419-420 source 437 441-443 474-485 498-499 tokens 3163 +0.16173 +0.15492 +0.16815 +0.11104 17561 -0.00075 -0.00122 -0.00026 -0.01869 -0.00470
+brief.md line 17 D75 output 2 9 309 337 421 452 456 464-465 source 22-23 405-406 417 444-445 501-509 tokens 100 0.01826 0.03935 0.01942 0.03446 0.00417
+brief.md line 21 D75 output 24 source 170-199 tokens 24 6.2196 1.1897 5.2277 2846 +2.00 -1.37
+brief.md line 23 D75 output 24 31-36 40-43 source 203-238 tokens 40 0.16030 0.06794 0.57617 0.57086 0.58138 +0.09236 128 +0.02776 0.16843 0.06912 0.15844 0.996361
+brief.md line 25 D75 output 34-38 source 219-227 tokens 0.10908 0.10722 0.27498 0.07241 0.08906 0.06137
+brief.md line 29 D75 output 48 75 79 source 78-80 278-298 308-325 tokens 1024 8 5
+brief.md line 31 D75 output 58 75 82 85 98 123 147 source 308-331 tokens -0.20361 -0.55520 +0.35160 +0.34430 +0.35825 0.50 -0.31051 -0.02100 +0.16311 3 8 16
+brief.md line 32 D75 output 79-88 source 285-296 318-325 tokens +2.24243 +1.80545 0.42533 0.28116 0.09743 0.06017 0.04706 0.04745 +2.46473
+brief.md line 33 D75 output 76-78 91 94 source 286-298 318-325 tokens 0.39228 0.03475 0.17990 0.29076 +1.80683 +1.58106
+brief.md line 37 D75 output 98-106 114 source 240-259 332-342 tokens +0.33845 +0.33143 +0.34530 0.50 +0.30258 +0.15307 +0.12301 +0.03494 +0.02744 0.36344
+brief.md line 39 D75 output 107 109-112 source 260-276 tokens +0.04980 +0.08751 +0.25019 +0.00000
+brief.md line 43 D75 output 164-166 source 18-21 345-369 tokens 1536 12 64 0.85
+brief.md line 45 D75 output 168 170 175 184 source 345-356 370-377 tokens 0.31445 0.87174 +0.55729 +0.48242 +0.07487 +0.04230 +0.10807 0.13435 1/3
+brief.md line 46 D75 output 170 174 176-177 498 source 345-377 S64-75 tokens +4.44727 +2.57227 +1.87500 +1.64253 +2.11069 0.58014 0.33556 +1.80013
+brief.md line 47 D75 output 198-202 207-208 source 345-356 380-385 tokens 1024 80 +0.02148 -0.01270 +0.05566 -0.39551 -0.60752 -0.20117 +0.33887 -0.00570 -0.01334 +0.00210
+brief.md line 51 D75 output 499 source S76-95 tokens 512 409 3 360 49
+brief.md line 53 D75 output 509 520-523 source S11-30 S50-55 S96-101 tokens +9.82977 +8.99553 +10.62161 +4.45222 +4.14661 +1.23094 -0.11447
+brief.md line 54 D75 output 524-530 source S11-30 S41-56 S102-103 tokens -0.40967 +1.89136 +0.34534 +0.38453 -0.05561 +0.01642 -0.00532 +0.03744
+brief.md line 58 D75 output 28 228 475-476 487 source 460-462 510-525 S61-63 tokens 384 381 147456
+brief.md line 60 D75 output 15-19 478-484 501 533-538 source 43-47 170-186 550-552 S37-46 S55-58 S94 S108 tokens 26 1.776e-15 8/8 5.690e-15
+index_line.txt line 1 D75 output 2 35 36 176 184 212 282 source 203-238 345-377 424-431 545-547 tokens 1/4 0.51539 0.13764 0.16030 0.06794 +4.44727 +2.57227 0.13435
+numeric occurrences excluding identifiers 180 distinct 167 context mismatches []
+estimated decimal occurrences 138 distinct 131 not present in independent results [] (design constants 0.85 and 0.50 checked against preregistration and code)
+full signed/absolute interval strings checked 11 missing in rerun []
+Receipt details: error magnitudes (1.776e-15 and 5.690e-15) refer to D75 instrumentation, not verifier roundoff. Original 26 primary gates PASS. Identifiers D44, D47, D75 and L1H1 checked in context. D75-v has not executed D75 code.
+Verifier file hashes: PREREG.md=3490095e798e0bc88ccbfcfbc08e6fb6b9062ad6261642d39824757b6d25b20f samples.py=6d93365bffcf37e22a37872c203da5b2a80cf3bf204d0a1a34b17b015c1f6751 analyze.py=508b43b14387856cf7505174078969a1b770b93880ad203fc92b239f52aa9884 atlas.py=a183d87c3cb1189f57b0c67d6b8b1344e659b4db227bf7fe2e3fe297f635c349 evidence.py=baa8fde16d467e6c819cd9f3e4376dc95fc6d6f606e1a05d7b329a8beade5b61

@@ -1,0 +1,293 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:11,000"
+},
+"offsets": {
+"from": 0,
+"to": 11000
+},
+"text": "春白春的海帶",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999999,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:00,050",
+"to": "00:00:01,830"
+},
+"offsets": {
+"from": 50,
+"to": 1830
+},
+"id": 46953,
+"p": 0.978058,
+"t_dtw": -1
+},
+{
+"text": "白",
+"timestamps": {
+"from": "00:00:01,830",
+"to": "00:00:03,660"
+},
+"offsets": {
+"from": 1830,
+"to": 3660
+},
+"id": 13558,
+"p": 0.998251,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:03,660",
+"to": "00:00:05,490"
+},
+"offsets": {
+"from": 3660,
+"to": 5490
+},
+"id": 46953,
+"p": 0.999626,
+"t_dtw": -1
+},
+{
+"text": "的",
+"timestamps": {
+"from": "00:00:05,490",
+"to": "00:00:07,320"
+},
+"offsets": {
+"from": 5490,
+"to": 7320
+},
+"id": 1546,
+"p": 0.852742,
+"t_dtw": -1
+},
+{
+"text": "海",
+"timestamps": {
+"from": "00:00:07,320",
+"to": "00:00:09,150"
+},
+"offsets": {
+"from": 7320,
+"to": 9150
+},
+"id": 20078,
+"p": 0.993839,
+"t_dtw": -1
+},
+{
+"text": "帶",
+"timestamps": {
+"from": "00:00:09,150",
+"to": "00:00:11,000"
+},
+"offsets": {
+"from": 9150,
+"to": 11000
+},
+"id": 32379,
+"p": 0.547712,
+"t_dtw": -1
+},
+{
+"text": "[_TT_550]",
+"timestamps": {
+"from": "00:00:11,000",
+"to": "00:00:11,000"
+},
+"offsets": {
+"from": 11000,
+"to": 11000
+},
+"id": 50915,
+"p": 0.767335,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:11,000",
+"to": "00:00:21,000"
+},
+"offsets": {
+"from": 11000,
+"to": 21000
+},
+"text": "花園為我開的河",
+"tokens": [
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:11,050",
+"to": "00:00:12,420"
+},
+"offsets": {
+"from": 11050,
+"to": 12420
+},
+"id": 20127,
+"p": 0.999985,
+"t_dtw": -1
+},
+{
+"text": "園",
+"timestamps": {
+"from": "00:00:12,420",
+"to": "00:00:13,840"
+},
+"offsets": {
+"from": 12420,
+"to": 13840
+},
+"id": 2523,
+"p": 0.999032,
+"t_dtw": -1
+},
+{
+"text": "為",
+"timestamps": {
+"from": "00:00:13,840",
+"to": "00:00:15,260"
+},
+"offsets": {
+"from": 13840,
+"to": 15260
+},
+"id": 6344,
+"p": 0.999928,
+"t_dtw": -1
+},
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:15,260",
+"to": "00:00:16,680"
+},
+"offsets": {
+"from": 15260,
+"to": 16680
+},
+"id": 1654,
+"p": 0.997265,
+"t_dtw": -1
+},
+{
+"text": "開",
+"timestamps": {
+"from": "00:00:16,680",
+"to": "00:00:18,100"
+},
+"offsets": {
+"from": 16680,
+"to": 18100
+},
+"id": 8949,
+"p": 0.992271,
+"t_dtw": -1
+},
+{
+"text": "的",
+"timestamps": {
+"from": "00:00:18,100",
+"to": "00:00:19,520"
+},
+"offsets": {
+"from": 18100,
+"to": 19520
+},
+"id": 1546,
+"p": 0.573245,
+"t_dtw": -1
+},
+{
+"text": "河",
+"timestamps": {
+"from": "00:00:19,520",
+"to": "00:00:21,000"
+},
+"offsets": {
+"from": 19520,
+"to": 21000
+},
+"id": 3308,
+"p": 0.997413,
+"t_dtw": -1
+},
+{
+"text": "[_TT_1050]",
+"timestamps": {
+"from": "00:00:21,000",
+"to": "00:00:21,000"
+},
+"offsets": {
+"from": 21000,
+"to": 21000
+},
+"id": 51415,
+"p": 1,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 14,
+"end_s": 35,
+"detected": null,
+"seconds": 16.2,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

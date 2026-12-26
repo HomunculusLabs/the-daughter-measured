@@ -1,0 +1,307 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:13,000"
+},
+"offsets": {
+"from": 0,
+"to": 13000
+},
+"text": "春花来春月的爱",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.475275,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:00,480",
+"to": "00:00:01,330"
+},
+"offsets": {
+"from": 480,
+"to": 1330
+},
+"id": 46953,
+"p": 0.157519,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:01,330",
+"to": "00:00:02,660"
+},
+"offsets": {
+"from": 1330,
+"to": 2660
+},
+"id": 20127,
+"p": 0.778332,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:02,660",
+"to": "00:00:04,000"
+},
+"offsets": {
+"from": 2660,
+"to": 4000
+},
+"id": 6912,
+"p": 0.524812,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:04,000",
+"to": "00:00:04,500"
+},
+"offsets": {
+"from": 4000,
+"to": 4500
+},
+"id": 46953,
+"p": 0.787394,
+"t_dtw": -1
+},
+{
+"text": "月",
+"timestamps": {
+"from": "00:00:04,500",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 4500,
+"to": 5000
+},
+"id": 6939,
+"p": 0.274024,
+"t_dtw": -1
+},
+{
+"text": "的",
+"timestamps": {
+"from": "00:00:05,000",
+"to": "00:00:09,000"
+},
+"offsets": {
+"from": 5000,
+"to": 9000
+},
+"id": 1546,
+"p": 0.148926,
+"t_dtw": -1
+},
+{
+"text": "爱",
+"timestamps": {
+"from": "00:00:09,000",
+"to": "00:00:12,990"
+},
+"offsets": {
+"from": 9000,
+"to": 12990
+},
+"id": 27324,
+"p": 0.707023,
+"t_dtw": -1
+},
+{
+"text": "[_TT_650]",
+"timestamps": {
+"from": "00:00:13,000",
+"to": "00:00:13,000"
+},
+"offsets": {
+"from": 13000,
+"to": 13000
+},
+"id": 51015,
+"p": 0.375651,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 14000,
+"to": 25000
+},
+"text": "春花来春月的爱",
+"tokens": [
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:14,400",
+"to": "00:00:14,710"
+},
+"offsets": {
+"from": 14400,
+"to": 14710
+},
+"id": 46953,
+"p": 0.992892,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:14,710",
+"to": "00:00:16,420"
+},
+"offsets": {
+"from": 14710,
+"to": 16420
+},
+"id": 20127,
+"p": 0.995729,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:16,420",
+"to": "00:00:18,130"
+},
+"offsets": {
+"from": 16420,
+"to": 18130
+},
+"id": 6912,
+"p": 0.793621,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:18,130",
+"to": "00:00:19,840"
+},
+"offsets": {
+"from": 18130,
+"to": 19840
+},
+"id": 46953,
+"p": 0.998154,
+"t_dtw": -1
+},
+{
+"text": "月",
+"timestamps": {
+"from": "00:00:19,840",
+"to": "00:00:21,550"
+},
+"offsets": {
+"from": 19840,
+"to": 21550
+},
+"id": 6939,
+"p": 0.988993,
+"t_dtw": -1
+},
+{
+"text": "的",
+"timestamps": {
+"from": "00:00:21,550",
+"to": "00:00:23,260"
+},
+"offsets": {
+"from": 21550,
+"to": 23260
+},
+"id": 1546,
+"p": 0.979856,
+"t_dtw": -1
+},
+{
+"text": "爱",
+"timestamps": {
+"from": "00:00:23,260",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 23260,
+"to": 25000
+},
+"id": 27324,
+"p": 0.992053,
+"t_dtw": -1
+},
+{
+"text": "[_TT_1250]",
+"timestamps": {
+"from": "00:00:25,000",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 25000,
+"to": 25000
+},
+"id": 51615,
+"p": 0.991587,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 0,
+"end_s": 25,
+"detected": null,
+"seconds": 16.4,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

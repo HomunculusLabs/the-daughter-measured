@@ -1,0 +1,63 @@
+numpy 2.5.5 ~/.cache/uv/archive-v0/7TJG-v8aCu3xJpYh/numpy/__init__.py
+D87 A before stock import or source read 2026-12-25T19:33:11.161200-05:00
+PREREG.md e0538fa5b60789445e7817c1da83540cb503d2c546abd09ae8fbfad7c268770f
+schema.py b1d38f6056efe8f8b63a3a81880791f06268edcfa824c9fc18c69469c180b294
+tables.py 1518f3e185674c635a4bddfeeddace605bd368dbbd98f54d3f4debd7c93a6634
+blind.py 44c885543f624775e738f13ee6d177efc2e2d34b36246e0a62df373789786500
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+stock config {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+A guess '~' best '＊' P 0.12516858 copy sum 0.04522235 shape (1, 384)
+A guess '愛' best '你' P 0.31402853 copy sum 0.11985838 shape (1, 384)
+A guess '~我是' best '你' P 0.37141833 copy sum 0.06909359 shape (3, 384)
+A guess '~我愛你。我愛' best '你' P 0.77336526 copy sum 0.06551958 shape (7, 384)
+A guess '~冬月兒\n你我~春天。' best '~' P 0.25823322 copy sum 0.38384202 shape (11, 384)
+A guess '~唱時絲詩＊誰愛誰' best '。' P 0.34031075 copy sum 0.15245867 shape (9, 384)
+A guess '妳愛妳愛妳' best '。' P 0.33566463 copy sum 0.2257835 shape (5, 384)
+Completed schema-first forward. Now inspecting scales, independent of reference.
+bias                    (128, 384)   float32 mean=-1.29277 std=1.33682 extrema=[-5.01261,4.06191]
+descriptors             (128, 384)   float32 mean=-7.27596e-12 std=0.178336 extrema=[-0.12486,1.98004]
+input.meaning           (128, 128)   float32 mean=0.00011057 std=0.0288216 extrema=[-0.13181,0.10998]
+input.word              (128, 384)   float32 mean=-8.92822e-05 std=0.0329903 extrema=[-0.142152,0.146091]
+layers.0.first          (128, 128)   float32 mean=0.000624148 std=0.0265207 extrema=[-0.107494,0.104988]
+layers.0.heads.0.k      (128, 128)   float32 mean=-0.000140395 std=0.0294715 extrema=[-0.117645,0.118286]
+layers.0.heads.0.o      (128, 128)   float32 mean=-9.3787e-05 std=0.0133097 extrema=[-0.0555016,0.0504473]
+layers.0.heads.0.q      (128, 128)   float32 mean=9.71898e-05 std=0.0294239 extrema=[-0.116455,0.123678]
+layers.0.heads.0.v      (128, 128)   float32 mean=-8.48833e-05 std=0.0217063 extrema=[-0.0813576,0.0869804]
+layers.0.heads.1.k      (128, 128)   float32 mean=-8.05565e-05 std=0.027793 extrema=[-0.132797,0.113224]
+layers.0.heads.1.o      (128, 128)   float32 mean=-1.73455e-05 std=0.0132951 extrema=[-0.0629231,0.0565314]
+layers.0.heads.1.q      (128, 128)   float32 mean=0.000440322 std=0.0279002 extrema=[-0.103301,0.110098]
+layers.0.heads.1.v      (128, 128)   float32 mean=0.000190672 std=0.0215893 extrema=[-0.0855815,0.090275]
+layers.0.second         (128, 128)   float32 mean=6.01569e-06 std=0.016742 extrema=[-0.067926,0.0677211]
+layers.1.first          (128, 128)   float32 mean=0.000821481 std=0.0260571 extrema=[-0.094879,0.0999394]
+layers.1.heads.0.k      (128, 128)   float32 mean=0.000318545 std=0.027184 extrema=[-0.1031,0.109434]
+layers.1.heads.0.o      (128, 128)   float32 mean=-8.05697e-05 std=0.0111263 extrema=[-0.0458225,0.0446147]
+layers.1.heads.0.q      (128, 128)   float32 mean=-2.69767e-05 std=0.0272355 extrema=[-0.101393,0.123135]
+layers.1.heads.0.v      (128, 128)   float32 mean=6.37013e-05 std=0.0193284 extrema=[-0.0765174,0.0859632]
+layers.1.heads.1.k      (128, 128)   float32 mean=-2.77638e-05 std=0.0244946 extrema=[-0.110984,0.0973388]
+layers.1.heads.1.o      (128, 128)   float32 mean=-7.26577e-06 std=0.0105264 extrema=[-0.0409421,0.044138]
+layers.1.heads.1.q      (128, 128)   float32 mean=-0.000199934 std=0.0241505 extrema=[-0.0968205,0.108185]
+layers.1.heads.1.v      (128, 128)   float32 mean=9.3833e-05 std=0.0189909 extrema=[-0.0891778,0.0773809]
+layers.1.second         (128, 128)   float32 mean=9.35102e-05 std=0.0161042 extrema=[-0.0768309,0.0699987]
+output.meaning          (128, 128)   float32 mean=0.000409834 std=0.0221792 extrema=[-0.0920605,0.0851024]
+output.word             (128, 384)   float32 mean=9.22431e-05 std=0.0303477 extrema=[-0.133685,0.14041]
+pointer.k               (128, 128)   float32 mean=-0.000212659 std=0.0407371 extrema=[-0.157453,0.156423]
+pointer.q               (128, 128)   float32 mean=-0.000525321 std=0.0373557 extrema=[-0.144917,0.155441]
+position.0              (128, 128)   float32 mean=-49613.6 std=49994.3 extrema=[-100000,-0]
+corner [[-1.7328680e+00 -1.0000000e+05 -1.0000000e+05 -1.0000000e+05]
+ [-0.0000000e+00 -1.7328680e+00 -1.0000000e+05 -1.0000000e+05]
+ [-1.7328680e+00 -0.0000000e+00 -1.7328680e+00 -1.0000000e+05]
+ [-2.7465308e+00 -1.7328680e+00 -0.0000000e+00 -1.7328680e+00]] last edges [-12.110468 -12.090704 -12.070785  -1.732868  -0.        -1.732868]
+position.1              (128, 128)   float32 mean=-49610.6 std=49997.3 extrema=[-100000,-0]
+corner [[-4.8520303e-01 -1.0000000e+05 -1.0000000e+05 -1.0000000e+05]
+ [-0.0000000e+00 -4.8520303e-01 -1.0000000e+05 -1.0000000e+05]
+ [-4.8520303e-01 -0.0000000e+00 -4.8520303e-01 -1.0000000e+05]
+ [-7.6902860e-01 -4.8520303e-01 -0.0000000e+00 -4.8520303e-01]] last edges [-3.3909311  -3.3853972  -3.3798196  -0.48520303 -0.         -0.48520303]
+position.2              (128, 128)   float32 mean=-49609.8 std=49998.1 extrema=[-100000,0.7]
+corner [[ 3.8808376e-01 -1.0000000e+05 -1.0000000e+05 -1.0000000e+05]
+ [ 6.9999999e-01  3.8808376e-01 -1.0000000e+05 -1.0000000e+05]
+ [ 3.8808376e-01  6.9999999e-01  3.8808376e-01 -1.0000000e+05]
+ [ 2.0562446e-01  3.8808376e-01  6.9999999e-01  3.8808376e-01]] last edges [-1.4798841  -1.4763267  -1.4727411   0.38808376  0.7         0.38808376]
+embed std 0.075337894 mean l2 0.8431347 dim mean std 0.0065104146
+output std 0.06657965 mean l2 0.74386185 dim mean std 0.007132073
+A done, torch imported? False daughter imported? False

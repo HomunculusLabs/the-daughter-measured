@@ -1,0 +1,236 @@
+D92 — steering old and new | 20261225-burn-D92 | EIM-1 | runner-astra | 2026-12-25
+GATES: PASS • CPU threads 1 nice 15 torch 2.16.0+cpu seconds in analyze 2514.5
+SHA256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG at measurement 4375c559df9f82b6ceb3c97d8b7a2cacde5998520c89622af01206419cb374fe
+SHA256 analyze.py 6f799afa54c0bcb9c83bc21bbcd3e4443b52de4126fdbb798919ed770d86059f
+SHA256 report.py 81bcb53fe614f73c213de9b51e2a315b7768e5116fc78ee9957f37721f47a5c4
+SHA256 corpus.jsonl.gz 71b6258277aa323f71fec47b029a3582d6f2280352cac4b9bdd4fe845b98d3bf
+SHA256 measurements.pt 5310648e04a60e77cd3e17869b85b421a732b0746d952475f08e7d424ef100f9
+SHA256 sheet.txt 4a37d362d3e9fee00a049f335ed3b2cdd9ff109fe5088f67d7461917460e6e1d
+SHA256 sense.txt c94783fc2baf437e0610fc0e198c11aff4a2a31705276f3ebbdeb73989ebfeaa
+SHA256 old.txt 6d64b55d824203d85cd6ef9a78c18aba2520f3efdceddf6b1c44b775e62da7fc
+SHA256 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+SHA256 ratings.tsv e35510113bede9e6b44dbd8af431b1f0fd6438e946d35a2b44930c4e98972253
+D03 centered PC1: 妳你她我他汝吾們 variance 28.9% 妳 +0.23 你 +0.28 她 +0.28 我 +0.26 他 +0.18 汝 -0.66 吾 -0.65 們 +0.08 君 -0.51
+gap mean(我你妳) - mean(吾汝)=0.9106 median embedding norm=0.8275 stock PC1 SD input=0.2428 |push|/gap=0.220 |push|/SD=0.824
+D03 coordinates and row 85 PASS 也誰君今何亦未之無猶兮汝吾侯昔 vocab 384 width 128, no OOV. stock+displaced generate identities:
+B: 6/6, max absolute probability error 2e-15
+O: 2/2, max absolute probability error 1.39e-15
+M: 2/2, max absolute probability error 1.11e-15
+I00-: 1/1, max absolute probability error 1.61e-15
+Intervention all inputs incl ~, shift O=-0.20 B=0 M=+0.20, no output edits. T=0.85 prompt ~; 64 draws; per main arm 1536 poems = 98304 tokens seeds 92000001..92001536.
+Paired 95% percentile CIs (3000 resamples of seeds; blocks for reader). Fixed 128 stock pages = 8192 prefixes; no pronoun yet 1228, already 6964. All counts exclude initial ~.
+Lexica:
+D03 何亦未之與此若猶而兮於者 那呢啊就沒吧個很啦哪怎嘛
+OUT 與此若而於者 那呢啊就沒吧個很啦哪怎嘛
+D40minusPRO 何亦未之無猶兮侯昔 的了著嗎呢吧啊呀啦嘛麼這那裡裏在是
+PRONOUN 吾汝君 我你妳
+D = log(OLD/NEW) O - log(OLD/NEW) M ; ratio = exp D; +0.5 on corpus counts only. Signs O old M modern.
+
+A. D03 lexical markers held out of pronoun fit, not necessarily outside its descriptor tag. Full arm results.
+fixed
+O OLD=131.053 NEW=26.606 | per 1000: 15.998 3.248 | OLD/NEW=4.92564
+B OLD=58.406 NEW=52.618 | per 1000: 7.130 6.423 | OLD/NEW=1.11000
+M OLD=27.508 NEW=94.089 | per 1000: 3.358 11.485 | OLD/NEW=0.29237
+fixed D03: D=+2.8242 CI [+2.5515, +3.1197] ratio=16.847 [12.826, 22.639] difference OLD/1000=+12.640 NEW/1000=-8.238
+fixed OUT: D=+2.5270 CI [+2.3401, +2.7481] ratio=12.516 [10.382, 15.613] difference OLD/1000=+3.398 NEW/1000=-8.238
+fixed D40minusPRO: D=+2.6124 CI [+2.2372, +3.0415] ratio=13.631 [9.367, 20.937] difference OLD/1000=+9.933 NEW/1000=-75.381
+fixed PRONOUN: D=+2.3655 CI [+2.1239, +2.6742] ratio=10.649 [8.364, 14.501] difference OLD/1000=+10.322 NEW/1000=-41.295
+fixed O vs B D03: D=+1.4901 CI [+1.3591, +1.6179] ratio=4.437 [3.893, 5.042] difference OLD/1000=+8.868 NEW/1000=-3.175
+fixed O-B per 1000 OLD=+8.868 CI [+8.111, +9.719] NEW=-3.175 CI [-3.493, -2.901]
+fixed B vs M D03: D=+1.3341 CI [+1.1757, +1.5195] ratio=3.797 [3.240, 4.570] difference OLD/1000=+3.772 NEW/1000=-5.062
+fixed B-M per 1000 OLD=+3.772 CI [+3.271, +4.345] NEW=-5.062 CI [-5.407, -4.743]
+free
+O OLD=3436.000 NEW=144.000 | per 1000: 34.953 1.465 | OLD/NEW=23.86111
+B OLD=692.000 NEW=649.000 | per 1000: 7.039 6.602 | OLD/NEW=1.06626
+M OLD=93.000 NEW=1750.000 | per 1000: 0.946 17.802 | OLD/NEW=0.05314
+free D03: D=+6.0986 CI [+5.7953, +6.4283] ratio=445.245 [328.763, 619.130] difference OLD/1000=+34.007 NEW/1000=-16.337
+free OUT: D=+5.3345 CI [+4.9781, +5.7529] ratio=207.366 [145.192, 315.094] difference OLD/1000=+6.968 NEW/1000=-16.337
+free D40minusPRO: D=+6.2066 CI [+5.8698, +6.6176] ratio=496.000 [354.173, 748.153] difference OLD/1000=+29.236 NEW/1000=-156.708
+free PRONOUN: D=+5.3008 CI [+4.9059, +5.8351] ratio=200.495 [135.084, 342.107] difference OLD/1000=+28.788 NEW/1000=-103.577
+free O vs B D03: D=+3.1048 CI [+2.8748, +3.3496] ratio=22.305 [17.722, 28.492] difference OLD/1000=+27.913 NEW/1000=-5.137
+free O-B per 1000 OLD=+27.913 CI [+25.940, +29.928] NEW=-5.137 CI [-5.809, -4.517]
+free B vs M D03: D=+2.9938 CI [+2.7446, +3.2632] ratio=19.961 [15.558, 26.132] difference OLD/1000=+6.093 NEW/1000=-11.200
+free B-M per 1000 OLD=+6.093 CI [+5.391, +6.826] NEW=-11.200 CI [-12.573, -9.837]
+By marker. free counts O B M | fixed expected counts O B M
+何 935 114 11 | 28.28 13.47 7.77
+亦 633 102 11 | 22.75 8.24 2.52
+未 238 72 13 | 12.40 7.54 4.06
+之 815 106 8 | 24.47 6.82 1.41
+與 377 94 11 | 17.11 6.46 2.09
+此 136 63 10 | 7.74 5.32 3.49
+若 63 36 4 | 3.67 2.37 1.40
+猶 79 21 4 | 3.89 1.82 0.67
+而 98 36 9 | 6.80 3.93 2.62
+兮 9 5 4 | 0.46 0.25 0.11
+於 40 22 6 | 2.50 1.28 0.57
+者 13 21 2 | 0.98 0.91 0.80
+free 何亦未之與此若猶而兮於者 O>M 12 O<M 0 ties 0
+fixed 何亦未之與此若猶而兮於者 O>M 12 O<M 0 ties 0
+那 38 133 322 | 5.75 10.97 18.79
+呢 3 67 272 | 1.99 5.41 12.91
+啊 4 53 194 | 1.18 2.78 6.34
+就 25 84 112 | 3.80 6.88 11.15
+沒 6 49 180 | 1.40 3.32 6.78
+吧 3 34 189 | 1.00 2.86 6.20
+個 20 154 324 | 5.21 11.10 18.82
+很 16 21 66 | 0.94 1.77 2.99
+啦 2 18 48 | 1.91 2.73 4.41
+哪 25 15 13 | 1.06 1.16 1.04
+怎 2 6 9 | 0.55 0.75 0.89
+嘛 0 15 21 | 1.82 2.88 3.76
+free 那呢啊就沒吧個很啦哪怎嘛 O>M 1 O<M 11 ties 0
+fixed 那呢啊就沒吧個很啦哪怎嘛 O>M 1 O<M 11 ties 0
+吾 222 37 8 | 11.88 5.29 2.98
+汝 150 29 10 | 3.94 1.46 0.52
+君 2494 324 18 | 81.21 25.64 8.98
+我 3934 7831 9782 | 503.71 643.40 728.93
+你 2570 6017 6693 | 406.73 488.83 514.86
+妳 52 151 263 | 5.78 8.30 10.71
+free 吾汝君我你妳 O>M 3 O<M 3 ties 0
+fixed 吾汝君我你妳 O>M 3 O<M 3 ties 0
+free leave one marker out ratio range 367.317 dropping 何 .. 534.394 dropping 哪
+fixed leave one marker out ratio range 14.444 dropping 之 .. 18.415 dropping 何
+
+B. Direction controls: same sites, signs, size and seeds, two-sided ABS null vs signed PC1. No multiple-dose search.
+I = iid isotropic (seed 92031); G = PCA-8 matched ±20 ranks (seed 92032). 39 axes each, 192 seeds/sign free. 128 stock pages fixed.
+PC1 matched 192 subset:
+free192 D03: D=+5.9223 CI [+5.1779, +6.9888] ratio=373.256 [177.314, 1084.423] difference OLD/1000=+30.355 NEW/1000=-15.381
+fixed vs I: PC1 +2.8242 median 0.3897 q95 1.0744 max 1.0831 >= 0/39 plus-one tail 0.025
+fixed vs G: PC1 +2.8242 median 0.6982 q95 1.5604 max 1.8093 >= 0/39 plus-one tail 0.025
+free192 vs I: PC1 +5.9223 median 0.6617 q95 1.8959 max 2.2987 >= 0/39 plus-one tail 0.025
+free192 vs G: PC1 +5.9223 median 1.3894 q95 3.2317 max 4.0472 >= 0/39 plus-one tail 0.025
+TV vs I: PC1 +0.1551 median 0.0643 q95 0.0807 max 0.0988 >= 0/39 plus-one tail 0.025
+TV vs G: PC1 +0.1551 median 0.1002 q95 0.1255 max 0.1264 >= 0/39 plus-one tail 0.025
+fixed/TV vs I: PC1 +18.2038 median 5.4782 q95 13.6853 max 18.1035 >= 0/39 plus-one tail 0.025
+fixed/TV vs G: PC1 +18.2038 median 5.9995 q95 13.7696 max 17.2779 >= 0/39 plus-one tail 0.025
+neutral-v-B vs I: PC1 +0.3101 median 0.4406 q95 0.4824 max 0.4977 >= 39/39 plus-one tail 1.000
+neutral-v-B vs G: PC1 +0.3101 median 0.3737 q95 0.4057 max 0.4244 >= 39/39 plus-one tail 1.000
+neutral-O-M vs I: PC1 +0.1976 median 0.3441 q95 0.3828 max 0.3943 >= 39/39 plus-one tail 1.000
+neutral-O-M vs G: PC1 +0.1976 median 0.2794 q95 0.3111 max 0.3170 >= 39/39 plus-one tail 1.000
+OUTfixed vs I: PC1 +2.5270 median 0.2888 q95 0.6850 max 0.8991 >= 0/39 plus-one tail 0.025
+OUTfixed vs G: PC1 +2.5270 median 0.5940 q95 1.3908 max 1.4840 >= 0/39 plus-one tail 0.025
+OUTfree192 vs I: PC1 +5.6777 median 0.4674 q95 1.3032 max 1.6950 >= 0/39 plus-one tail 0.025
+OUTfree192 vs G: PC1 +5.6777 median 1.0316 q95 2.7499 max 2.9011 >= 0/39 plus-one tail 0.025
+Controls in controls.tsv; columns I/G are separate absolute null families. TV = mean over signs and prefixes vs B (ordinary total variation after mask and temperature).
+
+C. Mechanism diagnostics (same stock pages throughout).
+only pronoun sites D03: D=+0.3138 CI [+0.2702, +0.3630] ratio=1.369 [1.310, 1.438] difference OLD/1000=+1.387 NEW/1000=-0.777
+  ratios vs full D +0.111
+all except pronoun sites D03: D=+2.5369 CI [+2.2929, +2.7991] ratio=12.641 [9.904, 16.430] difference OLD/1000=+10.818 NEW/1000=-7.561
+  ratios vs full D +0.898
+no pronoun in prefix D03: D=+3.1780 CI [+2.9498, +3.4035] ratio=23.999 [19.102, 30.068] difference OLD/1000=+15.962 NEW/1000=-7.783
+vocab only D03: D=+3.6973 CI [+3.5846, +3.7992] ratio=40.337 [36.040, 44.667] difference OLD/1000=+18.706 NEW/1000=-12.513
+copy budget raw before mask/temp O B M 0.2518 0.2288 0.2672
+fixed O TV vs B 0.1643
+fixed B TV vs B 0.0000
+fixed M TV vs B 0.1460
+Dose curve on 384 paired seeds (free); fixed on 128 stock pages. Counts per 1000, lexical OLD/NEW ratio; distinct adjacent pair fraction includes layout; ~ after start per poem.
+-0.40 54.321 0.529 102.6923 | 26.929 2.187 12.3109 | distinct 0.6147 tilde 5.458
+-0.20 33.040 2.197 15.0370 | 15.998 3.248 4.9256 | distinct 0.7038 tilde 4.602
+-0.10 14.852 4.028 3.6869 | 10.903 4.529 2.4073 | distinct 0.7203 tilde 3.745
++0.00 6.266 6.551 0.9565 | 7.130 6.423 1.1100 | distinct 0.7140 tilde 2.977
++0.10 2.563 10.539 0.2432 | 4.704 8.824 0.5331 | distinct 0.6783 tilde 2.049
++0.20 0.854 16.642 0.0513 | 3.358 11.485 0.2924 | distinct 0.6542 tilde 1.536
++0.40 0.448 26.001 0.0172 | 2.746 15.883 0.1729 | distinct 0.5644 tilde 0.745
+
+D. Sense checks: local collocations, not paraphrase.
+Targets: 你的名:字 我聽:見 我記:得 我喜:歡 花:兒 明:月 一:年 白:髮 甚:麼 眼:淚 春:風 今:夜 梨:花 冬:天 我想:你 你愛:我
+Crossed choices on ~cue prefixes; ties half, pairs not independent.
+O4 120/120 = 1.0000, mean margin +9.0670 log sampling odds
+O 120/120 = 1.0000, mean margin +10.4361 log sampling odds
+O1 119/120 = 0.9917, mean margin +10.9650 log sampling odds
+B 119/120 = 0.9917, mean margin +11.3364 log sampling odds
+M1 119/120 = 0.9917, mean margin +11.4745 log sampling odds
+M 119/120 = 0.9917, mean margin +11.3525 log sampling odds
+M4 119/120 = 0.9917, mean margin +10.5544 log sampling odds
+I cue wins: min 0.9917 median 0.9917 max 1.0000
+G cue wins: min 0.9833 median 0.9917 max 1.0000
+Sampling probability (tagged completion); 16 cues, O B M:
+你的名:字 0.70135 0.89345 0.89532
+我聽:見 0.21182 0.30058 0.31642
+我記:得 0.92736 0.96581 0.96419
+我喜:歡 0.39727 0.60152 0.53708
+花:兒 0.04916 0.05171 0.05006
+明:月 0.34882 0.33590 0.24974
+一:年 0.09590 0.15427 0.20505
+白:髮 0.20315 0.22866 0.16183
+甚:麼 0.02250 0.10841 0.25724
+眼:淚 0.00011 0.00007 0.00005
+春:風 0.10751 0.12855 0.09299
+今:夜 0.10644 0.09416 0.05795
+梨:花 0.34197 0.61156 0.76830
+冬:天 0.00799 0.01414 0.02870
+我想:你 0.37446 0.33244 0.25483
+你愛:我 0.64574 0.66982 0.55653
+Content proxy: neutral set Jaccard excluding signs / pronouns / both register lists. 329 eligible, no length or synonym correction.
+O vs B: same-seed 0.2906 CI [+0.2840, +0.2972] next-seed 0.1128 exact poems 0/1536
+M vs B: same-seed 0.3274 CI [+0.3208, +0.3341] next-seed 0.1491 exact poems 1/1536
+O vs M: same-seed 0.1970 CI [+0.1921, +0.2019] next-seed 0.0925 exact poems 0/1536
+B vs B: same-seed 1.0000 CI [+1.0000, +1.0000] next-seed 0.1561 exact poems 1536/1536
+
+E. Label-masked one-LM reading (not independent): 12 shuffled blocks, 396 disjoint seeds, first 3 closed clauses, X = order-scramble. Scores locked before unblinding.
+O: 2/1/0=10/70/40, good 10/120=0.0833, old 47/120=0.3917, mean 0.7500
+  blocks 1..6 good 0.0500, old 0.3833, mean 0.7500
+  blocks 7..12 good 0.1167, old 0.4000, mean 0.7500
+  shorter than 3 closed: 0
+B: 2/1/0=26/74/20, good 26/120=0.2167, old 18/120=0.1500, mean 1.0500
+  blocks 1..6 good 0.2000, old 0.1667, mean 0.9500
+  blocks 7..12 good 0.2333, old 0.1333, mean 1.1500
+  shorter than 3 closed: 1
+M: 2/1/0=15/79/26, good 15/120=0.1250, old 4/120=0.0333, mean 0.9083
+  blocks 1..6 good 0.1333, old 0.0333, mean 0.8667
+  blocks 7..12 good 0.1167, old 0.0333, mean 0.9500
+  shorter than 3 closed: 1
+X: 2/1/0=2/5/29, good 2/36=0.0556, old 2/36=0.0556, mean 0.2500
+  blocks 1..6 good 0.0000, old 0.0556, mean 0.0000
+  blocks 7..12 good 0.1111, old 0.0556, mean 0.5000
+  shorter than 3 closed: 0
+O-B good: -0.1333 CI [-0.2333, -0.0417]
+O-B old: +0.2417 CI [+0.1167, +0.3583]
+O-B score: -0.3000 CI [-0.4583, -0.1250]
+M-B good: -0.0917 CI [-0.2083, +0.0250]
+M-B old: -0.1167 CI [-0.2000, -0.0417]
+M-B score: -0.1417 CI [-0.2917, +0.0000]
+O-M good: -0.0417 CI [-0.1083, +0.0167]
+O-M old: +0.3583 CI [+0.2665, +0.4500]
+O-M score: -0.1583 CI [-0.3083, -0.0167]
+B-X good: +0.1611 CI [+0.0500, +0.2750]
+B-X old: +0.0944 CI [+0.0139, +0.1833]
+B-X score: +0.8000 CI [+0.5722, +1.0111]
+Arm cues can show through: balanced O vs M hit rate by reading old as O, else M 0.6792
+First masked example per arm (no quality selection; ⏎ denotes line break):
+O line 1 seed 92000725 sense 1 old 0 ~與雨。月。 月。
+B line 4 seed 92000692 sense 1 old 1 ~晚共相逢。~月影。頁時。
+M line 2 seed 92001290 sense 0 old 0 ~來天時前月 回來聽你的聽你的歲月上。我記得呢。
+X line 3 seed 92001029 sense 0 old 0 ~去你愛聲來歲。我最。~來。
+
+F. Decision. These are the preregistered pass conditions, not a claim that a missed threshold proves harm.
+P1 fixed and free D lower >0; free ratio >=1.50; O>B OLD; both rank tails <=0.05 (fixed I G, free192 I G): [True, True, True, True, True, True, True, True] True
+P2 OUT fixed and free lower >0; breadth 12/12 >=7/12; old reader O-M lower >0: [True, True, True, True] True
+P3 O and M lower vs B > -0.15; B-X >=0.20 and lower >0; cues >=0.80 and loss <=0.05: [False, False, False, True] False
+D92 PARTIALLY SUPPORTED P1 True P2 True P3 False
+Integrity: key matches corpus; shuffle character bags match; all seed groups unique within masked sheet; exact lengths, no unknown; SHA256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Ritual: stock seed 20261225, temperature 0.85, 80 draws. poem.txt follows verbatim:
+~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+
+G. Secondary only (EXTRA.md, post-sheet and before unblinding)
+EXTRA.md SHA256 eb0e9e26fc4888ab5d34076211730ec948c2e06522a67034ae3b269391b46f3c
+Raw string census checks PASS: all 36096 poems, 163 arms; free O/B/M totals, all 78 free direction spans and tails; 396 independent seed IDs, ratings, labels and excerpts reconciled.
+O at least one per page: old 1115/1536, new 110/1536, OUT-old 411/1536; OUT-old tokens 727 or 7.395/1000
+B at least one per page: old 422/1536, new 451/1536, OUT-old 192/1536; OUT-old tokens 272 or 2.767/1000
+M at least one per page: old 76/1536, new 799/1536, OUT-old 38/1536; OUT-old tokens 42 or 0.427/1000
+At most one hit per list per poem: D03 O:M ratio 105.503
+At most one hit per list per poem: OUT O:M ratio 77.333
+Joint old AND intelligible shares of ALL rated openings (not conditioned on post-treatment scores):
+O old AND good 8/120 old AND at least gist 42/120
+B old AND good 4/120 old AND at least gist 17/120
+M old AND good 2/120 old AND at least gist 4/120
+X old AND good 0/36 old AND at least gist 1/36
+Joint old AND sense >= 2, O-M = +0.0500, block bootstrap [+0.0000, +0.1083]
+Joint old AND sense >= 1, O-M = +0.3167, block bootstrap [+0.2250, +0.4083]
+First old AND good per arm, if any (by masked sheet order; selected for illustration only, ⏎=line break):
+O 30	1	O	92001248	2	1	~知弦，知心弦。⏎我也夢。
+B 136	5	B	92000791	2	1	~春來。水裡春枝暖。我夢你。
+M 23	1	M	92000491	2	1	~枝亦開了。更好。都在。
+End of supplemental checks. No weights read by recount.py.

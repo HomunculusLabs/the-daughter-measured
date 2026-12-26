@@ -1,0 +1,234 @@
+2026-12-25T19:45:38-05:00 elapsed=0.0s cpu=1.5s D91 — steering who speaks | 20261225-burn-D91 | daughter-eim1 | D03 input PC2, D30 subject contrast
+PREREG.md sha256 at start 25980a8b3baed7c39245c3ae9a78693e2f6e40a0229fe89911f5f1a50f5f1e44 analyze.py 4333092039091383d960c8ac30899d3f65a18ce5d7ada995624c8876decddb1f
+gate: start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: PASS
+gate: CPU torch.float64 threads=1 torch=2.16.0+cpu nice=15 width=128 vocab=384 mask=1: PASS
+seeds 91000001..91001024, N=1024, A+C=256, direction contests A+B=96 C=256, bootstrap=2000 paired seeds CI=95%, 39 per family, temperature=0.85, new samples=80, starter=~, prompt excluded
+All probability outcomes include temperature and mask. pct=percent, pp=percentage points, KL in nats. Plus means toward 我. No output edits.
+D03 matched geometry: 妳你她我他汝吾們 PC2 scores -0.36061 -0.47168 +0.20502 +0.47965 +0.29415 -0.34456 +0.36542 -0.16739
+gate: D03 PC2 24.4% margin 0.746 transfer 0.582: PASS
+PC2 natural 我−你 gap g=0.951329, primary ±0.25g = ±0.237832, half ±0.125g = ±0.118916; median embedding norm=0.828364, gap cosine=0.871441, tag cosine=0.835236
+PC2 score all types [-0.47168,0.47965], across 384 types new out-of-range fraction at + 0.03646 at − 0.00781
+PC2 projected gap parts: tag2-3=0.427250 word=0.380953 remainder=0.143126
+2/3 raw entries 我 你: [[0.886889636516571, -0.007537571247667074], [-0.009791799820959568, 0.8846353888511658]]
+gate: orientation, unit length and tags 2/3: PASS
+gate: unit controls Gaussian 910601, stand-in PC2 910602: PASS
+Stock first seed 91000001 JSON "~回來還在。~我也聽君來。~水裏聽君。花。~人會在。~昨日聽君。~愛你。愛你。~水中有你。~~輕的。輕如故。~愛你。~輕衣。去年輪月影。~一年又輕。甚的愛。一年又"
+gate: stock vs stock method fixed=8.33e-16 cached=2.11e-15 max abs probability; generate exact=2/2: PASS
+gate: PC2+ vs stock method fixed=6.66e-16 cached=1.22e-15 max abs probability; generate exact=2/2: PASS
+gate: PC2- vs stock method fixed=7.22e-16 cached=1.17e-15 max abs probability; generate exact=2/2: PASS
+ritual stock seed 20261225 not analyzed: "~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你"
+2026-12-25T19:47:17-05:00 elapsed=98.5s cpu=17.9s forward gates complete
+
+A: fixed-prefix expected counts, cost, and descriptive tests
+A cost stock KL(stock||arm)=0.00000 TV=0.00000 TV_outside_pair=0.00000
+A cost plus KL(stock||arm)=0.06218 TV=0.12599 TV_outside_pair=0.10173
+A cost minus KL(stock||arm)=0.08024 TV=0.14563 TV_outside_pair=0.11681
+A count per 80 and pooled 我 share of pair, n=256
+A minus 我=9.1653 你=3.0010 both=12.1663 S=75.333% totals=2346.3051/768.2624
+A stock 我=6.5864 你=4.8255 both=11.4119 S=57.715% totals=1686.1143/1235.3316
+A plus  我=4.7723 你=6.6704 both=11.4428 S=41.706% totals=1221.7202/1707.6352
+A D(+ minus −)=-33.627 pp 95% CI [-34.859, -32.369]; Δ我=-4.3929 [-4.551, -4.226], Δ你=+3.6694 [+3.513, +3.827]
+A halves -33.593 -33.663 pp, first 96=-32.977 pp, stock between=True, minimum pair retention=1.0027
+A pointer off stock/plus/minus 56.764% 33.600% 78.198% D=-44.598 pp
+A neither seen steps=2830 S stock/plus/minus 59.600% 33.593% 82.605% D=-49.012 pp
+A after 愛 steps=532 S stock/plus/minus 8.664% 3.614% 22.083% D=-18.469 pp
+A after ~ steps=1133 S stock/plus/minus 77.466% 59.866% 88.647% D=-28.781 pp
+A current 我/你 steps=2889 S stock/plus/minus 60.629% 45.244% 77.767% D=-32.523 pp
+A other current steps=17591 S stock/plus/minus 57.700% 41.685% 75.314% D=-33.630 pp
+A largest mean changes/80 (+ vs −): '。':-5.7249 '我':-4.3929 '你':+3.6694 '~':-2.4355 '愛':+1.0605 '來':+0.8716 '兒':+0.8414 '聲':-0.7829 '也':+0.5819 '年':+0.5643 '唱':+0.5591 '\n':+0.5261 '月':+0.4257 '，':-0.4204
+A half-dose PC2: cos_with_PC2=+1.0000 S plus/minus 48.884% 67.017% D=-18.133 pp
+A PC1: cos_with_PC2=-0.0000 S plus/minus 59.557% 55.592% D=+3.966 pp
+A centroid: cos_with_PC2=+0.9352 S plus/minus 38.761% 76.969% D=-38.209 pp
+A modern: cos_with_PC2=+0.8613 S plus/minus 35.294% 78.439% D=-43.145 pp
+A classical: cos_with_PC2=+0.7990 S plus/minus 48.072% 69.530% D=-21.458 pp
+A tag2-3: cos_with_PC2=+0.8352 S plus/minus 42.051% 74.702% D=-32.651 pp
+A only 我你: cos_with_PC2=+1.0000 S plus/minus 54.942% 60.521% D=-5.579 pp
+A except 我你: cos_with_PC2=+1.0000 S plus/minus 44.152% 72.999% D=-28.846 pp
+2026-12-25T19:49:33-05:00 elapsed=234.9s cpu=39.0s A done
+
+B: free writing; distinct adjacent bigrams within each 80 samples (no starter)
+B stock: distinct chars=29.8281 distinct bigram fraction=0.6779 no-pair poems=10 我=6.5029 你=5.1943 both=11.6973 S=55.594% totals=6659.0000/5319.0000
+B plus: distinct chars=29.1758 distinct bigram fraction=0.6799 no-pair poems=10 我=4.0342 你=7.1221 both=11.1562 S=36.161% totals=4131.0000/7293.0000
+B minus: distinct chars=28.3584 distinct bigram fraction=0.6612 no-pair poems=5 我=10.0264 你=2.8477 both=12.8740 S=77.881% totals=10267.0000/2916.0000
+B half+: distinct chars=29.6885 distinct bigram fraction=0.6791 no-pair poems=13 我=5.0430 你=6.2275 both=11.2705 S=44.745% totals=5164.0000/6377.0000
+B half-: distinct chars=29.2256 distinct bigram fraction=0.6700 no-pair poems=6 我=8.1904 你=3.9893 both=12.1797 S=67.247% totals=8387.0000/4085.0000
+B count per 80 and pooled 我 share of pair, n=1024
+B minus 我=10.0264 你=2.8477 both=12.8740 S=77.881% totals=10267.0000/2916.0000
+B stock 我=6.5029 你=5.1943 both=11.6973 S=55.594% totals=6659.0000/5319.0000
+B plus  我=4.0342 你=7.1221 both=11.1562 S=36.161% totals=4131.0000/7293.0000
+B D(+ minus −)=-41.720 pp 95% CI [-42.990, -40.472]; Δ我=-5.9922 [-6.271, -5.736], Δ你=+4.2744 [+4.062, +4.498]
+B halves -41.343 -42.073 pp, first 96=-41.993 pp, stock between=True, minimum pair retention=0.9537
+B half dose D=-22.502 pp
+2026-12-25T19:55:13-05:00 elapsed=574.9s cpu=91.7s B done
+
+C: constructed matched pairs; first 24 samples then ~ and subject then suffix, IDs unchanged in patches.
+Rows: real 我, real 你, 我 with 你 coordinate, 你 with 我 coordinate. Y=P(你)-P(我). G=Y(real 我)−Y(real 你), T=mean of signed patch shifts.
+gate: C suffix cache 我愛 vs full positional intervention err=5.55e-16: PASS
+gate: C suffix cache 你愛 vs full positional intervention err=7.77e-16: PASS
+gate: C suffix cache 我愛 vs full positional intervention err=8.88e-16: PASS
+gate: C suffix cache 你愛 vs full positional intervention err=7.77e-16: PASS
+C 愛 pointer on subject=我 P我=0.01240 P你=0.90504 Y=+0.89264
+C 愛 pointer on subject=你 P我=0.70958 P你=0.12890 Y=-0.58068
+C 愛 pointer on subject=我→你 P我=0.33540 P你=0.46839 Y=+0.13299
+C 愛 pointer on subject=你→我 P我=0.02692 P你=0.85319 Y=+0.82627
+C 愛 pointer on G=+1.47331 from我=+0.75965 from你=+1.40695 T=+1.08330 T/G=0.7353
+C 愛 pointer off subject=我 P我=0.00899 P你=0.92388 Y=+0.91490
+C 愛 pointer off subject=你 P我=0.74834 P你=0.11490 Y=-0.63344
+C 愛 pointer off subject=我→你 P我=0.36321 P你=0.47034 Y=+0.10713
+C 愛 pointer off subject=你→我 P我=0.02564 P你=0.87005 Y=+0.84441
+C 愛 pointer off G=+1.54834 from我=+0.80777 from你=+1.47786 T=+1.14281 T/G=0.7381
+C 愛 pointer on 95% paired CI G [+1.461, +1.485] T [+1.072, +1.095] T/G [+0.732, +0.738]
+C half G=+1.46513 T=+1.07820 fraction=0.7359
+C half G=+1.48149 T=+1.08839 fraction=0.7347
+gate: C suffix cache 我也愛 vs full positional intervention err=1.33e-15: PASS
+gate: C suffix cache 你也愛 vs full positional intervention err=1.33e-15: PASS
+gate: C suffix cache 我也愛 vs full positional intervention err=8.88e-16: PASS
+gate: C suffix cache 你也愛 vs full positional intervention err=6.66e-16: PASS
+C 也愛 pointer on subject=我 P我=0.01651 P你=0.82850 Y=+0.81199
+C 也愛 pointer on subject=你 P我=0.54411 P你=0.21350 Y=-0.33061
+C 也愛 pointer on subject=我→你 P我=0.19995 P你=0.48721 Y=+0.28726
+C 也愛 pointer on subject=你→我 P我=0.02485 P你=0.83012 Y=+0.80526
+C 也愛 pointer on G=+1.14260 from我=+0.52473 from你=+1.13588 T=+0.83030 T/G=0.7267
+C 也愛 pointer off subject=我 P我=0.01431 P你=0.87101 Y=+0.85671
+C 也愛 pointer off subject=你 P我=0.60755 P你=0.20099 Y=-0.40656
+C 也愛 pointer off subject=我→你 P我=0.23124 P你=0.51226 Y=+0.28103
+C 也愛 pointer off subject=你→我 P我=0.02439 P你=0.86777 Y=+0.84338
+C 也愛 pointer off G=+1.26327 from我=+0.57568 from你=+1.24994 T=+0.91281 T/G=0.7226
+gate: C suffix cache 我疼 vs full positional intervention err=6.66e-16: PASS
+gate: C suffix cache 你疼 vs full positional intervention err=7.77e-16: PASS
+gate: C suffix cache 我疼 vs full positional intervention err=9.99e-16: PASS
+gate: C suffix cache 你疼 vs full positional intervention err=7.77e-16: PASS
+C 疼 pointer on subject=我 P我=0.02346 P你=0.92370 Y=+0.90024
+C 疼 pointer on subject=你 P我=0.82422 P你=0.06408 Y=-0.76014
+C 疼 pointer on subject=我→你 P我=0.63195 P你=0.25571 Y=-0.37624
+C 疼 pointer on subject=你→我 P我=0.09222 P你=0.76668 Y=+0.67446
+C 疼 pointer on G=+1.66038 from我=+1.27649 from你=+1.43460 T=+1.35554 T/G=0.8164
+C 疼 pointer off subject=我 P我=0.01728 P你=0.93647 Y=+0.91919
+C 疼 pointer off subject=你 P我=0.84899 P你=0.05205 Y=-0.79694
+C 疼 pointer off subject=我→你 P我=0.65414 P你=0.24565 Y=-0.40849
+C 疼 pointer off subject=你→我 P我=0.09333 P你=0.77540 Y=+0.68207
+C 疼 pointer off G=+1.71613 from我=+1.32768 from你=+1.47900 T=+1.40334 T/G=0.8177
+C tags 2/3, norm=0.51153, patch Y(我→你)=+0.72019 Y(你→我)=+0.56523
+C 愛 tags 2/3 pointer on from我=+0.17244 from你=+1.14591 T=+0.65918 T/G=0.4474
+C 愛 tags 2/3 pointer off from我=+0.16641 from你=+1.20219 T=+0.68430 T/G=0.4420
+C input.word, norm=0.54674, patch Y(我→你)=+0.69458 Y(你→我)=+0.58852
+C 愛 input.word pointer on from我=+0.19805 from你=+1.16920 T=+0.68363 T/G=0.4640
+C 愛 input.word pointer off from我=+0.19142 from你=+1.22446 T=+0.70794 T/G=0.4572
+C orthogonal remainder, norm=0.53547, patch Y(我→你)=+0.81831 Y(你→我)=+0.14805
+C 愛 orthogonal remainder pointer on from我=+0.07433 from你=+0.72872 T=+0.40153 T/G=0.2725
+C 愛 orthogonal remainder pointer off from我=+0.07048 from你=+0.74057 T=+0.40553 T/G=0.2619
+C whole embedding, norm=1.09167, patch Y(我→你)=-0.59062 Y(你→我)=+0.89630
+C 愛 whole embedding pointer on from我=+1.48326 from你=+1.47698 T=+1.48012 T/G=1.0046
+C 愛 whole embedding pointer off from我=+1.54834 from你=+1.54834 T=+1.54834 T/G=1.0000
+C PC1 same norm, norm=0.95133, patch Y(我→你)=+0.66954 Y(你→我)=-0.11244
+C 愛 PC1 same norm pointer on from我=+0.22310 from你=+0.46824 T=+0.34567 T/G=0.2346
+C 愛 PC1 same norm pointer off from我=+0.19658 from你=+0.47167 T=+0.33413 T/G=0.2158
+C natural 我愛 n=99 poems=71 Y before=+0.86176 after=+0.20215 signed transfer=+0.65962 expected-direction fraction=1.0000
+C natural 你愛 n=11 poems=11 Y before=-0.48891 after=+0.77435 signed transfer=+1.26326 expected-direction fraction=1.0000
+2026-12-25T19:55:59-05:00 elapsed=620.4s cpu=99.2s C done; controls start
+
+Controls. A and B: pp, C: probability difference, all signed plus minus minus or T. Same observations as target, matched length; competition is two-sided.
+PC2 target A B C: -32.977417 -41.992861 +1.083296
+gauss 00 - cos(v)=-0.1730 A=+1.03753 B=+6.25273 C=+0.11866
+gauss 01 - cos(v)=-0.0102 A=+3.79141 B=-0.12257 C=+0.08908
+gauss 02 - cos(v)=-0.0575 A=-4.48974 B=-5.04407 C=+0.23561
+gauss 03 - cos(v)=+0.0419 A=-3.58173 B=-3.71832 C=+0.12821
+gauss 04 - cos(v)=-0.1436 A=+12.67270 B=+10.77168 C=-0.01093
+gauss 05 - cos(v)=-0.2210 A=-2.47809 B=-2.15105 C=+0.14626
+gauss 06 - cos(v)=+0.0173 A=+7.76646 B=+1.05480 C=+0.18537
+gauss 07 - cos(v)=+0.0573 A=-2.33323 B=-4.15489 C=+0.15865
+gauss 08 - cos(v)=+0.0171 A=-6.31998 B=-5.65491 C=+0.20668
+gauss 09 - cos(v)=+0.0313 A=-2.00098 B=-4.65474 C=+0.15087
+2026-12-25T19:59:42-05:00 elapsed=843.8s cpu=134.2s gauss 10/39
+gauss 10 - cos(v)=-0.0247 A=+1.99209 B=+3.86118 C=-0.02449
+gauss 11 - cos(v)=-0.1142 A=+7.19997 B=+11.58602 C=-0.03139
+gauss 12 - cos(v)=-0.1545 A=-4.37288 B=-3.97765 C=+0.20266
+gauss 13 - cos(v)=+0.0231 A=-11.81312 B=-9.83867 C=+0.19137
+gauss 14 - cos(v)=-0.0941 A=+0.58624 B=+0.71918 C=-0.00523
+gauss 15 - cos(v)=-0.2424 A=-0.84274 B=-2.80120 C=+0.09663
+gauss 16 - cos(v)=+0.0448 A=+3.08160 B=+4.60552 C=+0.10001
+gauss 17 - cos(v)=-0.0532 A=+1.66509 B=+0.94669 C=+0.07324
+gauss 18 - cos(v)=-0.0343 A=-3.59668 B=-5.10244 C=+0.14589
+gauss 19 - cos(v)=+0.0599 A=-10.18393 B=-12.46949 C=+0.27268
+2026-12-25T20:03:15-05:00 elapsed=1056.5s cpu=172.8s gauss 20/39
+gauss 20 - cos(v)=-0.1461 A=+8.23778 B=+11.59813 C=+0.04033
+gauss 21 - cos(v)=-0.0220 A=-6.95013 B=-4.76463 C=+0.22550
+gauss 22 - cos(v)=+0.0117 A=-3.51694 B=+0.62849 C=+0.16456
+gauss 23 - cos(v)=+0.0128 A=+3.05788 B=+0.27602 C=-0.02905
+gauss 24 - cos(v)=-0.0693 A=-8.49449 B=-3.53065 C=+0.28907
+gauss 25 - cos(v)=-0.0501 A=-2.22652 B=-8.37644 C=+0.14160
+gauss 26 - cos(v)=-0.1746 A=-5.48368 B=-4.98515 C=+0.17420
+gauss 27 - cos(v)=+0.0391 A=-5.41552 B=-4.56462 C=+0.22051
+gauss 28 - cos(v)=-0.1691 A=+2.69905 B=-0.02243 C=+0.08243
+gauss 29 - cos(v)=+0.0250 A=+0.15642 B=+5.86125 C=+0.24136
+2026-12-25T20:09:29-05:00 elapsed=1431.0s cpu=208.8s gauss 30/39
+gauss 30 - cos(v)=-0.0093 A=-8.29809 B=-6.72464 C=+0.14257
+gauss 31 - cos(v)=-0.0313 A=+5.72237 B=+4.07470 C=+0.10991
+gauss 32 - cos(v)=-0.1141 A=-2.57514 B=+1.67868 C=+0.16461
+gauss 33 - cos(v)=-0.0372 A=-3.64245 B=-4.30086 C=+0.16852
+gauss 34 - cos(v)=+0.0060 A=+1.32704 B=+3.91604 C=+0.07087
+gauss 35 - cos(v)=-0.0837 A=+3.12212 B=+5.10595 C=+0.11427
+gauss 36 - cos(v)=-0.0830 A=-4.60708 B=-4.84870 C=+0.24188
+gauss 37 - cos(v)=+0.0069 A=+3.70338 B=+8.49886 C=+0.11233
+gauss 38 - cos(v)=+0.0221 A=-2.32440 B=-3.22503 C=+0.11526
+2026-12-25T20:12:25-05:00 elapsed=1607.0s cpu=240.7s gauss 39/39
+standin 00 不唱音聽煙親吹夜 cos(v)=+0.0678 A=-1.59861 B=+12.81964 C=+0.11463
+standin 01 記花今年煙無別到 cos(v)=+0.0660 A=-0.22962 B=+2.00599 C=+0.30380
+standin 02 聽也給夢碎處望音 cos(v)=+0.0601 A=+6.94613 B=+16.08386 C=+0.02466
+standin 03 誰聽影是復星百答 cos(v)=-0.0219 A=+3.16783 B=+6.27959 C=+0.06645
+standin 04 忘愛輕兒碎成星呢 cos(v)=+0.0317 A=+11.94274 B=+15.03672 C=-0.00557
+standin 05 誰年等愛睡若小回 cos(v)=-0.1081 A=+6.60000 B=+6.28017 C=+0.01564
+standin 06 記一音了喊雲百就 cos(v)=+0.0781 A=-0.06465 B=+0.99058 C=+0.05239
+standin 07 生了音唱方身寸玉 cos(v)=+0.0076 A=-4.33642 B=-9.49501 C=+0.14149
+standin 08 有花麼唱換尋從呢 cos(v)=+0.0336 A=+0.25761 B=+4.28836 C=+0.16166
+standin 09 聲的天愛和小寸歸 cos(v)=-0.0596 A=-10.75503 B=-10.13953 C=+0.49866
+2026-12-25T20:13:43-05:00 elapsed=1684.6s cpu=276.1s standin 10/39
+standin 10 說也人唱分走處著 cos(v)=+0.1142 A=-3.66685 B=+9.58393 C=+0.03951
+standin 11 唱夢歸月碎手句就 cos(v)=-0.0708 A=+3.00742 B=+0.18361 C=+0.06820
+standin 12 見是呢還重隨猶願 cos(v)=+0.0145 A=+2.44935 B=-2.62617 C=+0.18409
+standin 13 說還初聽復似猶暖 cos(v)=+0.0397 A=-4.85080 B=+0.78505 C=+0.26062
+standin 14 是夢答月帶句總真 cos(v)=-0.0068 A=-2.34623 B=-5.14683 C=+0.21015
+standin 15 春月影聽和兩金好 cos(v)=+0.0493 A=+11.78691 B=+8.01535 C=-0.01212
+standin 16 忘嗎候聽珠雲尋就 cos(v)=-0.0444 A=+1.11141 B=+3.74185 C=+0.06616
+standin 17 記兒人是鈴燈身晚 cos(v)=-0.1517 A=-5.21236 B=-5.57393 C=+0.14478
+standin 18 是也白月什猶餘心 cos(v)=-0.0329 A=+0.54191 B=-4.62411 C=+0.18780
+standin 19 還聽候來漢無總枝 cos(v)=+0.0619 A=+5.45147 B=+3.28049 C=+0.04485
+2026-12-25T20:15:37-05:00 elapsed=1798.4s cpu=310.5s standin 20/39
+standin 20 還的麼兒寂句三可 cos(v)=+0.0616 A=-7.17285 B=-1.39935 C=+0.25166
+standin 21 字唱這是怕處三要 cos(v)=-0.0015 A=+1.36445 B=+0.01480 C=+0.16756
+standin 22 如的又夢價少總著 cos(v)=-0.0418 A=-1.80819 B=-1.61006 C=+0.20119
+standin 23 歌聽那也睡念深枝 cos(v)=+0.0375 A=+10.23353 B=+10.87914 C=-0.03751
+standin 24 誰聽等花喊而最再 cos(v)=+0.0045 A=-1.94482 B=-13.74793 C=+0.19024
+standin 25 說唱衣一直離金等 cos(v)=-0.0121 A=+2.59560 B=+11.70708 C=+0.23651
+standin 26 年愛候來醒身世那 cos(v)=-0.0266 A=-8.08378 B=-12.08511 C=+0.30558
+standin 27 生來相花草似猶未 cos(v)=-0.0507 A=-9.10718 B=-6.73357 C=+0.30828
+standin 28 字是開月永叫燈音 cos(v)=+0.0222 A=-0.29142 B=+2.77953 C=+0.14216
+standin 29 歌一明愛刻別隨雨 cos(v)=+0.0637 A=-9.45025 B=-4.72578 C=+0.46253
+2026-12-25T20:18:25-05:00 elapsed=1966.4s cpu=346.7s standin 30/39
+standin 30 問夢開月重兩處上 cos(v)=-0.1075 A=-10.83298 B=-6.02233 C=+0.49008
+standin 31 不愛又還藍無隨喚 cos(v)=-0.0341 A=-8.97176 B=-13.50101 C=+0.36753
+standin 32 有聽好也懷寸兮這 cos(v)=-0.0712 A=-5.92070 B=-1.26104 C=+0.28468
+standin 33 嗎還白夢潮望當多 cos(v)=+0.0848 A=-9.03991 B=-3.63245 C=+0.19128
+standin 34 是來明月黃若猶再 cos(v)=-0.0236 A=-1.60114 B=-10.24972 C=+0.26000
+standin 35 裏了麼夢至寸亮答 cos(v)=+0.0735 A=-4.52021 B=-8.97048 C=+0.25094
+standin 36 在花人聽重吹戀可 cos(v)=-0.0335 A=-2.12727 B=-0.19314 C=+0.18869
+standin 37 春兒昨一訴小最喚 cos(v)=-0.0117 A=+3.51760 B=+13.19127 C=+0.23585
+standin 38 嗎愛想了煙親而晚 cos(v)=+0.0422 A=+3.18124 B=+3.94837 C=+0.02222
+2026-12-25T20:22:37-05:00 elapsed=2218.3s cpu=377.9s standin 39/39
+
+Absolute-effect comparisons by family; tail=(1+ties or better)/(1+39).
+gate: gauss complete, finite: PASS
+A gauss target=-32.97742, null |effect| median=3.59668 p95=10.34685 max=12.67270, ≥target=0/39 tail=0.025
+B gauss target=-41.99286, null |effect| median=4.56462 p95=11.58723 max=12.46949, ≥target=0/39 tail=0.025
+C gauss target=+1.08330, null |effect| median=0.14257 p95=0.24496 max=0.28907, ≥target=0/39 tail=0.025
+gate: standin complete, finite: PASS
+A standin target=-32.97742, null |effect| median=3.66685 p95=10.92837 max=11.94274, ≥target=0/39 tail=0.025
+B standin target=-41.99286, null |effect| median=5.57393 p95=13.87681 max=16.08386, ≥target=0/39 tail=0.025
+C standin target=+1.08330, null |effect| median=0.18780 p95=0.46528 max=0.49866, ≥target=0/39 tail=0.025
+Registered bars A/B: |D|≥5 pp, stock between, retention≥0.50, interval excludes zero, same sign at 96, both tails ≤0.05. C: G≥0.20, T/G≥0.50, lower CI>0, both tails ≤0.05.
+Non-control bars A/B/C: True True True both null banks cleared: [True, True, True]
+gate: PREREG.md unchanged 25980a8b3baed7c39245c3ae9a78693e2f6e40a0229fe89911f5f1a50f5f1e44: PASS
+gate: end weights sha256 unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: PASS
+gate: stock embedding and readout intact: PASS
+VERDICT SUPPORTED A=True D=-33.627 pp B=True D=-41.720 pp, opposite-sign bet A=True B=True. Separate C=True T/G=0.7353.
+2026-12-25T20:22:37-05:00 elapsed=2218.3s cpu=377.9s D91 done peak RSS=798.0 MiB

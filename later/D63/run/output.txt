@@ -1,0 +1,134 @@
+
+================================================================================================
+CARD D63 — INDEPENDENT REPLICATION OF D50 STRIP ANCHOR & E2 ANTI-COLLISION
+================================================================================================
+run_dir: runs/20261225-xmas-D63
+reference_run: runs/20261225-neon1-D50
+path_note: prompt named 20261225-wave7-D50 (absent on disk); unique D50 run on disk is 20261225-neon1-D50
+
+================================================================================================
+PRE-MEASUREMENT INTEGRITY GATES (G1 - G4)
+================================================================================================
+G1 weights_sha256_pre : 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90  (match=True)
+G1 torch_num_threads  : 1  dtype=torch.float64  PASS=True
+G2 prereg_sha256      : 7b8dd87bff3d3183b54f80c53893f80025bfd07f3965d2f177211b4da20f095c  PASS=True
+G3 sound_sheet_recovery: recon_err=5.59e-08 (<1e-6), vs_sheet_tsv_diff=0.00e+00 (<1e-9), signs=8, CH=376, unique_1.00=372, er=4 (兒而耳二)  PASS=True
+G4 mutation_receipt   : changed_tensors=['descriptors'], rows=96..127 (32 rows, 12288/49152 entries), all_zero=True, stock_untouched=True
+G4 clean_vs_canonical : probe_gen_match=8/8, max_lp_diff=5.33e-15, max_copy_diff=9.99e-16, strip_live_diff=3/3  PASS=True
+
+================================================================================================
+CORPUS GENERATION — 400 STOCK POEMS (seeds 50001..50400, n=80, temp=0.85)
+================================================================================================
+generated_shape       : (400, 81) (input prefix (400, 80))
+corpus_ids_sha256     : 7593a41244d5c68e45011ca3eae204e1801d3c95a39e91e7041f994e04e4dd8e
+G4b score_identity_err: stock=4.44e-15, stripped=4.22e-15 (limit 1e-11)  PASS=True
+
+================================================================================================
+PHASE 1 — ANCHOR (D50 STRIP RESULT: EXACT-MATCH & POINTER DISCRIMINATION)
+================================================================================================
+A1. Pointer exact-match performance change (matched 400 stock poems, t=20..79):
+  Chinese queries (n=10,828): stock 81.188% (8,791/10,828) -> stripped 79.313% (8,588/10,828) | delta -1.875 pp (exact -1.874769 pp)
+    row-block split (CH): rhymes-only (96-114) -1.330 pp | rest-only (115-127) -0.646 pp
+    vs 20 norm-matched tag controls: median -0.379 pp [-2.318, +0.009], |ctrl|>=|sheet|: 1/20
+  All queries     (n=17,370): stock 81.21% (14,106/17,370) -> stripped 80.21% (13,932/17,370) | delta -1.00 pp
+  Sign queries    (n=6,542): stock 81.244% (5,315/6,542) -> stripped 81.688% (5,344/6,542) | delta +0.443 pp
+    [PASS] A1 n_ind_ch == 10828: 10828 vs 10828
+    [PASS] A1 stock_ch_pct == 81.188 (±0.001): 81.187662% vs 81.188%
+    [PASS] A1 stripped_ch_pct == 79.313 (±0.001): 79.312893% vs 79.313%
+    [PASS] A1 delta_exact_ch == -1.875 pp (±0.001): -1.874769 pp vs -1.875 pp
+    [PASS] A1 n_ind_all == 17370: 17370 vs 17370
+    [PASS] A1 stock_hits_all == 14106: 14106 vs 14106
+    [PASS] A1 stripped_hits_all == 13932: 13932 vs 13932
+    [PASS] A1 n_ind_sp == 6542: 6542 vs 6542
+    [PASS] A1 delta_exact_sp == +0.443 pp (±0.001): +0.443290 pp vs +0.443 pp
+    [PASS] A1 no_rhymes_ch == -1.330 pp (±0.001): -1.329885 pp vs -1.330 pp
+    [PASS] A1 no_rest_ch == -0.646 pp (±0.001): -0.646472 pp vs -0.646 pp
+
+A2. Pointer cue-side discrimination change (D3 / E1, nats):
+  all elig_d3                   (n=7822): stock -0.1842 -> stripped -0.3394 | delta -0.1552 nats (exact -0.155210)
+  excluding row 97 (E1 -0.25)   (n=4724): stock -0.0775 -> stripped -0.3286 | delta -0.2511 nats (exact -0.251097)
+  excl row 97 & particles (-0.25)(n=4418): stock -0.0133 -> stripped -0.2616 | delta -0.2483 nats (exact -0.248307)
+  row 97 only                   (n=3098): stock -0.3469 -> stripped -0.3559 | delta -0.0090 nats
+  excluding D15 particles       (n=6501): stock -0.1872 -> stripped -0.3508 | delta -0.1636 nats
+  row-block split (all elig_d3) : rhymes-only (96-114) -0.1816 nats | rest-only (115-127) +0.0276 nats
+  vs 20 norm-matched controls   : median +0.0089 [-0.0433, +0.0437], |ctrl|>=|sheet|: 0/20 (p_ctrl=0.0476)
+  per-rhyme-class sign (n>=20)  : 15 negative, 1 positive of 16
+    [PASS] A2 n_d3 == 7822: 7822 vs 7822
+    [PASS] A2 d3_all_stock == -0.1842 (±0.0001): -0.184219 vs -0.1842
+    [PASS] A2 d3_all_stripped == -0.3394 (±0.0001): -0.339429 vs -0.3394
+    [PASS] A2 d3_all_delta == -0.1552 (±0.0001): -0.155210 vs -0.1552
+    [PASS] A2 n_excl97 == 4724: 4724 vs 4724
+    [PASS] A2 d3_excl97_stock == -0.0775 (±0.0001): -0.077505 vs -0.0775
+    [PASS] A2 d3_excl97_stripped == -0.3286 (±0.0001): -0.328602 vs -0.3286
+    [PASS] A2 d3_excl97_delta == -0.2511 (±0.0001): -0.251097 vs -0.2511
+    [PASS] A2 n_excl97_part == 4418: 4418 vs 4418
+    [PASS] A2 d3_excl97_part_stock == -0.0133 (±0.0001): -0.013286 vs -0.0133
+    [PASS] A2 d3_excl97_part_stripped == -0.2616 (±0.0001): -0.261594 vs -0.2616
+    [PASS] A2 d3_excl97_part_delta == -0.2483 (±0.0001): -0.248307 vs -0.2483
+    [PASS] A2 d3_no_rhymes_delta == -0.1816 (±0.0001): -0.181636 vs -0.1816
+    [PASS] A2 d3_no_rest_delta == +0.0276 (±0.0001): +0.027641 vs +0.0276
+    [PASS] A2 d3_controls_ge == 0/20: 0/20 (p_ctrl=0.0476)
+
+PHASE 1 ANCHOR RESULT: PASS (gates=True, A1=True, A2=True)
+
+================================================================================================
+PHASE 2 — REPLICATION (D50 E2 ANTI-COLLISION DERIVED FROM WEIGHTS)
+================================================================================================
+(a) On exact 7,822 elig_d3 poem events — mean(cue_rhyme) vs mean(cue_other):
+  tag cosine (rows 0-95)                    : rhyme +0.0547, other +0.0557, diff -0.0009  (exact diff -0.000908)
+  sound cosine (rows 96-127)                : rhyme +0.8079, other -0.0574, diff +0.8653  (exact diff +0.865296)
+  input.word cosine                         : rhyme -0.0451, other -0.0036, diff -0.0415  (exact diff -0.041502)
+  full embed cosine (stock)                 : rhyme +0.0775, other +0.0408, diff +0.0367  (exact diff +0.036715)
+  full embed cosine (stripped)              : rhyme +0.0027, other +0.0482, diff -0.0455  (exact diff -0.045505)
+  direct q_first.k_first (stock embed)      : rhyme +0.3413, other +0.2046, diff +0.1367  (exact diff +0.136694)
+  direct q_first.k_first (stripped embed)   : rhyme +0.0777, other +0.2317, diff -0.1541  (exact diff -0.154076)
+  direct q_first.k_first (input.word only)  : rhyme -0.1536, other +0.0742, diff -0.2277  (exact diff -0.227747)
+  direct q_first.k_first (tags proj only)   : rhyme +0.1915, other +0.2395, diff -0.0480  (exact diff -0.048048)
+  direct q_first.k_first (sound proj only)  : rhyme +1.4945, other -0.1367, diff +1.6312  (exact diff +1.631207)
+
+(b) Pure weights — unweighted across ALL 141,000 distinct Chinese char pairs (7,500 same-rhyme, 133,500 diff-rhyme):
+  tag cosine (rows 0-95)                    : same-rhyme +0.0098, diff-rhyme -0.0030, diff +0.0128  (n_sr=7500, n_dr=133500)
+  sound cosine (rows 96-127)                : same-rhyme +0.8587, diff-rhyme -0.0506, diff +0.9093  (n_sr=7500, n_dr=133500)
+  input.word cosine                         : same-rhyme -0.0083, diff-rhyme +0.0049, diff -0.0133  (n_sr=7500, n_dr=133500)
+  full embed cosine (stock)                 : same-rhyme +0.0615, diff-rhyme -0.0028, diff +0.0643  (n_sr=7500, n_dr=133500)
+  full embed cosine (stripped)              : same-rhyme +0.0031, diff-rhyme +0.0004, diff +0.0027  (n_sr=7500, n_dr=133500)
+  direct q_first.k_first (stock embed)      : same-rhyme +0.1407, diff-rhyme -0.0044, diff +0.1451  (n_sr=7500, n_dr=133500)
+  direct q_first.k_first (stripped embed)   : same-rhyme +0.0132, diff-rhyme +0.0027, diff +0.0105  (n_sr=7500, n_dr=133500)
+  direct q_first.k_first (input.word only)  : same-rhyme -0.0223, diff-rhyme +0.0152, diff -0.0374  (n_sr=7500, n_dr=133500)
+  direct q_first.k_first (tags proj only)   : same-rhyme +0.0373, diff-rhyme -0.0073, diff +0.0447  (n_sr=7500, n_dr=133500)
+  direct q_first.k_first (sound proj only)  : same-rhyme +1.5695, diff-rhyme -0.0902, diff +1.6596  (n_sr=7500, n_dr=133500)
+
+(c)-(d) Tag-confound controls on elig_d3:
+  mean shared binary tags: cue_rhyme 0.601 vs cue_other 0.593
+  stratified (0 shared tags  , n= 5883): stock -0.2160, stripped -0.3410, delta -0.1249 nats
+  stratified (>=1 shared tags, n= 4500): stock -0.2364, stripped -0.3737, delta -0.1373 nats
+
+Phase-2 Preregistered Target Checks:
+  [PASS] P2(a) sound_bleed_diff == +1.6312 (±0.0001): +1.631207 vs +1.6312
+  [PASS] P2(a) sound_bleed_rhyme == +1.4945 (±0.0001): +1.494458 vs +1.4945
+  [PASS] P2(a) sound_bleed_other == -0.1367 (±0.0001): -0.136748 vs -0.1367
+  [PASS] P2(a) sound_bleed_unweighted_diff == +1.6596 (±0.0001): +1.659635 vs +1.6596
+  [PASS] P2(b) iword_cos_rhyme == -0.0451 (±0.0001): -0.045141 vs -0.0451
+  [PASS] P2(b) iword_cos_other == -0.0036 (±0.0001): -0.003639 vs -0.0036
+  [PASS] P2(b) iword_cos_diff == -0.0415 (±0.0001): -0.041502 vs -0.0415
+  [PASS] P2(b) iword_bilin_rhyme == -0.1536 (±0.0001): -0.153573 vs -0.1536
+  [PASS] P2(b) iword_bilin_other == +0.0742 (±0.0001): +0.074174 vs +0.0742
+  [PASS] P2(b) iword_bilin_diff == -0.2277 (±0.0001): -0.227747 vs -0.2277
+  [PASS] P2(b) iword_cos_unweighted_diff == -0.0133 (±0.0001): -0.013281 vs -0.0133
+  [PASS] P2(b) iword_bilin_unweighted_diff == -0.0374 (±0.0001): -0.037431 vs -0.0374
+  [PASS] P2(b) pair_counts == (7500, 133500): (7500, 133500) vs (7500, 133500)
+PHASE 2 P2(a) RESULT: PASS
+PHASE 2 P2(b) RESULT: PASS
+
+================================================================================================
+VERDICT & POST-RUN INTEGRITY
+================================================================================================
+PREREG_SHA256         : 7b8dd87bff3d3183b54f80c53893f80025bfd07f3965d2f177211b4da20f095c (unchanged=True)
+WEIGHTS_SHA256_POST   : 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 (unchanged=True)
+STOCK_MEM_UNCHANGED   : True
+PHASE_1_ANCHOR        : PASS
+PHASE_2_P2A_BLEED     : PASS
+PHASE_2_P2B_IWORD     : PASS
+FINAL VERDICT         : REPLICATED
+runtime_sec           : 37.53
+peak_rss_mb           : 827.0

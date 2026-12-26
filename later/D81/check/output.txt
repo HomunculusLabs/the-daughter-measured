@@ -1,0 +1,209 @@
+D81-v | independent audit | 2026-12-25 20:28:15 EST
+Original brief, index, results SHA256 3b2c780057ab5dccc829f9c94c1fd25d4e258f6b0fc3fa49c5676c472a748770 d9ed26de98b26a8c3994a3984107c4e3dcb134522901ca1c607aa2036f325aca b0494a18c3e95346a2ee2377540ac006e7e8ca0c68d0d612437690fecaefac49
+Not a generation rerun: all saved D81 and D51 texts reanalyzed; spread and collision samples regenerated with stock. No D81 module executed.
+Source check: D51 analyze.py:86-99,182-210,244-273,442-468,1163-1188,1244-1279,1300-1311 and D51 output.txt:32,258,261,510,547-550,566. Stock daughter.py:46-84 vs D81 prepare.py:139-227.
+Timing: research and verifier clocks from dispatch.py:24,90-96. Assignment-specific, not a daily tick.
+research 5400 s 90 minutes; verifier 2700 s 45 minutes
+18:50:43 LAUNCH D81 (research) running=24 pending=106
+20:08:40 END D81 rc=0 77.9m product=yes running=23
+20:08:40 LAUNCH D81-v (verify) running=23 pending=103
+2026-12-25: First verifier data run stopped at the pre-count descriptor check. My error: I treated D15's unit marks as raw tensor values; D15 analyzes de-centered and de-normalized sound features. Corrected to verify the forward transformation of the D15 sheet against the full stock sound tensor plus agreement between unit marks and stock maxima (er separate). No change to registered question, parser, cohort, thresholds, or statistic. Original and verifier PREREG unchanged.
+
+data.log
+D81-v start 2026-12-25 20:16:34 EST stock, verifier PREREG, D81 PREREG 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 58c110e7d89ba75ce226a2f99a16897eed49e5b225552871176bedaef8b538b7 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+Stock CPU cpu threads 1 nice 15 torch 2.16.0+cpu
+SHA256 confirmed PREREG.md 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+SHA256 confirmed TIME-CONTINGENCY.md 315be2c19f65d4e7de174eaad5e0c2ebea38327d81cebead0b7f532a76700bd9
+SHA256 confirmed prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+SHA256 confirmed analyze.py 6f634516c8e0ddec97bb1a2b0d10722f7ccf60b1a43a07f3765a9fae2a8b3f51
+SHA256 confirmed power.py c1a6782479e41aaa0e3c509f5e0046a97662a20bbc0facfdc26c9c7c9da0ec8d
+SHA256 confirmed timed.py 6cf274ca17ac20bf5705d002c8b6cdce3e916fcb4ca988d4b47b2eebf0719d8a
+SHA256 confirmed recount.py a05812c0814054b25887b39e0248d4a31d73b820755b8176d4d5e6472b8f094e
+SHA256 confirmed swap.py 61e18f1cf37bdc8362196f8333b3852c20966139818e544c59e8eccdfee6797b
+SHA256 confirmed stock.part 00f15f93896b08cfd08dd4bdfd527f041e564dc83472f49ebf8f24eeb2fdfe32
+SHA256 confirmed poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+SHA256 confirmed stock.jsonl.gz 82f11801392189df8234e12f3403ed725879b77c7bf082457da6c22ac8a9e833
+SHA256 confirmed model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SHA256 confirmed poems-fresh.jsonl.gz 3852ac16ae437edd9a52ca8b4050cc0023a1dabd1d0b0ccd9b920cbf6cfedc0e
+SHA256 confirmed poems-on.jsonl.gz 154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd
+SHA256 confirmed poems-fresh-on.jsonl.gz 437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6
+mtime ordering, not proof of blindness: PREREG.md 18:53:59, prepare.py 18:55:33, TIME-CONTINGENCY.md 19:25:41, timed.py 19:26:38, analyze.py 19:27:14, prepare.log 19:57:10, stock.part 19:58:48, stock.jsonl.gz 20:01:37, sample.json 20:01:37, output.txt 20:03:03, brief.md 20:05:19
+Clock note matched 19:58 branch; 103279 complete newline records; byte-for-byte retained first 103000 (103,000), omit 279. Registered minimum 120000 (120,000) missed; no swap. D51 multiple 3.43.
+D15 -> stored sound descriptors max absolute error 5.5865714720937376e-08
+Full marks vs D15 376 agree. row 108: 君今心音新盡雲親尋金信琴 = 音君心新今金盡雲琴親信尋; er: 兒而耳二
+generate() ~ + 80 temp 0.85, pointer on, id 1 masked poems-fresh.jsonl.gz seeds 5100001..5110000; 8/8 exact
+generate() ~ + 80 temp 0.85, pointer on, id 1 masked poems-on.jsonl.gz seeds 4200001..4210000; 8/8 exact
+generate() ~ + 80 temp 0.85, pointer on, id 1 masked poems-fresh-on.jsonl.gz seeds 4210001..4220000; 8/8 exact
+D51 full census {'lines': 450711, 'adjacent': 316418, 'identical': 52375, 'hit_poems': 230, 'N': 238701, 'poems': 30000} raw 264043 dedup removed 25342
+D51 row 108 232 vs 147.494725206 (147.494725, 147.49), tilt 1.572937606 (1.573, 1.57)
+Top 108 line-ends: [('音', 7343), ('君', 2641), ('心', 1448), ('新', 812), ('今', 587), ('金', 458), ('盡', 155), ('雲', 146), ('琴', 136), ('親', 133), ('信', 47), ('尋', 27)]
+君音 59 vs 38.017, 音君心 internal 127, others 105
+Conditional E=143.42 tilt 1.618; repeated included 248 vs 149.59, tilt 1.658
+Rate 0.0972% vs 0.0618%, excess 2.817 per 1000; hit poems 230 (0.767%).
+110 407 vs 281.817250, tilt 1.444
+108 far kept: 7900/7905, next 232 (2.937%) vs alt 2.543% ratio 1.15493 (1.155, 1.15)
+108 far raw: 8360/8365, next 248 (2.967%) vs alt 2.610% ratio 1.13675 (1.137, 1.14)
+108 stanza kept: 5700/7905, next 160 (2.807%) vs alt 2.381% ratio 1.17910 (1.179, 1.18)
+108 stanza raw: 6066/8365, next 173 (2.852%) vs alt 2.427% ratio 1.17499 (1.175, 1.17)
+110 far raw: 11317/11327, next 444 (3.923%) vs alt 3.285% ratio 1.19431 (1.194, 1.19)
+110 stanza raw: 8734/11327, next 354 (4.053%) vs alt 3.458% ratio 1.17208 (1.172, 1.17)
+110 far kept: 10492/10501, next 406 (3.870%) vs alt 3.225% ratio 1.19988 (1.200, 1.20)
+110 stanza kept: 8003/10501, next 321 (4.011%) vs alt 3.396% ratio 1.18097 (1.181, 1.18)
+D51 gates PASS
+D81 ritual 20261225 exact
+generate() ~ + 80 temp 0.85, pointer on, id 1 masked stock.jsonl.gz seeds 81000001..81103000; 32/32 exact
+Original timed spread 16/16; extra fresh checks 16; verbatim overlap with discovery 2.
+D81 full census {'lines': 1544651, 'adjacent': 1084201, 'identical': 179237, 'hit_poems': 754, 'N': 817637, 'poems': 103000} raw 904964 dedup removed 87327
+D81 row 108 775 vs 495.680530587 (495.680531, 495.68), tilt 1.563507042 (1.564, 1.56)
+Top 108 line-ends: [('音', 24971), ('君', 8755), ('心', 4627), ('新', 2831), ('今', 1943), ('金', 1586), ('盡', 532), ('親', 515), ('雲', 498), ('琴', 394), ('信', 223), ('尋', 96)]
+君音 241 vs 128.870, 音君心 internal 460, others 315
+Conditional E=481.99 tilt 1.608; repeated included 831 vs 503.74, tilt 1.650
+Rate 0.0948% vs 0.0606%, excess 2.712 per 1000; hit poems 754 (0.732%).
+110 1371 vs 938.219421, tilt 1.461
+108 far kept: 26643/26661, next 775 (2.909%) vs alt 2.671% ratio 1.08903 (1.089, 1.09)
+108 far raw: 28299/28317, next 831 (2.936%) vs alt 2.670% ratio 1.09964 (1.100, 1.10)
+108 stanza kept: 19377/26661, next 523 (2.699%) vs alt 2.416% ratio 1.11711 (1.117, 1.12)
+108 stanza raw: 20758/28317, next 569 (2.741%) vs alt 2.458% ratio 1.11515 (1.115, 1.12)
+110 far kept: 35340/35383, next 1367 (3.868%) vs alt 3.153% ratio 1.22679 (1.227, 1.23)
+110 far raw: 38160/38204, next 1480 (3.878%) vs alt 3.176% ratio 1.22123 (1.221, 1.22)
+110 stanza kept: 27078/35383, next 1071 (3.955%) vs alt 3.319% ratio 1.19174 (1.192, 1.19)
+110 stanza raw: 29528/38204, next 1174 (3.976%) vs alt 3.366% ratio 1.18124 (1.181, 1.18)
+D81 census vs summary.json PASS. Pair count formatted 817,637
+D81-v data gates PASS; unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 58c110e7d89ba75ce226a2f99a16897eed49e5b225552871176bedaef8b538b7 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6 2026-12-25 20:17:37 EST
+
+
+stats.log
+Independent stats: seed 81081, 2000 samples, 1030 blocks of 100, halves of 51500. Bonferroni 95% across 20; 97.5% per contrast. z=1.959964/3.023341/2.241403.
+96 3078 2398.33 1.283 [1.241, 1.327] [1.219, 1.351] 1.267 1.300 花嗎呀她那答啊吧髮下家啦哪夏華價他嘛怕把話 log SE 0.016936 jackknife 0.017089
+97 35722 33464.62 1.067 [1.059, 1.076] [1.054, 1.081] 1.057 1.078 我的了得歌說昨麼這多何過呢可落著樂個朵若所做色者荷和刻火 log SE 0.004100 jackknife 0.004053
+98 1002 1049.22 0.955 [0.903, 1.010] [0.876, 1.042] 0.882 1.028 也月夜葉雪寫別學越謝頁蝶姐皆覺 log SE 0.028724 jackknife 0.029462
+99 5579 6050.49 0.922 [0.901, 0.944] [0.890, 0.955] 0.923 0.922 你一妳記裏衣亦梨起已幾喜及裡以離兮第戲意夕里憶依七寂寄期地昔滴季 log SE 0.011717 jackknife 0.011782
+100 2489 2768.81 0.899 [0.866, 0.933] [0.848, 0.953] 0.872 0.925 是知時字日枝之姊十此識絲思只似世遲自次四子詩至直紙 log SE 0.019182 jackknife 0.019211
+101 66 58.91 1.120 [0.887, 1.413] [0.781, 1.604] 1.113 1.127 去雨玉與女句餘於許欲曲 log SE 0.118977 jackknife 0.119851
+102 150 69.70 2.152 [1.834, 2.506] [1.685, 2.728] 1.975 2.331 如不初故無汝吾處出入珠樹路訴復木住呼午 log SE 0.079666 jackknife 0.081785
+103 7588 6502.79 1.167 [1.144, 1.190] [1.132, 1.203] 1.175 1.159 愛來還在白開再買百待太賣才戴帶懷債 log SE 0.009965 jackknife 0.009851
+104 209 201.02 1.040 [0.910, 1.188] [0.846, 1.278] 1.075 1.003 歲誰給歸會每回未為沒妹水吹最隨美醉飛微杯淚碎睡 log SE 0.068200 jackknife 0.067971
+105 115 73.38 1.567 [1.318, 1.854] [1.202, 2.033] 1.309 1.826 晚喚暖歡看萬三穿山然返滿完寒漢藍慢換喊搬盞半敢 log SE 0.086940 jackknife 0.088611
+106 2515 2410.41 1.043 [1.007, 1.081] [0.987, 1.103] 1.047 1.039 年見千天點願前間遠念戀原邊片弦言煙面遍眼先 log SE 0.018231 jackknife 0.018305
+107 188 173.66 1.083 [0.944, 1.241] [0.876, 1.337] 1.143 1.020 春問人們真聞很寸身深怎甚塵什分門魂輪吻 log SE 0.069790 jackknife 0.071253
+108 775 495.68 1.564 [1.465, 1.668] [1.414, 1.728] 1.617 1.511 君今心音新盡雲親尋金信琴 log SE 0.033112 jackknife 0.033222
+109 407 438.19 0.929 [0.847, 1.018] [0.806, 1.070] 0.922 0.936 唱忘相想上長樣像光娘兩望亮當霜讓將香響窗方黃江雙 log SE 0.046857 jackknife 0.047916
+110 1371 938.22 1.461 [1.386, 1.540] [1.347, 1.584] 1.470 1.453 夢聲生風等曾更疼成能燈冷逢 log SE 0.026784 jackknife 0.026530
+111 814 920.64 0.884 [0.827, 0.946] [0.797, 0.981] 0.840 0.928 聽名明青輕影盈星螢清情經鈴醒行幸 log SE 0.034377 jackknife 0.033755
+112 21 13.08 1.605 [1.017, 2.464] [0.800, 3.132] 1.947 1.299 冬中同紅空從總共永童重終 log SE 0.225737 jackknife 0.223893
+113 350 295.96 1.183 [1.069, 1.308] [1.012, 1.381] 1.223 1.144 早道要好到老少小叫朝貓照笑桃教宵潮告草橋 log SE 0.051368 jackknife 0.050491
+114 459 442.32 1.038 [0.949, 1.135] [0.904, 1.191] 0.959 1.117 有又候都就久秋頭留後流手猶走舟酒舊侯夠袖繡 log SE 0.045689 jackknife 0.044693
+er 29 38.73 0.749 [0.520, 1.088] [0.425, 1.330] 0.970 0.522 兒而耳二 log SE 0.188524 jackknife 0.185923
+D81 registered decision applied to achieved sample: REPLICATED 108 1.564 [1.465, 1.668] adjusted [1.414, 1.728] halves 1.617, 1.511; includes 1.57 True, includes 1.5 True.
+Audit only: unsmoothed block jackknife [1.465, 1.669]
+rank 4/19 E >= 0 [102, 112, 105, 108, 110, 96, 113, 103, 101, 107, 97, 106, 104, 114, 98, 109, 99, 100, 111]
+rank 1/12 E >= 343.3333333333333 [108, 110, 96, 103, 97, 106, 114, 98, 109, 99, 100, 111]
+D51 floor 100 expected per 30000 (30,000).
+Other finals: above 1 7/18 [96, 97, 102, 103, 105, 110, 113]
+Other finals: upper below 1.57 13/18 [96, 97, 98, 99, 100, 103, 104, 106, 107, 109, 111, 113, 114]
+Other finals: lower above 1.57 1/18 [102]
+Other finals: contains 1.57 4/18 [101, 105, 110, 112]
+108 vs pooled comparator tilt 1.066 (95% [1.059, 1.074]); ratio 1.467 [1.361, 1.580]
+108 vs 110 comparator tilt 1.461 (95% [1.386, 1.540]); ratio 1.070 [0.968, 1.182]
+trio H=460 E=242.13 tilt=1.900 95% [1.740, 2.070] surplus=217.87 (78.00% of excess)
+one H=271 E=230.36 tilt=1.176 95% [1.048, 1.320] surplus=40.64 (14.55% of excess)
+neither H=44 E=23.20 tilt=1.897 95% [1.389, 2.539] surplus=20.80 (7.45% of excess)
+except trio H=315 E=253.55 tilt=1.242 95% [1.116, 1.382] surplus=61.45 (22.00% of excess)
+君心 93 vs 29.407 excess=+63.593 (2 in triad; 64 forward, 29 reverse)
+君音 241 vs 128.870 excess=+112.130 (2 in triad; 78 forward, 163 reverse)
+心音 126 vs 83.851 excess=+42.149 (2 in triad; 51 forward, 75 reverse)
+Every individual dyad matched 66
+conditional E=481.99 tilt=1.608 95% [1.506, 1.715]
+108 far kept next 2.909% (775), alternative 2.671%, next/alt 1.089 [1.017, 1.166] jackknife [1.017, 1.166]
+108 far raw next 2.936% (831), alternative 2.670%, next/alt 1.100 [1.026, 1.179] jackknife [1.026, 1.179]
+108 stanza kept next 2.699% (523), alternative 2.416%, next/alt 1.117 [1.013, 1.232] jackknife [1.009, 1.237]
+108 stanza raw next 2.741% (569), alternative 2.458%, next/alt 1.115 [1.011, 1.230] jackknife [1.009, 1.233]
+110 far kept next 3.868% (1367), alternative 3.153%, next/alt 1.227 [1.162, 1.295] jackknife [1.162, 1.296]
+110 far raw next 3.878% (1480), alternative 3.176%, next/alt 1.221 [1.157, 1.289] jackknife [1.157, 1.289]
+110 stanza kept next 3.955% (1071), alternative 3.319%, next/alt 1.192 [1.111, 1.278] jackknife [1.112, 1.277]
+110 stanza raw next 3.976% (1174), alternative 3.366%, next/alt 1.181 [1.106, 1.262] jackknife [1.106, 1.261]
+Far >=3 lines within poem; stanza >=2 within stanza. Raw vs kept checks first-occurrence dependence, not causal.
+power 96 0.016936 0.0230 1.0000 1.0000 0.0000 1.0000 1.0000 1.067
+power 97 0.004100 0.0285 1.0000 1.0000 0.0015 1.0000 1.0000 1.016
+power 98 0.028724 0.0250 1.0000 1.0000 0.0010 0.9995 1.0000 1.117
+power 99 0.011717 0.0225 1.0000 1.0000 0.0005 1.0000 1.0000 1.046
+power 100 0.019182 0.0225 1.0000 1.0000 0.0015 1.0000 1.0000 1.077
+power 101 0.118977 0.0230 0.3345 0.9615 0.0000 0.0650 0.7880 1.578
+power 102 0.079666 0.0270 0.6195 0.9995 0.0010 0.2325 0.9965 1.362
+power 103 0.009965 0.0255 1.0000 1.0000 0.0015 1.0000 1.0000 1.039
+power 104 0.068200 0.0170 0.7670 1.0000 0.0015 0.3750 0.9995 1.299
+power 105 0.086940 0.0255 0.5575 0.9995 0.0000 0.1725 0.9785 1.397
+power 106 0.018231 0.0245 1.0000 1.0000 0.0010 1.0000 1.0000 1.072
+power 107 0.069790 0.0245 0.7465 1.0000 0.0015 0.3430 0.9995 1.307
+power 108 0.033112 0.0250 1.0000 1.0000 0.0005 0.9895 1.0000 1.136
+power 109 0.046857 0.0230 0.9710 1.0000 0.0015 0.8135 1.0000 1.198
+power 110 0.026784 0.0240 1.0000 1.0000 0.0020 1.0000 1.0000 1.108
+power 111 0.034377 0.0265 0.9995 1.0000 0.0005 0.9870 1.0000 1.142
+power 112 0.225737 0.0080 0.1210 0.5460 0.0000 0.0045 0.1530 2.378
+power 113 0.051368 0.0200 0.9415 1.0000 0.0005 0.7015 1.0000 1.219
+power 114 0.045689 0.0180 0.9750 1.0000 0.0010 0.8325 1.0000 1.192
+power 115 0.188524 0.0160 0.1620 0.6910 0.0000 0.0105 0.2730 2.061
+Bonferroni, shift 1.00 null 108=0.0005; 0/18 others >=80% 
+Bonferroni, shift 1.20 108=0.9895; 11/18 others >=80% exceptions [101, 102, 104, 105, 107, 112, 113]
+Bonferroni, shift 1.57 108=1.0000; 16/18 others >=80% exceptions [101, 112]
+D81-v bootstrap/paired/power computations PASS 2026-12-25 20:18:24 EST
+
+
+controls.log
+D81-v: direct matrix specificity; reference 775.0 495.68053058739747 1.5635070416859018
+binomial 96 cutoff tail null power: 2549 0.0011704 0.0012 1.0000 log-pmf power 1.000000
+binomial 97 cutoff tail null power: 34008 0.0012499 0.0010 1.0000 log-pmf power 1.000000
+binomial 98 cutoff tail null power: 1149 0.0012409 0.0012 1.0000 log-pmf power 1.000000
+binomial 99 cutoff tail null power: 6287 0.0012302 0.0010 1.0000 log-pmf power 1.000000
+binomial 100 cutoff tail null power: 2930 0.0012094 0.0020 1.0000 log-pmf power 1.000000
+binomial 101 cutoff tail null power: 84 0.0012100 0.0018 0.8212 log-pmf power 0.824546
+binomial 102 cutoff tail null power: 97 0.0011401 0.0010 0.8886 log-pmf power 0.893423
+binomial 103 cutoff tail null power: 6748 0.0012222 0.0014 1.0000 log-pmf power 1.000000
+binomial 104 cutoff tail null power: 246 0.0011723 0.0002 1.0000 log-pmf power 0.999979
+binomial 105 cutoff tail null power: 102 0.0009065 0.0010 0.8996 log-pmf power 0.901116
+binomial 106 cutoff tail null power: 2561 0.0012066 0.0012 1.0000 log-pmf power 1.000000
+binomial 107 cutoff tail null power: 216 0.0010643 0.0020 1.0000 log-pmf power 0.999830
+binomial 108 cutoff tail null power: 565 0.0012160 0.0014 1.0000 log-pmf power 1.000000
+binomial 109 cutoff tail null power: 504 0.0011230 0.0010 1.0000 log-pmf power 1.000000
+binomial 110 cutoff tail null power: 1033 0.0012001 0.0014 1.0000 log-pmf power 1.000000
+binomial 111 cutoff tail null power: 1015 0.0011435 0.0010 1.0000 log-pmf power 1.000000
+binomial 112 cutoff tail null power: 26 0.0010547 0.0026 0.1422 log-pmf power 0.137901
+binomial 113 cutoff tail null power: 350 0.0012031 0.0006 1.0000 log-pmf power 1.000000
+binomial 114 cutoff tail null power: 508 0.0011994 0.0020 1.0000 log-pmf power 1.000000
+binomial 115 cutoff tail null power: 60 0.0009189 0.0002 0.5450 log-pmf power 0.558574
+Monte Carlo 1.57 independent pair >=80% 17/18 underpowered [112]
+direct pmf 1.57 independent pair >=80% 17/18 underpowered [112]
+108 slot 220/5000 >= 1.563507, add-one p=0.04419, median=0.972, 95th=1.534
+Unmatched slot above floor 1889
+Max at D51 floor 252/5000 >= 1.563507, add-one p=0.05059, median=1.215, 95th=1.564
+Sensitivity excluding er 247/5000 >= 1.563507, add-one p=0.04959, median=1.214, 95th=1.559
+2000 unrelated sets of 12 in 25287 draws, E within 20%, actual 396.55..594.80
+108-free, matched E 20/2000 >= 1.563507, add-one p=0.01049, median=0.920, 95th=1.280
+D81-v specificity and binomial PASS 2026-12-25 20:21:08 EST
+
+
+overlap.log
+Seed-collision audit stock start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Discovery vs D81 seeds 30000 103000 intersect 0 unique texts 30000 102987
+Exact common texts 2
+Independent exact stock replays for collision [4206964] [81014684] '~每一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一' kept dyads 0 row 108 hits 0
+Independent exact stock replays for collision [4210043] [81024196] '~那一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一' kept dyads 0 row 108 hits 0
+Extra denominator check: before filtering, among all within-stanza adjacent pairs starting in 108 {'all': 31972, 'self': 3655, 'hit': 831} other member 2.599%; among non-identical ones 2.935%. Brief rate instead uses retained alternative-eligible anchors.
+Overlap check PASS; stock unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 2026-12-25 20:20:07 EST
+
+Original numeric crosswalk: brief line / index, source, value@D81 output line. Includes repeated mentions and IDs.
+2 project name | analyze.py:190 | 1@L31
+4 card | prepare.py:232 | D81@L1
+8 decision | analyze.py:117-128; prepare.py:131-137; PREREG.md:16 | 103,000@L48 108@L62 775@L62 495.68@L62 1.564@L62 95@L62 1.465@L62 1.668@L62 D51@L12 1.57@L12 1.617@L64 1.511@L65 1@L92 1.5@L66
+10 population | prepare.py:59-102; analyze.py:41-95,122-124 | 817,637@L51 108@L63 0.0948@L63 0.0606@L63 754@L52 0.732@L52 2.712@L63 1000@L63
+12 word partition | analyze.py:106-114,150-170 | 460@L167 242.13@L167 78.00@L167 241@L172 128.870@L172 315@L170 253.55@L170 1.242@L170 1.116@L170 1.382@L170 44@L169 23.20@L169 1.897@L169 1.389@L169 2.539@L169 1.608@L238 1.650@L239
+14 ranks and contrasts | analyze.py:130-148; D51 analyze.py:1175-1188 | 108@L91 1@L91 12@L91 D51@L70 100@L91 30,000@L10 4@L91 19@L91 102@L77 150@L77 69.70@L77 2.152@L77 108@L62 1.414@L62 1.728@L62 7@L92 18@L92 13@L93 18@L93 1.57@L93 1.066@L97 108@L97 1.467@L97 1.361@L97 1.580@L97 110@L98 1.461@L98 1.070@L98 0.968@L98 1.182@L98 97.5@L96
+16 power | analyze.py:97-114; power.py:33-68 | 100@L53 2000@L53 1.57@L101 1.0000@L117 108@L117 0.0005@L117 16@L126 18@L126 80@L126 101@L110 0.7880@L110 112@L121 0.1530@L121 1.20@L125 0.9895@L125 108@L125 11@L125 18@L125 80@L125 17@L153 18@L153 1.57@L153 1.57@L154 1.5@L154
+18 specificity | power.py:70-110 | 20@L163 2000@L163 12@L162 20@L162 0.01049@L163 252@L160 5000@L160 0.05059@L160
+20 receipts and timing | prepare.py:108-137,192-245; timed.py:12-42; analyze.py:178-214 | 20261225@L10 7@L10 D51@L10 232@L12 147.494725@L12 80@L18 0.85@L18 81000001@L47 81103000@L47 120,000@L44 103279@L46 103000@L46 3.43@L51 D51@L51 16@L47 16@L47
+24 distance | prepare.py:94-102; analyze.py:78-84,171-176 | 2.909@L243 3@L242 2.671@L243 1.089@L243 1.017@L243 1.166@L243 2@L242 1.117@L244 1.013@L244 1.232@L244
+30 open question row identifiers | analyze.py:23-24,134-137 | 108@L83 110@L85
+index one-line index | same sources as the brief | D81@L1 103,000@L48 120,000@L44 108@L62 775@L62 495.68@L62 1.564@L62 1.465@L62 1.668@L62 D51@L12 1.57@L12 78.00@L167 1.089@L243 16@L126 18@L126 80@L126 1.57@L126
+PASS original numeric occurrences incl IDs and metadata: brief 132 index 17 total 149 missing 0
+End SHA256 stock / D81-v PREREG / D81 PREREG 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 58c110e7d89ba75ce226a2f99a16897eed49e5b225552871176bedaef8b538b7 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+Checks PASS. Original decision on the achieved prefix only, not completion of registered minimum. No inference of a rhyme mechanism.

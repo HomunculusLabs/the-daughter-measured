@@ -1,0 +1,35 @@
+# D95 — layer by layer lens | 2026-12-25, EST
+
+Filed before running any D95 analysis or inspecting the poems. I have read the dispatch, lane contract, skill, queue and index, forward code/config, common loader, D47 corpus provenance and definitions. The corpus is reused, not unseen by the lane. D37 suggests lookup can already work; D27/D30 warn that the pointer changes the answer. This is a study of readout on her own prefixes, not poetry quality or inference about the training texts.
+
+## Question and estimands
+
+When does a probe first have the same next-character choice as the final model and keep it through all later checkpoints? Distinguish an answer available to the local unembedding from one available to a readout which can consult the page. Predictions below refer to greedy winners, NOT to the character randomly drawn. A probe can compute a new answer; 'decided' means stable under this readout, not an irreversible causal commitment.
+
+At every prefix score E (embedding), L0 (after first residual attention+MLP block), L1 (after second). Two paired tracks:
+
+* V = standard logit lens: terminal RMS, learned unembedding and census bias, softmax; teacher V1, the fixed-page pointer-muted prediction. No later-layer tensors or copy information at early checkpoints.
+* M = full-readout lens. Same plus the exact pointer on **all positions of that checkpoint only**, joint normalization and scatter onto input character IDs. Teacher M1 = stock. At E this readout is not a last-character lookup: it can already use the page, position and the preceding half of each key. V1 vs M1 on identical text defines a pointer override (different winners); evaluate whether M can foresee those, not just how well V matches V1. Also measure V against M1. Never give an early lens final copy weights.
+
+Each track has raw and tuned-style reads. Tuned = affine residual translator per early checkpoint, x -> x + xA + b, then normal frozen terminal operations of that track. Fit the diagnostic maps only, in RAM, separately against that track's final soft targets (forward KL teacher to student), not sampled IDs. E/L0, V/M independent, no change or gradients to the model. L1 is identity. Float64 model, float32 fitting, score held-out in float64. Zero start; Adam (0.9,0.999,1e-8), batches of 32 poems permuted each epoch, seed 95001 reset per fit, LR [0.004,0.003,0.002,0.001,0.0007,0.0003]. Choose lowest validation KL incl. zero epochs. No further tuning. Use the sampler's ＊ exclusion after combining probabilities, renormalize; KL at unit temperature, also score actual sampled NLL at 0.85. The winning ID is temperature-invariant.
+
+## Sample and checks
+
+Use D47's `../20261224-wave6-D47/poems-fresh-on.jsonl.gz` (SHA256 f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295). Stock bare ~, temperature 0.85, 80 generated steps, seeds from 4700001 in order. First 1536 poems fit, next 256 validation, last 2048 test. All steps, including the common starter; also show steps with >=8 inputs seen. No slide. Entire poems held out; prefixes, especially openings, can recur. Report whole-poem collisions. Score the frozen maps once on the test set in batches. Acceptance: original sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 before and after, load(threads=1), 384 characters, flat bias across time, distinct seeds, strict vocab/length checks. Check a stock regenerated poem per split; match custom final M against stock unmasked probs and V against stock with the pointer scores muted to -inf (max abs <=1e-10) and short-prefix vs full-sequence reads incl. early fits (same tolerance); no gradients in stock weights. Check decision partitions, normalization and endpoint identity. Gate failure => diagnose and document before using results. Code/inputs hashed; one ritual stock poem with seed 20261225.
+
+## Summaries and controls
+
+For each track x readout, count E-stable (E=L0=L1), first stable at L0 (E differs, L0=L1), and only at L1 (L0 differs, including reversals); print E hit, L0 hit = sum of first two, reversal rate, KL in nats. Label earliest majority stage when cumulative fraction reaches 50%; fine-grained rates matter more. Provide raw + tuned overall and by class of that track's **final winner**, plus a common M1-winner view, and actual sample hits/NLL grouped by emitted class. By-current and by-ID detail descriptive. Classes partition outputs: stanza `~`, stop `。`, other marks `，？！` plus LF and space, persons `我你妳君`, images `月花春青日白風天輕夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴晚` (both D47 sets), particle list `的了嗎呀呢啊吧啦嘛兮`, verb list `愛疼唱喚叫喊呼聽見記忘想念問說答來去歸`, remainder. Lists are spelling bins, not sense tags. Split marks further by character. Also show strong winners (final first/second probability >=2) and pointer overrides. Class contrast not a causal claim about the characters; winner frequencies/margins and context mix differ.
+
+Controls: bias alone, train lookup (modal teacher winner per last character; unseen -> global mode), test oracle last-character modal ceiling (descriptive, not out-of-sample), and an exact shuffle expectation: deal probe predictions within (current id, absolute 10-step bin) on test, holding labels fixed. On override rows compare to predictions shuffled from all rows of the same stratum, not to a probe that knows the override label. This breaks context alignment but preserves coarse place and immediate cues. Report same margins in high-confidence and >=8-input slices as sensitivity where applicable. Pointer-on vs muted is one-step, not different generated histories.
+
+## Bets and scoring
+
+Precommit 4 bars, all on test. For each inequality use the lower endpoint of a paired whole-poem percentile bootstrap (1000 resamples, seed 95002; central 95%, ratio of summed counts, maps fixed; keep stratum prediction frequencies fixed for shuffle). Descriptive uncertainty conditional on these fits, not familywise error controlled. A subset in a bet with <500 steps or <100 distinct poems is underpowered and cannot pass. Require every conjunct:
+
+1. Tuned L0 V recovers >=75% of V1 winners AND beats the fit-set last-character lookup by >=8 percentage points. The first block adds information beyond lookup.
+2. On >=15% of steps V1 and M1 disagree AND tuned L0 M predicts >=50% of M1 on those overrides AND beats its same-cue shuffle there by >=10 points. The pointer often changes the winner, but the changed answer is not necessarily late.
+3. On M, tuned E-stability for persons exceeds that for 。 by >=10 points. I expect many local pronoun completions but a contextual stop. Check both paths and the high-margin slice descriptively.
+4. Tuned vs raw L0 on M improves winner agreement by >=5 points AND reduces mean KL to M1 by >=20% relative. Readout mismatch can masquerade as late computation.
+
+SUPPORTED if all four, PARTIALLY SUPPORTED if one to three, REFUTED if none (flag limited precision separately). Effect sizes and failures matter more than the score. No optional stopping. Exploratory cuts explicitly labelled. Deviations get a dated addendum here.

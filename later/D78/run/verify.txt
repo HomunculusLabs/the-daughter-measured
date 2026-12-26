@@ -1,0 +1,27 @@
+PASS stock model digest before, after, live: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS design hash identical across full start and fallback start/end: edaf6c7739b57c621501fecdf78604c7e5d21daba761d49c126a9515320857e2
+PASS scored.tsv hash in output
+PASS poems.tsv hash in output
+PASS census.tsv hash in output
+PASS read_controls.tsv hash in output
+PASS directions.tsv hash in output
+PASS by_char.tsv hash in output
+PASS registered first 120 of each original half, no duplicate texts
+PASS scored texts and prompt lengths
+PASS ritual length
+PASS kernel, natural insertion, frozen cutoff and D31 checks present
+PASS exactly one row per L0 unit n0..n127
+PASS matched read and label-permutation coverage
+PASS complete natural, Gaussian and borrowed directional profiles
+PASS donor balance, all control counts and both transfer rules independently recounted
+PASS independent recount from 49152 neuron × character rows: input counts and classes, A cue, probability accounting, push and loss classes
+PASS D02 broad A: own vs Gaussian 33/114 (28.9%) vs 158/2280 (6.9%); gap +22.0 pp | exact label-null p=7.2227e-13
+PASS D02 broad B: own vs Gaussian 34/114 (29.8%) vs 168/2280 (7.4%); gap +22.5 pp | exact label-null p=6.5e-13
+PASS D02 broad pooled: own vs Gaussian 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp | exact label-null p=8.454e-14
+PASS registered verdict SUPPORTED
+PASS all split × control × output group transfer counts
+PASS single index entry and verdict
+PASS frontmatter, title and headings
+PASS brief.md: 109 unique numeric tokens greppable, missing=[]
+PASS index_line.txt: 12 unique numeric tokens greppable, missing=[]
+ALL PASS

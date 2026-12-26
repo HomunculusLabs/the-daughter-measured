@@ -1,0 +1,347 @@
+D47 — image, then person. FRESH: 10000 poems with and without the pointer, seeds 4700001..4710000, prompt ~, 80 characters, temperature 0.85
+REUSED: D42's sets, A = seeds 4200001..4210000, B = seeds 4210001..4220000, with and without the pointer
+images (51): 月花春青日白風天輕晚夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴
+persons (4): 我你妳君; in both sets: 0
+
+====================================================================================================
+GATES
+====================================================================================================
+G1 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: OK
+G2 batched generator with the pointer = stock generate(), 12 of 12 poems: OK
+G2 batched generator without the pointer = stock generate(), 12 of 12 poems: OK
+G3 D42's E4 on set B: 20.0% 9.0% 2.21; images 14.2 9.3 7.3 6.0; persons 14.8 18.8 20.9 23.8; pairs [3427, 1204, 4775, 2994]: OK
+G3 D43 on its poems: openers 857 of 5346 and 1203 of 6186, closers 150 and 126: OK
+G5 poems written by hand, 38 of 38 counts as worked out on paper: OK
+G4 placebo, clauses really shuffled inside each poem: effect 1 1.010, effect 2 1.000, effect 3 inside 50.0% and across 50.0%, lift 0.998
+G4 effects 1, 2 and the lift within 0.05 of 1, effect 3 within 2 points of 50%: OK
+
+====================================================================================================
+THE POEMS
+====================================================================================================
+FRESH ON: 10000 poems, 46061 stanzas (4.61 per poem), 172049 clauses, 164945 complete; 25.9% of stanzas have one clause; mean clause 3.34 characters
+FRESH OFF: 10000 poems, 50307 stanzas (5.03 per poem), 166176 clauses, 158882 complete; 20.3% of stanzas have one clause; mean clause 3.57 characters
+REUSED ON: 20000 poems, 92559 stanzas (4.63 per poem), 344912 clauses, 330800 complete; 25.8% of stanzas have one clause; mean clause 3.33 characters
+REUSED OFF: 20000 poems, 100845 stanzas (5.04 per poem), 332953 clauses, 318186 complete; 20.1% of stanzas have one clause; mean clause 3.56 characters
+
+====================================================================================================
+THE THREE EFFECTS (bars: whole 95% interval, on FRESH and on REUSED)
+====================================================================================================
+FRESH, with the pointer
+   1 opening: 20.3% [19.9, 20.8] of 46061 first clauses open on an image, 9.5% [9.2, 9.7] of the later ones at the same place (125988); times 2.15 [2.08, 2.22]
+       shuffled null 1.12 [1.10, 1.14]; times the null 1.92 [1.87, 1.98]; above the null +9.5 [+9.1, +9.9] points
+   2 drift, clauses 1 2 3 4 of 15927 stanzas: persons 14.8% [14.5, 15.1]  19.1% [18.8, 19.5]  21.0% [20.7, 21.4]  23.1% [22.8, 23.5]; clause 4 / clause 1 1.56 [1.53, 1.60]
+       steps +4.4 [+4.0, +4.7]  +1.9 [+1.5, +2.3]  +2.1 [+1.7, +2.5] points, in all +8.3 [+7.9, +8.8]; shuffled null 1 and 0
+       images 14.4% [14.0, 14.8]  9.4% [9.1, 9.7]  7.5% [7.2, 7.8]  6.2% [5.9, 6.4]
+   3 order, image first: inside a stanza 65.8% [65.2, 66.5] (8145 against 4229), across a ~ 26.1% [25.0, 27.2] (1493 against 4235); shuffled null 50%
+FRESH, without the pointer
+   1 opening: 20.4% [20.0, 20.8] of 50307 first clauses open on an image, 8.2% [8.0, 8.4] of the later ones at the same place (115869); times 2.50 [2.43, 2.57]
+       shuffled null 1.06 [1.05, 1.06]; times the null 2.37 [2.30, 2.44]; above the null +11.6 [+11.2, +12.0] points
+   2 drift, clauses 1 2 3 4 of 16621 stanzas: persons 15.2% [14.9, 15.5]  19.3% [19.0, 19.6]  21.3% [21.0, 21.5]  23.6% [23.4, 23.9]; clause 4 / clause 1 1.56 [1.52, 1.59]
+       steps +4.1 [+3.7, +4.4]  +2.0 [+1.6, +2.4]  +2.4 [+2.0, +2.8] points, in all +8.4 [+8.1, +8.8]; shuffled null 1 and 0
+       images 14.1% [13.7, 14.4]  8.4% [8.1, 8.6]  6.5% [6.3, 6.8]  4.9% [4.7, 5.1]
+   3 order, image first: inside a stanza 68.4% [67.8, 69.0] (10365 against 4785), across a ~ 20.2% [19.4, 21.1] (1480 against 5835); shuffled null 50%
+FRESH, kept without the pointer: opening 1.22 [1.17, 1.27], drift 1.01 [0.95, 1.07], order 1.16 [1.11, 1.22]
+
+REUSED, with the pointer
+   1 opening: 20.4% [20.1, 20.7] of 92559 first clauses open on an image, 9.5% [9.3, 9.7] of the later ones at the same place (252353); times 2.15 [2.11, 2.20]
+       shuffled null 1.11 [1.09, 1.12]; times the null 1.94 [1.90, 1.98]; above the null +9.7 [+9.4, +10.0] points
+   2 drift, clauses 1 2 3 4 of 31881 stanzas: persons 14.8% [14.5, 15.0]  18.7% [18.5, 18.9]  21.0% [20.8, 21.2]  23.4% [23.2, 23.6]; clause 4 / clause 1 1.58 [1.56, 1.61]
+       steps +3.9 [+3.6, +4.2]  +2.3 [+2.1, +2.6]  +2.4 [+2.1, +2.7] points, in all +8.6 [+8.3, +8.9]; shuffled null 1 and 0
+       images 14.5% [14.2, 14.8]  9.5% [9.3, 9.7]  7.4% [7.2, 7.6]  6.2% [6.0, 6.4]
+   3 order, image first: inside a stanza 66.4% [66.0, 66.9] (16604 against 8390), across a ~ 26.2% [25.4, 27.0] (3019 against 8522); shuffled null 50%
+REUSED, without the pointer
+   1 opening: 20.3% [20.0, 20.5] of 100845 first clauses open on an image, 8.3% [8.1, 8.4] of the later ones at the same place (232108); times 2.46 [2.41, 2.51]
+       shuffled null 1.05 [1.05, 1.06]; times the null 2.33 [2.29, 2.38]; above the null +11.4 [+11.1, +11.7] points
+   2 drift, clauses 1 2 3 4 of 33477 stanzas: persons 14.9% [14.7, 15.1]  19.1% [18.9, 19.4]  21.3% [21.1, 21.5]  24.1% [23.9, 24.3]; clause 4 / clause 1 1.61 [1.59, 1.64]
+       steps +4.2 [+4.0, +4.5]  +2.1 [+1.9, +2.4]  +2.8 [+2.5, +3.0] points, in all +9.2 [+8.9, +9.4]; shuffled null 1 and 0
+       images 14.2% [14.0, 14.5]  8.6% [8.4, 8.8]  6.4% [6.3, 6.6]  5.1% [4.9, 5.2]
+   3 order, image first: inside a stanza 68.5% [68.1, 68.9] (20934 against 9636), across a ~ 20.9% [20.3, 21.6] (3087 against 11657); shuffled null 50%
+REUSED, kept without the pointer: opening 1.18 [1.15, 1.21], drift 1.06 [1.02, 1.11], order 1.12 [1.09, 1.16]
+
+A, with the pointer
+   1 opening: 20.5% [20.1, 20.9] of 46370 first clauses open on an image, 9.4% [9.1, 9.7] of the later ones at the same place (126050); times 2.17 [2.10, 2.24]
+       shuffled null 1.12 [1.10, 1.14]; times the null 1.94 [1.89, 2.00]; above the null +9.7 [+9.3, +10.1] points
+   2 drift, clauses 1 2 3 4 of 15833 stanzas: persons 14.9% [14.6, 15.2]  18.7% [18.4, 19.0]  21.3% [21.0, 21.6]  23.2% [22.8, 23.5]; clause 4 / clause 1 1.55 [1.51, 1.59]
+       steps +3.8 [+3.4, +4.2]  +2.6 [+2.2, +2.9]  +1.9 [+1.5, +2.3] points, in all +8.3 [+7.8, +8.7]; shuffled null 1 and 0
+       images 14.4% [14.0, 14.8]  9.4% [9.1, 9.7]  7.1% [6.8, 7.4]  6.0% [5.8, 6.3]
+   3 order, image first: inside a stanza 66.5% [65.9, 67.2] (8261 against 4154), across a ~ 25.9% [24.7, 27.0] (1493 against 4281); shuffled null 50%
+A, without the pointer
+   1 opening: 20.1% [19.7, 20.4] of 50507 first clauses open on an image, 8.3% [8.1, 8.5] of the later ones at the same place (115814); times 2.41 [2.35, 2.49]
+       shuffled null 1.05 [1.04, 1.06]; times the null 2.29 [2.23, 2.36]; above the null +11.2 [+10.8, +11.6] points
+   2 drift, clauses 1 2 3 4 of 16677 stanzas: persons 14.8% [14.5, 15.1]  19.3% [19.0, 19.6]  21.5% [21.2, 21.8]  23.9% [23.6, 24.2]; clause 4 / clause 1 1.61 [1.58, 1.65]
+       steps +4.5 [+4.1, +4.9]  +2.2 [+1.8, +2.6]  +2.4 [+2.0, +2.8] points, in all +9.1 [+8.7, +9.5]; shuffled null 1 and 0
+       images 14.1% [13.7, 14.4]  8.5% [8.2, 8.8]  6.3% [6.0, 6.5]  5.0% [4.8, 5.2]
+   3 order, image first: inside a stanza 67.9% [67.4, 68.5] (10351 against 4884), across a ~ 21.5% [20.6, 22.3] (1601 against 5855); shuffled null 50%
+A, kept without the pointer: opening 1.15 [1.11, 1.20], drift 1.10 [1.04, 1.17], order 1.08 [1.04, 1.14]
+
+B, with the pointer
+   1 opening: 20.3% [20.0, 20.8] of 46189 first clauses open on an image, 9.6% [9.3, 9.9] of the later ones at the same place (126303); times 2.13 [2.06, 2.19]
+       shuffled null 1.09 [1.08, 1.11]; times the null 1.95 [1.90, 2.00]; above the null +9.7 [+9.3, +10.1] points
+   2 drift, clauses 1 2 3 4 of 16048 stanzas: persons 14.6% [14.3, 15.0]  18.7% [18.3, 19.0]  20.7% [20.4, 21.1]  23.6% [23.3, 23.9]; clause 4 / clause 1 1.61 [1.57, 1.65]
+       steps +4.0 [+3.6, +4.4]  +2.1 [+1.7, +2.5]  +2.9 [+2.5, +3.2] points, in all +9.0 [+8.5, +9.4]; shuffled null 1 and 0
+       images 14.7% [14.2, 15.1]  9.6% [9.3, 10.0]  7.6% [7.3, 7.9]  6.3% [6.0, 6.6]
+   3 order, image first: inside a stanza 66.3% [65.7, 67.0] (8343 against 4236), across a ~ 26.5% [25.4, 27.4] (1526 against 4241); shuffled null 50%
+B, without the pointer
+   1 opening: 20.5% [20.2, 20.8] of 50338 first clauses open on an image, 8.2% [8.0, 8.4] of the later ones at the same place (116294); times 2.50 [2.43, 2.57]
+       shuffled null 1.06 [1.05, 1.06]; times the null 2.37 [2.30, 2.44]; above the null +11.7 [+11.3, +12.0] points
+   2 drift, clauses 1 2 3 4 of 16800 stanzas: persons 15.0% [14.7, 15.3]  19.0% [18.7, 19.2]  21.1% [20.8, 21.4]  24.2% [23.9, 24.5]; clause 4 / clause 1 1.61 [1.58, 1.65]
+       steps +4.0 [+3.6, +4.3]  +2.1 [+1.7, +2.5]  +3.1 [+2.7, +3.5] points, in all +9.2 [+8.8, +9.6]; shuffled null 1 and 0
+       images 14.4% [14.0, 14.7]  8.7% [8.4, 9.0]  6.6% [6.4, 6.9]  5.1% [4.9, 5.3]
+   3 order, image first: inside a stanza 69.0% [68.4, 69.6] (10583 against 4752), across a ~ 20.4% [19.5, 21.3] (1486 against 5802); shuffled null 50%
+B, kept without the pointer: opening 1.20 [1.16, 1.25], drift 1.03 [0.97, 1.09], order 1.16 [1.11, 1.22]
+
+bar 1 (the opening, 1.8 times, before and after the null): FRESH met, REUSED met
+bar 2 (the drift, up at every step and 1.4 times): FRESH met, REUSED met
+bar 3 (the order, 60% inside and under 50% across a ~): FRESH met, REUSED met
+bar 4 (not echo, 2/3 kept in all three): FRESH met, REUSED met
+PREREGISTERED VERDICT: SUPPORTED   (bars met on FRESH 4 of 4, on REUSED 4 of 4)
+
+====================================================================================================
+L1 — ONE FIGURE OR TWO HABITS? (stanzas with 2+ complete clauses whose first clause names no person)
+====================================================================================================
+FRESH ON: 20601 stanzas, 6628 open on an image. The second clause names a person after an image 40.5% [39.2, 41.7], after another opening 43.6% [42.7, 44.4]
+   lift inside the poem (17824 stanzas in 6165 poems) 0.98 [0.96, 1.00]: two habits side by side
+FRESH OFF: 23298 stanzas, 7812 open on an image. The second clause names a person after an image 50.2% [49.1, 51.3], after another opening 52.7% [51.9, 53.5]
+   lift inside the poem (21158 stanzas in 7321 poems) 0.98 [0.96, 0.99]: two habits side by side
+REUSED ON: 41559 stanzas, 13321 open on an image. The second clause names a person after an image 39.9% [39.0, 40.7], after another opening 43.6% [42.9, 44.1]
+   lift inside the poem (35899 stanzas in 12308 poems) 0.97 [0.96, 0.98]: two habits side by side
+REUSED OFF: 47107 stanzas, 15664 open on an image. The second clause names a person after an image 48.8% [48.0, 49.6], after another opening 52.6% [52.0, 53.1]
+   lift inside the poem (42934 stanzas in 14777 poems) 0.97 [0.96, 0.98]: two habits side by side
+
+====================================================================================================
+L2 — IS IT D43's ARC?
+====================================================================================================
+FRESH ON: 7816 poems with two or more closed stanzas; clauses in the first stanza 3.26, in the final one 3.84; 25008 stanzas followed by another
+   images: first stanza 9.8% [9.6, 10.1], final 7.7% [7.4, 7.9], difference -2.2 [-2.6, -1.7] points; clause number held fixed -1.8 [-2.1, -1.3], left 0.81 [0.76, 0.85]
+      first clause 14.4% [14.1, 14.7], last clause 5.6% [5.4, 5.8], first clause after the ~ 11.8% [11.5, 12.1]; reset 0.71 [0.68, 0.74]
+      at the same place in the poem: first clauses 13.4% [13.1, 13.7], later ones 7.2% [7.0, 7.3], difference -6.3 [-6.6, -6.0] points, times 0.53 [0.52, 0.55]
+      label: two gradients
+   persons: first stanza 18.2% [17.9, 18.5], final 21.9% [21.6, 22.2], difference +3.7 [+3.2, +4.1] points; clause number held fixed +3.2 [+2.8, +3.6], left 0.87 [0.84, 0.90]
+      first clause 14.5% [14.2, 14.7], last clause 25.1% [24.8, 25.4], first clause after the ~ 17.5% [17.3, 17.8]; reset 0.71 [0.69, 0.74]
+      at the same place in the poem: first clauses 15.4% [15.2, 15.6], later ones 21.7% [21.5, 21.9], difference +6.2 [+6.0, +6.5] points, times 1.40 [1.38, 1.42]
+      label: two gradients
+FRESH OFF: 9481 poems with two or more closed stanzas; clauses in the first stanza 3.30, in the final one 3.67; 31015 stanzas followed by another
+   images: first stanza 9.1% [8.9, 9.3], final 6.9% [6.7, 7.0], difference -2.2 [-2.5, -2.0] points; clause number held fixed -2.0 [-2.3, -1.8], left 0.92 [0.88, 0.95]
+      first clause 13.9% [13.6, 14.1], last clause 4.4% [4.2, 4.5], first clause after the ~ 11.3% [11.0, 11.5]; reset 0.73 [0.71, 0.75]
+      at the same place in the poem: first clauses 12.7% [12.5, 12.9], later ones 6.2% [6.1, 6.3], difference -6.5 [-6.7, -6.2] points, times 0.49 [0.48, 0.50]
+      label: two gradients
+   persons: first stanza 18.8% [18.6, 19.0], final 22.3% [22.1, 22.5], difference +3.5 [+3.2, +3.8] points; clause number held fixed +3.3 [+3.0, +3.6], left 0.94 [0.92, 0.97]
+      first clause 14.9% [14.7, 15.1], last clause 26.8% [26.6, 27.1], first clause after the ~ 17.9% [17.7, 18.1]; reset 0.75 [0.73, 0.76]
+      at the same place in the poem: first clauses 16.2% [16.0, 16.4], later ones 22.3% [22.1, 22.4], difference +6.1 [+5.9, +6.3] points, times 1.37 [1.36, 1.39]
+      label: two gradients
+REUSED ON: 15697 poems with two or more closed stanzas; clauses in the first stanza 3.31, in the final one 3.82; 50600 stanzas followed by another
+   images: first stanza 9.8% [9.5, 10.0], final 7.8% [7.6, 8.0], difference -1.9 [-2.2, -1.7] points; clause number held fixed -1.6 [-1.9, -1.3], left 0.83 [0.79, 0.86]
+      first clause 14.4% [14.1, 14.6], last clause 5.5% [5.4, 5.7], first clause after the ~ 11.8% [11.5, 12.0]; reset 0.71 [0.68, 0.73]
+      at the same place in the poem: first clauses 13.5% [13.3, 13.7], later ones 7.1% [7.0, 7.3], difference -6.3 [-6.5, -6.1] points, times 0.53 [0.52, 0.54]
+      label: two gradients
+   persons: first stanza 18.4% [18.2, 18.6], final 21.9% [21.7, 22.2], difference +3.5 [+3.2, +3.8] points; clause number held fixed +3.1 [+2.8, +3.4], left 0.89 [0.87, 0.91]
+      first clause 14.4% [14.2, 14.6], last clause 25.4% [25.2, 25.6], first clause after the ~ 17.4% [17.2, 17.6]; reset 0.73 [0.71, 0.74]
+      at the same place in the poem: first clauses 15.4% [15.2, 15.5], later ones 21.6% [21.5, 21.8], difference +6.2 [+6.1, +6.4] points, times 1.41 [1.39, 1.42]
+      label: two gradients
+REUSED OFF: 18930 poems with two or more closed stanzas; clauses in the first stanza 3.32, in the final one 3.66; 62409 stanzas followed by another
+   images: first stanza 9.2% [9.0, 9.3], final 6.9% [6.8, 7.0], difference -2.3 [-2.5, -2.1] points; clause number held fixed -2.1 [-2.3, -1.9], left 0.93 [0.91, 0.95]
+      first clause 14.0% [13.8, 14.2], last clause 4.4% [4.3, 4.5], first clause after the ~ 11.4% [11.3, 11.6]; reset 0.73 [0.71, 0.74]
+      at the same place in the poem: first clauses 12.8% [12.7, 12.9], later ones 6.2% [6.1, 6.3], difference -6.6 [-6.7, -6.4] points, times 0.49 [0.48, 0.49]
+      label: two gradients
+   persons: first stanza 18.9% [18.7, 19.0], final 22.3% [22.1, 22.4], difference +3.4 [+3.2, +3.7] points; clause number held fixed +3.2 [+3.0, +3.5], left 0.95 [0.93, 0.97]
+      first clause 14.7% [14.6, 14.9], last clause 26.7% [26.5, 26.8], first clause after the ~ 17.8% [17.6, 17.9]; reset 0.75 [0.73, 0.76]
+      at the same place in the poem: first clauses 16.1% [16.0, 16.2], later ones 22.2% [22.1, 22.3], difference +6.2 [+6.0, +6.3] points, times 1.38 [1.37, 1.39]
+      label: two gradients
+FRESH, images: poem-scale difference left without the pointer 1.02 [0.87, 1.25]
+FRESH, persons: poem-scale difference left without the pointer 0.95 [0.84, 1.09]
+REUSED, images: poem-scale difference left without the pointer 1.19 [1.03, 1.37]
+REUSED, persons: poem-scale difference left without the pointer 0.97 [0.89, 1.07]
+D43's own groups by D43's own rule (every character except ~ counts), per 1,000 characters:
+   FRESH ON, 我 你 唱 來: first 167.64, final 196.55, final / first 1.17 [1.15, 1.20]
+   FRESH ON, 誰 呢 嗎 永 生 歲 憶 忘: first 21.34, final 20.76, final / first 0.97 [0.91, 1.05]
+   FRESH OFF, 我 你 唱 來: first 175.59, final 209.94, final / first 1.20 [1.18, 1.21]
+   FRESH OFF, 誰 呢 嗎 永 生 歲 憶 忘: first 21.93, final 21.69, final / first 0.99 [0.94, 1.04]
+   REUSED ON, 我 你 唱 來: first 170.08, final 198.57, final / first 1.17 [1.15, 1.18]
+   REUSED ON, 誰 呢 嗎 永 生 歲 憶 忘: first 21.70, final 20.42, final / first 0.94 [0.90, 0.99]
+   REUSED OFF, 我 你 唱 來: first 177.28, final 209.85, final / first 1.18 [1.17, 1.20]
+   REUSED OFF, 誰 呢 嗎 永 生 歲 憶 忘: first 21.85, final 20.69, final / first 0.95 [0.91, 0.98]
+the same characters? 199 characters with 200+ uses in both: rank correlation of the two scales, taken from different corpora, 0.37 [0.25, 0.49]; each scale with itself across the corpora: clause 0.95 [0.92, 0.97], poem 0.83 [0.76, 0.88]; corrected 0.41 [0.28, 0.55]
+   more in later clauses: 只 2.81  疼 2.53  記 2.44  真 2.40  嗎 2.11  再 2.10  叫 2.06  買 2.00  還 1.99  她 1.97  得 1.89  朵 1.82  沒 1.71  唱 1.70
+   less in later clauses: 舟 0.24  星 0.26  金 0.28  親 0.30  盈 0.30  梨 0.32  風 0.32  絲 0.34  飛 0.35  葉 0.37  衣 0.37  雨 0.37  光 0.38  水 0.39
+   more in final stanzas: 兒 2.01  輕 1.93  親 1.79  喚 1.64  答 1.64  唱 1.58  妳 1.50  她 1.45  啊 1.44  叫 1.43  青 1.43  片 1.37  道 1.30  要 1.29
+   less in final stanzas: 葉 0.28  水 0.34  之 0.37  舟 0.39  萬 0.39  所 0.40  隨 0.41  絲 0.42  雪 0.43  返 0.45  飛 0.45  而 0.46  光 0.46  星 0.51
+
+====================================================================================================
+L3 — WHERE THE ODDS COME FROM, on the same page (FRESH ON)
+====================================================================================================
+G6 first clauses: image openings counted 9369, expected 9373, z -0.05: OK
+G6 later clauses: image openings counted 11032, expected 11011, z +0.22: OK
+effect 1, odds of opening on an image given that a word comes (first clauses; later ones at the same place; difference in points):
+   whole                            20.3% [20.3, 20.5]  9.4% [9.3, 9.6]  +10.9 [+10.8, +11.0]
+   from the vocabulary              18.0% [17.9, 18.0]  5.9% [5.9, 6.0]  +12.0 [+12.0, +12.1]
+   copied                           2.4% [2.3, 2.5]  3.5% [3.4, 3.6]  -1.1 [-1.2, -1.0]
+   pointer muted at this one step   20.4% [20.4, 20.5]  8.2% [8.2, 8.3]  +12.2 [+12.1, +12.2]
+   pointer's share of the difference -0.10 [-0.12, -0.09]; kept with the pointer muted at this one step 1.12 [1.10, 1.13]; times 2.47 [2.46, 2.49]
+   copy budget at these steps: first clauses 0.105, later ones 0.264
+   blank page (~ alone): image 26.9%, person 15.7%; training counts: image 9.3%, person 16.4%; the same counts at temperature 0.85: image 8.0%, person 22.6%
+   by stanza number, openings: counted, odds, pointer muted
+      stanza 1  (10000): 26.9%  26.8%  26.8%
+      stanza 2  (9095): 19.0%  18.9%  18.9%
+      stanza 3  (7781): 18.5%  18.2%  18.4%
+      stanza 4  (6325): 17.8%  18.2%  18.3%
+      stanza 5  (4724): 18.6%  18.3%  18.5%
+      stanza 6+ (8136): 18.5%  19.0%  18.9%
+effect 2, odds of a person given that a word comes, all stanzas (clause 1, 2, 3, 4+; clause 4+ minus clause 1 in points):
+   counted                          15.4% [15.2, 15.6]  19.9% [19.7, 20.2]  22.1% [21.8, 22.4]  24.4% [24.1, 24.6]  +9.0 [+8.7, +9.3]
+   whole                            15.3% [15.2, 15.4]  19.8% [19.6, 20.0]  22.1% [21.9, 22.4]  24.4% [24.2, 24.6]  +9.1 [+8.9, +9.3]
+   from the vocabulary              13.2% [13.1, 13.4]  15.8% [15.7, 15.9]  16.8% [16.6, 17.0]  15.3% [15.2, 15.4]  +2.1 [+1.9, +2.2]
+   copied                           2.1% [2.0, 2.1]  4.0% [3.9, 4.1]  5.3% [5.2, 5.4]  9.1% [8.9, 9.2]  +7.0 [+6.9, +7.2]
+   pointer muted at this one step   15.3% [15.2, 15.4]  20.1% [20.0, 20.3]  22.2% [22.0, 22.4]  23.6% [23.5, 23.8]  +8.3 [+8.2, +8.5]
+   pointer's share of the difference 0.77 [0.76, 0.78]; kept with the pointer muted at this one step 0.92 [0.91, 0.93]
+
+====================================================================================================
+L4 — DOES THE POINTER COPY IMAGE OPENINGS?
+====================================================================================================
+FRESH ON: 36061 neighbouring stanzas, both open on an image 5.3% [5.0, 5.6], dealt out again 3.9%, times 1.38 [1.33, 1.43]; after an image opening the next is one in 25.6% [24.5, 26.6]
+   stanzas after the first open on an image not yet on the page: 12.1% [11.8, 12.5], later clauses at the same place 3.9% [3.8, 4.0], times 3.09 [2.97, 3.21], difference +8.2 [+7.9, +8.6]
+   stanzas after the first open on an image already on the page: 6.4% [6.1, 6.7], later clauses at the same place 4.9% [4.7, 5.1], times 1.31 [1.25, 1.39], difference +1.5 [+1.2, +1.9]
+FRESH OFF: 40307 neighbouring stanzas, both open on an image 4.2% [4.0, 4.4], dealt out again 3.9%, times 1.07 [1.03, 1.11]; after an image opening the next is one in 20.2% [19.3, 21.0]
+   stanzas after the first open on an image not yet on the page: 14.5% [14.2, 14.9], later clauses at the same place 5.9% [5.7, 6.0], times 2.48 [2.40, 2.57], difference +8.7 [+8.3, +9.1]
+   stanzas after the first open on an image already on the page: 4.2% [4.0, 4.5], later clauses at the same place 1.8% [1.7, 1.8], times 2.42 [2.28, 2.59], difference +2.5 [+2.3, +2.7]
+REUSED ON: 72559 neighbouring stanzas, both open on an image 5.3% [5.0, 5.4], dealt out again 3.9%, times 1.36 [1.32, 1.39]; after an image opening the next is one in 25.3% [24.6, 26.0]
+   stanzas after the first open on an image not yet on the page: 12.3% [12.0, 12.5], later clauses at the same place 3.9% [3.8, 3.9], times 3.17 [3.09, 3.26], difference +8.4 [+8.1, +8.6]
+   stanzas after the first open on an image already on the page: 6.3% [6.1, 6.5], later clauses at the same place 4.9% [4.8, 5.1], times 1.28 [1.23, 1.33], difference +1.4 [+1.2, +1.6]
+REUSED OFF: 80845 neighbouring stanzas, both open on an image 4.1% [3.9, 4.2], dealt out again 3.8%, times 1.07 [1.04, 1.10]; after an image opening the next is one in 20.0% [19.4, 20.6]
+   stanzas after the first open on an image not yet on the page: 14.3% [14.0, 14.5], later clauses at the same place 5.9% [5.8, 6.0], times 2.42 [2.36, 2.47], difference +8.4 [+8.1, +8.6]
+   stanzas after the first open on an image already on the page: 4.3% [4.2, 4.5], later clauses at the same place 1.8% [1.7, 1.8], times 2.45 [2.34, 2.57], difference +2.6 [+2.4, +2.7]
+
+====================================================================================================
+S1 — POSITIONAL REGISTER
+====================================================================================================
+FRESH ON: share of the word characters in clause 1, 2, 3, 4, 5+ (all stanzas)
+   images     13.4% [13.2, 13.7]  8.8% [8.5, 9.0]  7.0% [6.8, 7.3]  6.2% [5.9, 6.4]  5.2% [4.9, 5.4]
+   persons    15.4% [15.2, 15.6]  19.9% [19.7, 20.2]  22.1% [21.8, 22.3]  23.1% [22.7, 23.5]  24.6% [24.4, 24.9]
+   all others 71.1% [70.9, 71.4]  71.3% [71.0, 71.6]  71.0% [70.6, 71.3]  70.7% [70.4, 71.1]  70.2% [69.9, 70.4]
+   what opens stanza 1, 2, 3, 4, 5+
+   image      26.9% [26.1, 27.9]  19.0% [18.3, 19.9]  18.5% [17.6, 19.2]  17.8% [16.7, 18.7]  18.6% [17.8, 19.2]
+   person     15.7% [15.0, 16.4]  26.9% [26.0, 27.7]  28.2% [27.4, 29.3]  28.5% [27.3, 29.6]  27.8% [27.0, 28.7]
+FRESH OFF: share of the word characters in clause 1, 2, 3, 4, 5+ (all stanzas)
+   images     12.7% [12.5, 12.9]  7.6% [7.4, 7.8]  5.8% [5.6, 6.0]  4.9% [4.7, 5.1]  4.3% [4.2, 4.5]
+   persons    16.2% [16.0, 16.4]  20.7% [20.5, 20.8]  23.0% [22.7, 23.2]  23.6% [23.3, 23.9]  25.1% [24.9, 25.4]
+   all others 71.1% [70.9, 71.3]  71.7% [71.5, 71.9]  71.3% [71.0, 71.5]  71.4% [71.1, 71.7]  70.6% [70.3, 70.8]
+   what opens stanza 1, 2, 3, 4, 5+
+   image      26.9% [26.1, 27.9]  19.2% [18.3, 20.0]  18.8% [18.0, 19.6]  18.9% [18.0, 19.7]  18.5% [17.8, 19.1]
+   person     15.6% [14.8, 16.3]  28.1% [27.3, 28.9]  29.6% [28.6, 30.4]  30.0% [29.1, 30.9]  29.4% [28.7, 30.2]
+REUSED ON: share of the word characters in clause 1, 2, 3, 4, 5+ (all stanzas)
+   images     13.5% [13.3, 13.7]  8.8% [8.7, 9.0]  6.8% [6.7, 7.0]  6.2% [6.0, 6.4]  5.1% [5.0, 5.3]
+   persons    15.4% [15.2, 15.5]  19.8% [19.6, 19.9]  22.1% [22.0, 22.3]  23.4% [23.2, 23.6]  24.6% [24.4, 24.8]
+   all others 71.1% [71.0, 71.3]  71.4% [71.2, 71.6]  71.0% [70.8, 71.2]  70.4% [70.2, 70.7]  70.2% [70.0, 70.4]
+   what opens stanza 1, 2, 3, 4, 5+
+   image      27.1% [26.6, 27.7]  19.2% [18.6, 19.9]  18.1% [17.5, 18.7]  17.8% [17.1, 18.5]  18.7% [18.2, 19.3]
+   person     16.0% [15.5, 16.5]  26.6% [25.9, 27.2]  28.1% [27.4, 28.7]  28.9% [28.2, 29.6]  27.0% [26.5, 27.7]
+REUSED OFF: share of the word characters in clause 1, 2, 3, 4, 5+ (all stanzas)
+   images     12.8% [12.7, 12.9]  7.7% [7.5, 7.8]  5.8% [5.7, 5.9]  5.1% [4.9, 5.2]  4.2% [4.1, 4.3]
+   persons    16.1% [16.0, 16.2]  20.5% [20.4, 20.7]  22.9% [22.8, 23.1]  24.1% [23.9, 24.3]  25.1% [24.9, 25.3]
+   all others 71.1% [71.0, 71.3]  71.8% [71.7, 72.0]  71.3% [71.1, 71.4]  70.9% [70.7, 71.1]  70.7% [70.6, 70.9]
+   what opens stanza 1, 2, 3, 4, 5+
+   image      27.1% [26.6, 27.7]  18.9% [18.4, 19.4]  18.2% [17.6, 18.7]  18.2% [17.6, 18.8]  18.9% [18.5, 19.4]
+   person     16.0% [15.5, 16.5]  27.4% [26.8, 28.1]  29.2% [28.5, 29.8]  29.6% [28.9, 30.3]  29.1% [28.5, 29.6]
+92 of the 96 tag rows (0.2% of the openings or more), FRESH ON: share of first-clause openings that carry the tag, of later ones at the same place, times (REUSED ON, FRESH OFF)
+    1. row 89 house and street: 1.5%, 0.5%, 3.26 (2.78, 2.87)
+    2. row 37 wind and air: 4.1%, 1.5%, 2.78 (2.72, 3.33)   <- image row
+    3. row 30 clothes: 2.0%, 0.7%, 2.68 (2.41, 2.93)
+    4. row 33 trees and plants: 2.5%, 1.0%, 2.62 (2.72, 2.87)   <- image row
+    5. row 20 night: 7.2%, 3.1%, 2.31 (2.22, 3.07)
+    6. row 91 concrete nouns: 7.3%, 3.2%, 2.31 (2.23, 2.49)
+    7. row 40 colours: 3.1%, 1.4%, 2.27 (2.27, 3.14)
+    8. row 38 sky: 7.8%, 3.4%, 2.26 (2.20, 3.01)   <- image row
+    9. row 61 full, enough, used up: 1.1%, 0.5%, 2.21 (2.08, 2.26)
+   10. row 39 light: 9.3%, 4.3%, 2.17 (2.10, 2.54)
+   11. row 92 nature nouns: 15.3%, 7.0%, 2.17 (2.15, 2.52)   <- image row
+   12. row 46 objects and treasures: 3.6%, 1.7%, 2.16 (1.94, 2.04)
+   13. row 35 rivers and boats: 1.0%, 0.5%, 2.08 (2.40, 2.05)   <- image row
+   14. row 24 asking, telling, finding out: 7.0%, 3.4%, 2.04 (2.04, 2.39)
+   15. row 59 measure words: 13.5%, 6.7%, 2.01 (1.95, 2.15)
+   16. row 48 the agents' own names: 22.8%, 11.5%, 1.98 (1.94, 2.27)
+   83. row 84 ? plain modern words: 27.2%, 44.7%, 0.61 (0.61, 0.62)
+   84. row 66 plurals: people who take 們: 24.6%, 41.5%, 0.59 (0.59, 0.61)
+   85. row  3 you (the addressee): 6.6%, 11.3%, 0.58 (0.59, 0.53)
+   86. row 63 word endings (suffixes): 1.1%, 2.1%, 0.51 (0.51, 0.42)
+   87. row 57 buying and owing: 0.9%, 1.9%, 0.50 (0.53, 0.46)
+   88. row 49 giving, sending, trading: 1.1%, 2.2%, 0.49 (0.51, 0.46)
+   89. row 65 and, also: 1.1%, 2.4%, 0.46 (0.50, 0.39)
+   90. row 43 home: 0.9%, 2.0%, 0.43 (0.47, 0.42)
+   91. row 67 adverbs: 2.6%, 6.2%, 0.42 (0.43, 0.36)
+   92. row 68 again, still: 1.8%, 4.7%, 0.38 (0.39, 0.34)
+   the eight image rows stand at 2 (wind and air), 4 (trees and plants), 8 (sky), 11 (nature nouns), 13 (rivers and boats), 18 (flowers), 19 (things that fall: rain, snow, tears), 33 (cold)
+   mean of the eight 2.09 times; as high in 1 of 10000 random sets of eight rows
+
+====================================================================================================
+S2 — VARIANTS (with the pointer; FRESH, then REUSED)
+====================================================================================================
+opening: times, times the null | clause 4 / clause 1, persons | image first inside a stanza, across a ~
+   as registered                                FRESH   2.15 [2.08, 2.21]  1.92 [1.87, 1.97] | 1.56 [1.53, 1.61] | 65.8% [65.2, 66.5]  26.1% [25.1, 27.2]
+                                                REUSED  2.15 [2.11, 2.20]  1.94 [1.91, 1.98] | 1.58 [1.56, 1.61] | 66.4% [66.0, 66.9]  26.2% [25.4, 27.0]
+   sheet rows only (50)                         FRESH   2.14 [2.06, 2.20]  1.91 [1.86, 1.96] | 1.56 [1.53, 1.61] | 65.7% [65.1, 66.4]  25.9% [24.9, 27.1]
+                                                REUSED  2.14 [2.09, 2.18]  1.94 [1.90, 1.97] | 1.58 [1.56, 1.61] | 66.4% [65.9, 66.8]  26.2% [25.4, 27.0]
+   stated list only (19)                        FRESH   2.25 [2.16, 2.34]  2.01 [1.94, 2.07] | 1.56 [1.53, 1.61] | 66.5% [65.8, 67.3]  26.1% [25.1, 27.3]
+                                                REUSED  2.20 [2.15, 2.26]  1.99 [1.95, 2.04] | 1.58 [1.56, 1.61] | 66.8% [66.3, 67.3]  25.4% [24.6, 26.3]
+   wider set (69)                               FRESH   2.09 [2.02, 2.15]  1.87 [1.82, 1.91] | 1.56 [1.53, 1.61] | 65.8% [65.2, 66.5]  26.4% [25.3, 27.6]
+                                                REUSED  2.08 [2.04, 2.12]  1.88 [1.84, 1.91] | 1.58 [1.56, 1.61] | 66.1% [65.6, 66.5]  26.9% [26.1, 27.7]
+   without 月                                    FRESH   2.08 [2.00, 2.16]  1.83 [1.77, 1.89] | 1.56 [1.53, 1.61] | 65.4% [64.5, 66.1]  26.5% [25.2, 27.9]
+                                                REUSED  2.11 [2.06, 2.16]  1.87 [1.82, 1.91] | 1.58 [1.56, 1.61] | 65.7% [65.2, 66.2]  27.7% [26.8, 28.7]
+   without 月 花 梨 枝                              FRESH   2.02 [1.94, 2.12]  1.77 [1.71, 1.84] | 1.56 [1.53, 1.61] | 65.2% [64.4, 66.1]  27.7% [26.2, 29.3]
+                                                REUSED  2.07 [2.01, 2.13]  1.82 [1.77, 1.87] | 1.58 [1.56, 1.61] | 65.5% [64.8, 66.1]  28.5% [27.5, 29.7]
+   D42's eight persons                          FRESH   2.15 [2.08, 2.21]  1.92 [1.87, 1.97] | 1.56 [1.52, 1.60] | 65.9% [65.2, 66.5]  26.2% [25.2, 27.3]
+                                                REUSED  2.15 [2.11, 2.20]  1.94 [1.91, 1.98] | 1.58 [1.55, 1.60] | 66.4% [65.9, 66.8]  26.2% [25.5, 27.0]
+   persons without 君                            FRESH   2.15 [2.08, 2.21]  1.92 [1.87, 1.97] | 1.62 [1.58, 1.66] | 66.2% [65.6, 66.9]  25.4% [24.5, 26.5]
+                                                REUSED  2.15 [2.11, 2.20]  1.94 [1.91, 1.98] | 1.64 [1.61, 1.67] | 67.0% [66.5, 67.4]  25.5% [24.6, 26.2]
+   clauses cut at 。 and ， only                  FRESH   2.14 [2.06, 2.20]  1.92 [1.86, 1.97] | 1.54 [1.50, 1.59] | 66.3% [65.6, 66.9]  26.3% [25.3, 27.4]
+                                                REUSED  2.13 [2.09, 2.18]  1.94 [1.90, 1.97] | 1.56 [1.53, 1.59] | 66.8% [66.4, 67.2]  26.5% [25.7, 27.3]
+   stanzas after the first only                 FRESH   1.84 [1.77, 1.91]  1.67 [1.62, 1.72] | 1.44 [1.40, 1.48] | 64.6% [63.9, 65.4]  26.8% [25.5, 28.0]
+                                                REUSED  1.82 [1.78, 1.87]  1.67 [1.63, 1.71] | 1.44 [1.41, 1.46] | 65.2% [64.6, 65.7]  26.3% [25.4, 27.3]
+   stanzas with two or more clauses only        FRESH   2.23 [2.16, 2.30]  2.07 [2.01, 2.13] | 1.56 [1.53, 1.61] | 65.8% [65.2, 66.5]  26.1% [25.1, 27.2]
+                                                REUSED  2.23 [2.18, 2.28]  2.08 [2.03, 2.12] | 1.58 [1.56, 1.61] | 66.4% [66.0, 66.9]  26.2% [25.4, 27.0]
+   without clauses that already stood there     FRESH   2.34 [2.27, 2.41]  2.07 [2.01, 2.13] | 1.57 [1.53, 1.61] | 65.9% [65.1, 66.6]  26.8% [25.7, 27.9]
+                                                REUSED  2.32 [2.27, 2.37]  2.07 [2.03, 2.11] | 1.59 [1.56, 1.62] | 66.3% [65.9, 66.8]  26.9% [26.1, 27.8]
+   later clauses that start a sentence          FRESH   2.19 [2.11, 2.26]  1.95 [1.89, 2.00] | 1.56 [1.53, 1.61] | 65.8% [65.2, 66.5]  26.1% [25.1, 27.2]
+                                                REUSED  2.19 [2.14, 2.24]  1.97 [1.93, 2.01] | 1.58 [1.56, 1.61] | 66.4% [66.0, 66.9]  26.2% [25.4, 27.0]
+   one person at a time, share of the word characters in clause 1, 2, 3, 4 (FRESH):
+      我  8.12%  10.86%  11.87%  12.30%; clause 4 / clause 1 1.51 [1.47, 1.57]
+      你  5.81%  7.56%  8.60%  10.29%; clause 4 / clause 1 1.77 [1.71, 1.84]
+      妳  0.16%  0.18%  0.15%  0.18%; clause 4 / clause 1 1.12 [0.86, 1.58]
+      君  0.69%  0.55%  0.43%  0.36%; clause 4 / clause 1 0.52 [0.44, 0.62]
+
+====================================================================================================
+S3 — WHICH IMAGES (FRESH ON)
+====================================================================================================
+image openings, commonest first: count, share of first clauses, times the later ones at the same place (REUSED)
+   月 3063, 6.6%, 2.31 (2.24)  風 932, 2.0%, 3.44 (3.48)  花 866, 1.9%, 1.86 (1.88)  春 527, 1.1%, 1.61 (1.42)  枝 464, 1.0%, 2.51 (2.51)  雨 418, 0.9%, 2.83 (2.93)  梨 374, 0.8%, 3.49 (3.45)  輕 361, 0.8%, 2.08 (1.91)  冬 202, 0.4%, 1.55 (1.76)  葉 197, 0.4%, 2.24 (2.47)  青 188, 0.4%, 1.58 (1.76)  日 163, 0.4%, 2.10 (1.85)  晚 158, 0.3%, 3.26 (3.14)  舟 142, 0.3%, 4.68 (5.01)  白 141, 0.3%, 1.57 (1.59)  星 133, 0.3%, 6.06 (5.14)
+   25 images open 50 or more stanzas; 25 of them more often than later clauses: least 秋 1.25  紅 1.26  夜 1.45  冬 1.55  白 1.57  青 1.58  春 1.61  流 1.62
+clause 1 an image, clause 2 a person: 3411 stanzas, 3217 different pairs; commonest: 月兒。愛你 26  月影。愛你 13  月兒。我愛你 8  月兒。你的名字 7  月兒。我來了 7  月兒。我也 7  月影。我愛你 7  月兒。我也愛你 6  月影。我也愛你 6  月影。我的名字 6  月兒。我也來 5  月影。我也 5  月影。我也來 4  月影。我 4
+   their first clauses: 月兒 270  月影 188  月 71  歲月 55  花兒 49  枝兒 38  風聲 38  雨 35  輕輕 32  花 25  梨花白 21  梨 21  梨花 20  風 18
+
+====================================================================================================
+S4 — THE AGENTS' OWN LINES (D12's natural.txt; far too few for a test)
+====================================================================================================
+13 passages: 0 of 13 open on an image, 5 of 35 later clauses do; persons 17 of 57 characters in first clauses, 17 of 171 in later ones
+
+====================================================================================================
+EXAMPLES — FRESH ON, lowest seed first, by rule
+====================================================================================================
+image, then person, seed 4700002: ~月影。我也來。我也來。~
+image, then person, seed 4700002: ~花兒。你知道的，~
+image, then person, seed 4700008: ~月影。一歲我也。暖你。年年又來。我知道你的聲音。問你。還愛。愛你。~
+image, then person, seed 4700017: ~如青絲，笑你的名字。愛你。花落誰人，誰來，花頭。今花，今年也在，誰來，我等誰。今年還我。我明年兮我。明年我等。花開誰謝等。我問你春寒，今春花還在
+image, then person, seed 4700020: ~月兒。愛你。愛你。~
+image, then person, seed 4700026: ~月影將月隨舟遠。我來。~
+image, then person, seed 4700028: ~明春來了好好呢。你這一點。你知道，我們說。~
+image, then person, seed 4700037: ~玉潮早好的。在我手你。~
+person, then image, seed 4700023: ~我曾愛你。晚。我也在。你也愛你。我也愛你。我愛你。你也愛
+person, then image, seed 4700029: ~我知道。花開了。月兒。~
+person, then image, seed 4700032: ~你一聲。蝶衣。風吹。~
+person, then image, seed 4700044: ~我聽你的第一年，這樣明月，我來。~
+three or more stanzas, every one opens on an image, seed 4700197: ~葉風。千里的你。一里的歌。千年前，別開了。千年愛你。愛你。~枝兒。雨。~月兒。相知道我愛你的時候。~葉落花。落在，當了。與我葉。~秋長的所候。來年你的時候。~一
+three or more stanzas, every one opens on an image, seed 4700205: ~ 間你。~我也聽見。~ 我聽見你。~月兒。 雨兒。 雨兒。~雨來了。我愛你。 星兒。~一月。一月。一月。 愛你。雨兒。眼隨面長。愛你。~問花樣。問我。久⏎一聲。
+three or more stanzas, every one opens on an image, seed 4700367: ~金黃黃花兒呢。愛如初。~花。愛你。明年還在。愛你處。我也的。愛你。⏎愛你。~玉葉。 我愛你。 我也唱你。 我也說。 我也說。 你的花。 玉葉聲之人。我也說。我的
+three or more stanzas, every one opens on an image, seed 4701329: ~枝上有名字。你說我來了。我也愛你。他的。我的，你說的我。愛你。~春來未落。去年的年。君落花。我也。千年的共，去年的。我也。我的。你也。你來。~月兒。我們的。我也
+
+====================================================================================================
+END
+====================================================================================================
+G1 weights sha256 unchanged at the end: OK

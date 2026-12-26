@@ -1,0 +1,6 @@
+[
+  {
+    "title": "Does only the dictionary need finer scales?",
+    "goal": "D86: after excluding the causal-mask sentinel, per-tensor int8 missed only whole-poem KL. On 256 stock poems restoring the descriptor sheet alone cut that KL by 78.1986%, vs 4.9980% for the bias. On fresh seeds test whether block scales ONLY on descriptors rescue all six D86 gates at a smaller payload than G8m. Compare finer scaling on the tag rows vs sound rows, and equally many bytes of extra scales elsewhere. Use stock and D86’s mask-aware per-tensor and all-block formats as anchors; all edits in memory only."
+  }
+]

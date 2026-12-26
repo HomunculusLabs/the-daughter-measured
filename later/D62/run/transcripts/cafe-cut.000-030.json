@@ -1,0 +1,446 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 0,
+"to": 14000
+},
+"text": "吹花来 吹远天地来",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.446396,
+"t_dtw": -1
+},
+{
+"text": "吹",
+"timestamps": {
+"from": "00:00:00,400",
+"to": "00:00:01,120"
+},
+"offsets": {
+"from": 400,
+"to": 1120
+},
+"id": 2392,
+"p": 0.259988,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:01,120",
+"to": "00:00:02,250"
+},
+"offsets": {
+"from": 1120,
+"to": 2250
+},
+"id": 20127,
+"p": 0.381073,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:02,250",
+"to": "00:00:03,400"
+},
+"offsets": {
+"from": 2250,
+"to": 3400
+},
+"id": 6912,
+"p": 0.600513,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:03,400",
+"to": "00:00:03,400"
+},
+"offsets": {
+"from": 3400,
+"to": 3400
+},
+"id": 220,
+"p": 0.494878,
+"t_dtw": -1
+},
+{
+"text": "吹",
+"timestamps": {
+"from": "00:00:03,400",
+"to": "00:00:05,510"
+},
+"offsets": {
+"from": 3400,
+"to": 5510
+},
+"id": 2392,
+"p": 0.875464,
+"t_dtw": -1
+},
+{
+"text": "远",
+"timestamps": {
+"from": "00:00:05,510",
+"to": "00:00:07,620"
+},
+"offsets": {
+"from": 5510,
+"to": 7620
+},
+"id": 3316,
+"p": 0.129316,
+"t_dtw": -1
+},
+{
+"text": "天",
+"timestamps": {
+"from": "00:00:07,620",
+"to": "00:00:09,730"
+},
+"offsets": {
+"from": 7620,
+"to": 9730
+},
+"id": 6135,
+"p": 0.640308,
+"t_dtw": -1
+},
+{
+"text": "地",
+"timestamps": {
+"from": "00:00:09,730",
+"to": "00:00:11,830"
+},
+"offsets": {
+"from": 9730,
+"to": 11830
+},
+"id": 10928,
+"p": 0.444174,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:11,830",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 11830,
+"to": 14000
+},
+"id": 6912,
+"p": 0.74541,
+"t_dtw": -1
+},
+{
+"text": "[_TT_700]",
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 14000,
+"to": 14000
+},
+"id": 51065,
+"p": 0.0274215,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 14000,
+"to": 25000
+},
+"text": "吹花来 吹远天地来",
+"tokens": [
+{
+"text": "吹",
+"timestamps": {
+"from": "00:00:14,430",
+"to": "00:00:15,360"
+},
+"offsets": {
+"from": 14430,
+"to": 15360
+},
+"id": 2392,
+"p": 0.424363,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:15,360",
+"to": "00:00:16,730"
+},
+"offsets": {
+"from": 15360,
+"to": 16730
+},
+"id": 20127,
+"p": 0.842691,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:16,730",
+"to": "00:00:18,100"
+},
+"offsets": {
+"from": 16730,
+"to": 18100
+},
+"id": 6912,
+"p": 0.754824,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:18,100",
+"to": "00:00:18,100"
+},
+"offsets": {
+"from": 18100,
+"to": 18100
+},
+"id": 220,
+"p": 0.959287,
+"t_dtw": -1
+},
+{
+"text": "吹",
+"timestamps": {
+"from": "00:00:18,100",
+"to": "00:00:19,460"
+},
+"offsets": {
+"from": 18100,
+"to": 19460
+},
+"id": 2392,
+"p": 0.992405,
+"t_dtw": -1
+},
+{
+"text": "远",
+"timestamps": {
+"from": "00:00:19,460",
+"to": "00:00:20,820"
+},
+"offsets": {
+"from": 19460,
+"to": 20820
+},
+"id": 3316,
+"p": 0.962562,
+"t_dtw": -1
+},
+{
+"text": "天",
+"timestamps": {
+"from": "00:00:20,820",
+"to": "00:00:22,190"
+},
+"offsets": {
+"from": 20820,
+"to": 22190
+},
+"id": 6135,
+"p": 0.973667,
+"t_dtw": -1
+},
+{
+"text": "地",
+"timestamps": {
+"from": "00:00:22,190",
+"to": "00:00:23,560"
+},
+"offsets": {
+"from": 22190,
+"to": 23560
+},
+"id": 10928,
+"p": 0.998953,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:23,560",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 23560,
+"to": 25000
+},
+"id": 6912,
+"p": 0.99036,
+"t_dtw": -1
+},
+{
+"text": "[_TT_1250]",
+"timestamps": {
+"from": "00:00:25,000",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 25000,
+"to": 25000
+},
+"id": 51615,
+"p": 0.450086,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:25,000",
+"to": "00:00:30,000"
+},
+"offsets": {
+"from": 25000,
+"to": 30000
+},
+"text": "我愛你",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:25,000",
+"to": "00:00:25,000"
+},
+"offsets": {
+"from": 25000,
+"to": 25000
+},
+"id": 50365,
+"p": 0.999999,
+"t_dtw": -1
+},
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:25,590",
+"to": "00:00:30,000"
+},
+"offsets": {
+"from": 25590,
+"to": 30000
+},
+"id": 1654,
+"p": 0.783524,
+"t_dtw": -1
+},
+{
+"text": "愛",
+"timestamps": {
+"from": "00:00:30,000",
+"to": "00:00:30,000"
+},
+"offsets": {
+"from": 30000,
+"to": 30000
+},
+"id": 15157,
+"p": 0.780889,
+"t_dtw": -1
+},
+{
+"text": "你",
+"timestamps": {
+"from": "00:00:30,000",
+"to": "00:00:30,000"
+},
+"offsets": {
+"from": 30000,
+"to": 30000
+},
+"id": 2166,
+"p": 0.999989,
+"t_dtw": -1
+},
+{
+"text": "[_TT_250]",
+"timestamps": {
+"from": "00:00:30,000",
+"to": "00:00:30,000"
+},
+"offsets": {
+"from": 30000,
+"to": 30000
+},
+"id": 50615,
+"p": 0.999985,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 0,
+"end_s": 30,
+"detected": null,
+"seconds": 34.7,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

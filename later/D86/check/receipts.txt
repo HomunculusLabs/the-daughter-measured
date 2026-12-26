@@ -1,0 +1,139 @@
+D86-v original receipt and interval check 2026-12-25T20:17:12.769163-05:00
+reviewer PREREG.md db51212220e14faf32bf233b8db76b239f348e5016e1dfbd60a7ee22e02aab01
+approved weight SHA256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+HASH OK analyze.py 465f0b2d24e45485797e59dbe700513ff585acc802f2e6e91326d9f6a01fde2e
+HASH OK poem_stats.tsv.gz c34bc5a4b8bfd13822a7144f5822e2360dd349c84064e3c1500c46165a7c9cf9
+HASH OK poem.txt 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+HASH OK PREREG.md 7af7740dcdbfecdb5a5a049b4318c23556d3bd9ad184943737fab7aafcd5f05a
+HASH OK daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+HASH OK config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+Unmodified register through Deviations: a4e33f671cf31efbc3abab1c314c0a379298d60a82c204458a325e65a4611448 matches initial stopped run (weight check, no generation).
+amended PREREG mtime 2026-12-25T19:34:56.014006-05:00 vs run [0.00s] D86 small numbers | daughter-eim1 EIM-1 | 20261225-burn-D86 | 2026-12-25T19:36:33.344556-05:00
+Initial choice gates GATE PASS stock first_batch=64 positions=5120 forward_max_abs_logP=8.8817842e-15 direct_race_mismatches=0 GATE PASS stock generate() exact poems 8/8 double races all arms 5120 choices each.
+FILE brief.md 774bb4941c1ed270d9ada22fa0fb202a40ec69067fb5aa4665f4f425f11f5edc
+brief.md literal occurrences 134 missing []
+AUDITED TEXT brief.md 2 tags: [daughter-eim1, brief, runner-astra]
+AUDITED TEXT brief.md 4 # D86 — Small numbers: the mask is not a weight
+AUDITED TEXT brief.md 8 SUPPORTED on the primary prediction. Float32 and float16 weights preserved the voice. Naive per-tensor int8 failed every test. A secondary, fully int8 version passed every test once it ignored masked positions when choosing scales and used a scale per block of 32 values.
+AUDITED TEXT brief.md 10 Voice here means both the odds of what she writes next and the habits of the resulting poems, not a blind judgment of beauty. From `~`, temperature 0.85, 80 new characters, ＊ blocked after pointer mixing:
+AUDITED TEXT brief.md 12 - On 163840 prefixes from 2048 stock poems, require mean next-character total variation (TV, the probability mass moved) ≤ 1% and estimated whole-poem KL ≤ 0.020 nats. The latter sums forward KL from stock to variant along stock histories, then averages over poems.
+AUDITED TEXT brief.md 13 - On 4096 paired poems per arm, require changes within 0.015 for distinct-bigram fraction, 0.10 for 愛你 per poem, 0.20 for new `~` per poem and 0.015 for the fraction of eligible 。 followed by `~`. Each pointwise 95% interval must fit entirely inside its margin (2000 paired whole-poem bootstrap resamples). Exact replay uses shared random draws; it is not a gate.
+AUDITED TEXT brief.md 17 | F32 float32 | 0.0000197% | 1.26139741e-11 | 4096/4096 | 6/6 |
+AUDITED TEXT brief.md 18 | F16 float16 | 0.0148667% | 7.26578159e-06 | 4033/4096 | 6/6 |
+AUDITED TEXT brief.md 19 | T8 int8 per tensor | 26.8771715% | 26.1829773 | 0/4096 | 0/6 |
+AUDITED TEXT brief.md 20 | G8 int8 per block | 22.4825564% | 19.3607278 | 1/4096 | 0/6 |
+AUDITED TEXT brief.md 21 | H8 G8 with float32 bias | 22.4760430% | 19.3507049 | 1/4096 | 0/6 |
+AUDITED TEXT brief.md 22 | T8m mask-aware per tensor | 0.9125177% | 0.0274404443 | 1553/4096 | 5/6 |
+AUDITED TEXT brief.md 23 | G8m mask-aware per block | 0.3644501% | 0.0043124833 | 2748/4096 | 6/6 |
+AUDITED TEXT brief.md 24 | H8m G8m with float32 bias | 0.3238638% | 0.00357146314 | 2888/4096 | 6/6 |
+AUDITED TEXT brief.md 26 The simulated int4 control failed both tests. For G8 and H8 the distinct-bigram gate was unresolved, the other gates failed. My prediction that keeping the bias in float32 would save H8 was wrong. T8m recovered all free habits but missed the whole-poem bar: KL interval [0.0272288674, 0.0276469098]. G8m cleared it at [0.00428013402, 0.00434514062].
+AUDITED TEXT brief.md 28 The 31 checkpoint tensors are float32. Stock reads them in float64. All port arms unpack to float32 before rebuilding the embeddings and running the model. On the first batch the cached sampler matched direct forward choices across 5120 steps per arm, and the stock sampler reproduced 8/8 library poems. Weights stayed in memory for all edits. The range-check interruption and amendment are recorded in PREREG.md.
+AUDITED TEXT brief.md 32 The future triangle of each position table holds -100000. She never attends there, but an ordinary quantizer sees it. Per-tensor symmetric int8 therefore takes steps of 787.40155 where even the largest usable magnitude is 12.1104679. It rounds 24514/24514 nonzero usable position entries to zero. Even blocking alone loses 5712/24514. In free writing, T8 cuts new stanza marks from 3.70483398 to 2.38940430 per poem and 愛你 from 1.46997070 to 0.91552734.
+AUDITED TEXT brief.md 34 The literal float16 cast first tripped a range assertion: 24384 negative infinities, all strictly in the future. This revealed the problem before generation. The dated secondary arms zero just those cells before int8 scaling, retaining the explicit causal mask. Clearing them at stock precision changed log probabilities by exactly 0 on 3 full 128-step windows. At unchanged G8 payload, this single change cut estimated poem KL by 99.97773%. G8m still replayed only 67.0898% of poems exactly: preserving the voice does not preserve the seed.
+AUDITED TEXT brief.md 36 For a port, use float16 storage if simplicity matters. For the smallest passing payload here, use G8m: zero strictly future position cells before packing, retain the runtime causal mask, split each row into consecutive blocks of 32, use float32 absmax/127 scales (1 for an all-zero block), round to nearest even, and unpack before computing. With identical bias rows stored once, G8m takes 663984 bytes versus 1180416 for F16 and 2360832 for F32. Another 1104 bytes buys H8m's exact bias. These are payloads including scales, not measured runtime memory or speed.
+AUDITED TEXT brief.md 38 One-family checks on 256 stock poems explain the remaining miss. Restoring only the position tables to float32 cut T8 poem KL by 99.8991%. After fixing the mask, restoring only the descriptor sheet cut T8m KL by 78.1986%, versus 4.9980% for the bias. These interventions are not additive. On a separate stress test after `~` plus each vocabulary symbol, G8m changed the top choice on 4/384 inputs, T8 on 83/384. The on-disk weight hash matched before and after; the in-memory stock parameters matched a fresh load.
+AUDITED TEXT brief.md 42 Could block scales on the descriptor sheet alone rescue mask-aware per-tensor int8 for less space than G8m? Do the passing formats still meet the same tolerances across window slides, or with native half-precision arithmetic instead of float32 computation? A port that uses the stored future values as its only causal mask cannot simply zero them.
+FILE index_line.txt 5ce03c720c95dd2d304b057963ca64f2bc722f7b3874d50001b78a2885754dbd
+index_line.txt literal occurrences 13 missing []
+AUDITED TEXT index_line.txt 1 D86 — Small numbers: SUPPORTED. Float32 and float16 pass 6/6; naive int8 erases 24514/24514 nonzero causal position values because masked -100000 sets the scale. Exclude future cells and use blocks of 32: int8 passes 6/6 at 663984 bytes, mean TV 0.3644501%, exact replay 2748/4096.
+rows checked 40960 A per variant 2048 stock prefixes 163840 B per arm 4096 seeds 86000000 86004095
+bootstrap 2000 shared 95% pointwise percentile CIs; 860001 A, 860002 B. Eligible ratio is pooled within resample.
+REPLAY stock exact=4096/4096 pct=100.0000% same_first_20=4096/4096 mean_common_prefix=80.0000
+HABITS stock distinct=0.68136867 愛你=1.46997070 marks=3.70483398 closure=0.23776631 closed=13459/56606
+REPLAY F32 exact=4096/4096 pct=100.0000% same_first_20=4096/4096 mean_common_prefix=80.0000
+HABITS F32 distinct=0.68136867 愛你=1.46997070 marks=3.70483398 closure=0.23776631 closed=13459/56606
+A.mean_TV F32 1.96581131e-07 [1.9567804e-07, 1.97489291e-07] margin=0.010 PASS
+A.seq_KL F32 1.26139741e-11 [1.2518841e-11, 1.27133574e-11] margin=0.020 PASS
+B.distinct F32 0 [0, 0] margin=0.015 PASS
+B.愛你 F32 0 [0, 0] margin=0.100 PASS
+B.marks F32 0 [0, 0] margin=0.200 PASS
+B.closure F32 0 [0, 0] margin=0.015 PASS
+RESULT F32 law=PASS habits=PASS voice=SURVIVES passed=6/6
+TABLE F32 0.0000197% 1.26139741e-11 4096/4096 6/6
+REPLAY F16 exact=4033/4096 pct=98.4619% same_first_20=4074/4096 mean_common_prefix=79.3184
+HABITS F16 distinct=0.68113380 愛你=1.47094727 marks=3.69824219 closure=0.23744567 closed=13438/56594
+A.mean_TV F16 0.000148666586 [0.000147815234, 0.000149515521] margin=0.010 PASS
+A.seq_KL F16 7.26578159e-06 [7.21000805e-06, 7.32114609e-06] margin=0.020 PASS
+B.distinct F16 -0.000234869462 [-0.000565540941, 7.72596915e-05] margin=0.015 PASS
+B.愛你 F16 0.0009765625 [-0.00415039062, 0.00610351562] margin=0.100 PASS
+B.marks F16 -0.00659179688 [-0.0129394531, -0.000970458984] margin=0.200 PASS
+B.closure F16 -0.000320648907 [-0.00076094058, 0.000102425824] margin=0.015 PASS
+RESULT F16 law=PASS habits=PASS voice=SURVIVES passed=6/6
+TABLE F16 0.0148667% 7.26578159e-06 4033/4096 6/6
+REPLAY T8 exact=0/4096 pct=0.0000% same_first_20=11/4096 mean_common_prefix=4.2268
+HABITS T8 distinct=0.61175151 愛你=0.91552734 marks=2.38940430 closure=0.16903672 closed=7679/45428
+A.mean_TV T8 0.268771715 [0.267266788, 0.2703458] margin=0.010 FAIL
+A.seq_KL T8 26.1829773 [25.9322559, 26.4340398] margin=0.020 FAIL
+B.distinct T8 -0.0696171628 [-0.0740181838, -0.065030873] margin=0.015 FAIL
+B.愛你 T8 -0.554443359 [-0.609381104, -0.499993896] margin=0.100 FAIL
+B.marks T8 -1.31542969 [-1.41015625, -1.21679688] margin=0.200 FAIL
+B.closure T8 -0.0687295971 [-0.0750184189, -0.0618992318] margin=0.015 FAIL
+RESULT T8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+TABLE T8 26.8771715% 26.1829773 0/4096 0/6
+REPLAY G8 exact=1/4096 pct=0.0244% same_first_20=11/4096 mean_common_prefix=4.3086
+HABITS G8 distinct=0.67078100 愛你=1.14721680 marks=2.47509766 closure=0.18252956 closed=8444/46261
+A.mean_TV G8 0.224825564 [0.223540417, 0.226157888] margin=0.010 FAIL
+A.seq_KL G8 19.3607278 [19.1765987, 19.5494826] margin=0.020 FAIL
+B.distinct G8 -0.0105876681 [-0.0152020032, -0.00617080882] margin=0.015 UNRESOLVED
+B.愛你 G8 -0.322753906 [-0.379162598, -0.265368652] margin=0.100 FAIL
+B.marks G8 -1.22973633 [-1.31618042, -1.14086914] margin=0.200 FAIL
+B.closure G8 -0.055236754 [-0.0612125945, -0.0492079708] margin=0.015 FAIL
+RESULT G8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+TABLE G8 22.4825564% 19.3607278 1/4096 0/6
+REPLAY H8 exact=1/4096 pct=0.0244% same_first_20=12/4096 mean_common_prefix=4.3020
+HABITS H8 distinct=0.66989097 愛你=1.15966797 marks=2.44580078 closure=0.18033107 closed=8301/46032
+A.mean_TV H8 0.22476043 [0.223477438, 0.226092196] margin=0.010 FAIL
+A.seq_KL H8 19.3507049 [19.1663734, 19.5393635] margin=0.020 FAIL
+B.distinct H8 -0.0114776998 [-0.0162433093, -0.00706145854] margin=0.015 UNRESOLVED
+B.愛你 H8 -0.310302734 [-0.366705322, -0.251702881] margin=0.100 FAIL
+B.marks H8 -1.2590332 [-1.34500122, -1.17260132] margin=0.200 FAIL
+B.closure H8 -0.0574352405 [-0.0634986046, -0.0513693042] margin=0.015 FAIL
+RESULT H8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+TABLE H8 22.4760430% 19.3507049 1/4096 0/6
+REPLAY T4 exact=0/4096 pct=0.0000% same_first_20=7/4096 mean_common_prefix=2.8613
+HABITS T4 distinct=0.53867002 愛你=0.54003906 marks=3.05566406 closure=0.15488746 closed=10618/68553
+A.mean_TV T4 0.293750016 [0.29216843, 0.2954269] margin=0.010 FAIL
+A.seq_KL T4 29.3516083 [29.0971384, 29.6017589] margin=0.020 FAIL
+B.distinct T4 -0.14269865 [-0.147396194, -0.138183285] margin=0.015 FAIL
+B.愛你 T4 -0.929931641 [-0.98291626, -0.877435303] margin=0.100 FAIL
+B.marks T4 -0.649169922 [-0.762701416, -0.524639893] margin=0.200 FAIL
+B.closure T4 -0.0828788552 [-0.0891708848, -0.0761014745] margin=0.015 FAIL
+RESULT T4 law=FAIL habits=FAIL voice=FAILS passed=0/6
+TABLE T4 29.3750016% 29.3516083 0/4096 0/6
+REPLAY T8m exact=1553/4096 pct=37.9150% same_first_20=3153/4096 mean_common_prefix=49.9336
+HABITS T8m distinct=0.68277171 愛你=1.46020508 marks=3.65185547 closure=0.23640548 closed=13251/56052
+A.mean_TV T8m 0.00912517697 [0.00907702176, 0.009172911] margin=0.010 PASS
+A.seq_KL T8m 0.0274404443 [0.0272288674, 0.0276469098] margin=0.020 FAIL
+B.distinct T8m 0.001403036 [-0.00079129376, 0.00369309051] margin=0.015 PASS
+B.愛你 T8m -0.009765625 [-0.0397949219, 0.0207580566] margin=0.100 PASS
+B.marks T8m -0.0529785156 [-0.0966918945, -0.00585327148] margin=0.200 PASS
+B.closure T8m -0.0013608339 [-0.00422299979, 0.00168992669] margin=0.015 PASS
+RESULT T8m law=FAIL habits=PASS voice=FAILS passed=5/6
+TABLE T8m 0.9125177% 0.0274404443 1553/4096 5/6
+REPLAY G8m exact=2748/4096 pct=67.0898% same_first_20=3615/4096 mean_common_prefix=64.5752
+HABITS G8m distinct=0.68059298 愛你=1.46142578 marks=3.72998047 closure=0.23867304 closed=13533/56701
+A.mean_TV G8m 0.00364450131 [0.00362574173, 0.00366299655] margin=0.010 PASS
+A.seq_KL G8m 0.0043124833 [0.00428013402, 0.00434514062] margin=0.020 PASS
+B.distinct G8m -0.000775687302 [-0.00229044081, 0.000701595258] margin=0.015 PASS
+B.愛你 G8m -0.00854492188 [-0.030279541, 0.0134277344] margin=0.100 PASS
+B.marks G8m 0.0251464844 [-0.00781860352, 0.0583496094] margin=0.200 PASS
+B.closure G8m 0.000906724751 [-0.00130344929, 0.00303110092] margin=0.015 PASS
+RESULT G8m law=PASS habits=PASS voice=SURVIVES passed=6/6
+TABLE G8m 0.3644501% 0.0043124833 2748/4096 6/6
+REPLAY H8m exact=2888/4096 pct=70.5078% same_first_20=3662/4096 mean_common_prefix=66.2190
+HABITS H8m distinct=0.67957007 愛你=1.48974609 marks=3.68481445 closure=0.23623424 closed=13377/56626
+A.mean_TV H8m 0.00323863829 [0.00322069575, 0.00325636917] margin=0.010 PASS
+A.seq_KL H8m 0.00357146314 [0.00354097724, 0.00360091046] margin=0.020 PASS
+B.distinct H8m -0.00179860562 [-0.0033505983, -0.000404609004] margin=0.015 PASS
+B.愛你 H8m 0.0197753906 [-0.000250244141, 0.0407714844] margin=0.100 PASS
+B.marks H8m -0.0200195312 [-0.0515136719, 0.0129455566] margin=0.200 PASS
+B.closure H8m -0.00153207584 [-0.0036521561, 0.000627268058] margin=0.015 PASS
+RESULT H8m law=PASS habits=PASS voice=SURVIVES passed=6/6
+TABLE H8m 0.3238638% 0.00357146314 2888/4096 6/6
+recomputed 54 endpoint means and 108 CI ends; match D86 precision + decisions
+D86 primary SUPPORTED; T4 positive control fails both. All reported table cells match.
+T8 mask correction KL reduction 99.89520%
+G8 mask correction KL reduction 99.97773%
+H8 mask correction KL reduction 99.98154%
+weights SHA256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+RECEIPTS OK

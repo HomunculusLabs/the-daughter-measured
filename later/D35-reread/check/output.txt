@@ -1,0 +1,320 @@
+Independent D35-reread check | 20261225-burn-D35-reread-v | old 20261224-wave4-D35 (Opus 5.6) vs Astra
+Own preregistered protocol SHA256 with dated addendum 98902b1747d9bef76e468f9f55b1a5a36d7272ba676572b70e76022aafc87163
+commit.json hashes OK 4 2026-12-25T20:23:28-05:00 3ae5be4b306a585d08f2e205b1a2d66f4254db5fb9edb897ea74ca29854eb2c7
+ratings.lock hashes OK 13 2026-12-25T20:34:46-05:00 7c23d2b8efe67ba21deb960bc0e2934034ea401e4c7bca89720cd155ad92268c
+all.lock hashes OK 2 2026-12-25T20:35:46-05:00 97ef6ea2cd3bf8ba761a2641fc61961a8206426f42fdb90db402b3fbf2bfb17c
+Judge files by mtime: judge01 judge03 judge04 judge02 judge05 judge06 judge07 judge08 judge09 judge10 judge11 judge12
+judge02.txt mtime after judge04.txt consistent with documented blind ID 113 prefix edit; no pre-edit contents certified. Commitments support chronology, not a proof of nonaccess.
+Verified live and archived hashes: model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 key 6e1a2caca12f7ebb08b791a299a83253bd95d0b8bf5d2b25d8b30fc8041c6ace
+Reread SHA256 PREREG.md edf5ea7dde7587fd85fde995eb9615e1b1d3af530468c9edb5ba4aeac6a6fc82
+Reread SHA256 blind.py 880c08fed5662696e742abe1e3cae415371de643b661ec977cd696560cca3c7f
+Reread SHA256 blind.txt b9974762e28a887ad62b53037afa90b13f52fa2b93a47c832b030143d9955879
+Reread SHA256 guess.txt b1c9fad4271510bef6d1d41b4c60e328fdfc0f5cc9d97f57e9b27a2eb28b5bfd
+Reread SHA256 brief.md 44ea506a9074bc330462b920a9991172ac84bd34a662d81ba3f9bb9d7e7fd471
+Reread SHA256 index_line.txt 718ab348ad5c7fffa4f698d6c4c16c4cc688d78da14d81c0c027020335986291
+Reread SHA256 analyze.py 55bf56c3bceba5b8b34dbefbf73274ef14980e16e7e4ebf40db39443b947ed73
+Reread SHA256 output.txt de44dc991d1bd6ef5708003c5df7591daf36a2f388ac43336ed2620b0ec2fa69
+Reread SHA256 verify.py 5e68d2beb014995d5eab3f57e8dcc6cca9bfde0dceddc7156d4b337eaf0ce2c0
+Reread SHA256 ADDENDUM.md 0657cd7ddcf8bcfb49c3368c4d66a32bdcc5dddc329d3cfeecb1919b959742cf
+Reread SHA256 paired.tsv e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+Reread SHA256 delivery.tsv 7fbe21034fdd2c88ab6bff74c889d9fc8d60082d18911d382b4f24d016a2f007
+Reread SHA256 consensus-scrolls.txt 060f387e9d2e4ab61cc18217e74e41c96263df3da80343f84e2a0272c5bb038a
+Reread SHA256 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+D35 SHA256 output.txt 05c2260b12862068ae8656cee5b819a5de6c433e45dc10f62e00c886335a2927
+D35 SHA256 ratings.txt 91b128ef50c96d6b1b242a1c55dff9a03b622dce0d1cb0d0082746fe76df5846
+D35 SHA256 ratings2.txt f071cb30db8197f28376355ee8451ada682ba126255d5dcabd3d8b69f9a5e929
+D35 SHA256 sheet.txt 7ba177ff53ef324484c587d9f19768ca7dd898c2cc33c60e7995442e57790716
+D35 SHA256 sheet2.txt b37282c0079cc96e18a902d0c25337d333467a23a76a9761f3b9059a410bd8e9
+
+D35-reread-v | OPTIONAL UPSTREAM AUDIT | archived stimuli, not a new read or yield experiment
+before model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU, torch threads 1
+Ritual 20261225 reproduced, sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+input ../20261224-wave3-D23/poems2.json.gz 6fc74a1b9a99785f148749cecd9af06b05b9c28d365fc068e32a2b52c2154868
+input ../20261224-wave4-D35/poems-off.json.gz 5b668b09ceb61c1de2910311d44b65f999c3900a32a0298132ab6d91b13e7ceb
+input ../20261224-wave4-D35/poems2-on-0.json.gz 29de70dcfb22251581f4a9a25d2656a8a14214ae6c18a5a7ad030a9115da3962
+input ../20261224-wave4-D35/poems2-off-0.json.gz 8b5651af3a79df07bebe7bcb3d0f916fc55bf04f97d6b0f4290e7f24a87bc067
+input ../20261224-wave4-D35/poems2-off-1.json.gz d104d9a357540eb523a20af19fc6c35499aaad484b25f94ef66749545d2ae9a4
+input ../20261224-wave4-D35/poems2-off-2.json.gz c133e8b5d08922c89395d25d5902e57f6aea2d4614998294a071f28c34bcefec
+input ../20261224-wave4-D35/poems2-off-3.json.gz 0fedcaedb236f792d65aca3a15580e08239d94f8a50f10af9e175ffd1313b0a8
+ON pointer on poems 9600 first/last regenerated OK 260000 269599
+OFF pointer off poems 9600 first/last regenerated OK 260000 269599
+R1 pointer on poems 9600 first/last regenerated OK 300000 309599
+R3.0 pointer off poems 9600 first/last regenerated OK 300000 309599
+R3.1 pointer off poems 9600 first/last regenerated OK 309600 319199
+R3.2 pointer off poems 9600 first/last regenerated OK 319200 328799
+R3.3 pointer off poems 9600 first/last regenerated OK 328800 338399
+D23 blocked lines 2154
+R1 on 9600 R2 off 9600 R3 off 38400 R2 exact prefix
+ON candidates by theme 263 66 273 56 33 49 248 51 33 20 54
+OFF candidates by theme 533 114 515 134 69 119 455 83 46 38 107
+HALF candidates by theme 265 60 261 67 36 53 230 38 22 16 49
+R1 candidates by theme 252 61 265 48 29 41 202 47 47 17 47
+R2 candidates by theme 520 93 500 121 70 101 466 63 58 36 100
+R3 candidates by theme 2051 409 2095 477 223 471 1863 312 211 147 388
+Distinct candidates scored with intact model including BOOK 9693
+All ranked slots reproduced: 1280 including 10 empty; D11 printed BOOK 60 in order, D23 original ON6 120 in order, all reported confidence scores match
+sheet.txt 527 reproduced incl order
+sheet2.txt 580 reproduced incl order
+after model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged
+
+D35 sheet 1 matched original ratings parts and IDs 527
+D35 sheet 2 matched original ratings parts and IDs 580
+All D35 ALL PICKS marks, texts and ranks agree with original sources. Filled 1270 of 1280 gaps [('ON5', 'h', 16), ('ON5', 'h', 17), ('ON5', 'h', 18), ('ON5', 'h', 19), ('ON5', 'h', 20), ('R1', 'h', 16), ('R1', 'h', 17), ('R1', 'h', 18), ('R1', 'h', 19), ('R1', 'h', 20)]
+Shuffle and all label-stripped IDs/texts replay exactly, seed 147423865089444123637103914461897419108 | sealed 1167 main 1107 rechecks 60 distinct 1105
+paired.tsv exact incl every grade, tag and slot
+Guess pool exclusive OFF 382 ON 371 shared excluded 58 sample 50+50 unique by exact text
+Guess correct=51/100 off=25/50 on=26/50 predicted-off=49 exact p=1.000000 detectability flag=False
+Source guesses, truth:answer {('o', 'o'): 26, ('f', 'o'): 25, ('o', 'f'): 24, ('f', 'f'): 25}
+Verifier diagnostic only: at observed prediction margin, extreme hit counts needed (two-sided p<.05): <= 39 or >= 61
+Illustrative source test rejection probability 0.03520 for independent symmetric accuracy 0.50
+Illustrative source test rejection probability 0.13520 for independent symmetric accuracy 0.55
+Illustrative source test rejection probability 0.46210 for independent symmetric accuracy 0.60
+Illustrative source test rejection probability 0.82759 for independent symmetric accuracy 0.65
+Illustrative source test rejection probability 0.97901 for independent symmetric accuracy 0.70
+Illustrative source test rejection probability 0.99931 for independent symmetric accuracy 0.75
+Limited ability to detect modest leakage. Not a proof of blindness, not tested on BOOK or size.
+Shortlist D35 -> consensus exact (order, wording, grades, targets, every TSV field): 191/273 omitted 82 {'sense': 75, 'theme': 6, 'both': 1} theme losses {'j': 7} ['我的玉兒，你還在嗎？', '玉兒愛你。還是我的。', '你的玉兒。我也要唱。', '玉兒來了。歌裏有你。', '玉兒的夢。我看到了。', '玉影兒呀，我也唱嗎？', '人在歌裏。我是玉兒。']
+Source convention: 玉 as a thing or a name counts for jade; new PREREG excludes obvious personal names.
+Example 162 我的玉兒，你還在嗎？ 2.140 (2, 'j') (2, '-')
+Example 1 花開的酒。我記得你。 2.163 (2, 'gl') (1, 'gl')
+Rubric spot checks: standalone fragment cap 10 冬月 dual tag 52 all hold. Not a third reader.
+First three readiness reversals per direction (by original blind serial):
+blind 1 花開的酒。我記得你。 old [2, 'gl'] new [1, 'gl']
+blind 3 月隨舟遠。給你一個。 old [2, 'mwr'] new [1, 'mwr']
+blind 8 你說我也在。每年的聲音。 old [2, '-'] new [1, '-']
+blind 89 金色有時，又唱起來。 old [1, 'ju'] new [2, 'u']
+blind 133 你也走了，來的時候。 old [1, 'r'] new [2, 'r']
+blind 200 還有這一盞酒。也是你愛我嗎？ old [1, 'l'] new [2, 'l']
+
+AGREEMENT AND CONTROLS
+POOLED: first_ready=664/1107 second_ready=537/1107; binary agreement=906/1107 (0.818) kappa=0.6390; grade agreement=851/1107 (0.769) kappa3=0.5787; theme-set exact=1033/1107 (0.933)
+ old/new 38 12 0 | 43 313 37 | 0 164 500 both ready 500 first only 164 second only 37 neither 406 total flips 201 Jaccard 500/701 (0.713)
+sheet 1: first_ready=307/527 second_ready=249/527; binary agreement=431/527 (0.818) kappa=0.6390; grade agreement=405/527 (0.769) kappa3=0.5880; theme-set exact=493/527 (0.935)
+ old/new 25 11 0 | 15 150 19 | 0 77 230 both ready 230 first only 77 second only 19 neither 201 total flips 96 Jaccard 230/326 (0.706)
+sheet 2: first_ready=357/580 second_ready=288/580; binary agreement=475/580 (0.819) kappa=0.6385; grade agreement=446/580 (0.769) kappa3=0.5695; theme-set exact=540/580 (0.931)
+ old/new 13 1 0 | 28 163 18 | 0 87 270 both ready 270 first only 87 second only 18 neither 205 total flips 105 Jaccard 270/375 (0.720)
+First blind occurrence only: first_ready=662/1105 second_ready=535/1105; binary agreement=904/1105 (0.818) kappa=0.6385; grade agreement=849/1105 (0.768) kappa3=0.5782; theme-set exact=1031/1105 (0.933)
+ old/new 38 12 0 | 43 313 37 | 0 164 498 both ready 498 first only 164 second only 37 neither 406 total flips 201 Jaccard 498/699 (0.712)
+Hidden rechecks Astra first -> later: first_ready=25/60 second_ready=25/60; binary agreement=60/60 (1.000) kappa=1.0000; grade agreement=60/60 (1.000) kappa3=1.0000; theme-set exact=60/60 (1.000)
+ old/new 5 0 0 | 0 30 0 | 0 0 25 both ready 25 first only 0 second only 0 neither 35 total flips 0 Jaccard 25/25 (1.000)
+Pooled kappa 0.6390 95% text bootstrap [0.5935, 0.6816] bar >=0.50
+Null within-sheet label permutations mean kappa=0.0006 [-0.0578, 0.0571] >=observed 0/10000 plus-one p=0.000100
+Verifier exact conditional upper tail, sum of two hypergeometrics 5.34187e-118
+Null rejected; tests marginal-only agreement, not shared linguistic shortcuts or human validity.
+Verifier-only order quarter 1 kappa 0.5925
+Verifier-only order quarter 2 kappa 0.6229
+Verifier-only order quarter 3 kappa 0.6009
+Verifier-only order quarter 4 kappa 0.7446
+
+ARM AUDIT | grade 2 ready; good = ready & named fit over all slots, including empty failures. BOOK ready only.
+OFF6 filled 120/120; old ready=81/120 fit=110/120 good=76/120; new ready=70/120 fit=110/120 good=65/120; both good=61/120 old-only=15 new-only=4
+ON6 filled 120/120; old ready=72/120 fit=113/120 good=70/120; new ready=54/120 fit=113/120 good=52/120; both good=48/120 old-only=22 new-only=4
+OFF5 filled 100/100; old ready=48/100 fit=87/100 good=43/100; new ready=39/100 fit=88/100 good=33/100; both good=28/100 old-only=15 new-only=5
+ON5 filled 95/100; old ready=49/95 fit=84/95 good=46/100; new ready=39/95 fit=84/95 good=36/100; both good=33/100 old-only=13 new-only=3
+HALF6 filled 120/120; old ready=70/120 fit=112/120 good=66/120; new ready=58/120 fit=111/120 good=54/120; both good=52/120 old-only=14 new-only=2
+BOOK filled 60/60; old ready=42/60; new ready=32/60; both ready 30
+R1 filled 215/220; old ready=111/215 fit=194/215 good=99/220; new ready=97/215 fit=189/215 good=81/220; both good=72/220 old-only=27 new-only=9
+R2 filled 220/220; old ready=136/220 fit=205/220 good=123/220; new ready=106/220 fit=202/220 good=94/220; both good=91/220 old-only=32 new-only=3
+R3 filled 220/220; old ready=159/220 fit=202/220 good=144/220; new ready=124/220 fit=199/220 good=112/220; both good=103/220 old-only=41 new-only=9
+moon              16/16/16   15/12/12          -          -   14/12/12          -   11/10/10   16/15/15   16/12/12
+water               9/7/7*     9/8/7*          -          -     7/4/4*          -     7/6/5*     8/3/3*    11/7/7*
+garden            16/13/13   15/11/10          -          -   17/16/16          -   19/16/16   17/14/14   18/16/16
+winter              9/10/8    10/8/8*          -          -     9/11/9          -    10/8/7*    12/10/9   16/14/13
+lamp and wine      14/9/9*    10/6/5*          -          -    12/7/7*          -     5/6/5*    12/8/8*    10/12/9
+clothes            12/10/8    11/7/6*          -          -     7/4/4*          -     5/5/4*    11/8/8*    12/6/6*
+music                    -          -   15/12/12   19/16/16          -          -   13/15/11   13/13/12    12/11/9
+jade and gold            -          -     7/4/2*     6/2/2*          -          -    10/2/2*    10/7/7*    12/6/5*
+letters                  -          -     9/10/8   12/12/10          -          -    10/6/6*    11/7/7*   15/11/11
+home                     -          -     6/4/4*     4/2/2*          -          -     3/2/2*     5/5/4*    11/7/6*
+road                     -          -     6/3/2*     5/4/3*          -          -     6/5/4*     8/4/4*    11/10/9
+OFF6-ON6 good: old 76/120 vs 70/120 +0.050 [-0.067, +0.167]; new 65/120 vs 52/120 +0.108 [-0.008, +0.225];
+both-readers OFF6 61/120 ON6 48/120 +0.108 [-0.008, +0.225]
+OFF6-BOOK ready: old 81/120 vs 42/60 -0.025 [-0.167, +0.117]; new 70/120 vs 32/60 +0.050 [-0.100, +0.200];
+OFF5-ON5 good: old 43/100 vs 46/100 -0.030 [-0.150, +0.090]; new 33/100 vs 36/100 -0.030 [-0.140, +0.080];
+OFF11-ON11 good: old 119/220 vs 116/220 +0.014 [-0.073, +0.100]; new 98/220 vs 88/220 +0.045 [-0.036, +0.132];
+HALF6-ON6 good: old 66/120 vs 70/120 -0.033 [-0.150, +0.083]; new 54/120 vs 52/120 +0.017 [-0.100, +0.133];
+R2-R1 good: old 123/220 vs 99/220 +0.109 [+0.023, +0.195]; new 94/220 vs 81/220 +0.059 [-0.023, +0.141];
+R2-R1 ready: old 136/220 vs 111/215 +0.102 [+0.014, +0.189]; new 106/220 vs 97/215 +0.031 [-0.058, +0.119];
+both-readers R2 91/220 R1 72/220 +0.086 [+0.005, +0.168]
+R3-R1 good: old 144/220 vs 99/220 +0.205 [+0.118, +0.291]; new 112/220 vs 81/220 +0.141 [+0.055, +0.227];
+R3-R1 ready: old 159/220 vs 111/215 +0.206 [+0.123, +0.290]; new 124/220 vs 97/215 +0.112 [+0.020, +0.202];
+both-readers R3 103/220 R1 72/220 +0.141 [+0.059, +0.223]
+R3-R2 good: old 144/220 vs 123/220 +0.095 [+0.009, +0.182]; new 112/220 vs 94/220 +0.082 [-0.009, +0.168];
+R3-R2 ready: old 159/220 vs 136/220 +0.105 [+0.018, +0.186]; new 124/220 vs 106/220 +0.082 [-0.009, +0.168];
+both-readers R3 103/220 R2 91/220 +0.055 [-0.032, +0.141]
+OFFpool-ONpool good: old 242/440 vs 215/440 +0.061 [+0.000, +0.120]; new 192/440 vs 169/440 +0.052 [-0.005, +0.111];
+10,000 within-stratum resamples; seed 0; ranks 250 and 9750. Verifier-only exact (infinite-draw) conditional intervals:
+OFF6 ON6 old +0.050 [-0.067, +0.167] threshold decisions: simulated True exact True
+OFF6 ON6 new +0.108 [-0.017, +0.233] threshold decisions: simulated True exact True
+OFF6 BOOK old -0.025 [-0.167, +0.117] threshold decisions: simulated False exact False
+OFF6 BOOK new +0.050 [-0.100, +0.200] threshold decisions: simulated True exact True
+R3 R1 old +0.205 [+0.118, +0.291] threshold decisions: simulated True exact True
+R3 R1 new +0.141 [+0.055, +0.227] threshold decisions: simulated True exact True
+R3 R2 old +0.095 [+0.009, +0.182] threshold decisions: simulated True exact True
+R3 R2 new +0.082 [-0.005, +0.168] threshold decisions: simulated False exact False
+OFFpool ONpool old +0.061 [+0.000, +0.123] threshold decisions: simulated False exact False
+OFFpool ONpool new +0.052 [-0.007, +0.111] threshold decisions: simulated False exact False
+Quarter audit (exclude rechecks):
+block 1 276 old/new ready 168 118
+block 2 277 old/new ready 173 141
+block 3 277 old/new ready 165 129
+block 4 277 old/new ready 158 149
+Opus minus Astra quarter gaps [50, 32, 36, 9]
+OFF6 order hits=[13, 16, 19, 17] filled=[25, 28, 33, 34]; equal-weight quarters x original fill fraction=0.5418. Weak themes 2/6: water, lamp and wine
+ON6 order hits=[11, 12, 11, 18] filled=[28, 29, 31, 32]; equal-weight quarters x original fill fraction=0.4310. Weak themes 4/6: water, winter, lamp and wine, clothes
+R1 order hits=[15, 24, 17, 25] filled=[54, 52, 50, 59]; equal-weight quarters x original fill fraction=0.3672. Weak themes 8/11: water, winter, lamp and wine, clothes, jade and gold, letters, home, road
+R2 order hits=[15, 27, 27, 25] filled=[49, 57, 61, 53]; equal-weight quarters x original fill fraction=0.4235. Weak themes 7/11: water, lamp and wine, clothes, jade and gold, letters, home, road
+R3 order hits=[28, 33, 26, 25] filled=[61, 53, 55, 51]; equal-weight quarters x original fill fraction=0.5111. Weak themes 4/11: water, clothes, jade and gold, home
+OFF6-ON6 order-standardized (not theme-standardized) +0.1108; separate sensitivity, Astra ready x Opus tags (unadjusted): 65/120 vs 52/120 +0.108 [-0.008, +0.225]
+R2-R1 order-standardized (not theme-standardized) +0.0563; separate sensitivity, Astra ready x Opus tags (unadjusted): 96/220 vs 88/220 +0.036 [-0.050, +0.118]
+R3-R1 order-standardized (not theme-standardized) +0.1439; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 88/220 +0.114 [+0.027, +0.200]
+R3-R2 order-standardized (not theme-standardized) +0.0876; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 96/220 +0.077 [-0.014, +0.164]
+Weak = fewer than 10/20 good
+old delta counts [('m', 0), ('w', 3), ('g', 1), ('c', 4), ('l', -2), ('s', 1), ('u', -1), ('j', 2), ('t', 4), ('h', 6), ('r', 3)] positive 8 zero 1 negative 2
+old theme CI +0.095 [+0.027, +0.164] leave-one-theme-out min=+0.075 max=+0.115
+new delta counts [('m', -3), ('w', 4), ('g', 2), ('c', 4), ('l', 4), ('s', -2), ('u', -2), ('j', -1), ('t', 4), ('h', 2), ('r', 6)] positive 7 zero 0 negative 4
+new theme CI +0.082 [-0.009, +0.168] leave-one-theme-out min=+0.060 max=+0.105
+R3 / R2 shared exact text 43 same theme & text 42
+Verifier-only sensitivity: cancel identical (target,text) slots; resample nonshared ones by arm/theme using original denominator. Not a new primary test.
+old R3-R2 exact with common slots cancelled +0.095 [+0.018, +0.173]
+new R3-R2 exact with common slots cancelled +0.082 [+0.005, +0.159]
+Verifier-only OFF6-ON6 conditional SD 0.0611 observed +1.77 SD; illustrative fixed-SE normal 80% two-sided 5% detectable difference 0.1711
+Verifier-only OFF6-BOOK conditional SD 0.0767 observed +0.65 SD; illustrative fixed-SE normal 80% two-sided 5% detectable difference 0.2149
+Verifier-only R3-R1 conditional SD 0.0433 observed +3.25 SD; illustrative fixed-SE normal 80% two-sided 5% detectable difference 0.1213
+Verifier-only R3-R2 conditional SD 0.0442 observed +1.85 SD; illustrative fixed-SE normal 80% two-sided 5% detectable difference 0.1239
+Verifier-only OFFpool-ONpool conditional SD 0.0299 observed +1.75 SD; illustrative fixed-SE normal 80% two-sided 5% detectable difference 0.0838
+Reconstructed registered VERDICT PARTIAL 2/3 [True, True, False]
+
+NUMBER AUDIT | every numeric token with output line mapping; evidence computed above.
+brief.md:2 1 | output.txt lines: 1
+brief.md:4 35 | output.txt lines: 1
+brief.md:6 2/3 191/273 | output.txt lines: 1 16 21 54 103 134 165
+brief.md:10 20261224 4 35 527 580 1107 1105 60 1167 5.6 35 | output.txt lines: 1 15 21 27 30 36
+brief.md:12 906/1107 0.6390 95% 0.5935 0.6816 0.50 0/10000 1033/1107 | output.txt lines: 22 25 26 164
+brief.md:13 537/1107 664/1107 201 164 37 51/100 60/60 | output.txt lines: 19 22 23 24 36
+brief.md:14 65/120 52/120 76/120 70/120 +0.108 -0.008 +0.225 -0.15 11 +0.050 -0.100 +0.200 | output.txt lines: 54 95 96 164
+brief.md:16 35 | output.txt lines: 1 54
+brief.md:20 1 9600 99/220 81/220 72/220 | output.txt lines: 54 71
+brief.md:21 2 9600 123/220 94/220 91/220 | output.txt lines: 54 74
+brief.md:22 3 38400 144/220 112/220 103/220 | output.txt lines: 54 77
+brief.md:24 3 1 +0.141 +0.055 +0.227 3 2 +0.082 -0.009 +0.168 +0.095 +0.009 +0.182 192/440 169/440 +0.052 -0.005 +0.111 | output.txt lines: 101 102 103
+brief.md:26 35 3 2 42 3 2 | output.txt lines: 1 54 107 111 117
+brief.md:28 50 9 3 2 +0.0876 +0.077 -0.014 +0.164 | output.txt lines: 151 160
+brief.md:32 35 82 75 6 1 | output.txt lines: 122 130 134 141 146
+brief.md:34 4/11 10/20 | output.txt lines: 53 156
+brief.md: 97/97 references present
+index_line.txt:1 35 2/3 906/1107 0.6390 191/273 112/220 81/220 94/220 +0.082 -0.009 +0.168 | output.txt lines: 1 22 71 74 77 102 134 165
+index_line.txt: 11/11 references present
+Both verbatim Chinese examples, reader label, date/run reference, D11 comparator, all result estimates, intervals, and arm names checked.
+PREREG: no discrepancy in tests, controls, seeds, thresholds, split, treatment of empties or verdict. Clerical pre-lock repair and BOOK sentinel issue documented in ADDENDUM. Order weighting and hybrid-tag sensitivity labeled exploratory.
+Independent checks complete. Model unchanged: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+=== FRESH VERIFICATION (same target; no rerating) ===
+Original verifier output SHA256 341a55a902079c48752db7b47d1553d0cb2155ace3373222c99bab96a7e7b3ce, original protocol prefix 98902b1747d9bef76e468f9f55b1a5a36d7272ba676572b70e76022aafc87163
+Prior verdict archived as prior-verdict.txt SHA256 cfc569808857d5d0909a3e920abf60cf5019037ca8d9b520aa0bec4dfeade38d
+Upstream verification replay exact 29913430713dcf5855c217607f1edbe2b66b47dff1755cd4374b7b6303d8b5cc (verifier upstream.py 9d73ba7a7ddfb68361097e5e2bc02040101bb64e3cac59e3622dc3e68cb835e6)
+Earlier verifier numerical replay exact after restoring prior protocol hash in log only.
+Independent raw-join execution fresh.txt 38b55b183ace4b12f82eaab847ea29410c9eb26c0e0dda974c68d70e6559a5c1 (current protocol includes dated note).
+D35-reread-v fresh audit 2026-12-25T22:06:21.213929-05:00 CPU single thread; no generation
+verifier PREREG e8c81d951a342fc23045c96da5fe1cf86bfa80fbdab60b43550031bc9e3986c2 script dec97338c1d31f4baf90c219b4f0bfb4773810257a8cb16fcfc8bd6408f0a0ae weight before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+reread PREREG.md edf5ea7dde7587fd85fde995eb9615e1b1d3af530468c9edb5ba4aeac6a6fc82
+reread commit.json 3ae5be4b306a585d08f2e205b1a2d66f4254db5fb9edb897ea74ca29854eb2c7
+reread ratings.lock 7c23d2b8efe67ba21deb960bc0e2934034ea401e4c7bca89720cd155ad92268c
+reread all.lock 97ef6ea2cd3bf8ba761a2641fc61961a8206426f42fdb90db402b3fbf2bfb17c
+reread key.json 6e1a2caca12f7ebb08b791a299a83253bd95d0b8bf5d2b25d8b30fc8041c6ace
+reread blind.py 880c08fed5662696e742abe1e3cae415371de643b661ec977cd696560cca3c7f
+reread analyze.py 55bf56c3bceba5b8b34dbefbf73274ef14980e16e7e4ebf40db39443b947ed73
+reread output.txt de44dc991d1bd6ef5708003c5df7591daf36a2f388ac43336ed2620b0ec2fa69
+reread brief.md 44ea506a9074bc330462b920a9991172ac84bd34a662d81ba3f9bb9d7e7fd471
+reread index_line.txt 718ab348ad5c7fffa4f698d6c4c16c4cc688d78da14d81c0c027020335986291
+reread ADDENDUM.md 0657cd7ddcf8bcfb49c3368c4d66a32bdcc5dddc329d3cfeecb1919b959742cf
+reread paired.tsv e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+reread delivery.tsv 7fbe21034fdd2c88ab6bff74c889d9fc8d60082d18911d382b4f24d016a2f007
+reread consensus-scrolls.txt 060f387e9d2e4ab61cc18217e74e41c96263df3da80343f84e2a0272c5bb038a
+reread poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+lock chain commit.json 4 2026-12-25T20:23:28-05:00
+lock chain ratings.lock 13 2026-12-25T20:34:46-05:00
+lock chain all.lock 2 2026-12-25T20:35:46-05:00
+mtime inversions in planned order [('judge02.txt', 'judge03.txt')] (pre-lock correction disclosed; timestamps and local hashes cannot prove first access)
+D35 output.txt 05c2260b12862068ae8656cee5b819a5de6c433e45dc10f62e00c886335a2927
+D35 ratings.txt 91b128ef50c96d6b1b242a1c55dff9a03b622dce0d1cb0d0082746fe76df5846
+D35 ratings2.txt f071cb30db8197f28376355ee8451ada682ba126255d5dcabd3d8b69f9a5e929
+D35 sheet.txt 7ba177ff53ef324484c587d9f19768ca7dd898c2cc33c60e7995442e57790716
+D35 sheet2.txt b37282c0079cc96e18a902d0c25337d333467a23a76a9761f3b9059a410bd8e9
+Opus 5.6 raw rows, matched headers/parts, sheet 1 527
+Opus 5.6 raw rows, matched headers/parts, sheet 2 580
+ALL PICKS and hidden key reconciled; slots, filled, empties, sources 1280 1270 10 Counter({'ON5': 5, 'R1': 5})
+Shuffle exact. Sealed 1167 original 1107 distinct 1105 rechecks grade+sets 60/60 correction at 113: ['113', '你也為我去。窗前塵花個。'] 你也0hg
+paired.tsv complete and exact in order
+Guess eligibility exclusive off/on 382 371 intersection 58 drawn 50+50; hits 51/100 Counter({('o', 'o'): 26, ('f', 'o'): 25, ('f', 'f'): 25, ('o', 'f'): 24}) conditional two-sided p 1.0
+Verifier-only power of exact diagnostic under independent, symmetric accuracy 0.50 0.035202
+Verifier-only power of exact diagnostic under independent, symmetric accuracy 0.55 0.135196
+Verifier-only power of exact diagnostic under independent, symmetric accuracy 0.60 0.462100
+Verifier-only power of exact diagnostic under independent, symmetric accuracy 0.65 0.827589
+Verifier-only power of exact diagnostic under independent, symmetric accuracy 0.70 0.979012
+Rubric literal stand-alone 你的時候/我的時候 cap respected 10 冬月 dual tag respected 52 玉兒 with j old/new/total 16 0 16
+POOLED Opus vs Astra ready 664/1107 537/1107 binary agreement 906/1107 κ 0.6390 theme-set exact 1033/1107 38 12 0 | 43 313 37 | 0 164 500 flips 201
+First blind occurrence only Opus vs Astra ready 662/1105 535/1105 binary agreement 904/1105 κ 0.6385 theme-set exact 1031/1105 38 12 0 | 43 313 37 | 0 164 498 flips 201
+sheet 1 Opus vs Astra ready 307/527 249/527 binary agreement 431/527 κ 0.6390 theme-set exact 493/527 25 11 0 | 15 150 19 | 0 77 230 flips 96
+sheet 2 Opus vs Astra ready 357/580 288/580 binary agreement 475/580 κ 0.6385 theme-set exact 540/580 13 1 0 | 28 163 18 | 0 87 270 flips 105
+Verifier-only exact sheet-conditional overlap null P(κ≥observed) 5.34187e-118
+Pooled kappa 0.6390 95% text bootstrap [0.5935, 0.6816] bar 0.50
+Null within-sheet label permutations mean kappa=0.0006 [-0.0578, 0.0571] >=observed 0/10000
+OFF6 filled 120/120 Opus, Astra, intersection good: 76/120 65/120 61/120
+ON6 filled 120/120 Opus, Astra, intersection good: 70/120 52/120 48/120
+OFF5 filled 100/100 Opus, Astra, intersection good: 43/100 33/100 28/100
+ON5 filled 95/100 Opus, Astra, intersection good: 46/100 36/100 33/100
+HALF6 filled 120/120 Opus, Astra, intersection good: 66/120 54/120 52/120
+BOOK D11 ready only 42/60 32/60 shared 30
+R1 filled 215/220 Opus, Astra, intersection good: 99/220 81/220 72/220
+R2 filled 220/220 Opus, Astra, intersection good: 123/220 94/220 91/220
+R3 filled 220/220 Opus, Astra, intersection good: 144/220 112/220 103/220
+R3 <10/20 Weak themes 4/11: water, clothes, jade and gold, home
+95% slot intervals, seed 0 draws 10,000, ranks 250 and 9750
+OFF6-ON6 good: old 76/120 vs 70/120 +0.050 [-0.067, +0.167]; new 65/120 vs 52/120 +0.108 [-0.008, +0.225];
+OFF5-ON5 good: old 43/100 vs 46/100 -0.030 [-0.150, +0.090]; new 33/100 vs 36/100 -0.030 [-0.140, +0.080];
+OFF11-ON11 good: old 119/220 vs 116/220 +0.014 [-0.073, +0.100]; new 98/220 vs 88/220 +0.045 [-0.036, +0.132];
+HALF6-ON6 good: old 66/120 vs 70/120 -0.033 [-0.150, +0.083]; new 54/120 vs 52/120 +0.017 [-0.100, +0.133];
+R2-R1 good: old 123/220 vs 99/220 +0.109 [+0.023, +0.195]; new 94/220 vs 81/220 +0.059 [-0.023, +0.141];
+R3-R1 good: old 144/220 vs 99/220 +0.205 [+0.118, +0.291]; new 112/220 vs 81/220 +0.141 [+0.055, +0.227];
+R3-R2 good: old 144/220 vs 123/220 +0.095 [+0.009, +0.182]; new 112/220 vs 94/220 +0.082 [-0.009, +0.168];
+OFFpool-ONpool good: old 242/440 vs 215/440 +0.061 [+0.000, +0.120]; new 192/440 vs 169/440 +0.052 [-0.005, +0.111];
+OFF6-BOOK ready: old 81/120 vs 42/60 -0.025 [-0.167, +0.117]; new 70/120 vs 32/60 +0.050 [-0.100, +0.200];
+R3-R2 ready: old 159/220 vs 136/220 +0.105 [+0.018, +0.186]; new 124/220 vs 106/220 +0.082 [-0.009, +0.168];
+R3-R1 ready: old 159/220 vs 111/215 +0.206 [+0.123, +0.290]; new 124/220 vs 97/215 +0.112 [+0.020, +0.202];
+R2-R1 ready: old 136/220 vs 111/215 +0.102 [+0.014, +0.189]; new 106/220 vs 97/215 +0.031 [-0.058, +0.119];
+Verifier exact OFF6 ON6 oldgood +0.050 [-0.067, +0.167] lower clears -0.15 True vs MC True
+Verifier exact OFF6 ON6 newgood +0.108 [-0.017, +0.233] lower clears -0.15 True vs MC True
+Verifier exact OFF6 BOOK oldready -0.025 [-0.167, +0.117] lower clears -0.15 False vs MC False
+Verifier exact OFF6 BOOK newready +0.050 [-0.100, +0.200] lower clears -0.15 True vs MC True
+Verifier exact R3 R1 oldgood +0.205 [+0.118, +0.291] lower clears 0 True vs MC True
+Verifier exact R3 R1 newgood +0.141 [+0.055, +0.227] lower clears 0 True vs MC True
+Verifier exact R3 R2 oldgood +0.095 [+0.009, +0.182] lower clears 0 True vs MC True
+Verifier exact R3 R2 newgood +0.082 [-0.005, +0.168] lower clears 0 False vs MC False
+Verifier exact OFFpool ONpool oldgood +0.061 [+0.000, +0.123] lower clears 0 False vs MC False
+Verifier exact OFFpool ONpool newgood +0.052 [-0.007, +0.111] lower clears 0 False vs MC False
+old theme CI +0.095 [+0.027, +0.164] leave-one-theme-out min=+0.075 max=+0.115 [0, 3, 1, 4, -2, 1, -1, 2, 4, 6, 3]
+new theme CI +0.082 [-0.009, +0.168] leave-one-theme-out min=+0.060 max=+0.105 [-3, 4, 2, 4, 4, -2, -2, -1, 4, 2, 6]
+R3 / R2 shared exact text 43 same theme & text 42
+Verifier only, freeze shared picks, independent conditional resampling of unmatched picks per theme, scaled to all slots oldgood +0.095 [+0.018, +0.173]
+Verifier only, freeze shared picks, independent conditional resampling of unmatched picks per theme, scaled to all slots newgood +0.082 [+0.005, +0.159]
+Order gap [50, 32, 36, 9]
+R3-R2 order-standardized (not theme-standardized) +0.0876; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 96/220 +0.077 [-0.014, +0.164]
+both-readers R3 103/220 R2 91/220 +0.055 [-0.032, +0.141]
+R3-R1 order-standardized (not theme-standardized) +0.1439; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 88/220 +0.114 [+0.027, +0.200]
+both-readers R3 103/220 R1 72/220 +0.141 [+0.059, +0.223]
+R2-R1 order-standardized (not theme-standardized) +0.0563; separate sensitivity, Astra ready x Opus tags (unadjusted): 96/220 vs 88/220 +0.036 [-0.050, +0.118]
+both-readers R2 91/220 R1 72/220 +0.086 [+0.005, +0.168]
+OFF6-ON6 order-standardized (not theme-standardized) +0.1108; separate sensitivity, Astra ready x Opus tags (unadjusted): 65/120 vs 52/120 +0.108 [-0.008, +0.225]
+both-readers OFF6 61/120 ON6 48/120 +0.108 [-0.008, +0.225]
+Delivery consensus 191/273 omitted 82 Counter({'keep': 191, 'sense': 75, 'theme': 6, 'both': 1}) {'jade and gold'}
+我的玉兒，你還在嗎？ [(162, '2j', '2-')]
+花開的酒。我記得你。 [(1, '2gl', '1gl')]
+brief.md numeric occurrences literally in source output.txt 97/97 1 35 2/3 191/273 20261224 4 35 527 580 1107 1105 60 1167 5.6 35 906/1107 0.6390 95% 0.5935 0.6816 0.50 0/10000 1033/1107 537/1107 664/1107 201 164 37 51/100 60/60 65/120 52/120 76/120 70/120 +0.108 -0.008 +0.225 -0.15 11 +0.050 -0.100 +0.200 35 1 9600 99/220 81/220 72/220 2 9600 123/220 94/220 91/220 3 38400 144/220 112/220 103/220 3 1 +0.141 +0.055 +0.227 3 2 +0.082 -0.009 +0.168 +0.095 +0.009 +0.182 192/440 169/440 +0.052 -0.005 +0.111 35 3 2 42 3 2 50 9 3 2 +0.0876 +0.077 -0.014 +0.164 35 82 75 6 1 4/11 10/20
+index_line.txt numeric occurrences literally in source output.txt 11/11 35 2/3 906/1107 0.6390 191/273 112/220 81/220 94/220 +0.082 -0.009 +0.168
+Registered VERDICT PARTIAL 2/3 [True, True, False] BOOK not a gate
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 no changes; end of fresh verification
+Power and interpretation: the six-theme margin tests relative rates only. Even a constant rejector gives OFF6 and ON6 good = 0 and difference 0, above -0.15; it would fail agreement and both superiority contrasts. Not evidence by itself for absolute quality or agreement.
+The conditional intervals are not population intervals. Matching on 42 shared theme/text choices changes the lower endpoint, not the registered rule. A different generation batch or a human panel remains untested.
+Verdict of this verification: PASS; file original unchanged. The registered result in the study itself is PARTIAL 2/3.

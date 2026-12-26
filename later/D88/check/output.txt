@@ -1,0 +1,119 @@
+D88-v model check | independent stock causal replay, no incremental decoder or reused CDFs
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu threads 1 device cpu dtype torch.float64
+Vocab 384 unique single tokens incl ＊; id 1 masked post-mixing. Period 128 stride 64
+Stock _push 0-based half-open context+last choice slices [(0, 129), (64, 193), (128, 257)] slide states (length, start, stop) [(129, 64, 129), (193, 128, 193), (257, 192, 257)]
+Greedy edges including prompts 2695 by context size [(1, 384), (2, 384), (65, 1927)]
+All sampled paths 8064 draws by arm {('raw', 0.05): 786432, ('marked', 0.05): 783360, ('raw', 0.1): 393216, ('raw', 0.85): 98304} total 2061312 distinct forced input blocks across all temperatures 6241
+Stock teacher-forcing PASS: T=0 masked argmax decisions 221248 minimum top-two gap 0.0001044107833 max abs gap error 0.0
+T=0.05/0.10 all edge log scores: max absolute error 4.884981308350689e-15
+All nonzero T uniform draws inside independently calculated CDF bins, minimum boundary distance 3.206919252374263e-08 checks by T {0.0: 221248, 0.05: 1569792, 0.1: 393216, 0.85: 98304}
+Direct free-running stock _push/forward PASS 貓 0.05 total length 257 prefix '貓。~我也聽見了。我也聽見了。我也聽見了'
+Direct free-running stock _push/forward PASS ~貓 0.05 total length 257 prefix '~貓上的。我的名字。我的名字。我的名字。'
+Direct free-running stock _push/forward PASS 貓 0.10 total length 257 prefix '貓。~我也來。我也來。我也來。我也來。我'
+Direct free-running stock _push/forward PASS 貓 0.85 total length 257 prefix '貓。來。~一絲以雪。君同憶君名。~初聲。'
+Direct free-running stock _push/forward PASS 愛 0.00 total length 449 prefix '愛你。~我也聽見了。我也聽見了。我也聽見'
+Direct free-running stock _push/forward PASS ~喚 0.00 total length 833 prefix '~喚你。~喚我。喚你。~喚我。喚你。~喚'
+Direct free-running stock _push/forward PASS ＊ 0.00 total length 257 prefix '＊。~我也聽見了。我也聽見了。我也聽見了'
+Direct free-running stock _push/forward PASS ~春 0.00 total length 257 prefix '~春來了。春來了。春來了。春來了。春來了'
+Direct free-running stock _push/forward PASS 思 0.00 total length 449 prefix '思君。~君。君。~君。君。~君。君。~君'
+Poem matches stock generate seed 20261225
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY PASS
+
+D88-v | global graph, tables, controls and claims
+All 19 D88 files unchanged vs source_initial.json; original output.txt e6cc2f5ebb2acacfb80eabc3f0b7dd7076e2d4337980286374bf24a71ccf3890
+authenticated against D88 output PREREG.md 3aca276336463f9a0165c29eb60c19c877d22c42e2dc61f8b519c717b3b18b38
+authenticated against D88 output analyze.py 8c2e2f61532232bccae7ac285424ac3cfd6481706d8b539e95a4c2a6e66fb11b
+authenticated against D88 output report.py c0f68f7637f1bfd743d8bf5a25ee289d6e5a6cf445033121d9e4dd1261c53c5d
+authenticated against D88 output edges.jsonl c8cee2e67ac08bb76eacc52717b2af4d71ad1d82aaefee8afded3598affd4bfd
+authenticated against D88 output samples.jsonl ad490ec837f04752568a6d43bcc360f47bd2158dc7c975a7fb41da0dd73bf210
+authenticated against D88 output alphabet.json 3836ce81f723f8c680d4656904e539030e9a87c34337139a880a6580751a2965
+authenticated against D88 output poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+authenticated against D88 output openings.tsv 4ce4c9a9011430b67a3ffa43ff91220023157631d836e19a84df9b60722c2df0
+authenticated against D88 output samples.tsv 83fa3dcc19a9eb330617db6e691b4d695e552ee4b2c690d7d24d2a0951e1b3d0
+authenticated against D88 output orbits.tsv 5c69ed579f06c1917889b0d806424711729ba917df1a34cd08cc886914acdd69
+authenticated against D88 output basins.tsv e384433739ad4b2fed733e496528a3540b6cf6493b585e1bdb18eaa3c3bde212
+Compatible chronology (not independent timestamping): PREREG.md 2026-12-25T19:31:09-05:00; analyze.py 2026-12-25T19:33:58-05:00; alphabet.json 2026-12-25T19:34:23-05:00; edges.jsonl 2026-12-25T20:01:09-05:00; samples.jsonl 2026-12-25T20:01:09-05:00; compute.log 2026-12-25T20:01:11-05:00; report.py 2026-12-25T20:04:09-05:00; output.txt 2026-12-25T20:07:08-05:00; brief.md 2026-12-25T20:08:21-05:00
+Synthetic controls PASS: independent phases; shared last 64 but not a cycle; chain beyond cap; perturbed period; seam-only 愛你.
+Peeled 1927 slide states; 1247 cyclic states in 475 state orbits, 407 primitive text cycles across all regimes.
+Greedy 768 sampled 8064 max edges to proof 13 cap 64; censored 0; all stored states reachable.
+All TSV fields checked: openings 768 samples 8064 orbits 475 basins 407 max probability difference 9.103828801926284e-15
+
+Independent recalculation | original output line references
+L53 raw N=384 unique first pages 51 orbits 32 refrains 25 singleton 8, on first slide 129 384/384; proof by 1025 384/384 latest 449; periods 2 to 6, skip median 2.0 max 49
+top five 302/384 = 78.65% 愛你 167/384 = 43.49% opening in refrain 7/384 = 1.82% mean initial and on-cycle 0.69291484 0.98993692
+L276 D True T=0.05 128 draws 69.29% 98.99% difference +29.70 pp
+  raw rank 1 我也愛你。~ 105
+  raw rank 2 我也聽見了。 82
+  raw rank 3 我也愛你。 58
+  raw rank 4 我的名字。 35
+  raw rank 5 我也來。 22
+L76 marked N=384 unique first pages 168 orbits 136 refrains 127 singleton 105, on first slide 129 380/384; proof by 1025 384/384 latest 833; periods 1 to 11, skip median 2.0 max 436
+top five 185/384 = 48.18% 愛你 64/384 = 16.67% opening in refrain 107/384 = 27.86% mean initial and on-cycle 0.61722824 0.97234583
+L99 raw_no_signs N=376 unique first pages 51 orbits 32 refrains 25 singleton 8, on first slide 129 376/376; proof by 1025 376/376 latest 449; periods 2 to 6, skip median 2.0 max 49
+top five 294/376 = 78.19% 愛你 161/376 = 42.82% opening in refrain 6/376 = 1.60% mean initial and on-cycle 0.69688746 0.98980588
+L122 marked_no_signs N=376 unique first pages 167 orbits 136 refrains 127 singleton 105, on first slide 129 372/376; proof by 1025 376/376 latest 833; periods 1 to 11, skip median 2.0 max 436
+top five 178/376 = 47.34% 愛你 59/376 = 15.69% opening in refrain 105/376 = 27.93% mean initial and on-cycle 0.61491113 0.97190537
+L145 raw/marked same text 93/384 = 24.22%
+L153 愛 你。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了 skip 3 repeat 我也聽見了。 rotation 我也聽見了。
+L160 春 來。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。 skip 1 repeat 。~我也愛你 rotation 我也愛你。~
+L178 ~春 來了。春來了。春來了。春來了。春來了。春來了。春來了。春來了。春 skip 0 repeat 來了。春 rotation 春來了。
+L186 raw weakest 識思憶 common page for 君。~君。 P128 17.33% own 0/24 = 0.00% to 君。~ 21
+L182,188 ~喚 first slide period 7 further matches 197 next predicted ~ actual 喚 skip generated 436 true 喚我。喚你。
+
+Near-zero recomputation: chance by averaging each actual destination’s match over all candidate opener labels.
+L192 raw T=0.05 reps 8 to length 257 draws 256 on 3064/3072 = 99.74% same motif 2397/3072 = 78.03% chance 15.92% verbatim 2115/3072 = 68.85%
+replicate range 75.26% to 80.47% diverged then same 282/957 = 29.47% by draw 16 782/957 = 81.71%
+fixed-opener retention SE=0.006532
+fixed-opener lift SE=0.006544
+Audit-only simultaneous 95% lower limits if tapes independent: retention 75.58% vs 60%; lift 58.99 pp vs 15 pp
+Audit-only shuffled labels (seed 88261225): mean 15.90% max 21.26% passing C 0 of 500
+Would pass registered raw T=0.05 C thresholds: True (descriptive only outside primary arm)
+L208 marked T=0.05 reps 8 to length 257 draws 255 on 3052/3072 = 99.35% same motif 2141/3072 = 69.69% chance 5.36% verbatim 1857/3072 = 60.45%
+replicate range 67.19% to 71.88% diverged then same 284/1215 = 23.37% by draw 16 1021/1215 = 84.03%
+fixed-opener retention SE=0.006978
+fixed-opener lift SE=0.006957
+Would pass registered raw T=0.05 C thresholds: True (descriptive only outside primary arm)
+L224 raw T=0.10 reps 4 to length 257 draws 256 on 1399/1536 = 91.08% same motif 852/1536 = 55.47% chance 14.55% verbatim 581/1536 = 37.83%
+replicate range 54.43% to 57.03% diverged then same 271/955 = 28.38% by draw 16 727/955 = 76.13%
+fixed-opener retention SE=0.011767
+fixed-opener lift SE=0.011490
+Would pass registered raw T=0.05 C thresholds: False (descriptive only outside primary arm)
+L240 raw T=0.85 reps 1 to length 257 draws 256 on 3/384 = 0.78% same motif 16/384 = 4.17% chance 2.97% verbatim 0/384 = 0.00%
+replicate range 4.17% to 4.17% diverged then same 16/384 = 4.17% by draw 16 384/384 = 100.00%
+Would pass registered raw T=0.05 C thresholds: False (descriptive only outside primary arm)
+L254 raw_no_signs T=0.05 reps 8 to length 257 draws 256 on 3000/3008 = 99.73% same motif 2349/3008 = 78.09% chance 15.76% verbatim 2081/3008 = 69.18%
+replicate range 75.27% to 80.32% diverged then same 268/927 = 28.91% by draw 16 764/927 = 82.42%
+fixed-opener retention SE=0.006576
+fixed-opener lift SE=0.006587
+Would pass registered raw T=0.05 C thresholds: True (descriptive only outside primary arm)
+L273-277 raw registered A B C D: [True, False, True, True] PARTIALLY SUPPORTED 3/4
+D88 L38 original instrument max_abs_logp_err 1.2e-14 as logged (analyze.py:121-133,219-220); threshold 1e-9. Counts reconcile. Direct checks L8,10,12,14,16,18.
+Checked 123 labeled source fragments against recalculated statistics and original gates.
+brief.md 2 → D88 output 1 : 1
+brief.md 4 → D88 output 1 : 88
+brief.md 8 → D88 output 1,5,53,277 : 3/4 0 25
+brief.md 10 → D88 output 47 : 128 64 65 0
+brief.md 12 → D88 output 47,53,54,57,59 : 384/384 129 449 51 32 25 2 6 2 49
+brief.md 14 → D88 output 55 : 302/384 78.65%
+brief.md 18 → D88 output 63 : 105
+brief.md 19 → D88 output 64 : 82
+brief.md 20 → D88 output 65 : 58
+brief.md 21 → D88 output 66 : 35
+brief.md 22 → D88 output 67 : 22
+brief.md 24 → D88 output 56 : 167/384 43.49%
+brief.md 26 → D88 output 192 : 256
+brief.md 30 → D88 output 192,193,194,195 : 0.05 8 99.74% 78.03% 15.92% 68.85%
+brief.md 31 → D88 output 224,225,226,227 : 0.10 4 91.08% 55.47% 14.55% 37.83%
+brief.md 32 → D88 output 240,241,242,243 : 0.85 1 0.78% 4.17% 2.97% 0.00%
+brief.md 34 → D88 output 192,194,195,196,256 : 0.05 2397/3072 75.26% 80.47% 282/957 78.09%
+brief.md 36 → D88 output 186,276 : 0.05 128 69.29% 98.99% 17.33% 0/24 21
+brief.md 38 → D88 output 47,56,76,79,145,208,210 : 136 127 105 107/384 7/384 93/384 0.05 257 69.69% 5.36%
+brief.md 40 → D88 output 38,50 : 768 8064 1.2e-14
+brief.md 44 → D88 output 192,195 : 782/957 0.05 16
+brief.md 46 → D88 output 182,188 : 7 197 436
+brief.md numeric occurrences 79/79
+index_line.txt 1 → D88 output 1,5,53,54,55,56,76,192,194,277 : 88 3/4 384/384 32 25 78.65% 43.49% 0.05 78.03% 15.92% 127
+index_line.txt numeric occurrences 11/11
+Source integrity after audit PASS. AUDIT COMPLETE.

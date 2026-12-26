@@ -1,0 +1,31 @@
+D35-reread-v | OPTIONAL UPSTREAM AUDIT | archived stimuli, not a new read or yield experiment
+before model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU, torch threads 1
+Ritual 20261225 reproduced, sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+input ../20261224-wave3-D23/poems2.json.gz 6fc74a1b9a99785f148749cecd9af06b05b9c28d365fc068e32a2b52c2154868
+input ../20261224-wave4-D35/poems-off.json.gz 5b668b09ceb61c1de2910311d44b65f999c3900a32a0298132ab6d91b13e7ceb
+input ../20261224-wave4-D35/poems2-on-0.json.gz 29de70dcfb22251581f4a9a25d2656a8a14214ae6c18a5a7ad030a9115da3962
+input ../20261224-wave4-D35/poems2-off-0.json.gz 8b5651af3a79df07bebe7bcb3d0f916fc55bf04f97d6b0f4290e7f24a87bc067
+input ../20261224-wave4-D35/poems2-off-1.json.gz d104d9a357540eb523a20af19fc6c35499aaad484b25f94ef66749545d2ae9a4
+input ../20261224-wave4-D35/poems2-off-2.json.gz c133e8b5d08922c89395d25d5902e57f6aea2d4614998294a071f28c34bcefec
+input ../20261224-wave4-D35/poems2-off-3.json.gz 0fedcaedb236f792d65aca3a15580e08239d94f8a50f10af9e175ffd1313b0a8
+ON pointer on poems 9600 first/last regenerated OK 260000 269599
+OFF pointer off poems 9600 first/last regenerated OK 260000 269599
+R1 pointer on poems 9600 first/last regenerated OK 300000 309599
+R3.0 pointer off poems 9600 first/last regenerated OK 300000 309599
+R3.1 pointer off poems 9600 first/last regenerated OK 309600 319199
+R3.2 pointer off poems 9600 first/last regenerated OK 319200 328799
+R3.3 pointer off poems 9600 first/last regenerated OK 328800 338399
+D23 blocked lines 2154
+R1 on 9600 R2 off 9600 R3 off 38400 R2 exact prefix
+ON candidates by theme 263 66 273 56 33 49 248 51 33 20 54
+OFF candidates by theme 533 114 515 134 69 119 455 83 46 38 107
+HALF candidates by theme 265 60 261 67 36 53 230 38 22 16 49
+R1 candidates by theme 252 61 265 48 29 41 202 47 47 17 47
+R2 candidates by theme 520 93 500 121 70 101 466 63 58 36 100
+R3 candidates by theme 2051 409 2095 477 223 471 1863 312 211 147 388
+Distinct candidates scored with intact model including BOOK 9693
+All ranked slots reproduced: 1280 including 10 empty; D11 printed BOOK 60 in order, D23 original ON6 120 in order, all reported confidence scores match
+sheet.txt 527 reproduced incl order
+sheet2.txt 580 reproduced incl order
+after model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged

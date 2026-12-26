@@ -1,0 +1,51 @@
+stock START 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+threads 1 nice 15 device cpu dtype torch.float64
+stock 0.85 replay original 10 of 10 plus natural and paired example source seeds [53000001, 53000015, 53000075, 53032223, 53064445, 53096667, 53128889, 53161111, 53193333, 53225555, 53257777, 53290000] and ritual seed 20261225 PASS
+progress U 543 seconds 15.69
+progress U 1051 seconds 25.1
+progress U 1505 seconds 37.5
+progress U 2015 seconds 52.52
+progress U 2536 seconds 79.2
+progress U 3017 seconds 115.13
+progress U 3529 seconds 146.1
+progress U 4045 seconds 194.19
+U stock replay all arms {'q': 4096, 'd': 4096, 'ex': 4096, 'qoff': 4096, 'doff': 4096, 'minusq': 3853, 'minusd': 3853} arms 28186 draws 450976 hybrid departures 1757 early forks 82 PASS
+4096 U_？vs。 complete left=99.829% (4089) right=99.854% (4090) delta_pp -0.024 [-0.131, +0.083]
+4096 U_？vs。 Q left=15.649% (641) right=14.502% (594) delta_pp +1.147 [+0.515, +1.780]
+C False upper<3 True discordant Counter({0: 3921, 1: 111, -1: 64}) SE_pp=0.323 MDE80_pp=0.903
+Exact sign reversal p for 0 not 3 0.00047209265784147603
+4096 U_？vs。 diffQ left=14.355% (588) right=13.306% (545) delta_pp +1.050 [+0.425, +1.675]
+4096 U_？vs。 我 left=52.197% (2138) right=50.000% (2048) delta_pp +2.197 [+1.484, +2.910]
+4096 U_？vs。 uptake left=14.648% (600) right=15.332% (628) delta_pp -0.684 [-1.249, -0.118]
+4096 U_？vs。 Iuptake left=8.447% (346) right=8.154% (334) delta_pp +0.293 [-0.181, +0.767]
+4096 U_？vs。 qsign left=18.042% (739) right=6.641% (272) delta_pp +11.401 [+10.360, +12.443]
+4096 U_！vs。 Q left=15.869% (650) right=14.502% (594) delta_pp +1.367 [+0.639, +2.095]
+4096 U_！vs。 qsign left=6.250% (256) right=6.641% (272) delta_pp -0.391 [-1.074, +0.293]
+4096 U_？vs！ Q left=15.649% (641) right=15.869% (650) delta_pp -0.220 [-0.881, +0.442]
+4096 U_？vs！ qsign left=18.042% (739) right=6.250% (256) delta_pp +11.792 [+10.730, +12.854]
+4096 U_OFF_？vs。 Q left=8.350% (342) right=7.397% (303) delta_pp +0.952 [+0.449, +1.456]
+4096 U_OFF_？vs。 qsign left=8.398% (344) right=7.031% (288) delta_pp +1.367 [+0.849, +1.885]
+3853 U_嗎？vs bare？ Q left=15.910% (613) right=5.866% (226) delta_pp +10.044 [+8.999, +11.089]
+3853 U_嗎？vs bare？ qsign left=18.246% (703) right=14.923% (575) delta_pp +3.322 [+2.144, +4.500]
+3853 U_嗎。vs bare。 Q left=14.638% (564) right=5.217% (201) delta_pp +9.421 [+8.408, +10.435]
+3853 U_嗎。vs bare。 qsign left=6.748% (260) right=4.983% (192) delta_pp +1.765 [+0.995, +2.534]
+paired arm and interval comparisons PASS 42
+shared races net extra ？ 467 same generated prefix 338 minimum flip (53000075, '你還記得嗎', '我還在嗎？', '我還在嗎。')
+post hoc discordance under this coupling (stripped first line, miss = None) {('words_same', 'closing_differs'): 350, ('words_same', 'closing_same'): 2987, ('words_differ', 'closing_differs'): 285, ('words_differ', 'closing_same'): 474}
+complete 99.829% 99.829% 99.829% 99.854% total -0.024 [-0.131, +0.083] input -0.012 [-0.111, +0.086] slot -0.012 [-0.066, +0.041]
+Q 15.649% 15.503% 14.624% 14.502% total +1.147 [+0.515, +1.780] input +1.013 [+0.418, +1.609] slot +0.134 [-0.064, +0.333]
+diffQ 14.355% 14.209% 13.428% 13.306% total +1.050 [+0.425, +1.675] input +0.916 [+0.322, +1.509] slot +0.134 [-0.053, +0.321]
+我 52.197% 52.222% 49.902% 50.000% total +2.197 [+1.484, +2.910] input +2.258 [+1.552, +2.964] slot -0.061 [-0.154, +0.032]
+uptake 14.648% 15.161% 14.819% 15.332% total -0.684 [-1.249, -0.118] input -0.171 [-0.692, +0.350] slot -0.513 [-0.744, -0.281]
+qsign 18.042% 6.641% 17.236% 6.641% total +11.401 [+10.360, +12.443] input +0.403 [-0.068, +0.873] slot +10.999 [+10.083, +11.914]
+Crossed replay PASS
+progress S 507 seconds 201.26
+progress S 1026 seconds 204.42
+progress S 1508 seconds 209.47
+progress S 2006 seconds 215.06
+S stock replay all arms {'q': 2048, 'd': 2048} arms 4096 draws 65536 hybrid departures 0 early forks 0 PASS
+2048 S_？vs。 Q left=3.320% (68) right=2.539% (52) delta_pp +0.781 [+0.276, +1.287]
+2048 S_？vs。 qsign left=11.328% (232) right=2.979% (61) delta_pp +8.350 [+7.128, +9.571]
+paired arm and interval comparisons PASS 7
+stock END 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 seconds 215.79
+fresh pairs PASS

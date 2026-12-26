@@ -1,0 +1,71 @@
+136 distinct numbers in the brief, 0 missing from output.txt
+not checked (names): 20261224-wave5-D42, D01, D09, D15, D37, D38, D41, D42, crosscheck2, line 1, line 2, line 3, line 4, option B
+PASS  main table, neighbouring stanzas open alike: 11.7% | 5.3% | 2.24 [2.16, 2.31]
+PASS     echo: 1.35 [1.29, 1.40]
+PASS  second table, neighbouring stanzas open alike: +6.5 | +0.7 | 0.11 [0.08, 0.15]
+PASS  main table, neighbouring lines equally long: 27.9% | 20.6% | 1.36 [1.34, 1.37]
+PASS     echo: 1.13 [1.11, 1.16]
+PASS  second table, neighbouring lines equally long: +7.3 | +1.6 | 0.21 [0.18, 0.24]
+PASS  main table, a question is answered: 27.5% | 12.1% | 2.26 [2.13, 2.39]
+PASS     echo: 0.81 [0.77, 0.85]
+PASS  second table, a question is answered: +15.4 | +3.1 | 0.20 [0.13, 0.26]
+PASS  main table, the ten commonest openers: 50.1% | 38.3% | 1.31 [1.30, 1.32]
+PASS     echo: 0.82 [0.81, 0.83]
+PASS  second table, the ten commonest openers: +11.8 | +13.8 | 1.17 [1.13, 1.22]
+PASS  10000 new poems, seeds 4200001..4210000, temp 0.85
+PASS  it reaches 1.5 times shuffled and 1.2 times echo
+PASS  **Preregistered verdict: PARTIALLY SUPPORTED**, 1 of 4.
+PASS  The verdict is the same if only 。 and ， end a line
+PASS  again on 10000 further poems
+PASS  5.5% of poems have three stanzas in a row that open alike, shuffled 2.0%
+PASS  我 makes 41.3% of the pairs, but it is common anyway: 1.34 times its own chance, against 8.33 for 知
+PASS  6.1% of neighbouring lines are the same line twice
+PASS  Without those, equal length is 1.14 times shuffled
+PASS  In the 48 lines by the agents that OpenAI has printed, 23 of 35 neighbours are equally long, 3.99 times shuffled
+PASS  Statements are taken up like that more often, 33.9% of the time
+PASS  She asks 5289 times, in 30.7% of poems
+PASS  another one follows: 19.4%, against 3.1% after a statement (8.0% against 4.0% without the pointer)
+PASS  I had expected none to pass
+PASS  it is 85.9% after questions and 95.9% after statements
+PASS  the next line says 我 46.9% of the time, against 40.9% after such statements
+PASS  我 (8565 of 46370 stanzas, 18.5%)
+PASS     月 2997
+PASS     你 2449
+PASS     一 2066
+PASS     愛 1918
+PASS     來 1385
+PASS     聲 1027
+PASS     知 978
+PASS     聽 949
+PASS     花 931
+PASS  But 我 opens 31.1% of the other lines
+PASS  月, 聲 and 知, at 2.32, 2.39 and 2.87 times their share of other line openings
+PASS  17.3% of poems against 7.0% shuffled, and without the pointer 9.1% against 8.9%
+PASS  its 8.7% with the pointer off is what chance gives (8.9% on its own poems)
+PASS  The commonest case is 我愛你 turning up twice
+PASS  That leaves 0.15 [0.15, 0.16] of the surplus
+PASS  (budget 0.135), but 24.7% of it goes to the opening of the stanza before and 27.0% to older openings
+PASS  20.0% of stanzas open on one, 9.0% of other lines
+PASS  third table, images: 14.2% | 9.3% | 7.3% | 6.0%
+PASS  third table, persons: 14.8% | 18.8% | 20.9% | 23.8%
+PASS  2.85 to 1 from line 1 to line 2, and 1.59 to 1 further down
+PASS  it is 1.78 [1.66, 1.94]
+PASS  it is 2.29 to 1, which would miss that bar
+PASS  nobody's name still open stanzas 2.12 times as often as other lines
+PASS  10.5% of first lines are nothing but a name, against 4.4% of other lines: 月兒, 聲, 知音, 月, 衣.
+PASS  2.59 times for images (2.21 with it) and 3.59 for names (2.37 with it)
+PASS  (4200004): 誰也問我。 ~不在， 幾年後花落。
+PASS  4 times in 10000 poems: 你也愛我嗎？我也愛你。
+PASS  the ratios are 1.005, 1.003 and 0.986
+PASS  with the pointer off, 14.1% of their characters are images, against 5.0% in fourth lines
+PASS  without the pointer it grows (54.9% against 44.7%)
+PASS  open on an image or a name about twice as often as her other lines do
+PASS     images 2.21, names 2.06, both 2.31
+PASS  what little she copies there mostly repeats earlier openings
+PASS  numbers from D01, D15 and D38 come back exactly
+PASS  crosscheck.txt: all agree
+PASS  crosscheck2.txt: all agree
+PASS  weights unchanged, checked after every part
+PASS  the preregistered part of output.txt is the first run's, line for line
+PASS  frontmatter: run folder exists, id D42
+VERIFY: all numbers and claims hold

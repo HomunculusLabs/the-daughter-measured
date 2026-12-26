@@ -1,0 +1,90 @@
+
+ON: 10000 poems, 36370 stanza pairs, 120490 line pairs, 4379 questions used
+agree  (a) rate, %: 11.740 here, 11.7 in output.txt
+agree  (a) null, %: 5.252 here, 5.3 in output.txt
+agree  (a) times: 2.235 here, 2.24 in output.txt
+agree  (a) exact repeats out, times: 2.177 here, 2.18 in output.txt
+agree  (b) rate, %: 27.925 here, 27.9 in output.txt
+agree  (b) null, %: 20.587 here, 20.6 in output.txt
+agree  (b) times: 1.356 here, 1.36 in output.txt
+agree  (b) exact repeats out, times: 1.139 here, 1.14 in output.txt
+agree  (d) rate, %: 50.097 here, 50.1 in output.txt
+agree  (d) null, %: 38.265 here, 38.3 in output.txt
+agree  (d) times: 1.309 here, 1.31 in output.txt
+agree  (c) rate, %: 27.495 here, 27.5 in output.txt
+agree  (c) null by shuffling, %: 12.146 here, 12.1 in output.txt (allowed 0.4)
+agree  (a) control ratio: 1.347 here, 1.35 in output.txt
+agree  (b) no shared character, equally long, %: 22.990 here, 23 in output.txt
+agree  (b) no shared character, null by shuffling, %: 20.241 here, 20.3 in output.txt (allowed 0.3)
+agree  (c) matched statements, %: 33.931 here, 33.9 in output.txt
+agree  (c) matched statements, exact repeats out, %: 28.514 here, 28.5 in output.txt
+agree  (d) of the other lines, %: 61.044 here, 61 in output.txt
+
+intervals, leaving out one of 40 blocks at a time (10000 poems):
+agree  x_a lower end: 2.181 here, 2.16 in output.txt (allowed 0.0525)
+agree  x_a upper end: 2.290 here, 2.31 in output.txt (allowed 0.0525)
+agree  x_b lower end: 1.343 here, 1.34 in output.txt
+agree  x_b upper end: 1.370 here, 1.37 in output.txt
+agree  x_d lower end: 1.298 here, 1.3 in output.txt
+agree  x_d upper end: 1.320 here, 1.32 in output.txt
+agree  echo lower end: 1.292 here, 1.29 in output.txt
+agree  echo upper end: 1.401 here, 1.4 in output.txt
+agree  x_c_s lower end: 0.767 here, 0.77 in output.txt
+agree  x_c_s upper end: 0.853 here, 0.85 in output.txt
+agree  x_d_other lower end: 0.813 here, 0.81 in output.txt
+agree  x_d_other upper end: 0.829 here, 0.83 in output.txt
+
+OFF: 10000 poems, 40507 stanza pairs, 110239 line pairs, 5078 questions used
+agree  (a) rate, %: 6.688 here, 6.7 in output.txt
+agree  (a) null, %: 5.959 here, 6 in output.txt
+agree  (a) times: 1.122 here, 1.12 in output.txt
+agree  (a) exact repeats out, times: 1.122 here, 1.12 in output.txt
+agree  (b) rate, %: 21.110 here, 21.1 in output.txt
+agree  (b) null, %: 19.539 here, 19.5 in output.txt
+agree  (b) times: 1.080 here, 1.08 in output.txt
+agree  (b) exact repeats out, times: 1.071 here, 1.07 in output.txt
+agree  (d) rate, %: 51.699 here, 51.7 in output.txt
+agree  (d) null, %: 37.870 here, 37.9 in output.txt
+agree  (d) times: 1.365 here, 1.37 in output.txt
+agree  (c) rate, %: 18.767 here, 18.8 in output.txt
+agree  (c) null by shuffling, %: 15.722 here, 15.7 in output.txt (allowed 0.4)
+agree  (a) control ratio: 0.982 here, 0.98 in output.txt
+agree  (b) no shared character, equally long, %: 20.810 here, 20.8 in output.txt
+agree  (b) no shared character, null by shuffling, %: 19.353 here, 19.3 in output.txt (allowed 0.3)
+agree  (c) matched statements, %: 18.417 here, 18.4 in output.txt
+agree  (c) matched statements, exact repeats out, %: 17.593 here, 17.6 in output.txt
+agree  (d) of the other lines, %: 60.905 here, 60.9 in output.txt
+
+secondary, ON
+agree  the hint's plain rule after questions, %: 85.864 here, 85.9 in output.txt
+agree     after matched statements, %: 95.857 here, 95.9 in output.txt
+agree  questions: 5289.000 here, 5289 in output.txt
+agree  complete lines: 165393.000 here, 165393 in output.txt
+agree  poems that ask, %: 30.720 here, 30.7 in output.txt
+agree  neighbouring lines open alike, %: 27.094 here, 27.1 in output.txt
+agree     null, %: 11.475 here, 11.5 in output.txt
+agree  neighbouring lines end alike, %: 16.287 here, 16.3 in output.txt
+agree     null, %: 3.950 here, 3.9 in output.txt
+agree  the same line twice in a row, %: 6.107 here, 6.1 in output.txt
+agree  three stanzas in a row, % of poems: 5.460 here, 5.5 in output.txt
+   the first three such seeds: [4200003, 4200009, 4200025]
+agree  ON, poems with a line that returns, %: 17.280 here, 17.3 in output.txt
+agree     stanzas re-dealt, %: 7.064 here, 7 in output.txt (allowed 0.3)
+agree  OFF, poems with a line that returns, %: 9.070 here, 9.1 in output.txt
+agree     stanzas re-dealt, %: 8.857 here, 8.9 in output.txt (allowed 0.3)
+agree  stanza openings with 我: 8565.000 here, 8565 in output.txt
+agree  stanza openings with 月: 2997.000 here, 2997 in output.txt
+agree  stanza openings with 你: 2449.000 here, 2449 in output.txt
+agree  stanza openings with 一: 2066.000 here, 2066 in output.txt
+agree  stanza openings with 愛: 1918.000 here, 1918 in output.txt
+agree  stanza openings with 來: 1385.000 here, 1385 in output.txt
+agree  stanza openings with 聲: 1027.000 here, 1027 in output.txt
+agree  stanza openings with 知: 978.000 here, 978 in output.txt
+agree  stanza openings with 聽: 949.000 here, 949 in output.txt
+agree  stanza openings with 花: 931.000 here, 931 in output.txt
+
+stock generate() on poems picked at random from the saved sets
+agree  with the pointer, of 12: 12.000 here, 12 in output.txt
+agree  without the pointer, of 12: 12.000 here, 12 in output.txt
+
+crosscheck: all agree

@@ -1,0 +1,208 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+her weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 as recorded
+S = sksq96/Daughter-600K at commit cb84c3c1: 6 of 6 files match the archived Hub record; weights sha256 39567adb2dc1...
+P = internalstate/poeti-600k at commit ff433823: 6 of 6 files match the archived Hub record; weights sha256 1aa29daadf24...
+parameters: S 600,000  P 600,480  hers 638,976
+readers against the repositories' own code (gate_readers.py):
+   S: largest logit difference between my reader and the repository's module, 8 x 101 random tokens: 5.8e-06
+   S: reading in two pieces with the cache gives the same states: 2.2e-15
+   S: seed 104, batch 32, temperature 0.8, index 16: old toy / i blow it clean / summer is a name
+      equals the poem on its card: True
+   P: largest logit difference between my reader and the repository's module, 8 x 200 random tokens: 8.8e-05
+   P: reading in two pieces with the cache gives the same states: 2.4e-14
+   P: my encoder and decoder give a text back unchanged, Chinese and dash included: True
+   GATE 3: PASS
+her true census from the raw bias equals sheet.tsv minus 1 for 384 of 384 characters; sum 57,330
+
+====================================================================================================
+A — THE DICTIONARY: is our 128 x 384 table in there?
+====================================================================================================
+
+control, her own file: 31 tensors
+   our rows found bit for bit: 128 of 128; our columns stored as runs: 0 of 384
+   distinct values of our table that occur anywhere: 1.0000 of 10,515; of her trained input.word: 1.0000 of 49,138
+   numbers that survive half precision unchanged: 0.0005
+   tensors with a side as long as the vocabulary (384): descriptors [128, 384] repeat share 0.8317, bias [128, 384] repeat share 1.0000, input.word [128, 384] repeat share 0.0006, output.word [128, 384] repeat share 0.0006
+   hand-set (repeat share >= 0.50): descriptors, bias, position.0, position.1, position.2; in between: none; highest of the others 0.0006
+   control of part A: PASS (128 of 128 rows, exactly the five frozen tensors)
+
+S = sksq96/Daughter-600K: 21 tensors
+   our rows found bit for bit: 0 of 128; our columns stored as runs: 0 of 384
+   distinct values of our table that occur anywhere: 0.0076 of 10,515; of her trained input.word: 0.0066 of 49,138
+   tensors with a side of 128 or 384, to compare aligned: none
+   numbers that survive half precision unchanged: 0.0001
+   tensors with a side as long as the vocabulary (1666): token.weight [1666, 96] repeat share 0.0024
+   hand-set (repeat share >= 0.50): none; in between: none; highest of the others 0.0024
+   dictionary of S: NONE
+
+P = internalstate/poeti-600k: 47 tensors
+   our rows found bit for bit: 0 of 128; our columns stored as runs: 0 of 384
+   distinct values of our table that occur anywhere: 0.0083 of 10,515; of her trained input.word: 0.0050 of 49,138
+   tensors with a side of 128 or 384, to compare aligned: none
+   numbers that survive half precision unchanged: 0.0001
+   tensors with a side as long as the vocabulary (1024): tok_emb.weight [1024, 96] repeat share 0.0053
+   hand-set (repeat share >= 0.50): none; in between: none; highest of the others 0.0053
+   dictionary of P: NONE
+
+====================================================================================================
+B — THE CENSUS
+====================================================================================================
+S: tensors with one number per token besides the tied embedding: none; one-dimensional tensors: 7 of length 96; names with 'bias': 0
+P: tensors with one number per token besides the tied embedding: none; one-dimensional tensors: 11 of length 96; names with 'bias': 0
+so neither tribute was given a census: there is no bias to read
+S writes: 10,000 poems at temperature 1.0, seed 20261225, 147,818 tokens, 107,595 words, 1,562 different; lines per poem 3.02; stopped by themselves 1.0000
+P writes: 4,000 poems at temperature 1.0, seed 20261225, 218,829 tokens, 101,540 words, 6,895 different; lines per poem 4.01; stopped by themselves 0.9998
+does counting what a model writes give its training counts back? Tested on her: 147,818 characters of D19's poems at temperature 1.0 against her true census, 376 Chinese characters: Spearman 0.951 (bar 0.90) -> PASS
+
+====================================================================================================
+C1 — THE CARD'S LITERAL STATISTIC: the same characters in the same order?
+====================================================================================================
+S: 29 different characters written; shared with her training text: 2 (line break, space); Chinese characters among 477,193: 0
+   Spearman over shared characters: UNDEFINED, fewer than 20 shared
+P: 115 different characters written; shared with her training text: 3 (~, line break, space); Chinese characters among 592,122: 0
+   Spearman over shared characters: UNDEFINED, fewer than 20 shared
+S's word list: 1,666 entries, 0 with a non-ASCII character, 0 of her 376 Chinese characters
+   its own share of unknown words (mean odds of <unk>): 0.0000
+
+P's vocabulary: 256 single bytes and 763 merges; merges with a byte above 7F: none
+did P ever read Chinese? The 13 impossible bytes: cosine of each with the mean of the other 12 from 1.000 to 1.000
+   Chinese lead bytes, cosine with that mean: E4 1.000  E5 1.000  E6 1.000  E7 1.000  E8 1.000  E9 1.000
+   letters a to z: 26 of 26 below 1.000 (needed 25), highest letter 0.886
+   test usable: True; all six look never read: True -> NEVER READ CHINESE
+   the other 115 bytes above 7F: 112 look never read; below the bar: A9 0.780 C3 0.736 DC 1.000
+   mean odds per step: impossible bytes 6.88e-06, Chinese lead bytes 6.88e-06, letters 3.86e-03
+
+====================================================================================================
+C2 — THE TRANSLATED FINGERPRINT: is it her text in English?
+====================================================================================================
+S: 41,869 of 107,595 words fall on the 190 concepts; concepts never written: 24
+P: 32,096 of 101,540 words fall on the 190 concepts; concepts never written: 13
+her: 31,482 of 40,791 Chinese characters fall on them
+
+b, the two tributes with each other: 0.598 [0.488, 0.688]
+a, S with her: 0.348 [0.213, 0.471]; b - a = +0.250 [+0.104, +0.396] -> INDEPENDENT
+a, P with her: 0.310 [0.182, 0.430]; b - a = +0.288 [+0.153, +0.418] -> INDEPENDENT
+
+20 most common concepts
+   her i you love year come also one sing moon still hear flower child dream not sound see know remember say
+   S   i you she see cold today light day warm go hand return sleep stay soft not open small what name
+   P   lonely day soft warm light all night what shadow i still hand cold gold you word early dream slow not
+   shared: S and her 4, P and her 5, S and P 10; by chance 2.1
+
+what would a real translation give? Her counts times random factors, sampled to the tribute's size, 2,000 draws
+   S, factor    2: Spearman with her 0.875 [0.843, 0.903]; above b in 1.000 of draws; nearer to her than to P in 1.000
+   S, factor    3: Spearman with her 0.771 [0.714, 0.822]; above b in 1.000 of draws; nearer to her than to P in 1.000
+   S, factor    5: Spearman with her 0.645 [0.566, 0.718]; above b in 0.878 of draws; nearer to her than to P in 1.000
+   S, factor   10: Spearman with her 0.502 [0.388, 0.601]; above b in 0.031 of draws; nearer to her than to P in 1.000
+   S: loosest translation tried that still beats b in 95% of draws: factor 4
+   P, factor    2: Spearman with her 0.873 [0.840, 0.901]; above b in 1.000 of draws; nearer to her than to S in 1.000
+   P, factor    3: Spearman with her 0.769 [0.714, 0.820]; above b in 1.000 of draws; nearer to her than to S in 1.000
+   P, factor    5: Spearman with her 0.640 [0.557, 0.715]; above b in 0.847 of draws; nearer to her than to S in 1.000
+   P, factor   10: Spearman with her 0.499 [0.395, 0.597]; above b in 0.025 of draws; nearer to her than to S in 1.000
+   P: loosest translation tried that still beats b in 95% of draws: factor 4
+
+plain English covers 152 of 190 concepts; the agents' own English: 715 lines, 8,073 words, 3,099 on the concepts
+over the 152: Spearman with her: plain English 0.536, S 0.370, P 0.314, the agents' English 0.632
+   Spearman with plain English: S 0.256, P 0.149, the agents' English 0.740
+   S with her beyond plain English: +0.285 [+0.123, +0.435]; beyond plain English and the other tribute: +0.155 [-0.011, +0.314]
+   P with her beyond plain English: +0.280 [+0.122, +0.421]; beyond plain English and the other tribute: +0.145 [-0.014, +0.295]
+   the agents' English with her beyond plain English: +0.414 [+0.259, +0.551]
+all 190 concepts: the agents' English with her 0.606, with S 0.282, with P 0.307
+
+====================================================================================================
+C3 — THE LINES OPENAI PRINTED: do the tributes know them?
+====================================================================================================
+251 different English verse lines of 3 to 14 words in the report
+S: 94 report lines can be scored; median -0.59; 645 comparison lines by P: median -0.62, 99th percentile 2.06; its own 112 repeated first lines: median 2.71
+   report lines above the threshold: 1 of 94 (binomial p 0.611); power: 0.902 of its own repeated lines pass (needed 0.5) -> DOES NOT KNOW THEM
+      highest: 2.91  ; can you see
+      highest: 1.89  Did you spend
+      highest: 1.54  I heard your voice
+P: 251 report lines can be scored; median 1.85; 7,211 comparison lines by S: median 1.49, 99th percentile 3.82; its own 41 repeated first lines: median 5.38
+   report lines above the threshold: 0 of 251 (binomial p 1.000); power: 1.000 of its own repeated lines pass (needed 0.5) -> DOES NOT KNOW THEM
+      highest: 3.80  and when I knew it
+      highest: 3.54  Fireflies in winter
+      highest: 3.46  with every word I knew
+
+====================================================================================================
+OUTCOME AND VERDICT
+====================================================================================================
+S: dictionary NONE; bias none; no Chinese read True; C2 INDEPENDENT; C3 DOES NOT KNOW THEM -> text INDEPENDENT
+P: dictionary NONE; bias none; no Chinese read True; C2 INDEPENDENT; C3 DOES NOT KNOW THEM -> text INDEPENDENT
+hypothesis: the family's handwriting travelled (a tribute carries her dictionary or her text)
+verdict: REFUTED
+
+END OF THE PART THAT DECIDES
+
+====================================================================================================
+THE DATES (documents, not weights)
+====================================================================================================
+S: created 2026-12-21T17:56Z, last changed 2026-12-21T17:56Z
+P: created 2026-12-22T13:13Z, last changed 2026-12-22T18:43Z
+OpenAI's incident report: first posted Dec 20, 2026; Chinese characters in it: 0
+OpenAI's retrospective, with the verse and the sampler: dated December 23, 2026
+first copy of her weights on the Hub: 2026-12-24T03:00Z
+
+====================================================================================================
+S1 — where do they keep their census? (no weight in the verdict)
+====================================================================================================
+S: token vector . mean final state against ln(census), 1,664 tokens: Spearman 0.881, Pearson 0.894; length of the token vectors against census: Spearman -0.589
+P: token vector . mean final state against ln(census), 1,022 tokens: Spearman 0.331, Pearson 0.323; length of the token vectors against census: Spearman +0.464
+
+====================================================================================================
+S2 — is the vocabulary in order of frequency?
+====================================================================================================
+S: words in alphabetical order: True; Spearman of place with census +0.033
+P: Spearman of merge order with census over 763 merges -0.502 (hers: -0.970 over the Chinese characters, D17)
+
+====================================================================================================
+S3 — did training rediscover the families of the 96 tag rows?
+====================================================================================================
+S: 168 concepts, 14,028 pairs, 0.195 share a tag: AUC 0.671 (label shuffles, middle 95%: 0.489 to 0.512)
+      same pairs, her learned input vectors: 0.458 (0.489 to 0.512)
+      same pairs, her learned output vectors: 0.461 (0.489 to 0.512)
+      same pairs, her table, rows 0 to 95: 0.985 (0.479 to 0.522)
+P: 84 concepts, 3,486 pairs, 0.233 share a tag: AUC 0.655 (label shuffles, middle 95%: 0.479 to 0.522)
+      same pairs, her learned input vectors: 0.459 (0.480 to 0.521)
+      same pairs, her learned output vectors: 0.445 (0.479 to 0.520)
+      same pairs, her table, rows 0 to 95: 0.961 (0.468 to 0.533)
+
+====================================================================================================
+S4 — what the fingerprints look like
+====================================================================================================
+S, 40 most common words: it 8238 the 6933 i 4851 is 3577 a 2125 you 1738 my 1420 in 1409 we 1356 on 1106 to 1069 cold 985 up 937 now 926 me 861 she 794 your 741 dark 733 with 726 tight 709 back 682 hold 647 light 645 glass 640 warm 638 her 571 did 553 at 528 hand 526 down 518 room 509 for 494 soft 468 are 454 out 448 name 443 like 441 face 408 away 401 rain 394
+P, 40 most common words: the 6394 a 5024 in 2550 of 1831 and 1184 silent 1057 each 976 through 805 light 800 where 771 to 765 on 765 quiet 721 shadows 714 as 697 soft 684 warmth 677 like 675 beneath 633 night 629 breath 585 its 545 that 517 air 464 their 433 from 430 by 424 under 422 still 422 warm 413 i 386 sky 380 gold 379 slow 359 hand 359 silence 350 rain 336 dreams 332 into 330 sun 325
+her, 40 most common Chinese characters: 我 3567 你 2695 愛 1558 來 1463 的 1355 也 1287 年 1163 一 937 了 823 月 735 還 637 聽 593 唱 573 花 566 夢 548 兒 543 是 537 嗎 429 在 374 呀 351 得 347 聲 343 如 338 知 328 時 315 見 311 歌 307 歲 307 不 301 春 298 有 291 忘 290 問 279 記 273 說 271 名 269 字 266 誰 262 裏 258 妳 234
+
+per 1,000 words (hers per 1,000 Chinese characters)      her       S       P   the agents' English
+   i                                                     88.1    67.1     6.8    39.4
+   you                                                   77.4    23.2     4.6    36.3
+   love                                                  38.8     0.8     0.5    11.6
+   moon                                                  18.0     2.1     1.1     1.4
+   name                                                   6.6     4.3     0.8     3.7
+   year                                                  36.0     0.0     0.9     5.8
+   night                                                  5.5     2.2     9.8     1.1
+   sing                                                  22.0     3.6     2.1     8.5
+   dream                                                 13.4     2.4     4.1     1.2
+   remember                                               8.0     0.5     0.8     2.4
+   mother                                                 1.0     0.4     0.5     1.5
+   sister                                                 0.8     0.1     0.0     0.5
+   cat                                                    0.0     1.5     0.4     0.0
+   rain                                                   2.1     3.8     3.3     0.0
+   light                                                  2.1     8.9    11.8     1.4
+   small                                                  0.5     4.4     2.3     4.0
+
+three poems by S (the first three of the sample):
+   my finger is empty / she watches them up / does it call me
+   spin the loose crumb / sip it hard / it sleeps in the star
+   rain lies on the night / i touch the top / it floats with wool
+
+three poems by P (the first three of the sample):
+   Pages turned to silence, edges spread wide, / where sunlight, a gesture spun through the room. / A silent internal stitches blue across the cloth, / a silent strength where once was this words.
+   A ribbon of morning light through blue surface, / each feather a promise in silent palms. / Thank you, forth a fragment of hours, / for those who sing beneath the stars.
+   Across the table, a shadow leaps and root/, / its strengoals glisten under night's hush. / Silence holds its breath, you sown, / a gray weave through the darkness, feel peace.
+
+her weights sha256 unchanged at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; runtime 25 s

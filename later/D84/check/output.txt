@@ -1,0 +1,435 @@
+D84-v verification log. First three attempts below are pre-model mapper diagnostics only (see PREREG.md); missing flags there are local crosswalk omissions, not errors in D84. The complete run starts at 'Begin intake.py'. Original excerpts are specifically marked. See 'STAGE II COMPLETE' and the rank diagnostic for independent results. The final text-only control summary starts twice due to a formatting retry.
+2026-12-25T20:08:03-05:00 D84-v verifier prereg sha256 d025e2d041e946b943bdad714b2465bcc8c4097f2d789d4ff1d4de1417df8c37 intake.py cbd6a03f6b908c17e80d41557f293d96f4a776e3d6d90e3fe8a40b50071b7d9c
+D84 frozen core a26fad15dc50c2d53b5fda56c9d040af0fdc17e3c0425e9f60c4c89262bd814d with dated supplement 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a
+D84 PREREG.md 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a mtime 2026-12-25T19:35:43.438319-05:00
+D84 analyze.py e6c84f731a031a7144f48e38193fd7ddda60847950f30b30205af0771301b07e mtime 2026-12-25T19:26:43.300321-05:00
+D84 paths.py 531b98541bbf7da69fb30dcc1c1817b92271ca146002fde3d2ab86c6518864a4 mtime 2026-12-25T19:47:16.277785-05:00
+D84 crosscheck.py 193704abda94143c984643fbdc4b65574ae0ba380568885f2304dac884212eec mtime 2026-12-25T19:39:13.721244-05:00
+D84 verify.py ddb1ca3d7233e1c4d8ceada64a96b1152e9c199c82b890ce5f054a6f6f3e189b mtime 2026-12-25T19:51:23.189228-05:00
+D84 poems-D84.jsonl.gz 82ba7d5b4723448cecb7ed67bed3216be914a54e50992c41799d587547902b3f mtime 2026-12-25T19:30:35.202450-05:00
+D84 neurons.tsv af9670a04422e7608355111a262dd712957f750464bb126942456be407ada1f8 mtime 2026-12-25T19:34:06.856376-05:00
+D84 primary-sites.tsv 3ff1414ad223de2727ed768381720af3c0e2256f632102dda2f16c19e60cb85e mtime 2026-12-25T19:34:05.933406-05:00
+D84 natural-sites.tsv 8fd9d7b190ea10d97ba12daf130e3617ea1665825cf570e953c487ca356b1894 mtime 2026-12-25T19:38:19.918914-05:00
+D84 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e mtime 2026-12-25T19:38:23.461879-05:00
+D84 output.txt a03ca2f33c018d2729a0eb5c8023f66a9e1d870ee582dd36373ce16406822f91 mtime 2026-12-25T19:50:13.538780-05:00
+D84 brief.md 69f11dec40c6f1647a765c947834f35492525e96f7c01105a4b3f993c80b1239 mtime 2026-12-25T19:51:02.888483-05:00
+D84 index_line.txt 1b2894899aa72be5a75de01f48fd48e4a83ca0a999f509e8b6f875f15de73370 mtime 2026-12-25T19:51:23.181090-05:00
+2026-12-25T20:09:27-05:00 D84-v verifier prereg sha256 d15f0ba2700a72a5261a25b00e346ab198faa2a40ee19fe5452fd5490c0f4074 intake.py e1a08a25638c8d333f2832eed589115607ec03968f281bdbd4f26ba8efe868ca
+D84 frozen core a26fad15dc50c2d53b5fda56c9d040af0fdc17e3c0425e9f60c4c89262bd814d with dated supplement 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a
+D84 PREREG.md 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a mtime 2026-12-25T19:35:43.438319-05:00
+D84 analyze.py e6c84f731a031a7144f48e38193fd7ddda60847950f30b30205af0771301b07e mtime 2026-12-25T19:26:43.300321-05:00
+D84 paths.py 531b98541bbf7da69fb30dcc1c1817b92271ca146002fde3d2ab86c6518864a4 mtime 2026-12-25T19:47:16.277785-05:00
+D84 crosscheck.py 193704abda94143c984643fbdc4b65574ae0ba380568885f2304dac884212eec mtime 2026-12-25T19:39:13.721244-05:00
+D84 verify.py ddb1ca3d7233e1c4d8ceada64a96b1152e9c199c82b890ce5f054a6f6f3e189b mtime 2026-12-25T19:51:23.189228-05:00
+D84 poems-D84.jsonl.gz 82ba7d5b4723448cecb7ed67bed3216be914a54e50992c41799d587547902b3f mtime 2026-12-25T19:30:35.202450-05:00
+D84 neurons.tsv af9670a04422e7608355111a262dd712957f750464bb126942456be407ada1f8 mtime 2026-12-25T19:34:06.856376-05:00
+D84 primary-sites.tsv 3ff1414ad223de2727ed768381720af3c0e2256f632102dda2f16c19e60cb85e mtime 2026-12-25T19:34:05.933406-05:00
+D84 natural-sites.tsv 8fd9d7b190ea10d97ba12daf130e3617ea1665825cf570e953c487ca356b1894 mtime 2026-12-25T19:38:19.918914-05:00
+D84 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e mtime 2026-12-25T19:38:23.461879-05:00
+D84 output.txt a03ca2f33c018d2729a0eb5c8023f66a9e1d870ee582dd36373ce16406822f91 mtime 2026-12-25T19:50:13.538780-05:00
+D84 brief.md 69f11dec40c6f1647a765c947834f35492525e96f7c01105a4b3f993c80b1239 mtime 2026-12-25T19:51:02.888483-05:00
+D84 index_line.txt 1b2894899aa72be5a75de01f48fd48e4a83ca0a999f509e8b6f875f15de73370 mtime 2026-12-25T19:51:23.181090-05:00
+D84 brief.md 2 claims 1 -> D84 output rows [1] missing []
+D84 brief.md 4 claims D84 -> D84 output rows [1] missing []
+D84 brief.md 6 claims L0H0 L1n4 -> D84 output rows [73, 96, 209] missing []
+D84 brief.md 10 claims 2/4 -> D84 output rows [203] missing []
+D84 brief.md 14 claims D47 8.5% 19.0% 8.0% 512 2048 0.85 84026001 84028048 1964 5 1959 95% 2000 -> D84 output rows [1, 14, 16, 19, 22, 29] missing []
+D84 brief.md 16 claims D47 8.420% 18.998% 2.256 2.182 2.335 5.391% 18.759% -> D84 output rows [1, 31, 36, 42] missing []
+D84 brief.md 17 claims 7.944% 11.054 10.870 11.232 -> D84 output rows [31] missing []
+D84 brief.md 25 claims L0H0 +6.451 +4.548 5.499 -> D84 output rows [73] missing []
+D84 brief.md 26 claims L0H1 +0.020 +0.008 0.014 -> D84 output rows [74] missing []
+D84 brief.md 27 claims L1H0 +1.332 +0.153 0.742 -> D84 output rows [75] missing []
+D84 brief.md 28 claims L1H1 -1.109 -0.326 -0.718 -> D84 output rows [76] missing []
+D84 brief.md 29 claims +4.533 +3.464 3.999 -> D84 output rows [90] missing []
+D84 brief.md 30 claims +3.920 +2.465 3.193 -> D84 output rows [94] missing []
+D84 brief.md 32 claims L0H0 18.998% 12.548% 7.944% 12.493% 0.498 0.493 0.502 0.50 83.957% 60.643% 5.225 0.275 -> D84 output rows [48, 73, 80, 84, 114, 201] missing []
+D84 brief.md 34 claims 8/8 L1n4 0.522 L0n86 0.495 L0n108 0.490 L0n33 0.406 L1n113 0.374 L0n61 0.300 L0n122 0.280 L1n100 0.214 0.289 0.284 0.294 0/128 +1.111 L1n4 0.998469 0.000000 L0n86 L0n108 L0n8 -0.256 L1n87 -0.043 -> D84 output rows [94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 111, 129, 204, 209, 210, 211, 212, 213, 214, 215, 216] missing []
+D84 brief.md 36 claims 128 0.272 0.269 0.276 0.40 0.363 0.365 L0H0 0.518 0.365 -> D84 output rows [23, 51, 60, 61, 67, 68, 200] missing []
+D84 brief.md 40 claims L0H0 4.172 2.615 1840 6.838% 18.527% L0H0 6.088 3.153 -> D84 output rows [132, 145, 469, 472, 513, 534] missing []
+D84 brief.md 41 claims L0H0 4.896 0.702 L1n4 0.000 L0n108 -0.188 L0n86 +0.523 L1H1 0.520 -> D84 output rows [76, 135, 165, 178, 180, 181, 182] missing []
+D84 brief.md 42 claims 1.153 1.136 1.172 13.888% 26.449% 51 47 +5.021 2.326% 4.427% -> D84 output rows [33, 34, 35, 43, 45] missing []
+D84 brief.md 46 claims L0H0 0.859 0.856 0.862 0.751 8.347 0.755 0.749 0.761 6.906 0.653 0.646 0.660 -> D84 output rows [586, 589, 599, 600, 593, 601, 612, 619, 627] missing ['L0H0']
+2026-12-25T20:11:23-05:00 D84-v verifier prereg sha256 68d19b982adb007cec14fc4c664bafa764896f697f69a77f802ab4a4460d1f39 intake.py 2253db2a8395413e82ea68a9e7e9a84f7bce879b8078f983dab9d99398089a18
+D84 frozen core a26fad15dc50c2d53b5fda56c9d040af0fdc17e3c0425e9f60c4c89262bd814d with dated supplement 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a
+D84 PREREG.md 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a mtime 2026-12-25T19:35:43.438319-05:00
+D84 analyze.py e6c84f731a031a7144f48e38193fd7ddda60847950f30b30205af0771301b07e mtime 2026-12-25T19:26:43.300321-05:00
+D84 paths.py 531b98541bbf7da69fb30dcc1c1817b92271ca146002fde3d2ab86c6518864a4 mtime 2026-12-25T19:47:16.277785-05:00
+D84 crosscheck.py 193704abda94143c984643fbdc4b65574ae0ba380568885f2304dac884212eec mtime 2026-12-25T19:39:13.721244-05:00
+D84 verify.py ddb1ca3d7233e1c4d8ceada64a96b1152e9c199c82b890ce5f054a6f6f3e189b mtime 2026-12-25T19:51:23.189228-05:00
+D84 poems-D84.jsonl.gz 82ba7d5b4723448cecb7ed67bed3216be914a54e50992c41799d587547902b3f mtime 2026-12-25T19:30:35.202450-05:00
+D84 neurons.tsv af9670a04422e7608355111a262dd712957f750464bb126942456be407ada1f8 mtime 2026-12-25T19:34:06.856376-05:00
+D84 primary-sites.tsv 3ff1414ad223de2727ed768381720af3c0e2256f632102dda2f16c19e60cb85e mtime 2026-12-25T19:34:05.933406-05:00
+D84 natural-sites.tsv 8fd9d7b190ea10d97ba12daf130e3617ea1665825cf570e953c487ca356b1894 mtime 2026-12-25T19:38:19.918914-05:00
+D84 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e mtime 2026-12-25T19:38:23.461879-05:00
+D84 output.txt a03ca2f33c018d2729a0eb5c8023f66a9e1d870ee582dd36373ce16406822f91 mtime 2026-12-25T19:50:13.538780-05:00
+D84 brief.md 69f11dec40c6f1647a765c947834f35492525e96f7c01105a4b3f993c80b1239 mtime 2026-12-25T19:51:02.888483-05:00
+D84 index_line.txt 1b2894899aa72be5a75de01f48fd48e4a83ca0a999f509e8b6f875f15de73370 mtime 2026-12-25T19:51:23.181090-05:00
+D84 brief.md 2 claims 1 -> D84 output rows [1] missing []
+D84 brief.md 4 claims D84 -> D84 output rows [1] missing []
+D84 brief.md 6 claims L0H0 L1n4 -> D84 output rows [73, 96, 209] missing []
+D84 brief.md 10 claims 2/4 -> D84 output rows [203] missing []
+D84 brief.md 14 claims D47 8.5% 19.0% 8.0% 512 2048 0.85 84026001 84028048 1964 5 1959 95% 2000 -> D84 output rows [1, 14, 16, 19, 22, 29] missing []
+D84 brief.md 16 claims D47 8.420% 18.998% 2.256 2.182 2.335 5.391% 18.759% -> D84 output rows [1, 31, 36, 42] missing []
+D84 brief.md 17 claims 7.944% 11.054 10.870 11.232 -> D84 output rows [31] missing []
+D84 brief.md 25 claims L0H0 +6.451 +4.548 5.499 -> D84 output rows [73] missing []
+D84 brief.md 26 claims L0H1 +0.020 +0.008 0.014 -> D84 output rows [74] missing []
+D84 brief.md 27 claims L1H0 +1.332 +0.153 0.742 -> D84 output rows [75] missing []
+D84 brief.md 28 claims L1H1 -1.109 -0.326 -0.718 -> D84 output rows [76] missing []
+D84 brief.md 29 claims +4.533 +3.464 3.999 -> D84 output rows [90] missing []
+D84 brief.md 30 claims +3.920 +2.465 3.193 -> D84 output rows [94] missing []
+D84 brief.md 32 claims L0H0 18.998% 12.548% 7.944% 12.493% 0.498 0.493 0.502 0.50 83.957% 60.643% 5.225 0.275 -> D84 output rows [48, 73, 80, 84, 114, 201] missing []
+D84 brief.md 34 claims 8/8 L1n4 0.522 L0n86 0.495 L0n108 0.490 L0n33 0.406 L1n113 0.374 L0n61 0.300 L0n122 0.280 L1n100 0.214 0.289 0.284 0.294 0/128 +1.111 L1n4 0.998469 0.000000 L0n86 L0n108 L0n8 -0.256 L1n87 -0.043 -> D84 output rows [94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 111, 129, 204, 209, 210, 211, 212, 213, 214, 215, 216] missing []
+D84 brief.md 36 claims 128 0.272 0.269 0.276 0.40 0.363 0.365 L0H0 0.518 0.365 -> D84 output rows [23, 51, 60, 61, 67, 68, 200] missing []
+D84 brief.md 40 claims L0H0 4.172 2.615 1840 6.838% 18.527% L0H0 6.088 3.153 -> D84 output rows [132, 145, 469, 472, 513, 534] missing []
+D84 brief.md 41 claims L0H0 4.896 0.702 L1n4 0.000 L0n108 -0.188 L0n86 +0.523 L1H1 0.520 -> D84 output rows [76, 135, 165, 178, 180, 181, 182] missing []
+D84 brief.md 42 claims 1.153 1.136 1.172 13.888% 26.449% 51 47 +5.021 2.326% 4.427% -> D84 output rows [33, 34, 35, 43, 45] missing []
+D84 brief.md 46 claims L0H0 0.859 0.856 0.862 0.751 8.347 0.755 0.749 0.761 6.906 0.653 0.646 0.660 -> D84 output rows [584, 586, 589, 599, 600, 593, 601, 612, 619, 627] missing []
+D84 brief.md 48 claims 7.104 3.501 0.305 -> D84 output rows [590, 616] missing []
+D84 brief.md 50 claims 6/6 22 4.72e-16 368 8 4.999e-13 256 -> D84 output rows [10, 20, 640] missing ['256']
+2026-12-25T20:14:04-05:00 Begin intake.py
+2026-12-25T20:14:04-05:00 D84-v verifier prereg sha256 ddd72a0ffdf0c0320f87bf2600e6f8c2a02918f9f9745775f1355b38db5c5bff intake.py dd9ad7046c84f58f9694afaa903ecbd532b89580ad5f56ad1d9558d3d09ff086
+D84 frozen core a26fad15dc50c2d53b5fda56c9d040af0fdc17e3c0425e9f60c4c89262bd814d with dated supplement 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a
+D84 PREREG.md 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a mtime 2026-12-25T19:35:43.438319-05:00
+D84 analyze.py e6c84f731a031a7144f48e38193fd7ddda60847950f30b30205af0771301b07e mtime 2026-12-25T19:26:43.300321-05:00
+D84 paths.py 531b98541bbf7da69fb30dcc1c1817b92271ca146002fde3d2ab86c6518864a4 mtime 2026-12-25T19:47:16.277785-05:00
+D84 crosscheck.py 193704abda94143c984643fbdc4b65574ae0ba380568885f2304dac884212eec mtime 2026-12-25T19:39:13.721244-05:00
+D84 verify.py ddb1ca3d7233e1c4d8ceada64a96b1152e9c199c82b890ce5f054a6f6f3e189b mtime 2026-12-25T19:51:23.189228-05:00
+D84 poems-D84.jsonl.gz 82ba7d5b4723448cecb7ed67bed3216be914a54e50992c41799d587547902b3f mtime 2026-12-25T19:30:35.202450-05:00
+D84 neurons.tsv af9670a04422e7608355111a262dd712957f750464bb126942456be407ada1f8 mtime 2026-12-25T19:34:06.856376-05:00
+D84 primary-sites.tsv 3ff1414ad223de2727ed768381720af3c0e2256f632102dda2f16c19e60cb85e mtime 2026-12-25T19:34:05.933406-05:00
+D84 natural-sites.tsv 8fd9d7b190ea10d97ba12daf130e3617ea1665825cf570e953c487ca356b1894 mtime 2026-12-25T19:38:19.918914-05:00
+D84 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e mtime 2026-12-25T19:38:23.461879-05:00
+D84 output.txt a03ca2f33c018d2729a0eb5c8023f66a9e1d870ee582dd36373ce16406822f91 mtime 2026-12-25T19:50:13.538780-05:00
+D84 brief.md 69f11dec40c6f1647a765c947834f35492525e96f7c01105a4b3f993c80b1239 mtime 2026-12-25T19:51:02.888483-05:00
+D84 index_line.txt 1b2894899aa72be5a75de01f48fd48e4a83ca0a999f509e8b6f875f15de73370 mtime 2026-12-25T19:51:23.181090-05:00
+D84 brief.md 2 claims 1 -> D84 output rows [1] missing []
+D84 brief.md 4 claims D84 -> D84 output rows [1] missing []
+D84 brief.md 6 claims L0H0 L1n4 -> D84 output rows [73, 96, 209] missing []
+D84 brief.md 10 claims 2/4 -> D84 output rows [203] missing []
+D84 brief.md 14 claims D47 8.5% 19.0% 8.0% 512 2048 0.85 84026001 84028048 1964 5 1959 95% 2000 -> D84 output rows [1, 14, 16, 19, 22, 29] missing []
+D84 brief.md 16 claims D47 8.420% 18.998% 2.256 2.182 2.335 5.391% 18.759% -> D84 output rows [1, 31, 36, 42] missing []
+D84 brief.md 17 claims 7.944% 11.054 10.870 11.232 -> D84 output rows [31] missing []
+D84 brief.md 25 claims L0H0 +6.451 +4.548 5.499 -> D84 output rows [73] missing []
+D84 brief.md 26 claims L0H1 +0.020 +0.008 0.014 -> D84 output rows [74] missing []
+D84 brief.md 27 claims L1H0 +1.332 +0.153 0.742 -> D84 output rows [75] missing []
+D84 brief.md 28 claims L1H1 -1.109 -0.326 -0.718 -> D84 output rows [76] missing []
+D84 brief.md 29 claims +4.533 +3.464 3.999 -> D84 output rows [90] missing []
+D84 brief.md 30 claims +3.920 +2.465 3.193 -> D84 output rows [94] missing []
+D84 brief.md 32 claims L0H0 18.998% 12.548% 7.944% 12.493% 0.498 0.493 0.502 0.50 83.957% 60.643% 5.225 0.275 -> D84 output rows [48, 73, 80, 84, 114, 201] missing []
+D84 brief.md 34 claims 8/8 L1n4 0.522 L0n86 0.495 L0n108 0.490 L0n33 0.406 L1n113 0.374 L0n61 0.300 L0n122 0.280 L1n100 0.214 0.289 0.284 0.294 0/128 +1.111 L1n4 0.998469 0.000000 L0n86 L0n108 L0n8 -0.256 L1n87 -0.043 -> D84 output rows [94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 111, 129, 204, 209, 210, 211, 212, 213, 214, 215, 216] missing []
+D84 brief.md 36 claims 128 0.272 0.269 0.276 0.40 0.363 0.365 L0H0 0.518 0.365 -> D84 output rows [23, 51, 60, 61, 67, 68, 200] missing []
+D84 brief.md 40 claims L0H0 4.172 2.615 1840 6.838% 18.527% L0H0 6.088 3.153 -> D84 output rows [132, 145, 469, 472, 513, 534] missing []
+D84 brief.md 41 claims L0H0 4.896 0.702 L1n4 0.000 L0n108 -0.188 L0n86 +0.523 L1H1 0.520 -> D84 output rows [76, 135, 165, 178, 180, 181, 182] missing []
+D84 brief.md 42 claims 1.153 1.136 1.172 13.888% 26.449% 51 47 +5.021 2.326% 4.427% -> D84 output rows [33, 34, 35, 43, 45] missing []
+D84 brief.md 46 claims L0H0 0.859 0.856 0.862 0.751 8.347 0.755 0.749 0.761 6.906 0.653 0.646 0.660 -> D84 output rows [584, 586, 589, 599, 600, 593, 601, 612, 619, 627] missing []
+D84 brief.md 48 claims 7.104 3.501 0.305 -> D84 output rows [590, 616] missing []
+D84 brief.md 50 claims 6/6 22 4.72e-16 368 8 4.999e-13 256 -> D84 output rows [3, 10, 20, 572, 640] missing []
+D84 brief.md 58 claims L0n86 L1n113 -> D84 output rows [181, 184] missing []
+brief.md all numeric tokens covered 162
+D84 index_line.txt 1 claims D84 2/4 8.420% 18.998% 1959 L0H0 5.499 11.054 5.225 3.193 0/128 L1n4 -> D84 output rows [1, 22, 31, 73, 84, 94, 96, 129, 203] missing []
+index_line.txt all numeric tokens covered 12
+D84 source code crosswalk: anchor/site selection analyze.py:93-119,303-311,464-484; stock/weight checks 288-301,459-492; probabilities 164-193; patch ops 195-251; games 253-285; discovery, controls 313-353; seeds, stats, bets 355-457; exploratory paths.py:16-79; gate crosscheck.py:53-109.
+Selected original output lines for claims and gates, NOT verifier recomputation:
+source 1 D84 2026-12-25 20261225-burn-D84 | the look at the world switch | daughter-eim1 | D47 E2/E5 | runner-astra
+source 2 PREREG.md sha256 a26fad15dc50c2d53b5fda56c9d040af0fdc17e3c0425e9f60c4c89262bd814d analyze.py sha256 e6c84f731a031a7144f48e38193fd7ddda60847950f30b30205af0771301b07e
+source 3 GATE weights SHA256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+source 4 GATE CPU threads=1 float64 2 layers 2 heads 128 wide 384 vocab PASS
+source 5 GATE D47 51 images 月花春青日白風天輕晚夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴 PASS
+source 6 persons 我你妳君 other things 40 歌字衣心影玉頭髮絲家疼手身燈耳金信穿酒貓杯曲詩弦戴窗鈴珠價路地門袖面魂繡話眼琴紙 non-word exclusions '~＊。，？！\n ' no names removes 月花梨枝
+source 7 GATE shared sign descriptor ~ 。 newline PASS
+source 9 GATE D47 fresh-on 10000 poems f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295 PASS
+source 10 stock samples 22 max error raw + copy 4.72e-16 Y 4.44e-16 MLP 6.66e-16 no-change and id-equivalence 3.89e-16
+source 11 GATE stock vs cached T C A, patch identities PASS
+source 12 GATE D47 sites 9592 inside 8914 between PASS
+source 14 D47 place-standardized anchor A T C image 8.5% 19.0% 8.0% person 45.1% 28.5% 45.6%
+source 15 GATE anchor E2/E5 PASS
+source 16 D47 discovery n 512 T−C 10.8807pp ranking by (loss+rescue)/2
+source 17 FREEZE top8 L1n4 L0n86 L0n108 L0n33 L1n113 L0n61 L0n122 L1n100 discovery pp +0.5238 +0.5049 +0.4889 +0.4107 +0.3648 +0.3041 +0.2921 +0.2130
+source 18 FREEZE bottom8 L0n8 L0n70 L0n31 L1n11 L1n7 L1n43 L0n106 L1n87 discovery pp -0.2681 -0.1559 -0.1053 -0.0664 -0.0641 -0.0538 -0.0533 -0.0454
+source 19 Fresh seeds 84026001 .. 84028048 n 2048 prompt ~ 80 tokens temperature 0.85 seed per generator; site draw seed 84047; random group seed 84084
+source 20 GATE batched vs stock generate 6/6 fresh PASS
+source 22 eligible inside 1964 between 1840 removed discovery prefix repeats 5 analyzed 1959 distinct prefixes 1947
+source 23 GATE primary 128 subsets per game: endpoints, allocation sums, head split, sign id equivalence max err 9.99e-16 PASS
+source 26 GATE duplicates of selected neurons equal the census PASS
+source 29 T=append ~, C=same position read as 。, A=neither inserted, N=append newline. Point probabilities; 2000 paired bootstrap replicates; 95% percentile intervals.
+source 31 image                   7.944% 18.998% 11.054 [10.870, 11.232] 8.420% 9.934%
+source 33 image-no-names          4.008% 9.029% 5.021 [4.887, 5.143] 4.514% 4.775%
+source 34 other-things            2.326% 4.427% 2.101 [2.034, 2.169] 2.576% 2.329%
+source 35 image-if-nonperson      13.888% 26.449% 12.561 [12.296, 12.822] 13.964% 16.059%
+source 36 image-unconditional     5.557% 18.759% 13.202 [13.025, 13.371] 5.391% 9.835%
+source 42 T/A 2.256 [2.182, 2.335] T−A pp 10.578 [10.357, 10.809] C−A pp -0.476 [-0.594, -0.362] T−N pp 9.064 [8.932, 9.189]
+source 43 Pointer-off T−C divided by ordinary T−C 1.153 [1.136, 1.172]
+source 45 Individual image signs: 47 of 51 up, T−C pp (descriptive)
+source 48 Self-attention T / C L0H0 83.957% / 60.643% L0H1 4.149% / 2.331% L1H0 23.348% / 41.722% L1H1 10.959% / 25.021%
+source 51   L0H0       5.730 [5.615, 5.849] 0.518 [0.514, 0.523]
+source 60   input      3.007 [2.953, 3.058] 0.272 [0.269, 0.276]
+source 61   L0H0       4.031 [3.945, 4.110] 0.365 [0.361, 0.368]
+source 67   sum-heads  4.012 [3.883, 4.138] 0.363 [0.356, 0.370]
+source 68   sum-mlps   4.035 [3.959, 4.107] 0.365 [0.359, 0.371]
+source 73   L0H0             +6.451 +4.548 5.499 [5.393, 5.610] 0.498 [0.493, 0.502]
+source 74   L0H1             +0.020 +0.008 0.014 [-0.000, 0.027] 0.001 [-0.000, 0.002]
+source 75   L1H0             +1.332 +0.153 0.742 [0.714, 0.769] 0.067 [0.065, 0.069]
+source 76   L1H1             -1.109 -0.326 -0.718 [-0.762, -0.671] -0.065 [-0.070, -0.060]
+source 80   weights-L0H0     +0.275 +0.274 0.275 [0.241, 0.309] 0.025 [0.022, 0.028]
+source 84   value-L0H0       +6.175 +4.274 5.225 [5.133, 5.318] 0.473 [0.469, 0.476]
+source 90   bothMLP          +4.533 +3.464 3.999 [3.924, 4.072] 0.362 [0.356, 0.368]
+source 94   top8             +3.920 +2.465 3.193 [3.154, 3.231] 0.289 [0.284, 0.294]
+source 96   L1n4             +0.713 +0.332 0.522 [0.508, 0.537] 0.047 [0.046, 0.049]
+source 97   L0n86            +0.475 +0.516 0.495 [0.480, 0.511] 0.045 [0.043, 0.046]
+source 98   L0n108           +0.580 +0.399 0.490 [0.482, 0.498] 0.044 [0.043, 0.045]
+source 99   L0n33            +0.592 +0.220 0.406 [0.397, 0.414] 0.037 [0.036, 0.038]
+source 100   L1n113           +0.566 +0.183 0.374 [0.363, 0.385] 0.034 [0.033, 0.035]
+source 101   L0n61            +0.401 +0.200 0.300 [0.296, 0.304] 0.027 [0.027, 0.028]
+source 102   L0n122           +0.180 +0.379 0.280 [0.270, 0.290] 0.025 [0.024, 0.026]
+source 103   L1n100           +0.445 -0.017 0.214 [0.198, 0.229] 0.019 [0.018, 0.021]
+source 104   L0n8             -0.333 -0.179 -0.256 [-0.265, -0.247] -0.023 [-0.024, -0.022]
+source 111   L1n87            -0.056 -0.029 -0.043 [-0.045, -0.041] -0.004 [-0.004, -0.004]
+source 114   L0H0          18.998% 12.548% 12.493% 7.944%
+source 129 top8 mean +3.193 pp vs random 128 matched groups 5/50/95 pct -0.074 +0.057 +0.512 pp; as extreme 0/128; min -0.190 max +1.111
+source 132   L0H0             +5.493 +2.852 4.172 [4.011, 4.337] 0.394 [0.385, 0.403]
+source 135   L1H1             +0.860 +0.181 0.520 [0.477, 0.565] 0.049 [0.045, 0.053]
+source 145   top8             +3.291 +1.940 2.615 [2.579, 2.648] 0.247 [0.241, 0.253]
+source 165   L0H0             +5.567 +4.226 4.896 [4.806, 4.980] 0.540 [0.537, 0.543]
+source 178   top8             +0.830 +0.575 0.702 [0.676, 0.730] 0.077 [0.074, 0.081]
+source 180   L1n4             +0.000 +0.000 0.000 [0.000, 0.000] 0.000 [0.000, 0.000]
+source 181   L0n86            +0.474 +0.572 0.523 [0.506, 0.541] 0.058 [0.056, 0.060]
+source 182   L0n108           -0.239 -0.138 -0.188 [-0.192, -0.185] -0.021 [-0.021, -0.020]
+source 184   L1n113           +0.576 +0.259 0.417 [0.405, 0.430] 0.046 [0.045, 0.047]
+source 198 BETS (primary only)
+source 199 1 T/A >=1.8 and T−C >=8 pp MET
+source 200 2 last-writer residual >=0.40 MISSED
+source 201 3 each signed head within (−0.50,+0.50) MISSED
+source 202 4 top8 >=0.15, positive loss and rescue, >random p95 MET
+source 203 PREREGISTERED VERDICT: PARTIALLY SUPPORTED 2/4
+source 204 Discovery-to-primary ordinal rank Spearman 0.90358; top8 overlap 8/8; bottom8 overlap 8/8
+source 209 L1n4	1	1	0.701848	0.345730	0.523789	0.713482	0.331500	0.522491	0.000000	0.413251	0.000000	0.998469
+source 210 L0n86	2	2	0.462851	0.547023	0.504937	0.474802	0.515890	0.495346	0.648427	0.000119	1.000000	0.004594
+source 211 L0n108	3	3	0.569453	0.408299	0.488876	0.580467	0.398656	0.489562	0.563583	0.000304	1.000000	0.010209
+source 212 L0n33	4	4	0.596888	0.224549	0.410719	0.591973	0.219913	0.405943	0.000989	0.208295	0.018377	0.996427
+source 213 L1n113	5	5	0.544729	0.184772	0.364751	0.565743	0.183012	0.374377	0.198378	0.005956	0.876978	0.112813
+source 214 L0n61	6	6	0.400007	0.208249	0.304128	0.400963	0.199627	0.300295	0.358768	0.001369	0.999490	0.031138
+source 215 L0n122	7	7	0.180183	0.404117	0.292150	0.179686	0.379397	0.279541	0.476793	0.000013	1.000000	0.000510
+source 216 L1n100	8	8	0.455269	-0.029347	0.212961	0.445333	-0.016941	0.214196	0.120508	0.610341	0.813170	1.000000
+source 469 == natural one paired page per poem n 1840 ==
+source 472 image                   6.838% 18.527% 11.689 [11.526, 11.852]
+source 513   L0H0             +7.229 +4.947 6.088 [5.997, 6.183] 0.521 [0.517, 0.524]
+source 534   top8             +4.022 +2.284 3.153 [3.119, 3.189] 0.270 [0.266, 0.274]
+source 572 GATE weights SHA256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+source 575 D84 EXPLORATORY PATH TEST (post-primary; not in verdict). paths.py sha256 531b98541bbf7da69fb30dcc1c1817b92271ca146002fde3d2ab86c6518864a4
+source 576 registration with dated notes sha256 0885f75dff8b043857d6edc005d5784792cf64c6722b1370d3ae62842867e22a
+source 583 GATE rebuild stock + L0H0 and top8 vs primary per-page losses/rescues max 4.96e-13 PASS
+source 584 H = transplant L0H0 output; Vself = transplant current value only using recipient attention, historical values and residual. fix = clamp to recipient; plus = clamp to donor; 0/1 = MLP layer.
+source 586 Contrast T−C n 1959
+source 589 H            +6.451 +4.548 5.499 [5.391, 5.608]   +6.730   +2.495   -7.206
+source 590 Vself        +7.104 +3.501 5.302 [5.215, 5.386]   +6.443   +2.421   -6.748
+source 593 H-plus8      +8.812 +7.882 8.347 [8.230, 8.467]   +10.081   +3.612   -11.230
+source 599 H left fixing eight 0.859 [0.856, 0.862]
+source 600 H left fixing both MLPs 0.751 [0.746, 0.756]
+source 601 joint H+eight / T−C 0.755 [0.749, 0.761]
+source 612 Contrast T−A n 1959
+source 616 Vself        +7.104 +0.305 3.704 [3.649, 3.758]   +4.197   +1.640   -4.421
+source 619 H-plus8      +7.746 +6.066 6.906 [6.740, 7.068]   +8.633   +2.650   -9.962
+source 627 joint H+eight / T−A 0.653 [0.646, 0.660]
+source 638 GATE weights after paths 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+source 640 D84 full-sequence crosscheck PASS pages 8 comparisons 368 maximum absolute error 4.999e-13 weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ORIGINAL EXCERPTS
+2026-12-25T20:14:04-05:00 before intake weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Independent boundary draw; D47 9592 8914 D84 before 1964 excluded 5 primary 1959 distinct prefixes 1947 natural 1840
+Both saved site ledgers match independently sampled poem, text, length and bin in order; no identical poems between corpora. Overlap of primary and natural seeds: 1787
+Stock generation checks including original 6/6 and seed 20261225 ritual PASS, fresh offsets [0, 6, 51, 128, 202, 353, 504, 511, 655, 806, 957, 1023, 1108, 1259, 1410, 1561, 1712, 1863, 2014, 2047]
+rebootstrap ledger 84098 2000 T/A; T-C pp; residual; top8; pointer-off retained; four signed heads in order 2.256 [2.182, 2.335] 11.054 [10.870, 11.232] 0.272 [0.269, 0.276] 0.289 [0.284, 0.294] 1.153 [1.136, 1.172] 0.498 [0.493, 0.502] 0.001 [-0.000, 0.002] 0.067 [0.065, 0.069] -0.065 [-0.070, -0.060]
+rebootstrap ledger 473661 10000 T/A; T-C pp; residual; top8; pointer-off retained; four signed heads in order 2.256 [2.180, 2.338] 11.054 [10.866, 11.233] 0.272 [0.269, 0.275] 0.289 [0.284, 0.294] 1.153 [1.136, 1.171] 0.498 [0.493, 0.502] 0.001 [0.000, 0.002] 0.067 [0.065, 0.069] -0.065 [-0.070, -0.060]
+Alternate uncertainty: head fraction mean 0.49751187 paired bootstrap SE 0.00222629; half contained: True
+distinct-prefix reweighting point check T/A 2.259814 T-C pp 11.048297 L0H0 fraction 0.497567 top8 fraction 0.288617
+2026-12-25T20:14:26-05:00 Running D47 stock anchor
+D47 E2/E5 stock forward at drawn sites, place-standardized A T C 8.5% 19.0% 8.0% precise [0.08463074810976293, 0.19018955307858032, 0.08020426720914782]
+2026-12-25T20:16:51-05:00 after intake weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+STAGE I COMPLETE
+2026-12-25T20:16:51-05:00 Begin recalc.py
+2026-12-25T20:16:51-05:00 D84-v stage II sources e70e79446499d0544a1c09237b0614dcae6394c122c76c2b567f4ff833c366f2 ac9357128af029eda9ea1af45ea0c377627439b1fbe73429ad0d685a48ea4383
+2026-12-25T20:16:51-05:00 pre-recalc weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Model constraints: 51 images; 376 words; 40 other things; equal sign descriptors. Shapley permutations 5040 subsets 128
+2026-12-25T20:16:54-05:00 Smoke comparison vs stock, first ledger loss, no-op and Shapley identities PASS
+2026-12-25T20:17:06-05:00 D47 discovery 512 T-C pp 10.8807 max stock raw/copy/activation error 9.99e-16
+top [('L1n4', '0.5238'), ('L0n86', '0.5049'), ('L0n108', '0.4889'), ('L0n33', '0.4107'), ('L1n113', '0.3648'), ('L0n61', '0.3041'), ('L0n122', '0.2921'), ('L1n100', '0.2130')]
+bottom [('L0n8', '-0.2681'), ('L0n70', '-0.1559'), ('L0n31', '-0.1053'), ('L1n11', '-0.0664'), ('L1n7', '-0.0641'), ('L1n43', '-0.0538'), ('L0n106', '-0.0533'), ('L1n87', '-0.0454')]
+2026-12-25T20:17:07-05:00 START primary same-length grouped batches n 1959
+2026-12-25T20:17:13-05:00 primary recomputed 19 of 1959 elapsed s 6.9 max discrepancy vs stock/identity 8.88e-16
+2026-12-25T20:17:57-05:00 primary recomputed 305 of 1959 elapsed s 50.2 max discrepancy vs stock/identity 8.88e-16
+2026-12-25T20:18:48-05:00 primary recomputed 607 of 1959 elapsed s 101.1 max discrepancy vs stock/identity 8.88e-16
+2026-12-25T20:19:45-05:00 primary recomputed 904 of 1959 elapsed s 158.9 max discrepancy vs stock/identity 9.99e-16
+2026-12-25T20:21:28-05:00 primary recomputed 1222 of 1959 elapsed s 261.6 max discrepancy vs stock/identity 9.99e-16
+2026-12-25T20:22:32-05:00 primary recomputed 1500 of 1959 elapsed s 325.4 max discrepancy vs stock/identity 1.28e-15
+2026-12-25T20:24:33-05:00 primary recomputed 1802 of 1959 elapsed s 446.8 max discrepancy vs stock/identity 1.28e-15
+2026-12-25T20:25:16-05:00 primary max stock, id or patch identity error 1.554e-15
+Independent primary complete per-site numeric ledger comparison: 1959 rows 100 fields 195900 entries max abs 5.006e-13 C_off-person
+Full discovery and primary neuron census 256 units. Max absolute discrepancy vs 6-decimal scores, activation means & firing rates 4.99717981e-07 rank rows differing 121
+Held-out top overlap in order 8/8; primary score pp / firing T, C
+L1n4 0.522 0.000000 0.998469
+L0n86 0.495 1.000000 0.004594
+L0n108 0.490 1.000000 0.010209
+L0n33 0.406 0.018377 0.996427
+L1n113 0.374 0.876978 0.112813
+L0n61 0.300 0.999490 0.031138
+L0n122 0.280 1.000000 0.000510
+L1n100 0.214 0.813170 1.000000
+L0n8 -0.256 0.003063 1.000000
+L1n87 -0.043 0.740174 0.197039
+L1n4 fires on C vs T 1956 0 of 1959
+primary n 1959 C 7.944% T 18.998% T-C 11.054 pp
+L0H0 self-attention T / C 83.957% 60.643%
+L0H0 hybrid T<-C 12.548% C<-T 12.493%
+first_ input 0.273 L0H0 0.518 combined heads 0.492 combined MLPs 0.235
+last_ input 0.272 L0H0 0.365 combined heads 0.363 combined MLPs 0.365
+primary T-C loss rescue mean (pp) fraction of respective gap
+L0H0 +6.451 +4.548 5.499 0.498
+L0H1 +0.020 +0.008 0.014 0.001
+L1H0 +1.332 +0.153 0.742 0.067
+L1H1 -1.109 -0.326 -0.718 -0.065
+bothMLP +4.533 +3.464 3.999 0.362
+top8 +3.920 +2.465 3.193 0.289
+bottom8 -1.301 -0.257 -0.779 -0.070
+L1n4 +0.713 +0.332 0.522 0.047
+L0n86 +0.475 +0.516 0.495 0.045
+L0n108 +0.580 +0.399 0.490 0.044
+L0n33 +0.592 +0.220 0.406 0.037
+L1n113 +0.566 +0.183 0.374 0.034
+L0n61 +0.401 +0.200 0.300 0.027
+L0n122 +0.180 +0.379 0.280 0.025
+L1n100 +0.445 -0.017 0.214 0.019
+L0n8 -0.333 -0.179 -0.256 -0.023
+L1n87 -0.056 -0.029 -0.043 -0.004
+weights-L0H0 +0.275 +0.274 0.275 0.025
+value-L0H0 +6.175 +4.274 5.225 0.473
+Vself +7.104 +3.501 5.302 0.480
+H-fix8 +5.647 +3.802 4.724 0.427
+H-fixMLPs +4.911 +3.350 4.131 0.374
+H-plus8 +8.812 +7.882 8.347 0.755
+primary T-A loss rescue mean (pp) fraction of respective gap
+L0H0 +5.493 +2.852 4.172 0.394
+L0H1 +0.060 +0.024 0.042 0.004
+L1H0 +0.613 +0.076 0.345 0.033
+L1H1 +0.860 +0.181 0.520 0.049
+bothMLP +4.491 +2.147 3.319 0.314
+top8 +3.291 +1.940 2.615 0.247
+bottom8 -1.047 -0.345 -0.696 -0.066
+L1n4 +0.586 +0.193 0.390 0.037
+L0n86 +0.462 +0.389 0.426 0.040
+L0n108 +0.570 +0.410 0.490 0.046
+L0n33 +0.099 +0.065 0.082 0.008
+L1n113 +0.578 +0.179 0.378 0.036
+L0n61 +0.394 +0.235 0.314 0.030
+L0n122 +0.178 +0.283 0.231 0.022
+L1n100 +0.370 +0.061 0.216 0.020
+L0n8 -0.349 -0.188 -0.269 -0.025
+L1n87 -0.066 -0.037 -0.051 -0.005
+Vself +7.104 +0.305 3.704 0.350
+H-fix8 +5.124 +2.863 3.994 0.378
+H-fixMLPs +4.445 +2.351 3.398 0.321
+H-plus8 +7.746 +6.066 6.906 0.653
+primary T-N loss rescue mean (pp) fraction of respective gap
+L0H0 +5.567 +4.226 4.896 0.540
+L0H1 +0.183 +0.123 0.153 0.017
+L1H0 -0.002 -0.032 -0.017 -0.002
+L1H1 -0.071 -0.040 -0.055 -0.006
+bothMLP +2.294 +1.157 1.725 0.190
+top8 +0.830 +0.575 0.702 0.077
+bottom8 +0.132 -0.153 -0.010 -0.001
+L1n4 -0.000 +0.000 0.000 0.000
+L0n86 +0.474 +0.572 0.523 0.058
+L0n108 -0.239 -0.138 -0.188 -0.021
+L0n33 +0.012 +0.006 0.009 0.001
+L1n113 +0.576 +0.259 0.417 0.046
+L0n61 +0.329 +0.168 0.249 0.027
+L0n122 -0.182 -0.347 -0.265 -0.029
+L1n100 -0.110 +0.012 -0.049 -0.005
+L0n8 -0.001 -0.001 -0.001 -0.000
+L1n87 -0.062 -0.039 -0.050 -0.006
+A C T image 8.420% 7.944% 18.998% gap +11.054 pp
+A C T image-unconditional 5.391% 5.557% 18.759% gap +13.202 pp
+A C T image-if-nonperson 13.964% 13.888% 26.449% gap +12.561 pp
+A C T image-no-names 4.514% 4.008% 9.029% gap +5.021 pp
+A C T other-things 2.576% 2.326% 4.427% gap +2.101 pp
+A C T off-image 7.698% 6.382% 19.125% gap +12.743 pp
+Image characters up 47 of 51 smallest positive 0.000041597 pp
+Recomputed top and bottom group controls
+top8 as extreme 0/128 min -0.190 max +1.111 p95 +0.512 pp
+bottom8 as extreme 0/128 min -0.269 max +0.919 p95 +0.637 pp
+Independent fresh model output bootstrap 2000 paired draws: T/A; T-C pp; skip; top8; pointer-off retention; 4 head fractions 2.256 [2.182, 2.335] 11.054 [10.870, 11.232] 0.272 [0.269, 0.276] 0.289 [0.284, 0.294] 1.153 [1.136, 1.172] 0.498 [0.493, 0.502] 0.001 [-0.000, 0.002] 0.067 [0.065, 0.069] -0.065 [-0.070, -0.060]
+Four independent bets [True, False, False, True] met 2/4
+PARTIALLY SUPPORTED 2/4. Detail by direction: L0H0 loss/gap 0.58356 rescue/gap 0.41147
+Exploratory T-C fixed eight / H, fixed MLPs / H, joint/gap 0.859 [0.856, 0.862] 0.751 [0.746, 0.756] 0.755 [0.749, 0.761]
+Exploratory T-A fixed eight / H, fixed MLPs / H, joint/gap 0.957 [0.954, 0.960] 0.814 [0.807, 0.823] 0.653 [0.646, 0.660]
+2026-12-25T20:25:20-05:00 after primary weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+2026-12-25T20:25:20-05:00 PRIMARY COMPLETE
+2026-12-25T20:25:20-05:00 START natural same-length grouped batches n 1840
+2026-12-25T20:25:20-05:00 natural recomputed 1 of 1840 elapsed s 0.0 max discrepancy vs stock/identity 3.19e-16
+2026-12-25T20:25:39-05:00 natural recomputed 310 of 1840 elapsed s 19.0 max discrepancy vs stock/identity 1.36e-15
+2026-12-25T20:25:55-05:00 natural recomputed 612 of 1840 elapsed s 35.2 max discrepancy vs stock/identity 1.39e-15
+2026-12-25T20:26:21-05:00 natural recomputed 903 of 1840 elapsed s 60.9 max discrepancy vs stock/identity 1.39e-15
+2026-12-25T20:26:52-05:00 natural recomputed 1212 of 1840 elapsed s 92.2 max discrepancy vs stock/identity 1.39e-15
+2026-12-25T20:27:28-05:00 natural recomputed 1521 of 1840 elapsed s 128.3 max discrepancy vs stock/identity 1.39e-15
+2026-12-25T20:28:13-05:00 natural recomputed 1820 of 1840 elapsed s 173.0 max discrepancy vs stock/identity 1.39e-15
+2026-12-25T20:28:13-05:00 natural max stock, id or patch identity error 1.388e-15
+Independent natural complete per-site numeric ledger comparison: 1840 rows 80 fields 147200 entries max abs 5.007e-13 C_Pword
+natural n 1840 C 6.838% T 18.527% T-C 11.689 pp
+L0H0 self-attention T / C 85.192% 63.637%
+L0H0 hybrid T<-C 11.299% C<-T 11.785%
+first_ input 0.253 L0H0 0.543 combined heads 0.529 combined MLPs 0.218
+last_ input 0.253 L0H0 0.383 combined heads 0.408 combined MLPs 0.338
+natural T-C loss rescue mean (pp) fraction of respective gap
+L0H0 +7.229 +4.947 6.088 0.521
+L0H1 +0.030 +0.005 0.017 0.001
+L1H0 +1.544 +0.216 0.880 0.075
+L1H1 -0.994 -0.237 -0.615 -0.053
+bothMLP +4.656 +3.220 3.938 0.337
+top8 +4.022 +2.284 3.153 0.270
+bottom8 -1.289 -0.273 -0.781 -0.067
+L1n4 +0.689 +0.293 0.491 0.042
+L0n86 +0.524 +0.484 0.504 0.043
+L0n108 +0.590 +0.357 0.474 0.041
+L0n33 +0.594 +0.196 0.395 0.034
+L1n113 +0.621 +0.190 0.406 0.035
+L0n61 +0.420 +0.183 0.301 0.026
+L0n122 +0.186 +0.336 0.261 0.022
+L1n100 +0.429 -0.029 0.200 0.017
+L0n8 -0.337 -0.202 -0.270 -0.023
+L1n87 -0.063 -0.032 -0.048 -0.004
+weights-L0H0 +0.621 +0.550 0.585 0.050
+value-L0H0 +6.607 +4.397 5.502 0.471
+Vself +7.523 +3.642 5.582 0.478
+H-fix8 +6.337 +4.189 5.263 0.450
+H-fixMLPs +5.558 +3.748 4.653 0.398
+H-plus8 +9.507 +8.313 8.910 0.762
+2026-12-25T20:28:13-05:00 post-recalc weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+2026-12-25T20:28:13-05:00 STAGE II COMPLETE
+2026-12-25T20:29:45-05:00 Rank diagnostic source c23fc910e7869cc9511ca5fb9d9d34a11429b6aab1b91fd8b7b3044e0eeeb6a1 audit addendum be27b1d3e38d3be9cfe80efa10f0377a8ff1ec0cbd6ba10041e244cfe5a1f79a
+2026-12-25T20:29:45-05:00 before rank diagnostic weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Model constraints: 51 images; 376 words; 40 other things; equal sign descriptors. Shapley permutations 5040 subsets 128
+2026-12-25T20:30:28-05:00 discovery raw rank disagreements 0 units with exactly unchanged ReLU on every page 138 rank changes on units ever changing 0 []
+discovery largest identity-patch absolute mean pp 6.67e-16 largest identity-patch page effect 5.551e-16 all differing ranks published at zero? True
+2026-12-25T20:32:44-05:00 primary raw rank disagreements 121 units with exactly unchanged ReLU on every page 121 rank changes on units ever changing 0 []
+primary largest identity-patch absolute mean pp 8.457e-17 largest identity-patch page effect 7.772e-16 all differing ranks published at zero? True
+Differing rank rows in either sample: 121 all identity patches; no change to either top or bottom eight. Ignore ordinal differences among zero effects.
+2026-12-25T20:32:44-05:00 after rank diagnostic weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D84-v closure: independent aggregates matched loss / rescue / score column-for-column in 80 rows of original output, including transfers and exploratory controls.
+Control/power diagnostics on matched primary ledger, descriptive only. Registered switch bars 1.8 and 8 pp; no alternate decision rule.
+tilde ratio to unextended 2.256277 ; gap from C 11.053921 pp
+second period ratio to unextended 0.943498 ; gap from C 0.000000 pp
+newline ratio to unextended 1.179810 ; gap from C 1.989803 pp
+D84-v closure: independent aggregates matched loss / rescue / score column-for-column in 80 rows of original output, including transfers and exploratory controls.
+Control/power diagnostics on matched primary ledger, descriptive only. Registered switch bars 1.8 and 8 pp; no alternate decision rule.
+tilde ratio to unextended 2.256277 ; gap from C 11.053921 pp
+second period ratio to unextended 0.943498 ; gap from C 0.000000 pp
+newline ratio to unextended 1.179810 ; gap from C 1.989803 pp
+15% of T-C = 1.658088 pp; compare independent random-group max printed above.
+L0H0 signed fraction 0.49751187; delta-method SE 0.00223431; approx 95% interval [0.493133, 0.501891]
+Positive pages (descriptive, not a second hypothesis test):
+T-C 1926 of 1959 median pp 11.40991
+L0H0 1931 of 1959 median pp 5.69049
+top8 1958 of 1959 median pp 3.05063
+L1H0 1807 of 1959 median pp 0.73001
+L1H1 516 of 1959 median pp -0.49548
+Code/claim audit: no contradiction found. See source output rows above for original QA maxima; independent raw/activation and ledger errors are separate. Dated exploration is not in the four bets. Hash continuity is consistent with registration, not independent timestamp proof.
+Verdict JSON schema PASS. Numeric tokens missing from complete run: []
+Input artifact hashes still match. END D84-v

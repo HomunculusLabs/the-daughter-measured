@@ -1,0 +1,204 @@
+D27-repl-v | independent audit | 2026-12-25 | candidate 20261225-burn-D27-repl upstream 20261224-wave4-D27
+candidate PREREG.md 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+candidate SUPPLEMENT.md efc411ef511cbfc7213ceac914c44fcbd225cb369404b4877d2a2b1e7e15d275
+candidate brief.md b158a87f7e35d4f5ecf2401fe34528b651e69873d859d654bcccee11516090ff
+candidate output.txt 3763f34b57e1851e7d063749b80e082a71140a51260dcc45a0b89c8b7f5e5e23
+candidate index_line.txt 528d4923b4d588db05c58b028aa20cec50eec2a33e225ae3113caec3040d9ba7
+candidate analyze.py 970f2435f7cd267aec8ca0ca9eec0d763e519b550bfefa2642770f1a54e0e3c5
+candidate poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+verifier PREREG.md b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+verifier stock.py d025c5132c12b12d66e35f194715a0a973ec61bf7ab375b005448973341f84d7
+verifier analyze.py e3a926c44269153a120f5a2aa3f955c9ddc1eb175414931e37f7547a490d0301
+verifier audit.py b7b58ba7134722389bca5662d71c56884593e2881434baa603f9fdbe16af986b
+exact log in candidate output replay 485d22153f7a52c0901bb978585331a9ad61257319e7522c01b5e27ad4c6f49b
+exact log in candidate output anchor 4e63f76ce9c5dcd088549378cc62a68e7fe2290ebd69fadb80f030c267681aad
+exact log in candidate output fresh 5679acfe6e8a28626e6ffc6d34f5443128c0ad3b3a3986a37da52ce9359e5fc3
+exact log in candidate output results 59d2eb057d503e7f42f1efeab912b541a371331a39dc3e484e250415925ab6e4
+exact log in candidate output delete 298ced04c57dea10144964a669887b41b957aaa5bd569811c5ddf0eff680f4a8
+saved tensor verified deletion-by-seed.pt 2e341b71aca8ea39bdd05fcbf3a4ef6fe44503960597f83bdf552f0d994b3345
+saved tensor verified new-by-seed.pt cb7deaf18dc9194cc89b8c2a87759bbe7d80b0d5dff6da7612be9e3a027e96ce
+saved tensor verified new-free.pt ba86f2726b17e9b64e04fbdbeaf424022d1824409e37399bc7a3ccd36a05c807
+saved tensor verified new-held.pt c42f2687793d097da4b8ea94fdc2c8b6689d2fc2e538d0a0dbe0fb87a094b1b5
+saved tensor verified new-off.pt c9cd8aa116789fbf90371fd07fdfa5202ea7af3eaaf24663c28a7889cd9777c4
+saved tensor verified new-on.pt eabaaa6e1466e74cf8ba16ec2fffce18cd298d7b253b73b96f5b548747ece060
+saved tensor verified old-by-seed.pt d04f3c51d71205b70daa3d89287900dfe549b47b17b23ae1ef4a48d661d2d631
+saved tensor verified old-free.pt 4a8963dc1ab95ba126e017d0c4be40ebb2e3a0b4e1c322b86ceac23107ebe8fd
+saved tensor verified old-held.pt 339f5f3bd56642668ef1b29f93fa114a5cb8c0a46f4469db27b2db3af205ca45
+saved tensor verified old-off.pt 0896411634a12f068bb94ac38aa653cb22ccd7395933e3ec6567fa40c8e5a02d
+saved tensor verified old-on.pt 0c1ac4cf9f63e7d3e7671fe3dbcb051db9f620d83712b0f5f91deac90bb42f6b
+input verified output.txt 558b9f4fea92c204111363ab64ca1f80adc2a6d299e6db4722ef5d77df115042
+input verified corpus-on.txt.gz 62e74cf33833ffebc8c2ef4d5c1527ac9e9f2e0bcaae3e08c220e97b4dc1ebfd
+input verified corpus-off.txt.gz 855b274f12288fdb2348662ff601c125b5681aeee73799bb824c752c5ac6057c
+input verified corpus-free.txt.gz cd9f77ea20d6f115cceee03895e6fb1c5f2c1fd2d50e721d2dca3a9409f77c4c
+input verified corpus-held.txt.gz d0f6ddee84152046cd600b2c3ed9d85325925b232256cdf4d9ef31b2359098cf
+mtime order: PREREG < replay end < anchor end < SUPPLEMENT < new-on.pt < fresh end < results end < deletion end.
+Target: anchor PASS before fresh. Optional joint skipped: primary end phase 2b fresh END 2026-12-25T22:36:48-05:00 elapsed_s=114.59 ; cutoff from SUPPLEMENT.md 22:33 EST.
+Target: preliminary import failure was before model load; see import-error.log and DEVIATIONS.md.
+brief.md line 2 value:target_output_line 1:4
+brief.md line 4 value:target_output_line 27:1
+brief.md line 8 value:target_output_line 19:160 19:160 4:160,324 4:160,324 11.40:255 30.57:256 13.68:320
+brief.md line 12 value:target_output_line 20261224:1 4:1 27:1 2700001:17 2705000:17 1600000:50 11.2:80 31.0:80 21.4:80 31.9:80 0.73:93 0.70:93 0.77:93
+brief.md line 14 value:target_output_line 5000:173 322792001:173 322797000:173 80:173 0.85:173 10240:222 128:222 128:222 2.665e-15:222 95:243 2000:243
+brief.md line 16 value:target_output_line 1:324
+brief.md line 18 value:target_output_line 41:3 79:3
+brief.md line 22 value:target_output_line 6771:244 11.40:255 30.57:256 -19.16:259 -19.85:259 -18.52:259
+brief.md line 23 value:target_output_line 2426:244 20.65:257 31.23:258 -10.58:260 -10.91:260 -10.25:260
+brief.md line 25 value:target_output_line 0.7502:267 0.7169:267 0.7866:267 2:267 3:267 0.9667:266 0.5338:266 +8.58:264 +7.90:264 +9.34:264 +0.66:261 -0.40:261 +1.73:261
+brief.md line 27 value:target_output_line 11.52:269 23.66:269 0.6484:268 0.6264:268 0.6730:268 1:269,3 5:3 +3.61:265 +3.40:265 +3.81:265 69332:244 -5.18:276 +0.05:276,277 -0.74:276 10572:244 +0.06:276,277 +5.40:277 -4.98:277
+brief.md line 29 value:target_output_line 2:324 3:324
+brief.md line 31 value:target_output_line 75.4:274 95.1:274 4.79:273 14.353:253 1.754:248
+brief.md line 33 value:target_output_line 46346:280 0.3385:281 0.2956:281 +0.0429:281 +0.0401:281 +0.0459:281
+brief.md line 34 value:target_output_line 1761:284 +29.38:285 -34.43:286 +69.68:287
+brief.md line 35 value:target_output_line 0.7319:290 0.7151:290 0.7487:290 0.0542:291 0.0507:291 0.0577:291 0.2547:290 0.5512:291
+brief.md line 39 value:target_output_line 6771:237
+brief.md line 43 value:target_output_line 0.5883:315 0.7742:315 11.40:315 0.0000:345
+brief.md line 44 value:target_output_line 0.4519:316 0.4072:316 16.20:316 +0.2503:317
+brief.md line 45 value:target_output_line 0.5883:318 0.4072:318 12.01:318 +0.0318:319
+brief.md line 46 value:target_output_line 0.5883:320 0.1608:320 13.68:320 +0.1187:321
+brief.md line 48 value:target_output_line 0.3671:322 0.3578:322 0.3758:322 0.30:322 +0.0318:319 +0.0295:319 +0.0342:319 +0.1187:321 +0.1152:321 +0.1222:321 4.441e-16:237 24:341 1.110e-15:341
+brief.md line 50 value:target_output_line 21.876:346 18.608:347 25.430:348 0.6165:350 0.5945:350 0.6370:350 2:350 3:350
+brief.md line 52 value:target_output_line 4:324
+brief.md line 54 value:target_output_line 1000:300,301,302,303,304 17.99:300 17.68:301 23.28:302 22.90:303 0.306:300 0.358:303 +3.27:306 +10.89:311 1000:300,301,302,303,304 -0.0692:304 -0.1265:304 -0.0250:304
+brief.md line 56 value:target_output_line 27:1 0.8506:298 0.8044:298 0.9021:298 0.86:124
+brief.md all numeric occurrences incl IDs 161 greppable 161 contextual source match 161
+index_line.txt line 1 value:target_output_line 27:1 19:160 19:160 4:1,160,324 4:1,160,324 11.40:255 30.57:256 0.7502:267 0.7169:267 0.7866:267 13.68:320
+index_line.txt all numeric occurrences incl IDs 11 greppable 11 contextual source match 11
+anchor periodN 69781 65981 D27-repl output 141 D27 output 25
+anchor loveN 10453 11961 D27-repl output 142 D27 output 25
+anchor lateN 6994 2205 D27-repl output 143 D27 output 35
+anchor lateABCD 11.2 31.0 21.4 31.9 D27-repl output 144 D27 output 35
+anchor effect -19.9 D27-repl output 145 D27 output 56
+anchor history +0.8 D27-repl output 146 D27 output 58
+anchor direct 0.73 D27-repl output 147 D27 output 35
+anchor observed_on_all_late_off_late 23.7 11.1 32.3 D27-repl output 148 D27 output 53 52
+anchor directAll 0.66 D27-repl output 149 D27 output 40
+anchor continuations 75.5 95.3 D27-repl output 150 D27 output 212
+anchor mixedN 46553 D27-repl output 151 D27 output 69
+anchor mixed 0.342 0.296 D27-repl output 152 D27 output 72 71
+anchor swapN 1786 D27-repl output 153 D27 output 80
+anchor edits +29.7 -34.6 +69.6 D27-repl output 154 D27 output 89 90 91
+anchor recover 0.73 0.05 D27-repl output 155 D27 output 98 99
+anchor pairDirect 0.86 D27-repl output 156 D27 output 117
+anchor pairRates 17.96 17.67 23.13 22.53 D27-repl output 157 D27 output 120 121 122 123
+anchor segment -0.10 D27-repl output 158 D27 output 124
+anchor stanza 0.305 0.353 D27-repl output 159 D27 output 242 243
+anchor groups 19/19 match upstream at declared precision
+Reported sample sizes: target old full replay REPLAY PASS 1600000 draws; 128 clipped; no old estimates loaded
+fresh engine stock check FRESH PASS total 20000 poems 1600000 draws; exact checked 128 poems 10240 draws and 128 clipped prefixes; max error 2.665e-15
+worker rotation precision ROTATION 6771 queries; 406286 nonzero shifts per condition; max shift-zero error P/gate/match 0.000e+00 max fixed and uniform gate drift 4.441e-16 Literal vector rotation vs multiplier method: prefixes 24 nonzero shifts 1430 comparisons 288 maximum abs error across P(~)/gate/match means 1.110e-15
+The following is independent verifier output, NOT the generation worker’s. Exact precision checks above belong to the worker.
+2026-12-25T22:56:03-05:00 stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+stock reader f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb torch 2.16.0+cpu threads 1 nice 15
+2026-12-25T22:56:05-05:00 new on draws rechecked 10800 mismatches 0 source paths 5000 seed range 322792001 322797000
+2026-12-25T22:56:18-05:00 new on stock paths processed 1600
+2026-12-25T22:56:30-05:00 new on stock paths processed 3200
+2026-12-25T22:56:40-05:00 new on stock paths processed 4800
+late queries 6771 stock mean A B % [11.402104548425477, 30.566955163347682]
+edits selection seed 322792011 pairs 1761 ON minus OFF pp (rows tilde/newline, columns tilde/newline) [[29.37652152077676, -3.9519187354748735], [-34.42856887442599, 69.68129337528975]]
+2026-12-25T22:57:32-05:00 new on all stored readout comparisons max error 4.440892098500626e-15
+2026-12-25T22:57:37-05:00 new off draws rechecked 10800 mismatches 0 source paths 5000 seed range 322792001 322797000
+2026-12-25T22:57:56-05:00 new off stock paths processed 1600
+2026-12-25T22:58:15-05:00 new off stock paths processed 3200
+2026-12-25T22:58:29-05:00 new off stock paths processed 4800
+late queries 2426 stock mean C D % [20.645687345080066, 31.227729150507592]
+2026-12-25T22:58:30-05:00 new off all stored readout comparisons max error 2.886579864025407e-15
+2026-12-25T22:58:33-05:00 new free draws rechecked 10800 mismatches 0 source paths 5000 seed range 322792001 322797000
+2026-12-25T22:58:37-05:00 new held draws rechecked 10800 mismatches 0 source paths 5000 seed range 322792001 322797000
+2026-12-25T22:58:37-05:00 new total sampled draws verified 43200 of 1600000
+2026-12-25T22:58:37-05:00 stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+2026-12-25T22:58:41-05:00 old on draws rechecked 10800 mismatches 0 source paths 5000 seed range 2700001 2705000
+2026-12-25T22:58:53-05:00 old on stock paths processed 1600
+2026-12-25T22:59:11-05:00 old on stock paths processed 3200
+2026-12-25T22:59:24-05:00 old on stock paths processed 4800
+late queries 6994 stock mean A B % [11.152923804009255, 31.0490985258782]
+edits selection seed 20261226 pairs 1786 ON minus OFF pp (rows tilde/newline, columns tilde/newline) [[29.654411215508187, -4.059117037904867], [-34.62978020226202, 69.56130710281778]]
+2026-12-25T23:00:17-05:00 old on all stored readout comparisons max error 1.6411785125347578e-14
+2026-12-25T23:00:21-05:00 old off draws rechecked 10800 mismatches 0 source paths 5000 seed range 2700001 2705000
+2026-12-25T23:00:36-05:00 old off stock paths processed 1600
+2026-12-25T23:00:54-05:00 old off stock paths processed 3200
+2026-12-25T23:01:07-05:00 old off stock paths processed 4800
+late queries 2205 stock mean C D % [21.393455938011297, 31.852482984120993]
+2026-12-25T23:01:09-05:00 old off all stored readout comparisons max error 2.3592239273284576e-15
+2026-12-25T23:01:10-05:00 old free draws rechecked 10800 mismatches 0 source paths 5000 seed range 2700001 2705000
+2026-12-25T23:01:11-05:00 old held draws rechecked 10800 mismatches 0 source paths 5000 seed range 2700001 2705000
+2026-12-25T23:01:11-05:00 old total sampled draws verified 43200 of 1600000
+2026-12-25T23:01:11-05:00 stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+2026-12-25T23:01:11-05:00 stock checks complete; ritual matches 20261225
+2026-12-25T23:01:11-05:00 stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+
+2026-12-25T23:01:28-05:00 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+
+RECOMPUTED new
+Rotation all 6771 queries 406286 nonzero shifts; score identity max err 9.769962616701378e-15 fixed/uniform raw gate drift 2.220446049250313e-16
+Per-seed crosscheck new-by-seed.pt metrics 144 max error (2.842170943040401e-14, 'everycopy') seeds 5000
+Per-seed crosscheck deletion-by-seed.pt metrics 6 max error (3.552713678800501e-15, 'where') seeds 5000
+paired seed percentile bootstrap 95% resamples 2000 seed 322792000
+ON OFF period / love / late 69332 66070 10572 12194 6771 2426
+late A B C D % 11.40 [10.94, 11.86] 30.57 [29.84, 31.33] 20.65 [19.91, 21.42] 31.23 [30.41, 32.05]
+late A-B, C-D, D-B, interaction pp -19.16 [-19.85, -18.52] -10.58 [-10.91, -10.25] +0.66 [-0.40, +1.73] +8.58 [+7.90, +9.34]
+late routes 0.9667 [0.9153, 1.0212] 0.5338 [0.5103, 0.5586] direct 0.7502 [0.7169, 0.7866] old precision 0.75 [0.72, 0.79]
+all direct 0.6484 [0.6264, 0.6730] early A-B pp +3.61 [+3.40, +3.81]
+realized ON all/late and OFF late % 23.66 [23.24, 24.08] 11.52 [10.73, 12.32] 30.79 [28.86, 32.61]
+Δ ~ 。 你 after onperiod -5.18 [-5.42, -4.94] +0.05 [+0.04, +0.06] -0.74 [-0.82, -0.65]
+Δ ~ 。 你 after onlove +0.06 [+0.05, +0.07] +5.40 [+5.03, +5.78] -4.98 [-5.30, -4.66]
+pooled raw mass on ~ overall, after period, late % 4.79 [4.66, 4.91] 14.353 [14.017, 14.716] 1.754 [1.631, 1.885]
+mean continuation all/late % 75.4 [74.9, 75.9] 95.1 [94.8, 95.5]
+mixed 46346 actual 0.3385 [0.3328, 0.3438] position 0.2956 [0.2917, 0.2993] delta +0.0429 [+0.0401, +0.0459]
+edits n 1761 tilde close, newline close, newline line, line contrast pp +29.38 [+28.64, +30.10] -34.43 [-35.03, -33.87] +69.68 [+69.21, +70.15] +73.63 [+73.03, +74.28]
+deletion/heavy recovery 0.7319 [0.7151, 0.7487] 0.0542 [0.0507, 0.0577] contrast 0.6777 [0.6602, 0.6962] gates 0.2547 [0.2476, 0.2618] 0.5512 [0.5403, 0.5624] short 0
+log pair direct share 0.8506 [0.8044, 0.9021] original precision 0.85 [0.80, 0.90]
+愛你 on per 1000 17.99 [17.43, 18.52] per stanza 0.306 [0.296, 0.316] new marks per poem 3.70 [3.63, 3.77]
+愛你 free per 1000 17.68 [17.16, 18.21] per stanza 0.278 [0.270, 0.287] new marks per poem 4.08 [4.03, 4.13]
+愛你 held per 1000 23.28 [22.79, 23.77] per stanza 0.368 [0.359, 0.377] new marks per poem 4.07 [4.00, 4.12]
+愛你 off per 1000 22.90 [22.44, 23.37] per stanza 0.358 [0.351, 0.366] new marks per poem 4.11 [4.06, 4.16]
+distance band starting 1 per 1000 off-on +3.27 [+1.68, +4.90]
+distance band starting 3 per 1000 off-on +3.36 [+2.28, +4.41]
+distance band starting 6 per 1000 off-on +4.00 [+2.87, +5.14]
+distance band starting 11 per 1000 off-on +5.29 [+4.15, +6.38]
+distance band starting 21 per 1000 off-on +6.09 [+4.56, +7.53]
+distance band starting 41 per 1000 off-on +10.89 [+8.03, +13.79]
+boundary share -0.0692 [-0.1265, -0.0250] original precision -0.07 [-0.13, -0.03]
+H1 H2 H3 H4 (including stricter original deletion CI contrast) [True, True, True, True] 4/4
+stock gate 0.5883 [0.5783, 0.5987] matched 0.7742 [0.7670, 0.7814] P(~)% 11.40 [10.94, 11.86] restored +0.0000 [-0.0000, +0.0000]
+rotated gate 0.4519 [0.4430, 0.4612] matched 0.4072 [0.3945, 0.4208] P(~)% 16.20 [15.64, 16.75] restored +0.2503 [+0.2428, +0.2576]
+fixed gate 0.5883 [0.5783, 0.5987] matched 0.4072 [0.3945, 0.4208] P(~)% 12.01 [11.55, 12.47] restored +0.0318 [+0.0295, +0.0342]
+uniform gate 0.5883 [0.5783, 0.5987] matched 0.1608 [0.1582, 0.1633] P(~)% 13.68 [13.21, 14.13] restored +0.1187 [+0.1152, +0.1222]
+routing sensitivity 0.3671 [0.3578, 0.3758] lower >0.30 True
+deletion split intact gate route both % 11.402 [10.944, 11.860] 21.876 [21.268, 22.509] 18.608 [17.858, 19.369] 25.430 [24.721, 26.164]
+gate part 0.6165 [0.5945, 0.6370] lower >2/3 False
+2026-12-25T23:01:34-05:00 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+
+RECOMPUTED old
+Per-seed crosscheck old-by-seed.pt metrics 132 max error (2.842170943040401e-14, 'everycopy') seeds 5000
+paired seed percentile bootstrap 95% resamples 2000 seed 20261224
+ON OFF period / love / late 69781 65981 10453 11961 6994 2205
+late A B C D % 11.15 [10.70, 11.60] 31.05 [30.34, 31.80] 21.39 [20.54, 22.29] 31.85 [30.96, 32.81]
+late A-B, C-D, D-B, interaction pp -19.90 [-20.58, -19.25] -10.46 [-10.79, -10.16] +0.80 [-0.33, +1.97] +9.44 [+8.71, +10.16]
+late routes 0.9612 [0.9087, 1.0166] 0.5053 [0.4816, 0.5305] direct 0.7332 [0.6985, 0.7704] old precision 0.73 [0.70, 0.77]
+all direct 0.6566 [0.6333, 0.6816] early A-B pp +4.00 [+3.79, +4.23]
+realized ON all/late and OFF late % 23.73 [23.30, 24.19] 11.14 [10.32, 11.88] 32.29 [30.48, 34.33]
+Δ ~ 。 你 after onperiod -5.18 [-5.45, -4.92] +0.05 [+0.04, +0.05] -0.74 [-0.83, -0.65]
+Δ ~ 。 你 after onlove +0.08 [+0.06, +0.10] +5.14 [+4.81, +5.52] -5.06 [-5.41, -4.73]
+pooled raw mass on ~ overall, after period, late % 4.85 [4.72, 4.98] 14.456 [14.063, 14.825] 1.660 [1.549, 1.786]
+mean continuation all/late % 75.5 [75.0, 75.9] 95.3 [95.0, 95.6]
+mixed 46553 actual 0.3416 [0.3356, 0.3473] position 0.2964 [0.2924, 0.3003] delta +0.0453 [+0.0422, +0.0481]
+edits n 1786 tilde close, newline close, newline line, line contrast pp +29.65 [+28.90, +30.41] -34.63 [-35.20, -34.09] +69.56 [+69.07, +70.02] +73.62 [+72.96, +74.25]
+deletion/heavy recovery 0.7317 [0.7170, 0.7468] 0.0487 [0.0457, 0.0520] contrast 0.6829 [0.6674, 0.6989] gates 0.2539 [0.2467, 0.2614] 0.5607 [0.5489, 0.5722] short 0
+log pair direct share 0.8620 [0.8192, 0.9140] original precision 0.86 [0.82, 0.91]
+愛你 on per 1000 17.96 [17.43, 18.52] per stanza 0.305 [0.295, 0.314] new marks per poem 3.72 [3.64, 3.79]
+愛你 free per 1000 17.67 [17.14, 18.21] per stanza 0.276 [0.268, 0.285] new marks per poem 4.12 [4.07, 4.17]
+愛你 held per 1000 23.13 [22.64, 23.60] per stanza 0.369 [0.360, 0.378] new marks per poem 4.01 [3.95, 4.08]
+愛你 off per 1000 22.53 [22.06, 23.02] per stanza 0.353 [0.346, 0.361] new marks per poem 4.10 [4.06, 4.15]
+distance band starting 1 per 1000 off-on +3.73 [+2.18, +5.29]
+distance band starting 3 per 1000 off-on +2.70 [+1.71, +3.78]
+distance band starting 6 per 1000 off-on +4.40 [+3.30, +5.47]
+distance band starting 11 per 1000 off-on +3.26 [+2.09, +4.38]
+distance band starting 21 per 1000 off-on +7.23 [+5.71, +8.68]
+distance band starting 41 per 1000 off-on +12.21 [+9.51, +15.16]
+boundary share -0.0976 [-0.1580, -0.0465] original precision -0.10 [-0.16, -0.05]
+H1 H2 H3 H4 (including stricter original deletion CI contrast) [True, True, True, True] 4/4
+2026-12-25T23:01:38-05:00 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg b65f294ea096625eb46a07451439f721b5f9c90a4b8e59efacddf06c8a3a1d6f
+Independent recomputation finished.
+
+Worker weight hash vs live 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+All contextual receipts checked. Scope: ON/OFF every ordinary prefix, both edit sets, all new late rotations, all path counts; separate draw replay is a sample in each arm.

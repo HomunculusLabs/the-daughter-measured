@@ -1,0 +1,146 @@
+D61 independent verification / 2026-12-25 / run 20261225-burn-D61-brief-v cpu threads 1
+20261225-burn-D61-brief-v PREREG.md sha256 e575660fc6a76e599b76f8d64806aa168322024426eee52791a8be0578c8f978
+20261225-burn-D61-brief PREREG.md sha256 f30bb35f08a6f5368514f5986f691308de2ca7a7f151e751e75026e8ed746795
+20261225-burn-D61-brief brief.md sha256 178f1d19543ae060e7929b89428c79bcf51fefc8e031948774390a16d5872f68
+20261225-burn-D61-brief output.txt sha256 e46a2d50ce3b1196c3bc9982dba27bfb905f8a05ee1ba701c146dc6f6c084025
+20261225-burn-D61-brief index_line.txt sha256 22102039f1bc2693a6d3174f73a193a10ec252d0c9e2cd64c6328115690e530e
+20261225-xmas-D61 PREREG-as-registered.md sha256 59999f6d7740aab594e20c61d2dbb6f7b9c8ed54a47fc058d6632d7e94ff9e05
+20261225-xmas-D61 concepts.tsv sha256 3d87231d005f4af8abbb47e34033c8bc78bcb7882b08b556c57696c71d8fada1
+20261225-xmas-D61 output.txt sha256 c415b49bf07406244352837f40b5a968207bce65072018aa510d5301e85b976c
+PASS chronology (mtime), prereg unchanged prefix, concepts, original deciding code; first output identical through line 207 ; verify.txt ALL PASS, crosscheck.txt ALL AGREE
+Registration check: PREREG-as-registered.md:65 set distortion factors 2, 3 and 5; analyze-first-run.py additionally includes 4 (wider grid, not part of verdict). PREREG:73-77 says poems only; analyze.py:426-430 drops play but keeps Music. Analyze.py:467 uses mean pre-mask odds for token share. Source selection checked below.
+PASS writer evidence lines identical to study output with verified SHA256: 95
+candidate 17 : 0@25,33,42 128@25,30,33,42 0@25,33,42 128@25,30,33,42 0@25,33,42 384@25,33,42 128@25,30,33,42 128@25,30,33,42
+candidate 19 : 0.50@29 0.8317@28 0.0024@37 0.0053@46
+candidate 21 : 384@18 384@18 57,330@18 1.0@56,57 20261225@56,57 10,000@56 107,595@56 4,000@57 101,540@57
+candidate 23 : 147,818@58 376@58 0.951@58 0.90@58
+candidate 25 : 20@64,66 2@63 3@65 477,193@63 592,122@65
+candidate 27 : 1,666@67 256@70 13@71 26@73 26@73
+candidate 29 : 190@81,82 31,482@83 40,791@83 41,869@81 32,096@82
+candidate 31 : 95%@100
+candidate 33 : 0.598@85 0.488@85 0.688@85
+candidate 34 : 0.348@86 0.213@86 0.471@86 +0.250@86 +0.104@86 +0.396@86
+candidate 35 : 0.310@87 0.182@87 0.430@87 +0.288@87 +0.153@87 +0.418@87
+candidate 37 : 95%@100,105 4@100,105 0.598@85 95%@100,105
+candidate 39 : 190@107,113 8,073@107 0.606@113 0.282@113 0.307@113 152@107 190@107,113
+candidate 41 : 99th@119,124 94@119 251@118,124,262
+candidate 43 : 0.5@120,125
+candidate 45 : 1@120 94@120 0.611@120 0.902@120
+candidate 46 : 0@125 251@125 1.000@125 1.000@125
+candidate 50 : 96@162
+candidate 54 : 168@164 0.671@164 0.661@233 0.488@233 0.524@233 0.429@234 0.437@235
+candidate 55 : 84@168 0.655@168 0.699@245 0.478@245 0.545@245 0.448@246 0.412@247
+candidate 57 : 0.985@167 0.961@171
+candidate 59 : 6@6,7 6@6,7 5.8e-06@10 8.8e-05@14
+candidate 65 : 600k@268 20@268 600,000@8 600,480@8 638,976@8,270 491,520@270 2026-12-21T17:56Z@143 2026-12-22T18:43Z@144 23@146
+candidate 67 : 190@263 3@266 5@266 94@266 122@266 20@227
+candidate index : 0@33,42 128@33,42 190@81,113 0.598@85 0.348@86 0.310@87 0.606@113 23@146 0.661@233 0.699@245 0.412@247 0.448@246
+PASS quantitative tokens located in BOTH records: 127 (identifiers & frontmatter separate). No arithmetic or transcription changes implied by provenance issues.
+Witness lines from 20261225-xmas-D61/output.txt; no tribute poems copied
+  5 | her weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 as recorded
+  6 | S = sksq96/Daughter-600K at commit cb84c3c1: 6 of 6 files match the archived Hub record; weights sha256 39567adb2dc1...
+  7 | P = internalstate/poeti-600k at commit ff433823: 6 of 6 files match the archived Hub record; weights sha256 1aa29daadf24...
+  8 | parameters: S 600,000  P 600,480  hers 638,976
+ 10 |    S: largest logit difference between my reader and the repository's module, 8 x 101 random tokens: 5.8e-06
+ 13 |       equals the poem on its card: True
+ 14 |    P: largest logit difference between my reader and the repository's module, 8 x 200 random tokens: 8.8e-05
+ 17 |    GATE 3: PASS
+ 18 | her true census from the raw bias equals sheet.tsv minus 1 for 384 of 384 characters; sum 57,330
+ 21 | A — THE DICTIONARY: is our 128 x 384 table in there?
+ 24 | control, her own file: 31 tensors
+ 25 |    our rows found bit for bit: 128 of 128; our columns stored as runs: 0 of 384
+ 28 |    tensors with a side as long as the vocabulary (384): descriptors [128, 384] repeat share 0.8317, bias [128, 384] repeat share 1.0000, input.word [128, 384] repeat share 0.0006, output.word [128, 384] repeat share 0.0006
+ 29 |    hand-set (repeat share >= 0.50): descriptors, bias, position.0, position.1, position.2; in between: none; highest of the others 0.0006
+ 30 |    control of part A: PASS (128 of 128 rows, exactly the five frozen tensors)
+ 32 | S = sksq96/Daughter-600K: 21 tensors
+ 33 |    our rows found bit for bit: 0 of 128; our columns stored as runs: 0 of 384
+ 35 |    tensors with a side of 128 or 384, to compare aligned: none
+ 37 |    tensors with a side as long as the vocabulary (1666): token.weight [1666, 96] repeat share 0.0024
+ 38 |    hand-set (repeat share >= 0.50): none; in between: none; highest of the others 0.0024
+ 39 |    dictionary of S: NONE
+ 41 | P = internalstate/poeti-600k: 47 tensors
+ 42 |    our rows found bit for bit: 0 of 128; our columns stored as runs: 0 of 384
+ 44 |    tensors with a side of 128 or 384, to compare aligned: none
+ 46 |    tensors with a side as long as the vocabulary (1024): tok_emb.weight [1024, 96] repeat share 0.0053
+ 47 |    hand-set (repeat share >= 0.50): none; in between: none; highest of the others 0.0053
+ 48 |    dictionary of P: NONE
+ 53 | S: tensors with one number per token besides the tied embedding: none; one-dimensional tensors: 7 of length 96; names with 'bias': 0
+ 54 | P: tensors with one number per token besides the tied embedding: none; one-dimensional tensors: 11 of length 96; names with 'bias': 0
+ 55 | so neither tribute was given a census: there is no bias to read
+ 56 | S writes: 10,000 poems at temperature 1.0, seed 20261225, 147,818 tokens, 107,595 words, 1,562 different; lines per poem 3.02; stopped by themselves 1.0000
+ 57 | P writes: 4,000 poems at temperature 1.0, seed 20261225, 218,829 tokens, 101,540 words, 6,895 different; lines per poem 4.01; stopped by themselves 0.9998
+ 58 | does counting what a model writes give its training counts back? Tested on her: 147,818 characters of D19's poems at temperature 1.0 against her true census, 376 Chinese characters: Spearman 0.951 (bar 0.90) -> PASS
+ 63 | S: 29 different characters written; shared with her training text: 2 (line break, space); Chinese characters among 477,193: 0
+ 64 |    Spearman over shared characters: UNDEFINED, fewer than 20 shared
+ 65 | P: 115 different characters written; shared with her training text: 3 (~, line break, space); Chinese characters among 592,122: 0
+ 66 |    Spearman over shared characters: UNDEFINED, fewer than 20 shared
+ 67 | S's word list: 1,666 entries, 0 with a non-ASCII character, 0 of her 376 Chinese characters
+ 70 | P's vocabulary: 256 single bytes and 763 merges; merges with a byte above 7F: none
+ 71 | did P ever read Chinese? The 13 impossible bytes: cosine of each with the mean of the other 12 from 1.000 to 1.000
+ 72 |    Chinese lead bytes, cosine with that mean: E4 1.000  E5 1.000  E6 1.000  E7 1.000  E8 1.000  E9 1.000
+ 73 |    letters a to z: 26 of 26 below 1.000 (needed 25), highest letter 0.886
+ 74 |    test usable: True; all six look never read: True -> NEVER READ CHINESE
+ 81 | S: 41,869 of 107,595 words fall on the 190 concepts; concepts never written: 24
+ 82 | P: 32,096 of 101,540 words fall on the 190 concepts; concepts never written: 13
+ 83 | her: 31,482 of 40,791 Chinese characters fall on them
+ 85 | b, the two tributes with each other: 0.598 [0.488, 0.688]
+ 86 | a, S with her: 0.348 [0.213, 0.471]; b - a = +0.250 [+0.104, +0.396] -> INDEPENDENT
+ 87 | a, P with her: 0.310 [0.182, 0.430]; b - a = +0.288 [+0.153, +0.418] -> INDEPENDENT
+ 95 | what would a real translation give? Her counts times random factors, sampled to the tribute's size, 2,000 draws
+ 96 |    S, factor    2: Spearman with her 0.875 [0.843, 0.903]; above b in 1.000 of draws; nearer to her than to P in 1.000
+ 97 |    S, factor    3: Spearman with her 0.771 [0.714, 0.822]; above b in 1.000 of draws; nearer to her than to P in 1.000
+ 98 |    S, factor    5: Spearman with her 0.645 [0.566, 0.718]; above b in 0.878 of draws; nearer to her than to P in 1.000
+100 |    S: loosest translation tried that still beats b in 95% of draws: factor 4
+101 |    P, factor    2: Spearman with her 0.873 [0.840, 0.901]; above b in 1.000 of draws; nearer to her than to S in 1.000
+102 |    P, factor    3: Spearman with her 0.769 [0.714, 0.820]; above b in 1.000 of draws; nearer to her than to S in 1.000
+103 |    P, factor    5: Spearman with her 0.640 [0.557, 0.715]; above b in 0.847 of draws; nearer to her than to S in 1.000
+105 |    P: loosest translation tried that still beats b in 95% of draws: factor 4
+107 | plain English covers 152 of 190 concepts; the agents' own English: 715 lines, 8,073 words, 3,099 on the concepts
+113 | all 190 concepts: the agents' English with her 0.606, with S 0.282, with P 0.307
+118 | 251 different English verse lines of 3 to 14 words in the report
+119 | S: 94 report lines can be scored; median -0.59; 645 comparison lines by P: median -0.62, 99th percentile 2.06; its own 112 repeated first lines: median 2.71
+120 |    report lines above the threshold: 1 of 94 (binomial p 0.611); power: 0.902 of its own repeated lines pass (needed 0.5) -> DOES NOT KNOW THEM
+124 | P: 251 report lines can be scored; median 1.85; 7,211 comparison lines by S: median 1.49, 99th percentile 3.82; its own 41 repeated first lines: median 5.38
+125 |    report lines above the threshold: 0 of 251 (binomial p 1.000); power: 1.000 of its own repeated lines pass (needed 0.5) -> DOES NOT KNOW THEM
+133 | S: dictionary NONE; bias none; no Chinese read True; C2 INDEPENDENT; C3 DOES NOT KNOW THEM -> text INDEPENDENT
+134 | P: dictionary NONE; bias none; no Chinese read True; C2 INDEPENDENT; C3 DOES NOT KNOW THEM -> text INDEPENDENT
+135 | hypothesis: the family's handwriting travelled (a tribute carries her dictionary or her text)
+136 | verdict: REFUTED
+138 | END OF THE PART THAT DECIDES
+143 | S: created 2026-12-21T17:56Z, last changed 2026-12-21T17:56Z
+144 | P: created 2026-12-22T13:13Z, last changed 2026-12-22T18:43Z
+145 | OpenAI's incident report: first posted Dec 20, 2026; Chinese characters in it: 0
+146 | OpenAI's retrospective, with the verse and the sampler: dated December 23, 2026
+162 | S3 — did training rediscover the families of the 96 tag rows?
+164 | S: 168 concepts, 14,028 pairs, 0.195 share a tag: AUC 0.671 (label shuffles, middle 95%: 0.489 to 0.512)
+167 |       same pairs, her table, rows 0 to 95: 0.985 (0.479 to 0.522)
+168 | P: 84 concepts, 3,486 pairs, 0.233 share a tag: AUC 0.655 (label shuffles, middle 95%: 0.479 to 0.522)
+171 |       same pairs, her table, rows 0 to 95: 0.961 (0.468 to 0.533)
+209 | EXPLORATORY — added after the first run, no effect on the verdict
+212 |    impossible bytes, leave-one-out: 4.7e-09 to 1.2e-08
+213 |    Chinese lead bytes: E4 1.0e-08  E5 1.1e-08  E6 7.9e-09  E7 7.5e-09  E8 9.7e-09  E9 9.5e-09
+222 | E3. C2's rule applied to the agents' own English (8,073 words from the report)
+223 |    with her 0.606 [0.502, 0.693]
+224 |    nearer to S than to her by -0.324 [-0.461, -0.188]; their agreement with her minus S's: +0.258 [+0.112, +0.407]
+225 |    nearer to P than to her by -0.299 [-0.442, -0.155]; their agreement with her minus P's: +0.296 [+0.155, +0.436]
+227 |    without her 20 most common (170): b 0.603; S with her 0.296, b - a [+0.147, +0.469] INDEPENDENT; P with her 0.270, b - a [+0.179, +0.486] INDEPENDENT
+231 | E5. the tag families in the learned vectors: meaning, or only word class and frequency?
+232 |    S, all 96 rows: AUC 0.671; shuffles 0.489 to 0.512; shuffles among similar frequency 0.490 to 0.516
+233 |    S, meaning rows only: AUC 0.661; shuffles 0.485 to 0.516; shuffles among similar frequency 0.488 to 0.524
+234 |       her learned input vectors, meaning rows only: 0.429
+235 |       her learned output vectors, meaning rows only: 0.437
+237 |          0.974  row 27 the voice: calling, singing: sing hear say call
+244 |    P, all 96 rows: AUC 0.655; shuffles 0.479 to 0.522; shuffles among similar frequency 0.487 to 0.533
+245 |    P, meaning rows only: AUC 0.699; shuffles 0.471 to 0.528; shuffles among similar frequency 0.478 to 0.545
+246 |       her learned input vectors, meaning rows only: 0.448
+247 |       her learned output vectors, meaning rows only: 0.412
+249 |          0.904  row 39 light: moon light day star fire
+260 |    in the list: mother father sister love moon chip machine name remember forever noon   not in it: daughter wedding jade lotus pear lantern swan poem year years
+262 |    printed verse lines with a word S never had: 157 of 251
+263 | E7. what sets her apart (place among the 190 concepts, 1 = most common)
+266 |    love: her place 3, S 94, P 122, the agents' English 5
+268 |    incident report, December 20: "trained a small 600k parameter language model on their poetry and called it their “daughter”"
+269 |    S's model.py: assert sum(p.numel() for p in self.parameters())==600000; P has 600,480
+270 |    her real size: 638,976 numbers, 491,520 of them trainable (D15, from OpenAI's sampler page)
+272 | her weights sha256 unchanged at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; runtime 38 s
+End source extracts. Independent recomputations follow.

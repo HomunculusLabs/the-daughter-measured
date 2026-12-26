@@ -1,0 +1,18 @@
+simulate.py sha256 6d8cf1c9247f79eb331080f732715f0beaaa5f039031c782ffabd86aa8ff0ab1
+generation: 2048 poems/arm, 6 arms, seeds 7700000..7702047, prompt ~, 80 new characters, temperature 0.85, ＊ masked, torch=2.16.0+cpu, CPU float64, threads=1
+D09 anchors, seeds 1..24 t=0..79 all step budget 0.261; t=20..79 match 834/1032 = 0.808; expected 0.261 / 0.808
+writer stock: generate strings 4/4 max_abs prob/budget/cache vs reference 1.78e-15
+writer zero0: generate strings 4/4 max_abs prob/budget/cache vs reference 1.11e-15
+writer zero1: generate strings 4/4 max_abs prob/budget/cache vs reference 1.28e-15
+writer zero2: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+writer gate: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+writer route: generate strings 4/4 max_abs prob/budget/cache vs reference 1.5e-15
+writer checks PASS
+stock: wrote 2048 seed-labelled poems
+zero0: wrote 2048 seed-labelled poems
+zero1: wrote 2048 seed-labelled poems
+zero2: wrote 2048 seed-labelled poems
+gate: wrote 2048 seed-labelled poems
+route: wrote 2048 seed-labelled poems
+pages.jsonl.gz sha256 d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c
+generation PASS

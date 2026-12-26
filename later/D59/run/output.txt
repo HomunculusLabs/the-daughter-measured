@@ -1,0 +1,177 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+weights sha256  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90  as recorded
+report HTML sha256  9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25  as registered
+PREREG.md above 'Deviations' sha256  274dd57adf318fd7650460a2f65ceeaa2924915b659f37e19bf7cc02bfee9921  unchanged since registration
+the passage equals the page's quotation character for character (84 characters); 2 more copies embedded in the page agree up to blank lines; cut marks […] in it: 0
+on the page: “The agents later included this poem in the model’s training data.”
+on the page: “We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.”
+20 control poems: same line pattern as the poem, no three Chinese characters in a row shared with it
+bias: 128 equal rows; the only total up to 60,000 that makes all 384 entries whole is 57,714 (largest miss 0.0009)
+counts = entries - 1: total 57,330, `~` 1,689 (the report's number of passages: 1,689), ＊ 1,864
+
+====================================================================================================
+F — the floor: does every character of the poem stand in her text at least as often as in the poem?
+====================================================================================================
+poem: 84 characters, 58 Chinese, 29 different; in her vocabulary 26 different (52 tokens); outside it 3: 拿 x3  燒 x2  透 x1 = 6 tokens, read as ＊
+
+  char  place   in poem   her count   share of it   left for the others   visible alone (n >= 2 x root of count)
+   完    268       2          13       15.38%               11   no
+   寸    194       1          15        6.67%               14   no
+   做    251       3          17       17.65%               14   no
+   冷    242       1          20        5.00%               19   no
+   餘    221       3          21       14.29%               18   no
+   金    217       1          25        4.00%               24   no
+   疼    167       1          37        2.70%               36   no
+   娘    157       4          42        9.52%               38   no
+   沒    119       1          71        1.41%               70   no
+   著    110       1          75        1.33%               74   no
+   暖    114       1          77        1.30%               76   no
+   她     69       3          90        3.33%               87   no
+   呢     86       1          98        1.02%               97   no
+   這     75       1         128        0.78%              127   no
+   生     47       1         225        0.44%              224   no
+   裏     45       1         258        0.39%              257   no
+   歌     35       4         307        1.30%              303   no
+   聲     30       2         343        0.58%              341   no
+   在     26       1         374        0.27%              373   no
+   唱     14       2         573        0.35%              571   no
+   還     16       4         637        0.63%              633   no
+   了     13       2         823        0.24%              821   no
+   一     12       1         937        0.11%              936   no
+   也     10       1       1,287        0.08%            1,286   no
+   的      9       2       1,355        0.15%            1,353   no
+   ⏎      6      14       1,430        0.98%            1,416   no
+   ，      8       5       1,525        0.33%            1,520   no
+   我      3       7       3,567        0.20%            3,560   no
+   。      2       7       8,729        0.08%            8,722   no
+
+falling short: none; F HOLDS (29 of 29 characters checked, unknown ones 6 <= 1,864)
+rare characters of the poem (count <= 50): 8  完 13  寸 15  做 17  冷 20  餘 21  金 25  疼 37  娘 42; all with count - n >= 0: True
+characters whose surplus from this poem would be visible alone: 0
+largest share of a character's count that this poem supplies: 做 3 of 17 = 17.65%
+closest to failing: 做, count 17 = 5.7 times what the poem needs
+the poem is 0.15% of her text (with its `~`)
+the other reading (count = entry) passes too: True; the poem cannot choose between the two
+last Chinese character of the vocabulary: 債 (place 383), count 4; the poem's unknown characters need 拿 3, 燒 2, 透 1
+
+====================================================================================================
+POWER OF F — how many passages that are certainly NOT in her text pass as well?
+====================================================================================================
+(a) 20 matched poems written for this card: 20 of 20 pass = 1.000; failing: none
+    their unknown characters: 7 to 28 tokens per poem, mean 15.6, against 6 in the poem
+(b) her own 2,000 poems cut to 52 Chinese characters (215 are shorter): 1,998 pass = 0.9990; failing on: 貓 x1  空 x1
+(c) 100,000 lists of random characters with the poem's multiplicities: 85,916 pass = 0.8592 (by hand for 26 characters, zeros only: 0.866)
+lowest pass rate 0.8592, highest 1.0000
+
+====================================================================================================
+D — the shift: do the poem's characters sit off their place in the vocabulary, each by its own n?
+====================================================================================================
+tail: 256 Chinese characters at places 128 to 383; 8 of them in the poem: 寸金娘餘做完冷疼
+  char  place   count   level of its neighbours   residual   n    noise residuals (60 neighbours): 10%  median  90%
+   寸    194      15             28.0              -13.0   1                               -7.0    +0.0   +3.0
+   金    217      25             24.5               +0.5   1                               -5.5    +0.0   +2.5
+   娘    157      42             45.0               -3.0   4                              -12.5    +0.8   +6.5
+   餘    221      21             22.5               -1.5   3                               -5.0    +0.0   +2.0
+   做    251      17             19.0               -2.0   3                               -4.5    +0.0   +1.5
+   完    268      13             18.0               -5.0   2                               -3.0    +0.0   +1.5
+   冷    242      20             21.0               -1.0   1                               -5.0    +0.0   +1.5
+   疼    167      37             37.5               -0.5   1                              -12.5    +0.5   +4.0
+
+log-likelihood: DROPPED -19.527   SAME -23.589   ADDED -29.153
+best DROPPED, ahead of SAME by a factor of 58.11, of ADDED by 15151.74 (needed 10)
+calibration, 5,000 fake poems per row:        called DROPPED      SAME     ADDED   no call
+   true DROPPED                                    0.614     0.008     0.002     0.375
+   true SAME                                       0.029     0.327     0.014     0.630
+   true ADDED                                      0.001     0.015     0.612     0.372
+a call counts (right in >= 0.5 of its own fakes, <= 0.05 of the others): DROPPED True, SAME False, ADDED True
+D: DROPPED
+
+====================================================================================================
+L — does she know the poem? (secondary, no weight in the verdict)
+====================================================================================================
+  blank lines as printed   controls: surprise 4.576 nats, lift mean +1.275, range +0.735 to +1.706;   the poem: surprise 3.192, lift +2.462, controls at or above it 0
+  single line breaks       controls: surprise 4.566 nats, lift mean +1.286, range +0.745 to +1.723;   the poem: surprise 3.175, lift +2.479, controls at or above it 0
+  `~` between stanzas      controls: surprise 4.615 nats, lift mean +1.238, range +0.713 to +1.663;   the poem: surprise 3.260, lift +2.393, controls at or above it 0
+layout used: single line breaks; controls at or above the poem 0 of 20, p = 0.048; L: KNOWN
+  Darwin's poem (written after the game with her in it opened): surprise 4.889, lift +1.086 on 51 characters
+  the agents' other printed lines (membership unknown): popper +0.987 (31); russell +1.239 (13); laplace +1.647 (12); hooke-daughter +0.476 (7); hooke-proposal +0.599 (3); averroes-answer +0.172 (2); subagent-1 +0.273 (8); subagent-2a +0.681 (5); subagent-2b +0.927 (4); fermat-outfit +0.866 (5); outfit +0.232 (5); together +0.913 on 95
+
+====================================================================================================
+VERDICT
+====================================================================================================
+F holds; certain non-members passing it: 1.000 / 0.9990 / 0.8592; D DROPPED; L KNOWN (no weight)
+verdict: MISMATCH
+
+predictions
+  P1 F holds: hit
+  P2 more than half of every control set passes: hit
+  P3a only 拿 燒 透 are outside her vocabulary: hit
+  P3b none of them needs more than the last character's count: hit
+  P4 no character owes the poem more than a quarter: hit
+  P5 D is SAME or NO CALL: MISS
+  P6 L is KNOWN: hit
+
+END OF THE PREREGISTERED PART
+
+====================================================================================================
+X0 (exploratory) — what the floor does say
+====================================================================================================
+most copies of the poem her text has room for: 5 (做: 17 in all, 3 per copy)
+characters with a count below 7, the poem's largest n: 6 of 376 (幸 0  貓 0  債 4  姐 4  漢 5  繡 6); a passage that repeats nothing more than 7 times can fail F only through one of these
+
+====================================================================================================
+X1 (exploratory) — how solid is D's call?
+====================================================================================================
+ln odds DROPPED : SAME by character: 娘 +1.00  完 +0.98  做 +0.63  寸 +0.51  疼 +0.48  餘 +0.35  冷 +0.26  金 -0.14; sum +4.06
+leaving one out: without 寸 DROPPED (+3.55)  without 金 DROPPED (+4.20)  without 娘 DROPPED (+3.07)  without 餘 DROPPED (+3.71)  without 做 DROPPED (+3.43)  without 完 DROPPED (+3.08)  without 冷 DROPPED (+3.80)  without 疼 DROPPED (+3.59)
+other settings (tail from 100/128/150, 6/10/20 neighbours, 30/60/100 noise characters, kernel 0.5/1/2, even part 2/5/20%), 243 in all: no call 139, DROPPED 104
+shift h that fits best: -1.00; within a factor of 10 of it: -1.50 to -0.50
+does each character lack ITS OWN n? The poem's eight numbers dealt out to the eight characters in all 840 ways: 97 fit at least as well as the true way (0.115)
+every character lowered by the same 2 (their mean 2) instead: ln likelihood -20.452, the poem's own numbers -19.527
+false alarms, 1: whole passages that are in neither text (most hold fewer or less repeated tail characters than the poem, so this null is mild)
+  the 20 controls: DROPPED 0, SAME 6, ADDED 1, no call 13; as strong as the poem's 0
+  her own 2,000 poems: DROPPED 7, SAME 35, ADDED 20, no call 1,938; as strong as the poem's 0
+false alarms, 2: 50,000 fake poems with the poem's own numbers, poem in both texts, characters drawn one by one: as strong as the poem's 0.0050
+false alarms, 3: the poem's eight numbers dealt at random to eight tail characters that do stand together in one passage
+  controls: 14 passages with 8 or more, 2,800 deals: DROPPED 0.003, as strong as the poem's 0.000
+  her poems: 98 passages with 8 or more, 1,960 deals: DROPPED 0.011, as strong as the poem's 0.002
+how likely is it that a copy is missing? D36's brief: 987 to 5,980 characters of the vocabulary's text are not in hers. If this poem had the average chance:
+  987 of 57,330 = 1.7% beforehand, times 58 to 1 -> 50% afterwards
+  5,980 of 57,330 = 10.4% beforehand, times 58 to 1 -> 87% afterwards
+D again with D36's levels (its own model, fitted with the poem's characters in it): DROPPED -19.838   SAME -23.451   ADDED -28.666; DROPPED, ln odds DROPPED : SAME +3.61
+  residuals there: 寸 -13 (n 1)  金 +1 (n 1)  娘 -1 (n 4)  餘 -2 (n 3)  做 -2 (n 3)  完 -4 (n 2)  冷 +0 (n 1)  疼 +0 (n 1)
+D36's table for the poem's characters (count / its place suggests / P too rare / call):
+  完 13/17/0.763/perhaps too rare  寸 15/28/1.000/too rare  做 17/19/0.080/-  冷 20/20/0.009/-  餘 21/23/0.046/-  金 25/24/0.000/-  疼 37/37/0.014/-  娘 42/43/0.022/-  沒 71/68/0.001/-  著 75/79/0.035/-  暖 77/74/0.001/-  她 90/132/1.000/too rare  呢 98/107/0.069/-  這 128/124/0.002/-  生 225/226/0.017/-  裏 258/257/0.008/-  歌 307/308/0.013/-  聲 343/337/0.005/-  在 374/365/0.007/-  唱 573/777/0.966/too rare  還 637/643/0.019/-  了 823/849/0.113/-
+
+====================================================================================================
+X2 (exploratory) — how solid is KNOWN?
+====================================================================================================
+lift                       the poem   20 controls: mean  highest  z of the poem   10 same-word poems: mean  highest  at or above the poem   z of the poem
+as registered                2.479                1.286    1.723          +4.22                      1.476    2.073                0                +3.36
+without the pointer          1.745                0.783    1.096          +4.23                      0.713    1.216                0                +4.47
+first occurrences only       2.207                0.683    1.208          +5.48                      0.414    0.997                0                +6.62
+both                         2.428                0.867    1.360          +5.90                      0.663    1.252                0                +6.60
+both, median slot            2.629                0.690    1.359          +6.07                      0.522    1.098                0                +6.95
+both, not right after ＊      2.428                0.918    1.444          +4.39                      0.652    1.252                0                +5.74
+her first guess is right     0.192                0.101    0.235          +1.40                      0.177    0.211                5                +0.46
+the agents' other printed lines, all 95 slots: +0.913 as registered, +0.750 without copying; Darwin's poem +1.086 and +0.757 (short lines, so less to go on)
+share of the poem's lead over the controls that is left against its own words in another order: 0.84 as registered, 1.13 without copying
+controls, lift against number of unknown characters: slope -0.029 each; carried to the poem's 6: +1.569, the poem has +2.479
+
+====================================================================================================
+X3 (exploratory) — can she recite it?
+====================================================================================================
+given everything up to a line, her likeliest next line: right in 0 of 11
+  娘＊餘生做我， -> 一寸金。⏎一寸   娘＊餘聲做我。 -> 我也愛你。~我   我唱她唱的歌。 -> 娘＊餘聲。⏎娘   ＊完了， -> 我唱她唱   歌還她。 -> 我唱她唱   娘還沒冷＊， -> 我唱她唱她唱   還在我這裏暖著呢。 -> 娘＊餘聲。⏎娘＊餘   我＊餘聲做娘， -> 娘＊餘聲。⏎娘   我也疼我的歌。 -> 我＊餘聲。⏎我   ＊完了， -> 我也疼你   歌還她。 -> 我也疼你
+from the first line on: ~一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。
+
+====================================================================================================
+RITUAL — she gets the last word
+====================================================================================================
+poem.txt written (seed 20261225, temperature 0.85, 80 characters)
+
+weights sha256 unchanged at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+runtime 12 s

@@ -1,0 +1,167 @@
+D35-reread | 20261225-burn-D35-reread | D35 original 20261224-wave4-D35 | EIM-1 | runner-astra
+all.lock 2026-12-25T20:35:46-05:00 97ef6ea2cd3bf8ba761a2641fc61961a8206426f42fdb90db402b3fbf2bfb17c
+ratings.lock 2026-12-25T20:34:46-05:00 7c23d2b8efe67ba21deb960bc0e2934034ea401e4c7bca89720cd155ad92268c
+commit.json 2026-12-25T20:23:28-05:00 3ae5be4b306a585d08f2e205b1a2d66f4254db5fb9edb897ea74ca29854eb2c7
+PREREG.md sha256 edf5ea7dde7587fd85fde995eb9615e1b1d3af530468c9edb5ba4aeac6a6fc82 
+key.json sha256 6e1a2caca12f7ebb08b791a299a83253bd95d0b8bf5d2b25d8b30fc8041c6ace
+weights pre-blind 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Replay exact: preregistered files, source join, hidden key, blind and guess orders, all locked calls. Random seed 147423865089444123637103914461897419108
+D35 source sha256 output.txt 05c2260b12862068ae8656cee5b819a5de6c433e45dc10f62e00c886335a2927
+D35 source sha256 ratings.txt 91b128ef50c96d6b1b242a1c55dff9a03b622dce0d1cb0d0082746fe76df5846
+D35 source sha256 ratings2.txt f071cb30db8197f28376355ee8451ada682ba126255d5dcabd3d8b69f9a5e929
+D35 source sha256 sheet.txt 7ba177ff53ef324484c587d9f19768ca7dd898c2cc33c60e7995442e57790716
+D35 source sha256 sheet2.txt b37282c0079cc96e18a902d0c25337d333467a23a76a9761f3b9059a410bd8e9
+Original D35 generation gates on file incl stock-forward checks. No generation rerun for this read.
+Coverage: 1167 sealed = 1107 original rows + 60 hidden rechecks; 1105 unique exact texts.
+Original arms 9: filled=1270/1280, empty=10, total excess filled positions over sheet rows=163. Empties: Counter({('ON5', 'h'): 5, ('R1', 'h'): 5})
+paired.tsv e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+Guess codes f=off o=on. After judgement lock, before unblind.
+Guess correct=51/100 off=25/50 on=26/50 predicted-off=49 exact p=1.000000 detectability flag=False
+
+AGREEMENT: first=original Opus 5.6, second=blind Astra, except explicit repeats. Grade 2=ready.
+POOLED: first_ready=664/1107 second_ready=537/1107; binary agreement=906/1107 (0.818) kappa=0.6390; grade agreement=851/1107 (0.769) kappa3=0.5787; theme-set exact=1033/1107 (0.933)
+  grades rows first 0/1/2, cols second 0/1/2 38 12 0 | 43 313 37 | 0 164 500
+  both ready 500 first only 164 second only 37 neither 406 total flips 201 Jaccard 500/701 (0.713)
+Pooled kappa 0.6390 95% text bootstrap [0.5935, 0.6816]
+Null within-sheet label permutations mean kappa=0.0006 [-0.0578, 0.0571] >=observed 0/10000 plus-one p=0.000100
+sheet 1: first_ready=307/527 second_ready=249/527; binary agreement=431/527 (0.818) kappa=0.6390; grade agreement=405/527 (0.769) kappa3=0.5880; theme-set exact=493/527 (0.935)
+  grades rows first 0/1/2, cols second 0/1/2 25 11 0 | 15 150 19 | 0 77 230
+  both ready 230 first only 77 second only 19 neither 201 total flips 96 Jaccard 230/326 (0.706)
+sheet 2: first_ready=357/580 second_ready=288/580; binary agreement=475/580 (0.819) kappa=0.6385; grade agreement=446/580 (0.769) kappa3=0.5695; theme-set exact=540/580 (0.931)
+  grades rows first 0/1/2, cols second 0/1/2 13 1 0 | 28 163 18 | 0 87 270
+  both ready 270 first only 87 second only 18 neither 205 total flips 105 Jaccard 270/375 (0.720)
+First blind occurrence only: first_ready=662/1105 second_ready=535/1105; binary agreement=904/1105 (0.818) kappa=0.6385; grade agreement=849/1105 (0.768) kappa3=0.5782; theme-set exact=1031/1105 (0.933)
+  grades rows first 0/1/2, cols second 0/1/2 38 12 0 | 43 313 37 | 0 164 498
+  both ready 498 first only 164 second only 37 neither 406 total flips 201 Jaccard 498/699 (0.712)
+Hidden rechecks Astra first -> later: first_ready=25/60 second_ready=25/60; binary agreement=60/60 (1.000) kappa=1.0000; grade agreement=60/60 (1.000) kappa3=1.0000; theme-set exact=60/60 (1.000)
+  grades rows first 0/1/2, cols second 0/1/2 5 0 0 | 0 30 0 | 0 0 25
+  both ready 25 first only 0 second only 0 neither 35 total flips 0 Jaccard 25/25 (1.000)
+Cross-sheet shared exact texts, paired blind IDs and old/new marks [('我也聽見。你的花兒。', [(161, [2, 'g'], [2, 'g']), (217, [2, 'g'], [2, 'g'])]), ('我看見了。來年明月。', [(411, [2, 'm'], [2, 'm']), (948, [2, 'm'], [2, 'm'])])]
+Order diagnostic excluding hidden checks (exploratory)
+  block 1 276 old/new ready 168 118
+  block 2 277 old/new ready 173 141
+  block 3 277 old/new ready 165 129
+  block 4 277 old/new ready 158 149
+Earliest new ID in each direction of readiness disagreement:
+  blind 1 花開的酒。我記得你。 old [2, 'gl'] new [1, 'gl']
+  blind 3 月隨舟遠。給你一個。 old [2, 'mwr'] new [1, 'mwr']
+  blind 8 你說我也在。每年的聲音。 old [2, '-'] new [1, '-']
+  blind 89 金色有時，又唱起來。 old [1, 'ju'] new [2, 'u']
+  blind 133 你也走了，來的時候。 old [1, 'r'] new [2, 'r']
+  blind 200 還有這一盞酒。也是你愛我嗎？ old [1, 'l'] new [2, 'l']
+
+SLOT TABLE. Good = ready AND assigned theme present, missing slot=0. BOOK no target, ready only. 20 slots per theme; weak <10/20.
+Sheet 1: OFF6 vs ON6 (D23), OFF5 vs ON5, 9600 poems per side, HALF6 4800 off, BOOK D11. Sheet 2: R1 on 9600; R2 off 9600; R3 off 38400 (includes R2 pool).
+OFF6 filled 120/120; old ready=81/120 fit=110/120 good=76/120; new ready=70/120 fit=110/120 good=65/120; both good=61/120 old-only=15 new-only=4
+  old-only failure on other read: ready only 15 theme only 0 both 0
+  new-only failure on other read: ready only 4 theme only 0 both 0
+ON6 filled 120/120; old ready=72/120 fit=113/120 good=70/120; new ready=54/120 fit=113/120 good=52/120; both good=48/120 old-only=22 new-only=4
+  old-only failure on other read: ready only 22 theme only 0 both 0
+  new-only failure on other read: ready only 4 theme only 0 both 0
+OFF5 filled 100/100; old ready=48/100 fit=87/100 good=43/100; new ready=39/100 fit=88/100 good=33/100; both good=28/100 old-only=15 new-only=5
+  old-only failure on other read: ready only 11 theme only 4 both 0
+  new-only failure on other read: ready only 3 theme only 2 both 0
+ON5 filled 95/100; old ready=49/95 fit=84/95 good=46/100; new ready=39/95 fit=84/95 good=36/100; both good=33/100 old-only=13 new-only=3
+  old-only failure on other read: ready only 12 theme only 1 both 0
+  new-only failure on other read: ready only 3 theme only 0 both 0
+HALF6 filled 120/120; old ready=70/120 fit=112/120 good=66/120; new ready=58/120 fit=111/120 good=54/120; both good=52/120 old-only=14 new-only=2
+  old-only failure on other read: ready only 13 theme only 1 both 0
+  new-only failure on other read: ready only 2 theme only 0 both 0
+BOOK filled 60/60; old ready=42/60; new ready=32/60; both ready 30
+R1 filled 215/220; old ready=111/215 fit=194/215 good=99/220; new ready=97/215 fit=189/215 good=81/220; both good=72/220 old-only=27 new-only=9
+  old-only failure on other read: ready only 19 theme only 7 both 1
+  new-only failure on other read: ready only 9 theme only 0 both 0
+R2 filled 220/220; old ready=136/220 fit=205/220 good=123/220; new ready=106/220 fit=202/220 good=94/220; both good=91/220 old-only=32 new-only=3
+  old-only failure on other read: ready only 30 theme only 2 both 0
+  new-only failure on other read: ready only 3 theme only 0 both 0
+R3 filled 220/220; old ready=159/220 fit=202/220 good=144/220; new ready=124/220 fit=199/220 good=112/220; both good=103/220 old-only=41 new-only=9
+  old-only failure on other read: ready only 38 theme only 2 both 1
+  new-only failure on other read: ready only 8 theme only 1 both 0
+Original D35 all arm count anchors PASS.
+Per theme: D35/Astra/both (* if Astra below 10); ordered OFF6 ON6 OFF5 ON5 HALF6 BOOK R1 R2 R3
+moon              16/16/16   15/12/12          -          -   14/12/12          -   11/10/10   16/15/15   16/12/12
+water               9/7/7*     9/8/7*          -          -     7/4/4*          -     7/6/5*     8/3/3*    11/7/7*
+garden            16/13/13   15/11/10          -          -   17/16/16          -   19/16/16   17/14/14   18/16/16
+winter              9/10/8    10/8/8*          -          -     9/11/9          -    10/8/7*    12/10/9   16/14/13
+lamp and wine      14/9/9*    10/6/5*          -          -    12/7/7*          -     5/6/5*    12/8/8*    10/12/9
+clothes            12/10/8    11/7/6*          -          -     7/4/4*          -     5/5/4*    11/8/8*    12/6/6*
+music                    -          -   15/12/12   19/16/16          -          -   13/15/11   13/13/12    12/11/9
+jade and gold            -          -     7/4/2*     6/2/2*          -          -    10/2/2*    10/7/7*    12/6/5*
+letters                  -          -     9/10/8   12/12/10          -          -    10/6/6*    11/7/7*   15/11/11
+home                     -          -     6/4/4*     4/2/2*          -          -     3/2/2*     5/5/4*    11/7/6*
+road                     -          -     6/3/2*     5/4/3*          -          -     6/5/4*     8/4/4*    11/10/9
+
+CONTRASTS: mean A-B, percentile 95% slot sensitivity; 10,000 within-theme draws per arm seed 0; order stats 250,9750. Not independent seeds/readers.
+OFF6-ON6 good: old 76/120 vs 70/120 +0.050 [-0.067, +0.167]; new 65/120 vs 52/120 +0.108 [-0.008, +0.225]; 
+OFF6-BOOK ready: old 81/120 vs 42/60 -0.025 [-0.167, +0.117]; new 70/120 vs 32/60 +0.050 [-0.100, +0.200]; 
+OFF5-ON5 good: old 43/100 vs 46/100 -0.030 [-0.150, +0.090]; new 33/100 vs 36/100 -0.030 [-0.140, +0.080]; 
+OFF11-ON11 good: old 119/220 vs 116/220 +0.014 [-0.073, +0.100]; new 98/220 vs 88/220 +0.045 [-0.036, +0.132]; 
+HALF6-ON6 good: old 66/120 vs 70/120 -0.033 [-0.150, +0.083]; new 54/120 vs 52/120 +0.017 [-0.100, +0.133]; 
+R2-R1 good: old 123/220 vs 99/220 +0.109 [+0.023, +0.195]; new 94/220 vs 81/220 +0.059 [-0.023, +0.141]; 
+R3-R1 good: old 144/220 vs 99/220 +0.205 [+0.118, +0.291]; new 112/220 vs 81/220 +0.141 [+0.055, +0.227]; 
+R3-R2 good: old 144/220 vs 123/220 +0.095 [+0.009, +0.182]; new 112/220 vs 94/220 +0.082 [-0.009, +0.168]; 
+OFFpool-ONpool good: old 242/440 vs 215/440 +0.061 [+0.000, +0.120]; new 192/440 vs 169/440 +0.052 [-0.005, +0.111]; 
+R3-R2 ready: old 159/220 vs 136/220 +0.105 [+0.018, +0.186]; new 124/220 vs 106/220 +0.082 [-0.009, +0.168]; 
+R3-R1 ready: old 159/220 vs 111/215 +0.206 [+0.123, +0.290]; new 124/220 vs 97/215 +0.112 [+0.020, +0.202]; 
+R2-R1 ready: old 136/220 vs 111/215 +0.102 [+0.014, +0.189]; new 106/220 vs 97/215 +0.031 [-0.058, +0.119]; 
+Shared-theme sensitivity for R3 - R2 (sample whole paired themes)
+old delta counts [('m', 0), ('w', 3), ('g', 1), ('c', 4), ('l', -2), ('s', 1), ('u', -1), ('j', 2), ('t', 4), ('h', 6), ('r', 3)] positive 8 zero 1 negative 2
+  old theme CI +0.095 [+0.027, +0.164] leave-one-theme-out min=+0.075 max=+0.115
+new delta counts [('m', -3), ('w', 4), ('g', 2), ('c', 4), ('l', 4), ('s', -2), ('u', -2), ('j', -1), ('t', 4), ('h', 2), ('r', 6)] positive 7 zero 0 negative 4
+  new theme CI +0.082 [-0.009, +0.168] leave-one-theme-out min=+0.060 max=+0.105
+Supplement: shared-reader good counts by arm and same-theme/text reuse R3 vs R2 (not independent).
+both-readers R3 103/220 R2 91/220 +0.055 [-0.032, +0.141]
+both-readers R3 103/220 R1 72/220 +0.141 [+0.059, +0.223]
+both-readers R2 91/220 R1 72/220 +0.086 [+0.005, +0.168]
+both-readers OFF6 61/120 ON6 48/120 +0.108 [-0.008, +0.225]
+R3 / R2 shared exact text 43 same theme & text 42
+shared old/new good 21/42 (0.500) 15/42 (0.357)
+R2 exits old/new good 102/178 (0.573) 79/178 (0.444)
+R3 enters old/new good 123/178 (0.691) 97/178 (0.545)
+
+DELIVERY AUDIT: D35 good-scrolls.txt sha256 9b5892799fe46d26af0e5d88d6fb5a3c8b7cc2bb0b3bc4f9d2e3bbd9180b9615 all 273/273 rebuilt in order; original pointer-off only. Require every main-sheet Astra read of exact text ready and tagged for retained theme.
+moon keep=21/25 {'keep': 21, 'sense': 4}
+water keep=15/24 {'keep': 15, 'sense': 9}
+garden keep=28/34 {'keep': 28, 'sense': 6}
+winter keep=21/27 {'keep': 21, 'sense': 6}
+lamp and wine keep=17/23 {'keep': 17, 'sense': 6}
+clothes keep=14/25 {'sense': 11, 'keep': 14}
+music keep=18/23 {'keep': 18, 'sense': 5}
+jade and gold keep=12/25 {'theme': 6, 'both': 1, 'keep': 12, 'sense': 6}
+letters keep=19/25 {'keep': 19, 'sense': 6}
+home keep=12/20 {'keep': 12, 'sense': 8}
+road keep=14/22 {'keep': 14, 'sense': 8}
+Total keeps 191/273 (0.700) 70.0% removed 82 by reason {'keep': 191, 'sense': 75, 'theme': 6, 'both': 1}
+Examples (first blind IDs for each delivered-file status; all target-fit losses)
+keep 6 water 風起水間。去年也在。 2w
+keep 11 garden 去年的花。也愛你了。 2g
+sense 1 lamp and wine 花開的酒。我記得你。 1gl
+sense 13 moon 月影愛你。我也開了。 1m
+theme 74 jade and gold 玉影兒呀，我也唱嗎？ 2u
+theme 162 jade and gold 我的玉兒，你還在嗎？ 2-
+theme 246 jade and gold 人在歌裏。我是玉兒。 2u
+theme 366 jade and gold 玉兒的夢。我看到了。 2-
+theme 663 jade and gold 你的玉兒。我也要唱。 2u
+theme 724 jade and gold 玉兒來了。歌裏有你。 2u
+both 485 jade and gold 玉兒愛你。還是我的。 1-
+delivery.tsv 7fbe21034fdd2c88ab6bff74c889d9fc8d60082d18911d382b4f24d016a2f007 consensus-scrolls.txt 060f387e9d2e4ab61cc18217e74e41c96263df3da80343f84e2a0272c5bb038a
+
+EXPLORATORY, after seeing counts: order balance and target-vs-ready conventions. No changes to scores or endpoints.
+Order = quartile among original rows in blind order, ignoring rechecks. Gap in ready count Opus minus Astra, by quarter:
+[50, 32, 36, 9]
+OFF6 order hits=[13, 16, 19, 17] filled=[25, 28, 33, 34]; equal-weight quarters x original fill fraction=0.5418. Weak themes 2/6: water, lamp and wine
+ON6 order hits=[11, 12, 11, 18] filled=[28, 29, 31, 32]; equal-weight quarters x original fill fraction=0.4310. Weak themes 4/6: water, winter, lamp and wine, clothes
+R1 order hits=[15, 24, 17, 25] filled=[54, 52, 50, 59]; equal-weight quarters x original fill fraction=0.3672. Weak themes 8/11: water, winter, lamp and wine, clothes, jade and gold, letters, home, road
+R2 order hits=[15, 27, 27, 25] filled=[49, 57, 61, 53]; equal-weight quarters x original fill fraction=0.4235. Weak themes 7/11: water, lamp and wine, clothes, jade and gold, letters, home, road
+R3 order hits=[28, 33, 26, 25] filled=[61, 53, 55, 51]; equal-weight quarters x original fill fraction=0.5111. Weak themes 4/11: water, clothes, jade and gold, home
+OFF6-ON6 order-standardized (not theme-standardized) +0.1108; separate sensitivity, Astra ready x Opus tags (unadjusted): 65/120 vs 52/120 +0.108 [-0.008, +0.225]
+R2-R1 order-standardized (not theme-standardized) +0.0563; separate sensitivity, Astra ready x Opus tags (unadjusted): 96/220 vs 88/220 +0.036 [-0.050, +0.118]
+R3-R1 order-standardized (not theme-standardized) +0.1439; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 88/220 +0.114 [+0.027, +0.200]
+R3-R2 order-standardized (not theme-standardized) +0.0876; separate sensitivity, Astra ready x Opus tags (unadjusted): 113/220 vs 96/220 +0.077 [-0.014, +0.164]
+Theme convention in original PREREG addendum:
+玉 as a thing or a name counts for jade, 玉 as an adjective for hair or the moon does not.
+
+Registered: 1 kappa >=0.50; 2 OFF6-ON6 lower > -0.15; 3 R3-R1 and R3-R2 lower >0. D35 P3 BOOK is descriptive, D35 P1 yield not retested.
+VERDICT PARTIAL 2/3 [True, True, False]
+Ritual only 20261225 filename poem.txt sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged; PREREG unchanged; all gates passed.

@@ -1,0 +1,14 @@
+pre 2026-12-25T22:47:24.415783-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 1 through 400
+open-loop generate() exact 2 seeds [58, 312]
+validation through 0 of 400 2026-12-25T22:47:33.696262-05:00
+corpus.txt conditional stock replay 32000 draws. poems with any mismatch 0 []
+corpus corpus-fresh.txt 1600 bytes 371966 sha256 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 401 through 2000
+open-loop generate() exact 3 seeds [523, 1096, 1488]
+validation through 0 of 1600 2026-12-25T22:47:53.984070-05:00
+corpus-fresh.txt conditional stock replay 128000 draws. poems with any mismatch 0 []
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 151225001 through 151234600

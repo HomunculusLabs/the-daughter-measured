@@ -1,0 +1,313 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+gate 1  weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, as recorded: True
+gate 2  tensors that differ from the file: no table: descriptors; no census: bias; no own: input.word, output.word; intact model equals the file: True
+gate 3  my writer gives the text of stock generate(): 20 of 20; no census, same seed twice, second time from a new instance: 2 of 2 the same
+gate 4  D39's poems, scored again: 9,187 openings; census-voice 34.2% overall, 57.0% at place 1, 39.6% at 2-5, 30.7% from 6 on
+        hurt at place 1 / 2-5 / 6 and later: census +1.129 / +0.975 / +0.689, table +0.746 / +1.162 / +1.024, own vectors +0.172 / +0.523 / +0.546; all as D39 printed: True
+        D01's poems: 117 openings, copied share there 0.113, everywhere 0.261
+gate 5  no-census odds worked out by hand from the intact ones against the edited model, all 384 characters at all 160,000 steps: largest gap in ln P 1.8e-14
+gate 6  the table behind the bias: 57,330 training characters, `~` 1,689 (D17: 57,330 and 1,689); furthest from a whole number 0.0010
+gate 7  census share counted on what she wrote / expected from her odds: openings 57.4% / 57.3%, later 31.0% / 31.0%, everywhere 34.3% / 34.3%
+
+2,000 fresh poems, seeds 4500001..4502000, 160,000 characters; openings 9,454 (2,000 of them open the poem), place 6 and later 115,108
+
+====================================================================================================
+TESTS T1-T3
+====================================================================================================
+T1  census-driven share of her odds: openings 58.5% [58.3, 58.8], later 36.2% [36.0, 36.4], everywhere 37.9% [37.7, 38.1]
+    openings minus later +22.3 points [+22.0, +22.7]; bars 50.0% and 10 points -> PASS
+
+1,824 pairs, same step in both poems (median step 40); partners used twice 0; place of the next character in RUN: median 15
+expected census share after the last character read:
+   OPEN   59.2% [58.8, 59.6]
+   OPEN⏎  53.4% [52.7, 54.2]
+   RUN    31.7% [30.6, 32.8]
+   RUN~   51.6% [50.8, 52.3]
+   RUN⏎   41.4% [40.5, 42.3]
+   RUN。   27.4% [26.6, 28.1]
+   BARE   57.4% (a single text, no interval)
+gap, OPEN minus RUN: +27.5 points [+26.3, +28.7]
+T2  a `~` put into running text brings 0.72 [0.69, 0.75] of the gap; bar 0.80 -> FAIL
+T3  a line break instead of her `~` takes away 0.21 [0.18, 0.24] of the gap; bar 0.50 -> FAIL
+    the forced `~` stands after a 。    (299): census share 58.4% [57.3, 59.6]
+    the forced `~` stands after a word (1,389): census share 49.8% [48.9, 50.7]
+    her own `~` stands after a 。 in 90.3% of the pairs
+
+====================================================================================================
+S1. THE MAP: ONE ROW PER POSITION?
+====================================================================================================
+D15's sheet.tsv minus 1 equals the counts read from the bias for 384 of 384 characters
+bias: 128 rows of 384, 49,152 numbers, 157 different ones; rows equal to row 0 bit for bit: 128 of 128; largest difference between any two rows 0.0e+00
+the five commonest in the census: 。 8,729 我 3,567 你 2,695 ＊ 1,864 ~ 1,689
+row   ten highest                                              three lowest        rank correlation with the counts
+  0   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  1   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  2   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  3   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  4   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  5   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  6   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  7   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  8   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+  9   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 10   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 11   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 12   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 13   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 14   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 15   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 16   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 17   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 18   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 19   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 20   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+ 64   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+127   。+4.06 我+3.17 你+2.89 ＊+2.52 ~+2.42 愛+2.34 ，+2.32 來+2.28 ⏎+2.25 的+2.20   債-3.40 貓-5.01 幸-5.01   1.000
+rows whose five highest are the census's five: 128 of 128
+every step given row 127: largest change in her odds at 1,824 openings 0.0e+00, change in the census share +0.0 points
+openings stand at 80 different steps of 80; 21.2% at step 0, no other step has more than 1.3%
+census share by step:       openings, counted / expected (n)                          place 6 and later, counted / expected (n)
+   step 0                   57.5% [55.4, 59.6] / 57.4% (2,000)                      -
+   1-20                     57.2% [54.8, 59.5] / 56.9% (1,905)                      42.0% [41.4, 42.6] / 42.1% (24,197)
+   21-40                    58.6% [56.3, 60.8] / 58.6% (1,905)                      32.6% [32.0, 33.2] / 32.7% (30,632)
+   41-60                    58.1% [55.9, 60.4] / 57.6% (1,930)                      27.4% [26.8, 28.0] / 27.4% (30,731)
+   61-79                    55.2% [52.8, 57.6] / 55.9% (1,714)                      24.0% [23.4, 24.5] / 23.9% (29,548)
+
+====================================================================================================
+S2. PLACE BY PLACE
+====================================================================================================
+place     characters   census-voice: counted         expected   hurt on what she wrote: census / table / own     moved odds   D(p0)   census-driven share   entropy   copied   D(u)   D(c)
+   1         9,454   57.4% [56.3, 58.4]          57.3%   +1.114 / +0.719 / +0.155               0.526        1.012   58.5% [58.3, 58.8]     4.329     0.106    1.622  0.735
+   2         9,318   32.0% [31.0, 33.0]          32.2%   +0.948 / +1.606 / +0.527               0.483        0.862   36.6% [36.3, 37.0]     3.295     0.122    2.656  1.572
+   3         9,149   43.7% [42.7, 44.7]          43.9%   +1.012 / +0.998 / +0.518               0.482        0.873   44.8% [44.5, 45.1]     3.248     0.177    2.703  1.153
+   4         8,807   39.5% [38.5, 40.5]          40.2%   +0.950 / +1.054 / +0.602               0.465        0.823   41.9% [41.5, 42.3]     3.117     0.187    2.833  1.282
+   5         8,164   40.4% [39.4, 41.5]          39.4%   +0.949 / +1.001 / +0.506               0.456        0.794   41.3% [40.9, 41.6]     2.970     0.210    2.981  1.312
+   6+      115,108   31.0% [30.6, 31.3]          31.0%   +0.699 / +1.035 / +0.550               0.393        0.609   36.2% [36.0, 36.4]     2.743     0.287    3.207  1.493
+   6-20     70,488   34.2% [33.8, 34.6]          34.1%   +0.784 / +1.051 / +0.572               0.423        0.677   38.1% [37.9, 38.2]     2.853     0.245    3.097  1.417
+   21-40    28,905   27.9% [27.3, 28.5]          28.0%   +0.619 / +1.029 / +0.539               0.369        0.542   34.7% [34.5, 35.0]     2.635     0.317    3.315  1.554
+   41-80    15,715   22.1% [21.2, 22.9]          22.4%   +0.466 / +0.977 / +0.469               0.308        0.424   31.4% [30.9, 32.0]     2.449     0.417    3.502  1.724
+   all     160,000   34.3% [34.0, 34.5]          34.3%   +0.783 / +1.047 / +0.524               0.419        0.684   37.9% [37.7, 38.1]     2.930     0.251    3.021  1.413
+full mix, expected (dictionary / census / self / nobody):
+   place 1      30.1% [29.8, 30.4] / 57.3% [57.1, 57.6] / 11.5% [11.4, 11.6] / 1.1% [1.1, 1.1]
+   6 and later  50.0% [49.6, 50.3] / 31.0% [30.7, 31.3] / 17.0% [16.7, 17.3] / 2.1% [2.0, 2.1]
+moved odds, openings against later: 52.6% [52.6, 52.7] against 39.3% [39.1, 39.6]
+
+====================================================================================================
+S3. WORDS OR PLACE? (counted)
+====================================================================================================
+counted gap, openings minus later: +26.4 points [+25.3, +27.6]
+   she opens on other characters:                      -13.7 points [-14.2, -12.3]
+   the same characters are census-voice more often:    +40.1 points [+38.6, +40.6]
+   the opening characters, in the same proportions, at places 6 and later: 27.5% [26.9, 28.1] against 57.4% [56.3, 58.4] as openers
+   how common are the words she writes? mean ln(count + 1): openers 6.08 [6.04, 6.12], words at places 6 and later 6.37 [6.35, 6.39]
+   the census's ten commonest words (我你愛來的也年一了月) are 44.3% [43.1, 45.5] of the openers and 50.6% [50.0, 51.3] of the words at places 6 and later
+   share of the gap from other characters: -0.52
+   commonest openers, census-voice as opener / at places 6 and later: 我 (1719) 96.3% / 47.5%, 月 (587) 84.8% / 44.4%, 你 (491) 99.2% / 40.4%, 愛 (421) 96.7% / 62.8%, 一 (408) 82.8% / 34.8%, 來 (288) 96.9% / 60.7%, 聲 (197) 79.7% / 34.2%, 聽 (186) 82.3% / 22.5%, 知 (184) 10.9% / 11.2%, 歲 (183) 22.4% / 20.9%, 花 (181) 68.5% / 43.7%, 風 (174) 0.0% / 6.9%
+
+====================================================================================================
+S4. LOUDER CENSUS OR QUIETER RIVALS? (counted)
+====================================================================================================
+   the census hurts more      +13.5 points [+12.7, +15.0]
+   its rivals hurt less       +8.1 points [+6.9, +8.6]
+   how the two go together    +4.8 points [+4.3, +5.4]
+   whole gap                  +26.4 points [+25.4, +27.5]
+   census hurt: median at openings 1.090, later 0.518; mean 1.114 and 0.699
+   best rival: median at openings 0.857, later 1.160; mean 0.898 and 1.393
+
+====================================================================================================
+S5. WHY DOES THE CENSUS HURT MORE AT AN OPENING?
+====================================================================================================
+hurt = what the bias adds to the character she wrote (thinned by copying) - ln Z; ln Z = how common, on average, the characters are that she would write without it
+   openings           hurt +1.114 [+1.089, +1.139]   bias adds +0.738 [+0.711, +0.764]   ln Z -0.376 [-0.379, -0.374]
+   later              hurt +0.699 [+0.692, +0.707]   bias adds +0.860 [+0.850, +0.868]   ln Z +0.160 [+0.154, +0.166]
+   later, words only  hurt +0.636 [+0.629, +0.645]   bias adds +0.718 [+0.708, +0.727]   ln Z +0.081 [+0.074, +0.088]
+   later, signs only  hurt +0.841 [+0.829, +0.852]   bias adds +1.180 [+1.166, +1.194]   ln Z +0.339 [+0.332, +0.346]
+   openings minus later: hurt +0.415 [+0.388, +0.443] = bias adds -0.122 [-0.149, -0.094], minus ln Z -0.537 [-0.542, -0.531]
+
+after a bare `~`, raw odds (＊ included):
+   as she is:            ＊ 13.1% 我 6.0% 月 5.3% 你 2.8% 一 2.8% 風 2.5% 來 2.4% 知 1.9% 衣 1.6% 歲 1.6% 聽 1.5% 聲 1.5% 愛 1.4% ␣ 1.4%
+   without the census:   舟 2.1% 金 2.0% 返 1.7% 木 1.7% 星 1.7% 黃 1.6% 風 1.5% 葉 1.3% 午 1.2% 雨 1.2% 衣 1.1% 枝 1.0% 鈴 1.0% 十 1.0%
+   the census alone:     。 15.1% 我 6.2% 你 4.7% ＊ 3.2% ~ 2.9% 愛 2.7% ， 2.6% 來 2.5% ⏎ 2.5% 的 2.3% 也 2.2% 年 2.0% 一 1.6% 了 1.4%
+   training count of her twenty likeliest openers, median: as she is 343, without the census 20
+   rank correlation with the census over the 376 words: her odds 0.649, without the census -0.111
+how far her odds are from the census (nats, ＊ left out), split into: sign or word, which word, which sign; and her odds of a sign
+   openings   0.762 [0.758, 0.767] = 0.229 + 0.516 + 0.018; P(sign) 2.1% [2.0, 2.1] (census 26.3%)
+   later      1.499 [1.486, 1.513] = 0.211 + 1.088 + 0.201; P(sign) 27.3% [27.1, 27.5] (census 26.3%)
+what the rest of her changes at a bare `~`, among words, census -> her odds:
+   up:   月 1.8->6.3%, 風 0.3->3.0%, 衣 0.3->1.9%, 知 0.8->2.3%, 枝 0.3->1.5%, 雨 0.2->1.4%, 歲 0.7->1.9%, 一 2.3->3.3%, 葉 0.1->1.1%, 聲 0.8->1.7%, 君 0.5->1.2%, 明 0.5->1.2%, 玉 0.2->0.9%, 金 0.1->0.7%
+   down: 你 6.5->3.4%, 的 3.3->0.3%, 也 3.1->0.8%, 愛 3.8->1.7%, 了 2.0->0.1%, 年 2.8->1.2%, 我 8.7->7.1%, 兒 1.3->0.1%, 夢 1.3->0.2%, 唱 1.4->0.3%, 嗎 1.0->0.0%, 還 1.5->0.6%, 呀 0.9->0.0%, 得 0.8->0.0%
+   moved in all 37.6% of the odds among words
+
+====================================================================================================
+S6. THE POINTER (muted in all four models, same texts)
+====================================================================================================
+expected census share with the pointer: openings 57.3% [57.1, 57.6], later 31.0% [30.7, 31.3], gap +26.3 points [+25.9, +26.7]
+pointer muted:                          openings 62.0% [61.8, 62.2], later 50.9% [50.7, 51.0], gap +11.1 points [+10.9, +11.4]
+share of the gap left without the pointer 0.42 [0.41, 0.43]; in the pairs 0.48 [0.44, 0.52]
+
+====================================================================================================
+S7. OTHER BREAKS: CENSUS SHARE BY THE CHARACTER JUST READ (counted)
+====================================================================================================
+just read      characters   census-voice                 of these words: number, census-voice    hurt census / table / own, words
+   ~             9,454   57.4% [56.3, 58.4]              9,290   56.6% [55.6, 57.8]         +1.105 / +0.756 / +0.157
+   ⏎             3,116   40.5% [38.5, 42.6]              3,081   39.9% [37.9, 42.0]         +0.749 / +0.792 / +0.135
+   。            27,657   26.3% [25.7, 26.9]             16,271   42.0% [41.1, 42.9]         +0.644 / +0.610 / -0.153
+   ␣             2,279   54.9% [52.8, 57.1]              2,241   54.2% [52.0, 56.4]         +1.034 / +0.829 / +0.151
+   ，             3,154   39.3% [37.4, 41.0]              2,974   39.0% [37.2, 40.9]         +0.875 / +0.970 / +0.074
+   ？             1,063   25.2% [22.7, 27.6]                733   35.1% [31.6, 38.5]         +0.618 / +0.772 / -0.050
+   a word      113,172   33.6% [33.3, 34.0]             79,899   23.2% [22.8, 23.5]         +0.654 / +1.603 / +0.511
+
+====================================================================================================
+S8. DOES THE POEM SO FAR MATTER AT AN OPENING?
+====================================================================================================
+place   pairs   census-voice in the poem    text before the `~` cut away     census hurt in the poem / cut   same voice
+   1    1,824   60.0% [57.8, 62.2]         72.3% [70.2, 74.2]               +1.131 / +1.833              79.6% [77.7, 81.5]
+   2    1,796   28.3% [26.2, 30.5]         48.6% [46.2, 50.8]               +0.864 / +1.509              71.7% [69.7, 73.7]
+   3    1,763   41.0% [38.8, 43.3]         58.7% [56.3, 61.0]               +0.847 / +1.805              73.6% [71.5, 75.7]
+   4    1,713   35.9% [33.6, 38.1]         52.3% [49.9, 54.7]               +0.752 / +1.532              76.2% [74.2, 78.3]
+   5    1,626   39.4% [37.0, 41.8]         55.8% [53.5, 58.1]               +0.787 / +1.574              75.8% [73.7, 77.9]
+how far apart are her odds (half the summed absolute difference)?
+   an opening in its poem and a bare `~`:            30.0% [29.7, 30.3]
+   two openings in different poems:                  24.1% [23.7, 24.4]
+   two running texts from different poems:           76.3% [75.6, 77.1]
+   a forced `~` in running text and a bare `~`:      38.6% [38.2, 39.0]
+   her openings and the census without signs and ＊:  37.9% [37.8, 38.1] (words only); running text the same way 58.1% [57.5, 58.8]
+
+====================================================================================================
+S9. OTHER WAYS OF ASKING
+====================================================================================================
+expected census share                         openings                 later                    gap
+   as preregistered                       57.3% [57.1, 57.6]       31.0% [30.7, 31.3]       +26.3 points [+25.9, +26.7]
+   averages instead of zeros              48.8% [48.4, 49.1]       23.5% [23.3, 23.7]       +25.3 points [+24.9, +25.7]
+   copied share held fixed                55.3% [55.0, 55.6]       35.5% [35.3, 35.8]       +19.7 points [+19.3, +20.1]
+   pointer as a fourth voice              55.8% [55.6, 56.1]       28.7% [28.4, 29.0]       +27.1 points [+26.7, +27.5]
+   pointer muted                          62.0% [61.8, 62.2]       50.9% [50.7, 51.0]       +11.1 points [+10.9, +11.4]
+   her most likely character              89.9% [89.1, 90.7]       26.5% [26.1, 26.9]       +63.4 points [+62.5, +64.3]
+census-driven share                           openings                 later                    difference
+   as preregistered                       58.5% [58.3, 58.8]       36.2% [36.0, 36.4]       +22.3 points [+22.0, +22.7]
+   without ＊                              55.3% [55.0, 55.5]       35.9% [35.7, 36.1]       +19.4 points [+19.0, +19.7]
+   at sampling odds                       54.8% [54.5, 55.1]       34.7% [34.5, 34.9]       +20.1 points [+19.7, +20.5]
+   among words only                       62.8% [62.6, 63.1]       36.8% [36.5, 37.0]       +26.0 points [+25.7, +26.4]
+   the two orders behind it: census first 54.7% [54.4, 55.0] at openings, 53.4% [53.1, 53.7] later; census last 62.4% [62.0, 62.8] and 19.0% [18.8, 19.2]
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+gates: 1 ok, 2 ok, 3 ok, 4 ok, 5 ok, 6 ok, 7 ok
+rows of the bias: +0.0 of the 27.5 points; choice of characters: -0.52 of the counted gap
+T1 True, T2 False, T3 False: 1 of 3
+VERDICT: PARTIALLY SUPPORTED
+guessed before the run: T1 58% against 30%; T2 0.95; T3 0.55; other characters -2 points; louder census 10 points, quieter rivals 15
+
+weights sha256 at the end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+runtime 202 s, 1 thread
+
+====================================================================================================
+EXPLORATORY, E0-E6 (guesses logged in PREREG.md before the run; no weight in the verdict)
+====================================================================================================
+4,000 new poems, seeds 4502001..4506000; 12 of 12 checked against stock generate() are the same
+
+E0. THE MAIN NUMBERS ON THE NEW POEMS
+   18,931 openings; census-voice, counted: openings 56.4% [55.6, 57.2], later 30.8% [30.6, 31.1], gap +25.6 points [+24.8, +26.5]
+   T1, census-driven share: openings 58.4% [58.2, 58.6], later 35.9% [35.7, 36.1]
+   3,625 pairs: OPEN 58.7% [58.4, 59.0], OPEN⏎ 53.6% [53.0, 54.1], RUN 31.6% [30.8, 32.5], RUN~ 50.1% [49.6, 50.7], RUN⏎ 40.8% [40.2, 41.5]
+   gap +27.0 points [+26.1, +27.9]; T2 0.68 [0.66, 0.71]; T3 0.19 [0.17, 0.21]
+   pointer muted: openings 61.9% [61.8, 62.0], later 51.0% [50.9, 51.1]; share of the gap left 0.41 [0.41, 0.42]
+
+E1. A `~` WHERE SHE COULD HAVE WRITTEN ONE (both cuts right after a 。; the partner went on with a word)
+   3,573 pairs: OPEN 59.1% [58.8, 59.4], OPEN⏎ 54.2% [53.7, 54.8], RUN 22.5% [21.9, 23.0], RUN~ 58.4% [58.1, 58.7], RUN⏎ 51.1% [50.6, 51.7]
+   the forced `~` brings 0.97 [0.96, 0.99] of the gap to running text in general, a forced line break 0.71 [0.69, 0.73]
+   what precedes the forced `~`      cuts    census share             copied share   distance of her odds from a bare `~`
+   a word (pairs of E0)            2,800    48.3% [47.7, 49.0]       0.189          41.0% [40.7, 41.4]
+   a 。 (pairs of E1)               3,573    58.4% [58.1, 58.7]       0.131          30.0% [29.8, 30.2]
+   her own `~`, after a 。          3,573    59.1% [58.8, 59.4]       0.118          29.2% [29.0, 29.4]
+
+E2. DOES THE POINTER MAKE THE CENSUS FADE? (expected census share, with the pointer / muted, and copied share)
+   openings           steps 1-20  56.9% [56.6, 57.2]       / 60.3% [60.1, 60.5]         copied 0.082
+   openings           21-40       58.1% [57.7, 58.4]       / 63.5% [63.3, 63.8]         copied 0.120
+   openings           41-60       56.7% [56.3, 57.2]       / 64.2% [64.0, 64.5]         copied 0.157
+   openings           61-79       56.0% [55.5, 56.4]       / 64.8% [64.6, 65.0]         copied 0.186
+   place 6 and later  steps 1-20  41.8% [41.6, 42.1]       / 51.8% [51.6, 52.0]         copied 0.152
+   place 6 and later  21-40       32.7% [32.4, 33.0]       / 51.1% [51.0, 51.3]         copied 0.265
+   place 6 and later  41-60       27.1% [26.8, 27.4]       / 50.8% [50.6, 50.9]         copied 0.339
+   place 6 and later  61-79       23.5% [23.2, 23.8]       / 50.6% [50.4, 50.8]         copied 0.391
+   by place           2-5         39.1% [38.9, 39.4]       / 50.5% [50.3, 50.6]         copied 0.174
+   by place           6-20        34.1% [33.9, 34.3]       / 51.2% [51.1, 51.4]         copied 0.249
+   by place           21-40       27.6% [27.3, 28.0]       / 50.6% [50.5, 50.8]         copied 0.326
+   by place           41-80       22.1% [21.6, 22.6]       / 50.7% [50.4, 51.1]         copied 0.425
+
+E3. BY THE CHARACTER JUST READ, WORDS ONLY (counted census-voice with the pointer / muted; copied share; hurts muted: census / table / own)
+   ~                        18,569   55.6% [54.8, 56.4]       / 60.9% [60.1, 61.7]         0.108   +1.446 / +0.779 / +0.165
+   ␣                         4,512   52.8% [51.3, 54.5]       / 71.8% [70.2, 73.2]         0.218   +1.719 / +0.759 / +0.119
+   。                        32,790   41.8% [41.2, 42.5]       / 77.4% [76.7, 78.1]         0.314   +1.629 / +0.597 / -0.135
+   ⏎                         6,393   40.3% [38.9, 41.8]       / 69.3% [67.6, 70.9]         0.352   +1.685 / +0.777 / +0.087
+   ，                         5,973   39.5% [38.2, 40.9]       / 69.9% [68.4, 71.4]         0.312   +1.734 / +0.887 / +0.070
+   ？                         1,278   35.4% [32.7, 38.3]       / 80.1% [77.6, 82.4]         0.356   +1.722 / +0.760 / +0.023
+   any other sign than ~    51,129   42.2% [41.7, 42.7]       / 75.1% [74.5, 75.6]         0.311   +1.658 / +0.672 / -0.056
+   a word                  158,939   23.2% [23.0, 23.5]       / 34.2% [33.8, 34.6]         0.225   +1.024 / +1.708 / +0.533
+
+E4. HER OWN LINE BREAKS, WITH AND WITHOUT AN EARLIER ONE ON THE PAGE
+   just read              characters   census-voice (counted)    muted                     copied
+   ⏎, the first one            1,407   52.4% [49.8, 54.9]        68.2% [65.9, 70.7]        0.201
+   ⏎, an earlier one there     5,051   37.7% [36.0, 39.4]        70.0% [68.0, 71.8]        0.393
+   ~, opening the poem         4,000   56.6% [55.0, 58.1]        56.6% [55.0, 58.1]        0.004
+   ~, one earlier ~            3,652   59.3% [57.7, 60.8]        62.2% [60.7, 63.8]        0.072
+   ~, two                      3,154   58.1% [56.4, 59.9]        63.2% [61.5, 64.8]        0.109
+   ~, three                    2,552   55.8% [53.8, 57.7]        63.6% [61.8, 65.4]        0.137
+   ~, four or more             5,573   53.7% [52.4, 55.2]        63.2% [61.7, 64.7]        0.189
+   OPEN⏎ without an earlier ⏎    2,979   55.3% [54.7, 55.9]   copied 0.210; the same places with her `~`: 59.3% [58.9, 59.6]
+   OPEN⏎ with one                  646   45.3% [44.0, 46.6]   copied 0.319; the same places with her `~`: 56.0% [55.2, 56.8]
+   her own ⏎ stands after a 。 in 82.7% of cases
+
+E5. WHAT THE CENSUS BRINGS FIRST AND LAST (share of the way from knowing nothing to her odds)
+   with the pointer   openings   census first 54.5% [54.2, 54.7]      census last 62.4% [62.0, 62.7]      average 58.4% [58.2, 58.6]
+   with the pointer   later      census first 53.0% [52.7, 53.3]      census last 18.8% [18.6, 19.0]      average 35.9% [35.7, 36.1]
+   pointer muted      openings   census first 56.2% [56.1, 56.4]      census last 82.9% [82.8, 83.0]      average 69.5% [69.5, 69.6]
+   pointer muted      later      census first 55.7% [55.6, 55.8]      census last 46.1% [46.0, 46.3]      average 50.9% [50.8, 51.0]
+
+E6. HOW COMMON ARE THE WORDS ON OFFER? (typical training count = geometric mean of count + 1, words only)
+   openings   what she writes 424; her odds 304; without the census 43, of that the words copied from the page 424, the vocabulary 35; copied share without the census 0.079
+   later      what she writes 578; her odds 455; without the census 93, of that the words copied from the page 681, the vocabulary 49; copied share without the census 0.347
+   for scale: a word picked blindly 38, a word drawn from the census 367
+
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+exploratory part: 385 s
+
+====================================================================================================
+EXPLORATORY, LAST ROUND, E7-E8 (guesses logged in PREREG.md before the run)
+====================================================================================================
+
+E7. THE 1,824 PAIRS OF THE MAIN RUN, WITH THE POINTER AND WITHOUT (expected census share)
+            with the pointer         pointer muted            copied share
+   OPEN     59.2% [58.8, 59.6]       64.6% [64.3, 64.8]       0.122 [0.119, 0.125]
+   OPEN⏎    53.4% [52.7, 54.2]       70.7% [70.5, 71.0]       0.227 [0.222, 0.232]
+   RUN      31.7% [30.6, 32.8]       51.5% [50.4, 52.6]       0.279 [0.269, 0.289]
+   RUN~     51.6% [50.8, 52.3]       66.8% [66.4, 67.1]       0.177 [0.172, 0.182]
+   RUN⏎     41.4% [40.5, 42.3]       71.5% [71.1, 71.9]       0.262 [0.255, 0.269]
+   RUN。     27.4% [26.6, 28.1]       52.2% [51.4, 52.9]       0.374 [0.364, 0.383]
+   a line break in the place of her `~` changes the census share by -5.8 points [-6.5, -5.0] with the pointer and by +6.2 points [+6.0, +6.3] without it
+   gap, OPEN minus RUN: +27.5 points [+26.3, +28.7] with the pointer, +13.1 points [+12.0, +14.2] without it, 0.48 [0.44, 0.52] of it left
+
+E8. DOES ANYTHING BUT THE CENSUS KNOW WHICH WORDS ARE COMMON? (rank correlation with the training count over the 376 words, averaged over steps)
+   her odds                         openings +0.660, later +0.666
+   vocabulary without the census    openings -0.047, later -0.012
+   everything without the census    openings -0.013, later +0.036
+
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+last round: 85 s
+
+====================================================================================================
+CLOSING
+====================================================================================================
+partners drawn another way (every running place at the same step equally likely): RUN 31.8% [30.6, 32.9], RUN~ 50.0% [49.1, 50.7], gap +27.4 points [+26.2, +28.6]
+   T2 0.66 [0.63, 0.69], T3 0.21 [0.18, 0.24]: the tests fall the same way: True
+the pointer's part of the gap: 1 - 0.42 = 0.58
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90, unchanged: True
+
+crosscheck.txt: 222 of 223 numbers agree; 205 of the 205 that involve no new random draw, 17 of the 18 on freshly drawn pairs or a subsample
+   the one that misses: E1, a forced line break brings 0.67 of the gap there against 0.71 printed (allowed 0.04)
+settings of every poem in this run: prompt `~`, 80 characters, temperature 0.85
+from the list of what goes up at a bare `~`, among words, once more with units: 月 1.8% in the census, 6.3% in her odds; 風 0.3% and 3.0%

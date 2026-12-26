@@ -1,0 +1,131 @@
+D07-repl | daughter-eim1 | 20261225-burn-D07-repl 2026-12-25T22:08:54.308147-05:00
+START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START PREREG.md sha256 ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+analyze.py sha256 c95a95953160040beccb75977e6fadf1672408ccccba39573f599003062f1830
+anchor.py sha256 26ca950721c7faa3f84eae598ad8cfe8a82878a1eb1e093b59649e65458aae29
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+CPU torch 2.16.0+cpu; dtype torch.float64; threads=1 interop=1 nice=15
+
+PHASE 1. runs/20261224-wave1-D07 — stock generation, tapped stock states, SVD
+Reference output.txt sha256 2ca4226484130a8eb3e9885c384c88a86135c3a2ebd7541b59c6d429c848b20b
+PR order input / L0 / L1 / final. Embedding 384 × 128
+anchor equal axes, line PR: 10.000000 / 1.000000 MATCH
+anchor dictionary PR: 42.3 MATCH
+dictionary unrounded 42.298894074780
+generated anchor.jsonl: 25/100 (15.7 s)
+generated anchor.jsonl: 50/100 (29.4 s)
+generated anchor.jsonl: 75/100 (43.4 s)
+generated anchor.jsonl: 100/100 (53.4 s)
+anchor.jsonl seeds 1..100; 100 poems, temp 0.85, prompt ~ + 80 = 81; sha256 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+seed 1 ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+anchor first poem exact: True MATCH
+anchor main positions / types: (810, 129) MATCH
+anchor matched null means (dictionary / input), 20 draws 1000..1019: 93.9 / 11.8 MATCH
+null min 93.0 / 11.3 max 94.4 / 12.3
+anchor max tap vs stock logP (probe/128/100 poems): 0.0 MATCH
+seed 1 max last-prefix state gap 1.776e-15
+anchor causality <1e-8: True MATCH
+anchor main PR: 8.1 / 11.6 / 14.3 / 16.7 MATCH
+anchor main ratios: 1.45 / 1.78 / 2.07 MATCH
+anchor ten block means: 7.8 / 11.3 / 14.2 / 16.4 MATCH
+anchor pooled 100: 8.0 / 11.7 / 14.8 / 17.2 MATCH
+anchor H2 / H3 blocks of 10: (10, 10) MATCH
+main null ratios 0.45 / 0.68 H1,H2,H3 True True True NO STRUCTURE False
+anchor original verdict: SUPPORTED MATCH
+SECONDARY ANCHORS (not extra gates)
+own PR 60.8; variance 19.1%
+projected PR 32.9; variance 68.9%
+input top-axis 30.9%; adjusted within 0.0%
+L0 top-axis 24.2%; adjusted within 19.5%
+L1 top-axis 19.8%; adjusted within 27.6%
+final top-axis 16.8%; adjusted within 26.7%
+omit 。 positions after forward 13.7 / 16.8 / 18.9 / 20.1
+isolated, original frequencies 8.1 / 10.5 / 11.5 / 10.3
+layer cell shuffles (20) mean 8.1 / 9.6 / 10.3 / 12.8 min 8.1 / 8.8 / 8.8 / 11.7 max 8.1 / 10.9 / 11.3 / 13.9
+PRIMARY ANCHOR 13 of 13 PASS
+
+PHASE 2. Independent split-key reader and PR by trace, fresh seeds
+table gaps max 1.943e-16 trace vs SVD PR 2.132e-14
+generated fresh.jsonl: 25/300 (12.1 s)
+generated fresh.jsonl: 50/300 (19.6 s)
+generated fresh.jsonl: 75/300 (30.6 s)
+generated fresh.jsonl: 100/300 (42.3 s)
+generated fresh.jsonl: 125/300 (59.6 s)
+generated fresh.jsonl: 150/300 (78.0 s)
+generated fresh.jsonl: 175/300 (98.1 s)
+generated fresh.jsonl: 200/300 (113.8 s)
+generated fresh.jsonl: 225/300 (124.3 s)
+generated fresh.jsonl: 250/300 (142.0 s)
+generated fresh.jsonl: 275/300 (150.9 s)
+generated fresh.jsonl: 300/300 (164.1 s)
+fresh.jsonl seeds 737102501..737102800; 300 poems, temp 0.85, prompt ~ + 80 = 81; sha256 af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+
+READER CHECK AND BRANCH CONSTRUCTION
+position swap max abs logP gap on fixed probe 3.303368776e+00
+fixed and 128 max gaps (input L0 L1 final logP) 8.327e-17 2.220e-16 2.776e-16 2.442e-15 5.329e-15
+fresh max abs gaps (input L0 L1 final logP) 1.943e-16 3.331e-16 5.013e-16 3.234e-15 1.066e-14
+hybrid literal stock prefix checks 450 positions 0 1 8 40 80; max abs state gap 2.220e-15
+preserved input PR max abs gap 1.954e-14
+pooled PR trace vs SVD max abs gap 1.243e-13
+reader gates PASS
+
+FRESH: dictionary and frequency controls (R1)
+dictionary PR 42.29889; matched direction nulls 99 seeds 737103001..737103099: dictionary / pooled input means 93.92786 / 12.13460
+null minima 92.88700 / 11.34246 maxima 95.04250 / 13.13354 real/null 0.45033 / 0.65235
+pooled types 355 of 384 equal-type PR 41.85396 frequency/equal 0.18913
+pooled input < half equal-type PR True
+pooled PR no 。 positions 12.70598 / 16.49602 / 19.22448 / 20.82262
+pooled PR at all positions 7.91604 / 11.70401 / 14.93968 / 17.10619
+most frequent '。' 4285 17.63%, '我' 1988 8.18%, '~' 1448 5.96%, '你' 1443 5.94%, '的' 939 3.86%, '來' 696 2.86%
+pooled adjusted within-character variance 0.00% / 19.47% / 27.51% / 27.10%
+pooled isolated PR 7.91604 / 10.91442 / 11.69600 / 10.57924
+block means isolated 7.75673 / 10.54859 / 11.27825 / 10.25277 H3 30/30
+R1 dictionary in 30..75 and both ratios <0.90: True
+
+FRESH: depth and reproducibility (R2)
+30 blocks × 10 poems; per block 810 states; pooled 24300 states per depth
+natural mean 7.75673 / 11.15594 / 14.01980 / 16.07704 min 6.94550 / 9.99257 / 12.99048 / 14.78197 max 8.93975 / 12.06387 / 14.87313 / 17.52312
+95% block bootstrap CI of natural means low 7.60259 / 10.97202 / 13.81378 / 15.82874 high 7.91354 / 11.32879 / 14.21803 / 16.32332
+ratios of means to input 1.43823 / 1.80744 / 2.07266
+vs original block means (%) -0.55479 / -1.27484 / -1.26902 / -1.96925 maximum absolute 1.96925%
+H2 (max <=32): 30/30; H3 (both post-block >=1.10 times input): 30/30
+R2 >=27/30 each, 10% mean tolerance: True
+
+SPECIFICITY: natural history paired to other poems’ current characters
+30 paired blocks; 9 rotations each, all prompts kept; 10000 percentile draws seed 737105000; intervals 95%
+block average rotated PR 7.75673 / 11.09803 / 14.26097 / 16.99847
+input natural minus rotated, % of natural (95% CI): -0.00000 [-0.00000, -0.00000]
+L0 natural minus rotated, % of natural (95% CI): 0.50722 [-0.09747, 1.04958]
+L1 natural minus rotated, % of natural (95% CI): -1.72330 [-2.31059, -1.16477]
+final natural minus rotated, % of natural (95% CI): -5.74348 [-6.30454, -5.20422]
+rotated H3 270/270 (100.00%); blocks passing on rotation means 30/30
+raw NLL current, positions 1..80 (24000 targets per rotation): natural 2.37806; swapped 5.49122 nats
+NLL increase nats (95% CI) 3.11317 [3.06004, 3.16583]
+positive control lower >0.50 nats: True ; final contrast ±5%: SEPARATED
+
+FRESH: position and embedding fixed, permuted layer entries (R3)
+99 stacks seeds 737104001..737104099; trained tested against each draw mean; plus-one p
+permuted stack 10/99 (28.9 s)
+permuted stack 20/99 (77.4 s)
+permuted stack 30/99 (126.8 s)
+permuted stack 40/99 (177.5 s)
+permuted stack 50/99 (217.6 s)
+permuted stack 60/99 (246.7 s)
+permuted stack 70/99 (277.0 s)
+permuted stack 80/99 (341.4 s)
+permuted stack 90/99 (427.2 s)
+permuted stack 99/99 (501.3 s)
+L0 trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+L1 trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+final trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+shuffled H3 mean-ratio pass 97/99 (97.98%); block pass 2854/2970 (96.09%)
+R3 three upper-tail ranks <=0.05: True
+blocks.tsv sha256 35254355c3bd6ce4961b209a9a0131571e9764373bd5ca2a423ed9c93be4e8c6
+shuffles.tsv sha256 41ebb8c7e69136925a71e478b9f84f77cf7ea3a8865d735d6bec1c0afb01d65e
+R criteria met 3/3
+outside study: poem.txt seed 20261225 sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END PREREG.md sha256 ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+gates complete; elapsed seconds 775.8
+D07-repl verdict: REPLICATED

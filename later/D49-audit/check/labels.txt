@@ -1,0 +1,36 @@
+labels.txt 2026-12-25T19:46:04.415976-05:00 threads 1 torch 2.16.0+cpu 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+lucky source size 30,000 4196 clean 364 rhymes; ready 81 of 200, almost 92, broken 27; e/uo 113/200=56.5%
+plain source size 30,000 4196 clean 364 rhymes; ready 21 of 50, almost 20, broken 9; e/uo 13/50=26.0%
+pushed source size 2,600 378 clean 225 rhymes; ready 59 of 200, almost 97, broken 44; e/uo 76/200=38.0%
+   changed 0 ready 6 of 11
+   changed 1 ready 29 of 107
+   changed 2 ready 24 of 82
+forced source size 1,000 152 clean 144 rhymes; ready 14 of 100, almost 42, broken 44; e/uo 17/100=17.0%
+   changed 0 ready 1 of 2
+   changed 1 ready 7 of 38
+   changed 2 ready 6 of 60
+turned source size 1,000 169 clean 14 rhymes; ready 19 of 50, almost 25, broken 6; e/uo 10/50=20.0%
+lucky-off source size 30,000 7353 clean 640 rhymes; not rated
+pushed-off source size 1,000 277 clean 174 rhymes; not rated
+600 sheet labels and 120 condition guesses match both reconstructions, disjoint lucky/pushed seeds
+guessed p ready 7 of 57
+guessed l ready 32 of 63
+blind 81 of 120, predicted pushed 57, observed true positives 39, one-sided p=0.00011257
+P1 sense pushed minus lucky -0.110 [-0.205, -0.015] lower > -0.15 False
+ideal exact percentile lower bound > -0.15, n=200, lucky 81 needs pushed >= 71
+lucky 0.405 difference +0.000: 85.8%
+lucky 0.405 difference -0.050: 52.2%
+lucky 0.405 difference -0.100: 16.7%
+lucky 0.405 difference -0.110: 12.0%
+lucky 0.405 difference -0.150: 2.2%
+E2 lucky 40 of 72, 25 of 63, 14 of 38, 2 of 27 upper median 2.80%; midpoint 2.74%
+E2 pushed 11 of 20, 25 of 54, 14 of 68, 9 of 58 upper median 0.57%; midpoint 0.57%
+E2 forced 1 of 5, 3 of 12, 5 of 29, 5 of 54 upper median 0.16%; midpoint 0.16%
+E6 pushed -0.008 [-0.106, +0.088] empty draws 0 omitting them -0.008 [-0.106, +0.088]
+E6 forced -0.167 [-0.290, -0.014] empty draws 57 omitting them -0.167 [-0.290, -0.014]
+ready file 154 on 12 rows; only pushed ['en', 'in', 'eng', 'ing', 'ou']
+output.txt lucky historical 10.3 ms; estimate 0.49 per 100, 28.62524 -> 29 per minute
+output.txt pushed historical 52.0 ms; estimate 2.55 per 100, 29.45636 -> 29 per minute
+output-first-unblinding.txt lucky historical 23.1 ms; estimate 0.49 per 100, 12.76364 -> 13 per minute
+output-first-unblinding.txt pushed historical 82.8 ms; estimate 2.55 per 100, 18.49916 -> 18 per minute
+DONE 2026-12-25T19:46:14.624524-05:00 10.21 seconds 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

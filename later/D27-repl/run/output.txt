@@ -1,0 +1,358 @@
+D27-repl | runner-astra | Daughter EIM-1 | D27 original 20261224-wave4-D27 | run 20261225-burn-D27-repl
+Four arms; probabilities at temperature 0.85 after masking ＊; ON minus OFF in percentage points (pp).
+Depth: positions since ~, late 41..79, early 1..5. Reader order A B C D: ON/ON ON/OFF OFF/ON OFF/OFF (writer/reader).
+Anchor then fresh. Slotted CPU dpy threads=1 nice=15; intervals are 95% paired seed bootstraps (2000 resamples).
+Warnings re unavailable NumPy are emitted by torch at import; these jobs do not use NumPy.
+PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+SUPPLEMENT.md sha256 efc411ef511cbfc7213ceac914c44fcbd225cb369404b4877d2a2b1e7e15d275
+
+===== replay.log sha256 485d22153f7a52c0901bb978585331a9ad61257319e7522c01b5e27ad4c6f49b =====
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D27-repl phase 1a replay START 2026-12-25T22:05:18-05:00 elapsed_s=0.00
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+torch 2.16.0+cpu threads 1 nice 15 CPU float64; model source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+Original run 20261224-wave4-D27 output.txt sha256 558b9f4fea92c204111363ab64ca1f80adc2a6d299e6db4722ef5d77df115042
+replay.py e5e3f764df80b3425cd362653065c4c0615d82e9309bb01710e070f2baf4aa2a support.py 074c6e7dae10af48ce05eb07465b8cd549e56dba511264042fe58d6fd90982a5
+Original seeds 2700001 through 2705000 paired 5000 poems per arm, prompt ~, draws 80 temperature 0.85
+Candidate corpus-on.txt.gz 62e74cf33833ffebc8c2ef4d5c1527ac9e9f2e0bcaae3e08c220e97b4dc1ebfd
+replay on 1000 poems 2026-12-25T22:05:28-05:00 elapsed_s=9.92
+replay on 2000 poems 2026-12-25T22:05:39-05:00 elapsed_s=20.40
+replay on 3000 poems 2026-12-25T22:05:55-05:00 elapsed_s=37.09
+replay on 4000 poems 2026-12-25T22:06:07-05:00 elapsed_s=49.06
+replay on 5000 poems 2026-12-25T22:06:17-05:00 elapsed_s=58.63
+REPLAY on draws 400000 mismatches 0 clipped 32 OFF score-mask and causal prefix max abs error 5.506e-15
+saved old-on.pt sha256 0c1ac4cf9f63e7d3e7671fe3dbcb051db9f620d83712b0f5f91deac90bb42f6b
+Candidate corpus-off.txt.gz 855b274f12288fdb2348662ff601c125b5681aeee73799bb824c752c5ac6057c
+replay off 1000 poems 2026-12-25T22:06:27-05:00 elapsed_s=69.25
+replay off 2000 poems 2026-12-25T22:06:38-05:00 elapsed_s=80.28
+replay off 3000 poems 2026-12-25T22:06:56-05:00 elapsed_s=97.43
+replay off 4000 poems 2026-12-25T22:07:11-05:00 elapsed_s=112.88
+replay off 5000 poems 2026-12-25T22:07:21-05:00 elapsed_s=122.60
+REPLAY off draws 400000 mismatches 0 clipped 32 OFF score-mask and causal prefix max abs error 1.221e-15
+saved old-off.pt sha256 0896411634a12f068bb94ac38aa653cb22ccd7395933e3ec6567fa40c8e5a02d
+Candidate corpus-free.txt.gz cd9f77ea20d6f115cceee03895e6fb1c5f2c1fd2d50e721d2dca3a9409f77c4c
+replay free 1000 poems 2026-12-25T22:07:35-05:00 elapsed_s=136.70
+replay free 2000 poems 2026-12-25T22:07:51-05:00 elapsed_s=152.91
+replay free 3000 poems 2026-12-25T22:08:05-05:00 elapsed_s=166.87
+replay free 4000 poems 2026-12-25T22:08:26-05:00 elapsed_s=187.40
+replay free 5000 poems 2026-12-25T22:08:40-05:00 elapsed_s=201.74
+REPLAY free draws 400000 mismatches 0 clipped 32 OFF score-mask and causal prefix max abs error 6.550e-15
+saved old-free.pt sha256 4a8963dc1ab95ba126e017d0c4be40ebb2e3a0b4e1c322b86ceac23107ebe8fd
+Candidate corpus-held.txt.gz d0f6ddee84152046cd600b2c3ed9d85325925b232256cdf4d9ef31b2359098cf
+replay held 1000 poems 2026-12-25T22:08:53-05:00 elapsed_s=214.34
+replay held 2000 poems 2026-12-25T22:09:09-05:00 elapsed_s=231.22
+replay held 3000 poems 2026-12-25T22:09:35-05:00 elapsed_s=256.99
+replay held 4000 poems 2026-12-25T22:09:51-05:00 elapsed_s=273.21
+replay held 5000 poems 2026-12-25T22:10:04-05:00 elapsed_s=285.82
+REPLAY held draws 400000 mismatches 0 clipped 32 OFF score-mask and causal prefix max abs error 1.221e-15
+saved old-held.pt sha256 339f5f3bd56642668ef1b29f93fa114a5cb8c0a46f4469db27b2db3af205ca45
+REPLAY PASS 1600000 draws; 128 clipped; no old estimates loaded
+phase 1a END 2026-12-25T22:10:04-05:00 elapsed_s=285.83
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+
+
+===== anchor.log sha256 4e63f76ce9c5dcd088549378cc62a68e7fe2290ebd69fadb80f030c267681aad =====
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D27-repl phase 1b anchor START 2026-12-25T22:10:20-05:00 elapsed_s=0.01
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+torch 2.16.0+cpu threads 1 nice 15 CPU float64; model source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+analyze.py 970f2435f7cd267aec8ca0ca9eec0d763e519b550bfefa2642770f1a54e0e3c5 collect.py 428fa051b7bbfdfb2cc1d0332e0a29bd457dc6cb5f4b8790f93b8cff9025075a support.py 074c6e7dae10af48ce05eb07465b8cd549e56dba511264042fe58d6fd90982a5
+reading old-on.pt sha256 0c1ac4cf9f63e7d3e7671fe3dbcb051db9f620d83712b0f5f91deac90bb42f6b
+deletion check: max recomposition error 2.220e-16 short controls 0 missing slots 0
+swap selection seed 20261226 used 1786 omitted no late/no prior/adjacent 3143 6 65
+reading old-off.pt sha256 0896411634a12f068bb94ac38aa653cb22ccd7395933e3ec6567fa40c8e5a02d
+reading old-free.pt sha256 4a8963dc1ab95ba126e017d0c4be40ebb2e3a0b4e1c322b86ceac23107ebe8fd
+reading old-held.pt sha256 339f5f3bd56642668ef1b29f93fa114a5cb8c0a46f4469db27b2db3af205ca45
+saved old-by-seed.pt sha256 d04f3c51d71205b70daa3d89287900dfe549b47b17b23ae1ef4a48d661d2d631
+Poem-paired bootstrap whole seeds 2000 resamples; seed 20261224 percentile 95% marginal CIs; first column = pooled point estimate.
+prefix counts ON OFF: 。 69781 65981 愛 10453 11961 late 。 6994 2205
+
+H1 -- read ON/OFF after 。: A,B on ON histories; C,D on OFF histories. Raw copy share to ~ is pooled; earlier-follower share is prefix averaged.
+Depth   n-on n-off  % A B C D   % observed-on observed-off   % earlier-followers-~ copy-mass-~   direct-share
+late 6994 2205 | 11.153 31.049 21.393 31.852 | 11.138 32.290 | 4.688 1.660 | 0.7332
+early 16841 17156 | 21.764 17.767 20.354 17.651 | 22.142 17.696 | 43.717 25.220 | 0.8146
+6..10 15323 16682 | 29.221 29.642 29.923 30.248 | 29.328 30.470 | 30.383 23.405 | 0.3634
+11..20 17370 19041 | 28.051 34.335 31.358 35.336 | 27.922 35.544 | 21.622 16.305 | 0.7044
+21..40 13253 10897 | 20.609 33.739 27.305 34.594 | 20.418 34.578 | 12.992 7.310 | 0.7301
+all 69781 65981 | 23.683 28.863 27.131 29.212 | 23.729 29.352 | 24.538 14.456 | 0.6566
+Late A B C D (%) 11.2 31.0 21.4 31.9
+Late % A 11.15 [10.70, 11.60]
+Late % B 31.05 [30.34, 31.80]
+Late % C 21.39 [20.54, 22.29]
+Late % D 31.85 [30.96, 32.81]
+A-B ON effect pp -19.90 [-20.58, -19.25]
+C-D OFF-page effect pp -10.46 [-10.79, -10.16]
+D-B history with no pointer pp +0.80 [-0.33, +1.97]
+C-A history with pointer pp +10.24 [+9.29, +11.21]
+D-A total pp +20.70 [+19.70, +21.73]
+interaction (B-A)-(D-C) pp +9.44 [+8.71, +10.16]
+early A-B pp +4.00 [+3.79, +4.23]
+Late routes ON 0.9612 [0.9087, 1.0166] OFF 0.5053 [0.4816, 0.5305]
+Late direct 0.7332 [0.6985, 0.7704] original precision 0.73 [0.70, 0.77] bar 2/3
+All direct 0.6566 [0.6333, 0.6816]
+observed on all % 23.73 [23.30, 24.19] late % 11.14 [10.32, 11.88] first ~ in draws 1..40 % 81.90 [80.90, 82.98]
+observed off all % 29.35 [29.05, 29.67] late % 32.29 [30.48, 34.33] first ~ in draws 1..40 % 92.56 [91.82, 93.32]
+observed free all % 27.53 [27.21, 27.86] late % 27.18 [25.46, 29.01] first ~ in draws 1..40 % 90.42 [89.60, 91.20]
+observed held all % 27.31 [26.90, 27.74] late % 20.37 [19.22, 21.70] first ~ in draws 1..40 % 87.22 [86.28, 88.18]
+Raw pooled share of all copies to ~ % 4.85 [4.72, 4.98]
+Continuation among earlier 。 followers, all/late % 75.5 95.3
+Same ON prefixes, ON minus OFF (pp) target ~ 。 你:
+after period -5.18 [-5.45, -4.92] | +0.05 [+0.04, +0.05] | -0.74 [-0.83, -0.65]
+after love +0.08 [+0.06, +0.10] | +5.14 [+4.81, +5.52] | -5.06 [-5.41, -4.73]
+H1 True
+
+H2 -- prefixes with both kinds of candidate 46553
+Within followers of 。: actual share of ~ 0.3416 [0.3356, 0.3473] distance-only 0.2964 [0.2924, 0.3003] Δ +0.0453 [+0.0422, +0.0481]
+H2 stricter lower >0 True original upper >=0 True
+
+H3 -- paired prefix edits one per selected poem n 1786
+tilde -> close ON-OFF pp +29.65 [+28.90, +30.41]
+newline -> close ON-OFF pp -34.63 [-35.20, -34.09]
+newline -> line ON-OFF pp +69.56 [+69.07, +70.02]
+tilde -> line ON-OFF pp -4.06 [-4.42, -3.68]
+difference on line ON-OFF pp +73.62 [+72.96, +74.25]
+Mask delete P(~) % 25.71 [25.02, 26.47] recovered 0.7317 [0.7170, 0.7468] raw gate 0.2539 [0.2467, 0.2614]
+Mask heavy P(~) % 12.12 [11.64, 12.60] recovered 0.0487 [0.0457, 0.0520] raw gate 0.5607 [0.5489, 0.5722]
+Recovered difference 0.6829 [0.6674, 0.6989] deletion original precision 0.73 [0.72, 0.75] heavy 0.05 [0.05, 0.05]
+swap pass True deletion pass True H3 True
+
+H4 -- entry P(愛), t 0..78; exit P(你) after an observed 愛 at t 1..79. Direct share uses sum of logs of pooled means.
+entry A B C D % 2.68 3.20 2.76 3.07
+exit A B C D % 68.27 73.33 71.76 75.21
+Log pair total 0.2350 [0.2190, 0.2506] direct 0.8620 [0.8192, 0.9140] original precision 0.86 [0.82, 0.91]
+Log pair routes ON 1.0695 [1.0175, 1.1312] OFF 0.6544 [0.6142, 0.7031]
+observed on 愛你 per 1000 17.96 [17.43, 18.52] per stanza incl starter 0.305 [0.295, 0.314] new ~ per poem 3.72 [3.64, 3.79]
+observed free 愛你 per 1000 17.67 [17.14, 18.21] per stanza incl starter 0.276 [0.268, 0.285] new ~ per poem 4.12 [4.07, 4.17]
+observed held 愛你 per 1000 23.13 [22.64, 23.60] per stanza incl starter 0.369 [0.360, 0.378] new ~ per poem 4.01 [3.95, 4.08]
+observed off 愛你 per 1000 22.53 [22.06, 23.02] per stanza incl starter 0.353 [0.346, 0.361] new ~ per poem 4.10 [4.06, 4.15]
+Pair gain per 1000 +4.57 [+3.98, +5.13] via ~ switch -0.45 [-0.68, -0.22] share -0.0976 [-0.1580, -0.0465] original precision -0.10 [-0.16, -0.05] bar 1/3
+愛你 per 1000 by distance from ~, closing slots included: ON FREE HELD OFF; OFF-ON
+1..2 21.77 22.31 25.37 25.50 +3.73 [+2.18, +5.29]
+3..5 14.09 14.26 16.02 16.79 +2.70 [+1.71, +3.78]
+6..10 17.99 18.00 21.16 22.39 +4.40 [+3.30, +5.47]
+11..20 19.20 17.96 24.08 22.46 +3.26 [+2.09, +4.38]
+21..40 18.69 17.40 27.40 25.92 +7.23 [+5.71, +8.68]
+41..80 15.63 15.54 29.55 27.84 +12.21 [+9.51, +15.16]
+H4 True
+
+EXACT ANCHORS at original printed precision: recomputed | D27 reference
+periodN 69781 65981 | 69781 65981 MATCH
+loveN 10453 11961 | 10453 11961 MATCH
+lateN 6994 2205 | 6994 2205 MATCH
+lateABCD 11.2 31.0 21.4 31.9 | 11.2 31.0 21.4 31.9 MATCH
+effect -19.9 | -19.9 MATCH
+history +0.8 | +0.8 MATCH
+direct 0.73 | 0.73 MATCH
+observed_on_all_late_off_late 23.7 11.1 32.3 | 23.7 11.1 32.3 MATCH
+directAll 0.66 | 0.66 MATCH
+continuations 75.5 95.3 | 75.5 95.3 MATCH
+mixedN 46553 | 46553 MATCH
+mixed 0.342 0.296 | 0.342 0.296 MATCH
+swapN 1786 | 1786 MATCH
+edits +29.7 -34.6 +69.6 | +29.7 -34.6 +69.6 MATCH
+recover 0.73 0.05 | 0.73 0.05 MATCH
+pairDirect 0.86 | 0.86 MATCH
+pairRates 17.96 17.67 23.13 22.53 | 17.96 17.67 23.13 22.53 MATCH
+segment -0.10 | -0.10 MATCH
+stanza 0.305 0.353 | 0.305 0.353 MATCH
+Anchor groups 19/19 H1-H4 [True, True, True, True]
+phase 1b anchor END 2026-12-25T22:11:15-05:00 elapsed_s=55.32
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+FINAL ANCHOR PASS
+
+
+===== fresh.log sha256 5679acfe6e8a28626e6ffc6d34f5443128c0ad3b3a3986a37da52ce9359e5fc3 =====
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D27-repl phase 2a fresh START 2026-12-25T22:11:33-05:00 elapsed_s=0.02
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+torch 2.16.0+cpu threads 1 nice 15 CPU float64; model source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+anchor.log 4e63f76ce9c5dcd088549378cc62a68e7fe2290ebd69fadb80f030c267681aad fresh.py 6a633ff21ac1ea6a9ff9cfc3c8010c189be9ee10a1c1d70d56acabfd92480df2 support.py 074c6e7dae10af48ce05eb07465b8cd549e56dba511264042fe58d6fd90982a5
+Fresh seeds 322792001 through 322797000 paired 5000 poems per arm; ~ plus 80 draws; temperature 0.85 masked ＊. Packed QKV incremental engine, independent branch softmaxes.
+fresh on 500 poems 2026-12-25T22:11:49-05:00 elapsed_s=15.49
+fresh on 1000 poems 2026-12-25T22:12:08-05:00 elapsed_s=34.31
+fresh on 1500 poems 2026-12-25T22:12:20-05:00 elapsed_s=46.61
+fresh on 2000 poems 2026-12-25T22:12:35-05:00 elapsed_s=61.54
+fresh on 2500 poems 2026-12-25T22:12:51-05:00 elapsed_s=78.13
+fresh on 3000 poems 2026-12-25T22:13:11-05:00 elapsed_s=97.87
+fresh on 3500 poems 2026-12-25T22:13:27-05:00 elapsed_s=113.67
+fresh on 4000 poems 2026-12-25T22:13:56-05:00 elapsed_s=142.29
+fresh on 4500 poems 2026-12-25T22:14:30-05:00 elapsed_s=176.27
+fresh on 5000 poems 2026-12-25T22:15:02-05:00 elapsed_s=209.17
+STOCK-CHECK on full poems 32 clipped 32 draw mismatches 0; max abs P, OFF, masks, copy error 2.665e-15
+saved new-on.pt sha256 eabaaa6e1466e74cf8ba16ec2fffce18cd298d7b253b73b96f5b548747ece060
+fresh off 500 poems 2026-12-25T22:15:33-05:00 elapsed_s=240.03
+fresh off 1000 poems 2026-12-25T22:15:47-05:00 elapsed_s=253.40
+fresh off 1500 poems 2026-12-25T22:16:07-05:00 elapsed_s=273.28
+fresh off 2000 poems 2026-12-25T22:16:48-05:00 elapsed_s=314.66
+fresh off 2500 poems 2026-12-25T22:17:10-05:00 elapsed_s=336.77
+fresh off 3000 poems 2026-12-25T22:17:35-05:00 elapsed_s=361.96
+fresh off 3500 poems 2026-12-25T22:18:20-05:00 elapsed_s=406.52
+fresh off 4000 poems 2026-12-25T22:18:54-05:00 elapsed_s=441.19
+fresh off 4500 poems 2026-12-25T22:19:25-05:00 elapsed_s=471.50
+fresh off 5000 poems 2026-12-25T22:19:35-05:00 elapsed_s=481.84
+STOCK-CHECK off full poems 32 clipped 32 draw mismatches 0; max abs P, OFF, masks, copy error 2.554e-15
+saved new-off.pt sha256 c9cd8aa116789fbf90371fd07fdfa5202ea7af3eaaf24663c28a7889cd9777c4
+fresh free 500 poems 2026-12-25T22:20:16-05:00 elapsed_s=522.32
+fresh free 1000 poems 2026-12-25T22:20:38-05:00 elapsed_s=544.50
+fresh free 1500 poems 2026-12-25T22:21:07-05:00 elapsed_s=573.91
+fresh free 2000 poems 2026-12-25T22:21:43-05:00 elapsed_s=610.02
+fresh free 2500 poems 2026-12-25T22:22:37-05:00 elapsed_s=663.67
+fresh free 3000 poems 2026-12-25T22:23:40-05:00 elapsed_s=726.99
+fresh free 3500 poems 2026-12-25T22:24:03-05:00 elapsed_s=749.88
+fresh free 4000 poems 2026-12-25T22:24:41-05:00 elapsed_s=788.15
+fresh free 4500 poems 2026-12-25T22:24:58-05:00 elapsed_s=805.00
+fresh free 5000 poems 2026-12-25T22:25:30-05:00 elapsed_s=836.45
+STOCK-CHECK free full poems 32 clipped 32 draw mismatches 0; max abs P, OFF, masks, copy error 2.609e-15
+saved new-free.pt sha256 ba86f2726b17e9b64e04fbdbeaf424022d1824409e37399bc7a3ccd36a05c807
+fresh held 500 poems 2026-12-25T22:25:58-05:00 elapsed_s=864.74
+fresh held 1000 poems 2026-12-25T22:26:41-05:00 elapsed_s=908.14
+fresh held 1500 poems 2026-12-25T22:27:17-05:00 elapsed_s=943.85
+fresh held 2000 poems 2026-12-25T22:27:33-05:00 elapsed_s=959.65
+fresh held 2500 poems 2026-12-25T22:28:32-05:00 elapsed_s=1019.14
+fresh held 3000 poems 2026-12-25T22:28:56-05:00 elapsed_s=1042.42
+fresh held 3500 poems 2026-12-25T22:29:29-05:00 elapsed_s=1075.61
+fresh held 4000 poems 2026-12-25T22:29:51-05:00 elapsed_s=1097.37
+fresh held 4500 poems 2026-12-25T22:30:20-05:00 elapsed_s=1126.48
+fresh held 5000 poems 2026-12-25T22:30:57-05:00 elapsed_s=1163.97
+STOCK-CHECK held full poems 32 clipped 32 draw mismatches 0; max abs P, OFF, masks, copy error 2.554e-15
+saved new-held.pt sha256 c42f2687793d097da4b8ea94fdc2c8b6689d2fc2e538d0a0dbe0fb87a094b1b5
+FRESH PASS total 20000 poems 1600000 draws; exact checked 128 poems 10240 draws and 128 clipped prefixes; max error 2.665e-15
+phase 2a END 2026-12-25T22:30:57-05:00 elapsed_s=1163.98
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+
+
+===== results.log sha256 59d2eb057d503e7f42f1efeab912b541a371331a39dc3e484e250415925ab6e4 =====
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D27-repl phase 2b fresh START 2026-12-25T22:34:54-05:00 elapsed_s=0.01
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+torch 2.16.0+cpu threads 1 nice 15 CPU float64; model source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+analyze.py 970f2435f7cd267aec8ca0ca9eec0d763e519b550bfefa2642770f1a54e0e3c5 collect.py 428fa051b7bbfdfb2cc1d0332e0a29bd457dc6cb5f4b8790f93b8cff9025075a support.py 074c6e7dae10af48ce05eb07465b8cd549e56dba511264042fe58d6fd90982a5
+rotate.py e905a77a5d569519d5f9cc0775df81d380ac28fa9eeca0b4d54b275465c63031
+reading new-on.pt sha256 eabaaa6e1466e74cf8ba16ec2fffce18cd298d7b253b73b96f5b548747ece060
+deletion check: max recomposition error 5.551e-16 short controls 0 missing slots 0
+ROTATION 6771 queries; 406286 nonzero shifts per condition; max shift-zero error P/gate/match 0.000e+00 max fixed and uniform gate drift 4.441e-16
+swap selection seed 322792011 used 1761 omitted no late/no prior/adjacent 3164 5 70
+reading new-off.pt sha256 c9cd8aa116789fbf90371fd07fdfa5202ea7af3eaaf24663c28a7889cd9777c4
+reading new-free.pt sha256 ba86f2726b17e9b64e04fbdbeaf424022d1824409e37399bc7a3ccd36a05c807
+reading new-held.pt sha256 c42f2687793d097da4b8ea94fdc2c8b6689d2fc2e538d0a0dbe0fb87a094b1b5
+saved new-by-seed.pt sha256 cb7deaf18dc9194cc89b8c2a87759bbe7d80b0d5dff6da7612be9e3a027e96ce
+Poem-paired bootstrap whole seeds 2000 resamples; seed 322792000 percentile 95% marginal CIs; first column = pooled point estimate.
+prefix counts ON OFF: 。 69332 66070 愛 10572 12194 late 。 6771 2426
+
+H1 -- read ON/OFF after 。: A,B on ON histories; C,D on OFF histories. Raw copy share to ~ is pooled; earlier-follower share is prefix averaged.
+Depth   n-on n-off  % A B C D   % observed-on observed-off   % earlier-followers-~ copy-mass-~   direct-share
+late 6771 2426 | 11.402 30.567 20.646 31.228 | 11.520 30.791 | 4.862 1.754 | 0.7502
+early 16599 17177 | 21.427 17.814 20.275 17.631 | 21.128 17.564 | 43.344 24.249 | 0.8242
+6..10 15628 16879 | 29.036 29.635 30.041 30.303 | 28.807 30.671 | 30.651 22.918 | 0.3396
+11..20 17409 18832 | 28.318 34.700 31.784 35.749 | 28.330 35.333 | 21.641 16.205 | 0.6962
+21..40 12925 10756 | 20.720 33.787 27.724 35.068 | 20.758 35.152 | 12.872 7.302 | 0.7113
+all 69332 66070 | 23.762 28.942 27.277 29.370 | 23.660 29.326 | 24.623 14.353 | 0.6484
+Late A B C D (%) 11.4 30.6 20.6 31.2
+Late % A 11.40 [10.94, 11.86]
+Late % B 30.57 [29.84, 31.33]
+Late % C 20.65 [19.91, 21.42]
+Late % D 31.23 [30.41, 32.05]
+A-B ON effect pp -19.16 [-19.85, -18.52]
+C-D OFF-page effect pp -10.58 [-10.91, -10.25]
+D-B history with no pointer pp +0.66 [-0.40, +1.73]
+C-A history with pointer pp +9.24 [+8.40, +10.13]
+D-A total pp +19.83 [+18.90, +20.78]
+interaction (B-A)-(D-C) pp +8.58 [+7.90, +9.34]
+early A-B pp +3.61 [+3.40, +3.81]
+Late routes ON 0.9667 [0.9153, 1.0212] OFF 0.5338 [0.5103, 0.5586]
+Late direct 0.7502 [0.7169, 0.7866] original precision 0.75 [0.72, 0.79] bar 2/3
+All direct 0.6484 [0.6264, 0.6730]
+observed on all % 23.66 [23.24, 24.08] late % 11.52 [10.73, 12.32] first ~ in draws 1..40 % 82.48 [81.40, 83.52]
+observed off all % 29.33 [29.01, 29.65] late % 30.79 [28.86, 32.61] first ~ in draws 1..40 % 92.36 [91.60, 93.08]
+observed free all % 27.53 [27.20, 27.85] late % 26.93 [25.29, 28.66] first ~ in draws 1..40 % 90.38 [89.52, 91.22]
+observed held all % 27.55 [27.11, 27.95] late % 20.85 [19.61, 22.15] first ~ in draws 1..40 % 86.72 [85.74, 87.66]
+Raw pooled share of all copies to ~ % 4.79 [4.66, 4.91]
+Continuation among earlier 。 followers, all/late % 75.4 95.1
+Same ON prefixes, ON minus OFF (pp) target ~ 。 你:
+after period -5.18 [-5.42, -4.94] | +0.05 [+0.04, +0.06] | -0.74 [-0.82, -0.65]
+after love +0.06 [+0.05, +0.07] | +5.40 [+5.03, +5.78] | -4.98 [-5.30, -4.66]
+H1 True
+
+H2 -- prefixes with both kinds of candidate 46346
+Within followers of 。: actual share of ~ 0.3385 [0.3328, 0.3438] distance-only 0.2956 [0.2917, 0.2993] Δ +0.0429 [+0.0401, +0.0459]
+H2 stricter lower >0 True original upper >=0 True
+
+H3 -- paired prefix edits one per selected poem n 1761
+tilde -> close ON-OFF pp +29.38 [+28.64, +30.10]
+newline -> close ON-OFF pp -34.43 [-35.03, -33.87]
+newline -> line ON-OFF pp +69.68 [+69.21, +70.15]
+tilde -> line ON-OFF pp -3.95 [-4.30, -3.59]
+difference on line ON-OFF pp +73.63 [+73.03, +74.28]
+Mask delete P(~) % 25.43 [24.72, 26.16] recovered 0.7319 [0.7151, 0.7487] raw gate 0.2547 [0.2476, 0.2618]
+Mask heavy P(~) % 12.44 [11.96, 12.93] recovered 0.0542 [0.0507, 0.0577] raw gate 0.5512 [0.5403, 0.5624]
+Recovered difference 0.6777 [0.6602, 0.6962] deletion original precision 0.73 [0.72, 0.75] heavy 0.05 [0.05, 0.06]
+swap pass True deletion pass True H3 True
+
+H4 -- entry P(愛), t 0..78; exit P(你) after an observed 愛 at t 1..79. Direct share uses sum of logs of pooled means.
+entry A B C D % 2.70 3.21 2.79 3.07
+exit A B C D % 68.28 73.26 71.86 75.26
+Log pair total 0.2288 [0.2133, 0.2444] direct 0.8506 [0.8044, 0.9021] original precision 0.85 [0.80, 0.90]
+Log pair routes ON 1.0701 [1.0158, 1.1316] OFF 0.6312 [0.5883, 0.6788]
+observed on 愛你 per 1000 17.99 [17.43, 18.52] per stanza incl starter 0.306 [0.296, 0.316] new ~ per poem 3.70 [3.63, 3.77]
+observed free 愛你 per 1000 17.68 [17.16, 18.21] per stanza incl starter 0.278 [0.270, 0.287] new ~ per poem 4.08 [4.03, 4.13]
+observed held 愛你 per 1000 23.28 [22.79, 23.77] per stanza incl starter 0.368 [0.359, 0.377] new ~ per poem 4.07 [4.00, 4.12]
+observed off 愛你 per 1000 22.90 [22.44, 23.37] per stanza incl starter 0.358 [0.351, 0.366] new ~ per poem 4.11 [4.06, 4.16]
+Pair gain per 1000 +4.91 [+4.35, +5.45] via ~ switch -0.34 [-0.58, -0.13] share -0.0692 [-0.1265, -0.0250] original precision -0.07 [-0.13, -0.03] bar 1/3
+愛你 per 1000 by distance from ~, closing slots included: ON FREE HELD OFF; OFF-ON
+1..2 21.92 22.21 24.02 25.19 +3.27 [+1.68, +4.90]
+3..5 13.97 14.23 16.84 17.33 +3.36 [+2.28, +4.41]
+6..10 18.22 18.41 22.00 22.22 +4.00 [+2.87, +5.14]
+11..20 19.42 18.08 24.76 24.71 +5.29 [+4.15, +6.38]
+21..40 18.63 17.09 26.72 24.72 +6.09 [+4.56, +7.53]
+41..80 15.05 14.71 28.68 25.94 +10.89 [+8.03, +13.79]
+H4 True
+
+CONTROL -- late ON pages: cyclically misalign the pointer predecessor score only. Prefix-weighted means; gate = raw copy probability.
+stock P(~) % 11.40 [10.94, 11.86] gate 0.5883 [0.5783, 0.5987] P(period follower | copy) 0.7742 [0.7670, 0.7814]
+rotated P(~) % 16.20 [15.64, 16.75] gate 0.4519 [0.4430, 0.4612] P(period follower | copy) 0.4072 [0.3945, 0.4208]
+rotated recovered share +0.2503 [+0.2428, +0.2576] P(~) change pp +4.80 [+4.58, +5.03] majority excluded
+fixed P(~) % 12.01 [11.55, 12.47] gate 0.5883 [0.5783, 0.5987] P(period follower | copy) 0.4072 [0.3945, 0.4208]
+fixed recovered share +0.0318 [+0.0295, +0.0342] P(~) change pp +0.61 [+0.56, +0.66] majority excluded
+uniform P(~) % 13.68 [13.21, 14.13] gate 0.5883 [0.5783, 0.5987] P(period follower | copy) 0.1608 [0.1582, 0.1633]
+uniform recovered share +0.1187 [+0.1152, +0.1222] P(~) change pp +2.27 [+2.20, +2.35] majority excluded
+Sensitivity Δ actual-follower share 0.3671 [0.3578, 0.3758] lower >0.30 True
+Rotated minus fixed P(~) pp +4.19 [+3.99, +4.39]
+H1 H2 H3 H4 [True, True, True, True] passed 4/4
+Ritual poem.txt seed 20261225 sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+phase 2b fresh END 2026-12-25T22:36:48-05:00 elapsed_s=114.59
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+FINAL REPLICATED
+
+
+===== delete.log sha256 298ced04c57dea10144964a669887b41b957aaa5bd569811c5ddf0eff680f4a8 =====
+Ancillary delete START 2026-12-25T22:36:48-05:00 elapsed_s=114.78
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+torch 2.16.0+cpu threads 1 nice 15 CPU float64; model source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+SUPPLEMENT.md sha256 efc411ef511cbfc7213ceac914c44fcbd225cb369404b4877d2a2b1e7e15d275 supplement.py bd38599facd29321e3100974319c62db72671965a8024204e9e5faa89df26d59
+Anchor exploratory first ~ by draw 40 / 41 (= at most 40 preceding non-~), % on 81.90 82.4
+Anchor exploratory first ~ by draw 40 / 41 (= at most 40 preceding non-~), % off 92.56 92.9
+Anchor exploratory first ~ by draw 40 / 41 (= at most 40 preceding non-~), % free 90.42 91.1
+Anchor exploratory first ~ by draw 40 / 41 (= at most 40 preceding non-~), % held 87.22 87.7
+ROTATION 24 queries; 1430 nonzero shifts per condition; max shift-zero error P/gate/match 0.000e+00 max fixed and uniform gate drift 2.220e-16
+Literal vector rotation vs multiplier method: prefixes 24 nonzero shifts 1430 comparisons 288 maximum abs error across P(~)/gate/match means 1.110e-15
+saved deletion-by-seed.pt sha256 2e341b71aca8ea39bdd05fcbf3a4ef6fe44503960597f83bdf552f0d994b3345
+Poem-paired bootstrap whole seeds 2000 resamples; seed 322792000 percentile 95% marginal CIs; first column = pooled point estimate.
+Deletion accounting: P(~) %, recovery vs B-A
+intact 11.402 [10.944, 11.860] 0.0000 [0.0000, 0.0000]
+change gate only 21.876 [21.268, 22.509] 0.5465 [0.5354, 0.5576]
+change route only 18.608 [17.858, 19.369] 0.3760 [0.3488, 0.4049]
+change both 25.430 [24.721, 26.164] 0.7319 [0.7151, 0.7487]
+vocab 30.567 [29.836, 31.334] 1.0000 [1.0000, 1.0000]
+Gate share of deletion effect mean of orders 0.6165 [0.5945, 0.6370] route share 0.3835 [0.3630, 0.4055] lower gate >2/3 False
+Gate share if changed first 0.7466 [0.7321, 0.7604] gate share if changed last 0.4863 [0.4564, 0.5150]
+Deletion-specific gate part pp +8.648 [+8.246, +9.059] route part pp +5.380 [+4.967, +5.824]
+Ancillary delete END 2026-12-25T22:36:51-05:00 elapsed_s=117.29
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20
+
+
+All archived log and script checks passed. Weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged. PREREG.md sha256 56fca5f29e960758e176607d89b031caba2c6129f7d91d2d2e4a642fa67b5b20 unchanged.
+D27-repl verdict: REPLICATED

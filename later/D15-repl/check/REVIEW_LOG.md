@@ -1,0 +1,5 @@
+# D15-repl-v review log
+
+2026-12-25 EST after causal.py/statistics_check.py. Independent effects and bootstrap readouts matched. For unquoted tag-only AUCs, ranking Gram-first cosines gave small low-digit differences; roundoff.py checks normalization order. No change to registered decision rules.
+
+2026-12-25 22:49 EST. I extended the planned stock spot checks to conditional replay of every recorded step, with one RNG stream for each specified seed. An extra, unregistered assertion that distinct seeds would produce distinct texts failed in the new corpus, before replaying that corpus (initial script SHA256 ae72b61996831e101222ad6c2211af75fe1328168df184906f7b534f6aea3e33; partial stdout seeds-first-check.txt). The study requires distinct seeds, not distinct poems. Replaced the uniqueness assertion with a duplicate count and added free-running stock checks at repeated texts in addition to the all-draw test. Any incorrect paths still require investigation. No poem discarded or measurement rule changed. Verifier PREREG remains as initially hashed.

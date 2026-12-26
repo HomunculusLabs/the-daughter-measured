@@ -1,0 +1,19 @@
+You are an independent-engine replication child for the daughter lane (card D64, engine: agy gemini-4-neon). Your run dir is your ONLY writable location; it is already created and git-inited. Work only inside it.
+
+SUBJECT: The daughter (638,976-param poetry model, 384-char vocab). Card D64 replicates the headline null of run 20261225-neon1-D48 ("rhyme by echo"): handing her rhyming line-ends does NOT propagate rhyme — the echo does not care about sound.
+
+LAWS (non-negotiable):
+1. PREREG FIRST: write PREREG.md stating anchor targets, replication procedure, and decision rules BEFORE running any generation or measurement. sha256 the PREREG and note it in output.txt.
+2. Weights READ-ONLY: ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors — sha256 must equal 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90. Verify at start AND end.
+3. Python: ~/Projects/daughter-eim1/.venv/bin/python (CPU torch). torch.set_num_threads(1). Measurement/generation runs via: nice -n 15 taskset -c 8-15 <python> <script> (fallback: nice -n 15 alone).
+4. Read-only references: runs/20261225-neon1-D48/ (PREREG.md, analyze.py, output.txt — the ORIGINAL procedure; read fully before writing your own PREREG), tools/common.py in the lane dir, Sources dir read-only.
+5. Never touch: STATE.md, queue.md, Briefs/, Briefs index, other run dirs (read yes, write never).
+6. Deliverables in your run dir: PREREG.md, analyze.py (your own re-implementation), output.txt, verify.py + verify.txt (ALL PASS required), index_line.txt, poem.txt (ritual, seed 20261225).
+
+PHASE 1 — ANCHOR: reproduce D48 T1: prime poems with rhyming line-end couplets (line-ends sharing a row from 96-114), generate continuations, measure the fraction of subsequent line-ends sharing the previous line-end's rhyme row vs matched non-rhyming controls. Original: rhyming primes 6.41% vs matched controls 4.74% (+1.68pp), which FAILS the preregistered bar (needed at least 8.5%, p at most 0.01). Your anchor must reproduce the direction and the bar verdict (null) within your preregistered tolerance.
+
+PHASE 2 — REPLICATION: reproduce D48 E1, the seed-coupling collapse: re-run with independent per-prime seeds — the apparent +1.68pp gap collapses to +0.03pp. Re-derive both the coupled-seed and independent-seed numbers with your own generation code.
+
+VERDICT RULES (state in PREREG): REPLICATED if anchor reproduces the null verdict and Phase-2 collapses as preregistered; PARTIALLY if the null holds but the seed-collapse deviates; FAILED if your pipeline cannot reproduce even the original's coupled-seed gap (report plainly).
+
+Generation settings must match the original PREREG (temperature 0.85, the original poem-count budget or the largest your time allows — state which in PREREG before running). At the end print: verdict, anchor numbers, Phase-2 numbers, deviations, PREREG sha256.

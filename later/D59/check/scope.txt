@@ -1,0 +1,13 @@
+Scope audit only; not new D59 results. Same inputs as replication.txt.
+The registered comparison uses 20 purpose-written line-matched controls; OOV counts:
+Target 6 controls 7 15 15 23 17 7 9 20 20 11 9 28 18 16 23 9 24 14 15 12
+Control OOV <= target: 0 of 20 ; even ranking by fewest OOV alone puts Hume first, without predictions. No exchangeability guarantee. This does not explain away L.
+Control scored positions range 30 to 51 target 52
+corpus.txt N 400 prefixes actually truncated 333 exactly target length 20 shorter 47
+Failing D15 seeds at registered cut (D36 training_count): [] ; without the cut: []
+corpus-fresh.txt N 1600 prefixes actually truncated 1370 exactly target length 62 shorter 168
+Failing D15 seeds at registered cut (D36 training_count): [1475, 1496] ; without the cut: [1475, 1496]
+F(c) random lists use known Han only: 26 distinct of 29 Han types; 52 of 58 tokens.
+The weighting is explicit in xmas-D59/analyze.py:162. Counts for D: registered calibration at 217–235, raw grid at 337–352. Layout choice and rank: 253–263. X3: 467–481.
+Written protocol 78–82, 84–104, 116–130; deviation log 468 onward. Original grid correction recorded at 672–673, not a replacement of the registered test.
+Conditional comparison only: D fell below the rank-implied level; it does not measure presence. L uses smoothed bias shares, not raw counts, and has no second known-positive passage for power.

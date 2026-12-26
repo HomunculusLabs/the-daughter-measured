@@ -1,0 +1,11 @@
+pre 2026-12-25T22:49:29.480597-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+Tag-only cosine max delta normalize-after vs normalize-first 8.881784197001252e-16
+Tag-only rhyme normalize after 0.49746811 normalize first 0.49746724 absolute difference 0.0000008693
+AUC same rhyme: 0.497 (4182 pairs) full=0.49746724 MATCH
+Tag-only initial normalize after 0.48667475 normalize first 0.48667508 absolute difference 0.0000003264
+AUC same initial: 0.487 (4276 pairs) full=0.48667508 MATCH
+Tag-only tone normalize after 0.50816191 normalize first 0.50816163 absolute difference 0.0000002759
+AUC same tone: 0.508 (16999 pairs) full=0.50816163 MATCH
+All tag-only CHECK rows accounted for by order of normalization before ranking very close values. Not a reported brief number or decision gate.
+post 2026-12-25T22:49:33.559859-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df

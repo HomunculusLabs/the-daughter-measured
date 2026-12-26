@@ -1,0 +1,43 @@
+D68 verify — fork = ~/Projects/daughter-furnished (edited copy), stock = the original
+PASS  original weights sha256 at the start  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS  original weights: modification time as on 2026-12-23
+PASS  original folder holds the same two files and nothing new
+PASS  fork weights sha256 as recorded in fork.sha256 and FORK.md  87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+PASS  fork's config.json and daughter.py = the original's
+PASS  PREREG.md above 'Deviations' = the registered text
+PASS  registered before the fork's folder, its weights and every poem  registered 2026-12-25 13:30:54 EST
+PASS  30 of 31 tensors are the original's bit for bit, only `bias` differs
+PASS  the file's own label says fork
+PASS  the inclusion rule on D36's own files gives the 16 characters of PREREG.md  妳白她姊頭妹髮老絲兮寸燈戲夕貓幸
+PASS  old and new counts in the table = D36's 'read' and 'place suggests'
+PASS  the map, fitted again on the 324 in-line characters  bias = -5.0126126 + 1.0000000 x ln(count + 1)
+PASS  recomputed new bias = PREREG's table = the fork's file, 16 characters x 128 rows
+PASS  every other bias value is the original's bit for bit (368 x 128)
+PASS  census read-back on the fork: the 16 read as designed  妳 234->343 白 68->163 她 90->132 妹 8->49 姊 19->58 髮 17->47 頭 22->51 老 17->46 絲 23->45 兮 7->29 貓 0->18 寸 15->28 燈 16->25 戲 15->24 夕 12->21 幸 0->9
+PASS  census read-back on the fork: the other 368 as in D15's sheet minus 1; total 57,330 -> 57,855
+PASS  stock-poems.jsonl.gz: 40,000 lines, every one labeled 'stock (original weights)', seeds 68000001..68040000, 81 characters
+PASS  fork-poems.jsonl.gz: 40,000 lines, every one labeled 'fork (daughter-furnished, D68)', seeds 68000001..68040000, 81 characters
+PASS  stock: stock code's generate() from its own folder writes 25 of 25 stored poems again
+PASS  fork: stock code's generate() from its own folder writes 30 of 30 stored poems again, five of them with a 貓
+PASS  counts of all 384 characters in both arms = analyze.py's
+PASS  output.txt has a line for each of the 16
+PASS  the 16: counts recounted
+PASS  the 16: rates per 1,000 characters and poems with the word recounted
+PASS  the 16: ratios and gains recomputed
+PASS  the 16: delta-method intervals give the same calls (moves or not)  16 move; largest difference between the two kinds of interval 1.77 standard errors
+PASS  mean gain of the 16, interval by an own bootstrap  1.234 [1.192, 1.303], printed 1.234 [1.194, 1.302]; delta method [1.184, 1.284]
+PASS  controls together: counts and ratio  0.9904 [0.9893, 0.9914]
+PASS  controls one by one: the same side of the limit of 16  delta method 0 (), printed 0 ()
+PASS  distinct bigrams  +0.0024 [+0.0020, +0.0029]
+PASS  dictionary words  +0.0003 [-0.0008, +0.0015]
+PASS  sheet, marks and guesses are the files locked in PREREG.md
+PASS  the sheet holds both twins of the first 120 seeds that part within 40 characters
+PASS  the blind read  reads well: stock 69, fork 59 of 120; -0.083 [-0.201, +0.034]
+PASS  guesses  240 of 240
+PASS  the verdict by PREREG's rules from the recomputed numbers  PARTIALLY SUPPORTED (M True, C True, B False)
+PASS  fork's cats: poems, after 的, 貓兒  248 poems, 51 after 的, 貓兒 14
+PASS  poem.txt: ritual poem from the original (seed 20261225) and one poem labeled FORK, the lowest seed with a 貓
+PASS  index_line.txt: one line, names the fork, every number stands in output.txt
+PASS  original weights sha256 at the end  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS  fork weights unchanged since they were built
+ALL PASS

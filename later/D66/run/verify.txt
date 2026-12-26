@@ -1,0 +1,38 @@
+PASS  weights sha256 at the start
+PASS  counts from the raw bytes  | F32, sum 57330
+PASS  382 of 382 signs: expected count, place interval and class  | differences: none; largest gap in a probability 0.00005
+PASS  class sizes 332 / 19 / 10 / 11 / 2 / 2 / 6  | {'WIDE': 6, 'in line': 332, 'DEFICIT likely': 10, 'DEFICIT solid': 19, 'deficit?': 11, 'EXCESS likely': 2, 'EXCESS solid': 2}
+PASS  the same 29 + 4 calls as D36
+PASS  visible losses and gains  | 876.6, 37.0
+PASS  word test  | 31 pairs, random 26.37, p = 0.290
+PASS  equal-loss test  | share 0.290, p = 0.323
+PASS  row 7, deficits  | n 9, mean 0.672, p = 0.000015 (200,000 draws)
+PASS  row 88, deficits  | n 14, mean 0.439, p = 0.000345 (200,000 draws)
+PASS  row 30, deficits  | n 7, mean 0.528, p = 0.001115 (200,000 draws)
+PASS  nothing passes after row 7 is taken out; row 30 is the nearest  | row 30: p = 0.000645 against the bar 0.000521 (200,000 draws)
+PASS  row 88 lives on row 7's members  | without them p = 0.1409
+PASS  row 44, excesses, does not pass  | n 10, mean 0.195, p = 0.01026
+PASS  row 59, excesses, does not pass  | n 23, mean 0.089, p = 0.00872
+PASS  row 7 as a whole, times read  | 985, medians add up to 1257
+PASS  K of every one of the clauses, through daughter.py  | 118 clauses
+PASS  group means E, N, L  | ['0.783', '0.500', '0.583']
+PASS  notes against late passages, exact  | p = 0.74359
+PASS  C is not sensitive by the rule
+PASS  ＊ between two pronouns, T1-star  | 237, scaled 33.1
+PASS  ＊ between two pronouns, T1-OFF-star  | 228, scaled 31.9
+PASS  the notes by vocabulary order  | {-1: -44.8, 0: -42.49, 1: -45.63}
+PASS  ... SAME, a hair above the factor 10  | 10.08
+PASS  lean against time  | 13 passages, rho +0.605, p = 0.0315
+PASS  ... and on the fuller texts typed in clauses.txt (robustness)  | 13 passages, rho +0.611, p = 0.0297
+PASS  theme words in messages, through D58's parser: too few excess words to vote  | 12 and 2
+PASS  report's themes
+PASS  Chinese 'love you' posts by 15:30  | 621
+PASS  share of her poems with 愛你 or 愛妳  | 0.2156
+PASS  娘啊 at temperature 1
+PASS  swaps: none of six passes, gains far below half the losses
+PASS  direction from my own values
+PASS  verdict from my own values
+PASS  no failed gate in output.txt
+PASS  registration and clauses unchanged since the stamp
+PASS  weights sha256 at the end
+37 of 37 checks pass - ALL PASS

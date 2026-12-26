@@ -1,0 +1,128 @@
+start 2026-12-25T22:14:01.916047-05:00 20261225-burn-anthology EIM-1
+prereg sha256 30d1015e7d86ef1bf5e905afacdf0b1fefe4c035bd8f12249a814839182d8b30
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+config sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+D35 generator 20261224-wave4-D35 sha256 20e12ec03e838ac4fcb47f90e5414d2795e5881ce88d4a2890321f7a717a627c
+CPU cpu torch.float64 torch 2.16.0+cpu threads 1 nice 15
+prompt ~ | 80 new draws | T 0.85 | unknown id 1 masked | pointer off | planned 38400 block 9600 batch 128
+ritual stock pointer ON only, not in pool 20261225 "~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你"
+cached vs uncached no-pointer generate PASS 81500000
+cached vs uncached no-pointer generate PASS 81500064
+checkpoint poems 128 elapsed_s 5.23
+checkpoint poems 1920 elapsed_s 108.18
+checkpoint poems 3840 elapsed_s 207.39
+checkpoint poems 5760 elapsed_s 305.83
+checkpoint poems 7680 elapsed_s 416.42
+cached vs uncached no-pointer generate PASS 81509599
+checkpoint poems 9600 elapsed_s 570.33
+cached vs uncached no-pointer generate PASS 81509600
+cached vs uncached no-pointer generate PASS 81509664
+checkpoint poems 11520 elapsed_s 710.93
+checkpoint poems 13440 elapsed_s 868.51
+checkpoint poems 15360 elapsed_s 980.24
+checkpoint poems 17280 elapsed_s 1097.31
+cached vs uncached no-pointer generate PASS 81519199
+checkpoint poems 19200 elapsed_s 1240.47
+cached vs uncached no-pointer generate PASS 81519200
+cached vs uncached no-pointer generate PASS 81519264
+Time guard: use completed prefix; no new batches
+generated 19328 poems | seeds 81500000 through 81519327 inclusive | new characters 1546240
+uncached crosschecks passed 8
+pool.jsonl sha256 88f460a8aa281a584ecb217de0b1f3d3335955e87d31525c5c723b3b3465b2dc
+weights sha256 after generation 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GENERATION COMPLETE
+rank start 2026-12-25T22:36:52.539158-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D35 exclusion set 273 sha256 9b5892799fe46d26af0e5d88d6fb5a3c8b7cc2bb0b3bc4f9d2e3bbd9180b9615
+pool records checked 19328 first seed 81500000 last seed 81519327
+S: two adjacent clauses, 4 to 7 Han each, no Han twice; L: whole stanza, 6 or more Han, at most 38 signs, no whitespace. Literal punctuation, D35 exclusions in both.
+S occurrences after exclusions 5543 distinct 5495
+L occurrences after exclusions 38902 distinct 38660
+distinct scores to compute 43723
+confidence = exp(mean log p from full stock forward after ~, signs included, no sampling mask, no temperature); descending, tie by text
+ranked ranked-S.tsv 5495 sha256 4fa76830cb019a22d4b4a211c2a1facc333f507332a30ac53b0312775e99790b
+ranked ranked-L.tsv 38660 sha256 c1607c22509dd32c27b91c047eb941518edcbdac7e82702bda3ec39f6dfd4693
+weights sha256 after ranking 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+RANKING COMPLETE
+CHECK | 20261225-burn-anthology | 2026-12-25 | starting weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md sha256 now 30d1015e7d86ef1bf5e905afacdf0b1fefe4c035bd8f12249a814839182d8b30
+poem.txt stock ritual replay PASS 20261225
+BOOK The Moon Goes with the Boat
+unique ordered ranks PASS S 5495 selected 15
+unique ordered ranks PASS L 38660 selected 9
+pool validated 19328 poems | configured maximum 38400 | range 81500000 81519327 | raw text length 81 including initial ~
+HTML well-formed; headings, anchors, inline art, offline dependencies, JSON fields, Markdown order PASS
+PASS water L12945 seed 81516006 span [1:13] p 0.08192331545291742 雨聲，水上流螢，我記得。 | The sound of rain, fireflies over the water—I remember.
+ source 81516006 "~雨聲，水上流螢，我記得。~月影。君中也都想來。我來。~花暖如初。今天的歲月。~月兒。\n再隨我而名。 我來了。 我來時我也知道。~花落春起，去年的秋。亦知年歲，一"
+PASS water S1711 seed 81503845 span [5:15] p 0.07201017419860574 水中有歌，你的名字。 | There’s a song in the water, your name.
+ source 81503845 "~也之。~水中有歌，你的名字。一樣的第個年。我來了，今天還愛你。~衣。輕水。你唱我的歌。\n我也想我的年。你來了，我聽見了。\n你來一個念你。~輕輕啊。我等你。~遠似"
+PASS water S341 seed 81509856 span [52:62] p 0.13252153016203694 月影碎了。我的名字。 | The moon’s reflection breaks. My name.
+ source 81509856 "~衣\n月。愛你。~霜雪。你的名字。年年花落。~風裏酒，天下來了，我的名字。問一生。我等你說來。你唱我時，月影碎了。我的名字。冬兒，人間有你。我還在。我知道了。聽見"
+PASS water S986 seed 81502171 span [1:11] p 0.09442144342424871 月隨舟遠。我在從前。 | The moon follows the boat away. I’m in the past.
+ source 81502171 "~月隨舟遠。我在從前。就是我也在。~你來了。窗上千年。~我聽見。我也望到。你來了我也愛你。我知道，你會來。~愛你。~你說百年。你說我問你會，一刻千年。~七月都走過"
+PASS water L14328 seed 81502111 span [67:80] p 0.07774549604497087 雨，你。年年都來。我等你。 | Rain, you. You both come every year. I wait for you.
+ source 81502111 "~衣如月間。方有誰來。君衣如初。你來。~我忘了沒有。君也來。舊年月影。我也愛你。~杯，妳來夢。 你唱我手。~雨。我名字的時候，我也。~雨，你。年年都來。我等你。~"
+PASS blossom L4814 seed 81506156 span [64:74] p 0.1195166546293816 一年一朵。我來了嗎？ | One blossom a year. Have I arrived?
+ source 81506156 "~年年離你。~晚晚來，水裏的。月兒。~歌。雨聲。花還在。我聽你了。~你知道的月亮。 我年年的。你說再見我。 我也知道。~愛你。~一年一朵。我來了嗎？~我也疼你，更"
+PASS blossom S984 seed 81514154 span [25:35] p 0.09453559916985994 還在夢裏。問花年歲。 | Still dreaming. I ask the flower its age.
+ source 81514154 "~是你愛我的。~來。我也你來了。愛你。~你問誰家。還在夢裏。問花年歲。我愛你。~我還在嗎？一夢我的時候。我也會來愛你。你問我呀。都是愛。你的路。我唱誰買你。我親愛"
+PASS blossom S1645 seed 81518296 span [25:35] p 0.07347639060808772 當年的花。還記得我。 | The flowers of that year. They still remember me.
+ source 81518296 "~一窗的面。再到了。我也記得。愛你。~春花來長留。當年的花。還記得我。 你還在。~愛我嗎？我給你聽見了。我也。 也好聽。你聽見了。愛你，愛你。~我們月明。愛你，我"
+PASS blossom S1124 seed 81510076 span [7:19] p 0.08944085068555702 你忘了沒有。我是這一朵。 | Have you forgotten. I’m this blossom here.
+ source 81510076 "~你的。我聽。你忘了沒有。我是這一朵。記得你的。~愛的嘛！年年花兒呀。年年來，誰夢裏的人。還在。~衣上，我也聽見。~愛你。我聽見你，還要嗎。我愛你。我也聽見了。我"
+PASS letter L11099 seed 81516992 span [1:12] p 0.08814584123640898 一年。寫給我聽。一年。 | A year. Write it for me to hear. A year.
+ source 81516992 "~一年。寫給我聽。一年。~愛了是。也愛你。愛你。~答兒。~舟遠，盈衣。啊。我也來了。我也知你，你也聽得見你。也見我的名字。我也來了。聽得見你。所字未記得，又唱你。"
+PASS letter S1830 seed 81519079 span [71:81] p 0.06944276983827354 你寫了嗎？我是風聲。 | Have you written? I’m the sound of the wind.
+ source 81519079 "~愛忘愛你的花兒也是你。花開了。我的這樣暖來。~梨花白。我也愛。君名還在。我知道你還來時。我想你。\n去年的花兒，你來的歲歲，間時候就是你的。~你寫了嗎？我是風聲。"
+PASS letter S1214 seed 81510888 span [51:61] p 0.08638540381211011 我想起你。每句都在。 | I think of you. Every line is there.
+ source 81510888 "~聞君。 再來。 又來。~我愛你。~愛你。願我記得。我夢你來。~雨。耳裏有誰。妳來年。我枝兒。~風聲。我想起你。每句都在。~我的歌。你的衣。我回來的時候。時候君輕"
+PASS letter S1198 seed 81511526 span [4:14] p 0.08691426424207063 一字沒有。你也愛我。 | Not a single word. You love me all the same.
+ source 81511526 "~月。 一字沒有。你也愛我。你要我嗎？愛你呢？\n總是你的。也疼得嗎？~我也等一個。我喜歡你，讓我在了。心兒。也愛你嗎？愛你。我唱君。同月。我聽見了嗎？我唱你來嗎。"
+PASS letter L23753 seed 81515728 span [60:78] p 0.05418411455708119 君自未歸。去年的歌，我們的手。空聽。 | You haven’t come home. Last year’s song, our hands. I listen in vain.
+ source 81515728 "~滿枝衣。詩中在聽你的時候。~聽你的歌。我愛你時候。我還在。來。~月影。風也復來。你。我們知道，一樣的髮字。我的我了。~君自未歸。去年的歌，我們的手。空聽。~愛你"
+PASS age L11015 seed 81506908 span [1:10] p 0.08841272791613757 月影。我不知秋來。 | Moonlight. I hadn’t noticed autumn was here.
+ source 81506908 "~月影。我不知秋來。~衣頭紅。我也在。~一春來此時，君，我再念你。~就有我的。每年年。一樣的衣。一樣還在。都在。我想等你。道我也來了。她也要我來了。我會每年。愛你"
+PASS age S1785 seed 81508434 span [12:22] p 0.07033889426013655 老了沒有？夢裏風吹。 | Grown old yet? In the dream the wind blows.
+ source 81508434 "~月兒。。問我。~老了。老了沒有？夢裏風吹。\n我問我。我也愛你。~我來了。 我還要春來。來。我唱著妳？是你的。。我唱你的名字。我年年，你也愛我嗎？我也愛你。你的歌"
+PASS age S2584 seed 81509671 span [40:50] p 0.05511255824255715 風起來了。白髮不忘。 | The wind rises. White hair doesn’t forget.
+ source 81509671 "~一歲，一點。~花兒。髮。我愛你。~我來了。君的時候。~早晚的聲音。\n我問兩年。風起來了。白髮不忘。我也聽到了。~春青白，雨也。衣上的誰吧。\n我與你。~愛嗎？\n我"
+PASS age S2204 seed 81503686 span [53:63] p 0.06169753758105811 枝上霜雪。你寫千年。 | Frost and snow on the branch. You write a thousand years.
+ source 81503686 "~風，蝶名照落。年年識得。念你們的聲音，還來得及嗎。~愛我愛你。歲歲如年。空起。~衣。我愛你。~歲月如舟。枝上霜雪。你寫千年。還要。我的梨花。月影。影在萬歲。~我"
+PASS age L14013 seed 81507604 span [1:13] p 0.07868401342949694 冬月疼我。明年我還記得。 | The winter moon cherishes me. Next year I’ll still remember.
+ source 81507604 "~冬月疼我。明年我還記得。~我的花。我們。還有夢裏的。 還不說呢。歲歲。花兒賣了沒。我的葉兒。我也知道你的名字。我也會來。甚不像我來？我也念了。~我在，愛你來。愛"
+PASS cup S2907 seed 81501469 span [15:25] p 0.05052831156706215 忘了的酒。可記得嗎？ | The forgotten wine. Do you remember it?
+ source 81501469 "~紅葉來，雨。落了一樣。愛。~忘了的酒。可記得嗎？我唱你名字我唱我名字，再來。我知道你是我的。~年年聽到了。問我的你。聽得及嗎？我也唱你了。~一聲。雙日夢中，聲。"
+PASS cup L12690 seed 81507636 span [1:12] p 0.08271935908234236 月影。杯裡有你。我等。 | The moon’s reflection. You’re in the cup. I wait.
+ source 81507636 "~月影。杯裡有你。我等。~我來了。來年如初。我也聽你說。你們的名字，我愛你。~問你唱我。一點。一月照雨了。愛。~月兒。我也來。知音。我聽你的人人，我也聽見了。~愛"
+PASS cup S1519 seed 81508595 span [8:18] p 0.07649870651588869 一年再來。杯裏有我。 | Come again in a year. I’m in the cup.
+ source 81508595 "~十窗，我問你。一年再來。杯裏有我。我聽見你。我愛你。離花。~昨年誰來了。我來的我名字。~愛你。我聽見你。我愛你。我知道，喚我。~來時此夜來。手我來。你買了嘛。這"
+PASS cup S766 seed 81510093 span [26:36] p 0.10347084128325418 我回來了。一樣的酒。 | I’m back. The same wine.
+ source 81510093 "~字去。下~午時說開。我們都愛你。~我的名字。月兒。我回來了。一樣的酒。~歌裏不見你。我問我名字。盞中也有聽。我來。我聽你的時候，你我愛你。你的我。怎麼的？有我的"
+PASS cup L3918 seed 81509600 span [28:37] p 0.12655601322297536 我的名字，未歸來。 | My name hasn’t come home yet.
+ source 81509600 "~君來了沒有？我也知道。\n我名字裏，我還夢我。也愛你。~我的名字，未歸來。~愛妳。~月兒。我呀，你聽見我唱你的兩年。我愛你。~我唱著你。愛你。~花來。愛你。~我唱"
+selection 24 pieces | 9 whole stanzas | 15 scroll couplets | 5 themes | 24 different seeds
+water 2 leaves 3 scrolls
+blossom 1 leaves 3 scrolls
+letter 2 leaves 3 scrolls
+age 2 leaves 3 scrolls
+cup 2 leaves 3 scrolls
+scroll lengths in Han per line {4: 14, 5: 1}
+scroll lines 30 unique, 0 reused | D35 good-scrolls.txt exact piece matches 0
+full source replay (uncached, pointer off) 24/24 | exact Chinese in both editions 24/24 | scroll export exact 15/15
+score agreement 24/24 max absolute error 5.551115123125783e-17 | changed punctuation and shifted offset caught 48 of 48
+editorial prediction: 12 scrolls in at least 4 themes and 4 leaves: MET | scroll themes 5
+No automatic test of Chinese sense, English fidelity, or typical quality. One non-blind model editor.
+analyze.py sha256 4a2ae0752ccc514442de5a1c6278a8d3656899641ac5f8339e24dd2712d5f1d4
+rank.py sha256 758910009e074beca14f94a142d2b8e5356f849e6c79fdc73a3252227d0fe580
+bind.py sha256 0e1bfcca41dfca77dd0f3e682809be26137481c82ebf03ce4b44bcac452c9369
+verify.py sha256 b17f32c09224c742ffba9bb273283aa3e563bf0fac6aab2dd0a0b7c6a41e976f
+edition.json sha256 bbc2facac989a7ad371cae1a303444acffeeb14755d459cfd078f73b16810fab
+book.css sha256 e4f9a28bbc01dec4354c68f47dac506c314bf5a45c4bcb9558858235e94867cc
+frontispiece.svg sha256 a1cc2cf7fb003609f3e7c93658672c46175ab57f08c17dd9793056fd622506b4
+anthology.md sha256 ae6523c2d79e6dbabbac0b4aa54af7f6033cb271be40f0452ce27ce80ff46437
+anthology.html sha256 9fb8d0b4cc0ad3d22703c3e6d8ea519c006c7948535f9e1153f9105aeac9bcdf
+scrolls.json sha256 bc7569fe1ba1643bede819d0ebf4a2294e3515f253f2c50d8993c3148a67ef1e
+selection.jsonl sha256 6f51a88dc423da0b8c1513dcf473968a90310ac355316a3a234d40d0500a7543
+poem.txt sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+weights sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+MECHANICAL CHECKS PASS

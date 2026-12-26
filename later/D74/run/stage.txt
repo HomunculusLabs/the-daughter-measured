@@ -1,0 +1,140 @@
+H3–5 inputs
+prepare.py=93c3f66d043f2ec895b28b777335947521e61ded2a146e6c36eeac2880a7ab76
+core.py=aefdd6add81fe39ec56309042cb3a07e513ae0e1db4d2911601d8a5c55de8068
+PREREG.md=648dc6b8ffe01552c0064b1d6815b2a815c815725c89ebc94e841461255b9ec7
+stock.txt=431f2e199d0bc69ba33acced1b8ae967ca07ebe8a7e29d7fccdc02e763d68392
+cut.txt=b10d74d8011c3564a127df8b09aa9f70b2d36da6009a006ab4f38aca7f734707
+calibration.txt=a875a4811c0f4025f76157a9a80e412dbd33d9dd6cc0692358ca07769b8fd9d3
+est.py=a008b07fea6e2bc4af735e17f64c7543a2a61c20ad02a23510fc7bb419a8a834
+paths.py=b99620f82260e4a454936fc62435f6e4c6c73bc8d1ce196d5f45878c1165f4f9
+behavior.py=4ce0ffd11472ea36c6584e3276654d2699bdf163dd291331f7012788fbfeac25
+preflight.txt=ad4118d543916e388429811d73f02068cb91c1b4a52173ad7a249be007b8839b
+bootstrap seed 74111, 2000 draws, paired by poem. 99% percentile intervals.
+
+H3/H4 ACTUAL 愛你。 versus other ending; T=0.85; ~ log odds, pointer off unless labeled mixed
+sites 2415 poems 1211 donor pool 2989 draw seed 74222
+GATE inner all-real writes, endpoints vs plain forward, both Shapley sums: max_error=9.770e-15 limit=1.0e-09
+sites with same first character 29 same last character 178
+counterfactuals (site means, then poem bootstrap)
+  P(~) actual                          0.64208 [0.63123, 0.65345]
+  P(~) donor                           0.26375 [0.25527, 0.27212]
+  gain nats                            1.83511 [1.79036, 1.88102]
+  P(~) actual final H10 zero           0.52982 [0.52074, 0.53889]
+  P(~) donor final H10 zero            0.26824 [0.26010, 0.27614]
+  gain nats final H10 zero             1.21959 [1.19840, 1.24143]
+  input gain restoring 愛 alone         0.78472 [0.73597, 0.82743]
+  input gain restoring 你 alone         0.22851 [0.21158, 0.24646]
+  input log-odds interaction           0.82188 [0.80162, 0.84196]
+  mixed P(~) actual                    0.53261 [0.51972, 0.54502]
+  mixed P(~) donor                     0.20258 [0.19484, 0.21003]
+  mixed P(~) actual final H10 zero     0.41891 [0.40916, 0.42822]
+  mixed P(~) donor final H10 zero      0.20441 [0.19719, 0.21130]
+  mixed differential effect off-on     -0.11553 [-0.12223, -0.10853]
+Shapley in nats | share | isolated gain | loss on withholding, nats
+ L0H0     0.71287 [0.69946, 0.72599] 0.38846 [0.37951, 0.39789] 0.70250 [0.68904, 0.71602] 0.71801 [0.70438, 0.73153]
+ L0H1     0.44586 [0.43318, 0.45883] 0.24296 [0.23459, 0.25151] 0.44216 [0.42986, 0.45544] 0.44220 [0.42925, 0.45521]
+ L1H0     0.64942 [0.61023, 0.68720] 0.35389 [0.33990, 0.36650] 0.65676 [0.61597, 0.69726] 0.63533 [0.59820, 0.67009]
+ L1H1     0.02696 [0.02215, 0.03142] 0.01469 [0.01222, 0.01697] 0.04201 [0.03654, 0.04757] 0.01023 [0.00495, 0.01497]
+within L1H0: nats | signed fraction of head | fraction of full
+ V2(愛)          0.69683 [0.65957, 0.73261] 1.07301 [1.05911, 1.08856] 0.37972 [0.36740, 0.39075]
+ V1(你)          -0.01791 [-0.02180, -0.01413] -0.02758 [-0.03469, -0.02112] -0.00976 [-0.01202, -0.00763]
+ ownK2          -0.01189 [-0.01596, -0.00767] -0.01830 [-0.02450, -0.01207] -0.00648 [-0.00867, -0.00416]
+ shiftK2        -0.00852 [-0.01145, -0.00584] -0.01313 [-0.01805, -0.00868] -0.00465 [-0.00627, -0.00313]
+ ownK1          -0.00830 [-0.01035, -0.00636] -0.01278 [-0.01648, -0.00959] -0.00452 [-0.00570, -0.00344]
+ shiftK1        -0.00079 [-0.00127, -0.00029] -0.00121 [-0.00202, -0.00044] -0.00043 [-0.00070, -0.00016]
+ V_all          0.67892 [0.63991, 0.71538] 1.04543 [1.03619, 1.05474] 0.36996 [0.35691, 0.38174]
+ K_all          -0.02950 [-0.03480, -0.02437] -0.04543 [-0.05474, -0.03619] -0.01608 [-0.01910, -0.01316]
+ source2        0.67642 [0.63819, 0.71245] 1.04158 [1.03243, 1.05239] 0.36860 [0.35635, 0.37967]
+ source1        -0.02700 [-0.03255, -0.02161] -0.04158 [-0.05239, -0.03243] -0.01471 [-0.01797, -0.01160]
+Attention probabilities at the final 。 (natural unpatched corners)
+  donor 2                              0.38700 [0.36889, 0.40402]
+  donor 1                              0.19233 [0.18371, 0.20107]
+  donor self                           0.00920 [0.00871, 0.00972]
+  actual 2                             0.44989 [0.43087, 0.46724]
+  actual 1                             0.04469 [0.04293, 0.04653]
+  actual self                          0.01407 [0.01341, 0.01474]
+H4 contrasts (nats)
+  V1 minus half-head                   -0.34262 [-0.36073, -0.32417]
+  V1 minus V2                          -0.71475 [-0.75005, -0.67802]
+slice stability: n, full, H10, V2, V1, K sum, attention at 愛 and 你
+firstHalf 1195 1.84861 0.65104 0.69699 -0.01762 -0.02833 0.45240 0.04527
+secondHalf 1220 1.82189 0.64783 0.69668 -0.01820 -0.03065 0.44743 0.04412
+neither donor letter matches 2208 1.87470 0.65435 0.70738 -0.02194 -0.03108 0.44842 0.04483
+donor X你 178 1.43072 0.69568 0.67957 0.03219 -0.01608 0.45724 0.04509
+short: starts 愛 940 2.46566 1.27657 1.31368 -0.01173 -0.02539 0.79112 0.03670
+longer: nonmark before 愛 1475 1.43327 0.24975 0.30372 -0.02185 -0.03212 0.23242 0.04978
+我愛你。 659 1.75427 0.51963 0.53372 -0.01003 -0.00405 0.40364 0.04233
+H3 >0.50 nats and share >=0.20 with positive lower bounds: True
+H4 0.50 majority V1 and beats V2 with positive lower bounds and H3: False
+
+H5 paired free run standard bare ~, 80 draws; cut is L1H0 zero globally
+metric | stock | cut | cut-stock with 99% paired poem CI
+distinct                     0.68434 0.66107 -0.02327 [-0.03047, -0.01584]
+raw entropy bits             4.21063 4.09577 -0.11487 [-0.14152, -0.08818]
+draw entropy bits            3.33515 3.21217 -0.12298 [-0.14765, -0.09780]
+raw copy budget              0.25575 0.25833 0.00258 [-0.00310, 0.00815]
+immediate repeats/poem       1.61377 1.08154 -0.53223 [-0.90381, -0.20701]
+stanzas (~ excl prompt)      3.63818 3.70361 0.06543 [-0.09426, 0.23198]
+。 per poem                   13.66797 14.07568 0.40771 [0.14697, 0.65627]
+~|。                          0.23646 0.23405 -0.00241 [-0.01201, 0.00751]
+~|愛你。                        0.52215 0.42085 -0.10131 [-0.13273, -0.06534]
+~|other 。                    0.20949 0.21402 0.00453 [-0.00606, 0.01485]
+愛 eligible starts            2.12988 2.33789 0.20801 [0.07226, 0.35060]
+你|愛                          0.68799 0.71261 0.02463 [-0.00281, 0.05195]
+愛你                           1.46533 1.66602 0.20068 [0.09473, 0.32227]
+愛你。 excl final dot           1.17920 1.36328 0.18408 [0.08397, 0.29395]
+H5 distinct inside ±0.030 & 愛你 >=0.15 with positive lower bound: False
+All 79 possible starts per page; fork every prefix once at 愛. Pairs scored 161792 per arm
+GATE inserted 愛 == naturally next 愛 on every instance both readers: max_error=1.332e-15 limit=1.0e-08
+GATE inserted 愛 == naturally next 愛 on every instance both readers: max_error=1.388e-15 limit=1.0e-08
+Expected 愛你 mixed; flags cut page (bit 0), cut reader of 愛 (bit 1), cut completer (bit 2)
+  000 expected 1.46738 eligible 愛 2.13487 P(你|愛) weighted 0.68734 unweighted 0.59557
+  001 expected 1.62606 eligible 愛 2.33126 P(你|愛) weighted 0.69750 unweighted 0.60918
+  010 expected 1.49309 eligible 愛 2.17659 P(你|愛) weighted 0.68598 unweighted 0.59557
+  011 expected 1.63563 eligible 愛 2.35651 P(你|愛) weighted 0.69409 unweighted 0.60918
+  100 expected 1.48994 eligible 愛 2.13487 P(你|愛) weighted 0.69790 unweighted 0.62934
+  101 expected 1.64368 eligible 愛 2.33126 P(你|愛) weighted 0.70506 unweighted 0.64224
+  110 expected 1.52115 eligible 愛 2.17659 P(你|愛) weighted 0.69887 unweighted 0.62934
+  111 expected 1.65851 eligible 愛 2.35651 P(你|愛) weighted 0.70380 unweighted 0.64224
+GATE 3-player expected phrase sum: max_error=5.551e-17 limit=1.0e-08
+Expected counts and additive changes, per poem
+  stock                                1.46738 [1.41635, 1.51534]
+  cut                                  1.65851 [1.60309, 1.71545]
+  cut-stock                            0.19113 [0.13462, 0.25074]
+  page distribution                    0.14806 [0.09208, 0.20808]
+  select 愛                             0.02031 [0.01483, 0.02651]
+  complete 你                           0.02276 [0.01915, 0.02601]
+observed minus expected gap 0.00956 [-0.06872, 0.09595]
+share change via choice of 愛 0.10625 [0.06958, 0.16231]
+stock contexts (conditional on last char): n | P(愛) intact / cut | forced P(你) intact / cut | pair delta pp | pair delta per poem
+我 12971 0.06910 0.06605 0.86596 0.84736 -0.44199 -0.02799
+你 10014 0.00968 0.00890 0.34422 0.33612 -0.02018 -0.00099
+~ 9339 0.04187 0.04544 0.70137 0.70738 0.34235 0.01561
+。 27655 0.03411 0.03612 0.75917 0.71231 -0.01012 -0.00137
+⏎ 3381 0.03119 0.03398 0.68357 0.72501 0.31918 0.00527
+， 3475 0.02674 0.02961 0.77357 0.72869 0.10037 0.00170
+也 4462 0.19997 0.21207 0.67391 0.70871 1.34690 0.02935
+的 5727 0.01861 0.01879 0.33641 0.54099 0.27500 0.00769
+愛 4302 0.00177 0.00098 0.60259 0.63420 -0.04178 -0.00088
+other 80466 0.01044 0.01010 0.51709 0.58642 0.06458 0.02537
+two halves stock pages, cut-both minus stock-both 0.05709 0.05045
+Expected 愛你 pointer removed on both reads (same pages); flags cut page (bit 0), cut reader of 愛 (bit 1), cut completer (bit 2)
+  000 expected 1.85865 eligible 愛 2.49914 P(你|愛) weighted 0.74372 unweighted 0.63702
+  001 expected 2.05026 eligible 愛 2.71719 P(你|愛) weighted 0.75455 unweighted 0.64624
+  010 expected 1.82653 eligible 愛 2.46761 P(你|愛) weighted 0.74020 unweighted 0.63702
+  011 expected 1.99974 eligible 愛 2.66692 P(你|愛) weighted 0.74983 unweighted 0.64624
+  100 expected 1.89330 eligible 愛 2.49914 P(你|愛) weighted 0.75758 unweighted 0.67405
+  101 expected 2.08251 eligible 愛 2.71719 P(你|愛) weighted 0.76642 unweighted 0.68291
+  110 expected 1.86744 eligible 愛 2.46761 P(你|愛) weighted 0.75678 unweighted 0.67405
+  111 expected 2.03962 eligible 愛 2.66692 P(你|愛) weighted 0.76478 unweighted 0.68291
+GATE 3-player expected phrase sum: max_error=5.551e-17 limit=1.0e-08
+Expected counts and additive changes, per poem
+  stock                                1.85865 [1.81129, 1.91007]
+  cut                                  2.03962 [1.99085, 2.09072]
+  cut-stock                            0.18097 [0.12844, 0.23697]
+  page distribution                    0.18167 [0.12953, 0.23941]
+  select 愛                             -0.03773 [-0.04337, -0.03139]
+  complete 你                           0.03703 [0.03417, 0.03989]
+endings.tsv 89a1b7f33aa33ce8d34dfa3964f271a340bc74c56f779e4c110accc41800fe82
+H345 1 0 0
+STAGED

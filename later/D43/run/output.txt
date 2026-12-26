@@ -1,0 +1,338 @@
+D43 — POEM ARCS ANALYSIS
+Run dir: runs/20261224-neon1-D43
+PyTorch: 2.16.0+cpu, threads=1
+Weights pre-run sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Loaded Daughter: vocab=384, period=128, layers=2, heads=2, width=128
+GATE determinism (seed 1 generated twice): PASS (len=81, starts_with_tilde=True)
+GATE corpus completeness: PASS (n=500, all_len=81, all_start_tilde=True, unknown_chars=0, gen_seconds=89.56)
+
+--- Corpus Stanza Geometry ---
+Total internal '~' markers: 1874 (mean 3.748/poem)
+Consecutive '~~' empty segments skipped: 15
+Poems with 0 internal '~' (run-on single segment): 47/500 (9.40%)
+Poems ending exactly on '~' (empty trailing segment): 19/500 (3.80%)
+Non-empty trailing truncated segments: n=481, mean=27.019, median=16.0, std=26.261, min=1, max=80
+================================================================================
+SECTION: PRIMARY — CLOSED STANZAS
+================================================================================
+Qualifying poems (k >= 2): M = 384 / 500 (76.80%)
+Stanza count distribution across 500 poems: k=0:47, k=1:69, k=2:69, k=3:81, k=4:59, k=5:38, k=6:60, k=7:36, k=8:17, k=9:15, k=10:5, k=11:2, k=12:1, k=16:1
+Pooled stanza counts: first=384, middle=1022, final=384, total_in_qual=1790
+Pooled character counts: N_first=5346, N_middle=11509, N_final=6186
+
+--- (a) Character distributions: closure and opener groups ---
+Closure group (誰 呢 嗎 永 生 歲 憶 忘): first=150/5346 (28.06/1k, 2.806%), middle=259/11509 (22.50/1k, 2.250%), final=126/6186 (20.37/1k, 2.037%)
+Closure shift (final - first): delta=-0.007690 (-7.69/1k), 95% CI [-0.014547, -0.000624] ([-14.55, -0.62]/1k), ratio=0.7259, rel=-27.41% (95% CI [-46.30%, -2.76%]), z=-2.694
+Opener group (我 你 唱 來): first=857/5346 (160.31/1k, 16.031%), middle=2025/11509 (175.95/1k, 17.595%), final=1203/6186 (194.47/1k, 19.447%)
+Opener shift (first - final): delta=-0.034165 (-34.16/1k), 95% CI [-0.051402, -0.017006] ([-51.40, -17.01]/1k), ratio=0.8243, rel=-17.57% (95% CI [-25.47%, -9.13%]), z=-4.776
+
+Per-character closure breakdown (final vs first):
+char  n_first    r1/1k   n_mid    rm/1k  n_final    r2/1k     d/1k      rel%       z
+   誰       14     2.62      23     2.00       11     1.78    -0.84    -32.1%   -0.97
+   呢        7     1.31       7     0.61        2     0.32    -0.99    -75.3%   -1.89
+   嗎       34     6.36      29     2.52       20     3.23    -3.13    -49.2%   -2.45
+   永        0     0.00       3     0.26        0     0.00    +0.00       inf   +0.00
+   生       38     7.11      33     2.87       28     4.53    -2.58    -36.3%   -1.83
+   歲       37     6.92     121    10.51       43     6.95    +0.03     +0.4%   +0.02
+   憶        1     0.19       5     0.43        0     0.00    -0.19   -100.0%   -1.08
+   忘       19     3.55      38     3.30       22     3.56    +0.00     +0.1%   +0.00
+
+Per-character opener breakdown (first vs final; delta = first - final):
+char  n_first    r1/1k   n_mid    rm/1k  n_final    r2/1k     d/1k      rel%       z
+   我      349    65.28     847    73.59      546    88.26   -22.98    -26.0%   -4.60
+   你      332    62.10     780    67.77      427    69.03    -6.92    -10.0%   -1.50
+   唱       28     5.24      64     5.56       48     7.76    -2.52    -32.5%   -1.67
+   來      148    27.68     334    29.02      182    29.42    -1.74     -5.9%   -0.56
+
+Top-10 OVER-represented in final stanzas (all chars, ranked by p_final - p_first):
+rank  char  n_first  n_final    r1/1k    r2/1k     d/1k      rel%       z
+   1     我      349      546    65.28    88.26   +22.98    +35.2%   +4.60
+   2     兒       26       73     4.86    11.80    +6.94   +142.6%   +4.03
+   3     你      332      427    62.10    69.03    +6.92    +11.1%   +1.50
+   4     了       67      118    12.53    19.08    +6.54    +52.2%   +2.79
+   5     聽       51       99     9.54    16.00    +6.46    +67.8%   +3.06
+   6    \n       48       94     8.98    15.20    +6.22    +69.2%   +3.02
+   7     見       28       70     5.24    11.32    +6.08   +116.1%   +3.55
+   8     也      131      189    24.50    30.55    +6.05    +24.7%   +1.97
+   9     夢       12       48     2.24     7.76    +5.51   +245.7%   +4.10
+  10     春       19       53     3.55     8.57    +5.01   +141.1%   +3.41
+
+Top-10 UNDER-represented in final stanzas (over-represented in first; ranked by p_final - p_first):
+rank  char  n_first  n_final    r1/1k    r2/1k     d/1k      rel%       z
+   1     月      122       98    22.82    15.84    -6.98    -30.6%   -2.73
+   2     千       35        9     6.55     1.45    -5.09    -77.8%   -4.42
+   3     ，      150      143    28.06    23.12    -4.94    -17.6%   -1.68
+   4     ？       51       29     9.54     4.69    -4.85    -50.9%   -3.13
+   5     愛      189      192    35.35    31.04    -4.32    -12.2%   -1.29
+   6     時       48       34     8.98     5.50    -3.48    -38.8%   -2.22
+   7     嗎       34       20     6.36     3.23    -3.13    -49.2%   -2.45
+   8     們       23        9     4.30     1.45    -2.85    -66.2%   -2.90
+   9     生       38       28     7.11     4.53    -2.58    -36.3%   -1.83
+  10     輕       23       11     4.30     1.78    -2.52    -58.7%   -2.49
+
+Companion S7: Top-10 content chars OVER-represented in final (n_first+n_final >= 20, ranked by Haldane-Anscombe log2 RR):
+rank  char  n_first  n_final    r1/1k    r2/1k   log2RR       z
+   1     夢       12       48     2.24     7.76   +1.746   +4.10
+   2     兒       26       73     4.86    11.80   +1.261   +4.03
+   3     春       19       53     3.55     8.57   +1.246   +3.41
+   4     見       28       70     5.24    11.32   +1.096   +3.55
+   5     玉       10       21     1.87     3.39   +0.823   +1.58
+   6     願        8       16     1.50     2.59   +0.746   +1.28
+   7     聽       51       99     9.54    16.00   +0.740   +3.06
+   8     了       67      118    12.53    19.08   +0.601   +2.79
+   9     唱       28       48     5.24     7.76   +0.557   +1.67
+  10     名       49       79     9.17    12.77   +0.473   +1.84
+
+Companion S7: Top-10 content chars UNDER-represented in final (n_first+n_final >= 20, ranked by Haldane-Anscombe log2 RR):
+rank  char  n_first  n_final    r1/1k    r2/1k   log2RR       z
+   1     千       35        9     6.55     1.45   -2.112   -4.42
+   2     們       23        9     4.30     1.45   -1.517   -2.90
+   3     好       14        6     2.62     0.97   -1.368   -2.12
+   4     夜       15        7     2.81     1.13   -1.258   -2.05
+   5     輕       23       11     4.30     1.78   -1.242   -2.49
+   6     風       23       13     4.30     2.10   -1.010   -2.11
+   7     想       16        9     2.99     1.45   -1.007   -1.77
+   8     嗎       34       20     6.36     3.23   -0.961   -2.45
+   9     晚       18       11     3.37     1.78   -0.896   -1.70
+  10     上       16       10     2.99     1.62   -0.863   -1.55
+
+Omnibus TV test (B=2000 within-poem swaps): TV_obs=0.138616, TV_null_mean=0.103215, TV_null_p95=0.115611, TV_null_max=0.133384, ge_count=0/2000, omnibus_p=0.000500
+
+--- (b) Stanza length by position ---
+Length [        first]: n= 384, mean=13.922, median=11.0, std=11.806, min=1, max=71
+Length [       middle]: n=1022, mean=11.261, median=9.0, std=8.575, min=1, max=55
+Length [        final]: n= 384, mean=16.109, median=13.0, std=12.417, min=1, max=65
+Length [all_in_corpus]: n=1859, mean=13.518, median=10.0, std=11.532, min=1, max=77
+Length shift (final - first): diff=+2.188 chars, 95% CI [+0.435, +3.940]
+
+--- (c) First-final echo (Jaccard overlap) ---
+Observed first-final Jaccard (M=384): mean=0.1708 (95% CI [0.1605, 0.1812]), median=0.1500, std=0.1056, min=0.0000, max=0.5833
+Cross-poem position-matched null (exact M*(M-1)=147072 pairs): exact_mean=0.1452, median=0.1250, std=0.0944, pair_p95=0.3182
+Observed poems exceeding pair_p95 (0.3182): strictly_gt=36/384 (9.38%), ge=36/384 (9.38%)
+Cross-poem derangement null of the mean (B=2000 derangements): perm_mean=0.1452, perm_std=0.0034, perm_p95=0.1511, perm_max=0.1560, diff(obs-exact_null)=+0.0256, ge_count=0/2000, echo_p=0.000500
+Any-stanza cross-poem null (1859 stanzas, 1722772 cross-poem pairs): exact_mean=0.1467, pair_p95=0.3333, rep_mean=0.1468, rep_p95=0.1554, rep_max=0.1623, p=0.000500
+Observed first-final Jaccard by stanza count k:
+  k= 2: n= 69, mean=0.1744, median=0.1667
+  k= 3: n= 81, mean=0.1877, median=0.1739
+  k= 4: n= 59, mean=0.1882, median=0.1500
+  k=5+: n=175, mean=0.1557, median=0.1429
+
+--- Prediction & Verdict Check ---
+P1 (closure ratio >= 1.15 AND CI_lo > 0): FAIL [ratio=0.7259, rel=-27.41%, CI_lo=-0.014547, P1_rev=True]
+P2 (opener ratio >= 1.10 AND CI_lo > 0): FAIL [ratio=0.8243, rel=-17.57%, CI_lo=-0.051402, P2_rev=True]
+P3 (obs > perm_p95 AND echo_p < 0.05 AND diff >= 0.020): PASS [obs=0.1708, perm_p95=0.1511, diff=+0.0256, echo_p=0.000500]
+L1 (non-verdict diagnostic: len_diff <= -1.0 AND CI_hi < 0): FAIL [diff=+2.188, CI_hi=+3.940]
+VERDICT (PRIMARY — CLOSED STANZAS): REFUTED (1/3 preregistered predictions passed)
+================================================================================
+SECTION: S1 SENSITIVITY — ALL NON-EMPTY SEGMENTS (INCLUDING TRAILING)
+================================================================================
+Qualifying poems (k >= 2): M = 453 / 500 (90.60%)
+Stanza count distribution across 500 poems: k=1:47, k=2:69, k=3:71, k=4:80, k=5:61, k=6:43, k=7:56, k=8:32, k=9:18, k=10:14, k=11:5, k=12:2, k=13:1, k=17:1
+Pooled stanza counts: first=453, middle=1387, final=453, total_in_qual=2293
+Pooled character counts: N_first=7435, N_middle=17416, N_final=9515
+
+--- (a) Character distributions: closure and opener groups ---
+Closure group (誰 呢 嗎 永 生 歲 憶 忘): first=220/7435 (29.59/1k, 2.959%), middle=379/17416 (21.76/1k, 2.176%), final=220/9515 (23.12/1k, 2.312%)
+Closure shift (final - first): delta=-0.006468 (-6.47/1k), 95% CI [-0.013167, +0.001249] ([-13.17, +1.25]/1k), ratio=0.7814, rel=-21.86% (95% CI [-40.16%, +4.64%]), z=-2.628
+Opener group (我 你 唱 來): first=1255/7435 (168.80/1k, 16.880%), middle=3177/17416 (182.42/1k, 18.242%), final=1929/9515 (202.73/1k, 20.273%)
+Opener shift (first - final): delta=-0.033936 (-33.94/1k), 95% CI [-0.050912, -0.016821] ([-50.91, -16.82]/1k), ratio=0.8326, rel=-16.74% (95% CI [-23.90%, -8.83%]), z=-5.613
+
+Per-character closure breakdown (final vs first):
+char  n_first    r1/1k   n_mid    rm/1k  n_final    r2/1k     d/1k      rel%       z
+   誰       26     3.50      34     1.95       28     2.94    -0.55    -15.8%   -0.64
+   呢       12     1.61       9     0.52        4     0.42    -1.19    -74.0%   -2.51
+   嗎       56     7.53      48     2.76       55     5.78    -1.75    -23.3%   -1.40
+   永        0     0.00       3     0.17        0     0.00    +0.00       inf   +0.00
+   生       48     6.46      59     3.39       32     3.36    -3.09    -47.9%   -2.92
+   歲       52     6.99     162     9.30       68     7.15    +0.15     +2.2%   +0.12
+   憶        1     0.13       5     0.29        0     0.00    -0.13   -100.0%   -1.13
+   忘       25     3.36      59     3.39       33     3.47    +0.11     +3.1%   +0.12
+
+Per-character opener breakdown (first vs final; delta = first - final):
+char  n_first    r1/1k   n_mid    rm/1k  n_final    r2/1k     d/1k      rel%       z
+   我      546    73.44    1375    78.95      956   100.47   -27.04    -26.9%   -6.15
+   你      460    61.87    1183    67.93      584    61.38    +0.49     +0.8%   +0.13
+   唱       41     5.51     112     6.43       95     9.98    -4.47    -44.8%   -3.24
+   來      208    27.98     507    29.11      294    30.90    -2.92     -9.5%   -1.11
+
+Top-10 OVER-represented in final stanzas (all chars, ranked by p_final - p_first):
+rank  char  n_first  n_final    r1/1k    r2/1k     d/1k      rel%       z
+   1    \n       89      454    11.97    47.71   +35.74   +298.6%  +13.11
+   2     我      546      956    73.44   100.47   +27.04    +36.8%   +6.15
+   3     了      103      199    13.85    20.91    +7.06    +51.0%   +3.45
+   4     一      192      309    25.82    32.48    +6.65    +25.8%   +2.54
+   5     晚       20       82     2.69     8.62    +5.93   +220.4%   +4.95
+   6     的      267      385    35.91    40.46    +4.55    +12.7%   +1.53
+   7     聽       87      154    11.70    16.18    +4.48    +38.3%   +2.45
+   8     兒       48      104     6.46    10.93    +4.47    +69.3%   +3.07
+   9     唱       41       95     5.51     9.98    +4.47    +81.1%   +3.24
+  10     名       69      130     9.28    13.66    +4.38    +47.2%   +2.63
+
+Top-10 UNDER-represented in final stanzas (over-represented in first; ranked by p_final - p_first):
+rank  char  n_first  n_final    r1/1k    r2/1k     d/1k      rel%       z
+   1     。     1401     1561   188.43   164.06   -24.38    -12.9%   -4.15
+   2     愛      252      176    33.89    18.50   -15.40    -45.4%   -6.34
+   3     ，      201      178    27.03    18.71    -8.33    -30.8%   -3.64
+   4     月      151      139    20.31    14.61    -5.70    -28.1%   -2.84
+   5     千       41       11     5.51     1.16    -4.36    -79.0%   -5.09
+   6     年      191      207    25.69    21.76    -3.93    -15.3%   -1.68
+   7     生       48       32     6.46     3.36    -3.09    -47.9%   -2.92
+   8     們       29       13     3.90     1.37    -2.53    -65.0%   -3.29
+   9     如       31       16     4.17     1.68    -2.49    -59.7%   -3.06
+  10     ？       75       74    10.09     7.78    -2.31    -22.9%   -1.60
+
+Companion S7: Top-10 content chars OVER-represented in final (n_first+n_final >= 20, ranked by Haldane-Anscombe log2 RR):
+rank  char  n_first  n_final    r1/1k    r2/1k   log2RR       z
+   1     絲        3       19     0.40     2.00   +2.122   +2.86
+   2     晚       20       82     2.69     8.62   +1.653   +4.95
+   3     句        5       15     0.67     1.58   +1.139   +1.70
+   4     要       11       30     1.48     3.15   +1.051   +2.20
+   5     給       14       36     1.88     3.78   +0.976   +2.26
+   6     呀       22       55     2.96     5.78   +0.947   +2.71
+   7     樣        6       15     0.81     1.58   +0.898   +1.41
+   8     唱       41       95     5.51     9.98   +0.847   +3.24
+   9     夢       27       62     3.63     6.52   +0.829   +2.58
+  10     那        6       14     0.81     1.47   +0.802   +1.25
+
+Companion S7: Top-10 content chars UNDER-represented in final (n_first+n_final >= 20, ranked by Haldane-Anscombe log2 RR):
+rank  char  n_first  n_final    r1/1k    r2/1k   log2RR       z
+   1     千       41       11     5.51     1.16   -2.207   -5.09
+   2     麼       15        5     2.02     0.53   -1.851   -2.81
+   3     們       29       13     3.90     1.37   -1.484   -3.29
+   4     枝       19        9     2.56     0.95   -1.393   -2.56
+   5     上       18        9     2.42     0.95   -1.317   -2.39
+   6     如       31       16     4.17     1.68   -1.289   -3.06
+   7     雨       17        9     2.29     0.95   -1.237   -2.21
+   8     音       30       18     4.03     1.89   -1.077   -2.61
+   9     夜       15        9     2.02     0.95   -1.062   -1.84
+  10     好       18       11     2.42     1.16   -1.042   -1.98
+
+Omnibus TV test (B=2000 within-poem swaps): TV_obs=0.159101, TV_null_mean=0.094640, TV_null_p95=0.106827, TV_null_max=0.117080, ge_count=0/2000, omnibus_p=0.000500
+
+--- (b) Stanza length by position ---
+Length [        first]: n= 453, mean=16.413, median=12.0, std=14.976, min=1, max=77
+Length [       middle]: n=1387, mean=12.557, median=10.0, std=10.019, min=1, max=65
+Length [        final]: n= 453, mean=21.004, median=13.0, std=20.344, min=1, max=77
+Length [all_in_corpus]: n=2340, mean=16.293, median=11.0, std=16.641, min=1, max=80
+Length shift (final - first): diff=+4.592 chars, 95% CI [+2.198, +6.914]
+
+--- (c) First-final echo (Jaccard overlap) ---
+Observed first-final Jaccard (M=453): mean=0.1571 (95% CI [0.1461, 0.1686]), median=0.1429, std=0.1217, min=0.0000, max=1.0000
+Cross-poem position-matched null (exact M*(M-1)=204756 pairs): exact_mean=0.1263, median=0.1154, std=0.0949, pair_p95=0.2963
+Observed poems exceeding pair_p95 (0.2963): strictly_gt=52/453 (11.48%), ge=52/453 (11.48%)
+Cross-poem derangement null of the mean (B=2000 derangements): perm_mean=0.1265, perm_std=0.0031, perm_p95=0.1315, perm_max=0.1361, diff(obs-exact_null)=+0.0308, ge_count=0/2000, echo_p=0.000500
+Any-stanza cross-poem null (2340 stanzas, 2730642 cross-poem pairs): exact_mean=0.1410, pair_p95=0.3333, rep_mean=0.1412, rep_p95=0.1489, rep_max=0.1580, p=0.001000
+Observed first-final Jaccard by stanza count k:
+  k= 2: n= 69, mean=0.2417, median=0.2381
+  k= 3: n= 71, mean=0.1639, median=0.1538
+  k= 4: n= 80, mean=0.1709, median=0.1667
+  k=5+: n=233, mean=0.1253, median=0.1000
+
+--- Prediction & Verdict Check ---
+P1 (closure ratio >= 1.15 AND CI_lo > 0): FAIL [ratio=0.7814, rel=-21.86%, CI_lo=-0.013167, P1_rev=False]
+P2 (opener ratio >= 1.10 AND CI_lo > 0): FAIL [ratio=0.8326, rel=-16.74%, CI_lo=-0.050912, P2_rev=True]
+P3 (obs > perm_p95 AND echo_p < 0.05 AND diff >= 0.020): PASS [obs=0.1571, perm_p95=0.1315, diff=+0.0308, echo_p=0.000500]
+L1 (non-verdict diagnostic: len_diff <= -1.0 AND CI_hi < 0): FAIL [diff=+4.592, CI_hi=+6.914]
+VERDICT (S1 SENSITIVITY — ALL NON-EMPTY SEGMENTS (INCLUDING TRAILING)): PARTIALLY SUPPORTED (1/3 preregistered predictions passed)
+
+================================================================================
+SECTION: S2 — LENGTH CENSORING CONTROL (CLOSED STANZAS)
+================================================================================
+All closed stanzas by ordinal index (0=first, 1=second, ...):
+  ord= 0: n= 453, mean=16.413, median=12.0, std=14.976, min=1, max=77
+  ord= 1: n= 384, mean=15.789, median=12.0, std=12.186, min=1, max=65
+  ord= 2: n= 315, mean=13.775, median=11.0, std=10.993, min=1, max=62
+  ord= 3: n= 234, mean=12.462, median=10.0, std=8.967, min=2, max=49
+  ord=4+: n= 473, mean=9.254, median=8.0, std=6.087, min=1, max=31
+Early-start closed stanzas (start_pos < 40, >=40 chars remaining budget) by ordinal index:
+  ord= 0: n= 453, mean=16.413, median=12.0, std=14.976, min=1, max=77
+  ord= 1: n= 367, mean=15.965, median=12.0, std=12.305, min=1, max=65
+  ord= 2: n= 248, mean=14.661, median=11.5, std=11.658, min=1, max=62
+  ord= 3: n= 149, mean=13.557, median=11.0, std=9.996, min=2, max=49
+  ord=4+: n=  96, mean=7.969, median=6.0, std=6.069, min=1, max=30
+Paired ordinal 0 vs 1 (both start_pos < 40, n=367 poems): mean_ord0=12.253, mean_ord1=15.965, diff(ord1-ord0)=+3.711, 95% CI [+2.212, +5.136]
+Paired first vs final when final starts < 40 (n=120 poems): mean_first=12.775, mean_final=25.458, diff=+12.683, 95% CI [+9.550, +15.925]
+
+================================================================================
+SECTION: S3 — RING ARC VS MONOTONIC COHERENCE (k >= 3 CLOSED STANZAS)
+================================================================================
+Poems with k >= 3 closed stanzas: M3 = 315/500
+       (first, second) [adj early]: obs=0.1916 (CI [0.1784, 0.2057]), null=0.1422, diff=+0.0494, perm_p95=0.1488, p=0.000500
+   (penultimate, final) [adj late]: obs=0.2309 (CI [0.2147, 0.2467]), null=0.1627, diff=+0.0682, perm_p95=0.1699, p=0.000500
+        (first, final) [endpoints]: obs=0.1700 (CI [0.1579, 0.1816]), null=0.1471, diff=+0.0229, perm_p95=0.1538, p=0.000500
+    (first, middle_all) [poem-avg]: obs=0.1787, null=0.1438, diff=+0.0349 (pair-avg obs=0.1634, n_pairs=1022)
+Paired (first, second) - (first, final): diff=+0.0216, 95% CI [+0.0071, +0.0366]
+Paired (penultimate, final) - (first, final): diff=+0.0609, 95% CI [+0.0428, +0.0802]
+Content-only S3 (stripping punct/whitespace):
+           (first, second) content: obs=0.1360, null=0.0837, diff=+0.0523, perm_p95=0.0907, p=0.000500
+      (penultimate, final) content: obs=0.1726, null=0.1029, diff=+0.0696, perm_p95=0.1101, p=0.000500
+            (first, final) content: obs=0.1081, null=0.0854, diff=+0.0227, perm_p95=0.0922, p=0.000500
+
+================================================================================
+SECTION: S4 — CONTENT-ONLY FIRST-FINAL JACCARD (PRIMARY CLOSED STANZAS)
+================================================================================
+Qualifying poems with empty content set in first or final: 0/384
+Content-only Jaccard (all M=384): obs=0.1121 (95% CI [0.1013, 0.1231]), exact_null=0.0867, diff=+0.0254, perm_p95=0.0930, pair_p95=0.2727, gt_pair_p95=31/384 (8.07%), echo_p=0.000500
+
+================================================================================
+SECTION: S6 — LENGTH-MATCHED (8..20 CHARS) & WITHIN-STANZA ARC CHECK
+================================================================================
+Length-matched (8..20 chars, pooled): n_first_stanzas=162 (chars=2091), n_final_stanzas=188 (chars=2499)
+  Closure (final vs first): first=46/2091 (22.00/1k), final=47/2499 (18.81/1k), rel=-14.51%, z=-0.764
+  Opener  (first vs final): first=335/2091 (160.21/1k), final=473/2499 (189.28/1k), rel=-15.36%, z=-2.575
+Length-matched (8..20 chars, paired both in 8..20): n_poems=83 (N_first=1063, N_final=1126)
+  Closure (final vs first): first=25/1063 (23.52/1k), final=17/1126 (15.10/1k), rel=-35.80%, z=-1.435
+  Opener  (first vs final): first=158/1063 (148.64/1k), final=218/1126 (193.61/1k), rel=-23.23%, z=-2.788
+
+Within-stanza arc (all closed stanzas len >= 6, n=1403 stanzas):
+  Closure: first3=97/4209 (23.05/1k), inner=391/15094 (25.90/1k), last3=83/4209 (19.72/1k), last3_vs_first3_rel=-14.43%, z=-1.055
+  Opener:  first3=718/4209 (170.59/1k), inner=2822/15094 (186.96/1k), last3=715/4209 (169.87/1k), first3_vs_last3_rel=+0.42%, z=+0.087
+Within-stanza content-only arc (closed stanzas with >= 6 content chars, n=1200):
+  Closure: first3=96/3600 (26.67/1k), last3=116/3600 (32.22/1k), last3_vs_first3_rel=+20.83%, z=+1.394
+  Opener:  first3=753/3600 (209.17/1k), last3=925/3600 (256.94/1k), first3_vs_last3_rel=-18.59%, z=-4.795
+
+================================================================================
+SECTION: S8 — POSITIONAL OUTPUT BIAS W['bias'] READOUT
+================================================================================
+W['bias'] shape: (128, 384), dtype: torch.float64
+Vocab-wide mean W['bias']: early(t=1..15)=-1.2928, late(t=50..80)=-1.2928, shift=+0.0000
+Closure group mean bias: early=-0.1742, late=-0.1742, raw_shift=+0.0000, centered_shift=+0.0000
+Opener group mean bias:  early=+2.4176, late=+2.4176, raw_shift=+0.0000, centered_shift=+0.0000
+Per-char W['bias'] (t=0, early t=1..15, late t=50..80, centered late-early):
+  [CLOSURE]    誰: t0=+0.5595, early=+0.5595, late=+0.5595, centered_shift=+0.0000
+  [CLOSURE]    呢: t0=-0.4175, early=-0.4175, late=-0.4175, centered_shift=+0.0000
+  [CLOSURE]    嗎: t0=+1.0512, early=+1.0512, late=+1.0512, centered_shift=+0.0000
+  [CLOSURE]    永: t0=-2.3046, early=-2.3046, late=-2.3046, centered_shift=+0.0000
+  [CLOSURE]    生: t0=+0.4079, early=+0.4079, late=+0.4079, centered_shift=+0.0000
+  [CLOSURE]    歲: t0=+0.7175, early=+0.7175, late=+0.7175, centered_shift=+0.0000
+  [CLOSURE]    憶: t0=-2.0682, early=-2.0682, late=-2.0682, centered_shift=+0.0000
+  [CLOSURE]    忘: t0=+0.6607, early=+0.6607, late=+0.6607, centered_shift=+0.0000
+  [ OPENER]    我: t0=+3.1671, early=+3.1671, late=+3.1671, centered_shift=+0.0000
+  [ OPENER]    你: t0=+2.8869, early=+2.8869, late=+2.8869, centered_shift=+0.0000
+  [ OPENER]    唱: t0=+1.3400, early=+1.3400, late=+1.3400, centered_shift=+0.0000
+  [ OPENER]    來: t0=+2.2763, early=+2.2763, late=+2.2763, centered_shift=+0.0000
+  [  DELIM]    ~: t0=+2.4199, early=+2.4199, late=+2.4199, centered_shift=+0.0000
+  [  DELIM]   \n: t0=+2.2535, early=+2.2535, late=+2.2535, centered_shift=+0.0000
+  [  DELIM]    。: t0=+4.0619, early=+4.0619, late=+4.0619, centered_shift=+0.0000
+  [  DELIM]    ，: t0=+2.3178, early=+2.3178, late=+2.3178, centered_shift=+0.0000
+  [  DELIM]    ？: t0=+1.4155, early=+1.4155, late=+1.4155, centered_shift=+0.0000
+Top-8 late-favored bias shifts (centered):  然(+0.000), 四(+0.000), 色(+0.000), 越(+0.000), 怎(+0.000), 清(+0.000), 貓(+0.000), 返(+0.000)
+Top-8 early-favored bias shifts (centered): 然(+0.000), 四(+0.000), 色(+0.000), 越(+0.000), 怎(+0.000), 清(+0.000), 貓(+0.000), 返(+0.000)
+
+================================================================================
+SECTION: QUALITATIVE EXAMPLES
+================================================================================
+[seed_1] seed=1, n_closed=0
+  TEXT: ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+[first_qual] seed=2, n_closed=6, J(first,final)=0.1111
+  TEXT: ~知音。~聞我~一枝頭。我也名。\n我來。~風來了嗎？一年風過。愛你。~來了嗎？冬日夜青。冬月花兒。輕輕了。~梨年年。梨花。我兒。我來。~唱我的名字。 聲。我也在的
+[median_J_qual] seed=113, n_closed=4, J(first,final)=0.1500
+  TEXT: ~來，歌也記得呢？愛你。~愛你。夢裏還是你的。年年花開。你我聽見你。~月兒。我來。我唱你。~光裏有你名字。她也。我唱你。我唱了。~光裡的。月兒。你的名字。我也唱你
+[max_J_qual] seed=438, n_closed=4, J(first,final)=0.5833
+  TEXT: ~我來你來，我也來，我也愛，我也愛你。~愛你，同同問。年年夢你。~我的衣，我也聽見了。愛我。~早早晚也晚來，我的。聲。我也愛著你也。我也愛你。我的。~風裏你的。風
+
+================================================================================
+GATE weights post-run sha256: PASS (7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90)
+FINAL PREREGISTERED VERDICT: REFUTED
+Total elapsed seconds: 107.99
+================================================================================

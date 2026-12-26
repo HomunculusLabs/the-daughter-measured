@@ -1,0 +1,51 @@
+--- D89 independent follow-through | 2026-12-25 | registered after seeing D53, before testing new queries in separate archives ---
+RECHECK.md 04d6058435136f83c42bdbbf02f72a0a9e059af61ef1530e2e4565f7a77a7d83 recheck.py e8058d74b0acd64a64e4c07ab80c3b6ed4e56fd13b3bb31e5684c4dd263d52dd
+weights recheck start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE unchanged before recheck PASS
+GATE fixed shortlist equals priority ledger PASS
+  20261224-wave2-D08/corpus-fresh.jsonl.gz sha256=208e70df1de5a9433b626cb072766acda2e9422e0149a96bd6c7e4e1c69c596c n=19000 seeds 1001..20000 live matches 3/3; poems by fixed order [1, 1]
+  20261224-wave4-D26/corpus.jsonl.gz sha256=4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f n=20000 seeds 26000001..26020000 live matches 3/3; poems by fixed order [0, 1]
+  20261224-wave5-D40/corpus.jsonl.gz sha256=9cc0fd14fde235053b33e1d8bab2df22476b3da58a155b0b13f57acca9245bd7 n=20000 seeds 40000001..40020000 live matches 3/3; poems by fixed order [0, 0]
+  20261224-wave5-D41/corpus.jsonl.gz sha256=e817edfa7885103e066cf8aa6c0b23a5ab2f2dd055f469bfe32a08e399dda193 n=20000 seeds 41000001..41020000 live matches 3/3; poems by fixed order [0, 1]
+  20261224-wave6-D47/poems-fresh-on.jsonl.gz sha256=f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295 n=10000 seeds 4700001..4710000 live matches 3/3; poems by fixed order [1, 1]
+  20261225-xmas-D68/stock-poems.jsonl.gz sha256=d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 n=40000 seeds 68000001..68040000 live matches 3/3; poems by fixed order [2, 2]
+GATE additional stock seeds=129000 tokens=10320000; first/middle/last 18/18, disjoint internally and vs D53 and D42 PASS
+Recheck strong requires D>=5, lift3>=10, adjusted upper p<=0.05 across 2; order-4 secondary.
+  字。我的名字。你來了。我 k=3 poems=4 mu=0.58070173 lift=6.88822 adj=0.009476135 strong=False
+  字。我的名字。你來了。我 k=4 poems=4 mu=1.2165115 lift=3.28809 adj=0.1500263 strong=False
+    D53 original order-4 full family adj=1 lift4=6.91501
+  。你的年年。我的名字 k=3 poems=6 mu=1.1590872 lift=5.17649 adj=0.005811364 strong=False
+  。你的年年。我的名字 k=4 poems=6 mu=2.4579327 lift=2.44108 adj=0.2027717 strong=False
+    D53 original order-4 full family adj=0.1873144 lift4=5.17672
+One row per matched poem; position is the first generated index, starting at 1. Extra left means one raw character before the candidate, punctuation ignored for bigrams.
+  discovery 字。我的名字。你來了。我 n=5 starts=0 extra_left_creates_repeat_pair=5 名字_before_start=2 名字_through_first_token=5 preceding=[('名', 5)]
+    53008858:45 。你愛我呀。也愛。你的名[字。我的名字。你來了。我]也愛。~日歲天。~手。遠
+    53020046:58 呢。我想你開春去。你的名[字。我的名字。你來了。我]唱了。我的名字。你我的
+    53054441:5 有們的名[字。我的名字。你來了。我]的名字。走去了。也愛你。
+  heldout 字。我的名字。你來了。我 n=9 starts=0 extra_left_creates_repeat_pair=8 名字_before_start=6 名字_through_first_token=8 preceding=[('名', 8), ('花', 1)]
+    53145795:55 ~一年一年。雨。來了。名[字。我的名字。你來了。我]也說愛你。我再來了。␣你
+    53149542:66 。~我也你的。~你的我名[字。我的名字。你來了。我]愛你。
+    53155820:15 名字。我的。你的，我的名[字。我的名字。你來了。我]的名字。老了。等年來了。
+  recheck 字。我的名字。你來了。我 n=4 starts=0 extra_left_creates_repeat_pair=4 名字_before_start=2 名字_through_first_token=4 preceding=[('名', 4)]
+    10913:68 也是我。你的名字。我的名[字。我的名字。你來了。我]也
+    4706431:33 我愛你，我看見你。我的名[字。我的名字。你來了。我]記得，我的歌。名字。我來
+    68024366:66 聲一年。你來了。~你的名[字。我的名字。你來了。我]愛你。
+  discovery 。你的年年。我的名字 n=9 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=5 名字_through_first_token=5 preceding=[('字', 2), ('月', 2), ('花', 1), ('也', 1), ('影', 1), ('年', 1), ('起', 1)]
+    53018542:5 我的名字[。你的年年。我的名字]。你的名字。你聽見了。名
+    53061559:7 我的。你的花[。你的年年。我的名字]。你知道。愛你。~年年年
+    53072122:12 入。~遲了子。我的名字[。你的年年。我的名字]。我的歲月。誰記得了。␣
+  heldout 。你的年年。我的名字 n=15 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('兒', 3), ('的', 2), ('愛', 2), ('年', 2), ('了', 1), ('字', 1), ('嗎', 1), ('初', 1), ('呀', 1), ('你', 1)]
+    53161860:9 我總是每年年你的[。你的年年。我的名字]。一年。我也也愛你你。我
+    53162016:21 ~君來時候。亦知花。也愛[。你的年年。我的名字]，我也是。我也愛你。~我
+    53168484:29 的名字，年年前麼。~月兒[。你的年年。我的名字]。我也聽見。我的年年。我
+  recheck 。你的年年。我的名字 n=6 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('了', 2), ('也', 1), ('字', 1), ('我', 1), ('你', 1)]
+    15465:50 的。~月影。雲影。我也也[。你的年年。我的名字]。~月兒。衣兒，年兒。年
+    26014493:28 你的，你的名字。我的名字[。你的年年。我的名字]。我也來。一生後著你的。
+    41009035:45 你。~今年，我真的聽見了[。你的年年。我的名字]，我的。我愛你。~你聽見
+candidate_contexts.tsv sha256 fdfe92817185d9ca266a5802d3b15b529bab9bfc523e479a3948159537494e7e
+Exact page after first 4 tokens (no success selection); sum teacher-forced probability of finishing string, pointer off for tail only. Finite-population sampling SE only; no corpus uncertainty included.
+  字。我的名字。你來了。我 opportunities=3694 measured=1536 stock_expected_windows=4.261219 sampling_SE=0.046056 off_expected_windows=3.754616 sampling_SE=0.021553 stock/off=1.134928 delta=+0.506603 SE_delta=0.037625
+  。你的年年。我的名字 opportunities=693 measured=693 stock_expected_windows=6.534480 sampling_SE=0.000000 off_expected_windows=3.069844 sampling_SE=0.000000 stock/off=2.128603 delta=+3.464636 SE_delta=0.000000
+weights recheck end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE unchanged after recheck PASS
+RECHECK COMPLETE; ALL GATES PASS

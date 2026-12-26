@@ -1,0 +1,228 @@
+D46 — The ~ dial (run 20261224-neon1-D46)
+config: scales=(0.5, 1.0, 2.0), N=200, seeds=1..200, prompt='~', n=80, temp=0.85, boot_B=2000
+
+========================================================================================
+GATES 1-3 — Weights integrity, shared descriptor check, and mutation receipts
+========================================================================================
+gate1_pre: model.safetensors sha256 = 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 (expected 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90) -> PASS
+gate1_pre: config.json       sha256 = 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+gate2: vocab[0]='~' (id=0), id['。']=2, id['\n']=6, max_abs_diff(descriptors[:,~], descriptors[:,。]) = 0.000e+00 -> PASS
+
+Stock ~ input embedding decomposition (embed[0] = input.word[:,0] + (input.meaning @ descriptors)[:,0]):
+  ||v_own (~)||  = 0.541967
+  ||v_desc (~)|| = 1.005204
+  ||v_own|| / ||v_desc|| = 0.539162
+  cos(v_own, v_desc)     = +0.160404
+  ||embed[~]||   = 1.216115
+  ||embed[。]||  = 1.251943
+  ||embed[~] - embed[。]|| = 0.867051
+  cos(embed[~], embed[。]) = +0.753533
+
+Mutation receipts (fresh Daughter instances from cloned in-memory W dicts):
+  [scale=0.5x] tensor='input.word' col=0 (char='~'):
+    norm_before = 0.541967, norm_after = 0.270984, ratio = 0.500000, err = 0.000e+00
+    untouched checks: input.word[:,1:] max_diff=0.000e+00, other_W max_diff=0.000e+00, unembed max_diff=0.000e+00, embed[1:] max_diff=0.000e+00 -> PASS
+    embed[0] geometry: ||embed_s[~]||=1.082244, ||embed_s[~]-embed_1[~]||=0.270984, cos(embed_s[~],embed_1[~])=+0.978911, cos(embed_s[~],embed[。])=+0.855931, ||rms(embed_s[~])-rms(embed_1[~])||=2.323393, cos(rms_s[~],rms[。])=+0.855931
+  [scale=1.0x] tensor='input.word' col=0 (char='~'):
+    norm_before = 0.541967, norm_after = 0.541967, ratio = 1.000000, err = 0.000e+00
+    untouched checks: input.word[:,1:] max_diff=0.000e+00, other_W max_diff=0.000e+00, unembed max_diff=0.000e+00, embed[1:] max_diff=0.000e+00 -> PASS
+    embed[0] geometry: ||embed_s[~]||=1.216115, ||embed_s[~]-embed_1[~]||=0.000000, cos(embed_s[~],embed_1[~])=+1.000000, cos(embed_s[~],embed[。])=+0.753533, ||rms(embed_s[~])-rms(embed_1[~])||=0.000000, cos(rms_s[~],rms[。])=+0.753533
+  [scale=2.0x] tensor='input.word' col=0 (char='~'):
+    norm_before = 0.541967, norm_after = 1.083935, ratio = 2.000000, err = 0.000e+00
+    untouched checks: input.word[:,1:] max_diff=0.000e+00, other_W max_diff=0.000e+00, unembed max_diff=0.000e+00, embed[1:] max_diff=0.000e+00 -> PASS
+    embed[0] geometry: ||embed_s[~]||=1.592135, ||embed_s[~]-embed_1[~]||=0.541967, cos(embed_s[~],embed_1[~])=+0.960661, cos(embed_s[~],embed[。])=+0.563078, ||rms(embed_s[~])-rms(embed_1[~])||=3.173339, cos(rms_s[~],rms[。])=+0.563078
+  stock_m untouched check: max_diff = 0.000e+00
+gate3 (mutation receipts): PASS
+
+========================================================================================
+GATES 4-5 — Stock reproduction (1.0x, seeds 1-3) and determinism (2 seeds/cond)
+========================================================================================
+  stock vs 1.0x fresh instance, seed 1: exact_match=True (len=81)
+  stock vs 1.0x fresh instance, seed 2: exact_match=True (len=81)
+  stock vs 1.0x fresh instance, seed 3: exact_match=True (len=81)
+gate4 (1.0x reproduces stock exactly on seeds 1-3): 3/3 -> PASS
+  determinism scale=0.5x seed=1: exact_match=True
+  determinism scale=0.5x seed=42: exact_match=True
+  determinism scale=1.0x seed=1: exact_match=True
+  determinism scale=1.0x seed=42: exact_match=True
+  determinism scale=2.0x seed=1: exact_match=True
+  determinism scale=2.0x seed=42: exact_match=True
+gate5 (determinism within each condition on 2 seeds): 6/6 -> PASS
+
+========================================================================================
+GENERATION — 200 poems per condition (seeds 1..200, temp=0.85, prompt='~', n=80)
+========================================================================================
+  generated 200 poems for scale=0.5x in 30.66 s
+  generated 200 poems for scale=1.0x in 28.14 s
+  generated 200 poems for scale=2.0x in 40.89 s
+total generation time: 99.69 s
+  integrity scale=0.5x: n=200, bad_len=0, bad_start=0, unk=0 -> PASS
+  integrity scale=1.0x: n=200, bad_len=0, bad_start=0, unk=0 -> PASS
+  integrity scale=2.0x: n=200, bad_len=0, bad_start=0, unk=0 -> PASS
+gate6 (corpus integrity): PASS
+  single-pass vs step-by-step scale=0.5x seed=1: max_abs_diff = 5.329e-15 -> PASS
+  single-pass vs step-by-step scale=1.0x seed=1: max_abs_diff = 7.105e-15 -> PASS
+  single-pass vs step-by-step scale=2.0x seed=1: max_abs_diff = 7.105e-15 -> PASS
+gate7 (single-pass forward equivalence): PASS
+gate8 (D01 continuity anchor, seeds 1..24): overall copy=0.2605 (D01: 0.261), post-~ pos0 copy=0.1134 (n=117, D01: 0.113, n=117) -> PASS
+
+========================================================================================
+PRIMARY RESULTS — Free writing across scales (N=200 poems/condition, seeds 1..200)
+========================================================================================
+Metric                               | 0.5x [95% CI]             | 1.0x [95% CI]             | 2.0x [95% CI]            
+------------------------------------------------------------------------------------------------------------------------
+M1: stanzas per poem (non-empty)     | 4.495 [4.125, 4.880]      | 4.695 [4.340, 5.075]      | 4.370 [4.050, 4.710]     
+M2: mean stanza length (all segs)    | 17.000 [15.583, 18.622]   | 16.236 [14.949, 17.649]   | 17.515 [16.169, 18.982]  
+M3: close rate after 。               | 22.27 [20.03, 24.61]      | 22.87 [20.62, 25.18]      | 21.11 [19.10, 23.26]     
+M4: 愛你 per poem                      | 1.720 [1.470, 2.000]      | 1.430 [1.205, 1.670]      | 1.235 [1.035, 1.455]     
+M5: mean next-char entropy (raw)     | 2.7923 [2.7445, 2.8344]   | 2.9129 [2.8704, 2.9532]   | 2.9704 [2.9298, 3.0093]  
+
+Paired contrasts (same 200 seeds, 95% paired poem-bootstrap CIs):
+Metric                               | 0.5x - 1.0x [95% CI]        | 2.0x - 1.0x [95% CI]        | 2.0x - 0.5x (span) [95% CI]  
+--------------------------------------------------------------------------------------------------------------------------------
+M1: stanzas per poem (non-empty)     | -0.200 [-0.520, +0.105]     | -0.325 [-0.630, -0.020]     | -0.125 [-0.490, +0.270]      
+M2: mean stanza length (all segs)    | +0.764 [-0.403, +2.032]     | +1.278 [+0.059, +2.443]     | +0.515 [-1.132, +1.997]      
+M3: close rate after 。               | -0.61 [-2.62, +1.44]        | -1.76 [-3.58, +0.05]        | -1.15 [-3.54, +1.40]         
+M4: 愛你 per poem                      | +0.290 [+0.090, +0.480]     | -0.195 [-0.380, -0.020]     | -0.485 [-0.710, -0.265]      
+M5: mean next-char entropy (raw)     | -0.1205 [-0.1614, -0.0794]  | +0.0575 [+0.0261, +0.0921]  | +0.1781 [+0.1368, +0.2236]   
+
+========================================================================================
+COMPANION FREE-WRITING METRICS (counts, closed stanzas, close-rate by age, entropy splits)
+========================================================================================
+Stanza & lexical companions (N=200 poems per condition):
+
+  [scale=0.5x]
+    total non-empty stanzas=899, mean/poem=4.495, median seg len=11.0, per-poem mean seg len=27.186
+    internal ~=717 (3.585/poem), closed stanzas=708 (3.540/poem), closed mean len=13.595, closed median len=10.0
+    zero-close poems=23/200 (11.50%), consecutive ~~=6, first-stanza mean len=23.670 (median=14.0, closed=88.5%)
+    。 total=2852, followed by ~=635, pooled close rate=22.27%, per-poem mean close rate=22.40% (n_poems_with_period=200)
+    愛你/poem=1.720 (total=344), 愛/poem=2.715, 你/poem=5.300, distinct bigrams=0.6351
+    entropy H_raw=2.7923 nats (on ~: 4.1367 [n=908], on 。: 2.8558 [n=2852], other: 2.6778)
+    entropy H_samp(T=0.85)=2.1831 nats; copy budget overall=0.2898, post-~ pos0=0.1383, on 。=0.3948
+
+  [scale=1.0x]
+    total non-empty stanzas=939, mean/poem=4.695, median seg len=11.0, per-poem mean seg len=24.928
+    internal ~=754 (3.770/poem), closed stanzas=748 (3.740/poem), closed mean len=13.214, closed median len=10.0
+    zero-close poems=18/200 (9.00%), consecutive ~~=4, first-stanza mean len=21.280 (median=13.0, closed=91.0%)
+    。 total=2846, followed by ~=651, pooled close rate=22.87%, per-poem mean close rate=23.27% (n_poems_with_period=200)
+    愛你/poem=1.430 (total=286), 愛/poem=2.220, 你/poem=4.755, distinct bigrams=0.6685
+    entropy H_raw=2.9129 nats (on ~: 4.3211 [n=945], on 。: 2.9971 [n=2846], other: 2.7842)
+    entropy H_samp(T=0.85)=2.3068 nats; copy budget overall=0.2685, post-~ pos0=0.1097, on 。=0.3730
+
+  [scale=2.0x]
+    total non-empty stanzas=874, mean/poem=4.370, median seg len=12.0, per-poem mean seg len=26.914
+    internal ~=692 (3.460/poem), closed stanzas=687 (3.435/poem), closed mean len=13.866, closed median len=11.0
+    zero-close poems=23/200 (11.50%), consecutive ~~=2, first-stanza mean len=22.710 (median=13.0, closed=88.5%)
+    。 total=2828, followed by ~=597, pooled close rate=21.11%, per-poem mean close rate=21.61% (n_poems_with_period=200)
+    愛你/poem=1.235 (total=247), 愛/poem=1.890, 你/poem=4.415, distinct bigrams=0.6868
+    entropy H_raw=2.9704 nats (on ~: 4.4463 [n=879], on 。: 3.0416 [n=2828], other: 2.8485)
+    entropy H_samp(T=0.85)=2.3679 nats; copy budget overall=0.2597, post-~ pos0=0.0898, on 。=0.3731
+
+Close rate after 。 by characters since last ~ (free writing):
+  bucket             | 0.5x                   | 1.0x                   | 2.0x                  
+  --------------------------------------------------------------------------------------------
+  1-5                |  23.05% ( 145/ 629)    |  22.32% ( 146/ 654)    |  15.67% (  97/ 619)   
+  6-10               |  26.69% ( 162/ 607)    |  27.98% ( 181/ 647)    |  24.41% ( 156/ 639)   
+  11-20              |  29.46% ( 208/ 706)    |  29.48% ( 204/ 692)    |  29.67% ( 219/ 738)   
+  21-40              |  15.92% (  89/ 559)    |  17.10% (  92/ 538)    |  20.68% ( 104/ 503)   
+  41-79              |   8.83% (  31/ 351)    |   8.89% (  28/ 315)    |   6.38% (  21/ 329)   
+  first stanza all   |  17.91% ( 159/ 888)    |  20.12% ( 162/ 805)    |  18.25% ( 154/ 844)   
+  later stanza all   |  24.24% ( 476/1964)    |  23.96% ( 489/2041)    |  22.33% ( 443/1984)   
+  young first (1-5)  |  25.00% (  35/ 140)    |  20.95% (  31/ 148)    |  14.79% (  21/ 142)   
+  young later (1-5)  |  22.49% ( 110/ 489)    |  22.73% ( 115/ 506)    |  15.93% (  76/ 477)   
+  after 愛你。          |  55.36% ( 155/ 280)    |  58.44% ( 142/ 243)    |  53.11% ( 111/ 209)   
+  after other 。      |  18.66% ( 480/2572)    |  19.55% ( 509/2603)    |  18.56% ( 486/2619)   
+
+Key companion paired contrasts (2.0x - 0.5x, 95% paired bootstrap CI):
+  internal ~ per poem             : 0.5x=3.585, 1.0x=3.770, 2.0x=3.460, span=-0.125 [-0.500, +0.280]
+  closed stanzas per poem         : 0.5x=3.540, 1.0x=3.740, 2.0x=3.435, span=-0.105 [-0.475, +0.305]
+  zero-close run-on share (%)     : 0.5x=11.50, 1.0x=9.00, 2.0x=11.50, span=+0.00 [-4.50, +4.50]
+  per-poem mean stanza len        : 0.5x=27.186, 1.0x=24.928, 2.0x=26.914, span=-0.272 [-3.124, +2.558]
+  first stanza mean len           : 0.5x=23.670, 1.0x=21.280, 2.0x=22.710, span=-0.960 [-4.155, +2.355]
+  sampling entropy H_samp (nats)  : 0.5x=2.1831, 1.0x=2.3068, 2.0x=2.3679, span=+0.1848 [+0.1448, +0.2291]
+  distinct bigrams                : 0.5x=0.6351, 1.0x=0.6685, 2.0x=0.6868, span=+0.0518 [+0.0346, +0.0694]
+  free-writing copy budget        : 0.5x=0.2898, 1.0x=0.2685, 2.0x=0.2597, span=-0.0301 [-0.0427, -0.0183]
+
+========================================================================================
+SENSITIVITY — Seeds 1..40 subset (preregistered secondary check)
+========================================================================================
+  Metric                             | 0.5x       | 1.0x       | 2.0x       | 2.0x - 0.5x 
+  --------------------------------------------------------------------------------------
+  M1: stanzas per poem (non-empty)   |      4.825 |      4.875 |      5.050 |       +0.225
+  M2: mean stanza length (all segs)  |     15.762 |     15.595 |     15.010 |       -0.752
+  M3: close rate after 。             |      22.03 |      22.90 |      23.73 |        +1.71
+  M4: 愛你 per poem                    |      1.475 |      1.500 |      1.250 |       -0.225
+  M5: mean next-char entropy (raw)   |     2.8460 |     2.9416 |     3.0317 |      +0.1856
+
+========================================================================================
+MECHANISTIC DIAGNOSTICS — Forced reading on the identical 200 stock (1.0x) poems
+========================================================================================
+Stock forced-reading counts: all 。=2846, young_later(1-5)=506, young_first(1-5)=148, mid(6-20)=1339, old(21-79)=853, ~ steps=945, actual ~ targets=754
+
+  Diagnostic (identical stock 200 poems) | 0.5x       | 1.0x       | 2.0x       | 0.5-1.0    | 2.0-1.0    | 2.0-0.5   
+  --------------------------------------------------------------------------------------------------------------------
+  P(~ | after 。) all (%)                 |      18.73 |      18.54 |      17.39 |      +0.19 |      -1.15 |      -1.34
+  P(~ | after 。) young later 1-5 (%)     |      17.65 |      15.70 |      12.52 |      +1.94 |      -3.19 |      -5.13
+  P(~ | after 。) young first 1-5 (%)     |      18.55 |      17.76 |      16.06 |      +0.79 |      -1.70 |      -2.49
+  P(~ | after 。) mid 6-20 (%)            |      23.05 |      23.11 |      21.99 |      -0.07 |      -1.12 |      -1.05
+  P(~ | after 。) old 21-79 (%)           |      12.63 |      13.17 |      13.29 |      -0.55 |      +0.11 |      +0.66
+  P(~ | after 愛你。) (%)                   |      46.62 |      45.08 |      42.64 |      +1.54 |      -2.44 |      -3.98
+  P(~ | after other 。) (%)               |      16.13 |      16.06 |      15.03 |      +0.06 |      -1.03 |      -1.09
+  L0H0 attn 。->open ~ all (%)            |      17.81 |      21.06 |      24.14 |      -3.25 |      +3.09 |      +6.33
+  L0H0 attn 。->open ~ young later (%)    |      63.74 |      70.88 |      76.24 |      -7.14 |      +5.37 |     +12.51
+  L0H0 attn 。->open ~ young first (%)    |      15.63 |      23.11 |      32.61 |      -7.48 |      +9.50 |     +16.98
+  L1H0 attn 。->open ~ young later (%)    |       5.06 |       5.46 |       6.49 |      -0.40 |      +1.03 |      +1.43
+  L1H1 attn 。->open ~ young later (%)    |      12.44 |      11.90 |      11.41 |      +0.53 |      -0.50 |      -1.03
+  PTR copy 。->open ~ young later (%)     |       3.53 |       3.87 |       3.38 |      -0.34 |      -0.49 |      -0.15
+  L0H0 self-attn on ~ (%)                |      82.20 |      82.28 |      77.38 |      -0.08 |      -4.90 |      -4.82
+  Copy budget overall                    |     0.2721 |     0.2685 |     0.2641 |    +0.0036 |    -0.0043 |    -0.0080
+  Copy budget pos 0 right after ~        |     0.1323 |     0.1097 |     0.0951 |    +0.0225 |    -0.0146 |    -0.0372
+  Copy budget on 。                       |     0.3779 |     0.3730 |     0.3638 |    +0.0049 |    -0.0092 |    -0.0141
+  P(~ | on ~) consecutive ~~ (%)         |      1.016 |      0.621 |      0.481 |     +0.395 |     -0.140 |     -0.535
+  P(。 | on ~) (%)                        |      0.271 |      0.316 |      0.437 |     -0.045 |     +0.121 |     +0.166
+  P(\n | on ~) (%)                       |      0.514 |      0.287 |      0.165 |     +0.227 |     -0.122 |     -0.349
+  Entropy H_raw overall (nats)           |     2.8873 |     2.9129 |     2.9415 |    -0.0256 |    +0.0287 |    +0.0542
+  Entropy H_raw on ~ (nats)              |     4.1768 |     4.3211 |     4.4389 |    -0.1443 |    +0.1179 |    +0.2622
+  Entropy H_raw on 。 (nats)              |     2.9538 |     2.9971 |     3.0610 |    -0.0433 |    +0.0639 |    +0.1072
+  Entropy H_raw on other (nats)          |     2.7720 |     2.7842 |     2.7978 |    -0.0122 |    +0.0136 |    +0.0258
+  NLL overall on stock (nats)            |     2.3700 |     2.3726 |     2.3844 |    -0.0026 |    +0.0117 |    +0.0143
+  NLL right after ~ (nats)               |     4.0547 |     4.0690 |     4.1285 |    -0.0143 |    +0.0594 |    +0.0737
+  NLL right after 。 (nats)               |     2.4126 |     2.4175 |     2.4384 |    -0.0048 |    +0.0209 |    +0.0257
+  NLL at actual ~ targets (nats)         |     1.7182 |     1.7275 |     1.7998 |    -0.0093 |    +0.0723 |    +0.0817
+
+========================================================================================
+SAMPLE POEMS — Seeds 1, 2, 3 across 0.5x, 1.0x, 2.0x
+========================================================================================
+
+Seed 1:
+  [0.5x] ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+  [1.0x] ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+  [2.0x] ~月聞你一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+
+Seed 2:
+  [0.5x] ~知音。~一頁一一年一生一影一生一夢一忘。~我也問何年。空如前。~昨日歌。我問冬日夜青。我也愛你。~問冬~星。⏎昨日歌未歸。~星。我也問。我也問。我的聲音。我也聽
+  [1.0x] ~知音。~聞我~一枝頭。我也名。⏎我來。~風來了嗎？一年風過。愛你。~來了嗎？冬日夜青。冬月花兒。輕輕了。~梨年年。梨花。我兒。我來。~唱我的名字。␣聲。我也在的
+  [2.0x] ~知音。為一做一樣，她給我，你是歌。你在。~我也問我，聽見我，愛你。~聽我聽我聽我聽我聽我也愛你。~問我~星。␣雨來者~華衣兒。為人間。␣那麼長。␣都有妳的。~清
+
+Seed 3:
+  [0.5x] ~如在。如初。你的歲兒嗎？我是誰是我的。我是誰是誰。我是誰。也是我的。。我也。我唱妳。我是。我愛妳。我的。我也愛妳␣~誰答？我是我是誰嗎？第一月是誰。我是我是我的
+  [1.0x] ~如在。如初。你的歲兒嗎？我是誰是我的。我是誰是誰。我是誰。也是我的。。我也。我唱妳。我是。我愛妳。我的。我也愛妳␣~誰答？我是我是誰嗎？第一月是誰。我是我是我的
+  [2.0x] ~如在。如初。你的歲兒嗎？你是誰是我的。我是誰是誰。我是誰。也是我的。。我也。你唱我。這一天。愛我。是誰的。誰的。␣誰的答兒。誰是誰說嗎？第一月兒。誰說。我是誰的
+
+========================================================================================
+PREREGISTERED VERDICT EVALUATION (rules from PREREG.md)
+========================================================================================
+  M1_stanzas  : FAIL     | mono_pred=False bar_pred=False | mono_opp=False bar_opp=False | arm_sig(>0.200 & CI!=0)=True  | span=-0.125 [-0.490, +0.270]
+  M2_len      : FAIL     | mono_pred=False bar_pred=False | mono_opp=False bar_opp=False | arm_sig(>0.750 & CI!=0)=True  | span=+0.515 [-1.132, +1.997]
+  M3_close    : FAIL     | mono_pred=False bar_pred=False | mono_opp=False bar_opp=False | arm_sig(>1.50 & CI!=0)=False | span=-1.15 [-3.54, +1.40]
+  M4_aini     : PASS     | mono_pred=True  bar_pred=True  | mono_opp=False bar_opp=False | arm_sig(>0.075 & CI!=0)=True  | span=-0.485 [-0.710, -0.265]
+  M5_entropy  : OPPOSITE | mono_pred=False bar_pred=False | mono_opp=True  bar_opp=True  | arm_sig(>0.0200 & CI!=0)=True  | span=+0.1781 [+0.1368, +0.2236]
+
+Summary counts: n_pass=1/5, n_opp=1/5, core_all_pass=False, core_all_opp=False, any_arm_sig=True
+VERDICT: PARTIALLY SUPPORTED
+TRIGGERED: Rule 3 (1/5 passed in predicted direction; not all 3 core stanza metrics reversed)
+
+gate1_post: model.safetensors sha256 = 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 -> PASS
+gate1_post: config.json       sha256 = 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 -> PASS
+
+runtime 112.24 s, peak RSS 1442.4 MB

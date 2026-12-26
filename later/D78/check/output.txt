@@ -1,0 +1,228 @@
+D78 prereg design before and after stop: edaf6c7739b57c621501fecdf78604c7e5d21daba761d49c126a9515320857e2 initial whole-file hash efac8f36ecbaa7f3fa15d4eea5bbf84b7ec85a1fa3aeaa0add5b671726f16cc4
+D78 output token audit ../20261225-burn-D78/brief.md 109 distinct tokens; missing: []
+Found: 1 D78 0 114 D02 35/114 30.7% 7.3% L0 12.9% 480 120 240 78000001 78000120 78000241 78000360 0.85 19200 D31 0.10 D21 50% 10 90% 0.001 20 8 95% 33/114 28.9% 6.9% +22.0 +14.3 +30.0 34/114 29.8% 7.4% +22.5 +14.7 +30.5 +23.4 +15.4 +31.6 25% +10 0.0001 3.5% 7.5% 28.1% 31.6% 41.2% 11.2% 113 14 n30 n84 55 86.0% 88.3% 0.0007 0.6988 26 92 36/128 35/113 1/14 22 3 2 6/128 124/128 33/33 24/31 99.5% 50 6/10 98.4% 7/10 n23 77.6% 10.370% 12.838% n56 59.9% 18/21 100.0% n8 n106 n121 75.7% 75.4% 67.3% 96.7% 94.9% 104/120 86.7% 24/128 18.8% 10.2% 4.2% n62 n25 n40 285594 1e-9 128 49152 3712
+D78 output token audit ../20261225-burn-D78/index_line.txt 12 distinct tokens; missing: []
+Found: D78 36/128 L0 35/114 30.7% 7.3% 12.9% 24/31 3 n8 n106 n121
+D78 output token audit brief.md 118 distinct tokens; missing: []
+Found: 1 D78 0 114 -0 D02 35/114 30.7% 7.3% 12.9% L0 480 120 240 78000001 78000120 78000241 78000360 0.85 19200 D31 0.10 D21 50% 10 90% 0.001 20 8 95% 33/114 28.9% 6.9% +22.0 +14.3 +30.0 34/114 29.8% 7.4% +22.5 +14.7 +30.5 +23.4 +15.4 +31.6 25% +10 0.01 0.0001 10000 3.5% 7.5% 28.1% 31.6% 41.2% 11.2% 113 14 n30 n84 55 86.0% 88.3% 0.0007 0.6988 26 92 36/128 35/113 1/14 22 3 2 6/128 124/128 33/33 50 24/31 99.5% 6/10 98.4% 7/10 n23 77.6% 10.370% 12.838% n56 59.9% 18/21 100.0% n8 n106 n121 75.7% 75.4% 67.3% 96.7% 94.9% 19.7% 40 104/120 86.7% 24/128 18.8% 10.2% 4.2% n62 n25 n40 285594 1e-9 128 49152 3712 n15 n19 n37 n103
+D78 output token audit corrected_index_line.txt 13 distinct tokens; missing: []
+Found: D78 36/128 L0 D02 35/114 30.7% 7.3% 12.9% 24/31 3 n8 n106 n121
+
+Independent stock rerun (run.py; forward.log)
+[0.03s] D78-v 2026-12-25T19:40:20.936168-05:00 all-remaining False PREREG bdc5224c2c739b673d93538e0c005a7de66442216aeedd2874fa90896c850213 weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.05s] torch 2.16.0+cpu threads 1 nice 15
+[4.03s] Stock regenerated [78000001, 78000059, 78000120, 78000121, 78000240, 78000241, 78000300, 78000360, 78000361, 78000480] and independent ritual 20261225; match. 480 distinct and disjoint D31. Scored first 120 of each: 78000001..78000120 and 78000241..78000360, 240 poems ~ at 0.85, 19200 steps.
+[49.95s] D31 independent n23 3497,年,0.7633,4,0.03264
+[49.96s] D31 independent n62 3055,了,0.6340,23,0.00779
+[49.96s] D31 independent n25 2632,見,0.3997,20,0.02500
+[49.96s] D31 independent n40 3693,。,0.5463,3,0.01994
+[49.98s] Independent controls: 20 Gaussian + 8 borrowed, shifts [124, 120, 7, 108, 82, 63, 105, 83]
+[49.99s] Writer directions checked in this pass including real: 644
+[58.64s] poems 1 firings 1375 control interventions 6468 natural max error 1.4988010832439613e-15
+[59.17s] poems 5 firings 5216 control interventions 25694 natural max error 2.4424906541753444e-15
+[93.00s] poems 20 firings 23423 control interventions 104748 natural max error 3.6637359812630166e-15
+[114.42s] poems 40 firings 46549 control interventions 208798 natural max error 3.6637359812630166e-15
+[147.09s] poems 80 firings 94557 control interventions 421450 natural max error 3.6637359812630166e-15
+[195.02s] poems 120 firings 145027 control interventions 649790 natural max error 3.6637359812630166e-15
+[220.82s] poems 160 firings 191606 control interventions 860546 natural max error 3.6637359812630166e-15
+[249.05s] poems 200 firings 239854 control interventions 1081634 natural max error 3.6637359812630166e-15
+[293.83s] poems 240 firings 285594 control interventions 1294274 natural max error 3.6637359812630166e-15
+[293.84s] stock and independent sampler max abs error 3.6637359812630166e-15 pre-MLP read max error 3.552713678800501e-15
+[293.85s] Max abs discrepancies in unnormalized sums: {'totals': 1.1013412404281553e-13, 'off': 1.5916157281026244e-12, 'quarter': 7.460698725481052e-14, 'control_omit': 9.414691248821327e-14}
+[293.86s] Natural and off rerun all 285594 firings; control sums checked 1294274 interventions over 516 stand-ins. Block and firing counts OK.
+[293.98s] A real narrow 33 /128; D02 broad 33 / 114
+[293.98s] B real narrow 35 /128; D02 broad 34 / 114
+[293.98s] pooled real narrow 36 /128; D02 broad 35 / 114
+[293.98s] Narrow output frequencies {'。': 22, '的': 3, '~': 3, '我': 2, '年': 1, '你': 2, '了': 3}
+[294.03s] A→B confirmed 31 min remainder 466 same top only 27 still narrow only 26 both incl support 24 word 6 / 10 structure 18 / 21
+[294.03s] same top but broad: ['n15', 'n19', 'n121'] narrow with changed top: ['n37', 'n103']
+[294.03s] n8 。→~: 75.7% moments, 96.7% of net, remaining 544; off 1.911% on 2.043%, top 我 S1 20.0% W90 42, M 0.00907, transfer False
+[294.03s] n23 一→年: 15.4% moments, 19.9% of net, remaining 755; off 10.370% on 12.838%, top 年 S1 77.6% W90 3, M 0.03181, transfer True
+[294.03s] n56 愛→你: 18.4% moments, 20.8% of net, remaining 1016; off 12.814% on 13.579%, top 你 S1 59.9% W90 12, M 0.01278, transfer True
+[294.03s] n106 。→~: 75.4% moments, 96.7% of net, remaining 550; off 1.967% on 2.047%, top 一 S1 40.1% W90 40, M 0.00651, transfer False
+[294.03s] n121 。→~: 67.3% moments, 94.9% of net, remaining 823; off 1.600% on 1.760%, top ~ S1 19.7% W90 40, M 0.00813, transfer False
+[294.09s] B→A confirmed 31 min remainder 470 same top only 29 still narrow only 26 both incl support 25 word 7 / 10 structure 18 / 21
+[294.09s] same top but broad: ['n8', 'n19', 'n62', 'n121'] narrow with changed top: ['n103']
+[294.09s] n8 。→~: 73.2% moments, 95.5% of net, remaining 575; off 2.215% on 2.380%, top ~ S1 16.9% W90 51, M 0.00973, transfer False
+[294.09s] n23 來→年: 21.4% moments, 16.6% of net, remaining 695; off 11.778% on 14.295%, top 年 S1 75.0% W90 6, M 0.03354, transfer True
+[294.09s] n56 愛→你: 17.8% moments, 19.3% of net, remaining 1003; off 13.413% on 14.228%, top 你 S1 60.5% W90 12, M 0.01347, transfer True
+[294.09s] n106 。→~: 72.1% moments, 95.5% of net, remaining 607; off 2.034% on 2.134%, top 一 S1 35.8% W90 47, M 0.00709, transfer False
+[294.09s] n121 。→~: 61.3% moments, 93.3% of net, remaining 990; off 1.605% on 1.777%, top ~ S1 19.4% W90 39, M 0.00886, transfer False
+[298.15s] random deletion all 3084 / 3100 99.5%
+[298.16s] random deletion structure 2100 / 2100 100.0%
+[298.16s] random deletion word 984 / 1000 98.4%
+[298.17s] Random-deletion sum max error 1.5916157281026244e-12
+[298.43s] Weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 design bdc5224c2c739b673d93538e0c005a7de66442216aeedd2874fa90896c850213
+[298.43s] INDEPENDENT KERNEL CHECK PASS
+
+A→B rechecked against directions.tsv: 27/31 kept the same top, 24/31 both stayed narrow and kept the same top. Not interchangeable.
+n8 exclude 。 target ~ rest top 我 broad remaining 544
+n15 exclude 唱 target 我 rest top 我 broad remaining 1069
+n19 exclude 唱 target 我 rest top 我 broad remaining 621
+n37 exclude 有 target 你 rest top 。 few remaining 1193
+n103 exclude 來 target 了 rest top 我 few remaining 466
+n106 exclude 。 target ~ rest top 一 broad remaining 550
+n121 exclude 。 target ~ rest top ~ broad remaining 823
+
+Table crosswalk (check_tsv.mjs; tsv.log)
+D02 broad A: own vs Gaussian 33/114 (28.9%) vs 158/2280 (6.9%); gap +22.0 pp
+A label null exact probability 7.22274543520766e-13 largest single Gaussian column 15 of 114 largest borrowed 18
+Additional finite paired bootstrap (no simulation), A 95% percentiles, pp 14.2544 30.1316
+D02 broad B: own vs Gaussian 34/114 (29.8%) vs 168/2280 (7.4%); gap +22.5 pp
+B label null exact probability 6.500033530334648e-13 largest single Gaussian column 15 of 114 largest borrowed 20
+Additional finite paired bootstrap (no simulation), B 95% percentiles, pp 14.6491 30.5702
+D02 broad pooled: own vs Gaussian 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp
+D02 broad narrow own vs borrowed: 35/114 (30.7%) vs 118/912 (12.9%)
+D02 broad placebo Gaussian #1 vs others: 4/114 (3.5%) vs 162/2166 (7.5%)
+pooled label null exact probability 8.454018284019976e-14 largest single Gaussian column 15 of 114 largest borrowed 19
+Additional finite paired bootstrap (no simulation), pooled 95% percentiles, pp 15.5702 31.5789
+fresh broad: inert=0 single=25 few=10 broad=78, narrow 35/113 (31.0%)
+fresh context: inert=0 single=1 few=0 broad=13, narrow 1/14 (7.1%)
+fresh multi: inert=0 single=0 few=0 broad=1, narrow 0/1 (0.0%)
+Lower medians: fresh K90 55 eps2 0.6988 shuffled 0.0007
+Broad reads: real 88.3% random 86.0%
+Real vs reference: read class changed [ 'n84' ] multi [ 'n30' ]
+same narrow status 124/128 (96.9%)
+same top on both narrow 33/33 (100.0%)
+All real writes 36/128 (28.1%) narrow {"。":22,"的":3,"~":3,"我":2,"年":1,"你":2,"了":3} loss narrow 6/128 (4.7%)
+D02 broad top quarter narrow own vs Gaussian: 47/114 (41.2%) vs 256/2280 (11.2%)
+A→B own all: discovered 33, confirmed 31, low support 0; transfer 24/31 (77.4%) eligible; 24/128 (18.8%) all directions; random deletion 99.5%
+A→B own word: discovered 10, confirmed 10, low support 0; transfer 6/10 (60.0%) eligible; 6/128 (4.7%) all directions; random deletion 98.4%
+A→B own structure: discovered 23, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions; random deletion 100.0%
+B→A own all: discovered 35, confirmed 31, low support 0; transfer 25/31 (80.6%) eligible; 25/128 (19.5%) all directions
+B→A own word: discovered 13, confirmed 10, low support 0; transfer 7/10 (70.0%) eligible; 7/128 (5.5%) all directions
+B→A own structure: discovered 22, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions
+A→B Gaussian all: discovered 188, confirmed 177, low support 0; transfer 108/177 (61.0%) eligible; 108/2560 (4.2%) all directions
+A→B Gaussian word: discovered 39, confirmed 36, low support 0; transfer 11/36 (30.6%) eligible; 11/2560 (0.4%) all directions
+A→B Gaussian structure: discovered 149, confirmed 141, low support 0; transfer 97/141 (68.8%) eligible; 97/2560 (3.8%) all directions
+B→A Gaussian all: discovered 203, confirmed 177, low support 0; transfer 110/177 (62.1%) eligible; 110/2560 (4.3%) all directions
+B→A Gaussian word: discovered 43, confirmed 36, low support 0; transfer 14/36 (38.9%) eligible; 14/2560 (0.5%) all directions
+B→A Gaussian structure: discovered 160, confirmed 141, low support 0; transfer 96/141 (68.1%) eligible; 96/2560 (3.8%) all directions
+A→B borrowed all: discovered 129, confirmed 120, low support 0; transfer 104/120 (86.7%) eligible; 104/1024 (10.2%) all directions
+A→B borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+A→B borrowed structure: discovered 110, confirmed 103, low support 0; transfer 91/103 (88.3%) eligible; 91/1024 (8.9%) all directions
+B→A borrowed all: discovered 141, confirmed 120, low support 0; transfer 106/120 (88.3%) eligible; 106/1024 (10.4%) all directions
+B→A borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+B→A borrowed structure: discovered 122, confirmed 103, low support 0; transfer 93/103 (90.3%) eligible; 93/1024 (9.1%) all directions
+Original index test: 27/31 kept the top target, 24/31 stayed narrow with that target first.
+TSV CROSSWALK PASS
+
+
+Statistics rerun (audit.py; audit.log)
+D78-v saved tensor audit 2026-12-25T19:59:00.647128-05:00 verification prereg bdc5224c2c739b673d93538e0c005a7de66442216aeedd2874fa90896c850213 weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU one thread, nice 15
+brief.md literal unique numeric tokens 109 missing []
++10 +14.3 +14.7 +15.4 +22.0 +22.5 +23.4 +30.0 +30.5 +31.6 0 0.0001 0.0007 0.001 0.10 0.6988 0.85 1 1/14 10 10.2% 10.370% 100.0% 104/120 11.2% 113 114 12.838% 12.9% 120 124/128 128 14 18.8% 18/21 19200 1e-9 2 20 22 24/128 24/31 240 25% 26 28.1% 28.9% 285594 29.8% 3 3.5% 30.7% 31.6% 33/114 33/33 34/114 35/113 35/114 36/128 3712 4.2% 41.2% 480 49152 50 50% 55 59.9% 6.9% 6/10 6/128 67.3% 7.3% 7.4% 7.5% 7/10 75.4% 75.7% 77.6% 78000001 78000120 78000241 78000360 8 86.0% 86.7% 88.3% 90% 92 94.9% 95% 96.7% 98.4% 99.5% D02 D21 D31 D78 L0 n106 n121 n23 n25 n30 n40 n56 n62 n8 n84
+index_line.txt literal unique numeric tokens 12 missing []
+12.9% 24/31 3 30.7% 35/114 36/128 7.3% D78 L0 n106 n121 n8
+CORRECTED brief.md literal unique numeric tokens 118 missing from original []
++10 +14.3 +14.7 +15.4 +22.0 +22.5 +23.4 +30.0 +30.5 +31.6 -0 0 0.0001 0.0007 0.001 0.01 0.10 0.6988 0.85 1 1/14 10 10.2% 10.370% 100.0% 10000 104/120 11.2% 113 114 12.838% 12.9% 120 124/128 128 14 18.8% 18/21 19.7% 19200 1e-9 2 20 22 24/128 24/31 240 25% 26 28.1% 28.9% 285594 29.8% 3 3.5% 30.7% 31.6% 33/114 33/33 34/114 35/113 35/114 36/128 3712 4.2% 40 41.2% 480 49152 50 50% 55 59.9% 6.9% 6/10 6/128 67.3% 7.3% 7.4% 7.5% 7/10 75.4% 75.7% 77.6% 78000001 78000120 78000241 78000360 8 86.0% 86.7% 88.3% 90% 92 94.9% 95% 96.7% 98.4% 99.5% D02 D21 D31 D78 L0 n103 n106 n121 n15 n19 n23 n25 n30 n37 n40 n56 n62 n8 n84
+CORRECTED corrected_index_line.txt literal unique numeric tokens 13 missing from original []
+12.9% 24/31 3 30.7% 35/114 36/128 7.3% D02 D78 L0 n106 n121 n8
+Preregistration before append efac8f36ecbaa7f3fa15d4eea5bbf84b7ec85a1fa3aeaa0add5b671726f16cc4 now f21384c7f8fdb005e9c9ac41ed8dead9c2d9e8fc60b96cf7a78479b818ecd7f9 locked design edaf6c7739b57c621501fecdf78604c7e5d21daba761d49c126a9515320857e2
+poems.tsv sha256 a992b6a76ac2570444b6e6d1dd974491e50b5c44d9dac44a2b4e3e71602cfa56
+scored.tsv sha256 542487d170a011fb678be85b01baa874afe94cc8c61af34129905ea977285f2c
+census.tsv sha256 4fe86fd89c4dac559e43734a0a74b2c0ec1cbb7a12e9990c726d9899cf5ac4fe
+by_char.tsv sha256 c3cd9f6e7a9634742ecbc483f04483516249fe4fc3a858f785239c74f244f3a5
+directions.tsv sha256 672a1f885be2a432cb124847902f74ea0089405549eeba9a842bdea68774bb2d
+read_controls.tsv sha256 d6204df645650198315b7824539e91c198974b0e0a403409b14c402eb9cdbfe8
+reviewed output.txt sha256 7f27e7a5d06237844349c32cfcbe8abe770be2535bda1f442c82f98190a6177d
+reviewed analyze.py sha256 e583f030ae04307bfd1d6de8fa2a801cfd17219be4b8d2386c5ca15045364e98
+reviewed report.py sha256 3dd39d5c2aff1f1b0c3714e9e685b2ea89c980b4d85499042db7793d0f683448
+reviewed measures.pt sha256 7b0004844e6f8b90d48051627a81beb4f0c2a0e756b75a4d02c574e269f1645d
+reviewed brief.md sha256 92af4ba89535313b529db632cd33c8ff4261b8ea1447fbad881c0faa5b1436ff
+reviewed index_line.txt sha256 715ade52e56fbeadb96d43750aba8b73f70615ec4f7ecf9525a3974743c82be8
+D78 receipt 9 D31 n23 moments,top,S1,W90,M reproduced: 3497,年,0.7633,4,0.03264
+D78 receipt 10 D31 n62 moments,top,S1,W90,M reproduced: 3055,了,0.6340,23,0.00779
+D78 receipt 11 D31 n25 moments,top,S1,W90,M reproduced: 2632,見,0.3997,20,0.02500
+D78 receipt 12 D31 n40 moments,top,S1,W90,M reproduced: 3693,。,0.5463,3,0.01994
+D78 receipt 13 Preregistered runtime fallback: 480 generated, 240 analyzed (120 per set). First sweep stopped after 16/128 progress marker at 433.2 s; no partial effects used.
+D78 receipt 15 A seeds 78000001..78000120, 120 poems
+D78 receipt 16 B seeds 78000241..78000360, 120 poems
+D78 receipt 17 240 unique stock poems; 0 overlaps D31; prompt ~, temperature 0.85, 80 draws, positions 0..79, 19200 positions
+D78 receipt 19 stock vs D31 kernel: max abs sampler, activation, reconstructed read errors 5.55e-16, 0, 0
+D78 receipt 20 24 full prefix checks each: off,own,Gaussian,borrowed worst errors 8.33e-16, 9.71e-16, 1.22e-15, 1.55e-15
+D78 receipt 21 Natural reinsertion: 285594 firings x 29 directions plus off; worst abs error 1.221e-15; vs stock tolerance 1e-9 PASS
+D78 receipt 23 D78 | 128 L0 units, 384 output characters. ⏎ newline, ␣ space. Structure: 。~，？！⏎␣. Word: other characters.
+D78 receipt 24 D02 read: >0.10 × maximum; K90 covers 90% of firing inputs. Detector: >=90% share and recall, top by mean, support >=5. Context eps2 <0.50 or gated. Multi K90 <=10, broad >10 among remaining.
+D78 receipt 25 D31 write: fixed D21 threshold, mean signed (natural minus off here) from full sampler with copying and id 1 masked. M = positive mass of mean, S1 = largest share, W90 = number for 90%.
+D78 receipt 26 M <0.001 inert, else S1 >=0.50 (50%) single, else W90 <=10 few, else broad. Single or few = narrow. 20 Gaussian and 8 borrowed matched in norm, moments, strengths.
+D78 receipt 27 Classifier fixtures (constructed, not observations): detector, silent; inert, single, few, broad PASS
+D78 receipt 43 PRIMARY D31 gates: P1 >=25% narrow. P2 p<0.01 AND lower 95% limit >+10 pp. D02 broad only.
+D78 receipt 44 Within-neuron label test, 10000 permutations one-sided, +1 correction; paired neuron bootstrap 10000 draws, percentile interval, seed 78051.
+D78 receipt 133 Confirmed = narrow and same top y in both halves. Eligible = >= 50 moments after dropping that cue. Transfer = still narrow with y first.
+D78 receipt 134 A→B matched deletion: average of 100 random same-count deletions per eligible confirmed real writer, seed 78071. No power call under 5 eligible confirmed.
+read Counter({'broad': 113, 'context': 14, 'multi': 1}) lower median K90 55 eps2 0.6988
+read_A Counter({'broad': 115, 'context': 12, 'multi': 1}) lower median K90 57 eps2 0.7074
+read_B Counter({'broad': 113, 'context': 13, 'multi': 2}) lower median K90 47 eps2 0.7078
+read_frozen Counter({'broad': 113, 'context': 14, 'multi': 1}) lower median K90 56 eps2 0.6988
+Median conventions k90 lower (=D02 torch.median) 55 midpoint 55.5
+Median conventions eps lower (=D02 torch.median) 0.698784951453306 midpoint 0.7008193603711722
+Fresh pooled broad 113/128 88.3% changed from D02 ['n84'] multi ['n30']
+Random read directions 8 x 128 Counter({'broad': 881, 'context': 143}) broad 86.0% shuffle eps2 0.0007 midpoint 0.0007788892263654867
+D02 broad A: own vs Gaussian 33/114 (28.9%) vs 158/2280 (6.9%); gap +22.0 pp [+14.3, +30.0], p=0.0001 exact p 7.2227454e-13 MC >= observed 0 gates (True, True)
+D02 broad B: own vs Gaussian 34/114 (29.8%) vs 168/2280 (7.4%); gap +22.5 pp [+14.7, +30.5], p=0.0001 exact p 6.5000335e-13 MC >= observed 0 gates (True, True)
+D02 broad pooled: own vs Gaussian 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp [+15.4, +31.6], p=0.0001 exact p 8.4540183e-14 MC >= observed 0 gates (True, True)
+D78 registered verdict: SUPPORTED
+all placebo Gaussian #1 vs others: 7/128 (5.5%) vs 192/2432 (7.9%); gap -2.4 pp [-6.0, +1.6], p=0.8924
+D02 broad narrow own vs Gaussian: 35/114 (30.7%) vs 166/2280 (7.3%); gap +23.4 pp [+15.7, +31.5], p=0.0001
+D02 broad narrow own vs borrowed: 35/114 (30.7%) vs 118/912 (12.9%); gap +17.8 pp [+9.8, +26.1], p=0.0001
+D02 broad placebo Gaussian #1 vs others: 4/114 (3.5%) vs 162/2166 (7.5%); gap -4.0 pp [-7.2, -0.2], p=0.9728
+fresh broad placebo Gaussian #1 vs others: 4/113 (3.5%) vs 156/2147 (7.3%); gap -3.7 pp [-6.9, +0.1], p=0.9699
+D02 broad top quarter narrow own vs Gaussian: 47/114 (41.2%) vs 256/2280 (11.2%); gap +30.0 pp [+22.0, +38.2], p=0.0001
+D02 broad top quarter narrow own vs borrowed: 47/114 (41.2%) vs 156/912 (17.1%); gap +24.1 pp [+15.6, +32.7], p=0.0001
+D02 broad top quarter placebo Gaussian #1 vs others: 9/114 (7.9%) vs 247/2166 (11.4%); gap -3.5 pp [-8.0, +1.4], p=0.9191
+all top quarter placebo Gaussian #1 vs others: 12/128 (9.4%) vs 282/2432 (11.6%); gap -2.2 pp [-6.8, +2.8], p=0.8204
+All fixed-seed paired intervals and label-test p-values matched, including separate pooled and descriptive Monte Carlo draws.
+Exploratory A Gaussian columns all fail P1? True range 3 15 borrowed shift range 11 18 of 114
+Exploratory B Gaussian columns all fail P1? True range 2 15 borrowed shift range 11 20 of 114
+Exploratory pooled Gaussian columns all fail P1? True range 3 15 borrowed shift range 11 19 of 114
+Writes Counter({'broad': 92, 'single': 26, 'few': 10}) narrow 36/128 (28.1%) loss 6/128 (4.7%)
+Real narrow targets Counter({'。': 22, '的': 3, '~': 3, '了': 3, '我': 2, '你': 2, '年': 1})
+D31 vs D78 same narrow/not 124/128 (96.9%) same top among double narrow 33/33 (100.0%)
+multi 0/1 (0.0%)
+broad 35/113 (31.0%)
+context 1/14 (7.1%)
+10-poem block bootstrap 1000 draws 114 block interval [28.1%, 31.6%]
+10-poem block bootstrap 1000 draws 128 block interval [25.0%, 28.9%]
+A→B real confirmed 31 min remaining 276 same target alone 27/31 (87.1%) narrow AND same target 24/31 (77.4%)
+A→B same target but no longer narrow n15 我 → 我 broad S1 49.4% W90 23
+A→B same target but no longer narrow n19 我 → 我 broad S1 46.8% W90 35
+A→B same target but no longer narrow n121 ~ → ~ broad S1 19.7% W90 40
+A→B own all: discovered 33, confirmed 31, low support 0; transfer 24/31 (77.4%) eligible; 24/128 (18.8%) all directions
+same-count random retention all 99.5% 100 trials each
+A→B own word: discovered 10, confirmed 10, low support 0; transfer 6/10 (60.0%) eligible; 6/128 (4.7%) all directions
+same-count random retention word 98.4% 100 trials each
+A→B own structure: discovered 23, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions
+same-count random retention structure 100.0% 100 trials each
+A→B Gaussian all: discovered 188, confirmed 177, low support 0; transfer 108/177 (61.0%) eligible; 108/2560 (4.2%) all directions
+A→B Gaussian word: discovered 39, confirmed 36, low support 0; transfer 11/36 (30.6%) eligible; 11/2560 (0.4%) all directions
+A→B Gaussian structure: discovered 149, confirmed 141, low support 0; transfer 97/141 (68.8%) eligible; 97/2560 (3.8%) all directions
+A→B borrowed all: discovered 129, confirmed 120, low support 0; transfer 104/120 (86.7%) eligible; 104/1024 (10.2%) all directions
+A→B borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+A→B borrowed structure: discovered 110, confirmed 103, low support 0; transfer 91/103 (88.3%) eligible; 91/1024 (8.9%) all directions
+n8 。→~ B cue fraction 75.7% share 96.7% removed; remaining S1 20.0%, off→on 1.911%→2.043%
+n23 一→年 B cue fraction 15.4% share 19.9% removed; remaining S1 77.6%, off→on 10.370%→12.838%
+n56 愛→你 B cue fraction 18.4% share 20.8% removed; remaining S1 59.9%, off→on 12.814%→13.579%
+n106 。→~ B cue fraction 75.4% share 96.7% removed; remaining S1 40.1%, off→on 1.967%→2.047%
+n121 。→~ B cue fraction 67.3% share 94.9% removed; remaining S1 19.7%, off→on 1.600%→1.760%
+B→A real confirmed 31 min remaining 302 same target alone 29/31 (93.5%) narrow AND same target 25/31 (80.6%)
+B→A same target but no longer narrow n8 ~ → ~ broad S1 16.9% W90 51
+B→A same target but no longer narrow n19 我 → 我 broad S1 44.7% W90 36
+B→A same target but no longer narrow n62 了 → 了 broad S1 48.2% W90 36
+B→A same target but no longer narrow n121 ~ → ~ broad S1 19.4% W90 39
+B→A own all: discovered 35, confirmed 31, low support 0; transfer 25/31 (80.6%) eligible; 25/128 (19.5%) all directions
+B→A own word: discovered 13, confirmed 10, low support 0; transfer 7/10 (70.0%) eligible; 7/128 (5.5%) all directions
+B→A own structure: discovered 22, confirmed 21, low support 0; transfer 18/21 (85.7%) eligible; 18/128 (14.1%) all directions
+B→A Gaussian all: discovered 203, confirmed 177, low support 0; transfer 110/177 (62.1%) eligible; 110/2560 (4.3%) all directions
+B→A Gaussian word: discovered 43, confirmed 36, low support 0; transfer 14/36 (38.9%) eligible; 14/2560 (0.5%) all directions
+B→A Gaussian structure: discovered 160, confirmed 141, low support 0; transfer 96/141 (68.1%) eligible; 96/2560 (3.8%) all directions
+B→A borrowed all: discovered 141, confirmed 120, low support 0; transfer 106/120 (88.3%) eligible; 106/1024 (10.4%) all directions
+B→A borrowed word: discovered 19, confirmed 17, low support 0; transfer 13/17 (76.5%) eligible; 13/1024 (1.3%) all directions
+B→A borrowed structure: discovered 122, confirmed 103, low support 0; transfer 93/103 (90.3%) eligible; 93/1024 (9.1%) all directions
+Tables verified: census.tsv 128, by_char.tsv 49152, directions.tsv 3712, read_controls.tsv 1152. Frozen vs fresh and direction axes cross-checked.
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verification design bdc5224c2c739b673d93538e0c005a7de66442216aeedd2874fa90896c850213
+RECOUNT PASS; duration 92.15
+
+Live stock hash 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 original D78 output 7f27e7a5d06237844349c32cfcbe8abe770be2535bda1f442c82f98190a6177d verifier design bdc5224c2c739b673d93538e0c005a7de66442216aeedd2874fa90896c850213
+VERDICT.json syntax, fields, corrected brief headings and index length OK.

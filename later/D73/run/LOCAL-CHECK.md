@@ -1,0 +1,3 @@
+# D73 local specificity check — 2026-12-25 19:24 EST
+
+Exploratory control specified after seeing the registered results. No new name, metric threshold, refit or change to the sealed PREREG. Since the registered cue intervention acts at every 。 (including any earlier in that prefix), check just the first 愛你。 in each held-out page that contains one in the scored positions. One measurement per eligible poem. Compare the original all-。 cue intervention to deleting the same predecessor score only at that final 。 and only for the link to the immediately preceding 你. Expect a similar effect; if not, explain that the earlier edits matter. Verify unchanged earlier predictions, report P(~) and poem uncertainty. This is NOT a new held-out test. Do not use it to change the verdict.

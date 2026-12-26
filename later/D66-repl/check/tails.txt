@@ -1,0 +1,57 @@
+Independent conditional tests; original bar 0.000520833333
+START ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START runs/20261225-burn-D66-repl/PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7
+START runs/20261225-burn-D66-repl-v/PREREG.md 61968b2892fdc379989f548091305298bf5fa84a7c73445b05bd2baf6d3e6316
+START D66-repl v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 both receipts verified
+Target file hashes agree with receipts, prereg predates code and retained results by mtimes. Not proof of blindness.
+Exact-bin replication peeled=False row 7 [0.000011668412, 0.000011794290] counts 875538591..884983816 / 75034937795400
+  diagnostic own p, scale=16384, 879093487..883831513 / 75034937795400; pass=True
+Exact-bin replication peeled=False row 88 [0.000321341656, 0.000323116109] counts 387246939761602379..389385320913090340 / 1205094116366753976000
+  diagnostic own p, scale=16384, 387819453632830142..388888938846028627 / 1205094116366753976000; pass=True
+Exact-bin replication peeled=False row 30 [0.001211704482, 0.001213786007] counts 275515668..275988962 / 227378599380
+  diagnostic own p, scale=16384, 275627900..275868552 / 227378599380; pass=False
+Exact-bin replication peeled=True row 88 [0.140393578470, 0.140934838126] counts 290866961..291988341 / 2071796760
+  diagnostic own p, scale=16384, 291073560..291629818 / 2071796760; pass=False
+Exact-bin replication peeled=True row 30 [0.000601126508, 0.000602407152] counts 117242502..117492276 / 195037983360
+  diagnostic own p, scale=16384, 117296421..117424709 / 195037983360; pass=False
+Local flags: 376 Han, 10 nearest other Han using rank, (T+0.5)/(median+0.5)<=0.75: 34 唱妳青白她姊久頭妹髮老識絲很小兮寸燈戲夕貓四照完情漢草換喊姐盞繡幸債
+兒 T=543 median=569.5 ratio=0.9535 local=False
+妳 T=234 median=345.0 ratio=0.6787 local=True
+她 T=90 median=132.5 ratio=0.6805 local=True
+姊 T=19 median=59.0 ratio=0.3277 local=True
+妹 T=8 median=47.5 ratio=0.1771 local=True
+女 T=33 median=39.0 ratio=0.8481 local=False
+娘 T=42 median=45.0 ratio=0.9341 local=False
+童 T=12 median=12.0 ratio=1.0000 local=False
+姐 T=4 median=11.0 ratio=0.3913 local=True
+hard tested 93 best 7 pass [7, 88]
+  row 7 6/9 妳她姊妹女姐 p=7635988/208430382765 = 0.000036635676, adjusted p=0.00351702
+local tested 94 best 7 pass []
+  row 7 5/9 妳她姊妹姐 p=3062412475/5702204909041 = 0.000537057599, adjusted p=0.05155753
+raw-id tested 94 best 7 pass [7]
+  row 7 5/9 妳她姊妹姐 p=410371151/1046137159680 = 0.000392272798, adjusted p=0.03765819
+omit 妳 p=0.000313807514 Bonf96 pass=True
+omit 她 p=0.000425009172 Bonf96 pass=True
+omit 姊 p=0.000171043051 Bonf96 pass=True
+omit 妹 p=0.000171043051 Bonf96 pass=True
+omit 女 p=0.000171043051 Bonf96 pass=True
+omit 姐 p=0.000349422668 Bonf96 pass=True
+omit 姊妹姐 p=0.007542992402 Bonf96 pass=False
+omit 妳她 p=0.003198138277 Bonf96 pass=False
+primary matched pseudo-tags seed 6602503 [2, 1, 3, 1, 0, 0, 1, 1] lesion size 6
+  synthetic keep=1.00 mean=0.8695 passed=0/4000 (0.000%)
+  synthetic keep=0.75 mean=3.4170 passed=216/4000 (5.400%)
+  synthetic keep=0.50 mean=6.2105 passed=3787/4000 (94.675%)
+exploratory raw-ID matched pseudo-tags seed 6602503 [2, 1, 2, 2, 0, 0, 1, 1] lesion size 6
+  synthetic keep=1.00 mean=0.8183 passed=1/4000 (0.025%)
+  synthetic keep=0.75 mean=3.4198 passed=298/4000 (7.450%)
+  synthetic keep=0.50 mean=6.2030 passed=3783/4000 (94.575%)
+Target-only routine replay for their cross-phase rounding: 1528 channel probabilities worst abs diff 7.916e-14
+END ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END runs/20261225-burn-D66-repl/PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7
+END runs/20261225-burn-D66-repl-v/PREREG.md 61968b2892fdc379989f548091305298bf5fa84a7c73445b05bd2baf6d3e6316
+END D66-repl v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 both receipts verified
+Target file hashes agree with receipts, prereg predates code and retained results by mtimes. Not proof of blindness.
+TAILS AND CONTROLS OK 11.10s

@@ -1,0 +1,76 @@
+D66-repl-v audit of runs/20261225-burn-D66-repl vs runs/20261225-xmas-D66
+START ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START runs/20261225-burn-D66-repl/PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7
+START runs/20261225-burn-D66-repl-v/PREREG.md 61968b2892fdc379989f548091305298bf5fa84a7c73445b05bd2baf6d3e6316
+START D66-repl v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 both receipts verified
+Target file hashes agree with receipts, prereg predates code and retained results by mtimes. Not proof of blindness.
+Stock ritual replay seed 20261225 matches. No inferential use.
+D66 vs own fit: 384/384 match except untested phrase annotation; D15 count+1 & descriptors match.
+Own fit vs replication: labels and all 6 quantiles agree 382/382; 1528 probabilities worst abs diff 5.7856e-14
+Census raw F32 read via stock model: 57330 ~ 1689 376 Han; totals {'NONE': 2, 'WIDE': 6, 'in line': 332, 'DEFICIT likely': 10, 'DEFICIT solid': 19, 'deficit?': 11, 'EXCESS likely': 2, 'EXCESS solid': 2}
+Deficits 29 唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸 solid 19 excess 4 個酒杯滴
+Doubtful 11 wide 6 hand-set 2
+Losses=876.62238979 -> 876.6, gains=37.0; 唱=203.6
+Row 7 兒妳她姊妹女娘童姐: 妳她姊妹女姐 6/9 vs 23/362 judged Han outside; not 兒娘童
+Row 88 兒誰君人她姊妹女娘吾貓子童姐 calls 她姊妹女貓姐 unshared 貓
+row 7 loss of solidity on doubling variance 女
+Focal T=388 vs omitted S=642.0 differential 254.0/876.6 = 28.98%
+兒 T=543 place=576.1848 deficit P=0.02973786, doubled=0.02966759 in line
+妳 T=234 place=346.8740 deficit P=0.99999299, doubled=0.99321564 DEFICIT solid
+她 T=90 place=132.1291 deficit P=0.99998430, doubled=0.98369347 DEFICIT solid
+姊 T=19 place=58.0000 deficit P=1.00000000, doubled=1.00000000 DEFICIT solid
+妹 T=8 place=49.0000 deficit P=1.00000000, doubled=1.00000000 DEFICIT solid
+女 T=33 place=46.0000 deficit P=0.99202423, doubled=0.68412764 DEFICIT likely
+娘 T=42 place=43.0000 deficit P=0.02189147, doubled=0.01528155 in line
+童 T=12 place=12.0000 deficit P=0.00410542, doubled=0.00507020 in line
+姐 T=4 place=10.0000 deficit P=0.99999990, doubled=0.99825668 DEFICIT solid
+eligible eighths [46, 47, 46, 47, 46, 46, 47, 46] after removing all row 7 without rebucketing [44, 46, 43, 46, 46, 46, 46, 45]
+D66 source lines 438-466 (selected):
+438 DEFICITS, step 1: 93 rows with 3 or more judged characters; bar 0.00052; passes: [7, 88]
+439    row  7 girls and women, children                    n  9  mean P 0.672  p 0.00005 PASS  妳她姊妹女姐
+440    row 88 living beings (people and a cat)             n 14  mean P 0.439  p 0.00045 PASS  她姊妹女貓姐
+455 DEFICITS, step 2: 91 rows with 3 or more judged characters; bar 0.00052; passes: none
+456    row 30 clothes                                      n  7  mean P 0.528  p 0.00055   青絲繡
+466 EXCESSES, step 1: 93 rows with 3 or more judged characters; bar 0.00052; passes: none
+670    P1a row 7 passes: yes
+671    P1b no second row after peeling: yes
+Anchor stream 20261225010
+Anchor deficit eligible 93 passes [7, 88]
+  row 7 0/20000 p=0.00005
+  row 88 8/20000 p=0.00045
+  row 30 31/20000 p=0.00160
+Anchor peeled eligible 91 passes []
+  row 30 10/20000 p=0.00055
+  row 8 78/20000 p=0.00395
+  row 39 153/20000 p=0.00770
+Anchor excess eligible 93 passes []
+  row 59 165/20000 p=0.00830
+  row 44 203/20000 p=0.01020
+  row 46 236/20000 p=0.01185
+Old rows at publication precision all match. v1 [7] fails; v2 [7,88] then [] succeeds.
+Fresh simulations 400000 per stage, seeds 6602501, 6602502, plus-one
+deficit 93 match; 0.05/96 passes [7, 88] 0.05/192 passes [7]
+  row 7 mean=0.6719707 hits=5/400000 plus-one p=0.000015000 from tolerance vs naive >= 0
+  row 88 mean=0.4392582 hits=138/400000 plus-one p=0.000347499 from tolerance vs naive >= 0
+  row 30 mean=0.5280341 hits=498/400000 plus-one p=0.001247497 from tolerance vs naive >= 0
+excess 93 match; 0.05/96 passes [] 0.05/192 passes []
+  row 59 mean=0.0885815 hits=3443/400000 plus-one p=0.008609978 from tolerance vs naive >= 0
+  row 44 mean=0.1954794 hits=4066/400000 plus-one p=0.010167475 from tolerance vs naive >= 0
+  row 46 mean=0.1049985 hits=5115/400000 plus-one p=0.012789968 from tolerance vs naive >= 0
+  row 30 mean=0.0035468 hits=127918/400000 plus-one p=0.319796701 from tolerance vs naive >= 0
+  row 88 mean=0.0004654 hits=399309/400000 plus-one p=0.998272504 from tolerance vs naive >= 0
+  row 7 mean=0.0000448 hits=399933/400000 plus-one p=0.999832500 from tolerance vs naive >= 0
+peeled 91 match; 0.05/96 passes [] 0.05/192 passes []
+  row 30 mean=0.5280341 hits=230/400000 plus-one p=0.000577499 from tolerance vs naive >= 0
+  row 8 mean=0.4646390 hits=1570/400000 plus-one p=0.003927490 from tolerance vs naive >= 0
+  row 39 mean=0.3062004 hits=2855/400000 plus-one p=0.007139982 from tolerance vs naive >= 0
+  row 88 mean=0.1836454 hits=56166/400000 plus-one p=0.140417149 from tolerance vs naive >= 0
+All eligible MC rows and exclusions match scan.tsv
+END ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END runs/20261225-burn-D66-repl/PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7
+END runs/20261225-burn-D66-repl-v/PREREG.md 61968b2892fdc379989f548091305298bf5fa84a7c73445b05bd2baf6d3e6316
+END D66-repl v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 both receipts verified
+Target file hashes agree with receipts, prereg predates code and retained results by mtimes. Not proof of blindness.
+INDEPENDENT CORE OK 23.09s

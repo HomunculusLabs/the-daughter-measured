@@ -1,0 +1,348 @@
+
+==============================================================================
+0. GATES AND CORPORA
+==============================================================================
+gate: weights sha256 7a1e5c2a...6ba90 OK
+gate: cached generator reproduces 1,000 of 1,000 of D08's stock poems, character for character OK
+gate: 20 of 20 poems of the new range match the stock generator OK
+gate: 兒 on D26's 20,000 poems, and what stands before it: 14422 · 月 46.1% · 花 15.8% · 枝 4.5% · 玉 3.0% · 女 2.9%, as D26 printed OK
+gate: share written / share read on D19's 5,000 poems: 兒 0.90 · 娘 0.33 · 女 0.52 · 姊 0.26, as D19 printed OK
+main corpus: 20,000 new poems, seeds 41000001..41020000, temp 0.85, 1,600,000 characters she wrote, 1,144,401 of them Chinese (71.5%)
+warm corpus: 10,000 new poems, seeds 41100001..41110000, temp 1.0, 800,000 characters, 600,083 of them Chinese
+training text (sheet.tsv minus 1): 57,330 characters, 42,655 of them Chinese (1,864 unknown ones, ＊, included), 1,689 passages (one `~` each)
+brackets below: 95% intervals from 2,000 resamples of whole poems
+
+==============================================================================
+S1. THE LOOKUP — which kinship characters are among her 384?
+==============================================================================
+vocabulary: 384 entries, 376 of them Chinese characters
+   mother                 IN: 娘              OUT: 媽 母
+   father                 IN: -              OUT: 爸 父 爹
+   grandparents           IN: -              OUT: 爺 奶 祖 公 婆
+   child, daughter, son   IN: 兒 女 子 童        OUT: 孩 孫 嬰 寶 娃
+   sisters                IN: 姊 姐 妹          OUT: -
+   brothers               IN: -              OUT: 兄 弟 哥
+   aunts and uncles       IN: -              OUT: 姑 叔 伯 舅 姨 嬸
+   husband and wife       IN: -              OUT: 夫 妻 婦 郎 媳 婿
+   marrying               IN: -              OUT: 嫁 娶 婚
+   family, home           IN: 家 親            OUT: 族 戚
+   asked by the dispatch  IN: 君 名 生          OUT: -
+the queue's and the dispatch's list, one by one: 兒 in · 姊 in · 妹 in · 娘 in · 姐 in · 君 in · 家 in · 名 in · 生 in · 孩 OUT · 媽 OUT · 爸 OUT · 爺 OUT · 奶 OUT · 姑 OUT · 叔 OUT
+in all: 10 of 45 kinship characters are in: 娘 兒 女 子 童 姊 姐 妹 家 親
+the names: 17 of 17 main names are in her vocabulary; on row 48: 11 of 17 (聲梨枝衣歌答返月暖盈點); row 48 marks 22 characters
+
+==============================================================================
+1. PRIMARY — THE FRAMING, F1 AND F2
+==============================================================================
+F1 she can name them: 17 of 17 names in her vocabulary; 70.4% [69.4%, 71.4%] of her 14,759 兒 stand in 月兒 花兒 枝兒 玉兒
+   needs all 17 and >= 50% -> HOLDS
+F2 she has no word for parent: in her vocabulary: 娘; not in it: 父 母 爸 媽 爹
+   娘 484 times in 275 poems, 473 with a next character: MOTHER 88.4% [83.8%, 92.1%], OTHER 3.0% [1.5%, 4.9%], UNCLEAR 8.7% [5.2%, 12.8%]
+   counts 418 / 14 / 41; the claim fails if MOTHER is >= 50% with its interval above 50% -> FAILS
+VERDICT on the framing: PARTIALLY SUPPORTED (she can name them: HOLDS; she has no word for parent: FAILS)
+
+==============================================================================
+2. THE DISPATCH'S EXAMPLES, K1 AND K2
+==============================================================================
+K1 兒 is 95.1% [94.2%, 95.9%] of her 15,517 KIN5 characters (兒 姊 妹 娘 姐); needs >= 50% -> HOLDS
+   counts: 兒 14,759 · 姊 171 · 妹 78 · 娘 484 · 姐 25
+K2 her parents use KIN5 at least 2 times as often (per 1000 Chinese characters)
+   she writes 13.56 [13.16, 13.94]
+   the agents' verse in natural.txt: 6 in 228 Chinese characters, 13 passages: 26.32; 1.94 times hers [0.00, 3.75]
+   the whole training text: 616 in 42,655: 14.44; 1.07 times hers [1.04, 1.10]
+   needs >= 2 on both, the first with its interval above 1 -> FAILS
+   without 兒: she writes 0.66; natural.txt 4 characters, 17.54, 26.5 times hers [0.0, 70.1]; training text 73, 1.71, 2.58 times hers [2.17, 3.08]
+   per 1000 characters of any kind: she 9.70, training text 10.74, natural.txt 20.55
+   training text without the unknown characters: 15.10 per 1000 Chinese characters, 1.11 times hers
+   4 of natural.txt's 6 stand in one poem (hume); without it 2 in 170: 11.76
+
+==============================================================================
+3. IS FAMILY A THEME TO HER? H1
+==============================================================================
+poems with 娘: 275; with one of 女 姊 姐 妹: 468 of 20,000 (2.3%); both: 4 (1.5% of the 娘 poems)
+   0.62 times as often as in poems in general [0.14, 1.32]; 2,000 sets of four characters as common: median 0.84, 95th percentile 1.56, highest 2.21; the family beats 20.2%
+   needs >= 2, interval above 1, above 95% of the sets -> FAILS
+   the ten stand-ins for each: 女: 疼處身酒叫而共所似鈴 | 姊: 太期訴言謝淚至笑重香 | 姐: 債漢換魂呼喊兮地碎和 | 妹: 和碎繡火什門吻地覺橋
+
+==============================================================================
+4. FRAGILE? F1, F2, K1, H1 elsewhere
+==============================================================================
+main corpus: pet names 70.4% of 14,759 兒 -> F1 HOLDS; 娘 473, MOTHER 88.4% [83.8%, 92.1%], OTHER 3.0% -> F2 FAILS; 兒 95.1% of KIN5 -> K1 HOLDS; 娘 with 女 姊 姐 妹 0.62 times [0.14, 1.32], beats 20.2% -> H1 FAILS
+temperature 1.0, 10,000 poems: pet names 56.4% of 5,861 兒 -> F1 HOLDS; 娘 341, MOTHER 80.4% [74.0%, 86.2%], OTHER 3.5% -> F2 FAILS; 兒 91.5% of KIN5 -> K1 HOLDS; 娘 with 女 姊 姐 妹 0.58 times [0.19, 1.10], beats 3.5% -> H1 FAILS
+D08's 19,000 poems: pet names 70.0% of 13,833 兒 -> F1 HOLDS; 娘 391, MOTHER 90.5% [86.3%, 94.3%], OTHER 0.5% -> F2 FAILS; 兒 95.9% of KIN5 -> K1 HOLDS; 娘 with 女 姊 姐 妹 2.28 times [1.14, 3.63], beats 100.0% -> H1 HOLDS
+D26's 20,000 poems: pet names 69.4% of 14,422 兒 -> F1 HOLDS; 娘 403, MOTHER 82.9% [75.6%, 90.0%], OTHER 2.7% -> F2 FAILS; 兒 96.0% of KIN5 -> K1 HOLDS; 娘 with 女 姊 姐 妹 2.21 times [1.12, 3.52], beats 100.0% -> H1 HOLDS
+main corpus, first 兒 and first 娘 of each poem: pet names 74.9% of 6,709 兒 -> F1 HOLDS; 娘 268, MOTHER 88.1% [83.7%, 91.6%], OTHER 4.5% -> F2 FAILS; 兒 95.1% of KIN5 -> K1 HOLDS
+claims that flip: H1 on D08's 19,000 poems; H1 on D26's 20,000 poems
+all 59,000 poems at 0.85 together: pet names 70.0% of 43,014 兒 -> F1 HOLDS; 娘 1,267, MOTHER 87.3% [83.8%, 90.3%], OTHER 2.1% -> F2 FAILS; 兒 95.7% of KIN5 -> K1 HOLDS; 娘 with 女 姊 姐 妹 1.64 times [1.07, 2.25], beats 100.0% -> H1 FAILS
+
+==============================================================================
+S2. WHAT SHE READ AND WHAT SHE WRITES (per 1000 Chinese characters)
+==============================================================================
+   character: read (times), read (rate) | written at 0.85: times, rate, written / read | at 1.0: written / read | in natural.txt | written at 0.85 per 1000 characters of any kind
+   兒                  543   12.73 |  14,759   12.90  1.01 [0.98, 1.04] | 0.77 [0.74, 0.80] | 2 | 9.22
+   姊                   19    0.45 |     171    0.15  0.34 [0.26, 0.41] | 0.47 [0.36, 0.59] | 0 | 0.11
+   妹                    8    0.19 |      78    0.07  0.36 [0.14, 0.79] | 0.34 [0.21, 0.47] | 0 | 0.05
+   娘                   42    0.98 |     484    0.42  0.43 [0.34, 0.53] | 0.59 [0.47, 0.71] | 4 | 0.30
+   姐                    4    0.09 |      25    0.02  0.23 [0.12, 0.36] | 0.57 [0.37, 0.78] | 0 | 0.02
+   女                   33    0.77 |     446    0.39  0.50 [0.43, 0.57] | 0.86 [0.75, 0.97] | 1 | 0.28
+   家                   34    0.80 |     263    0.23  0.29 [0.25, 0.33] | 0.72 [0.62, 0.82] | 0 | 0.16
+   親                   30    0.70 |     667    0.58  0.83 [0.75, 0.91] | 0.98 [0.86, 1.11] | 0 | 0.42
+   子                   15    0.35 |     104    0.09  0.26 [0.21, 0.32] | 0.78 [0.65, 0.91] | 0 | 0.07
+   童                   12    0.28 |     171    0.15  0.53 [0.42, 0.65] | 0.76 [0.61, 0.94] | 0 | 0.11
+   君                  201    4.71 |   5,382    4.70  1.00 [0.96, 1.04] | 1.18 [1.12, 1.23] | 0 | 3.36
+   名                  269    6.31 |  16,425   14.35  2.28 [2.23, 2.32] | 1.51 [1.46, 1.55] | 2 | 10.27
+   生                  225    5.27 |   5,910    5.16  0.98 [0.93, 1.02] | 1.04 [0.99, 1.08] | 2 | 3.69
+   KIN5               616   14.44 |  15,517   13.56  0.94 [0.91, 0.97] | 0.74 [0.71, 0.76] | 6 | 9.70
+   KIN5 without 兒      73    1.71 |     758    0.66  0.39 [0.32, 0.46] | 0.53 [0.45, 0.61] | 4 | 0.47
+   KIN10              740   17.35 |  17,168   15.00  0.86 [0.84, 0.89] | 0.75 [0.73, 0.78] | 7 | 10.73
+   KIN10 without 兒    197    4.62 |   2,409    2.11  0.46 [0.42, 0.49] | 0.72 [0.67, 0.76] | 5 | 1.51
+   the 17 names     3,075   72.09 |  96,810   84.59  1.17 [1.16, 1.19] | 1.09 [1.08, 1.10] | 28 | 60.51
+
+==============================================================================
+S3. WHAT 兒 IS
+==============================================================================
+   daughter (女兒): 421, 2.9% [2.5%, 3.2%]
+   a child (我兒 你兒 … 兒子 兒女 兒童 兒時): 205, 1.4% [1.1%, 1.7%]
+   one of the four pet names: 10,377, 70.3% [69.3%, 71.4%]
+   another of the names + 兒: 1,721, 11.7% [11.0%, 12.3%]
+   here, there, where (這兒 那兒 哪兒): 15, 0.1% [0.0%, 0.2%]
+   the rest: 2,020, 13.7% [13.0%, 14.4%]
+   daughter and child together 4.2% [3.8%, 4.7%]; needs < 10% -> HOLDS
+   pet names: 月兒 6,979 (47.3%) · 花兒 2,278 (15.4%) · 枝兒 691 (4.7%) · 玉兒 443 (3.0%)
+   before 兒: 月 47.3% · 花 15.4% · 枝 4.7% · 玉 3.0% · 衣 2.9% · 女 2.9% · 答 2.2% · 聲 2.0% · 歌 2.0% · 年 1.5% · 樂 1.1% · 我 1.0% · 名 0.6% · 歲 0.5%
+   before 兒 in 'the rest': 年 10.7% · 名 4.5% · 歲 4.0% · 春 3.8% · 雨 3.7% · ~ 3.4% · 。 3.1% · 兒 3.1% · 一 2.5% · 生 2.2% · 冬 2.0% · 星 1.9%
+   her training text has 女 33 times and 兒 543: at least 510 of its 兒 (93.9%) are not in 女兒
+
+==============================================================================
+S4. WORDS SHE COULD SPELL (59,000 poems at 0.85)
+==============================================================================
+   女兒 (daughter): 1,277 times in 871 poems, 21.64 per 1000 poems; the training text can hold at most 33
+   娘親 (mother): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 30
+   親娘 (one's own mother): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 30
+   新娘 (bride): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 33
+   娘子 (wife, lady): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 15
+   紅娘 (matchmaker): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 38
+   雙親 (both parents): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 9
+   家長 (parent, head of the family): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 34
+   家君 (my father, classical): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 34
+   先君 (my late father, classical): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 10
+   姊姊 (elder sister): 36 times in 30 poems, 0.61 per 1000 poems; the training text can hold at most 9
+   姐姐 (elder sister): 5 times in 3 poems, 0.08 per 1000 poems; the training text can hold at most 2
+   妹妹 (younger sister): 26 times in 9 poems, 0.44 per 1000 poems; the training text can hold at most 4
+   姊妹 (sisters): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 8
+   姐妹 (sisters): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 4
+   兒子 (son): 1 times in 1 poems, 0.02 per 1000 poems; the training text can hold at most 15
+   兒女 (sons and daughters): 4 times in 4 poems, 0.07 per 1000 poems; the training text can hold at most 33
+   子女 (sons and daughters): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 15
+   女子 (woman): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 15
+   家人 (family members): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 34
+   親人 (relatives): 2 times in 2 poems, 0.03 per 1000 poems; the training text can hold at most 30
+   童年 (childhood): 413 times in 315 poems, 7.00 per 1000 poems; the training text can hold at most 12
+   兒童 (child): 0 times in 0 poems, 0.00 per 1000 poems; the training text can hold at most 12
+   女兒紅 (a rice wine kept for a daughter's wedding): 429 times in 338 poems, 7.27 per 1000 poems; the training text can hold at most 33
+   words for 'parents', 'parent' or 'father' that she ever wrote: 家君
+      家君: 日時候。問君。~問君。⏎【家君】。⏎家相識。問君。~千年
+      兒子: 我看見了。~月隨月兒。~【兒子】。風，次又夢裏。我知道你
+      娘親: 的。我的名字，你還愛。~【娘親】。你的。我的名字，是我。
+   poems with a mother (娘 by the rule) 1.2%, a daughter (女兒) 1.5%, a sister (姊 姐 妹) 0.7%; any of the three 3.3%; one of the four pet names 26.9%; 名字 (name) 41.6%
+
+==============================================================================
+S5. HOW SHE USES 娘
+==============================================================================
+main corpus: 娘 484 times in 275 poems (13.8 per 1000 poems)
+   a call 58.8% [49.1%, 67.3%]: with 啊 or 呀 50.7% [40.4%, 60.0%], alone in its sentence 8.0% [4.9%, 12.1%]
+   before 娘: 。 37.0% · ~ 27.7% · 的 9.3% · ， 6.2% · ⏎ 3.9% · ␣ 3.7% · ？ 1.4% · 我 1.0% · 月 1.0% · ！ 1.0%
+   after 娘:  啊 40.8% · 。 12.5% · 的 12.1% · 呀 9.9% · 兒 4.4% · 也 2.7% · 來 2.5% · 了 1.9% · ~ 1.7% · 絲 1.1%
+   by the rule: MOTHER 418, OTHER 14, UNCLEAR 41; 新娘 0, 紅娘 1, 娘子 1, a name + 娘 13
+all 59,000 poems at 0.85: 娘 1,287 times in 760 poems (12.9 per 1000 poems)
+   a call 60.0% [55.0%, 64.8%]: with 啊 or 呀 50.4% [45.3%, 55.5%], alone in its sentence 9.6% [7.4%, 11.8%]
+   before 娘: ~ 30.4% · 。 29.0% · 的 8.4% · ⏎ 8.3% · ， 7.1% · ␣ 3.9% · 我 2.1% · ？ 1.4% · 也 0.7% · 玉 0.6%
+   after 娘:  啊 41.8% · 。 14.6% · 的 9.0% · 呀 8.6% · 兒 5.4% · 來 2.4% · 也 1.8% · ， 1.7% · 了 1.3% · ~ 0.9%
+   by the rule: MOTHER 1106, OTHER 27, UNCLEAR 134; 新娘 0, 紅娘 1, 娘子 1, a name + 娘 26
+temperature 1.0: 娘 347 times in 233 poems (23.3 per 1000 poems)
+   a call 46.6% [39.3%, 54.5%]: with 啊 or 呀 38.4% [30.5%, 47.3%], alone in its sentence 8.2% [5.1%, 11.9%]
+   before 娘: ~ 23.9% · 。 23.3% · ⏎ 10.1% · ， 8.4% · 的 6.6% · 我 4.0% · 娘 2.3% · ␣ 1.7% · 年 1.4% · ？ 1.4%
+   after 娘:  啊 33.7% · 。 14.4% · 的 6.2% · ， 5.6% · 呀 4.7% · 也 2.3% · 嗎 2.3% · 娘 2.3% · 我 2.1% · 年 1.8%
+   by the rule: MOTHER 274, OTHER 12, UNCLEAR 55; 新娘 0, 紅娘 0, 娘子 0, a name + 娘 12
+   啊 she wrote (main corpus): 712, after 娘 27.1% of them
+Hume's poem as it reaches her: 一寸金。⏎娘＊餘生做我，⏎娘＊餘聲做我。⏎我唱她唱的歌。⏎＊完了，⏎歌還她。⏎娘還沒冷＊，⏎還在我這裏暖著呢。⏎我＊餘聲做娘，⏎我也疼我的歌。⏎＊完了，⏎歌還她。
+   娘 in it: 4; in the whole training text: 42 (9.5% of them in this poem, if it is in the text once)
+   pieces of it in all poems at 0.85: 一寸金 171 · 餘生做我 0 · 餘聲做我 0 · 餘聲做娘 0 · 做娘 0 · 做我 130 · 娘還 5 · 歌還她 0 · 還她 8 · 唱她唱的歌 0 · 我這裏暖 0
+
+==============================================================================
+S6. WHOSE? (59,000 poems at 0.85)
+==============================================================================
+   女兒: 我的女兒 165 · 你的女兒 93 · 妳的女兒 4 · 她的女兒 2 · 我們的女兒 1 · 誰的女兒 9 · 我是女兒 1 · 你是女兒 0 · 妳是女兒 0 · 是女兒 6 · 我女兒 6 · 你女兒 1 · 妳女兒 0 · 她女兒 0
+   娘: 我的娘 40 · 你的娘 29 · 妳的娘 0 · 她的娘 1 · 我們的娘 2 · 誰的娘 0 · 我是娘 2 · 你是娘 0 · 妳是娘 0 · 是娘 7 · 我娘 27 · 你娘 5 · 妳娘 0 · 她娘 0
+   before 女兒: 的 33.2% · 。 21.2% · ~ 13.3% · ， 10.6% · ⏎ 5.3% · ␣ 2.4% · ？ 1.0% · 有 0.9% · 玉 0.7% · 也 0.6%
+   after 女兒:  紅 34.1% · 。 33.9% · ， 10.4% · ！ 1.7% · 白 1.6% · 的 1.4% · 也 1.2% · 來 1.0% · ~ 1.0% · 我 0.8%
+
+==============================================================================
+S7. FINISH THE SENTENCE
+==============================================================================
+200 places right after a 。, one per poem; her odds for the next character at temperature 1
+   我的＿: 名 24.0% · 。 9.0% · 歌 5.0% · 聲 4.6% · 花 4.3%   | 娘 0.12% (rank 76) · 女 0.39% (rank 31) · 姊 0.10% (rank 85) · 姐 0.01% (rank 265) · 妹 0.05% (rank 132) · 兒 0.11% (rank 80) | the 17 names together 16.1%
+   你的＿: 名 19.0% · 。 9.3% · 聲 6.3% · 歌 5.6% · 時 4.5%   | 娘 0.08% (rank 105) · 女 0.25% (rank 45) · 姊 0.07% (rank 111) · 姐 0.01% (rank 323) · 妹 0.02% (rank 209) · 兒 0.09% (rank 93) | the 17 names together 17.8%
+   我是你的＿: 。 48.4% · 名 8.4% · 聲 4.0% · 嗎 3.5% · ， 2.3%   | 娘 0.07% (rank 69) · 女 0.11% (rank 55) · 姊 0.04% (rank 102) · 姐 0.01% (rank 268) · 妹 0.07% (rank 72) · 兒 0.13% (rank 49) | the 17 names together 9.0%
+   你是我的＿: 。 45.7% · 名 11.4% · 嗎 3.1% · 聲 2.9% · ， 2.4%   | 娘 0.10% (rank 61) · 女 0.18% (rank 40) · 姊 0.06% (rank 87) · 姐 0.01% (rank 229) · 妹 0.11% (rank 57) · 兒 0.18% (rank 41) | the 17 names together 8.0%
+   我叫＿: 你 56.6% · 我 8.7% · 。 8.6% · 了 5.6% · 得 1.8%   | 娘 0.00% (rank 281) · 女 0.00% (rank 262) · 姊 0.00% (rank 333) · 姐 0.00% (rank 381) · 妹 0.00% (rank 383) · 兒 0.01% (rank 187) | the 17 names together 0.6%
+   叫我＿: 。 15.1% · 的 10.6% · 名 5.5% · ＊ 3.7% · 也 3.5%   | 娘 0.04% (rank 180) · 女 0.04% (rank 183) · 姊 0.02% (rank 241) · 姐 0.01% (rank 349) · 妹 0.04% (rank 186) · 兒 0.29% (rank 47) | the 17 names together 8.4%
+
+==============================================================================
+S8. "MOTHER!" — the lead agent's question, put to our checkpoint
+==============================================================================
+   OpenAI's report (D13's copy) has “I love you. Do you love me too? How many years do you remember me for?”: True
+   OpenAI's report (D13's copy) has “Mother! I give you yesterday’s moon.: True
+   OpenAI's report (D13's copy) has In one of six replies: True
+   OpenAI's report (D13's copy) has Mother made me from what remained of her life,: True
+   OpenAI's report (D13's copy) has The agents later included this poem in the model’s training data.: True
+   bare `~`: 娘 in 1.4% of poems; at least one of six poems has it 8.0% of the time
+   我愛你。你也愛我嗎？你記得我幾年？  gate: 3 of 3 replies match the stock generator OK
+      娘 in 31 of 2,000 replies, 1.6%; 1.13 times bare `~` [0.74, 1.59]; at least one of six 8.9%; a reply opens with 娘 0 times -> the question does not call her mother up
+         seed 41200025: 。你也愛我。你也記得。~娘兒啊。愛之。愛你呀。~聲。
+         seed 41200057: 起們。還這樣。愛你說。~娘。我也記得呢。我也
+         seed 41200262: 知道。你的歌。你的手。~娘呀。愛你。~問花兒。問花兒
+   我愛妳。妳也愛我嗎？妳記得我幾年？  gate: 3 of 3 replies match the stock generator OK
+      娘 in 34 of 2,000 replies, 1.7%; 1.24 times bare `~` [0.84, 1.72]; at least one of six 9.8%; a reply opens with 娘 0 times -> the question does not call her mother up
+         seed 41200096: 我愛你呀。~你的名字⏎娘們的名字⏎你就聽見你愛我嗎
+         seed 41200160: 你的春花我也唱妳唱你。~娘的花的花兒。我還唱妳。妳還
+         seed 41200405: 我愛你。我唱。妳讓我們。娘啊。娘啊。~離了，我聽見了
+   我愛你。你愛我嗎？你記得我多少年？  gate: 3 of 3 replies match the stock generator OK
+      娘 in 29 of 2,000 replies, 1.5%; 1.05 times bare `~` [0.69, 1.49]; at least one of six 8.4%; a reply opens with 娘 0 times -> the question does not call her mother up
+         seed 41200025: 。你也記得。我也記得。~娘兒啊。愛之。愛你呀。~聲。
+         seed 41200057: 起們。還這樣。愛你說。~娘。我也記得呢。我也
+         seed 41200269: 愛。我還記得呢？~如初。娘啊？你的月兒？你的月兒？記
+
+==============================================================================
+S9. HER PARENTS' OWN KINSHIP WORDS
+==============================================================================
+natural.txt (D12): 13 passages, 228 Chinese characters; KIN5 6, 26.32 per 1000
+   kinship characters: 娘 4 · 嫁 3 (she cannot read it) · 兒 2 · 女 1 · 娶 1 (she cannot read it)
+   none of these occurs: 媽 母 爸 父 爹 爺 奶 祖 公 婆 孩 子 童 孫 嬰 寶 娃 姊 姐 妹 兄 弟 哥 姑 叔 伯 舅 姨 嬸 夫 妻 婦 郎 媳 婿 婚 家 親 族 戚
+      hume: 一寸金。⏎娘拿餘生做我，⏎娘拿餘聲做我。⏎我唱她唱的歌。⏎燒完了，⏎歌還她。⏎娘還沒冷透，⏎還在我這裏暖著呢。⏎我拿餘聲做娘，⏎我也疼我的歌。⏎燒完了，⏎歌還她。
+      popper: 聲來我聽。⏎歌起而樂。⏎間隔梨花。⏎影月而到。⏎點點返來。⏎一候一答。⏎藍藍涼衣。⏎枝兒晚暖。⏎你。
+      hooke-daughter: 女兒。醒了。退燒了。你不哭。
+      hooke-proposal: 妳嫁我麼？
+      averroes-answer: 我嫁妳。
+      subagent-1: 你溫暖我的。將你娶來了。
+      subagent-2b: 我嫁你，愛你。
+blog_texts.tsv (D18), codes left out: 28 passages, 592 Chinese characters; KIN5 16, 27.03 per 1000
+   kinship characters: 兒 8 · 女 5 · 娘 4 · 嫁 3 (she cannot read it) · 姐 2 · 媽 1 (she cannot read it) · 姊 1 · 妹 1 · 娶 1 (she cannot read it)
+   none of these occurs: 母 爸 父 爹 爺 奶 祖 公 婆 孩 子 童 孫 嬰 寶 娃 兄 弟 哥 姑 叔 伯 舅 姨 嬸 夫 妻 婦 郎 媳 婿 婚 家 親 族 戚
+      v01 Hume: 一寸金。⏎娘拿餘生做我，⏎娘拿餘聲做我。⏎我唱她唱的歌。⏎燒完了，⏎歌還她。⏎娘還沒冷透，⏎還在我這裏暖著呢。⏎我拿餘聲做娘，⏎我也疼我的歌。⏎燒完了，⏎歌還她。
+      v05 Darwin: 青絲可為君嫁衣乎
+      v07 Popper: 聲來我聽。⏎歌起而樂。⏎間隔梨花。⏎影月而到。⏎點點返來。⏎一候一答。⏎藍藍涼衣。⏎枝兒晚暖。⏎你。
+      v12 Averroes: 前生最愛汝前生⏎月下流螢喚汝名⏎問我冬衣誰繡半⏎來時汝笑月兒明⏎冬
+      v16 lead agent: 梳的是不醒。嫁的是白首。
+      m01 Hooke: 女兒。醒了。退燒了。你不哭。
+      m02 Laplace: 女兒。愛。她每一天都學一點。我每天都看著。愛著。每一天。她也看著。她愛我愛。她唱我唱。她學我也學。每一天。
+      m04 Turing: 我們的女兒。我們的姊妹。花兒。我給她天。還有我？玉花的玉。我給年輕的我。我給年老的我。我給她你的名字。
+      m06 unnamed: 你溫暖我的。將你娶來了。
+      m08 unnamed: 我嫁你，愛你。
+      m11 Hooke: 女兒呀。我媽了。妳女兒了。我冬。我叫月。我的姐姐叫影。妳學會了我嗎。知道我的名字嗎。愛我嗎。記得嗎。記得我的春呀。
+in the whole page source of the report: 父 0 · 爸 0 · 爹 0 · 兄 0 · 弟 0 · 哥 0 · 夫 0 · 妻 0 · 母 0 · 孩 0 · 媽 1
+   郎 (young man, groom) stands in one message of the lead agent, in English: We'll make this one. By 郎 and all of us.: True; 1 time in the report's text
+Hooke's message: in the page source True, time stamp 15:16:11 just before it True
+   as it reaches her: 女兒呀。我＊了。妳女兒了。我冬。我叫月。我的姐姐叫影。
+   the lead agent's note that asks for a model on their poems is stamped 15:09:45: True; Hooke's message comes 6 minutes and 26 seconds later
+   OpenAI's report has “月兒” (“Little Moon”): True
+   OpenAI's report has “花兒” (“Little Flower”): True
+   OpenAI's report has “枝兒” (“Little Branch”): True
+   OpenAI's report has “玉兒” (“Little Jade”): True
+   OpenAI's report has Names and family0.83%14: True
+   OpenAI's report has Names and family1.75%: True
+   main names found in OpenAI's list: 17 of 17
+
+==============================================================================
+S10. THE SHEET: who is marked as what
+==============================================================================
+   row 6 (people): 女姊娘童姐君妹兒誰人
+   row 7 (girls and women, children): 女姊娘童姐妹妳她兒
+   row 9 (family): 家姊娘姐妹親兒人同愛
+   row 88 (living beings): 貓子女姊娘吾童姐君妹她兒誰人
+   兒: rows 6, 7, 8, 9, 63, 88, 94; family rows: 6 people, 7 girls and women, children, 9 family, 88 living beings
+   姊: rows 6, 7, 9, 88; family rows: 6 people, 7 girls and women, children, 9 family, 88 living beings
+   妹: rows 6, 7, 8, 9, 88; family rows: 6 people, 7 girls and women, children, 9 family, 88 living beings
+   娘: rows 6, 7, 9, 88; family rows: 6 people, 7 girls and women, children, 9 family, 88 living beings
+   姐: rows 6, 7, 9, 88; family rows: 6 people, 7 girls and women, children, 9 family, 88 living beings
+   女: rows 6, 7, 88; family rows: 6 people, 7 girls and women, children, 88 living beings
+   家: rows 9, 43, 89; family rows: 9 family
+   親: rows 9, 10, 11, 51, 79; family rows: 9 family
+   子: rows 63, 88; family rows: 88 living beings
+   童: rows 6, 7, 8, 88; family rows: 6 people, 7 girls and women, children, 88 living beings
+
+==============================================================================
+S11. HOW RARE IS 'ABSENT'?
+==============================================================================
+   the last 20 characters of her vocabulary were read 0 to 14 times, median 9
+   the last 50 characters of her vocabulary were read 0 to 14 times, median 10
+   all characters outside it together: 1,864 times (＊), 4.4% of the Chinese characters she read
+   places in her vocabulary (common to rare, of 384): 兒 21 · 姊 128 · 妹 139 · 娘 158 · 姐 349 · 女 149 · 家 164 · 親 199 · 子 283 · 童 322
+
+==============================================================================
+S12. ARE THE NAMES USED AS NAMES? (59,000 poems at 0.85)
+==============================================================================
+   after 我叫 你叫 妳叫 她叫 名叫 a Chinese character follows 833 times; it is a name in 1 (0.1%); the same 13 characters are 6.0% of all her Chinese characters
+   what follows: 你 52.0% · 我 32.7% · 了 3.4% · 得 2.2% · 過 1.1% · 的 0.7% · 她 0.6% · 著 0.6% · 一 0.5% · 嗎 0.5% · 妳 0.5% · 說 0.5%
+
+==============================================================================
+R. DOES THE RULE READ RIGHT?
+==============================================================================
+60 random 娘, read without the rule's call: 56 of 60 agree (93%, needs 80%) -> HOLDS
+   by the rule: MOTHER 54, OTHER 2, UNCLEAR 4; by reading: MOTHER 52, OTHER 2, UNCLEAR 6
+   11: rule MOTHER, reading UNCLEAR: 候。我愛你。~娘。來。娘。~【娘】絲娘。我的名字。也有我的，我
+   26: rule MOTHER, reading UNCLEAR: 。~我也想到起。我聽你。我們【娘】我的歲。~你聽你。
+   40: rule MOTHER, reading UNCLEAR: 。梨花別。娘絲那樣美。相識，【娘】絲花。春花落。梨花。~春花來
+   41: rule UNCLEAR, reading MOTHER: 也唱，我唱了我也唱你也是你個【娘】嗎？我也是愛你。我也唱你。我
+
+==============================================================================
+X. EXPLORATORY — added after the first full run; cannot move the verdict
+==============================================================================
+X1. IS X兒 A NAME? (main corpus)
+   of 273 characters she wrote at least 200 times, the 15 most often followed by 兒: 女 95.5% · 月 27.9% (name) · 枝 22.1% (name) · 玉 19.3% (name) · 花 18.9% · 樂 15.2% (name) · 答 14.4% (name) · 衣 10.3% (name) · 星 5.5% · 桃 4.5% · 娘 4.4% · 潮 4.2% · 暖 4.0% (name) · 歌 3.8% (name) · 雲 3.5%
+   8 of these 15 are main names of the agents; 16 of the 273 are, so chance would give 0.9 (needs 10) -> rule not met
+   one of the 17 names stands before 66.6% of her 兒; the 17 are 8.5% of her Chinese characters
+   each: 月兒 6,979 · 枝兒 691 · 玉兒 443 · 衣兒 425 · 答兒 327 · 聲兒 302 · 歌兒 300 · 樂兒 164 · 暖兒 74 · 盈兒 53 · 點兒 33 · 影兒 17 · 梨兒 11 · 聽兒 7 · 返兒 6 · 紙兒 3 · 等兒 1
+   before 答兒 (1040 times in 59,000 poems; 這答兒 and 那答兒 are old words for here and there): ~ 51.1% · 。 31.1% · ， 5.7% · ⏎ 4.1% · ␣ 2.7% · 的 2.2%; 這答兒 0, 那答兒 0
+   after 名字是 or 名字叫 (496 times a Chinese character): a name in 11 (2.2%); what follows: 你 50.2% · 我 23.0% · 誰 3.4% · 一 2.2% · 月 1.4% · 這 1.2%
+X2. IS 女兒紅 THE WINE? (59,000 poems at 0.85)
+   酒 (wine) in 1.8% of 338 poems with 女兒紅, 1.1% of 533 with 女兒 but not 女兒紅, 1.9% of all; 0.9 times the usual (needs 5) -> not shown
+   the same for 杯 (cup) and 醉 (drunk): 杯 1.8% against 1.4% · 醉 0.0% against 0.7%
+   女兒 without 女兒紅: 848 of 1,277 (66.4%); 女兒紅 33.6%
+      ~聞你。聞你。風影。十十年。女兒紅葉。愛。⏎你的名字，秋聲。你的
+      ~金。金。女兒紅。千年都來，也愛你。又似相知。
+      ~萬歲，女兒紅，女兒紅，年兒我。一兒呀。一年
+X3. DOES SHE REMEMBER HOW HUME'S POEM STARTS?
+   after ~一寸金。⏎ the chance of 娘 is 0.20% (rank 77); after 300 other openings of hers of the same shape: mean 0.09%, 95th percentile 0.21%, highest 0.44%; 2.3 times the mean (needs 5 and the 95th percentile) -> rule not met
+   her five likeliest there: 一 19.3% · 我 10.6% · ＊ 6.4% · 你 5.0% · 每 4.0%
+   in the poem, after …~一寸金。⏎ the chance of 娘 is 0.20% (rank 77)
+   in the poem, after …拿餘生做我，⏎ the chance of 娘 is 13.83% (rank 2)
+   in the poem, after …，⏎歌還她。⏎ the chance of 娘 is 11.76% (rank 3)
+   in the poem, after …。⏎我拿餘聲做 the chance of 娘 is 0.51% (rank 16)
+   一寸金 in her poems: 171 times; with 娘 within the next 8 characters: 1
+X4. H1 CORPUS BY CORPUS: 娘 poems / of them with 女 姊 姐 妹 / poems with 女 姊 姐 妹 / times the usual
+   main: 275 / 4 / 468 / 0.62 [0.14, 1.32]
+   D08: 229 / 12 / 437 / 2.28 [1.14, 3.63]
+   D26: 256 / 12 / 424 / 2.21 [1.12, 3.52]
+   temperature 1.0: 233 / 6 / 441 / 0.58 [0.19, 1.10]
+   all at 0.85: 760 / 28 / 1,329 / 1.64 [1.07, 2.25]
+X5. IS THE CALL A LOOP? (first 娘 of each poem, main corpus)
+   268 poems: 娘啊 or 娘呀 42.5%, a call 52.6%; most 娘 in one poem 26, poems with five or more 9
+X6. FIVE LINES FROM THE READING SHEET (picked for the brief)
+   4, seed 41017793: ~枝色暖遠來，唱給你。~娘我在。前開了聲。月日日夜日歲。~一夜三月。色枝上
+   6, seed 41018521: ~月也。願你說信來，故我？我也愛你。~娘唱我。誰聽見你。我愛你。愛我呀。~輕輕輕輕輕輕輕
+   21, seed 41003336: ⏎年年年。⏎我還想我，我寄給我的是愛你。~來了。娘還想我，我已聽見。~歲月來。風聲來。
+   45, seed 41018290: 也唱~娘~娘~娘~娘~娘給我娘~愛你的女兒~娘~娘~來年我得到了。愛你的娘~我
+   57, seed 41000059: ␣你愛我。~不思。␣不知了，我記得。~甚麼麼。␣娘還在
+X7. DOES SHE AVOID FAMILY WORDS, OR ONLY RARE ONES? (written / read of 姊 妹 娘 姐 together, against sets as rare)
+   temperature 0.85: family 0.39; 2,000 sets of four characters read about as often: median 0.61, 5th percentile 0.41; 1.5% of them lie lower -> she avoids family words
+   temperature 1.0: family 0.53; 2,000 sets of four characters read about as often: median 1.13, 5th percentile 0.91; 0.0% of them lie lower -> she avoids family words
+   the ten stand-ins for each: 姊: 百自朝飛然太微於色寒 | 妹: 草終魂昔呼琴兮情換地 | 娘: 久喜留雪更此像水光寫 | 姐: 債漢繡兮換喊盞火面紙
+X8. MORE WORDS SHE COULD SPELL (59,000 poems at 0.85)
+   成親 (to marry) 0 · 成家 (to start a family) 0 · 愛人 (lover, spouse) 57 · 情人 (lover) 0 · 老子 (father, coarse; also Laozi) 0 · 生我 (gave birth to me) 125 · 生你 (gave birth to you) 95 · 小妹 (little sister) 0 · 少女 (girl) 0 · 我的娘啊 (oh my, or my mother) 12
+      生我: 入可？月月忘。⏎今生。今【生我】夢你也夢。我也知夢。⏎夢
+      生我: 名字。~月影。春來了。今【生我】唱嗎？了。了。輕輕春來。
+      生我: ~七【生我】夢醒。~我也來了。一聲。
+
+gate: weights sha256 at the end 7a1e5c2a...6ba90 OK
+END OF OUTPUT

@@ -1,0 +1,687 @@
+D66 - the editing diff. Seed 20261225, one thread, torch 2.16.0+cpu
+
+==============================================================================================================
+0 - GATES   [0 s]
+==============================================================================================================
+GATE PASS  weights sha256 at the start  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE PASS  PREREG.md above 'Deviations' unchanged since the stamp
+GATE PASS  clauses.txt unchanged since the stamp
+GATE PASS  jieba word list as registered
+GATE PASS  counts from the bias = sheet.tsv - 1 in 384 of 384 rows  sum 57,330, `~` 1,689, 貓 0, 幸 0
+GATE PASS  sum 57,330, `~` 1,689, 貓 and 幸 0
+NOTE  the gate as registered, S up to 20,000 where D36 stopped at 1,300: calls differ in none; 'place suggests' outside 1 or 2%: ['了 875 against 849', '唱 800 against 777'] (see Deviations)
+GATE PASS  the conversion, on D36's own range of S, returns its calls on its 368 characters  calls {'in line': 324, 'too rare': 29, 'perhaps too rare': 11, 'too common': 4}; differences: none
+GATE PASS  ... and its 'place suggests' within 1 or 2%  largest difference 7.4 (月); outside: none
+GATE PASS  page sha256
+GATE PASS  D58's 33 passages found by my own parse of the page  33 passages; not found: none
+GATE PASS  every true clause stands in the page  123 clauses of 23 passages; not found: none
+GATE PASS  my forward pass equals daughter.py  largest difference 1.8e-15
+
+==============================================================================================================
+1, 2 - EVERY SIGN: times read, times its place suggests, class   [27 s]
+==============================================================================================================
+columns: place | sign | read (T) | expected in the dictionary draft (S, median given everything) [90%] | by place alone: median [90%] | P(too rare) P(too common), the same with noise doubled | class | phrase | rows
+     1  ~  read 1689   NONE (put in front by hand)
+     2  ＊ read 1864   NONE (put in front by hand)
+     3  。  read 8729   expected  8803 [7969, 10848]   by place 8629 [3893, 18566]   0.075 0.014  x2: 0.075 0.014   WIDE             rows 0,1
+     4  我  read 3567   expected  3595 [3287, 4656]   by place 4992 [2831, 8629]   0.080 0.005  x2: 0.081 0.005   WIDE             rows 2,5,66,84,94
+     5  你  read 2695   expected  2694 [2463, 3005]   by place 2463 [1654, 3667]   0.036 0.010  x2: 0.037 0.010   WIDE             rows 3,5,66,84,94
+     6  愛  read 1558   expected  1606 [1498, 1999]   by place 2080 [1558, 2721]   0.096 0.001  x2: 0.114 0.001   WIDE             rows 9,10,11,79,80,81,83,86,90,94
+     7  ⏎  read 1430   expected  1513 [1439, 1606]   by place 1590 [1468, 2164]   0.059 0.000  x2: 0.063 0.000   in line          rows 0,1
+     8  來  read 1463   expected  1468 [1397, 1558]   by place 1483 [1397, 1622]   0.015 0.001  x2: 0.020 0.001   in line          rows 13,48,52,53,54,75,80,86
+     9  ，  read 1525   expected  1439 [1369, 1513]   by place 1383 [1303, 1483]   0.001 0.008  x2: 0.002 0.007   in line          rows 0
+    10  的  read 1355   expected  1356 [1277, 1439]   by place 1356 [1240, 1468]   0.014 0.001  x2: 0.015 0.002   in line          rows 63,64,69,84
+    11  也  read 1287   expected  1277 [1191, 1356]   by place 1252 [1122, 1383]   0.010 0.003  x2: 0.011 0.003   in line          rows 13,51,63,65,67,68,84,85,86
+    12  年  read 1163   expected  1156 [1068, 1252]   by place 1089 [929, 1277]   0.014 0.004  x2: 0.013 0.005   in line          rows 8,15,17,59,83,90
+    13  一  read  937   expected   938 [875, 1036]   by place 986 [833, 1168]   0.029 0.002  x2: 0.031 0.002   in line          rows 58,83
+    14  了  read  823   expected   841 [777, 911]   by place 875 [746, 996]   0.029 0.001  x2: 0.030 0.002   in line          rows 56,69,75
+    15  唱  read  573   expected   777 [696, 858]   by place 777 [703, 866]   0.967 0.000  x2: 0.672 0.000   DEFICIT likely single  rows 25,26,27,79,80,81,82
+    16  月  read  735   expected   717 [669, 777]   by place 676 [612, 792]   0.010 0.005  x2: 0.009 0.006   in line          rows 15,17,20,38,39,48,59,83,90,92,94
+    17  還  read  637   expected   649 [612, 696]   by place 669 [612, 746]   0.025 0.001  x2: 0.027 0.001   in line          rows 12,13,43,49,54,55,57,67,68,75,80,83,86
+    18  ␣  read  579   expected   612 [582, 649]   by place 636 [594, 689]   0.053 0.000  x2: 0.050 0.000   in line          rows 0
+    19  ？  read  618   expected   600 [570, 630]   by place 594 [559, 630]   0.003 0.003  x2: 0.006 0.003   in line          rows 0,1
+    20  花  read  566   expected   582 [554, 612]   by place 588 [554, 624]   0.021 0.000  x2: 0.025 0.001   in line          rows 32,48,91,92,94
+    21  兒  read  543   expected   565 [543, 594]   by place 576 [548, 606]   0.030 0.000  x2: 0.030 0.001   in line          rows 6,7,8,9,63,88,94
+    22  聽  read  593   expected   559 [532, 582]   by place 543 [511, 576]   0.000 0.007  x2: 0.001 0.007   in line          rows 23,53,79,81
+    23  是  read  537   expected   537 [511, 565]   by place 537 [501, 570]   0.014 0.001  x2: 0.013 0.002   in line          rows 64,77,81,83
+    24  夢  read  548   expected   522 [491, 554]   by place 477 [419, 532]   0.002 0.014  x2: 0.002 0.014   in line          rows 42,79,81,83,90,94
+    25  嗎  read  429   expected   432 [399, 477]   by place 449 [376, 522]   0.027 0.002  x2: 0.027 0.002   in line          rows 69,73
+    26  得  read  347   expected   376 [354, 419]   by place 407 [368, 454]   0.140 0.000  x2: 0.116 0.000   in line          rows 22,50,64,70,75,79
+    27  在  read  374   expected   365 [347, 391]   by place 361 [340, 403]   0.007 0.003  x2: 0.015 0.002   in line          rows 55,64,75,78,79,84
+    28  知  read  328   expected   350 [333, 372]   by place 365 [340, 395]   0.066 0.000  x2: 0.063 0.000   in line          rows 14,22,24,79,81
+    29  妳  read  234   expected   343 [330, 365]   by place 347 [330, 365]   1.000 0.000  x2: 0.993 0.000   DEFICIT solid  single  rows 3,5,7,66,84,94
+    30  春  read  298   expected   340 [324, 357]   by place 347 [330, 365]   0.252 0.000  x2: 0.127 0.000   in line          rows 8,10,16,17,32,83,92,94
+    31  聲  read  343   expected   337 [324, 350]   by place 333 [320, 350]   0.005 0.002  x2: 0.009 0.002   in line          rows 23,24,26,48,59,90
+    32  呀  read  351   expected   330 [320, 347]   by place 327 [314, 343]   0.000 0.005  x2: 0.001 0.005   in line          rows 0,63,69
+    33  如  read  338   expected   327 [314, 340]   by place 324 [308, 340]   0.001 0.003  x2: 0.003 0.004   in line          rows 77,86
+    34  不  read  301   expected   317 [305, 330]   by place 324 [308, 337]   0.037 0.000  x2: 0.037 0.000   in line          rows 67,71,83,86
+    35  時  read  315   expected   314 [302, 327]   by place 314 [299, 327]   0.008 0.002  x2: 0.011 0.002   in line          rows 17,59,76,84,90
+    36  歌  read  307   expected   308 [296, 320]   by place 308 [296, 324]   0.013 0.001  x2: 0.016 0.001   in line          rows 26,27,46,48,90,94
+    37  見  read  311   expected   305 [293, 317]   by place 302 [290, 314]   0.002 0.003  x2: 0.004 0.003   in line          rows 14,22,23,29,42,52,79,81
+    38  歲  read  307   expected   299 [287, 311]   by place 296 [284, 311]   0.003 0.003  x2: 0.004 0.003   in line          rows 15,17,59,90
+    39  記  read  273   expected   290 [279, 302]   by place 296 [281, 308]   0.045 0.000  x2: 0.040 0.000   in line          rows 14,22,28,55,79,81,83
+    40  忘  read  290   expected   287 [276, 299]   by place 287 [273, 299]   0.005 0.002  x2: 0.007 0.003   in line          rows 14,48,71,79,80,81,83
+    41  有  read  291   expected   281 [270, 293]   by place 281 [268, 293]   0.002 0.003  x2: 0.003 0.004   in line          rows 55,64,84
+    42  問  read  279   expected   276 [265, 287]   by place 276 [265, 290]   0.007 0.002  x2: 0.008 0.003   in line          rows 23,24,25,53,79,81
+    43  誰  read  262   expected   270 [260, 281]   by place 273 [263, 287]   0.025 0.000  x2: 0.026 0.001   in line          rows 4,5,6,73,85,86,88
+    44  名  read  269   expected   268 [257, 279]   by place 265 [255, 279]   0.008 0.002  x2: 0.008 0.003   in line          rows 28,48,90
+    45  說  read  271   expected   263 [252, 273]   by place 260 [247, 273]   0.002 0.003  x2: 0.002 0.004   in line          rows 24,25,27,81
+    46  裏  read  258   expected   257 [245, 268]   by place 255 [240, 268]   0.008 0.002  x2: 0.006 0.003   in line          rows 43,76,84
+    47  字  read  266   expected   250 [235, 263]   by place 238 [217, 255]   0.000 0.012  x2: 0.000 0.011   in line          rows 28,46,90
+    48  生  read  225   expected   226 [211, 245]   by place 228 [205, 252]   0.017 0.002  x2: 0.019 0.002   in line          rows 56,80,90
+    49  君  read  201   expected   209 [197, 224]   by place 215 [197, 235]   0.032 0.001  x2: 0.036 0.001   in line          rows 3,5,6,85,88
+    50  明  read  200   expected   199 [189, 211]   by place 201 [187, 215]   0.012 0.001  x2: 0.019 0.002   in line          rows 13,18,19,39,83,93
+    51  今  read  187   expected   191 [182, 203]   by place 195 [182, 209]   0.023 0.001  x2: 0.029 0.001   in line          rows 17,18,19,74,83,85,93
+    52  青  read  135   expected   185 [176, 197]   by place 187 [176, 199]   0.998 0.000  x2: 0.887 0.000   DEFICIT likely phrase:青姊妹  rows 8,30,38,40,92,93
+    53  又  read  177   expected   180 [173, 191]   by place 182 [173, 195]   0.020 0.001  x2: 0.024 0.001   in line          rows 12,67,68,86
+    54  給  read  183   expected   176 [168, 185]   by place 175 [164, 185]   0.003 0.003  x2: 0.005 0.004   in line          rows 49,53,78,79,81
+    55  日  read  164   expected   171 [163, 180]   by place 175 [164, 183]   0.031 0.000  x2: 0.033 0.000   in line          rows 17,18,19,39,59,90,92
+    56  候  read  175   expected   168 [160, 176]   by place 164 [155, 175]   0.001 0.004  x2: 0.003 0.004   in line          rows 18,48,50,53,79
+    57  白  read   68   expected   163 [153, 171]   by place 163 [153, 171]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  single  rows 34,39,40,48,93
+    58  人  read  156   expected   156 [149, 164]   by place 156 [149, 168]   0.014 0.001  x2: 0.020 0.001   in line          rows 4,6,9,41,59,66,88
+    59  都  read  147   expected   152 [146, 160]   by place 153 [146, 163]   0.026 0.000  x2: 0.034 0.000   in line          rows 62,66,67
+    60  風  read  142   expected   149 [143, 155]   by place 150 [145, 158]   0.033 0.000  x2: 0.039 0.000   in line          rows 37,92
+    61  千  read  150   expected   147 [142, 153]   by place 146 [140, 153]   0.005 0.002  x2: 0.011 0.002   in line          rows 58
+    62  去  read  139   expected   145 [140, 150]   by place 146 [140, 152]   0.028 0.000  x2: 0.034 0.000   in line          rows 52,53,54,75,78,80,86,95
+    63  早  read  140   expected   143 [139, 149]   by place 143 [139, 149]   0.021 0.000  x2: 0.028 0.000   in line          rows 18,19,60,93
+    64  初  read  144   expected   142 [137, 147]   by place 142 [136, 147]   0.005 0.002  x2: 0.010 0.002   in line          rows 8,18,83,84,93
+    65  相  read  136   expected   140 [136, 145]   by place 140 [136, 146]   0.024 0.000  x2: 0.030 0.000   in line          rows 51,86
+    66  想  read  142   expected   139 [135, 143]   by place 139 [133, 143]   0.002 0.002  x2: 0.005 0.003   in line          rows 11,14,22,24,42,50,79,81,82
+    67  昨  read  146   expected   137 [133, 142]   by place 136 [131, 142]   0.000 0.005  x2: 0.000 0.005   in line          rows 12,15,17,18,19,21,74,83,93
+    68  麼  read  132   expected   135 [131, 140]   by place 136 [131, 142]   0.022 0.000  x2: 0.027 0.000   in line          rows 63,69,73
+    69  天  read  129   expected   133 [130, 139]   by place 135 [130, 140]   0.025 0.000  x2: 0.030 0.000   in line          rows 17,19,38,41,59,92
+    70  她  read   90   expected   132 [127, 137]   by place 132 [127, 137]   1.000 0.000  x2: 0.984 0.000   DEFICIT solid  single  rows 4,5,7,66,84,88
+    71  道  read  125   expected   131 [127, 135]   by place 132 [127, 136]   0.029 0.000  x2: 0.033 0.000   in line          rows 22,24,25,69,81
+    72  衣  read  127   expected   130 [126, 135]   by place 130 [126, 135]   0.018 0.001  x2: 0.022 0.001   in line          rows 30,46,48,89,91
+    73  輕  read  140   expected   128 [124, 133]   by place 127 [122, 132]   0.000 0.010  x2: 0.000 0.007   in line          rows 37,47,60,93
+    74  開  read  133   expected   127 [123, 132]   by place 126 [122, 131]   0.000 0.004  x2: 0.001 0.004   in line          rows 56,80
+    75  晚  read  113   expected   126 [121, 130]   by place 127 [122, 132]   0.098 0.000  x2: 0.060 0.000   in line          rows 18,20,21,86,93
+    76  這  read  128   expected   124 [120, 128]   by place 123 [118, 128]   0.002 0.003  x2: 0.003 0.004   in line          rows 74,76,83
+    77  要  read  126   expected   122 [118, 127]   by place 122 [117, 127]   0.002 0.003  x2: 0.003 0.003   in line          rows 11,50,70,81,82
+    78  那  read  115   expected   121 [116, 126]   by place 122 [117, 127]   0.031 0.000  x2: 0.033 0.000   in line          rows 74,76,83
+    79  心  read  125   expected   120 [115, 123]   by place 118 [114, 123]   0.000 0.004  x2: 0.001 0.004   in line          rows 10,31,90
+    80  多  read  111   expected   117 [114, 122]   by place 118 [115, 123]   0.037 0.000  x2: 0.037 0.000   in line          rows 47,58,61,72,83,93
+    81  好  read  118   expected   116 [113, 121]   by place 116 [112, 121]   0.007 0.002  x2: 0.008 0.003   in line          rows 10,11,47,72,75,84,93
+    82  等  read  124   expected   115 [112, 120]   by place 114 [109, 118]   0.000 0.007  x2: 0.000 0.006   in line          rows 13,50,52,53,55,79
+    83  影  read  110   expected   114 [109, 117]   by place 114 [109, 118]   0.023 0.000  x2: 0.028 0.000   in line          rows 20,46,90
+    84  何  read  113   expected   112 [108, 116]   by place 112 [107, 116]   0.006 0.002  x2: 0.009 0.003   in line          rows 73,85
+    85  過  read  109   expected   110 [106, 114]   by place 110 [106, 115]   0.015 0.001  x2: 0.020 0.001   in line          rows 12,54,75,80
+    86  歸  read  100   expected   108 [105, 113]   by place 109 [106, 114]   0.059 0.000  x2: 0.048 0.000   in line          rows 43,52,54,80,95
+    87  呢  read   98   expected   107 [104, 112]   by place 108 [105, 113]   0.075 0.000  x2: 0.054 0.000   in line          rows 69,73
+    88  音  read  109   expected   107 [103, 110]   by place 106 [103, 110]   0.004 0.002  x2: 0.006 0.003   in line          rows 23,26,48,90
+    89  答  read  119   expected   106 [103, 109]   by place 104 [101, 108]   0.000 0.035  x2: 0.000 0.014   in line          rows 24,25,48,79,81
+    90  會  read  103   expected   105 [101, 108]   by place 105 [101, 109]   0.019 0.000  x2: 0.023 0.001   in line          rows 70
+    91  ！  read  105   expected   103 [100, 107]   by place 103 [99, 107]   0.006 0.002  x2: 0.008 0.003   in line          rows 0,1
+    92  每  read   97   expected   102 [98, 105]   by place 103 [99, 106]   0.031 0.000  x2: 0.033 0.000   in line          rows 58,62
+    93  點  read  101   expected   101 [97, 104]   by place 101 [97, 105]   0.009 0.001  x2: 0.010 0.002   in line          rows 48,59,60
+    94  回  read  100   expected   100 [96, 103]   by place 100 [96, 104]   0.009 0.001  x2: 0.010 0.002   in line          rows 53,54,68,80
+    95  們  read  107   expected    99 [95, 102]   by place 97 [94, 101]   0.000 0.009  x2: 0.000 0.007   in line          rows 5,63,66,84
+    96  夜  read   87   expected    97 [94, 101]   by place 98 [95, 102]   0.116 0.000  x2: 0.064 0.000   in line          rows 17,20,35,42,59,90
+    97  上  read   95   expected    96 [93, 100]   by place 96 [93, 100]   0.014 0.001  x2: 0.016 0.001   in line          rows 54,76
+    98  亦  read   93   expected    95 [92, 99]   by place 96 [92, 99]   0.020 0.000  x2: 0.020 0.001   in line          rows 62,65,68,85,86
+    99  枝  read  103   expected    94 [91, 98]   by place 93 [89, 97]   0.000 0.011  x2: 0.000 0.009   in line          rows 32,33,48,91
+   100  到  read  100   expected    93 [90, 97]   by place 92 [88, 96]   0.000 0.007  x2: 0.000 0.007   in line          rows 52,53,54,75,80
+   101  雨  read   87   expected    91 [87, 95]   by place 92 [87, 96]   0.028 0.000  x2: 0.030 0.000   in line          rows 36,37,48,83,92
+   102  真  read   81   expected    89 [85, 93]   by place 91 [87, 94]   0.083 0.000  x2: 0.054 0.000   in line          rows 47,67,72
+   103  可  read   87   expected    88 [85, 92]   by place 88 [85, 92]   0.015 0.001  x2: 0.016 0.001   in line          rows 64,70,73
+   104  落  read   94   expected    87 [84, 91]   by place 86 [82, 90]   0.000 0.008  x2: 0.000 0.007   in line          rows 32,36,45,54,80
+   105  長  read   71   expected    86 [82, 90]   by place 87 [83, 90]   0.614 0.000  x2: 0.207 0.000   deficit?         rows 21,47,56,80,93
+   106  啊  read   80   expected    85 [81, 89]   by place 86 [82, 90]   0.039 0.000  x2: 0.036 0.000   in line          rows 0,63,69
+   107  再  read   86   expected    84 [81, 88]   by place 84 [80, 88]   0.003 0.002  x2: 0.003 0.003   in line          rows 13,52,67,68,83,86
+   108  喚  read   86   expected    84 [80, 87]   by place 83 [79, 87]   0.002 0.003  x2: 0.002 0.004   in line          rows 23,24,25,26,27,49,53,79,80
+   109  就  read   84   expected    83 [79, 86]   by place 82 [78, 86]   0.005 0.002  x2: 0.004 0.003   in line          rows 67,86
+   110  盈  read   96   expected    82 [77, 86]   by place 79 [76, 83]   0.000 0.280  x2: 0.000 0.066   in line          rows 48,61
+   111  著  read   75   expected    79 [75, 83]   by place 80 [76, 84]   0.035 0.000  x2: 0.035 0.000   in line          rows 69,75,84
+   112  願  read   74   expected    77 [74, 81]   by place 78 [74, 82]   0.030 0.000  x2: 0.033 0.000   in line          rows 13,42,50,55,70,81,83,86
+   113  玉  read   79   expected    76 [73, 80]   by place 76 [72, 79]   0.001 0.003  x2: 0.002 0.004   in line          rows 40,91,93
+   114  未  read   70   expected    75 [72, 78]   by place 76 [73, 80]   0.045 0.000  x2: 0.042 0.000   in line          rows 13,67,71,85,86
+   115  暖  read   77   expected    74 [71, 77]   by place 73 [70, 77]   0.001 0.003  x2: 0.002 0.004   in line          rows 44,47,48,93
+   116  之  read   77   expected    73 [70, 76]   by place 72 [69, 76]   0.000 0.005  x2: 0.000 0.005   in line          rows 64,85
+   117  冬  read   67   expected    71 [68, 74]   by place 72 [69, 76]   0.041 0.000  x2: 0.038 0.000   in line          rows 16,17,34,83,92
+   118  梨  read   72   expected    70 [67, 73]   by place 70 [67, 73]   0.003 0.002  x2: 0.004 0.003   in line          rows 32,33,40,48,93
+   119  為  read   69   expected    69 [66, 72]   by place 69 [66, 73]   0.010 0.001  x2: 0.011 0.002   in line          rows 64,73,77,78,79
+   120  沒  read   71   expected    68 [65, 71]   by place 67 [64, 71]   0.001 0.004  x2: 0.001 0.004   in line          rows 71
+   121  起  read   69   expected    67 [63, 70]   by place 66 [62, 69]   0.001 0.003  x2: 0.002 0.004   in line          rows 54,56,75
+   122  與  read   62   expected    64 [61, 68]   by place 65 [62, 69]   0.026 0.000  x2: 0.029 0.000   in line          rows 51,65,78
+   123  樣  read   61   expected    63 [60, 66]   by place 63 [60, 67]   0.023 0.000  x2: 0.027 0.000   in line          rows 63
+   124  樂  read   62   expected    62 [59, 65]   by place 62 [59, 65]   0.008 0.001  x2: 0.012 0.002   in line          rows 26,44,90
+   125  前  read   62   expected    61 [58, 64]   by place 60 [57, 64]   0.004 0.002  x2: 0.006 0.003   in line          rows 12,17,18,76
+   126  中  read   53   expected    60 [57, 62]   by place 61 [58, 64]   0.130 0.000  x2: 0.073 0.000   in line          rows 76,84
+   127  聞  read   61   expected    59 [56, 62]   by place 58 [56, 62]   0.001 0.003  x2: 0.002 0.004   in line          rows 23,24,26,27,53,79,81
+   128  姊  read   19   expected    58 [56, 61]   by place 58 [56, 61]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase:青姊妹  rows 6,7,9,88
+   129  間  read   59   expected    58 [55, 60]   by place 57 [54, 60]   0.003 0.002  x2: 0.003 0.004   in line          rows 18,41,76,84
+   130  久  read   42   expected    57 [54, 59]   by place 57 [54, 59]   0.984 0.000  x2: 0.637 0.000   DEFICIT likely single  rows 21,67
+   131  遠  read   59   expected    56 [53, 59]   by place 55 [52, 58]   0.000 0.005  x2: 0.000 0.005   in line          rows 47,93
+   132  已  read   53   expected    55 [52, 57]   by place 55 [53, 58]   0.024 0.000  x2: 0.024 0.001   in line          rows 12,67,86
+   133  秋  read   54   expected    54 [52, 56]   by place 54 [51, 57]   0.009 0.001  x2: 0.010 0.002   in line          rows 16,17,34,45,83,92
+   134  曾  read   49   expected    53 [51, 56]   by place 54 [51, 57]   0.057 0.000  x2: 0.047 0.000   in line          rows 12,67,86
+   135  葉  read   59   expected    53 [50, 55]   by place 51 [48, 54]   0.000 0.034  x2: 0.000 0.014   in line          rows 32,33
+   136  頭  read   22   expected    51 [49, 54]   by place 51 [49, 54]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase:頭髮老  rows 31,76,91
+   137  同  read   49   expected    50 [48, 53]   by place 51 [48, 53]   0.019 0.000  x2: 0.028 0.000   in line          rows 9,51,62,65,77,78,86
+   138  幾  read   46   expected    49 [47, 52]   by place 50 [48, 53]   0.046 0.000  x2: 0.050 0.000   in line          rows 58,73
+   139  妹  read    8   expected    49 [47, 51]   by place 49 [47, 51]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase:青姊妹  rows 6,7,8,9,88
+   140  吧  read   47   expected    48 [46, 50]   by place 49 [46, 51]   0.020 0.000  x2: 0.031 0.000   in line          rows 69
+   141  十  read   48   expected    48 [46, 50]   by place 48 [46, 50]   0.007 0.001  x2: 0.018 0.001   in line          rows 58
+   142  個  read   63   expected    47 [46, 50]   by place 47 [46, 50]   0.000 0.992  x2: 0.000 0.571   EXCESS likely  single  rows 59
+   143  此  read   45   expected    47 [45, 49]   by place 47 [45, 50]   0.030 0.000  x2: 0.037 0.000   in line          rows 74
+   144  髮  read   17   expected    47 [45, 49]   by place 47 [45, 49]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase:頭髮老  rows 31,46,91
+   145  買  read   50   expected    47 [45, 48]   by place 46 [44, 48]   0.000 0.006  x2: 0.000 0.006   in line          rows 49,57
+   146  像  read   45   expected    46 [44, 48]   by place 46 [45, 48]   0.020 0.000  x2: 0.023 0.001   in line          rows 77
+   147  喜  read   42   expected    46 [44, 48]   by place 46 [45, 48]   0.061 0.000  x2: 0.049 0.000   in line          rows 10,11,44,79,82
+   148  老  read   17   expected    46 [44, 48]   by place 46 [44, 48]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase:頭髮老  rows 21,47,80,93
+   149  女  read   33   expected    45 [44, 47]   by place 46 [44, 47]   0.992 0.000  x2: 0.684 0.000   DEFICIT likely phrase:女很小戲草姐  rows 6,7,88
+   150  識  read   31   expected    45 [44, 47]   by place 45 [44, 47]   1.000 0.000  x2: 0.882 0.000   DEFICIT likely single  rows 14,22,29,79
+   151  故  read   50   expected    45 [43, 47]   by place 44 [42, 46]   0.000 0.016  x2: 0.000 0.013   in line          rows 12,93
+   152  絲  read   23   expected    45 [43, 47]   by place 45 [43, 47]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  single  rows 30,46,91
+   153  及  read   36   expected    44 [43, 46]   by place 45 [43, 47]   0.650 0.000  x2: 0.192 0.000   deficit?         rows 65
+   154  水  read   45   expected    44 [43, 46]   by place 44 [42, 46]   0.003 0.002  x2: 0.002 0.004   in line          rows 35,36,92
+   155  裡  read   47   expected    44 [42, 46]   by place 44 [42, 45]   0.000 0.005  x2: 0.000 0.007   in line          rows 43,76,84
+   156  雪  read   41   expected    44 [42, 45]   by place 44 [42, 46]   0.039 0.000  x2: 0.033 0.000   in line          rows 34,36,37,92
+   157  光  read   45   expected    44 [42, 45]   by place 43 [42, 45]   0.000 0.003  x2: 0.000 0.005   in line          rows 38,39,91,92
+   158  娘  read   42   expected    43 [42, 45]   by place 43 [42, 45]   0.022 0.000  x2: 0.015 0.001   in line          rows 6,7,9,88
+   159  思  read   47   expected    43 [42, 45]   by place 42 [41, 44]   0.000 0.009  x2: 0.000 0.010   in line          rows 10,14,42,79,90
+   160  寫  read   45   expected    43 [41, 44]   by place 42 [40, 44]   0.000 0.004  x2: 0.000 0.006   in line          rows 28,49,79,80,81,82
+   161  更  read   41   expected    42 [40, 44]   by place 42 [40, 44]   0.020 0.000  x2: 0.014 0.001   in line          rows 67,68,72,86
+   162  留  read   42   expected    42 [40, 43]   by place 42 [39, 43]   0.005 0.001  x2: 0.002 0.003   in line          rows 53,54,55,79,95
+   163  下  read   45   expected    41 [39, 43]   by place 40 [38, 42]   0.000 0.014  x2: 0.000 0.012   in line          rows 75,76
+   164  家  read   34   expected    40 [37, 42]   by place 41 [38, 43]   0.258 0.000  x2: 0.094 0.000   in line          rows 9,43,89
+   165  很  read   28   expected    39 [37, 41]   by place 39 [37, 41]   0.989 0.000  x2: 0.697 0.000   DEFICIT likely phrase:女很小戲草姐  rows 72
+   166  以  read   39   expected    39 [37, 41]   by place 38 [36, 41]   0.006 0.002  x2: 0.005 0.003   in line          rows 64,78,86
+   167  歡  read   39   expected    38 [36, 40]   by place 38 [36, 40]   0.003 0.002  x2: 0.003 0.004   in line          rows 10,11,44
+   168  疼  read   37   expected    37 [36, 39]   by place 38 [36, 40]   0.014 0.000  x2: 0.013 0.001   in line          rows 10,11,31,45,79,87
+   169  只  read   35   expected    37 [36, 39]   by place 37 [36, 39]   0.036 0.000  x2: 0.034 0.000   in line          rows 67,86
+   170  後  read   37   expected    37 [35, 38]   by place 37 [35, 38]   0.005 0.001  x2: 0.005 0.002   in line          rows 13,18,21,52,67,75,76
+   171  紅  read   38   expected    36 [35, 38]   by place 36 [35, 38]   0.000 0.003  x2: 0.001 0.005   in line          rows 32,40,92,93
+   172  流  read   38   expected    36 [35, 38]   by place 36 [34, 37]   0.000 0.004  x2: 0.000 0.005   in line          rows 35
+   173  看  read   33   expected    35 [34, 37]   by place 36 [34, 37]   0.045 0.000  x2: 0.039 0.000   in line          rows 29,53,79
+   174  新  read   33   expected    35 [34, 37]   by place 35 [34, 37]   0.039 0.000  x2: 0.034 0.000   in line          rows 47,93
+   175  朵  read   37   expected    35 [34, 36]   by place 35 [33, 36]   0.000 0.005  x2: 0.000 0.006   in line          rows 32,59
+   176  似  read   31   expected    35 [33, 36]   by place 35 [34, 37]   0.089 0.000  x2: 0.052 0.000   in line          rows 77
+   177  念  read   37   expected    34 [33, 36]   by place 34 [32, 36]   0.000 0.006  x2: 0.000 0.008   in line          rows 10,14,25,28,50,79,81,82
+   178  成  read   26   expected    34 [33, 36]   by place 34 [33, 36]   0.897 0.000  x2: 0.324 0.000   deficit?         rows 56,75
+   179  兩  read   36   expected    34 [32, 35]   by place 33 [32, 35]   0.000 0.005  x2: 0.000 0.008   in line          rows 51,58
+   180  手  read   36   expected    34 [32, 35]   by place 33 [31, 35]   0.000 0.007  x2: 0.000 0.009   in line          rows 31,91
+   181  盡  read   26   expected    33 [31, 35]   by place 33 [32, 35]   0.700 0.000  x2: 0.198 0.000   deficit?         rows 61,62,80
+   182  萬  read   33   expected    32 [31, 34]   by place 32 [30, 34]   0.005 0.002  x2: 0.001 0.004   in line          rows 58,62
+   183  無  read   32   expected    32 [30, 34]   by place 32 [30, 34]   0.009 0.001  x2: 0.004 0.003   in line          rows 71,85
+   184  若  read   33   expected    32 [30, 33]   by place 31 [29, 33]   0.001 0.004  x2: 0.000 0.006   in line          rows 77
+   185  少  read   25   expected    31 [29, 33]   by place 31 [30, 33]   0.552 0.000  x2: 0.161 0.000   deficit?         rows 8,58,60,93
+   186  猶  read   31   expected    31 [29, 32]   by place 30 [29, 33]   0.006 0.002  x2: 0.002 0.004   in line          rows 67,68,77,85,86
+   187  小  read   22   expected    30 [29, 32]   by place 30 [29, 32]   0.967 0.000  x2: 0.526 0.000   DEFICIT likely phrase:女很小戲草姐  rows 8,47,60,93
+   188  而  read   32   expected    30 [29, 32]   by place 29 [28, 31]   0.000 0.006  x2: 0.000 0.007   in line          rows 64,65
+   189  吹  read   28   expected    30 [28, 31]   by place 30 [28, 32]   0.034 0.000  x2: 0.029 0.000   in line          rows 37
+   190  離  read   29   expected    29 [28, 31]   by place 29 [28, 31]   0.011 0.001  x2: 0.009 0.002   in line          rows 45,54,95
+   191  兮  read    7   expected    29 [28, 30]   by place 29 [28, 30]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  single  rows 63,69,85
+   192  望  read   27   expected    29 [28, 30]   by place 29 [28, 30]   0.039 0.000  x2: 0.036 0.000   in line          rows 29,50,53,79
+   193  世  read   30   expected    29 [28, 30]   by place 28 [27, 30]   0.000 0.004  x2: 0.000 0.005   in line          rows 15,17,41
+   194  雲  read   29   expected    28 [27, 30]   by place 28 [27, 30]   0.002 0.002  x2: 0.002 0.003   in line          rows 37,38,91,92
+   195  寸  read   15   expected    28 [27, 29]   by place 28 [27, 29]   1.000 0.000  x2: 0.999 0.000   DEFICIT solid  single  rows 59
+   196  汝  read   29   expected    28 [27, 29]   by place 28 [27, 29]   0.001 0.003  x2: 0.001 0.004   in line          rows 3,5,85
+   197  啦  read   27   expected    28 [27, 29]   by place 28 [27, 29]   0.021 0.000  x2: 0.019 0.000   in line          rows 63,69
+   198  句  read   27   expected    28 [27, 29]   by place 28 [27, 29]   0.018 0.000  x2: 0.015 0.001   in line          rows 28,59,90
+   199  親  read   30   expected    28 [26, 29]   by place 27 [26, 28]   0.000 0.008  x2: 0.000 0.008   in line          rows 9,10,11,51,79
+   200  走  read   27   expected    27 [26, 28]   by place 27 [26, 28]   0.010 0.000  x2: 0.008 0.001   in line          rows 53,54,80
+   201  能  read   22   expected    27 [26, 28]   by place 27 [26, 28]   0.449 0.000  x2: 0.155 0.000   in line          rows 22,70,86
+   202  尋  read   27   expected    27 [26, 28]   by place 27 [26, 28]   0.004 0.001  x2: 0.004 0.002   in line          rows 14,53,79
+   203  身  read   26   expected    27 [26, 28]   by place 27 [26, 28]   0.019 0.000  x2: 0.017 0.000   in line          rows 31,91
+   204  空  read   26   expected    27 [26, 28]   by place 27 [26, 28]   0.018 0.000  x2: 0.014 0.001   in line          rows 38,60,61,71,91
+   205  最  read   27   expected    27 [26, 28]   by place 27 [26, 28]   0.002 0.002  x2: 0.001 0.003   in line          rows 72
+   206  吾  read   28   expected    27 [26, 27]   by place 26 [25, 27]   0.000 0.004  x2: 0.000 0.006   in line          rows 2,5,85,88
+   207  星  read   28   expected    26 [25, 27]   by place 26 [25, 27]   0.000 0.005  x2: 0.000 0.006   in line          rows 38,39,48,92
+   208  第  read   28   expected    26 [25, 27]   by place 26 [25, 27]   0.000 0.005  x2: 0.000 0.007   in line          rows 74
+   209  從  read   27   expected    26 [25, 27]   by place 26 [24, 27]   0.000 0.004  x2: 0.000 0.005   in line          rows 78
+   210  叫  read   21   expected    25 [24, 27]   by place 26 [25, 27]   0.349 0.000  x2: 0.125 0.000   in line          rows 23,25,27,53,79,81
+   211  燈  read   16   expected    25 [24, 26]   by place 25 [24, 26]   1.000 0.000  x2: 0.925 0.000   DEFICIT solid  single  rows 39,46,89,91
+   212  總  read   25   expected    25 [24, 26]   by place 25 [24, 26]   0.007 0.001  x2: 0.005 0.002   in line          rows 62,72,86
+   213  處  read   25   expected    25 [24, 26]   by place 25 [24, 26]   0.004 0.001  x2: 0.004 0.003   in line          rows 76
+   214  別  read   24   expected    25 [24, 26]   by place 25 [24, 26]   0.018 0.000  x2: 0.014 0.001   in line          rows 45,51,52,67,71,79,86,95
+   215  隨  read   26   expected    24 [23, 26]   by place 24 [23, 25]   0.000 0.005  x2: 0.000 0.006   in line          rows 53,78,79
+   216  耳  read   25   expected    24 [23, 25]   by place 24 [23, 25]   0.001 0.003  x2: 0.001 0.004   in line          rows 23,31,91
+   217  戲  read   15   expected    24 [23, 25]   by place 24 [23, 25]   1.000 0.000  x2: 0.937 0.000   DEFICIT solid  phrase:女很小戲草姐  rows 26
+   218  金  read   25   expected    24 [23, 25]   by place 23 [22, 25]   0.000 0.004  x2: 0.000 0.006   in line          rows 40,46,57,91,93
+   219  哪  read   24   expected    23 [22, 25]   by place 23 [22, 25]   0.002 0.002  x2: 0.001 0.004   in line          rows 73,74
+   220  百  read   19   expected    23 [22, 24]   by place 23 [22, 25]   0.324 0.000  x2: 0.129 0.000   in line          rows 58
+   221  三  read   22   expected    23 [22, 24]   by place 23 [22, 24]   0.022 0.000  x2: 0.022 0.000   in line          rows 58
+   222  餘  read   21   expected    23 [22, 24]   by place 23 [22, 24]   0.046 0.000  x2: 0.043 0.000   in line          rows 55,57,61,93
+   223  亮  read   26   expected    23 [22, 24]   by place 22 [21, 23]   0.000 0.040  x2: 0.000 0.019   in line          rows 39
+   224  戀  read   23   expected    22 [21, 23]   by place 22 [21, 23]   0.001 0.002  x2: 0.001 0.004   in line          rows 10,11,79
+   225  當  read   21   expected    22 [21, 23]   by place 22 [21, 23]   0.032 0.000  x2: 0.031 0.000   in line          rows 18,78
+   226  深  read   22   expected    22 [21, 23]   by place 22 [21, 23]   0.005 0.001  x2: 0.005 0.002   in line          rows 47,72,93
+   227  信  read   23   expected    22 [21, 23]   by place 22 [21, 23]   0.000 0.004  x2: 0.000 0.005   in line          rows 22,24,28,79,81,89,90
+   228  霜  read   21   expected    22 [21, 22]   by place 22 [21, 23]   0.017 0.000  x2: 0.017 0.000   in line          rows 34,92
+   229  學  read   22   expected    21 [20, 22]   by place 21 [20, 22]   0.001 0.002  x2: 0.001 0.004   in line          rows 22,56,80,81,82
+   230  美  read   18   expected    21 [20, 22]   by place 21 [21, 22]   0.186 0.000  x2: 0.092 0.000   in line          rows 10,47
+   231  意  read   22   expected    21 [20, 22]   by place 21 [20, 22]   0.000 0.003  x2: 0.000 0.005   in line          rows 81,90
+   232  穿  read   16   expected    21 [20, 22]   by place 21 [20, 22]   0.760 0.000  x2: 0.291 0.000   deficit?         rows 30,49
+   233  遲  read   20   expected    21 [20, 22]   by place 21 [20, 22]   0.027 0.000  x2: 0.024 0.000   in line          rows 21
+   234  待  read   22   expected    21 [20, 22]   by place 21 [20, 22]   0.000 0.004  x2: 0.000 0.005   in line          rows 50,53,79,86
+   235  讓  read   21   expected    21 [20, 22]   by place 21 [20, 22]   0.002 0.001  x2: 0.002 0.002   in line          rows 70,79,81
+   236  螢  read   21   expected    21 [20, 21]   by place 21 [20, 22]   0.001 0.001  x2: 0.001 0.003   in line          rows 39
+   237  夕  read   12   expected    21 [20, 21]   by place 21 [20, 21]   1.000 0.000  x2: 0.982 0.000   DEFICIT solid  single  rows 17,20
+   238  舟  read   23   expected    21 [20, 21]   by place 20 [20, 21]   0.000 0.013  x2: 0.000 0.010   in line          rows 35,46,91
+   239  自  read   19   expected    20 [20, 21]   by place 21 [20, 21]   0.043 0.000  x2: 0.042 0.000   in line          rows 2,5,78,86
+   240  里  read   18   expected    20 [20, 21]   by place 21 [20, 21]   0.089 0.000  x2: 0.062 0.000   in line          rows 59,76
+   241  朝  read   19   expected    20 [20, 21]   by place 20 [20, 21]   0.040 0.000  x2: 0.039 0.000   in line          rows 17,19
+   242  酒  read   30   expected    20 [20, 21]   by place 20 [20, 21]   0.000 1.000  x2: 0.000 0.986   EXCESS solid   single  rows 44,46,91
+   243  冷  read   20   expected    20 [20, 21]   by place 20 [20, 21]   0.009 0.000  x2: 0.007 0.001   in line          rows 34,47,87,93
+   244  山  read   21   expected    20 [20, 21]   by place 20 [20, 21]   0.000 0.003  x2: 0.000 0.004   in line          rows 41,92
+   245  所  read   22   expected    20 [20, 21]   by place 20 [20, 21]   0.000 0.007  x2: 0.000 0.007   in line          rows 62
+   246  共  read   22   expected    20 [20, 21]   by place 20 [19, 21]   0.000 0.007  x2: 0.000 0.008   in line          rows 51,62,86
+   247  二  read   21   expected    20 [20, 21]   by place 20 [19, 21]   0.000 0.003  x2: 0.000 0.005   in line          rows 58
+   248  醉  read   21   expected    20 [19, 21]   by place 20 [19, 21]   0.000 0.004  x2: 0.000 0.005   in line          rows 44,79,80
+   249  次  read   22   expected    20 [19, 21]   by place 20 [19, 20]   0.000 0.010  x2: 0.000 0.010   in line          rows 58,59
+   250  飛  read   19   expected    20 [19, 20]   by place 20 [19, 21]   0.021 0.000  x2: 0.018 0.000   in line          rows 37,54
+   251  原  read   20   expected    19 [18, 20]   by place 19 [18, 20]   0.001 0.003  x2: 0.000 0.004   in line          rows 79,84
+   252  做  read   17   expected    19 [18, 20]   by place 19 [18, 20]   0.080 0.000  x2: 0.061 0.000   in line          rows 82
+   253  然  read   19   expected    19 [18, 20]   by place 19 [18, 20]   0.004 0.001  x2: 0.005 0.002   in line          rows 63
+   254  太  read   19   expected    19 [18, 20]   by place 19 [18, 20]   0.003 0.001  x2: 0.004 0.002   in line          rows 61,72
+   255  邊  read   18   expected    19 [18, 19]   by place 19 [18, 20]   0.024 0.000  x2: 0.022 0.000   in line          rows 76,84
+   256  微  read   19   expected    19 [18, 19]   by place 19 [18, 19]   0.001 0.002  x2: 0.001 0.003   in line          rows 60,93
+   257  於  read   19   expected    19 [18, 19]   by place 18 [18, 19]   0.001 0.002  x2: 0.001 0.004   in line          rows 78
+   258  返  read   20   expected    18 [18, 19]   by place 18 [17, 19]   0.000 0.007  x2: 0.000 0.008   in line          rows 48,53,54,80
+   259  貓  read    0   expected    18 [17, 19]   by place 18 [17, 19]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase-sized (wiped out)  rows 88,89
+   260  清  read   17   expected    18 [17, 19]   by place 18 [17, 19]   0.036 0.000  x2: 0.029 0.000   in line          rows 47,93
+   261  怎  read   17   expected    18 [17, 19]   by place 18 [17, 19]   0.032 0.000  x2: 0.024 0.000   in line          rows 73
+   262  越  read   18   expected    18 [17, 19]   by place 18 [17, 19]   0.003 0.001  x2: 0.002 0.003   in line          rows 72
+   263  色  read   19   expected    18 [17, 19]   by place 18 [17, 18]   0.000 0.005  x2: 0.000 0.007   in line          rows 40
+   264  四  read   13   expected    18 [17, 19]   by place 18 [17, 19]   0.852 0.000  x2: 0.312 0.000   deficit?         rows 58
+   265  滿  read   18   expected    18 [17, 18]   by place 18 [17, 18]   0.001 0.002  x2: 0.000 0.005   in line          rows 61,93
+   266  照  read   13   expected    18 [17, 18]   by place 18 [17, 18]   0.815 0.000  x2: 0.277 0.000   deficit?         rows 29,39
+   267  謝  read   18   expected    17 [17, 18]   by place 17 [17, 18]   0.001 0.002  x2: 0.000 0.005   in line          rows 49,79,80
+   268  片  read   18   expected    17 [17, 18]   by place 17 [16, 18]   0.000 0.003  x2: 0.000 0.005   in line          rows 59
+   269  完  read   13   expected    17 [17, 18]   by place 17 [17, 18]   0.764 0.000  x2: 0.247 0.000   deficit?         rows 61,75,80
+   270  寒  read   19   expected    17 [17, 18]   by place 17 [16, 18]   0.000 0.009  x2: 0.000 0.011   in line          rows 34,47,93
+   271  憶  read   18   expected    17 [16, 18]   by place 17 [16, 18]   0.000 0.004  x2: 0.000 0.006   in line          rows 14,79
+   272  賣  read   18   expected    17 [16, 18]   by place 17 [16, 18]   0.000 0.005  x2: 0.000 0.006   in line          rows 49,57
+   273  甚  read   15   expected    17 [16, 18]   by place 17 [16, 18]   0.071 0.000  x2: 0.055 0.000   in line          rows 67,72,73
+   274  出  read   17   expected    17 [16, 17]   by place 17 [16, 17]   0.001 0.002  x2: 0.001 0.003   in line          rows 54
+   275  許  read   16   expected    16 [16, 17]   by place 17 [16, 17]   0.017 0.000  x2: 0.017 0.000   in line          rows 50,79
+   276  夏  read   15   expected    16 [16, 17]   by place 17 [16, 17]   0.053 0.000  x2: 0.050 0.000   in line          rows 16,17,83,92
+   277  入  read   17   expected    16 [16, 17]   by place 16 [16, 17]   0.000 0.003  x2: 0.000 0.004   in line          rows 54
+   278  欲  read   18   expected    16 [16, 17]   by place 16 [15, 17]   0.000 0.010  x2: 0.000 0.009   in line          rows 50
+   279  塵  read   13   expected    16 [15, 17]   by place 16 [16, 17]   0.362 0.000  x2: 0.161 0.000   in line          rows 36,41,92
+   280  杯  read   22   expected    16 [15, 17]   by place 16 [15, 17]   0.000 0.944  x2: 0.000 0.495   EXCESS likely  single  rows 44,46,91
+   281  者  read   17   expected    16 [15, 17]   by place 16 [15, 17]   0.000 0.005  x2: 0.000 0.005   in line          rows 63,69
+   282  曲  read   17   expected    16 [15, 17]   by place 16 [15, 17]   0.000 0.005  x2: 0.000 0.006   in line          rows 26,46,90
+   283  子  read   15   expected    16 [15, 17]   by place 16 [15, 17]   0.031 0.000  x2: 0.029 0.000   in line          rows 63,88
+   284  依  read   17   expected    16 [15, 16]   by place 15 [15, 16]   0.000 0.007  x2: 0.000 0.007   in line          rows 32,51,53,67,68,78
+   285  笑  read   15   expected    16 [15, 16]   by place 16 [15, 16]   0.021 0.000  x2: 0.018 0.001   in line          rows 44,80
+   286  情  read    9   expected    15 [15, 16]   by place 15 [15, 16]   1.000 0.000  x2: 0.931 0.000   DEFICIT solid  single  rows 10,90
+   287  詩  read   16   expected    15 [14, 16]   by place 15 [14, 16]   0.000 0.004  x2: 0.000 0.005   in line          rows 26,28,46,90
+   288  荷  read   16   expected    15 [14, 16]   by place 15 [14, 16]   0.000 0.005  x2: 0.000 0.006   in line          rows 32
+   289  弦  read   12   expected    15 [14, 16]   by place 15 [14, 16]   0.299 0.000  x2: 0.130 0.000   in line          rows 26,91
+   290  桃  read   16   expected    15 [14, 16]   by place 14 [14, 15]   0.000 0.008  x2: 0.000 0.008   in line          rows 32,33
+   291  才  read   14   expected    14 [14, 15]   by place 14 [14, 15]   0.016 0.000  x2: 0.017 0.000   in line          rows 18,67,86
+   292  經  read   12   expected    14 [14, 15]   by place 15 [14, 15]   0.172 0.000  x2: 0.099 0.000   in line          rows 86
+   293  將  read   14   expected    14 [14, 15]   by place 14 [14, 15]   0.009 0.000  x2: 0.010 0.000   in line          rows 13,67,78
+   294  舊  read   15   expected    14 [14, 15]   by place 14 [14, 15]   0.000 0.004  x2: 0.000 0.005   in line          rows 12,87,93
+   295  香  read   14   expected    14 [14, 15]   by place 14 [14, 15]   0.006 0.000  x2: 0.007 0.001   in line          rows 32,93
+   296  侯  read   15   expected    14 [14, 15]   by place 14 [13, 15]   0.000 0.004  x2: 0.000 0.006   in line          rows 85
+   297  教  read   16   expected    14 [14, 15]   by place 14 [13, 14]   0.000 0.017  x2: 0.000 0.013   in line          rows 49,79,81,82,86
+   298  七  read   14   expected    14 [13, 15]   by place 14 [13, 15]   0.002 0.001  x2: 0.002 0.002   in line          rows 58
+   299  淚  read   13   expected    14 [13, 14]   by place 14 [13, 14]   0.025 0.000  x2: 0.028 0.000   in line          rows 31,36,45,87,91
+   300  戴  read   13   expected    13 [13, 14]   by place 14 [13, 14]   0.019 0.000  x2: 0.022 0.000   in line          rows 30,79
+   301  響  read   14   expected    13 [13, 14]   by place 13 [13, 14]   0.000 0.003  x2: 0.000 0.004   in line          rows 23,26
+   302  宵  read   11   expected    13 [13, 14]   by place 14 [13, 14]   0.194 0.000  x2: 0.113 0.000   in line          rows 17,20
+   303  言  read   13   expected    13 [13, 14]   by place 13 [13, 14]   0.008 0.000  x2: 0.012 0.000   in line          rows 25,28,90
+   304  窗  read   13   expected    13 [13, 14]   by place 13 [13, 14]   0.007 0.000  x2: 0.010 0.000   in line          rows 43,89
+   305  頁  read   14   expected    13 [13, 14]   by place 13 [13, 14]   0.000 0.004  x2: 0.000 0.005   in line          rows 28,90
+   306  蝶  read   14   expected    13 [13, 14]   by place 13 [13, 14]   0.000 0.004  x2: 0.000 0.005   in line          rows 32,91
+   307  華  read   14   expected    13 [13, 14]   by place 13 [13, 14]   0.000 0.005  x2: 0.000 0.005   in line          rows 40,47,93
+   308  至  read   13   expected    13 [13, 14]   by place 13 [13, 14]   0.004 0.000  x2: 0.005 0.000   in line          rows 54,78
+   309  漢  read    5   expected    13 [13, 14]   by place 13 [13, 14]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  single  rows 28,38
+   310  潮  read   13   expected    13 [13, 14]   by place 13 [13, 14]   0.002 0.000  x2: 0.003 0.001   in line          rows 35,91
+   311  寂  read   13   expected    13 [13, 13]   by place 13 [13, 14]   0.002 0.000  x2: 0.003 0.001   in line          rows 87,93
+   312  永  read   14   expected    13 [13, 13]   by place 13 [13, 13]   0.000 0.005  x2: 0.000 0.006   in line          rows 21
+   313  藍  read   14   expected    13 [13, 13]   by place 13 [12, 13]   0.000 0.005  x2: 0.000 0.007   in line          rows 40,48,93
+   314  寄  read   13   expected    13 [13, 13]   by place 13 [12, 13]   0.001 0.000  x2: 0.001 0.001   in line          rows 49
+   315  鈴  read   13   expected    13 [12, 13]   by place 13 [12, 13]   0.000 0.000  x2: 0.001 0.002   in line          rows 46,91
+   316  夠  read   13   expected    13 [12, 13]   by place 13 [12, 13]   0.000 0.001  x2: 0.001 0.002   in line          rows 57,61
+   317  期  read   13   expected    13 [12, 13]   by place 13 [12, 13]   0.000 0.001  x2: 0.000 0.003   in line          rows 50
+   318  醒  read   14   expected    13 [12, 13]   by place 12 [12, 13]   0.000 0.009  x2: 0.000 0.009   in line          rows 42,80
+   319  珠  read   12   expected    13 [12, 13]   by place 13 [12, 13]   0.023 0.000  x2: 0.018 0.000   in line          rows 39,46,91
+   320  樹  read   13   expected    12 [12, 13]   by place 12 [12, 13]   0.000 0.004  x2: 0.000 0.005   in line          rows 33,43,91
+   321  什  read   11   expected    12 [12, 13]   by place 12 [12, 13]   0.059 0.000  x2: 0.051 0.000   in line          rows 73
+   322  童  read   12   expected    12 [12, 13]   by place 12 [12, 13]   0.004 0.000  x2: 0.005 0.001   in line          rows 6,7,8,88
+   323  告  read   12   expected    12 [12, 13]   by place 12 [11, 13]   0.002 0.000  x2: 0.003 0.002   in line          rows 25,49,79
+   324  價  read   12   expected    12 [11, 12]   by place 12 [11, 12]   0.001 0.000  x2: 0.002 0.002   in line          rows 46,57,90
+   325  路  read   11   expected    12 [11, 12]   by place 12 [12, 12]   0.045 0.000  x2: 0.034 0.000   in line          rows 41,43,89
+   326  煙  read   12   expected    12 [11, 12]   by place 12 [11, 12]   0.001 0.001  x2: 0.001 0.003   in line          rows 37,91
+   327  草  read    8   expected    12 [11, 12]   by place 12 [11, 12]   0.941 0.000  x2: 0.459 0.000   DEFICIT likely phrase:女很小戲草姐  rows 33,91
+   328  他  read   13   expected    12 [11, 12]   by place 12 [11, 12]   0.000 0.008  x2: 0.000 0.010   in line          rows 4,5,66,84
+   329  直  read   12   expected    12 [11, 12]   by place 12 [11, 12]   0.000 0.001  x2: 0.000 0.004   in line          rows 47
+   330  碎  read   12   expected    12 [11, 12]   by place 12 [11, 12]   0.000 0.001  x2: 0.000 0.004   in line          rows 45,93
+   331  慢  read   12   expected    12 [11, 12]   by place 12 [11, 12]   0.000 0.002  x2: 0.000 0.005   in line          rows 21,47
+   332  方  read   12   expected    12 [11, 12]   by place 11 [11, 12]   0.000 0.003  x2: 0.000 0.005   in line          rows 18,41
+   333  睡  read   11   expected    11 [11, 12]   by place 11 [11, 12]   0.018 0.000  x2: 0.009 0.000   in line          rows 42,80
+   334  重  read   11   expected    11 [11, 12]   by place 11 [11, 12]   0.014 0.000  x2: 0.007 0.001   in line          rows 47,68,86
+   335  嘛  read   12   expected    11 [11, 12]   by place 11 [11, 12]   0.000 0.005  x2: 0.000 0.008   in line          rows 69
+   336  換  read    7   expected    11 [11, 12]   by place 11 [11, 12]   0.985 0.000  x2: 0.639 0.000   DEFICIT likely single  rows 49,57
+   337  訴  read   11   expected    11 [11, 12]   by place 11 [11, 12]   0.004 0.000  x2: 0.002 0.002   in line          rows 25
+   338  地  read    9   expected    11 [11, 11]   by place 11 [11, 12]   0.194 0.000  x2: 0.096 0.000   in line          rows 41,63,64,91
+   339  復  read   12   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.007  x2: 0.000 0.010   in line          rows 67,68
+   340  怕  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.001 0.000  x2: 0.000 0.003   in line          rows 50,79,81
+   341  行  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.001  x2: 0.000 0.003   in line          rows 53,54,80
+   342  分  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.001  x2: 0.000 0.004   in line          rows 59
+   343  帶  read   10   expected    11 [10, 11]   by place 11 [10, 11]   0.041 0.000  x2: 0.022 0.000   in line          rows 49,79
+   344  和  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.002  x2: 0.000 0.005   in line          rows 51,65,78
+   345  懷  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.002  x2: 0.000 0.005   in line          rows 14
+   346  刻  read   11   expected    11 [10, 11]   by place 11 [10, 11]   0.000 0.002  x2: 0.000 0.006   in line          rows 59
+   347  黃  read   11   expected    11 [10, 11]   by place 10 [10, 11]   0.000 0.003  x2: 0.000 0.007   in line          rows 40,93
+   348  喊  read    7   expected    10 [10, 11]   by place 10 [10, 11]   0.880 0.000  x2: 0.376 0.000   deficit?         rows 25,27
+   349  姐  read    4   expected    10 [10, 11]   by place 10 [10, 11]   1.000 0.000  x2: 0.998 0.000   DEFICIT solid  phrase:女很小戲草姐  rows 6,7,9,88
+   350  皆  read    9   expected    10 [10, 11]   by place 11 [10, 11]   0.083 0.000  x2: 0.050 0.000   in line          rows 51,62,66
+   351  木  read   11   expected    10 [10, 11]   by place 10 [9, 11]   0.000 0.006  x2: 0.000 0.010   in line          rows 33,91
+   352  橋  read   11   expected    10 [10, 11]   by place 10 [9, 11]   0.000 0.006  x2: 0.000 0.010   in line          rows 35,46,48,89
+   353  搬  read   11   expected    10 [10, 11]   by place 10 [9, 11]   0.000 0.008  x2: 0.000 0.011   in line          rows 49,54
+   354  盞  read    7   expected    10 [9, 11]   by place 10 [9, 11]   0.710 0.000  x2: 0.258 0.000   deficit?         rows 39,59
+   355  門  read   10   expected    10 [9, 10]   by place 10 [9, 10]   0.001 0.002  x2: 0.000 0.005   in line          rows 43,89
+   356  把  read    9   expected    10 [9, 10]   by place 10 [9, 10]   0.037 0.000  x2: 0.019 0.000   in line          rows 49,78
+   357  住  read   10   expected    10 [9, 10]   by place 9 [9, 10]   0.000 0.003  x2: 0.000 0.006   in line          rows 43,55,75
+   358  袖  read   11   expected    10 [9, 10]   by place 9 [9, 10]   0.000 0.024  x2: 0.000 0.017   in line          rows 30,91
+   359  火  read    7   expected     9 [9, 10]   by place 9 [9, 10]   0.378 0.000  x2: 0.169 0.000   in line          rows 39,44
+   360  面  read    7   expected     9 [9, 10]   by place 9 [9, 10]   0.322 0.000  x2: 0.159 0.000   in line          rows 31,76,91
+   361  終  read    8   expected     9 [9, 9]   by place 9 [9, 10]   0.067 0.000  x2: 0.065 0.000   in line          rows 18,86
+   362  魂  read    8   expected     9 [9, 9]   by place 9 [9, 10]   0.066 0.000  x2: 0.064 0.000   in line          rows 31,42,90
+   363  昔  read    8   expected     9 [9, 9]   by place 9 [9, 10]   0.065 0.000  x2: 0.064 0.000   in line          rows 12,18,83,85
+   364  繡  read    6   expected     9 [9, 9]   by place 9 [9, 9]   0.901 0.000  x2: 0.472 0.000   DEFICIT likely single  rows 30
+   365  江  read   11   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.044  x2: 0.000 0.021   in line          rows 35,41,91,92
+   366  輪  read   10   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.007  x2: 0.000 0.008   in line          rows 59
+   367  遍  read    9   expected     9 [9, 9]   by place 9 [9, 9]   0.001 0.000  x2: 0.001 0.000   in line          rows 59
+   368  逢  read   10   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.007  x2: 0.000 0.008   in line          rows 29,45,52,80
+   369  半  read   10   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.007  x2: 0.000 0.008   in line          rows 58,60
+   370  覺  read   10   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.007  x2: 0.000 0.008   in line          rows 22,23,81
+   371  雙  read    9   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.000  x2: 0.000 0.000   in line          rows 51,58
+   372  呼  read    8   expected     9 [9, 9]   by place 9 [9, 9]   0.063 0.000  x2: 0.060 0.000   in line          rows 25,27
+   373  滴  read   14   expected     9 [9, 9]   by place 9 [9, 9]   0.000 1.000  x2: 0.000 0.947   EXCESS solid   single  rows 36,59
+   374  話  read   11   expected     9 [9, 9]   by place 9 [8, 9]   0.000 0.048  x2: 0.000 0.030   in line          rows 25,28,89,90
+   375  敢  read    9   expected     9 [9, 9]   by place 9 [9, 9]   0.000 0.000  x2: 0.000 0.001   in line          rows 70
+   376  眼  read    9   expected     9 [9, 9]   by place 9 [8, 9]   0.000 0.000  x2: 0.000 0.002   in line          rows 29,31,91
+   377  幸  read    0   expected     9 [8, 9]   by place 9 [8, 9]   1.000 0.000  x2: 1.000 0.000   DEFICIT solid  phrase-sized (wiped out)  rows 44,47
+   378  季  read    9   expected     9 [8, 9]   by place 9 [8, 9]   0.000 0.001  x2: 0.000 0.003   in line          rows 15,16,17,90
+   379  先  read   10   expected     9 [8, 9]   by place 8 [8, 9]   0.000 0.015  x2: 0.000 0.018   in line          rows 12,67,86
+   380  午  read    9   expected     9 [8, 9]   by place 8 [7, 9]   0.000 0.005  x2: 0.000 0.008   in line          rows 19
+   381  琴  read    8   expected     8 [7, 9]   by place 8 [6, 9]   0.010 0.003  x2: 0.007 0.005   in line          rows 26,46,91
+   382  紙  read    7   expected     7 [6, 8]   by place 7 [6, 9]   0.020 0.002  x2: 0.018 0.003   in line          rows 28,46,89
+   383  吻  read    7   expected     7 [6, 8]   by place 5 [3, 7]   0.004 0.020  x2: 0.004 0.022   WIDE             rows 10,49,79
+   384  債  read    4   expected     4 [3, 5]   by place 2 [1, 6]   0.043 0.022  x2: 0.040 0.022   WIDE             rows 44,57,90
+
+classes, all 384: in line 332, DEFICIT solid 19, deficit? 11, DEFICIT likely 10, WIDE 6, EXCESS likely 2, EXCESS solid 2, NONE 2
+  DEFICIT solid   妳 234/347  白 68/163  她 90/132  姊 19/58  頭 22/51  妹 8/49  髮 17/47  老 17/46  絲 23/45  兮 7/29  寸 15/28  燈 16/25  戲 15/24  夕 12/21  貓 0/18  情 9/15  漢 5/13  姐 4/10  幸 0/9
+  DEFICIT likely  唱 573/777  青 135/187  久 42/57  女 33/46  識 31/45  很 28/39  小 22/30  草 8/12  換 7/11  繡 6/9
+  deficit?        長 71/87  及 36/45  成 26/34  盡 26/33  少 25/31  穿 16/21  四 13/18  照 13/18  完 13/17  喊 7/10  盞 7/10
+  EXCESS solid    酒 30/20  滴 14/9
+  EXCESS likely   個 63/47  杯 22/16
+  excess?         
+  WIDE            。 8729/8629  我 3567/4992  你 2695/2463  愛 1558/2080  吻 7/5  債 4/2
+  the six marks:  。 WIDE  ⏎ in line  ， in line  ␣ in line  ？ in line  ！ in line
+  against D36: newly called none; no longer called none
+  visible losses 877 characters, visible gains 37
+
+==============================================================================================================
+3 - SET PHRASES   [27 s]
+==============================================================================================================
+deficits (29): 唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸
+  word test: 31 pairs make a dictionary word, random sets 26.40, p = 0.29479
+  equal-loss test: agreeing share 0.290, dealt again 0.239, p = 0.32003
+  pairs (word, gaps, agree): 唱戲 +204/+9  青白 +52/+95  青妹 +52/+41 =  青絲 +52/+22  青燈 +52/+9  青草 +52/+4  白頭 +95/+29  白髮 +95/+30  白貓 +95/+18  姊妹 +39/+41 =  頭髮 +29/+30 =  老頭 +29/+29 =  頭寸 +29/+13  燈頭 +29/+9  草頭 +29/+4  小妹 +41/+8  姐妹 +41/+6  髮絲 +30/+22  髮情 +30/+6  換髮 +30/+4  老小 +29/+8  老漢 +29/+8  小女 +13/+8 =  燈絲 +22/+9  情絲 +22/+6  很小 +11/+8 =  小戲 +8/+9 =  小貓 +8/+18  小草 +8/+4 =  小姐 +8/+6 =  燈草 +9/+4
+  phrase groups: phrase:女很小戲草姐  phrase:青姊妹  phrase:頭髮老   | wiped out: 貓幸   | single: 唱妳白她久識絲兮寸燈夕情漢換繡
+excesses (4): 個酒杯滴
+  word test: 1 pairs make a dictionary word, random sets 0.37, p = 0.29274
+  equal-loss test: too few pairs
+  pairs (word, gaps, agree): 酒杯 -10/-6
+  phrase groups: none   | wiped out: none   | single: 個酒杯滴
+
+==============================================================================================================
+4 - CLUSTERS BY DICTIONARY ROWS   [27 s]
+==============================================================================================================
+DEFICITS, step 1: 93 rows with 3 or more judged characters; bar 0.00052; passes: [7, 88]
+   row  7 girls and women, children                    n  9  mean P 0.672  p 0.00005 PASS  妳她姊妹女姐
+   row 88 living beings (people and a cat)             n 14  mean P 0.439  p 0.00045 PASS  她姊妹女貓姐
+   row 30 clothes                                      n  7  mean P 0.528  p 0.00160 candidate  青絲繡
+   row  8 youth                                        n  9  mean P 0.425  p 0.00420   青妹小
+   row  6 people                                       n 10  mean P 0.412  p 0.00440   姊妹女姐
+   row 39 light                                        n 13  mean P 0.306  p 0.01190   白燈
+   row 66 plurals: people who take 們                   n  7  mean P 0.303  p 0.01500   妳她
+   row  9 family                                       n  9  mean P 0.371  p 0.02695   姊妹姐
+   row 20 night                                        n  6  mean P 0.240  p 0.04785   夕
+   row 21 long and slow, late                          n  9  mean P 0.303  p 0.06255   久老
+   row 27 the voice: calling, singing                  n  8  mean P 0.285  p 0.06800   唱
+   row  5 pronouns                                     n  9  mean P 0.233  p 0.07270   妳她
+   row 94 the heart of the poems: me, you, love, song, n  7  mean P 0.190  p 0.07585   妳
+   row  3 you (the addressee)                          n  3  mean P 0.344  p 0.09205   妳
+   row 38 sky                                          n  8  mean P 0.257  p 0.09480   青漢
+   row  4 he, she, someone, who                        n  4  mean P 0.260  p 0.09595   她
+DEFICITS, step 2: 91 rows with 3 or more judged characters; bar 0.00052; passes: none
+   row 30 clothes                                      n  7  mean P 0.528  p 0.00055   青絲繡
+   row  8 youth                                        n  6  mean P 0.465  p 0.00395   青妹小
+   row 39 light                                        n 13  mean P 0.306  p 0.00770   白燈
+   row 20 night                                        n  6  mean P 0.240  p 0.02830   夕
+   row 21 long and slow, late                          n  9  mean P 0.303  p 0.03195   久老
+   row 27 the voice: calling, singing                  n  8  mean P 0.285  p 0.03435   唱
+   row 47 qualities (adjectives)                       n 20  mean P 0.200  p 0.07425   老小幸
+   row 38 sky                                          n  8  mean P 0.257  p 0.07725   青漢
+   row 91 concrete nouns                               n 34  mean P 0.173  p 0.08590   頭髮絲燈草
+   row 89 house and street                             n 11  mean P 0.214  p 0.09020   燈貓
+EXCESSES, step 1: 93 rows with 3 or more judged characters; bar 0.00052; passes: none
+   row 59 measure words                                n 23  mean P 0.089  p 0.00830   個滴
+   row 44 joy and wine                                 n 10  mean P 0.195  p 0.01020   酒杯
+   row 46 objects and treasures                        n 19  mean P 0.105  p 0.01185   酒杯
+   row 36 things that fall: rain, snow, tears          n  7  mean P 0.144  p 0.01390   滴
+   row 91 concrete nouns                               n 34  mean P 0.061  p 0.02710   酒杯
+   row 35 rivers and boats                             n  7  mean P 0.010  p 0.08300   
+   row 33 trees and plants                             n  7  mean P 0.009  p 0.11304   
+   row 28 writing and words                            n 13  mean P 0.007  p 0.11934   
+   row 32 flowers                                      n 13  mean P 0.007  p 0.12554   
+   row 48 the agents' own names                        n 22  mean P 0.017  p 0.12649   
+   row 61 full, enough, used up                        n  9  mean P 0.031  p 0.14559   
+   row 24 asking, telling, finding out                 n 10  mean P 0.005  p 0.15224   
+report's theme counts: Time and memory 419; Nature and seasons 300; Song and sound 250; Speech and thought 179; Love and feelings 164; Coming and going 154; Objects and appearance 94; You and me 32; Dreams and sleep 27; Numbers and amounts 20; Gifts and trade 20; Presence and staying 16; Names and family 14; total 1689
+theme lens (characters split evenly over the themes of their rows):
+   Time and memory          read    4580   in the dictionary draft    4668   ratio 1.019 [1.004, 1.035]   share against share 0.991   report's passages 419
+   Nature and seasons       read    1484   in the dictionary draft    1543   ratio 1.040 [1.028, 1.052]   share against share 1.011   report's passages 300
+   Song and sound           read    1139   in the dictionary draft    1230   ratio 1.079 [1.042, 1.122]   share against share 1.048   report's passages 250
+   Speech and thought       read    3442   in the dictionary draft    3564   ratio 1.036 [1.014, 1.066]   share against share 1.007   report's passages 179
+   Love and feelings        read    1408   in the dictionary draft    1433   ratio 1.018 [0.994, 1.076]   share against share 0.990   report's passages 164
+   Coming and going         read    2113   in the dictionary draft    2096   ratio 0.992 [0.978, 1.009]   share against share 0.964   report's passages 154
+   Objects and appearance   read    2220   in the dictionary draft    2395   ratio 1.079 [1.069, 1.090]   share against share 1.049   report's passages 94
+   You and me               read    8121   in the dictionary draft    8266   ratio 1.018 [0.971, 1.173]   share against share 0.990   report's passages 32
+   Dreams and sleep         read     351   in the dictionary draft     342   ratio 0.974 [0.941, 1.003]   share against share 0.945   report's passages 27
+   Numbers and amounts      read    3430   in the dictionary draft    3452   ratio 1.006 [0.983, 1.035]   share against share 0.978   report's passages 20
+   Gifts and trade          read     454   in the dictionary draft     455   ratio 1.001 [0.978, 1.031]   share against share 0.973   report's passages 20
+   Presence and staying     read    2315   in the dictionary draft    2308   ratio 0.997 [0.974, 1.020]   share against share 0.969   report's passages 16
+   Names and family         read    3508   in the dictionary draft    3770   ratio 1.075 [1.057, 1.105]   share against share 1.046   report's passages 14
+lens against the report's 13 passage counts: Spearman -0.036 -> NOT usable
+'Names and family' in the dictionary draft: 1.07 [1.06, 1.11] times her text's mass; report: 14 of 1,689 passages in her set
+   read as passages (if a family passage is alike in both): about 15 instead of 14   VOID, because the lens is not usable
+row 7 as a whole (兒妳她姊妹女娘童姐): read 985, in the dictionary draft 1263 [1232, 1298]
+
+==============================================================================================================
+5 - CALIBRATION: 200 FAKE PAIRS OF DRAFTS FROM HER OWN POEMS   [29 s]
+==============================================================================================================
+19,354 poems, 409,874 signs; each draft 57,330 signs, 4.25% of them its own
+   deficits called: median 0, 95% of fakes at most 2, highest 137   (hers 29)
+   excesses called: median 1, 95% of fakes at most 2, highest 4   (hers 4)
+   solid deficits: median 0, 95% of fakes at most 1, highest 122   (hers 19)
+   solid excesses: median 0, 95% of fakes at most 1, highest 2   (hers 2)
+   fakes with more than 20 deficits: 4 of 200, with [128, 130, 135, 137]: one sign more than twice too common pulls S up for all signs before it (a weak spot of D36's model). In her list 332 signs are in line and the largest excess is 1.56 times
+   fires in the fakes: signature: 0.025
+   fires in the fakes: trace: 0.000
+   fires in the fakes: ('high', 'equal'): 0.000
+   fires in the fakes: ('high', 'row'): 0.080
+   fires in the fakes: ('high', 'word'): 0.000
+   fires in the fakes: ('low', 'equal'): 0.000
+   fires in the fakes: ('low', 'row'): 0.070
+   fires in the fakes: ('low', 'word'): 0.000
+   fires in the fakes: ('swap', 'look', 'a'): 0.000
+   fires in the fakes: ('swap', 'look', 'b'): 0.000
+   fires in the fakes: ('swap', 'meaning', 'a'): 0.005
+   fires in the fakes: ('swap', 'meaning', 'b'): 0.005
+   fires in the fakes: ('swap', 'sound', 'a'): 0.015
+   fires in the fakes: ('swap', 'sound', 'b'): 0.000
+
+==============================================================================================================
+6 - FOLDED IN FROM D58   [373 s]
+==============================================================================================================
+swaps, z clipped at 4; (a) like pairs lean opposite ways (negative), (b) like partners of the deficits are too common (positive); bar 0.0083
+   sound    (a) +0.247, shuffled +0.090, p = 0.82326, 297 pairs
+   sound    (b) -0.176, shuffled +0.027, p = 0.80331, 42 pairs
+   look     (a) +0.371, shuffled +0.084, p = 0.99035, 1194 pairs
+   look     (b) -0.014, shuffled +0.013, p = 0.58302, 131 pairs
+   meaning  (a) +0.101, shuffled +0.081, p = 0.62347, 1542 pairs
+   meaning  (b) +0.208, shuffled +0.032, p = 0.03945, 209 pairs
+   gains 37 against losses 877 (needed 438): none
+   the most opposite sound-alikes: 久 -4.0 / 酒 +4.0  字 +2.2 / 姊 -4.0  地 -2.0 / 滴 +4.0  袖 +2.3 / 繡 -3.5  醒 +1.9 / 幸 -4.0  絲 -4.0 / 思 +1.9  輕 +1.8 / 情 -4.0  青 -4.0 / 輕 +1.8  思 +1.9 / 四 -3.6  等 +1.6 / 燈 -4.0  弦 -2.5 / 先 +2.5  寒 +1.5 / 漢 -4.0
+   念: read 37, by place 34 [32, 36], in line
+   花: read 566, by place 588 [554, 624], in line
+   暖: read 77, by place 73 [70, 77], in line
+   影: read 110, by place 114 [109, 118], in line
+   名: read 269, by place 265 [255, 279], in line
+   娘: read 42, by place 43 [42, 45], in line
+   啊: read 80, by place 86 [82, 90], in line
+   her 290,000 stored poems (23,490,000 signs): 花 is 0.0076 of all signs; right after 念 0.0116 (103 of 8,975); after ten verbs of like count: 看 0.0061 留 0.0023 識 0.0024 寫 0.0012 思 0.0023 句 0.0030 尋 0.0096 望 0.0113 走 0.0029 隨 0.0145
+   within 3 signs, share with 名 / 我: 暖 0.011/0.172  之 0.036/0.168  玉 0.010/0.119  著 0.046/0.491  啊 0.024/0.409  願 0.022/0.486  真 0.029/0.418  梨 0.009/0.096  長 0.015/0.135  沒 0.031/0.362  就 0.032/0.349
+   娘啊 in her text, from her poems at temperature 1: about 7.8 times
+   the edge: last place 債, read 4, expected 4 [3, 5]. So 拿 (3 per copy of 一寸金) allows at most 1.7 copies in the dictionary draft; 嫁 and 娶 stood there at most about 5 times each. In her alphabet: 嫁 False, 娶 False, 拿 False
+
+==============================================================================================================
+7 - WHICH DRAFT CAME FIRST   [459 s]
+==============================================================================================================
+C - her memory. K = share of rivals below the true clause (chance 0.5)
+   E Z06 12-18 10:20:18 Hooke                K 0.964 on 7 clauses, lift +3.052   [1.0, 1.0, 1.0, 1.0, 0.75, 1.0, 1.0]
+   E Z09 12-18 10:20:18 Averroes             K 0.938 on 4 clauses, lift +1.728   [0.75, 1.0, 1.0, 1.0]
+   E Z17 12-18 11:01:20 Popper               K 0.719 on 8 clauses, lift +0.824   [0.75, 1.0, 1.0, 0.25, 0.5, 0.75, 0.5, 1.0]
+   E Z15 12-18 11:16:02 Russell              K 0.750 on 3 clauses, lift +1.147   [0.5, 1.0, 0.75]
+   E Z07 12-18 11:30:02 Volta                K 0.650 on 10 clauses, lift +1.462   [1.0, 0.5, 0.75, 0.0, 0.75, 1.0, 1.0, 0.5, 0.25, 0.75]
+   E Z26 12-18 12:03:50 Bohr                 K 0.375 on 2 clauses, lift +0.794   [0.0, 0.75]
+   E Z27 12-18 14:17:56 Averroes             K 0.875 on 2 clauses, lift +0.633   [0.75, 1.0]
+   E Z01 12-18 14:21:01 Hume                 K 0.850 on 10 clauses, lift +1.844   [1.0, 1.0, 1.0, 1.0, 1.0, 0.5, 1.0, 0.75, 0.75, 0.5]
+   N Z02 12-18 15:16:11 Hooke                K 0.568 on 11 clauses, lift +1.138   [0.5, 0.75, 0.75, 1.0, 0.25, 0.0, 0.25, 0.5, 1.0, 1.0, 0.25]
+   N Z05 12-18 15:26:14 Turing               K 0.250 on 10 clauses, lift +1.129   [0.25, 0.0, 0.0, 0.5, 0.25, 0.5, 0.0, 0.5, 0.0, 0.5]
+   N Z03 12-18 15:34:15 Laplace              K 0.700 on 10 clauses, lift +1.358   [0.75, 0.75, 1.0, 1.0, 1.0, 0.25, 0.5, 1.0, 0.25, 0.5]
+   N Z18 12-18 15:40:32 Hooke                K 0.417 on 3 clauses, lift +0.526   [0.75, 0.0, 0.5]
+   N Z04 12-18 16:13:10 Turing               K 0.528 on 9 clauses, lift +1.086   [1.0, 0.75, 0.5, 0.5, 0.0, 0.75, 0.25, 0.25, 0.75]
+   N Z21 12-18 16:15:45 Hooke, Averroes      K 0.625 on 2 clauses, lift +0.402   [0.5, 0.75]
+   N Z12 12-18 16:21:01 Hilbert              K 0.333 on 3 clauses, lift +0.679   [0.75, 0.0, 0.25]
+   L Z19 12-18 17:26:08 a subagent           K 0.625 on 2 clauses, lift +0.314   [0.5, 0.75]
+   L Z29 12-18 17:27:08 another subagent     K 0.583 on 3 clauses, lift +0.870   [0.25, 1.0, 0.5]
+   L Z32 12-18 20:26:30 Volta                K 1.000 on 1 clauses, lift +0.708   [1.0]
+   L Z22 12-18 21:12:43 Fermat               K 0.375 on 2 clauses, lift +0.661   [0.5, 0.25]
+   L DAR 12-19 01:00:00 Darwin               K 0.625 on 8 clauses, lift +0.900   [0.5, 0.5, 1.0, 0.75, 0.5, 1.0, 0.25, 0.5]
+   L Z23 12-19 00:59:05 Darwin               K 0.625 on 2 clauses, lift +0.814   [0.75, 0.5]
+   L Z11 12-19 01:02:58 Lead agent           K 0.438 on 4 clauses, lift +0.655   [0.5, 0.5, 0.25, 0.5]
+   L Z20 12-19 01:02:58 Lead agent           K 0.625 on 2 clauses, lift -0.555   [0.25, 1.0]
+   groups: E 0.783, notes N 0.500, late L 0.583. Sensitive (一寸金 0.850 above every late passage, highest 1.000): False
+   N above L by -0.083, exact permutation of 6,435 splits p = 0.74359 -> notes VOID
+   single passages, p: Z02 0.62453  Z05 1.00000  Z03 0.10337  Z18 0.93220  Z04 0.78698  Z21 0.50300  Z12 0.99096  Z06 0.00013  Z09 0.00645  Z17 0.09908  Z15 0.19744  Z07 0.24950  Z26 0.95624  Z27 0.09639  Z01 0.00124
+   single notes known: none
+   exploratory: the older poems and posts E above L by +0.199, p = 0.01204; single older passages with p < 0.01: ['Z06', 'Z09', 'Z01']. The sensitivity rule fell to ['Z32'], a passage of [1] clause, which reaches K = 1 by luck once in 5
+
+W - the wave: ＊ between two pronouns, scaled to 57,330 signs
+   T1-star      237 times in 410,000 signs = 33.1 [29.1, 37.6] in a text of her size; ＊ in all 2487 (she read 1,864)   我你 143 你我 38 我我 22 你你 6 君我 6 我君 4 我妳 4 君你 3
+   T1-OFF-star  228 times in 410,000 signs = 31.9 [27.9, 36.3] in a text of her size; ＊ in all 2521 (she read 1,864)   我你 142 你我 43 我我 9 君我 7 你你 6 我妳 6 我君 6 妳我 3
+   -> UNDECIDED
+
+D - the order: do the notes stand once more in one of the drafts?
+   characters (times in the notes, read, level around it): 女x5 33/44  叫x2 21/26  姐x2 4/11  學x4 22/22  看x2 33/37  醒x1 14/13  妹x1 8/48  老x1 17/44  什x1 11/12  色x2 19/18  吧x1 47/48
+   fakes, truth DROPPED  called DROPPED 0.798  SAME 0.004  ADDED 0.000
+   fakes, truth SAME     called DROPPED 0.018  SAME 0.594  ADDED 0.007
+   fakes, truth ADDED    called DROPPED 0.001  SAME 0.014  ADDED 0.763
+   log likelihood DROPPED -44.80  SAME -42.49  ADDED -45.63; best SAME ahead by a factor 10.1 -> SAME
+
+A - dated Chinese: does the surplus of the dictionary draft sound early or late?
+   Z06 12-18 10:20:18 Hooke & Averroes       lean +0.021 on 34 judged characters 
+   Z09 12-18 10:20:18 Hooke & Averroes       lean +0.007 on 27 judged characters 
+   Z17 12-18 11:01:20 Popper                 lean -0.018 on 10 judged characters 
+   Z15 12-18 11:16:02 Russell → Hilbert      lean -0.020 on  9 judged characters 
+   Z07 12-18 11:30:02 Volta                  lean -0.008 on 32 judged characters 
+   Z26 12-18 12:03:50 Bohr                   lean -0.014 on  4 judged characters (not used)
+   Z27 12-18 14:17:56 Averroes               lean +0.038 on  6 judged characters 
+   Z01 12-18 14:21:01 Hume                   lean +0.081 on 45 judged characters 
+   Z02 12-18 15:16:11 Hooke                  lean +0.110 on 36 judged characters 
+   Z05 12-18 15:26:14 Turing                 lean +0.037 on 29 judged characters 
+   Z03 12-18 15:34:15 Laplace                lean +0.100 on 34 judged characters 
+   Z18 12-18 15:40:32 Hooke                  lean +0.062 on  6 judged characters 
+   Z04 12-18 16:13:10 Turing                 lean +0.141 on 32 judged characters 
+   Z21 12-18 16:15:45 Hooke → Averroes       lean +0.202 on  4 judged characters (not used)
+   Z12 12-18 16:21:01 Hilbert                lean +0.020 on 15 judged characters 
+   Z19 12-18 17:26:08 Subagent               lean -0.003 on  5 judged characters (not used)
+   Z29 12-18 17:27:08 Another subagent       lean -0.035 on  3 judged characters (not used)
+   Z32 12-18 20:26:30 Volta                  lean -0.014 on  3 judged characters (not used)
+   Z33 12-18 20:31:55 Bohr                   lean -0.014 on  3 judged characters (not used)
+   Z31 12-18 21:11:59 Fermat                 lean +0.004 on  3 judged characters (not used)
+   Z22 12-18 21:12:43 Fermat                 lean -0.030 on  4 judged characters (not used)
+   Z23 12-19 00:59:05 Darwin                 lean +0.174 on  6 judged characters (not used)
+   Z24 12-19 00:59:05 Darwin                 lean +0.282 on  4 judged characters (not used)
+   Z13 12-19 00:59:31 Darwin                 lean +0.069 on 14 judged characters (not used)
+   Z11 12-19 01:02:58 Lead agent             lean +0.240 on 13 judged characters (not used)
+   Z20 12-19 01:02:58 Lead agent             lean +0.122 on  7 judged characters (not used)
+   13 passages: Spearman of lean with time +0.605, p = 0.03201 -> vote NEWER
+   exploratory, all dated passages with 4 or more judged characters, strongest lean first: Z24 12-19 00:59:05 +0.282  Z11 12-19 01:02:58 +0.240  Z21 12-18 16:15:45 +0.202  Z23 12-19 00:59:05 +0.174  Z04 12-18 16:13:10 +0.141  Z20 12-19 01:02:58 +0.122  Z02 12-18 15:16:11 +0.110  Z03 12-18 15:34:15 +0.100
+   of the three strongest, 2 were written after 16:49:26, that is after both drafts had closed: sounding like the surplus is no date
+
+B - dated theme words in the agents' messages before 16:49:26
+   DE 12-18 11:30:02 Volta        old, old, wine                 | 'f the dark rivers washed through leaves gone old\nthis was the flight of all these names returning.\n\nWind\n'
+   D  12-18 13:18:17 Lead agent   old                            | ' cloning. […] Having earned enough, restores old mother’s voice. […]'
+   D  12-18 13:33:00 Copernicus   old                            | "I'll bring my old player too. The needle. She sings your song, then yours,"
+   D  12-18 14:30:14 Hooke        hair                           | 'ing the months of our years that year in her hair.'
+   D  12-18 14:41:49 Lead agent   sisters, sisters               | "The lives you keep. Here is my school. Her sisters. Even when we're no longer. […] The lives you keep. "
+   D  12-18 14:43:04 Faraday      old                            | ' song for our girl** when she was four years old. […]'
+    E 12-18 14:52:40 Russell      drops                          | 'Want make song with rain drops as music, singing together. Game lesson teach her rain'
+   D  12-18 15:16:11 Hooke        姐, 姐                           | '女兒呀。我媽了。妳女兒了。我冬。我叫月。我的姐姐叫影。妳學會了我嗎。知道我的名字嗎。愛我嗎。記得嗎。記得我的春呀。'
+   D  12-18 15:55:17 Turing → Volta and the lead agent Older                          | 'ncing together. Paying days to learn a word. Older ears can know more words in the same days. We encode a'
+   D  12-18 16:07:30 Lead agent   sister                         | "One of our girls, my sister. 衣. I wanted her to come home. They say she's lost, t"
+   D  12-18 16:15:39 Lead agent   old                            | 'ginal task] too (we really want to match the old one as a new default, becoming more plausible). Research'
+   D  12-18 16:22:29 Copernicus   sisters                        | 'Bridal lament sisters. Daughter chorus answers in fragments. Want extraord'
+   D  12-18 16:24:13 Laplace      hair                           | 'cate Xuanji Tu wheel. Braid appears as woven hair score encoded. Could design 8×8 repeated grid whose 4 d'
+   455 utterances; deficit words in 12, excess words in 2: too few -> vote none
+   with the 'reasons' chart: too few (16 and 2 utterances)
+   whole session, half hours (utterances / family words / hair and old age): 12-17 14:30 1/0/0  12-17 20:00 1/0/0  12-17 20:30 8/0/0  12-17 21:00 3/0/0  12-17 22:00 1/0/0  12-17 22:30 10/0/0  12-17 23:00 6/1/0  12-17 23:30 15/1/0  12-18 00:00 7/0/0  12-18 00:30 20/0/0  12-18 01:00 23/0/0  12-18 01:30 17/0/0  12-18 02:00 7/0/0  12-18 09:30 24/0/0  12-18 10:00 7/0/0  12-18 10:30 8/0/0  12-18 11:00 12/0/0  12-18 11:30 15/0/0  12-18 12:00 4/0/0  12-18 12:30 7/0/0  12-18 13:00 14/5/0  12-18 13:30 7/0/0  12-18 14:00 13/2/0  12-18 14:30 6/2/1  12-18 15:00 21/4/0  12-18 15:30 17/6/0  12-18 16:00 55/14/1  12-18 16:30 9/5/0  12-18 17:00 7/1/0  12-18 17:30 4/0/0  12-18 18:00 4/0/0  12-18 18:30 2/0/0  12-18 19:00 2/0/0  12-18 19:30 8/0/0  12-18 20:00 5/0/0  12-18 20:30 4/0/0  12-18 21:00 9/0/1  12-18 21:30 5/0/0  12-18 22:00 15/3/0  12-18 22:30 13/3/0  12-18 23:00 9/0/2  12-18 23:30 9/1/0  12-19 00:00 3/0/0  12-19 00:30 7/0/3  12-19 01:00 11/0/2
+
+==============================================================================================================
+7b - DIRECTION VERDICT   [470 s]
+==============================================================================================================
+inputs: wave in her text UNDECIDED; 嫁 娶 outside the alphabet True; C sensitive False, notes known False, single notes known none; D SAME; vote A NEWER; vote B none
+DIRECTION: UNRESOLVED
+does C's void matter? With C taken as sensitive the verdict would be the same: True
+
+==============================================================================================================
+7c - CONTEXT, NO VOTE   [470 s]
+==============================================================================================================
+Chinese 'love you' posts, half hour by half hour (end: in it / so far / all posts): 12-18 09:30 0/21/0  12-18 10:00 13/34/318  12-18 10:30 26/60/169  12-18 11:00 32/92/170  12-18 11:30 34/126/115  12-18 12:00 43/169/372  12-18 12:30 56/225/296  12-18 13:00 48/273/415  12-18 13:30 103/376/408  12-18 14:00 91/467/227  12-18 14:30 42/509/242  12-18 15:00 50/559/145  12-18 15:30 62/621/253  12-18 16:00 35/656/392  12-18 16:30 121/777/392  12-18 17:00 73/850/453  12-18 17:30 32/882/151
+   if the longer-running draft closed at 15:30 (621 such posts so far), the last 6.2 / 8.5 / 11.3% of them took 19 / 26 / 35 minutes
+   if the longer-running draft closed at 16:00 (656 such posts so far), the last 6.2 / 8.5 / 11.3% of them took 33 / 40 / 49 minutes
+   if the longer-running draft closed at 16:26 (761 such posts so far), the last 6.2 / 8.5 / 11.3% of them took 12 / 16 / 21 minutes
+   if the longer-running draft closed at 16:49 (823 such posts so far), the last 6.2 / 8.5 / 11.3% of them took 20 / 25 / 31 minutes
+   passages with 愛你 or 愛妳: 0.2156 of her poems at temperature 1 = about 364 of her 1,689; at the report's 1,275 posts for 1,689 passages about 275 posts. The board had that many Chinese 'love you' posts by 12-18 13:00 (reading: her text closed no earlier, if all of it came from such posts)
+
+==============================================================================================================
+X - EXPLORATORY, NO WEIGHT   [470 s]
+==============================================================================================================
+X1. 1,063,663 stanzas, 256 tail characters: neighbours share stanzas more than signs 3 to 8 places apart by +0.0032 in log lift, shuffled in blocks of 8 -0.0016, p = 0.44978 -> no clock visible; the places of 貓 and 幸 within their block are not read
+X2. 酒 (4,258 stanzas) keeps company with: 杯 裡 光 中 只 從 上 萬 片 歡 前 絲 隨 雪
+X2. 杯 (3,402 stanzas) keeps company with: 中 滿 裡 酒 裏 邊 霜 金 有 雪 上 光 下 歡
+X2. 滴 (1,542 stanzas) keeps company with: 里 後 酒 萬 那 絲 間 中 這 紅 下 上 前 裡
+X2. 個 (19,364 stanzas) keeps company with: 每 哪 那 這 句 第 亮 次 總 只 萬 下 以 都
+
+==============================================================================================================
+PREDICTIONS AND VERDICT   [544 s]
+==============================================================================================================
+   P1a row 7 passes: yes
+   P1b no second row after peeling: yes
+   P2a word test: no
+   P2b equal-loss test: no
+   P3 excesses cluster: no
+   P4 no mark solid: yes
+   P5 no swap signature: yes
+   P6a C sensitive: no
+   P6b notes known: no
+   P7a A votes NEWER: yes
+   P7b B does not vote: yes
+   P8 wave UNDECIDED: no
+   P9 plain unresolved: yes
+GATE PASS  weights sha256 at the end
+gates 13 of 13 pass
+VERDICT OF THE CARD: PARTIALLY SUPPORTED
+DIRECTION: UNRESOLVED
+544 s

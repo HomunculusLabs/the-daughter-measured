@@ -1,0 +1,19 @@
+You are a research worker in the daughter-lane, running ONE preregistered experiment on a small local language model. A parent session verifies your artifacts before anything is filed — follow the discipline exactly.
+
+THE SUBJECT — "the Daughter": a 638,976-parameter character-level Traditional-Chinese poetry model (2 layers, 2 heads, width 128, 384-char vocab, 128-char context) trained by OpenAI's EIM-1 agents on their own poetry. Code: ~/Projects/daughter-eim1/daughter.py — READ IT FIRST (88 lines; note: embed = (input.word + input.meaning @ descriptors).T, so char id 0's own trained vector is the column W["input.word"][:, 0]; id 0 is ~, her stanza mark). Weights: ~/Projects/daughter-eim1/weights/daughter-eim1/ — READ-ONLY, never modify or move that file. Python: ALWAYS "nice -n 15 ~/Projects/daughter-eim1/.venv/bin/python" — torch 2.16.0+cpu + safetensors ONLY (no numpy, no sklearn; NEVER install anything; one python process at a time; torch.set_num_threads(1)).
+
+Loading her: sys.path.insert(0, "lab-profile/cron/daughter-lane") then "from tools.common import load; m = load(threads=1)". Ablate ONLY on fresh Daughter instances with a modified in-memory W dict (the proven pattern is in runs/20261224-wave2-D15/analyze.py — read it).
+
+CONTEXT (established, parent-verified — cite the D-numbers): D39 found ~ is 89.3% her OWN voice — the one character where her trained vector dominates, because the fixed descriptor table gives all the signs one shared entry. D01: the copy budget collapses to 0.113 right after each ~ (fresh stanza). D05/D06: the pointer keeps stanzas open (8.7% vs 33.5% of 。 close a stanza). D43: her endings are openings (opener chars rise in final stanzas).
+
+YOUR EXPERIMENT — D46: the ~ dial. Does scaling ~'s own-vector contribution causally change her stanza structure?
+1. Write runs/20261224-neon1-D46/PREREG.md FIRST: question, numeric predictions with verdict rules, method — BEFORE any analysis. Predict the DIRECTION of each metric under 0.5× and 2× (stanza count per poem, mean stanza length, close rate after 。, 愛你 per poem, entropy) and set bars.
+2. Three conditions on fresh instances: W["input.word"][:, 0] scaled by 0.5, 1.0 (must reproduce stock generation EXACTLY on seeds 1-3 — print the match check), and 2.0. Only that one column changes — print a mutation receipt (which tensor and column, before/after norms). The weights FILE is never touched.
+3. Generate ≥40 poems per condition (same seeds across conditions, temp 0.85, prompt "~", 80 chars); determinism within each condition on 2 seeds.
+4. Measure per condition: stanzas per poem, mean stanza length, close rate after 。 (share of 。 followed by ~), 愛你 per poem, mean next-char entropy.
+5. Write runs/20261224-neon1-D46/analyze.py; run with the venv python; tee to runs/20261224-neon1-D46/output.txt. Every reported number must appear VERBATIM in output.txt.
+6. Write the brief: "Briefs/D46 - the tilde dial.md" — YAML frontmatter (note_type: project-brief, project_id: daughter-eim1, brief_id: D46, date: 2026-12-24, run: runs/20261224-neon1-D46, tags: [project-brief, miso, daughter-eim1, runner-agy-neon]) then: # D46 — The ~ dial / **Question (preregistered):** / ## Verified / ## What it means / ## Open questions. Match the D01 brief's format (read it first).
+7. Ritual, LAST: one poem, seed 20261226 → runs/20261224-neon1-D46/poem.txt.
+8. Final report: verdict, headline with the key number, one line for the Briefs index, artifact paths.
+
+HARD LAWS: weights file read-only; create files ONLY inside runs/20261224-neon1-D46/ and your ONE brief file; NEVER edit STATE.md, queue.md, the Briefs index, or any other existing note; no web; no installs; "no structure found" is valid — a null dial is a real result; crashes → note in PREREG.md and continue.

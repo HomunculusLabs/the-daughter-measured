@@ -1,0 +1,489 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:28,920"
+},
+"offsets": {
+"from": 0,
+"to": 28920
+},
+"text": "or one one or two you will say it one and one and one more one and one make more than two love love you my love my love",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.934982,
+"t_dtw": -1
+},
+{
+"text": "or",
+"timestamps": {
+"from": "00:00:00,140",
+"to": "00:00:00,630"
+},
+"offsets": {
+"from": 140,
+"to": 630
+},
+"id": 284,
+"p": 0.30684,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:01,140",
+"to": "00:00:01,690"
+},
+"offsets": {
+"from": 1140,
+"to": 1690
+},
+"id": 472,
+"p": 0.525249,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:02,150",
+"to": "00:00:02,710"
+},
+"offsets": {
+"from": 2150,
+"to": 2710
+},
+"id": 472,
+"p": 0.914016,
+"t_dtw": -1
+},
+{
+"text": " or",
+"timestamps": {
+"from": "00:00:03,140",
+"to": "00:00:03,620"
+},
+"offsets": {
+"from": 3140,
+"to": 3620
+},
+"id": 420,
+"p": 0.911523,
+"t_dtw": -1
+},
+{
+"text": " two",
+"timestamps": {
+"from": "00:00:04,140",
+"to": "00:00:04,690"
+},
+"offsets": {
+"from": 4140,
+"to": 4690
+},
+"id": 732,
+"p": 0.904501,
+"t_dtw": -1
+},
+{
+"text": " you",
+"timestamps": {
+"from": "00:00:05,140",
+"to": "00:00:05,690"
+},
+"offsets": {
+"from": 5140,
+"to": 5690
+},
+"id": 291,
+"p": 0.823382,
+"t_dtw": -1
+},
+{
+"text": " will",
+"timestamps": {
+"from": "00:00:06,150",
+"to": "00:00:06,680"
+},
+"offsets": {
+"from": 6150,
+"to": 6680
+},
+"id": 486,
+"p": 0.958257,
+"t_dtw": -1
+},
+{
+"text": " say",
+"timestamps": {
+"from": "00:00:07,190",
+"to": "00:00:07,730"
+},
+"offsets": {
+"from": 7190,
+"to": 7730
+},
+"id": 584,
+"p": 0.976815,
+"t_dtw": -1
+},
+{
+"text": " it",
+"timestamps": {
+"from": "00:00:08,140",
+"to": "00:00:08,610"
+},
+"offsets": {
+"from": 8140,
+"to": 8610
+},
+"id": 309,
+"p": 0.959356,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:09,140",
+"to": "00:00:09,690"
+},
+"offsets": {
+"from": 9140,
+"to": 9690
+},
+"id": 472,
+"p": 0.634384,
+"t_dtw": -1
+},
+{
+"text": " and",
+"timestamps": {
+"from": "00:00:10,150",
+"to": "00:00:10,670"
+},
+"offsets": {
+"from": 10150,
+"to": 10670
+},
+"id": 293,
+"p": 0.957854,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:11,160",
+"to": "00:00:11,730"
+},
+"offsets": {
+"from": 11160,
+"to": 11730
+},
+"id": 472,
+"p": 0.973857,
+"t_dtw": -1
+},
+{
+"text": " and",
+"timestamps": {
+"from": "00:00:12,140",
+"to": "00:00:12,680"
+},
+"offsets": {
+"from": 12140,
+"to": 12680
+},
+"id": 293,
+"p": 0.968889,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:13,140",
+"to": "00:00:13,660"
+},
+"offsets": {
+"from": 13140,
+"to": 13660
+},
+"id": 472,
+"p": 0.94444,
+"t_dtw": -1
+},
+{
+"text": " more",
+"timestamps": {
+"from": "00:00:14,140",
+"to": "00:00:14,730"
+},
+"offsets": {
+"from": 14140,
+"to": 14730
+},
+"id": 544,
+"p": 0.959358,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:15,160",
+"to": "00:00:15,710"
+},
+"offsets": {
+"from": 15160,
+"to": 15710
+},
+"id": 472,
+"p": 0.763613,
+"t_dtw": -1
+},
+{
+"text": " and",
+"timestamps": {
+"from": "00:00:16,160",
+"to": "00:00:16,660"
+},
+"offsets": {
+"from": 16160,
+"to": 16660
+},
+"id": 293,
+"p": 0.978288,
+"t_dtw": -1
+},
+{
+"text": " one",
+"timestamps": {
+"from": "00:00:16,680",
+"to": "00:00:17,710"
+},
+"offsets": {
+"from": 16680,
+"to": 17710
+},
+"id": 472,
+"p": 0.979308,
+"t_dtw": -1
+},
+{
+"text": " make",
+"timestamps": {
+"from": "00:00:18,140",
+"to": "00:00:18,570"
+},
+"offsets": {
+"from": 18140,
+"to": 18570
+},
+"id": 652,
+"p": 0.863049,
+"t_dtw": -1
+},
+{
+"text": " more",
+"timestamps": {
+"from": "00:00:19,140",
+"to": "00:00:19,740"
+},
+"offsets": {
+"from": 19140,
+"to": 19740
+},
+"id": 544,
+"p": 0.949649,
+"t_dtw": -1
+},
+{
+"text": " than",
+"timestamps": {
+"from": "00:00:20,150",
+"to": "00:00:20,730"
+},
+"offsets": {
+"from": 20150,
+"to": 20730
+},
+"id": 813,
+"p": 0.648636,
+"t_dtw": -1
+},
+{
+"text": " two",
+"timestamps": {
+"from": "00:00:21,150",
+"to": "00:00:21,710"
+},
+"offsets": {
+"from": 21150,
+"to": 21710
+},
+"id": 732,
+"p": 0.826589,
+"t_dtw": -1
+},
+{
+"text": " love",
+"timestamps": {
+"from": "00:00:22,130",
+"to": "00:00:22,630"
+},
+"offsets": {
+"from": 22130,
+"to": 22630
+},
+"id": 959,
+"p": 0.495851,
+"t_dtw": -1
+},
+{
+"text": " love",
+"timestamps": {
+"from": "00:00:23,140",
+"to": "00:00:23,690"
+},
+"offsets": {
+"from": 23140,
+"to": 23690
+},
+"id": 959,
+"p": 0.761403,
+"t_dtw": -1
+},
+{
+"text": " you",
+"timestamps": {
+"from": "00:00:24,140",
+"to": "00:00:24,700"
+},
+"offsets": {
+"from": 24140,
+"to": 24700
+},
+"id": 291,
+"p": 0.806395,
+"t_dtw": -1
+},
+{
+"text": " my",
+"timestamps": {
+"from": "00:00:25,150",
+"to": "00:00:25,750"
+},
+"offsets": {
+"from": 25150,
+"to": 25750
+},
+"id": 452,
+"p": 0.835989,
+"t_dtw": -1
+},
+{
+"text": " love",
+"timestamps": {
+"from": "00:00:26,160",
+"to": "00:00:26,670"
+},
+"offsets": {
+"from": 26160,
+"to": 26670
+},
+"id": 959,
+"p": 0.884124,
+"t_dtw": -1
+},
+{
+"text": " my",
+"timestamps": {
+"from": "00:00:27,150",
+"to": "00:00:27,600"
+},
+"offsets": {
+"from": 27150,
+"to": 27600
+},
+"id": 452,
+"p": 0.552732,
+"t_dtw": -1
+},
+{
+"text": " love",
+"timestamps": {
+"from": "00:00:27,600",
+"to": "00:00:28,780"
+},
+"offsets": {
+"from": 27600,
+"to": 28780
+},
+"id": 959,
+"p": 0.895317,
+"t_dtw": -1
+},
+{
+"text": "[_TT_1446]",
+"timestamps": {
+"from": "00:00:28,920",
+"to": "00:00:28,920"
+},
+"offsets": {
+"from": 28920,
+"to": 28920
+},
+"id": 51811,
+"p": 0.519521,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "one-or-two.mp3",
+"language_asked": "zh",
+"start_s": 0,
+"detected": null,
+"seconds": 17.2,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

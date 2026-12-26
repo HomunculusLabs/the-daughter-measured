@@ -1,0 +1,29 @@
+pre 2026-12-25T22:49:53.580599-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 1 through 400
+distinct texts 400 repeated text seed count 0 extra copies 0
+open-loop generate() exact 2 seeds [58, 312]
+validation through 0 of 400 2026-12-25T22:49:57.736036-05:00
+corpus.txt conditional stock replay 32000 draws. poems with any mismatch 0 []
+corpus corpus-fresh.txt 1600 bytes 371966 sha256 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 401 through 2000
+distinct texts 1600 repeated text seed count 0 extra copies 0
+open-loop generate() exact 3 seeds [523, 1096, 1488]
+validation through 0 of 1600 2026-12-25T22:50:06.703805-05:00
+corpus-fresh.txt conditional stock replay 128000 draws. poems with any mismatch 0 []
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 151225001 through 151234600
+distinct texts 9599 repeated text seed count 2 extra copies 1
+repeated text 2 seeds [151226596, 151234321] '~一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一'
+open-loop generate() exact 10 seeds [151225007, 151225903, 151226744, 151228301, 151229820, 151231268, 151233638, 151234410, 151226596, 151234321]
+validation through 0 of 9600 2026-12-25T22:50:40.738948-05:00
+validation through 1600 of 9600 2026-12-25T22:51:06.701898-05:00
+validation through 3200 of 9600 2026-12-25T22:51:33.329736-05:00
+validation through 4800 of 9600 2026-12-25T22:51:57.261343-05:00
+validation through 6400 of 9600 2026-12-25T22:52:23.491177-05:00
+validation through 8000 of 9600 2026-12-25T22:52:53.473957-05:00
+new conditional stock replay 768000 draws. poems with any mismatch 0 []
+conditional stock draws checked 928000
+ritual poem seed 20261225 identical
+post 2026-12-25T22:53:16.617062-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df

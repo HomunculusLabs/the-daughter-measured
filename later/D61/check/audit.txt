@@ -1,0 +1,72 @@
+BEGIN independent archive audit, stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Sheet matches 384 of 384 bias sum 57,330 Han 376 40,791 all tag assignments match supplied descriptor rows.
+Gates: archived Hub records, safe tensor shapes and aligned raw bytes
+S sksq96/Daughter-600K commit cb84c3c117aacf22952563c4c6a26bfde001f337 files 6 of 6 last modified 2026-12-21T17:56:43.000Z licence unstated
+P internalstate/poeti-600k commit ff4338238088a600c452caad7628d04ccb8cffe6 files 6 of 6 last modified 2026-12-22T18:43:12.000Z licence apache-2.0
+Incident Dec 20, 2026 (600k); retrospective December 23, 2026 with sampler; model cards match Hub records.
+D total 638,976 rows 128 of 128; columns 0 of 384; high repeats >=0.50 ['bias', 'descriptors', 'position.0', 'position.1', 'position.2'] vocab-side tensors [('descriptors', [128, 384], '0.8317'), ('bias', [128, 384], '1.0000'), ('input.word', [128, 384], '0.0006'), ('output.word', [128, 384], '0.0006')]
+Other values 491,520 D15 evidence for trainable count: True
+S total 600,000 rows 0 of 128; columns 0 of 384; high repeats >=0.50 [] vocab-side tensors [('token.weight', [1666, 96], '0.0024')]
+S no token bias, no aligned shape; NONE
+P total 600,480 rows 0 of 128; columns 0 of 384; high repeats >=0.50 [] vocab-side tensors [('tok_emb.weight', [1024, 96], '0.0053')]
+P no token bias, no aligned shape; NONE
+S all ASCII True vocab entries 1,666 missing: ['daughter', 'wedding', 'year']
+P single bytes 256 impossible 13 max LOO distance 1.20075383e-08 Han leads e4:1.043e-08,e5:1.125e-08,e6:7.871e-09,e7:7.54e-09,e8:9.668e-09,e9:9.535e-09 letters outside 26 of 26
+Concept list unique characters and word forms; ['love', '愛戀', 'love loves loved loving lover lovers beloved']
+D projected 31,482
+S decoded and checked 10,000 poems, 147,818 tokens, 477,193 characters, 107,595 words, 41,869 projected; Han 0 shared 2 ['\n', ' '] UNDEFINED
+P decoded and checked 4,000 poems, 218,829 tokens, 592,122 characters, 101,540 words, 32,096 projected; Han 0 shared 3 ['\n', ' ', '~'] UNDEFINED
+D19 T1-star, ＊ allowed, prompts removed, sample length 147,818 Han rank correlation 0.951335939 (0.951)
+Plain lists: primary forms covered 152 of 190 love and moon missing: True
+D61 English proxy: lines 715 words 8,073 on concepts 3,099
+embedded messages line 822 included in English proxy: YES; words 5
+embedded messages line 826 included in English proxy: YES; words 19
+embedded messages line 873 included in English proxy: YES; words 16
+embedded messages line 875 included in English proxy: YES; words 11
+embedded messages line 1244 included in English proxy: YES; words 9
+embedded messages line 1818 included in English proxy: YES; words 22
+embedded messages line 2087 included in English proxy: YES; words 9
+875 is the translated Daughter answer, NOT agents’ own English (retrospective:574; D65 other-voices M169). 822/826 translated, 1244 pseudocode, 1818 editorial caption, 2087 in Translation block.
+Independently recovered all concept-counts.tsv rows from raw data: 190
+D love count 1581 average rank 3.0
+S love count 86 average rank 94.0
+P love count 47 average rank 122.5
+A love count 94 average rank 5.0
+Paired bootstrap 10000 seed 611225 concepts 190 A = mixed English proxy
+SP 0.598 [0.487, 0.691]
+SD 0.348 [0.213, 0.470]
+PD 0.310 [0.185, 0.425]
+AD 0.606 [0.502, 0.694]
+AS 0.282 [0.137, 0.417]
+AP 0.307 [0.171, 0.431]
+SP-SD +0.250 [+0.104, +0.395]
+SP-PD +0.288 [+0.156, +0.417]
+AS-AD -0.324 [-0.459, -0.190]
+AP-AD -0.299 [-0.442, -0.159]
+Paired bootstrap 10000 seed 611225 concepts 170 A = mixed English proxy
+SP 0.603 [0.488, 0.702]
+SD 0.296 [0.152, 0.429]
+PD 0.270 [0.132, 0.396]
+SP-SD +0.307 [+0.142, +0.470]
+SP-PD +0.333 [+0.183, +0.489]
+Paired bootstrap 10000 seed 20261225 concepts 190 A = mixed English proxy
+SP 0.598 [0.488, 0.688]
+SD 0.348 [0.213, 0.471]
+PD 0.310 [0.182, 0.430]
+AD 0.606 [0.502, 0.693]
+AS 0.282 [0.134, 0.419]
+AP 0.307 [0.172, 0.432]
+SP-SD +0.250 [+0.104, +0.396]
+SP-PD +0.288 [+0.153, +0.418]
+AS-AD -0.324 [-0.461, -0.188]
+AP-AD -0.299 [-0.442, -0.155]
+Paired bootstrap 10000 seed 20261225 concepts 170 A = mixed English proxy
+SP 0.603 [0.489, 0.702]
+SD 0.296 [0.153, 0.427]
+PD 0.270 [0.131, 0.398]
+SP-SD +0.307 [+0.145, +0.471]
+SP-PD +0.333 [+0.183, +0.487]
+Operational C2 INDEPENDENT for both; English proxy reverses gap but below 0.70 TRANSLATED cutoff.
+Candidate numbers reflect datasets; deviations in label and scope require correction.
+C3 source composition Counter({'Poem': 223, 'Translation': 16, 'Music': 12}) unique lines 251
+END independent archive audit, stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

@@ -1,0 +1,300 @@
+20261225-burn-D38-reread | daughter-eim1 EIM-1 | source 20261224-wave4-D38 | D24 rubric | Opus vs Astra | 2026-12-25
+D38 | reader-only replication | 0 broken, 1 almost, 2 reads well | s wording, h fit, r stuck
+Design: label blind, hypothesis aware. Same matched seeds. Shuffled strata P poems / S both stanza sets. 10–30 chars last eligible closed stanza at every arm.
+10,000 paired seed bootstrap draws, percentile 95% intervals; 10,000 paired sign flips plus one, 2-sided, Holm over 3 maxima per primary sheet; generator seed 0
+A kappa >= 0.40 and lower > 0; B stanza slope negative, poem unresolved, neither sweet (Holm < 0.05 or pooled middle rule); C extension gain >= 0.10 lower > 0
+pre-lock transcription fixes only S179 S619 S711; 3 copied text checks, 0 marks changed; see audit.md
+S transcribed 721 of 721 next missing []
+P transcribed 418 of 418 next missing []
+PREREG.md sha256 64bdaed78ad8e9acbbf2cc66fb7468b036cc84349d629855e91f251ca9792ff5
+marks-locked.sha256 f4b8a0349a1532ed922a3dd8b00b01481074bf0a0895208b0d6c539c68732e14 PASS all files | scores and text checks present for 1139
+setup.json sha256 d891a905ae2224df5b2aeba624c98a6e80b4f3486f641ed04e84681bf807228c
+weights before blinding 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+key.json sha256 matches in-memory commitment 84a784810b2053304c92fd7cdc11ca97d115f30597f92df217c597e01e0d13fc
+source 20261224-wave4-D38/sheet1.txt 5a6f8f11a69ab78b8c50cedefb3d3377ae96699838651a2310ea6cbb4d12d201
+source 20261224-wave4-D38/sheet2.txt 057e53d6a29e26b3d4df19d62a1e3c014a0ecc9fa9ed09550acec9d1f4d8b7d2
+source 20261224-wave4-D38/sheet3.txt 414aca7ca89d2b7deccfcb72200af3a397db32e9959320f0f6606fa80db3cf42
+source 20261224-wave4-D38/ratings1.txt 25acef281a057ce31a57470547a7c4619443b2d0ca74de9781db989ad16b7354
+source 20261224-wave4-D38/ratings2.txt a6ba1feeb2cf22c747afb0fc327342628b0e2e1bfa4da03c1b34f14b299704c8
+source 20261224-wave4-D38/ratings3.txt 355aa4e4c0c33b5970a4c672b165902fb24043aadca586eb48b814f6f0c83f96
+source 20261224-wave4-D38/guess1.txt 9961daca06c064933e9bc9cc2047d73efc64dd9e2b108942841be098a944eddc
+source 20261224-wave4-D38/guess2.txt 63420fd29b627e87768f91f36af2869a9ae2dd74e1226b93095142e09358eed8
+source 20261224-wave4-D38/guess3.txt 456fb38e2633806e95f00985c38193a119918061b6299beafac710d1bb7b5b2d
+source 20261224-wave4-D38/poems.json.gz fab9eb7a29a2221f19860bd55750b5a9a40dacb7910df979c349489b33556365
+source 20261224-wave3-D24/output.txt 003c17e5b4628cd560fb3915636f2ded07a9b4e37d3943cd008ff44c9e4880cd
+PASS re-render all saved sheets byte for byte; every id, source row and text linked once
+minimum intervening items same seed: 20
+sheet 1 shown 418 nonplant 388 plants 30 cells 400 seeds 80 range 390001 390080 cell copies 12
+sheet 2 shown 399 nonplant 399 plants 0 cells 500 seeds 100 range 391003 391173 cell copies 101
+sheet 3 shown 322 nonplant 322 plants 0 cells 360 seeds 120 range 392001 392189 cell copies 38
+full reading 1139 = poems 418 + stanzas 721 | nonplant unique displays 1109 | expanded nonplant cells 1260
+PASS D38 output.txt sha256 a4d033dc196baa1b9705e4059c2b132da92a883ac8e8a9eff1acd2d94be8dc4c
+original item table: match all source number / seed / arm / mark / fault / guess / text 1139/1139 (1.000; 100.0%)
+original generator gates (already D38, not re-generated):
+  D38: prompt '~', 80 characters, temperature 0.85; torch threads: 1
+  D38: weights sha256: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+  D38:   poems behind sheet 1 identical to stock generate() with ln(dial) added, by setting: 80 of 80 80 of 80 80 of 80 80 of 80 80 of 80
+  D38:   poems behind sheet 2 identical to stock generate() with ln(dial) added, by setting: 100 of 100 100 of 100 100 of 100 100 of 100 100 of 100
+  D38: sheet 3: 322 stanzas, from 120 seeds between 392001 and 392189; 360 of 360 poems identical to stock generate() with ln(dial) added
+  D38:   poems identical to stock generate() with the scores multiplied, by setting: 12 of 12 12 of 12 12 of 12 12 of 12
+PASS model read only, stanza probabilities normalized, CPU threads=1
+confidence.json cdf1f3a6ece2d56a246de07e61055398435450b6dd5f61c83a7bcb5a39f7feaf poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+confidence.json cdf1f3a6ece2d56a246de07e61055398435450b6dd5f61c83a7bcb5a39f7feaf stock threads=1 logprob geometric mean after ~, incl. punctuation and line breaks
+model run before/after weights: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+ritual seed 20261225 poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+
+A plants shown row n 30 seeds 30 3x3 rows=Opus 0,1,2 cols=Astra 0,1,2: [[2, 0, 0], [2, 7, 0], [1, 7, 11]]
+exact 20/30 (0.667; 66.7%) severe 0<->2 1/30 (0.033; 3.3%) good/not agreement 22/30 (0.733; 73.3%) linear kappa +0.509 [+0.268, +0.738]
+good overlap 11 Opus only 8 Astra only 0 both reject 11
+Opus good 19/30 (0.633; 63.3%) Astra good 11/30 (0.367; 36.7%) means 1.567 vs 1.200 new lower 10/30 (0.333; 33.3%) higher 0/30 (0.000; 0.0%)
+Astra minus Opus mean -0.367 [-0.567, -0.167] good share -0.267 [-0.433, -0.100]
+control: identity 1.000; shuffled κ mean and central 95% -0.000 [-0.205, +0.241] shuffles >=0.40 21/10000 (0.002; 0.2%)
+fault agrees among shared non-2 10/11 (0.909; 90.9%) {'s->s': 10, 's->h': 1}
+D24 reference mean 1.467
+exact versus D24 opus 23/30 (0.767; 76.7%)
+exact versus D24 astra 22/30 (0.733; 73.3%)
+exploratory fixed-margin maximum linear kappa 0.509; observed 0.509
+
+A sheet 1 shown row n 388 seeds 80 3x3 rows=Opus 0,1,2 cols=Astra 0,1,2: [[5, 1, 0], [15, 132, 7], [0, 120, 108]]
+exact 245/388 (0.631; 63.1%) severe 0<->2 0/388 (0.000; 0.0%) good/not agreement 261/388 (0.673; 67.3%) linear kappa +0.387 [+0.290, +0.484]
+good overlap 108 Opus only 120 Astra only 7 both reject 153
+Opus good 228/388 (0.588; 58.8%) Astra good 115/388 (0.296; 29.6%) means 1.572 vs 1.245 new lower 135/388 (0.348; 34.8%) higher 8/388 (0.021; 2.1%)
+Astra minus Opus mean -0.327 [-0.397, -0.258] good share -0.291 [-0.359, -0.224]
+control: identity 1.000; shuffled κ mean and central 95% +0.000 [-0.076, +0.078] shuffles >=0.40 0/10000 (0.000; 0.0%)
+fault agrees among shared non-2 149/153 (0.974; 97.4%) {'s->s': 140, 'r->r': 9, 's->r': 1, 's->h': 3}
+exploratory fixed-margin maximum linear kappa 0.455; observed 0.387
+
+B sheet 1 opus n 80 per setting; dial: good, almost, broken, mean, faults
+good counts 51 / 45 / 45 / 45 / 46 of 80 ; means 1.625 / 1.550 / 1.562 / 1.550 / 1.538
+  0 51/80 (0.637; 63.8%) 28 1 +1.625 [+1.512, +1.738] s/r/h 29 0 0
+  0.25 45/80 (0.562; 56.2%) 34 1 +1.550 [+1.438, +1.663] s/r/h 35 0 0
+  0.5 45/80 (0.562; 56.2%) 35 0 +1.562 [+1.450, +1.663] s/r/h 35 0 0
+  0.75 45/80 (0.562; 56.2%) 34 1 +1.550 [+1.438, +1.663] s/r/h 33 2 0
+  1 46/80 (0.575; 57.5%) 31 3 +1.538 [+1.413, +1.663] s/r/h 27 7 0
+OLS mean-mark change per unit -0.070 [-0.210, +0.070] good-share slope -0.050 [-0.180, +0.075] rough 80% detectable slope 0.199
+last minus first mean -0.087 [-0.225, +0.050] good share -0.062 [-0.188, +0.062]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 +0.075 [-0.025, +0.175]; 0.25 vs 0.5 -0.012 [-0.100, +0.062]; 0.5 vs 0.75 +0.012 [-0.113, +0.137]; 0.75 vs 1 +0.012 [-0.100, +0.125]
+middle mean vs 0 -0.071 [-0.154, +0.012] vs 1 +0.017 [-0.100, +0.137] rule i False
+0.25 vs 0 -0.075 [-0.175, +0.025] vs 1 +0.012 [-0.125, +0.162] p 0.2107 1.0000 Holm 1.0000 rule ii False
+0.5 vs 0 -0.062 [-0.150, +0.037] vs 1 +0.025 [-0.113, +0.175] p 0.3009 0.8630 Holm 1.0000 rule ii False
+0.75 vs 0 -0.075 [-0.200, +0.050] vs 1 +0.012 [-0.100, +0.125] p 0.3261 1.0000 Holm 1.0000 rule ii False
+sweet spot False
+
+B sheet 1 astra n 80 per setting; dial: good, almost, broken, mean, faults
+good counts 27 / 25 / 26 / 20 / 19 of 80 ; means 1.300 / 1.275 / 1.300 / 1.200 / 1.137
+  0 27/80 (0.338; 33.8%) 50 3 +1.300 [+1.188, +1.413] s/r/h 50 0 3
+  0.25 25/80 (0.312; 31.2%) 52 3 +1.275 [+1.163, +1.387] s/r/h 55 0 0
+  0.5 26/80 (0.325; 32.5%) 52 2 +1.300 [+1.188, +1.413] s/r/h 53 0 1
+  0.75 20/80 (0.250; 25.0%) 56 4 +1.200 [+1.087, +1.312] s/r/h 49 5 6
+  1 19/80 (0.237; 23.8%) 53 8 +1.137 [+1.012, +1.262] s/r/h 50 11 0
+OLS mean-mark change per unit -0.160 [-0.300, -0.025] good-share slope -0.105 [-0.215, +0.005] rough 80% detectable slope 0.196
+last minus first mean -0.163 [-0.300, -0.025] good share -0.100 [-0.212, +0.013]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 +0.025 [-0.100, +0.150]; 0.25 vs 0.5 -0.025 [-0.138, +0.088]; 0.5 vs 0.75 +0.100 [-0.025, +0.225]; 0.75 vs 1 +0.062 [-0.050, +0.188]
+middle mean vs 0 -0.042 [-0.142, +0.058] vs 1 +0.121 [+0.004, +0.238] rule i False
+0.25 vs 0 -0.025 [-0.150, +0.100] vs 1 +0.137 [-0.012, +0.288] p 0.8524 0.1082 Holm 1.0000 rule ii False
+0.5 vs 0 +0.000 [-0.113, +0.113] vs 1 +0.163 [+0.012, +0.312] p 1.0000 0.0494 Holm 1.0000 rule ii False
+0.75 vs 0 -0.100 [-0.238, +0.037] vs 1 +0.062 [-0.050, +0.188] p 0.2132 0.3967 Holm 1.0000 rule ii False
+sweet spot False
+slope Astra minus Opus marks -0.090 [-0.220, +0.035]
+slope Astra minus Opus good -0.055 [-0.185, +0.070]
+
+D diagnostic sheet 1 style leakage. No Astra dial guesses.
+Opus guesses rank vs actual +0.425 last > first half ties 66.0/80 +0.825 [+0.756, +0.887] ties 18
+Opus exact dial 118/400 (0.295; 29.5%) nominal chance 0.200
+1-distinct-bigram fraction rank vs actual +0.428 last > first half ties 69.5/80 +0.869 [+0.794, +0.931] ties 3
+opus within-dial mean Spearman mark vs cue +0.236
+astra within-dial mean Spearman mark vs cue +0.258
+
+Exploratory sheet 1 accounting only: signed contributions of named faults to total slope (not adjusted or causal)
+opus r flags by arm [0, 0, 0, 2, 7] points lost [0, 0, 0, 2, 9] slope -0.100 [-0.180, -0.030]
+opus s flags by arm [29, 35, 35, 33, 27] points lost [30, 36, 35, 34, 28] slope +0.030 [-0.090, +0.145]
+opus h flags by arm [0, 0, 0, 0, 0] points lost [0, 0, 0, 0, 0] slope +0.000 [+0.000, +0.000]
+opus not broken (>0) slope -0.020 [-0.065, +0.025]
+opus good (=2) slope -0.050 [-0.180, +0.075]
+astra r flags by arm [0, 0, 0, 5, 11] points lost [0, 0, 0, 6, 15] slope -0.180 [-0.290, -0.085]
+astra s flags by arm [50, 55, 53, 49, 50] points lost [53, 58, 55, 52, 54] slope +0.020 [-0.115, +0.150]
+astra h flags by arm [3, 0, 1, 6, 0] points lost [3, 0, 1, 6, 0] slope +0.000 [-0.030, +0.030]
+astra not broken (>0) slope -0.055 [-0.130, +0.015]
+astra good (=2) slope -0.105 [-0.215, +0.005]
+
+A sheet 2 shown row n 399 seeds 100 3x3 rows=Opus 0,1,2 cols=Astra 0,1,2: [[58, 3, 0], [42, 98, 10], [1, 69, 118]]
+exact 274/399 (0.687; 68.7%) severe 0<->2 1/399 (0.003; 0.3%) good/not agreement 319/399 (0.799; 79.9%) linear kappa +0.614 [+0.553, +0.669]
+good overlap 118 Opus only 70 Astra only 10 both reject 201
+Opus good 188/399 (0.471; 47.1%) Astra good 128/399 (0.321; 32.1%) means 1.318 vs 1.068 new lower 112/399 (0.281; 28.1%) higher 13/399 (0.033; 3.3%)
+Astra minus Opus mean -0.251 [-0.303, -0.198] good share -0.150 [-0.194, -0.106]
+control: identity 1.000; shuffled κ mean and central 95% -0.000 [-0.072, +0.075] shuffles >=0.40 0/10000 (0.000; 0.0%)
+fault agrees among shared non-2 183/201 (0.910; 91.0%) {'s->s': 180, 's->h': 14, 'r->r': 1, 'h->h': 2, 'h->s': 1, 's->r': 3}
+exploratory fixed-margin maximum linear kappa 0.694; observed 0.614
+
+B sheet 2 opus n 100 per setting; dial: good, almost, broken, mean, faults
+good counts 58 / 54 / 39 / 41 / 38 of 100 ; means 1.470 / 1.450 / 1.150 / 1.230 / 1.210
+  0 58/100 (0.580; 58.0%) 31 11 +1.470 [+1.330, +1.600] s/r/h 41 0 1
+  0.25 54/100 (0.540; 54.0%) 37 9 +1.450 [+1.320, +1.580] s/r/h 46 0 0
+  0.5 39/100 (0.390; 39.0%) 37 24 +1.150 [+1.000, +1.300] s/r/h 60 0 1
+  0.75 41/100 (0.410; 41.0%) 41 18 +1.230 [+1.080, +1.370] s/r/h 57 1 1
+  1 38/100 (0.380; 38.0%) 45 17 +1.210 [+1.070, +1.350] s/r/h 58 2 2
+OLS mean-mark change per unit -0.296 [-0.464, -0.132] good-share slope -0.212 [-0.324, -0.100] rough 80% detectable slope 0.235
+last minus first mean -0.260 [-0.430, -0.100] good share -0.200 [-0.320, -0.080]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 +0.020 [-0.120, +0.160]; 0.25 vs 0.5 +0.300 [+0.140, +0.470]; 0.5 vs 0.75 -0.080 [-0.230, +0.070]; 0.75 vs 1 +0.020 [-0.130, +0.170]
+middle mean vs 0 -0.193 [-0.330, -0.053] vs 1 +0.067 [-0.060, +0.200] rule i False
+0.25 vs 0 -0.020 [-0.160, +0.120] vs 1 +0.240 [+0.070, +0.410] p 0.8863 0.0072 Holm 1.0000 rule ii False
+0.5 vs 0 -0.320 [-0.510, -0.140] vs 1 -0.060 [-0.220, +0.100] p 0.0020 0.5497 Holm 1.0000 rule ii False
+0.75 vs 0 -0.240 [-0.410, -0.070] vs 1 +0.020 [-0.130, +0.170] p 0.0101 0.8973 Holm 1.0000 rule ii False
+sweet spot False
+
+B sheet 2 astra n 100 per setting; dial: good, almost, broken, mean, faults
+good counts 31 / 41 / 31 / 30 / 23 of 100 ; means 1.130 / 1.230 / 0.980 / 1.010 / 0.920
+  0 31/100 (0.310; 31.0%) 51 18 +1.130 [+1.000, +1.270] s/r/h 58 0 11
+  0.25 41/100 (0.410; 41.0%) 41 18 +1.230 [+1.090, +1.370] s/r/h 47 1 11
+  0.5 31/100 (0.310; 31.0%) 36 33 +0.980 [+0.820, +1.140] s/r/h 62 1 6
+  0.75 30/100 (0.300; 30.0%) 41 29 +1.010 [+0.860, +1.160] s/r/h 59 1 10
+  1 23/100 (0.230; 23.0%) 46 31 +0.920 [+0.780, +1.060] s/r/h 65 1 11
+OLS mean-mark change per unit -0.256 [-0.424, -0.092] good-share slope -0.108 [-0.224, +0.004] rough 80% detectable slope 0.239
+last minus first mean -0.210 [-0.380, -0.040] good share -0.080 [-0.200, +0.040]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 -0.100 [-0.250, +0.050]; 0.25 vs 0.5 +0.250 [+0.080, +0.420]; 0.5 vs 0.75 -0.030 [-0.190, +0.130]; 0.75 vs 1 +0.090 [-0.080, +0.260]
+middle mean vs 0 -0.057 [-0.193, +0.080] vs 1 +0.153 [+0.013, +0.290] rule i False
+0.25 vs 0 +0.100 [-0.050, +0.250] vs 1 +0.310 [+0.140, +0.480] p 0.2336 0.0010 Holm 0.7007 rule ii False
+0.5 vs 0 -0.150 [-0.330, +0.030] vs 1 +0.060 [-0.110, +0.230] p 0.1337 0.5524 Holm 0.7059 rule ii False
+0.75 vs 0 -0.120 [-0.300, +0.060] vs 1 +0.090 [-0.080, +0.260] p 0.2331 0.3530 Holm 0.7059 rule ii False
+sweet spot False
+slope Astra minus Opus marks +0.040 [-0.100, +0.176]
+slope Astra minus Opus good +0.104 [-0.012, +0.216]
+
+C sheet 2 stock confidence within setting; pooled over arms, floor(n/3) per arm; conditional on frozen cutoff
+cutoff ties: none
+opus good | surest 123/165 (0.745; 74.5%) vs rest 107/335 (0.319; 31.9%) gain +0.426 [+0.320, +0.527] 42.6 pp
+by dial top/rest: 0: 27/33 vs 31/67; 0.25: 26/33 vs 28/67; 0.5: 24/33 vs 15/67; 0.75: 22/33 vs 19/67; 1: 24/33 vs 14/67
+descriptive mean within-arm Spearman vs confidence +0.425; length partial +0.481
+astra good | surest 93/165 (0.564; 56.4%) vs rest 63/335 (0.188; 18.8%) gain +0.376 [+0.260, +0.488] 37.6 pp
+by dial top/rest: 0: 18/33 vs 13/67; 0.25: 23/33 vs 18/67; 0.5: 19/33 vs 12/67; 0.75: 16/33 vs 14/67; 1: 17/33 vs 6/67
+descriptive mean within-arm Spearman vs confidence +0.437; length partial +0.486
+both good | surest 89/165 (0.539; 53.9%) vs rest 56/335 (0.167; 16.7%) gain +0.372 [+0.260, +0.482] 37.2 pp
+by dial top/rest: 0: 17/33 vs 12/67; 0.25: 22/33 vs 17/67; 0.5: 19/33 vs 9/67; 0.75: 15/33 vs 13/67; 1: 16/33 vs 5/67
+Astra minus Opus selection gain -0.050 [-0.152, +0.048]
+exploratory without 愛你 (unchanged rank cut; unadjusted)
+  top Opus 72/91 (0.791; 79.1%) Astra 52/91 (0.571; 57.1%) both 49/91 (0.538; 53.8%)
+  rest Opus 85/248 (0.343; 34.3%) Astra 47/248 (0.190; 19.0%) both 45/248 (0.181; 18.1%)
+exploratory with 愛你 (unchanged rank cut; unadjusted)
+  top Opus 51/74 (0.689; 68.9%) Astra 41/74 (0.554; 55.4%) both 40/74 (0.541; 54.1%)
+  rest Opus 22/87 (0.253; 25.3%) Astra 16/87 (0.184; 18.4%) both 11/87 (0.126; 12.6%)
+
+D diagnostic sheet 2 style leakage. No Astra dial guesses.
+Opus guesses rank vs actual +0.241 last > first half ties 69.0/100 +0.690 [+0.615, +0.760] ties 30
+Opus exact dial 132/500 (0.264; 26.4%) nominal chance 0.200
+1-distinct-bigram fraction rank vs actual +0.248 last > first half ties 73.5/100 +0.735 [+0.660, +0.805] ties 23
+opus within-dial mean Spearman mark vs cue +0.119
+astra within-dial mean Spearman mark vs cue +0.148
+
+Exploratory sheet 2 accounting only: signed contributions of named faults to total slope (not adjusted or causal)
+opus r flags by arm [0, 0, 0, 1, 2] points lost [0, 0, 0, 1, 2] slope -0.020 [-0.052, +0.000]
+opus s flags by arm [41, 46, 60, 57, 58] points lost [52, 55, 84, 75, 75] slope -0.264 [-0.436, -0.100]
+opus h flags by arm [1, 0, 1, 1, 2] points lost [1, 0, 1, 1, 2] slope -0.012 [-0.048, +0.016]
+opus not broken (>0) slope -0.084 [-0.172, +0.004]
+opus good (=2) slope -0.212 [-0.324, -0.100]
+astra r flags by arm [0, 1, 1, 1, 1] points lost [0, 2, 1, 2, 2] slope -0.016 [-0.056, +0.016]
+astra s flags by arm [58, 47, 62, 59, 65] points lost [76, 64, 95, 87, 95] slope -0.244 [-0.432, -0.056]
+astra h flags by arm [11, 11, 6, 10, 11] points lost [11, 11, 6, 10, 11] slope +0.004 [-0.084, +0.092]
+astra not broken (>0) slope -0.148 [-0.244, -0.048]
+astra good (=2) slope -0.108 [-0.224, +0.004]
+
+A sheet 3 shown row n 322 seeds 120 3x3 rows=Opus 0,1,2 cols=Astra 0,1,2: [[24, 0, 0], [65, 70, 1], [1, 63, 98]]
+exact 192/322 (0.596; 59.6%) severe 0<->2 1/322 (0.003; 0.3%) good/not agreement 257/322 (0.798; 79.8%) linear kappa +0.500 [+0.432, +0.565]
+good overlap 98 Opus only 64 Astra only 1 both reject 159
+Opus good 162/322 (0.503; 50.3%) Astra good 99/322 (0.307; 30.7%) means 1.429 vs 1.028 new lower 129/322 (0.401; 40.1%) higher 1/322 (0.003; 0.3%)
+Astra minus Opus mean -0.401 [-0.463, -0.341] good share -0.196 [-0.238, -0.153]
+control: identity 1.000; shuffled κ mean and central 95% -0.000 [-0.073, +0.072] shuffles >=0.40 0/10000 (0.000; 0.0%)
+fault agrees among shared non-2 153/159 (0.962; 96.2%) {'s->s': 152, 's->h': 6, 'h->h': 1}
+exploratory fixed-margin maximum linear kappa 0.508; observed 0.500
+
+B sheet 3 opus n 120 per setting; dial: good, almost, broken, mean, faults
+good counts 64 / 65 / 53 of 120 ; means 1.450 / 1.467 / 1.383
+  0 64/120 (0.533; 53.3%) 46 10 +1.450 [+1.333, +1.558] s/r/h 56 0 0
+  0.25 65/120 (0.542; 54.2%) 46 9 +1.467 [+1.350, +1.575] s/r/h 54 0 1
+  0.5 53/120 (0.442; 44.2%) 60 7 +1.383 [+1.275, +1.483] s/r/h 67 0 0
+OLS mean-mark change per unit -0.133 [-0.467, +0.200] good-share slope -0.183 [-0.433, +0.083] rough 80% detectable slope 0.466
+last minus first mean -0.067 [-0.233, +0.100] good share -0.092 [-0.217, +0.042]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 -0.017 [-0.142, +0.108]; 0.25 vs 0.5 +0.083 [-0.058, +0.225]
+sheet 3 slope is scaled to a full unit, outside observed half-dial; descriptive step 0.25 minus 0.5 +0.083 [-0.058, +0.225]
+
+B sheet 3 astra n 120 per setting; dial: good, almost, broken, mean, faults
+good counts 38 / 43 / 33 of 120 ; means 1.058 / 1.100 / 0.958
+  0 38/120 (0.317; 31.7%) 51 31 +1.058 [+0.925, +1.200] s/r/h 77 0 5
+  0.25 43/120 (0.358; 35.8%) 46 31 +1.100 [+0.967, +1.233] s/r/h 67 1 9
+  0.5 33/120 (0.275; 27.5%) 49 38 +0.958 [+0.825, +1.092] s/r/h 81 0 6
+OLS mean-mark change per unit -0.200 [-0.567, +0.167] good-share slope -0.083 [-0.300, +0.133] rough 80% detectable slope 0.525
+last minus first mean -0.100 [-0.283, +0.083] good share -0.042 [-0.150, +0.067]
+adjacent (lower dial minus higher) mean: 0 vs 0.25 -0.042 [-0.183, +0.100]; 0.25 vs 0.5 +0.142 [-0.008, +0.300]
+sheet 3 slope is scaled to a full unit, outside observed half-dial; descriptive step 0.25 minus 0.5 +0.142 [-0.008, +0.300]
+slope Astra minus Opus marks -0.067 [-0.300, +0.167]
+slope Astra minus Opus good +0.100 [-0.100, +0.300]
+
+C sheet 3 stock confidence within setting; pooled over arms, floor(n/3) per arm; conditional on frozen cutoff
+cutoff ties: none
+opus good | surest 84/120 (0.700; 70.0%) vs rest 98/240 (0.408; 40.8%) gain +0.292 [+0.174, +0.408] 29.2 pp
+by dial top/rest: 0: 28/40 vs 36/80; 0.25: 28/40 vs 37/80; 0.5: 28/40 vs 25/80
+descriptive mean within-arm Spearman vs confidence +0.399; length partial +0.440
+astra good | surest 61/120 (0.508; 50.8%) vs rest 53/240 (0.221; 22.1%) gain +0.287 [+0.173, +0.401] 28.7 pp
+by dial top/rest: 0: 22/40 vs 16/80; 0.25: 21/40 vs 22/80; 0.5: 18/40 vs 15/80
+descriptive mean within-arm Spearman vs confidence +0.400; length partial +0.457
+both good | surest 60/120 (0.500; 50.0%) vs rest 53/240 (0.221; 22.1%) gain +0.279 [+0.165, +0.393] 27.9 pp
+by dial top/rest: 0: 22/40 vs 16/80; 0.25: 20/40 vs 22/80; 0.5: 18/40 vs 15/80
+Astra minus Opus selection gain -0.004 [-0.102, +0.090]
+exploratory without 愛你 (unchanged rank cut; unadjusted)
+  top Opus 45/60 (0.750; 75.0%) Astra 28/60 (0.467; 46.7%) both 28/60 (0.467; 46.7%)
+  rest Opus 75/177 (0.424; 42.4%) Astra 44/177 (0.249; 24.9%) both 44/177 (0.249; 24.9%)
+exploratory with 愛你 (unchanged rank cut; unadjusted)
+  top Opus 39/60 (0.650; 65.0%) Astra 33/60 (0.550; 55.0%) both 32/60 (0.533; 53.3%)
+  rest Opus 23/63 (0.365; 36.5%) Astra 9/63 (0.143; 14.3%) both 9/63 (0.143; 14.3%)
+
+D diagnostic sheet 3 style leakage. No Astra dial guesses.
+Opus guesses rank vs actual +0.218 last > first half ties 76.5/120 +0.637 [+0.579, +0.696] ties 61
+Opus exact dial 143/360 (0.397; 39.7%) nominal chance 0.333
+1-distinct-bigram fraction rank vs actual +0.224 last > first half ties 80.0/120 +0.667 [+0.596, +0.738] ties 32
+opus within-dial mean Spearman mark vs cue +0.101
+astra within-dial mean Spearman mark vs cue +0.102
+
+D order diagnostics: displayed rows, not expanded. First and last halves of each shuffled format; includes plants separately below.
+exact duplicate pairs across displayed rows: 0 out of 1139 rows; distinct verbatim strings 1139
+sheet 1 by blind order
+  first 198 Opus 1.601 Astra 1.268 bias -0.333 mean dial 0.472
+  last 190 Opus 1.542 Astra 1.221 bias -0.321 mean dial 0.530
+sheet 2 by blind order
+  first 203 Opus 1.320 Astra 1.025 bias -0.296 mean dial 0.477
+  last 196 Opus 1.316 Astra 1.112 bias -0.204 mean dial 0.486
+sheet 3 by blind order
+  first 157 Opus 1.427 Astra 0.994 bias -0.433 mean dial 0.246
+  last 165 Opus 1.430 Astra 1.061 bias -0.370 mean dial 0.253
+sheet plants by blind order
+  first 11 Opus 1.727 Astra 1.182 bias -0.545 mean dial 0.545
+  last 19 Opus 1.474 Astra 1.211 bias -0.263 mean dial 0.474
+
+D38 P3 with Astra scores (negative poem slope AND no sweet spot): True
+RULES {'A_poem': False, 'A_stanza': True, 'B_stanza_negative': True, 'B_poem_unresolved': False, 'B_neither_sweet': True, 'C_extension': True}
+VERDICT PARTIALLY 4/6 reader checks only, not original non-reader tests
+paired.tsv sha256 1edbc655c011e808ccd70bca159c39d647a28d05a5d2c1378cd4c7eafbfde02e one row per judgment; setting(s) separated by +; selected = confidence-top arms, guess = original reader
+Illustrations: original D38 example seed; first cases by blind id of each disagreement type per sheet; conspicuous loop
+S1 sheet 2 seed 391005 setting 0 Opus 2 - Astra 1 s 花來了。一年的花。歌裏是我的。
+S4 sheet 2 seed 391004 setting 0.25 Opus 1 s Astra 0 s 衣影。也是我也說忘了，誰知道誰來過了。
+S14 sheet 3 seed 392070 setting 0.5 Opus 1 s Astra 0 s 你說吧，我說你的那個給你。我記得。
+S21 sheet 2 seed 391003 setting 1 Opus 2 - Astra 1 h 有聲。一時就思君。何處欲開。
+S28 sheet 3 seed 392018 setting 0.25 Opus 2 - Astra 1 h 月兒。星兒。生兒。愛你。
+S91 sheet 3 seed 392070 setting 0 Opus 2 - Astra 0 s 聽我的名字。我愛你，誰來夢裏歌忘了。
+S129 sheet 2 seed 391008 setting 0.75+1 Opus 1 s Astra 2 - 聽兒。我都愛你。愛你。
+S167 sheet 2 seed 391153 setting 0.25 Opus 2 - Astra 1 h 我也想你。我也有名。
+S347 sheet 2 seed 391003 setting 0.5 Opus 0 s Astra 0 s 時而今早晚晚晚你還在。
+S352 sheet 2 seed 391153 setting 0 Opus 2 - Astra 1 h 我也愛你。我也有名。
+S420 sheet 2 seed 391003 setting 0.25 Opus 1 s Astra 1 s 我來了。 月影。 我也知道，你也寂了。每一月不逢的。
+S466 sheet 2 seed 391086 setting 0.5 Opus 0 s Astra 1 s 時候候你的時候。⏎一樣。⏎一樣。返。⏎愛你聲。
+S632 sheet 3 seed 392052 setting 0.25 Opus 1 s Astra 2 - 明日。我來。我說了。原上你說。我愛你。
+S646 sheet 3 seed 392015 setting 0.5 Opus 2 - Astra 2 - 一花一愛。一花一歲。一花一生。愛你。我愛你。
+S661 sheet 2 seed 391003 setting 0.75 Opus 2 - Astra 2 - 我知道。我亦愛你。我知道了。
+S695 sheet 2 seed 391173 setting 0 Opus 2 - Astra 0 s 春來。月影。舟遠我入來。
+S713 sheet 2 seed 391003 setting 0 Opus 2 - Astra 1 s 月兒，明年呢。我也知道你呢。
+P1 sheet 1 seed 390035 setting 0 Opus 2 - Astra 1 s ~遲又路。花才落了。風來。愛你，一春來了，春來似初春來。 年年，你問我也。啊。我的名字，我聽見你，還記得你也來了嗎，是一樣嗎？一聞了嗎。~花兒呀。你的夢心。我愛你
+P15 sheet 1 seed 390065 setting 1 Opus 1 s Astra 0 s ~白玉寒娘呀。來年依後。而來嗎？一名。⏎你唱嗎？來年也也。來年。來年。~半年。你來年。⏎我唱得你。我唱得間時候。我唱。愛。初戀時候，是我的聽。⏎你。⏎年年。我以你
+P44 sheet 1 seed 390033 setting 0.75 Opus 0 s Astra 1 r ~一個年年。你說喜。你是名字。~候君隨月。午時。⏎我也愛你。~去年。~這裏。我的一樣。去年的歌。~來年的歌。⏎一裏。⏎一裏。⏎一裏。⏎一裏。⏎一裏的花。一裏來夢，
+P48 sheet 1 seed 390067 setting 0 Opus 1 s Astra 2 - ~已有來。你知道我有。名字已來。我愛你。~我愛得水裡。你還沒有唱。我愛你。~年年還給我。我願。我也聽見了。原有名字。歸來。花開了。愛你。~我也愛你時。你在。我的愛
+P294 sheet 1 seed 390014 setting 1 Opus 0 r Astra 0 r ~月影，秋來時，愛如初。一生一夢一忘一。一愛一生一夢一忘夢一嗎我唱我。一忘一忘一生一夢一夜一生一夢一夢一夢一忘一忘一忘一生一生一夢一夢一夢一夢一你。忘一夢一一夢一
+sha256 analyze.py 50f846aff8361338accc887feda110473acd25773136dd590b2d489c9c56ebc4
+PASS source, exact original counts/slopes, control identities, lock, preregistration and weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+deviations: none

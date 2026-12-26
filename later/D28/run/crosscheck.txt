@@ -1,0 +1,27 @@
+PASS  only descriptors differ, and only in rows 96-127
+PASS  4,000 poems of 80 characters each, same seeds
+PASS  25 random seeds written again by stock generate(), intact
+PASS  25 random seeds written again by stock generate(), no sheet
+PASS  ~ per poem: change +0.4600 (output.txt 0.46), 99% interval [+0.3422, +0.5778] against [0.341, 0.583]
+PASS  distinct bigrams: change -0.0080 (output.txt -0.008), 99% interval [-0.0133, -0.0027] against [-0.0132, -0.0025]
+PASS  entropy, intact: here 4.2166, output.txt 4.217
+PASS  entropy, no sheet: here 4.3571, output.txt 4.357
+PASS  stanza length, intact: here 13.968, output.txt 13.968
+PASS  stanza length, no sheet: here 12.894, output.txt 12.894
+PASS  plain KL, characters: here 0.0147, output.txt 0.0147
+PASS  KL by chance, characters (40 random swaps): here 0.0021, output.txt 0.0021
+PASS  plain KL, line-ends: here 0.0394, output.txt 0.0394
+PASS  KL by chance, line-ends (40 random swaps): here 0.0064, output.txt 0.0064
+PASS  top 10 line-ends, intact: 你 14.3%  了 6.9%  來 6.6%  年 4.5%  的 4.4%  字 3.8%  我 3.7%  兒 3.5%  嗎 2.5%  月 2.4%
+PASS  top 10 line-ends, no sheet: 你 12.4%  來 6.8%  年 5.6%  了 5.3%  我 4.3%  的 3.3%  兒 3.1%  月 2.9%  愛 2.8%  歌 2.5% (tied for last place: 字)
+PASS  rhyme, intact: 31,785 pairs, 6.05% rhyme, 5.71% at random; output.txt ('31,785', '6.05', '5.71')
+PASS  neighbours ending on the same character, intact: here 0.1641, output.txt 0.1641
+PASS  rhyme, no sheet: 31,627 pairs, 5.93% rhyme, 5.71% at random; output.txt ('31,627', '5.93', '5.71')
+PASS  neighbours ending on the same character, no sheet: here 0.1738, output.txt 0.1738
+PASS  loss, intact, 1,000 poems: here 2.3829, output.txt 2.383
+PASS  loss without the sheet: here 0.0373, output.txt 0.0373
+PASS  entropy of the first 1,000 poems, one at a time, equals the saved values
+PASS  on poems written without the sheet, the intact model is worse by: here 0.0165, output.txt 0.0165
+PASS  first ROWS control, rows [3, 10, 11, 12, 19, 30, 32, 34, 37]: loss +0.028413 (controls.json +0.028413)
+PASS  Chinese characters with a twin of another sound: here 90.0000, output.txt 90.0
+ALL PASS

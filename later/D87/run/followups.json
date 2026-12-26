@@ -1,0 +1,10 @@
+[
+  {
+    "title": "When the same cue had two different continuations, which half of the pointer key settles the tie?",
+    "goal": "D87 decomposes the pointer score exactly into delayed key, current key and position. On fixed prompts of the form A X … A Y … A (distinct X and Y, each following the same cue once), test the conditional log odds of the two eligible slots, not total copy share or final word frequency. Counterbalance X/Y order and distances and hold their counts fixed. Preregister whether the current half favors the continuation with higher pointer-off vocabulary probability after canceling position, versus the alternative that contextual differences in the delayed half already predict it. Swap just one score component between candidate slots in memory, keep copied ids fixed, and verify out of sample on ambiguous repeats in generated poems. Include a same-continuation and a permuted-score control."
+  },
+  {
+    "title": "Do the actual browser and Python forward passes agree, not just their tensor bytes?",
+    "goal": "Run the archived sampler arithmetic offline in a network-disabled sandbox on D87's anchors plus novel repeated ids and rare tokens. Compare full raw probability rows to stock and NumPy before temperature and unknown masking; separately test the sampling distribution immediately on both sides of a window slide under common input ids. Distinguish reduction precision, stale cached keys after a slide, and sampling-only differences. Hash the existing sources; do not fetch or persist another weight copy."
+  }
+]

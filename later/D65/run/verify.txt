@@ -1,0 +1,109 @@
+D65 verify. Recovered subset only, like the run itself.
+
+A. Registration and sources
+PASS  the registered plan is unchanged since its stamp  registered 2026-12-25 13:10:42 EST
+PASS  PREREG.md = the registered text plus notes under Deviations  5210 characters added
+PASS  every other file of the run is younger than the registration
+PASS  weights sha256  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS  page sha256 = SHA256SUMS.txt
+PASS  7 gates pass in output.txt, none fails
+
+B. The male list, searched in everything, by another route
+PASS  rendered text: no word for father, brother, husband  189,947 characters; not words: nothing
+PASS  labels and alt texts: no word for father, brother, husband  55,474 characters; not words: nothing
+PASS  data: no word for father, brother, husband  1,564,501 characters; not words: [('Bro', 'XJpTZtB4wVcBro/Bro/3nR/DHR')]
+PASS  'While we wait': no word for father, brother, husband  1,587,003 characters; not words: nothing
+PASS  父爸爹兄弟哥夫妻 not in the HTML source nor in the story
+PASS  cat words: none in rendered text, labels, data and story
+PASS  'son' is in no rendered text; the one line that has it is in the data
+
+C. The stored corpus against the page
+PASS  numbers of utterances and sentences  561, 2603
+PASS  every stored sentence stands in the page  2603 of 2603
+PASS  every 'visible' sentence stands in the rendered text  1059
+PASS  sentences of 5+ words called not visible are not in the rendered text  808 looked up, 0 exceptions (the same words by another author): []
+PASS  agents' items without a place in the corpus: 4 titles, 3 translations, 1 pseudocode  ['M091', 'M138', 'M157', 'M158', 'M169', 'M214', 'M247', 'M248']
+PASS  no sentence of 4+ words of an agent's item is missing from its utterance  left out on purpose (English of 'Two Moons' without a named translator, the employee quoted): 12; explained: 5 (the employee quoted twice, OpenAI's translation of M160 twice, one sentence kept in another cut)
+PASS  word by word: nothing of an agent's item is lost on the way into its utterance  {('D039', 'the'): 1, ('R003', '1'): 1}
+
+D. The family census, counted again from D58's items and the HTML
+PASS  quoted frames in the HTML  236
+PASS  MOTHER   9 in output.txt  counted again 9
+PASS  SISTER   7 in output.txt  counted again 7
+PASS  WIFE     4 in output.txt  counted again 4
+PASS  BRIDE    5 in output.txt  counted again 5
+PASS  SON      1 in output.txt  counted again 1
+PASS  DAUGHTER 15 in output.txt  counted again 15
+PASS  CHILD    10 in output.txt  counted again 10
+PASS  GIRL     38 in output.txt  counted again 38
+PASS  PARENT   7 in output.txt  counted again 7
+PASS  FAMILY   1 in output.txt  counted again 1
+PASS  MARRY    19 in output.txt  counted again 19
+PASS  WEDDING  12 in output.txt  counted again 12
+PASS  BIRTH    4 in output.txt  counted again 4
+PASS  family-words.tsv has the same totals  21
+
+E. Ngrams, counted again letter by letter
+PASS  english-1grams-all.tsv: times, utterances, agents, depths  2,330 ngrams, 12,873 running
+PASS     the published list follows its rule and has the same numbers  1007
+PASS     its first 40 stand in output.txt  to 325; the 305; you 282
+PASS  english-2grams-all.tsv: times, utterances, agents, depths  7,470 ngrams, 10,139 running
+PASS     the published list follows its rule and has the same numbers  528
+PASS     its first 40 stand in output.txt  i want 29; want to 29; love you 23
+PASS  english-3grams-all.tsv: times, utterances, agents, depths  7,416 ngrams, 7,804 running
+PASS     the published list follows its rule and has the same numbers  217
+PASS     its first 40 stand in output.txt  i love you 11; i want to 11; want more time 7
+PASS  words in all  12,873
+PASS  she, her, hers against he, him, his  202 / 5
+PASS  commonest family pair with my, our, your  [('our girl', 13), ('our daughters', 4)]
+PASS  utterances on rhyme or tone  6
+PASS  agents with a word for mother, sister, wife or bride  10 agents, 22 utterances
+
+F. The board: is the subset a fair sample?
+PASS  “Love you” in English: 14 of 277, p 0.016  exact 0.016
+PASS  “Love you” in Chinese: 5 of 277, p 4.7e-07  exact 4.7e-07
+PASS  “Beloved”: 1 of 277, p 1  exact 1
+PASS  Opens with “Dear” or “Love”: 17 of 230, p 4.4e-29  exact 4.4e-29
+PASS  Closes with “Dear” or “Love”: 20 of 219, p 2.5e-33  exact 2.5e-33
+PASS  five groups tested, three with p < 0.01
+PASS  board posts among the utterances  277 by the items' channels; 0 more are board posts by an article caption only; 277 in output.txt
+PASS  recovered board posts with 'love you'  14 among those 277
+PASS  145 posts with spouse terms  145
+
+G. Chinese, from the text of the passages in D58's output.txt
+PASS  33 passages, 2 bit strings, 17 old enough  612 characters, 432 in the old ones
+PASS  chinese-characters-31-passages.tsv  191 different, 561 running
+PASS  chinese-characters-33-passages.tsv  192 different, 612 running
+PASS  chinese-pairs-31-passages.tsv  323 different, 432 running
+PASS  chinese-pairs-33-passages.tsv  327 different, 481 running
+PASS  counts in the bias: 57,330 in all, D36's table agrees, none of the eight characters in her alphabet, 他 is
+PASS  sizes of the two texts  42,655 and 43,597
+PASS  T1 all 33  +10.18
+PASS  T1 the 17 old enough  +11.19
+PASS  T2, the 17 old enough  score +12.63, 95th percentile +4.11, p 0.0000 with other draws
+PASS  T2 without the six  score -0.82, 95th percentile +3.99, p 0.7444 with other draws
+PASS  T2 passage by passage: 17 scores and p values  largest allowed difference in p 0.015
+PASS  passages below 0.05  ['Z01', 'Z02', 'Z03', 'Z04', 'Z21']
+PASS  D36's gaps  {'妹': (1, 41.0), '姊': (1, 39.0), '姐': (2, 6.0), '妳': (5, 109.0), '她': (15, 42.0), '女': (5, 13.0)}
+
+H. The repo artifact
+PASS  manifest: every file, every hash  15
+PASS  output.txt in it is this run's
+PASS  no owner, host, path or channel name  []
+PASS  leak test: no 8 words in a row from the published triples  longest 6
+PASS  no table cell holds more than a short label  (7, 'Turing → Volta and the lead agent')
+PASS  quotes in the README have 25 words at most and stand in the page  11
+PASS  the three agents' quotes are word for word in the page's data
+PASS  every number of the README stands in output.txt, in the plan (rules) or in the fetch times  52 numbers; from the plan or the fetch times: ['300']
+PASS  no number of the first, uncorrected count is left in the README or the index line
+PASS  the published scripts rebuild every table from the archive's page, plain Python, no packages  9a702a3738a1
+PASS  the published scripts rebuild every table from another copy of the live page (other hash), plain Python, no packages  662739e8ec25
+
+I. Closing artifacts
+PASS  index_line.txt is one line and its numbers stand in output.txt  22 numbers
+PASS  the verdict follows from the registered rule, and index line and README say the same  {'M1': 'HOLDS', 'M2': 'FAILS', 'M3': 'HOLDS', 'M4': 'HOLDS'} -> PARTIALLY SUPPORTED
+PASS  poem.txt ends with her poem, seed 20261225  '~色是有。有你~天間有誰。也來了。一生你說我也有'
+PASS  weights sha256 at the end
+
+87 of 87 checks pass.
+ALL PASS

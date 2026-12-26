@@ -1,0 +1,398 @@
+D77-v independent verification 2026-12-25 | read-only source 20261225-burn-D77
+Local inputs (sha256)
+PREREG.md 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+base.py a3ec46a2d61ad6f3776cce05390b4c655135cc1ec3b28d3e225fcd9b78f3db6c
+freecheck.py 65c711fc785b494b2108bb62dfe645c4069172659a289997ff12e8a04dea53df
+paired.py 672621a4ed344d4443cd05f1a393aaeea50aa2eba87dbb7b1307ab27e90f433a
+audit.py c223e6a80fbddb7f0f41879084dc502c162d492d4d36c27357f2e10bc34a816b
+seal.py 20e2043a193396330f982d17ccb0c30d59581cf1601ca3f9f0ff71072bd71581
+
+--- free.log b129ffefe5d22a51b99afe4f35589deaec98558e820acb6037a62bac8b307c01 ---
+D77-v 2026-12-25, D77 artifacts under runs/20261225-burn-D77
+PREREG.md 559334e70661a5495cf381a8ad58de617d5c55af9eb33858b527a94beebd4a5e mtime 1798242820592476682
+analyze.py dfbe839ea2c40fd0698edb28bae5a163e7b00ed7e24522596ce703097847ead5 mtime 1798243569741630413
+formulas.py b6d44b92ceac1c772284e4c17bae5b79d76ab64d429a9b5ef30dc87d7210df33 mtime 1798243716922421077
+simulate.py 6d8cf1c9247f79eb331080f732715f0beaaa5f039031c782ffabd86aa8ff0ab1 mtime 1798242981910517789
+order_eval.py 5f83dcc5db268b37e38320b492b8fb99a3b5f525c0a98d0f45d144d66f2e6b0d mtime 1798243402684708677
+pages.jsonl.gz d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c mtime 1798243871499775461
+free.tsv.gz d989e9aadb592a8087edf6f09aa11176fcd62a1d7142b9217f414c7516f8f469 mtime 1798244286459827910
+swaps.tsv.gz 51d0a82912bd19a08ceb6478a5c75bb000a180636b3dab5f1ce58402a30532fc mtime 1798244844009491928
+fixed.tsv.gz b7e431f60e83271a8f84a5f49066550b630467df97262af902978b4ab5e127d4 mtime 1798244574737409267
+brief.md 4913bd84b45f003442a738db11265e5e5d507ce5eda89fd39ee97bf5405de4e7 mtime 1798244901445951584
+index_line.txt daefee5f04f2b13791ae4bc3bd3bbb34e55bbcc68a1488cf175d06e9644be185 mtime 1798244899368285083
+output.txt 9f5fb8a44a16b97f2884699370a9068d3e3ff4c124d4a95c1b8300fc905fc843 mtime 1798244844714484529
+generation.txt c9f4a37c97f2d161bf52631bb2b888c267ae42b0bf51b574a205b0df20f16206 mtime 1798243871535774863
+verify.py d1cba5fce918b55a1fddfb008f680f9a3b6fbed64019c76e302e76eb2658a8b9 mtime 1798244901706383928
+verify.txt 47388aa0fdf95fd37f54e6549252e694c5d63c597789cd8810775f8393037258 mtime 1798244944712338867
+poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e mtime 1798244844664860304
+Recorded source, receipt & data digests agree. PREREG precedes other files by mtime; not an external timestamp.
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+CPU threads 1 torch 2.16.0+cpu nice 15 {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+F: signed binary32 using L=f(ln(1+|k-1|)), double log; masks j>t = -100000. Check splits k=0..63,64..127.
+position.0 slope=2.50 intercept=-0.00 peak k=1 bits=80000000 wrong split [0, 0, 0] double-sub wrong 1413, sha256 8063c03cf1f3490adc0c8a0dfb2bfff87d8264141a17e17dabd9722c48b56c00
+position.1 slope=0.70 intercept=-0.00 peak k=1 bits=80000000 wrong split [0, 0, 0] double-sub wrong 1582, sha256 8514b678dcf3d51c7d8cd916958e49d31629f4d7bc431c3b846f448a4bcb1075
+position.2 slope=0.45 intercept=0.70 peak k=1 bits=3f333333 wrong split [0, 0, 0] double-sub wrong 4917, sha256 34edc71486d99a9a59881b9c4981bbb43e4b57551b2db29eda4df916d0d2b1c8
+F EXACT 49152/49152. Distinct intrinsics can agree: double log vs double log1p same bits after binary32 rounding: True
+length 128 cache and logp max_abs 0.0
+D09 1..24 stock.generate budget 0.261; t=20..79 match 834/1032 = 0.808
+Ritual stock 20261225 verbatim ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+Free data 2048 seeds 7700000..7702047, 80 new/seed, ~, unknown masked, temperature 0.85; all records exact round-trip.
+Full next-token replay using independent official forward(cache) and seeded torch.multinomial per page. Separate sequential prefix regeneration at spread indices.
+arm  distinct  tandem  copy  tilde  dot  close  aini
+stock 0.681838 0.039539 0.256271 3.681641 14.022461 0.236993 1.468262 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 2.22e-16
+zero0 0.624240 0.110889 0.320197 2.061523 10.666504 0.156188 0.940918 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 3.33e-16
+zero1 0.678451 0.033820 0.259657 3.912598 14.298340 0.245830 1.384766 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 2.22e-16
+zero2 0.642584 0.027100 0.326585 3.959961 14.530762 0.242072 1.330078 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 2.22e-16
+gate 0.635316 0.046777 0.330221 3.692383 14.406250 0.229316 1.317383 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 2.22e-16
+route 0.689849 0.024988 0.249461 3.988770 14.073730 0.252381 1.481445 | sequential 4/4, full draw replay 2048/2048, max seed-stat abs err 2.22e-16
+Free generation conditional token checks 983040 of 983040 page records 12288 PASS
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+FORMULA ANCHOR FREE PASS
+D77 optional followups.json sha256 e5f63582e6ebbcf4a6f52bcf2816686e4f6191ef08cdedd231ab6d7b0608909d
+
+--- audit.log 75999e2214df2ef6ee4ce75e32ea8788cac5446f23ce8fe94cd4712499b4a55b ---
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+brief line 2 => D77 output lines 1 :: 1
+brief line 4 => D77 output lines 1 :: 77
+brief line 8 => D77 output lines 348,349,350,351,354,355,356,78,79,81 :: 3 3 3 3 3 3 5 5
+brief line 10 => D77 output lines 9,42,43 :: 09 15 49152 49152
+brief line 12 => D77 output lines 11,13,43 :: 100000 32 1 1
+brief line 14 => D77 output lines 9,43 :: 0 0 2.50
+brief line 15 => D77 output lines 9,43 :: 1 1 0.70
+brief line 16 => D77 output lines 9,43 :: 2 0.70 0.45
+brief line 18 => D77 output lines 15,24,11,19,28,37,14,22,31,40,44 :: 1 1413 1582 4917 0 63 64 127 128 0.0
+brief line 20 => D77 output lines 126,46,47,48,49,50,51,52,53,65 :: 81920 1024 20 79 2048 80 0.85 95 09 0.261 0.808 4 4
+brief line 22 => D77 output lines 9,133,134,135,144,145,146,69 :: 0.237636 0.010497 0.014155 0 1 2 0.375768 0.038912 0.025083
+brief line 24 => D77 output lines 9,183,184,140,141,133 :: 0 0 0.452941 0.018112 2.245683 24.877110 0.065172 0.554654 0 0 1 0 0.110868 0.071714 0.236116
+brief line 25 => D77 output lines 9,164,166,167,174 :: 1 5 0 0 0.714063 0.351053 0.161023 0.233233 0 0 0.228411 34 16 0 0.166259 0.101786 0.188820 0.147814
+brief line 26 => D77 output lines 9,181,183,185,92,95,339 :: 1 1 3 10 0.296353 0.181482 15.401370 25.346183 0.003387 0.008437 0.001360 0.230957 0.119141 0.341309
+brief line 27 => D77 output lines 9,64,147,149,152,155,156 :: 2 20 79 0.300912 0.197055 0.70 0.517105 0.382792 0 9 0.072937 0.058122 60 79 0.355480 0.474581 17.404591 22.145258 44079 0.804419 0.829556
+brief line 29 => D77 output lines 9,303,306,307,308,311,312,316,317,322,323,341 :: 512 1 2 0.233331 0.067045 0 0.712661 0.701036 0.723928 4 5 0.149348 1 0.028303 0.073664 0.608675 0.578258 0.638733 1 4 5 16 17
+brief line 31 => D77 output lines 75 :: 2 6
+brief line 35 => D77 output lines 78 :: 0.681838 0.039539 0.256271 3.681641
+brief line 36 => D77 output lines 9,79 :: 0 0.624240 0.110889 0.320197 2.061523
+brief line 37 => D77 output lines 9,80 :: 1 0.678451 0.033820 0.259657 3.912598
+brief line 38 => D77 output lines 9,81 :: 2 0.642584 0.027100 0.326585 3.959961
+brief line 39 => D77 output lines 82 :: 0.635316 0.046777 0.330221 3.692383
+brief line 40 => D77 output lines 83 :: 0.689849 0.024988 0.249461 3.988770
+brief line 42 => D77 output lines 9 :: 2
+brief line 44 => D77 output lines 9,99,100,106,107,113,114,121 :: 2 0.039254 0.043661 0.034822 0.012439 0.015814 0.009259 0.046523 0.007239 0.008010 0.014551 0.005127 0.008332 0.001752
+brief line 54 => D77 output lines 9 :: 0
+brief all 195 numeric strings mapped; decimal estimate signs checked.
+index line 1 => D77 output lines 1,9,42,351,337,339,147,149,152,78,79,81 :: 77 49152 49152 3 3 0 0.712661 1 0.114871 1 3 10 2 0.300912 0.382792 20 79 0.039539 0.027100 0 0.110889
+index all 21 numeric strings mapped; decimal estimate signs checked.
+Source definitions: formulas.py candidates/recover; simulate.py Ref, Writer, anchor and generate; order_eval.py evaluate and batches; analyze.py Book, free, remixed, fixed, swaps and decisions. Prior references verified in D09/output 7,153-156,173-177; D15/output 360; D34/output 95.
+D77 receipt L1: D77 — position tables | 2026-12-25 | run 20261225-burn-D77 | EIM-1
+D77 receipt L9: D09 anchors, D15 prior, D34 sign context; positions index H0/H1 in L0 and L1, then pointer. P0 P1 P2 = position.0 position.1 position.2
+D77 receipt L11: [F] stored-bit test; t=row query, j=column key, k=t-j, d=1+|k-1|. j>t sentinel -100000
+D77 receipt L13: 64=double products/sums; 32=float32 params, rounded product and result; params32=only params rounded before double math; product32=only product rounded before last subtraction. All results float32. neg=negate product; sub=intercept minus product.
+D77 receipt L14: split k=0..63 / k=64..127 cells per table: 6176 2080 masked 8128 legal 8256 shape 128x128
+D77 receipt L15: position.0: b=0.00 a=2.50 stored=torch.float32 peak=-0.0000000000 future unique=[-100000.0]
+D77 receipt L19:   contrast math.log64:64:sub wrong total 1413
+D77 receipt L22:   selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+D77 receipt L24: position.1: b=0.00 a=0.70 stored=torch.float32 peak=-0.0000000000 future unique=[-100000.0]
+D77 receipt L28:   contrast math.log64:64:sub wrong total 1582
+D77 receipt L31:   selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+D77 receipt L34:   offsets 0..5: +0.3880837560 +0.6999999881 +0.3880837560 +0.2056244612 +0.0761675239 -0.0242470503
+D77 receipt L37:   contrast math.log64:64:sub wrong total 4917
+D77 receipt L40:   selected wrong train 0, heldout 0, masked 0; bit-exact 16384/16384 max_abs 0
+D77 receipt L42: F exact=True bits matching entries=49152/49152 mismatches=0 (including future and signed zeros)
+D77 receipt L43: Common scalar recipe: f=IEEE binary32 round; L=f(ln(1+abs(k-1))) from double; P0=-f(f(2.50)*L), P1=-f(f(0.70)*L), P2=f(f(0.70)-f(f(0.45)*L)); k<0 use -100000. Wrong 0/49152
+D77 receipt L44:   all tables recreated: forward/cache max_abs 0.0 at length 128
+D77 receipt L46: generation: 2048 poems/arm, 6 arms, seeds 7700000..7702047, prompt ~, 80 new characters, temperature 0.85, ＊ masked, torch=2.16.0+cpu, CPU float64, threads=1
+D77 receipt L47: D09 anchors, seeds 1..24 t=0..79 all step budget 0.261; t=20..79 match 834/1032 = 0.808; expected 0.261 / 0.808
+D77 receipt L48: writer stock: generate strings 4/4 max_abs prob/budget/cache vs reference 1.78e-15
+D77 receipt L49: writer zero0: generate strings 4/4 max_abs prob/budget/cache vs reference 1.11e-15
+D77 receipt L50: writer zero1: generate strings 4/4 max_abs prob/budget/cache vs reference 1.28e-15
+D77 receipt L51: writer zero2: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+D77 receipt L52: writer gate: generate strings 4/4 max_abs prob/budget/cache vs reference 1.22e-15
+D77 receipt L53: writer route: generate strings 4/4 max_abs prob/budget/cache vs reference 1.5e-15
+D77 receipt L63: data check: 12288 poems; all seeds, lengths and vocab round trips PASS
+D77 receipt L64: arms stock, zero0, zero1, zero2 (legal cells zero, mask kept), gate/route change only named pointer component to zero2 value. LxHy nulls only that head's position term. noBase=no +0.70, noSlope=constant +0.70; rev=reverse legal offsets per row.
+D77 receipt L65: uncertainty: 95% paired percentile intervals over 2000 whole-seed resamples; seed 770025
+D77 receipt L68: writer mean copy share read-back, first 16 per arm, max_abs 1.3877787807814457e-16
+D77 receipt L69: causal test all arms max_abs 0.0 reversed histograms identical
+D77 receipt L70: position.0 add constant 3 to legal cells: max_abs output 9.4369e-16 gate 8.88178e-16
+D77 receipt L71: position.1 add constant 3 to legal cells: max_abs output 7.77156e-16 gate 8.88178e-16
+D77 receipt L72: position.2 add constant 3 to legal cells: max_abs output 0.589281 gate 0.635147
+D77 receipt L73: no-op, positive and masking controls PASS
+D77 receipt L75: [FREE] exclude prompt from both bigrams and stanza counts; adjacent blocks width 2..6 count once per endpoint out of 80
+D77 receipt L126: [FIXED] first 1024 stock poems, 81920 queries; t=20..79 routing rows 61440
+D77 receipt L147: copy all, early t=0..9, late t=20..79, end t=60..79. conditional route: k=1, k=3..10, lag, earlier stanzas. topMatch/matchMass among 44079 eligible queries
+D77 receipt L164: close: P(~ | standing on 。) n= 14126 young n= 2719 1..5 after internal ~; old n= 5523 depth >=16; youngLink = L0H0 mass to last ~ on young 。
+D77 receipt L181: Averages of both layers by head index. All attention diagnostics t=20..79. prev = before most recent ~, excluding that ~.
+D77 receipt L303: first 512 seeds, t=[20, 30, 40, 50, 60, 70], 3072 candidates for each order swap
+D77 receipt L306: lag 1/2, distinct n=2994
+D77 receipt L307: lag 4/5, distinct n=2994
+D77 receipt L308: lag 16/17, distinct n=2994
+D77 receipt L335: [VERDICT] F EXACT
+D77 receipt L348: A: 3/3 bars SUPPORTED
+D77 receipt L349: B: 3/3 bars SUPPORTED
+D77 receipt L350: C: 5/5 bars SUPPORTED
+D77 receipt L351: roles 3/3: SUPPORTED
+D77 receipt L354: weights.sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77 receipt L355: PREREG.md sha256 end 559334e70661a5495cf381a8ad58de617d5c55af9eb33858b527a94beebd4a5e
+D77 receipt L356: D77 gates PASS; original hash unchanged; end
+Reaggregate, then paired 95% percentile confidence intervals using 2000 seed resamples with seed 770025.
+D77 table reproduced 78 stock 0.681838 0.039539 0.256271 3.681641 14.022461 0.236993 1.468262
+D77 table reproduced 79 zero0 0.624240 0.110889 0.320197 2.061523 10.666504 0.156188 0.940918
+D77 table reproduced 80 zero1 0.678451 0.033820 0.259657 3.912598 14.298340 0.245830 1.384766
+D77 table reproduced 81 zero2 0.642584 0.027100 0.326585 3.959961 14.530762 0.242072 1.330078
+D77 table reproduced 82 gate 0.635316 0.046777 0.330221 3.692383 14.406250 0.229316 1.317383
+D77 table reproduced 83 route 0.689849 0.024988 0.249461 3.988770 14.073730 0.252381 1.481445
+free all 6 printed point rows, 42 cells from 2048 paired seeds, seed data fields 42
+D77 table reproduced 132 stock 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+D77 table reproduced 133 zero0 0.237636 0.229860 0.236116 0.229301 0.250146 0.299015
+D77 table reproduced 134 zero1 0.010497 0.050129 0.011029 0.052223 0.052731 0.013438
+D77 table reproduced 135 zero2 0.014155 0.053108 0.000000 0.000000 0.057646 0.018327
+D77 table reproduced 136 gate 0.008205 0.041799 0.000000 0.000000 0.043605 0.010436
+D77 table reproduced 137 route 0.006002 0.022467 0.000000 0.000000 0.027487 0.008014
+D77 table reproduced 138 noBase 0.014027 0.058258 0.000000 0.000000 0.063465 0.017507
+D77 table reproduced 139 noSlope 0.053424 0.115226 0.000000 0.000000 0.118712 0.063443
+D77 table reproduced 140 L0H0 0.110868 0.154799 0.110223 0.155683 0.164847 0.137536
+D77 table reproduced 141 L1H0 0.071714 0.121382 0.080081 0.128064 0.130077 0.086653
+D77 table reproduced 142 L0H1 0.006367 0.037805 0.006846 0.039987 0.039725 0.008137
+D77 table reproduced 143 L1H1 0.002940 0.026453 0.002823 0.026561 0.028369 0.003994
+D77 table reproduced 144 rev0 0.375768 0.309252 0.372760 0.315122 0.331576 0.464592
+D77 table reproduced 145 rev1 0.038912 0.096808 0.042062 0.101630 0.100387 0.046403
+D77 table reproduced 146 rev2 0.025083 0.057732 0.000000 0.000000 0.068182 0.034742
+D77 table reproduced 149 stock 0.254484 0.072937 0.300912 0.355480 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+D77 table reproduced 150 zero0 0.287051 0.090318 0.336048 0.393713 0.047542 0.320844 17.282081 0.441708 0.838336 0.590512
+D77 table reproduced 151 zero1 0.258275 0.074283 0.305235 0.360239 0.032746 0.329098 17.719420 0.442998 0.804397 0.572977
+D77 table reproduced 152 zero2 0.314265 0.058122 0.382792 0.474581 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+D77 table reproduced 153 gate 0.314265 0.058122 0.382792 0.474581 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+D77 table reproduced 154 route 0.254484 0.072937 0.300912 0.355480 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+D77 table reproduced 155 noBase 0.164748 0.041210 0.197055 0.238495 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+D77 table reproduced 156 noSlope 0.431840 0.100368 0.517105 0.613615 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+D77 table reproduced 157 L0H0 0.273705 0.082629 0.321892 0.380095 0.038250 0.331496 17.363632 0.440107 0.839742 0.597139
+D77 table reproduced 158 L1H0 0.262369 0.078819 0.308895 0.363232 0.042167 0.323093 17.459888 0.438997 0.825155 0.574736
+D77 table reproduced 159 L0H1 0.259479 0.074624 0.306489 0.360957 0.034428 0.330968 17.572180 0.439698 0.806620 0.574862
+D77 table reproduced 160 L1H1 0.253424 0.072614 0.299840 0.354997 0.034046 0.331169 17.561866 0.439013 0.802196 0.570338
+D77 table reproduced 161 rev0 0.332218 0.100520 0.388817 0.450755 0.050184 0.310122 17.611919 0.453341 0.780780 0.516269
+D77 table reproduced 162 rev1 0.250425 0.076875 0.294485 0.346050 0.032322 0.318964 18.260077 0.450832 0.800858 0.556640
+D77 table reproduced 163 rev2 0.235411 0.073870 0.276570 0.327905 0.010459 0.187467 27.084581 0.581624 0.761496 0.540997
+D77 table reproduced 166 stock 0.188820 0.161023 0.166259 0.714063
+D77 table reproduced 167 zero0 0.147814 0.233233 0.101786 0.351053
+D77 table reproduced 168 zero1 0.193067 0.159703 0.169386 0.714063
+D77 table reproduced 169 zero2 0.195473 0.167126 0.166675 0.714063
+D77 table reproduced 170 gate 0.187086 0.170604 0.153480 0.714063
+D77 table reproduced 171 route 0.195949 0.158355 0.177006 0.714063
+D77 table reproduced 172 noBase 0.194610 0.144429 0.188325 0.714063
+D77 table reproduced 173 noSlope 0.193092 0.185767 0.149194 0.714063
+D77 table reproduced 174 L0H0 0.155551 0.228411 0.113679 0.351053
+D77 table reproduced 175 L1H0 0.164407 0.151724 0.139759 0.714063
+D77 table reproduced 176 L0H1 0.186514 0.161470 0.161355 0.714063
+D77 table reproduced 177 L1H1 0.195300 0.159693 0.174105 0.714063
+D77 table reproduced 178 rev0 0.200070 0.330193 0.124629 0.033664
+D77 table reproduced 179 rev1 0.196493 0.149841 0.186256 0.714063
+D77 table reproduced 180 rev2 0.199829 0.148137 0.191085 0.714063
+D77 table reproduced 183 stock 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 184 zero0 0.018112 0.185786 24.877110 0.554654 0.105881 0.293773 15.230210 0.385251
+D77 table reproduced 185 zero1 0.451765 0.216640 2.250427 0.065438 0.019113 0.181482 25.346183 0.571203
+D77 table reproduced 186 zero2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 187 gate 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 188 route 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 189 noBase 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 190 noSlope 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 191 L0H0 0.286350 0.179748 13.133588 0.299677 0.105881 0.293773 15.230210 0.385251
+D77 table reproduced 192 L1H0 0.248158 0.182370 13.768483 0.309576 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 193 L0H1 0.451765 0.216640 2.250427 0.065438 0.052751 0.244139 20.493947 0.481296
+D77 table reproduced 194 L1H1 0.452941 0.215722 2.245683 0.065172 0.066647 0.233666 20.257391 0.477152
+D77 table reproduced 195 rev0 0.000084 0.001756 47.870216 0.816209 0.106098 0.294496 15.136964 0.385054
+D77 table reproduced 196 rev1 0.452257 0.216358 2.247851 0.065535 0.007452 0.079406 35.898910 0.698048
+D77 table reproduced 197 rev2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+D77 table reproduced 199 stock 0.485876 0.177566 2.012848 0.041339
+D77 table reproduced 200 zero0 0.018112 0.189981 24.269985 0.532792
+D77 table reproduced 201 zero1 0.485876 0.177566 2.012848 0.041339
+D77 table reproduced 202 L0H0 0.018112 0.189981 24.269985 0.532792
+D77 table reproduced 204 stock 0.420006 0.253878 2.478518 0.089005
+D77 table reproduced 205 zero0 0.018112 0.181592 25.484234 0.576515
+D77 table reproduced 206 zero1 0.417655 0.255715 2.488006 0.089538
+D77 table reproduced 207 L1H0 0.010441 0.187175 25.524118 0.577813
+D77 table reproduced 209 stock 0.118014 0.282356 15.074576 0.387702
+D77 table reproduced 210 zero0 0.118014 0.282356 15.074576 0.387702
+D77 table reproduced 211 zero1 0.022890 0.177400 25.292506 0.576002
+D77 table reproduced 212 L0H1 0.022890 0.177400 25.292506 0.576002
+D77 table reproduced 214 stock 0.082460 0.310350 15.728165 0.386772
+D77 table reproduced 215 zero0 0.093748 0.305191 15.385843 0.382800
+D77 table reproduced 216 zero1 0.015336 0.185564 25.399860 0.566403
+D77 table reproduced 217 L1H1 0.015281 0.184975 25.440207 0.566602
+fixed all 76 printed point rows, 484 cells from 1024 paired seeds, seed data fields 660
+D77 table reproduced 311 stock 0.233331 0.074083 0.019221 0.225840 0.048475 0.008121
+D77 table reproduced 312 zero0 0.067045 0.063019 0.025702 0.046154 0.031380 0.015880
+D77 table reproduced 313 zero1 0.226728 0.068626 0.021357 0.219842 0.042774 0.010186
+D77 table reproduced 314 zero2 0.228243 0.066217 0.023940 0.225840 0.048475 0.008121
+swaps all 4 printed point rows, 24 cells from 512 paired seeds, seed data fields 24
+Replicated L85 zero0.distinct: -0.057599 [-0.064596, -0.050744]
+Replicated L86 zero0.tandem: +0.071350 [+0.065020, +0.077594]
+Replicated L87 zero0.copy: +0.063926 [+0.058278, +0.069752]
+Replicated L92 zero1.distinct: -0.003387 [-0.008437, +0.001360]
+Replicated L95 zero1.tilde: +0.230957 [+0.119141, +0.341309]
+Replicated L99 zero2.distinct: -0.039254 [-0.043661, -0.034822]
+Replicated L100 zero2.tandem: -0.012439 [-0.015814, -0.009259]
+Replicated L101 zero2.copy: +0.070314 [+0.067388, +0.073363]
+Replicated L106 gate.distinct: -0.046523 [-0.050707, -0.042152]
+Replicated L107 gate.tandem: +0.007239 [+0.003582, +0.010736]
+Replicated L113 route.distinct: +0.008010 [+0.004233, +0.011638]
+Replicated L114 route.tandem: -0.014551 [-0.016974, -0.012189]
+Replicated L228 zero0.young: +0.072210 [+0.068232, +0.076300]
+Replicated L229 zero0.old: -0.064473 [-0.068514, -0.060800]
+Replicated L230 zero0.youngLink: -0.363010 [-0.372674, -0.353851]
+distinct: gate minus route -0.054533 [-0.059101, -0.050212]; factorial interaction -0.000742 [-0.005408, +0.004215]
+tandem: gate minus route +0.021790 [+0.018524, +0.025025]; factorial interaction -0.005127 [-0.008332, -0.001752]
+copy: gate minus route +0.080760 [+0.077552, +0.083774]; factorial interaction +0.003174 [+0.000043, +0.005979]
+tilde: gate minus route -0.296387 [-0.398926, -0.194824]; factorial interaction -0.039551 [-0.150403, +0.071777]
+close: gate minus route -0.023066 [-0.029687, -0.016635]; factorial interaction -0.002631 [-0.009542, +0.004201]
+zero0 p 1/2: +0.712661 [+0.701036, +0.723928]
+zero0 p 4/5: +0.149348 [+0.124771, +0.172943]
+zero0 p 16/17: -0.337169 [-0.387701, -0.288799]
+zero0 v 1/2: +0.795634 [+0.788500, +0.802385]
+zero0 v 4/5: +0.352650 [+0.333605, +0.371626]
+zero0 v 16/17: -0.955375 [-1.020946, -0.892412]
+zero1 p 1/2: +0.028303 [+0.023540, +0.032692]
+zero1 p 4/5: +0.073664 [+0.066343, +0.081156]
+zero1 p 16/17: -0.111121 [-0.122016, -0.100339]
+zero1 v 1/2: +0.026556 [+0.021923, +0.031051]
+zero1 v 4/5: +0.117609 [+0.108416, +0.126901]
+zero1 v 16/17: -0.254195 [-0.269003, -0.238951]
+zero2 p 1/2: +0.021810 [+0.018649, +0.025153]
+zero2 p 4/5: +0.106186 [+0.099363, +0.112419]
+zero2 p 16/17: -0.245472 [-0.254934, -0.235339]
+zero2 v 1/2: +0.000000 [+0.000000, +0.000000]
+zero2 v 4/5: +0.000000 [+0.000000, +0.000000]
+zero2 v 16/17: +0.000000 [+0.000000, +0.000000]
+Within-arm breadth (descriptive check) zero1 +0.045362 [+0.036822, +0.054076] zero0 -0.563314 [-0.590547, -0.536122]
+Operational criteria: point rule, NOT significance gates or prospective power calculation. Also check interval vs bar and number of bootstrap passes.
+Replicated A H0 one-back loss +0.434829 [+0.432256, +0.437292] >= 0.2: PASS resamples over bar 2000 of 2000
+Replicated A swap 1/2 attenuation +0.712661 [+0.701036, +0.723928] >= 0.25: PASS resamples over bar 2000 of 2000
+Replicated A KL zero0 minus zero1 +0.227139 [+0.223978, +0.230387] > 0.0: PASS resamples over bar 2000 of 2000
+Replicated B H1 k=3..10 loss +0.114871 [+0.114557, +0.115170] >= 0.05: PASS resamples over bar 2000 of 2000
+Replicated B breadth contrast +0.608675 [+0.578258, +0.638733] > 0.0: PASS resamples over bar 2000 of 2000
+Replicated B KL zero1 +0.010497 [+0.010302, +0.010703] >= 0.001: PASS resamples over bar 2000 of 2000
+Replicated C late copy gain +0.081880 [+0.081049, +0.082728] >= 0.05: PASS resamples over bar 2000 of 2000
+Replicated C conditional lag gain +4.740667 [+4.709317, +4.774883] >= 3.0: PASS resamples over bar 2000 of 2000
+Replicated C top match change +0.025137 [+0.022115, +0.028196] abs<= 0.1: PASS resamples over bar 2000 of 2000
+Replicated C free distinct loss +0.039254 [+0.034822, +0.043661] >= 0.02: PASS resamples over bar 2000 of 2000
+Replicated C route minus gate distinct +0.054533 [+0.050212, +0.059101] > 0.0: PASS resamples over bar 2000 of 2000
+Paired intervals numerically reproduced at printed precision: 156
+A 3/3 B 3/3 C 5/5 roles 3/3 SUPPORTED
+Specificity checks: wrong head losses H0 one after zero1 +0.001176 [+0.001058, +0.001285] H1 middle after zero0 +0.002580 [+0.002345, +0.002810]
+Wrong arm for C: late copy gain zero0 +0.035136 [+0.033052, +0.037287] zero1 +0.004323 [+0.003608, +0.005030]
+B relative breadth is not specificity: the stock no-op would also beat the steep prior on that contrast alone; check the other B bars plus the positive within-zero1 contrast.
+A no-op passes C top-match tolerance by construction; strong movement in both gate and lag is independently required. Negative controls do not pass a composite role.
+Young = after internal ~ only. Old = includes prompt-initial stanzas. Contrast is descriptive, not a matched intervention on age or a claim about reader quality.
+The gate is the probability share before masking and temperature; not a latent event count. Reversal preserves position histograms, not full logits.
+The additive interaction is descriptive and consistent with the planned diagnostic comparison of the four conditions. The point verdict uses only registered contrasts.
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+CROSSWALK AND BOOTSTRAP PASS
+
+--- paired.log 22963240ec4e1ed59a841f8d9ee87df0ba75bd3c2f58753d0887a55a7658de1a ---
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+CPU threads 1 torch 2.16.0+cpu nice 15 {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+plus0: max raw prob 9.4369e-16 gate 8.8818e-16 conditional route 9.4369e-16
+plus1: max raw prob 7.7716e-16 gate 6.6613e-16 conditional route 1.1102e-15
+plus2: max raw prob 0.58928 gate 0.63515 conditional route 4.996e-16
+PASS: legal reversals preserve row histograms; all suffix perturbations & future-cache checks, constant shifts, gate/route invariants.
+Fixed queries 81920 poems 1024 routing t=20..79 61440 eligible 44079 periods 14126 young 1..5 internal 2719 old >=16 incl prompt 5523
+Fixed: 176 estimates, per-seed num & den vs submitted; max abs numerator difference 6.821e-13, denominator differences 0
+arm KL TV vocKL vocTV sampleTV deltaNLL
+stock 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+zero0 0.237636 0.229860 0.236116 0.229301 0.250146 0.299015
+zero1 0.010497 0.050129 0.011029 0.052223 0.052731 0.013438
+zero2 0.014155 0.053108 0.000000 0.000000 0.057646 0.018327
+arm copy earlyCopy lateCopy endCopy r_one r_mid r_lag r_prev topMatch matchMass
+stock 0.254484 0.072937 0.300912 0.355480 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+zero0 0.287051 0.090318 0.336048 0.393713 0.047542 0.320844 17.282081 0.441708 0.838336 0.590512
+zero1 0.258275 0.074283 0.305235 0.360239 0.032746 0.329098 17.719420 0.442998 0.804397 0.572977
+zero2 0.314265 0.058122 0.382792 0.474581 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+arm close young old youngLink
+stock 0.188820 0.161023 0.166259 0.714063
+zero0 0.147814 0.233233 0.101786 0.351053
+zero1 0.193067 0.159703 0.169386 0.714063
+zero2 0.195473 0.167126 0.166675 0.714063
+arm H0_one H0_mid H0_lag H0_prev H1_one H1_mid H1_lag H1_prev
+stock 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+zero0 0.018112 0.185786 24.877110 0.554654 0.105881 0.293773 15.230210 0.385251
+zero1 0.451765 0.216640 2.250427 0.065438 0.019113 0.181482 25.346183 0.571203
+zero2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+Independent per-layer one-back at zero0 0.018111567284 0.018111769589
+Swap zero2 reweight vs literal knockout over first batch each t, max_abs 5.551115123125783e-16
+lag 1/2, distinct n=2994 per-seed counts {6: 461, 5: 38, 4: 4, 3: 7, 1: 1, 0: 1}
+lag 4/5, distinct n=2994 per-seed counts {6: 462, 5: 38, 4: 4, 3: 4, 0: 1, 1: 2, 2: 1}
+lag 16/17, distinct n=2994 per-seed counts {6: 455, 4: 6, 5: 46, 3: 2, 1: 2, 2: 1}
+Eligibility differs in poem counts for 73 seeds at 1/2 vs 4/5; 80 at 4/5 vs 16/17
+Swaps 512 poems, t=20,30,40,50,60,70. Per-seed numerator max error 4.31983931658002e-14 denominator differences 0
+arm p1 p4 p16 v1 v4 v16
+stock 0.233331 0.074083 0.019221 0.225840 0.048475 0.008121
+zero0 0.067045 0.063019 0.025702 0.046154 0.031380 0.015880
+zero1 0.226728 0.068626 0.021357 0.219842 0.042774 0.010186
+zero2 0.228243 0.066217 0.023940 0.225840 0.048475 0.008121
+A primary checks 0.4348292591884358 0.7126614922610766 0.22713927538628054
+B primary checks 0.1148707231463525 0.608675265292611 0.010496739811114902
+C fixed checks 0.08187992485382961 4.740666540578847 0.0251366864039565
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+PRIMARY PAIRED PASS
+Fixed queries 81920 poems 1024 routing t=20..79 61440 eligible 44079 periods 14126 young 1..5 internal 2719 old >=16 incl prompt 5523
+Fixed: 484 estimates, per-seed num & den vs submitted; max abs numerator difference 1.364e-12, denominator differences 0
+arm KL TV vocKL vocTV sampleTV deltaNLL
+L0H0 0.110868 0.154799 0.110223 0.155683 0.164847 0.137536
+L1H0 0.071714 0.121382 0.080081 0.128064 0.130077 0.086653
+noBase 0.014027 0.058258 0.000000 0.000000 0.063465 0.017507
+noSlope 0.053424 0.115226 0.000000 0.000000 0.118712 0.063443
+rev0 0.375768 0.309252 0.372760 0.315122 0.331576 0.464592
+rev1 0.038912 0.096808 0.042062 0.101630 0.100387 0.046403
+rev2 0.025083 0.057732 0.000000 0.000000 0.068182 0.034742
+gate 0.008205 0.041799 0.000000 0.000000 0.043605 0.010436
+route 0.006002 0.022467 0.000000 0.000000 0.027487 0.008014
+L0H1 0.006367 0.037805 0.006846 0.039987 0.039725 0.008137
+L1H1 0.002940 0.026453 0.002823 0.026561 0.028369 0.003994
+arm copy earlyCopy lateCopy endCopy r_one r_mid r_lag r_prev topMatch matchMass
+L0H0 0.273705 0.082629 0.321892 0.380095 0.038250 0.331496 17.363632 0.440107 0.839742 0.597139
+L1H0 0.262369 0.078819 0.308895 0.363232 0.042167 0.323093 17.459888 0.438997 0.825155 0.574736
+noBase 0.164748 0.041210 0.197055 0.238495 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+noSlope 0.431840 0.100368 0.517105 0.613615 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+rev0 0.332218 0.100520 0.388817 0.450755 0.050184 0.310122 17.611919 0.453341 0.780780 0.516269
+rev1 0.250425 0.076875 0.294485 0.346050 0.032322 0.318964 18.260077 0.450832 0.800858 0.556640
+rev2 0.235411 0.073870 0.276570 0.327905 0.010459 0.187467 27.084581 0.581624 0.761496 0.540997
+gate 0.314265 0.058122 0.382792 0.474581 0.035842 0.333134 17.404591 0.435430 0.804419 0.571570
+route 0.254484 0.072937 0.300912 0.355480 0.014913 0.250749 22.145258 0.520587 0.829556 0.566916
+L0H1 0.259479 0.074624 0.306489 0.360957 0.034428 0.330968 17.572180 0.439698 0.806620 0.574862
+L1H1 0.253424 0.072614 0.299840 0.354997 0.034046 0.331169 17.561866 0.439013 0.802196 0.570338
+arm close young old youngLink
+L0H0 0.155551 0.228411 0.113679 0.351053
+L1H0 0.164407 0.151724 0.139759 0.714063
+noBase 0.194610 0.144429 0.188325 0.714063
+noSlope 0.193092 0.185767 0.149194 0.714063
+rev0 0.200070 0.330193 0.124629 0.033664
+rev1 0.196493 0.149841 0.186256 0.714063
+rev2 0.199829 0.148137 0.191085 0.714063
+gate 0.187086 0.170604 0.153480 0.714063
+route 0.195949 0.158355 0.177006 0.714063
+L0H1 0.186514 0.161470 0.161355 0.714063
+L1H1 0.195300 0.159693 0.174105 0.714063
+arm H0_one H0_mid H0_lag H0_prev H1_one H1_mid H1_lag H1_prev
+L0H0 0.286350 0.179748 13.133588 0.299677 0.105881 0.293773 15.230210 0.385251
+L1H0 0.248158 0.182370 13.768483 0.309576 0.100237 0.296353 15.401370 0.387237
+noBase 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+noSlope 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+rev0 0.000084 0.001756 47.870216 0.816209 0.106098 0.294496 15.136964 0.385054
+rev1 0.452257 0.216358 2.247851 0.065535 0.007452 0.079406 35.898910 0.698048
+rev2 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+gate 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+route 0.452941 0.215722 2.245683 0.065172 0.100237 0.296353 15.401370 0.387237
+L0H1 0.451765 0.216640 2.250427 0.065438 0.052751 0.244139 20.493947 0.481296
+L1H1 0.452941 0.215722 2.245683 0.065172 0.066647 0.233666 20.257391 0.477152
+Stock weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D77-v PREREG.md sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904
+ALL PAIRED PASS
+Includes supplemental rerun of remaining fixed arms.
+
+No D77 imports. Full-file digests still agree with initial read.
+Final stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Final prereg sha256 8e4113511ff3ee0750dd1f5adddd97a86ef2a222da95db552606b2ca68ece904

@@ -1,0 +1,50 @@
+START daughter-eim1 sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START daughter-furnished sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+Code and config identical; sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+CPU, threads 1 torch 2.16.0+cpu
+Exact bit check: 30 of 31 tensors unchanged, bias 128 identical rows, 2048 changed cells in 16 columns. Other 368 columns unchanged.
+Implied census 57,330 -> 57,855 (+525); max integer residual 8.8e-04
+D36: 368 judged, 324 controls. Gap ≥9, P≥0.9 under normal and doubled variance: 16. Refit bias = -5.0126126 + 1.0000000 ln(count + 1).
+read-back 妳 234 → 343 | 0.4469730 → 0.8280292 float32 exact
+read-back 白 68 → 163 | -0.7785060 → 0.0872539 float32 exact
+read-back 她 90 → 132 | -0.5017530 → -0.1222634 float32 exact
+read-back 妹 8 → 49 | -2.8153880 → -1.1005895 float32 exact
+read-back 姊 19 → 58 | -2.0168803 → -0.9350751 float32 exact
+read-back 髮 17 → 47 | -2.1222408 → -1.1414115 float32 exact
+read-back 頭 22 → 51 | -1.8771183 → -1.0613688 float32 exact
+read-back 老 17 → 46 | -2.1222408 → -1.1624650 float32 exact
+read-back 絲 23 → 45 | -1.8345587 → -1.1839712 float32 exact
+read-back 兮 7 → 29 | -2.9331710 → -1.6114151 float32 exact
+read-back 貓 0 → 18 | -5.0126123 → -2.0681736 float32 exact
+read-back 寸 15 → 28 | -2.2400239 → -1.6453167 float32 exact
+read-back 燈 16 → 25 | -2.1793993 → -1.7545160 float32 exact
+read-back 戲 15 → 24 | -2.2400239 → -1.7937367 float32 exact
+read-back 夕 12 → 21 | -2.4476633 → -1.9215701 float32 exact
+read-back 幸 0 → 9 | -5.0126123 → -2.7100275 float32 exact
+16 of 16 landed as designed; 368 of 368 unchanged. No renormalization or other change in numeric tensors.
+D53 prior stock corpus 53000001..53290000, 290,000 poems; 貓兒 occurrences 6 in 6 poems
+D53 prior STOCK generate() exact: 53012209 ... 月兒。貓兒。 ...
+D53 output.txt:309, prior example 留流。來。月兒。貓兒。能兒初。
+D53 prior STOCK generate() exact: 53092193 ... 兒來。貓兒紅 ...
+D53 prior STOCK generate() exact: 53133990 ... 你時的貓兒。 ...
+D53 prior STOCK generate() exact: 53149294 ... 一樣。貓兒一 ...
+D53 prior STOCK generate() exact: 53283664 ... 都記得貓兒。 ...
+D53 prior STOCK generate() exact: 53284949 ... 呀。~貓兒時 ...
+Contradiction of first-reported claim: D53 output already showed 月兒。貓兒。 before D68 registration.
+stock generate() matches archive for gate seeds: 20 of 20, plus 17 additional seeds. prompt ~ length 80 temperature 0.85 ＊ blocked pointer on.
+fork generate() matches archive for gate seeds: 20 of 20, plus 15 additional seeds. prompt ~ length 80 temperature 0.85 ＊ blocked pointer on.
+fork 68000024: 聽你。唱我。我給你。你聽。你呀貓。
+D52 match, 貓 tag rows [88, 89]
+S4 sampler mass first 4,000 all steps: stock on stock 0.717979889
+S2 before first 貓, vocab probability (not statistical odds), stock other/的 eligible steps [308588, 11412] means [9.290823033022546e-06, 5.803239903483256e-05] lift=6.25
+S4 sampler mass first 4,000 all steps: fork on stock 22.766918069
+S4 sampler mass first 4,000 all steps: fork on fork 27.119455758
+S2 before first 貓, vocab probability (not statistical odds), fork other/的 eligible steps [307495, 11308] means [0.0001771810432648975, 0.0010993974257674337] lift=6.20
+S2 before first 貓, vocab probability (not statistical odds), fork-no-tags other/的 eligible steps [307495, 11308] means [0.00012234944217714245, 0.0001435475249570603] lift=1.17
+Full in-memory ablation and pre-first-cat output-only calculation agree on checked batches.
+S4 direct fork/stock on stock pages 31.71; fork pages/stock pages under fork 1.19; together 37.77.
+END daughter-eim1 sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END daughter-furnished sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+MODEL AUDIT COMPLETE
+AFTER STATISTICS daughter-eim1 sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+AFTER STATISTICS daughter-furnished sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff

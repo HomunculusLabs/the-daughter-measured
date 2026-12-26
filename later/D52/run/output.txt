@@ -1,0 +1,327 @@
+
+==============================================================================================================
+GATES
+==============================================================================================================
+D52 — ghost words (run 20261225-wave7-D52)
+gate 1. weights file sha256 7a1e5c2a1074...6ba90 OK; torch threads 1
+gate 2. my batched writer gives stock generate() on 20 of 20 seeds (1-3 and 17 of the main ones); my reader against stock forward() on these 20 poems: largest gap in ln odds 7.1e-15
+gate 3. census from the raw bias = sheet.tsv minus 1 for all 384: True; 57,330 characters in all; 貓 0, 幸 0; bias rows all alike: True
+        cards: 貓 rows [88, 89], 幸 rows [44, 47], ＊ rows []; a two-tag character's tag stands 1.414 above off (largest error 5e-08)
+gate 4. card edits by hand against fresh edited instances, 8 edits on 50 poems: largest gap in ln odds 5.3e-15; every instance differs from the file in that one character's column only: True
+gate 5. D12: mean raw P(＊) on seeds 1..24 0.0250 (was 0.0250), rank 7 (was 7)
+
+==============================================================================================================
+S1. THE CENSUS — characters she read 0 to 9 times
+==============================================================================================================
+training count: characters
+  0: 幸(44,47) 貓(88,89)
+  4: 債(44,57,90) 姐(6,7,9,88)
+  5: 漢(28,38)
+  6: 繡(30)
+  7: 兮(63,69,85) 吻(10,49,79) 喊(25,27) 換(49,57) 火(39,44) 盞(39,59) 紙(28,46,89) 面(31,76,91)
+  8: 呼(25,27) 妹(6,7,8,9,88) 昔(12,18,83,85) 琴(26,46,91) 終(18,86) 草(33,91) 魂(31,42,90)
+  9: 午(19) 地(41,63,64,91) 季(15,16,17,90) 情(10,90) 把(49,78) 敢(70) 皆(51,62,66) 眼(29,31,91) 遍(59) 雙(51,58)
+never read: 2 of 384 (貓 幸); read 1 to 3 times: 0; read 4 to 9 times: 29
+place in the vocabulary (1 = first): 貓 259, 幸 377
+output bias: 貓 -5.013, 幸 -5.013, the RARE29 -3.403 to -2.710, ＊ +2.518, 你 +2.887
+length of the two halves of a character's vectors (own = trained for this character alone, card = its tags and sounds through her shared map):
+  貓  output: own 0.052, card 0.543;  input: own 0.209, card 0.602
+  幸  output: own 0.041, card 0.676;  input: own 0.206, card 0.633
+  ＊  output: own 0.349, card 0.143;  input: own 0.411, card 0.286
+  RARE29 medians  output: own 0.252, card 0.572;  input: own 0.297, card 0.699
+
+==============================================================================================================
+THE TRACE — 4,000 poems, seeds 5200001..5204000, temp 0.85, 320,000 steps
+==============================================================================================================
+written: 貓 0, 幸 2; the RARE29 635 (妹 9, 兮 14, 情 25, 漢 14, 草 21, 換 9, 地 7, 喊 24, 姐 6, 皆 20, 盞 32, 把 22, 火 14, 面 20, 終 69, 魂 9, 昔 37, 繡 11, 遍 31, 雙 31, 呼 8, 敢 19, 眼 25, 季 34, 午 39, 琴 39, 紙 21, 吻 16, 債 9)
+
+per step, over all steps where the character is not yet on the page:
+  character  count   mean logit (sd)     odds before pointer   after pointer    chance (T 0.85)   mean rank  median  best
+  貓            0     -4.992 (0.759)   1.104e-05         8.338e-06      2.247e-06        376.9      381   207
+  幸            0     -5.110 (0.700)   9.474e-06         7.158e-06      1.903e-06        378.9      382   116
+  ＊         1864     +2.872 (0.619)   2.969e-02         2.337e-02      (blocked)         11.7       10   1
+  RARE29, middle one of 29:  odds before 1.400e-04, after 1.049e-04, chance 5.264e-05, mean rank 294.6 (253.1 to 340.5)
+the pointer only takes from a word that is not on the page: its share 0.2548 on average, so 貓 keeps 0.7452 of its odds; by step 1-20, 21-40, 41-60, 61-80: 0.117, 0.237, 0.307, 0.358
+
+==============================================================================================================
+S2. CALIBRATION
+==============================================================================================================
+expected poems with a 貓 from the trace: 1.798e-04 per poem [1.778e-04, 1.818e-04] = 1 in 5,562 [1 in 5,500, 1 in 5,623]; the lane counted 47 in 227,299 = 1 in 4,836; expected here 0.72, found 0
+幸: 1 in 6,572
+
+==============================================================================================================
+C1. A LOTTERY, OR CONTEXTS THAT CALL FOR IT?
+==============================================================================================================
+the 1% of steps with the highest chance hold 0.138 [0.136, 0.140] of 貓's summed chance (bar 0.10, uniform 0.01) -> C1 PASS
+  the top 10% hold 0.495; 幸: 0.143 and 0.491; RARE29 (middle): 0.218 and 0.640
+  spread of 貓's chance: middle step 8.45e-07, 5% to 95% of steps 7.70e-08 to 8.08e-06, 99% 1.93e-05; sd of ln chance 1.500
+
+==============================================================================================================
+C2. DOES 貓 GO WHERE ITS FAMILY GOES?
+==============================================================================================================
+living slots: 32,000 steps where 兒誰君人她姊妹女娘吾子童姐 together have odds of 0.0322 or more
+house slots: 32,000 steps where 衣家燈信窗路橋門話紙 together have odds of 0.0127 or more
+living slots: lift of 貓 2.19 [2.15, 2.23]; middle of the 27 rare characters without that tag 1.26 (range 0.32 to 4.57); ratio 1.74 [97.5% 1.70, 1.79] -> PASS (bars 2.0, 1.5, interval above 1)
+   rare characters with the tag: 妹 5.04, 姐 3.34; 幸 1.87; how many of the 27 lie above 貓: 5
+house slots: lift of 貓 3.77 [3.72, 3.83]; middle of the 28 rare characters without that tag 1.72 (range 0.36 to 9.02); ratio 2.19 [97.5% 2.13, 2.25] -> PASS (bars 2.0, 1.5, interval above 1)
+   rare characters with the tag: 紙 5.78; 幸 1.73; how many of the 28 lie above 貓: 3
+C2 PASS; C3 is judged on the house slots
+
+==============================================================================================================
+C3. IS IT THE CARD?
+==============================================================================================================
+貓's lift with its output side edited:           living slots             house slots
+  as she is                             2.189 [2.150, 2.227]    3.774 [3.718, 3.831]
+  rows 88 and 89 at 0                   1.123 [1.115, 1.131]    1.421 [1.413, 1.430]
+  whole card at 0                       1.280 [1.270, 1.289]    1.608 [1.599, 1.618]
+  own vector at 0                       2.209 [2.169, 2.249]    3.929 [3.871, 3.989]
+  with 幸's card                         1.904 [1.867, 1.941]    1.686 [1.662, 1.712]
+(a) share of ln(lift) gone in house slots: rows 88 and 89 at 0 0.735 (bar 0.5); whole card at 0 0.642; own vector at 0 -0.030; with 幸's card 0.607
+(b) living slots, 200 random two-tag cards on 貓: lift 0.69 / 1.14 / 1.86 (5%, middle, 95%); its own card beats 0.975 of them; the best: rows 7+91 2.93, rows 6+91 2.51, rows 36+45 2.46, rows 7+93 2.39, rows 40+76 2.32
+(b) house slots, 200 random two-tag cards on 貓: lift 0.66 / 1.21 / 2.52 (5%, middle, 95%); its own card beats 0.985 of them; the best: rows 6+91 5.00, rows 7+91 4.76, rows 91+92 4.07, rows 26+48 3.41, rows 24+40 3.26
+C3 on the house slots: PASS (bars 0.5 and 0.95)
+
+==============================================================================================================
+S3. 貓 BY CONTEXT
+==============================================================================================================
+context                           steps  貓: mean rank here / elsewhere   lift [95%]            幸 lift  rare(mid)  貓 without rows 88,89: lift  rank   without card: lift  rank
+after 白髮老霜 (aging)                  551     376.1 /  376.9              0.97 [0.91, 1.03]           2.41     0.91       0.86   382.5                 0.94   382.1
+after 姊妹姐娘兒女童 (kin)               3,100     383.2 /  376.9              0.35 [0.34, 0.35]           0.49     0.31       0.81   382.4                 0.78   382.7
+after 年歲昔今 (time)                10,038     381.4 /  376.8              0.70 [0.69, 0.72]           0.62     0.82       1.09   381.7                 1.13   381.5
+after 冬雪寒 (winter)                  542     374.2 /  377.0              1.26 [1.16, 1.36]           1.47     0.75       0.93   382.0                 1.08   380.9
+after 酒滴醉杯 (wine)                   247     381.8 /  376.9              0.85 [0.74, 0.95]           3.97     1.05       1.22   382.9                 1.22   383.1
+after the house row               1,083     383.2 /  376.9              0.55 [0.52, 0.57]           3.03     0.86       0.95   383.5                 1.03   383.2
+after the living row              5,892     381.3 /  376.9              0.67 [0.65, 0.69]           0.65     0.87       1.04   382.1                 1.01   382.4
+after 的                          11,616     310.2 /  379.5              6.23 [6.16, 6.31]           0.53     0.77       1.18   381.0                 0.88   382.6
+after 之                             262     380.0 /  376.9              2.21 [2.12, 2.29]           3.49     1.69       2.22   382.4                 1.85   382.9
+after 一 or 個                      7,792     382.3 /  376.8              0.56 [0.51, 0.62]           2.76     0.88       1.22   382.5                 1.12   382.7
+after 我                          25,796     383.1 /  376.4              0.28 [0.27, 0.28]           0.34     0.66       0.71   381.0                 0.77   380.4
+after 你                          20,099     382.7 /  376.6              0.20 [0.20, 0.21]           0.46     0.31       0.69   378.1                 0.52   381.3
+after other signs                75,019     377.9 /  376.6              1.50 [1.48, 1.51]           1.24     0.74       1.25   381.9                 1.46   381.5
+aging in the last 5               2,393     376.3 /  377.0              1.40 [1.35, 1.47]           2.05     1.12       1.06   382.3                 1.17   382.1
+kin in the last 5                13,503     379.4 /  376.8              0.85 [0.83, 0.87]           1.12     0.84       0.89   382.2                 0.99   382.2
+place 1 (right after `~`)        18,542     379.4 /  376.8              1.74 [1.72, 1.75]           1.85     0.80       1.51   382.2                 1.96   381.2
+places 2-3                       36,248     379.4 /  376.6              0.87 [0.86, 0.88]           1.38     1.23       1.09   381.8                 1.11   382.0
+places 4-5                       33,480     376.0 /  377.1              1.19 [1.17, 1.21]           1.17     1.11       1.04   381.5                 1.05   381.8
+places 6-10                      65,051     376.8 /  377.0              1.01 [1.00, 1.02]           1.03     1.02       1.01   381.2                 0.99   381.7
+places 11 and on                166,679     376.4 /  377.5              0.84 [0.83, 0.85]           0.66     0.77       0.85   380.9                 0.77   381.7
+living slots                     32,000     369.8 /  377.7              2.19 [2.15, 2.23]           1.87     1.27       1.12   382.7                 1.28   382.6
+house slots                      32,000     357.9 /  379.1              3.77 [3.72, 3.83]           1.73     1.96       1.42   381.9                 1.61   381.7
+all steps: mean rank of 貓 376.9; without rows 88 and 89 381.2; without its card 381.7; mean odds before the pointer 1.104e-05 / 6.525e-06 / 6.476e-06 / without own vector 1.366e-05
+characters just read (at least 300 times, 107 of them), by 貓's mean odds after them, times its average: 的 5.2 個 4.4 有 3.6 過 2.8 在 2.3 聞 2.0 上 1.9 暖 1.8 到 1.7 ~ 1.7 落 1.6 誰 1.6 日 1.5 ， 1.5 點 1.5  ...  不 0.20 那 0.20 愛 0.17 明 0.16 嗎 0.14 名 0.14 都 0.10 記 0.09
+  the same first 15 without rows 88 and 89, times the average without them: 的 1.2 個 2.0 有 1.3 過 1.0 在 1.1 聞 1.1 上 1.8 暖 1.6 到 0.8 ~ 1.5 落 1.1 誰 1.3 日 1.3 ， 1.5 點 1.4
+
+==============================================================================================================
+S4. ALL THIRTY-TWO, SIDE BY SIDE
+==============================================================================================================
+char count  mean logit  mean rank  chance per step   top 1% holds   lift living  house   card alone: living  house
+  幸      0    -5.110     378.9     1.90e-06        0.143           1.87    1.73                 1.83    1.82
+  貓      0    -4.992     376.9     2.25e-06        0.138           2.19    3.77                 2.21    3.93
+  債      4    -3.458     314.4     1.77e-05        0.285           1.36    0.71                 1.39    1.38
+  姐      4    -3.815     340.5     1.09e-05        0.104           3.34    3.09                 3.55    3.10
+  漢      5    -3.179     306.2     2.74e-05        0.161           0.85    0.92                 1.32    1.73
+  繡      6    -3.026     300.7     3.09e-05        0.278           0.73    1.06                 1.21    2.03
+  兮      7    -3.445     296.1     3.00e-05        0.292           0.73    0.36                 1.32    0.62
+  吻      7    -2.702     288.4     3.04e-05        0.079           1.22    3.06                 0.82    1.45
+  喊      7    -2.714     280.8     4.05e-05        0.117           0.46    0.44                 0.65    0.63
+  換      7    -2.983     304.3     2.30e-05        0.218           0.77    1.25                 0.81    1.02
+  火      7    -3.056     304.9     3.92e-05        0.372           4.57    1.21                 3.41    1.24
+  盞      7    -3.534     332.0     5.68e-05        0.567           0.73    0.51                 1.27    0.98
+  紙      7    -2.812     289.3     5.67e-05        0.233           2.21    5.78                 2.19    5.41
+  面      7    -3.316     311.8     5.76e-05        0.495           1.63    3.53                 2.32    5.09
+  呼      8    -2.678     283.2     2.80e-05        0.099           1.26    0.99                 0.84    0.78
+  妹      8    -3.652     320.8     2.19e-05        0.310           5.04    2.78                 5.19    2.90
+  昔      8    -2.899     294.6     5.46e-05        0.282           2.60    1.96                 1.76    1.38
+  琴      8    -2.813     286.2     9.70e-05        0.210           2.99    9.02                 2.65    6.54
+  終      8    -2.356     258.7     7.21e-05        0.134           0.69    1.48                 0.93    1.54
+  草      8    -2.712     281.2     6.02e-05        0.148           1.59    3.56                 1.51    4.13
+  魂      8    -2.981     305.2     2.57e-05        0.132           2.27    2.70                 1.81    2.55
+  午      9    -2.630     271.3     1.22e-04        0.176           1.06    3.44                 1.10    1.80
+  地      9    -3.000     301.2     4.05e-05        0.272           1.89    2.80                 1.35    2.07
+  季      9    -2.773     285.1     7.79e-05        0.255           1.50    4.59                 1.25    2.60
+  情      9    -2.289     253.1     5.26e-05        0.084           1.27    2.96                 1.49    3.30
+  把      9    -2.342     260.6     5.92e-05        0.152           0.58    0.85                 1.01    1.08
+  敢      9    -3.064     306.6     7.11e-05        0.701           0.32    0.39                 0.55    0.68
+  皆      9    -2.290     253.4     6.20e-05        0.182           0.94    1.22                 1.03    1.50
+  眼      9    -2.401     260.4     7.78e-05        0.221           1.32    4.22                 1.39    3.63
+  遍      9    -3.223     311.3     6.04e-05        0.507           0.50    0.57                 0.47    0.53
+  雙      9    -2.647     280.0     5.16e-05        0.108           1.39    2.83                 1.27    2.24
+  ＊   1864    +2.872      11.7     (blocked)         -               1.41    2.94
+  living: over the RARE29, ln lift with and without their own vectors correlates +0.893
+  house: over the RARE29, ln lift with and without their own vectors correlates +0.896
+
+==============================================================================================================
+S5. SWAPPED NAMEPLATES
+==============================================================================================================
+rank correlation of lifts over 20 contexts of S3:
+  貓 in 幸's card with 幸 +0.995, with 貓 as she is +0.352
+  幸 in 貓's card with 貓 +0.992, with 幸 as she is +0.341
+  貓 with 幸, both as they are +0.385
+
+==============================================================================================================
+S6. WHAT WOULD MAKE HER WRITE IT?
+==============================================================================================================
+expected number per poem of 80 characters if each step is drawn at temperature T (texts unchanged):
+   T            0.85        1.00        1.20        1.50        2.00
+   貓        0.000180    0.000693    0.002382    0.007604    0.021450
+   幸        0.000152    0.000599    0.002104    0.006880    0.019916
+   RARE29   0.004199    0.008852    0.017086    0.034217    0.065175
+   against T 0.85, 貓: 0.85 x1.0, 1.00 x3.9, 1.20 x13.3, 1.50 x42.3, 2.00 x119.3
+   steps where top-k still allows 貓 (its rank with ＊ out of the way): k 10: 0.0000, k 20: 0.0000, k 40: 0.0000, k 100: 0.0000, k 200: 0.0000
+   貓 is first at 0 of 320,000 steps; its best rank 207, its highest odds 0.0003
+   push in logits that makes it first: 貓 middle step 11.14, easiest 5.47; 幸 11.18 and 5.78; RARE29 (middle of the 29) 8.98 and 2.57
+card turned up (output side), 貓 / 幸:      expected per poem            first at (share of steps)      highest odds, before the pointer
+   x1.0                                    0.00018 /   0.00015          0.00000 / 0.00000               0.0003 / 0.0005
+   x1.5                                    0.00040 /   0.00028          0.00000 / 0.00000               0.0014 / 0.0037
+   x2.0                                    0.00121 /   0.00077          0.00000 / 0.00000               0.0076 / 0.0281
+   x3.0                                    0.02034 /   0.01620          0.00008 / 0.00023               0.2018 / 0.6928
+census neutral (bias 0, as if read 149 times), everything else as it is:
+   貓: 0.0652 per poem, first at 0.00000 of steps; with its card at 0 as well 0.0323 and 0.00000
+   幸: 0.0552 per poem, first at 0.00000 of steps; with its card at 0 as well 0.0339 and 0.00000
+   RARE29 with a neutral census (middle): 0.1014 per poem, first at 0.00000
+   real words read 100 to 200 times (43: 明今青又給日候人都風千去早初相想昨麼天道衣輕開晚這要那心多好等影何過歸音答會點回們枝到): written 0.1442 per poem (middle), first at 0.00048 of steps
+bias swapped between 貓 and ＊ (7.53 logits): 貓 with ＊'s bias 1.189 per poem, first at 0.0048 of steps; ＊ raw odds 0.0234 (D12 on fresh poems: 0.0228), with 貓's bias 1.34e-05; ＊ unblocked at 0.85: 2.040 per poem, with 貓's bias 0.00032
+   without any bias: 貓's logit +0.021 (sd 0.759), 幸's -0.097 (sd 0.700), ＊'s +0.353 (sd 0.619), RARE29 (middle) +0.003 (sd 1.106)
+
+==============================================================================================================
+S8. THE TWENTY LIKELIEST PLACES FOR A 貓
+==============================================================================================================
+steps with a chance of 0.01 or more: 0 of 320,000, holding 0.000 of the summed chance, in 0 of 4,000 poems
+steps with a chance of 0.001 or more: 0 of 320,000, holding 0.000 of the summed chance, in 0 of 4,000 poems
+steps with a chance of 0.0001 or more: 9 of 320,000, holding 0.001 of the summed chance, in 9 of 4,000 poems
+text before (last 14 characters) | she wrote | chance | odds after the pointer | rank | place | without rows 88 and 89, odds
+  ~碎上的 | 多 | 0.0001 | 0.0003 | 249 | 4 | 0.00002
+  ~光袖上的 | 落 | 0.0001 | 0.0002 | 267 | 5 | 0.00002
+  的我。寫了。聽，可記得路上的 | 我 | 0.0001 | 0.0002 | 235 | 20 | 0.00001
+  ~一上不上的 | 字 | 0.0001 | 0.0002 | 267 | 6 | 0.00002
+  ~風衣上絲上的 | 心 | 0.0001 | 0.0002 | 248 | 7 | 0.00001
+  ~路上深的時候。⏎路下的 | 我 | 0.0001 | 0.0002 | 252 | 12 | 0.00001
+  ~枝上的 | 逢 | 0.0001 | 0.0002 | 286 | 4 | 0.00001
+  ~枝上的 | 你 | 0.0001 | 0.0002 | 286 | 4 | 0.00001
+  ~枝上的 | 月 | 0.0001 | 0.0002 | 286 | 4 | 0.00001
+  以買都以前等到。片光光玉上的 | 你 | 0.0001 | 0.0002 | 269 | 18 | 0.00001
+  ~雨。~我衣上的 | ~ | 0.0001 | 0.0002 | 264 | 5 | 0.00001
+  好慢來了。風聲，江下雪衣上的 | 。 | 0.0001 | 0.0002 | 251 | 15 | 0.00001
+  ~雨␣歲。年年後來。紙上來的 | 時 | 0.0001 | 0.0002 | 225 | 14 | 0.00001
+  ~風吹衣上月上的 | 聲 | 0.0001 | 0.0002 | 269 | 8 | 0.00002
+  我會開我在。~誰。誰夢碎過的 | 名 | 0.0001 | 0.0002 | 207 | 8 | 0.00001
+  生了。~千年同了。君到路裡的 | 人 | 0.0001 | 0.0002 | 247 | 11 | 0.00001
+  我看你到這裏的每日，春窗上的 | 聲 | 0.0001 | 0.0002 | 251 | 27 | 0.00001
+  聽汝。␣我愛見。␣在我身上的 | 杯 | 0.0001 | 0.0002 | 259 | 16 | 0.00001
+  ~一天。我唱從前的雪裡的 | 。 | 0.0001 | 0.0002 | 246 | 12 | 0.00001
+  。你的名字。好多年。~歸去的 | 。 | 0.0001 | 0.0002 | 229 | 4 | 0.00001
+
+==============================================================================================================
+S10. WHICH OF THE 96 TAG FAMILIES DOES IT FOLLOW?
+==============================================================================================================
+  貓                            first five rows: 89 +0.837, 4 +0.624, 43 +0.510, 16 +0.509, 88 +0.506;  row 88 is no. 5 (+0.506), row 89 is no. 1 (+0.837)
+  貓 without rows 88 and 89     first five rows: 69 +0.723, 0 +0.642, 1 +0.602, 56 +0.558, 63 +0.524;  row 88 is no. 77 (-0.317), row 89 is no. 48 (-0.006)
+  貓 in 幸's card                first five rows: 44 +0.744, 47 +0.601, 93 +0.254, 34 +0.246, 60 +0.239;  row 44 is no. 1 (+0.744), row 47 is no. 2 (+0.601)
+  幸                            first five rows: 44 +0.763, 47 +0.603, 93 +0.272, 34 +0.269, 60 +0.251;  row 44 is no. 1 (+0.763), row 47 is no. 2 (+0.603)
+
+==============================================================================================================
+C4. READING — 300 slots, every one of the 384 characters in each
+==============================================================================================================
+my one-more-character reader against stock forward() and an edited instance: largest gap in ln odds 5.3e-15
+after 貓 she goes on as after the 23 other carriers of rows 88 and 89 rather than as after the 351 other words: AUC 0.704 [0.699, 0.711] (bar 0.70) -> C4 PASS
+   貓 rows 88 and 89 at 0    AUC 0.481 [0.467, 0.493]
+   貓 whole card at 0        AUC 0.527 [0.513, 0.539]
+   貓 own vector at 0        AUC 0.704 [0.699, 0.711]
+   貓 with 幸's card          AUC 0.678 [0.668, 0.683]
+   貓 against the 13 other carriers of row 88 alone: 0.522 [0.514, 0.533]
+   貓 against the 10 other carriers of row 89 alone: 0.926 [0.920, 0.929]
+   幸 against rows 44 and 47             AUC 0.697 [0.693, 0.701] (28 carriers)
+   幸, those rows at 0                   AUC 0.618 [0.610, 0.627] (28 carriers)
+   幸 in 貓's card, against 88 and 89     AUC 0.711 [0.705, 0.716] (23 carriers)
+   貓 in 幸's card, against 44 and 47     AUC 0.699 [0.695, 0.704] (28 carriers)
+   read most like 貓: 弦光草塵琴珠天木燈雪; like 幸: 火螢債酒門醒子滴意暖; like 貓 without its two rows: 入至飛呼深里遍盞處刻
+S7. entropy of the next character, bits: after the word that stood there 3.871 [3.708, 4.023]; 貓 5.283 [5.173, 5.387]; 幸 5.237 [5.121, 5.356]; ＊ 5.488 [5.382, 5.592]; the average word 4.773 [4.711, 4.832]
+   shift against the word that stood there: 貓 1.412 [1.281, 1.555]; 幸 1.366 [1.228, 1.513]; against the average word: 貓 0.510 [0.442, 0.572]; 幸 0.464 [0.386, 0.541]; ＊ 0.715 [0.652, 0.777]
+   where 貓 stands among the 374 words by mean entropy (1 = surest): 258
+   chance that the pointer writes the same character again at once: 貓 0.005 [0.004, 0.005]; 幸 0.013 [0.012, 0.014]; the average word 0.009 [0.008, 0.010]
+   distance 貓 to the word that stood there 0.402 [0.377, 0.427]; ＊ to it 0.382 [0.360, 0.405] bits
+
+==============================================================================================================
+C5. ECHO — 200 spots where a word comes back, a character put behind its first showing
+==============================================================================================================
+200 spots (words that return 3 to 40 characters later). After the second showing the odds of the character that was put behind the first one rise by: 貓 0.0380 [0.0311, 0.0463], 幸 0.0419; RARE29 middle 0.0406 (0.0290 to 0.0704); 30 words read 50 times or more, middle 0.0383; ＊ 0.0473
+ratio 貓 / RARE29 0.93 [0.89, 1.02] -> C5 FAIL (bars 0.05 and 0.5)
+   貓 with its card at 0 0.0496, with its own vector at 0 0.0368, as an empty vector 0.0468
+   貓's odds at these places without the echo 5.41e-06 on average; with it 0.0380, 7,019 times; at 0.000 of the spots it is above one half
+   the pointer's share landing on that place: 貓 0.0380, RARE29 middle 0.0406, common words middle 0.0379
+S9. a few prompts:
+  ~我的          next: 名 0.344, 。 0.063, 聲 0.043, ＊ 0.032, 歌 0.032   貓 5.46e-05 (rank 324)
+  ~我的貓。        next: 我 0.167, ~ 0.117, 你 0.085, ⏎ 0.069, ␣ 0.065   貓 3.94e-03 (rank 34)
+  ~我的貓。我的      next: 名 0.201, 貓 0.125, 。 0.050, 聲 0.049, ＊ 0.045   貓 1.25e-01 (rank 2)
+  ~我的花。我的      next: 花 0.269, 名 0.246, 我 0.047, 年 0.037, 。 0.036   貓 3.11e-05 (rank 333)
+  ~我的幸。我的      next: 名 0.209, 幸 0.155, 。 0.067, 聲 0.050, 我 0.040   貓 4.78e-05 (rank 315)
+  ~貓           next: ＊ 0.177, 上 0.059, 。 0.051, 中 0.044, 裡 0.036   貓 9.45e-03 (rank 21)
+  ~一個貓。一個      next: 字 0.139, 貓 0.115, 。 0.084, 一 0.073, 個 0.049   貓 1.15e-01 (rank 2)
+  200 poems going on from ~我的貓。: 貓 again in 0.200 of them, 0.26 times on average; the first one: ~我的貓。我的名字。~日月影。早聞我。~聽名字。~聽音聽名起。聽到了。⏎一名。~你想來了。我也想起。⏎我為你說。⏎我也會來的~離。⏎要知道。⏎聽到的。~月兒。又到了。的紙
+  200 poems going on from ~我的花。: 花 again in 0.570 of them, 1.49 times on average; the first one: ~我的花。花落，歸來。也來。~春答花。玉暖。我的。~聲聽遠起。聽到了。聲更聽。~你聽到了。我也要起。我也來了。我也要。我也要~離了，要知道。愛了。愛你。~我等你。~你的紙
+
+==============================================================================================================
+VERDICT (rules from PREREG.md)
+==============================================================================================================
+C1 True, C2 True, C3 True, C4 True, C5 False
+on 'a ghost word's room is not empty, its nameplate creaks' (C2, C3, C4): 3 of 3
+VERDICT: SUPPORTED
+weights file sha256 unchanged: True; stock tensors in memory unchanged: True
+runtime 133 s, peak RSS 2655 MB
+
+==============================================================================================================
+EXPLORATORY — extra.py, planned after the verdict (PREREG.md, Deviations); no effect on the verdict
+==============================================================================================================
+
+E2. WHAT HOLDS THE CAT BACK? Expected 貓 per poem (T 0.85, texts unchanged)
+   as it is               1.798e-04  = 1 in    5,562   x1.00
+   own vector at 0        2.343e-04  = 1 in    4,268   x1.30
+   rows 88 and 89 at 0    8.730e-05  = 1 in   11,455   x0.49
+   card at 0              8.871e-05  = 1 in   11,273   x0.49
+   census neutral         6.520e-02  = 1 in       15   x362.68
+
+E5. WHICH OF ITS TWO ROWS? Lift of 貓 (odds before the pointer)
+   as it is               after 的 6.23 [6.15, 6.31]   living slots 2.19 [2.15, 2.23]   house slots 3.77 [3.72, 3.83]
+   row 88 at 0            after 的 2.96 [2.92, 2.99]   living slots 1.31 [1.29, 1.33]   house slots 2.25 [2.23, 2.28]
+   row 89 at 0            after 的 2.52 [2.50, 2.55]   living slots 1.85 [1.83, 1.87]   house slots 2.24 [2.22, 2.25]
+   rows 88 and 89 at 0    after 的 1.18 [1.17, 1.19]   living slots 1.12 [1.12, 1.13]   house slots 1.42 [1.41, 1.43]
+   card at 0              after 的 0.88 [0.87, 0.88]   living slots 1.28 [1.27, 1.29]   house slots 1.61 [1.60, 1.62]
+
+E3. WHERE DO THE TICKETS LIE? Share of 貓's summed chance, share of the steps, by the character just read
+   的                            0.252 [0.246, 0.258]   of steps 0.0363
+   a sign (~ 。 ， ⏎ ␣ ？ ！)       0.401 [0.397, 0.405]   of steps 0.2924
+   any other word               0.347 [0.343, 0.350]   of steps 0.6713
+   most of the chance, single characters: 的 0.252, 。 0.185, ~ 0.141, ， 0.030, ⏎ 0.025, 有 0.023, 在 0.018, 我 0.016, ␣ 0.014, 年 0.012, 來 0.011, 是 0.010
+
+E6. WITH THE CENSUS TAKEN OFF EVERY WORD: rank among the 376 words (1 = the word her context wants most)
+   貓: after 的 mean 35.7, median 37, best 6; elsewhere mean 174.9, median 174; in the first 20 at 0.0868 of steps after 的 and 0.0016 elsewhere
+   幸: after 的 mean 200.3, median 199, best 59; elsewhere mean 186.0, median 189; in the first 20 at 0.0000 of steps after 的 and 0.0029 elsewhere
+
+E7. words on their own: share of the 4,000 trace poems that contain 花 0.346, 貓 expected 0.00018
+
+E4. THE REAL WINNERS: 47 stored default-setting poems with a 貓 among 222,943 different ones (D28's set, which has none, left out)
+   mean ln chance at the winning step -12.251 (typical chance 4.78e-06); if every step were equal -14.018 (8.17e-07), z +8.07; if drawn by chance -12.140 (5.34e-06), z -0.63
+   right after 的: 10 of 47 = 0.213; the trace gives 的 0.252 of the chance and 0.036 of the steps; chance of 10 or more: 0.782 by chance shares, 6.0e-06 if every step were equal
+   winners in the trace's top 1% of steps: 6 of 47; its ranks there 241 to 384, middle 377
+     7.4e-05  rank 241  D26  花來。~你來。家上的[貓]。⏎一個月亮
+     4.1e-05  rank 315  D19  ~三的[貓]中就是我的名
+     2.3e-05  rank 291  D32  。千年。歲歲。不說的[貓]音。~你的貓
+     2.1e-05  rank 326  D27  話。還在。~再輕。的[貓]。我會愛。⏎
+     2.0e-05  rank 338  D40  相。⏎忘了。~光中有[貓]。␣，~忘了
+     1.9e-05  rank 309  D30  我可歲而不來。你在的[貓]。來年花兒。
+     1.9e-05  rank 320  D08  ~衣。~你的[貓]麼。只是你的
+     1.5e-05  rank 377  D40  ~多久這裡有我。~個[貓]雨。我愛你時
+     3.0e-07  rank 384  D42  年。我來了。你來。我[貓]了。你了沒有
+     5.0e-07  rank 384  D33  ~梨花白你來。我給你[貓]嗎。一分暖。
+     6.7e-07  rank 375  D30  也是~親愛我。你聽見[貓]裏的風。~我
+     9.5e-07  rank 376  D47  ，昨年亦念。⏎此夜。[貓]穿光多。⏎如
+
+E1. READING CONTROL: 200 random two-tag cards on 貓 (input side), 300 slots of C4
+   against the carriers of rows 88 and 89   its own card 0.704; random cards 0.317 / 0.540 / 0.691 (5%, middle, 95%); own beats 0.975 of them; 幸 as it is 0.679; 貓 with row 88 at 0 0.637, with row 89 at 0 0.628
+      best random cards: rows 48+94 0.751, rows 66+69 0.722, rows 5+40 0.719, rows 26+48 0.710, rows 48+50 0.709
+   against the carriers of row 88, living   its own card 0.522; random cards 0.283 / 0.476 / 0.709 (5%, middle, 95%); own beats 0.610 of them; 幸 as it is 0.599; 貓 with row 88 at 0 0.390, with row 89 at 0 0.637
+   against the carriers of row 89, house    its own card 0.926; random cards 0.326 / 0.584 / 0.824 (5%, middle, 95%); own beats 0.995 of them; 幸 as it is 0.770; 貓 with row 88 at 0 0.946, with row 89 at 0 0.607
+
+extra.py: weights file sha256 unchanged: True; runtime 71 s
+
+crosscheck.py: 24 of 24 numbers agree ; 404 s

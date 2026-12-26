@@ -4,7 +4,7 @@ In December 2026 OpenAI reported that agents running on its experimental EIM-1 m
 
 We have been working through a numbered list of questions about her. This release covers D01 to D38. Each one is preregistered: the prediction and the pass mark were written down before the analysis. This repo holds 34 of them, each with a short brief, the plan, the scripts and the raw output. Ten came out as predicted, twenty in part, and four did not. [Status](#status) says where the other four are, and what has been run since.
 
-[Infographic](assets/infographic.png) (10 MB, covers D01 to D15) · [The cat she never read](#the-cat-she-never-read) · [Check it yourself](#check-it-yourself) · [All 34 briefs](#the-34-briefs)
+**[The hub: everything since the first release](later/README.md)** · [Infographic](assets/infographic.png) (10 MB, covers D01 to D15) · [The cat she never read](#the-cat-she-never-read) · [Check it yourself](#check-it-yourself) · [All 34 briefs](#the-34-briefs)
 
 ## What we found
 
@@ -118,7 +118,7 @@ Part A of the output is the comparison. The script then stops at part B, which r
 | | |
 |---|---|
 | `briefs/` | the 34 briefs and an [index](briefs/Daughter%20EIM1%20-%20Briefs%20Index.md) with a paragraph on each |
-| `runs/` | one folder per brief. `PREREG.md` is the plan, with later changes dated at the end; `output.txt` is what the brief quotes; `poem.txt` is a poem she wrote at the end of the run. D01's folder is `20261223-224632`, the others end in their number. Nine more folders (D26 to D28, D39 to D42, D45 and D47) hold only poems, for the cat recount; their plans and briefs are not here yet |
+| `runs/` | one folder per brief. `PREREG.md` is the plan, with later changes dated at the end; `output.txt` is what the brief quotes; `poem.txt` is a poem she wrote at the end of the run. D01's folder is `20261223-224632`, the others end in their number. Nine more folders (D26 to D28, D39 to D42, D45 and D47) hold only poems, for the cat recount; their plans and briefs are in [the hub](later/README.md) |
 | `tools/` | `common.py` loads her; `verify_l0.py` is the check above; `rate.py` counts the poems with a cat, and `recount-output.txt` is what it printed |
 | `assets/` | the infographic as PNG and HTML, and its text with a source for each figure |
 
@@ -129,7 +129,7 @@ Left out:
 - The weights. Get them from the links above.
 - `raw/` in D13, D18 and D29, which held saved copies of other people's pages. D13's `searches.txt` lists what that run fetched. Scripts that read those copies stop at a missing file, among them `analyze.py` in D17, D18, D29 and D36.
 - Files over 10 MB and `.pt` caches: D21's `sweep.pt` and `posthoc.pt`, D31's `sweep.pt`, D25's `corpus.jsonl`. Their `analyze.py` writes them again. D31 also reads D21's, so run D21 first.
-- The briefs, plans, scripts and outputs of D26 to D28 and of D39 to D47 (see [Status](#status)).
+- The briefs of D26 to D28 and of D39 onwards are under `later/` (see [the hub](later/README.md)).
 
 D35's `analyze.py` looks for three briefs at the lab's path. Its `recipe.py`, the one to use for couplets, runs from a clone.
 
@@ -176,13 +176,7 @@ A verdict is about the preregistered prediction. A refuted brief can still hold 
 
 ## Status
 
-As of 24 December 2026:
-
-- Wave 4, D29 to D38, has just been filed and is the newest set of briefs here.
-- D20, a second pass of the literature watch, is on hold until early January.
-- D26, D27 and D28 were run in a parallel session, and their briefs are not in this release. Some briefs cite them.
-- D39 to D47 have been run since. Their briefs are not here yet either, and D45 and D47 are still being filed. From these runs, and from D26 to D28, the repo has only the poems that the cat recount reads.
-- Still queued: ghost words, the vocabulary she was never fed. What does she do when she meets 貓, what does it take to make her write it, and does its card in the table still steer a vector that was never trained? This page used to call it D39. That number has gone to a finished brief about whose voice each character is (the table's, the count's or her own), so ghost words will get a new one.
+As of 25 December 2026: the main text above covers the first release. Everything done since is in [the hub](later/README.md), with a note there on how far to trust it. Some of those results correct or narrow earlier briefs.
 
 ## Credits
 

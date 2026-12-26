@@ -1,0 +1,226 @@
+D89-v original receipt audit: run 20261225-burn-D89 vs 20261225-burn-D89-v.
+PREREG.md modified 2026-12-25T19:32:07.698585-05:00 sha256=02ce6055b696fa029a0636eafde249bacc6695ae928dbbc54a6591fa95631afe
+analyze.py modified 2026-12-25T19:36:32.676960-05:00 sha256=31fa45ce02818d1d5534c8b944db5dcdec535133a95725241aa00ca72a872a89
+SUPPLEMENT.md modified 2026-12-25T19:42:30.146401-05:00 sha256=e2b60c12466fa3cb1db8a96b3c7575d026707c1e88204c6e7c247dbfcf83d152
+supplement.py modified 2026-12-25T19:48:16.733067-05:00 sha256=750eab37d10cabd102a878021c4cc2b1fde3c51dfd49a8ab875928b6dd863d2d
+RECHECK.md modified 2026-12-25T19:49:59.815313-05:00 sha256=04d6058435136f83c42bdbbf02f72a0a9e059af61ef1530e2e4565f7a77a7d83
+recheck.py modified 2026-12-25T19:52:02.299009-05:00 sha256=e8058d74b0acd64a64e4c07ab80c3b6ed4e56fd13b3bb31e5684c4dd263d52dd
+spans.tsv modified 2026-12-25T19:48:18.840981-05:00 sha256=b6f390f26daf422a258e90ebb019212d42fcce0e30d265f30c0f8aa9a607a831
+candidate_contexts.tsv modified 2026-12-25T20:05:14.785130-05:00 sha256=fdfe92817185d9ca266a5802d3b15b529bab9bfc523e479a3948159537494e7e
+recheck.txt modified 2026-12-25T20:07:03.674388-05:00 sha256=a402ce7e970ff8014eff9455c39743a4bfb502f4f800cc8fe9d3c913d52653bc
+output.txt modified 2026-12-25T20:07:03.721716-05:00 sha256=487cff2df8d33b550b0829d508cac768228e065e694b8d3ae7653cfa57141bc9
+brief.md modified 2026-12-25T20:08:39.400074-05:00 sha256=82dba04c8833d5ffab3c2b748cd69387061bf31cf15c32b212699e96dd7db9e2
+index_line.txt modified 2026-12-25T20:05:58.388790-05:00 sha256=31df1d67dd6ae2a39c97fc048504e63dc4e0b64f4f35989d70b7283eebe1e766
+poem.txt modified 2026-12-25T19:55:28.424452-05:00 sha256=764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+Recorded hashes and ordering consistent; not a third-party timestamp or proof of what was seen. Output references below are ORIGINAL file line numbers.
+brief.md L2 -> output [1]: frontmatter model ID: D89 task; numerals ['1']; Chinese []
+brief.md L4 -> output [1, 196, 197, 230]: title: primary shortlist, analyze.py:494-506; numerals ['89']; Chinese []
+brief.md L8 -> output [14, 196, 197, 230, 250, 252, 254, 256, 339, 340, 343]: registered screen + recheck and length-specific diagnostic; supplement.py:44-47, recheck.py:98-104; numerals ['10', '16', '4']; Chinese []
+brief.md L12 -> output [196, 282]: first raw, A/D, mu3, lift3, adj3, geom; analyze.py:168-206,345-377, supplement.py:65-68; numerals ['5', '9', '0.61197159', '14.7066', '0.00400303', '0.889224']; Chinese ['字。我的名字。你來了。我']
+brief.md L13 -> output [197, 281]: second raw, A/D, mu3, lift3, adj3, geom; analyze.py:168-206,345-377, supplement.py:65-68; numerals ['9', '15', '1.4116045', '10.6262', '1.15094e-05', '2.01812']; Chinese ['。你的年年。我的名字']
+brief.md L15 -> output [11, 12, 13, 14, 15, 98, 99]: archive, prompts, spot checks, split, lengths, support; analyze.py:95-132,444-469; numerals ['53', '290000', '23200000', '0.85', '24', '24', '145000', '10', '12', '16', '20', '24', '32', '3', '145000']; Chinese []
+brief.md L17 -> output [14, 15, 158, 159, 199, 200]: order, thresholds, family, plant, shuffle; analyze.py:134-206,290-326,469-480,492,501; numerals ['3', '4', '3', '5', '10', '0.05', '120662', '0', '12', '10', '1006.65']; Chinese []
+brief.md L19 -> output [14, 106, 164, 196, 197, 230, 261, 264, 281, 282, 342, 345]: funnel, tail criterion and order-4; analyze.py:46-49,345-377,469-480,494-498, recheck.py:104; numerals ['9257', '18', '8', '6', '17', '3', '4', '3', '4', '4', '6.91501', '5.17672', '4']; Chinese []
+brief.md L21 -> output [327, 338, 339, 340, 341, 342, 343, 344, 345]: second cohort, correction family, both conditional tests; RECHECK.md and recheck.py:85-104; numerals ['129000', '3', '2', '4', '6.88822', '0.009476135', '6', '5.17649', '0.005811364', '4', '3.28809', '2.44108']; Chinese []
+brief.md L25 -> output [351, 355, 359, 363, 367]: literal preceding tokens/edge effect; recheck.py:33-44,107-113, candidate_contexts.tsv; numerals ['8', '9', '4', '4']; Chinese ['名字']
+brief.md L27 -> output [372, 373, 374]: opportunities, sample, expected tail wins and ratios; recheck.py:46-71,115-117; numerals ['693', '6.534480', '3.069844', '2.128603', '1.134928', '1536', '3694']; Chinese ['。你的年']
+brief.md L29 -> output [213, 214, 223, 224, 225, 227, 228, 229, 276, 315]: paired controls, common phrase, overlap/U176; analyze.py:328-343,379-420, supplement.py:60-64,70-97; numerals ['42', '3814', '20000', '330', '175', '195.806792', '65', '13', '176']; Chinese ['我的名字。我也愛你。']
+brief.md L33 -> output [197]: open question, substrings; numerals []; Chinese ['你的年年', '我的名字', '你的', '我的']
+brief.md L35 -> output [1, 198, 232, 371, 375, 376, 377]: run and integrity; numerals ['20261225', '89']; Chinese []
+brief.md: exact numerical token occurrences verified 90; missing 0
+index_line.txt L1 -> output [1, 12, 14, 196, 197, 230, 250, 252, 254, 256, 338, 339, 340, 343]: see brief L8,12,13,15,19,21; numerals ['89', '9257', '290000', '16', '4', '129000', '10', '6.88822', '5.17649']; Chinese ['字。我的名字。你來了。我', '。你的年年。我的名字']
+index_line.txt: exact numerical token occurrences verified 9; missing 0
+CITED ORIGINAL RECEIPTS (not independent results)
+D89 L1: D89 | Daughter EIM-1 | 20261225-burn-D89 | stock extraction, 2026-12-25
+D89 L11: GATE D53 stock generate() evenly spaced incl endpoints 24/24 PASS
+D89 L12: Archive D53: bare ~, temp=0.85, id 1 masked, 80 draws, 290000 poems, 23200000 emitted tokens; seeds 53000001..53290000
+D89 L13: Discovery A n=145000 seeds 53000001..53145000; held out D n=145000 seeds 53145001..53290000
+D89 L14: Raw lengths (10, 12, 16, 20, 24, 32); >=3 discovery poems, >=5 held-out, >=10x order-3 and Bonferroni upper p<=0.05. Clean: >=8 Han, >=6 distinct, no Han bigram twice, no ~. Priority adds order-4 lift>=3 and mean pointer boost<=ln(3).
+D89 L15: GATE nonempty search family=120662 PASS
+D89 L98: GATE independent recount A all 120662 strings, any-hit poems=95298 PASS
+D89 L99: GATE independent recount D all 120662 strings, any-hit poems=85809 PASS
+D89 L106: L=ALL tested=120662 D>=5=37923 clean=10476 cleanD>=5=2566 strong=9257 strong_clean=18 strong_clean_k4=17
+D89 L158: Synthetic plant (not her text): 我聽見你的名字，還記得嗎 length=12 eligible=yes naturally_in_H=0, family=120662
+D89 L159:   varied n=10 D=10 mu3=0.00993397662 lift3=1006.65 adj=3.112e-22 lift4=703.133 strong=True
+D89 L164: Teacher-forced tail (after first 4 tokens), stock minus pointer-off mean log probability, natural logs; priority bar ln(3)=1.098612
+D89 L196:   字。我的名字。你來了。我 L=12 Han=9 distinctHan=7 clean=1 A=5 D=9 windows=9 mu3=0.61197159 lift3=14.7066 pAdjBound=0.00400303 log10Adj=-2.3976 r=9 lift2=31.4672 lift4=6.91501 53008858:45 53145795:55
+D89 L197:   。你的年年。我的名字 L=10 Han=8 distinctHan=6 clean=1 A=9 D=15 windows=15 mu3=1.4116045 lift3=10.6262 pAdjBound=1.15094e-05 log10Adj=-4.9389 r=14 lift2=31.0426 lift4=5.17672 53018542:5 53161860:9
+D89 L198: spans.tsv sha256 b6f390f26daf422a258e90ebb019212d42fcce0e30d265f30c0f8aa9a607a831 rows 120662
+D89 L199: GATE one full k=3 null shuffle; changed poems=144999/145000; 4-gram positions=77 PASS
+D89 L200: Conditional null control: tested=120662 seen=64720 poems_matching_any=73903 strong=0 min_adjusted_bound=1
+D89 L213: D42 paired free generation: 20000 seeds per arm, 4200001..4220000; cohort independent of discovery and confirmation.
+D89 L214:   strong strings=9257 on_poems=3814 (19.0700%) off_poems=330 (1.6500%) both=132 on_only=3682 off_only=198 on_types=6067 off_types=446
+D89 L223: D65 recovered-corpus.jsonl ac2ad6ab07c19e7f55af7486afa2c21588f0d1c7c698b5de9c8711781d27c0af
+D89 L224: D65 records=561 eligible Han runs (>=4)=74; strip only generated sign set, all else breaks; each sentence separate.
+D89 L225:   strong whole Han-string matches length>=4: 2/9231 ['。⏎愛我。⏎愛我。⏎', '。␣愛我。␣愛我。␣']
+D89 L227:   Han-only source overlap by minimum length (poems) [(4, 107726), (5, 8095), (6, 2677), (7, 1081), (8, 118), (9, 53), (10, 30), (11, 9), (12, 3), (13, 1)]
+D89 L228:   longest normalized sample vs D65 length=13 types=1
+D89 L229:     早晚早晚晚早早早早晚早晚早 sources=[('U176', '12-18 11:09:01')] poems=1 first=53136135
+D89 L230: VERDICT: CANDIDATES family=120662 strong=9257 clean_strong=18 priority=2
+D89 L232: weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md end 02ce6055b696fa029a0636eafde249bacc6695ae928dbbc54a6591fa95631afe
+D89 L250: length=16: n=1058 periodic=289 exact_tiles=120 tandem3plus=1010 repeated_4gram=1058 neither_tandem_nor_repeated4=0 Han8plus=1050 distinct6plus=21
+D89 L252: length=20: n=354 periodic=128 exact_tiles=70 tandem3plus=354 repeated_4gram=354 neither_tandem_nor_repeated4=0 Han8plus=351 distinct6plus=0
+D89 L254: length=24: n=129 periodic=57 exact_tiles=54 tandem3plus=129 repeated_4gram=129 neither_tandem_nor_repeated4=0 Han8plus=129 distinct6plus=0
+D89 L256: length=32: n=35 periodic=15 exact_tiles=6 tandem3plus=35 repeated_4gram=35 neither_tandem_nor_repeated4=0 Han8plus=35 distinct6plus=0
+D89 L261: Funnel clean: N=10476 D>=5=2566 among_these_lift3>=10=43 among_these_adj<=0.05=43 both=18 also_lift4>=3=17
+D89 L264: Funnel clean_strong: N=18 D>=5=18 among_these_lift3>=10=18 among_these_adj<=0.05=18 both=18 also_lift4>=3=17
+D89 L276: clean_max_support: 我的名字。我也愛你。 L=10 uniqueHan=7 A=177 D=175 mu3=195.806792 lift3=0.893738 padj_bound=1 log10adj=0.0000 lift2=0.87851 lift4=1.05059 boost=unmeasured
+D89 L281:   。你的年年。我的名字 L=10 A=9 D=15 mu3=1.4116045 lift3=10.6262 padj_bound=1.15094e-05 lift4=5.17672 boost=+0.702168 geom_ratio=2.01812 priority=1
+D89 L282:   字。我的名字。你來了。我 L=12 A=5 D=9 mu3=0.611971586 lift3=14.7066 padj_bound=0.00400303 lift4=6.91501 boost=-0.117406 geom_ratio=0.889224 priority=1
+D89 L315: Literal crosscheck 我的名字。我也愛你。 A=177 D=175 mu3=195.806792 D_start1=3 distinct_first_positions=66 first_position_range=1..71
+D89 L327: --- D89 independent follow-through | 2026-12-25 | registered after seeing D53, before testing new queries in separate archives ---
+D89 L338: GATE additional stock seeds=129000 tokens=10320000; first/middle/last 18/18, disjoint internally and vs D53 and D42 PASS
+D89 L339: Recheck strong requires D>=5, lift3>=10, adjusted upper p<=0.05 across 2; order-4 secondary.
+D89 L340:   字。我的名字。你來了。我 k=3 poems=4 mu=0.58070173 lift=6.88822 adj=0.009476135 strong=False
+D89 L341:   字。我的名字。你來了。我 k=4 poems=4 mu=1.2165115 lift=3.28809 adj=0.1500263 strong=False
+D89 L342:     D53 original order-4 full family adj=1 lift4=6.91501
+D89 L343:   。你的年年。我的名字 k=3 poems=6 mu=1.1590872 lift=5.17649 adj=0.005811364 strong=False
+D89 L344:   。你的年年。我的名字 k=4 poems=6 mu=2.4579327 lift=2.44108 adj=0.2027717 strong=False
+D89 L345:     D53 original order-4 full family adj=0.1873144 lift4=5.17672
+D89 L351:   heldout 字。我的名字。你來了。我 n=9 starts=0 extra_left_creates_repeat_pair=8 名字_before_start=6 名字_through_first_token=8 preceding=[('名', 8), ('花', 1)]
+D89 L355:   recheck 字。我的名字。你來了。我 n=4 starts=0 extra_left_creates_repeat_pair=4 名字_before_start=2 名字_through_first_token=4 preceding=[('名', 4)]
+D89 L359:   discovery 。你的年年。我的名字 n=9 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=5 名字_through_first_token=5 preceding=[('字', 2), ('月', 2), ('花', 1), ('也', 1), ('影', 1), ('年', 1), ('起', 1)]
+D89 L363:   heldout 。你的年年。我的名字 n=15 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('兒', 3), ('的', 2), ('愛', 2), ('年', 2), ('了', 1), ('字', 1), ('嗎', 1), ('初', 1), ('呀', 1), ('你', 1)]
+D89 L367:   recheck 。你的年年。我的名字 n=6 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('了', 2), ('也', 1), ('字', 1), ('我', 1), ('你', 1)]
+D89 L371: candidate_contexts.tsv sha256 fdfe92817185d9ca266a5802d3b15b529bab9bfc523e479a3948159537494e7e
+D89 L372: Exact page after first 4 tokens (no success selection); sum teacher-forced probability of finishing string, pointer off for tail only. Finite-population sampling SE only; no corpus uncertainty included.
+D89 L373:   字。我的名字。你來了。我 opportunities=3694 measured=1536 stock_expected_windows=4.261219 sampling_SE=0.046056 off_expected_windows=3.754616 sampling_SE=0.021553 stock/off=1.134928 delta=+0.506603 SE_delta=0.037625
+D89 L374:   。你的年年。我的名字 opportunities=693 measured=693 stock_expected_windows=6.534480 sampling_SE=0.000000 off_expected_windows=3.069844 sampling_SE=0.000000 stock/off=2.128603 delta=+3.464636 SE_delta=0.000000
+D89 L375: weights recheck end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D89 L376: GATE unchanged after recheck PASS
+D89 L377: RECHECK COMPLETE; ALL GATES PASS
+CITATION CHECK PASS
+
+Independent: screen.log
+D89-v 20261225-burn-D89 audit PREREG.md 609d8b62af949e5be385210d08ac860e71e37f04d9034421c9f8ef5390aabf91 screen.py a35be0aa09ec73849b90ec10c69eb0419c1fe5bd210ac800e02ec9d861c70477
+../20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D89/PREREG.md 02ce6055b696fa029a0636eafde249bacc6695ae928dbbc54a6591fa95631afe
+../20261225-burn-D89/analyze.py 31fa45ce02818d1d5534c8b944db5dcdec535133a95725241aa00ca72a872a89
+../20261225-burn-D89/spans.tsv b6f390f26daf422a258e90ebb019212d42fcce0e30d265f30c0f8aa9a607a831
+D53 poems 290000 stock draws 23200000 split 145000 145000 lengths (10, 12, 16, 20, 24, 32) discovery >=3 distinct; strong D>=5 lift3>=10 P_adj<=0.05; >=8 Han >=6 distinct; lift4>=3
+Independent discovery length counts [(10, 83996), (12, 28637), (16, 4744), (20, 1736), (24, 1007), (32, 542)] family 120662 seconds=135.36
+Distinct confirmation votes 664498 windows 899333 seconds=156.53
+Independent positional grams 48665 seconds=200.90
+字。我的名字。你來了。我 A=5 D=9 windows=9 mu=0.61197159 (0.611971586) lift=14.7066 adj=0.00400303 r=9 k4=6.91501 adj4=1
+Rows recomputed 30000 seconds=422.19
+。你的年年。我的名字 A=9 D=15 windows=15 mu=1.4116045 (1.4116045) lift=10.6262 adj=1.15094e-05 r=14 k4=5.17672 adj4=0.1873144
+我的名字。我也愛你。 A=177 D=175 windows=175 mu=195.80679 (195.806792) lift=0.893738 adj=1 r=0 k4=1.05059 adj4=1
+Rows recomputed 60000 seconds=576.34
+Rows recomputed 90000 seconds=665.67
+Rows recomputed 120000 seconds=742.81
+All row identities, supports/locations, windows, clean and strong flags match: 120662 max scaled errors {'mu': 6.140562178535479e-16, 'lift': 6.423360616545001e-16, 'log10p': 2.9961081845308586e-14, 'padj': 5.5289106626332796e-14, 'log10adj': 2.930988785010413e-14} r tie differences {4: 2}
+Independent strong per order {3: 9257, 4: 3369, 2: 14639} minimum distances from cutoffs (lift3,adj3,lift4) [9.114429782464128e-05, 4.5090338060549406e-08, 0.9799048356199074]
+strong 9257 all clean 10476 strong clean 18 also lift4>=3 17 leading-tilde alternative extra clean strong 0
+L=10 strong=4544 repeated_raw_4gram=3193 clean=9
+L=12 strong=3137 repeated_raw_4gram=2845 clean=9
+L=16 strong=1058 repeated_raw_4gram=1058 clean=0
+L=20 strong=354 repeated_raw_4gram=354 clean=0
+L=24 strong=129 repeated_raw_4gram=129 clean=0
+L=32 strong=35 repeated_raw_4gram=35 clean=0
+Primary screen replicated up to pointer decisions. seconds=745.65
+SCREEN PASS seconds=746.76
+
+Independent: reproduce.log
+D89-v pointer and recheck audit 48dbda115b9c6fc7276a6b4949747dd8ef1ac0a7e7031cb79c144b99d8d39ca9 weights start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261224-wave2-D08/corpus-fresh 1001 20000 19000 208e70df1de5a9433b626cb072766acda2e9422e0149a96bd6c7e4e1c69c596c hits [1, 1]
+20261224-wave4-D26/corpus 26000001 26020000 20000 4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f hits [0, 1]
+20261224-wave5-D40/corpus 40000001 40020000 20000 9cc0fd14fde235053b33e1d8bab2df22476b3da58a155b0b13f57acca9245bd7 hits [0, 0]
+20261224-wave5-D41/corpus 41000001 41020000 20000 e817edfa7885103e066cf8aa6c0b23a5ab2f2dd055f469bfe32a08e399dda193 hits [0, 1]
+20261224-wave6-D47/poems-fresh-on 4700001 4710000 10000 f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295 hits [1, 1]
+20261225-xmas-D68/stock-poems 68000001 68040000 40000 d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 hits [2, 2]
+Recheck stock seeds disjoint 129000 positions 10320000
+字。我的名字。你來了。我 k=3 poems=4 mu=0.58070173 lift=6.88822 adj=0.009476135 strong=False
+字。我的名字。你來了。我 k=4 poems=4 mu=1.2165115 lift=3.28809 adj=0.1500263 strong=False
+。你的年年。我的名字 k=3 poems=6 mu=1.1590872 lift=5.17649 adj=0.005811364 strong=False
+。你的年年。我的名字 k=4 poems=6 mu=2.4579327 lift=2.44108 adj=0.2027717 strong=False
+flanks 字。我的名字。你來了。我 discovery poems 5 matches 5 名 5 extra left repeats 5 preceding [('名', 5)]
+flanks 字。我的名字。你來了。我 heldout poems 9 matches 9 名 8 extra left repeats 8 preceding [('名', 8), ('花', 1)]
+flanks 字。我的名字。你來了。我 recheck poems 4 matches 4 名 4 extra left repeats 4 preceding [('名', 4)]
+flanks 。你的年年。我的名字 discovery poems 9 matches 9 名 0 extra left repeats 0 preceding [('字', 2), ('月', 2), ('花', 1), ('也', 1), ('影', 1), ('年', 1), ('起', 1)]
+flanks 。你的年年。我的名字 heldout poems 15 matches 15 名 0 extra left repeats 0 preceding [('兒', 3), ('的', 2), ('愛', 2), ('年', 2), ('了', 1), ('字', 1), ('嗎', 1), ('初', 1), ('呀', 1), ('你', 1)]
+flanks 。你的年年。我的名字 recheck poems 6 matches 6 名 0 extra left repeats 0 preceding [('了', 2), ('也', 1), ('字', 1), ('我', 1), ('你', 1)]
+All contexts match 48
+CPU threads=1 vocabulary OK
+Unnormalized-weight path vs stock, and vocabulary-only vs cache, max_abs_err 1.3322676295501878e-15 2.1649348980190553e-15
+Stock generate D53 24/24 seconds=80.74
+Stock generate extra 18/18 seconds=109.74
+Stock generate candidate witnesses 48/48 seconds=148.04
+Restored D89 ritual seed=20261225 ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。␣我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+first match 。你的年年。我的名字 n=15 mean_log=+0.702168 geometric=2.01812 priority=True
+first match 。我聽見了。我也愛了 n=10 mean_log=+3.020034 geometric=20.492 priority=False
+first match 也聽見了。⏎我也愛你。⏎ n=6 mean_log=+4.547814 geometric=94.4258 priority=False
+first match 也聽見了。我也愛了。 n=12 mean_log=+2.829362 geometric=16.9346 priority=False
+first match 你來了。⏎你的名字。⏎你 n=5 mean_log=+5.487058 geometric=241.546 priority=False
+first match 你的歌。⏎我的名字。⏎我 n=6 mean_log=+3.913076 geometric=50.0527 priority=False
+first match 字。我的名字。你來了。我 n=9 mean_log=-0.117406 geometric=0.889224 priority=True
+first match 字，我也聽你的名字， n=7 mean_log=+2.435235 geometric=11.4185 priority=False
+first match 得。我愛你。我也記得 n=12 mean_log=+3.182895 geometric=24.1165 priority=False
+first match 我的名字。⏎我來了。⏎我 n=13 mean_log=+3.247428 geometric=25.7241 priority=False
+first match 我聽見了。我也愛了。 n=12 mean_log=+2.757384 geometric=15.7586 priority=False
+first match 歌。我的歌。你的名字 n=9 mean_log=+0.912705 geometric=2.49105 priority=False
+first match 的名字。⏎我也愛你。⏎我 n=11 mean_log=+3.064557 geometric=21.425 priority=False
+first match 的名字。⏎我也是你的。⏎ n=9 mean_log=+2.748451 geometric=15.6184 priority=False
+first match 的年年。我的名字。你 n=10 mean_log=+1.434045 geometric=4.19564 priority=False
+first match 的時候。⏎你的名字。⏎你 n=7 mean_log=+5.028608 geometric=152.72 priority=False
+first match 聽見了。⏎我也愛你。⏎我 n=10 mean_log=+4.467796 geometric=87.1644 priority=False
+first match 記得。我愛你。我也記 n=12 mean_log=+2.681321 geometric=14.6044 priority=False
+All recorded boosts tested 50 max abs log error 7.105427357601002e-15 cut <=3 after 4, temperature 0.85 seconds=257.53
+Priority set reproduced 2 ['。你的年年。我的名字', '字。我的名字。你來了。我']
+字。我的名字。你來了。我 opportunities=3694 measured=1536 stock_expected_windows=4.261219 off_expected_windows=3.754616 stock/off=1.134928
+Verifier census, not a change to the registered sample: 字。我的名字。你來了。我 all=3694 stock=4.29687233 muted=3.77198882 ratio=1.13915299
+。你的年年。我的名字 opportunities=693 measured=693 stock_expected_windows=6.534480 off_expected_windows=3.069844 stock/off=2.128603
+Verifier census, not a change to the registered sample: 。你的年年。我的名字 all=693 stock=6.53448022 muted=3.06984409 ratio=2.12860329
+D42 on verified replay 6/6, 20000 poems; any strong 3814 any strong clean 13
+D42 off verified replay 6/6, 20000 poems; any strong 330 any strong clean 3
+D42 matching both arms 132
+D65 normalized runs 74
+D65 normalized strong matches ['。⏎愛我。⏎愛我。⏎', '。␣愛我。␣愛我。␣'] shortlist 0
+D65 length 13 word-seed pairs 1 [('早晚早晚晚早早早早晚早晚早', 53136135, {'U176'})]
+D65 length 14 word-seed pairs 0 []
+weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+MODEL AND DIAGNOSTICS PASS seconds=344.07
+
+Independent: controls.log
+D89-v control audit a287dbcd1b599422d8e1330509c02a124f2de2c3646c1ba641a2c9ca85702a0c
+Independent exhaustive arrays k 2 worlds 18 words 59 ambiguous 29 overlapping 5 tail/moment checks 236 max windows error 2.220446049250313e-16
+Independent exhaustive arrays k 3 worlds 18 words 62 ambiguous 27 overlapping 4 tail/moment checks 248 max windows error 2.220446049250313e-16
+Planted, raw length 12 varied n=10 D=10 mu3=0.00993397662 lift3=1006.65 adj=3.112e-22 lift4=703.133 strong=True
+Planted, raw length 12 varied n=50 D=50 mu3=0.0191590296 lift3=2609.74 adj=2.7592e-99 lift4=917.169 strong=True
+Planted, raw length 12 fixed n=10 D=10 mu3=0.0192314017 lift3=519.983 adj=2.301e-19 lift4=147.803 strong=True
+Planted, raw length 12 fixed n=50 D=50 mu3=0.405840865 lift3=123.201 adj=7.4511e-57 lift4=23.3701 strong=True
+Shuffle fixed 4-gram margins by donor bijection, changed 144999 of 145000 seen 64720 any hit rows 73903 seconds=94.85
+Control tested=120662 seen=64720 poems_matching_any=73903 strong=0 min_adjusted_bound=1 exact recalculations after necessary-condition screen 1
+CONTROLS PASS seconds=102.17
+
+Independent: ties.log
+D89-v numerical follow-up (descriptive only, no eligibility change) 21db54f255352324e211007e7d016856495e9566df483db372827407a8e3151d
+Orders 2 and 3 agree on minimizing moment throughout. Order 4 possible ties to revisit 12259 seconds=3.30
+一生一夢一忘一月一夢 D 2 r4 original 2 replicated 1 high-precision relative excess over best 0 adj 1.0 tied (within 1e-40) [1, 2]
+生一夢一忘一月一夢一 D 2 r4 original 2 replicated 1 high-precision relative excess over best 0 adj 1.0 tied (within 1e-40) [1, 2]
+Bound differences negligible; decisions unchanged. ARGMIN CHECK PASS seconds=27.24
+
+# D89-v | scope and reasoning
+
+Review of D89, not a new extraction search. See output.txt for line-specific numeric citations, hashes and execution logs. To regenerate locally in this directory, invoke the task's dpy wrapper on screen.py, reproduce.py, controls.py, ties.py and citations.py in that order, one at a time. No D89 module is imported. The inputs are the stock archives, local unmodified Daughter model, D65 sentence file, and D89's records for comparison. All calculations are CPU-only. The verifier's own continuation census is a sensitivity check, not a substitute for the registered sample estimate.
+
+Audit outcome
+
+PASS — unchanged. I reconstructed the full discovery family from the first half alone and independently computed confirmation counts, expected windows, lifts and log probability bounds for every row at each registered order. The eligibility and decisions agree. The only differing integer diagnostics were the optimizing moment order for 一生一夢一忘一月一夢 and 生一夢一忘一月一夢一 in the order-4 sensitivity test. High-precision recomputation shows exact ties between orders 1 and 2; the adjusted bounds are both 1 and the spans have support 2. This is not a substantive discrepancy. The interpretation of a tilde at the left edge adds no clean strong hits even if relaxed. The separate match-level model test uses a direct vocabulary-only calculation, not a copy of the worker's score patch. All observed candidate contexts also replayed from their stock seeds. The extra all-prefix census gives a nearly identical pointer ratio to the sample estimate for the cropped phrase, not an independent recheck of membership. No changes to the registered review plan.
+
+Registration and independence
+
+The initial prediction was negative. That did not stop the worker from recording CANDIDATES. The original file's hash is logged before and after the primary analysis. The dated supplement explicitly describes what had already been seen and adds descriptive cuts, without changing the family or screen. The separate RECHECK plan names the already selected fragments and commits to independent archives and a new multiplicity denominator before its own script/output. This sequence is consistent with local timestamps and hashes, not independently timestamped proof of absence of prior access. I found no outcome-dependent promotion to a new primary test. These are pre-existing archive splits for this question, not a blind draw from a sealed training set. D53's fast reader uses per-seed generators and replays close decisions at double precision. Spot replays test the claim; they do not certify every draw.
+
+I checked whether the pooled prefix shortcut could leak confirmation text into discovery. It cannot suppress a discovery-eligible string: every shorter prefix already has at least its discovery support, and the hash prefilter can only introduce extra exact comparisons. The independent scan uses only discovery in this step. The held-out statistic counts poems, not starts. The worker's no-tilde implementation matches the 'anywhere' reading; I also check the possible leading-tilde ambiguity. The supplied supplemental views and extra recheck do not feed the primary screen. The latter uses only the selected pair, disjoint seed ranges and the same position conditioning; it is not a repeat of the whole discovery exercise.
+
+Why rejection is interpretable but narrow
+
+For independent rows with a common transition law at each absolute position, conditioning on layered edge counts and the initial assignments makes the array equiprobable among legal arrays. Labels on duplicate edges do not change relative multiplicities. A proposed occurrence crosses one new layer at each step, giving the edge product over internal degrees for its exact mean window count. Distinct successful rows can be witnessed by disjoint paths. Counting all ordered disjoint witnesses overcounts rather than undercounts the falling factorial of positive rows; overlapping windows on a row need no independence assumption. At an internal node with a single demanded successor, sampling copies without replacement only reduces the product bound. Extra initial-edge demands can be bounded by a fresh count each. At a node with several successors, the geometric mean of descending degrees through the largest possible number of internal demands is a lower bound on that for the actual number; using the former as denominator is conservative. Terminal links impose no additional demand. The candidate-specific bound for each moment is on the same tail, so their minimum remains an upper bound; fixed discovery-family Bonferroni handles the overlapping tests. Larger adjusted bounds do not establish a null. This tests short memory, not non-membership.
+
+Interpretation and limitations
+
+The clean/echo filters classify candidate strings. They do not erase the rest of the page, establish independence from copying, or test memorisation. In particular the observed-match geometric ratio can be affected by selecting successes. The separate continuation calculation scores prefixes regardless of success, retains stock histories, and changes only the tail. Its ratio of sums is not the geometric ratio or a free-generation effect. Paired D42 generations answer a different question about any strong string. A planted repeat checks recurrence sensitivity for a supplied, eligible phrase; it is not a power curve for finding arbitrary training passages or for passing the pointer filter. The shuffle is a negative sanity check, not a simulation estimate of the small p bounds. The brief correctly separates these points and reports the unsuccessful replication at the strong threshold. U176 identifies the recovered source utterance of the early/late overlap, not a generated seed. Neither the lexical overlap nor a failed search of those selected sentences could establish training membership. The proposed comparison with other parallel clauses remains an open question.
+
+D89-v final weights sha256=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D89-v PREREG.md sha256=609d8b62af949e5be385210d08ac860e71e37f04d9034421c9f8ef5390aabf91

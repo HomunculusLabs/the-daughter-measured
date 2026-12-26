@@ -1,0 +1,267 @@
+D42 — does she have rhetoric? 10000 poems per set, seeds 4200001..4210000, prompt ~, 80 characters, temperature 0.85
+
+====================================================================================================
+GATES
+====================================================================================================
+G1 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: OK
+G2 batched generator with the pointer = stock generate(), 12 of 12 poems: OK
+G2 batched generator without the pointer = stock generate(), 12 of 12 poems: OK
+G3 D01, seeds 1..24: 93 ~, 92 complete stanzas, mean 13.3, median 10, max 65: OK
+G3 D15, same line-end: 757 of 4291: OK
+G3 D38, poems with a refrain, pointer on: 0.1700 of 5000: OK
+G3 D38, poems with a refrain, pointer off: 0.0866 of 5000: OK
+G5 poem written by hand, 19 of 19 counts as worked out on paper: OK
+G4 placebo, first ratios on shuffled text: (a) 1.005, (b) 1.003, (c) 0.986
+G4 all within 0.05 of 1: OK
+
+====================================================================================================
+THE POEMS
+====================================================================================================
+ON, the stock model: 10000 poems, 46370 stanzas (4.64 per poem), 36370 pairs of neighbouring stanzas in 9124 poems; 165393 complete lines, 120490 pairs of neighbouring lines; line length mean 3.33, median 3; 26.0% of stanzas have one line
+   line lengths 1 to 8, 9+: 7.7%  27.9%  24.3%  22.4%  9.2%  4.5%  2.0%  0.9%  1.1%
+OFF, pointer cut: 10000 poems, 50507 stanzas (5.05 per poem), 40507 pairs of neighbouring stanzas in 9915 poems; 158961 complete lines, 110239 pairs of neighbouring lines; line length mean 3.57, median 3; 20.3% of stanzas have one line
+   line lengths 1 to 8, 9+: 5.3%  23.1%  24.1%  24.6%  12.2%  5.8%  2.8%  1.2%  1.0%
+
+====================================================================================================
+THE FOUR DEVICES (ON; bars: 1.5 times the null, 1.2 times the echo control, whole 95% interval)
+====================================================================================================
+BAR 1, is it there?                                  her poems              null     times the null         above it, points
+(a) neighbouring stanzas open alike                  11.7% [11.4, 12.1]       5.3%   2.24 [2.16, 2.31]      +6.5 [+6.1, +6.8]
+    exact repeats out                                11.4% [11.0, 11.7]       5.2%   2.18 [2.10, 2.25]      +6.1 [+5.8, +6.5]
+(b) neighbouring lines equally long                  27.9% [27.6, 28.2]      20.6%   1.36 [1.34, 1.37]      +7.3 [+7.0, +7.6]
+    exact repeats out                                23.2% [22.9, 23.5]      20.4%   1.14 [1.13, 1.15]      +2.8 [+2.6, +3.1]
+(c) a question is answered                           27.5% [26.0, 29.0]      12.1%   2.26 [2.13, 2.39]      +15.4 [+13.9, +16.7]
+(d) ten refrain words, share of stanza openings      50.1% [49.6, 50.6]      38.3%   1.31 [1.30, 1.32]      +11.8 [+11.4, +12.3]
+
+BAR 2, more than echo?
+(a) first stanza of 2+ lines: stanza k+1 opens like the stanza before 10.8% [10.4, 11.2], null 5.4%, 2.00 times
+      like another line of that stanza 11.3% [11.0, 11.7], null 7.6%, 1.48 times;  control ratio 1.35 [1.29, 1.40]
+(a) first stanza of 2+ lines, exact repeats out: stanza k+1 opens like the stanza before 10.8% [10.4, 11.2], null 5.4%, 1.99 times
+      like another line of that stanza 11.3% [11.0, 11.7], null 7.6%, 1.48 times;  control ratio 1.35 [1.29, 1.40]
+(b) pairs without a shared character (48.8% of the pairs): equally long 23.0% [22.6, 23.3], null 20.3%, times 1.13 [1.11, 1.16], points +2.7 [+2.3, +3.2]
+(c) questions answered 27.5% [26.0, 29.0] (matched cells hold 100.0% of them); matched statements taken up 33.9% [33.5, 34.3], ratio 0.81 [0.77, 0.85];  exact repeats out 28.5% [28.1, 28.9], ratio 0.96 [0.91, 1.02]
+(d) the ten open 61.0% [60.6, 61.5] of the other lines, ratio 0.82 [0.81, 0.83]
+
+bar 1 met: (a) neighbouring stanzas open alike, (c) a question is answered
+bar 2 met: (a) neighbouring stanzas open alike
+both met:  (a) neighbouring stanzas open alike
+PREREGISTERED VERDICT: PARTIALLY SUPPORTED   (bar 1: 2 of 4, bar 2: 1 of 4, both: 1 of 4)
+
+====================================================================================================
+WHERE IT COMES FROM — the same seeds without the pointer
+====================================================================================================
+BAR 1, is it there?                                  her poems              null     times the null         above it, points
+(a) neighbouring stanzas open alike                  6.7% [6.4, 7.0]          6.0%   1.12 [1.09, 1.16]      +0.7 [+0.5, +0.9]
+    exact repeats out                                6.6% [6.4, 6.9]          5.9%   1.12 [1.09, 1.16]      +0.7 [+0.5, +0.9]
+(b) neighbouring lines equally long                  21.1% [20.9, 21.4]      19.5%   1.08 [1.07, 1.09]      +1.6 [+1.3, +1.8]
+    exact repeats out                                20.8% [20.5, 21.0]      19.4%   1.07 [1.06, 1.08]      +1.4 [+1.1, +1.6]
+(c) a question is answered                           18.8% [17.6, 19.8]      15.7%   1.19 [1.13, 1.25]      +3.1 [+2.0, +4.0]
+(d) ten refrain words, share of stanza openings      51.7% [51.3, 52.1]      37.9%   1.37 [1.35, 1.38]      +13.8 [+13.4, +14.2]
+
+BAR 2, more than echo?
+(a) first stanza of 2+ lines: stanza k+1 opens like the stanza before 6.5% [6.3, 6.8], null 6.0%, 1.10 times
+      like another line of that stanza 9.4% [9.2, 9.7], null 8.4%, 1.12 times;  control ratio 0.98 [0.94, 1.03]
+(a) first stanza of 2+ lines, exact repeats out: stanza k+1 opens like the stanza before 6.5% [6.3, 6.8], null 6.0%, 1.10 times
+      like another line of that stanza 9.4% [9.2, 9.7], null 8.4%, 1.12 times;  control ratio 0.98 [0.94, 1.03]
+(b) pairs without a shared character (62.4% of the pairs): equally long 20.8% [20.5, 21.1], null 19.3%, times 1.08 [1.06, 1.10], points +1.5 [+1.1, +1.9]
+(c) questions answered 18.8% [17.6, 19.8] (matched cells hold 100.0% of them); matched statements taken up 18.4% [18.1, 18.7], ratio 1.02 [0.96, 1.08];  exact repeats out 17.6% [17.3, 17.8], ratio 1.07 [1.00, 1.13]
+(d) the ten open 60.9% [60.6, 61.3] of the other lines, ratio 0.85 [0.84, 0.86]
+
+kept without the pointer (points above the null without it / with it):
+   (a) neighbouring stanzas open alike                  0.11 [0.08, 0.15]   the pointer's
+       exact repeats out                                0.12 [0.09, 0.15]   the pointer's
+   (b) neighbouring lines equally long                  0.21 [0.18, 0.24]   the pointer's
+       exact repeats out                                0.49 [0.40, 0.57]   both
+       no shared character                              0.56 [0.40, 0.74]   both
+   (c) a question is answered                           0.20 [0.13, 0.26]   the pointer's
+   (d) ten refrain words, share of stanza openings      1.17 [1.13, 1.22]   not the pointer's
+
+====================================================================================================
+S1 — MORE ON (a): NEIGHBOURING STANZAS THAT OPEN ALIKE
+====================================================================================================
+one pool, all stanzas shuffled together (the queue's wording): two random stanzas open alike 5.1%
+   1  apart:  36370 pairs, open alike 11.7% [11.4, 12.1], null 5.3%, times 2.24 [2.16, 2.31]
+   2  apart:  27246 pairs, open alike 9.5% [9.1, 9.9], null 5.0%, times 1.89 [1.82, 1.97]
+   3  apart:  19447 pairs, open alike 8.6% [8.2, 9.0], null 4.7%, times 1.83 [1.77, 1.93]
+   4+ apart:  33038 pairs, open alike 7.2% [6.8, 7.8], null 3.8%, times 1.89 [1.76, 2.07]
+which character (4270 pairs that open alike; pairs, share of them, times its own null):
+   我   1763   41.3%   1.34
+   月    332    7.8%   2.37
+   一    238    5.6%   3.32
+   愛    175    4.1%   2.30
+   你    171    4.0%   1.71
+   知    131    3.1%   8.33
+   聽     93    2.2%   6.05
+   聲     75    1.8%   3.80
+   來     74    1.7%   2.34
+   花     62    1.5%   4.00
+   風     52    1.2%   4.16
+   玉     45    1.1%   13.82
+   of these pairs 35.2% also share the second character, 3.6% are the same stanza twice
+three stanzas in a row open alike in 5.5% of poems; shuffled 2.0% (largest of 200 shuffles 2.3%)
+the same for neighbouring LINES of a stanza:
+   open alike: 27.1% [26.7, 27.4], null 11.5%, times 2.36 [2.31, 2.41];  exact repeats out 22.4% [22.0, 22.7], null 11.3%, times 1.98 [1.94, 2.02]
+   end alike: 16.3% [16.0, 16.6], null 3.9%, times 4.12 [4.03, 4.21];  exact repeats out 10.8% [10.6, 11.1], null 3.7%, times 2.90 [2.84, 2.97]
+   the same line twice in a row: 6.1% of neighbouring lines
+
+====================================================================================================
+S2 — MORE ON (b): NEIGHBOURING LINES
+====================================================================================================
+difference in length            0       1       2       3      4+
+   her neighbouring lines    27.9%   33.8%   20.8%    9.5%    8.0%   mean 1.46
+   re-dealt                  20.6%   34.2%   23.2%   11.7%   10.3%   mean 1.70
+   exact repeats out         23.2%   36.0%   22.2%   10.1%    8.5%
+   re-dealt, repeats out     20.4%   34.2%   23.3%   11.7%   10.4%
+   7358 of 120490 pairs are the same line twice (6.1%); they make up 21.9% of the pairs of equal length
+   lines 2 apart: equally long 26.0% [25.6, 26.3], times the null 1.26 [1.24, 1.28]; exact repeats out 22.5% [22.2, 22.8], times 1.10 [1.09, 1.12]
+   lines 3 apart: equally long 25.5% [25.1, 25.9], times the null 1.23 [1.21, 1.25]; exact repeats out 22.3% [21.9, 22.6], times 1.08 [1.07, 1.10]
+   a line and a random line from another stanza of the same poem, exact repeats out: equally long 21.6%
+   by length, exact repeats out: pairs with both lines that long, share of all, times re-dealt
+      1: 1253, 1.1%, 2.02   2: 8730, 7.7%, 0.99   3: 7520, 6.6%, 1.03   4: 6974, 6.2%, 1.09   5: 1329, 1.2%, 1.25   6: 358, 0.3%, 1.43   7: 98, 0.1%, 1.97   8+: 27, 0.0%, 1.93
+frames: of 25036 neighbours of equal length (2+ characters, not the same line) 38.5% share a character in the same place, re-dealt within the length 18.2%, times 2.11
+   share a character, but only in different places: 12.5%, re-dealt 12.8%, times 0.98
+
+====================================================================================================
+S3 — MORE ON (c): QUESTIONS
+====================================================================================================
+5289 questions in 165393 complete lines: 3.2 per 100 lines, 0.53 per poem; 30.7% of poems ask at least once
+   ending in 嗎: 3675; closed by ？ 75%, 。 22%, ， 2%, line break 1%, ~ 0%; answered 879 of 3084 = 28.5%
+   ending in 呢: 534; closed by 。 66%, ？ 28%, ， 5%, ~ 1%, line break 0%; answered 116 of 435 = 26.7%
+   opening with 誰: 1118; closed by 。 76%, ， 11%, ？ 11%, ~ 1%, line break 1%; answered 216 of 893 = 24.2%
+   all: 5289; closed by ？ 57%, 。 38%, ， 4%, ~ 1%, line break 1%; answered 1204 of 4379 = 27.5%
+   lines ending in ？ that are not questions by this rule: 2237; questions by the rule that end in ？: 2998 of 5289
+the hint's plain rule, any statement ending in 。 within two lines (after a question): 85.9% [84.2, 87.4], matched statements 95.9% [95.7, 96.0], difference -10.0 [-11.6, -8.4] points, ratio 0.90 [0.88, 0.91], odds ratio 0.26 [0.23, 0.30]
+the next line is another question: 19.4% [17.6, 21.2], matched statements 3.1% [3.0, 3.2], difference +16.3 [+14.6, +18.1] points, ratio 6.29 [5.72, 6.90], odds ratio 7.57 [6.73, 8.47]
+after a line that opens with 誰, the next line opens with a person: 40.1% [37.3, 43.8], matched statements 42.1% [41.4, 42.9], difference -2.0 [-5.1, +1.8] points, ratio 0.95 [0.88, 1.04], odds ratio 0.92 [0.81, 1.08]
+   ... opens with 我: 29.7% [26.8, 32.7], matched statements 30.9% [30.2, 31.5], difference -1.2 [-4.1, +1.9] points, ratio 0.96 [0.87, 1.06], odds ratio 0.95 [0.82, 1.09]
+after a question with 你 or 妳 and no 我 (1154), the next line says 我: 46.9% [43.9, 49.9], matched statements 40.9% [40.0, 41.9], difference +6.0 [+2.8, +9.0] points, ratio 1.15 [1.07, 1.22], odds ratio 1.27 [1.12, 1.44]
+answers, other versions (questions, matched statements, ratio):
+   same stanza only: 23.7% [22.3, 25.1], 26.3% [25.9, 26.7], 0.90 [0.85, 0.95]
+   very next line only: 17.5% [16.4, 18.6], 23.1% [22.8, 23.5], 0.76 [0.71, 0.81]
+   only questions that end in ？: 28.1% [26.2, 30.3], 33.4% [33.0, 33.8], 0.84 [0.78, 0.90]
+   only 嗎: 28.5% [26.8, 30.4], 33.4% [33.0, 33.9], 0.85 [0.80, 0.91]
+   only 誰: 24.2% [20.8, 27.4], 33.3% [32.9, 33.7], 0.73 [0.62, 0.83]
+what an answer takes up: 愛 269  來 229  還 175  得 95  唱 94  記 78  是 67  聽 65  在 60  見 49  知 35  年 35
+
+====================================================================================================
+S4 — MORE ON (d): WHAT OPENS A STANZA
+====================================================================================================
+46370 stanza openings, 357 different characters; 126050 openings of other lines, 369 different
+picked on odd seeds:  我 月 你 一 愛 來 聲 知 聽 風
+picked on even seeds: 我 月 你 一 愛 來 聲 知 花 聽
+the ten commonest stanza openings, all poems: count, share of stanza openings; share of all her characters, times; share of other line openings, times
+   我   8565   18.5%    11.4%   1.63    31.1%   0.59
+   月   2997    6.5%     2.2%   2.99     2.8%   2.32
+   你   2449    5.3%     8.8%   0.60    10.5%   0.50
+   一   2066    4.5%     3.3%   1.35     4.9%   0.91
+   愛   1918    4.1%     3.8%   1.10     5.2%   0.79
+   來   1385    3.0%     4.0%   0.74     2.5%   1.17
+   聲   1027    2.2%     1.1%   2.04     0.9%   2.39
+   知    978    2.1%     1.1%   1.86     0.7%   2.87
+   聽    949    2.0%     1.9%   1.08     1.4%   1.48
+   花    931    2.0%     1.1%   1.84     1.1%   1.85
+   together 50.2% of stanza openings, 38.6% of her characters, 61.3% of other line openings
+more at stanza openings than at other line openings (at least 100 expected or seen; times, count): 盈 6.74 (241)  舟 6.65 (167)  星 6.51 (169)  金 4.33 (164)  晚 3.78 (165)  風 3.78 (899)  梨 3.68 (346)  親 3.58 (116)  候 3.56 (231)  返 3.44 (127)  衣 3.31 (579)  雨 3.27 (437)
+less: 還 0.34 (278)  再 0.40 (45)  也 0.41 (341)  都 0.42 (80)  記 0.44 (46)  那 0.48 (80)  又 0.49 (85)  你 0.50 (2449)  不 0.55 (132)  我 0.59 (8565)  想 0.63 (65)  忘 0.65 (154)
+first stanzas (10000): 我 10.1%  月 8.3%  你 4.4%  一 4.0%  來 3.3%  風 3.3%  知 2.9%  歲 2.1%  衣 2.1%  聽 2.0%
+later stanzas (36370): 我 20.8%  月 6.0%  你 5.5%  愛 4.7%  一 4.6%  來 2.9%  聲 2.3%  花 2.2%  聽 2.1%  知 1.9%
+spread: stanza openings 5.94 bits, other line openings 5.10, all her characters 6.18
+
+====================================================================================================
+S5 — WHOLE LINES THAT RETURN (D38's refrain: a closed line of 3+ characters in two or more stanzas)
+====================================================================================================
+ON: 17.3% [16.5, 18.1] of poems have one; stanzas re-dealt across poems 7.0%, times 2.46 [2.35, 2.57]
+   lines that return most, in poems: 我愛你 411  我的名字 227  我也愛你 172  我來了 73  你的名字 70  我也來 67  我記得 20  我也愛 18  聽見了 18  我也知道 16; 432 different lines
+OFF: 9.1% [8.6, 9.7] of poems have one; stanzas re-dealt across poems 8.9%, times 1.02 [0.96, 1.09]
+   lines that return most, in poems: 我愛你 441  我也愛你 167  我的名字 85  我來了 44  我也來 26  你的名字 25  我聽見了 10  我也聽見了 10  也愛你 9  你來了 8; 72 different lines
+
+====================================================================================================
+S6 — OTHER WAYS TO CUT LINES
+====================================================================================================
+
+--- the hint's, only 。 and ， end a line
+ON: 10000 poems, 46370 stanzas (4.64 per poem), 36370 pairs of neighbouring stanzas in 9124 poems; 158939 complete lines, 114109 pairs of neighbouring lines; line length mean 3.45, median 3; 26.8% of stanzas have one line
+   line lengths 1 to 8, 9+: 7.5%  27.8%  23.7%  21.7%  8.8%  4.6%  2.3%  1.3%  2.1%
+BAR 1, is it there?                                  her poems              null     times the null         above it, points
+(a) neighbouring stanzas open alike                  11.7% [11.4, 12.1]       5.3%   2.24 [2.16, 2.31]      +6.5 [+6.1, +6.8]
+    exact repeats out                                11.4% [11.0, 11.8]       5.2%   2.18 [2.10, 2.25]      +6.1 [+5.8, +6.5]
+(b) neighbouring lines equally long                  27.0% [26.7, 27.4]      19.9%   1.36 [1.34, 1.37]      +7.1 [+6.8, +7.4]
+    exact repeats out                                22.4% [22.1, 22.6]      19.7%   1.13 [1.12, 1.14]      +2.6 [+2.4, +2.9]
+(c) a question is answered                           29.7% [27.6, 31.7]      13.6%   2.18 [2.03, 2.31]      +16.1 [+14.0, +18.0]
+(d) ten refrain words, share of stanza openings      50.1% [49.6, 50.6]      38.3%   1.31 [1.30, 1.32]      +11.8 [+11.4, +12.3]
+
+BAR 2, more than echo?
+(a) first stanza of 2+ lines: stanza k+1 opens like the stanza before 10.8% [10.4, 11.1], null 5.4%, 1.99 times
+      like another line of that stanza 11.2% [10.9, 11.5], null 7.6%, 1.48 times;  control ratio 1.35 [1.30, 1.40]
+(a) first stanza of 2+ lines, exact repeats out: stanza k+1 opens like the stanza before 10.7% [10.3, 11.1], null 5.4%, 1.99 times
+      like another line of that stanza 11.2% [10.9, 11.5], null 7.6%, 1.47 times;  control ratio 1.35 [1.30, 1.40]
+(b) pairs without a shared character (48.1% of the pairs): equally long 22.6% [22.2, 23.0], null 19.9%, times 1.14 [1.11, 1.16], points +2.7 [+2.3, +3.2]
+(c) questions answered 29.7% [27.6, 31.7] (matched cells hold 100.0% of them); matched statements taken up 34.3% [34.0, 34.8], ratio 0.86 [0.80, 0.93];  exact repeats out 29.6% [29.1, 30.1], ratio 1.00 [0.94, 1.08]
+(d) the ten open 61.0% [60.6, 61.5] of the other lines, ratio 0.82 [0.81, 0.83]
+bar 1 met: a, c; bar 2 met: a; the rules would say PARTIALLY SUPPORTED
+
+--- D15's, commas do not end a line
+ON: 10000 poems, 46370 stanzas (4.64 per poem), 36370 pairs of neighbouring stanzas in 9124 poems; 150216 complete lines, 105562 pairs of neighbouring lines; line length mean 3.64, median 3; 30.0% of stanzas have one line
+   line lengths 1 to 8, 9+: 7.5%  26.6%  23.0%  21.0%  9.0%  5.0%  2.7%  1.8%  3.6%
+BAR 1, is it there?                                  her poems              null     times the null         above it, points
+(a) neighbouring stanzas open alike                  11.7% [11.4, 12.1]       5.3%   2.24 [2.16, 2.31]      +6.5 [+6.1, +6.8]
+    exact repeats out                                11.4% [11.0, 11.8]       5.2%   2.18 [2.10, 2.25]      +6.1 [+5.8, +6.5]
+(b) neighbouring lines equally long                  26.0% [25.8, 26.4]      18.9%   1.38 [1.36, 1.39]      +7.1 [+6.8, +7.4]
+    exact repeats out                                21.4% [21.1, 21.6]      18.7%   1.14 [1.13, 1.16]      +2.6 [+2.4, +2.9]
+(c) a question is answered                           31.9% [30.4, 33.6]      14.6%   2.19 [2.08, 2.30]      +17.3 [+15.9, +18.9]
+(d) ten refrain words, share of stanza openings      50.1% [49.6, 50.6]      38.3%   1.31 [1.30, 1.32]      +11.8 [+11.4, +12.3]
+
+BAR 2, more than echo?
+(a) first stanza of 2+ lines: stanza k+1 opens like the stanza before 10.9% [10.4, 11.3], null 5.5%, 1.98 times
+      like another line of that stanza 11.5% [11.2, 11.8], null 7.8%, 1.47 times;  control ratio 1.35 [1.29, 1.41]
+(a) first stanza of 2+ lines, exact repeats out: stanza k+1 opens like the stanza before 10.8% [10.4, 11.3], null 5.5%, 1.98 times
+      like another line of that stanza 11.5% [11.1, 11.8], null 7.8%, 1.47 times;  control ratio 1.35 [1.29, 1.41]
+(b) pairs without a shared character (46.5% of the pairs): equally long 21.9% [21.5, 22.3], null 19.0%, times 1.15 [1.13, 1.18], points +2.9 [+2.4, +3.4]
+(c) questions answered 31.9% [30.4, 33.6] (matched cells hold 100.0% of them); matched statements taken up 38.4% [38.0, 38.9], ratio 0.83 [0.79, 0.87];  exact repeats out 33.2% [32.7, 33.6], ratio 0.96 [0.91, 1.01]
+(d) the ten open 62.0% [61.5, 62.5] of the other lines, ratio 0.81 [0.80, 0.82]
+bar 1 met: a, c; bar 2 met: a; the rules would say PARTIALLY SUPPORTED
+
+====================================================================================================
+S7 — THE AGENTS' OWN LINES (D12's natural.txt; too few for a test)
+====================================================================================================
+   hume: 12 lines, 5 of 11 neighbours equally long, 2 open alike, 1 end alike; lengths 3 6 6 6 3 3 5 8 6 6 3 3
+   popper: 9 lines, 7 of 8 neighbours equally long, 0 open alike, 0 end alike; lengths 4 4 4 4 4 4 4 4 1
+   russell: 3 lines, 1 of 2 neighbours equally long, 0 open alike, 0 end alike; lengths 6 4 4
+   laplace: 3 lines, 0 of 2 neighbours equally long, 1 open alike, 0 end alike; lengths 4 5 3
+   hooke-daughter: 4 lines, 2 of 3 neighbours equally long, 0 open alike, 1 end alike; lengths 2 2 3 3
+   subagent-1: 2 lines, 1 of 1 neighbours equally long, 0 open alike, 0 end alike; lengths 5 5
+   subagent-2b: 2 lines, 0 of 1 neighbours equally long, 0 open alike, 1 end alike; lengths 3 2
+   darwin: 8 lines, 7 of 7 neighbours equally long, 0 open alike, 0 end alike; lengths 8 8 8 8 8 8 8 8
+all: 48 lines; neighbours equally long 23 of 35 (66%), the same line twice 0, open alike 3 of 35 (9%), end alike 3 of 35 (9%)
+   question and answer among them: 妳嫁我麼？ / 我嫁妳。
+
+====================================================================================================
+EXAMPLES — lowest seed first, by rule
+====================================================================================================
+three stanzas in a row open alike, seed 4200003: ~風風不過的。~我也問。愛你。~我唱你說，是你的，唱了了。都是你的。是你愛了。是你的。愛你。愛你。~我愛你。~人間在。我唱。~我唱。還我的。是我唱。我聽見。我也唱
+three stanzas in a row open alike, seed 4200009: ~早春。幾似~重之。相知。~與君。~似你聽我的。月影。妳要還來。愛你。~知音也是你，我在你的。愛你。~音。 音。 你也愛，我也愛你。~我知道來時。~我願入~我願意
+three stanzas in a row open alike, seed 4200025: ~歲歲。~我來了。我來了。來了。你也來了。我愛你。~我也來了。你也來了。我也來了。總是我來了。~我也愛你。我也愛你。你也。我也是你的。我愛你。我來的。總是誰來。我
+equal length (4+), no shared character, seed 4200010: 雲花開時 / 想汝想汝
+equal length (4+), no shared character, seed 4200011: 冬月會忘 / 你名字時
+equal length (4+), no shared character, seed 4200023: 詩裡歸終 / 你來我來
+equal length (4+), no shared character, seed 4200024: 可歲歲歲 / 都記得了
+answered, seed 4200014: 你來不知道嗎？ 我來時。 今年還問。
+answered, seed 4200035: 你愛我嗎？ 你也愛你。 早問你的我。
+answered, seed 4200049: 歸來聽我嗎？ 我唱你來聽我來聽我來聽我來聽我來了嗎？ 我唱你來聽我心裏的我。
+answered, seed 4200049: 我唱你來聽我來聽我來聽我來聽我來了嗎？ 我唱你來聽我心裏的我。 你說愛，
+answered, seed 4200050: 念你也在嗎？ 明年我也在， 我也念你。
+answered, seed 4200051: 誰愛。 ~我也愛你。 我問你。
+not answered, seed 4200004: 誰也問我。 ~不在， 幾年後花落。
+not answered, seed 4200005: 誰來。 我問， 誰來夢你還愛你。
+not answered, seed 4200005: 誰來夢你還愛你。 ~花開時。 我是你的。
+not answered, seed 4200005: 我愛你名字嗎？ 我來了。 我來了。
+not answered, seed 4200007: 妳也知道嗎？ 我也要我。 愛你。
+not answered, seed 4200007: 誰來。 我也你。 誰記得你。
+a line of 4+ characters returns, seed 4200017, 我的名字: ~我的名字。⏎你聽。⏎你來。我想聽。~月影。 月影。下的名字。這樣年。~我的名字。來了。 我的名字。 月影。我想念你。 一名。 ⏎我的名字。~記得來年。你說我的名
+a line of 4+ characters returns, seed 4200025, 你也來了: ~歲歲。~我來了。我來了。來了。你也來了。我愛你。~我也來了。你也來了。我也來了。總是我來了。~我也愛你。我也愛你。你也。我也是你的。我愛你。我來的。總是誰來。我
+a line of 4+ characters returns, seed 4200033, 年年花開: ~初盈盈。愛你。愛愛你。~月兒。愛如初。年年花開。~花落，明月我愛你。妳也唱了。年年唱了。年年。年年花開。愛你。~年年花開。花落紅花兒。更唱買多少年。我也愛你。我
+
+====================================================================================================
+END
+====================================================================================================
+G1 weights sha256 unchanged at the end: OK

@@ -1,0 +1,156 @@
+D66-repl | original runs/20261225-xmas-D66 | statistical headline only
+START 2026-12-25T20:51:09-0500
+START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 match=True
+START sha256 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 match=True
+START sha256 PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7 match=True
+START sha256 PREREG v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 match=True
+sha256 analyze.py 5f6b5ba7c81604a1023479b6d3f005c4074ea0ba392968d68f0bc320c99ee438
+sha256 anchor.py 5068be8edfcf20ecdb7374ba7dcb18b085a7f49b6c742d8dbc876334be752e32
+sha256 independent.py fba137d8ad65b99cc13683d8b5065bb50d961debc3289975f4e88db204363426
+torch 2.16.0+cpu threads 1 device cpu
+
+PHASE 1 | D66 weights + exact old numerical and RNG conventions
+comparison-only sha256 D66 alphabet.tsv b58ddcbbb634752ac8c383f9c541d0e4c58fc0bb0e36860387df5709439016eb
+phase 1 from weights: entries 384 sum 57330 ~ 1689 零 貓幸
+D66 seed 20261225; shuffle stream 20261225010 eligible Han 371 eighths [46, 47, 46, 47, 46, 46, 47, 46]
+anchor DEFICIT step 1, nrows=93 passes=[7, 88]
+  row 7 size=9 mean=0.672 tail=0/20000 p=0.00005
+  row 88 size=14 mean=0.439 tail=8/20000 p=0.00045
+  row 30 size=7 mean=0.528 tail=31/20000 p=0.00160
+  row 8 size=9 mean=0.425 tail=83/20000 p=0.00420
+anchor DEFICIT step 2, nrows=91 passes=[]
+  row 30 size=7 mean=0.528 tail=10/20000 p=0.00055
+  row 8 size=6 mean=0.465 tail=78/20000 p=0.00395
+  row 39 size=13 mean=0.306 tail=153/20000 p=0.00770
+  row 20 size=6 mean=0.240 tail=565/20000 p=0.02830
+anchor EXCESS step 1, nrows=93 passes=[]
+  row 59 size=23 mean=0.089 tail=165/20000 p=0.00830
+  row 44 size=10 mean=0.195 tail=203/20000 p=0.01020
+  row 46 size=19 mean=0.105 tail=236/20000 p=0.01185
+  row 36 size=7 mean=0.144 tail=277/20000 p=0.01390
+D66 alphabet.tsv (all fields except phrase): 384/384 identical at printed precision; first mismatches=[]
+class histogram: {'NONE': 2, 'WIDE': 6, 'in line': 332, 'DEFICIT likely': 10, 'DEFICIT solid': 19, 'deficit?': 11, 'EXCESS likely': 2, 'EXCESS solid': 2}
+in-line/deficit/solid-deficit/excess/doubtful/wide/by-hand = 332 29 19 4 11 6 2 N= 384
+deficit 唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸 excess 個酒杯滴
+visible losses=876.62238979 -> 876.6 -> 877; gains=37.00000000 -> 37.0 -> 37
+tag 7: 兒妳她姊妹女娘童姐 called 妳她姊妹女姐
+anchor v1, requires raw [7]: FAILED
+anchor v2, D66 actual [7, 88] then []: PASS
+Registration: v1 misread a single theme as a single unpeeled pass; D66 output lines 438-466 give [7,88] then none. Dated v2 correction frozen before writing the analysis or computing either phase.
+
+PHASE 2 | raw bytes -> independent log path sums; no input from D66 tables or anchor
+raw F32: bias identical rows=128, max rounding error=0.000984886586, T=57330 ~=1689 貓=幸=0; 376 Han
+path enumeration: 252 paths; all quantiles equal; max channel error 5.551e-16
+tail enumeration: soft 193 <= 196 <= 196 of 200, hard 197/200 matches
+S grid 633 nodes 1...20104.451370; variance multiplier 1 or 2; judged iff 95th/5th omitted quantile <=1.5
+cross-phase identical vocab/T/tags/labels=[True, True, True, True]; 382/382 signs agree on all 6 quantiles; max abs difference in 1528 channel probabilities=7.916e-14
+class histogram: {'NONE': 2, 'WIDE': 6, 'in line': 332, 'DEFICIT likely': 10, 'DEFICIT solid': 19, 'deficit?': 11, 'EXCESS likely': 2, 'EXCESS solid': 2}
+in-line/deficit/solid-deficit/excess/doubtful/wide/by-hand = 332 29 19 4 11 6 2 N= 384
+deficit 唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸 excess 個酒杯滴
+visible losses=876.62238979 -> 876.6 -> 877; gains=37.00000000 -> 37.0 -> 37
+tag 7: 兒妳她姊妹女娘童姐 called 妳她姊妹女姐
+
+Focal row 7 | place sign T S_with_T S_without_T low-tail-prob doubled-variance class; visible gap if called
+ 21 兒 543 564.8317 576.1848 0.02973786 0.02966759 in line gap=0.000
+ 29 妳 234 343.4396 346.8740 0.99999299 0.99321564 DEFICIT solid gap=112.874
+ 70 她 90 132.1291 132.1291 0.99998430 0.98369347 DEFICIT solid gap=42.129
+128 姊 19 58.0000 58.0000 1.00000000 1.00000000 DEFICIT solid gap=39.000
+139 妹 8 49.0000 49.0000 1.00000000 1.00000000 DEFICIT solid gap=41.000
+149 女 33 45.0000 46.0000 0.99202423 0.68412764 DEFICIT likely gap=13.000
+158 娘 42 43.0000 43.0000 0.02189147 0.01528155 in line gap=0.000
+322 童 12 12.0000 12.0000 0.00410542 0.00507020 in line gap=0.000
+349 姐 4 10.0000 10.0000 0.99999990 0.99825668 DEFICIT solid gap=6.000
+row 7 members=兒妳她姊妹女娘童姐, called=妳她姊妹女姐, others=兒娘童
+row 7 read=985 sum of individual posterior medians=1257
+row 7 6/9 called vs outside 23/362 (overall 29/371); called mass=254.003076/876.622390 = 254.0/876.6 = 28.98%, other=622.6 (71.02%)
+row 7 called T=388 vs omitted S total=642.0
+row 88 兒誰君人她姊妹女娘吾貓子童姐 shared with 7 兒她姊妹女娘童姐 called 她姊妹女貓姐 called overlap 她姊妹女姐 only 貓
+largest other contributions: 唱=203.6 白=94.8 青=52.2 髮=30.0 頭=29.0 老=29.0
+
+FRESH complete scans: 400000 draws per stage; raw seed=6602501 peeled seed=6602502; ties included, plus one
+0.05/96=0.000520833333 (~0.00052083) and 0.05/192=0.000260416667
+strata before: [46, 47, 46, 47, 46, 46, 47, 46] after removing all row 7 without rebucketing: [44, 46, 43, 46, 46, 46, 46, 45]
+unpeeled deficits | 371 characters 93 tests | passes at 0.05/96=[7, 88] at 0.05/192=[7]
+  row 7 n=9 兒妳她姊妹女娘童姐 mean=0.6719707 hits=5/400000 plus-one p=0.000015000
+  row 88 n=14 兒誰君人她姊妹女娘吾貓子童姐 mean=0.4392582 hits=138/400000 plus-one p=0.000347499
+  row 30 n=7 青衣絲穿戴袖繡 mean=0.5280341 hits=498/400000 plus-one p=0.001247497
+  row 8 n=9 年兒春青初妹少小童 mean=0.4246308 hits=1697/400000 plus-one p=0.004244989
+unpeeled excesses | 371 characters 93 tests | passes at 0.05/96=[] at 0.05/192=[]
+  row 59 n=23 年月聲時歲日人天點夜個朵寸句里次片分刻盞輪遍滴 mean=0.0885815 hits=3443/400000 plus-one p=0.008609978
+  row 44 n=10 暖樂喜歡酒醉杯笑火幸 mean=0.1954794 hits=4066/400000 plus-one p=0.010167475
+  row 46 n=19 歌字衣影髮絲燈金舟酒杯曲詩鈴珠價橋琴紙 mean=0.1049985 hits=5115/400000 plus-one p=0.012789968
+  row 36 n=7 雨落水雪塵淚滴 mean=0.1442346 hits=5901/400000 plus-one p=0.014754963
+  row 30 n=7 青衣絲穿戴袖繡 mean=0.0035468 hits=127918/400000 plus-one p=0.319796701
+  row 88 n=14 兒誰君人她姊妹女娘吾貓子童姐 mean=0.0004654 hits=399309/400000 plus-one p=0.998272504
+  row 7 n=9 兒妳她姊妹女娘童姐 mean=0.0000448 hits=399933/400000 plus-one p=0.999832500
+full scan complete
+peeled deficits | 362 characters 91 tests | passes at 0.05/96=[] at 0.05/192=[]
+  row 30 n=7 青衣絲穿戴袖繡 mean=0.5280341 hits=230/400000 plus-one p=0.000577499
+  row 8 n=6 年春青初少小 mean=0.4646390 hits=1570/400000 plus-one p=0.003927490
+  row 39 n=13 月明日白光星燈亮螢照珠盞火 mean=0.3062004 hits=2855/400000 plus-one p=0.007139982
+  row 20 n=6 月晚影夜夕宵 mean=0.2403200 hits=11305/400000 plus-one p=0.028264929
+  row 88 n=6 誰君人吾貓子 mean=0.1836454 hits=56166/400000 plus-one p=0.140417149
+
+COMBINATORIAL TAIL BOUNDS | exact subset counts for floor-quantized complement scores
+exact bound peeled=False row 7 [0.000011668412, 0.000011794290] (875538591..884983816 / 75034937795400) scale=8192, pass=True, fail=False
+exact bound peeled=False row 88 [0.000321341656, 0.000323116109] (387246939761602379..389385320913090340 / 1205094116366753976000) scale=8192, pass=True, fail=False
+exact bound peeled=False row 30 [0.001211704482, 0.001213786007] (275515668..275988962 / 227378599380) scale=8192, pass=False, fail=True
+exact bound peeled=True row 88 [0.140393578470, 0.140934838126] (290866961..291988341 / 2071796760) scale=8192, pass=False, fail=True
+exact bound peeled=True row 30 [0.000601126508, 0.000602407152] (117242502..117492276 / 195037983360) scale=8192, pass=False, fail=True
+
+EXACT HARD FLAGS | focused removals do not refit, remove from both universe and tag
+hard: 29 flagged 唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸, universe 371, 93 tests, passes [7, 88]
+  hard row 7 6/9 妳她姊妹女姐 exact p=0.000036635676 Bonf96=0.00351702
+  hard row 88 6/14 她姊妹女貓姐 exact p=0.000350570517 Bonf96=0.03365477
+  hard row 30 3/7 青絲繡 exact p=0.008280112922 Bonf96=0.79489084
+  hard row 6 4/10 姊妹女姐 exact p=0.009746174707 Bonf96=0.93563277
+  remove 妳 5/8 exact p=0.000313807514 nominal=True Bonf96=True
+  remove 她 5/8 exact p=0.000425009172 nominal=True Bonf96=True
+  remove 姊 5/8 exact p=0.000171043051 nominal=True Bonf96=True
+  remove 妹 5/8 exact p=0.000171043051 nominal=True Bonf96=True
+  remove 女 5/8 exact p=0.000171043051 nominal=True Bonf96=True
+  remove 姐 5/8 exact p=0.000349422668 nominal=True Bonf96=True
+  remove 姊妹姐 3/6 exact p=0.007542992402 nominal=True Bonf96=False
+  remove 妳她 4/7 exact p=0.003198138277 nominal=True Bonf96=False
+
+LOCAL | all Han, (T+0.5) <= 0.75 x median of 10 nearest other Han (same offset)
+local: 34 flagged 唱妳青白她姊久頭妹髮老識絲很小兮寸燈戲夕貓四照完情漢草換喊姐盞繡幸債, universe 376, 94 tests, passes []
+  local row 7 5/9 妳她姊妹姐 exact p=0.000537057599 Bonf96=0.05155753
+  local row 88 5/14 她姊妹貓姐 exact p=0.004690702513 Bonf96=0.45030744
+  local row 39 4/13 白燈照盞 exact p=0.013049629474 Bonf96=1.00000000
+  local row 30 3/7 青絲繡 exact p=0.016656804112 Bonf96=1.00000000
+  兒 T=543 median T=569.5 ratio=0.9535 flag=False
+  妳 T=234 median T=345.0 ratio=0.6787 flag=True
+  她 T=90 median T=132.5 ratio=0.6805 flag=True
+  姊 T=19 median T=59.0 ratio=0.3277 flag=True
+  妹 T=8 median T=47.5 ratio=0.1771 flag=True
+  女 T=33 median T=39.0 ratio=0.8481 flag=False
+  娘 T=42 median T=45.0 ratio=0.9341 flag=False
+  童 T=12 median T=12.0 ratio=1.0000 flag=False
+  姐 T=4 median T=11.0 ratio=0.3913 flag=True
+local calibration: matched pseudo-tags seed=6602503, n=4000, per-eighth sizes=[2, 1, 3, 1, 0, 0, 1, 1], synthetic perturbation applies to 6 members
+  synthetic keep=1.00 mean hits=0.8695 passed=0/4000 (0.000%) Wilson95=[-0.000%, 0.096%]
+  synthetic keep=0.75 mean hits=3.4170 passed=216/4000 (5.400%) Wilson95=[4.741%, 6.144%]
+  synthetic keep=0.50 mean hits=6.2105 passed=3787/4000 (94.675%) Wilson95=[93.935%, 95.329%]
+sensitivity only: raw id eighths 0..383 instead of D66 eligible eighths
+local-raw-id: 34 flagged 唱妳青白她姊久頭妹髮老識絲很小兮寸燈戲夕貓四照完情漢草換喊姐盞繡幸債, universe 376, 94 tests, passes [7]
+  local-raw-id row 7 5/9 妳她姊妹姐 exact p=0.000392272798 Bonf96=0.03765819
+  local-raw-id row 88 5/14 她姊妹貓姐 exact p=0.004418254969 Bonf96=0.42415248
+  local-raw-id row 39 4/13 白燈照盞 exact p=0.017972162596 Bonf96=1.00000000
+  local-raw-id row 30 3/7 青絲繡 exact p=0.019284940603 Bonf96=1.00000000
+local calibration: matched pseudo-tags seed=6602503, n=4000, per-eighth sizes=[2, 1, 2, 2, 0, 0, 1, 1], synthetic perturbation applies to 6 members
+  synthetic keep=1.00 mean hits=0.8183 passed=1/4000 (0.025%) Wilson95=[0.004%, 0.141%]
+  synthetic keep=0.75 mean hits=3.4198 passed=298/4000 (7.450%) Wilson95=[6.676%, 8.305%]
+  synthetic keep=0.50 mean hits=6.2030 passed=3783/4000 (94.575%) Wilson95=[93.829%, 95.235%]
+Fresh D66: row7=True, uniqueness-after-peeling=True, local=False, power/control=True, raw-id sensitivity=True
+
+Ritual only: stock ~, 80 new chars, 0.85, seed 20261225; poem.txt sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+END 2026-12-25T20:53:18-0500
+END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 match=True
+END sha256 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 match=True
+END sha256 PREREG.md a47d5348c11d6f6093d5f27003a53b499dc60c6bd43d8cb6985da300d97ba5b7 match=True
+END sha256 PREREG v1 prefix 4c2df461f1f0a62de539057433eac5e7d1adb2b4cd89c6994ed421019556f3e4 match=True
+elapsed seconds 128.61
+VERDICT initial v1 (mistaken target): FAILED
+VERDICT corrected v2 (actual D66 headline): PARTIALLY
+Direction from counts: UNRESOLVED. Not a replication of separate historical, lexical, swap or poem tests.

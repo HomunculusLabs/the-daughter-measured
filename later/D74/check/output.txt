@@ -1,0 +1,264 @@
+D74-v | verification of 20261225-burn-D74 | 2026-12-25
+Source verified unchanged: brief.md, index_line.txt, output.txt.
+# D74-v | evidence and interpretation audit
+
+Scope: an independent verifier of 20261225-burn-D74; not another model or an independent sample. No imports from the inspected run. No new verdict rule. My PREREG precedes opening the original results. All Python model work here uses the assigned dpy and common.load(threads=1). The weights are only read; a separate reference's projection is zeroed in memory. Evidence is assembled in output.txt from the completed local logs. The original is untouched.
+
+## Run map
+
+In this directory, run `dispatcher/dpy replay.py`, then `dispatcher/dpy ending_check.py`. The latter runs fixed.py and twostep.py serially in the same slot. collate.py only checks text, matches quoted decimals and formats logs. No NumPy is needed. The CPU torch import warned that NumPy is absent; no installation was attempted.
+
+- replay.log: literal-to-output map, hashes and receipt checks; standard generate() spot checks plus full per-seed RNG replay using released forward() on complete pages. By causality each row is a prefix law; matching the first draw and each successive draw verifies the sequence by induction. The additional bootstrap is a sensitivity check, not a replacement interval.
+- ending.log: full independent H3/H4. I grouped by exact prefix length, rebuilt keys explicitly (including the self predecessor), folded the value and output maps, crossed key states with value choices and counted marginal contributions by literal permutations. The saved endpoints, Shapley columns and donor metadata were assertions, not inputs to this calculation.
+- fixed.log: full independent H1/H2. Unnormalized vocabulary and pointer masses were merged before normalization, using the stock score routine for untouched full pages and separately calculated key halves for isolated interventions. `vok` and `pok` indicate the vocabulary-only and pointer-only KL. Dot eligibility and clause starts were scanned in strings. The exploratory patch was recalculated by rebuilding attention from the two key halves. Tests against atlas.tsv and writes.tsv cover the named scalar measurements and counts, not every descriptive string in the atlas.
+- twostep.log: verification-only sensitivity cuts on the checked tables, followed by the expected phrase count. Each hypothetical 愛 replaces a diagonal entry and value in a matrix of parallel prefix reads, with the old prefix before that point and no later text. This rechecks both choices of reader and both sources of histories without relying on the original cache utility.
+
+## Chronology, metric and control checks
+
+- Original PREREG.md predates the scripts and dated local run receipts by filesystem metadata. Its digest in preflight, staged inputs and final output agrees with the file. This supports, but does not externally prove, chronology. Staged receipts and the hashed inputs match. The addition disclosed in EXPLORATION.md is outside the verdict and labeled in the brief. I found no switch of the preregistered unit, thresholds, samples or endpoint.
+- replay.py checks all brief/index literals and source hashes. Its map gives candidate locations, not a semantic decision: notably `lowered by 0.10108` is the signed -0.10108 for 記得 in output, and `3–5` names a lag or run length, not a single value. I compared the quoted quantities to their labeled rows. D06's lag anchor and exploratory period split are in that run's output. D34's two-page function makes the same local-query/history distinction; D74's donor pool and sample are its own, not a claim to reproduce D34's exact means.
+- H1 uses raw KL from intact to edited, not entropy or post-temperature KL. Mixed copied and vocabulary weights are collapsed by token, not treated as independent distributions. Ratio of means and the two-order vocabulary allocation are appropriate to the registered tests. Grand mean, independent token means with fallback, sibling and double knockout, pointer absent, and MLP-vs-residual interventions provide distinct controls. The token mean is not an optimized predictor or a bound on what another token-only estimator can do. The wording refers to this replacement. The allocation is not the percentage of actual tokens sampled through a gate.
+- H2 indexes the first uninterrupted non-mark after the last separator before the query. It compares actual attention to position alone, then removes only the shifted half while preserving position; it swaps, contrasts with own-half removal and checks causal use by deletion and renormalization. The comparison is not matched on removed mass and does not establish intrinsically more useful values per unit of attention. No such claim is needed or made. The share of band mass is a pooled ratio on the long-prefix subset, not the fraction of periods.
+- H3 and H4 use an actual ending and an independently sampled donor suffix at the same site; two non-marks before a period need not form an entire clause. The Shapley game uses masked vocabulary log odds without the pointer. Earlier states enter through past K/V including the shifted part of the self key, while the local residual and query are recomputed from the lower heads' choices. Each source has an own-key effect at its position and a shifted-key effect one position later. The inner game splits the marginal under the same outer mixture, not eight equally weighted backgrounds. The quantity attributed to 愛 is a contextual value at that slot. A small negative 你 value is not absence of 你 information. The brief explicitly reports the input interaction, both values and their dependence on context. The title is a contrast in the closing signal, not a literal zero for attention to 你. Local pointer-on knockout and full-history knockout do not estimate the Shapley share. The brief separates them.
+- H5's pairing is across whole poems, not individual periods. Distinctness counts the prompt edge. Ending rates condition only on periods with a following draw. The per-poem rise criterion uses a point threshold and a lower bound above zero, not a lower bound above the threshold. The equivalence criterion requires the whole interval inside the band. Replaying the exact bootstrap and a longer resampling diagnostic keeps the narrow failure; there is good resolution for a decrease but not for concluding equivalence or a decrease beyond the margin. The descriptive history term switches the distribution of prefixes, not just one pointer query; it does not establish that the missed close causes a future phrase.
+- Controls and uncertainty match the scope: these are repeatable interventions on a single sampler, not a claim about training data or linguistic quality. Conditional uncertainty holds the calibration bank and sampled pairings fixed while resampling seed clusters. No formal prospective minimum-power calculation was supplied. The reported intervals separate the passing contrasts from their bars, clearly reverse the value prediction and leave the distinctness boundary unresolved. Additional subgroup comparisons and the predecessor-key intervention are descriptive; neither rescues a failed test.
+
+
+INDEPENDENT RESULT replay.log sha256 c95508250adad0163f58e7b401836bfa976ae4871a38600293d3432d98a9dcd7
+D74-v independent, D74 20261225-burn-D74, PREREG.md bee3a86588fdad8eada42a62321ddb3a46e683e86f338b08e217c14197df3bd3 model sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 sampler 0.85 raw 1.0; bootstrap 74111 2000 paired 99%
+source sha256 8a8a3d6fee01308a951c9383dd9760f49ffdc50886d11417f6e138a3ab972fc2 9b0cf17061ab260efc21bde4beb0456c6f60ea2a2661adc2a0ea7b01d266f8e0 7ad1ded3a20ca0d8013779098a584af607856405771024f7bc92473806b77dbc
+matches output PREREG.md 648dc6b8ffe01552c0064b1d6815b2a815c815725c89ebc94e841461255b9ec7
+matches output EXPLORATION.md 1e337477c1f4c3dd98637b37234439f7631fea330a3bdee2524730abcc54897a
+matches output analyze.py e2325319d5aa15ec2712c5238087e735ce36e495bfca2b0bc9ca28da58724708
+matches output core.py aefdd6add81fe39ec56309042cb3a07e513ae0e1db4d2911601d8a5c55de8068
+matches output est.py a008b07fea6e2bc4af735e17f64c7543a2a61c20ad02a23510fc7bb419a8a834
+matches output prepare.py 93c3f66d043f2ec895b28b777335947521e61ded2a146e6c36eeac2880a7ab76
+matches output behavior.py 4ce0ffd11472ea36c6584e3276654d2699bdf163dd291331f7012788fbfeac25
+matches output atlas.py 5e20eb68cc61dafcef8cb84e54bcdebe891ff882917ff5fe08cb77db098b2583
+matches output explore.py 867145b6b12e6a9315e9670121e752915cea83668920a2cd0f5062dbb846ed71
+matches output paths.py b99620f82260e4a454936fc62435f6e4c6c73bc8d1ce196d5f45878c1165f4f9
+matches output stock.txt 431f2e199d0bc69ba33acced1b8ae967ca07ebe8a7e29d7fccdc02e763d68392
+matches output cut.txt b10d74d8011c3564a127df8b09aa9f70b2d36da6009a006ab4f38aca7f734707
+matches output calibration.txt a875a4811c0f4025f76157a9a80e412dbd33d9dd6cc0692358ca07769b8fd9d3
+matches output poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+matches output preflight.txt ad4118d543916e388429811d73f02068cb91c1b4a52173ad7a249be007b8839b
+matches output atlas.tsv e0392e62497d29d431f4a572e41025a2a678e2fbd9343f9beff03d096d4a1f0e
+matches output contexts.tsv 250f9130a0a8f219d73f8b4e07c070741aa2d9acd50e4566b414917106ff090a
+matches output endings.tsv 89a1b7f33aa33ce8d34dfa3964f271a340bc74c56f779e4c110accc41800fe82
+matches output writes.tsv 5113bb6a73e2b530795b9f641dbb708ac883f1fcb133f46fb472428e3fa586e2
+local mtime ordering plausible; not an external timestamp. Staged receipts present byte-for-byte.
+Literal map: D74 brief.md line -> tokens @ original output lines (exclude alphanumeric tags in decimal parsing)
+2 1@1,2,3
+3 D74@1,475,485
+4 20261225@1,17 D74@1,475,485
+6 D74@1,475,485 L1H0@1,57,59
+10 3/5@474 L1H0@1,57,59
+12 2048@15,16,174 80@3,14,28 0.85@3,35 256@2,14,18 L1H0@1,57,59 99%@33,92,178 2000@33
+14 H2@263,294,298
+16 163840@165,316 0.42365@213,316 0.07050@208 0.00136@211 D06@1,12,313 3@14,18,22 5@2,18,21 20@12,29,317 0.77171@313
+18 15606@264,332 3@14,18,22 5@2,18,21
+22 0.46551@266
+23 0.02908@270
+24 0.05774@276
+25 0.38172@279
+26 0.04544@133,282
+28 0.07097@286 0.02518@289 0.04579@297,333 0.04427@297 0.04748@297 0.03085@287,376
+30 H3@22,35,88 H4@35,77,89
+32 2415@36,319,441 1211@36 0.64208@40,442 0.26375@41 1.83511@42
+34 D34@1 0.38846@55 L0H0@55 0.24296@56 L0H1@56 0.35389@57 0.33990@57 0.36650@57 L1H0@1,57,59 0.01469@58,206 L1H1@58,202
+36 L1H0@1,57,59
+40 0.69683@60 0.65957@60 0.73261@60
+41 -0.01791@61 -0.02180@61 -0.01413@61
+42 -0.02950@67 -0.03480@67 -0.02437@67
+43 L1H0@1,57,59 0.64942@57 0.61023@57 0.68720@57
+45 0.70738@83,133 -0.02194@83 0.22851@47 0.82188@48
+47 L1H0@1,57,59 0.53261@49,319 0.41891@51 0.20258@50 0.20441@52 0.00131@318,356 -0.00030@337,341,356 0.00296@356 -0.11709@319,358 0.01249@320,359
+49 H1@164,255,261
+51 0.12078@183,316 0.15374@185 0.07684@179,316 0.07138@200 0.06358@201 0.82748@256 0.81923@256 0.83533@256 L1H1@58,202 0.03105@202 0.10546@203
+53 0.71968@258 0.71500@258 0.72376@258 H1@164,255,261 0.40@261 0.50@88,89,261 0.07925@182 0.08107@195 0.00473@196
+55 0.047924@407 0.30006@423 0.22080@372 0.14588@374 0.10108@375
+57 H5@91,107,474
+61 1.46533@105 1.66602@105
+62 0.52215@101 0.42085@101
+63 0.20949@102 0.21402@102
+64 0.68434@93 0.66107@93
+65 4.21063@94 4.09577@94
+66 0.25575@96,187 0.25833@96
+68 0.20068@105 0.09473@105 0.32227@105 -0.02327@93 -0.03047@93 -0.01584@93 0.030@107
+70 79@108 0.19113@124 0.14806@125 0.09208@125 0.20808@125 0.02031@126,308 0.02276@127
+76 H4@35,77,89 0.79112@85,458 0.23242@86,466 0.10834@447 0.81564@443 0.52064@447 0.78493@443 0.02840@456 0.26429@448
+78 D06@1,12,313 4/4@8,11 384@3,388 381@405
+brief.md tokens incl labels 151 missing 0
+Literal map: D74 index_line.txt line -> tokens @ original output lines (exclude alphanumeric tags in decimal parsing)
+1 D74@1,475,485 L1H0@1,57,59 3/5@474 3@14,18,22 5@2,18,21 0.46551@266 0.05774@276 L1H0@1,57,59 0.35389@57 0.69683@60 -0.01791@61 1.46533@105 1.66602@105 0.52215@101 0.42085@101
+index_line.txt tokens incl labels 15 missing 0
+Static audit passed elapsed 2.1s
+D74-v stock generate stock 4/4 indices [0, 317, 1024, 2047]
+D74-v stock generate cut 4/4 indices [0, 317, 1024, 2047]
+D06 seed 1..20 distinct raw entropy KL lag one at t>=20 0.693 4.295 0.081 40.8% ritual poem verified elapsed 46.9s
+Full teacher-forced RNG replay PASS calibration 256 pages 80 draws 20480 tokens elapsed 54.0s
+Full teacher-forced RNG replay PASS stock 2048 pages 80 draws 163840 tokens elapsed 137.8s
+Full teacher-forced RNG replay PASS cut 2048 pages 80 draws 163840 tokens elapsed 189.4s
+distinct 0.68434 0.66107 -0.02327 [-0.03047, -0.01584]
+愛你 1.46533 1.66602 0.20068 [0.09473, 0.32227]
+~|愛你。 0.52215 0.42085 -0.10131 [-0.13273, -0.06534]
+~|other。 0.20949 0.21402 0.00453 [-0.00606, 0.01485]
+raw bits 4.21063 4.09577 -0.11487 [-0.14152, -0.08818]
+raw copy budget 0.25575 0.25833 0.00258 [-0.00310, 0.00815]
+H5 distinct within ±0.030 AND rise >=0.15, lower bound positive: False
+Verifier diagnostic only seed 747495, extended bootstrap 40000 distinct interval -0.030737 -0.015662 replicate lower bounds above -0.030 0 of 20 range -0.031469757080078126 -0.030096984863281252
+observed SD paired distinct/phrase and standard error 0.1329569040010728 2.0516676219021153 0.0029379602632727308 0.045335877755870724
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 197.3s
+REPLAY COMPLETE
+
+
+INDEPENDENT RESULT ending.log sha256 d3715faa9112bd4ca2fc52aed539864d776866d5f9d99347e95553c58a89096c
+D74-v independent, D74 20261225-burn-D74, PREREG.md bee3a86588fdad8eada42a62321ddb3a46e683e86f338b08e217c14197df3bd3 model sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 sampler 0.85 raw 1.0; bootstrap 74111 2000 paired 99%
+H3/H4 愛你。 sites 2415 poems 1211 donor pool 2989 seed 74222
+recomputed through t 10 sites 143 elapsed 5.0s
+recomputed through t 20 sites 449 elapsed 16.4s
+recomputed through t 30 sites 748 elapsed 30.3s
+recomputed through t 40 sites 1081 elapsed 53.8s
+recomputed through t 50 sites 1418 elapsed 86.0s
+recomputed through t 60 sites 1774 elapsed 106.4s
+recomputed through t 70 sites 2135 elapsed 180.7s
+recomputed through t 79 sites 2415 elapsed 208.5s
+D34-style game using exact-length prefixes; 16 outer and 64 inner states, explicit permutation coefficients. All endpoints and Shapley sum checks PASS.
+endings.tsv all donor draws, metadata and 96600 numeric entries PASS, max absolute discrepancy vs rounded TSV 5.000009295486052e-10
+P(~) actual 0.64208 [0.63123, 0.65345]
+P(~) donor 0.26375 [0.25527, 0.27212]
+log odds gain 1.83511 [1.79036, 1.88102]
+restoring 你 alone 0.22851 [0.21158, 0.24646]
+interaction 0.82188 [0.80162, 0.84196]
+mixed actual 0.53261 [0.51972, 0.54502]
+mixed actual local cut 0.41891 [0.40916, 0.42822]
+mixed donor 0.20258 [0.19484, 0.21003]
+mixed donor local cut 0.20441 [0.19719, 0.21130]
+L0H0 nats 0.71287 [0.69946, 0.72599] share 0.38846 [0.37951, 0.39789]
+L0H1 nats 0.44586 [0.43318, 0.45883] share 0.24296 [0.23459, 0.25151]
+L1H0 nats 0.64942 [0.61023, 0.68720] share 0.35389 [0.33990, 0.36650]
+L1H1 nats 0.02696 [0.02215, 0.03142] share 0.01469 [0.01222, 0.01697]
+V2(愛) 0.69683 [0.65957, 0.73261]
+V1(你) -0.01791 [-0.02180, -0.01413]
+sum K -0.02950 [-0.03480, -0.02437]
+V1 - half head -0.34262 [-0.36073, -0.32417]
+V1 - V2 -0.71475 [-0.75005, -0.67802]
+actual attention 愛 0.44989 [0.43087, 0.46724]
+actual attention 你 0.04469 [0.04293, 0.04653]
+neither matches 2208 V2 V1 and attentions 0.70738 -0.02194 0.44842 0.04483
+mark 愛你。 940 V2 V1 and attentions 1.31368 -0.01173 0.79112 0.03670
+nonmark 愛你。 1475 V2 V1 and attentions 0.30372 -0.02185 0.23242 0.04978
+H3 gain >0.50 and share >=0.20, positive lower bounds: True H4 majority V1, V1>V2 both positive lower bounds: False
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 209.4s
+ENDING COMPLETE
+
+
+INDEPENDENT RESULT fixed.log sha256 a843cdbe7b591670467181daa2f0af48a45c3642f12d03abbed0ca7a992f7a91
+D74-v independent, D74 20261225-burn-D74, PREREG.md bee3a86588fdad8eada42a62321ddb3a46e683e86f338b08e217c14197df3bd3 model sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 sampler 0.85 raw 1.0; bootstrap 74111 2000 paired 99%
+calibration 256 missing current token, grand mean fallback sites 457 elapsed 212.1s
+max error independent intact & zero vs released forward 7.105427357601002e-15
+re-read 24 stock poems elapsed 214.5s
+re-read 264 stock poems elapsed 262.6s
+re-read 504 stock poems elapsed 295.6s
+re-read 744 stock poems elapsed 311.2s
+re-read 984 stock poems elapsed 349.3s
+re-read 1224 stock poems elapsed 379.4s
+re-read 1464 stock poems elapsed 408.8s
+re-read 1704 stock poems elapsed 431.6s
+re-read 1944 stock poems elapsed 466.5s
+steps 163840 band at 。, t>=20, 3–5 back mass on current first 0.77171
+zero 0.07684 [0.07583, 0.07779]
+vok 0.05128 [0.05049, 0.05200]
+pok 0.01752 [0.01713, 0.01798]
+grand 0.07138 [0.07037, 0.07236]
+query 0.06358 [0.06252, 0.06462]
+pointerOff 0.07925 [0.07825, 0.08026]
+direct 0.08107 [0.07997, 0.08209]
+mlp 0.00473 [0.00465, 0.00481]
+other 0.03105 [0.03042, 0.03163]
+both 0.10546 [0.10415, 0.10680]
+lag1Cut 0.07050 [0.06958, 0.07150]
+lag6+Cut 0.00136 [0.00130, 0.00141]
+lag1 0.42365 [0.42122, 0.42620]
+tv 0.12078 [0.11974, 0.12171]
+flip 0.15374 [0.15103, 0.15656]
+query/zero 0.82748 [0.81923, 0.83533] vocabulary share 0.71968 [0.71500, 0.72376]
+H1 lower bounds >0.40 and >0.50: True
+H2 isolated at period: 3–5 characters since a mark, 15606 sites, 2039 poems
+normal 0.46551 [0.46022, 0.47085]
+position 0.02908 [0.02878, 0.02938]
+noPredecessor 0.05774 [0.05677, 0.05874]
+noOwn 0.38172 [0.37585, 0.38801]
+swapPredecessor 0.04544 [0.04466, 0.04619]
+cutFirstTV 0.07097 [0.06953, 0.07236]
+cutSecondTV 0.02518 [0.02425, 0.02616]
+cutFirstDelta~ 0.03085 [0.02953, 0.03218]
+H2 first-pos 0.43643 [0.43117, 0.44176] first-noPrev 0.40777 [0.40282, 0.41287] first-second TV 0.04579 [0.04427, 0.04748]
+H2 >=0.10 and >=0.05, TV first larger, positive lower bounds: True
+exploratory, pointer absent, at t−2 swap shifted key alone, full score recomputation
+愛你。 2415 non-mark and 。 attention,P(~), ΔP(~) 0.10834 0.52064 0.81564 0.78493 0.26429
+other endings 23396 non-mark and 。 attention,P(~), ΔP(~) 0.08702 0.26040 0.72331 0.28880 0.02840
+global cut Δ~ 。 27992 0.00131 [-0.00030, 0.00296]
+global cut Δ~ 愛你。 2415 -0.11709 [-0.12351, -0.11020]
+global cut Δ~ other。 25577 0.01249 [0.01106, 0.01397]
+largest mean absolute output mover 。 0.047924 sign share ~。，？！⏎␣ 0.30006
+atlas.tsv and writes.tsv 384 IDs 381 observed queries. deviations on tested scalar columns 3.7499994220979715e-09
+first-half n>=300 一年 393 0.22788 held-out n TV d。 453 0.22080 0.03529
+first-half n>=300 我的 925 0.19801 held-out n TV d。 1002 0.19762 0.03566
+first-half n>=300 我來 471 0.19474 held-out n TV d。 498 0.20641 0.14588
+first-half n>=300 記得 313 0.17351 held-out n TV d。 291 0.19223 -0.10108
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 478.3s
+FIXED COMPLETE
+
+
+INDEPENDENT RESULT twostep.log sha256 5fcf401f06ffcafde7943aec0591a69926edb8c7872e84559a996d2939d03e65
+D74-v independent, D74 20261225-burn-D74, PREREG.md bee3a86588fdad8eada42a62321ddb3a46e683e86f338b08e217c14197df3bd3 model sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 sampler 0.85 raw 1.0; bootstrap 74111 2000 paired 99%
+D74-v descriptive sensitivity, post hoc; not preregistered tests or additional gates.
+minimum aux frequency 1 steps 163383 mean replacement / zero, vocab share 0.82696 0.71954
+minimum aux frequency 100 steps 126077 mean replacement / zero, vocab share 0.81775 0.70808
+minimum aux frequency 500 steps 88040 mean replacement / zero, vocab share 0.82725 0.70121
+Gain, L1H0 nats, V2, V1, attention at 愛, attention at 你, change in local closure P
+all sites 2415 1.83511 0.64942 0.69683 -0.01791 0.44989 0.04469 -0.11371
+equal poem 1211 1.86433 0.66033 0.70710 -0.01760 0.45692 0.04514 -0.11560
+first eligible/poem 1211 1.91382 0.64504 0.69441 -0.01837 0.45700 0.04565 -0.11376
+single eligible only 594 1.89104 0.67222 0.72029 -0.01782 0.46917 0.04492 -0.11979
+donor ending in 你 178 1.43072 0.69568 0.67957 0.03219 0.45724 0.04509 -0.11472
+Why the heading is an average contrast, not exclusivity: sites with more weight on 你 than 愛 108 of 2415 sites V1 > V2 33 sites where a local cut raises closure probability 436
+The V1 term is contextual; even unchanged terminal identity need not imply zero. D74 explicitly describes values as contextualized.
+stock block 0 max discrepancy 1.2212453270876722e-15 elapsed 483.3s
+stock block 24 max discrepancy 1.3877787807814457e-15 elapsed 542.0s
+stock block 48 max discrepancy 2.886579864025407e-15 elapsed 606.0s
+stock block 72 max discrepancy 2.886579864025407e-15 elapsed 653.4s
+cut block 0 max discrepancy 2.886579864025407e-15 elapsed 669.6s
+cut block 24 max discrepancy 2.886579864025407e-15 elapsed 703.2s
+cut block 48 max discrepancy 2.886579864025407e-15 elapsed 709.5s
+cut block 72 max discrepancy 2.886579864025407e-15 elapsed 743.0s
+79 possible starts per poem, 161792 per arm; forced vs exact stock, in-memory cut & natural controls 2.886579864025407e-15
+mixed expected 000 1.46738 [1.41635, 1.51534]
+mixed expected 001 1.62606 [1.56864, 1.68513]
+mixed expected 010 1.49309 [1.44544, 1.54115]
+mixed expected 011 1.63563 [1.58077, 1.69324]
+mixed expected 100 1.48994 [1.43955, 1.53993]
+mixed expected 101 1.64368 [1.58757, 1.70158]
+mixed expected 110 1.52115 [1.47205, 1.57006]
+mixed expected 111 1.65851 [1.60309, 1.71545]
+expected change 0.19113 [0.13462, 0.25074]
+page 0.14806 [0.09208, 0.20808]
+choose 愛 0.02031 [0.01483, 0.02651]
+complete 你 0.02276 [0.01915, 0.02601]
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 763.4s
+TWOSTEP COMPLETE
+
+RECHECK, D74 quoted decimals vs independent measurements or declared settings/bars (excluding any crosswalk):
+brief.md occurrences 106; missing 0 []
+index_line.txt occurrences 9; missing 0 []
+VERIFIED D74 PARTIALLY SUPPORTED 3/5 H1 H2 H3 H4 H5 = 1 1 1 0 0
+All comparisons complete. No changes to the source.
+Verifier file digests:
+basis.py 57575ac92be7ad99c3ac2db4116a9a2b77780e7a9b13439ab22e60bc6f251035
+collate.py fafa377a5e9871ce90a91bdba47eaec4e96ffd631f11b06f6d3c22e579a60ab9
+ending_check.py 7f1225047fa4b87d2cfe464e35895e6ecad55a6d0cfc82e26a734f4dcb2a0bc9
+fixed.py 2cd41f1fa56a9c2840bbed0059f3299648e6f58d45006011564477fa3547883c
+replay.py 866f713c1221cabe296c2a4aaa9b4d9e7f190092b0c353a63e99d5bd23fce2e4
+sensitivity.py 5776991d752c97617e5186dfc3dfb0e29ba1ebeea5ec9fac66e47eca75e3a457
+twostep.py b8a57026847f626fe8ae5fb3537292ab8b36b274c88f58f68e82ade468e5b0fd

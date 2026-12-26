@@ -1,0 +1,16 @@
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+D73 L0H1 | torch 2.16.0+cpu threads 1 nice 15 EIM-1 {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+verified mean TV +0.0943205
+verified mean KL +0.0385307
+verified mean stock.lag1 +0.1378630
+verified mean pos.lag1 +0.1413587
+verified mean stock.oldmass +0.6748017
+verified mean full.off +0.0026140
+verified mean semantic.off +0.0024878
+verified mean full.swap +0.0042168
+verified mean advantage.swap +0.0037749
+pair table: indices, sums and spot checks OK 147456 max absolute error 9.7e-09
+stock V-zero vs cluster ledger; direct TV,lag1,Python-set echo maximum deviations 4.203581926986999e-14 4.360400929215302e-14 4.631711680858075e-16
+last paired stock + ablated seed independently verified via generate() 730260535
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+VERIFY PASS

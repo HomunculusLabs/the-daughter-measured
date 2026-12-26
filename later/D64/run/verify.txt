@@ -1,0 +1,93 @@
+PASS  file PREREG.md exists & non-empty
+PASS  file analyze.py exists & non-empty
+PASS  file output.txt exists & non-empty
+PASS  file index_line.txt exists & non-empty
+PASS  file poem.txt exists & non-empty
+PASS  weights sha256 matches expected
+PASS  output.txt records pre-run weights sha256 OK
+PASS  output.txt records post-run weights sha256 unchanged
+PASS  PREREG.md sha256 matches frozen digest
+PASS  output.txt records frozen PREREG.md sha256
+PASS  output.txt records post-run PREREG.md unchanged
+PASS  zero PREREG deviations recorded
+PASS  Gate 2 sound-sheet inversion OK
+PASS  Gate 3 all 24 prime pairs OK
+PASS  Gate 4 18/18 spot checks OK
+PASS  Gate 5 1910 sequences 0 unk OK
+PASS  parsed Phase 1 T1 block from output.txt
+PASS  Phase 1 T1 R exact fraction (175/2729 = 6.41%)
+PASS  Phase 1 T1 C exact fraction (127/2682 = 4.74%)
+PASS  Phase 1 T1 R-C exact (+1.68 pp, CI > 0)
+PASS  Phase 1 T1 fails D48 bar (R < 8.5%, p > 0.01, R-U < +2.0)
+PASS  parsed Phase 2 E1 block from output.txt
+PASS  Phase 2 E1 R exact fraction (177/2684 = 6.59%)
+PASS  Phase 2 E1 C exact fraction (179/2728 = 6.56%)
+PASS  Phase 2 E1 R-C collapse (+0.03 pp, |D|<=0.50, CI straddles 0)
+PASS  Phase 2 collapse drop >= +1.00 pp (+1.64 pp)
+PASS  Phase 2 E1 null holds (R < 8.5%, p > 0.01)
+PASS  parsed Phase 2b fresh-seed block from output.txt
+PASS  Phase 2b fresh-seed arithmetic & null CI straddles 0
+PASS  parsed Phase 2c Cx block from output.txt
+PASS  Phase 2c Cx arithmetic & null CI straddles 0
+PASS  verdict line is REPLICATED
+PASS  index_line number +0.03 in output.txt
+PASS  index_line number +0.10 in output.txt
+PASS  index_line number +0.39 in output.txt
+PASS  index_line number +1.35 in output.txt
+PASS  index_line number +1.38 in output.txt
+PASS  index_line number +1.61 in output.txt
+PASS  index_line number +1.64 in output.txt
+PASS  index_line number +1.68 in output.txt
+PASS  index_line number +2.89 in output.txt
+PASS  index_line number -0.08 in output.txt
+PASS  index_line number -1.09 in output.txt
+PASS  index_line number -1.40 in output.txt
+PASS  index_line number -1.66 in output.txt
+PASS  index_line number 0.0000 in output.txt
+PASS  index_line number 0.01 in output.txt
+PASS  index_line number 0.1199 in output.txt
+PASS  index_line number 0.1399 in output.txt
+PASS  index_line number 0.2044 in output.txt
+PASS  index_line number 0.85 in output.txt
+PASS  index_line number 10 in output.txt
+PASS  index_line number 100 in output.txt
+PASS  index_line number 127 in output.txt
+PASS  index_line number 171 in output.txt
+PASS  index_line number 175 in output.txt
+PASS  index_line number 177 in output.txt
+PASS  index_line number 179 in output.txt
+PASS  index_line number 181 in output.txt
+PASS  index_line number 197 in output.txt
+PASS  index_line number 2332 in output.txt
+PASS  index_line number 24 in output.txt
+PASS  index_line number 2584 in output.txt
+PASS  index_line number 2643 in output.txt
+PASS  index_line number 2673 in output.txt
+PASS  index_line number 2682 in output.txt
+PASS  index_line number 2684 in output.txt
+PASS  index_line number 2715 in output.txt
+PASS  index_line number 2728 in output.txt
+PASS  index_line number 2729 in output.txt
+PASS  index_line number 4.74% in output.txt
+PASS  index_line number 480000 in output.txt
+PASS  index_line number 6.41% in output.txt
+PASS  index_line number 6.56% in output.txt
+PASS  index_line number 6.59% in output.txt
+PASS  index_line number 6.62% in output.txt
+PASS  index_line number 6.67% in output.txt
+PASS  index_line number 6.70% in output.txt
+PASS  index_line number 6.77% in output.txt
+PASS  index_line number 640000 in output.txt
+PASS  index_line number 8.45% in output.txt
+PASS  index_line number 8.5% in output.txt
+PASS  index_line number 80 in output.txt
+      51 distinct index_line number tokens checked
+PASS  index_line contains PREREG sha256
+PASS  index_line contains REPLICATED
+PASS  poem.txt matches stock Daughter seed 20261225 verbatim
+PASS  live spot match: 100-a R seed 4801
+PASS  live spot match: 100-a C seed 4801
+PASS  live spot match: 103-a R seed 480300
+PASS  live spot match: 114-c C seed 482309
+PASS  no bytecode/__pycache__ in run dir
+ALL PASS

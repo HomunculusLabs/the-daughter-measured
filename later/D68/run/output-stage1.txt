@@ -1,0 +1,12 @@
+D68 — THE FURNISHED DAUGHTER. FORK EXPERIMENT: everything named "fork" comes from the edited copy in ~/Projects/daughter-furnished/,
+everything named "stock" from the original weights.
+gate 1. original weights sha256 7a1e5c2a1074...6ba90: OK
+        fork weights sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff: OK
+gate 5. PREREG.md above 'Deviations' is the registered text: OK
+gate 3. in memory the two models differ in ['bias'] only, in 16 of 384 columns, the 16 of PREREG.md: OK
+gate 4. stock: the batched writer gives generate() on 20 of 20 seeds: OK
+gate 4. fork: the batched writer gives generate() on 20 of 20 seeds: OK
+stock-poems.jsonl.gz written: 40,000 poems, 2199 of them written again in double precision, 155 s, sha256 d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+fork-poems.jsonl.gz written: 40,000 poems, 2232 of them written again in double precision, 174 s, sha256 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d
+exit 0
+Fri Dec 25 01:40:30 PM EST 2026

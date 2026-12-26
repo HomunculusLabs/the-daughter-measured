@@ -1,0 +1,573 @@
+
+==============================================================================================================
+GATES
+==============================================================================================================
+D51 — line-end sound geometry, conditional (run 20261225-wave7-D51)
+G1 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: OK
+G2 batched generator equals stock generate() on 12 of the fresh seeds: OK
+G2 and on D15's 400 stock poems, seeds 1..400: OK
+   D15's 400 poems: 6091 lines, 4291 neighbours, 757 with the same character
+G3 D15, lines, neighbours, same character: OK
+   D15's 400 poems: 3168 pairs, 0.0616 rhyme, +0.0033 above chance
+G3 D15, neighbouring line-ends: OK
+   lines two apart: 2356 pairs, 0.0615 rhyme, +0.0029 above chance
+G3 D15, lines two apart: OK
+   stanza ends: 927 pairs, 0.0658 rhyme, +0.0082 above chance
+G3 D15, stanza ends: OK
+   its 1,600 fresh poems: 12672 pairs, 0.0656 rhyme, +0.0069 above chance
+G3 D15, its 1,600 fresh poems: OK
+   D28's 4,000 poems: 31,785 pairs, 6.05% rhyme, 5.71% by chance
+G3 D28: OK
+   D15's swap: 400 slots, 116 characters, boost for rhymes 1.008, for itself 3.941
+G3 D15, swap: OK
+G4 rows read from the weights file agree with D15's sheet: OK  372 of 372; without a row of their own: 兒而耳二
+G5 a poem written by hand, 23 pockets: OK
+D42's sets have 20000 poems each: OK
+
+==============================================================================================================
+CORPUS
+==============================================================================================================
+FRESH: seeds 5100001..5110000; REUSED: D42's stock poems, seeds 4200001..4220000; OFF: D42's, same seeds, pointer cut; prompt ~, 80 characters, temperature 0.85
+FRESH: 10000 poems, 150117 complete lines (15.0 per poem), 45079 stanzas with a complete line, 37166 of them closed; 105038 neighbouring lines, 17298 end on the same character; 79390 pairs of different characters, each once per poem
+ALL = FRESH + REUSED: 30000 poems, 450711 complete lines (15.0 per poem), 134293 stanzas with a complete line, 110589 of them closed; 316418 neighbouring lines, 52375 end on the same character; 238701 pairs of different characters, each once per poem
+OFF: 20000 poems, 283651 complete lines (14.2 per poem), 96548 stanzas with a complete line, 81851 of them closed; 187103 neighbouring lines, 12331 end on the same character; 166467 pairs of different characters, each once per poem
+
+==============================================================================================================
+ALL NEIGHBOURING LINES TOGETHER — D15's picture on new poems
+==============================================================================================================
+classes  all 30,000   238701 pairs  6.27% rhyme  5.74% by chance  tilt 1.09 [1.08, 1.11]
+classes  fresh         79390 pairs  6.29% rhyme  5.74% by chance  tilt 1.10
+classes  reused       159311 pairs  6.25% rhyme  5.74% by chance  tilt 1.09
+classes  without particles 159047 pairs  5.64% rhyme  5.44% by chance  tilt 1.04 [1.02, 1.06]
+classes  neighbour 6.26%, line-ends three or more lines away in the same poem 5.98%: ratio 1.05 [1.03, 1.06]
+classes  rows shuffled: tilt 0.93 to 1.08 in 95% of 2000 shuffles; as high as hers in 0.0170
+rows     all 30,000   238701 pairs  7.68% rhyme  7.14% by chance  tilt 1.08 [1.06, 1.09]
+rows     fresh         79390 pairs  7.63% rhyme  7.13% by chance  tilt 1.07
+rows     reused       159311 pairs  7.70% rhyme  7.14% by chance  tilt 1.08
+rows     without particles 159047 pairs  5.37% rhyme  5.18% by chance  tilt 1.04 [1.02, 1.06]
+rows     neighbour 7.68%, line-ends three or more lines away in the same poem 7.22%: ratio 1.06 [1.05, 1.08]
+rows     rows shuffled: tilt 0.92 to 1.09 in 95% of 2000 shuffles; as high as hers in 0.0485
+
+==============================================================================================================
+THE 23 POCKETS
+==============================================================================================================
+G6 placebo: second ends really dealt out again, 200 times, average rate equals the computed chance: OK  largest gap 2.71 standard errors (d1 rows)
+pairs, rhyme, chance and tilt on all 30000 poems; [ ] = 95% for all 46 lines of the table at once (3.18 standard errors); shuffled = tilt in 95% of 2000 shuffles of the rhyme labels; p all = after correction for the whole table
+
+classes  pocket                                   pairs   rhyme  chance   tilt                fresh reused      shuffled     z   p one   p all
+         a1 lines 1 and 2                         80450   6.09%   5.61%   1.08 [1.04, 1.13]    1.08   1.09    0.93-1.09  +2.1  0.0300  0.1419
+         a2 lines 2 and 3                         52815   6.30%   5.72%   1.10 [1.05, 1.16]    1.11   1.10    0.92-1.10  +2.2  0.0250  0.1244
+         a3 lines 3 and 4                         34843   6.23%   5.75%   1.08 [1.02, 1.15]    1.08   1.08    0.91-1.10  +1.7  0.0585  0.2549
+         a4 later lines                           84709   6.40%   5.88%   1.09 [1.05, 1.13]    1.09   1.09    0.92-1.10  +2.0  0.0375  0.1704
+         a5 last two lines of a closed stanza     40371   5.69%   5.48%   1.04 [0.97, 1.11]    1.04   1.04    0.89-1.12  +0.8  0.2269  0.6537
+         b1 after a repeated end                  25203   6.47%   5.61%   1.15 [1.07, 1.24]    1.21   1.12    0.87-1.14  +2.1  0.0155  0.1384
+         b2 after a rhyme                          9137   6.47%   5.28%   1.22 [1.08, 1.39]    1.22   1.23    0.88-1.27  +1.8  0.0555  0.2059
+         b3 after neither                        131142   6.29%   5.87%   1.07 [1.04, 1.11]    1.07   1.07    0.92-1.10  +1.7  0.0650  0.2499
+         c2 stanza of 2 lines                     24223   5.72%   5.55%   1.03 [0.95, 1.12]    1.05   1.02    0.91-1.10  +0.7  0.2169  0.6837
+         c3 stanza of 3 lines                     29567   6.15%   5.60%   1.10 [1.02, 1.18]    1.08   1.10    0.91-1.10  +2.0  0.0360  0.1774
+         c4 stanza of 4 lines                     25772   6.07%   5.72%   1.06 [0.98, 1.14]    1.05   1.07    0.91-1.10  +1.3  0.1034  0.4053
+         c5 stanza of 5-6 lines                   37331   6.05%   5.65%   1.07 [1.01, 1.14]    1.12   1.05    0.91-1.10  +1.5  0.0685  0.3063
+         c7 stanza of 7+ lines                    50216   6.32%   5.81%   1.09 [1.04, 1.14]    1.08   1.09    0.92-1.09  +2.0  0.0375  0.1784
+         d1 first stanza                          37070   6.34%   5.77%   1.10 [1.03, 1.16]    1.08   1.11    0.91-1.10  +2.0  0.0300  0.1574
+         d2 middle stanzas                        70458   5.96%   5.57%   1.07 [1.02, 1.12]    1.07   1.07    0.92-1.09  +1.6  0.0670  0.2694
+         d3 final stanza                          45265   6.10%   5.66%   1.08 [1.02, 1.14]    1.12   1.06    0.92-1.09  +1.8  0.0520  0.2104
+         d4 open tail                             75155   6.55%   5.95%   1.10 [1.06, 1.15]    1.11   1.10    0.93-1.09  +2.5  0.0115  0.0735
+         e1 every second line                     74185   6.15%   5.79%   1.06 [1.02, 1.11]    1.08   1.06    0.92-1.08  +1.7  0.0600  0.2594
+         e2 lines set with breaks                 24123   6.18%   5.77%   1.07 [0.99, 1.15]    1.05   1.08    0.93-1.08  +1.8  0.0400  0.2089
+         e3 equally long lines                    32416   6.91%   6.23%   1.11 [1.04, 1.18]    1.09   1.12    0.90-1.15  +1.8  0.0680  0.2179
+         e4 couplets (comma in both)               2306   6.33%   6.19%   1.02 [0.81, 1.30]    0.98   1.04    0.83-1.15  +0.4  0.3623  0.8376
+         e5 stanza end to stanza end              67710   5.70%   5.51%   1.03 [0.99, 1.08]    1.05   1.03    0.92-1.09  +0.9  0.2109  0.6152
+         e6 across a ~                            90921   5.81%   5.44%   1.07 [1.03, 1.11]    1.07   1.07    0.93-1.07  +1.9  0.0310  0.1889
+
+rows     pocket                                   pairs   rhyme  chance   tilt                fresh reused      shuffled     z   p one   p all
+         a1 lines 1 and 2                         80450   6.84%   6.36%   1.08 [1.03, 1.12]    1.05   1.09    0.92-1.10  +1.7  0.0535  0.2429
+         a2 lines 2 and 3                         52815   7.70%   7.12%   1.08 [1.04, 1.13]    1.11   1.07    0.91-1.12  +1.6  0.0645  0.2799
+         a3 lines 3 and 4                         34843   7.78%   7.47%   1.04 [0.99, 1.10]    1.03   1.05    0.90-1.11  +0.9  0.2034  0.6312
+         a4 later lines                           84709   8.41%   7.88%   1.07 [1.03, 1.10]    1.07   1.07    0.91-1.11  +1.5  0.0870  0.3458
+         a5 last two lines of a closed stanza     40371   6.76%   6.77%   1.00 [0.94, 1.06]    1.00   1.00    0.89-1.13  +0.2  0.3968  0.9115
+         b1 after a repeated end                  25203   8.01%   7.35%   1.09 [1.02, 1.16]    1.14   1.06    0.85-1.15  +1.3  0.1119  0.4358
+         b2 after a rhyme                         11345  11.94%   9.85%   1.21 [1.14, 1.29]    1.22   1.21    0.85-1.33  +1.5  0.0710  0.3088
+         b3 after neither                        128934   7.74%   7.35%   1.05 [1.02, 1.08]    1.05   1.06    0.91-1.11  +1.2  0.1234  0.4543
+         c2 stanza of 2 lines                     24223   6.12%   6.05%   1.01 [0.94, 1.09]    1.00   1.02    0.90-1.11  +0.3  0.3458  0.8506
+         c3 stanza of 3 lines                     29567   6.89%   6.48%   1.06 [1.00, 1.13]    1.03   1.08    0.90-1.12  +1.2  0.1244  0.4538
+         c4 stanza of 4 lines                     25772   7.10%   6.75%   1.05 [0.98, 1.12]    1.05   1.05    0.90-1.11  +1.0  0.1544  0.5417
+         c5 stanza of 5-6 lines                   37331   7.42%   7.02%   1.06 [1.00, 1.12]    1.09   1.04    0.90-1.11  +1.2  0.1279  0.4863
+         c7 stanza of 7+ lines                    50216   7.99%   7.46%   1.07 [1.03, 1.12]    1.03   1.09    0.91-1.11  +1.5  0.0745  0.3323
+         d1 first stanza                          37070   7.44%   6.92%   1.07 [1.02, 1.13]    1.03   1.10    0.90-1.11  +1.5  0.0835  0.3393
+         d2 middle stanzas                        70458   6.90%   6.47%   1.07 [1.02, 1.11]    1.06   1.07    0.92-1.10  +1.4  0.0890  0.3518
+         d3 final stanza                          45265   7.44%   7.09%   1.05 [1.00, 1.10]    1.06   1.04    0.91-1.11  +1.1  0.1329  0.5037
+         d4 open tail                             75155   8.53%   7.93%   1.08 [1.04, 1.11]    1.09   1.07    0.92-1.10  +1.8  0.0500  0.2299
+         e1 every second line                     74185   7.90%   7.56%   1.05 [1.01, 1.08]    1.05   1.04    0.92-1.09  +1.2  0.1329  0.4878
+         e2 lines set with breaks                 24123   7.71%   7.25%   1.06 [1.00, 1.13]    1.04   1.07    0.92-1.08  +1.5  0.0655  0.3163
+         e3 equally long lines                    32416   9.14%   8.58%   1.06 [1.01, 1.12]    1.04   1.07    0.89-1.17  +1.1  0.1404  0.5277
+         e4 couplets (comma in both)               2306   9.11%   8.74%   1.04 [0.87, 1.25]    0.96   1.08    0.82-1.17  +0.6  0.2959  0.7676
+         e5 stanza end to stanza end              67710   6.25%   6.27%   1.00 [0.96, 1.04]    1.01   0.99    0.91-1.10  +0.1  0.4113  0.9240
+         e6 across a ~                            90921   6.24%   6.01%   1.04 [1.00, 1.08]    1.04   1.04    0.93-1.08  +1.0  0.1654  0.5387
+
+bar A, by its parts:
+   (i) interval above 1: a1 classes, a1 rows, a2 classes, a2 rows, a3 classes, a4 classes, a4 rows, b1 classes, b1 rows, b2 classes, b2 rows, b3 classes, b3 rows, c3 classes, c5 classes, c5 rows, c7 classes, c7 rows, d1 classes, d1 rows, d2 classes, d2 rows, d3 classes, d3 rows, d4 classes, d4 rows, e1 classes, e1 rows, e3 classes, e3 rows, e6 classes
+   (ii) beats the shuffled rows: none
+   (iii) above 1 on both sets: 42 of 46
+bar A, above chance: none
+bar B, a habit (tilt 1.5 or more): none
+tilts run from 1.00 to 1.22; highest upper end of an interval 1.39 (b2 classes)
+the five that lean most against the shuffled rows: d4 open tail (classes) tilt 1.10, z +2.5; a2 lines 2 and 3 (classes) tilt 1.10, z +2.2; b1 after a repeated end (classes) tilt 1.15, z +2.1; a1 lines 1 and 2 (classes) tilt 1.08, z +2.1; d1 first stanza (classes) tilt 1.10, z +2.0
+the five highest tilts: b2 after a rhyme (classes) 1.22; b2 after a rhyme (rows) 1.21; b1 after a repeated end (classes) 1.15; e3 equally long lines (classes) 1.11; a2 lines 2 and 3 (classes) 1.10
+
+==============================================================================================================
+BAR C — RHYME OR WORDS? every pocket without the sentence particles, and against far lines of the same poem
+==============================================================================================================
+particles: 了呢啊呀嗎吧啦嘛也兮的著過麼; [ ] = plain 95% intervals; far = line-ends three or more lines away in the same poem
+
+classes  pocket                                   pairs   rhyme  chance   tilt without particles  neighbour     far   ratio
+         a1 lines 1 and 2                         57472   5.68%   5.54%   1.02 [0.99, 1.06]           6.09%   5.79%   1.05 [1.02, 1.08]
+         a2 lines 2 and 3                         35409   5.68%   5.41%   1.05 [1.01, 1.10]           6.30%   5.96%   1.06 [1.02, 1.09]
+         a3 lines 3 and 4                         22371   5.45%   5.33%   1.02 [0.97, 1.08]           6.22%   5.95%   1.05 [1.00, 1.09]
+         a4 later lines                           52257   5.55%   5.31%   1.05 [1.01, 1.08]           6.40%   6.20%   1.03 [1.01, 1.06]
+         a5 last two lines of a closed stanza     27585   5.30%   5.35%   0.99 [0.95, 1.04]           5.69%   5.99%   0.95 [0.91, 0.99]
+         b1 after a repeated end                  15128   5.59%   5.11%   1.09 [1.03, 1.17]           6.47%   6.07%   1.07 [1.02, 1.12]
+         b2 after a rhyme                          5068   5.58%   4.77%   1.17 [1.04, 1.32]           6.47%   6.19%   1.04 [0.96, 1.13]
+         b3 after neither                         85368   5.55%   5.47%   1.02 [0.99, 1.04]           6.29%   6.05%   1.04 [1.02, 1.06]
+         c2 stanza of 2 lines                     18188   5.61%   5.61%   1.00 [0.94, 1.06]           5.72%   5.70%   1.00 [0.95, 1.06]
+         c3 stanza of 3 lines                     21248   5.82%   5.53%   1.05 [1.00, 1.11]           6.13%   5.80%   1.06 [1.01, 1.11]
+         c4 stanza of 4 lines                     18032   5.61%   5.57%   1.01 [0.95, 1.07]           6.07%   5.78%   1.05 [1.00, 1.10]
+         c5 stanza of 5-6 lines                   24978   5.26%   5.37%   0.98 [0.93, 1.03]           6.05%   5.80%   1.04 [1.00, 1.09]
+         c7 stanza of 7+ lines                    32177   5.74%   5.47%   1.05 [1.01, 1.09]           6.32%   6.06%   1.04 [1.01, 1.08]
+         d1 first stanza                          25428   5.77%   5.67%   1.02 [0.97, 1.07]           6.34%   5.93%   1.07 [1.03, 1.11]
+         d2 middle stanzas                        50537   5.66%   5.49%   1.03 [1.00, 1.07]           5.95%   5.72%   1.04 [1.01, 1.07]
+         d3 final stanza                          30096   5.54%   5.34%   1.04 [0.99, 1.08]           6.10%   5.86%   1.04 [1.01, 1.08]
+         d4 open tail                             46563   5.60%   5.28%   1.06 [1.03, 1.10]           6.56%   6.25%   1.05 [1.02, 1.08]
+         e1 every second line                     46924   5.40%   5.31%   1.02 [0.98, 1.05]           6.15%   6.09%   1.01 [0.98, 1.04]
+         e2 lines set with breaks                 16720   5.44%   5.37%   1.01 [0.95, 1.08]           6.17%   5.92%   1.04 [0.99, 1.09]
+         e3 equally long lines                    20176   5.65%   5.35%   1.05 [1.00, 1.11]           6.90%   6.21%   1.11 [1.07, 1.16]
+         e4 couplets (comma in both)               1340   4.85%   4.90%   0.99 [0.79, 1.24]           6.28%   6.18%   1.02 [0.86, 1.21]
+         e5 stanza end to stanza end              49623   5.61%   5.57%   1.01 [0.97, 1.04]           5.70%   5.69%   1.00 [0.97, 1.03]
+         e6 across a ~                            67046   5.62%   5.48%   1.03 [1.00, 1.06]           5.81%   5.60%   1.04 [1.01, 1.07]
+
+rows     pocket                                   pairs   rhyme  chance   tilt without particles  neighbour     far   ratio
+         a1 lines 1 and 2                         57472   5.00%   4.90%   1.02 [0.98, 1.06]           6.84%   6.52%   1.05 [1.02, 1.08]
+         a2 lines 2 and 3                         35409   5.44%   5.18%   1.05 [1.01, 1.10]           7.69%   7.22%   1.07 [1.04, 1.10]
+         a3 lines 3 and 4                         22371   5.41%   5.30%   1.02 [0.97, 1.07]           7.78%   7.42%   1.05 [1.01, 1.09]
+         a4 later lines                           52257   5.66%   5.42%   1.04 [1.01, 1.08]           8.41%   7.90%   1.07 [1.04, 1.09]
+         a5 last two lines of a closed stanza     27585   5.10%   5.26%   0.97 [0.92, 1.02]           6.76%   7.27%   0.93 [0.90, 0.97]
+         b1 after a repeated end                  15128   5.35%   4.95%   1.08 [1.01, 1.15]           8.02%   7.57%   1.06 [1.01, 1.10]
+         b2 after a rhyme                          5781   6.47%   5.81%   1.11 [1.01, 1.22]          11.95%  10.89%   1.10 [1.04, 1.16]
+         b3 after neither                         84655   5.51%   5.37%   1.02 [1.00, 1.05]           7.74%   7.29%   1.06 [1.04, 1.08]
+         c2 stanza of 2 lines                     18188   4.90%   5.01%   0.98 [0.92, 1.04]           6.12%   6.20%   0.99 [0.94, 1.04]
+         c3 stanza of 3 lines                     21248   5.29%   5.07%   1.04 [0.99, 1.10]           6.88%   6.57%   1.05 [1.01, 1.09]
+         c4 stanza of 4 lines                     18032   5.18%   5.16%   1.00 [0.95, 1.07]           7.09%   6.71%   1.06 [1.01, 1.10]
+         c5 stanza of 5-6 lines                   24978   5.02%   5.09%   0.99 [0.94, 1.04]           7.42%   6.93%   1.07 [1.03, 1.11]
+         c7 stanza of 7+ lines                    32177   5.67%   5.32%   1.06 [1.02, 1.11]           7.99%   7.49%   1.07 [1.04, 1.10]
+         d1 first stanza                          25428   5.33%   5.27%   1.01 [0.96, 1.06]           7.44%   7.01%   1.06 [1.03, 1.10]
+         d2 middle stanzas                        50537   5.21%   5.00%   1.04 [1.01, 1.08]           6.90%   6.43%   1.07 [1.05, 1.10]
+         d3 final stanza                          30096   5.32%   5.16%   1.03 [0.98, 1.08]           7.44%   7.06%   1.05 [1.02, 1.09]
+         d4 open tail                             46563   5.57%   5.32%   1.05 [1.01, 1.08]           8.54%   7.96%   1.07 [1.05, 1.10]
+         e1 every second line                     46924   5.36%   5.28%   1.01 [0.98, 1.05]           7.90%   7.64%   1.03 [1.01, 1.06]
+         e2 lines set with breaks                 16720   5.23%   5.19%   1.01 [0.95, 1.07]           7.71%   7.15%   1.08 [1.03, 1.13]
+         e3 equally long lines                    20176   6.02%   5.73%   1.05 [1.00, 1.11]           9.13%   8.04%   1.14 [1.10, 1.18]
+         e4 couplets (comma in both)               1340   5.75%   5.18%   1.11 [0.90, 1.36]           9.08%   8.20%   1.11 [0.97, 1.27]
+         e5 stanza end to stanza end              49623   5.12%   5.18%   0.99 [0.95, 1.02]           6.25%   6.37%   0.98 [0.96, 1.01]
+         e6 across a ~                            67046   4.96%   4.92%   1.01 [0.98, 1.04]           6.24%   6.38%   0.98 [0.95, 1.00]
+
+==============================================================================================================
+CROSSED POCKETS — searched on the reused poems, confirmed on the fresh ones
+==============================================================================================================
+156 crossings with at least 200 pairs on the reused poems (both counts); tilts 0.95 to 1.66
+carried over (tilt 1.5 or more, plain 95% interval above 1): 1
+the ten highest on the reused poems, and the same crossing on the fresh ones:
+   crossing                                     count     pairs reused               pairs fresh              
+   4 lines, after a rhyme                       classes     609 1.66 [1.27, 2.14]      311 1.05 [0.65, 1.68]  
+   middle stanza, after a rhyme                 classes    1382 1.42 [1.16, 1.72]      705 1.06 [0.77, 1.46]  
+   middle stanza, after a rhyme                 rows       1633 1.36 [1.21, 1.53]      833 1.17 [0.99, 1.39]  
+   7+ lines, after a rhyme                      rows       2051 1.28 [1.17, 1.40]     1026 1.13 [0.97, 1.31]  
+   later lines, after a rhyme                   classes    3110 1.27 [1.11, 1.44]     1558 1.21 [1.02, 1.43]  
+   4 lines, after a rhyme                       rows        705 1.24 [1.03, 1.49]      367 1.12 [0.85, 1.48]  
+   first stanza, after a repeat                 classes    2222 1.24 [1.06, 1.43]     1097 1.05 [0.84, 1.31]  
+   later lines, after a rhyme                   rows       4121 1.22 [1.15, 1.30]     2012 1.22 [1.13, 1.33]  
+   5-6 lines, after a rhyme                     rows       1215 1.22 [1.07, 1.39]      676 1.22 [1.04, 1.42]  
+   lines 3-4, after a rhyme                     rows       1460 1.21 [1.09, 1.34]      743 1.11 [0.93, 1.32]  
+   carried over: 4 lines, after a rhyme, classes: fresh 311 pairs, tilt 1.05 [0.65, 1.68] at level 1 - 0.05/1, shuffled rows p 0.4848 -> not confirmed
+confirmed: 0
+does a crossing that leans on one set lean on the other? correlation of the log tilts over 156 crossings 0.26
+
+==============================================================================================================
+PREREGISTERED VERDICT (rules in PREREG.md)
+==============================================================================================================
+pass A, B and C: none
+pass A: none
+a tilt of 1.5 excluded by the simultaneous interval: 46 of 46 (pocket, count) lines; not excluded: none
+PREREGISTERED VERDICT: REFUTED
+
+==============================================================================================================
+S1 — THE SWAP: replace the end above, read her odds for the next end
+==============================================================================================================
+7556 places in the fresh poems, 8 replacements each from 131 characters that end at least 100 lines; 200 label shuffles
+boost = odds of the characters that rhyme with the replacement / of the same characters after a replacement they do not rhyme with
+pocket                                   places   classes   shuffles, 95%  p all      rows   shuffles, 95%  p all   the character itself
+all neighbouring lines                     4000     1.004     0.992-1.007  0.488     1.005     0.993-1.007  0.488   2.82
+a1 lines 1 and 2                           1217     1.004     0.991-1.009  0.662     1.006     0.991-1.009  0.522   2.95
+a2 lines 2 and 3                            780     1.004     0.992-1.008  0.617     1.004     0.991-1.009  0.622   2.44
+a3 lines 3 and 4                            600     1.003     0.991-1.008  0.652     1.004     0.990-1.008  0.627   3.10
+a4 later lines                             1477     1.005     0.993-1.007  0.378     1.004     0.992-1.007  0.478   2.90
+a5 last two lines of a closed stanza        628     1.001     0.989-1.009  0.896     1.002     0.987-1.009  0.846   2.49
+b1 after a repeated end                     600     1.001     0.987-1.010  0.896     1.003     0.987-1.010  0.801   4.87
+c2 stanza of 2 lines                        600     1.003     0.989-1.011  0.856     1.004     0.988-1.011  0.791   2.61
+c3 stanza of 3 lines                        600     1.004     0.990-1.009  0.697     1.003     0.990-1.010  0.776   3.26
+c4 stanza of 4 lines                        600     1.006     0.990-1.010  0.478     1.005     0.990-1.012  0.617   2.61
+c5 stanza of 5-6 lines                      661     1.006     0.991-1.008  0.488     1.006     0.991-1.008  0.463   2.74
+c7 stanza of 7+ lines                       863     1.005     0.989-1.010  0.562     1.005     0.989-1.011  0.537   3.03
+d1 first stanza                             763     1.010     0.988-1.010  0.259     1.009     0.986-1.012  0.388   3.33
+d2 middle stanzas                          1463     1.002     0.992-1.008  0.876     1.003     0.991-1.008  0.687   2.73
+d3 final stanza                             871     1.004     0.991-1.008  0.597     1.002     0.993-1.008  0.781   2.76
+d4 open tail                               1287     1.005     0.993-1.006  0.363     1.005     0.994-1.007  0.378   2.92
+e1 every second line                        600     1.002     0.996-1.004  0.652     1.001     0.996-1.004  0.900   2.22
+e2 lines set with breaks                    600     1.005     0.995-1.006  0.418     1.005     0.994-1.007  0.393   2.62
+e3 equally long lines                       600     1.007     0.991-1.006  0.204     1.007     0.992-1.007  0.249   3.44
+e4 couplets (comma in both)                 600     1.001     0.997-1.003  0.771     1.001     0.996-1.003  0.761   1.66
+e5 stanza end to stanza end                 600     1.001     0.996-1.004  0.856     1.002     0.996-1.005  0.627   1.68
+e6 across a ~                               600     1.003     0.991-1.009  0.716     1.005     0.991-1.009  0.512   2.57
+pulls seen (p <= 0.05 after correction for all pockets and both counts): none
+boosts run from 1.001 to 1.010
+
+==============================================================================================================
+S2 — BY SOUND: neighbouring line-ends inside one rhyme, all poems
+==============================================================================================================
+
+classes  rhyme       pairs  chance   tilt, plain 95%     most common pairs
+         模 u            45      19   2.36 [1.76, 3.07]   初故 20  如初 7  故處 4
+         東 ong           6       4   1.49 [0.64, 3.24]   冬紅 2  從重 1  中紅 1
+         痕 en          580     435   1.33 [1.23, 1.44]   君音 59  心音 35  君心 33
+         麻 a           861     707   1.22 [1.14, 1.29]   嗎呀 292  花嗎 102  花呀 50
+         庚 eng        1572    1313   1.20 [1.14, 1.25]   聲影 149  聲生 143  聽聲 130
+         豪 ao          103      88   1.17 [0.97, 1.42]   道好 25  道要 22  道到 13
+         開 ai         2152    1878   1.15 [1.10, 1.19]   來在 783  愛來 707  愛在 215
+         侯 ou          151     132   1.15 [0.98, 1.34]   有候 24  候手 20  候久 14
+         歌 e          5103    4478   1.14 [1.11, 1.17]   的了 2004  了得 677  了歌 489
+         微 ei           57      56   1.01 [0.78, 1.32]   歲誰 7  歲吹 5  歲杯 4
+         寒 an         1080    1098   0.98 [0.93, 1.04]   年點 117  年見 109  年天 102
+         唐 ang         124     129   0.96 [0.81, 1.14]   唱忘 16  唱樣 12  唱想 10
+         皆 ie          292     305   0.96 [0.86, 1.07]   也月 171  月夜 28  月雪 20
+         魚 ü            16      17   0.94 [0.58, 1.53]   雨句 3  去雨 3  玉句 2
+         齊 i          1673    1781   0.94 [0.90, 0.98]   你裏 452  你衣 315  你妳 173
+         支 -i          736     787   0.94 [0.87, 1.00]   時字 112  字日 77  是字 77
+         波 o           401     462   0.87 [0.79, 0.96]   我說 182  我落 47  我過 28
+         兒 er            3      12   0.26 [0.09, 0.89]   兒耳 2  兒而 1
+
+rows     rhyme       pairs  chance   tilt, plain 95%     most common pairs
+         102            45      19   2.36 [1.76, 3.07]   初故 20  如初 7  故處 4
+         108           232     147   1.57 [1.39, 1.77]   君音 59  心音 35  君心 33
+         105            33      21   1.54 [1.09, 2.15]   暖寒 10  晚暖 5  晚返 2
+         112             6       4   1.49 [0.64, 3.24]   冬紅 2  從重 1  中紅 1
+         110           407     282   1.44 [1.32, 1.58]   聲生 143  夢聲 84  夢生 70
+         107            69      51   1.35 [1.07, 1.71]   春問 11  問聞 10  問們 8
+         96            861     707   1.22 [1.14, 1.29]   嗎呀 292  花嗎 102  花呀 50
+         113           103      88   1.17 [0.97, 1.42]   道好 25  道要 22  道到 13
+         103          2152    1878   1.15 [1.10, 1.19]   來在 783  愛來 707  愛在 215
+         114           151     132   1.15 [0.98, 1.34]   有候 24  候手 20  候久 14
+         97          10373    9628   1.08 [1.06, 1.09]   的了 2004  我了 1318  我的 877
+         111           284     277   1.03 [0.92, 1.14]   聽影 50  輕影 28  聽輕 24
+         104            57      56   1.01 [0.78, 1.32]   歲誰 7  歲吹 5  歲杯 4
+         106           707     719   0.98 [0.92, 1.05]   年點 117  年見 109  年天 102
+         109           124     129   0.96 [0.81, 1.14]   唱忘 16  唱樣 12  唱想 10
+         98            292     305   0.96 [0.86, 1.07]   也月 171  月夜 28  月雪 20
+         101            16      17   0.94 [0.58, 1.53]   雨句 3  去雨 3  玉句 2
+         99           1673    1781   0.94 [0.90, 0.98]   你裏 452  你衣 315  你妳 173
+         100           736     787   0.94 [0.87, 1.00]   時字 112  字日 77  是字 77
+         er              3      12   0.26 [0.09, 0.89]   兒耳 2  兒而 1
+
+==============================================================================================================
+S3 — WHICH CHARACTERS MAKE THE SURPLUS
+==============================================================================================================
+all neighbouring lines, classes:
+   surplus +1255 pairs (14955 against 13700). Most over chance: 的了 2004 against 1508; 了得 677 against 496; 來在 783 against 631; 嗎呀 292 against 157; 你裏 452 against 378; 聲生 143 against 83; 聲影 149 against 99; 愛來 707 against 660; 夢生 70 against 33; 的麼 110 against 74
+   most under chance: 你衣 315 against 411; 了歌 489 against 580; 年見 109 against 191; 知字 39 against 89; 你一 68 against 103
+   two particles: 3082 against 2255 (+827)
+   one particle: 2909 against 2952 (-43)
+   no particle: 8964 against 8493 (+471)
+   the five pairs furthest over chance make +1038; without them the tilt is 1.02
+all neighbouring lines, rows:
+   surplus +1284 pairs (18324 against 17040). Most over chance: 的了 2004 against 1508; 了得 677 against 496; 來在 783 against 631; 嗎呀 292 against 157; 了說 456 against 325; 的說 285 against 209; 你裏 452 against 378; 聲生 143 against 83; 愛來 707 against 660; 夢生 70 against 33
+   most under chance: 你衣 315 against 411; 了歌 489 against 580; 年見 109 against 191; 知字 39 against 89; 的落 51 against 88
+   two particles: 3214 against 2362 (+852)
+   one particle: 6566 against 6456 (+110)
+   no particle: 8544 against 8222 (+322)
+   the five pairs furthest over chance make +1096; without them the tilt is 1.01
+d4 open tail, classes:
+   surplus +455 pairs (4926 against 4471). Most over chance: 的了 760 against 601; 嗎呀 136 against 79; 了得 287 against 232; 來在 264 against 211; 你裏 148 against 119; 年點 47 against 31; 夢生 26 against 10; 愛來 204 against 189; 的呢 54 against 40; 聲影 34 against 21
+   most under chance: 年見 43 against 75; 你衣 55 against 73; 嗎答 6 against 23; 知字 10 against 22; 你一 19 against 29
+   two particles: 1200 against 944 (+256)
+   one particle: 1119 against 1108 (+11)
+   no particle: 2607 against 2420 (+187)
+   the five pairs furthest over chance make +352; without them the tilt is 1.03
+a2 lines 2 and 3, classes:
+   surplus +308 pairs (3328 against 3020). Most over chance: 的了 468 against 339; 來在 203 against 146; 了得 146 against 106; 嗎呀 52 against 30; 愛來 166 against 146; 君心 16 against 2; 了麼 38 against 26; 來開 29 against 18; 了呢 42 against 31; 聲影 32 against 22
+   most under chance: 了歌 100 against 139; 也月 27 against 45; 你衣 88 against 105; 知字 6 against 20; 年見 29 against 41
+   two particles: 711 against 493 (+218)
+   one particle: 604 against 651 (-47)
+   no particle: 2013 against 1876 (+137)
+   the five pairs furthest over chance make +269; without them the tilt is 1.02
+b1 after a repeated end, classes:
+   surplus +216 pairs (1631 against 1415). Most over chance: 的了 301 against 233; 嗎呀 71 against 29; 了得 111 against 77; 來在 103 against 86; 年天 20 against 8; 的歌 45 against 36; 來開 16 against 7; 夢生 9 against 3; 年點 15 against 9; 君音 8 against 2
+   most under chance: 了歌 50 against 69; 你一 2 against 12; 你衣 27 against 36; 也月 13 against 20; 年見 17 against 24
+   two particles: 459 against 334 (+125)
+   one particle: 326 against 332 (-6)
+   no particle: 846 against 749 (+97)
+   the five pairs furthest over chance make +172; without them the tilt is 1.04
+
+==============================================================================================================
+S4 — WITHOUT THE POINTER
+==============================================================================================================
+D42's 20,000 poems with the pointer cut
+pocket                                    classes: pairs  rhyme chance tilt, plain 95%      as written       rows: pairs  rhyme chance tilt, plain 95%      as written
+all neighbouring lines                            166467  6.39%  5.92% 1.08 [1.06, 1.10]                          166467  7.96%  7.55% 1.05 [1.04, 1.07]              
+a1 lines 1 and 2                                   68044  6.02%  5.64% 1.07 [1.04, 1.10]          1.08             68044  7.06%  6.70% 1.05 [1.03, 1.08]          1.08
+a2 lines 2 and 3                                   42567  6.62%  6.00% 1.10 [1.07, 1.14]          1.10             42567  8.34%  7.86% 1.06 [1.03, 1.09]          1.08
+a3 lines 3 and 4                                   25521  6.46%  6.08% 1.06 [1.01, 1.11]          1.08             25521  8.27%  8.13% 1.02 [0.98, 1.06]          1.04
+a4 later lines                                     36363  6.68%  6.33% 1.06 [1.02, 1.09]          1.09             36363  8.90%  8.59% 1.04 [1.01, 1.06]          1.07
+a5 last two lines of a closed stanza               36008  5.74%  5.70% 1.01 [0.97, 1.05]          1.04             36008  7.01%  7.24% 0.97 [0.93, 1.01]          1.00
+b1 after a repeated end                             5959  6.83%  6.19% 1.10 [1.01, 1.20]          1.15              5959  8.59%  8.33% 1.03 [0.96, 1.11]          1.09
+b2 after a rhyme                                    6459  6.94%  5.43% 1.28 [1.18, 1.38]          1.22              8176 11.83%  9.90% 1.19 [1.14, 1.25]          1.21
+b3 after neither                                   88146  6.56%  6.16% 1.07 [1.04, 1.09]          1.07             86429  8.21%  7.88% 1.04 [1.02, 1.06]          1.05
+c2 stanza of 2 lines                               21726  5.51%  5.42% 1.02 [0.97, 1.07]          1.03             21726  6.22%  6.23% 1.00 [0.95, 1.05]          1.01
+c3 stanza of 3 lines                               29132  5.87%  5.75% 1.02 [0.98, 1.07]          1.10             29132  6.99%  6.97% 1.00 [0.96, 1.04]          1.06
+c4 stanza of 4 lines                               26129  6.47%  5.85% 1.11 [1.06, 1.15]          1.06             26129  7.82%  7.35% 1.06 [1.03, 1.10]          1.05
+c5 stanza of 5-6 lines                             35372  6.46%  6.00% 1.08 [1.04, 1.12]          1.07             35372  8.11%  7.81% 1.04 [1.00, 1.07]          1.06
+c7 stanza of 7+ lines                              30498  6.84%  6.37% 1.07 [1.03, 1.12]          1.09             30498  9.07%  8.65% 1.05 [1.02, 1.08]          1.07
+d1 first stanza                                    33498  6.53%  5.95% 1.10 [1.06, 1.14]          1.10             33498  7.81%  7.33% 1.07 [1.03, 1.10]          1.07
+d2 middle stanzas                                  66155  6.14%  5.74% 1.07 [1.04, 1.10]          1.07             66155  7.40%  7.07% 1.05 [1.02, 1.07]          1.07
+d3 final stanza                                    38415  6.21%  5.99% 1.04 [1.00, 1.08]          1.08             38415  8.06%  8.00% 1.01 [0.98, 1.04]          1.05
+d4 open tail                                       25226  6.85%  6.21% 1.10 [1.06, 1.15]          1.10             25226  8.98%  8.35% 1.08 [1.04, 1.11]          1.08
+e1 every second line                               39427  6.36%  6.10% 1.04 [1.01, 1.08]          1.06             39427  8.38%  8.15% 1.03 [1.00, 1.06]          1.05
+e2 lines set with breaks                            1539  7.41%  6.17% 1.20 [1.02, 1.41]          1.07              1539  7.93%  7.42% 1.07 [0.92, 1.24]          1.06
+e3 equally long lines                              22920  7.15%  6.54% 1.09 [1.05, 1.14]          1.11             22920  9.50%  8.98% 1.06 [1.02, 1.10]          1.06
+e4 couplets (comma in both)                         1611  5.71%  6.23% 0.92 [0.76, 1.11]          1.02              1611  8.26%  8.64% 0.96 [0.83, 1.11]          1.04
+e5 stanza end to stanza end                        50850  5.68%  5.67% 1.00 [0.97, 1.03]          1.03             50850  6.65%  6.79% 0.98 [0.95, 1.01]          1.00
+e6 across a ~                                      69789  5.55%  5.45% 1.02 [0.99, 1.05]          1.07             69789  6.33%  6.33% 1.00 [0.97, 1.03]          1.04
+
+==============================================================================================================
+S5 — OTHER RULES
+==============================================================================================================
+commas end lines too (D42, D48)
+pocket                                    classes: pairs  rhyme chance tilt, plain 95%      as written       rows: pairs  rhyme chance tilt, plain 95%      as written
+all neighbouring lines                            273239  6.17%  5.67% 1.09 [1.07, 1.10]                          273239  7.49%  6.99% 1.07 [1.06, 1.08]              
+a1 lines 1 and 2                                   85602  5.98%  5.55% 1.08 [1.05, 1.10]          1.08             85602  6.58%  6.14% 1.07 [1.05, 1.10]          1.08
+a2 lines 2 and 3                                   58685  6.14%  5.61% 1.09 [1.06, 1.13]          1.10             58685  7.40%  6.89% 1.07 [1.05, 1.10]          1.08
+a3 lines 3 and 4                                   40053  6.08%  5.65% 1.08 [1.04, 1.12]          1.08             40053  7.52%  7.25% 1.04 [1.01, 1.07]          1.04
+a4 later lines                                    104811  6.33%  5.82% 1.09 [1.06, 1.11]          1.09            104811  8.23%  7.75% 1.06 [1.04, 1.08]          1.07
+a5 last two lines of a closed stanza               45347  5.66%  5.47% 1.04 [1.00, 1.07]          1.04             45347  6.68%  6.72% 0.99 [0.96, 1.03]          1.00
+b1 after a repeated end                            29018  6.21%  5.53% 1.12 [1.07, 1.17]          1.15             29018  7.76%  7.20% 1.08 [1.04, 1.12]          1.09
+b2 after a rhyme                                   10665  6.36%  5.22% 1.22 [1.13, 1.31]          1.22             13073 11.40%  9.61% 1.19 [1.14, 1.23]          1.21
+b3 after neither                                  156754  6.22%  5.80% 1.07 [1.05, 1.09]          1.07            154346  7.57%  7.21% 1.05 [1.03, 1.07]          1.05
+c2 stanza of 2 lines                               23597  5.49%  5.55% 0.99 [0.94, 1.04]          1.03             23597  5.83%  5.94% 0.98 [0.93, 1.03]          1.01
+c3 stanza of 3 lines                               30869  6.17%  5.54% 1.11 [1.07, 1.16]          1.10             30869  6.71%  6.28% 1.07 [1.03, 1.11]          1.06
+c4 stanza of 4 lines                               28502  5.91%  5.65% 1.05 [1.00, 1.09]          1.06             28502  6.76%  6.51% 1.04 [1.00, 1.08]          1.05
+c5 stanza of 5-6 lines                             42660  5.99%  5.57% 1.08 [1.04, 1.11]          1.07             42660  7.08%  6.78% 1.04 [1.01, 1.08]          1.06
+c7 stanza of 7+ lines                              66766  6.16%  5.75% 1.07 [1.04, 1.10]          1.09             66766  7.80%  7.33% 1.06 [1.04, 1.09]          1.07
+d1 first stanza                                    43939  6.20%  5.70% 1.09 [1.05, 1.13]          1.10             43939  7.20%  6.75% 1.07 [1.03, 1.10]          1.07
+d2 middle stanzas                                  80403  5.86%  5.53% 1.06 [1.03, 1.09]          1.07             80403  6.73%  6.38% 1.06 [1.03, 1.08]          1.07
+d3 final stanza                                    51389  5.99%  5.60% 1.07 [1.04, 1.11]          1.08             51389  7.24%  6.94% 1.04 [1.01, 1.07]          1.05
+d4 open tail                                       85102  6.47%  5.84% 1.11 [1.08, 1.14]          1.10             85102  8.34%  7.73% 1.08 [1.06, 1.10]          1.08
+e1 every second line                               89140  6.13%  5.72% 1.07 [1.05, 1.10]          1.06             89140  7.80%  7.41% 1.05 [1.03, 1.07]          1.05
+e2 lines set with breaks                           22864  6.20%  5.78% 1.07 [1.02, 1.12]          1.07             22864  7.73%  7.23% 1.07 [1.03, 1.11]          1.06
+e3 equally long lines                              40857  6.84%  6.16% 1.11 [1.07, 1.15]          1.11             40857  9.05%  8.45% 1.07 [1.04, 1.10]          1.06
+e5 stanza end to stanza end                        67710  5.70%  5.51% 1.03 [1.01, 1.06]          1.03             67710  6.25%  6.27% 1.00 [0.97, 1.02]          1.00
+e6 across a ~                                      92201  5.75%  5.42% 1.06 [1.04, 1.09]          1.07             92201  6.12%  5.92% 1.03 [1.01, 1.06]          1.04
+
+near rhymes count (the largest shared weight lies in a rhyme row), and D15's graded measure, mean similarity over rows 96-127 times 100
+share of all pairs of different characters: near rhyme 16.0%, classes 6.4%, rows 5.3%
+pocket                                   near rhyme  chance   tilt, plain 95%       similarity  chance   above chance, plain 95%
+all neighbouring lines                       21.49%  20.77%   1.03 [1.03, 1.04]           2.50    1.79   +0.71 [+0.61, +0.81]
+a1 lines 1 and 2                             21.15%  20.42%   1.04 [1.02, 1.05]           1.72    1.10   +0.62 [+0.44, +0.80]
+a2 lines 2 and 3                             21.42%  20.88%   1.03 [1.01, 1.04]           2.51    1.74   +0.78 [+0.57, +0.99]
+a3 lines 3 and 4                             21.64%  21.29%   1.02 [1.00, 1.04]           2.70    2.18   +0.52 [+0.27, +0.77]
+a4 later lines                               22.26%  21.42%   1.04 [1.03, 1.05]           3.33    2.64   +0.69 [+0.52, +0.86]
+a5 last two lines of a closed stanza         22.44%  21.95%   1.02 [1.01, 1.04]           1.22    1.17   +0.05 [-0.19, +0.29]
+b1 after a repeated end                      23.74%  22.96%   1.03 [1.01, 1.06]           3.86    2.95   +0.92 [+0.60, +1.23]
+b2 after a rhyme                             21.16%  19.54%   1.08 [1.05, 1.12]           5.37    3.74   +1.63 [+1.18, +2.08]
+b3 after neither                             21.52%  20.78%   1.04 [1.03, 1.05]           2.53    1.94   +0.60 [+0.46, +0.74]
+c2 stanza of 2 lines                         21.72%  21.20%   1.02 [1.00, 1.05]           0.60    0.51   +0.09 [-0.22, +0.41]
+c3 stanza of 3 lines                         21.54%  20.75%   1.04 [1.02, 1.06]           1.54    0.95   +0.59 [+0.31, +0.87]
+c4 stanza of 4 lines                         21.09%  20.76%   1.02 [0.99, 1.04]           1.77    1.29   +0.48 [+0.18, +0.77]
+c5 stanza of 5-6 lines                       21.47%  20.75%   1.04 [1.02, 1.05]           2.21    1.70   +0.52 [+0.27, +0.77]
+c7 stanza of 7+ lines                        21.54%  20.92%   1.03 [1.01, 1.04]           2.91    2.20   +0.71 [+0.51, +0.92]
+d1 first stanza                              20.91%  20.13%   1.04 [1.02, 1.06]           2.12    1.30   +0.82 [+0.57, +1.07]
+d2 middle stanzas                            21.47%  20.82%   1.03 [1.02, 1.04]           1.47    1.02   +0.45 [+0.28, +0.62]
+d3 final stanza                              22.10%  21.45%   1.03 [1.01, 1.05]           2.31    1.88   +0.44 [+0.21, +0.66]
+d4 open tail                                 21.79%  21.10%   1.03 [1.02, 1.05]           3.61    2.80   +0.81 [+0.64, +0.99]
+e1 every second line                         21.67%  21.29%   1.02 [1.01, 1.03]           2.88    2.35   +0.53 [+0.35, +0.71]
+e2 lines set with breaks                     20.60%  20.05%   1.03 [1.00, 1.05]           2.16    1.58   +0.58 [+0.28, +0.88]
+e3 equally long lines                        21.23%  20.93%   1.01 [0.99, 1.03]           3.42    2.74   +0.69 [+0.41, +0.96]
+e4 couplets (comma in both)                  21.81%  21.76%   1.00 [0.93, 1.08]           4.35    3.59   +0.76 [-0.25, +1.76]
+e5 stanza end to stanza end                  22.21%  21.60%   1.03 [1.02, 1.04]           0.69    0.66   +0.03 [-0.14, +0.20]
+e6 across a ~                                21.99%  21.54%   1.02 [1.01, 1.03]           0.83    0.65   +0.19 [+0.03, +0.35]
+
+the pocket that leans most, d4 open tail (classes), other characters of the same lines:
+   the line-ends   75155 pairs  6.55% rhyme  5.95% by chance  tilt 1.10 [1.07, 1.13]
+   last but one    71082 pairs  6.26% rhyme  6.09% by chance  tilt 1.03 [1.00, 1.06]
+   first           54814 pairs  5.02% rhyme  5.36% by chance  tilt 0.94 [0.91, 0.97]
+
+==============================================================================================================
+S6 — WHAT WOULD HAVE BEEN NOTICED: rhyme planted in a share of the pairs, bar A applied
+==============================================================================================================
+100 repeats each; noticed = interval above 1 and z above 2.67, the 95% point of the largest z in the shuffles
+pocket                                   classes:    2%    5%   10%  tilt at 5%   rows:    2%    5%   10%  tilt at 5%
+a1 lines 1 and 2                                   1.00  1.00  1.00        1.90          1.00  1.00  1.00        1.80
+a2 lines 2 and 3                                   1.00  1.00  1.00        1.90          1.00  1.00  1.00        1.72
+a3 lines 3 and 4                                   1.00  1.00  1.00        1.87          1.00  1.00  1.00        1.64
+a4 later lines                                     1.00  1.00  1.00        1.86          1.00  1.00  1.00        1.63
+a5 last two lines of a closed stanza               1.00  1.00  1.00        1.87          1.00  1.00  1.00        1.67
+b1 after a repeated end                            1.00  1.00  1.00        1.93          1.00  1.00  1.00        1.69
+b2 after a rhyme                                   1.00  1.00  1.00        1.75          0.00  1.00  1.00        1.42
+b3 after neither                                   1.00  1.00  1.00        1.85          1.00  1.00  1.00        1.67
+c2 stanza of 2 lines                               1.00  1.00  1.00        1.86          1.00  1.00  1.00        1.78
+c3 stanza of 3 lines                               1.00  1.00  1.00        1.92          1.00  1.00  1.00        1.77
+c4 stanza of 4 lines                               1.00  1.00  1.00        1.86          1.00  1.00  1.00        1.73
+c5 stanza of 5-6 lines                             1.00  1.00  1.00        1.88          1.00  1.00  1.00        1.70
+c7 stanza of 7+ lines                              1.00  1.00  1.00        1.87          1.00  1.00  1.00        1.67
+d1 first stanza                                    1.00  1.00  1.00        1.89          1.00  1.00  1.00        1.73
+d2 middle stanzas                                  1.00  1.00  1.00        1.89          1.00  1.00  1.00        1.77
+d3 final stanza                                    1.00  1.00  1.00        1.88          1.00  1.00  1.00        1.69
+d4 open tail                                       1.00  1.00  1.00        1.87          1.00  1.00  1.00        1.64
+e1 every second line                               1.00  1.00  1.00        1.85          1.00  1.00  1.00        1.64
+e2 lines set with breaks                           1.00  1.00  1.00        1.86          1.00  1.00  1.00        1.69
+e3 equally long lines                              1.00  1.00  1.00        1.83          1.00  1.00  1.00        1.58
+e4 couplets (comma in both)                        0.81  1.00  1.00        1.76          0.35  1.00  1.00        1.55
+e5 stanza end to stanza end                        1.00  1.00  1.00        1.84          1.00  1.00  1.00        1.70
+e6 across a ~                                      1.00  1.00  1.00        1.85          1.00  1.00  1.00        1.75
+noticed at least 80% of the time: 2% planted in 44 of 46 lines, 5% planted in 46 of 46; a tilt of 1.42 to 1.93 is what 5% planted looks like
+
+==============================================================================================================
+S7 — THE AGENTS' OWN VERSE, as printed by OpenAI (D12's natural.txt)
+==============================================================================================================
+line-ends outside her vocabulary, sound added by hand: 哭透; left out: none
+   hume: 12 lines, ends 金我我歌了她透呢娘歌了她; neighbours that rhyme 2 (classes) 3 (rows) of 10; every second line that rhyme 1 (classes) 2 (rows) of 5
+   popper: 9 lines, ends 聽樂花到來答衣暖你; neighbours that rhyme 0 (classes) 0 (rows) of 8; every second line that rhyme 0 (classes) 0 (rows) of 3
+   russell: 3 lines, ends 字年聲; neighbours that rhyme 0 (classes) 0 (rows) of 2; every second line that rhyme 0 (classes) 0 (rows) of 0
+   laplace: 3 lines, ends 唱學天; neighbours that rhyme 0 (classes) 0 (rows) of 2; every second line that rhyme 0 (classes) 0 (rows) of 0
+   hooke-daughter: 4 lines, ends 兒了了哭; neighbours that rhyme 0 (classes) 0 (rows) of 2; every second line that rhyme 0 (classes) 0 (rows) of 1
+   subagent-1: 2 lines, ends 的了; neighbours that rhyme 1 (classes) 1 (rows) of 1; every second line that rhyme 0 (classes) 0 (rows) of 0
+   darwin: 8 lines, ends 衣時雨絲髮詩衣時; neighbours that rhyme 0 (classes) 0 (rows) of 7; every second line that rhyme 3 (classes) 3 (rows) of 3
+all: neighbours 32, rhyming 3 by classes (9%), 4 by rows (12%)
+all: every second line 12, rhyming 4 by classes (33%), 5 by rows (42%)
+
+==============================================================================================================
+S8 — REPETITION BY POCKET: the same character twice, against the pocket's ends dealt out again
+==============================================================================================================
+pocket                                     pairs    same  chance   times chance
+all neighbouring lines                    316418   16.6%    4.0%   4.12
+a1 lines 1 and 2                           94128   13.8%    3.4%   4.02
+a2 lines 2 and 3                           62525   15.0%    4.0%   3.80
+a3 lines 3 and 4                           42027   16.7%    4.4%   3.81
+a4 later lines                            117738   19.5%    4.5%   4.31
+a5 last two lines of a closed stanza       47896   15.1%    5.9%   2.54
+b1 after a repeated end                    38691   34.2%    5.0%   6.80
+b2 after a rhyme                           11838   13.7%    3.7%   3.70
+b3 after neither                          171761   14.3%    4.3%   3.35
+c2 stanza of 2 lines                       27790   12.4%    4.2%   2.93
+c3 stanza of 3 lines                       35574   13.4%    4.0%   3.36
+c4 stanza of 4 lines                       31971   14.4%    4.0%   3.57
+c5 stanza of 5-6 lines                     47993   16.0%    4.1%   3.87
+c7 stanza of 7+ lines                      69320   18.3%    4.2%   4.40
+d1 first stanza                            46096   14.7%    3.8%   3.86
+d2 middle stanzas                          88582   15.1%    4.1%   3.72
+d3 final stanza                            58795   16.4%    4.4%   3.74
+d4 open tail                              103770   18.5%    4.0%   4.66
+e1 every second line                       92272   14.5%    4.2%   3.44
+e2 lines set with breaks                   31427   16.3%    3.1%   5.18
+e3 equally long lines                      44451   24.0%    5.7%   4.22
+e4 couplets (comma in both)                 2665   12.5%    4.5%   2.75
+e5 stanza end to stanza end                83098   12.8%    7.0%   1.83
+e6 across a ~                             104334   10.2%    4.6%   2.22
+
+==============================================================================================================
+EXAMPLES — by rule: the first fresh poems with a pair in the pocket that leans most, and the most common such rhymes
+==============================================================================================================
+d4 open tail (classes); rhymes there, most common: 了的 435  的了 325  了得 166  來在 157  來愛 126  得了 121  在來 107  歌了 93  了歌 92  的得 84  愛來 78  嗎呀 76
+   seed 5100001: ~月在樂。⏎每一個⏎   (樂 / 個)
+   seed 5100004: ~你都在的時候。我愛你。我等你的時候也是我的心。原把也留得是我。歲年。一年歌。~每年酒。我也叫我的時候。   (酒 / 候)
+   seed 5100013: ~星。␣愛我的歲。␣我。␣你也愛的。␣我夢我夢我。␣星不見你的名字。␣我一個一里一天。␣我夢裏。␣我夢見你。   (裏 / 你)
+
+==============================================================================================================
+END
+==============================================================================================================
+G1 weights sha256 unchanged at the end: OK
+
+==============================================================================================================
+EXPLORATORY — added after the verdict, logged in PREREG.md, no weight
+==============================================================================================================
+E1. ARE THE PARTICLES WHY ALL LINES TOGETHER BEAT MOST SHUFFLED SHEETS?
+   classes  all neighbouring lines   as written          238701 pairs  6.27% rhyme  5.74% by chance  tilt 1.09 [1.08, 1.11]  shuffled sheets 0.93-1.08, as high as hers in 1.7%
+   classes  all neighbouring lines   without particles   159047 pairs  5.64% rhyme  5.44% by chance  tilt 1.04 [1.02, 1.06]  shuffled sheets 0.92-1.12, as high as hers in 17.4%
+   classes  b2 after a rhyme         as written            9137 pairs  6.47% rhyme  5.28% by chance  tilt 1.22 [1.13, 1.32]  shuffled sheets 0.88-1.27, as high as hers in 5.5%
+   classes  b2 after a rhyme         without particles     5068 pairs  5.58% rhyme  4.77% by chance  tilt 1.17 [1.04, 1.32]  shuffled sheets 0.86-1.28, as high as hers in 9.2%
+   rows     all neighbouring lines   as written          238701 pairs  7.68% rhyme  7.14% by chance  tilt 1.08 [1.06, 1.09]  shuffled sheets 0.92-1.09, as high as hers in 4.8%
+   rows     all neighbouring lines   without particles   159047 pairs  5.37% rhyme  5.18% by chance  tilt 1.04 [1.02, 1.06]  shuffled sheets 0.91-1.14, as high as hers in 17.6%
+   rows     b2 after a rhyme         as written           11345 pairs  11.94% rhyme  9.85% by chance  tilt 1.21 [1.17, 1.26]  shuffled sheets 0.85-1.33, as high as hers in 7.1%
+   rows     b2 after a rhyme         without particles     5781 pairs  6.47% rhyme  5.81% by chance  tilt 1.11 [1.01, 1.22]  shuffled sheets 0.81-1.31, as high as hers in 19.6%
+
+E2. THE RHYME FAMILY THAT LEANS MOST, against the family that leans most in a shuffled sheet
+   classes: families with at least 100 expected pairs 12; leans most: 痕 en, 580 pairs against 435, tilt 1.33. Shuffled sheets, largest family: median 1.21, 95% below 1.55; as lean as hers in 21.8%
+   rows: families with at least 100 expected pairs 12; leans most: 108, 232 pairs against 147, tilt 1.57. Shuffled sheets, largest family: median 1.23, 95% below 1.56; as lean as hers in 4.8%
+
+E3. AFTER A RHYME: WHICH WORDS
+   all neighbouring lines, classes: +1255 rhymes over chance in 30000 poems, one in every 24 poems; 8.0 pairs per poem
+   classes:
+   surplus +109 pairs (591 against 482). Most over chance: 的了 66 against 41; 了得 52 against 30; 來在 20 against 11; 愛來 22 against 14; 的麼 14 against 7; 聲生 9 against 3; 了歌 29 against 25; 聲名 4 against 1; 了麼 11 against 8; 年點 4 against 2
+   most under chance: 聽生 0 against 3; 你一 0 against 2; 你妳 1 against 3; 聽聲 1 against 3; 字日 0 against 2
+   two particles: 129 against 89 (+40)
+   one particle: 179 against 158 (+21)
+   no particle: 283 against 235 (+48)
+   the five pairs furthest over chance make +71; without them the tilt is 1.10
+   three ends in a row on one rhyme: 591; most common: 了得的 80  了歌的 53  來在愛 34  了的麼 23  了得歌 19  了呢的 19  了得麼 11  了個的 9  影生聲 9  得歌的 8  來在白 7  來在開 7
+   chance 5.28%, line-ends three or more lines away in the same poem 6.19%, the next line 6.47%; ratio 1.04 [0.96, 1.13]
+   rows:
+   surplus +237 pairs (1355 against 1118). Most over chance: 的了 166 against 97; 了得 85 against 53; 我的 107 against 79; 了說 56 against 37; 我了 108 against 94; 的說 44 against 31; 的麼 20 against 11; 愛來 22 against 13; 來在 20 against 12; 我得 45 against 37
+   most under chance: 了呢 12 against 18; 歌說 7 against 11; 了個 3 against 6; 了朵 4 against 7; 歌呢 2 against 5
+   two particles: 286 against 189 (+97)
+   one particle: 695 against 583 (+112)
+   no particle: 374 against 346 (+28)
+   the five pairs furthest over chance make +162; without them the tilt is 1.10
+   three ends in a row on one rhyme: 1355; most common: 了我的 174  了得的 80  了的說 64  了得我 63  了歌的 53  了我歌 39  我歌的 35  來在愛 34  得我的 30  了我說 29  我的說 27  了的麼 23
+   chance 9.85%, line-ends three or more lines away in the same poem 10.89%, the next line 11.95%; ratio 1.10 [1.04, 1.16]
+
+E4. SOUND AGAINST MEANING
+   close in meaning = cosine over the tag rows 0-95 above 0.5, 1.4% of all pairs of characters
+   all neighbouring lines, with particles: 3.98% close in meaning, 2.62% by chance, tilt 1.52 [1.49, 1.54]
+   all neighbouring lines, without particles: 5.12% close in meaning, 3.26% by chance, tilt 1.57 [1.54, 1.60]
+   21 pockets, with particles: tilt 1.33 (e5 stanza end to stanza end) to 1.72 (b1 after a repeated end)
+   21 pockets, without particles: tilt 1.36 (e5 stanza end to stanza end) to 1.81 (b1 after a repeated end)
+   swap, 2000 new places, odds of rhymes of the replacement, classes: 1.002 [0.999, 1.006]
+   swap, 2000 new places, odds of rhymes of the replacement, rows: 1.000 [0.997, 1.003]
+   swap, 2000 new places, odds of characters close to it in meaning: 1.056 [1.049, 1.065]
+   swap, 2000 new places, odds of close in meaning, no particles on either side: 1.053 [1.045, 1.064]
+   swap, 2000 new places, odds of the replacement itself: 2.933 [2.641, 3.275]
+G1 weights sha256 unchanged after the exploratory part: OK
+
+E5. SOUND, OR THREE WORDS? the two rows that lean most, with the three members that end most lines set apart
+   row 108: 音君心新今金盡雲琴親信尋; lines they end 7343 2641 1448 812 587 458 155 146 136 133 47 27; set apart 音君心
+      text, all pairs of the row         232 pairs against  147, tilt 1.57 [1.38, 1.79]
+      text, among the three              127 pairs against   73, tilt 1.74 [1.46, 2.08]
+      text, all other pairs of the row   105 pairs against   75, tilt 1.41 [1.17, 1.70]
+      swap, all pairs of the row        600 places, odds of the one after the other 1.018 [1.002, 1.036]
+      swap, among the three             600 places, odds of the one after the other 1.047 [0.993, 1.122]
+      swap, all other pairs of the row  600 places, odds of the one after the other 1.014 [1.003, 1.026]
+      swap, word by word: 音 then 君 1.16  音 then 心 1.05  君 then 音 0.92  君 then 心 1.49  心 then 音 0.99  心 then 君 1.07
+   row 110: 聲生夢風等燈逢曾冷疼成更能; lines they end 9032 3541 3252 883 623 125 124 93 75 49 38 29 11; set apart 聲生夢
+      text, all pairs of the row         407 pairs against  282, tilt 1.44 [1.31, 1.60]
+      text, among the three              297 pairs against  190, tilt 1.56 [1.39, 1.75]
+      text, all other pairs of the row   110 pairs against   92, tilt 1.20 [0.99, 1.45]
+      swap, all pairs of the row        600 places, odds of the one after the other 0.995 [0.988, 1.003]
+      swap, among the three             600 places, odds of the one after the other 1.085 [1.065, 1.106]
+      swap, all other pairs of the row  600 places, odds of the one after the other 0.982 [0.975, 0.990]
+      swap, word by word: 聲 then 生 1.11  聲 then 夢 0.99  生 then 聲 1.13  生 then 夢 1.21  夢 then 聲 0.99  夢 then 生 1.09
+G1 weights sha256 unchanged after the exploratory part: OK
+
+E6. THE SAME TWO ROWS AGAINST FAR LINES OF THE SAME POEM: how often is another member of the row the next line-end, and how often a line-end three or more lines away
+   row 108: 7905 pairs start in it; second end in it too: any line-end dealt out 1.82%, next line 2.94%, far lines of the same poem 2.54%; next over far 1.15 [1.01, 1.32], far over dealt out 1.40
+   row 110: 10501 pairs start in it; second end in it too: any line-end dealt out 2.62%, next line 3.87%, far lines of the same poem 3.22%; next over far 1.20 [1.09, 1.32], far over dealt out 1.23
+G1 weights sha256 unchanged after the exploratory part: OK
+
+E7. NUMBERS ABOVE IN THE FORM THE BRIEF QUOTES THEM
+   D15's 400 poems: 6.2% rhyme, 5.8% by chance; these 30000 poems: 6.3% against 5.7%, +0.53 points
+   1.5 times chance would be 2.9 more rhymes in 100 pairs
+G1 weights sha256 unchanged after the exploratory part: OK

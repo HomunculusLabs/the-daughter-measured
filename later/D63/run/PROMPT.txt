@@ -1,0 +1,19 @@
+You are an independent-engine replication child for the daughter lane (card D63, engine: agy gemini-4-neon). Your run dir is your ONLY writable location; it is already created and git-inited. Work only inside it.
+
+SUBJECT: The daughter (638,976-param poetry model, 384-char vocab, frozen hand-written descriptor table + trained input.word/output.word). Card D63 replicates the strongest finding of run 20261225-wave7-D50 ("is the sound sheet load-bearing"): the learned vectors actively un-rhyme what the given sheet rhymes together.
+
+LAWS (non-negotiable):
+1. PREREG FIRST: write PREREG.md stating the anchor targets, the replication procedure, and decision rules BEFORE running any measurement. Freeze integrity: sha256 the PREREG and note it in output.txt.
+2. Weights READ-ONLY: ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors — sha256 must equal 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90. Verify at start AND end; any mismatch = stop and report.
+3. Python: ~/Projects/daughter-eim1/.venv/bin/python (CPU torch). torch.set_num_threads(1). Run measurement scripts via: nice -n 15 taskset -c 8-15 <python> <script> (fall back to nice -n 15 alone if taskset unavailable).
+4. Read-only references: runs/20261225-wave7-D50/ (PREREG.md, analyze.py, output.txt — the ORIGINAL procedure you are replicating; read it fully before writing your own PREREG), and tools at tools/common.py. Sources dir (read-only): "Sources/".
+5. Never touch: STATE.md, queue.md, Briefs/, any Briefs index, any other run dir (read yes, write never).
+6. Deliverables in your run dir: PREREG.md, analyze.py (your own re-implementation, not a copy), output.txt (every number), verify.py + verify.txt (re-derives the numbers, must end ALL PASS), index_line.txt (one line: card, verdict, key numbers), poem.txt (a short ritual poem you write, seed 20261225).
+
+PHASE 1 — ANCHOR (must pass before Phase 2 counts): reproduce the D50 strip result from the weights: remove rows 96-127 (the sound sheet) from the descriptor contribution at inference and measure the pointer's exact-match performance change. Original numbers: exact-match −1.875pp, pointer discrimination −0.25 nats. Your anchor must land on the original within deterministic tolerance (bit-for-bit where the original procedure is deterministic; otherwise state the tolerance you preregistered and why).
+
+PHASE 2 — REPLICATION: reproduce D50 E2, the anti-collision: (a) the sound sheet injects a +1.6312 nat same-rhyme bleed in the pointer's key (same-rhyme keys made similar); (b) the learned input.word pushes same-rhyme characters APART (negative cosine ≈ −0.0451 vs ≈ −0.0036 for matched controls), a −0.2277 nat penalty. Re-derive both from the weights with your own code.
+
+VERDICT RULES (state in PREREG): REPLICATED if anchor passes AND both Phase-2 numbers land within your preregistered tolerance; PARTIALLY if anchor passes but one number deviates; FAILED if the anchor itself fails (say so plainly — an anchor failure is a result about the replication, not about the daughter).
+
+At the end print a summary: verdict, anchor numbers, Phase-2 numbers, deviations (or none), and the sha256 of your PREREG.

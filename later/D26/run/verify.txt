@@ -1,0 +1,121 @@
+1. brief numbers against output.txt
+   labels skipped (brief / queue / run ids): ['20261224-wave4-D26', 'D08', 'D12', 'D14', 'D19', 'D26']
+PASS  +0.4      line 163
+PASS  +0.7      line 163
+PASS  -0.0      line 161
+PASS  0.1%      line 52
+PASS  0.2%      line 20
+PASS  0.29      line 10
+PASS  0.31      line 106
+PASS  0.50      line 67
+PASS  0.62      line 101
+PASS  0.65      line 204
+PASS  0.67      line 264
+PASS  0.69      line 106
+PASS  0.79      line 94
+PASS  0.85      line 9
+PASS  0.87      line 101
+PASS  0.9%      line 58
+PASS  0.92      line 94
+PASS  0.949     line 56
+PASS  1         line 5
+PASS  1.0       line 43
+PASS  1.021     line 56
+PASS  1.091     line 56
+PASS  1.1%      line 57
+PASS  1.14      line 101
+PASS  1.2%      line 60
+PASS  1.3%      line 57
+PASS  1.5%      line 107
+PASS  1.82      line 250
+PASS  1.9%      line 57
+PASS  10        line 34
+PASS  1000      line 6
+PASS  10000     line 43
+PASS  11        line 122
+PASS  11.7      line 87
+PASS  11.9%     line 101
+PASS  13.6%     line 60
+PASS  13.7%     line 101
+PASS  14.3%     line 198
+PASS  15.8%     line 58
+PASS  19000     line 8
+PASS  2         line 5
+PASS  2.36      line 250
+PASS  2.97      line 250
+PASS  20.2%     line 59
+PASS  20.3%     line 59
+PASS  200       line 22
+PASS  20000     line 9
+PASS  216       line 33
+PASS  22.1%     line 59
+PASS  22.5%     line 52
+PASS  22.8      line 165
+PASS  24.7%     line 248
+PASS  26000001  line 9
+PASS  269       line 22
+PASS  270       line 31
+PASS  3         line 12
+PASS  3.0%      line 57
+PASS  3.8%      line 57
+PASS  30.0%     line 248
+PASS  30.1%     line 57
+PASS  300       line 83
+PASS  31        line 61
+PASS  33.1%     line 57
+PASS  37        line 264
+PASS  39.9%     line 20
+PASS  4.9%      line 17
+PASS  43840     line 11
+PASS  45        line 122
+PASS  471       line 10
+PASS  49000     line 260
+PASS  5         line 5
+PASS  5.5%      line 58
+PASS  55        line 185
+PASS  57330     line 263
+PASS  59.0%     line 36
+PASS  59.9%     line 50
+PASS  6.6%      line 42
+PASS  6.7%      line 60
+PASS  6.8%      line 17
+PASS  60        line 185
+PASS  66.7%     line 18
+PASS  68.5%     line 36
+PASS  69.9%     line 36
+PASS  77.2%     line 34
+PASS  77.4%     line 52
+PASS  77.8%     line 43
+PASS  79        line 122
+PASS  80.3%     line 161
+PASS  87        line 122
+PASS  87.8%     line 34
+PASS  88.3%     line 17
+PASS  9         line 12
+PASS  9.1%      line 59
+PASS  95%       line 12
+   94 distinct numbers, 0 missing 
+PASS  output is complete
+2. independent recount, plain strings
+PASS  疼 471 times, 愛 43840 times
+PASS  sense counts 414 / 32 / 23 of 469
+PASS  before 疼: pronoun 39.9%, body part 0.2%, ratio 188.00
+PASS  before 愛: pronoun 22.5%, body part 0.1%
+PASS  P(你|疼) 69.9%, P(你|愛) 68.5%, ratio 1.021
+PASS  temperature 1: 344 疼, CHERISH 77.8%, ACHE 8.8%
+   T3, plain dictionaries
+PASS  among 269 characters written at least 200 times, 疼's surroundings rank 1 (after) and 5 (before)
+   S3, S5, S6
+PASS  心疼 1 times with a next character
+PASS  a person follows 0.0%
+PASS  within 10: 疼 11.9%, 愛 13.7%, ratio 0.87
+PASS  within 10: 疼 2.3%, 愛 3.4%, ratio 0.69
+PASS  我疼你 139
+PASS  你疼我 22
+PASS  我疼我 5
+3. the swap tests again, stock single forwards
+PASS  S4 drop: 疼 0.92, 愛 0.79, 疼 against 愛 1.16
+PASS  S9 love marks 10 and 11: a person next 68.6% (-11.7 points)
+PASS  S9 hurt or body marks 31, 45 and 87: a person next 80.6% (+0.4 points)
+----
+VERIFY: all pass

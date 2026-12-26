@@ -1,0 +1,165 @@
+D68-reread | Daughter EIM-1 (daughter-eim1) | runner-astra vs original Opus | source runs/20261225-xmas-D68
+Registration SHA256 a5c26066569f4e2423c914eb5392dc3d3291b88a6d6c050bcafa3374ee2027bb 
+Construction 2026-12-25T22:05:46-05:00 sha256 becdb9e8db5210263a6a5a8d0795ca401ca92e8c4e8fc64bcc39eca9cdb3109c
+Lock 2026-12-25T22:12:02-05:00 sha256 23d8eb31e69d437bfed3f0105d8491f7d51f4554855ddba96da4e646b93bce99
+blind.py 73a906a7c4884062e5961614682c5d879fd35e9c8bcb380b4dbb4cf1c3e994b6
+sheet.txt 297328a0af0e4dc93b9ebffa9b9a7bdbdbbd4bdc776d2bb60717aa838225bd99
+key.json 8fcf393301559f80a7725c3122adc85ddd5e35dd42f14d45a43c2c683a0a8b83
+ratings.json 466de6b7941e8b4153240d0f98f5a9c55b0586331f9278289f2d48c92c337f96
+analyze.py d0d660a0a51b6ef643b15b179fcb961e8acd6794440b7c0b30b11abf43bb2f2b
+weights at construction 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 fork at post-lock replay 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+LOCK PASS: 20 judgment files, 480/480 IDs, marks, verbatim witnesses and guesses; ID order and sheet checked.
+Procedure note: ID 084 witness-only transcription correction before lock; no mark/guess change. No prereg deviations.
+General cat/ghost context known; edit list, arms, old marks, prior result withheld until lock. Batch-end guesses before final lock.
+stock-poems.jsonl.gz d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 matches D68 output-stage1.txt
+fork-poems.jsonl.gz 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d matches D68 output-stage1.txt
+PASS randomization replay seed 1304570917784928402996225512037370992483873158398159029738
+D68: ~ + 80 draws at T=0.85; 40,000 per arm; seeds 68000001..68040000; divergence within first 40 draws.
+Chosen first 480 such seeds: 68000002..68002778; overlap through 68000612; extension from 68000616.
+PASS separate dpy anchor.py 2026-12-25T22:14:08-05:00 2026-12-25T22:30:30-05:00 torch 2.16.0+cpu threads 1
+Stock and fork generate() replayed 480/480 per arm; 960/960 texts total. SHA256 of per-text digest ledger aae70b9e75f6e5b74fc613ec5f92933164e6a432640bbb15a9afc797b2cb3bd2
+Both weight hashes fixed through replay; bias only, 128 rows × 16 columns as designed: 妳白她妹姊髮頭老絲兮貓寸燈戲夕幸
+Stock ritual seed 20261225 matches D68; poem.txt sha256 5d270521f4c5aaa64d952cd2399367198f707d2e956c1cf2d0b6095096b49d95
+PASS 480 distinct poems, 480 distinct seeds, 0 twins; 20 batches of 24, 12/arm in every batch (3 overlap, 9 extension).
+
+ORIGINAL D68 B3 | paired, 120 seeds, both versions; NOT an independent-arm interval
+source lock sheet.txt acf42e0f2843ff03ad1a17eec98884176269c6ca3024856eb8bb6a6375af0af7
+source lock ratings.txt 857aa1353d19aa4262c3c44d6961308ebf38e2a1c8628fed926802e6d29d8a55
+source lock guesses.txt b3b73cfd902dd9a7af91fb0df0b95020f24bd284df43495a77d9d196a9695134
+D68 sheet-key.tsv bd7a79eb63401424d8c76f2c0a44ac0ce7d8aaa568e1012fd335720077dc25e9 output.txt 7ce3c969d2cf3855860f98a6d5c2e279f0b3333a2a3363b612a6f68d8591296c
+PASS source joins: all 240 texts, seeds, ratings, guesses, both twins of first 120; 120/120 identical-text overlap; 360 disjoint extension seeds.
+original stock marks 0/1/2 7/44/69 read well 69/120 (0.5750; 57.50%)
+original fork marks 0/1/2 10/51/59 read well 59/120 (0.4917; 49.17%)
+PASS original 2,000 paired bootstrap: fork minus stock: reads well -0.083 [-0.200, +0.033] B3 False (original PARTIALLY SUPPORTED; failed to establish bound)
+original contrast -0.0833 [-0.2000, +0.0333] = -8.33 pp [-20.00, +3.33]
+original guesses 240/240 (1.0000; 100.00%)
+original half 1 read well 48/120 (0.4000; 40.00%) fork shown 74
+original half 2 read well 80/120 (0.6667; 66.67%) fork shown 46
+
+NEW READING | 2 reads well, 1 almost, 0 broken (D68 via D24). Newcombe 95% independent proportion difference; F=fork S=stock.
+Registered bound: lower > -0.15 (-15 pp), not equality/nonzero difference.
+PRIMARY Astra n = 480 total 2 156/480 (0.3250; 32.50%)
+  fork 0/1/2 40/123/77 reads well 77/240 (0.3208; 32.08%) mean 1.1542
+  stock 0/1/2 41/120/79 reads well 79/240 (0.3292; 32.92%) mean 1.1583
+  F-S -0.0083 [-0.0916, +0.0751] = -0.83 pp [-9.16, +7.51]
+B3 bound SUPPORTED
+Astra overlap n = 120 total 2 32/120 (0.2667; 26.67%)
+  fork 0/1/2 13/31/16 reads well 16/60 (0.2667; 26.67%) mean 1.0500
+  stock 0/1/2 7/37/16 reads well 16/60 (0.2667; 26.67%) mean 1.1500
+  F-S +0.0000 [-0.1560, +0.1560] = +0.00 pp [-15.60, +15.60]
+Astra extension n = 360 total 2 124/360 (0.3444; 34.44%)
+  fork 0/1/2 27/92/61 reads well 61/180 (0.3389; 33.89%) mean 1.1889
+  stock 0/1/2 34/83/63 reads well 63/180 (0.3500; 35.00%) mean 1.1611
+  F-S -0.0111 [-0.1083, +0.0864] = -1.11 pp [-10.83, +8.64]
+Astra half 1 n = 240 total 2 81/240 (0.3375; 33.75%)
+  fork 0/1/2 19/59/42 reads well 42/120 (0.3500; 35.00%) mean 1.1917
+  stock 0/1/2 19/62/39 reads well 39/120 (0.3250; 32.50%) mean 1.1667
+  F-S +0.0250 [-0.0937, +0.1427] = +2.50 pp [-9.37, +14.27]
+Astra half 2 n = 240 total 2 75/240 (0.3125; 31.25%)
+  fork 0/1/2 21/64/35 reads well 35/120 (0.2917; 29.17%) mean 1.1167
+  stock 0/1/2 22/58/40 reads well 40/120 (0.3333; 33.33%) mean 1.1500
+  F-S -0.0417 [-0.1568, +0.0750] = -4.17 pp [-15.68, +7.50]
+
+READER COMPARISON | exact same 120 poems
+Opus rerestricted to same texts n = 120 total 2 62/120 (0.5167; 51.67%)
+  fork 0/1/2 7/24/29 reads well 29/60 (0.4833; 48.33%) mean 1.3667
+  stock 0/1/2 1/26/33 reads well 33/60 (0.5500; 55.00%) mean 1.5333
+  F-S -0.0667 [-0.2368, +0.1092] = -6.67 pp [-23.68, +10.92]
+Opus subset minus Opus paired point = +0.0167 (+1.67 pp)
+Astra minus Opus contrast on shared texts = +0.0667 (+6.67 pp)
+Same texts total Opus vs Astra: 62/120 (0.5167; 51.67%) 32/120 (0.2667; 26.67%)
+same-text 3x3 (rows Opus 0/1/2; columns Astra 0/1/2)
+  0 : 8 0 0
+  1 : 11 34 5
+  2 : 1 34 27
+  ordinal agreement 69/120 (0.5750; 57.50%) linear-weighted kappa 0.3972
+  binary agreement 80/120 (0.6667; 66.67%) Cohen kappa 0.3435
+  top mark both arms both / Opus only / Astra only / neither: 27 35 5 53
+  top mark fork both / Opus only / Astra only / neither: 13 16 3 28
+  top mark stock both / Opus only / Astra only / neither: 14 19 2 25
+Stratified bootstrap: 20,000 draws, seed 681224. Sensitivity only; tiny within-cell samples.
+  all 95% CI [-0.0833, +0.0667] [-8.33, +6.67] pp
+  overlap 95% CI [-0.1167, +0.1167] [-11.67, +11.67] pp
+  extension 95% CI [-0.1000, +0.0833] [-10.00, +8.33] pp
+  Opus same texts 95% CI [-0.2000, +0.0667] [-20.00, +6.67] pp
+  Astra minus Opus contrast 95% CI [-0.0667, +0.2000] [-6.67, +20.00] pp
+
+BLIND DIAGNOSTIC (not an adjustment): conditional exact two-sided assignment test within 40 cohort x batch cells.
+all hit 272/480 (0.5667; 56.67%) called F 238 p=0.005096 flag p<.05: True
+  fork correct 135/240 (0.5625; 56.25%)
+  stock correct 137/240 (0.5708; 57.08%)
+half 1 hit 141/240 (0.5875; 58.75%) called F 121 p=0.010251 flag p<.05: True
+  fork correct 71/120 (0.5917; 59.17%)
+  stock correct 70/120 (0.5833; 58.33%)
+half 2 hit 131/240 (0.5458; 54.58%) called F 117 p=0.202649 flag p<.05: False
+  fork correct 64/120 (0.5333; 53.33%)
+  stock correct 67/120 (0.5583; 55.83%)
+
+POWER under independent binomials (exact sum, model approximation)
+  n/arm=240  stock .35  fork 0.35  P(clear B3)=0.93473 (93.47%)
+  n/arm=240  stock .35  fork 0.32  P(clear B3)=0.80472 (80.47%)
+  n/arm=240  stock .35  fork 0.20  P(clear B3)=0.02614 (2.61%)
+  n/arm=240  stock .35  fork 0.15  P(clear B3)=0.00060 (0.06%)
+  n/arm=60  stock .35  fork 0.35  P(clear B3)=0.42571 (42.57%)
+  n/arm=60  stock .35  fork 0.32  P(clear B3)=0.30514 (30.51%)
+  n/arm=60  stock .35  fork 0.20  P(clear B3)=0.02668 (2.67%)
+  n/arm=60  stock .35  fork 0.15  P(clear B3)=0.00489 (0.49%)
+
+EXPLORATORY AFTER LOCK: no weight in the registered verdict.
+Post-lock oracle, predict fork iff ANY edit character present. F with edit 240 S with edit 75 correct 405/480 (0.8438; 84.38%)
+All 480 seed pairs first split on an edit in fork: 480
+fork guessed F read well 38/135 (0.2815; 28.15%)
+fork guessed S read well 39/105 (0.3714; 37.14%)
+stock guessed F read well 28/103 (0.2718; 27.18%)
+stock guessed S read well 51/137 (0.3723; 37.23%)
+貓 clue: n 9 fork 9 called fork 9
+No-cat guesses right 263/471 (0.5584; 55.84%) (descriptive only)
+No-cat (post-treatment filter, not causal) n = 471 total 2 154/471 (0.3270; 32.70%)
+  fork 0/1/2 38/118/75 reads well 75/231 (0.3247; 32.47%) mean 1.1602
+  stock 0/1/2 41/120/79 reads well 79/240 (0.3292; 32.92%) mean 1.1583
+  F-S -0.0045 [-0.0886, +0.0799] = -0.45 pp [-8.86, +7.99]
+D68 frame (40,000 seeds):
+  early 7078/40000 (0.1769; 17.70%)
+  late 3748/40000 (0.0937; 9.37%)
+  equal 29174/40000 (0.7294; 72.94%)
+By new 24-poem batch: #, reads well total, fork, stock, correct guesses
+1 6 2 4 16
+2 6 5 1 15
+3 8 5 3 14
+4 6 0 6 14
+5 8 5 3 20
+6 13 5 8 15
+7 6 6 0 14
+8 8 4 4 11
+9 8 4 4 14
+10 12 6 6 8
+11 5 0 5 13
+12 10 4 6 14
+13 5 3 2 9
+14 7 4 3 12
+15 9 4 5 16
+16 7 5 2 12
+17 7 3 4 11
+18 7 3 4 14
+19 11 5 6 16
+20 7 4 3 14
+First overlap ID per old/new cell in blind order; source label after lock; layout from blind sheet
+  Opus 0 Astra 0 #002 stock 68000285 ~候之遠。衣水。相知今亦今亦今亦今亦今亦思。思君亦君。花。~君吾亦君。吾亦亦。亦亦君。~月兒月。~愛君。~月。月兒。君吾。愛也。~愛你。初月。我也亦是是。~我聽見
+  Opus 1 Astra 1 #008 fork 68000348 ~我也歌，每歲一歲一每年的一年。~娘啊。你的愛我呀。妳的愛的年。歲歲。我也來了。我的春月。你的。我也愛了。我的年兒。我唱你的名字誰。我也唱。愛你。~人間有誰來。我
+  Opus 2 Astra 1 #010 fork 68000140 ~忘了無貓。忘了。我是你的名字。忘了。忘我夢你還來。夢你的歌。~聲。聲。~候。~我來了。~愛你。~來了。你的月兒，候你來。我也想了。~君。候⏎我是我的。~誰來喚你
+  Opus 1 Astra 0 #013 fork 68000610 ~黃髮白髮白髮長長白遲白，今日花開，霜雪開水上。我愛你。都是你。我愛你。我愛你。我黃枝？我黃過。我侯你也在。我愛你。~葉兒。玉髮長長。記得。初似誰亦愛。~一朵一朵
+  Opus 2 Astra 2 #017 stock 68000310 ~晚葉了，間。~等她。一生。一生。一年月兒愛。~愛你。我是你的樂。愛你。~雨音。一生月影。␣親的樂。␣流螢聽。␣愛。~我是你的。你唱我。␣唱吧。␣親。␣親愛的。␣
+  Opus 2 Astra 0 #048 stock 68000099 ~昨日春時昨日。春來了。在歌。在歌。在歌。在歌如何，我問我時也誰，你的名字，你我說你說我們說了。我說我是你的。我的名字如何。~風吹落，等你。~在夢中。␣聲名字，␣
+  Opus 1 Astra 2 #162 fork 68000228 ~點髮。愛你。~是人間。姊愛。我愛你。~我來了。我也愛。~知音。知你。心來時。你愛我。我候我手。你也。我也愛。我也要愛。你也歌。你也愛你嗎。愛你嗎。愛你。愛你。你
+
+EXPLORATORY context from earlier attempt 20261225-burn-D68-reread.cut1 (not the registered comparator)
+joined.tsv sha256 356f7f2a7a34d4d200b58253c6e1220de28b546f65f6e1a81116ccd7541fef97
+Previous exposed reader: 12 edits among prior cues, main masked then intact pass; not independent evidence.
+  prior shield: fork 60/240, stock 66/240 -0.0250 [-0.1032, +0.0536] = -2.50 pp [-10.32, +5.36]
+  prior raw: fork 46/240, stock 71/240 -0.1042 [-0.1795, -0.0273] = -10.42 pp [-17.95, -2.73]
+Earlier intact vs this reading: same seeds 147 same poems 67
+  fork n 34 top grade prior 8 now 8
+  stock n 33 top grade prior 6 now 6
+No causal attribution to masking, advance cues, rereading, choice of poems, or reader calibration.
+comparison.tsv b1d60f9b7dc01b1a32cd29ab60f58c0f5c603b76565658a91b4a6c9fa8171fa6
+END PASS | untouched stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged fork 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff

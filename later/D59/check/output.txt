@@ -1,0 +1,244 @@
+D59-brief-v / numeric and provenance audit
+Writer-local output.txt missing on repeated checks. Primary numeric source = ../20261225-xmas-D59/output.txt (E); protocol = its PREREG.md (P); these are also the inputs indicated by the D59-brief writing task.
+Verified verdict schema: FIX. Source snapshots match independent rerun.
+Dates, D-identifiers, frontmatter and run paths are checked as metadata, not observations. Measurement occurrences include repeated denominators and signs.
+Metadata, section order, quotes, verdict labels, one-line index target OK: ../20261225-burn-D59-brief
+../20261225-burn-D59-brief/brief.md: 1,998@65 2,000@65
+../20261225-burn-D59-brief/brief.md: 84@8/18 58@18 52@18 3@18/58 6@18/51 1,864@13/51
+../20261225-burn-D59-brief/brief.md: 2@21 13@21 3@23/54/122 17@23/54/122 17.65%@23/54 5@122
+../20261225-burn-D59-brief/brief.md: 20@63 20@63 1,998@65 2,000@65 52@18/65 85,916@66 100,000@66
+../20261225-burn-D59-brief/brief.md: 8@72 4@76 45.0@76 42@76
+../20261225-burn-D59-brief/brief.md: 58.11@84 10@84
+../20261225-burn-D59-brief/brief.md: 50,000@137 0.0050@137 104@130 243@130 139@130 97@132 840@132
+../20261225-burn-D59-brief/brief.md: +2.479@96 20@98 +1.723@96 0@96/98 20@98 0.048@98 7@64 28@64 6@64
+../20261225-burn-D59-brief/brief.md: 10@152 2.073@153 2.428@156 1.360@156 1.252@156
+../20261225-burn-D59-brief/brief.md: 0@167 11@167
+../20261225-burn-D59-brief/brief.md: 58.11@84 0.048@98
+../20261225-burn-D59-brief/brief.md: 57,330@13 1,689@10/13 1,689@10/13
+Traced 55 numeric occurrences: ../20261225-burn-D59-brief/brief.md
+../20261225-burn-D59-brief/index_line.txt: 1,998@65 2,000@65 58.11@84 +2.479@96 +1.723@96 20@98 0.048@98 0@96/98/167 11@167
+Traced 9 numeric occurrences: ../20261225-burn-D59-brief/index_line.txt
+Metadata, section order, quotes, verdict labels, one-line index target OK: .
+./brief.md: 1,998@65 2,000@65 52@65
+./brief.md: 84@8/18 58@18 52@18 3@18/58 6@18/51 1,864@13/51
+./brief.md: 2@21 13@21 3@23/54/122 17@23/54/122 17.65%@23/54 5@122
+./brief.md: 20@63 1,998@65 2,000@65 85,916@66 100,000@66 26@18/66
+./brief.md: 8@72 10@P85 4@76 45.0@76 42@76
+./brief.md: 58.11@84 10@84
+./brief.md: 5,000@85 0.614@86 0.029@87 0.001@88 0.5@89 0.05@89
+./brief.md: 50,000@137 0.0050@137 104@130 243@130 139@130 97@132 840@132
+./brief.md: +2.479@96 20@98 +1.723@96
+./brief.md: 0@98 20@98 0.048@98 6@64 7@64 28@64
+./brief.md: 10@152 2.073@153 2.428@156 1.360@156 1.252@156
+./brief.md: 0@167 11@167
+./brief.md: 58.11@84
+./brief.md: 57,330@13 1,689@10/13 1,689@10/13
+Traced 61 numeric occurrences: ./brief.md
+./corrected_index_line.txt: 1,998@65 2,000@65 52@65 58.11@84 +2.479@96 +1.723@96 20@98 0.048@98 0@96/98/167 11@167
+Traced 10 numeric occurrences: ./corrected_index_line.txt
+VERDICT.json: 0.048@98 20@98/130 58.11@84 104@130 243@130
+Traced 5 numeric occurrences: VERDICT.json
+Independent rerun script sha256 9d085a5f84348540f320699538dc7890467cae3c20fe08417d05738ebee248e6
+Protocol checks: original P78–104 and P116–130 vs analyze.py:146–299; predictions P107–114 vs E108–115. F, D and L followed the stated decision order. Post hoc tests are after E117.
+Report source check: E8 counts 2 escaped copies paired with Translation. After collapsing escaped newlines I find 4 serialized matches including the translation widget and originalText field. All agree with the 84-character displayed passage up to blank lines. These are page representations, not separate posts or training examples.
+Operational notes: the auxiliary D17 bit-roundtrip initially stopped; see PREREG.md for the precision fix. The first supplemental scope.py launch timed out waiting for a shared slot; the background dpy retry completed. No change to evidence thresholds.
+P468 onward logs reinterpretation and exploration, including the grid change at P672–673. Frozen pre-deviation hash agrees with the archived first run. File evidence supports consistency, not external proof of chronology.
+DROPPED alone triggers MISMATCH with F holding. X1 uses uncalibrated raw ratios for the grid, not a separate power test at every setting. D does not establish inclusion or exclusion. The queue shorthand for inclusion conflates D with L.
+Control coverage and the purpose-written, trigram-filtered design do not warrant treating the registered rank as a calibrated p-value. Controls alone selected layout; Hume nevertheless ranks first under every layout.
+No writer run or model files modified. Independent rerun log follows.
+Independent D59-brief-v: 2026-12-25. All paths under runs unless specified. Prereg sha256 287f8137a0e87f8267f73a6993829b77525878c7e5a2286e74f964d5f1829e4e
+Before: model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+20261225-burn-D59-brief/PREREG.md b1d4a8f5b1c87a34fbc8b5a0284446aac47ee3db25bc70fc71fe569bc3ae862c
+20261225-burn-D59-brief/brief.md 9b1f1d2d4dd77b90b183e81e6c698ee7ae89a03bbf2373ae350210a5b54c3995
+20261225-burn-D59-brief/index_line.txt beb53ed6a77725b06c050c4fd053425b745a71aad5777b3d6ed867f9889ed4aa
+20261225-burn-D59-brief/output.txt ABSENT; the writing task directs use of 20261225-xmas-D59/output.txt
+20261225-xmas-D59/PREREG.md 913edbd1f4f471378d330fda9edbed1dcd696fe1b1a1b208ce55baab869f3869
+20261225-xmas-D59/analyze.py f0773b0a749f901d10175f6cfbb1885759f20e137888745ba632d035eed29528
+20261225-xmas-D59/verify.py eb009b74f3ffbba86a497763c633853f6e4215a277f3548a2f28ff4ea4ded0cc
+20261225-xmas-D59/verify.txt f183a2c5b77b6d32b0710a07dde8f109d21a35d23a346970b62b9df4f8fc6200
+20261225-xmas-D59/output-first-run.txt 7c60cbd77f661d8c06709bda0fe4ed46ef2255955364723f21926ed11a1cc95d
+20261225-xmas-D59/output.txt cb84588d62a5fd4e95224dc6ab1f3f1d978ff941637350e9fdaf2e93108256c9
+Registered block identical byte-for-byte including marker; sha256 f8ca70ec301e72ea1872c38d2fb587922f310c1806be71e8eaa98947f45ad579
+registered text sha256 274dd57adf318fd7650460a2f65ceeaa2924915b659f37e19bf7cc02bfee9921 matches first run
+report HTML sha256 9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25 matches first run
+Report: The agents later included this poem in the model’s training data. We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.
+Direct report block = registered quotation; flattened string matches: 4 (page markup, not independent posts)
+  flattened match context: '12-18T14:21:01-08:00\\",\\"speaker\\":\\"Hume\\",\\"text\\":\\"' '\nTranslation\nAn inch of gold.\nMother made me from what '
+  flattened match context: ':\\"An Inch of Gold\\",\\"source\\":\\"Poem\\",\\"content\\":\\"' '\nTranslation\nAn inch of gold.\nMother made me from what '
+  flattened match context: 'board\\"}],\\"$undefined\\"]}]]}],[\\"$\\",\\"$L20a\\",\\"[\\\\\\"' '\\\\\\",\\\\\\"An inch of gold.\nMother made me from what rema'
+  flattened match context: ' give the song back to her.\\\\\\"]\\",{\\"originalText\\":\\"' '\\",\\"originalLanguage\\":\\"Chinese\\",\\"translatedText\\":'
+Line/punctuation pattern equal and no shared within-line Han trigram across target and each of 20 registered, 10 post hoc controls. Same-alphabet controls matching full multiplicities: 0
+CPU threads 1 nice 15 torch 2.16.0+cpu
+First-stop diagnostic: rounding only after log matches 284 of 384
+Census: 128 identical rows, unique integer total through 60,000 = 57,714 F32 exact log roundtrip; subtract 1 per entry: 57,330; ~ 1,689; ＊ 1,864
+F: literal 84 Han 58 known Han tokens 52 distinct 26 unknown Counter({'拿': 3, '燒': 2, '透': 1}) total 6
+F fits after subtracting one: True ; without subtracting one: True
+Rarest 完 2 of 13 ; binding 做 3 of 17 (17.65%); copy ceiling 5
+F(a): 20 of 20 OOV 7 to 28 vs 6
+D15 corpus.txt 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+D15 corpus-fresh.txt 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+F(b): D15 seeds 1/400/401/2000 regenerated, stock matches. At most 52 Han, shorter: 215 pass 1,998 of 2,000; failing seed, character, demand, capacity [(1475, '貓', 1, 0), (1496, '空', 49, 26)]
+F(c): known Han multiplicities ONLY; 26 demands, sum 52 ; 85,916 of 100,000; exact probability 0.85704669
+D: tail 128 to 383; query 8 寸金娘餘做完冷疼 ; median of 10, pool of 60, lower-index ties first
+寸 n 1 count 15 level 28.0 residual -13.0
+金 n 1 count 25 level 24.5 residual 0.5
+娘 n 4 count 42 level 45.0 residual -3.0
+餘 n 3 count 21 level 22.5 residual -1.5
+做 n 3 count 17 level 19.0 residual -2.0
+完 n 2 count 13 level 18.0 residual -5.0
+冷 n 1 count 20 level 21.0 residual -1.0
+疼 n 1 count 37 level 37.5 residual -0.5
+D: summed log likelihoods [DROPPED,SAME,ADDED] [-19.526962, -23.589292, -29.152833] ; DROPPED/SAME factor 58.11 vs threshold 10
+D calibration true DROPPED 5,000 simulations; called DROPPED SAME ADDED no-call: 0.614 0.008 0.002 0.375
+D calibration true SAME 5,000 simulations; called DROPPED SAME ADDED no-call: 0.029 0.327 0.014 0.630
+D calibration true ADDED 5,000 simulations; called DROPPED SAME ADDED no-call: 0.001 0.015 0.612 0.372
+Registered filtering: diagonal >= 0.5 and off-diagonal <= 0.05 in column; eligible calls {-1: True, 0: False, 1: True}
+L: printed pooled control NLL 4.576; target +2.462; control max +1.706; controls >= target 0 of 20
+L: single pooled control NLL 4.566; target +2.479; control max +1.723; controls >= target 0 of 20
+L: tilde pooled control NLL 4.615; target +2.393; control max +1.663; controls >= target 0 of 20
+L: KNOWN layout single ; Hume +2.479, max of 20 +1.723, rank 1/21; nominal p = 0.048 (requires exchangeability for inference)
+X: best of 10 restricted-alphabet controls; pointer off + first occurrences (target, original max, restricted max): 2.073 2.428 1.360 1.252
+Independent factorized forward vs stock, sequences 73 max abs log-prob delta 2.220446049250313e-14
+X: greedy raw next line, true prefix and fixed target length, OOV = ＊: 0 of 11 ; prompt + 24 raw greedy steps: ~一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。
+Registered F: True D: DROPPED L (no vote): KNOWN verdict: MISMATCH
+D36 displacement.tsv sha256 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+X: omitted term => raw call {'寸': -1, '金': -1, '娘': -1, '餘': -1, '做': -1, '完': -1, '冷': -1, '疼': -1} ; D36 levels => DROPPED log ratio +3.61
+X: raw threshold only, max pool 120 DROPPED 105 of 243 no call 138
+X: raw threshold only, max pool 100 DROPPED 104 of 243 no call 139
+X: exact multiplicity reallocations as good 97 of 840
+X: independent SAME residual null, DROPPED/SAME >= observed: 250 of 50,000 0.0050 (not the DROPPED decision rate)
+Seeded study ritual reproduces 20261225
+After: model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLICATION COMPLETE
+
+Scope audit only; not new D59 results. Same inputs as replication.txt.
+The registered comparison uses 20 purpose-written line-matched controls; OOV counts:
+Target 6 controls 7 15 15 23 17 7 9 20 20 11 9 28 18 16 23 9 24 14 15 12
+Control OOV <= target: 0 of 20 ; even ranking by fewest OOV alone puts Hume first, without predictions. No exchangeability guarantee. This does not explain away L.
+Control scored positions range 30 to 51 target 52
+corpus.txt N 400 prefixes actually truncated 333 exactly target length 20 shorter 47
+Failing D15 seeds at registered cut (D36 training_count): [] ; without the cut: []
+corpus-fresh.txt N 1600 prefixes actually truncated 1370 exactly target length 62 shorter 168
+Failing D15 seeds at registered cut (D36 training_count): [1475, 1496] ; without the cut: [1475, 1496]
+F(c) random lists use known Han only: 26 distinct of 29 Han types; 52 of 58 tokens.
+The weighting is explicit in xmas-D59/analyze.py:162. Counts for D: registered calibration at 217–235, raw grid at 337–352. Layout choice and rank: 253–263. X3: 467–481.
+Written protocol 78–82, 84–104, 116–130; deviation log 468 onward. Original grid correction recorded at 672–673, not a replacement of the registered test.
+Conditional comparison only: D fell below the rank-implied level; it does not measure presence. L uses smoothed bias shares, not raw counts, and has no second known-positive passage for power.
+
+Source rows for context (verbatim excerpts; E = experiment output.txt, P = experiment PREREG.md):
+E5 weights sha256  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90  as recorded
+E6 report HTML sha256  9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25  as registered
+E7 PREREG.md above 'Deviations' sha256  274dd57adf318fd7650460a2f65ceeaa2924915b659f37e19bf7cc02bfee9921  unchanged since registration
+E8 the passage equals the page's quotation character for character (84 characters); 2 more copies embedded in the page agree up to blank lines; cut marks […] in it: 0
+E9 on the page: “The agents later included this poem in the model’s training data.”
+E10 on the page: “We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.”
+E11 20 control poems: same line pattern as the poem, no three Chinese characters in a row shared with it
+E12 bias: 128 equal rows; the only total up to 60,000 that makes all 384 entries whole is 57,714 (largest miss 0.0009)
+E13 counts = entries - 1: total 57,330, `~` 1,689 (the report's number of passages: 1,689), ＊ 1,864
+E18 poem: 84 characters, 58 Chinese, 29 different; in her vocabulary 26 different (52 tokens); outside it 3: 拿 x3  燒 x2  透 x1 = 6 tokens, read as ＊
+E21    完    268       2          13       15.38%               11   no
+E23    做    251       3          17       17.65%               14   no
+E51 falling short: none; F HOLDS (29 of 29 characters checked, unknown ones 6 <= 1,864)
+E52 rare characters of the poem (count <= 50): 8  完 13  寸 15  做 17  冷 20  餘 21  金 25  疼 37  娘 42; all with count - n >= 0: True
+E53 characters whose surplus from this poem would be visible alone: 0
+E54 largest share of a character's count that this poem supplies: 做 3 of 17 = 17.65%
+E55 closest to failing: 做, count 17 = 5.7 times what the poem needs
+E56 the poem is 0.15% of her text (with its `~`)
+E57 the other reading (count = entry) passes too: True; the poem cannot choose between the two
+E58 last Chinese character of the vocabulary: 債 (place 383), count 4; the poem's unknown characters need 拿 3, 燒 2, 透 1
+E63 (a) 20 matched poems written for this card: 20 of 20 pass = 1.000; failing: none
+E64     their unknown characters: 7 to 28 tokens per poem, mean 15.6, against 6 in the poem
+E65 (b) her own 2,000 poems cut to 52 Chinese characters (215 are shorter): 1,998 pass = 0.9990; failing on: 貓 x1  空 x1
+E66 (c) 100,000 lists of random characters with the poem's multiplicities: 85,916 pass = 0.8592 (by hand for 26 characters, zeros only: 0.866)
+E72 tail: 256 Chinese characters at places 128 to 383; 8 of them in the poem: 寸金娘餘做完冷疼
+E76    娘    157      42             45.0               -3.0   4                              -12.5    +0.8   +6.5
+E83 log-likelihood: DROPPED -19.527   SAME -23.589   ADDED -29.153
+E84 best DROPPED, ahead of SAME by a factor of 58.11, of ADDED by 15151.74 (needed 10)
+E85 calibration, 5,000 fake poems per row:        called DROPPED      SAME     ADDED   no call
+E86    true DROPPED                                    0.614     0.008     0.002     0.375
+E87    true SAME                                       0.029     0.327     0.014     0.630
+E88    true ADDED                                      0.001     0.015     0.612     0.372
+E89 a call counts (right in >= 0.5 of its own fakes, <= 0.05 of the others): DROPPED True, SAME False, ADDED True
+E90 D: DROPPED
+E95   blank lines as printed   controls: surprise 4.576 nats, lift mean +1.275, range +0.735 to +1.706;   the poem: surprise 3.192, lift +2.462, controls at or above it 0
+E96   single line breaks       controls: surprise 4.566 nats, lift mean +1.286, range +0.745 to +1.723;   the poem: surprise 3.175, lift +2.479, controls at or above it 0
+E97   `~` between stanzas      controls: surprise 4.615 nats, lift mean +1.238, range +0.713 to +1.663;   the poem: surprise 3.260, lift +2.393, controls at or above it 0
+E98 layout used: single line breaks; controls at or above the poem 0 of 20, p = 0.048; L: KNOWN
+E105 F holds; certain non-members passing it: 1.000 / 0.9990 / 0.8592; D DROPPED; L KNOWN (no weight)
+E106 verdict: MISMATCH
+E107 
+E108 predictions
+E109   P1 F holds: hit
+E110   P2 more than half of every control set passes: hit
+E111   P3a only 拿 燒 透 are outside her vocabulary: hit
+E112   P3b none of them needs more than the last character's count: hit
+E113   P4 no character owes the poem more than a quarter: hit
+E114   P5 D is SAME or NO CALL: MISS
+E115   P6 L is KNOWN: hit
+E116 
+E117 END OF THE PREREGISTERED PART
+E122 most copies of the poem her text has room for: 5 (做: 17 in all, 3 per copy)
+E129 leaving one out: without 寸 DROPPED (+3.55)  without 金 DROPPED (+4.20)  without 娘 DROPPED (+3.07)  without 餘 DROPPED (+3.71)  without 做 DROPPED (+3.43)  without 完 DROPPED (+3.08)  without 冷 DROPPED (+3.80)  without 疼 DROPPED (+3.59)
+E130 other settings (tail from 100/128/150, 6/10/20 neighbours, 30/60/100 noise characters, kernel 0.5/1/2, even part 2/5/20%), 243 in all: no call 139, DROPPED 104
+E131 shift h that fits best: -1.00; within a factor of 10 of it: -1.50 to -0.50
+E132 does each character lack ITS OWN n? The poem's eight numbers dealt out to the eight characters in all 840 ways: 97 fit at least as well as the true way (0.115)
+E137 false alarms, 2: 50,000 fake poems with the poem's own numbers, poem in both texts, characters drawn one by one: as strong as the poem's 0.0050
+E144 D again with D36's levels (its own model, fitted with the poem's characters in it): DROPPED -19.838   SAME -23.451   ADDED -28.666; DROPPED, ln odds DROPPED : SAME +3.61
+E152 lift                       the poem   20 controls: mean  highest  z of the poem   10 same-word poems: mean  highest  at or above the poem   z of the poem
+E153 as registered                2.479                1.286    1.723          +4.22                      1.476    2.073                0                +3.36
+E156 both                         2.428                0.867    1.360          +5.90                      0.663    1.252                0                +6.60
+E167 given everything up to a line, her likeliest next line: right in 0 of 11
+E169 from the first line on: ~一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。⏎一寸金。
+E176 weights sha256 unchanged at the end: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+P78 **Power of F.** Share of passages passing F in three sets of certain non-members:
+P79 - (a) 20 poems I wrote for this card with exactly the poem's line and stanza pattern (appendix);
+P80 - (b) her own 2,000 poems from D15, each cut to as many Chinese characters as the poem has in her vocabulary;
+P81 - (c) 100,000 lists of random characters: the poem's own multiplicities, each given to a different character
+P82   drawn evenly from the 376 Chinese ones. No text at all, the hardest set to pass.
+P83 
+P84 **D, the shift.** Characters: the poem's Chinese characters at places 128 to 383 of config.json (from 0).
+P85 - Level m = median count of the 10 nearest tail characters in vocabulary order that are not in the poem.
+P86   Residual r = count - m. Noise for a character = the residuals of the 60 nearest such characters, each
+P87   computed the same way without itself.
+P88 - Likelihood of a shift h x n, h = -1 (DROPPED: the poem was in the vocabulary's text, not in hers), 0 (SAME:
+P89   in both or in neither), +1 (ADDED: in hers only): noise density at r - h x n; Gaussian kernel, sd 1, plus 5%
+P90   even over m + 10 to both sides. Log-likelihoods are summed over the characters.
+P91 - Call = the best h if it leads the second best by a factor of 10 or more.
+P92 - Calibration: 5,000 fake poems per h, each character replaced by a random one of its 60 noise characters
+P93   (taken out of the density it is scored with) and shifted by h x n. A call counts only if it is right in at
+P94   least 50% of the fakes of its own kind and comes up in at most 5% of each other kind. Else NO CALL.
+P95 
+P96 **L, does she know the poem? (secondary, cannot change the verdict.)** The census cannot tell "in both" from "in
+P97 neither". Her trained parts might. Lift = mean over the text's Chinese characters in her vocabulary of ln p(next
+P98 character | text so far) - ln (its share in the bias). Unknown characters go in as ＊, the text starts after `~`.
+P99 - Compared with the 20 poems of set (a). Three layouts: blank lines as printed; single line breaks; `~` between
+P100   stanzas. The layout used is the one in which the 20 controls surprise her least.
+P101 - KNOWN if the poem's lift is above all 20 (p = 1/21 = 0.048), else NO SIGN.
+P102 - Limits: I have no second passage that is surely in her text, so NO SIGN is not evidence against the claim. And
+P103   the agents share a style I may not hit, so KNOWN would not be proof either. Shown next to it: Darwin's poem
+P104   (written after the game with her in it had opened) and the agents' other printed verse (membership unknown).
+P116 ## Verdict (first rule that applies)
+P117 1. BLOCKED: a gate fails.
+P118 2. MISMATCH: F fails, or D calls DROPPED.
+P119 3. MATCH, DETECTED: F holds and D calls ADDED.
+P120 4. MATCH WITH POWER: F holds and at most 5% of every control set pass it.
+P121 5. MATCH WITHOUT POWER: F holds and more than 50% of every control set pass it.
+P122 6. WEAK MATCH: anything else.
+P475   - **A hole in my own rule.** D compares two texts. It measures how many copies of the poem her text has MORE or LESS
+P476     than the text behind the vocabulary, not whether hers has one. Two copies there and one here (a repost, a quote,
+P477     repeats removed) also gives DROPPED. So DROPPED alone does not contradict the claim, and rule 2 should not
+P478     have called it a mismatch.
+P663 - 2026-12-25 11:58 EST, after the last run (registered part still byte-identical to output-first-run.txt; verify.py passes):
+P664   - **What I report: MISMATCH by the letter of rule 2, and that rule 2 was faulty** (see the 11:50 entry). D's signal may well
+P665     be real: it holds without any one character and with D36's levels, and only 0.5% of fake poems that stand in both
+P666     texts look as lowered. It is not proof: if this poem had the average chance of missing a copy, that makes 50% to 87%;
+P667     only 104 of 243 settings make the call; and the shortfall is not clearly shaped like this poem (97 of 840 ways to
+P668     deal out its numbers fit as well). Whatever it is, it lies between her counts and the order of her vocabulary, not
+P669     between her counts and the claim.
+P670   - The card's own question, "do the counts agree with the passage", gets a yes, without power. "Match = validation of
+P671     the whole census method" does not hold for a single passage like this one.
+P672   - Correction: the 11:53 entry says 105 of 243 settings. That first look used 30/60/120 noise characters, the final grid
+P673     30/60/100; it gives 104.
+P674   - KNOWN is evidence for the claim, not proof: she may have the poem's turns of phrase from other posts.
+VERIFICATION COMPLETE: FIX for scope and inference; quantitative reproduction passed.

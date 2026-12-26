@@ -1,0 +1,368 @@
+Independent D15-repl-v: review D15-repl, not a second D15 decision. Audit uses recorded pages; all probes and statistics use new code.
+receipts 2026-12-25T22:53:25.797468-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+reviewed brief.md 1a025fb0bd1a9bd1f5b777ca0925ddbdcabc3abaebe038be3aa29611ec9bd454
+reviewed index_line.txt c03ae924cb83983f22c7f5fbf0c0480f73ee292247b7c9bb42650272c969120a
+reviewed output.txt 5ca19527e79b6f84bfe84ea521b26d17c018da548aa56f3b2ab9681548b5ed1b
+reviewed fresh.txt.gz 48a27de6123d9a57c804cacef04f1bf690e46aea5e21bc0685f5b32d131a016a
+PREREG.md 296155fd757a6d30b3111c9f0e7d044be9aba41a90ab1861470f10665e9761b2 in worker output 3
+sampler.py e0bc1fb1928bae892f683474da8a3bcc267a56f01ba3e1e88b131994f87238ad in worker output 1
+measures.py 162b71892b12d759f14f276c4d9093b296167537de50eebc031331fce1f4056e in worker output 1
+probe.py 4ddee4dd6de40188709eb469041a33290f1a15d4c8751ea70287e51f1f1e3402 in worker output 1
+analyze.py 8bbca7179c8f12a67d9f2dc58bef896e076b25302ebc867ab2d3419a9f7129a9 in worker output 1
+poem.txt 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f in worker output 1
+model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 in worker output 2
+config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 in worker output 1
+daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb in worker output 1
+corpus.txt 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80 in worker output 1
+corpus-fresh.txt 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19 in worker output 1
+pinyin.tsv 5a6cb1ba354017c251602adb167e820b626a2e15c5e1c64c1408162f1c8e509a in worker output 1
+PREREG.md 2026-12-25T22:04:37.043551-05:00
+sampler.py 2026-12-25T22:05:48.653491-05:00
+measures.py 2026-12-25T22:07:25.150563-05:00
+probe.py 2026-12-25T22:08:51.637019-05:00
+analyze.py 2026-12-25T22:10:28.814183-05:00
+fresh.txt.gz 2026-12-25T22:21:13.944872-05:00
+output.txt 2026-12-25T22:26:57.968296-05:00
+brief.md 2026-12-25T22:28:11.166478-05:00
+started 2026-12-25T22:10:44.069247-05:00
+Chronology and run hashes consistent; no history inferred beyond the receipts.
+D15 output 124 confirmed 0.998 4182
+D15 output 127 confirmed 0.672 4276
+D15 output 128 confirmed 0.647 16999
+D15 output 195 confirmed 6091 4291
+D15 output 198 confirmed 757 4291
+D15 output 200 confirmed 3168 400
+D15 output 201 confirmed 0.0189 0.0176 0.0246
+D15 output 203 confirmed 0.0616 0.0583
+D15 output 205 confirmed FAIL
+D15 output 270 confirmed 147,456
+D15 output 304 confirmed +0.039
+D15 output 313 confirmed 1.008
+D15 output 314 confirmed 3.941
+D15 output 370 confirmed 12672 0.0289 0.0205 0.0241
+D15 output 374 confirmed 8332 -0.0006 -0.0028 0.0019
+D15 output 378 confirmed 831 478
+D15 output 386 confirmed 0.470
+D15 output 387 confirmed 0.475
+D15 output 401 confirmed 6.2% 5.8%
+D15 output 402 confirmed 6.6% 5.9% 5.7% 5.4%
+D15 output 403 confirmed 17.6% 4.1%
+D15 output 405 confirmed 1,245 383
+D15 output 412 confirmed 2.384 +1.012 +0.485
+
+NUMERIC LEDGER: source code read along with these grouped references; ranges split at punctuation.
+brief.md line 2 ← output lines 1 : 1
+brief.md line 4 ← output lines 1 : 15
+brief.md line 8 ← output lines 1 : 15
+brief.md line 12 ← output lines 1,16,33,91 : 20261224 2 15 2 95
+brief.md line 14 ← output lines 30,31,32,33 : 400 195 3168 6.2% 5.8% 0.0189 0.0176 0.0246 757 4291 17.6% 4.1%
+brief.md line 15 ← output lines 41,44,45 : 1600 831 12672 6.6% 5.9% 0.0289 0.0241 5.7% 5.4%
+brief.md line 16 ← output lines 22,24,25,26,54,56,58,61,65,70 : 96 127 0.998 0.672 0.647 1000 0.517559 376 0.993 0.470 0.475
+brief.md line 17 ← output lines 19,21,34 : 96 1,245 147,456 40 +0.039 +1.012 +0.485
+brief.md line 21 ← output lines 17,88,91,92,116,117 : 9600 151225001 151234600 80 0.85 400 2 400 12 24 0.0259 0.0172 0.0187
+brief.md line 23 ← output lines 90,117,118,119,122,124,130,136,165 : 4849 76245 6.4% 5.7% 0.658426 0.490050 0.842428 1.115486 1.085982 1.147812 1.5 1.054270 1.014756 1.093103 1.112482 95% 40 16.5% 4.0%
+brief.md line 25 ← output lines 137 : 4 2000
+brief.md line 29 ← output lines 1,35,36,140,150,151 : 15 1.008 3.941 1.007096 1.005197 1.009026 8.599347 8.001153 9.277625 116 342
+brief.md line 31 ← output lines 148 : 8760 96 114
+brief.md line 33 ← output lines 152,153,154,163 : 1.002766 1.001729 1.003750 1.004915 1.004010 1.005837 0.997862 0.996588 0.999149 0.909091 1.10
+brief.md line 34 ← output lines 148,160 : 8760 1.282315 1.091020 1.505545
+brief.md line 35 ← output lines 161,162 : 24 500 1.10 500 500
+brief.md tokens 115 including identifiers; missing 0 []
+index_line.txt line 1 ← output lines 1,24,33,88,117,124,152,153,154 : 15 0.998 6.2% 5.8% 9600 6.4% 5.7% 1.115486 1.002766 1.004915 0.997862 0.996588 0.999149
+index_line.txt tokens 13 including identifiers; missing 0 []
+all source numeric occurrences accounted for: 128
+
+EVIDENCE: relevant worker output by line (quoted, not verifier measurements)
+W1 D15-repl, daughter-eim1 | original runs/20261224-wave2-D15 | run 20261225-burn-D15-repl
+W16 PHASE 1 — ANCHOR original run 20261224-wave2-D15; regenerate, not cache
+W17 All corpora bare ~ + 80 characters, temperature 0.85, id 1 barred. U2 and losses raw untempered, unmasked.
+W19 tags rows 0-95 clean=96 marks=1,245 tagged=383 gap_min=0.5547002 reconstruction_max_error=8.4e-08
+W21 tie fingerprint n_tensors=31 n_values=638,976 >=0.50=147,456 rest=491,520 bias:1.0000 descriptors:0.8317 position.0:0.9999 position.1:0.9999 position.2:0.9999 max other=0.0006
+W22 sound-sheet rows 96-127
+W24 AUC same rhyme: 0.998 (4182 pairs) full=0.99833671
+W25 AUC same initial: 0.672 (4276 pairs) full=0.67181879
+W26 AUC same tone: 0.647 (16999 pairs) full=0.64675653
+W27 GATE decoder vs stock |Δp| max=2.0539e-15 over 2949120 probabilities
+W30 anchor seeds 1..400 n=400 regenerated bytes=92906 SHA256=52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80 file=corpus.txt bytes match=True
+W31 GATE split/scan parse agreement lines=6091 raw=4291 kept=3168
+W32 identical 757/4291 = 17.6416% vs 4.0721% raw chance; 17.6% vs 4.1% ratio=4.3323
+W33 corpus.txt n=3168 hits=195 deals=2000 seed=20261324 same_class=0.0616 vs 0.0583 (6.2% vs 5.8%); T=0.0189 vs 0.0176 95th=0.0246 (0.019 vs 0.018 bar 0.025); H2=FAIL higher_or_equal=751
+W34 raw nats per char seeds 1..40, 3200 targets: stock=2.384 drop sound=+0.039 drop all descriptors=+1.012 drop both word matrices=+0.485
+W35 probe first adjacent slot n= 400 pool= 116 options per slot=8 RNG= 20261232
+W36 U2 rhyme=1.008 (1.0083407) same-character=3.941 (3.9411483)
+W37 GATE decoder vs stock |Δp| max=2.1094e-15 over 2949120 probabilities
+W41 anchor seeds 401..2000 n=1600 regenerated bytes=371966 SHA256=12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19 file=corpus-fresh.txt bytes match=True
+W44 corpus-fresh.txt n=12672 hits=831 deals=2000 seed=20261374 same_class=0.0656 vs 0.0588 (6.6% vs 5.9%); T=0.0289 vs 0.0205 95th=0.0241 (0.029 vs 0.020 bar 0.024); H2=PASS higher_or_equal=0
+W45 second batch ex particles n=8332 hits=478 deals=2000 seed=20261379 same_class=0.0574 vs 0.0542 (5.7% vs 5.4%); T=-0.0006 vs -0.0028 95th=0.0019 (-0.001 vs -0.003 bar 0.002); H2=FAIL higher_or_equal=467
+W46 phase 1 gates {'sheet': True, 'corpus.txt': True, 'counts': True, 'repeat': True, 'H2': True, 'losses': True, 'U2': True, 'corpus-fresh.txt': True, 'extension': True, 'particles': True}
+W47 ANCHOR PASS
+W54 H1 label shuffles: n=1000 seed=151201 mean=0.499825 max=0.517559
+W56 ICU classified 376 rhyme classes 18
+W58 AUC same rhyme: 0.993 (4157 pairs) full=0.99287080
+W61 ICU class disagreements 3 妳:ni3/nai3 著:zhe5/zhu4 地:di4/de
+W62 H1 PASS ICU support True
+W65 AUC same rhyme: 0.470 (4182 pairs) full=0.46980575
+W70 AUC same rhyme: 0.475 (4182 pairs) full=0.47546762
+W78 GATE decoder vs stock |Δp| max=2.276e-15 over 2949120 probabilities
+W87 GATE generate() verbatim 10 / 10 seeds [151225001, 151226067, 151227134, 151228200, 151229267, 151230333, 151231400, 151232466, 151233533, 151234600]
+W88 fresh seeds 151225001..151234600 n=9600 SHA256 (newline rendered, uncompressed)=2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027 verified roundtrip
+W89 GATE split/scan parse agreement lines=143670 raw=101341 kept=76245
+W90 identical 16702/101341 = 16.4810% vs 3.9823% raw chance; 16.5% vs 4.0% ratio=4.1385
+W91 H2: 24 nonoverlapping fresh groups of 400; one-sided T > shuffled 95th percentile
+W92 fresh 01 seeds 151225001..151225400 n=3284 hits=199 deals=2000 seed=151202 same_class=0.0606 vs 0.0569 (6.1% vs 5.7%); T=0.0285 vs 0.0170 95th=0.0243 (0.028 vs 0.017 bar 0.024); H2=PASS higher_or_equal=10
+W116 fresh 400-poem H2 passes 12/24; first=True
+W117 FRESH POOLED n=76245 hits=4849 deals=2000 seed=151203 same_class=0.0636 vs 0.0570 (6.4% vs 5.7%); T=0.0259 vs 0.0172 95th=0.0187 (0.026 vs 0.017 bar 0.019); H2=PASS higher_or_equal=0
+W118 paired percentile bootstrap 95% intervals, n=2000, 240 blocks of 40 poems, seed=151204
+W119 D15 pooled: observed hits=4849/76245 expected=4346.983 exact redeal (product marginals excluding identities)
+W122 D15 pooled rhyme minus chance (pp) = 0.658426 [0.490050, 0.842428]
+W124 D15 pooled tilt = 1.115486 [1.085982, 1.147812]
+W130 D15 ex particles tilt = 1.054270 [1.014756, 1.093103]
+W136 ICU pooled tilt = 1.112482 [1.082244, 1.145445]
+W137 word pairs fixed: shuffled-label tilt n=2000 seed=151205 median=0.993978 central 95% [0.928322, 1.075172] at least observed=4/2000 add-one upper p=0.002499
+W140 probe first adjacent slot n= 9569 pool= 342 options per slot=8 RNG= 151206
+W146 U2 rhyme=1.007 (1.0070964) same-character=8.599 (8.5993473)
+W147 GATE alternative reconstruction n=8 max |Δp|=2.776e-16; sham max=0; min peak change vs stock=0.02041
+W148 input rows 96-114 intervention n=8760 skipped=809 TV(A,B) final mean=0.01479737 median=0.01104634 penult mean=0.01984698 nonzero=8760
+W149 paired bootstrap n=2000 intervals=95% seed=151207
+W150 U2 all pages partner lift = 1.007096 [1.005197, 1.009026]
+W151 U2 all pages same-character lift = 8.599347 [8.001153, 9.277625]
+W152 sound only final lift = 1.002766 [1.001729, 1.003750]
+W153 sound only penultimate lift = 1.004915 [1.004010, 1.005837]
+W154 sound only final/penultimate lift = 0.997862 [0.996588, 0.999149]
+W158 whole word, exact donor final lift = 7.935681 [6.940868, 9.210004]
+W159 whole word, exact donor penultimate lift = 6.188556 [5.627291, 6.819404]
+W160 whole word, exact donor final/penultimate lift = 1.282315 [1.091020, 1.505545]
+W161 calibration exchange null: 24/500 = 4.80% positive, median ratio=0.999987, mean log SE=0.000640855 cutoff=1.645 SE
+W162 calibration planted x1.10 final odds: 500/500 = 100.00% positive, median ratio=1.073553, mean log SE=0.00099036 cutoff=1.645 SE
+W163 controls=True equivalence both in [0.909091, 1.10]=True lower_both_above_1.10=False
+W164 separate ritual seed=20261225 (not counted), sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+W165 VERDICT PARTIALLY | anchor PASS | H1=True ICU=True pooled H2=True tilt upper <1.5=True crossover controls=True bounded=True
+W166 weights sha256 post 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+W167 PREREG sha256 post 296155fd757a6d30b3111c9f0e7d044be9aba41a90ab1861470f10665e9761b2
+W168 GATE weights and PREREG unchanged. Wall time 973.90s.
+W169 deviations: none
+
+VERIFIER seeds.txt
+pre 2026-12-25T22:49:53.580599-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 1 through 400
+distinct texts 400 repeated text seed count 0 extra copies 0
+open-loop generate() exact 2 seeds [58, 312]
+validation through 0 of 400 2026-12-25T22:49:57.736036-05:00
+corpus.txt conditional stock replay 32000 draws. poems with any mismatch 0 []
+corpus corpus-fresh.txt 1600 bytes 371966 sha256 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 401 through 2000
+distinct texts 1600 repeated text seed count 0 extra copies 0
+open-loop generate() exact 3 seeds [523, 1096, 1488]
+validation through 0 of 1600 2026-12-25T22:50:06.703805-05:00
+corpus-fresh.txt conditional stock replay 128000 draws. poems with any mismatch 0 []
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+stock bare ~ + 80 temperature 0.85 with id 1 barred. seeds 151225001 through 151234600
+distinct texts 9599 repeated text seed count 2 extra copies 1
+repeated text 2 seeds [151226596, 151234321] '~一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一'
+open-loop generate() exact 10 seeds [151225007, 151225903, 151226744, 151228301, 151229820, 151231268, 151233638, 151234410, 151226596, 151234321]
+validation through 0 of 9600 2026-12-25T22:50:40.738948-05:00
+validation through 1600 of 9600 2026-12-25T22:51:06.701898-05:00
+validation through 3200 of 9600 2026-12-25T22:51:33.329736-05:00
+validation through 4800 of 9600 2026-12-25T22:51:57.261343-05:00
+validation through 6400 of 9600 2026-12-25T22:52:23.491177-05:00
+validation through 8000 of 9600 2026-12-25T22:52:53.473957-05:00
+new conditional stock replay 768000 draws. poems with any mismatch 0 []
+conditional stock draws checked 928000
+ritual poem seed 20261225 identical
+post 2026-12-25T22:53:16.617062-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+
+
+VERIFIER statistics.txt
+pre 2026-12-25T22:46:32.529500-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+tags rows 0-95 clean=96 marks=1,245 tagged=383 MATCH
+row 48 n=22 來月花聲歌忘名候白衣音答點枝雨盈暖梨星返藍橋, overlap with D15 main names 11/17 MATCH
+high-repeat tensors by adjacent equal values {'descriptors': 49152, 'bias': 49152, 'position.0': 16384, 'position.1': 16384, 'position.2': 16384}
+tie fingerprint n_tensors=31 n_values=638,976 >=0.50=147,456 rest=491,520 MATCH
+ICU classified 376 rhyme classes 18 MATCH
+ICU class disagreements 3 妳:ni3/nai3 著:zhe5/zhu4 地:di4/de MATCH
+geometry D15
+AUC same rhyme: 0.998 (4182 pairs) full=0.99833671 MATCH
+AUC same initial: 0.672 (4276 pairs) full=0.67181879 MATCH
+AUC same tone: 0.647 (16999 pairs) full=0.64675653 MATCH
+H1 label shuffles: n=1000 seed=151201 mean=0.499825 max=0.517559 MATCH
+geometry ICU
+AUC same rhyme: 0.993 (4157 pairs) full=0.99287080 MATCH
+AUC same initial: 0.672 (4276 pairs) full=0.67165583 MATCH
+AUC same tone: 0.647 (17033 pairs) full=0.64733502 MATCH
+geometry input
+AUC same rhyme: 0.470 (4182 pairs) full=0.46980575 MATCH
+AUC same initial: 0.500 (4276 pairs) full=0.49981254 MATCH
+AUC same tone: 0.494 (16999 pairs) full=0.49432611 MATCH
+geometry output
+AUC same rhyme: 0.475 (4182 pairs) full=0.47546762 MATCH
+AUC same initial: 0.505 (4276 pairs) full=0.50456546 MATCH
+AUC same tone: 0.495 (16999 pairs) full=0.49542610 MATCH
+geometry tags
+AUC same rhyme: 0.497 (4182 pairs) full=0.49746811 CHECK
+AUC same initial: 0.487 (4276 pairs) full=0.48667475 CHECK
+AUC same tone: 0.508 (16999 pairs) full=0.50816191 CHECK
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+parsed lines 6091 raw 4291 distinct unequal 3168 U2 pages 400
+identical 757/4291 = 17.6416% vs 4.0721% raw chance; 17.6% vs 4.1% MATCH
+corpus.txt H2 False
+n=3168 hits=195 deals=2000 seed=20261324 same_class=0.0616 vs 0.0583 (6.2% vs 5.8%); T=0.0189 vs 0.0176 95th=0.0246 MATCH
+raw nats per char seeds 1..40, 3200 targets: stock=2.384 drop sound=+0.039 drop all descriptors=+1.012 drop both word matrices=+0.485 MATCH
+corpus corpus-fresh.txt 1600 bytes 371966 sha256 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+parsed lines 23849 raw 16800 distinct unequal 12672 U2 pages 1595
+identical 2787/16800 = 16.5893% vs 4.0736% raw chance; 16.6% vs 4.1% MATCH
+corpus-fresh.txt H2 True
+n=12672 hits=831 deals=2000 seed=20261374 same_class=0.0656 vs 0.0588 (6.6% vs 5.9%); T=0.0289 vs 0.0205 95th=0.0241 MATCH
+anchor ex particles H2 False
+n=8332 hits=478 deals=2000 seed=20261379 same_class=0.0574 vs 0.0542 (5.7% vs 5.4%); T=-0.0006 vs -0.0028 95th=0.0019 MATCH
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+parsed lines 143670 raw 101341 distinct unequal 76245 U2 pages 9569
+identical 16702/101341 = 16.4810% vs 3.9823% raw chance; 16.5% vs 4.0% MATCH
+new H2 True
+n=76245 hits=4849 deals=2000 seed=151203 same_class=0.0636 vs 0.0570 (6.4% vs 5.7%); T=0.0259 vs 0.0172 95th=0.0187 MATCH
+D15 pooled: observed hits=4849/76245 expected=4346.983 MATCH
+D15 pooled rate = 0.063598 [0.061775, 0.065508] MATCH
+D15 pooled chance = 0.057013 [0.056475, 0.057534] MATCH
+D15 pooled rhyme minus chance (pp) = 0.658426 [0.490050, 0.842428] MATCH
+D15 pooled T minus chance = 0.008634 [0.006799, 0.010628] MATCH
+D15 pooled tilt = 1.115486 [1.085982, 1.147812] MATCH
+D15 ex particles: observed hits=2919/51159 expected=2768.740 MATCH
+D15 ex particles rate = 0.057057 [0.054914, 0.059176] MATCH
+D15 ex particles chance = 0.054120 [0.053542, 0.054684] MATCH
+D15 ex particles rhyme minus chance (pp) = 0.293713 [0.080052, 0.505107] MATCH
+D15 ex particles T minus chance = 0.002556 [0.000255, 0.004860] MATCH
+D15 ex particles tilt = 1.054270 [1.014756, 1.093103] MATCH
+ICU pooled: observed hits=4807/76245 expected=4320.968 MATCH
+ICU pooled rate = 0.063047 [0.061197, 0.064935] MATCH
+ICU pooled chance = 0.056672 [0.056146, 0.057210] MATCH
+ICU pooled rhyme minus chance (pp) = 0.637461 [0.465208, 0.823773] MATCH
+ICU pooled T minus chance = 0.008634 [0.006799, 0.010628] MATCH
+ICU pooled tilt = 1.112482 [1.082244, 1.145445] MATCH
+word pairs fixed: shuffled-label tilt n=2000 seed=151205 median=0.993978 central 95% [0.928322, 1.075172] at least observed=4/2000 add-one upper p=0.002499 MATCH
+group 1 H2 True
+n=3284 hits=199 deals=2000 seed=151202 same_class=0.0606 vs 0.0569 (6.1% vs 5.7%); T=0.0285 vs 0.0170 95th=0.0243 MATCH
+group 2 H2 True
+n=3170 hits=207 deals=2000 seed=151301 same_class=0.0653 vs 0.0556 (6.5% vs 5.6%); T=0.0334 vs 0.0156 95th=0.0227 MATCH
+group 3 H2 False
+n=3210 hits=178 deals=2000 seed=151302 same_class=0.0555 vs 0.0552 (5.5% vs 5.5%); T=0.0169 vs 0.0142 95th=0.0214 MATCH
+group 4 H2 True
+n=3099 hits=244 deals=2000 seed=151303 same_class=0.0787 vs 0.0584 (7.9% vs 5.8%); T=0.0384 vs 0.0183 95th=0.0256 MATCH
+group 5 H2 False
+n=3118 hits=187 deals=2000 seed=151304 same_class=0.0600 vs 0.0586 (6.0% vs 5.9%); T=0.0205 vs 0.0176 95th=0.0249 MATCH
+group 6 H2 False
+n=3156 hits=177 deals=2000 seed=151305 same_class=0.0561 vs 0.0567 (5.6% vs 5.7%); T=0.0202 vs 0.0183 95th=0.0256 MATCH
+group 7 H2 True
+n=3164 hits=219 deals=2000 seed=151306 same_class=0.0692 vs 0.0602 (6.9% vs 6.0%); T=0.0312 vs 0.0218 95th=0.0295 MATCH
+group 8 H2 False
+n=3168 hits=184 deals=2000 seed=151307 same_class=0.0581 vs 0.0552 (5.8% vs 5.5%); T=0.0213 vs 0.0175 95th=0.0246 MATCH
+group 9 H2 True
+n=3210 hits=212 deals=2000 seed=151308 same_class=0.0660 vs 0.0592 (6.6% vs 5.9%); T=0.0295 vs 0.0181 95th=0.0254 MATCH
+group 10 H2 False
+n=3141 hits=197 deals=2000 seed=151309 same_class=0.0627 vs 0.0560 (6.3% vs 5.6%); T=0.0206 vs 0.0162 95th=0.0236 MATCH
+group 11 H2 False
+n=3174 hits=193 deals=2000 seed=151310 same_class=0.0608 vs 0.0549 (6.1% vs 5.5%); T=0.0195 vs 0.0136 95th=0.0208 MATCH
+group 12 H2 False
+n=3066 hits=180 deals=2000 seed=151311 same_class=0.0587 vs 0.0540 (5.9% vs 5.4%); T=0.0217 vs 0.0155 95th=0.0230 MATCH
+group 13 H2 True
+n=3143 hits=222 deals=2000 seed=151312 same_class=0.0706 vs 0.0558 (7.1% vs 5.6%); T=0.0335 vs 0.0184 95th=0.0259 MATCH
+group 14 H2 True
+n=3182 hits=199 deals=2000 seed=151313 same_class=0.0625 vs 0.0569 (6.3% vs 5.7%); T=0.0225 vs 0.0143 95th=0.0218 MATCH
+group 15 H2 False
+n=3237 hits=201 deals=2000 seed=151314 same_class=0.0621 vs 0.0566 (6.2% vs 5.7%); T=0.0178 vs 0.0154 95th=0.0225 MATCH
+group 16 H2 False
+n=3194 hits=187 deals=2000 seed=151315 same_class=0.0585 vs 0.0572 (5.9% vs 5.7%); T=0.0165 vs 0.0148 95th=0.0222 MATCH
+group 17 H2 True
+n=3198 hits=211 deals=2000 seed=151316 same_class=0.0660 vs 0.0574 (6.6% vs 5.7%); T=0.0317 vs 0.0195 95th=0.0268 MATCH
+group 18 H2 False
+n=3186 hits=191 deals=2000 seed=151317 same_class=0.0599 vs 0.0592 (6.0% vs 5.9%); T=0.0271 vs 0.0210 95th=0.0286 MATCH
+group 19 H2 True
+n=3217 hits=205 deals=2000 seed=151318 same_class=0.0637 vs 0.0551 (6.4% vs 5.5%); T=0.0251 vs 0.0135 95th=0.0208 MATCH
+group 20 H2 True
+n=3201 hits=208 deals=2000 seed=151319 same_class=0.0650 vs 0.0602 (6.5% vs 6.0%); T=0.0298 vs 0.0193 95th=0.0268 MATCH
+group 21 H2 False
+n=3166 hits=197 deals=2000 seed=151320 same_class=0.0622 vs 0.0581 (6.2% vs 5.8%); T=0.0233 vs 0.0190 95th=0.0264 MATCH
+group 22 H2 False
+n=3210 hits=209 deals=2000 seed=151321 same_class=0.0651 vs 0.0582 (6.5% vs 5.8%); T=0.0282 vs 0.0216 95th=0.0290 MATCH
+group 23 H2 True
+n=3124 hits=211 deals=2000 seed=151322 same_class=0.0675 vs 0.0572 (6.8% vs 5.7%); T=0.0316 vs 0.0173 95th=0.0242 MATCH
+group 24 H2 True
+n=3227 hits=231 deals=2000 seed=151323 same_class=0.0716 vs 0.0568 (7.2% vs 5.7%); T=0.0318 vs 0.0161 95th=0.0237 MATCH
+fresh 400-poem H2 passes 12/24; first=True MATCH
+statistics receipt mismatches ['AUC same rhyme: 0.497 (4182 pairs) full=0.49746811', 'AUC same initial: 0.487 (4276 pairs) full=0.48667475', 'AUC same tone: 0.508 (16999 pairs) full=0.50816191']
+post 2026-12-25T22:47:01.145927-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+
+
+VERIFIER roundoff.txt
+pre 2026-12-25T22:49:29.480597-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+Tag-only cosine max delta normalize-after vs normalize-first 8.881784197001252e-16
+Tag-only rhyme normalize after 0.49746811 normalize first 0.49746724 absolute difference 0.0000008693
+AUC same rhyme: 0.497 (4182 pairs) full=0.49746724 MATCH
+Tag-only initial normalize after 0.48667475 normalize first 0.48667508 absolute difference 0.0000003264
+AUC same initial: 0.487 (4276 pairs) full=0.48667508 MATCH
+Tag-only tone normalize after 0.50816191 normalize first 0.50816163 absolute difference 0.0000002759
+AUC same tone: 0.508 (16999 pairs) full=0.50816163 MATCH
+All tag-only CHECK rows accounted for by order of normalization before ranking very close values. Not a reported brief number or decision gate.
+post 2026-12-25T22:49:33.559859-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+
+
+VERIFIER causal.txt
+pre 2026-12-25T22:44:22.794052-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+parsed lines 6091 raw 4291 distinct unequal 3168 U2 pages 400
+donor pool 116 members, seed 20261232
+probes corpus.txt 0 of 400 2026-12-25T22:44:24.948837-05:00
+U2 rhyme=1.008 (1.0083407) same-character=3.941 (3.9411483) MATCH
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+parsed lines 143670 raw 101341 distinct unequal 76245 U2 pages 9569
+donor pool 342 members, seed 151206
+probes new 0 of 9569 2026-12-25T22:44:28.809098-05:00
+independent sham max error 2.7755575615628914e-16
+probes new 1200 of 9569 2026-12-25T22:44:32.481291-05:00
+probes new 2400 of 9569 2026-12-25T22:44:38.005488-05:00
+probes new 3600 of 9569 2026-12-25T22:44:45.082799-05:00
+probes new 4800 of 9569 2026-12-25T22:44:52.346136-05:00
+probes new 6000 of 9569 2026-12-25T22:45:00.637746-05:00
+probes new 7200 of 9569 2026-12-25T22:45:13.920225-05:00
+probes new 8400 of 9569 2026-12-25T22:45:33.653763-05:00
+U2 rhyme=1.007 (1.0070964) same-character=8.599 (8.5993473) MATCH
+matched 8760 two-Han 8760 consecutive tokens 8715 intervening separator despite adjacent Han 45
+input rows 96-114 intervention n=8760 skipped=809 TV(A,B) final mean=0.01479737 median=0.01104634 penult mean=0.01984698 nonzero=8760 MATCH
+U2 all pages partner lift = 1.007096 [1.005197, 1.009026] MATCH
+U2 all pages same-character lift = 8.599347 [8.001153, 9.277625] MATCH
+sound only final lift = 1.002766 [1.001729, 1.003750] MATCH
+sound only penultimate lift = 1.004915 [1.004010, 1.005837] MATCH
+sound only final/penultimate lift = 0.997862 [0.996588, 0.999149] MATCH
+whole word, rhyme final lift = 1.004861 [1.000071, 1.009897] MATCH
+whole word, rhyme penultimate lift = 1.006708 [1.001838, 1.011318] MATCH
+whole word, rhyme final/penultimate lift = 0.998165 [0.992100, 1.004960] MATCH
+whole word, exact donor final lift = 7.935681 [6.940868, 9.210004] MATCH
+whole word, exact donor penultimate lift = 6.188556 [5.627291, 6.819404] MATCH
+whole word, exact donor final/penultimate lift = 1.282315 [1.091020, 1.505545] MATCH
+calibration exchange null: 24/500 = 4.80% positive, median ratio=0.999987, mean log SE=0.000640855 cutoff=1.645 SE MATCH
+calibration planted x1.10 final odds: 500/500 = 100.00% positive, median ratio=1.073553, mean log SE=0.00099036 cutoff=1.645 SE MATCH
+causal receipt mismatches []
+post 2026-12-25T22:46:22.162768-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+Duplicate check: repeated texts 1 each from distinct seeds; duplicate counts [(81, 2)]
+The two all-一 draws give 0 complete lines, 0 pairs and 0 probe pages; these are valid stock draws, not a seed reuse. Both reproduced with stock generate().
+Verifier process notes: # D15-repl-v review log
+
+2026-12-25 EST after causal.py/statistics_check.py. Independent effects and bootstrap readouts matched. For unquoted tag-only AUCs, ranking Gram-first cosines gave small low-digit differences; roundoff.py checks normalization order. No change to registered decision rules.
+
+2026-12-25 22:49 EST. I extended the planned stock spot checks to conditional replay of every recorded step, with one RNG stream for each specified seed. An extra, unregistered assertion that distinct seeds would produce distinct texts failed in the new corpus, before replaying that corpus (initial script SHA256 ae72b61996831e101222ad6c2211af75fe1328168df184906f7b534f6aea3e33; partial stdout seeds-first-check.txt). The study requires distinct seeds, not distinct poems. Replaced the uniqueness assertion with a duplicate count and added free-running stock checks at repeated texts in addition to the all-draw test. Any incorrect paths still require investigation. No poem discarded or measurement rule changed. Verifier PREREG remains as initially hashed.
+
+Source audit: D15 H1/H2 and U2 match D15-repl conventions. Original D15 shuffles use gen(100+salt); in the independent repeat, ties on actual positives are counted half. The fresh pooled H2 passes, so the replication verdict must be PARTIALLY, not REPLICATED. The block intervals test a small excess over global marginal chance; that does not establish active end rhyme. Single-position interventions hold word id and history fixed. The final vs penultimate comparison is one Han earlier, not necessarily one model token or distance matched. The exchange/plant rates validate sensitivity of this readout, not the model’s reason for choosing an ending.
+No changes to the D15-repl run. Review scope: D15-repl brief + index; no new independent corpus is claimed.
+verifier PREREG.md 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+verifier auditlib.py 4c714590f7160f87baf4bdd94a5972a8ac608ec036f1e91add55992ff193e587
+verifier causal.py a06a639e71df23c5c91e673726bb83b34028de9727ba6b54f273415f6928ecc2
+verifier statistics_check.py 6bf7eaf6117563fa5e86e3b1ef986778d61646501733b285f5a591b46a543aff
+verifier verify_draws.py fd4eb98fcfa7707be75962842c585b6a3e53f76fafb52278eef0e063d70fa2b7
+verifier roundoff.py 66592ec8be0f340d0556e5b831633d2f7f0c02dd3175fbd520c386610aad3aee
+verifier receipts.py c9029753e45110476369973977e2fc9be4ab8ce1b6671f39a57cbc13ea3514a6
+end 2026-12-25T22:53:25.874841-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df

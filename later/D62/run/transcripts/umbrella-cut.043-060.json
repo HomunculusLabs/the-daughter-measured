@@ -1,0 +1,196 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:17,000"
+},
+"offsets": {
+"from": 0,
+"to": 17000
+},
+"text": "中文字幕:TUMI",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999876,
+"t_dtw": -1
+},
+{
+"text": "中",
+"timestamps": {
+"from": "00:00:00,110",
+"to": "00:00:03,000"
+},
+"offsets": {
+"from": 110,
+"to": 3000
+},
+"id": 5975,
+"p": 0.916015,
+"t_dtw": -1
+},
+{
+"text": "文",
+"timestamps": {
+"from": "00:00:03,000",
+"to": "00:00:05,900"
+},
+"offsets": {
+"from": 3000,
+"to": 5900
+},
+"id": 17174,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "字",
+"timestamps": {
+"from": "00:00:07,640",
+"to": "00:00:09,000"
+},
+"offsets": {
+"from": 7640,
+"to": 9000
+},
+"id": 22381,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "幕",
+"timestamps": {
+"from": "00:00:09,000",
+"to": "00:00:12,000"
+},
+"offsets": {
+"from": 9000,
+"to": 12000
+},
+"id": 40211,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": ":",
+"timestamps": {
+"from": "00:00:12,000",
+"to": "00:00:13,000"
+},
+"offsets": {
+"from": 12000,
+"to": 13000
+},
+"id": 25,
+"p": 0.999985,
+"t_dtw": -1
+},
+{
+"text": "T",
+"timestamps": {
+"from": "00:00:13,000",
+"to": "00:00:13,860"
+},
+"offsets": {
+"from": 13000,
+"to": 13860
+},
+"id": 51,
+"p": 0.710314,
+"t_dtw": -1
+},
+{
+"text": "U",
+"timestamps": {
+"from": "00:00:13,970",
+"to": "00:00:15,000"
+},
+"offsets": {
+"from": 13970,
+"to": 15000
+},
+"id": 52,
+"p": 0.992574,
+"t_dtw": -1
+},
+{
+"text": "MI",
+"timestamps": {
+"from": "00:00:15,000",
+"to": "00:00:16,990"
+},
+"offsets": {
+"from": 15000,
+"to": 16990
+},
+"id": 13808,
+"p": 0.981384,
+"t_dtw": -1
+},
+{
+"text": "[_TT_850]",
+"timestamps": {
+"from": "00:00:17,000",
+"to": "00:00:17,000"
+},
+"offsets": {
+"from": 17000,
+"to": 17000
+},
+"id": 51215,
+"p": 0.99382,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "03-red-umbrella.mp3",
+"language_asked": "zh",
+"start_s": 43,
+"end_s": 60,
+"detected": null,
+"seconds": 19.5,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

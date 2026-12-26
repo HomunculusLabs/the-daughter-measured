@@ -1,0 +1,336 @@
+2026-12-25T20:30:32-05:00 real=0.01s cpu=1.39s D91-v verify.py 0df3d355e1dcca62f3af0a5382dea486e24d068dc4d773e801e7796138114801
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 211948500d4421c37a47905334bdc294b569ccc17b161b9980401a839737cef5
+CPU 2.16.0+cpu threads 1 nice 15 torch.float64
+D03 PC2 妳你她我他汝吾們 scores -0.36061 -0.47168 +0.20502 +0.47965 +0.29415 -0.34456 +0.36542 -0.16739
+D03 PC2 24.4% margin 0.746 transfer 0.582, gap=0.951329 dose=0.25 gap=0.237832, half=0.118916 PC1 positive 我 0.261653
+rows 2/3 我 你 [[0.886889636516571, -0.007537571247667074], [-0.009791799820959568, 0.8846353888511658]]
+source sha256 PREREG.md 25980a8b3baed7c39245c3ae9a78693e2f6e40a0229fe89911f5f1a50f5f1e44
+source sha256 analyze.py 4333092039091383d960c8ac30899d3f65a18ce5d7ada995624c8876decddb1f
+source sha256 brief.md 56aaa5b64a0cca159618d9146f15c6bc98411db1e0f1bf197ef637518e8a2567
+source sha256 check_receipts.mjs 12f3ce77df0a6a928b2108b83408385872dd7f0f4a050d9269fe2efc7e1ea562
+source sha256 controls.tsv 8886176b04c962951e015b21e31333a78c7eee32e96907dd970c732878bdde2f
+source sha256 followups.json 9031f67c08f959f7a0910e8c56b72e1d85611e8255a3629f6e64c71808edc288
+source sha256 index_line.txt c4c09cac0e92ab0bde4365e7e0e3564f377315409af8d2d3a655f4d7f799cbff
+source sha256 output.txt 22aa8080079ec14cc8124a8999e95118c607a1c6ecf4ac50f4bf6169b670ea6d
+source sha256 per_seed.tsv 1abb7eb9c699104ca300cae411aaae7b1d1361adda25f65c3a5b22b96dce55a9
+source sha256 poem.txt 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+source sha256 poems.jsonl.gz bac3d3b6e907ac813a3d3291fd44b9887891e960469cf10a0f261552edb1d7fe
+B stock per_seed max abs 0.0
+B stock n=1024 我=6.5029 你=5.1943 pct=55.594% pair=11.6973 totals=[6659.0, 5319.0]
+B plus per_seed max abs 0.0
+B plus n=1024 我=4.0342 你=7.1221 pct=36.161% pair=11.1562 totals=[4131.0, 7293.0]
+B minus per_seed max abs 0.0
+B minus n=1024 我=10.0264 你=2.8477 pct=77.881% pair=12.8740 totals=[10267.0, 2916.0]
+B half+ n=1024 我=5.0430 你=6.2275 pct=44.745% pair=11.2705 totals=[5164.0, 6377.0]
+B half- n=1024 我=8.1904 你=3.9893 pct=67.247% pair=12.1797 totals=[8387.0, 4085.0]
+B D=-41.720 pp 95% [-42.990, -40.472] first 96=-41.99286 halves=-41.343 -42.073 half dose D=-22.502 stock between=True retention=0.9537 non-null gates=True
+2026-12-25T20:30:35-05:00 real=2.86s cpu=1.59s B recounted all poems 5120
+A stock per_seed max abs 3.552713678800501e-15
+A stock n=256 我=6.5864 你=4.8255 pct=57.715% pair=11.4119 totals=[1686.1143156658109, 1235.3316288689407]
+A plus per_seed max abs 1.4210854715202004e-14
+A plus n=256 我=4.7723 你=6.6704 pct=41.706% pair=11.4428 totals=[1221.7202095434332, 1707.6351927505987]
+A minus per_seed max abs 2.3092638912203256e-14
+A minus n=256 我=9.1653 你=3.0010 pct=75.333% pair=12.1663 totals=[2346.30511318193, 768.2624325125988]
+A half+ n=256 我=5.5466 你=5.7998 pct=48.884% pair=11.3464 totals=[1419.9390690015105, 1484.7429774825496]
+A half- n=256 我=7.8387 你=3.8578 pct=67.017% pair=11.6965 totals=[2006.7089529564437, 987.597778363855]
+A D=-33.627 pp 95% [-34.859, -32.369] first 96=-32.97742 halves=-33.593 -33.663 half dose D=-18.133 stock between=True retention=1.0027 non-null gates=True
+A neither seen steps=2830 D=-49.012 pp
+A expected count delta per 80: 。=-5.7249 我=-4.3929 你=+3.6694
+2026-12-25T20:31:09-05:00 real=36.81s cpu=6.59s A stock method done
+C PC2 愛 off=False 我 P我=0.01240 P你=0.90504 Y=+0.89264
+C PC2 愛 off=False 你 P我=0.70958 P你=0.12890 Y=-0.58068
+C PC2 愛 off=False 我→你 P我=0.33540 P你=0.46839 Y=+0.13299
+C PC2 愛 off=False 你→我 P我=0.02692 P你=0.85319 Y=+0.82627
+C PC2 愛 off=False G=+1.47331 from我=+0.75965 from你=+1.40695 T=+1.08330 T/G=0.7353
+C max seed error=3e-15 T/G 95% [+0.732, +0.738] non-null gates=True
+C 我 individual pair leader changed 30 of 256 mean leader changed False
+C 你 individual pair leader changed 256 of 256 mean leader changed True
+gauss A target=-32.97742 median=3.59668 p95=10.34685 max=12.67270 ≥target=0/39 tail=0.025
+gauss B target=-41.99286 median=4.56462 p95=11.58723 max=12.46949 ≥target=0/39 tail=0.025
+gauss C target=+1.08330 median=0.14257 p95=0.24496 max=0.28907 ≥target=0/39 tail=0.025
+control power gauss number ≥5 pp A/B (not sufficient to pass): [13, 14] both same sign ≥5 7 of 39
+standin A target=-32.97742 median=3.66685 p95=10.92837 max=11.94274 ≥target=0/39 tail=0.025
+standin B target=-41.99286 median=5.57393 p95=13.87681 max=16.08386 ≥target=0/39 tail=0.025
+standin C target=+1.08330 median=0.18780 p95=0.46528 max=0.49866 ≥target=0/39 tail=0.025
+control power standin number ≥5 pp A/B (not sufficient to pass): [16, 21] both same sign ≥5 11 of 39
+2026-12-25T20:31:18-05:00 real=46.32s cpu=7.73s Independent A/C and B recount using control TSV: SUPPORTED A True B True separate C True reverse sign A/B True True
+C natural 我愛 n=99 poems=71 correct sign=99 min=0.262357 mean=+0.65962
+C natural 你愛 n=11 poems=11 correct sign=11 min=1.067975 mean=+1.26326
+C PC2 愛 off=True 我 P我=0.00899 P你=0.92388 Y=+0.91490
+C PC2 愛 off=True 你 P我=0.74834 P你=0.11490 Y=-0.63344
+C PC2 愛 off=True 我→你 P我=0.36321 P你=0.47034 Y=+0.10713
+C PC2 愛 off=True 你→我 P我=0.02564 P你=0.87005 Y=+0.84441
+C PC2 愛 off=True G=+1.54834 from我=+0.80777 from你=+1.47786 T=+1.14281 T/G=0.7381
+C PC2 也愛 off=False 我 P我=0.01651 P你=0.82850 Y=+0.81199
+C PC2 也愛 off=False 你 P我=0.54411 P你=0.21350 Y=-0.33061
+C PC2 也愛 off=False 我→你 P我=0.19995 P你=0.48721 Y=+0.28726
+C PC2 也愛 off=False 你→我 P我=0.02485 P你=0.83012 Y=+0.80526
+C PC2 也愛 off=False G=+1.14260 from我=+0.52473 from你=+1.13588 T=+0.83030 T/G=0.7267
+C PC2 疼 off=False 我 P我=0.02346 P你=0.92370 Y=+0.90024
+C PC2 疼 off=False 你 P我=0.82422 P你=0.06408 Y=-0.76014
+C PC2 疼 off=False 我→你 P我=0.63195 P你=0.25571 Y=-0.37624
+C PC2 疼 off=False 你→我 P我=0.09222 P你=0.76668 Y=+0.67446
+C PC2 疼 off=False G=+1.66038 from我=+1.27649 from你=+1.43460 T=+1.35554 T/G=0.8164
+C tags 2/3 愛 off=False 我 P我=0.01240 P你=0.90504 Y=+0.89264
+C tags 2/3 愛 off=False 你 P我=0.70958 P你=0.12890 Y=-0.58068
+C tags 2/3 愛 off=False 我→你 P我=0.07275 P你=0.79294 Y=+0.72019
+C tags 2/3 愛 off=False 你→我 P我=0.13650 P你=0.70173 Y=+0.56523
+C tags 2/3 愛 off=False G=+1.47331 from我=+0.17244 from你=+1.14591 T=+0.65918 T/G=0.4474
+C input.word 愛 off=False 我 P我=0.01240 P你=0.90504 Y=+0.89264
+C input.word 愛 off=False 你 P我=0.70958 P你=0.12890 Y=-0.58068
+C input.word 愛 off=False 我→你 P我=0.07120 P你=0.76578 Y=+0.69458
+C input.word 愛 off=False 你→我 P我=0.13731 P你=0.72583 Y=+0.58852
+C input.word 愛 off=False G=+1.47331 from我=+0.19805 from你=+1.16920 T=+0.68363 T/G=0.4640
+2026-12-25T20:32:21-05:00 real=109.16s cpu=13.13s C diagnostics done
+A pointer off D=-44.598 pp
+A only 我你 D=-5.579 pp
+A except 我你 D=-28.846 pp
+A classical D=-21.458 pp
+A PC1 D=+3.966 pp
+2026-12-25T20:33:30-05:00 real=177.77s cpu=22.82s A diagnostics done
+2026-12-25T20:33:59-05:00 real=207.41s cpu=29.70s B stock exact stock forward + per-seed torch.multinomial replay 1024 poems 81920 draws; last seed generate() exact
+2026-12-25T20:34:21-05:00 real=229.10s cpu=35.99s B plus exact stock forward + per-seed torch.multinomial replay 1024 poems 81920 draws; last seed generate() exact
+2026-12-25T20:34:33-05:00 real=241.33s cpu=41.88s B minus exact stock forward + per-seed torch.multinomial replay 1024 poems 81920 draws; last seed generate() exact
+2026-12-25T20:34:46-05:00 real=253.78s cpu=47.79s B half+ exact stock forward + per-seed torch.multinomial replay 1024 poems 81920 draws; last seed generate() exact
+2026-12-25T20:35:19-05:00 real=287.13s cpu=53.90s B half- exact stock forward + per-seed torch.multinomial replay 1024 poems 81920 draws; last seed generate() exact
+stock excluded ritual 20261225 exact "~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你"
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 211948500d4421c37a47905334bdc294b569ccc17b161b9980401a839737cef5
+2026-12-25T20:35:19-05:00 real=287.33s cpu=54.09s Primary rerun complete
+2026-12-25T20:35:51-05:00 real=0.00s cpu=1.34s D91-v nulls.py d9c13405b5ffefd19bc063c555a75fd414aed29f793eb5527da59edfd6b7d1ef
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 211948500d4421c37a47905334bdc294b569ccc17b161b9980401a839737cef5
+CPU 2.16.0+cpu threads 1 nice 15 torch.float64
+D03 PC2 妳你她我他汝吾們 scores -0.36061 -0.47168 +0.20502 +0.47965 +0.29415 -0.34456 +0.36542 -0.16739
+D03 PC2 24.4% margin 0.746 transfer 0.582, gap=0.951329 dose=0.25 gap=0.237832, half=0.118916 PC1 positive 我 0.261653
+rows 2/3 我 你 [[0.886889636516571, -0.007537571247667074], [-0.009791799820959568, 0.8846353888511658]]
+C sign sensitivity is post hoc only: see PREREG-ADDENDUM.md f3c5f7990c0e32dcd846944165051d3d026e92c8bbe39e1e195c54fa0be7c81f
+Directions independently drawn: 39 Gaussian seed 910601, 39 rank PC2 seed 910602, trials 47 all cosines and stand-ins match
+Independent fused OV streaming gate stock, PC2± against stock forward, steps 1920 max error 1.4432899320127035e-15
+C independent cache vs stock per-background max error 1.4432899320127035e-15
+D91-v contextual receipt trace; original files only. Keys = document line, allowed evidence output lines, relevant source analyze.py lines.
+PREREG.md 2026-12-26T00:37:18.049Z 25980a8b3baed7c39245c3ae9a78693e2f6e40a0229fe89911f5f1a50f5f1e44
+analyze.py 2026-12-26T00:41:10.062Z 4333092039091383d960c8ac30899d3f65a18ce5d7ada995624c8876decddb1f
+output.txt 2026-12-26T01:22:37.119Z 22aa8080079ec14cc8124a8999e95118c607a1c6ecf4ac50f4bf6169b670ea6d
+brief.md 2026-12-26T01:23:58.437Z 56aaa5b64a0cca159618d9146f15c6bc98411db1e0f1bf197ef637518e8a2567
+Chronology consistent; no external timestamp proof. All source hashes match verifier snapshot; source PREREG + analysis match start, PREREG and weights match end.
+brief.md:2 -> 1:1 (code 63)
+brief.md:4 -> D91:1 (code 63)
+brief.md:10 -> D03:1/8 PC2:1/8/9 24.4%:8 0.746:8 0.237832:9 0.25:9 0.85:5 (code 29,68-105,124-132,192)
+brief.md:12 -> 80:5/26 256:5/26 75.333%:27 57.715%:28 41.706%:29 -33.627:30 95%:5/30 -34.859:30 -32.369:30 -18.133:39 (code 218-246,248-259,269-292)
+brief.md:14 -> 1024:5 80:5 0.85:5 (code 29,179-193,298-315)
+brief.md:18 -> 10.0264:56 2.8477:56 77.881%:56 (code 214-221,298-315)
+brief.md:19 -> 6.5029:57 5.1943:57 55.594%:57 (code 214-221,298-315)
+brief.md:20 -> 4.0342:58 7.1221:58 36.161%:58 (code 214-221,298-315)
+brief.md:22 -> -41.720:59 -42.990:59 -40.472:59 -22.502:61 (code 233-246,298-316)
+brief.md:24 -> 256:5 24:5/64 PC2:1 (code 322-354)
+brief.md:28 -> 0.01240:70 0.90504:70 (code 336-365)
+brief.md:29 -> 0.33540:72 0.46839:72 (code 336-365)
+brief.md:30 -> 0.70958:71 0.12890:71 (code 336-365)
+brief.md:31 -> 0.02692:73 0.85319:73 (code 336-365)
+brief.md:33 -> +1.47331:74 +1.08330:74 0.7353:74 +0.732:80 +0.738:80 0.7381:79 99:126 11:127 (code 342-376,384-399)
+brief.md:35 -> 39:5/221/222/223/225/226/227 39:5/221/222/223/225/226/227 PC2:1/14 96:5/221/223 PC2:1/14 256:5 0:1/5/14/221/222/223/225/226/227 39:5/221/222/223/225/226/227 PC2:1/14 0.025:221/222/223/225/226/227 (code 107-122,410-436)
+brief.md:37 -> PC2:1 (code 411-412)
+brief.md:39 -> -32.97742:221/225 12.67270:221 11.94274:225 (code 411-436)
+brief.md:40 -> -41.99286:222/226 12.46949:222 16.08386:226 (code 411-436)
+brief.md:41 -> +1.08330:223/227 0.28907:223 0.49866:227 (code 411-436)
+brief.md:47 -> 0.7267:91 0.8164:105 2:1/12/91/105/112/115 3:1/12/91/105/112/115 D03:1 0.4474:112 0.4640:115 (code 97-103,356-365,377-383)
+brief.md:49 -> 2830:33 -49.012:33 -44.598:32 -5.579:45 -28.846:46 -21.458:43 +3.966:40 PC1:40 (code 84-91,279-291)
+brief.md:51 -> -5.7249:38 80:38 -4.3929:30/38 (code 280-286)
+brief.md exact tokens including identifiers and repeats: 92
+index_line.txt:1 -> D91:1 77.881%:52 55.594%:50 36.161%:51 -41.720:59 -33.627:30 0:1/50/51/52/59/74/221/226 39:30/221/226 PC2:1 0.7353:74 (code 233-246,298-315,354-373,410-449)
+index_line.txt exact tokens including identifiers and repeats: 10
+followups.json:4 -> D91:1 2:1/12/111/114 3:1/12/111 (code 97-103,377-383)
+followups.json exact tokens including identifiers and repeats: 3
+Contextual tokens located: 105 PASS. Statistical and model agreement tested separately in verify.py and nulls.py.
+Primary output cross-check: all quantitative tokens except identifiers and stimulus constants (temperature=0.85, 24-token background in verify.py) found.
+Structure, index line, direction of calls checked; D91 output L233: VERDICT SUPPORTED A=True D=-33.627 pp B=True D=-41.720 pp, opposite-sign bet A=True B=True. Separate C=True T/G=0.7353.
+C gauss n=39 max=0.28907 ≥target=0/39, post hoc better-sign max=0.47676 ≥target=0/39 vs +1.08330
+C standin n=39 max=0.49866 ≥target=0/39, post hoc better-sign max=0.54075 ≥target=0/39 vs +1.08330
+2026-12-25T20:36:53-05:00 real=62.37s cpu=17.43s C all signed controls exact to tolerance; post hoc both signs done
+2026-12-25T20:37:08-05:00 real=76.93s cpu=22.05s B control decoder anchored, 5 × 96 × 80 = 38400 sampled tokens exact
+B verified gauss 19 effect=-12.46949 totals_err=0 C=+0.27268 C_sign_reversal=+0.04000
+B verified gauss 20 effect=+11.59813 totals_err=0 C=+0.04033 C_sign_reversal=+0.27727
+B verified standin 2 effect=+16.08386 totals_err=0 C=+0.02466 C_sign_reversal=+0.40267
+B verified standin 4 effect=+15.03672 totals_err=0 C=-0.00557 C_sign_reversal=+0.54075
+A verified gauss 4 effect=+12.67270 totals_err=1.14e-13 C=-0.01093 C_sign_reversal=+0.47676
+A verified gauss 13 effect=-11.81312 totals_err=0 C=+0.19137 C_sign_reversal=+0.08998
+A verified standin 4 effect=+11.94274 totals_err=4.55e-13 C=-0.00557 C_sign_reversal=+0.54075
+A verified standin 15 effect=+11.78691 totals_err=3.41e-13 C=-0.01212 C_sign_reversal=+0.39831
+2026-12-25T20:37:28-05:00 real=97.65s cpu=32.25s A/B strongest two per family done
+A verified standin 30 effect=-10.83298 totals_err=5.68e-14 C=+0.49008 C_sign_reversal=+0.01138
+A verified standin 9 effect=-10.75503 totals_err=3.41e-13 C=+0.49866 C_sign_reversal=-0.05145
+A verified standin 23 effect=+10.23353 totals_err=1.14e-13 C=-0.03751 C_sign_reversal=+0.41640
+A verified gauss 19 effect=-10.18393 totals_err=1.14e-13 C=+0.27268 C_sign_reversal=+0.04000
+A verified standin 29 effect=-9.45025 totals_err=9.09e-13 C=+0.46253 C_sign_reversal=-0.04036
+A verified standin 27 effect=-9.10718 totals_err=3.41e-13 C=+0.30828 C_sign_reversal=+0.04484
+2026-12-25T20:37:37-05:00 real=106.58s cpu=36.84s Rerun A 10
+A verified standin 33 effect=-9.03991 totals_err=1.71e-13 C=+0.19128 C_sign_reversal=+0.15073
+A verified standin 31 effect=-8.97176 totals_err=2.27e-13 C=+0.36753 C_sign_reversal=+0.06584
+A verified gauss 24 effect=-8.49449 totals_err=1.14e-13 C=+0.28907 C_sign_reversal=+0.01240
+A verified gauss 30 effect=-8.29809 totals_err=1.14e-13 C=+0.14257 C_sign_reversal=+0.14520
+A verified gauss 20 effect=+8.23778 totals_err=5.68e-14 C=+0.04033 C_sign_reversal=+0.27727
+A verified standin 26 effect=-8.08378 totals_err=1.02e-12 C=+0.30558 C_sign_reversal=+0.06267
+A verified gauss 6 effect=+7.76646 totals_err=0 C=+0.18537 C_sign_reversal=+0.11683
+A verified gauss 11 effect=+7.19997 totals_err=1.14e-13 C=-0.03139 C_sign_reversal=+0.40684
+A verified standin 20 effect=-7.17285 totals_err=2.27e-13 C=+0.25166 C_sign_reversal=+0.14498
+A verified gauss 21 effect=-6.95013 totals_err=0 C=+0.22550 C_sign_reversal=+0.06718
+2026-12-25T20:38:07-05:00 real=136.30s cpu=45.08s Rerun A 20
+A verified standin 2 effect=+6.94613 totals_err=7.96e-13 C=+0.02466 C_sign_reversal=+0.40267
+A verified standin 5 effect=+6.60000 totals_err=2.27e-13 C=+0.01564 C_sign_reversal=+0.39397
+A verified gauss 8 effect=-6.31998 totals_err=1.14e-13 C=+0.20668 C_sign_reversal=+0.07028
+A verified standin 32 effect=-5.92070 totals_err=3.41e-13 C=+0.28468 C_sign_reversal=+0.05613
+A verified gauss 31 effect=+5.72237 totals_err=1.14e-13 C=+0.10991 C_sign_reversal=+0.16301
+A verified gauss 26 effect=-5.48368 totals_err=1.14e-13 C=+0.17420 C_sign_reversal=+0.14418
+A verified standin 19 effect=+5.45147 totals_err=1.14e-13 C=+0.04485 C_sign_reversal=+0.37661
+A verified gauss 27 effect=-5.41552 totals_err=5.68e-14 C=+0.22051 C_sign_reversal=+0.07317
+A verified standin 17 effect=-5.21236 totals_err=4.55e-13 C=+0.14478 C_sign_reversal=+0.14524
+A verified standin 13 effect=-4.85080 totals_err=3.41e-13 C=+0.26062 C_sign_reversal=+0.07316
+2026-12-25T20:38:31-05:00 real=160.50s cpu=53.00s Rerun A 30
+A verified gauss 36 effect=-4.60708 totals_err=0 C=+0.24188 C_sign_reversal=+0.05773
+A verified standin 35 effect=-4.52021 totals_err=1.14e-13 C=+0.25094 C_sign_reversal=+0.08507
+A verified gauss 2 effect=-4.48974 totals_err=5.68e-14 C=+0.23561 C_sign_reversal=+0.08951
+A verified gauss 12 effect=-4.37288 totals_err=1.14e-13 C=+0.20266 C_sign_reversal=+0.09687
+A verified standin 7 effect=-4.33642 totals_err=1.14e-13 C=+0.14149 C_sign_reversal=+0.26561
+A verified gauss 1 effect=+3.79141 totals_err=5.68e-14 C=+0.08908 C_sign_reversal=+0.19231
+A verified gauss 37 effect=+3.70338 totals_err=1.14e-13 C=+0.11233 C_sign_reversal=+0.17322
+A verified standin 10 effect=-3.66685 totals_err=1.14e-13 C=+0.03951 C_sign_reversal=+0.37832
+A verified gauss 33 effect=-3.64245 totals_err=1.14e-13 C=+0.16852 C_sign_reversal=+0.15280
+A verified gauss 18 effect=-3.59668 totals_err=5.68e-14 C=+0.14589 C_sign_reversal=+0.14182
+2026-12-25T20:39:03-05:00 real=192.38s cpu=61.16s Rerun A 40
+A verified gauss 3 effect=-3.58173 totals_err=1.14e-13 C=+0.12821 C_sign_reversal=+0.16148
+A verified standin 37 effect=+3.51760 totals_err=6.25e-13 C=+0.23585 C_sign_reversal=+0.16142
+A verified gauss 22 effect=-3.51694 totals_err=1.14e-13 C=+0.16456 C_sign_reversal=+0.14056
+A verified standin 38 effect=+3.18124 totals_err=2.27e-13 C=+0.02222 C_sign_reversal=+0.34569
+A verified standin 3 effect=+3.16783 totals_err=0 C=+0.06645 C_sign_reversal=+0.28305
+A verified gauss 35 effect=+3.12212 totals_err=0 C=+0.11427 C_sign_reversal=+0.18906
+A verified gauss 16 effect=+3.08160 totals_err=5.68e-14 C=+0.10001 C_sign_reversal=+0.17800
+A verified gauss 23 effect=+3.05788 totals_err=0 C=-0.02905 C_sign_reversal=+0.38573
+A verified standin 11 effect=+3.00742 totals_err=1.14e-13 C=+0.06820 C_sign_reversal=+0.26687
+A verified gauss 28 effect=+2.69905 totals_err=1.14e-13 C=+0.08243 C_sign_reversal=+0.25023
+2026-12-25T20:39:32-05:00 real=221.62s cpu=69.33s Rerun A 50
+A verified standin 25 effect=+2.59560 totals_err=4.55e-13 C=+0.23651 C_sign_reversal=+0.16156
+A verified gauss 32 effect=-2.57514 totals_err=5.68e-14 C=+0.16461 C_sign_reversal=+0.14441
+A verified gauss 5 effect=-2.47809 totals_err=5.68e-14 C=+0.14626 C_sign_reversal=+0.17661
+A verified standin 12 effect=+2.44935 totals_err=6.82e-13 C=+0.18409 C_sign_reversal=+0.21677
+A verified standin 14 effect=-2.34623 totals_err=1.14e-12 C=+0.21015 C_sign_reversal=+0.14869
+A verified gauss 7 effect=-2.33323 totals_err=1.14e-13 C=+0.15865 C_sign_reversal=+0.12823
+A verified gauss 38 effect=-2.32440 totals_err=0 C=+0.11526 C_sign_reversal=+0.19607
+A verified gauss 25 effect=-2.22652 totals_err=0 C=+0.14160 C_sign_reversal=+0.15289
+A verified standin 36 effect=-2.12727 totals_err=5.8e-12 C=+0.18869 C_sign_reversal=+0.20353
+A verified gauss 9 effect=-2.00098 totals_err=1.14e-13 C=+0.15087 C_sign_reversal=+0.15254
+2026-12-25T20:40:11-05:00 real=260.52s cpu=77.41s Rerun A 60
+A verified gauss 10 effect=+1.99209 totals_err=1.14e-13 C=-0.02449 C_sign_reversal=+0.36768
+A verified standin 24 effect=-1.94482 totals_err=2.84e-13 C=+0.19024 C_sign_reversal=+0.14336
+A verified standin 22 effect=-1.80819 totals_err=1.14e-13 C=+0.20119 C_sign_reversal=+0.17778
+A verified gauss 17 effect=+1.66509 totals_err=0 C=+0.07324 C_sign_reversal=+0.21329
+A verified standin 34 effect=-1.60114 totals_err=1.25e-12 C=+0.26000 C_sign_reversal=+0.12632
+A verified standin 0 effect=-1.59861 totals_err=2.84e-13 C=+0.11463 C_sign_reversal=+0.22325
+A verified standin 21 effect=+1.36445 totals_err=2.27e-13 C=+0.16756 C_sign_reversal=+0.20937
+A verified gauss 34 effect=+1.32704 totals_err=1.14e-13 C=+0.07087 C_sign_reversal=+0.23076
+A verified standin 16 effect=+1.11141 totals_err=3.41e-13 C=+0.06616 C_sign_reversal=+0.25465
+A verified gauss 0 effect=+1.03753 totals_err=5.68e-14 C=+0.11866 C_sign_reversal=+0.22817
+2026-12-25T20:40:35-05:00 real=283.93s cpu=85.27s Rerun A 70
+A verified gauss 15 effect=-0.84274 totals_err=1.14e-13 C=+0.09663 C_sign_reversal=+0.19024
+A verified gauss 14 effect=+0.58624 totals_err=2.27e-13 C=-0.00523 C_sign_reversal=+0.36951
+A verified standin 18 effect=+0.54191 totals_err=5.68e-13 C=+0.18780 C_sign_reversal=+0.15478
+A verified standin 28 effect=-0.29142 totals_err=4.55e-13 C=+0.14216 C_sign_reversal=+0.17107
+A verified standin 8 effect=+0.25761 totals_err=4.55e-13 C=+0.16166 C_sign_reversal=+0.18465
+A verified standin 1 effect=-0.22962 totals_err=6.82e-13 C=+0.30380 C_sign_reversal=+0.15428
+A verified gauss 29 effect=+0.15642 totals_err=0 C=+0.24136 C_sign_reversal=+0.11485
+A verified standin 6 effect=-0.06465 totals_err=0 C=+0.05239 C_sign_reversal=+0.30005
+2026-12-25T20:41:13-05:00 real=321.90s cpu=91.95s A all effects verified
+B verified standin 24 effect=-13.74793 totals_err=0 C=+0.19024 C_sign_reversal=+0.14336
+B verified standin 31 effect=-13.50101 totals_err=0 C=+0.36753 C_sign_reversal=+0.06584
+B verified standin 37 effect=+13.19127 totals_err=0 C=+0.23585 C_sign_reversal=+0.16142
+B verified standin 0 effect=+12.81964 totals_err=0 C=+0.11463 C_sign_reversal=+0.22325
+B verified standin 26 effect=-12.08511 totals_err=0 C=+0.30558 C_sign_reversal=+0.06267
+B verified standin 25 effect=+11.70708 totals_err=0 C=+0.23651 C_sign_reversal=+0.16156
+2026-12-25T20:41:41-05:00 real=350.75s cpu=102.99s Rerun B 10
+B verified gauss 11 effect=+11.58602 totals_err=0 C=-0.03139 C_sign_reversal=+0.40684
+B verified standin 23 effect=+10.87914 totals_err=0 C=-0.03751 C_sign_reversal=+0.41640
+B verified gauss 4 effect=+10.77168 totals_err=0 C=-0.01093 C_sign_reversal=+0.47676
+B verified standin 34 effect=-10.24972 totals_err=0 C=+0.26000 C_sign_reversal=+0.12632
+B verified standin 9 effect=-10.13953 totals_err=0 C=+0.49866 C_sign_reversal=-0.05145
+B verified gauss 13 effect=-9.83867 totals_err=0 C=+0.19137 C_sign_reversal=+0.08998
+B verified standin 10 effect=+9.58393 totals_err=0 C=+0.03951 C_sign_reversal=+0.37832
+B verified standin 7 effect=-9.49501 totals_err=0 C=+0.14149 C_sign_reversal=+0.26561
+B verified standin 35 effect=-8.97048 totals_err=0 C=+0.25094 C_sign_reversal=+0.08507
+B verified gauss 37 effect=+8.49886 totals_err=0 C=+0.11233 C_sign_reversal=+0.17322
+2026-12-25T20:43:26-05:00 real=455.61s cpu=121.36s Rerun B 20
+B verified gauss 25 effect=-8.37644 totals_err=0 C=+0.14160 C_sign_reversal=+0.15289
+B verified standin 15 effect=+8.01535 totals_err=0 C=-0.01212 C_sign_reversal=+0.39831
+B verified standin 27 effect=-6.73357 totals_err=0 C=+0.30828 C_sign_reversal=+0.04484
+B verified gauss 30 effect=-6.72464 totals_err=0 C=+0.14257 C_sign_reversal=+0.14520
+B verified standin 5 effect=+6.28017 totals_err=0 C=+0.01564 C_sign_reversal=+0.39397
+B verified standin 3 effect=+6.27959 totals_err=0 C=+0.06645 C_sign_reversal=+0.28305
+B verified gauss 0 effect=+6.25273 totals_err=0 C=+0.11866 C_sign_reversal=+0.22817
+B verified standin 30 effect=-6.02233 totals_err=0 C=+0.49008 C_sign_reversal=+0.01138
+B verified gauss 29 effect=+5.86125 totals_err=0 C=+0.24136 C_sign_reversal=+0.11485
+B verified gauss 8 effect=-5.65491 totals_err=0 C=+0.20668 C_sign_reversal=+0.07028
+2026-12-25T20:45:35-05:00 real=584.04s cpu=139.25s Rerun B 30
+B verified standin 17 effect=-5.57393 totals_err=0 C=+0.14478 C_sign_reversal=+0.14524
+B verified standin 14 effect=-5.14683 totals_err=0 C=+0.21015 C_sign_reversal=+0.14869
+B verified gauss 35 effect=+5.10595 totals_err=0 C=+0.11427 C_sign_reversal=+0.18906
+B verified gauss 18 effect=-5.10244 totals_err=0 C=+0.14589 C_sign_reversal=+0.14182
+B verified gauss 2 effect=-5.04407 totals_err=0 C=+0.23561 C_sign_reversal=+0.08951
+B verified gauss 26 effect=-4.98515 totals_err=0 C=+0.17420 C_sign_reversal=+0.14418
+B verified gauss 36 effect=-4.84870 totals_err=0 C=+0.24188 C_sign_reversal=+0.05773
+B verified gauss 21 effect=-4.76463 totals_err=0 C=+0.22550 C_sign_reversal=+0.06718
+B verified standin 29 effect=-4.72578 totals_err=0 C=+0.46253 C_sign_reversal=-0.04036
+B verified gauss 9 effect=-4.65474 totals_err=0 C=+0.15087 C_sign_reversal=+0.15254
+2026-12-25T20:47:43-05:00 real=711.95s cpu=156.84s Rerun B 40
+B verified standin 18 effect=-4.62411 totals_err=0 C=+0.18780 C_sign_reversal=+0.15478
+B verified gauss 16 effect=+4.60552 totals_err=0 C=+0.10001 C_sign_reversal=+0.17800
+B verified gauss 27 effect=-4.56462 totals_err=0 C=+0.22051 C_sign_reversal=+0.07317
+B verified gauss 33 effect=-4.30086 totals_err=0 C=+0.16852 C_sign_reversal=+0.15280
+B verified standin 8 effect=+4.28836 totals_err=0 C=+0.16166 C_sign_reversal=+0.18465
+B verified gauss 7 effect=-4.15489 totals_err=0 C=+0.15865 C_sign_reversal=+0.12823
+B verified gauss 31 effect=+4.07470 totals_err=0 C=+0.10991 C_sign_reversal=+0.16301
+B verified gauss 12 effect=-3.97765 totals_err=0 C=+0.20266 C_sign_reversal=+0.09687
+B verified standin 38 effect=+3.94837 totals_err=0 C=+0.02222 C_sign_reversal=+0.34569
+B verified gauss 34 effect=+3.91604 totals_err=0 C=+0.07087 C_sign_reversal=+0.23076
+2026-12-25T20:49:53-05:00 real=842.45s cpu=174.32s Rerun B 50
+B verified gauss 10 effect=+3.86118 totals_err=0 C=-0.02449 C_sign_reversal=+0.36768
+B verified standin 16 effect=+3.74185 totals_err=0 C=+0.06616 C_sign_reversal=+0.25465
+B verified gauss 3 effect=-3.71832 totals_err=0 C=+0.12821 C_sign_reversal=+0.16148
+B verified standin 33 effect=-3.63245 totals_err=0 C=+0.19128 C_sign_reversal=+0.15073
+B verified gauss 24 effect=-3.53065 totals_err=0 C=+0.28907 C_sign_reversal=+0.01240
+B verified standin 19 effect=+3.28049 totals_err=0 C=+0.04485 C_sign_reversal=+0.37661
+B verified gauss 38 effect=-3.22503 totals_err=0 C=+0.11526 C_sign_reversal=+0.19607
+B verified gauss 15 effect=-2.80120 totals_err=0 C=+0.09663 C_sign_reversal=+0.19024
+B verified standin 28 effect=+2.77953 totals_err=0 C=+0.14216 C_sign_reversal=+0.17107
+B verified standin 12 effect=-2.62617 totals_err=0 C=+0.18409 C_sign_reversal=+0.21677
+2026-12-25T20:50:57-05:00 real=906.01s cpu=191.69s Rerun B 60
+B verified gauss 5 effect=-2.15105 totals_err=0 C=+0.14626 C_sign_reversal=+0.17661
+B verified standin 1 effect=+2.00599 totals_err=0 C=+0.30380 C_sign_reversal=+0.15428
+B verified gauss 32 effect=+1.67868 totals_err=0 C=+0.16461 C_sign_reversal=+0.14441
+B verified standin 22 effect=-1.61006 totals_err=0 C=+0.20119 C_sign_reversal=+0.17778
+B verified standin 20 effect=-1.39935 totals_err=0 C=+0.25166 C_sign_reversal=+0.14498
+B verified standin 32 effect=-1.26104 totals_err=0 C=+0.28468 C_sign_reversal=+0.05613
+B verified gauss 6 effect=+1.05480 totals_err=0 C=+0.18537 C_sign_reversal=+0.11683
+B verified standin 6 effect=+0.99058 totals_err=0 C=+0.05239 C_sign_reversal=+0.30005
+B verified gauss 17 effect=+0.94669 totals_err=0 C=+0.07324 C_sign_reversal=+0.21329
+B verified standin 13 effect=+0.78505 totals_err=0 C=+0.26062 C_sign_reversal=+0.07316
+2026-12-25T20:51:53-05:00 real=962.43s cpu=209.08s Rerun B 70
+B verified gauss 14 effect=+0.71918 totals_err=0 C=-0.00523 C_sign_reversal=+0.36951
+B verified gauss 22 effect=+0.62849 totals_err=0 C=+0.16456 C_sign_reversal=+0.14056
+B verified gauss 23 effect=+0.27602 totals_err=0 C=-0.02905 C_sign_reversal=+0.38573
+B verified standin 36 effect=-0.19314 totals_err=0 C=+0.18869 C_sign_reversal=+0.20353
+B verified standin 11 effect=+0.18361 totals_err=0 C=+0.06820 C_sign_reversal=+0.26687
+B verified gauss 1 effect=-0.12257 totals_err=0 C=+0.08908 C_sign_reversal=+0.19231
+B verified gauss 28 effect=-0.02243 totals_err=0 C=+0.08243 C_sign_reversal=+0.25023
+B verified standin 21 effect=+0.01480 totals_err=0 C=+0.16756 C_sign_reversal=+0.20937
+2026-12-25T20:53:55-05:00 real=1084.24s cpu=222.91s B all effects verified
+A gauss checked=39/39 largest magnitude=12.67270 totals max abs error=2.274e-13
+A standin checked=39/39 largest magnitude=11.94274 totals max abs error=5.798e-12
+B gauss checked=39/39 largest magnitude=12.46949 totals max abs error=0
+B standin checked=39/39 largest magnitude=16.08386 totals max abs error=0
+2026-12-25T20:53:55-05:00 real=1084.24s cpu=222.91s Control rerun totals {'A': 78, 'B': 78}
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 211948500d4421c37a47905334bdc294b569ccc17b161b9980401a839737cef5
+2026-12-25T20:53:55-05:00 real=1084.25s cpu=222.91s Null verification concluded
+D91-v closeout (independent primary and null checks).
+Snapshots intact at close, weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90. D91-v primary protocol hash 211948500d4421c37a47905334bdc294b569ccc17b161b9980401a839737cef5; addendum history in PREREG-ADDENDUM.md (separate post hoc challenge only).
+B exact replay: 5120 poems, 409600 draws incl. both half doses. Temperature 0.85, 24-token background for C after prompt; bootstrap 2000 resamples per test. Per-arm means, pooled shares, D and CIs, natural cases, descriptive checks agree.
+Independently regenerated all 78 directions: 234 A/B/C comparisons, 14976 additional B control poems; all control counts exact; continuous comparisons within 1e-9. Source claims use signed directions and |T|; even the post hoc adversarial sign check did not change the C decision.
+Power: the 5 pp floor alone is not specific (see control power above); registered direction tails are informative. Paired bootstrap is over seeds, not directions. C preference is a mean, distinct from universal flips. No inference to coherent narrator or preserved readability.
+Protocol and source-code audit: signed PC2 on raw centered inputs, fixed g, unchanged labels including pointer targets, sampler mask after mixing; exact registered cohort sizes, A/B mass + ordering + intervals + shared subset for contests, C kept separate. No source deviation found. Verifier trace script initially omitted the frontmatter model identifier, then included it (brief line 2); no test changes.
+D91-v PASS: the original brief can be filed unchanged.

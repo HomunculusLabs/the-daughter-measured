@@ -1,0 +1,92 @@
+203 distinct numbers in the brief; missing from output.txt: none
+not checked as numbers (names, dates): 2026-12-25, 20261225-wave7-D49, D15, D24, D28, D48, D49, D50, D51, D52, E3 to E6, P1, P2, P3, about 00:58, crosscheck2.py, option B, seed 20261225
+PASS  three tables with 9, 5 and 4 rows
+PASS     push: none | 7.7% [7.1, 8.3] | 7.3% | 17.2% | 0.685 | 1.524
+PASS     push: 1 | 15.5% [14.7, 16.3] | 8.1% | 16.1% | 0.684 | 1.566
+PASS     push: 2 | 25.7% [24.7, 26.7] | 9.3% | 13.2% | 0.690 | 1.431
+PASS     push: 3 | 40.5% [39.4, 41.7] | 10.4% | 9.8% | 0.694 | 1.276
+PASS     push: 3.5 | 48.2% [47.1, 49.4] | 11.0% | 7.6% | 0.699 | 1.204
+PASS     push: 4 | 56.2% [55.1, 57.3] | 11.7% | 5.9% | 0.699 | 1.105
+PASS     push: 5 | 68.5% [67.4, 69.7] | 11.3% | 3.4% | 0.702 | 0.960
+PASS     push: 6 | 80.0% [79.0, 81.0] | 10.7% | 1.6% | 0.706 | 0.816
+PASS     push: 8 | 92.5% [91.9, 93.2] | 9.4% | 0.7% | 0.703 | 0.634
+PASS     read: rhymes by luck, unpushed | 81 of 200 | 92 | 27   (LUCKY)
+PASS     read: pushed at 4 | 59 of 200 | 97 | 44   (PUSHED)
+PASS     read: forced at 8 | 14 of 100 | 42 | 44   (FORCED)
+PASS     read: unpushed, no rhyme | 21 of 50 | 20 | 9   (PLAIN)
+PASS     read: sheet at ×4, rhyme or not | 19 of 50 | 25 | 6   (TURNED UP)
+PASS     sheet: as given | 7.7% [7.1, 8.3] | 7.3% | 1.06 [0.99, 1.13] | 1.012 [1.001, 1.022] | 2.388
+PASS     sheet: ×2 | 7.4% [6.8, 8.0] | 6.6% | 1.11 [1.04, 1.20] | 1.023 [1.012, 1.034] | +0.010
+PASS     sheet: ×4 | 8.1% [7.5, 8.7] | 6.0% | 1.34 [1.25, 1.44] | 1.054 [1.040, 1.070] | +0.117
+PASS     sheet: ×8 (stress test, no vote) | 13.5% [12.4, 14.6] | 6.8% | 1.99 [1.87, 2.10] | 1.132 [1.104, 1.163] | +0.602
+PASS  A bonus of 4 logits makes it the rule: 56.2% of neighbouring line-ends rhyme, 7.7% without it
+PASS  only 59 of 200 pushed couplets read well, against 81 of 200 that rhyme by luck
+PASS  1,000 poems per arm, seeds 4900001..4901000, temp 0.85; 600 couplets read blind
+PASS  **Prereg verdict on "rhyme comes only from outside": PARTIALLY SUPPORTED**, 2 of 3 predictions
+PASS  changes by -0.110 [-0.205, -0.015], and the whole interval had to stay above -0.15
+PASS  repetition stays inside its bar
+PASS  rhyme stays below 1.5 times chance (upper ends 1.20 and 1.44), and so does the pull of one line-end on the next (1.034 and 1.070)
+PASS  1.17 [0.99, 1.34] times as likely as by chance at a bonus of 4, and 0.92 [0.76, 1.11] times at 8
+PASS  unpushed she has 7.7% by row, 6.4% by class
+PASS  A bonus of 4 multiplies her odds of a rhyme by 110.6
+PASS  Rhyme counts as sustained once the whole interval lies at 50% or more
+PASS  The curve itself crosses 50% at 3.61
+PASS  at twice her unpushed share, from 2 on
+PASS  At 4, 385 of 2000 stanzas of three or more lines rhyme from line to line all the way, at 8 it is 1659 of 2011, unpushed 5 of 2103
+PASS  by D15's classes a bonus of 2 gives 19.4% (twice the lane's old baseline would be 12.4%), 4 gives 43.6% and 4.5 gives 50.2%
+PASS  With commas and spaces ending lines too, where the push does nothing, 4 gives 46.7%
+PASS  With the pointer off, as option B writes, 4 gives 52.8% [51.8, 53.9]
+PASS  paid for unlikely words, not for being pushed: among couplets whose less likely end she finds equally likely, pushed ones read as well as lucky ones, -0.008 [-0.106, +0.088]
+PASS  median 0.57% against 2.80%
+PASS  At 8 that does not explain all of the loss (-0.167 [-0.290, -0.014])
+PASS  Distinct bigrams change by +0.014 [+0.008, +0.020]
+PASS  0.237 of the line-ends repeat one from further up in the stanza, 0.119 unpushed
+PASS  愛你 falls from 1.524 to 1.105 per poem
+PASS  She finds the line-ends 2.40 times less likely than her own, at 8 10.54 times
+PASS  `~` and stanza length stay inside their bars
+PASS  Rhyme over chance climbs with every turn, which the first worker had not expected
+PASS  At ×8 the first characters of neighbouring lines share a row as often over chance as their ends do, 1.99 and 1.99
+PASS  At ×4 the ends lead by a little, 1.34 [1.25, 1.44] against 1.21 [1.11, 1.32]
+PASS  Ends three or more lines apart lean too, 1.16 at ×4 and 1.50 at ×8
+PASS  stanzas of 20.50 characters instead of 13.88, `~` 2.060 times per poem instead of 3.849
+PASS  however long the rhyme has been running, the interval includes 1
+PASS  3.66 [3.21, 4.23] times chance after two rhymes in a row
+PASS  in poems pushed with the pointer off it is 1.17 [0.91, 1.47]
+PASS  Per minute of computing it is about a draw, 29 ready rhymes each. A plain poem takes 10.3 ms, but 100 of them hold 0.49 ready rhymes. A pushed one takes 52.0 ms, and 100 hold 2.55
+PASS  In the first pass, when the box was slower, it was 13 and 18 (output-first-unblinding.txt)
+PASS  Of her lucky rhymes 58.8% are on e/uo (的 了 我 歌), at 4 it is 42.2%, at 8 25.5%
+PASS  has the 154 rhyming couplets marked ready, on 12 rhymes. Those on en, in, eng, ing and ou are all pushed
+PASS  At 52.0% of her line-ends, all rhymes together have less than 1% of her odds
+PASS  Of those 11 of 20 and 25 of 54 were ready, below that 14 of 68 and 9 of 58
+PASS  expect about three ready couplets in ten
+PASS  her own odds of a new rhyme are 1.28 times chance
+PASS  asked which of 120 couplets were pushed, it was right 81 times
+PASS  only 11 of the 200 kept both their own ends
+PASS  both example poems are in the brief as printed
+PASS  The pushed first stanza ends 聲 風 聲 你 妳 梨 妳, every step a rhyme but one
+PASS  her closing poem is poem.txt, and the same as D51's and D52's
+PASS  D28 took the sheet away and rhyme did not visibly change
+PASS  D48 handed her rhyming lines and got no more rhyme back
+PASS  D51 searched her poems for a place where she rhymes and found none
+PASS  a take-back without a bonus changes nothing measurable
+PASS  That answers what D28 and D48 left open
+PASS  D50 predicted that at ×2 or ×4 her pointer starts to mix up characters that rhyme
+PASS  all gates pass, in both passes
+PASS  It ends with 2 FAILED, because its last part still measures P3 the older way
+PASS  draws its own intervals for every bar and reaches the same verdict
+PASS  sheet.txt has the hash logged before unblinding, 528da24af9be9654
+PASS  guess-sheet.txt has the hash logged before unblinding, d99471d4fd57f80a
+PASS  ratings.txt has the hash logged before unblinding, 1a41d0862ceb6f26
+PASS  guess.txt has the hash logged before unblinding, f7386591c7c540d9
+PASS  ratings-1.txt to ratings-6.txt joined are ratings.txt
+PASS  all 600 marks and 120 guesses
+PASS  the registered text is still the beginning of PREREG.md
+PASS  It begins with the cut-off file byte for byte
+PASS  repeats every line of the first pass except clock times
+PASS  It adds one line to route (a) and four exploratory checks, E3 to E6
+PASS  from the saved poems (191 s)
+PASS  which the first worker had logged before the blackout
+PASS  Weights unchanged
+PASS  frontmatter: run folder exists, id D49, date, tags
+PASS  index_line.txt: one line, verdict, every number printed in output.txt (missing: none)
+VERIFY: all numbers and claims hold

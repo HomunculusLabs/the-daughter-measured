@@ -1,0 +1,241 @@
+D70 — THE CONSISTENCY BATTERY. Everything named "fork" comes from the census-edited copy (~/Projects/daughter-furnished/), everything named "stock" from the released weights.
+
+====================================================================================================================================
+GATES
+====================================================================================================================================
+1. stock weights ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+   sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90: OK
+1. fork weights ~/Projects/daughter-furnished/model.safetensors
+   sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff: OK
+2. same daughter.py and same config.json in both folders: OK
+   the models differ in ['bias'] only: 30 of 31 tensors equal bit for bit, and 368 of 384 columns of the bias; the other 16 are D68's 16: OK
+   in each of them the bias moved by ln((new count + 1) / (old count + 1)), largest deviation 2.8e-07 (single-precision file): OK
+3. my forward pass against daughter.py's, both models, with and without rows 96-127, 80 poems each: largest difference 7.1e-15: OK
+4. stock: the saved poems are generate()'s on 20 of 20 seeds: OK
+   stock, pointer off: they are those of daughter.py with nothing to copy on 10 of 10 seeds: OK
+4. fork: the saved poems are generate()'s on 20 of 20 seeds: OK
+   fork, pointer off: they are those of daughter.py with nothing to copy on 10 of 10 seeds: OK
+6. PREREG.md above 'Deviations' is the registered text: OK
+7. alarm test: one trained number of the fork changed by 0.001 in memory; does the same-page check notice? (200 stock poems)
+   layers.0.heads.0.q, number 2266: states move by up to 3.7e-04; checks that fail: a b c e f g
+   the same with one number in each of the 26 trained tensors: noticed in 26; not noticed: none
+   the check fails when it should: OK
+
+====================================================================================================================================
+ANCHORS — stock on each card's own seeds; every number must come back with the card's digits
+====================================================================================================================================
+my poems are the cards' own: D15 400 of 400, D51 10,000 of 10,000, D25 2,000 of 2,000, D63 hash 7593a41244d5c68e: OK
+  a1    D09: queries with a match; top target is one; chance; gain in nats                      1032, 0.808, 0.095, +4.05   card          1032, 0.808, 0.095, +4.05   ok
+  a1    D63: top target is a match, all queries                                                          14,106 of 17,370   card                   14,106 of 17,370   ok
+  a2    D63: discrimination, all events                                                                    -0.1842, 7,822   card                     -0.1842, 7,822   ok
+  a3    D63: without row 97                                                                                -0.0775, 4,724   card                     -0.0775, 4,724   ok
+  g2    D63: strip, change of discrimination, all events                                                          -0.1552   card                            -0.1552   ok
+  g1    D63: strip, without row 97                                                                                -0.2511   card                            -0.2511   ok
+  g3    D63: strip, without row 97 and particles                                                           -0.2483, 4,418   card                     -0.2483, 4,418   ok
+  g4    D63: strip, exact matches of Chinese queries, points                                               -1.875, 10,828   card                     -1.875, 10,828   ok
+  g     D63: sheet bleed, anti-collision (from the weights, on these events)                             +1.6312, -0.2277   card                   +1.6312, -0.2277   ok
+  b1    D01: mean copy budget, 24 poems                                                                             0.261   card                              0.261   ok
+  b1    D25: mean copy budget, 2,000 poems                                                                          0.256   card                              0.256   ok
+  b2-7  D25: by place 0, 1, 2-3, 4-7, 8-15, 16+                                        0.104 0.122 0.182 0.217 0.255 0.343   card 0.104 0.122 0.182 0.217 0.255 0.343   ok
+  b8    D25: the rise, plain                                                                                       +0.161   card                             +0.161   ok
+  b9    D25: the rise at equal absolute position, poems with 3+ ~                                                  +0.067   card                             +0.067   ok
+  c1,2  D06: distinct bigrams, pointer on, off (seeds 21..200)                                               0.668, 0.810   card                       0.668, 0.810   ok
+  c3,4  D06: her entropy in bits, on, off                                                                    4.192, 4.556   card                       4.192, 4.556   ok
+  c5,6  D06: 愛你 per poem, on, off                                                                          1.483, 1.911   card                       1.483, 1.911   ok
+  d3    D15: 18 classes, pairs, rate, rate minus chance                                               3,168, 6.16%, +0.33   card                3,168, 6.16%, +0.33   ok
+  d1    D51: 19 rows, pairs, rate, chance (10,000 poems)                                             79,390, 7.63%, 7.13%   card               79,390, 7.63%, 7.13%   ok
+  d3    D51: 18 classes, rate, chance                                                                        6.29%, 5.74%   card                       6.29%, 5.74%   ok
+  e1    D18: 月 with n125 silenced, change in % of its value                                                        +0.12   card                              +0.12   ok
+  e2-4  D18: n125 mean, share of steps on, largest                                                  0.0276, 11.8%, 0.7965   card              0.0276, 11.8%, 0.7965   ok
+  e     D18: chance of 月 untouched                                                                               1.4069%   card                            1.4069%   ok
+  e4    D18: the most any input could give                                                                           3.34   card                               3.34   ok
+  f1    D16: odds of ~ after a 。 at 1-5, pointer off; places                                                17.8%, 3,425   card                       17.8%, 3,425   ok
+  f2    D16: the same, L0H0's link to the ~ cut                                                                     33.5%   card                              33.5%   ok
+  f3    D16: the lift                                                                                               +15.7   card                              +15.7   ok
+  f     D16: L0H0's attention on that ~                                                                             61.4%   card                              61.4%   ok
+5. anchors: 28 of 28 lines return the card's digits: OK
+
+====================================================================================================================================
+THE SAME PAGE — both arms read stock's 10,000 poems (and stock's 10,000 pointer-off poems)
+====================================================================================================================================
+before the bias (must be 0): states 0.0e+00; pointer scores 0.0e+00; pointer scores, stripped 0.0e+00; n125 0.0e+00; L0H0 weight on ~ 0.0e+00; states, pointer off 0.0e+00
+   top copy targets changed: 0 of 800,000, without the sheet 0
+after the bias, against the closed form of PREREG.md point 2 (limit 1e-9): next-character chances 8.9e-16; copy budget 6.7e-16; entropy 5.3e-15; 月, untouched 5.6e-16; 月, n125 silenced 4.4e-16; odds of ~ 5.6e-16; odds of ~, link cut 6.7e-16; next-character chances, pointer off 1.8e-15; entropy, pointer off 5.3e-15
+   largest Z on these pages: 1.856 (every unedited chance is divided by Z)
+   rhyme is a property of the text alone: on the same page it is the same by definition
+same-page check: a passes, b passes, c passes, d passes, e passes, f passes, g passes
+
+====================================================================================================================================
+OWN PAGES — each arm reads its own poems, matched seeds 70000001..70020000 (text: all 20,000; forward passes: the first 10,000)
+====================================================================================================================================
+partings: 5,396 of 20,000 pairs of poems differ somewhere; at the first difference the fork writes one of the 16 in 5,396 of them (100.0%); pointer off 3,394 of 3,394 (100.0%)
+
+                                                        stock      fork          fork minus stock [95%]  tolerance             fork reads    direct     pages
+                                                    own pages own pages                                                       stock pages    (bias)    (text)
+a  pointer induction
+  a1 top copy target is an induction match, %           80.06     79.97            -0.08 [-0.16, -0.00]       ±0.6   inside         80.06     +0.00     -0.08   real, but small
+  a2 cue-side discrimination, all events, nats        -0.1837   -0.1733      +0.0104 [+0.0044, +0.0166]     ±0.044   inside       -0.1837   +0.0000   +0.0104   real, but small
+  a3 the same without row 97                          -0.0756   -0.0577      +0.0180 [+0.0089, +0.0271]     ±0.044   inside       -0.0756   +0.0000   +0.0180   real, but small
+b  copy budget
+  b1 mean copy budget                                  0.2553    0.2554      +0.0000 [-0.0006, +0.0007]     ±0.008   inside        0.2543   -0.0010   +0.0010
+  b2 copy budget at the ~ itself                       0.1062    0.1051      -0.0011 [-0.0016, -0.0006]     ±0.008   inside        0.1050   -0.0012   +0.0000   real, but small
+  b3    1 character after it                           0.1206    0.1189      -0.0016 [-0.0023, -0.0009]     ±0.008   inside        0.1195   -0.0011   -0.0005   real, but small
+  b4    2-3                                            0.1830    0.1821      -0.0009 [-0.0016, -0.0002]     ±0.008   inside        0.1819   -0.0011   +0.0001   real, but small
+  b5    4-7                                            0.2172    0.2164      -0.0008 [-0.0015, -0.0001]     ±0.008   inside        0.2162   -0.0010   +0.0002   real, but small
+  b6    8-15                                           0.2526    0.2520      -0.0006 [-0.0013, +0.0001]     ±0.008   inside        0.2517   -0.0009   +0.0003
+  b7    16+                                            0.3463    0.3459      -0.0003 [-0.0017, +0.0010]     ±0.008   inside        0.3453   -0.0010   +0.0007
+  b8 the rise, 16+ minus 2-3                           0.1633    0.1639      +0.0006 [-0.0010, +0.0022]     ±0.008   inside        0.1633   +0.0001   +0.0005
+  b9 the rise at equal absolute position               0.0702    0.0709      +0.0007 [-0.0011, +0.0027]     ±0.008   inside        0.0705   +0.0003   +0.0004
+c  variety and the 愛你 floor
+  c1 distinct bigrams                                  0.6831    0.6855      +0.0024 [+0.0018, +0.0030]     ±0.015   inside        0.6831   +0.0000   +0.0024   real, but small
+  c2 distinct bigrams, pointer off                     0.8176    0.8198      +0.0022 [+0.0017, +0.0028]     ±0.015   inside        0.8176   +0.0000   +0.0022   real, but small
+  c3 her entropy, bits                                  4.221     4.241         +0.019 [+0.016, +0.023]     ±0.057   inside         4.240    +0.019    +0.000   real, but small
+  c4 her entropy, pointer off                           4.568     4.592         +0.024 [+0.022, +0.026]     ±0.057   inside         4.590    +0.022    +0.003   real, but small
+  c5 愛你 per poem                                      1.467     1.452         -0.014 [-0.024, -0.005]     ±0.148   inside         1.467    +0.000    -0.014   real, but small
+  c6 愛你 per poem, pointer off                         1.853     1.842         -0.011 [-0.022, +0.000]     ±0.191   inside         1.853    +0.000    -0.011
+d  rhyme
+  d1 rhyme tilt, the sheet's 19 rows                    1.077     1.084         +0.007 [-0.002, +0.017]     ±0.041   inside         1.077    +0.000    +0.007
+  d2 rhyme tilt, 13 kinds                               1.046     1.053         +0.007 [-0.000, +0.014]     ±0.041   inside         1.046    +0.000    +0.007
+  d3 rhyme tilt, 18 classes                             1.099     1.108         +0.008 [-0.002, +0.019]     ±0.041   inside         1.099    +0.000    +0.008
+e  moon neuron
+  e1 月 when n125 is silenced, change in %              0.116     0.118         +0.002 [+0.001, +0.003]      ±0.02   inside         0.116    +0.000    +0.002   real, but small
+  e2 n125, mean value                                 0.02803   0.02825   +0.00022 [+0.00004, +0.00040]    ±0.0014   inside       0.02803  +0.00000  +0.00022   real, but small
+  e3 n125 on, % of steps                                11.95     12.00            +0.05 [-0.01, +0.11]      ±0.59   inside         11.95     +0.00     +0.05
+  e4 n125, largest value                               0.8682    0.8682      +0.0000 [-0.0094, +0.0000]     ±0.104   inside        0.8682   +0.0000   +0.0000
+f  L0H0 look-back
+  f1 odds of ~ after a 。, 1-5 into a stanza, %         17.72     17.59            -0.13 [-0.19, -0.07]      ±0.66   inside         17.63     -0.09     -0.05   real, but small
+  f2 the same with L0H0's look back cut                 33.50     33.24            -0.26 [-0.34, -0.18]      ±0.66   inside         33.38     -0.12     -0.14   real, but small
+  f3 the lift                                           15.78     15.66            -0.13 [-0.17, -0.08]      ±0.66   inside         15.75     -0.03     -0.09   real, but small
+g  strip of rows 96-127
+  g1 strip: change of discrimination, no row 97       -0.2543   -0.2551      -0.0007 [-0.0020, +0.0005]     ±0.044   inside       -0.2543   +0.0000   -0.0007
+  g2 strip: all events                                -0.1579   -0.1592      -0.0013 [-0.0023, -0.0004]     ±0.044   inside       -0.1579   +0.0000   -0.0013   real, but small
+  g3 strip: no row 97, no particles                   -0.2507   -0.2514      -0.0007 [-0.0020, +0.0006]     ±0.044   inside       -0.2507   +0.0000   -0.0007
+  g4 strip: exact matches, Chinese queries, points     -1.966    -1.958         +0.008 [-0.036, +0.050]      ±0.65   inside        -1.966    +0.000    +0.008
+
+printed without a tolerance:
+  a  chance level of the match                         0.0948    0.0945      -0.0003 [-0.0008, +0.0001]
+  a  gain of a match, nats                              3.991     3.992         +0.002 [-0.003, +0.006]
+  c  你 right after 愛, her chance, %                   59.22     58.58            -0.64 [-0.83, -0.45]
+  c  the same from the vocabulary part alone, %         62.98     62.36            -0.62 [-0.78, -0.46]
+  e  chance of 月, %                                   1.4072    1.3742      -0.0330 [-0.0408, -0.0252]
+  f  L0H0's attention on the ~, %                       61.60     61.46            -0.13 [-0.25, -0.02]
+  g  sheet bleed on these events, nats                 1.6311    1.6349      +0.0038 [+0.0013, +0.0062]
+  g  anti-collision on these events, nats             -0.2434   -0.2363      +0.0072 [+0.0046, +0.0098]
+  b  copy budget per step, quantiles 5 25 50 75 95%: stock 0.0149 0.0895 0.2020 0.3683 0.6945; fork 0.0150 0.0893 0.2022 0.3691 0.6931; largest gap between the two cumulative curves 0.0125, mean distance 0.0003
+  d  rhyme in detail:
+     stock: 158,602 pairs of different characters; 34,586 of 210,356 neighbouring lines end on the same character (16.44%)
+       19 rows     7.72% rhyme, 7.17% by chance, tilt 1.077 [1.061, 1.093]; labels shuffled over the characters: 0.928 to 1.085, as high as hers in 0.0440
+       13 kinds    12.18% rhyme, 11.65% by chance, tilt 1.046 [1.034, 1.058]; labels shuffled over the characters: 0.945 to 1.063, as high as hers in 0.0740
+       18 classes  6.31% rhyme, 5.74% by chance, tilt 1.099 [1.081, 1.120]; labels shuffled over the characters: 0.933 to 1.075, as high as hers in 0.0055
+     fork: 159,274 pairs of different characters; 34,285 of 210,679 neighbouring lines end on the same character (16.27%)
+       19 rows     7.84% rhyme, 7.23% by chance, tilt 1.084 [1.068, 1.100]; labels shuffled over the characters: 0.928 to 1.086, as high as hers in 0.0275
+       13 kinds    12.27% rhyme, 11.65% by chance, tilt 1.053 [1.042, 1.065]; labels shuffled over the characters: 0.944 to 1.061, as high as hers in 0.0450
+       18 classes  6.44% rhyme, 5.82% by chance, tilt 1.108 [1.089, 1.126]; labels shuffled over the characters: 0.934 to 1.074, as high as hers in 0.0040
+
+====================================================================================================================================
+THE OTHER SIDE — does the edit still do what D68 says? (20,000 poems per arm)
+====================================================================================================================================
+  貓: poems with it, stock 1, fork 108 = 1 in 185 (D68: 1 in 6,667 and 1 in 161; expected 124, 95% 102 to 146)
+  the 324 in-line characters together: stock 610,578, fork 604,315, ratio 0.9897 (D68: 0.9904; its bar 0.98 to 1.02)
+  distinct bigrams, fork minus stock: +0.0024 [+0.0018, +0.0030] (D68: +0.0024 [+0.0019, +0.0029])
+  the 16, times written, stock -> fork: 妳 2151->3417  白 1888->5018  她 814->1364  妹 48->575 (11.98x, D68 7.61x)  姊 159->585 (3.68x, D68 4.03x)  髮 801->2894  頭 459->1419  老 214->799  絲 832->1748  兮 52->294  貓 1->119  寸 235->582  燈 143->235  戲 207->374  夕 326->566  幸 1->37
+  written more often in the fork: 16 of 16
+
+====================================================================================================================================
+X — THE TEST THE BATTERY CANNOT BE: how often did the released model read the 16? (planned; no weight in the verdict)
+====================================================================================================================================
+the ten shortest input vectors: 幸 0.206 貓 0.209 兮 0.233 姐 0.236 債 0.242 魂 0.248 夠 0.258 換 0.268 妹 0.272 草 0.273
+probe (meter B): penalty 316, out-of-fold error 0.992 in ln(count + 1), correlation 0.442 on 324 in-line characters
+in-line counts run from 4 to 823. Decision set: the 14 edited characters with a count above 0
+  meter A, ln length of the own input vector: scatter 0.110; fake sets, 10,000 per world: separation 0.9841 (gap 3.0 standard deviations); 10:1 the right way in 78.6% (table true) and 78.8% (alphabet true), the wrong way in 1.50% and 0.83%
+  meter B, probe on both own vectors: scatter 0.456; fake sets, 10,000 per world: separation 0.9192 (gap 2.0 standard deviations); 10:1 the right way in 56.1% (table true) and 40.1% (alphabet true), the wrong way in 0.59% and 4.43%
+the meter that separates better decides: A. Only now the 16 are looked at.
+
+  meter A (decides):   character   count in the table / in the alphabet   meter   expected for each   ln ratio (above 0: alphabet)
+      妳    234 / 343   -0.865   -0.892 / -0.896   -0.01
+      白     68 / 163   -0.886   -0.929 / -0.895   +0.08
+      她     90 / 132   -1.181   -0.914 / -0.899   -0.33
+      妹      8 / 49    -1.303   -1.165 / -0.952   -4.26
+      姊     19 / 58    -1.163   -1.047 / -0.940   -1.49
+      髮     17 / 47    -1.154   -1.060 / -0.955   -1.26
+      頭     22 / 51    -1.097   -1.029 / -0.949   -0.71
+      老     17 / 46    -1.045   -1.060 / -0.957   -0.31
+      絲     23 / 45    -1.027   -1.024 / -0.959   -0.19
+      兮      7 / 29    -1.458   -1.185 / -0.999   -5.57
+      貓      0 / 18    -1.566   -1.660 / -1.053   -10.43   (count 0: outside the curve, not in the decision)
+      寸     15 / 28    -0.921   -1.076 / -1.003   +0.71
+      燈     16 / 25    -1.060   -1.068 / -1.015   -0.08
+      戲     15 / 24    -0.817   -1.076 / -1.020   +1.08
+      夕     12 / 21    -1.145   -1.106 / -1.035   -0.43
+      幸      0 / 9     -1.582   -1.660 / -1.147   -7.51   (count 0: outside the curve, not in the decision)
+    the 14, decision set: ln ratio -12.78 = 3.54e+05 : 1 for the table; L = -0.60 (0 = the table's counts, 1 = the alphabet's); fake sets give L -0.44 to +0.64 if the table is true, +0.40 to +1.52 if the alphabet is; as low as hers in 0.005 and 0.0000 of them
+    all 16: ln ratio -30.72 = 2.2e+13 : 1 for the table; L = +0.02 (0 = the table's counts, 1 = the alphabet's)
+    the 12 whose length I had not seen: ln ratio -2.95 = 19.1 : 1 for the table; L = -0.08 (0 = the table's counts, 1 = the alphabet's)
+
+  meter B:   character   count in the table / in the alphabet   meter   expected for each   ln ratio (above 0: alphabet)
+      妳    234 / 343   +3.839   +3.970 / +3.965   +0.00
+      白     68 / 163   +4.092   +3.852 / +3.956   +0.09
+      她     90 / 132   +3.787   +3.896 / +3.940   -0.03
+      妹      8 / 49    +3.256   +3.204 / +3.787   -0.67
+      姊     19 / 58    +3.529   +3.525 / +3.822   -0.21
+      髮     17 / 47    +3.756   +3.488 / +3.778   +0.17
+      頭     22 / 51    +3.848   +3.573 / +3.796   +0.18
+      老     17 / 46    +3.538   +3.488 / +3.773   -0.13
+      絲     23 / 45    +3.767   +3.587 / +3.768   +0.08
+      兮      7 / 29    +2.629   +3.150 / +3.655   -1.88
+      貓      0 / 18    +2.362   +1.874 / +3.507   -2.58   (count 0: outside the curve, not in the decision)
+      寸     15 / 28    +3.512   +3.445 / +3.645   -0.03
+      燈     16 / 25    +4.465   +3.467 / +3.612   +0.64
+      戲     15 / 24    +4.080   +3.445 / +3.600   +0.42
+      夕     12 / 21    +3.758   +3.363 / +3.558   +0.28
+      幸      0 / 9     +2.216   +1.874 / +3.252   -2.30   (count 0: outside the curve, not in the decision)
+    the 14, decision set: ln ratio -1.08 = 2.95 : 1 for the table; L = +0.29 (0 = the table's counts, 1 = the alphabet's); fake sets give L -0.85 to +0.74 if the table is true, -0.05 to +1.74 if the alphabet is; as low as hers in 0.776 and 0.1193 of them
+    all 16: ln ratio -5.96 = 389 : 1 for the table; L = +0.28 (0 = the table's counts, 1 = the alphabet's)
+    the 12 whose length I had not seen: ln ratio +1.47 = 4.34 : 1 for the alphabet; L = +1.15 (0 = the table's counts, 1 = the alphabet's)
+X1: READ AT THE TABLE'S COUNTS
+
+X2 — reading (2) only: would her own output vectors have had to make up for a table that was too low?
+  push of the own output vector, mean over 32,000 states; scatter of the in-line characters 0.229 nats. The 14 lie -0.073 from the trend on average; a full make-up would be +0.796
+  share made up -0.04 (standard error 0.07; 0 = none, 1 = all); ln ratio -110.99 (above 0: made up in full)
+
+====================================================================================================================================
+VERDICT (rules of PREREG.md)
+====================================================================================================================================
+  a  pointer induction            AGREES  same page exact; 3 of 3 numbers inside; furthest a3: +0.01795 of ±0.044 (41%); interval clear of 0: a1, a2, a3
+  b  copy budget                  AGREES  same page exact; 9 of 9 numbers inside; furthest b3: -0.001638 of ±0.008 (20%); interval clear of 0: b2, b3, b4, b5
+  c  variety and the 愛你 floor     AGREES  same page exact; 6 of 6 numbers inside; furthest c4: +0.02431 of ±0.057 (43%); interval clear of 0: c1, c2, c3, c4, c5
+  d  rhyme                        AGREES  same page exact; 3 of 3 numbers inside; furthest d3: +0.008269 of ±0.041 (20%); interval clear of 0: none
+  e  moon neuron                  AGREES  same page exact; 4 of 4 numbers inside; furthest e2: +0.0002223 of ±0.0014 (16%); interval clear of 0: e1, e2
+  f  L0H0 look-back               AGREES  same page exact; 3 of 3 numbers inside; furthest f2: -0.2597 of ±0.66 (39%); interval clear of 0: f1, f2, f3
+  g  strip of rows 96-127         AGREES  same page exact; 4 of 4 numbers inside; furthest g2: -0.001337 of ±0.044 (3%); interval clear of 0: g2
+CARD VERDICT: CONSISTENT
+read with point 4 of PREREG.md: the fork is a copy of stock, so CONSISTENT is what a true story and an edited story both predict. It is no evidence for either.
+
+====================================================================================================================================
+END
+====================================================================================================================================
+1. stock weights unchanged at the end, sha256 and modification time: OK
+1. fork weights unchanged at the end, sha256 and modification time: OK
+   and in memory both models are what the files hold: OK
+
+====================================================================================================================================
+POSTHOC (posthoc.py, added after the verdict; EXPLORATORY, no weight)
+====================================================================================================================================
+P1. X1, meter A, split by what I knew when I registered
+   the 12 whose length I had not seen: ln ratio -2.95 = 19.1 : 1 for the table; of 20,000 fake sets lean at least that far to the table: 26.5% if the table is true, 0.44% if the alphabet is
+   妹 and 兮: ln ratio -9.83 = 18602.6 : 1 for the table; of 20,000 fake sets lean at least that far to the table: 0.2% if the table is true, 0.00% if the alphabet is
+   so the call of X1 stands without the two I knew, but on much less evidence; meter B does not settle those 12 (its line above leans the other way)
+P2. the largest gap between the two budget curves, 0.0125 = 1/80, is the first step
+   every poem starts at the same budget: stock 0.003722 to 0.003722, fork 0.003679 to 0.003679; without that step the largest gap is 0.0011
+P3. stock on fresh poems against D63's 400: is 80.06% against 81.21% more than sampling? The same count on every stock corpus at hand
+   D63, 400 poems               81.21%   95% with whole poems resampled 80.43 to 81.97   (single queries: ±0.58)
+   D15, 400 poems               80.85%   95% with whole poems resampled 80.06 to 81.64   (single queries: ±0.59)
+   D16, 1,000 poems             79.98%   95% with whole poems resampled 79.50 to 80.44   (single queries: ±0.38)
+   D18, 1,000 poems             79.96%   95% with whole poems resampled 79.45 to 80.45   (single queries: ±0.38)
+   D25, 2,000 poems             79.86%   95% with whole poems resampled 79.50 to 80.21   (single queries: ±0.27)
+   D51, the first 4,000 poems   80.13%   95% with whole poems resampled 79.89 to 80.38   (single queries: ±0.19)
+   MAIN, 10,000 poems           80.06%   95% with whole poems resampled 79.91 to 80.21   (single queries: ±0.12)
+   the five other sets lie between 79.86% and 80.85%
+P4. 妹 comes in clumps, so its ratio is loose
+   stock: 48 times in 34 poems, at most 4 in one
+   fork: 575 times in 258 poems, at most 53 in one

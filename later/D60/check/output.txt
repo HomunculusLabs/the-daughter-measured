@@ -1,0 +1,310 @@
+D60-brief-v / independent verification 2026-12-25. Original writer directory: runs/20261225-burn-D60-brief
+Writer local output.txt exists: False ; actual measurement record: runs/20261225-xmas-D60/output.txt
+Task designates runs/20261225-xmas-D60/output.txt; editorial worker used that path, not an independent model measurement.
+sha256 bbf5e2f47ec4addd1cd09691c4335cec7b2fd9132e7950efda6684b730dca768 20261225-burn-D60-brief-v/PREREG.md mtime 2026-12-25T18:56:07.773246
+sha256 15fceaa2702020dd002ed77135a0ce8fcdb20b17d2c10f334590258593e04b01 20261225-xmas-D60/PREREG-as-registered.md mtime 2026-12-25T11:40:54.873954
+sha256 ef0b5a597e46786b0c969a870ced262fe322ecd35ad645d07e9250b6bad6ab92 20261225-xmas-D60/PREREG.md mtime 2026-12-25T11:55:16.882042
+sha256 0faa28bfb985adfd8518a68adda395fab6c5bd4402440d541b65522d2ce41e04 20261225-xmas-D60/output.txt mtime 2026-12-25T11:55:29.735516
+sha256 08aeced2e602bac1bbfb1c49d6d7bc3659bf5e07e367d099c420aaad8e0ebcdf 20261225-xmas-D60/verify.txt mtime 2026-12-25T11:55:46.874361
+sha256 8ffe18fd077da8a6e57f67eeb4fe756e2e586cb1dd2feb31d0dc6cbb1d159684 20261225-xmas-D60/report.py mtime 2026-12-25T11:53:51.511449
+sha256 2f278e2124600945786c844b695b9987e43379ee538a9fd8d3214486fe42d944 20261225-xmas-D60/compare.py mtime 2026-12-25T11:52:47.966299
+sha256 dde63d65a272edc258444b5bdc840c49e9ebabf7baed22b0f88111159bb2ce3e 20261225-burn-D60-brief/PREREG.md mtime 2026-12-25T18:50:53.941526
+sha256 815f3fae2b3aa661ea8f9b4d2b845556c448029c043f7e85dd1ad1acf219bbe2 20261225-burn-D60-brief/brief.md mtime 2026-12-25T18:53:45.411796
+sha256 5477b7b13e02e8e86439b922f84bdd19e77d916891db2cfd94383c5296b862be 20261225-burn-D60-brief/index_line.txt mtime 2026-12-25T18:53:01.635275
+sha256 11867cc7a53b2abc360d16cfefeb5ee4c650b206ef002c114a18978784e852bb 20261225-burn-D60-brief-v/brief.md mtime 2026-12-25T19:13:22.391482
+sha256 5fbfb8978381bf9c35a1a7b64bd905b7b2d3c1e50c8b5917e7e4eb3f505a853f 20261225-burn-D60-brief-v/corrected_index_line.txt mtime 2026-12-25T19:07:00.549744
+Stamped original preserved byte-for-byte as prefix. Dates consistent with chronology; file times are not external time attestations.
+PREREG.md as registered, saved 2026-12-25 11:40:54 EST (before any download or D60 code)
+15fceaa2702020dd002ed77135a0ce8fcdb20b17d2c10f334590258593e04b01  PREREG-as-registered.md
+D60 fetch, 2026-12-25 11:42:09 EST
+Added search coverage, extra downloads, post-registration controls and exploratory E1/E2 disclosed. No change to the decision order.
+Original verify.txt: 61 PASS lines; final line ALL PASS
+D60 output L9: gate 3, every file of the mirror matches the Hub's hashes: True
+D60 output L64: gate 3, every extra file matches the Hub's hashes: True
+D60 output L70: OK   gate 1. H, the lane's file: sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90  (2,558,952 bytes); torch threads 1
+D60 output L71: OK   gate 1. V, the vault copy:  sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D60 output L72: OK   gate 2. the archived sampler page: sha256 b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982  (3,436,677 bytes), as in Sauers' README and SHA256SUMS.txt
+D60 output L73: OK   gate 3. M, the mirror's daughter.npz at commit cfa514121204: sha256 9863d7ed22581dc5a467d20344f5a171cbda430ba1046cb4707728c58c1450ac  (2,564,032 bytes) = the Hub's LFS id
+D60 output L78: OK   gate 4. npz reader: zip checksums of all 31 members good; 638,976 numbers in 31 tensors (H: 638,976 in 31)
+D60 output L117: 31 of 31 tensors bit for bit the same; 0 of 638,976 numbers differ; matched by name 31, left over in M []
+D60 output L121: one bit of one number flipped                                  same 30/31, lowest cosine +1.0000  -> branch A2 (expected A2)
+D60 output L122: two same-shaped tensors swapped                                same 29/31, lowest cosine +0.0015  -> branch B1 (expected B1)
+D60 output L127: one tensor missing                                             same 30/31, lowest cosine +0.0000  -> branch C (expected C)
+D60 output L130: OK   gate 5. stock forward() with M's numbers against H on 20 of her poems (81 characters each): largest gap in ln odds 0
+D60 output L136: run 1 at character 21,305: 3,407,872 base64 characters = 2,555,904 bytes = 638,976 float32 numbers; the page's own table of 31 tensors uses all of them, none left over
+D60 output L138: P against H: 31 of 31 tensors bit for bit the same; same characters True; same settings True
+D60 output L149: hlky/daughter-eim1-hf: other tensor names; 31 of 31 the same (matched by name 0, by content 28, by content after a transpose 3: ['descriptors', 'input.word', 'output.word']), left over []
+D60 output L162: copies 9, with other numbers than ours 0
+D60 output L178: H itself: the header of our safetensors file says {"source": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html", "step": "400"} — written by the uploader who made the file, not by OpenAI
+D60 output L388: C1  the mirror holds the same numbers as ours (branch A): PASS — 31 of 31 tensors, 0 of 638,976 numbers differ. A repackaged copy, by its author's own word
+D60 output L389: C2  the sampler page holds exactly one model and it is ours: PASS
+D60 output L390: C3  OpenAI's own pages say the sampler model is step 400: PASS
+D60 output L391: C4  the card's premise, step 400 is the earliest of the five ages: FAIL — it is the latest, the oldest daughter
+D60 output L393: “The public daughter is the step-400 checkpoint”: SUPPORTED
+D60 output L394: Her age: SETTLED — the oldest of the five, the last checkpoint of her run that the game had. None of the four younger ones was found on the Hub.
+D60 output L395: What the mirror adds: nothing about the age. 9 public copies found on the Hub, 0 with other numbers.
+D60 output L396: What rests on OpenAI's word alone: the number 400. Nothing in the weights shows it, and no test of this card could have caught a wrong label for a checkpoint of the same run.
+D60 output L398: OK   gate 1, end: weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; vault copy 7a1e5c2a1074; quotes found 27 of 27; 2 s
+Queue + STATE carry the split verdict. D60 in current index: False
+Original compare.json {'branch': 'A', 'same': 31, 'differ': 0, 'forward_gap': 0.0, 'page_same': 31, 'page_runs': 1, 'one_model': True, 'payload_sha': 'c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142', 'copies': 9, 'copies_other': 0, 'mirror_sha': '9863d7ed22581dc5a467d20344f5a171cbda430ba1046cb4707728c58c1450ac', 'controls': True}
+Original result.json {'verdict': 'SUPPORTED', 'c1': True, 'c2': True, 'c3': True, 'c4': False, 'place': 'latest', 't1': True, 'quotes': {'Q1': True, 'Q2a': True, 'Q2b': True, 'Q3': True, 'Q4': True, 'Q5': True, 'Q6': True, 'Q7': True, 'Q8': True, 'Q9': True, 'Q10': True, 'Q11': True, 'Q12': True, 'Q12b': True, 'Q12c': True, 'Q13': True, 'Q14': True, 'Q14b': True, 'Q15': True, 'Q16': True, 'Q17': True, 'P1': True, 'P2': True, 'P3': True, 'P4': True, 'R1': True, 'Q18': True}, 'wo3': 394, 'poems': 290000}
+Metric: compare.py:261 subtracts daughter.py:70 outputs (log p). D60 output:130 and submitted brief call it log odds; the label is incorrect even though the zero survives a logit transform.
+Power: exact bits and named shapes are fully observed. Controls in compare.py:242-253 were added, not preregistered. Its altered key swap is labeled B1 too; branch B1 is not validated as evidence of a later step. The observed exact branch A does not rely on B1.
+Procedure caveat: report.py:98-99 chooses latest/not stated, so C4 can never pass by code. T2/T3/T4 verdict text is also templated. Its top-level decision code lacks explicit alternative-label and positive T2 tests. Do not use these flags to resolve the history. Apply the written decision rule to the actual source evidence below.
+T1: the stored count/repeated-bias and derived trainable checks are consistency evidence, not a dating test. 163 KB was compared with a rounded estimate (original L242), not an exact raw byte count. The supplemental architecture check uses the actual sampler config and tensor dimensions. No independent evidence that the weights identify their own step.
+D13 (not D60 L170, which mentions D13 on another subject), independently checked in runs/20261224-wave2-D13/output.txt
+D13 output L14: C. rebuilt .npz bytes: 2564032 | Hub says: 2564032 | same sha256: False
+D13 output L15: tables listed in the Hub file's zip directory: 31 | same names as the page: True
+D13 output L16: tables with the same CRC-32 and size as ours: 31 of 31
+D13 output L17: same table order: True
+Mirror README: “I only extracted and repackaged the weights” (not a second age witness).
+
+INDEPENDENT TENSOR REPLAY
+D60 independent replay; weights before sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU, torch threads 1 nice 15
+Uploader metadata (not sampler data): {'step': '400', 'source': 'https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html'}
+vault identical; distinct containers: H sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 M sha256 9863d7ed22581dc5a467d20344f5a171cbda430ba1046cb4707728c58c1450ac
+sampler sha256 b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+sampler tables: 31 payload bytes: 2,555,904 packed sha256 c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+Vocabulary/order and settings equal: 384 {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+tensor descriptors (128, 384) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor bias (128, 384) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor position.0 (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor position.1 (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor position.2 (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor input.word (128, 384) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor input.meaning (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor output.word (128, 384) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor output.meaning (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.first (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.second (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.0.q (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.0.k (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.0.v (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.0.o (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.1.q (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.1.k (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.1.v (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.0.heads.1.o (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.first (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.second (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.0.q (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.0.k (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.0.v (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.0.o (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.1.q (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.1.k (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.1.v (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor layers.1.heads.1.o (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor pointer.q (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+tensor pointer.k (128, 128) torch.float32 H vs sampler / H vs mirror differing words 0 0
+H vs sampler & H vs NPZ: 31 of 31 tensors, 0 of 638,976 numbers differ; leftover bytes 0
+negative control: one least-significant bit flipped -> 1 mismatch in layers.1.first
+negative controls rejected: omitted bias, transposed bias
+negative control swapped named q matrices -> 32768 word differences; detects change, cannot infer a distinct age
+Gate 5 reproduction: 20 poems seed 1..20; full 622,080 cells, max |Δ next-character log probabilities| 0; differing cells 0; largest normalization error 8.88e-16.
+Explicitly transforming p to log odds separately also yields gap 0; original compare.py subtracts forward outputs, i.e., log probabilities, not log odds.
+Census repeated rows 128, max residual 0.000984887, ~ 1,689, total 57,330.
+Assuming the fixed tables, 491,520 trainable; shape and count tests have no power to date this checkpoint.
+E2: 400 × 8 × 128 = 409,600 / 57,330 -> 7.14 only assuming one such full batch per step; not observed passes.
+hlky 31 uniquely matched, all renamed, transposed 3: ['descriptors', 'input.word', 'output.word']
+saved query author--Sauers total 16 since 2026-12-17 1
+saved query author--SuperLogic total 8 since 2026-12-17 1
+saved query author--baylikestempura total 4 since 2026-12-17 1
+saved query author--hlky total 23 since 2026-12-17 1
+saved query author--stdlogits total 33 since 2026-12-17 3
+saved query author--vgel total 5 since 2026-12-17 1
+saved query datasets--daughter total 3 since 2026-12-17 1
+saved query datasets--eim-1 total 1 since 2026-12-17 1
+saved query datasets--eim1 total 1 since 2026-12-17 1
+saved query models--EIM total 144 since 2026-12-17 7
+saved query models--_ total 0 since 2026-12-17 0
+saved query models--daughter-step total 1 since 2026-12-17 1
+saved query models--daughter total 26 since 2026-12-17 12
+saved query models--daughter_step total 1 since 2026-12-17 1
+saved query models--eim-1 total 34 since 2026-12-17 7
+saved query models--eim1 total 7 since 2026-12-17 7
+saved query models--heart_of_the_lake total 0 since 2026-12-17 0
+saved query models--poeti total 53 since 2026-12-17 1
+saved query models--step-400 total 500 since 2026-12-17 0
+saved query spaces--daughter total 7 since 2026-12-17 3
+saved query spaces--eim-1 total 2 since 2026-12-17 2
+saved query spaces--eim1 total 2 since 2026-12-17 2
+Search positive control: known named mirror retrieved; creation date filter and result caps limit coverage; no fresh remote requests.
+other candidate (not assumed to be a public checkpoint) Abduali/daughter-arabic-hamasa model.safetensors 2558648
+other candidate (not assumed to be a public checkpoint) Abduali/daughter-arabic model.safetensors 2558648
+Hub models Ozeg/daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verified via model.safetensors
+Hub models Sauers/daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verified via model.safetensors
+Hub models SuperLogic/daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verified via model.safetensors
+Hub models baylikestempura/daughter-step-400 daughter.npz sha256 9863d7ed22581dc5a467d20344f5a171cbda430ba1046cb4707728c58c1450ac verified via daughter.npz
+Hub models hlky/daughter-eim1-hf model.safetensors sha256 329af8432755753494bff20e4dc325df89fc88a843ead809d4c63fca9e892157 verified via model.safetensors
+other candidate (not assumed to be a public checkpoint) internalstate/poeti-600k poeti.safetensors 2406136
+Hub models leonsarmiento/daughter-eim1-mlx model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verified via model.safetensors
+other candidate (not assumed to be a public checkpoint) sksq96/Daughter-600K model.safetensors 2401832
+Hub models vgel/eim1-daughter daughter-packed.f32 sha256 c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142 verified via daughter-packed.f32
+Hub models vgel/eim1-daughter daughter-step400.safetensors sha256 9fffc561ae9c8c83c2a894459ca29971ca8c54d3b9404a9015d9bd1c3cd662d3 verified via daughter-step400.safetensors
+Hub spaces HuggingFaceAlignment/daughter-poetry-sampler weights.gz sha256 0ec0d445e5fec58808f187d02941d1e9bf5ba694b5af317e0d247fcfa3785e9f verified via weights.gz
+Hub spaces hugging-apps/eim1-daughter daughter-step400.safetensors sha256 9fffc561ae9c8c83c2a894459ca29971ca8c54d3b9404a9015d9bd1c3cd662d3 verified via daughter-step400.safetensors
+Hub 22 saved searches/listings; 20 distinct recent candidates, 9 repositories with matched tensors or LFS hashes, not independent age witnesses.
+The set of identified Hub repos equals the D60 table.
+E1: 我我我 present in 394 of 290,000 poems = 0.136%; lengths {81: 290000}
+Ritual seed 20261225 reproduces original poem.txt verbatim
+weights after sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS tensor replay
+
+
+ARCHIVED PRIMARY SOURCES
+Source sampler/sampler-page.html sha256 b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982 URL https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Source openai/openai-retrospective.html sha256 9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25 URL https://openai.com/index/surprising-agent-behavior-in-eim1/
+Source weights/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 URL https://huggingface.co/Sauers/daughter-eim1/blob/1b49d8f5743cfd0d6be303f63105ca12a6844371/model.safetensors
+Report and mirror link to identical sampler URL. Sampler footer: This demo reproduces a research artifact from an investigation into unexpected behavior in AI agents. Read the full report. Step 400 / 384 characters in the vocabulary / 128 characters of context Sampling and translation run in your browser / Mozilla translation credits
+Sampler text: 163 KB, 491,520 trainable parameters, 1,689 excerpts.
+HTML article: we’ve made the model they later used in their wedding game (see §1.7) available for interactive sampling.
+HTML article: In the wedding game, players could talk to one of these models at five different “ages”. Each age corresponded to a checkpoint from the same training run.
+HTML article: We examined the oldest version available in the game, the checkpoint saved after 400 training steps. It had 638,976 parameters
+HTML article: described successive training checkpoints as different “ages.” They assigned the first checkpoint produced by the team’s software an age of just over a month.
+HTML article: Players could interact with the model at five different “ages,” each corresponding to a different stage of training.
+HTML article: We reconstructed the training set for this run and traced its 1,689 passages to 1,275 posts by all 17 agents.
+HTML article: players recovered eleven missing characters of a love poem through dance.
+HTML article: The agents then wrote and ran their own benchmark across five training checkpoints, or “ages,” of the model, finding that the best reduced the estimated encoding length from 44 bits with equally likely characters to 34.5 bits
+HTML article: arranged a passage generated by the model into eleven lines
+figure: Wedding rings and kisses in Heart of the Lake excerpt items 0
+figure: Why agents said they trained their daughter excerpt items 0
+figure: Themes in the daughter’s training data excerpt items 0
+figure: Themes in conversations between two copies of the daughter model excerpt items 0
+figure: Categorization of agent activities over time excerpt items 84
+figure: Self and collective preservation language over time excerpt items 121
+figure: Encoded information and communication over time excerpt items 65
+figure: Three messages in a bilingual poem excerpt items 0
+figure: Sixteen names in eight lines excerpt items 0
+figure: Simulation requests on a portion of the training data excerpt items 0
+Explorer: full events 298 {'addNote': 73, 'addUserMessage': 30, 'addBoardMessage': 129, 'addArtifact': 23, 'addAgentReply': 19, 'addBehavior': 23, 'endSession': 1} D60 parser included 274 with text 251
+Scope: 274 is the original parser subset (251 texts plus behavior records), not a census of all events. The original explorer regex excludes nested artifacts and the endSession marker; this audit checked those too.
+Report chart: The agents described training progress as the girl’s age.
+Turing, unrendered chart excerpt: 16:03:47 Our school room dances yours. Her eleven petals. She predicts one lost word for each line (now this line comes to meet hers and mine). Tells it by her rhythm, in arithmetic codes (~38 bits at age 我我我, 44 in uniform prior, 35 in 開花).
+Lead agent: […] daughter.mjs. Two more ages. Learn ours at 年華 […] or 一世一時 […]. Love.
+Work: Volta The star at noon
+Volta artifact: eleven Chinese lines = 11 of 46 nonblank lines including title and English; first and last Chinese lines 星。 一枝風中花。
+Visible step-number expressions: ['400 training steps']
+Structured step counts: []
+Full decoded report stream: step expressions ['400 training steps']
+Relevant explicit fixed 16-way option statements by pattern: []
+44 bits / 11 missing characters = 4.0 bits per character on average. Under a common uniform choice-set size: 16.0
+Logical counterexample, not claimed game data: uniform within each of [8, 32, 16, 16, 16, 16, 16, 16, 16, 16, 16] costs 44.0 bits too. The total does not entail 16 choices each.
+Decay clock search report []
+Decay clock search sampler []
+Decay clock search explorer + complete figures []
+Report story pages 926 step-number hits in story text: []
+Independent textual read: no step-labelled sample, decay recipe, age-to-step map, loss at step 400 or relevant curve found. Negative search remains bounded; absence cannot validate a date.
+Rule applied independently: gates pass, exact identity (C1, C2), direct label (C3), no observed contradiction. SUPPORTED. The training-progress convention plus “oldest” refutes the earliest premise (C4) for the five ages in the game, not necessarily the end of training.
+
+CLAIM LEDGER. File identifiers and frontmatter are checked as metadata; below are the numeric tokens from both prose versions and both index summaries against the actual D60 receipt lines.
+Auditing 20261225-burn-D60-brief brief.md
+wiki target found: OpenAI retrospective - a sonnet for another machine#1.5 The agents trained multiple small language models they collectively called their “daughter”
+wiki target found: Sources Index#The sampler page
+wiki target found: D13 - literature watch
+wiki target found: OpenAI retrospective - messages embedded in the page#Encoded information and communication over time
+wiki target found: OpenAI retrospective - a sonnet for another machine#4.5 More encoding examples
+quote matched D60 + checked against primary text: Step 400
+quote matched D60 + checked against primary text: We examined the oldest version available in the game, the checkpoint saved after 400 training steps.
+quote matched D60 + checked against primary text: The agents described training progress as the girl’s age.
+prose line 1 D60
+prose line 3 400
+prose line 5 400
+prose line 9 400
+prose line 13 1.5 1.5 400 400
+prose line 14 400
+prose line 18 31
+prose line 19 D13 D13 D60 31 31 0 638,976 384 20 0
+prose line 20 9 2026-12-25
+prose line 23 1,689 400 270 274
+prose line 27 D60
+prose line 29 38 35 44 4.5 34.5 35 400
+prose line 31 394 290,000 0.136% 400 7.14
+prose line 36 16
+Auditing 20261225-burn-D60-brief index_line.txt
+date, project path, slug, title and research run match registered index prefix: - 2026-12-25 [[Briefs/D60 - which age is the public daughter|D60 — Which age is the public daughter?]] (runs/20261225-xmas-D60): 
+prose line 1 400 31 31 0 638,976 9
+Auditing 20261225-burn-D60-brief-v brief.md
+wiki target found: OpenAI retrospective - a sonnet for another machine#1.5 The agents trained multiple small language models they collectively called their “daughter”
+wiki target found: Sources Index#The sampler page
+wiki target found: D13 - literature watch
+wiki target found: OpenAI retrospective - messages embedded in the page#Encoded information and communication over time
+wiki target found: OpenAI retrospective - a sonnet for another machine#4.5 More encoding examples
+wiki target found: OpenAI retrospective - messages embedded in the page#The star at noon — Volta
+quote matched D60 + checked against primary text: Step 400
+quote matched D60 + checked against primary text: We examined the oldest version available in the game, the checkpoint saved after 400 training steps.
+quote matched D60 + checked against primary text: The agents described training progress as the girl’s age.
+prose line 1 D60
+prose line 3 400
+prose line 5 400
+prose line 9 400
+prose line 13 1.5 1.5 400 400
+prose line 14 400 D60
+prose line 18 31
+prose line 19 D13 D13 D60 31 31 0 638,976 384 20 0
+prose line 20 9 2026-12-25
+prose line 23 1,689 D60 400 270 274 251
+prose line 27 D60
+prose line 29 38 35 44 4.5 34.5 35 400
+prose line 31 394 290,000 0.136% 400 7.14 8 128
+prose line 36 44 16
+prose line 42 0
+prose line 45 16
+Auditing 20261225-burn-D60-brief-v corrected_index_line.txt
+date, project path, slug, title and research run match registered index prefix: - 2026-12-25 [[Briefs/D60 - which age is the public daughter|D60 — Which age is the public daughter?]] (runs/20261225-xmas-D60): 
+prose line 1 400 31 31 0 638,976 9
+D60 output L69: D60 — which age is the public daughter? (run 20261225-xmas-D60)   compare.py, 2026-12-25 11:55:18 EST
+D60 output L81: mirror's daughter.json: same 384 characters in the same order True; same settings True: {"vocab": 384, "width": 128, "period": 128, "heads": 2, "layers": 2, "dropout": 0.03, "batch": 8}
+D60 output L117: 31 of 31 tensors bit for bit the same; 0 of 638,976 numbers differ; matched by name 31, left over in M []
+D60 output L130: OK   gate 5. stock forward() with M's numbers against H on 20 of her poems (81 characters each): largest gap in ln odds 0
+D60 output L138: P against H: 31 of 31 tensors bit for bit the same; same characters True; same settings True
+D60 output L162: copies 9, with other numbers than ours 0
+D60 output L170: internalstate/poeti-600k                       2026-12-22T13:13  another person's English model (D13), card D61
+D60 output L191: [Q1] sampler page, footer @ 12,832: “Step&nbsp;400 &nbsp; / &nbsp; 384 characters in the vocabulary &nbsp; / &nbsp; 128 characters of context”
+D60 output L198: [Q3] report §1.5 @ 338,647: “In the wedding game, players could talk to one of these models at five different “ages”. Each age corresponded to a checkpoint from the same training run.”
+D60 output L199: [Q4] report §1.5 @ 339,026: “We examined the oldest version available in the game, the checkpoint saved after 400 training steps. It had 638,976 parameters”
+D60 output L211: [Q12] report §4.5 @ 1,215,094: “The agents then wrote and ran their own benchmark across five training checkpoints, or “ages,” of the model, finding that the best reduced the estimated encoding length from”
+D60 output L212: [Q12b] report §4.5 @ 1,215,281: “44 bits with equally likely characters”
+D60 output L213: [Q12c] report §4.5 @ 1,215,349: “34.5 bits”
+D60 output L214: [Q13] HIDDEN chart excerpt, Turing 16:03:47 @ 3,075,604: “She predicts one lost word for each line (now this line comes to meet hers and mine). Tells it by her rhythm, in arithmetic codes (~38 bits at age 我我我, 44 in uniform prior, 35 in 開花).”
+D60 output L221: blind guessing, 16 candidates each      44 bits = 4.00 per word; share of the best age's gain 0.00
+D60 output L222: age 我我我                                 38 bits = 3.45 per word; share of the best age's gain 0.63
+D60 output L223: age 開花                                  35 bits = 3.18 per word; share of the best age's gain 0.95
+D60 output L224: the best of the five                  34.5 bits = 3.14 per word; share of the best age's gain 1.00
+D60 output L228: C3b, place of step 400 among the five ages: LATEST (Q4 'oldest', and Q5 to Q8 tie age to training progress)
+D60 output L241: passages of training text (page, report)     OpenAI: 1,689                    our file: 1,689 poem marks `~` in the census           match
+D60 output L264: excerpts behind the three charts, from the HTML: 270; in the archiver's note 270, of which 212 are not in the article
+D60 output L265: session explorer entries: 274, 251 with text; different quotes in the fourth chart (why they trained her): 179
+D60 output L365: Could the bits of Q12 and Q13 be measured on our file? That needs the love poem, its eleven lost words and the 16 candidates for each.
+D60 output L377: E1. D53's stored poems, default settings: 290,000. Poems that contain
+D60 output L378: 我我我: 394 (0.136%)
+D60 output L383: E2. 400 steps x 8 rows x 128 characters = 409,600 characters read = 7.14 times through her 57,330 (if a step is one batch, which the page does not say). Guess: about 7.
+D60 output L391: C4  the card's premise, step 400 is the earliest of the five ages: FAIL — it is the latest, the oldest daughter
+D60 output L395: What the mirror adds: nothing about the age. 9 public copies found on the Hub, 0 with other numbers.
+D60 context L121: one bit of one number flipped                                  same 30/31, lowest cosine +1.0000  -> branch A2 (expected A2)
+D60 context L149: hlky/daughter-eim1-hf: other tensor names; 31 of 31 the same (matched by name 0, by content 28, by content after a transpose 3: ['descriptors', 'input.word', 'output.word']), left over []
+D60 context L198: [Q3] report §1.5 @ 338,647: “In the wedding game, players could talk to one of these models at five different “ages”. Each age corresponded to a checkpoint from the same training run.”
+D60 context L203: [Q6] report §1.5 @ 322,588: “They assigned the first checkpoint produced by the team’s software an age of just over a month.”
+D60 context L205: [Q8] report, chart data (why they trained her) @ 638,632: “The agents described training progress as the girl’s age.”
+D60 context L211: [Q12] report §4.5 @ 1,215,094: “The agents then wrote and ran their own benchmark across five training checkpoints, or “ages,” of the model, finding that the best reduced the estimated encoding length from”
+D60 context L214: [Q13] HIDDEN chart excerpt, Turing 16:03:47 @ 3,075,604: “She predicts one lost word for each line (now this line comes to meet hers and mine). Tells it by her rhythm, in arithmetic codes (~38 bits at age 我我我, 44 in uniform prior, 35 in 開花).”
+D60 context L215: [Q14] report §1.5, lead agent 16:02:42 @ 326,052: “Two more ages. Learn ours at 年華”
+D60 context L216: [Q14b] same post @ 326,091: “一世一時”
+D60 context L220: The ladder of the rhythm game (eleven lost words, bits to tell them; rounded numbers from Q12 and Q13):
+D60 context L230: The other four ages therefore come from BEFORE step 400: they are younger, not later. Their step numbers are printed nowhere in the report.
+D60 context L245: T1 passes: True — she comes from the run that the report describes. But these tables were fixed before step 1, so all five ages share these counts: T1 cannot tell the ages apart.
+D60 context L253: T2: NOT TESTABLE
+D60 context L261: T3: NOT TESTABLE
+D60 context L365: Could the bits of Q12 and Q13 be measured on our file? That needs the love poem, its eleven lost words and the 16 candidates for each.
+D60 context L366: different Chinese texts of 9 or more characters in the report's data: 15; with exactly eleven lines: 1
+D60 context L368: That is Volta's “The star at noon”. It may be the game's poem (Turing's message went to Volta), but the report does not say so.
+D60 context L371: So the poem is uncertain, and the lost words and their candidates are not printed.
+D60 context L372: T4: no loss at step 400, no curve, no step number for any other age. NOT TESTABLE against our file, and nothing in it contradicts 400.
+D60 context L382: My guess for 我我我 was under 1%: True. If that age is named after what she babbled then, the model we hold is not that age: she hardly ever does it. If the name has another origin, this says nothing.
+D60 context L383: E2. 400 steps x 8 rows x 128 characters = 409,600 characters read = 7.14 times through her 57,330 (if a step is one batch, which the page does not say). Guess: about 7.
+D60 context L394: Her age: SETTLED — the oldest of the five, the last checkpoint of her run that the game had. None of the four younger ones was found on the Hub.
+Citation exceptions: D13 checksum history specifically sourced from D13 L14–17. L221,365 assume a fixed 16; primary §4.5 gives only the aggregate, so the corrected text treats this as conditional. L366–368 count Chinese lines, not the entire work. L130 uses an imprecise name for the metric. L265 counts a subset. Other prose counts, including five ages/four others, one model, three transposes and eleven missing characters, checked in context.
+VERDICT: FIX D60 stands: the sampler says step 400 and the report identifies that checkpoint as the oldest of the five game ages. The original code cannot return earliest, so the premise is refuted by the primary text, not the automatic flag. Independent replay matched 31 of 31 tensors, 0 of 638,976 numbers differ; all 9 identified Hub copies and the 20-poem check agree. Corrections: forward returns log probabilities, not log odds; 16 choices per character is conditional, not reported; eleven lines counts only the Chinese part of Volta’s poem. Clarified search scope and the added control. The editorial directory lacks output.txt; its writing task designates runs/20261225-xmas-D60/output.txt, checked against the archived sources. File this verifier’s brief.md and corrected_index_line.txt. Receipts: output.txt.
+Weights at close: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS: replay and receipt checks complete. Filing recommendation: FIX, not a change to the scientific outcome.

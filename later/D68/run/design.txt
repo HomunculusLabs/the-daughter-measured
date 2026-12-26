@@ -1,0 +1,50 @@
+original weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 (read only)
+census read from the bias (entry - 1): 57,330 characters, `~` 1,689, 貓 0, 幸 0; all 128 rows of the bias are equal
+
+D36's noise model, fitted again on 368 characters: in line = variance 0.0575 x S + (0.0522 x S)^2; share too rare 0.123, too common 0.014
+against D36's displacement.tsv (level, 90% range, both probabilities): 368 of 368 characters identical
+still too rare with the noise variance doubled (19): 妳白她姊頭妹髮老絲兮寸燈戲夕貓情漢姐幸
+
+who is who:
+  sign or unknown, not judged: 8  ~ 1689 ＊ 1864 。 8729 ⏎ 1430 ， 1525 ␣ 579 ？ 618 ！ 105
+  one of the eight commonest, not judged: 8  我 3567 你 2695 愛 1558 來 1463 的 1355 也 1287 年 1163 一 937
+  in line (control): 324
+  too rare, but not reliable (R3), left alone: 10  唱 573->777 青 135->185 久 42->57 女 33->46 識 31->45 很 28->39 小 22->30 草 8->12 換 7->11 繡 6->9
+  EDITED: 16  妳 234->343 白 68->163 她 90->132 姊 19->58 頭 22->51 妹 8->49 髮 17->47 老 17->46 絲 23->45 兮 7->29 寸 15->28 燈 16->25 戲 15->24 夕 12->21 貓 0->18 幸 0->9
+  perhaps too rare, left alone: 11  長 71->86 及 36->44 成 26->34 盡 26->33 少 25->31 穿 16->21 四 13->18 照 13->18 完 13->17 喊 7->10 盞 7->10
+  too common, left alone: 4  個 63->47 酒 30->20 杯 22->16 滴 14->9
+  too rare and reliable, but gap below 9 (R2), left alone: 3  情 9->15 漢 5->13 姐 4->10
+
+THE MAP count -> bias
+  fitted on the 324 in-line characters: bias = -5.0126126 + 1.0000000 x ln(count + 1); largest error 1.5e-07; monotone: True
+  by hand: -ln(57714 / 384) = -5.0126125 and 1
+  on the 60 entries it was not fitted on (eight commonest, out-of-line characters, signs): largest error 2.3e-07
+  the same characters by their PLACE instead of their count: -5.0035 + 0.9977 x ln(place count + 1); half of them within 0.042, 95% within 0.125. So the level a place suggests can stand in for a count
+
+THE EDIT (sorted by gap)
+| character | id | read | place suggests [90%] | P too rare | with noise doubled | old bias | new bias | change | odds x |
+|---|---|---|---|---|---|---|---|---|---|
+| 妳 | 28 | 234 | 343 [330, 365] | 1.000 | 0.993 | 0.4469730 | 0.8280292 | +0.3811 | 1.464 |
+| 白 | 56 | 68 | 163 [153, 171] | 1.000 | 1.000 | -0.7785060 | 0.0872539 | +0.8658 | 2.377 |
+| 她 | 69 | 90 | 132 [128, 137] | 1.000 | 0.984 | -0.5017530 | -0.1222634 | +0.3795 | 1.462 |
+| 妹 | 138 | 8 | 49 [47, 51] | 1.000 | 1.000 | -2.8153880 | -1.1005895 | +1.7148 | 5.556 |
+| 姊 | 127 | 19 | 58 [56, 61] | 1.000 | 1.000 | -2.0168803 | -0.9350751 | +1.0818 | 2.950 |
+| 髮 | 143 | 17 | 47 [45, 49] | 1.000 | 1.000 | -2.1222408 | -1.1414115 | +0.9808 | 2.667 |
+| 頭 | 135 | 22 | 51 [49, 54] | 1.000 | 1.000 | -1.8771183 | -1.0613688 | +0.8157 | 2.261 |
+| 老 | 147 | 17 | 46 [44, 48] | 1.000 | 1.000 | -2.1222408 | -1.1624650 | +0.9598 | 2.611 |
+| 絲 | 151 | 23 | 45 [43, 47] | 1.000 | 1.000 | -1.8345587 | -1.1839712 | +0.6506 | 1.917 |
+| 兮 | 190 | 7 | 29 [28, 30] | 1.000 | 1.000 | -2.9331710 | -1.6114151 | +1.3218 | 3.750 |
+| 貓 | 258 | 0 | 18 [17, 19] | 1.000 | 1.000 | -5.0126123 | -2.0681736 | +2.9444 | 19.000 |
+| 寸 | 194 | 15 | 28 [27, 29] | 1.000 | 0.999 | -2.2400239 | -1.6453167 | +0.5947 | 1.812 |
+| 燈 | 210 | 16 | 25 [24, 26] | 1.000 | 0.925 | -2.1793993 | -1.7545160 | +0.4249 | 1.529 |
+| 戲 | 216 | 15 | 24 [23, 25] | 1.000 | 0.937 | -2.2400239 | -1.7937367 | +0.4463 | 1.562 |
+| 夕 | 236 | 12 | 21 [20, 21] | 1.000 | 0.982 | -2.4476633 | -1.9215701 | +0.5261 | 1.692 |
+| 幸 | 376 | 0 | 9 [8, 9] | 1.000 | 1.000 | -5.0126123 | -2.7100275 | +2.3026 | 10.000 |
+16 characters; together 563 read -> 1088, 525 copies more = 0.92% of her text
+
+FOR PLANNING ONLY — how often the ORIGINAL writes them, from D53's saved 290,000 default-setting poems
+  290,000 poems; per 1,000 poems: 妳 111.63  白 93.72  她 42.64  妹 3.83  姊 7.45  髮 36.56  頭 22.94  老 12.84  絲 42.82  兮 3.04  貓 0.24  寸 14.32  燈 7.52  戲 11.64  夕 14.78  幸 0.21
+  poems with at least one: 妳 19,476  白 18,281  她 8,042  妹 511  姊 1,322  髮 6,743  頭 5,776  老 2,889  絲 8,815  兮 670  貓 56  寸 2,451  燈 1,878  戲 2,892  夕 3,582  幸 48
+  in-line characters together: 30.49 per poem of 80; rarest five: 債 1.59 per 1,000 poems, 魂 2.62 per 1,000 poems, 呼 2.73 per 1,000 poems, 吻 3.00 per 1,000 poems, 地 3.40 per 1,000 poems
+
+written: place-vs-read.tsv, design.json; original weights sha256 unchanged

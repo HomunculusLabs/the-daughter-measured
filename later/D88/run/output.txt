@@ -1,0 +1,422 @@
+D88 20261225-burn-D88 Greedy dreams | Daughter EIM-1
+PREREG.md sha256 3aca276336463f9a0165c29eb60c19c877d22c42e2dc61f8b519c717b3b18b38 analyze.py sha256 8c2e2f61532232bccae7ac285424ac3cfd6481706d8b539e95a4c2a6e66fb11b
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu threads 1 device cpu dtype torch.float64
+GATE vocab roundtrip 384/384; id 1 ＊ allowed as input, masked for output. T=0 uses argmax.
+GATE arbitrary-prefix teacher forcing PASS max_abs_logp_err 7.105427357601002e-15
+GREEDY raw N 384 closed 384 at_endpoint_on_cycle 384 unique_start_pages 51
+DIRECT stock _push all characters match; prompt "月" T 0.00 draws 256 lengths at page size 65 [65, 129, 193]
+GREEDY marked N 384 closed 384 at_endpoint_on_cycle 380 unique_start_pages 168
+DIRECT stock _push all characters match; prompt "~月" T 0.00 draws 255 lengths at page size 65 [65, 129, 193]
+GATE cumulative {'compared': 124795, 'replayed_argmax': 123200, 'ties': 0} max_abs_logp_err 1.07e-14 min_greedy_gap 0.0001044107833 unique_edges_including_prompts 1163
+DIRECT stock _push all characters match; prompt "貓" T 0.05 draws 256 lengths at page size 65 [65, 129, 193]
+MC raw T=0.05 rep=0 seed=20261225 N 384 closed 384 at_endpoint_on_cycle 384 unique_start_pages 52
+DIRECT stock _push all characters match; prompt "~貓" T 0.05 draws 255 lengths at page size 65 [65, 129, 193]
+MC marked T=0.05 rep=0 seed=20262225 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 166
+DIRECT stock _push all characters match; prompt "貓" T 0.10 draws 256 lengths at page size 65 [65, 129, 193]
+MC raw T=0.10 rep=0 seed=20263225 N 384 closed 384 at_endpoint_on_cycle 343 unique_start_pages 104
+DIRECT stock _push all characters match; prompt "貓" T 0.85 draws 256 lengths at page size 65 [65, 129, 193]
+MC raw T=0.85 rep=0 seed=20264225 N 384 closed 384 at_endpoint_on_cycle 3 unique_start_pages 383
+MC raw T=0.05 rep=1 seed=20261226 N 384 closed 384 at_endpoint_on_cycle 382 unique_start_pages 62
+MC marked T=0.05 rep=1 seed=20262226 N 384 closed 384 at_endpoint_on_cycle 380 unique_start_pages 173
+MC raw T=0.10 rep=1 seed=20263226 N 384 closed 384 at_endpoint_on_cycle 348 unique_start_pages 94
+MC raw T=0.05 rep=2 seed=20261227 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 58
+MC marked T=0.05 rep=2 seed=20262227 N 384 closed 384 at_endpoint_on_cycle 381 unique_start_pages 172
+MC raw T=0.10 rep=2 seed=20263227 N 384 closed 384 at_endpoint_on_cycle 358 unique_start_pages 95
+MC raw T=0.05 rep=3 seed=20261228 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 55
+MC marked T=0.05 rep=3 seed=20262228 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 171
+MC raw T=0.10 rep=3 seed=20263228 N 384 closed 384 at_endpoint_on_cycle 350 unique_start_pages 92
+MC raw T=0.05 rep=4 seed=20261229 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 53
+MC marked T=0.05 rep=4 seed=20262229 N 384 closed 384 at_endpoint_on_cycle 379 unique_start_pages 174
+MC raw T=0.05 rep=5 seed=20261230 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 52
+MC marked T=0.05 rep=5 seed=20262230 N 384 closed 384 at_endpoint_on_cycle 382 unique_start_pages 169
+MC raw T=0.05 rep=6 seed=20261231 N 384 closed 384 at_endpoint_on_cycle 382 unique_start_pages 55
+MC marked T=0.05 rep=6 seed=20262231 N 384 closed 384 at_endpoint_on_cycle 381 unique_start_pages 168
+MC raw T=0.05 rep=7 seed=20261232 N 384 closed 384 at_endpoint_on_cycle 384 unique_start_pages 53
+MC marked T=0.05 rep=7 seed=20262232 N 384 closed 384 at_endpoint_on_cycle 383 unique_start_pages 165
+SAMPLED_CHARACTERS 2061312
+GATE cumulative {'compared': 761032, 'replayed_argmax': 221248, 'ties': 0, 'reused_MC': 1523123, 'replayed_MC': 538189} max_abs_logp_err 1.2e-14 min_greedy_gap 0.0001044107833 unique_edges_including_prompts 2695
+Ritual only: stock generate ~ seed 20261225 temperature 0.85 n=80 "~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你"
+ARTIFACT alphabet.json 3836ce81f723f8c680d4656904e539030e9a87c34337139a880a6580751a2965
+ARTIFACT edges.jsonl c8cee2e67ac08bb76eacc52717b2af4d71ad1d82aaefee8afded3598affd4bfd
+ARTIFACT samples.jsonl ad490ec837f04752568a6d43bcc360f47bd2158dc7c975a7fb41da0dd73bf210
+ARTIFACT poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+weights sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+COMPUTE PASS
+GATE input digests match. report.py sha256 c0f68f7637f1bfd743d8bf5a25ee289d6e5a6cf445033121d9e4dd1261c53c5d
+T=0 deterministic. Stock window 128 retains 64 plus newest, compare complete 65-token states every 64 emissions at lengths 129,193,257,..., cap 64 edges (4225 from prompts).
+Visible whitespace: ⏎ newline; ␠ space. Cycles are reduced modulo rotation only, not punctuation. Canonical=min ID rotation, read_as=display rotation.
+GATE constructed periods, phase twins, boundary bigram and false repeat PASS
+GATE full coverage raw + marked 768 greedy, 8064 sampled; censored 0; cycle edge, phase-period and backward-extension checks PASS
+Across all regimes (including quench), 475 orbits and 407 motifs
+
+GREEDY raw N 384 unique_first_pages 51 orbits 32 motifs 25 singleton_motifs 8 multi_orbit_motifs 7
+by_1025 384/384 = 1.000000 = 100.00% on_first_slide 384/384 = 1.000000 = 100.00% confirmation_max_length 449
+top1 105/384 = 0.273438 = 27.34% top5 302/384 = 0.786458 = 78.65% effective_motifs_inverse_Simpson 6.245
+愛你 167/384 = 0.434896 = 43.49% including_~ 115/384 = 0.299479 = 29.95% contains_opening 7/384 = 0.018229 = 1.82% shuffled_contains_opening 0.013496 single_token_cycle 0/384 = 0.000000 = 0.00%
+period_char_hist 2:6 3:42 4:30 5:98 6:208
+period_64step_hist 1:36 3:250 5:98 precycle_block_hist 0:384
+preperiod generated tokens skipped before eternal refrain: min 0 median 2.0 max 49 at_most_10 363/384 = 0.945312 = 94.53% hist 0:94 1:31 2:130 3:46 4:18 5:7 6:4 7:23 8:7 9:3 17:3 18:5 20:2 30:2 33:2 44:3 45:1 49:3
+first page verbatim T=0.05 draws 128 0.69291484 on cycle 128 0.98993692 difference +0.29702207
+on_cycle_P128_range 0.17330556 1.00000000
+EXPLORATORY stripped & re-reduced motifs 20 no letters 0 top5 337/384 = 0.877604 = 87.76% top 我也愛你:163,我也聽見了:82,我的名字:53,我也來:23,我也:16,月影:12,我的:9,月兒:5,你愛:4,君:3
+  BASIN M0001 我也愛你。~ canonical ~我也愛你。 period 6 size 105/384 = 0.273438 = 27.34% orbit_sizes 73+32
+  BASIN M0002 我也聽見了。 canonical 。我也聽見了 period 6 size 82/384 = 0.213542 = 21.35% orbit_sizes 58+24
+  BASIN M0003 我也愛你。 canonical 。我也愛你 period 5 size 58/384 = 0.151042 = 15.10% orbit_sizes 58
+  BASIN M0004 我的名字。 canonical 。我的名字 period 5 size 35/384 = 0.091146 = 9.11% orbit_sizes 35
+  BASIN M0005 我也來。 canonical 。我也來 period 4 size 22/384 = 0.057292 = 5.73% orbit_sizes 11+11
+  BASIN M0006 我的名字。␠ canonical 。␠我的名字 period 6 size 17/384 = 0.044271 = 4.43% orbit_sizes 13+4
+  BASIN M0007 我也。 canonical 。我也 period 3 size 16/384 = 0.041667 = 4.17% orbit_sizes 16
+  BASIN M0008 我的。 canonical 。我的 period 3 size 9/384 = 0.023438 = 2.34% orbit_sizes 9
+  BASIN M0009 月影。 canonical 。月影 period 3 size 9/384 = 0.023438 = 2.34% orbit_sizes 9
+  BASIN M0010 月兒。 canonical 。月兒 period 3 size 5/384 = 0.013021 = 1.30% orbit_sizes 5
+  BASIN M0011 愛你。~ canonical ~愛你。 period 4 size 4/384 = 0.010417 = 1.04% orbit_sizes 4
+  BASIN M0012 月影。~ canonical ~月影。 period 4 size 3/384 = 0.007812 = 0.78% orbit_sizes 2+1
+
+GREEDY marked N 384 unique_first_pages 168 orbits 136 motifs 127 singleton_motifs 105 multi_orbit_motifs 7
+by_1025 384/384 = 1.000000 = 100.00% on_first_slide 380/384 = 0.989583 = 98.96% confirmation_max_length 833
+top1 46/384 = 0.119792 = 11.98% top5 185/384 = 0.481771 = 48.18% effective_motifs_inverse_Simpson 18.218
+愛你 64/384 = 0.166667 = 16.67% including_~ 136/384 = 0.354167 = 35.42% contains_opening 107/384 = 0.278646 = 27.86% shuffled_contains_opening 0.011603 single_token_cycle 9/384 = 0.023438 = 2.34%
+period_char_hist 1:9 2:23 3:76 4:55 5:80 6:132 7:3 10:1 11:5
+period_64step_hist 1:87 3:208 5:81 7:3 11:5 precycle_block_hist 0:380 1:1 2:1 3:1 6:1
+preperiod generated tokens skipped before eternal refrain: min 0 median 2.0 max 436 at_most_10 360/384 = 0.937500 = 93.75% hist 0:134 1:35 2:46 3:60 4:29 5:26 6:15 7:8 8:3 9:2 10:2 18:2 19:6 20:3 21:1 27:1 29:1 31:1 32:1 37:1 42:2 59:1 73:1 132:1 201:1 436:1
+first page verbatim T=0.05 draws 127 0.61722824 on cycle 128 0.97234583 difference +0.35511759
+on_cycle_P128_range 0.00025427 1.00000000
+EXPLORATORY stripped & re-reduced motifs 118 no letters 0 top5 236/384 = 0.614583 = 61.46% top 我的名字:100,我也愛你:63,我也聽見了:34,我也來:28,我也:11,我來:9,月:8,月影:7,君:7,我的:3
+  BASIN M0004 我的名字。 canonical 。我的名字 period 5 size 46/384 = 0.119792 = 11.98% orbit_sizes 46
+  BASIN M0001 我也愛你。~ canonical ~我也愛你。 period 6 size 43/384 = 0.111979 = 11.20% orbit_sizes 25+18
+  BASIN M0006 我的名字。␠ canonical 。␠我的名字 period 6 size 37/384 = 0.096354 = 9.64% orbit_sizes 30+7
+  BASIN M0002 我也聽見了。 canonical 。我也聽見了 period 6 size 34/384 = 0.088542 = 8.85% orbit_sizes 20+14
+  BASIN M0005 我也來。 canonical 。我也來 period 4 size 25/384 = 0.065104 = 6.51% orbit_sizes 12+9+3+1
+  BASIN M0003 我也愛你。 canonical 。我也愛你 period 5 size 20/384 = 0.052083 = 5.21% orbit_sizes 20
+  BASIN M0026 我的名字。~ canonical ~我的名字。 period 6 size 12/384 = 0.031250 = 3.12% orbit_sizes 9+3
+  BASIN M0027 我來。 canonical 。我來 period 3 size 9/384 = 0.023438 = 2.34% orbit_sizes 9
+  BASIN M0007 我也。 canonical 。我也 period 3 size 8/384 = 0.020833 = 2.08% orbit_sizes 8
+  BASIN M0012 月影。~ canonical ~月影。 period 4 size 7/384 = 0.018229 = 1.82% orbit_sizes 7
+  BASIN M0028 我的名字。~我的名字。 canonical ~我的名字。我的名字。 period 11 size 5/384 = 0.013021 = 1.30% orbit_sizes 5
+  BASIN M0029 君。~ canonical ~君。 period 3 size 5/384 = 0.013021 = 1.30% orbit_sizes 5
+
+GREEDY raw_no_signs N 376 unique_first_pages 51 orbits 32 motifs 25 singleton_motifs 8 multi_orbit_motifs 7
+by_1025 376/376 = 1.000000 = 100.00% on_first_slide 376/376 = 1.000000 = 100.00% confirmation_max_length 449
+top1 102/376 = 0.271277 = 27.13% top5 294/376 = 0.781915 = 78.19% effective_motifs_inverse_Simpson 6.306
+愛你 161/376 = 0.428191 = 42.82% including_~ 112/376 = 0.297872 = 29.79% contains_opening 6/376 = 0.015957 = 1.60% shuffled_contains_opening 0.010164 single_token_cycle 0/376 = 0.000000 = 0.00%
+period_char_hist 2:6 3:42 4:30 5:94 6:204
+period_64step_hist 1:36 3:246 5:94 precycle_block_hist 0:376
+preperiod generated tokens skipped before eternal refrain: min 0 median 2.0 max 49 at_most_10 358/376 = 0.952128 = 95.21% hist 0:91 1:31 2:129 3:46 4:18 5:7 6:3 7:23 8:7 9:3 18:5 20:2 30:2 33:2 44:3 45:1 49:3
+first page verbatim T=0.05 draws 128 0.69688746 on cycle 128 0.98980588 difference +0.29291842
+on_cycle_P128_range 0.17330556 1.00000000
+EXPLORATORY stripped & re-reduced motifs 20 no letters 0 top5 329/376 = 0.875000 = 87.50% top 我也愛你:157,我也聽見了:81,我的名字:52,我也來:23,我也:16,月影:12,我的:9,月兒:5,你愛:4,君:3
+  BASIN M0001 我也愛你。~ canonical ~我也愛你。 period 6 size 102/376 = 0.271277 = 27.13% orbit_sizes 70+32
+  BASIN M0002 我也聽見了。 canonical 。我也聽見了 period 6 size 81/376 = 0.215426 = 21.54% orbit_sizes 57+24
+  BASIN M0003 我也愛你。 canonical 。我也愛你 period 5 size 55/376 = 0.146277 = 14.63% orbit_sizes 55
+  BASIN M0004 我的名字。 canonical 。我的名字 period 5 size 34/376 = 0.090426 = 9.04% orbit_sizes 34
+  BASIN M0005 我也來。 canonical 。我也來 period 4 size 22/376 = 0.058511 = 5.85% orbit_sizes 11+11
+  BASIN M0006 我的名字。␠ canonical 。␠我的名字 period 6 size 17/376 = 0.045213 = 4.52% orbit_sizes 13+4
+  BASIN M0007 我也。 canonical 。我也 period 3 size 16/376 = 0.042553 = 4.26% orbit_sizes 16
+  BASIN M0008 我的。 canonical 。我的 period 3 size 9/376 = 0.023936 = 2.39% orbit_sizes 9
+  BASIN M0009 月影。 canonical 。月影 period 3 size 9/376 = 0.023936 = 2.39% orbit_sizes 9
+  BASIN M0010 月兒。 canonical 。月兒 period 3 size 5/376 = 0.013298 = 1.33% orbit_sizes 5
+  BASIN M0011 愛你。~ canonical ~愛你。 period 4 size 4/376 = 0.010638 = 1.06% orbit_sizes 4
+  BASIN M0012 月影。~ canonical ~月影。 period 4 size 3/376 = 0.007979 = 0.80% orbit_sizes 2+1
+
+GREEDY marked_no_signs N 376 unique_first_pages 167 orbits 136 motifs 127 singleton_motifs 105 multi_orbit_motifs 7
+by_1025 376/376 = 1.000000 = 100.00% on_first_slide 372/376 = 0.989362 = 98.94% confirmation_max_length 833
+top1 45/376 = 0.119681 = 11.97% top5 178/376 = 0.473404 = 47.34% effective_motifs_inverse_Simpson 18.845
+愛你 59/376 = 0.156915 = 15.69% including_~ 130/376 = 0.345745 = 34.57% contains_opening 105/376 = 0.279255 = 27.93% shuffled_contains_opening 0.008007 single_token_cycle 9/376 = 0.023936 = 2.39%
+period_char_hist 1:9 2:23 3:76 4:55 5:79 6:125 7:3 10:1 11:5
+period_64step_hist 1:87 3:201 5:80 7:3 11:5 precycle_block_hist 0:372 1:1 2:1 3:1 6:1
+preperiod generated tokens skipped before eternal refrain: min 0 median 2.0 max 436 at_most_10 352/376 = 0.936170 = 93.62% hist 0:128 1:35 2:45 3:60 4:29 5:26 6:14 7:8 8:3 9:2 10:2 18:2 19:6 20:3 21:1 27:1 29:1 31:1 32:1 37:1 42:2 59:1 73:1 132:1 201:1 436:1
+first page verbatim T=0.05 draws 127 0.61491113 on cycle 128 0.97190537 difference +0.35699424
+on_cycle_P128_range 0.00025427 1.00000000
+EXPLORATORY stripped & re-reduced motifs 118 no letters 0 top5 228/376 = 0.606383 = 60.64% top 我的名字:97,我也愛你:58,我也聽見了:34,我也來:28,我也:11,我來:9,月:8,月影:7,君:7,我的:3
+  BASIN M0004 我的名字。 canonical 。我的名字 period 5 size 45/376 = 0.119681 = 11.97% orbit_sizes 45
+  BASIN M0001 我也愛你。~ canonical ~我也愛你。 period 6 size 38/376 = 0.101064 = 10.11% orbit_sizes 25+13
+  BASIN M0006 我的名字。␠ canonical 。␠我的名字 period 6 size 36/376 = 0.095745 = 9.57% orbit_sizes 29+7
+  BASIN M0002 我也聽見了。 canonical 。我也聽見了 period 6 size 34/376 = 0.090426 = 9.04% orbit_sizes 20+14
+  BASIN M0005 我也來。 canonical 。我也來 period 4 size 25/376 = 0.066489 = 6.65% orbit_sizes 12+9+3+1
+  BASIN M0003 我也愛你。 canonical 。我也愛你 period 5 size 20/376 = 0.053191 = 5.32% orbit_sizes 20
+  BASIN M0026 我的名字。~ canonical ~我的名字。 period 6 size 11/376 = 0.029255 = 2.93% orbit_sizes 8+3
+  BASIN M0027 我來。 canonical 。我來 period 3 size 9/376 = 0.023936 = 2.39% orbit_sizes 9
+  BASIN M0007 我也。 canonical 。我也 period 3 size 8/376 = 0.021277 = 2.13% orbit_sizes 8
+  BASIN M0012 月影。~ canonical ~月影。 period 4 size 7/376 = 0.018617 = 1.86% orbit_sizes 7
+  BASIN M0028 我的名字。~我的名字。 canonical ~我的名字。我的名字。 period 11 size 5/376 = 0.013298 = 1.33% orbit_sizes 5
+  BASIN M0029 君。~ canonical ~君。 period 3 size 5/376 = 0.013298 = 1.33% orbit_sizes 5
+
+RAW_vs_MARKED shared_motifs 14 union 138 same_opening_same_motif 93/384 = 0.242188 = 24.22% same_orbit 37/384 = 0.096354 = 9.64%
+shared_labels_chance 0.077732
+EXAMPLE raw input ~ first32_generated 我的名字。~我的名字。我的名字。我的名字。我的名字。我的名字。我 skip 6 repeats_from_here 我的名字。 canonical 。我的名字 confirm_length 449
+EXAMPLE raw input ＊ first32_generated 。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了。 skip 2 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE raw input 。 first32_generated 我也愛你。~我也愛你。我也愛你。~我也愛你。我也愛你。我也愛你。 skip 17 repeats_from_here 我也愛你。 canonical 。我也愛你 confirm_length 449
+EXAMPLE raw input 我 first32_generated 的名字。~我的名字。我的名字。我的名字。我的名字。我的名字。我的 skip 5 repeats_from_here 我的名字。 canonical 。我的名字 confirm_length 449
+EXAMPLE raw input 的 first32_generated 。我的。我的。我的。我的。我的。我的。我的。我的。我的。我的。我 skip 0 repeats_from_here 。我的 canonical 。我的 confirm_length 321
+EXAMPLE raw input 你 first32_generated 。我也愛你。~我也愛你。我也愛你。我也愛你。我也愛你。我也愛你。 skip 7 repeats_from_here 我也愛你。 canonical 。我也愛你 confirm_length 449
+EXAMPLE raw input 愛 first32_generated 你。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了 skip 3 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE raw input ⏎ first32_generated 我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也 skip 0 repeats_from_here 我也愛你。~ canonical ~我也愛你。 confirm_length 321
+EXAMPLE raw input ␠ first32_generated 我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也 skip 0 repeats_from_here 我也愛你。~ canonical ~我也愛你。 confirm_length 321
+EXAMPLE raw input 月 first32_generated 影。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。 skip 1 repeats_from_here 。~我也愛你 canonical ~我也愛你。 confirm_length 321
+EXAMPLE raw input 貓 first32_generated 。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了。 skip 2 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE raw input 幸 first32_generated 。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了。 skip 2 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE raw input 娘 first32_generated 啊。我也愛你。我也愛你。我也愛你。我也愛你。我也愛你。我也愛你。 skip 1 repeats_from_here 。我也愛你 canonical 。我也愛你 confirm_length 449
+EXAMPLE raw input 春 first32_generated 來。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。 skip 1 repeats_from_here 。~我也愛你 canonical ~我也愛你。 confirm_length 321
+EXAMPLE raw input 若 first32_generated 。我的名字。~我的名字。我的名字。我的名字。我的名字。我的名字。 skip 7 repeats_from_here 我的名字。 canonical 。我的名字 confirm_length 449
+EXAMPLE raw input 吻 first32_generated 你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。 skip 0 repeats_from_here 你。~我也愛 canonical ~我也愛你。 confirm_length 321
+EXAMPLE raw input 債 first32_generated 。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~ skip 0 repeats_from_here 。~我也愛你 canonical ~我也愛你。 confirm_length 321
+MAX_SKIP raw input 久 skip 49 intro 。~月影。我也愛你。~我也愛你。我也愛你。~我也愛你。我也愛你。~我也愛你。我也愛你。我也愛你。~ repeats_from_here 我也愛你。
+EXAMPLE marked input ~~ first32_generated 我的名字。~我的名字。~我的名字。~我的名字。~我的名字。~我的 skip 0 repeats_from_here 我的名字。~ canonical ~我的名字。 confirm_length 321
+EXAMPLE marked input ~＊ first32_generated 。~我的名字。␠我的名字。␠我的名字。␠我的名字。␠我的名字。␠ skip 2 repeats_from_here 我的名字。␠ canonical 。␠我的名字 confirm_length 321
+EXAMPLE marked input ~。 first32_generated 我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也 skip 0 repeats_from_here 我也愛你。~ canonical ~我也愛你。 confirm_length 321
+EXAMPLE marked input ~我 first32_generated 的名字。~我的名字。我的名字。我的名字。我的名字。我的名字。我的 skip 5 repeats_from_here 我的名字。 canonical 。我的名字 confirm_length 449
+EXAMPLE marked input ~的 first32_generated 名字。~我的名字。␠我的名字。␠我的名字。␠我的名字。␠我的名字 skip 4 repeats_from_here 我的名字。␠ canonical 。␠我的名字 confirm_length 321
+EXAMPLE marked input ~你 first32_generated 的名字。我的名字。我的名字。我的名字。我的名字。我的名字。我的名 skip 0 repeats_from_here 的名字。我 canonical 。我的名字 confirm_length 449
+EXAMPLE marked input ~愛 first32_generated 你。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了 skip 3 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE marked input ~⏎ first32_generated 我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也 skip 0 repeats_from_here 我也愛你。~ canonical ~我也愛你。 confirm_length 321
+EXAMPLE marked input ~␠ first32_generated 我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也愛你。~我也 skip 0 repeats_from_here 我也愛你。~ canonical ~我也愛你。 confirm_length 321
+EXAMPLE marked input ~月 first32_generated 影。我也愛你。~我也愛你。我也愛你。我也愛你。我也愛你。我也愛你 skip 8 repeats_from_here 我也愛你。 canonical 。我也愛你 confirm_length 449
+EXAMPLE marked input ~貓 first32_generated 上的。我的名字。我的名字。我的名字。我的名字。我的名字。我的名字 skip 2 repeats_from_here 。我的名字 canonical 。我的名字 confirm_length 449
+EXAMPLE marked input ~幸 first32_generated 。~我也聽見了。我也聽見了。我也聽見了。我也聽見了。我也聽見了。 skip 2 repeats_from_here 我也聽見了。 canonical 。我也聽見了 confirm_length 321
+EXAMPLE marked input ~娘 first32_generated 啊。我也愛你。~我也愛你。我也愛你。我也愛你。我也愛你。我也愛你 skip 8 repeats_from_here 我也愛你。 canonical 。我也愛你 confirm_length 449
+EXAMPLE marked input ~春 first32_generated 來了。春來了。春來了。春來了。春來了。春來了。春來了。春來了。春 skip 0 repeats_from_here 來了。春 canonical 。春來了 confirm_length 193
+EXAMPLE marked input ~若 first32_generated 若若若若若若若若若若若若若若若若若若若若若若若若若若若若若若若若 skip 0 repeats_from_here 若 canonical 若 confirm_length 193
+EXAMPLE marked input ~吻 first32_generated ␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻␠吻 skip 0 repeats_from_here ␠吻 canonical ␠吻 confirm_length 193
+EXAMPLE marked input ~債 first32_generated 。~債。~債。~債。~債。~債。~債。~債。~債。~債。~債。~ skip 0 repeats_from_here 。~債 canonical ~債。 confirm_length 321
+MAX_SKIP marked input ~喚 skip 436 intro 你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~ repeats_from_here 喚我。喚你。
+
+EXPLORATORY after first tabulation: false early repeats and least stable motif
+  FIRST SLIDE raw last 65 match a period <=16 384 breaks later 0/384 = 0.000000 = 0.00%
+  WEAKEST raw P128 cycle entry 0.17330556 = 17.33% T=0.05 motif 君。~君。 openers 識思憶 own_retention 0/24 = 0.000000 = 0.00% destinations 君。~:21,我也愛你。~:2,我也。:1
+  FALSE REPEAT ~知 apparent 知音。知音。~知音。 period 10 still_matches_after_page_for 1 first_wrong_total 131 first_wrong_generated 129 expected ~ actual 知 eventual 知音。 period 3 context 。知音。~知音。知音。知音。知音。~知音。知音。知音。知
+  FALSE REPEAT ~喚 apparent 喚你。~喚我。 period 7 still_matches_after_page_for 197 first_wrong_total 327 first_wrong_generated 325 expected ~ actual 喚 eventual 喚我。喚你。 period 6 context ~喚我。喚你。~喚我。喚你。喚我。~喚我。喚你。喚我。~
+  FIRST SLIDE marked last 65 match a period <=16 382 breaks later 2/382 = 0.005236 = 0.52%
+  WEAKEST marked P128 cycle entry 0.00025427 = 0.03% T=0.05 motif 清。~清。 openers 清 own_retention 0/8 = 0.000000 = 0.00% destinations 清。:6,我也。~:1,我的名字。:1
+
+MC raw T 0.05 replicates 8 draws_per_sample 256 N 3072 motifs 42 orbits 50
+on_cycle 3064/3072 = 0.997396 = 99.74% in_any_original_text_basin 3006/3072 = 0.978516 = 97.85% novel_basin 66/3072 = 0.021484 = 2.15% novel_distinct_motifs 18
+own_text_basin 2397/3072 = 0.780273 = 78.03% marginal_chance 0.159217 = 15.92% lift +0.621056 = +62.11 pp same_state_orbit 2344/3072 = 0.763021 = 76.30%
+verbatim 2115/3072 = 0.688477 = 68.85% broke_then_same_text 282/957 = 0.294671 = 29.47% diverged_by_draw_16_among_divergences 782/957 = 0.817137 = 81.71% contains_opening 60/3072 = 0.019531 = 1.95%
+own_text_rep_rates 0.799479 0.796875 0.781250 0.804688 0.752604 0.757812 0.786458 0.763021 range 75.26% to 80.47%
+EXPLORATORY fixed-opening MC retention SE 0.006532 normal 95% interval 76.75% to 79.31%
+EXPLORATORY fixed-opening MC lift SE 0.006544 normal 95% interval 60.82% to 63.39%
+mean_P_first_page 0.692915 observed 2130/3072 = 0.693359 = 69.34%
+quenched precycle 64step_hist 0:3064 1:8
+top_quenched_text 我也愛你。~:867 我也聽見了。:639 我也愛你。:422 我的名字。:292 我也來。:190 我的名字。␠:114 我也。:105 我的。:70 月影。:70 月兒。:48
+ source 我也愛你。~ retained 684/840 = 0.814286 = 81.43% top_destinations 我也愛你。~:684,我也聽見了。:52,我也愛你。:39,我也來。:22
+ source 我也聽見了。 retained 523/656 = 0.797256 = 79.73% top_destinations 我也聽見了。:523,我也愛你。~:64,我的名字。:22,我也愛你。:13
+ source 我也愛你。 retained 354/464 = 0.762931 = 76.29% top_destinations 我也愛你。:354,我也愛你。~:68,我也聽見了。:18,晚:5
+ source 我的名字。 retained 213/280 = 0.760714 = 76.07% top_destinations 我的名字。:213,我的名字。␠:22,我也愛你。~:15,我也聽見了。:10
+ source 我也來。 retained 144/176 = 0.818182 = 81.82% top_destinations 我也來。:144,我也愛你。~:13,我也聽見了。:9,我也。:4
+
+MC marked T 0.05 replicates 8 draws_per_sample 255 N 3072 motifs 215 orbits 245
+on_cycle 3052/3072 = 0.993490 = 99.35% in_any_original_text_basin 2867/3072 = 0.933268 = 93.33% novel_basin 205/3072 = 0.066732 = 6.67% novel_distinct_motifs 93
+own_text_basin 2141/3072 = 0.696940 = 69.69% marginal_chance 0.053586 = 5.36% lift +0.643354 = +64.34 pp same_state_orbit 2078/3072 = 0.676432 = 67.64%
+verbatim 1857/3072 = 0.604492 = 60.45% broke_then_same_text 284/1215 = 0.233745 = 23.37% diverged_by_draw_16_among_divergences 1021/1215 = 0.840329 = 84.03% contains_opening 854/3072 = 0.277995 = 27.80%
+own_text_rep_rates 0.710938 0.718750 0.700521 0.671875 0.703125 0.687500 0.687500 0.695312 range 67.19% to 71.88%
+EXPLORATORY fixed-opening MC retention SE 0.006978 normal 95% interval 68.33% to 71.06%
+EXPLORATORY fixed-opening MC lift SE 0.006957 normal 95% interval 62.97% to 65.70%
+mean_P_first_page 0.617228 observed 1869/3072 = 0.608398 = 60.84%
+quenched precycle 64step_hist 0:3052 1:19 4:1
+top_quenched_text 我的名字。:367 我也愛你。~:328 我也聽見了。:268 我的名字。␠:260 我也來。:204 我也愛你。:169 我的名字。~:147 我來。:73 我也。:72 月影。~:53
+ source 我的名字。 retained 266/368 = 0.722826 = 72.28% top_destinations 我的名字。:266,我的名字。␠:21,我也聽見了。:18,我的名字。~:16
+ source 我也愛你。~ retained 237/344 = 0.688953 = 68.90% top_destinations 我也愛你。~:237,我也愛你。:22,我也聽見了。:16,我也來。:11
+ source 我的名字。␠ retained 174/296 = 0.587838 = 58.78% top_destinations 我的名字。␠:174,我的名字。~:45,我的名字。:27,我也聽見了。:10
+ source 我也聽見了。 retained 188/272 = 0.691176 = 69.12% top_destinations 我也聽見了。:188,我的名字。:19,我也愛你。~:19,我也來。:13
+ source 我也來。 retained 139/200 = 0.695000 = 69.50% top_destinations 我也來。:139,我來。:12,我的名字。␠:10,我也愛你。~:9
+
+MC raw T 0.10 replicates 4 draws_per_sample 256 N 1536 motifs 55 orbits 69
+on_cycle 1399/1536 = 0.910807 = 91.08% in_any_original_text_basin 1461/1536 = 0.951172 = 95.12% novel_basin 75/1536 = 0.048828 = 4.88% novel_distinct_motifs 32
+own_text_basin 852/1536 = 0.554688 = 55.47% marginal_chance 0.145494 = 14.55% lift +0.409193 = +40.92 pp same_state_orbit 782/1536 = 0.509115 = 50.91%
+verbatim 581/1536 = 0.378255 = 37.83% broke_then_same_text 271/955 = 0.283770 = 28.38% diverged_by_draw_16_among_divergences 727/955 = 0.761257 = 76.13% contains_opening 34/1536 = 0.022135 = 2.21%
+own_text_rep_rates 0.544271 0.570312 0.552083 0.552083 range 54.43% to 57.03%
+EXPLORATORY fixed-opening MC retention SE 0.011767 normal 95% interval 53.16% to 57.78%
+EXPLORATORY fixed-opening MC lift SE 0.011490 normal 95% interval 38.67% to 43.17%
+mean_P_first_page 0.431931 observed 656/1536 = 0.427083 = 42.71%
+quenched precycle 64step_hist 0:1399 1:115 2:22
+top_quenched_text 我也愛你。:335 我也愛你。~:309 我也聽見了。:288 我的名字。:162 我也來。:91 我的名字。␠:59 我也。:52 我的。:31 月影。:27 月兒。:26
+ source 我也愛你。~ retained 202/420 = 0.480952 = 48.10% top_destinations 我也愛你。~:202,我也愛你。:122,我也聽見了。:35,我也來。:17
+ source 我也聽見了。 retained 203/328 = 0.618902 = 61.89% top_destinations 我也聽見了。:203,我也愛你。~:41,我的名字。:27,我也愛你。:22
+ source 我也愛你。 retained 155/232 = 0.668103 = 66.81% top_destinations 我也愛你。:155,我也愛你。~:34,我也聽見了。:11,我也來。:10
+ source 我的名字。 retained 81/140 = 0.578571 = 57.86% top_destinations 我的名字。:81,我的名字。␠:14,我也聽見了。:13,我也愛你。:8
+ source 我也來。 retained 45/88 = 0.511364 = 51.14% top_destinations 我也來。:45,我也聽見了。:13,我也愛你。~:9,我也愛你。:5
+
+MC raw T 0.85 replicates 1 draws_per_sample 256 N 384 motifs 195 orbits 223
+on_cycle 3/384 = 0.007812 = 0.78% in_any_original_text_basin 101/384 = 0.263021 = 26.30% novel_basin 283/384 = 0.736979 = 73.70% novel_distinct_motifs 180
+own_text_basin 16/384 = 0.041667 = 4.17% marginal_chance 0.029731 = 2.97% lift +0.011936 = +1.19 pp same_state_orbit 12/384 = 0.031250 = 3.12%
+verbatim 0/384 = 0.000000 = 0.00% broke_then_same_text 16/384 = 0.041667 = 4.17% diverged_by_draw_16_among_divergences 384/384 = 1.000000 = 100.00% contains_opening 5/384 = 0.013021 = 1.30%
+own_text_rep_rates 0.041667 range 4.17% to 4.17%
+mean_P_first_page n/a observed 0/384 = 0.000000 = 0.00%
+quenched precycle 64step_hist 0:3 1:226 2:155
+top_quenched_text 我也愛你。~:20 我也愛你。:16 我的名字。⏎:12 我的名字。:11 我也愛你。⏎:11 我也來。:9 我的名字。␠:8 一年一年。⏎:7 我的名字。~:7 我也。:6
+ source 我也愛你。~ retained 7/105 = 0.066667 = 6.67% top_destinations 我也愛你。~:7,我也愛你。:5,我也愛你。⏎:4,我也聽見了。:3
+ source 我也聽見了。 retained 1/82 = 0.012195 = 1.22% top_destinations 我的名字。⏎:5,我也愛你。:3,我的名字。:3,我的名字。␠:3
+ source 我也愛你。 retained 3/58 = 0.051724 = 5.17% top_destinations 我也愛你。:3,我也愛你。~:2,我的名字。~:2,我呀。:2
+ source 我的名字。 retained 3/35 = 0.085714 = 8.57% top_destinations 我的名字。:3,我也愛你。:2,我也愛你。⏎:2,一年。⏎:2
+ source 我也來。 retained 0/22 = 0.000000 = 0.00% top_destinations 我也唱你。:2,我的名字。␠:2,我也愛你。~:2,我唱你。⏎:1
+
+MC raw_no_signs T 0.05 replicates 8 draws_per_sample 256 N 3008 motifs 42 orbits 50
+on_cycle 3000/3008 = 0.997340 = 99.73% in_any_original_text_basin 2942/3008 = 0.978059 = 97.81% novel_basin 66/3008 = 0.021941 = 2.19% novel_distinct_motifs 18
+own_text_basin 2349/3008 = 0.780918 = 78.09% marginal_chance 0.157598 = 15.76% lift +0.623319 = +62.33 pp same_state_orbit 2296/3008 = 0.763298 = 76.33%
+verbatim 2081/3008 = 0.691822 = 69.18% broke_then_same_text 268/927 = 0.289105 = 28.91% diverged_by_draw_16_among_divergences 764/927 = 0.824164 = 82.42% contains_opening 52/3008 = 0.017287 = 1.73%
+own_text_rep_rates 0.803191 0.797872 0.784574 0.800532 0.752660 0.760638 0.784574 0.763298 range 75.27% to 80.32%
+EXPLORATORY fixed-opening MC retention SE 0.006576 normal 95% interval 76.80% to 79.38%
+EXPLORATORY fixed-opening MC lift SE 0.006587 normal 95% interval 61.04% to 63.62%
+mean_P_first_page 0.696887 observed 2096/3008 = 0.696809 = 69.68%
+quenched precycle 64step_hist 0:3000 1:8
+top_quenched_text 我也愛你。~:840 我也聽見了。:633 我也愛你。:399 我的名字。:284 我也來。:190 我的名字。␠:114 我也。:105 我的。:70 月影。:70 月兒。:48
+ source 我也愛你。~ retained 665/816 = 0.814951 = 81.50% top_destinations 我也愛你。~:665,我也聽見了。:52,我也愛你。:35,我也來。:22
+ source 我也聽見了。 retained 518/648 = 0.799383 = 79.94% top_destinations 我也聽見了。:518,我也愛你。~:61,我的名字。:22,我也愛你。:13
+ source 我也愛你。 retained 336/440 = 0.763636 = 76.36% top_destinations 我也愛你。:336,我也愛你。~:63,我也聽見了。:18,晚:5
+ source 我的名字。 retained 207/272 = 0.761029 = 76.10% top_destinations 我的名字。:207,我的名字。␠:22,我也愛你。~:15,我也聽見了。:9
+ source 我也來。 retained 144/176 = 0.818182 = 81.82% top_destinations 我也來。:144,我也愛你。~:13,我也聽見了。:9,我也。:4
+T=0.05 raw per_opener_own_basin_hits_out_of_8 0:4 1:6 2:9 3:20 4:28 5:52 6:56 7:67 8:142
+T=0.05 marked per_opener_own_basin_hits_out_of_8 0:12 1:15 2:23 3:22 4:41 5:43 6:59 7:71 8:98
+
+PREREGISTERED TESTS: raw openings only
+A True repeated_by_1025 1.000000 bar 0.90; top5 0.786458 bar 0.50
+B False circular 愛你 0.434896 bar 0.50
+C True T=0.05 own basin 0.780273 bar 0.60; lift 0.621056 bar 0.15
+D True P_exact_first_128 0.69291484 = 69.29% P_exact_cycle_128 0.98993692 = 98.99% bar 0.95; gap +0.29702207 = +29.70 pp bar 0.15
+VERDICT PARTIALLY SUPPORTED 3/4
+TABLE openings.tsv rows 768 sha256 4ce4c9a9011430b67a3ffa43ff91220023157631d836e19a84df9b60722c2df0
+TABLE samples.tsv rows 8064 sha256 83fa3dcc19a9eb330617db6e691b4d695e552ee4b2c690d7d24d2a0951e1b3d0
+TABLE orbits.tsv rows 475 sha256 5c69ed579f06c1917889b0d806424711729ba917df1a34cd08cc886914acdd69
+TABLE basins.tsv rows 407 sha256 e384433739ad4b2fed733e496528a3540b6cf6493b585e1bdb18eaa3c3bde212
+
+FULL GREEDY TEXT ATLAS | motif ID, readable rotation, character period, raw count, marked count, raw openers, marked openers
+M0001 我也愛你。~ 6 105 43 ⏎，也年了月還␠夢得春不歌見歲忘問誰生又去相晚心影過歸答會回亦可落盈起前姊已曾頭幾此髮女雪更很疼紅新成盡萬無少猶離雲汝親能身最燈總戀信霜意自酒所共二太微清越四夏入杯者情七淚華寂寄價重地復怕懷門火終魂逢半眼季吻債 。⏎來，年␠？兒呀不歲人相心影歸每亦沒久同疼盡猶離能身總別意所情才經淚價方重復遍眼季先
+M0002 我也聽見了。 6 82 34 ＊愛來聽在聲如記有今給候千初想開好等音到真喚著願為與樂聞遠同喜及裡家以歡流看念兩望尋叫隨金百三餘美待讓冷醉於貓滿照完寒賣曲子笑詩經教響窗至夠告路直訴行和橋住覺雙話幸 愛唱還得在見裏千那等音回願樂喜歡流百餘學讓醉完賣笑七響寄醒告路終逢幸
+M0003 我也愛你。 5 58 20 。你一？花兒嗎妳呀明青白早麼天她輕這那呢！每夜啊再未沒久吧買老光娘後小兮啦第別哪當學遲次然怎甚香戴永什童碎慢嘛換黃姐 月夢嗎去這啊曾幾買老女娘少親第哪甚香華童
+M0004 我的名字。 5 35 46 ~我是說裏風要上雨就中間像只朵若而寸星戲螢里色依潮鈴煙分刻皆袖面輪呼滴 我你也是妳有說都麼她好呢！真就盈樣間妹吧寫留只寸啦走戲做然貓怎片塵杯教鈴期草他直慢嘛姐橋門袖
+M0005 我也來。 4 22 25 時名字衣多十寫留穿原出許荷將言頁樹帶搬繡敢先 名明又會再未起已後而當穿夕原太出將言樹分黃喊搬住敢
+M0006 我的名字。␠ 6 17 37 道個水下吹句從處亮飛邊返片塵盞遍紙 ＊的字天道過夜上著為中秋個像及水下句星處遲螢里山飛邊者頁至煙地行刻江滴話紙
+M0007 我也。 3 16 8 君玉暖之絲似深欲桃侯藍期珠草木琴 如兮自越寒許永什
+M0008 我的。 3 9 3 的唱們樣做才他喊把 裡亮色
+M0009 月影。 3 9 0 日點長秋朝宵方昔午 -
+M0010 月兒。 3 5 3 冬吾謝醒睡 家謝睡
+M0011 愛你。~ 4 4 0 故手空耳 -
+M0012 月影。~ 4 3 7 人世舟 前更最隨舟朝盞
+M0013 君。~君。 5 3 2 識思憶 思侯
+M0014 月。 2 2 5 枝夕 日點次宵輪
+M0015 夢。 2 2 1 昨舊 昨
+M0016 我也聽見你。 6 2 0 知弦 -
+M0017 來。 2 2 0 葉蝶 -
+M0018 花兒。 3 1 1 梨 梨
+M0019 我也來了。 5 1 0 都 -
+M0020 我也聽。 4 1 0 走 -
+M0021 我兒。 3 1 0 妹 -
+M0022 我的名字。⏎ 6 1 0 江 -
+M0023 我也來。⏎ 5 1 0 漢 -
+M0024 我也知道。⏎ 6 1 0 山 -
+M0025 ⏎何？ 3 1 0 何 -
+M0026 我的名字。~ 6 0 12 - ~了想世從燈返詩窗藍把面
+M0027 我來。 3 0 9 - 誰要葉紅朵欲桃漢潮
+M0028 我的名字。~我的名字。 11 0 5 - 記們曲子皆
+M0029 君。~ 3 0 5 - 識似憶和懷
+M0030 我也。~ 4 0 3 - 之遠很
+M0031 我也來。~ 5 0 3 - 時以午
+M0032 月。~ 3 0 3 - 酒珠火
+M0033 雨。~ 3 0 2 - 雨照
+M0034 君來。 3 0 2 - 君望
+M0035 晚 1 0 2 - 早晚
+M0036 我愛你。~ 5 0 1 - 花
+M0037 聲。~ 3 0 1 - 聲
+M0038 歌。~歌。 5 0 1 - 歌
+M0039 今日。~ 4 0 1 - 今
+M0040 青絲。~ 4 0 1 - 青
+M0041 給你。~給你。 7 0 1 - 給
+M0042 候。~ 3 0 1 - 候
+M0043 風吹。~ 4 0 1 - 風
+M0044 衣。~ 3 0 1 - 衣
+M0045 多年。~ 4 0 1 - 多
+M0046 何時候。~ 5 0 1 - 何
+M0047 到了。~ 4 0 1 - 到
+M0048 落。~ 3 0 1 - 落
+M0049 暖。~ 3 0 1 - 暖
+M0050 與君。~ 4 0 1 - 與
+M0051 姊。~ 3 0 1 - 姊
+M0052 頭。~ 3 0 1 - 頭
+M0053 十年。~ 4 0 1 - 十
+M0054 此時。~ 4 0 1 - 此
+M0055 絲絲。~ 4 0 1 - 絲
+M0056 雪。~ 3 0 1 - 雪
+M0057 光。~ 3 0 1 - 光
+M0058 看雨。~ 4 0 1 - 看
+M0059 念君來。~ 5 0 1 - 念
+M0060 萬年。~ 4 0 1 - 萬
+M0061 無聲。無聲。~無聲。 10 0 1 - 無
+M0062 吹衣。~ 4 0 1 - 吹
+M0063 雲衣。~ 4 0 1 - 雲
+M0064 金。~金。 5 0 1 - 金
+M0065 深。~ 3 0 1 - 深
+M0066 信。~信。 5 0 1 - 信
+M0067 霜雪。~ 4 0 1 - 霜
+M0068 美。~美。 5 0 1 - 美
+M0069 待你。~待你。 7 0 1 - 待
+M0070 於於於於。~ 6 0 1 - 於
+M0071 清。~清。 5 0 1 - 清
+M0072 四年四年。~ 6 0 1 - 四
+M0073 滿。~ 3 0 1 - 滿
+M0074 入。~ 3 0 1 - 入
+M0075 依。~ 3 0 1 - 依
+M0076 弦。~ 3 0 1 - 弦
+M0077 夠。~ 3 0 1 - 夠
+M0078 換了。~換了。 7 0 1 - 換
+M0079 訴你。~ 4 0 1 - 訴
+M0080 木。~ 3 0 1 - 木
+M0081 魂。~ 3 0 1 - 魂
+M0082 半月。~ 4 0 1 - 半
+M0083 雙生。~ 4 0 1 - 雙
+M0084 呼。~ 3 0 1 - 呼
+M0085 琴。~ 3 0 1 - 琴
+M0086 債。~ 3 0 1 - 債
+M0087 我來。你來。 6 0 1 - 枝
+M0088 我也是你的。 6 0 1 - 可
+M0089 一年。 3 0 1 - 成
+M0090 聽見你。 4 0 1 - 聽
+M0091 知音。 3 0 1 - 知
+M0092 春來了。 4 0 1 - 春
+M0093 忘了我。 4 0 1 - 忘
+M0094 問我。 3 0 1 - 問
+M0095 白髮。 3 0 1 - 白
+M0096 初。 2 0 1 - 初
+M0097 輕輕。 3 0 1 - 輕
+M0098 開了。 3 0 1 - 開
+M0099 答。 2 0 1 - 答
+M0100 長。 2 0 1 - 長
+M0101 喚我。喚你。 6 0 1 - 喚
+M0102 玉暖。 3 0 1 - 玉
+M0103 冬月。 3 0 1 - 冬
+M0104 聞君。 3 0 1 - 聞
+M0105 髮。 2 0 1 - 髮
+M0106 新。 2 0 1 - 新
+M0107 兩年。 3 0 1 - 兩
+M0108 手。 2 0 1 - 手
+M0109 小小。 3 0 1 - 小
+M0110 汝。 2 0 1 - 汝
+M0111 尋君。 3 0 1 - 尋
+M0112 空。 2 0 1 - 空
+M0113 吾來。 3 0 1 - 吾
+M0114 叫我。叫你。 6 0 1 - 叫
+M0115 耳。 2 0 1 - 耳
+M0116 冷。 2 0 1 - 冷
+M0117 二年。 3 0 1 - 二
+M0118 微。 2 0 1 - 微
+M0119 夏月。 3 0 1 - 夏
+M0120 荷花。 3 0 1 - 荷
+M0121 舊。 2 0 1 - 舊
+M0122 戴花花落。 5 0 1 - 戴
+M0123 蝶衣。 3 0 1 - 蝶
+M0124 寂寂。 3 0 1 - 寂
+M0125 碎。 2 0 1 - 碎
+M0126 怕。 2 0 1 - 怕
+M0127 帶來。 3 0 1 - 帶
+M0128 昔。 2 0 1 - 昔
+M0129 覺得。 3 0 1 - 覺
+M0130 年一 2 0 1 - 一
+M0131 ␠吻 2 0 1 - 吻
+M0132 生 1 0 1 - 生
+M0133 十 1 0 1 - 三
+M0134 故 1 0 1 - 故
+M0135 若 1 0 1 - 若
+M0136 戀 1 0 1 - 戀
+M0137 共 1 0 1 - 共
+M0138 繡 1 0 1 - 繡
+DONE | checks PASS | analyzed all registered arms

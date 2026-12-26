@@ -1,0 +1,87 @@
+D94-v independent from original stock; 2026-12-25, no D94 artifacts imported.
+Verifier protocol SHA256 66be66133d4a2d7dd694c13e28fcbbaf8ab642359cc9ee56504a5977a7563f2d addendum 31a8a6a183d942371a20de61699fa597279ad0374f0813543b7e97ff46820fc5
+Weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu nice 15 threads 1 device cpu
+D70 main-stock.jsonl.gz 6d5a47100ab8ab8eb1dfcf82f754bfdfc36c7d53b42b79949b39ba864a65e700 pointer on temperature 0.85
+D15 >0.3 row membership cross-check: 96/96 incl 2,3,5,20,40
+Stock causal draws A poems 640 states 51200 mismatches 0 []
+Stock causal draws B poems 640 states 51200 mismatches 0 []
+Stock causal draws T poems 640 states 51200 mismatches 0 []
+1920 unique poems, stock sample replay all 153600 draws. Readout max abs Δlogp=3.55e-15 inverted control=18
+Independent fit seed 9401 passes 1
+Independent fit seed 9401 passes 8
+Independent fit seed 9401 passes 16
+Final fit 9401 training FVE=0.930780 used=256 min/max support=5/6
+Explicit residual check, f64 vs f32, held-out n 1384 max difference 2.297536945583545e-06 above 1e-4 0
+Independent fit seed 9402 passes 1
+Independent fit seed 9402 passes 8
+Independent fit seed 9402 passes 16
+Final fit 9402 training FVE=0.931266 used=256 min/max support=6/6
+Explicit residual check, f64 vs f32, held-out n 1384 max difference 2.5935127472287434e-06 above 1e-4 0
+Bootstrap 1000 held-out poem resamples 95%
+R independent learned-A FVE=0.92783 within=0.79535 KL=0.029519
+R independent learned-B FVE=0.92971 within=0.80058 KL=-
+R independent currentId FVE=0.72233 within=0.00000 KL=0.262580
+Dense trained rank 256
+R independent dense-AllReLU FVE=0.89804 within=0.69756 KL=0.061010
+R independent signed-PCA FVE=0.66546 within=0.32856 KL=0.265121
+R independent ReLU-write FVE=0.57868 within=0.21991 KL=0.281029
+R independent signed-input-axes FVE=0.54292 within=0.06521 KL=0.367068
+R independent state-0 FVE=0.82584 within=0.59762 KL=0.100600
+R independent state-1 FVE=0.82853 within=0.59885 KL=-
+R independent state-2 FVE=0.82914 within=0.59837 KL=-
+R independent state-3 FVE=0.82853 within=0.60386 KL=-
+R independent state-4 FVE=0.83991 within=0.60096 KL=-
+R independent state-5 FVE=0.83602 within=0.60291 KL=-
+R independent state-6 FVE=0.82939 within=0.60229 KL=-
+R independent state-7 FVE=0.83663 within=0.60720 KL=-
+R independent iso-0 FVE=0.24894 within=-0.01079 KL=-
+R independent iso-1 FVE=0.24712 within=-0.00600 KL=-
+R independent iso-2 FVE=0.25132 within=-0.01112 KL=-
+R independent iso-3 FVE=0.24941 within=-0.01450 KL=-
+R independent cov-0 FVE=0.67538 within=0.30798 KL=-
+R independent cov-1 FVE=0.67202 within=0.32025 KL=-
+R independent cov-2 FVE=0.67348 within=0.31500 KL=-
+R independent cov-3 FVE=0.67017 within=0.31448 KL=-
+R learned-A minus state-4 +0.08791 [0.08652, 0.08934]
+R learned-A minus signed-PCA +0.26237 [0.26058, 0.26438]
+Stress: reselect maximum on each whole-poem resample [0.08652, 0.08934]
+R independent True
+T eligibility 80/96, modal ties []
+T learned-A train-picked mean=0.53755 after omission=0.24760 estimable=80
+T ReLU train-picked mean=0.47528 after omission=0.25908 estimable=80
+T state-0 train-picked mean=0.42936 after omission=0.26088 estimable=80
+T learned-A minus ReLU +0.06227 [0.05683, 0.06747]
+T learned-A minus state-0 +0.10819 [0.10148, 0.11611]
+T row 20 atom 212 r=0.76033 without 月 r=0.00929
+T row 40 atom 101 r=0.88604 without 梨 r=0.87095
+T counts per log-bin, including zero [15, 11, 40, 57, 65, 61, 37, 43, 21, 16, 7, 7, 2, 1, 1]
+T shuffles mean 0.48945 p95 0.50861 maximum 0.51918 >= observed 0/199
+Stress T: top 256 frequency-only one-hot current character bank mean r=0.64039, chosen modal labels=80/80; not a primary comparison.
+T independent True
+C independent A mean=0.28663 at least 0.40=3/10
+C independent B mean=0.35415 at least 0.40=5/10
+C independent ReLU mean=0.30118 at least 0.40=2/10
+C independent state-0 mean=0.21984 at least 0.40=1/10
+C max-family r p95 0.03078, max 0.03812
+C prev~ A=0.46713 B=0.42290 ReLU=0.54494 state-0=0.29501 AB=0.57955 pass=False positives=3009
+C prev⏎ A=0.36522 B=0.48030 ReLU=0.18703 state-0=0.18248 AB=0.14671 pass=False positives=1043
+C prev。 A=0.19472 B=0.24984 ReLU=0.34329 state-0=0.21631 AB=0.06886 pass=False positives=9012
+C prev我 A=0.36745 B=0.40391 ReLU=0.37963 state-0=0.31271 AB=0.21171 pass=False positives=4055
+C prev你 A=0.51389 B=0.45785 ReLU=0.25924 state-0=0.35273 AB=0.52155 pass=False positives=3116
+C prev愛 A=0.47941 B=0.80081 ReLU=0.55624 state-0=0.44524 AB=0.58823 pass=False positives=1336
+C prevTag5 A=0.31667 B=0.28285 ReLU=0.28936 state-0=0.23921 AB=0.52155 pass=False positives=7706
+C seenBefore A=0.10274 B=0.12152 ReLU=0.14198 state-0=0.09336 AB=0.57955 pass=False positives=32562
+C immediateRepeat A=-0.01319 B=0.22668 ReLU=0.15831 state-0=-0.01185 AB=-0.04536 pass=False positives=694
+C pos>40 A=0.07226 B=0.09482 ReLU=0.15181 state-0=0.07316 AB=0.26268 pass=False positives=25600
+Stress C: current-only residual max=0.00000; synthetic identity of two history targets has minimum label and mutual r=1.00000 (code checks only).
+C independent qualifying=0/10 distinct pair=False
+Atlas neuron train-chosen test mean 0.29165, min distance to cut 0.0015963
+Atlas tag train-chosen test mean 0.28711, min distance to cut 0.0000757
+Atlas fitB train-chosen test mean 0.56059, min distance to cut 0.0024289
+Atlas atom 71 test match 0.98497, top 100 current Counter({'我': 100}) previous Counter({'~': 100}); gap100-101=0.004050255
+Atlas atom 101 test match 0.72952, top 100 current Counter({'梨': 37, '玉': 23, '白': 21, '青': 8, '紅': 3, '藍': 3, '黃': 3, '金': 1, '華': 1}) previous Counter({'~': 38, '。': 22, '\n': 17, ' ': 7, '，': 4, '？': 2, '華': 2, '是': 1, '霜': 1, '問': 1, '衣': 1, '髮': 1, '等': 1, '絲': 1, '頭': 1}); gap100-101=0.00743103
+Atlas atom 131 test match 0.92823, top 100 current Counter({'我': 100}) previous Counter({' ': 92, '\n': 8}); gap100-101=0.00181675
+Atlas independent: 41/256 qualify, either fixed 23/41, both fixed 5, top100 boundary ties=[], possible ambiguity=[]
+Independent gate decisions R True T True C False sum 2 /3
+Weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

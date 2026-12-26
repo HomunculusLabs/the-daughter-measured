@@ -1,0 +1,3 @@
+2026-12-25 EST — verification-only extension after seeing original results: C uses |T| under arbitrary signed displacements. In a nonlinear model flipping a null vector need not negate its effect. Besides checking the registered comparisons I will try giving each null the better of both signs for C if compute permits. Descriptive sensitivity only; no source gate changes.
+
+Log: this paragraph was first appended at ~20:31 EST to my PREREG.md during verify.py (extended file SHA256 4021ba0ccdac00e864f7d793c9150c76b35e67e1ac3a945f4740fa9d7c5505d6); moved here immediately to keep the frozen primary pre/post hash check separate from the post hoc stress test. No change to the primary test or to any source artifact.

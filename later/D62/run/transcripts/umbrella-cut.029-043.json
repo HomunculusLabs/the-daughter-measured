@@ -1,0 +1,237 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 0,
+"to": 5000
+},
+"text": "Tumnii...",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.972204,
+"t_dtw": -1
+},
+{
+"text": "T",
+"timestamps": {
+"from": "00:00:00,100",
+"to": "00:00:00,660"
+},
+"offsets": {
+"from": 100,
+"to": 660
+},
+"id": 51,
+"p": 0.537769,
+"t_dtw": -1
+},
+{
+"text": "um",
+"timestamps": {
+"from": "00:00:00,660",
+"to": "00:00:01,990"
+},
+"offsets": {
+"from": 660,
+"to": 1990
+},
+"id": 449,
+"p": 0.999851,
+"t_dtw": -1
+},
+{
+"text": "ni",
+"timestamps": {
+"from": "00:00:01,990",
+"to": "00:00:03,320"
+},
+"offsets": {
+"from": 1990,
+"to": 3320
+},
+"id": 3722,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "i",
+"timestamps": {
+"from": "00:00:03,320",
+"to": "00:00:04,000"
+},
+"offsets": {
+"from": 3320,
+"to": 4000
+},
+"id": 72,
+"p": 0.956205,
+"t_dtw": -1
+},
+{
+"text": "...",
+"timestamps": {
+"from": "00:00:04,000",
+"to": "00:00:04,950"
+},
+"offsets": {
+"from": 4000,
+"to": 4950
+},
+"id": 485,
+"p": 0.929136,
+"t_dtw": -1
+},
+{
+"text": "[_TT_250]",
+"timestamps": {
+"from": "00:00:05,000",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 5000,
+"to": 5000
+},
+"id": 50615,
+"p": 0.476259,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:08,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 8000,
+"to": 14000
+},
+"text": "Tukada...",
+"tokens": [
+{
+"text": "T",
+"timestamps": {
+"from": "00:00:08,000",
+"to": "00:00:08,000"
+},
+"offsets": {
+"from": 8000,
+"to": 8000
+},
+"id": 51,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "uk",
+"timestamps": {
+"from": "00:00:08,100",
+"to": "00:00:09,500"
+},
+"offsets": {
+"from": 8100,
+"to": 9500
+},
+"id": 2034,
+"p": 0.999908,
+"t_dtw": -1
+},
+{
+"text": "ada",
+"timestamps": {
+"from": "00:00:09,500",
+"to": "00:00:12,890"
+},
+"offsets": {
+"from": 9500,
+"to": 12890
+},
+"id": 1538,
+"p": 0.839595,
+"t_dtw": -1
+},
+{
+"text": "...",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 13990,
+"to": 14000
+},
+"id": 485,
+"p": 0.958084,
+"t_dtw": -1
+},
+{
+"text": "[_TT_700]",
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 14000,
+"to": 14000
+},
+"id": 51065,
+"p": 1,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "03-red-umbrella.mp3",
+"language_asked": "zh",
+"start_s": 29,
+"end_s": 43,
+"detected": null,
+"seconds": 16.3,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

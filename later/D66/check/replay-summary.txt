@@ -1,0 +1,14 @@
+Source digest 84f3cc98ed83a39e8d3382d30c4176edee8f576e43fd8b8809f98f928dc3e13d unchanged analysis code; routed writes to local replay files only.
+output.txt source sha256 1a566168984b1724ee4327f74b33023de5755f2209aeebcad3efaa848c38ade3 replay sha256 7d00eaf9955ef26b48d41e533ca8d15181b4cfe5917fb52556b5f7eecf02aee9
+source/replay lines 687 687 different excluding runtime: []
+alphabet.tsv source sha256 b58ddcbbb634752ac8c383f9c541d0e4c58fc0bb0e36860387df5709439016eb replay sha256 b58ddcbbb634752ac8c383f9c541d0e4c58fc0bb0e36860387df5709439016eb
+source/replay lines 385 385 different excluding runtime: []
+source gates [('weights sha256 at the start', True), ("PREREG.md above 'Deviations' unchanged since the stamp", True), ('clauses.txt unchanged since the stamp', True), ('jieba word list as registered', True), ('counts from the bias = sheet.tsv - 1 in 384 of 384 rows', True), ('sum 57,330, `~` 1,689, 貓 and 幸 0', True), ("the conversion, on D36's own range of S, returns its calls on its 368 characters", True), ("... and its 'place suggests' within 1 or 2%", True), ('page sha256', True), ("D58's 33 passages found by my own parse of the page", True), ('every true clause stands in the page', True), ('my forward pass equals daughter.py', True), ('weights sha256 at the end', True)]
+replay verdict PARTIALLY SUPPORTED direction UNRESOLVED
+B, analyze.py: all collected 455 time eligible 334 excluded 121 no full time 0
+B, btest rerun on eligible subset only (None, None, 12, 2) unfiltered hit counts 27 5
+Unrounded loss, gain, half loss: 876.6223897874232 37.0 438.3111948937116
+D53 stored poem, substrings 103 all 念 8975 nonterminal 念 8871 暖 in closed stanzas 21621 Counter({'我': 3718, '名': 248})
+P1a, P1b, P2a, P2b, P3: True True False False False
+D66 classification calibration {('low', 'word'): 0.0, ('low', 'equal'): 0.0, ('low', 'row'): 0.07, ('high', 'word'): 0.0, ('high', 'equal'): 0.0, ('high', 'row'): 0.08, ('swap', 'sound', 'a'): 0.015, ('swap', 'look', 'a'): 0.0, ('swap', 'look', 'b'): 0.0, ('swap', 'meaning', 'a'): 0.005, ('swap', 'meaning', 'b'): 0.005, 'signature': 0.025, 'trace': 0.0, ('swap', 'sound', 'b'): 0.0}
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

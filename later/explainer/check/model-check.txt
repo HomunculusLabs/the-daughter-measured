@@ -1,0 +1,22 @@
+weight sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+page SHA-256 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+torch 2.16.0+cpu | nice 15 | threads 1 | cpu torch.float64
+exact stock generation 6/6, bare ~, 80 draws, 0.85, 20261225–20261230; poem.txt byte exact
+census 57,330; ~ 1,689; ＊ 1,864; zero 貓幸; 128 identical rows, residual 0.000984886586139
+384 cards | 96 tags | 1,245 memberships | 376 Han | 88 distinct generated tokens
+near 2304 exact neighbor IDs and 5-digit cosines | worst rounding 4.99875227006e-06
+fixed 2304 exact neighbor IDs and 5-digit cosines | worst rounding 4.99938254039e-06
+20261225 step 3 有 | 0 sources [] | raw 0.00179710145701 = vocab 0.00179710145701 + copies 0 | share 0.0% | budget 3.6% | sampling 0.134%
+20261225 step 5 有 | 1 sources [3] | raw 0.0409597613897 = vocab 0.00611193248046 + copies 0.0348478289092 | share 85.1% | budget 9.1% | sampling 4.952%
+20261225 step 10 有 | 2 sources [3, 5] | raw 0.405601175674 = vocab 0.404519905308 + copies 0.00108127036625 | share 0.3% | budget 2.7% | sampling 58.775%
+20261225: strongest 5 有 85.1%; faintest 62 字 0.1%
+20261226: strongest 55 餘 97.8%; faintest 68 字 0.0%
+20261227: strongest 76 給 99.7%; faintest 25 來 2.4%
+20261228: strongest 72 生 99.7%; faintest 43 我 0.1%
+20261229: strongest 27 也 97.6%; faintest 20 我 0.7%
+20261230: strongest 80 吻 99.6%; faintest 41 我 0.3%
+480 verified draws (including mask/temp replay) | first 172 | matching links 1,363 | repeated Han 185 | >50% 93 | <10% 43
+error limit 1e-09; maximum absolute errors {'conservation': 1.1102230246251565e-15, 'gate': 2.220446049250313e-16, 'raw_all': 1.5543122344752192e-15, 'pos_all': 1.1102230246251565e-15, 'peak': 1.0547118733938987e-15, 'balance': 2.220446049250313e-16, 'k': 1.0547118733938987e-15, 'p': 1.4988010832439613e-15, 'v': 1.3322676295501878e-15, 'share': 1.3322676295501878e-15, 'budget': 9.43689570931383e-16, 'draw': 1.887379141862766e-15, 'source': 1.0547118733938987e-15}
+controls caught at 1e-09: shifted shares 388/480, budget-as-share 480/480; missing −1 gives 57,714, mismatches 384/384
+PASS independent model reconstruction and controls
+weight sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

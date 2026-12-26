@@ -1,0 +1,55 @@
+D82-v model audit: start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 script 175a400af614e5fe0636cc46d9e11e29362d8eef35847db85e57e307125518f6
+D19 seed 30001 and ritual 20261225 exact using stock generate
+development panel 2000 stock final-state max abs 2.442e-15 recombined native probability max abs 7.772e-16
+的→名 development n 5802 P=0.224312 inTable=0.385858 inOwn=0.308234 H00=0.342494 H01=-0.000525 H10=0.289348 H11=-0.049418 F0=-0.000475 F1=-0.051290 selected inTable
+名→字 development n 1641 P=0.910788 inTable=0.284875 inOwn=0.349018 H00=0.058571 H01=-0.014851 H10=-0.023938 H11=-0.011056 F0=-0.003812 F1=0.088417 selected inOwn
+draw replay stock samples 71 steps 5680 local switches 0 exact
+draw replay entry samples 71 steps 5680 local switches 256 exact
+draw replay finish samples 71 steps 5680 local switches 79 exact
+draw replay off samples 71 steps 5680 local switches 0 exact
+draw replay warm samples 71 steps 5680 local switches 0 exact
+draw replay warmD samples 71 steps 5680 local switches 249 exact
+draw replay warmM samples 71 steps 5680 local switches 81 exact
+draw replay D19 BASE samples 8 steps 640 local switches 0 exact
+draw replay D19 OFF samples 8 steps 640 local switches 0 exact
+draw replay D19 T1 samples 8 steps 640 local switches 0 exact
+draw replay D19 T1-OFF samples 8 steps 640 local switches 0 exact
+fresh panel 4000 stock final-state max abs 2.692e-15 recombined native probability max abs 9.992e-16
+的→名 fresh n 11666 p=0.232375 vocab=0.245913 cut=0.143459 T1=0.179631 fraction=0.14645
+的→名 drop (except justBias) allAttn v=0.093337
+的→名 drop (except justBias) allMLP v=0.274082
+的→名 drop (except justBias) bothL v=0.175115
+的→名 drop (except justBias) inOwn v=0.157453
+的→名 drop (except justBias) inTable v=0.136271
+的→名 drop (except justBias) bias v=0.118494
+的→名 drop (except justBias) justBias v=0.003915
+的→名 drop (except justBias) outTable v=0.015256
+的→名 learned input; with bias and full output 0.104627 with bias and own output 0.011719
+P(名|我的, 你的, other 的) 0.355332 0.247967 0.096289
+exploratory first 512 的→名 n 1534 intact 0.243891
+的→名 output row removed 28 p=0.118858
+的→名 output row removed 46 p=0.253654
+的→名 output row removed 48 p=0.147647
+的→名 output row removed 90 p=0.114894
+的→名 competitors loss>=cut 8 / 58 TV=0.246818
+的→名 matched 8202..8265 loss=0.382639 min=-0.022331 median=0.347239 max=0.605654 beaten=37/64 control geometry max error 6.395e-14 all scores match
+名→字 fresh n 3455 p=0.906580 vocab=0.916369 cut=0.599880 T1=0.852938 fraction=0.00162
+名→字 drop (except justBias) allAttn v=0.949710
+名→字 drop (except justBias) allMLP v=0.809579
+名→字 drop (except justBias) bothL v=0.971049
+名→字 drop (except justBias) inOwn v=0.604184
+名→字 drop (except justBias) inTable v=0.663309
+名→字 drop (except justBias) bias v=0.890780
+名→字 drop (except justBias) justBias v=0.003864
+名→字 drop (except justBias) outTable v=0.134272
+名→字 learned input; with bias and full output 0.970864 with bias and own output 0.091411
+B tests: layerless>=0.50, retention>=0.70, table-cut lower than own-cut: True True False
+exploratory first 512 名→字 n 478 intact 0.916805
+名→字 output row removed 28 p=0.682710
+名→字 output row removed 46 p=0.783179
+名→字 output row removed 48 p=0.917086
+名→字 output row removed 90 p=0.844448
+名→字 competitors loss>=cut 0 / 12 TV=0.308318
+名→字 matched 8202..8265 loss=0.338305 min=-0.011525 median=0.030682 max=0.084949 beaten=64/64 control geometry max error 6.484e-14 all scores match
+B False C fixed False individual fixed C entry/finish [False, True]
+PASS independent model checks; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

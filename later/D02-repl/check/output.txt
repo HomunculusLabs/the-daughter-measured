@@ -1,0 +1,137 @@
+D02-repl-v audit of 20261225-burn-D02-repl at 2026-12-25T22:21:58.466538-05:00
+PRE 20261225-burn-D02-repl-v/PREREG.md 2026-12-25T22:15:29.121311-05:00 a046fcf9a5ec51fdc80b529137de645d67369dc287863aa2510da5b1c0132dc1
+PRE 20261225-burn-D02-repl-v/analyze.py 2026-12-25T22:21:39.661799-05:00 ba4b8c9f3175bfd72e434cd49ee019062b6ce737950d1c1f083113dcea2450bf
+PRE daughter-eim1/model.safetensors 2026-12-23T22:09:52.319046-05:00 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE 20261225-burn-D02-repl/PREREG.md 2026-12-25T22:03:56.476371-05:00 a53e3e7e71fa6d86b7bc840e3bb16b100c0ae5b816a0139db9d6aa7fdc54a71a
+PRE 20261225-burn-D02-repl/stream.py 2026-12-25T22:05:17.052059-05:00 778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+PRE 20261225-burn-D02-repl/measure.py 2026-12-25T22:06:46.135933-05:00 ae2c02a3166ae6543ca883a4577544b72991c33f8db6e8813a09cbd61af6cdf9
+PRE 20261225-burn-D02-repl/analyze.py 2026-12-25T22:08:25.589866-05:00 fc19a9efe2e7800af0416e886fd27a3e69dcd6e92c1ed9d6c0c48ded3a29ea1e
+PRE 20261225-burn-D02-repl/output.txt 2026-12-25T22:10:10.923410-05:00 e27c4c3e72522be7cfe5c796428fe65b22ea88f8719fb06cf40a0c425c861ef5
+PRE 20261225-burn-D02-repl/brief.md 2026-12-25T22:13:31.426697-05:00 8ce6857b7908be9c1d917228d1ac425154ef79fac849c38809a692da52597ee1
+PRE 20261225-burn-D02-repl/index_line.txt 2026-12-25T22:12:10.103382-05:00 4457811c008e9818325027d810574d53e37032042a15c9643ebfaf6ae459364c
+PRE 20261224-wave1-D02/census.tsv 2026-12-23T23:34:05.287448-05:00 ea36c49f6e06910de0a3a8fb04051530c290aaf82ca648cbd01416fdf802d1ad
+PRE daughter-eim1/daughter.py 2026-12-23T22:09:51.362553-05:00 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+PRE daughter-eim1/config.json 2026-12-23T22:10:50.771709-05:00 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PRE 20261225-burn-D02-repl/poem.txt 2026-12-25T22:10:10.921396-05:00 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+brief.md:2 => source output lines [1]: 1 missing= []
+brief.md:4 => source output lines [1]: 02 missing= []
+brief.md:8 => source output lines [1, 55, 70, 98, 114, 144]: 02 0/256 4/256 missing= []
+brief.md:10 => source output lines [10]: 0.10 90% 90% 5 missing= []
+brief.md:12 => source output lines [10, 14, 15, 18, 19, 29, 32, 43, 45, 46, 48]: 02 20261224 1 02 24 240 0/256 187 62 7 90 90% 512/512 235/256 02 11/256 7/256 99 3 27.3% 29.2% missing= []
+brief.md:14 => source output lines [52, 53, 67, 68, 95, 96, 144]: 0.85 80 744 59520 missing= []
+brief.md:18 => source output lines [52, 55, 57]: 24 61/384 0/256 11/256 0.731544 missing= []
+brief.md:19 => source output lines [67, 70, 72]: 240 202/384 0/256 8/256 0.772633 missing= []
+brief.md:20 => source output lines [95, 98, 100]: 480 286/384 0/256 2/256 0.775513 missing= []
+brief.md:22 => source output lines [10, 101, 102]: 90% 5% 0 126 287 3.59% 0 95 349 350 5.58% missing= []
+brief.md:24 => source output lines [10, 110, 111, 112, 113, 114]: 4/4 90% 0 8 30 121 122 1/384 8 0.943626 0.172250 missing= []
+brief.md:26 => source output lines [82, 84, 94, 118, 120, 130, 132]: 158 0/256 8 0.097739 0.930380 missing= []
+brief.md:28 => source output lines [116, 117, 139, 140, 141, 142]: 0.08 384/384 0/384 0.20 0/384 384/384 286/286 3/286 missing= []
+brief.md:34 => source output lines [1, 10]: 02 missing= []
+brief.md:38 => source output lines [80, 108]: 1 97 missing= []
+brief.md scoped numeric tokens 87/87
+index_line.txt:1 => source output lines [1, 45, 55, 70, 98, 114, 136, 140, 142, 144]: 02 512/512 90 0/256 744 4/4 0/4 384/384 0.08 0/384 0.20 missing= []
+index_line.txt scoped numeric tokens 11/11
+D02 sources checked: original output lines 10-19, 31-37, 70-71, 78-85, 100-108, 131, 229-247; original analyze.py 116-169, 353-380, 535-573.
+Registration -> replica source: fixed measure.py 26-79; gates/anchor analyze.py 37-138,221-258; generation and grids stream.py 108-185; threshold and transfer measure.py 145-222; controls and verdict analyze.py 141-218.
+Firing >0.10 sample peak; n>=5; precision and recall >=90% and mean favourite. Loose: one eligible recall >=90%, <=5% other positions. Current inputs, not next-token predictions.
+torch 2.16.0+cpu torch.float64 CPU threads 1 nice 15
+Strict boundaries and independent tied mixed-support search vs brute force 100/100 passed.
+primary seeds=1..24 poems=24 draws=80 stock replay=1920/1920 stock.generate=[1, 2, 3, 24] prompt=~ temperature=0.85 scored inputs/poem=80
+primary L0 n95:還 n=11 hits=11 fires=311 P=0.035370 R=1.000000 share=3.54% mean_favourite=還
+primary L0 n126:見 n=24 hits=24 fires=382 P=0.062827 R=1.000000 share=6.28% mean_favourite=見
+primary positions=1920 observed=187 eligible=55/384 ineligible=329 unseen=197 strict=0/256 loose=11/256
+primary classes silent detector undersampled context multi broad | L0=[0, 0, 0, 14, 1, 113] L1=[0, 0, 0, 48, 6, 74] all=[0, 0, 0, 62, 7, 187]
+primary max min(P,R)=0.778271 L0 n8
+primary any-cut in-sample=8/256 L0 n8:。, L0 n30:。, L0 n62:見, L0 n121:。, L0 n122:⏎, L0 n126:見, L1 n21:明, L1 n106:候
+primary census all columns + cuts all columns agreed 256/256; worst eps2 error=3.43e-14, oracle max min(P,R)=1.000000
+replication seeds=101..340 poems=240 draws=80 stock replay=19200/19200 stock.generate=[101, 340] prompt=~ temperature=0.85 scored inputs/poem=80
+replication L0 n95:還 n=135 hits=135 fires=3141 P=0.042980 R=1.000000 share=4.30% mean_favourite=還
+replication L0 n126:見 n=153 hits=153 fires=3824 P=0.040010 R=1.000000 share=4.00% mean_favourite=見
+replication positions=19200 observed=339 eligible=217/384 ineligible=167 unseen=45 strict=0/256 loose=7/256
+replication classes silent detector undersampled context multi broad | L0=[0, 0, 0, 13, 1, 114] L1=[0, 0, 0, 50, 5, 73] all=[0, 0, 0, 63, 6, 187]
+replication max min(P,R)=0.742248 L0 n8
+replication any-cut in-sample=3/256 L0 n8:。, L0 n30:。, L0 n122:⏎
+replication census all columns + cuts all columns agreed 256/256; worst eps2 error=2.39e-13, oracle max min(P,R)=0.961340
+primary/replication class agreement=235/256
+20261224-wave1-D02 key: class AND K90, printed eps2 and fires exact 512/512
+evening top-3 poems=1 inputs=111 real L0/L1=[43, 27] 70/256 (27.3%); Gaussian L0/L1=[301, 297] 598/2048 (29.2%) rng=20261224
+evening seeds=99..99 poems=1 draws=110 stock replay=110/110 stock.generate=[99] prompt=~ temperature=0.85 scored inputs/poem=111
+ANCHOR verified; advancing to fresh seeds.
+A top-3 poems=24 inputs=80 real L0/L1=[450, 440] 890/6144 (14.5%); Gaussian L0/L1=[3881, 3973] 7854/49152 (16.0%) rng=183759000
+A seeds=183752000..183752023 poems=24 draws=80 stock replay=1920/1920 stock.generate=[183752000, 183752023] prompt=~ temperature=0.85 scored inputs/poem=80
+A L0 n95:還 n=33 hits=33 fires=340 P=0.097059 R=1.000000 share=9.71% mean_favourite=？
+A L0 n126:見 n=10 hits=10 fires=395 P=0.025316 R=1.000000 share=2.53% mean_favourite=見
+A positions=1920 observed=175 eligible=61/384 ineligible=323 unseen=209 strict=0/256 loose=11/256
+A classes silent detector undersampled context multi broad | L0=[0, 0, 0, 7, 1, 120] L1=[0, 0, 0, 47, 9, 72] all=[0, 0, 0, 54, 10, 192]
+A max min(P,R)=0.731544 L0 n30
+A any-cut in-sample=7/256 L0 n8:。, L0 n28:誰, L0 n30:。, L0 n122:⏎, L1 n77:忘, L1 n99:名, L1 n126:名
+A census all columns + cuts all columns agreed 256/256; worst eps2 error=2.49e-14, oracle max min(P,R)=1.000000
+B seeds=183752100..183752339 poems=240 draws=80 stock replay=19200/19200 stock.generate=[183752100, 183752339] prompt=~ temperature=0.85 scored inputs/poem=80
+B L0 n95:還 n=156 hits=156 fires=3234 P=0.048237 R=1.000000 share=4.82% mean_favourite=還
+B L0 n126:見 n=123 hits=123 fires=4055 P=0.030333 R=1.000000 share=3.03% mean_favourite=見
+B L1 n97 best=相 threshold=0.733871241857538, h/f/n=25/27/28 P=0.925926 R=0.892857 pass=False
+B positions=19200 observed=344 eligible=202/384 ineligible=182 unseen=40 strict=0/256 loose=8/256
+B classes silent detector undersampled context multi broad | L0=[0, 0, 0, 13, 2, 113] L1=[0, 0, 0, 54, 5, 69] all=[0, 0, 0, 67, 7, 182]
+B max min(P,R)=0.772633 L0 n106
+B any-cut in-sample=4/256 L0 n8:。, L0 n30:。, L0 n121:。, L0 n122:⏎
+B census all columns + cuts all columns agreed 256/256; worst eps2 error=2.77e-13, oracle max min(P,R)=0.940625
+crossB prefixes=158 distinct strings=156 lengths 1..79 twice, appended ids=384 including ＊. stock unmodified diagonal error=6.661e-16, substitutions=632 max_abs=8.882e-16
+crossB L0 n95:還 n=158 hits=158 fires=12083 P=0.013076 R=1.000000 share=1.31% mean_favourite=還
+crossB L0 n126:見 n=158 hits=158 fires=15862 P=0.009961 R=1.000000 share=1.00% mean_favourite=見
+crossB positions=60672 observed=384 eligible=384/384 ineligible=0 unseen=0 strict=0/256 loose=4/256
+crossB classes silent detector undersampled context multi broad | L0=[0, 0, 0, 44, 0, 84] L1=[0, 0, 0, 92, 0, 36] all=[0, 0, 0, 136, 0, 120]
+crossB max min(P,R)=0.127888 L1 n77
+crossB any-cut in-sample=0/256 none
+crossB census all columns + cuts all columns agreed 256/256; worst eps2 error=1.14e-12, oracle max min(P,R)=0.829114
+C seeds=183758000..183758479 poems=480 draws=80 stock replay=38400/38400 stock.generate=[183758000, 183758479] prompt=~ temperature=0.85 scored inputs/poem=80
+C L0 n95:還 n=350 hits=349 fires=6258 P=0.055769 R=0.997143 share=5.58% mean_favourite=還
+C L0 n126:見 n=287 hits=287 fires=7987 P=0.035933 R=1.000000 share=3.59% mean_favourite=見
+C L1 n97 best=相 threshold=0.714310359104622, h/f/n=42/45/46 P=0.933333 R=0.913043 pass=True
+C positions=38400 observed=369 eligible=286/384 ineligible=98 unseen=15 strict=0/256 loose=2/256
+C classes silent detector undersampled context multi broad | L0=[0, 0, 0, 16, 1, 111] L1=[0, 0, 0, 51, 7, 70] all=[0, 0, 0, 67, 8, 181]
+C max min(P,R)=0.775513 L0 n30
+C any-cut in-sample=5/256 L0 n8:。, L0 n30:。, L0 n121:。, L0 n122:⏎, L1 n97:相
+C census all columns + cuts all columns agreed 256/256; worst eps2 error=6.05e-13, oracle max min(P,R)=0.944744
+B->C L0 n8:。 cut>=0.484811364 fit=3165/3365/3359 test hits=6277 fires=6652 n=6665 P=0.943626 R=0.941785 FPR=0.01181661 P_at_1/384=0.172250
+POST HOC L0 n8 C poem-bootstrap (4000, seed 875901) min(P,R) central 95% [0.932375,0.946897], both bars in 4000/4000 resamples; descriptive, fixed B selection.
+B->C L0 n30:。 cut>=0.292423355 fit=3097/3359/3359 test hits=6111 fires=6584 n=6665 P=0.928159 R=0.916879 FPR=0.01490468 P_at_1/384=0.138389
+POST HOC L0 n30 C poem-bootstrap (4000, seed 875901) min(P,R) central 95% [0.903427,0.927364], both bars in 3967/4000 resamples; descriptive, fixed B selection.
+B->C L0 n121:。 cut>=0.499292637 fit=3028/3358/3359 test hits=6036 fires=6657 n=6665 P=0.906715 R=0.905626 FPR=0.01956830 P_at_1/384=0.107809
+POST HOC L0 n121 C poem-bootstrap (4000, seed 875901) min(P,R) central 95% [0.888872,0.912838], both bars in 2714/4000 resamples; descriptive, fixed B selection.
+B->C L0 n122:⏎ cut>=0.939562352 fit=301/319/320 test hits=691 fires=728 n=741 P=0.949176 R=0.932524 FPR=0.00098250 P_at_1/384=0.712491
+POST HOC L0 n122 C poem-bootstrap (4000, seed 875901) min(P,R) central 95% [0.904888,0.951710], both bars in 3961/4000 resamples; descriptive, fixed B selection.
+B->C frozen transfer=4/4 candidates (4/256 units) prior-only=0/4
+C plant r=0.08 eligible=286/384 strict=286/286 wrong=0 half-cut=286/286
+C plant r=0.20 eligible=286/384 strict=3/286 wrong=0 half-cut=286/286
+C sensor ledger all columns 768/768
+crossC prefixes=158 distinct strings=157 lengths 1..79 twice, appended ids=384 including ＊. stock unmodified diagonal error=8.882e-16, substitutions=632 max_abs=9.992e-16
+crossC L0 n95:還 n=158 hits=158 fires=10315 P=0.015317 R=1.000000 share=1.53% mean_favourite=還
+crossC L0 n126:見 n=158 hits=158 fires=16539 P=0.009553 R=1.000000 share=0.96% mean_favourite=見
+crossC positions=60672 observed=384 eligible=384/384 ineligible=0 unseen=0 strict=0/256 loose=4/256
+crossC classes silent detector undersampled context multi broad | L0=[0, 0, 0, 51, 0, 77] L1=[0, 0, 0, 90, 0, 38] all=[0, 0, 0, 141, 0, 115]
+crossC max min(P,R)=0.104195 L1 n77
+crossC any-cut in-sample=0/256 none
+crossC census all columns + cuts all columns agreed 256/256; worst eps2 error=1.11e-12, oracle max min(P,R)=0.880503
+B->crossC L0 n8:。 cut>=0.484811364 fit=3165/3365/3359 test hits=147 fires=1504 n=158 P=0.097739 R=0.930380 FPR=0.02242456 P_at_1/384=0.097739
+B->crossC L0 n30:。 cut>=0.292423355 fit=3097/3359/3359 test hits=127 fires=2321 n=158 P=0.054718 R=0.803797 FPR=0.03625607 P_at_1/384=0.054718
+B->crossC L0 n121:。 cut>=0.499292637 fit=3028/3358/3359 test hits=136 fires=1918 n=158 P=0.070907 R=0.860759 FPR=0.02944773 P_at_1/384=0.070907
+B->crossC L0 n122:⏎ cut>=0.939562352 fit=301/319/320 test hits=118 fires=202 n=158 P=0.584158 R=0.746835 FPR=0.00138811 P_at_1/384=0.584158
+B->crossC frozen transfer=0/4 candidates (0/256 units) prior-only=0/4
+crossC independent within-prefix shuffle seed=183759001 real strict=0/256
+crossC plant r=0.08 eligible=384/384 strict=384/384 wrong=0 half-cut=384/384
+crossC within-prefix label shuffle plant r=0.08 strict=0/384
+crossC plant r=0.20 eligible=384/384 strict=0/384 wrong=0 half-cut=384/384
+crossC sensor ledger all columns 768/768
+crossB->crossC: no training candidates, not a transfer rate.
+A/B class agreement=225/256
+B/C class agreement=245/256
+crossB/crossC class agreement=233/256
+fresh natural poems=744 positions=59520
+Stock seeded poems verified 1009 disjoint seeds; table rows checked: census 1792 cuts 1792
+Ritual poem verified against stock seed 20261225, excluded.
+Decision by registered criteria: REPLICATED (fixed rule only); no gate or control failure.
+POST weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+POST target registration sha256 a53e3e7e71fa6d86b7bc840e3bb16b100c0ae5b816a0139db9d6aa7fdc54a71a
+POST audit registration sha256 a046fcf9a5ec51fdc80b529137de645d67369dc287863aa2510da5b1c0132dc1
+Digest snapshot matched before/after: 41 files; elapsed seconds 148.47
+INDEPENDENT COMPUTATION AND RECEIPTS PASS

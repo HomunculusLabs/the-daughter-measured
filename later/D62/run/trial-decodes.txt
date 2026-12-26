@@ -1,0 +1,30 @@
+Trial decodes, 2026-12-25 11:56 to 12:10 EST, before or between runs of transcribe.py. Copied by hand from the terminal; no JSON was
+kept. Same recogniser (whisper.cpp 1.8.7, -mc 0, beam 5), but fed the original file, so whisper.cpp did the conversion to 16 kHz itself.
+They are not in the tally of compare.py.
+
+one-or-two.mp3, en and auto (detected en, p = 0.982993), large-v3-turbo
+  Or one one or two you will say it one and one and one more one and one make more than two love love you my love my love.
+voice-19-seconds.mp3, auto (detected en, p = 0.674179) and en
+  The End
+voice-19-seconds.mp3, zh
+  作词 : 李宗盛
+cafe-duet__30CaIl.mp3, auto (detected zh, p = 0.866856) and zh, the same text
+  0:00  吹花来 吹远天地来
+  0:14  春来春去的爱 花愿我开的恨
+  0:35  一轉眼圍 已盡在白毛裡 春風中停 變時停
+  1:05  优优独播剧场——YoYo Television Series Exclusive
+cafe-duet__30CaIl.mp3, en
+  0:00  T'wai wa l'ai t'wai wa yuen tiin di hai di hai
+  0:13  T'wai wa l'ai t'wai wa yuen tiin di hai
+  0:23  I want to be my heart. I want to be my heart. I want to be my heart. I want to be my heart.
+  0:53  To, to, to, to, to, to, to, to, to, to, to.
+copy-early.wav, auto (detected en, p = 0.865209) and en
+  .
+copy-early.wav, zh
+  优优独播剧场——YoYo Television Series Exclusive
+the-sky-long.mp3, zh, large-v3-turbo-q8_0 and large-v3-turbo, the same text
+  0:00  中文字幕志愿者 李宗盛
+  0:30  优优独播剧场——YoYo Television Series Exclusive
+  1:00  优优独播剧场——YoYo Television Series Exclusive
+
+What they add: the same recogniser on the same sound gave other words for the Café duet once the conversion to 16 kHz differed a little.

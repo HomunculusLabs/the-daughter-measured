@@ -1,0 +1,9 @@
+# D63-brief-v audit journal
+
+2026-12-25 EST: read required context before PREREG; the headline numbers were already in the queue and STATE. The writer was assigned an editorial backfill, not new model measurements. Verification uses canonical generation and an independent folded-bilinear reader (generate.py and rerun.py), with an explicitly separate replay of the archived non-writing class for its stock-match gate (probe.py). No measurement uses that class. The only warning from the model environment at generation was Torch reporting that NumPy is absent; the code uses Torch and the standard library and the canonical corpus hash matched. No installation attempted.
+
+2026-12-25 EST: my first audit.cjs pass parsed the start of a six-place parenthetical redraw as a second four-place table cell. Restricted the signed four-place cell regex to complete decimals; all source/table checks then passed. No change of measurements, test or decision rule. No source files edited.
+
+2026-12-25 EST: the first independent rerun reached both replicated phases and D50 target counts, then errored entering the verifier-only bootstrap because PyTorch disallows subtraction of a boolean tensor (rerun.py, CH hit differences). Cast both binary arrays to double instead of only the first. No result, selection or threshold changed. First log retained separately; rerunning in full.
+
+2026-12-25 EST: second rerun matched those results and reached the final integrity check after the diagnostics. My D50 target-side comparison had reused the name `start` (initial weight file hash) for the preceding token position, invalidating the comparison to the post-run hash. The external sha256sum still matched. Renamed that index to `previous` and made the post-run hash and tensor checks separate assertions, including the pinned digest. Retained the second log and reran in full; no measurement changed.

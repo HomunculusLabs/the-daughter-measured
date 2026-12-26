@@ -1,0 +1,176 @@
+D38-reread-v 2026-12-25: independent checks of 20261225-burn-D38-reread; source 20261224-wave4-D38
+verifier prereg fb6675381b0fd63dcc9f825a46caf375e35285adc5b15d472516bcddb51913ca script 1dc20d6aec0b30d223f981406a244da150f108ea1b95603e1b29b2045aa82b20
+weights initial 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261225-burn-D38-reread output.txt 51e72730e0d5b35da0bfc87ba4344365e9f2902ee0b02bc931d75a458795cbc0
+20261225-burn-D38-reread brief.md d0bddfae1efaf7f3a641c29457126bb54a0dc16fc662b071ef8ce9e7ec29f15e
+20261225-burn-D38-reread index_line.txt c1d435045b1dcd4124ccc5ff77a26e1d11ca343df8afca0cfe4171d39f479887
+20261225-burn-D38-reread PREREG.md 64bdaed78ad8e9acbbf2cc66fb7468b036cc84349d629855e91f251ca9792ff5
+20261225-burn-D38-reread marks-locked.sha256 f4b8a0349a1532ed922a3dd8b00b01481074bf0a0895208b0d6c539c68732e14
+20261225-burn-D38-reread setup.json d891a905ae2224df5b2aeba624c98a6e80b4f3486f641ed04e84681bf807228c
+20261225-burn-D38-reread key.json 84a784810b2053304c92fd7cdc11ca97d115f30597f92df217c597e01e0d13fc
+20261225-burn-D38-reread paired.tsv 1edbc655c011e808ccd70bca159c39d647a28d05a5d2c1378cd4c7eafbfde02e
+20261225-burn-D38-reread confidence.json cdf1f3a6ece2d56a246de07e61055398435450b6dd5f61c83a7bcb5a39f7feaf
+20261225-burn-D38-reread poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+20261225-burn-D38-reread analyze.py 50f846aff8361338accc887feda110473acd25773136dd590b2d489c9c56ebc4
+20261224-wave4-D38 output.txt a4d033dc196baa1b9705e4059c2b132da92a883ac8e8a9eff1acd2d94be8dc4c
+mtime 2026-12-25T20:19:09.062365-05:00 PREREG.md
+mtime 2026-12-25T20:23:59.036767-05:00 setup.json
+mtime 2026-12-25T20:24:40.444953-05:00 S001.marks
+mtime 2026-12-25T20:25:28.748383-05:00 S241.marks
+mtime 2026-12-25T20:25:48.356343-05:00 S361.marks
+mtime 2026-12-25T20:26:07.179039-05:00 S481.marks
+mtime 2026-12-25T20:26:57.249137-05:00 P001.marks
+mtime 2026-12-25T20:27:29.314199-05:00 P051.marks
+mtime 2026-12-25T20:27:50.348798-05:00 P101.marks
+mtime 2026-12-25T20:28:20.804684-05:00 P151.marks
+mtime 2026-12-25T20:28:44.792780-05:00 P201.marks
+mtime 2026-12-25T20:29:09.146759-05:00 P251.marks
+mtime 2026-12-25T20:29:38.162687-05:00 P301.marks
+mtime 2026-12-25T20:30:02.914387-05:00 P361.marks
+mtime 2026-12-25T20:31:20.310035-05:00 S121.marks
+mtime 2026-12-25T20:31:22.503621-05:00 S601.marks
+mtime 2026-12-25T20:32:53.397069-05:00 marks-locked.sha256
+mtime 2026-12-25T20:33:15.717564-05:00 unblind.py
+mtime 2026-12-25T20:35:20.569551-05:00 confidence.json
+mtime 2026-12-25T20:42:57.965657-05:00 output.txt
+mtime 2026-12-25T20:45:01.532584-05:00 brief.md
+key access timestamp on inspection 2026-12-25T20:34:01.916434-05:00 not a proof of no earlier read
+PASS seal entries 20 marks files 14 source pins 11 D38 grades/sheets/guesses in original dated log. Last pre-lock files S121/S601 match reported anchor edits.
+sheet 1 re-render bytes identical; shown 418 D24 30 main rows 388 expanded 400 seeds 80 390001 390080
+sheet 2 re-render bytes identical; shown 399 D24 0 main rows 399 expanded 500 seeds 100 391003 391173
+sheet 3 re-render bytes identical; shown 322 D24 0 main rows 322 expanded 360 seeds 120 392001 392189
+D38 item level match by displayed text 1139/1139 no duplicated displayed text
+PASS text join independently recreates key: all 1139 displays/anchors, 721 stanzas, 418 poems; minimum same-seed intervening entries 20
+seal-era corrected tokens: [('S179', '0s好的'), ('S619', '1h我聽'), ('S711', '0s好的')]
+S646 Opus 2 - Astra 2 - 一花一愛。一花一歲。一花一生。愛你。我愛你。
+S21 Opus 2 - Astra 1 h 有聲。一時就思君。何處欲開。
+CPU stock model. Threads 1 nice 15 prompt ~ temperature 0.85, 80 characters. 0 off; 0.25 0.5 0.75 1 stock endpoint.
+PASS causal multinomial replay of all saved trajectories, incl D24 plants, by sheet (0 = plants) {0: 30, 1: 400, 2: 500, 3: 360} 1290 poems; 103200 steps
+PASS independent stock geometric mean after ~, untempered; rows 721 max absolute score delta 1.1102230246251565e-16
+PASS saved ritual seed 20261225 verified in memory. Weights after replay: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS paired.tsv: all fields except selected (checked in analyze.py). No author modules run.
+independent.json d4d3de816aade83cc19929de0191eb0295b9835ebfc188ee2163ddc17ea7064b
+
+verifier stats script 7d4af26e71e0e998f5adfc50a8eeea15ba9c5a693d56f8d5051051ed2ae9adc1 CPU threads 1 draws 10000 95% intervals; original seed sequence, order statistics 251 and 9750
+brief.md L2 -> source output lines 1 : 1
+brief.md L4 -> source output lines 1 : 38
+brief.md L8 -> source output lines 1,273 : 4/6 20261224 4 38
+brief.md L10 -> source output lines 1,10,26,27,30,32 : 20 1139 721 418 30 24 256 1139/1139 38
+brief.md L12 -> source output lines 2,4,30 : 0 1 2 95% 10,000 1260
+brief.md L16 -> source output lines 59,61 : 245/388 0.387 0.290 0.484 228/388 115/388
+brief.md L17 -> source output lines 121,123 : 274/399 0.614 0.553 0.669 188/399 128/399
+brief.md L18 -> source output lines 201,203 : 192/322 0.500 0.432 0.565 162/322 99/322
+brief.md L19 -> source output lines 1,47,49 : 24 20/30 0.509 0.268 0.738 19/30 11/30
+brief.md L21 -> source output lines 4,5,58,60,63,64,65,125,203,207 : 0.40 10,000 120 7 149/153 1/322 0.455 0.508
+brief.md L23 -> source output lines 85,86,87,88,89 : 0 0.25 0.5 0.75 1
+brief.md L25 -> source output lines 68 : 80 51 45 45 45 46
+brief.md L26 -> source output lines 84 : 80 27 25 26 20 19
+brief.md L27 -> source output lines 130 : 100 58 54 39 41 38
+brief.md L28 -> source output lines 146 : 100 31 41 31 30 23
+brief.md L29 -> source output lines 210 : 120 64 65 53
+brief.md L30 -> source output lines 220 : 120 38 43 33
+brief.md L32 -> source output lines 2 : 2
+brief.md L34 -> source output lines 136,152,160 : -0.256 -0.424 -0.092 -0.296 -0.464 -0.132 +0.040 -0.100 +0.176
+brief.md L35 -> source output lines 74,90,98,271 : -0.160 -0.300 -0.025 -0.070 -0.210 +0.070 -0.090 -0.220 +0.035 38 3 38
+brief.md L36 -> source output lines 90,152 : -0.105 -0.215 +0.005 -0.108 -0.224 +0.004
+brief.md L38 -> source output lines 1,93,155,156,217,227 : -0.042 -0.142 +0.058 -0.057 -0.193 +0.080 38 0.25 +0.100 -0.050 +0.250 0.7007 0.25 0.5 0.25 +0.142 -0.008 +0.300 +0.083 -0.058 +0.225
+brief.md L40 -> source output lines 5,168,233,236,239,241,243,244 : 84/120 98/240 61/120 53/240 0.10 +0.173 -0.004 -0.102 +0.090 60/120 53/240 93/165 63/335 28/60 44/177
+brief.md L46 -> source output lines 72,88,109,114,136,152,190,195 : -0.180 -0.100 0.75 -0.244 -0.256 -0.264 -0.296
+brief.md L48 -> source output lines 279,289 : 646 2 21 2 1
+brief.md L50 -> source output lines 3,34,104,184 : 69.5/80 73.5/100 38 0.85 80 10 30
+Literal number checks in relevant sections brief.md 174 missing 0
+index_line.txt L1 -> source output lines 1,10,59,90,121,152,239,273 : 38 4/6 1139 0.614 0.387 -0.256 -0.160 60/120 53/240
+Literal number checks in relevant sections index_line.txt 9 missing 0
+PASS file structure. Next: independent contextual recomputation. No source numbers used as estimates.
+A sheet 0 shown 30 seeds 30 Opus rows Astra cols [[2, 0, 0], [2, 7, 0], [1, 7, 11]]
+exact 20/30 kappa +0.509 [+0.268, +0.738] max 0.509 good Opus 19/30 Astra 11/30 0<->2 1 Astra higher 0/30 fault agreement 10/11
+identity 1.0 shuffles >=0.40 21/10000 null -0.000 [-0.205, +0.241]
+A sheet 1 shown 388 seeds 80 Opus rows Astra cols [[5, 1, 0], [15, 132, 7], [0, 120, 108]]
+exact 245/388 kappa +0.387 [+0.290, +0.484] max 0.455 good Opus 228/388 Astra 115/388 0<->2 0 Astra higher 8/388 fault agreement 149/153
+identity 1.0 shuffles >=0.40 0/10000 null +0.000 [-0.076, +0.078]
+B sheet 1 opus dial [0.0, 0.25, 0.5, 0.75, 1.0] good [51, 45, 45, 45, 46] of 80
+slope -0.070 [-0.210, +0.070] good-share slope -0.050 [-0.180, +0.075] 80% rough detectable 0.199
+middle minus 0 and 1 -0.071 [-0.154, +0.012] +0.017 [-0.100, +0.137]
+0.25 vs 0 -0.075 [-0.175, +0.025] vs 1 +0.012 [-0.125, +0.162] p 0.2107 1.0000 Holm 1.0000 (exact Holm 1.0000)
+0.5 vs 0 -0.062 [-0.150, +0.037] vs 1 +0.025 [-0.113, +0.175] p 0.3009 0.8630 Holm 1.0000 (exact Holm 1.0000)
+0.75 vs 0 -0.075 [-0.200, +0.050] vs 1 +0.012 [-0.100, +0.125] p 0.3261 1.0000 Holm 1.0000 (exact Holm 1.0000)
+opus r flags by arm [0, 0, 0, 2, 7] points lost [0, 0, 0, 2, 9] slope -0.100 [-0.180, -0.030]
+opus s flags by arm [29, 35, 35, 33, 27] points lost [30, 36, 35, 34, 28] slope +0.030 [-0.090, +0.145]
+opus h flags by arm [0, 0, 0, 0, 0] points lost [0, 0, 0, 0, 0] slope +0.000 [+0.000, +0.000]
+B sheet 1 astra dial [0.0, 0.25, 0.5, 0.75, 1.0] good [27, 25, 26, 20, 19] of 80
+slope -0.160 [-0.300, -0.025] good-share slope -0.105 [-0.215, +0.005] 80% rough detectable 0.196
+middle minus 0 and 1 -0.042 [-0.142, +0.058] +0.121 [+0.004, +0.238]
+0.25 vs 0 -0.025 [-0.150, +0.100] vs 1 +0.137 [-0.012, +0.288] p 0.8524 0.1082 Holm 1.0000 (exact Holm 1.0000)
+0.5 vs 0 +0.000 [-0.113, +0.113] vs 1 +0.163 [+0.012, +0.312] p 1.0000 0.0494 Holm 1.0000 (exact Holm 1.0000)
+0.75 vs 0 -0.100 [-0.238, +0.037] vs 1 +0.062 [-0.050, +0.188] p 0.2132 0.3967 Holm 1.0000 (exact Holm 1.0000)
+astra r flags by arm [0, 0, 0, 5, 11] points lost [0, 0, 0, 6, 15] slope -0.180 [-0.290, -0.085]
+astra s flags by arm [50, 55, 53, 49, 50] points lost [53, 58, 55, 52, 54] slope +0.020 [-0.115, +0.150]
+astra h flags by arm [3, 0, 1, 6, 0] points lost [3, 0, 1, 6, 0] slope +0.000 [-0.030, +0.030]
+Astra minus Opus marks -0.090 [-0.220, +0.035]
+Astra minus Opus good -0.055 [-0.185, +0.070]
+verification-only sweet rule controls: reassigned real grades center-high True flat False
+sheet 1 Opus guess last > first (half ties) 66.0/80 ties 18
+sheet 1 repeat bigram excess last > first (half ties) 69.5/80 ties 3
+A sheet 2 shown 399 seeds 100 Opus rows Astra cols [[58, 3, 0], [42, 98, 10], [1, 69, 118]]
+exact 274/399 kappa +0.614 [+0.553, +0.669] max 0.694 good Opus 188/399 Astra 128/399 0<->2 1 Astra higher 13/399 fault agreement 183/201
+identity 1.0 shuffles >=0.40 0/10000 null -0.000 [-0.072, +0.075]
+B sheet 2 opus dial [0.0, 0.25, 0.5, 0.75, 1.0] good [58, 54, 39, 41, 38] of 100
+slope -0.296 [-0.464, -0.132] good-share slope -0.212 [-0.324, -0.100] 80% rough detectable 0.235
+middle minus 0 and 1 -0.193 [-0.330, -0.053] +0.067 [-0.060, +0.200]
+0.25 vs 0 -0.020 [-0.160, +0.120] vs 1 +0.240 [+0.070, +0.410] p 0.8863 0.0072 Holm 1.0000 (exact Holm 1.0000)
+0.5 vs 0 -0.320 [-0.510, -0.140] vs 1 -0.060 [-0.220, +0.100] p 0.0020 0.5497 Holm 1.0000 (exact Holm 1.0000)
+0.75 vs 0 -0.240 [-0.410, -0.070] vs 1 +0.020 [-0.130, +0.170] p 0.0101 0.8973 Holm 1.0000 (exact Holm 1.0000)
+opus r flags by arm [0, 0, 0, 1, 2] points lost [0, 0, 0, 1, 2] slope -0.020 [-0.052, +0.000]
+opus s flags by arm [41, 46, 60, 57, 58] points lost [52, 55, 84, 75, 75] slope -0.264 [-0.436, -0.100]
+opus h flags by arm [1, 0, 1, 1, 2] points lost [1, 0, 1, 1, 2] slope -0.012 [-0.048, +0.016]
+B sheet 2 astra dial [0.0, 0.25, 0.5, 0.75, 1.0] good [31, 41, 31, 30, 23] of 100
+slope -0.256 [-0.424, -0.092] good-share slope -0.108 [-0.224, +0.004] 80% rough detectable 0.239
+middle minus 0 and 1 -0.057 [-0.193, +0.080] +0.153 [+0.013, +0.290]
+0.25 vs 0 +0.100 [-0.050, +0.250] vs 1 +0.310 [+0.140, +0.480] p 0.2336 0.0010 Holm 0.7007 (exact Holm 0.6908)
+0.5 vs 0 -0.150 [-0.330, +0.030] vs 1 +0.060 [-0.110, +0.230] p 0.1337 0.5524 Holm 0.7059 (exact Holm 0.7024)
+0.75 vs 0 -0.120 [-0.300, +0.060] vs 1 +0.090 [-0.080, +0.260] p 0.2331 0.3530 Holm 0.7059 (exact Holm 0.7024)
+astra r flags by arm [0, 1, 1, 1, 1] points lost [0, 2, 1, 2, 2] slope -0.016 [-0.056, +0.016]
+astra s flags by arm [58, 47, 62, 59, 65] points lost [76, 64, 95, 87, 95] slope -0.244 [-0.432, -0.056]
+astra h flags by arm [11, 11, 6, 10, 11] points lost [11, 11, 6, 10, 11] slope +0.004 [-0.084, +0.092]
+Astra minus Opus marks +0.040 [-0.100, +0.176]
+Astra minus Opus good +0.104 [-0.012, +0.216]
+verification-only sweet rule controls: reassigned real grades center-high True flat False
+sheet 2 Opus guess last > first (half ties) 69.0/100 ties 30
+sheet 2 repeat bigram excess last > first (half ties) 73.5/100 ties 23
+C sheet 2 PASS no ties, all selected TSV cells, floor per setting 33 smallest observed cutoff gap 0.00025250945340769826
+opus top 123/165 vs rest 107/335 gain +0.426 [+0.320, +0.527]
+astra top 93/165 vs rest 63/335 gain +0.376 [+0.260, +0.488]
+both top 89/165 vs rest 56/335 gain +0.372 [+0.260, +0.482]
+both without 愛你 top 49/91
+both without 愛你 rest 45/248
+difference in gains -0.050 [-0.152, +0.048]
+verification-only Astra null, seed vector shuffle: mean/band -0.000 [-0.095, +0.104] as high as observed 0/10000
+verification-only main gain SE 0.0581
+A sheet 3 shown 322 seeds 120 Opus rows Astra cols [[24, 0, 0], [65, 70, 1], [1, 63, 98]]
+exact 192/322 kappa +0.500 [+0.432, +0.565] max 0.508 good Opus 162/322 Astra 99/322 0<->2 1 Astra higher 1/322 fault agreement 153/159
+identity 1.0 shuffles >=0.40 0/10000 null -0.000 [-0.073, +0.072]
+B sheet 3 opus dial [0.0, 0.25, 0.5] good [64, 65, 53] of 120
+slope -0.133 [-0.467, +0.200] good-share slope -0.183 [-0.433, +0.083] 80% rough detectable 0.466
+extension step +0.083 [-0.058, +0.225]
+B sheet 3 astra dial [0.0, 0.25, 0.5] good [38, 43, 33] of 120
+slope -0.200 [-0.567, +0.167] good-share slope -0.083 [-0.300, +0.133] 80% rough detectable 0.525
+extension step +0.142 [-0.008, +0.300]
+Astra minus Opus marks -0.067 [-0.300, +0.167]
+Astra minus Opus good +0.100 [-0.100, +0.300]
+sheet 3 Opus guess last > first (half ties) 76.5/120 ties 61
+sheet 3 repeat bigram excess last > first (half ties) 80.0/120 ties 32
+C sheet 3 PASS no ties, all selected TSV cells, floor per setting 40 smallest observed cutoff gap 9.041857457786628e-06
+opus top 84/120 vs rest 98/240 gain +0.292 [+0.174, +0.408]
+astra top 61/120 vs rest 53/240 gain +0.287 [+0.173, +0.401]
+both top 60/120 vs rest 53/240 gain +0.279 [+0.165, +0.393]
+both without 愛你 top 28/60
+both without 愛你 rest 44/177
+difference in gains -0.004 [-0.102, +0.090]
+verification-only Astra null, seed vector shuffle: mean/band +0.001 [-0.113, +0.112] as high as observed 0/10000
+verification-only extension gain SE 0.0581
+expanded matched cells 1260 controls excluded; intervals resample whole seeds, not cells
+A poem, A stanza, B stanza negative, B poem unresolved, B neither sweet, C extension: [False, True, True, False, True, True]
+D38 P3 under reread True reread result PARTIALLY 4/6
+PASS contextual checks of source output: 273 fragments across 145 lines. Literal and semantic audit in addition to reconstruction.
+weight hash end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+ALL INDEPENDENT TESTS PASS

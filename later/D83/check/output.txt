@@ -1,0 +1,383 @@
+D83-v verification of 20261225-burn-D83 | default refrain | 2026-12-25 EST
+campaign command prefix dispatcher/dpy; CPU threads=1; SHA-256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+unchanged D83 PREREG.md 30229542d68491fafe0eead02b1f73a6fa21f238ae7589fe98d9563cf5edfe46
+unchanged D83 analyze.py cbe9959623b613b984fb801dbaac28a8bd3b8358a26dfb9133fa6fb9b2f18fea
+unchanged D83 circuit.py 4e87a128b4281640223d11103c996220f62d92766b993976b72cbd05519f8fd9
+unchanged D83 pages.py dfc01c1f0f125a810c4608f7f8c4f344b65b91ced405d5a57ad8098c2ab0fe76
+unchanged D83 focus83.py ccd68c08430c397cd4a8a9164e906bc6eafa5b6820e4fe6adc860d2b810a1c6c
+unchanged D83 extras.py 70727ea74e10fd7d2ce27c4d563a61cfb2bd7802fb4132ad787597880308ad25
+unchanged D83 stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d
+unchanged D83 output.txt 41881e3e8c6c3a896f6952c1b40e4934c657711b7552a167aa1bc99a7788fa5f
+unchanged D83 brief.md 857e18c553985d047a4aace0d4c6aec15b4f0ca2597872c9df3cb2e3b7f74943
+unchanged D83 index_line.txt fb99835f316535277d063256e583f0481cd6cb0f55b0eac67cc20424c0d4fbf4
+D83 locked prefix 910864110a504b3d976a67591ea829bf49f6c30d6bea12250fbcaa96dd879db9 first notes 51c5a8bace4952c4b21c0cba4295fd1964e32f36141eb39ea24fc484e5debac9 final 30229542d68491fafe0eead02b1f73a6fa21f238ae7589fe98d9563cf5edfe46
+Original output.txt = main.log + focus.log + extras.log including dividers, identical byte for byte. Locked protocol digest agrees at census stop and all start/end stamps.
+Stop before scores: GATE D17 census fp32 reconstruction maxerr=2.38e-07
+D83 notes: first gate corrected the arithmetic of D17 X1 (analyze.py:481-483); second note after A/C/E and before focus identifies D26 off level (analyze.py:622-630), cue cut, extra control and post hoc probes. No changed decision rule seen. Local logs do not independently timestamp a pre-generation freeze.
+Tag gloss check D15 themes.tsv:
+3	you (the addressee)
+10	love and tenderness
+11	liking and wanting
+79	verbs done to someone or something
+81	say, know, think, hope that ...
+D30/output.txt:
+4. vgel's line ~花兒明年我唱千年，愛你。愛你。愛[你]: V 26.20%, copies 13.77% and 40.66%, P 80.63% (published: 26.20%, 13.77% and 40.66%, 80.63%)
+   new there: B 56.97%, floor 60.89%, effect +19.74 points, copy share 0.675
+
+=== Report-by-report numeric audit (D83 output line numbers) ===
+brief.md 2 => 341 : 1 | assignment frontmatter
+brief.md 3 => 341 : 83 | assignment D83
+brief.md 4 => 341 : 20261225 83 | run label
+brief.md 6 => 341 : 83 | assignment D83
+brief.md 8 => 258,298 : 0 0 | D focus83.py:115-154, role rerun
+brief.md 12 => 343,344,345 : 4 5 | extras.py:11-19 and recomputed votes
+brief.md 14 => 3,20,21 : 2048 83000001 83002048 80 0.85 161792 4421 2000 95% | pages.py:15-16, analyze.py:19-28,83-88
+brief.md 22 => 122 : 2.250753 0.626575 1.418320 | analyze.py:177-184 intact
+brief.md 23 => 123 : 2.253008 0.770306 1.735505 | analyze.py:169-184 lookup
+brief.md 24 => 124 : 0.262232 0.148945 0.040984 | analyze.py:185-201 counts
+brief.md 25 => 125 : 2.032052 0.098170 0.172681 | analyze.py:201 cards
+brief.md 26 => 126 : 2.830710 0.313129 0.853855 | analyze.py:202 own
+brief.md 28 => 115,116,117,119,164 : 1 384 3 0.50 1.229391 1.215554 1.243705 0.639392 44 0.046713 0.099685 | analyze.py:169-175, focus83.py:42-46
+brief.md 30 => 234,235 : 0.053995 0.393248 | focus83.py:64-70 target only
+brief.md 32 => 32,42 : +4.297781 +3.714214 +2.425056 -0.280236 +1.349025 +0.114417 +1.241850 | circuit.py:96-100, analyze.py:97-103,127-131
+brief.md 36 => 160,176,183,185,230,342 : 10 11 0.037919 0.036753 0.039112 0.588656 17 45 0.10 79 0.065727 79 81 0.131179 | focus83.py:12-22,48-63; rank conservative
+brief.md 38 => 169,170,171,238 : 0.437175 0.482427 0.616073 3 0.372542 | focus83.py:18-22,51-54,64-70
+brief.md 42 => 107,108,122,142,143,146,148,341 : 0 1 1.518796 1.592113 0 0 1.218525 2.250753 1.999039 0.626575 0.609606 2.686057 1.640977 0.169263 0.068408 | analyze.py:164-167,177-181,222-226; compare starts with weighted completions as well
+brief.md 46 => 244,252 : 631 559 72 0.831749 0.151498 0.584300 | focus83.py:156-164,134-138
+brief.md 48 => 252,258,269,282 : 0 0 0.824711 0.231680 0 0 0.938142 0.936727 0.939490 0.680251 | focus83.py:121-138,151-152; bits in printed order
+brief.md 50 => 292,298,309 : 0.738466 0.264917 0 0 0.903020 0.900686 0.905150 0.473549 0.715337 | focus83.py:73-79,121-154
+brief.md 52 => 253,254,255,263,264,265,266 : 0.968212 0.488569 0.453459 0.057972 0.770957 0.806501 0.009386 | focus83.py:89-93,136-150; separate games
+brief.md 56 => 20,89,90,91,92,94,95 : 1.460024 1.448242 1.736977 1.565290 1.875886 0.293775 0.415862 0.122087 0.706424 0.685362 0.725303 0.828955 0.779880 0.882775 | analyze.py:148-163; sampler after merger, mask and temperature (pages.py:30-33)
+brief.md 58 => 44,45,46,47,50,54,71 : 0.247195 0.416547 0.421905 1.178738 0.815707 0.111779 0.174260 0.076992 | analyze.py:109-114,133-141; raw, per original page
+brief.md 62 => 349,350,351,354,377,383 : 0.680936 0.702609 0.557213 0.120990 0.583430 0.226907 | extras.py:25-28,59-76; positive cost quotes negative on-minus-off
+brief.md 64 => 4,5,6,8,17,18 : 1.39e-15 30 0.608923 17 32 | analyze.py:32-81; reported original implementation gate not verifier maxerr
+brief.md 68 => 258,298 : 0 0 | focus83.py:134-151
+brief.md occurrences 154 distinct numeric tokens 133 all found in matched rows
+index_line.txt 1 => 341,343,115,117,230,258,298,94 : 83 4 5 0.770306 0.626575 17 45 0 0 0.938142 0.903020 0.706424 | index composite of registered contrasts
+index_line.txt occurrences 12 distinct numeric tokens 11 all found in matched rows
+TOTAL numeric occurrences 166
+
+=== D83 source excerpts only, not new measurements ===
+O3: D83 source stock ~ 2048 seeds 83000001 83002048 length 80 temp 0.85 sha256 jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d
+O4: GATE stock.generate PASS 83000001
+O5: GATE stock.generate PASS 83001025
+O6: GATE stock.generate PASS 83002048
+O8: GATE D17 X1 census fp32 quotient reconstruction maxerr=0
+O17: D30 poster vocab,copy,total,floor ~花兒明年我唱千年，愛你。愛你。愛 0.262015 0.544325 0.806340 0.608923
+O18: GATE two-stream full vectors vs stock.forward & copy cache incl literal p+愛 (5 pages, 8 lengths) maxerr=1.39e-15
+O20: poems 2048 available starts 161792 natural 愛 4421 actual 愛你 2966 per poem 1.448242 [1.381335, 1.515137]
+O21: boot 95% by poem, 2000 draws; seed halves 1024
+O32: sum +0.267120 -0.131637 +0.448084 +0.583567 bias=+3.714214 total=+4.297781
+O42: sum +1.349025 +0.114417 +1.241850 +2.705292 bias=-0.280236 total=+2.425056
+O44: v v 0.815707 [0.804083, 0.827609]
+O45: v cp 0.111779 [0.106608, 0.117271]
+O46: cp v 0.174260 [0.164890, 0.184041]
+O47: cp cp 0.076992 [0.070492, 0.083851]
+O50: leg 1 no_prior_愛 total=8.702804 targetCopied=0.000000 targetLost=0.247195 net=-0.247195
+O54: leg 1 prior_愛 total=11.357849 targetCopied=0.421905 targetLost=0.416547 net=+0.005358
+O71: 1 1 2.008916 0.586753 1.178738 [1.153286, 1.205071]
+O89: 1 1 2.139564 0.682393 1.460024 [1.426465, 1.494531]
+O90: 1 0 2.139564 0.731593 1.565290 [1.529611, 1.602357]
+O91: 0 1 2.534761 0.685263 1.736977 [1.703567, 1.769677]
+O92: 0 0 2.534761 0.740064 1.875886 [1.839896, 1.912148]
+O94: off-minus-on 0.415862 [0.391296, 0.441543] first 0.293775 [0.271581, 0.316899] second 0.122087 [0.114134, 0.130365] share1 0.706424 [0.685362, 0.725303]
+O95: no-prior contribution / first 0.828955 [0.779880, 0.882775]
+O107: 我 867 0.061731 0.068408 0.836326 0.821943
+O108: 也 924 0.158097 0.169263 0.655093 0.653619
+O115: A. bare 愛→你 floor 0.770306 rank by cue 1 of 384 top cues 愛:0.77031 疼:0.73743 給:0.65055 待:0.47491 教:0.45297 怕:0.41259 尋:0.39304 叫:0.38616 top followers 你:0.77031 我:0.05924 。:0.03554 妳:0.01722 的:0.01712 如:0.00873 著:0.00652 也:0.00632
+O116: A. control number with raw P(你)>=0.50 3 number >=0.80 of natural floor 3
+O117: A. mean natural floor 0.626575 [0.619363, 0.633707] bare/full 1.229391 [1.215554, 1.243705]
+O119: 0.027013 0.046713 0.099685
+O122: intact               2.250753 1.418320 0.630154 0.626575 0.092897 75.5s
+O123: lookup               2.253008 1.735505 0.770306 0.770306 0.075140 75.5s
+O124: no-count             0.262232 0.040984 0.156288 0.148945 0.011362 79.9s
+O125: no-card              2.032052 0.172681 0.084978 0.098170 0.031356 130.5s
+O126: no-own               2.830710 0.853855 0.301640 0.313129 0.088616 175.1s
+O142: no-L0                2.365950 1.518796 0.641939 0.646020 0.082869 302.3s
+O143: no-L1                2.338809 1.592113 0.680737 0.683630 0.086254 323.9s
+O146: no-L0H0              1.999039 1.218525 0.609555 0.609606 0.078640 513.3s
+O148: no-L0MLP             2.686057 1.640977 0.610924 0.625505 0.102767 652.8s
+O160: B. natural 愛; remove from final input only; binary tags [9, 10, 11, 79, 80, 81, 83, 86, 90, 94] pair count 45
+O164: top 疼:44:0.639392 愛:4421:0.626575 訴:12:0.564937 給:490:0.537598 著:102:0.425958 喚:127:0.421577 叫:51:0.400060 教:53:0.371620
+O169: no-own 0.482427 0.080032 0.140423 0.144148 [0.141903, 0.146301]
+O170: no-card 0.437175 0.089562 0.128230 0.189400 [0.185515, 0.193403]
+O171: no-sound 0.616073 0.086066 0.098470 0.010502 [0.010104, 0.010902]
+O176: 79 0.560848 0.069845 0.123952 0.065727 [0.064764, 0.066768]
+O183: (10, 11) 0.588656 0.094640 0.095833 0.037919 [0.036753, 0.039112]
+O185: (79, 81) +0.131179
+O230: VOTES whole B=0 | n=4421 love-loss=+0.037919 rank=17/45
+O234: card 0.053995 -0.572580 +3.528351
+O235: own 0.393248 -0.233327 +1.065428
+O238: 3 0.372542 -0.254032 +1.158376
+O244: D matched subjects: first eligible per poem, pages 631 native 我 559 native 你 72
+O252: 愛 +0.831749 +0.151498 +0.017484 +0.584300 +0.680251 +0.638173 +0.006554 +0.011804 +0.023721 +0.308466 +0.039436 +0.332350
+O253: 疼 +0.852219 +0.081262 +0.031507 +0.698129 +0.770957 +0.733463 +0.000036 +0.013594 +0.023864 +0.334424 +0.053456 +0.383077
+O254: 月 +0.011113 +0.001726 +0.002730 +0.014593 +0.009386 +0.008734 -0.000719 +0.000918 +0.000454 +0.004312 -0.000131 +0.005205
+O255: 給 +0.872781 +0.066280 +0.044535 +0.815825 +0.806501 +0.769490 +0.003882 +0.013612 +0.019517 +0.338084 +0.065127 +0.403290
+O258: L0H0 0.638173 [0.633434, 0.642593] 0.938142 [0.936727, 0.939490] +0.673213 +0.600070 +0.043808 +0.679788 +4.803373
+O263: tags2/3 0.308466 [0.306475, 0.310325] 0.453459 [0.452569, 0.454413] +0.466493 +0.127775 +2.387082
+O264: sound 0.039436 [0.038910, 0.039959] 0.057972 [0.057428, 0.058564] +0.061928 -0.005721 +0.511822
+O265: own 0.332350 [0.329851, 0.334693] 0.488569 [0.487741, 0.489373] +0.487959 +0.154077 +2.371511
+O266: All heads together key/value swap Shapley 你-gap | K | V | V share 0.021624 [0.020360, 0.022932] 0.658627 [0.653081, 0.663874] 0.968212 [0.966177, 0.970194]
+O269: 1000 +0.824711 +0.023597 +3.600161
+O282: 0111 +0.231680 +0.476853 -0.726723
+O292: 愛 +0.738466 +0.264917 +0.029985 +0.415952 +0.473549 +0.427624 +0.009517 +0.018475 +0.017933 +0.218722 +0.038150 +0.216678
+O298: L0H0 0.427624 [0.418687, 0.435971] 0.903020 [0.900686, 0.905150] +0.450420 +0.402966 +0.148635 +0.504939 +3.285601
+O309: 1000 +0.715337 +0.040403 +2.917241
+O341: Run 20261225-burn-D83 D83 | daughter-eim1 | D06 D17 D26 D30 D37 D39 | layers L0 L1
+O342: D83 registered bars: A minimum 0.50, fraction 0.80, top 5%; B minimum 0.10 and top fifth; C strict; D gap 0.30, same leader share >=0.50; E majorities >0.50.
+O343: REGISTERED whole PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+O344: REGISTERED early PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+O345: REGISTERED late PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+O349: all card 0.557213 0.146798 0.042879 +1.333888 1
+O350: all own 0.120990 0.046741 0.234866 +0.951073 2
+O351: card all 0.680936 0.064610 0.055559 +2.355099 1
+O354: own all 0.702609 0.081935 0.037490 +2.148875 1
+O377: No-own copies raw: both-vocab 0.345941 [0.341889, 0.349907] both-copy 0.190338 [0.175894, 0.205034] at least one copy 0.484511 [0.458218, 0.510548] copy-involved share 0.583430 [0.570125, 0.596329]
+O383: No-own pointer effect (on minus off) raw pair -0.023403 [-0.044770, -0.001971] sampler pair -0.226907 [-0.258507, -0.194919]
+
+=== D83-v independent execution logs ===
+audit_model.py 2f0313c29f5907c91d783f98d67d9a08c18debbab38dfafba50ba270906d6f25 model.log c9bca7b67c8abe692a5c9166e74b8757266a7770c1f33afd1d31bfa6226e3ce5
+START audit_model.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 0.0s
+dpy CPU threads 1 nice 15 dtype torch.float64
+D83 bare ~ 2048 pages 80 draws 0.85 seeds 83000001 83002048; bootstrap 2000 whole-poem 95% percentile; halves 1024
+starts 161792 natural 4421 observed 2966 per page 1.448242
+independent generate PASS 83000001
+independent generate PASS 83000045
+independent generate PASS 83000222
+independent generate PASS 83000612
+independent generate PASS 83001025
+independent generate PASS 83001358
+independent generate PASS 83001903
+independent generate PASS 83002048
+ritual 20261225 matches stock
+D17 recovered total 57330 ~ 1689 round after div maxerr 0.0 double division maxerr 2.38e-07
+D30 vocabulary, copy, total, floor 0.262015 0.544325 0.806340 0.608923
+A bare 你 0.770306 rank by cue 1 of 384 order 愛疼給待 P>=0.50 3 favorite 你
+A count-only raw 愛,你,pairs 0.027013 0.046713 0.099685
+X1 all all 0.770306
+X1 all card 0.557213
+X1 all own 0.120990
+X1 card all 0.680936
+X1 card card 0.478154
+X1 card own 0.105936
+X1 own all 0.702609
+X1 own card 0.484954
+X1 own own 0.117825
+floor lookup starts/pairs/weighted b/natural b 2.253008 1.735505 0.770306 0.770306 11.7s
+starting arm intact 11.7s
+floor intact starts/pairs/weighted b/natural b 2.250753 1.418320 0.630154 0.626575 78.3s
+stock.forward/cache & literal forced 愛 on 6 pages x 8 lengths, all natural twin states, maxerr 1.58e-15
+floor no-count starts/pairs/weighted b/natural b 0.262232 0.040984 0.156288 0.148945 78.3s
+leg 1 ledger output tags sound own bias total +0.267120 -0.131637 +0.448084 +3.714214 +4.297781
+leg 2 ledger output tags sound own bias total +1.349025 +0.114417 +1.241850 -0.280236 +2.425056
+A natural 疼 44 0.639392
+A natural 愛 4421 0.626575
+A natural 訴 12 0.564937
+A natural 給 490 0.537598
+A floor 0.626575 [0.619363, 0.633707] bare/full 1.229391 [1.215554, 1.243705]
+raw p(愛) after 也 0.169263
+raw p(愛) after 我 0.068408
+output 你 removal card 0.053995
+output 你 removal own 0.393248
+output 你 removal 3 0.372542
+output 你 removal 5 0.516685
+output 你 removal 66 0.536648
+output 你 removal 84 0.523755
+output 你 removal 94 0.526860
+A whole bare/full 1.229391
+A early bare/full 1.224948
+A late bare/full 1.233988
+path vocab vocab 0.815707
+path vocab copy 0.111779
+path copy vocab 0.174260
+path copy copy 0.076992
+raw entry displaced and returned no earlier 愛 0.247195 0.000000
+raw entry displaced and returned earlier 愛 0.416547 0.421905
+raw both on, first muted, second muted, both muted 1.178738 1.320871 1.254350 1.418320
+raw gain, entry, completion 0.239582 0.153052 0.086530 entry share 0.638828 [0.611264, 0.662794] before fraction 0.986379 [0.915665, 1.070898]
+sample both on, first muted, second muted, both muted 1.460024 1.736977 1.565290 1.875886
+sample gain, entry, completion 0.415862 0.293775 0.122087 entry share 0.706424 [0.685362, 0.725303] before fraction 0.828955 [0.779880, 0.882775]
+E whole 0.415862 0.706424 0.828955
+E early 0.410148 0.700312 0.814898
+E late 0.421575 0.712370 0.842399
+starting arm no-card 80.0s
+floor no-card starts/pairs/weighted b/natural b 2.032052 0.172681 0.084978 0.098170 145.1s
+starting arm no-own 145.1s
+floor no-own starts/pairs/weighted b/natural b 2.830710 0.853855 0.301640 0.313129 259.9s
+X2 raw copy-involved share, sampler off-minus-on 0.583430 0.226907
+C whole no-count, no-card, no-own starts 0.262232 2.032052 2.830710 natural b 0.148945 0.098170 0.313129 votes {'A': 1, 'E': 1, 'C': 1}
+C early no-count, no-card, no-own starts 0.262406 2.027484 2.842708 natural b 0.150206 0.098017 0.314968 votes {'A': 1, 'E': 1, 'C': 1}
+C late no-count, no-card, no-own starts 0.262057 2.036620 2.818712 natural b 0.147649 0.098326 0.311241 votes {'A': 1, 'E': 1, 'C': 1}
+C margins vs closest alternative 1.769820 [1.762773, 1.776774] 0.050775 [0.048485, 0.053144]
+starting arm L0H0 259.9s
+floor L0H0 starts/pairs/weighted b/natural b 1.999039 1.218525 0.609555 0.609606 334.9s
+starting arm L0MLP 334.9s
+floor L0MLP starts/pairs/weighted b/natural b 2.686057 1.640977 0.610924 0.625505 399.3s
+starting arm L0 399.3s
+floor L0 starts/pairs/weighted b/natural b 2.365950 1.518796 0.641939 0.646020 443.0s
+starting arm L1 443.0s
+floor L1 starts/pairs/weighted b/natural b 2.338809 1.592113 0.680737 0.683630 499.3s
+RESULT {"whole": {"A": 1, "E": 1, "C": 1}, "early": {"A": 1, "E": 1, "C": 1}, "late": {"A": 1, "E": 1, "C": 1}}
+END audit_model.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 499.3s
+audit_focus.py e409210c0e53cc0ac244b3fef2851d207a20c9b0f44ab024b43111ceebd340a4 local.log 34fbe2a1566aaa54631b65d711668eb83c324279caa4306ebae1f0a406f9c4bb
+START audit_focus.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 0.0s
+dpy CPU threads 1 nice 15 dtype torch.float64
+D83 bare ~ 2048 pages 80 draws 0.85 seeds 83000001 83002048; bootstrap 2000 whole-poem 95% percentile; halves 1024
+starts 161792 natural 4421 observed 2966 per page 1.448242
+D first eligible per poem 631 我 559 你 72 subject positions 1 78
+D frame bridge 0 endpoint maxerr 0 vs stock 1.22e-15 88.5s
+D 0 愛 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.831749 0.151498 0.017484 0.584300 0.680251 0.638173 0.006554 0.011804 0.023721
+D 0 疼 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.852219 0.081262 0.031507 0.698129 0.770957 0.733463 0.000036 0.013594 0.023864
+D 0 月 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.011113 0.001726 0.002730 0.014593 0.009386 0.008734 -0.000719 0.000918 0.000454
+D 0 給 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.872781 0.066280 0.044535 0.815825 0.806501 0.769490 0.003882 0.013612 0.019517
+D coalition 0 0000 0.151498 0.584300
+D coalition 0 1000 0.824711 0.023597
+D coalition 0 0100 0.158095 0.583799
+D coalition 0 1100 0.829407 0.022229
+D coalition 0 0010 0.171608 0.558864
+D coalition 0 1010 0.827561 0.021985
+D coalition 0 0110 0.179372 0.557280
+D coalition 0 1110 0.832284 0.020630
+D coalition 0 0001 0.196876 0.509649
+D coalition 0 1001 0.825132 0.019719
+D coalition 0 0101 0.206937 0.506454
+D coalition 0 1101 0.830198 0.018623
+D coalition 0 0011 0.220197 0.481283
+D coalition 0 1011 0.826728 0.018571
+D coalition 0 0111 0.231680 0.476853
+D coalition 0 1111 0.831749 0.017484
+D 0 P你 gap 0.680251 [0.675556, 0.684685] L0H0 share 0.938142 [0.936727, 0.939490] values share 0.968212 [0.966177, 0.970194] subject tag/sound/own 0.453459 0.057972 0.488569
+D whole 0 n 631 leader 0 gap/share 0.680251 0.938142
+D early 0 n 339 leader 0 gap/share 0.681766 0.938677
+D late 0 n 292 leader 0 gap/share 0.678493 0.937519
+D frame bridge 1 endpoint maxerr 0 vs stock 8.88e-16 224.7s
+D 1 愛 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.738466 0.264917 0.029985 0.415952 0.473549 0.427624 0.009517 0.018475 0.017933
+D 1 疼 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.825963 0.200183 0.045533 0.570592 0.625781 0.576596 0.003990 0.018533 0.026662
+D 1 月 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.005154 0.003205 0.003828 0.006438 0.001949 0.001994 -0.000263 0.000158 0.000061
+D 1 給 P你 after 我 / after 你; P我 after 我 / after 你; gap; head effects 0.862244 0.097264 0.067628 0.816889 0.764979 0.728202 0.003773 0.015405 0.017599
+D coalition 1 0000 0.264917 0.415952
+D coalition 1 1000 0.715337 0.040403
+D coalition 1 0100 0.272283 0.418490
+D coalition 1 1100 0.726437 0.039083
+D coalition 1 0010 0.289117 0.391462
+D coalition 1 1010 0.729032 0.036007
+D coalition 1 0110 0.297481 0.393148
+D coalition 1 1110 0.739382 0.034819
+D coalition 1 0001 0.300395 0.357883
+D coalition 1 1001 0.715760 0.034623
+D coalition 1 0101 0.309778 0.359213
+D coalition 1 1101 0.726965 0.033503
+D coalition 1 0011 0.325194 0.333784
+D coalition 1 1011 0.727999 0.030988
+D coalition 1 0111 0.335500 0.334323
+D coalition 1 1111 0.738466 0.029985
+D 1 P你 gap 0.473549 [0.464369, 0.482063] L0H0 share 0.903020 [0.900686, 0.905150] values share 0.882272 [0.879785, 0.884736] subject tag/sound/own 0.461878 0.080561 0.457561
+D whole 1 n 631 leader 0 gap/share 0.473549 0.903020
+D early 1 n 339 leader 0 gap/share 0.478170 0.904391
+D late 1 n 292 leader 0 gap/share 0.468183 0.901394
+D votes {'whole': {'D': 1}, 'early': {'D': 1}, 'late': {'D': 1}} 224.7s
+B active [9, 10, 11, 79, 80, 81, 83, 86, 90, 94] all pairs 45
+B independent current input vs stock, first batch maxerr 1.44e-15 305.5s
+B cut intact mean 0.626575 loss 0.000000 [0.000000, 0.000000]
+B cut own mean 0.482427 loss 0.144148 [0.141903, 0.146301]
+B cut card mean 0.437175 loss 0.189400 [0.185515, 0.193403]
+B cut sound mean 0.616073 loss 0.010502 [0.010104, 0.010902]
+B cut 9 mean 0.629437 loss -0.002862 [-0.003600, -0.002114]
+B cut 10 mean 0.620285 loss 0.006289 [0.005681, 0.006928]
+B cut 11 mean 0.600313 loss 0.026262 [0.025420, 0.027096]
+B cut 79 mean 0.560848 loss 0.065727 [0.064764, 0.066768]
+B cut 80 mean 0.635684 loss -0.009109 [-0.009732, -0.008461]
+B cut 81 mean 0.576338 loss 0.050237 [0.049299, 0.051215]
+B cut 83 mean 0.616637 loss 0.009938 [0.009594, 0.010262]
+B cut 86 mean 0.617900 loss 0.008675 [0.008161, 0.009162]
+B cut 90 mean 0.641813 loss -0.015239 [-0.016129, -0.014324]
+B cut 94 mean 0.624545 loss 0.002030 [0.001531, 0.002532]
+B cut (10, 11) mean 0.588656 loss 0.037919 [0.036753, 0.039112]
+B pair (9, 10) +0.009951
+B pair (9, 11) +0.025959
+B pair (9, 79) +0.058965
+B pair (9, 80) -0.009349
+B pair (9, 81) +0.044352
+B pair (9, 83) +0.007124
+B pair (9, 86) +0.002504
+B pair (9, 90) -0.013162
+B pair (9, 94) +0.002345
+B pair (10, 11) +0.037919
+B pair (10, 79) +0.071930
+B pair (10, 80) -0.005538
+B pair (10, 81) +0.051449
+B pair (10, 83) +0.014306
+B pair (10, 86) +0.012905
+B pair (10, 90) -0.002985
+B pair (10, 94) +0.009548
+B pair (11, 79) +0.099552
+B pair (11, 80) +0.018446
+B pair (11, 81) +0.085012
+B pair (11, 83) +0.035224
+B pair (11, 86) +0.034762
+B pair (11, 90) +0.008540
+B pair (11, 94) +0.027314
+B pair (79, 80) +0.054861
+B pair (79, 81) +0.131179
+B pair (79, 83) +0.075598
+B pair (79, 86) +0.077106
+B pair (79, 90) +0.047690
+B pair (79, 94) +0.064783
+B pair (80, 81) +0.044806
+B pair (80, 83) -0.000631
+B pair (80, 86) -0.003678
+B pair (80, 90) -0.029969
+B pair (80, 94) -0.005486
+B pair (81, 83) +0.063547
+B pair (81, 86) +0.058932
+B pair (81, 90) +0.025233
+B pair (81, 94) +0.052442
+B pair (83, 86) +0.020096
+B pair (83, 90) -0.005992
+B pair (83, 94) +0.013735
+B pair (86, 90) -0.008338
+B pair (86, 94) +0.011401
+B pair (90, 94) -0.012969
+B whole n 4421 loss 0.037919 rank 17/45 strongest (79, 81) 0.131179
+B early n 2240 loss 0.037565 rank 17/45 strongest (79, 81) 0.131342
+B late n 2181 loss 0.038282 rank 17/45 strongest (79, 81) 0.131011
+RESULT {"whole": {"D": 1, "B": 0}, "early": {"D": 1, "B": 0}, "late": {"D": 1, "B": 0}}
+END audit_focus.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 314.1s
+replay.py 165a32efcdd7bfcd29e7aa46bad7f8e1d943fae6e2bd711a1bb90ddea7e8033e replay.log 3bb3752e0c10f88aa2b6203ec9078f224c567af833f4b1c181a6eb98ec8fc2fb
+START replay.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 0.0s
+dpy CPU threads 1 nice 15 dtype torch.float64
+D83 bare ~ 2048 pages 80 draws 0.85 seeds 83000001 83002048; bootstrap 2000 whole-poem 95% percentile; halves 1024
+starts 161792 natural 4421 observed 2966 per page 1.448242
+Operation-order diagnostic, 5 pages x 8 lengths, maxerr 1.39e-15 D83: GATE two-stream full vectors vs stock.forward & copy cache incl literal p+愛 (5 pages, 8 lengths) maxerr=1.39e-15
+stock teacher-forced replay: chronological seeded multinomial over stock forward on all pages; draws 163840 seeds 2048 mismatches 0 [] 112.3s
+cache reconstruction: natural log-ratio maximal discrepancy 3.29e-14
+D83 output 24 D.in +0.090474 -0.008464 +0.141540 +0.223549
+D83 output 25 W.in +0.021845 +0.015112 +0.027018 +0.063974
+D83 output 26 L0H0 +0.170285 -0.002499 -0.089189 +0.078597
+D83 output 27 L0H1 +0.069484 -0.014738 +0.023994 +0.078740
+D83 output 28 L0MLP -0.099694 -0.009354 +0.128981 +0.019934
+D83 output 29 L1H0 -0.010648 -0.067893 +0.109635 +0.031095
+D83 output 30 L1H1 +0.052141 -0.008333 +0.011143 +0.054951
+D83 output 31 L1MLP -0.026767 -0.035469 +0.094962 +0.032726
+D83 output 34 D.in +0.511884 +0.120781 +0.456066 +1.088732
+D83 output 35 W.in +0.290077 +0.001111 +0.248680 +0.539867
+D83 output 36 L0H0 +0.298002 +0.141559 +0.291172 +0.730733
+D83 output 37 L0H1 -0.033190 +0.029634 -0.043119 -0.046676
+D83 output 38 L0MLP +0.135510 -0.056705 +0.122271 +0.201076
+D83 output 39 L1H0 -0.052308 -0.000938 -0.076625 -0.129871
+D83 output 40 L1H1 +0.048118 -0.009769 +0.069171 +0.107520
+D83 output 41 L1MLP +0.150931 -0.111255 +0.174235 +0.213911
+ALL printed per-source ledger cells match stock cache
+END replay.py sha256 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D83-v protocol f2a5b3ce5561fc0e919ae40497939aa5f229b4399568e6592ea8a10850575fd4 source stock.jsonl 647239e362b3c5efc3c2c7b89f404da385e0d2bd01de1c7fb4f122886e17f71d 112.3s
+
+=== Back-checks against independent output ===
+All reported decimal results and interval endpoints found in verifier output. Original gate 1.39e-15 reproduced with matched operation order separately from independent tree scores. The 0.10 and 0.50 bars are protocol constants.
+independent whole PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+independent early PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+independent late PARTIALLY SUPPORTED 4/5 A=1 B=0 C=1 D=1 E=1
+All printed two-mark losses and head coalitions match by label.
+L0H0 descriptive pair loss split via starts × weighted completion, averaged over orders, from rounded results: starts 0.15603, weighted b 0.04377, total 0.19979
+Scope: same stock histories, no free-rollout claim. The 月 control tests an absolute gap and has a low baseline; not evidence of a love-only switch. A history selection and shared-downstream-path caveat is necessary and present in D83.
+Weight after SHA-256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+AUDIT COMPLETE

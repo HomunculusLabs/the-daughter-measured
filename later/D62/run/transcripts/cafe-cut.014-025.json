@@ -1,0 +1,168 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:11,000"
+},
+"offsets": {
+"from": 0,
+"to": 11000
+},
+"text": "快快快快快快",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999109,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:00,050",
+"to": "00:00:01,830"
+},
+"offsets": {
+"from": 50,
+"to": 1830
+},
+"id": 10251,
+"p": 0.990293,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:01,830",
+"to": "00:00:03,660"
+},
+"offsets": {
+"from": 1830,
+"to": 3660
+},
+"id": 10251,
+"p": 0.936315,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:03,660",
+"to": "00:00:05,490"
+},
+"offsets": {
+"from": 3660,
+"to": 5490
+},
+"id": 10251,
+"p": 0.999756,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:05,490",
+"to": "00:00:07,320"
+},
+"offsets": {
+"from": 5490,
+"to": 7320
+},
+"id": 10251,
+"p": 0.999996,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:07,320",
+"to": "00:00:09,150"
+},
+"offsets": {
+"from": 7320,
+"to": 9150
+},
+"id": 10251,
+"p": 0.999115,
+"t_dtw": -1
+},
+{
+"text": "快",
+"timestamps": {
+"from": "00:00:09,150",
+"to": "00:00:10,990"
+},
+"offsets": {
+"from": 9150,
+"to": 10990
+},
+"id": 10251,
+"p": 0.993798,
+"t_dtw": -1
+},
+{
+"text": "[_TT_550]",
+"timestamps": {
+"from": "00:00:11,000",
+"to": "00:00:11,000"
+},
+"offsets": {
+"from": 11000,
+"to": 11000
+},
+"id": 50915,
+"p": 0.0138139,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 14,
+"end_s": 25,
+"detected": null,
+"seconds": 23.3,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

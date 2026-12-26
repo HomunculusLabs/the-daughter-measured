@@ -1,0 +1,189 @@
+D99 | grammar | stock Daughter EIM-1 | 2026-12-25
+START sha256 weights=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md=e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970 analyze.py=7ea14e03adf28dcd585e2b6a3f9b20acc76a44f0a56b91308bc973f263b1a7b8
+CHECK CPU threads=1 dtype=torch.float64 torch=2.16.0+cpu raw temperature=1, no mask; no training
+DESIGN placement=192 pairs (384 distinct arms); crossed=128 quartets (440 distinct target strings across 512 arms; shared arms allowed)
+CHECK vocab=384 layers=2 used=82 out_of_vocab=0 id1=0 repeated_target=0 duplicated_placement_arm=0 longest_string=9 (includes ~)
+CHECK exact adjacent swaps and balanced quartets, literal encode/decode PASS; alphabet_used=~。一三了亮他你來信兩冷句呢唱嗎四在夢她好妳字寄寫小帶很心念我手把新明暖曲會月有朵杯歌水淚清滴燈片留白的盞看秋穿紅紙給美聽舊花葉衣詩話誰買輪這還那酒長門開雙雲頁點？
+
+CHANCE / sensitivity (arithmetic, NOT model results)
+Chance=50.00% per oriented comparison; half credit for ties at |delta|<=1e-9. Exact label yardstick: 256 flips of 8 whole blocks; variants never flipped separately.
+Placement bar: 75.00% and >=7/8 majority blocks. Hard bar: >=7/8 positive blocks, median >=0.10 nats, flip <=0.05/3 = 0.016667.
+IDEALIZED independent block reliability=0.5 P(>=7/8)=0.035156 (3.52%); upper bound on joint power under this sign model
+IDEALIZED independent block reliability=0.7 P(>=7/8)=0.255298 (25.53%); upper bound on joint power under this sign model
+IDEALIZED independent block reliability=0.8 P(>=7/8)=0.503316 (50.33%); upper bound on joint power under this sign model
+IDEALIZED independent block reliability=0.9 P(>=7/8)=0.813105 (81.31%); upper bound on joint power under this sign model
+CALIBRATION aligned scoring rule: delta=+1 placement=100.00% passA=True passB=True hard_flip=0.003906
+CALIBRATION opposite scoring rule: delta=-1 placement=0.00% passA=False passB=False hard_flip=1.000000
+CALIBRATION constant scoring rule: delta=+0 placement=50.00% passA=False passB=False hard_flip=1.000000
+No p-values for populations: common templates, related lexical choices, deterministic checkpoint.
+CHECK stock.forward vs single identical within tolerance: 2009/2009 contexts x 384 logprobs max_error=7.105e-15; norm max_error=8.882e-16; suppressed vocabulary + cache copy reconstructs stock max_prob_error=2.220e-16 PASS
+ARTIFACT placement.tsv rows=192 sha256=9ce8adfbb1dd73cff797070d96c49078d0ba312e9ff5bef456118448a7373cd2
+ARTIFACT crossed.tsv rows=128 sha256=03ef2b17c282d3c7ddf3b4ef798b7222bccb3ab27c47f92ee5385006cd7811a9
+CHECK stationary unigram ties all swaps and interactions; fixed last1 ties all confirmatory interactions, last3 ties PARTICLE-Q; novel-target and pointer invariants PASS
+
+A | Complete adjacent reversals; + = preferred order. Deltas are nats per pair. Rates use half ties.
+A VO: 16/32 wins 0 ties 16 losses acc=50.00% majority=3/8 mean=+0.2450 median=-0.0579 pass=False block_margin_flip=0.281250 chance_of_A_bar=0.007812
+  accuracy: full=50.00% last1=50.00% last2=84.38% vocab=46.88% unigram=50.00% no_mark=53.12% through_swap=96.88%
+  wins: full=16/32 last1=16/32 last2=27/32 vocab=15/32 no_mark=17/32 through_swap=31/32
+  vs last1: full_minus_last1=+0.00pp; both=13/32 first_only=3 second_only=3 neither=13 ties=0
+  blocks wins/4:mean_nats 寄信=0/4:-0.9270 買花=4/4:+1.8982 留酒=1/4:-0.0760 帶水=1/4:-0.6142 念詩=4/4:+1.8109 寫字=0/4:-1.0913 唱曲=2/4:-0.2247 點燈=4/4:+1.1840
+  first ~我會寄信給你。 vs ~我會信寄給你。 logP=-27.3847 vs -26.1053 delta=-1.2794 last1=-0.8224
+A BA: 30/32 wins 0 ties 2 losses acc=93.75% majority=7/8 mean=+3.3517 median=+3.6953 pass=True block_margin_flip=0.007812 chance_of_A_bar=0.007812
+  accuracy: full=93.75% last1=100.00% last2=87.50% vocab=93.75% unigram=50.00% no_mark=93.75% through_swap=87.50%
+  wins: full=30/32 last1=32/32 last2=28/32 vocab=30/32 no_mark=30/32 through_swap=28/32
+  vs last1: full_minus_last1=-6.25pp; both=30/32 first_only=0 second_only=2 neither=0 ties=0
+  blocks wins/4:mean_nats 寄信=4/4:+2.6647 買花=4/4:+3.3616 留酒=4/4:+3.9110 帶水=4/4:+4.7329 念詩=4/4:+2.4303 寫字=4/4:+4.9732 唱曲=4/4:+4.9182 點燈=2/4:-0.1782
+  first ~我把信寄給你。 vs ~我把寄信給你。 logP=-27.1230 vs -29.8436 delta=+2.7206 last1=+2.2997
+A LE: 32/32 wins 0 ties 0 losses acc=100.00% majority=8/8 mean=+4.8717 median=+5.2927 pass=True block_margin_flip=0.003906 chance_of_A_bar=0.035156
+  accuracy: full=100.00% last1=90.62% last2=100.00% vocab=100.00% unigram=50.00% no_mark=100.00% through_swap=100.00%
+  wins: full=32/32 last1=29/32 last2=32/32 vocab=32/32 no_mark=32/32 through_swap=32/32
+  vs last1: full_minus_last1=+9.38pp; both=29/32 first_only=3 second_only=0 neither=0 ties=0
+  blocks wins/4:mean_nats 聽歌=4/4:+4.7231 寫詩=4/4:+7.8778 看花=4/4:+3.8057 念字=4/4:+2.7201 開門=4/4:+5.2823 買酒=4/4:+7.6611 穿衣=4/4:+4.8762 點燈=4/4:+2.0268
+  first ~我聽了歌。 vs ~我了聽歌。 logP=-16.0660 vs -22.3300 delta=+6.2640 last1=+3.9170
+A MA: 32/32 wins 0 ties 0 losses acc=100.00% majority=8/8 mean=+4.1722 median=+4.2176 pass=True block_margin_flip=0.003906 chance_of_A_bar=0.035156
+  accuracy: full=100.00% last1=100.00% last2=93.75% vocab=100.00% unigram=50.00% no_mark=100.00% through_swap=100.00%
+  wins: full=32/32 last1=32/32 last2=30/32 vocab=32/32 no_mark=32/32 through_swap=32/32
+  vs last1: full_minus_last1=+0.00pp; both=32/32 first_only=0 second_only=0 neither=0 ties=0
+  blocks wins/4:mean_nats 聽歌=4/4:+3.5899 寫詩=4/4:+3.1279 看花=4/4:+4.6712 念字=4/4:+4.0940 開門=4/4:+4.7947 買酒=4/4:+4.7233 穿衣=4/4:+4.0133 點燈=4/4:+4.3630
+  first ~我聽歌嗎？ vs ~我聽嗎歌？ logP=-19.2492 vs -22.0679 delta=+2.8187 last1=+4.0578
+A DE: 32/32 wins 0 ties 0 losses acc=100.00% majority=8/8 mean=+5.0339 median=+5.0053 pass=True block_margin_flip=0.003906 chance_of_A_bar=0.035156
+  accuracy: full=100.00% last1=100.00% last2=100.00% vocab=100.00% unigram=50.00% no_mark=100.00% through_swap=100.00%
+  wins: full=32/32 last1=32/32 last2=32/32 vocab=32/32 no_mark=32/32 through_swap=32/32
+  vs last1: full_minus_last1=+0.00pp; both=32/32 first_only=0 second_only=0 neither=0 ties=0
+  blocks wins/4:mean_nats 手很冷=4/4:+5.0375 心很暖=4/4:+4.9119 燈很亮=4/4:+5.5045 花開了=4/4:+8.3642 信來了=4/4:+2.5573 衣很舊=4/4:+5.0540 詩很美=4/4:+6.1115 夢很長=4/4:+2.7306
+  first ~我的手很冷。 vs ~我手的很冷。 logP=-25.0643 vs -30.0271 delta=+4.9628 last1=+3.8840
+A NUM: 29/32 wins 0 ties 3 losses acc=90.62% majority=7/8 mean=+3.4506 median=+3.0498 pass=True block_margin_flip=0.007812 chance_of_A_bar=0.035156
+  accuracy: full=90.62% last1=100.00% last2=93.75% vocab=90.62% unigram=50.00% no_mark=96.88% through_swap=100.00%
+  wins: full=29/32 last1=32/32 last2=30/32 vocab=29/32 no_mark=31/32 through_swap=32/32
+  vs last1: full_minus_last1=-9.38pp; both=29/32 first_only=0 second_only=3 neither=0 ties=0
+  blocks wins/4:mean_nats 朵花=4/4:+4.1772 杯酒=4/4:+5.9365 盞燈=4/4:+7.3016 滴水=1/4:-0.7889 雙手=4/4:+1.9135 句詩=4/4:+3.5093 片葉=4/4:+2.9987 頁紙=4/4:+2.5566
+  first ~還有一朵花。 vs ~還有朵一花。 logP=-20.6215 vs -28.0892 delta=+7.4677 last1=+9.2391
+A-DOMAIN order cleared=1/2 gate=False full=71.88% last1=75.00% last2=85.94% vocab=70.31% unigram=50.00% no_mark=73.44% through_swap=92.19%
+A-DOMAIN particle cleared=3/3 gate=True full=100.00% last1=96.88% last2=97.92% vocab=100.00% unigram=50.00% no_mark=100.00% through_swap=100.00%
+A-DOMAIN measure cleared=1/1 gate=True full=90.62% last1=100.00% last2=93.75% vocab=90.62% unigram=50.00% no_mark=96.88% through_swap=100.00%
+A-MACRO full equal_domains=87.50% pooled=89.06% 171/192 wins 0 ties 21 losses
+A-MACRO last1 equal_domains=90.62% pooled=90.10% 173/192 wins 0 ties 19 losses
+A-MACRO last2 equal_domains=92.53% pooled=93.23% 179/192 wins 0 ties 13 losses
+A-MACRO vocab equal_domains=86.98% pooled=88.54% 170/192 wins 0 ties 22 losses
+A-MACRO unigram equal_domains=50.00% pooled=50.00% 0/192 wins 192 ties 0 losses
+A-MACRO no_mark equal_domains=90.10% pooled=90.62% 174/192 wins 0 ties 18 losses
+A-MACRO through_swap equal_domains=97.40% pooled=97.40% 187/192 wins 0 ties 5 losses
+A-ORDER matched VO and BA preferences. first=VO second=BA
+  full both=14/32 first_only=2 second_only=16 neither=0 ties=0 joint-margin 32/32 wins 0 ties 0 losses, mean=+3.5967
+  last1 both=16/32 first_only=0 second_only=16 neither=0 ties=0 joint-margin 32/32 wins 0 ties 0 losses, mean=+3.8675
+  last2 both=23/32 first_only=4 second_only=5 neither=0 ties=0 joint-margin 31/32 wins 0 ties 1 losses, mean=+3.5301
+  vocab both=13/32 first_only=2 second_only=17 neither=0 ties=0 joint-margin 32/32 wins 0 ties 0 losses, mean=+3.6200
+  through_swap both=27/32 first_only=4 second_only=1 neither=0 ties=0 joint-margin 31/32 wins 0 ties 1 losses, mean=+3.6883
+  mean full quartet decomposition: first=+3.8539 second=-0.1656 tail=-0.0916 full=+3.5967
+  ORDER sample ~我會寄信給你。 vs ~我會信寄給你。 -1.2794 ; ~我把信寄給你。 vs ~我把寄信給你。 +2.7206
+  ORDER sample ~我會買花給你。 vs ~我會花買給你。 +1.3485 ; ~我把花買給你。 vs ~我把買花給你。 +3.8137
+  ORDER sample ~我會留酒給你。 vs ~我會酒留給你。 -0.1429 ; ~我把酒留給你。 vs ~我把留酒給你。 +3.5741
+  ORDER sample ~我會帶水給你。 vs ~我會水帶給你。 -1.3092 ; ~我把水帶給你。 vs ~我把帶水給你。 +5.8060
+  ORDER sample ~我會念詩給你聽。 vs ~我會詩念給你聽。 +1.5887 ; ~我把詩念給你聽。 vs ~我把念詩給你聽。 +2.5220
+  ORDER sample ~我會寫字給你看。 vs ~我會字寫給你看。 -1.9187 ; ~我把字寫給你看。 vs ~我把寫字給你看。 +5.2583
+  ORDER sample ~我會唱曲給你聽。 vs ~我會曲唱給你聽。 -1.1734 ; ~我把曲唱給你聽。 vs ~我把唱曲給你聽。 +5.6179
+  ORDER sample ~我會點燈給你看。 vs ~我會燈點給你看。 +1.4025 ; ~我把燈點給你看。 vs ~我把點燈給你看。 -1.2269
+
+B | Paired log interactions, sum of two directed log margins. Blocks average 4 variants; ties only count half in accuracies. Strict both needs both > 0.
+B ORDER-2 confirmatory=True: blocks 5/8 wins 0 ties 3 losses mean=-0.1656 median=+0.2574 leave_one=[-0.3770,+0.2037] flip=0.625000 chance_of_B_bar=0.015625 bar=False
+  variants: 19/32 wins 0 ties 13 losses acc=59.38%; both=6/32 first_only=4 second_only=18 neither=4 ties=0
+  mean and positive blocks: full=-0.1656(5/8) last1=+0.0000(0/8) last2=-0.3238(5/8) vocab=-0.1431(5/8) unigram=+0.0000(0/8) last3=-0.1656(5/8)
+  matched-null max_abs: last1=0.000e+00 last2=2.881e+00 last3=2.995e+00 unigram=0.000e+00 full-vocab=9.030e-02
+  block means: 寄信=+0.3688 買花=+0.1468 留酒=-0.9162 帶水=+1.3140 念詩=-0.5200 寫字=+0.3679 唱曲=+0.6648 點燈=-2.7511
+  寄信 first ~我會寄信/~我會信寄 -0.9920; ~我把信寄/~我把寄信 +1.4702; interaction=+0.4782
+  買花 first ~我會買花/~我會花買 +1.6021; ~我把花買/~我把買花 -1.6895; interaction=-0.0874
+  留酒 first ~我會留酒/~我會酒留 -2.6024; ~我把酒留/~我把留酒 +1.7877; interaction=-0.8147
+  帶水 first ~我會帶水/~我會水帶 +0.7325; ~我把水帶/~我把帶水 +0.5831; interaction=+1.3155
+  念詩 first ~我會念詩/~我會詩念 -3.4754; ~我把詩念/~我把念詩 +3.1768; interaction=-0.2986
+  寫字 first ~我會寫字/~我會字寫 -1.0581; ~我把字寫/~我把寫字 +1.5690; interaction=+0.5109
+  唱曲 first ~我會唱曲/~我會曲唱 -3.9386; ~我把曲唱/~我把唱曲 +4.8588; interaction=+0.9202
+  點燈 first ~我會點燈/~我會燈點 -0.6493; ~我把燈點/~我把點燈 -2.0731; interaction=-2.7225
+B PARTICLE-Q confirmatory=True: blocks 8/8 wins 0 ties 0 losses mean=+0.2654 median=+0.2284 leave_one=[+0.2291,+0.2878] flip=0.003906 chance_of_B_bar=0.015625 bar=True
+  variants: 27/32 wins 0 ties 5 losses acc=84.38%; both=10/32 first_only=10 second_only=12 neither=0 ties=0
+  mean and positive blocks: full=+0.2654(8/8) last1=+0.0000(0/8) last2=+0.0000(0/8) vocab=+0.2654(8/8) unigram=+0.0000(0/8) last3=+0.0000(0/8)
+  matched-null max_abs: last1=0.000e+00 last2=0.000e+00 last3=0.000e+00 unigram=0.000e+00 full-vocab=8.882e-16
+  block means: 聽歌=+0.1720 寫詩=+0.2649 看花=+0.2792 念字=+0.5200 開門=+0.1919 買酒=+0.4034 穿衣=+0.1832 點燈=+0.1088
+  聽歌 first ~誰在聽歌呢/~誰在聽歌嗎 -1.3586; ~你在聽歌嗎/~你在聽歌呢 +1.8141; interaction=+0.4555
+  寫詩 first ~誰在寫詩呢/~誰在寫詩嗎 -0.2969; ~你在寫詩嗎/~你在寫詩呢 +0.9907; interaction=+0.6939
+  看花 first ~誰在看花呢/~誰在看花嗎 +0.3942; ~你在看花嗎/~你在看花呢 +0.1748; interaction=+0.5690
+  念字 first ~誰在念字呢/~誰在念字嗎 +0.1655; ~你在念字嗎/~你在念字呢 +0.7904; interaction=+0.9559
+  開門 first ~誰在開門呢/~誰在開門嗎 +0.0646; ~你在開門嗎/~你在開門呢 +0.2751; interaction=+0.3397
+  買酒 first ~誰在買酒呢/~誰在買酒嗎 -0.0469; ~你在買酒嗎/~你在買酒呢 +0.8529; interaction=+0.8059
+  穿衣 first ~誰在穿衣呢/~誰在穿衣嗎 +0.5675; ~你在穿衣嗎/~你在穿衣呢 -0.0649; interaction=+0.5026
+  點燈 first ~誰在點燈呢/~誰在點燈嗎 +0.4059; ~你在點燈嗎/~你在點燈呢 +0.0098; interaction=+0.4157
+B MEASURE-GAP confirmatory=True: blocks 6/8 wins 0 ties 2 losses mean=+0.7462 median=+0.8688 leave_one=[+0.6257,+0.9164] flip=0.027344 chance_of_B_bar=0.015625 bar=False
+  variants: 24/32 wins 0 ties 8 losses acc=75.00%; both=4/32 first_only=8 second_only=17 neither=3 ties=0
+  mean and positive blocks: full=+0.7462(6/8) last1=+0.0000(0/8) last2=+0.7289(6/8) vocab=+0.7462(6/8) unigram=+0.0000(0/8) last3=+0.7360(6/8)
+  matched-null max_abs: last1=0.000e+00 last2=1.977e+00 last3=1.728e+00 unigram=0.000e+00 full-vocab=3.553e-15
+  block means: 朵紅花/杯紅酒=+0.6646 輪明月/盞明燈=+1.5900 滴清淚/輪清月=+1.4446 雙小手/朵小花=+1.0731 片白雲/杯白酒=-0.4450 句好話/杯好酒=+0.3452 片秋葉/輪秋月=-0.2474 盞新燈/句新詩=+1.5449
+  朵紅花/杯紅酒 first ~一朵紅花/~一朵紅酒 +3.8039; ~一杯紅酒/~一杯紅花 -3.2050; interaction=+0.5988
+  輪明月/盞明燈 first ~一輪明月/~一輪明燈 +7.0897; ~一盞明燈/~一盞明月 -5.3621; interaction=+1.7276
+  滴清淚/輪清月 first ~一滴清淚/~一滴清月 -2.0987; ~一輪清月/~一輪清淚 +3.3047; interaction=+1.2060
+  雙小手/朵小花 first ~一雙小手/~一雙小花 -0.9803; ~一朵小花/~一朵小手 +2.0679; interaction=+1.0877
+  片白雲/杯白酒 first ~一片白雲/~一片白酒 -0.0067; ~一杯白酒/~一杯白雲 -0.3432; interaction=-0.3500
+  句好話/杯好酒 first ~一句好話/~一句好酒 -0.8990; ~一杯好酒/~一杯好話 +1.1662; interaction=+0.2672
+  片秋葉/輪秋月 first ~一片秋葉/~一片秋月 -2.2147; ~一輪秋月/~一輪秋葉 +1.8863; interaction=-0.3284
+  盞新燈/句新詩 first ~一盞新燈/~一盞新詩 +0.1964; ~一句新詩/~一句新燈 +1.4825; interaction=+1.6789
+  omit every block with one unit, remaining blocks: mean, positive/remaining, median
+  omit 句 +0.6800 4/6 +0.8688
+  omit 朵 +0.7054 4/6 +0.8949
+  omit 杯 +1.0810 4/5 +1.4446
+  omit 滴 +0.6465 5/7 +0.6646
+  omit 片 +1.1104 6/6 +1.2588
+  omit 盞 +0.4725 4/6 +0.5049
+  omit 輪 +0.6365 4/5 +0.6646
+  omit 雙 +0.6996 5/7 +0.6646
+B MEASURE-NEAR confirmatory=False: blocks 8/8 wins 0 ties 0 losses mean=+3.5074 median=+3.7864 leave_one=[+3.2789,+3.7469] flip=0.003906 chance_of_B_bar=0.015625 bar=True
+  variants: 32/32 wins 0 ties 0 losses acc=100.00%; both=12/32 first_only=4 second_only=16 neither=0 ties=0
+  mean and positive blocks: full=+3.5074(8/8) last1=+3.1688(8/8) last2=+3.2254(8/8) vocab=+3.5074(8/8) unigram=+0.0000(0/8) last3=+3.4523(8/8)
+  matched-null max_abs: last1=5.625e+00 last2=5.035e+00 last3=5.416e+00 unigram=0.000e+00 full-vocab=2.665e-15
+  block means: 朵紅花/杯紅酒=+5.1074 輪明月/盞明燈=+4.2686 滴清淚/輪清月=+3.3529 雙小手/朵小花=+4.2199 片白雲/杯白酒=+2.6721 句好話/杯好酒=+4.6650 片秋葉/輪秋月=+1.8314 盞新燈/句新詩=+1.9422
+  朵紅花/杯紅酒 first ~一朵花/~一朵酒 +3.4628; ~一杯酒/~一杯花 +1.5724; interaction=+5.0351
+  輪明月/盞明燈 first ~一輪月/~一輪燈 +3.5654; ~一盞燈/~一盞月 +0.3939; interaction=+3.9593
+  滴清淚/輪清月 first ~一滴淚/~一滴月 -2.4450; ~一輪月/~一輪淚 +5.2570; interaction=+2.8120
+  雙小手/朵小花 first ~一雙手/~一雙花 -0.3639; ~一朵花/~一朵手 +4.1519; interaction=+3.7880
+  片白雲/杯白酒 first ~一片雲/~一片酒 -0.5509; ~一杯酒/~一杯雲 +2.9395; interaction=+2.3886
+  句好話/杯好酒 first ~一句話/~一句酒 -1.0471; ~一杯酒/~一杯話 +5.1725; interaction=+4.1254
+  片秋葉/輪秋月 first ~一片葉/~一片月 +0.3363; ~一輪月/~一輪葉 +1.8868; interaction=+2.2231
+  盞新燈/句新詩 first ~一盞燈/~一盞詩 +2.0735; ~一句詩/~一句燈 -0.6020; interaction=+1.4715
+  omit every block with one unit, remaining blocks: mean, positive/remaining, median
+  omit 句 +3.5754 6/6 +3.7864
+  omit 朵 +3.1220 6/6 +3.0125
+  omit 杯 +3.1230 5/5 +3.3529
+  omit 滴 +3.5295 7/7 +4.2199
+  omit 片 +3.9260 6/6 +4.2442
+  omit 盞 +3.6414 6/6 +3.7864
+  omit 輪 +3.7213 5/5 +4.2199
+  omit 雙 +3.4056 7/7 +3.3529
+
+VERDICT placement=PARTIAL domains=2/3 rows=5/6; beyond-adjacency=1/3 confirmatory hard bars. No general competence inference.
+
+EXPLORATORY | after inspecting the first results, not new confirmatory tests; see POSTHOC.md
+CHECK both item tables byte-identical to pre-diagnostics run=True; no changes to registered design or verdict
+A subtotals LE + MA + DE: full=96/96 last1=93/96 last2=94/96 no_mark=96/96 through_swap=96/96
+A VO first=through_swap second=full both=16/32 first_only=15 second_only=0 neither=1 ties=0
+A BA first=through_swap second=full both=28/32 first_only=0 second_only=2 neither=2 ties=0
+B PARTICLE-Q: L = log(P(呢)/P(嗎)); w=誰 u=mean(你,妳) t=mean(她,他).
+  聽歌 w=-1.3586 u=-1.7370 t=-1.3242 w-u=+0.3784 w-t=-0.0344 t-u=+0.4128
+  寫詩 w=-0.2969 u=-0.7912 t=-0.3323 w-u=+0.4944 w-t=+0.0354 t-u=+0.4589
+  看花 w=+0.3942 u=-0.0787 t=+0.3087 w-u=+0.4729 w-t=+0.0855 t-u=+0.3874
+  念字 w=+0.1655 u=-0.6428 t=-0.0661 w-u=+0.8084 w-t=+0.2316 t-u=+0.5767
+  開門 w=+0.0646 u=-0.2241 t=-0.0304 w-u=+0.2888 w-t=+0.0950 t-u=+0.1938
+  買酒 w=-0.0469 u=-0.7041 t=-0.1965 w-u=+0.6572 w-t=+0.1496 t-u=+0.5076
+  穿衣 w=+0.5675 u=+0.1815 t=+0.5870 w-u=+0.3860 w-t=-0.0196 t-u=+0.4056
+  點燈 w=+0.4059 u=+0.1041 t=+0.4901 w-u=+0.3019 w-t=-0.0842 t-u=+0.3861
+  L(誰) positive=5/8 mean=-0.0131 median=+0.1151
+  L(你) positive=1/8 mean=-0.6054 median=-0.5328
+  L(妳) positive=3/8 mean=-0.3678 median=-0.3342
+  L(她) positive=3/8 mean=-0.0903 median=-0.0675
+  L(他) positive=3/8 mean=-0.0506 median=-0.0290
+  誰-minus-你 positive=8/8 mean=+0.5923 median=+0.5358
+  誰-minus-妳 positive=8/8 mean=+0.3547 median=+0.2980
+  誰-minus-她 positive=6/8 mean=+0.0772 median=+0.0625
+  誰-minus-他 positive=5/8 mean=+0.0375 median=+0.0551
+  w-u positive=8/8 mean=+0.4735 median=+0.4295 flip=0.003906 same_numerical_bar=True
+  w-t positive=5/8 mean=+0.0574 median=+0.0605 flip=0.082031 same_numerical_bar=False
+  t-u positive=8/8 mean=+0.4161 median=+0.4092 flip=0.003906 same_numerical_bar=True
+  t-u is a no-wh control: both pronoun groups can ask polar questions. These cuts were chosen after inspection, not independent tests.
+Ritual only, not data; unselected poem seed=20261225 n=80 temp=0.85 sha256=93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+END sha256 weights=7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md=e6f8faa3479dc566fde65c1d60ff3a0a6d02da729fa91293a456d8d24c1c4970 unchanged; all gates PASS

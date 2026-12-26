@@ -1,0 +1,196 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 0,
+"to": 14000
+},
+"text": "春花来春月天地开",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.49065,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:00,590",
+"to": "00:00:07,000"
+},
+"offsets": {
+"from": 590,
+"to": 7000
+},
+"id": 46953,
+"p": 0.0778086,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:07,000",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 7000,
+"to": 13990
+},
+"id": 20127,
+"p": 0.81278,
+"t_dtw": -1
+},
+{
+"text": "来",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 6912,
+"p": 0.253,
+"t_dtw": -1
+},
+{
+"text": "春",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 46953,
+"p": 0.537373,
+"t_dtw": -1
+},
+{
+"text": "月",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 6939,
+"p": 0.338829,
+"t_dtw": -1
+},
+{
+"text": "天",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 6135,
+"p": 0.399201,
+"t_dtw": -1
+},
+{
+"text": "地",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 10928,
+"p": 0.374501,
+"t_dtw": -1
+},
+{
+"text": "开",
+"timestamps": {
+"from": "00:00:13,990",
+"to": "00:00:13,990"
+},
+"offsets": {
+"from": 13990,
+"to": 13990
+},
+"id": 18937,
+"p": 0.390545,
+"t_dtw": -1
+},
+{
+"text": "[_TT_700]",
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:14,000"
+},
+"offsets": {
+"from": 14000,
+"to": 14000
+},
+"id": 51065,
+"p": 0.658014,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 0,
+"end_s": 14,
+"detected": null,
+"seconds": 17.7,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

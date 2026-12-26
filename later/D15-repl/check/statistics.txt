@@ -1,0 +1,117 @@
+pre 2026-12-25T22:46:32.529500-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+tags rows 0-95 clean=96 marks=1,245 tagged=383 MATCH
+row 48 n=22 來月花聲歌忘名候白衣音答點枝雨盈暖梨星返藍橋, overlap with D15 main names 11/17 MATCH
+high-repeat tensors by adjacent equal values {'descriptors': 49152, 'bias': 49152, 'position.0': 16384, 'position.1': 16384, 'position.2': 16384}
+tie fingerprint n_tensors=31 n_values=638,976 >=0.50=147,456 rest=491,520 MATCH
+ICU classified 376 rhyme classes 18 MATCH
+ICU class disagreements 3 妳:ni3/nai3 著:zhe5/zhu4 地:di4/de MATCH
+geometry D15
+AUC same rhyme: 0.998 (4182 pairs) full=0.99833671 MATCH
+AUC same initial: 0.672 (4276 pairs) full=0.67181879 MATCH
+AUC same tone: 0.647 (16999 pairs) full=0.64675653 MATCH
+H1 label shuffles: n=1000 seed=151201 mean=0.499825 max=0.517559 MATCH
+geometry ICU
+AUC same rhyme: 0.993 (4157 pairs) full=0.99287080 MATCH
+AUC same initial: 0.672 (4276 pairs) full=0.67165583 MATCH
+AUC same tone: 0.647 (17033 pairs) full=0.64733502 MATCH
+geometry input
+AUC same rhyme: 0.470 (4182 pairs) full=0.46980575 MATCH
+AUC same initial: 0.500 (4276 pairs) full=0.49981254 MATCH
+AUC same tone: 0.494 (16999 pairs) full=0.49432611 MATCH
+geometry output
+AUC same rhyme: 0.475 (4182 pairs) full=0.47546762 MATCH
+AUC same initial: 0.505 (4276 pairs) full=0.50456546 MATCH
+AUC same tone: 0.495 (16999 pairs) full=0.49542610 MATCH
+geometry tags
+AUC same rhyme: 0.497 (4182 pairs) full=0.49746811 CHECK
+AUC same initial: 0.487 (4276 pairs) full=0.48667475 CHECK
+AUC same tone: 0.508 (16999 pairs) full=0.50816191 CHECK
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+parsed lines 6091 raw 4291 distinct unequal 3168 U2 pages 400
+identical 757/4291 = 17.6416% vs 4.0721% raw chance; 17.6% vs 4.1% MATCH
+corpus.txt H2 False
+n=3168 hits=195 deals=2000 seed=20261324 same_class=0.0616 vs 0.0583 (6.2% vs 5.8%); T=0.0189 vs 0.0176 95th=0.0246 MATCH
+raw nats per char seeds 1..40, 3200 targets: stock=2.384 drop sound=+0.039 drop all descriptors=+1.012 drop both word matrices=+0.485 MATCH
+corpus corpus-fresh.txt 1600 bytes 371966 sha256 12915c16ac51b26c072c5dd3806ac00ad39523ef8b322def69995701238b4f19
+parsed lines 23849 raw 16800 distinct unequal 12672 U2 pages 1595
+identical 2787/16800 = 16.5893% vs 4.0736% raw chance; 16.6% vs 4.1% MATCH
+corpus-fresh.txt H2 True
+n=12672 hits=831 deals=2000 seed=20261374 same_class=0.0656 vs 0.0588 (6.6% vs 5.9%); T=0.0289 vs 0.0205 95th=0.0241 MATCH
+anchor ex particles H2 False
+n=8332 hits=478 deals=2000 seed=20261379 same_class=0.0574 vs 0.0542 (5.7% vs 5.4%); T=-0.0006 vs -0.0028 95th=0.0019 MATCH
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+parsed lines 143670 raw 101341 distinct unequal 76245 U2 pages 9569
+identical 16702/101341 = 16.4810% vs 3.9823% raw chance; 16.5% vs 4.0% MATCH
+new H2 True
+n=76245 hits=4849 deals=2000 seed=151203 same_class=0.0636 vs 0.0570 (6.4% vs 5.7%); T=0.0259 vs 0.0172 95th=0.0187 MATCH
+D15 pooled: observed hits=4849/76245 expected=4346.983 MATCH
+D15 pooled rate = 0.063598 [0.061775, 0.065508] MATCH
+D15 pooled chance = 0.057013 [0.056475, 0.057534] MATCH
+D15 pooled rhyme minus chance (pp) = 0.658426 [0.490050, 0.842428] MATCH
+D15 pooled T minus chance = 0.008634 [0.006799, 0.010628] MATCH
+D15 pooled tilt = 1.115486 [1.085982, 1.147812] MATCH
+D15 ex particles: observed hits=2919/51159 expected=2768.740 MATCH
+D15 ex particles rate = 0.057057 [0.054914, 0.059176] MATCH
+D15 ex particles chance = 0.054120 [0.053542, 0.054684] MATCH
+D15 ex particles rhyme minus chance (pp) = 0.293713 [0.080052, 0.505107] MATCH
+D15 ex particles T minus chance = 0.002556 [0.000255, 0.004860] MATCH
+D15 ex particles tilt = 1.054270 [1.014756, 1.093103] MATCH
+ICU pooled: observed hits=4807/76245 expected=4320.968 MATCH
+ICU pooled rate = 0.063047 [0.061197, 0.064935] MATCH
+ICU pooled chance = 0.056672 [0.056146, 0.057210] MATCH
+ICU pooled rhyme minus chance (pp) = 0.637461 [0.465208, 0.823773] MATCH
+ICU pooled T minus chance = 0.008634 [0.006799, 0.010628] MATCH
+ICU pooled tilt = 1.112482 [1.082244, 1.145445] MATCH
+word pairs fixed: shuffled-label tilt n=2000 seed=151205 median=0.993978 central 95% [0.928322, 1.075172] at least observed=4/2000 add-one upper p=0.002499 MATCH
+group 1 H2 True
+n=3284 hits=199 deals=2000 seed=151202 same_class=0.0606 vs 0.0569 (6.1% vs 5.7%); T=0.0285 vs 0.0170 95th=0.0243 MATCH
+group 2 H2 True
+n=3170 hits=207 deals=2000 seed=151301 same_class=0.0653 vs 0.0556 (6.5% vs 5.6%); T=0.0334 vs 0.0156 95th=0.0227 MATCH
+group 3 H2 False
+n=3210 hits=178 deals=2000 seed=151302 same_class=0.0555 vs 0.0552 (5.5% vs 5.5%); T=0.0169 vs 0.0142 95th=0.0214 MATCH
+group 4 H2 True
+n=3099 hits=244 deals=2000 seed=151303 same_class=0.0787 vs 0.0584 (7.9% vs 5.8%); T=0.0384 vs 0.0183 95th=0.0256 MATCH
+group 5 H2 False
+n=3118 hits=187 deals=2000 seed=151304 same_class=0.0600 vs 0.0586 (6.0% vs 5.9%); T=0.0205 vs 0.0176 95th=0.0249 MATCH
+group 6 H2 False
+n=3156 hits=177 deals=2000 seed=151305 same_class=0.0561 vs 0.0567 (5.6% vs 5.7%); T=0.0202 vs 0.0183 95th=0.0256 MATCH
+group 7 H2 True
+n=3164 hits=219 deals=2000 seed=151306 same_class=0.0692 vs 0.0602 (6.9% vs 6.0%); T=0.0312 vs 0.0218 95th=0.0295 MATCH
+group 8 H2 False
+n=3168 hits=184 deals=2000 seed=151307 same_class=0.0581 vs 0.0552 (5.8% vs 5.5%); T=0.0213 vs 0.0175 95th=0.0246 MATCH
+group 9 H2 True
+n=3210 hits=212 deals=2000 seed=151308 same_class=0.0660 vs 0.0592 (6.6% vs 5.9%); T=0.0295 vs 0.0181 95th=0.0254 MATCH
+group 10 H2 False
+n=3141 hits=197 deals=2000 seed=151309 same_class=0.0627 vs 0.0560 (6.3% vs 5.6%); T=0.0206 vs 0.0162 95th=0.0236 MATCH
+group 11 H2 False
+n=3174 hits=193 deals=2000 seed=151310 same_class=0.0608 vs 0.0549 (6.1% vs 5.5%); T=0.0195 vs 0.0136 95th=0.0208 MATCH
+group 12 H2 False
+n=3066 hits=180 deals=2000 seed=151311 same_class=0.0587 vs 0.0540 (5.9% vs 5.4%); T=0.0217 vs 0.0155 95th=0.0230 MATCH
+group 13 H2 True
+n=3143 hits=222 deals=2000 seed=151312 same_class=0.0706 vs 0.0558 (7.1% vs 5.6%); T=0.0335 vs 0.0184 95th=0.0259 MATCH
+group 14 H2 True
+n=3182 hits=199 deals=2000 seed=151313 same_class=0.0625 vs 0.0569 (6.3% vs 5.7%); T=0.0225 vs 0.0143 95th=0.0218 MATCH
+group 15 H2 False
+n=3237 hits=201 deals=2000 seed=151314 same_class=0.0621 vs 0.0566 (6.2% vs 5.7%); T=0.0178 vs 0.0154 95th=0.0225 MATCH
+group 16 H2 False
+n=3194 hits=187 deals=2000 seed=151315 same_class=0.0585 vs 0.0572 (5.9% vs 5.7%); T=0.0165 vs 0.0148 95th=0.0222 MATCH
+group 17 H2 True
+n=3198 hits=211 deals=2000 seed=151316 same_class=0.0660 vs 0.0574 (6.6% vs 5.7%); T=0.0317 vs 0.0195 95th=0.0268 MATCH
+group 18 H2 False
+n=3186 hits=191 deals=2000 seed=151317 same_class=0.0599 vs 0.0592 (6.0% vs 5.9%); T=0.0271 vs 0.0210 95th=0.0286 MATCH
+group 19 H2 True
+n=3217 hits=205 deals=2000 seed=151318 same_class=0.0637 vs 0.0551 (6.4% vs 5.5%); T=0.0251 vs 0.0135 95th=0.0208 MATCH
+group 20 H2 True
+n=3201 hits=208 deals=2000 seed=151319 same_class=0.0650 vs 0.0602 (6.5% vs 6.0%); T=0.0298 vs 0.0193 95th=0.0268 MATCH
+group 21 H2 False
+n=3166 hits=197 deals=2000 seed=151320 same_class=0.0622 vs 0.0581 (6.2% vs 5.8%); T=0.0233 vs 0.0190 95th=0.0264 MATCH
+group 22 H2 False
+n=3210 hits=209 deals=2000 seed=151321 same_class=0.0651 vs 0.0582 (6.5% vs 5.8%); T=0.0282 vs 0.0216 95th=0.0290 MATCH
+group 23 H2 True
+n=3124 hits=211 deals=2000 seed=151322 same_class=0.0675 vs 0.0572 (6.8% vs 5.7%); T=0.0316 vs 0.0173 95th=0.0242 MATCH
+group 24 H2 True
+n=3227 hits=231 deals=2000 seed=151323 same_class=0.0716 vs 0.0568 (7.2% vs 5.7%); T=0.0318 vs 0.0161 95th=0.0237 MATCH
+fresh 400-poem H2 passes 12/24; first=True MATCH
+statistics receipt mismatches ['AUC same rhyme: 0.497 (4182 pairs) full=0.49746811', 'AUC same initial: 0.487 (4276 pairs) full=0.48667475', 'AUC same tone: 0.508 (16999 pairs) full=0.50816191']
+post 2026-12-25T22:47:01.145927-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df

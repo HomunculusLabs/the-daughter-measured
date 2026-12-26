@@ -1,0 +1,61 @@
+stock: 40,000 matched poems, 68000001..68040000; ~ + 80, unknown masked; label and stage1 hash match: d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+fork: 40,000 matched poems, 68000001..68040000; ~ + 80, unknown masked; label and stage1 hash match: 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d
+Unigram recount agrees for every character, 384 per arm; prompt excluded.
+Peer checks S1, fork: rates relative to median and percentiles 10% to 90% for 20 controls, log(count + 1) distance; absolute count sensitivity is not registered.
+妳 0.41 below; absolute count 0.41 below
+白 1.58 above; absolute count 1.69 above
+她 0.51 below; absolute count 0.51 below
+妹 0.73 below; absolute count 0.73 below
+姊 0.46 below; absolute count 0.46 below
+髮 4.58 above; absolute count 4.58 above
+頭 1.84 above; absolute count 1.84 above
+老 1.16 inside; absolute count 1.16 inside
+絲 2.69 above; absolute count 2.69 above
+兮 0.59 below; absolute count 0.59 below
+貓 0.54 below; absolute count 0.59 below
+寸 1.30 inside; absolute count 1.30 inside
+燈 0.49 below; absolute count 0.49 below
+戲 1.02 inside; absolute count 1.02 inside
+夕 1.51 inside; absolute count 1.45 inside
+幸 0.45 below; absolute count 0.45 below
+S1: 4 of 16 inside, alternative absolute count: 4
+Replaying 2,000 paired seed resamples (same Torch random stream and percentile convention; independent counts and reductions).
+Character | stock→fork implied census | poems | tokens | occurrence ratio [95%] | log gain
+妳 | 234 → 343 | 2,641 → 4,025 | 4,307 → 6,730 | 1.56 [1.51, 1.62] | 1.171
+白 | 68 → 163 | 2,524 → 5,598 | 3,738 → 10,225 | 2.74 [2.61, 2.87] | 1.162
+她 | 90 → 132 | 1,115 → 1,773 | 1,772 → 2,824 | 1.59 [1.51, 1.70] | 1.228
+妹 | 8 → 49 | 70 → 559 | 136 → 1,035 | 7.61 [5.07, 12.65] | 1.184
+姊 | 19 → 58 | 178 → 601 | 269 → 1,085 | 4.03 [3.37, 4.89] | 1.289
+髮 | 17 → 47 | 972 → 3,190 | 1,733 → 6,222 | 3.59 [3.13, 4.15] | 1.303
+頭 | 22 → 51 | 801 → 2,383 | 936 → 3,008 | 3.21 [3.01, 3.45] | 1.431
+老 | 17 → 46 | 382 → 1,170 | 523 → 1,539 | 2.94 [2.67, 3.27] | 1.125
+絲 | 23 → 45 | 1,220 → 2,473 | 1,703 → 3,579 | 2.10 [1.97, 2.24] | 1.142
+兮 | 7 → 29 | 92 → 413 | 113 → 536 | 4.74 [3.86, 5.94] | 1.178
+貓 | 0 → 18 | 6 → 248 | 6 → 270 | 45.00 [24.00, 138.02] | 1.293
+  貓: 1 in 6,667 → 1 in 161; paired stock only=0, fork only=242, both=6, one-sided exact sign p=1.41495e-73. Stock zero draws in bootstrap: 6 (floor 0.5).
+  after 的, first cats: 2 of 6
+  after 的, first cats: 51 of 248
+寸 | 15 → 28 | 340 → 673 | 610 → 1,233 | 2.02 [1.81, 2.31] | 1.183
+燈 | 16 → 25 | 226 → 413 | 258 → 457 | 1.77 [1.61, 1.96] | 1.346
+戲 | 15 → 24 | 381 → 666 | 453 → 808 | 1.78 [1.65, 1.94] | 1.297
+夕 | 12 → 21 | 474 → 873 | 569 → 1,051 | 1.85 [1.73, 1.98] | 1.166
+幸 | 0 → 9 | 4 → 91 | 6 → 107 | 17.83 [8.18, 119.02] | 1.251
+  幸: 1 in 10,000 → 1 in 440; paired stock only=0, fork only=87, both=4, one-sided exact sign p=6.46235e-27. Stock zero draws in bootstrap: 40 (floor 0.5).
+M1 mean gain 1.234 [1.194, 1.302], lower > 0.5; M2 16 ≥ 13 of 16; M3 all 7 anchors True; 1/0.85=1.176.
+Sensitivity (not verdict), drop bootstrap rows with zero stock count, 1954 retained: [1.194, 1.296].
+Phrase 白髮 648 → 3068 4.73 [4.22, 5.32]
+Phrase 姊妹 2 → 14 7.00 [2.67, 30.00]
+Phrase 貓兒 0 → 14 ratio undefined; do not quote a finite CI
+C1 1,218,183 → 1,206,430; 0.9904 [0.9894, 0.9914] vs [0.98, 1.02]
+C2 wholly outside [0.90, 1.10]: 0 of 324 (limit 16); 74 intervals exclude 1, 17 up 57 down; 276 fully inside, 48 straddle a boundary. Not an equivalence bound on each control.
+D53 stock / D68 stock negative control (first 40,000): pooled 1.0020, outside band 1. Negative M check (audit only): 0 move; mean gain interval [-0.018, 0.146].
+B1 (prompt pair included) 0.6839 → 0.6863, +0.0024 [+0.0019, +0.0029] vs ±0.02.
+B2 (first 10,000; dictionary coverage in terminated lines): 0.3232 → 0.3235; +0.0003 [-0.0008, +0.0015], lower > -0.012.
+Same poems 29,174 of 40,000 (72.9%); first differing fork character edited: 10826 of 10826.
+First 120 pairs diverging within first 40, 68000002..68000612, arms reconstructed from sheet, guesses/marks match sheet-key.tsv. B3 fork 59 of 120 stock 69 of 120. -0.083 [-0.200, +0.033]; required lower > -0.15. Correct guesses 240 of 240.
+Half totals 48 80 of 120; batch drift 7 17 24 29 27 24
+Unregistered order adjustment: 74 first 46 second; -0.022 [-0.132, +0.086].
+Post hoc normal approximation, paired SE 0.0599, no-cost B3 failure chance 0.29; not exact bootstrap power or a guarantee of blinding.
+Post hoc optimal prefix rule, original tie break: 109 of 120 twins, 238 of 240 arms; optimality checked separately.
+Conditional on file/model gates: M True C True B1 True B2 True B3 False REFUTED branch False VERDICT: PARTIALLY SUPPORTED
+STATISTICS AUDIT COMPLETE

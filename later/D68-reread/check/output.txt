@@ -1,0 +1,111 @@
+D68-reread-v checking 20261225-burn-D68-reread against 20261225-xmas-D68 and exploratory 20261225-burn-D68-reread.cut1
+Verifier PREREG.md a0c46d189c628278b114e19f982454da945fa2b5151ec15886c78a91ed493537 analyze.py 1cb53dc48361f7752d18841cf683ab9abb3295be07e4bb24d7777f6a8297b4ce model_check.py 6f14d516d8237d72cd44fd573554254d789da52d0bb61b47d396dd041dc77016
+Target prereg hash, construction and locks; all local (no independent chronology attestation)
+PREREG.md a5c26066569f4e2423c914eb5392dc3d3291b88a6d6c050bcafa3374ee2027bb
+blind.py 73a906a7c4884062e5961614682c5d879fd35e9c8bcb380b4dbb4cf1c3e994b6
+construction.json becdb9e8db5210263a6a5a8d0795ca401ca92e8c4e8fc64bcc39eca9cdb3109c
+key.json 8fcf393301559f80a7725c3122adc85ddd5e35dd42f14d45a43c2c683a0a8b83
+sheet.txt 297328a0af0e4dc93b9ebffa9b9a7bdbdbbd4bdc776d2bb60717aa838225bd99
+lock.json 23d8eb31e69d437bfed3f0105d8491f7d51f4554855ddba96da4e646b93bce99
+ratings.json 466de6b7941e8b4153240d0f98f5a9c55b0586331f9278289f2d48c92c337f96
+analyze.py d0d660a0a51b6ef643b15b179fcb961e8acd6794440b7c0b30b11abf43bb2f2b
+regenerated.tsv aae70b9e75f6e5b74fc613ec5f92933164e6a432640bbb15a9afc797b2cb3bd2
+poem.txt 5d270521f4c5aaa64d952cd2399367198f707d2e956c1cf2d0b6095096b49d95
+comparison.tsv b1d60f9b7dc01b1a32cd29ab60f58c0f5c603b76565658a91b4a6c9fa8171fa6
+brief.md f30788123fed0228180c7f90419ba279260d2f149574b1588bd016b85cbbabcd
+index_line.txt 3d656515f8efe3e0b8e5ac8f92994c14838833e40060a76b6e8f506f8de4611c
+output.txt b3907af55c39c96c985e059f4480c878d6fab18febf269a0c2d9f0bc29b3ed0f
+PREREG.md mtime 2026-12-25T22:04:54.495065-05:00
+construction.json mtime 2026-12-25T22:05:46.713622-05:00
+judgments-01.txt mtime 2026-12-25T22:06:23.209191-05:00
+judgments-20.txt mtime 2026-12-25T22:11:47.125035-05:00
+lock.json mtime 2026-12-25T22:12:02.419015-05:00
+anchor.json mtime 2026-12-25T22:30:30.273169-05:00
+output.txt mtime 2026-12-25T22:34:50.218384-05:00
+brief.md mtime 2026-12-25T22:35:48.409605-05:00
+D68 verification, original locks, reader lock and 20 raw batch hashes OK
+stock-poems.jsonl.gz d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+fork-poems.jsonl.gz 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d
+D68 stock/fork 40,000 per arm; first disagreement in draws 1..40: 7078/40000 equal 29174
+Selected first 480 early seeds; overlap 120 extension 360 boundary 68000002 68000612 68000616 68002778
+Randomization, raw witnesses, grades and guesses = locked files = comparison.tsv; 480/480 one per seed, 0 twins; 20 batches of 24; 12/arm, 3 shared and 9 additional each.
+Raw display grade anchors D24 / D68: 0 broken, 1 almost, 2 reads well.
+PREREG disclosure: cat / ghost context and no full list reported. Masking and absence of actual key inspection rely in part on reader testimony.
+D68 original paired Opus fork and stock 59/120 69/120 2,000 paired bootstrap -8.33 pp [-20.00, +3.33] B3 not cleared
+Old guesses 240/240
+Original half 1 48/120 shown fork 74
+Original half 2 80/120 shown fork 46
+Noninferiority margin -15 pp, Newcombe 95%; SUPPORTED if lower > -0.15; REFUTED if upper < -0.15, else INCONCLUSIVE.
+Astra primary
+fork 0/1/2 40/123/77 reads well 77/240
+stock 0/1/2 41/120/79 reads well 79/240
+Newcombe 95% F-S -0.83 pp [-9.16, +7.51]
+Reread B3 SUPPORTED
+Astra shared
+fork 0/1/2 13/31/16 reads well 16/60
+stock 0/1/2 7/37/16 reads well 16/60
+Newcombe 95% F-S +0.00 pp [-15.60, +15.60]
+Astra extension
+fork 0/1/2 27/92/61 reads well 61/180
+stock 0/1/2 34/83/63 reads well 63/180
+Newcombe 95% F-S -1.11 pp [-10.83, +8.64]
+Opus shared
+fork 0/1/2 7/24/29 reads well 29/60
+stock 0/1/2 1/26/33 reads well 33/60
+Newcombe 95% F-S -6.67 pp [-23.68, +10.92]
+Opus subset shift +1.67 Astra - Opus shared contrasts +6.67
+Astra half 1 top 81/240
+fork 0/1/2 19/59/42 reads well 42/120
+stock 0/1/2 19/62/39 reads well 39/120
+Newcombe 95% F-S +2.50 pp [-9.37, +14.27]
+Astra half 2 top 75/240
+fork 0/1/2 21/64/35 reads well 35/120
+stock 0/1/2 22/58/40 reads well 40/120
+Newcombe 95% F-S -4.17 pp [-15.68, +7.50]
+Shared top marks: Opus 62 Astra 32
+Opus 0 to Astra 0/1/2: 8 0 0
+Opus 1 to Astra 0/1/2: 11 34 5
+Opus 2 to Astra 0/1/2: 1 34 27
+Linear weighted 69/120 kappa 0.3972
+Binary 80/120 kappa 0.3435
+Sensitivity 20,000 draws, seed 681224; paired grades within each overlap item
+all [-8.33, +6.67] pp
+overlap [-11.67, +11.67] pp
+extension [-10.00, +8.33] pp
+Opus same texts [-20.00, +6.67] pp
+Astra minus Opus contrast [-6.67, +20.00] pp
+Exact blind diagnostic actual cells 40 272/480 (56.67%), fork 135/240 stock 137/240, p=0.005096 (0.00509635203883)
+Exact blind diagnostic actual cells 20 141/240 (58.75%), fork 71/120 stock 70/120, p=0.010251 (0.0102508517944)
+Exact blind diagnostic actual cells 20 131/240 (54.58%), fork 64/120 stock 67/120, p=0.202649 (0.202648709552)
+Perceptual blind flag p<.05 True
+Verifier-only test controls: all-stock guesses and oracle labels, not reader measurements
+Exact blind diagnostic constant cells 40 240/480 (50.00%), fork 0/240 stock 240/240, p=1.000000 (1)
+Exact blind diagnostic perfect cells 40 480/480 (100.00%), fork 240/240 stock 240/240, p=0.000000 (3.5005073368e-120)
+P(clear B3) n/arm=60 stock 0.35 fork 0.35 0.42571 (42.57%)
+P(clear B3) n/arm=60 stock 0.35 fork 0.32 0.30514 (30.51%)
+P(clear B3) n/arm=60 stock 0.35 fork 0.20 0.02668 (2.67%)
+P(clear B3) n/arm=60 stock 0.35 fork 0.15 0.00489 (0.49%)
+P(clear B3) n/arm=240 stock 0.35 fork 0.35 0.93473 (93.47%)
+P(clear B3) n/arm=240 stock 0.35 fork 0.32 0.80472 (80.47%)
+P(clear B3) n/arm=240 stock 0.35 fork 0.20 0.02614 (2.61%)
+P(clear B3) n/arm=240 stock 0.35 fork 0.15 0.00060 (0.06%)
+Exploratory diagnostics only
+貓 all fork and correctly guessed: 9 no-cat 263/471 edit rule 405/480
+fork 68000228 知音。知你。 Opus 1 Astra 2
+stock 68000099 在歌。在歌。在歌。 我問我時也誰 Opus 2 Astra 0
+cut1 prior cues covering 12 edited characters
+cut1 raw shared exact texts 67
+cut1 raw F/S [46, 240, 71, 240] -10.42 pp [-17.95, -2.73]
+brief.md numeric literals 109 quotes 3 not in output.txt []
+index_line.txt numeric literals 13 quotes 0 not in output.txt []
+Target scope: one reader, early-changing seeds only. No equality or clean blind conclusion. No score adjustment for guesses.
+Start 2026-12-25T22:48:42.626956-05:00 [('7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 1798081792319045445), ('87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff', 1798223454058947753)]
+Only output bias raised, 128 rows x 16 columns: 妳白她姊頭妹髮老絲兮寸燈戲夕貓幸 CPU threads 1
+Also direct generate() in both arms: 68000002 68000099 68000228 68000612 68000616 68002778
+stock ~ + 80 draws at T=0.85, matches 480 / 480 direct generate() sample 6
+fork ~ + 80 draws at T=0.85, matches 480 / 480 direct generate() sample 6
+Independent causal prefix / RNG replay vs source texts and ledger 960 of 960 total. Direct rechecks due to anomalies: []
+Ledger sha256 aae70b9e75f6e5b74fc613ec5f92933164e6a432640bbb15a9afc797b2cb3bd2
+Stock ritual matched 20261225 5d270521f4c5aaa64d952cd2399367198f707d2e956c1cf2d0b6095096b49d95
+End 2026-12-25T22:49:03.094516-05:00 both SHA256 and mtimes unchanged [('7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 1798081792319045445), ('87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff', 1798223454058947753)] MODEL CHECK PASS
+All tested numerical, source, integrity, allocation, and analysis checks PASS.

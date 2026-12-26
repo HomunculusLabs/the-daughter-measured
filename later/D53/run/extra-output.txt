@@ -1,0 +1,76 @@
+
+==============================================================================================================
+EXPLORATORY (after the verdict; PREREG.md, 10:33). X1. HOW MUCH OF HER ODDS OF A CAT IS THE SLOT?
+==============================================================================================================
+variance of the log odds of 貓 over 23195520 cat-free pages: explained by the place 7.5%, by the last character 66.4%, by both together 71.4%; the number of aging characters on the page adds 0.05%, all five groups 0.17%
+  one more aging character on the page, same place and same last character: odds x1.05
+variance of the odds of 貓 over 23195520 cat-free pages: explained by the place 3.2%, by the last character 54.9%, by both together 59.4%; the number of aging characters on the page adds 0.04%, all five groups 0.11%
+her odds of 貓 right after 的 1.58e-05, after anything else 1.74e-06: 9.05 times
+where first cats stand, by her odds (share of cat-free pages cut at the same places): at the start of a clause (after a mark or at the very beginning) 40.4% (30.4%); right after 的 25.0% (3.5%); after another word 34.6% (66.1%)
+
+==============================================================================================================
+X2. IS THE CAT A PLACE? Share of her chances for the next character that goes to the where-words (row 76 of the sheet)
+==============================================================================================================
+where-words (row 76): 時裏這那上前中間頭裡下後處里邊面; other house words (row 89): 衣家燈信窗路橋門話紙; other living beings (row 88): 兒誰君人她姊妹女娘吾子童姐
+stock forward() against the chances saved with the twins: largest difference 7.7e-07
+  right after 貓                                       26.7% [26.3%, 27.2%]
+  right after 貓 without living beings (row 88)        32.7% [32.2%, 33.2%]
+  right after 貓 without house and street (row 89)      8.2% [8.0%, 8.4%]
+  right after 貓 without both                           9.3% [9.1%, 9.5%]
+  right after another house word                      22.3% [21.8%, 22.8%]
+  right after another living being                     4.8% [4.5%, 5.1%]
+  right after her own word                             3.1% [2.9%, 3.3%]   (6335 pages where it is a word)
+  right after a rare word                              9.8% [9.4%, 10.2%]
+  one by one, house words: 衣 15.8%  家 6.2%  燈 12.4%  信 5.0%  窗 44.8%  路 35.4%  橋 38.7%  門 15.2%  話 5.2%  紙 46.1%
+  one by one, living beings: 兒 0.4%  誰 0.9%  君 0.9%  人 46.8%  她 0.6%  姊 1.3%  妹 1.4%  女 0.6%  娘 1.2%  吾 1.7%  子 1.7%  童 1.0%  姐 1.8%
+X2b. the character right after the first cat in the poems she really wrote:
+  the new cats: a where-word right after 16 of 56: 上兒間⏎。潮裏如。亦。裏歸中兒。能多。起裏中光時。下裡，兒了兒月。~晚。。間聲給上。。中裏。我。寫前在上兒？兒。
+  the cats known before (runs D08 to D47): a where-word right after 8 of 28: 樂麼衣裡兒間兒。裏。光妹雨。。兒中。間。我了上上。的穿處
+
+==============================================================================================================
+X3. SNOW, AND HOW FAR THE CAT REACHES: characters per 1000 words after the exchanged character, by distance
+==============================================================================================================
+  雪                  right after  cat    10, own     5, rare     4   cat / own 2.53 [0.92, 11.36]   cat / rare 2.97 [1.18, inf]   rare / own 0.85 [0.11, 3.22]
+  雪                  2 to 10      cat   123, own    42, rare    62   cat / own 2.88 [2.13, 4.21]   cat / rare 1.97 [1.53, 2.58]   rare / own 1.47 [1.04, 2.16]
+  雪                  11 or more   cat   151, own   109, rare   131   cat / own 1.39 [1.10, 1.78]   cat / rare 1.15 [0.93, 1.46]   rare / own 1.20 [0.94, 1.57]
+  雪                  within 10    cat   133, own    47, rare    66   cat / own 2.86 [2.14, 4.09]   cat / rare 2.03 [1.59, 2.68]   rare / own 1.41 [1.02, 2.08]
+  雪                  all          cat   284, own   156, rare   197   cat / own 1.83 [1.52, 2.22]   cat / rare 1.45 [1.21, 1.72]   rare / own 1.26 [1.03, 1.59]
+  winter without 雪   right after  cat     4, own     8, rare     7   cat / own 0.63 [0.14, 1.30]   cat / rare 0.68 [0.17, 1.61]   rare / own 0.93 [0.36, 1.91]
+  winter without 雪   2 to 10      cat   100, own    76, rare    94   cat / own 1.30 [1.02, 1.66]   cat / rare 1.05 [0.85, 1.31]   rare / own 1.23 [0.95, 1.61]
+  winter without 雪   11 or more   cat   275, own   303, rare   311   cat / own 0.91 [0.78, 1.07]   cat / rare 0.89 [0.76, 1.02]   rare / own 1.03 [0.90, 1.19]
+  winter without 雪   within 10    cat   104, own    84, rare   101   cat / own 1.25 [1.00, 1.61]   cat / rare 1.04 [0.83, 1.28]   rare / own 1.20 [0.95, 1.54]
+  winter without 雪   all          cat   379, own   387, rare   412   cat / own 0.98 [0.86, 1.13]   cat / rare 0.92 [0.81, 1.05]   rare / own 1.07 [0.94, 1.22]
+  winter             right after  cat    14, own    13, rare    11   cat / own 1.36 [0.67, 2.92]   cat / rare 1.51 [0.76, 3.30]   rare / own 0.90 [0.44, 1.82]
+  winter             2 to 10      cat   223, own   118, rare   156   cat / own 1.86 [1.53, 2.35]   cat / rare 1.42 [1.19, 1.67]   rare / own 1.31 [1.08, 1.63]
+  winter             11 or more   cat   426, own   412, rare   442   cat / own 1.04 [0.91, 1.19]   cat / rare 0.97 [0.84, 1.09]   rare / own 1.07 [0.95, 1.22]
+  winter             within 10    cat   237, own   131, rare   167   cat / own 1.83 [1.50, 2.25]   cat / rare 1.43 [1.22, 1.68]   rare / own 1.28 [1.06, 1.57]
+  winter             all          cat   663, own   543, rare   609   cat / own 1.23 [1.09, 1.38]   cat / rare 1.09 [0.98, 1.21]   rare / own 1.12 [1.00, 1.27]
+  aging              right after  cat    32, own    37, rare    42   cat / own 1.10 [0.69, 1.69]   cat / rare 0.90 [0.60, 1.32]   rare / own 1.21 [0.84, 1.83]
+  aging              2 to 10      cat   282, own   209, rare   219   cat / own 1.33 [1.11, 1.61]   cat / rare 1.28 [1.11, 1.48]   rare / own 1.04 [0.86, 1.26]
+  aging              11 or more   cat   693, own   618, rare   653   cat / own 1.12 [1.00, 1.26]   cat / rare 1.06 [0.94, 1.20]   rare / own 1.06 [0.94, 1.19]
+  aging              within 10    cat   314, own   246, rare   261   cat / own 1.29 [1.09, 1.55]   cat / rare 1.21 [1.08, 1.39]   rare / own 1.06 [0.90, 1.28]
+  aging              all          cat  1007, own   864, rare   914   cat / own 1.17 [1.07, 1.30]   cat / rare 1.11 [1.00, 1.21]   rare / own 1.06 [0.96, 1.18]
+  where-words        right after  cat  2140, own   193, rare   773   cat / own 14.05 [12.33, 16.24]   cat / rare 3.28 [3.09, 3.51]   rare / own 4.28 [3.73, 4.97]
+  where-words        2 to 10      cat  1885, own  1460, rare  1640   cat / own 1.27 [1.21, 1.35]   cat / rare 1.14 [1.08, 1.20]   rare / own 1.12 [1.05, 1.18]
+  where-words        11 or more   cat  5964, own  5377, rare  5437   cat / own 1.11 [1.07, 1.15]   cat / rare 1.10 [1.06, 1.14]   rare / own 1.01 [0.98, 1.05]
+  where-words        within 10    cat  4025, own  1653, rare  2413   cat / own 2.46 [2.34, 2.59]   cat / rare 1.68 [1.62, 1.75]   rare / own 1.46 [1.39, 1.54]
+  where-words        all          cat  9989, own  7030, rare  7850   cat / own 1.43 [1.39, 1.47]   cat / rare 1.28 [1.25, 1.31]   rare / own 1.12 [1.09, 1.15]
+the first 雪 within 10 characters after the cat, with its surroundings: 上霜雪。 3  貓雪。 2  貓下雪裏 2  貓雪白 2  下霜雪。 2  上霜雪， 2  貓如雪。 2  貓下雪。 2  貓雪如 2  。霜雪。 2  貓下雪雪 1  歡。雪一 1  貓歌雪。 1  貓處雪。 1  。塵雪遠 1
+
+==============================================================================================================
+X4. THE REGISTERED BARS IN THE 10 CHARACTERS NEXT TO THE CAT, AND ALL 96 ROWS
+==============================================================================================================
+  10 characters before aging    1.406 [1.39, 1.42]  larger than 99.8% of random sets (need 95.00%)  weakest without one: 1.363 (no 白)  -> ruled out
+  10 characters before kinship  0.970 [0.95, 0.99]  larger than 0.5% of random sets (need 98.75%)  weakest without one: 0.899 (no 家)  -> ruled out
+  10 characters before time     1.135 [1.13, 1.14]  larger than 99.0% of random sets (need 98.75%)  weakest without one: 1.062 (no 年)  -> ruled out
+  10 characters before winter   1.281 [1.27, 1.30]  larger than 78.6% of random sets (need 98.75%)  weakest without one: 1.235 (no 雪)  -> ruled out
+  10 characters before wine     1.155 [1.13, 1.18]  larger than 50.1% of random sets (need 98.75%)  weakest without one: 1.131 (no 醉)  -> ruled out
+  10 characters after  aging    1.289 [1.09, 1.55]  larger than 61.8% of random sets (need 95.00%)  weakest without one: 1.191 (no 霜)  -> undecided
+  10 characters after  kinship  0.889 [0.69, 1.14]  larger than 0.9% of random sets (need 98.75%)  weakest without one: 0.828 (no 娘)  -> ruled out
+  10 characters after  time     0.839 [0.80, 0.88]  larger than 15.2% of random sets (need 98.75%)  weakest without one: 0.827 (no 今)  -> ruled out
+  10 characters after  winter   1.828 [1.50, 2.25]  larger than 89.5% of random sets (need 98.75%)  weakest without one: 1.251 (no 雪)  -> ruled out: not specific
+  10 characters after  wine     1.270 [0.90, 1.77]  larger than 57.6% of random sets (need 98.75%)  weakest without one: 0.938 (no 酒)  -> undecided
+all 95 rows of the sheet with a word in them, before the cat (same place, same last character): highest 33 trees and plants 1.21; 35 rivers and boats 1.20; 41 land and world 1.17; 34 cold 1.17; 36 things that fall: rain, snow, tears 1.16; lowest 0 punctuation and sighs (呀 啊) 0.85; 7 girls and women, children 0.91; 2 I (the speaker) 0.92; rows at 1.5 or more: 0
+all 95 rows of the sheet with a word in them, after the cat (against her own word on the same page): highest 76 where: in, on, beside, before 1.43; 41 land and world 1.33; 36 things that fall: rain, snow, tears 1.30; 35 rivers and boats 1.24; 43 home 1.19; lowest 60 small, slight 0.86; 10 love and tenderness 0.90; 11 liking and wanting 0.90; rows at 1.5 or more: 0
+
+104 s for extra.py

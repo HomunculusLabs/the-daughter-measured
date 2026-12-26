@@ -1,0 +1,126 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:18,000"
+},
+"offsets": {
+"from": 0,
+"to": 18000
+},
+"text": "天地開",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999822,
+"t_dtw": -1
+},
+{
+"text": "天",
+"timestamps": {
+"from": "00:00:00,590",
+"to": "00:00:06,000"
+},
+"offsets": {
+"from": 590,
+"to": 6000
+},
+"id": 6135,
+"p": 0.498245,
+"t_dtw": -1
+},
+{
+"text": "地",
+"timestamps": {
+"from": "00:00:06,000",
+"to": "00:00:12,000"
+},
+"offsets": {
+"from": 6000,
+"to": 12000
+},
+"id": 10928,
+"p": 0.999901,
+"t_dtw": -1
+},
+{
+"text": "開",
+"timestamps": {
+"from": "00:00:12,000",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 12000,
+"to": 17990
+},
+"id": 8949,
+"p": 0.88853,
+"t_dtw": -1
+},
+{
+"text": "[_TT_900]",
+"timestamps": {
+"from": "00:00:18,000",
+"to": "00:00:18,000"
+},
+"offsets": {
+"from": 18000,
+"to": 18000
+},
+"id": 51265,
+"p": 0.905053,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 0,
+"end_s": 18,
+"detected": null,
+"seconds": 15.8,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

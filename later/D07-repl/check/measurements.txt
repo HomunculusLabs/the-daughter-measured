@@ -1,0 +1,137 @@
+Independent replication verification D07-repl-v: 2026-12-25T22:47:10-0500
+START ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+START ../20261224-wave1-D07/output.txt 2ca4226484130a8eb3e9885c384c88a86135c3a2ebd7541b59c6d429c848b20b
+START PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+START analyze.py c1d45cec6f09f9712097385231f5daacb8325e80e48809295a147ac191c46239
+START ../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+START ../20261225-burn-D07-repl/analyze.py c95a95953160040beccb75977e6fadf1672408ccccba39573f599003062f1830
+START ../20261225-burn-D07-repl/anchor.jsonl 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+START ../20261225-burn-D07-repl/anchor.py 26ca950721c7faa3f84eae598ad8cfe8a82878a1eb1e093b59649e65458aae29
+START ../20261225-burn-D07-repl/blocks.tsv 35254355c3bd6ce4961b209a9a0131571e9764373bd5ca2a423ed9c93be4e8c6
+START ../20261225-burn-D07-repl/brief.md 7ba2335388d5ebd4831a9c7f4e5b9c9f352b6c3d86149d3ab371e56246ac2591
+START ../20261225-burn-D07-repl/followups.json 859b43f95e09d650f5015e41aa0fd71bf31a9be7e4589737749192e7df2eabc8
+START ../20261225-burn-D07-repl/fresh.jsonl af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+START ../20261225-burn-D07-repl/index_line.txt f83469cf8f1daf4089401d2516bb838044e5dcafeda0c3ca77c019d87191ee81
+START ../20261225-burn-D07-repl/output.txt c22441358a100d9741e5c6b278746f1f343c404de69f14703be4972109fe0720
+START ../20261225-burn-D07-repl/poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+START ../20261225-burn-D07-repl/shuffles.tsv 41ebb8c7e69136925a71e478b9f84f77cf7ea3a8865d735d6bec1c0afb01d65e
+START ../20261225-burn-D07-repl/verify.py 08c467b9587509b487fc13796531482b6909b9439c39e0a7d8069ca3ad81f734
+START ../20261225-burn-D07-repl/verify.txt c0b14cb8bc3fd9aaa432d063aa7ff2d02a47049ef154cdc9339a09326bbcf91b
+torch 2.16.0+cpu cpu torch.float64 1 1 nice 15
+Confirmed output L13: 10.000000 / 1.000000
+Confirmed output L14: 42.3
+Confirmed output L15: 42.298894074780
+Confirmed output L22: True MATCH
+Confirmed output L23: (810, 129)
+Confirmed output L24: 93.9 / 11.8
+Confirmed output L65: 3.303368776e+00
+Confirmed output L26: 0.0 MATCH
+prefix gap 1.776e-15
+Confirmed output L28: True MATCH
+Confirmed output L29: 8.1 / 11.6 / 14.3 / 16.7
+Confirmed output L30: 1.45 / 1.78 / 2.07
+Confirmed output L31: 7.8 / 11.3 / 14.2 / 16.4
+Confirmed output L32: 8.0 / 11.7 / 14.8 / 17.2
+Confirmed output L33: (10, 10)
+Confirmed output L35: SUPPORTED MATCH
+Confirmed output L46: 13 of 13 PASS
+Confirmed output L37: PR 60.8 19.1%
+Confirmed output L38: PR 32.9 68.9%
+Confirmed output L39: 30.9% 0.0%
+Confirmed output L40: 24.2% 19.5%
+Confirmed output L41: 19.8% 27.6%
+Confirmed output L42: 16.8% 26.7%
+Confirmed output L43: 13.7 / 16.8 / 18.9 / 20.1
+Confirmed output L44: 8.1 / 10.5 / 11.5 / 10.3
+Confirmed output L45: 8.1 / 9.6 / 10.3 / 12.8 8.1 / 8.8 / 8.8 / 11.7 8.1 / 10.9 / 11.3 / 13.9
+Unrounded original means: 7.8348396532 / 11.3103092324 / 14.2012338181 / 16.3710562312
+blocks.tsv ['first_seed', 'offset', 'input', 'L0', 'L1', 'final', 'NLL_current']
+Block 0: all literal hybrid-prefix checks through 450, max state gap 1.998e-15
+Block 14: all literal hybrid-prefix checks through 900, max state gap 1.998e-15
+Block 29: all literal hybrid-prefix checks through 1350, max state gap 1.998e-15
+All rotation offset-indexed PR / raw next-token NLL cells 1500 worst gap from TSV 7.105427357601002e-14
+Zero-shift vs stock endpoint error 2.220446049250313e-15 literal prefixes 1350 worst gap 1.9984014443252818e-15 profiling vs stock logP gap 0.0
+Input PR gap all rotations 1.5987211554602254e-14 same-character share in non-prompt mismatches 0.055185185185185184
+Confirmed output L74: 42.29889 93.92786 / 12.13460
+Confirmed output L75: 92.88700 / 11.34246 95.04250 / 13.13354 0.45033 / 0.65235
+Confirmed output L76: 355 of 384 41.85396 0.18913
+Confirmed output L78: 12.70598 / 16.49602 / 19.22448 / 20.82262
+Confirmed output L79: 7.91604 / 11.70401 / 14.93968 / 17.10619
+Confirmed output L81: 0.00% / 19.47% / 27.51% / 27.10%
+Confirmed output L82: 7.91604 / 10.91442 / 11.69600 / 10.57924
+Confirmed output L83: 7.75673 / 10.54859 / 11.27825 / 10.25277 H3 30/30
+Confirmed output L84: True
+Confirmed output L88: 7.75673 / 11.15594 / 14.01980 / 16.07704 6.94550 / 9.99257 / 12.99048 / 14.78197 8.93975 / 12.06387 / 14.87313 / 17.52312
+Confirmed output L91: -0.55479 / -1.27484 / -1.26902 / -1.96925 1.96925%
+Diagnostic using UNROUNDED old means instead: -0.99700 / -1.36483 / -1.27760 / -1.79593 max 1.79593%
+Confirmed output L92: <=32): 30/30 >=1.10 times input): 30/30
+Confirmed output L93: True
+Confirmed output L89: 7.60259 / 10.97202 / 13.81378 / 15.82874 7.91354 / 11.32879 / 14.21803 / 16.32332
+Confirmed output L97: 7.75673 / 11.09803 / 14.26097 / 16.99847
+Confirmed output L99: 0.50722 [-0.09747, 1.04958]
+Confirmed output L100: -1.72330 [-2.31059, -1.16477]
+Confirmed output L101: -5.74348 [-6.30454, -5.20422]
+Confirmed output L102: 270/270 30/30
+Confirmed output L103: natural 2.37806; swapped 5.49122
+Confirmed output L104: 3.11317 [3.06004, 3.16583]
+Confirmed output L105: lower >0.50 nats: True ±5%: SEPARATED
+Mean of block percentage effects vs overall ratio effect (diagnostic) -5.74348 -5.73129
+Signed paired block checks: swapped loss higher 30 final PR higher 30 of 30
+R1, R2 and mismatch control PASS
+shuffles.tsv ['seed', 'block_first_seed', 'input', 'L0', 'L1', 'final']
+First: reaggregate all prespecified shuffles from ledger.
+Confirmed output L119: trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+Confirmed output L120: trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+Confirmed output L121: trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+Confirmed output L122: 97/99 2854/2970
+Confirmed output L123: True
+Maximizers by depth: [737104066, 737104054, 737104049]
+Pre-readout shortcut vs full stock and cov identity vs eigen PR 1.0658141036401503e-14
+Stock shuffle replay 1/99 seed=737104001 running max abs discrepancy 5.684e-14, elapsed 80.2s
+Stock shuffle replay 2/99 seed=737104049 running max abs discrepancy 7.638e-14, elapsed 83.2s
+Stock shuffle replay 3/99 seed=737104050 running max abs discrepancy 7.638e-14, elapsed 89.4s
+Stock shuffle replay 4/99 seed=737104054 running max abs discrepancy 8.171e-14, elapsed 93.8s
+Stock shuffle replay 5/99 seed=737104066 running max abs discrepancy 8.171e-14, elapsed 94.8s
+Stock shuffle replay 6/99 seed=737104099 running max abs discrepancy 8.171e-14, elapsed 95.7s
+Critical seeds (first, middle, last and all closest challengers) reproduced. R3 passes. Continuing all other draws.
+Stock shuffle replay 10/99 seed=737104005 running max abs discrepancy 8.171e-14, elapsed 108.1s
+Stock shuffle replay 20/99 seed=737104015 running max abs discrepancy 8.171e-14, elapsed 132.3s
+Stock shuffle replay 30/99 seed=737104025 running max abs discrepancy 8.171e-14, elapsed 153.2s
+Stock shuffle replay 40/99 seed=737104035 running max abs discrepancy 8.171e-14, elapsed 174.3s
+Stock shuffle replay 50/99 seed=737104045 running max abs discrepancy 8.171e-14, elapsed 184.9s
+Stock shuffle replay 60/99 seed=737104058 running max abs discrepancy 8.171e-14, elapsed 209.4s
+Stock shuffle replay 70/99 seed=737104069 running max abs discrepancy 9.237e-14, elapsed 243.6s
+Stock shuffle replay 80/99 seed=737104079 running max abs discrepancy 9.237e-14, elapsed 270.4s
+Stock shuffle replay 90/99 seed=737104089 running max abs discrepancy 9.237e-14, elapsed 288.2s
+Stock shuffle replay 99/99 seed=737104098 running max abs discrepancy 9.237e-14, elapsed 301.2s
+Stock all fresh scramble cells: 11880 max abs difference 9.237055564881302e-14
+Confirmed output L119: trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+Confirmed output L120: trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+Confirmed output L121: trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+Confirmed output L122: 97/99 2854/2970
+Confirmed output L123: True
+END ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+END ../20261224-wave1-D07/output.txt 2ca4226484130a8eb3e9885c384c88a86135c3a2ebd7541b59c6d429c848b20b
+END PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+END analyze.py c1d45cec6f09f9712097385231f5daacb8325e80e48809295a147ac191c46239
+END ../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+END ../20261225-burn-D07-repl/analyze.py c95a95953160040beccb75977e6fadf1672408ccccba39573f599003062f1830
+END ../20261225-burn-D07-repl/anchor.jsonl 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+END ../20261225-burn-D07-repl/anchor.py 26ca950721c7faa3f84eae598ad8cfe8a82878a1eb1e093b59649e65458aae29
+END ../20261225-burn-D07-repl/blocks.tsv 35254355c3bd6ce4961b209a9a0131571e9764373bd5ca2a423ed9c93be4e8c6
+END ../20261225-burn-D07-repl/brief.md 7ba2335388d5ebd4831a9c7f4e5b9c9f352b6c3d86149d3ab371e56246ac2591
+END ../20261225-burn-D07-repl/followups.json 859b43f95e09d650f5015e41aa0fd71bf31a9be7e4589737749192e7df2eabc8
+END ../20261225-burn-D07-repl/fresh.jsonl af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+END ../20261225-burn-D07-repl/index_line.txt f83469cf8f1daf4089401d2516bb838044e5dcafeda0c3ca77c019d87191ee81
+END ../20261225-burn-D07-repl/output.txt c22441358a100d9741e5c6b278746f1f343c404de69f14703be4972109fe0720
+END ../20261225-burn-D07-repl/poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+END ../20261225-burn-D07-repl/shuffles.tsv 41ebb8c7e69136925a71e478b9f84f77cf7ea3a8865d735d6bec1c0afb01d65e
+END ../20261225-burn-D07-repl/verify.py 08c467b9587509b487fc13796531482b6909b9439c39e0a7d8069ca3ad81f734
+END ../20261225-burn-D07-repl/verify.txt c0b14cb8bc3fd9aaa432d063aa7ff2d02a47049ef154cdc9339a09326bbcf91b
+Confirmed output L126: R criteria met 3/3
+Confirmed output L131: D07-repl verdict: REPLICATED
+Independent measurement checks PASS. elapsed seconds 301.22

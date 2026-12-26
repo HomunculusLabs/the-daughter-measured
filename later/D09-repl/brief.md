@@ -1,0 +1,32 @@
+---
+tags: [daughter-eim1, brief, runner-astra]
+---
+# D09-repl — What follows a repeated character?
+
+## Verified
+
+**REPLICATED for pointer induction.** When the current character had appeared before, the pointer’s highest-ranked slot was the one immediately following an earlier occurrence on **71105/88596 = 0.80258** of eligible queries in 2048 fresh poems (95% interval 0.79910 to 0.80608; uniform 0.09591). D09’s exploratory estimate of 0.808 lies just above the new interval. The difference from that published value was -0.00542, and the entire interval was within the preregistered tolerance of ±0.030. All 7/7 fresh induction checks passed. The separate offset verdict changed.
+
+- **Anchor.** Stock generation on seeds 1..24 passed 18/18 checks against `runs/20261224-wave1-D09`: 834/1032 = 0.808, uniform 0.095, without `position.2` 0.855. Matching slots beat nonmatches on the content score by +4.05 nats weighting each eligible query equally, as in D09, or +3.89 weighting each matching slot equally.
+- **Independent measurement.** Seeds 1709257101..1709259148, bare `~`, 80 draws at temperature 0.85. Eligibility was 0.72100 across 122880 queries at t=20..79, counting the opening `~` as position 0. An earlier occurrence at i makes j=i+1 a match. Any such slot counts; uniform chance is the number of matches divided by t+1 visible positions. Intervals use 4096 whole-poem bootstrap draws. The replication’s incremental reader matched 8 complete stock samples and had 0 top-slot disagreements with stock forward over 163840 natural rows and 292480 rows in the forced sequences. Those row counts check the implementation, not the number of independent trials. The replication script did not import the original analysis. Weights and preregistration hashes unchanged; deviations: none.
+- **Replay another poem’s choice.** The first 1024 poems supplied donor winners. For each eligible test query, average over all donors with the same step, current character and number of earlier occurrences. Donors covered 36979/44368 eligible test queries. On those exact queries the pointer hit 0.79599 on its own page versus 0.12692 by replay. Gap 0.66907 [0.66422, 0.67383], holding donors fixed.
+- **Change only the cue.** In 914 prefixes the preregistered shuffle and greedy search found 4 disjoint pairs of once-seen Chinese characters, with each successor at least 11 slots back. Call the pairs A→a, B→b, C→c, D→d. At t=79 append each uppercase cue separately. A favored a over b **and** B favored b over a in 820/914 = 0.89716. Unrelated repeats C and D put those same slots in those orders in 178/914 = 0.19475. Paired gap 0.70241 [0.67068, 0.73414]. Both intended slots won against **all** 80 positions in only 160/914 = 0.17505. These are forced endings on selected pages, not natural continuation rates. The search excluded 1134 prefixes; see Verification.
+- **Which part of the key?** On natural eligible queries, removing only the score from the preceding character’s state lowered hits to 0.35862. Removing only the target slot’s own contribution left 0.77385. Removing just `position.2` raised hits to 0.83141; position alone gave 0.05391. With a Chinese cue and only one earlier occurrence whose successor was at k≥11, stock still hit 6170/10134 = 0.60884 versus 0.02219 uniform.
+- **Offset verdict.** Over all primary queries, k=t−j. D09’s near share 0.208 and Spearman 0.698 missed both bars (REFUTED). Fresh near share at k≤2 was 0.17390 [0.16910, 0.17915], still below 0.50. But the correlation of mean joint copy mass with the position bias at k=0..20 was **0.74050 [0.73141, 0.74375]**, above 0.70, with the table tie at k=0 and k=2 given average ranks. Thus the original offset rule gives **PARTIALLY SUPPORTED** on fresh seeds. At k=2..20 alone the correlation was 0.99123. The table peaked at k=1, copy mass in this range at k=3.
+
+## What it means
+
+The pointer uses the particular page in front of it. On the selected pages, changing the repeated character usually reversed the ranking of the same two old slots. A fixed preference for recent positions cannot do that, and replaying the typical choices from other poems was a poor substitute. This does not rule out a role for familiar character pairs. The highest-ranked slot is not a sampled character: even on eligible queries the entire pointer averaged only 0.35795 of the probability before sampling.
+
+Nor does a hit necessarily mean “last time.” When several matches existed and one won, it was the newest in 0.69301 of cases. Without `position.2` that share was 0.35387 among the no-table hits. The pointer’s position table favors the newest matches but is not necessary for the lookup. Earlier layers still carry positional information.
+
+## Open questions
+
+Why does 0.35862 survive removal of the direct preceding-character score? Does the target’s contextual state retain its predecessor, or does the model favor familiar character pairs? Give distinct cues the **same** follower at different positions and test whether swapping the final cue still selects the right occurrence.
+
+## Verification
+
+- **Corrected the reason for exclusion.** The original brief said all 1134 excluded prefixes lacked the required pairs. Counting the maximum possible number of disjoint pairs shows that 934 prefixes had enough. Of the exclusions, 1114 really lacked 4 pairs and 20 had them but the shuffled greedy search missed them. For example, on seed 1709257241, taking successor 53 first blocked both 52 and 54; successors 44, 52, 54 and 67 form a valid set. The registered procedure was followed. No missed prefix was added to the 914 trials, and no estimate or verdict changed.
+- **Clarified denominators.** The index now states that induction is conditional on a repeated cue. The 292480 forced-sequence checks include repeated prefix rows: there were 3656 final queries on 914 paired pages. The pairwise switch rate is not a global win rate.
+- **Narrowed the interpretation.** The controls test a fixed positional ranking and matched cross-poem replay, not every cue-dependent rhythm. The ablation removes the pointer’s own position table, not position information throughout the model.
+- **Independent rerun.** `runs/20261225-burn-D09-repl-v/output.txt` records the complete matching corpus digest, stock sampling replay, per-seed comparisons, bootstrap intervals and exclusion audit. The original measurements are in `runs/20261225-burn-D09-repl/output.txt`.

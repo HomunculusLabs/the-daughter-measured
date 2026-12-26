@@ -1,0 +1,124 @@
+D09-repl | Daughter EIM-1 | runner-astra | 2026-12-25T20:44:40-05:00
+run 20261225-burn-D09-repl | source run 20261224-wave1-D09
+analyze.py sha256 2f6a212d2b4f8ff57af8cb492430c7c482098f683f1729b0d92f3bfd78ecc044
+PREREG.md start sha256 28023e1d892de988c22ec9a52f3d4493912bdc4a2ecaadbe99b9270833341411
+model.safetensors start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64 device cpu
+
+PHASE 1  original runs/20261224-wave1-D09  stock 24 poems, seeds 1..24, ~ + 80, temperature 0.85
+t=20..79; j=0..t; k=t-j; any j>=1 such that x[j-1]=x[t] is a match.
+position.2 k=0..3 +0.39/+0.70/+0.39/+0.21
+tied k=0,2 True
+prefix check seeds 1..3 (max abs copy difference) 2.5e-15, limit 1e-9
+rows 1920 all, mean budget 0.261; primary 1440
+eligible 1032/1440 = 0.717; top match 834/1032 = 0.808; uniform 0.095; no-table 882/1032 = 0.855
+near k<=2 300/1440 = 0.208, uniform 0.068, no-table 0.077, top unchanged 0.603
+Spearman k=0..20 0.698; bars near 0.50 and rho 0.70; original rule REFUTED
+bins 0 1 2 3-5 6-10 11+
+argmax counts 29 62 209 432 222 486
+argmax shares 0.020 0.043 0.145 0.300 0.154 0.338
+pooled copy mass shares 0.009 0.032 0.092 0.182 0.158 0.528
+budget given match 0.372; none 0.165
+newest | multiple and hit: stock 483/667 = 0.724; no-table 238/701 = 0.340
+content advantage over within-row nonmatches (nats): weighted by match +3.89; weighted by query +4.05
+ANCHOR gates 18/18 PASS
+
+PHASE 2  fresh 2048 poems, seeds 1709257101..1709259148, batch 32, ~ + 80, temperature 0.85
+Independent incremental reader; separate per-poem generators. D09 original code/data not imported.
+fresh processed: 512/2048
+fresh processed: 1024/2048
+fresh processed: 1536/2048
+fresh processed: 2048/2048
+natural oracle PASS: 8 full samples vs stock generate; 163840 rows vs stock forward: max |copy| error 3.22e-15, max |P(next)| error 2.94e-15, top slot disagreements 0
+teacher-forced oracle PASS: 0 full samples vs stock generate; 292480 rows vs stock forward: max |copy| error 2.72e-15, max |P(next)| error 2.22e-15, top slot disagreements 0
+raw winner vs mass and tensor mask vs list checks PASS, 122880 primary rows
+concatenated fresh texts UTF-8 sha256=7ca8c22c18de4ace88b4b0c585891027fcc58567c968ba688a62091958a3001b
+poem-sums.tsv rows=2048, sha256=31acf3a007c3eb4fc6e6b99b130f6454df93014bb873053332610971d8f64668
+replay.tsv rows=1024, sha256=28c67f01fb9608ad0a6fe38d2afdea95657969912d4de2aa0f64062ad443e4c8
+cue-trials.tsv rows=914, sha256=a83e34e66e1cac1316f2930665bc7ff4f012174ed5ca0b3cd424da86344e9e0e
+
+Natural queries: 122880; eligible 88596; hits 71105
+Poem bootstrap 95% percentile intervals; draws=4096; RNG 9094001 natural, 9094002 replay, 9094003 swaps.
+eligible fraction: 0.72100 [0.71735, 0.72452]
+top match | eligible: 0.80258 [0.79910, 0.80608]
+uniform | eligible: 0.09591 [0.09324, 0.09898]
+stock minus uniform: 0.70667 [0.70307, 0.71015]
+fresh minus D09 0.808 = -0.00542; tolerance 0.030 (entire interval)
+fresh uniform minus 0.095 = +0.00091; tolerance 0.020 (point)
+Alternatives | eligible, same pages; shifted = earlier character part of key; current = target slot part.
+position only: 0.05391 [0.04913, 0.05930]
+without position.2: 0.83141 [0.82802, 0.83496]
+without shifted half: 0.35862 [0.35293, 0.36425]
+without current half: 0.77385 [0.77027, 0.77744]
+stock minus no-shift: 0.44396 [0.43915, 0.44876]
+stock minus no-current: 0.02873 [0.02610, 0.03132]
+Chinese cue: 43996/54947
+  stock: 0.80070 [0.79616, 0.80520]
+  uniform: 0.07301 [0.06872, 0.07798]
+Chinese cue, sole prior match, k>=11: 6170/10134
+  stock: 0.60884 [0.59918, 0.61835]
+  uniform: 0.02219 [0.02201, 0.02237]
+mean joint copy budget with match: 0.35795 [0.35263, 0.36354]
+mean joint copy budget without match: 0.16812 [0.16603, 0.17022]
+match advantage (nats, match weighted): 3.85852 [3.79277, 3.92578]
+match advantage (nats, query weighted): 3.99795 [3.97428, 4.02122]
+newest | multi and hit: 0.69301 [0.68652, 0.69951]
+newest | multi and no-table hit: 0.35387 [0.34835, 0.35920]
+
+Fresh D09 offset tests on ALL primary rows
+near k<=2: 0.17390 [0.16910, 0.17915]
+uniform near: 0.06839 [0.06839, 0.06839]
+near without position.2: 0.06495 [0.06291, 0.06716]
+winner unchanged without position.2: 0.62415 [0.61971, 0.62845]
+Spearman k=0..20: 0.74050 [0.73141, 0.74375]
+Spearman k=2..20: 0.99123 [0.98070, 0.99474]
+bootstrap fraction rho >=0.70: 1.00000
+old offset rule on fresh sample: PARTIALLY SUPPORTED (near >=0.50: False, rho >=0.70: True)
+offset | top count | top fraction | pooled copy fraction
+0         2793 0.02273 0.01409
+1         6794 0.05529 0.03717
+2        11782 0.09588 0.06109
+3-5      36308 0.29548 0.18378
+6-10     21994 0.17899 0.16070
+11+      43209 0.35164 0.54317
+k=0..20 bias: +0.38808 +0.70000 +0.38808 +0.20562 +0.07617 -0.02425 -0.10629 -0.17566 -0.23575 -0.28875 -0.33616 -0.37905 -0.41821 -0.45423 -0.48758 -0.51862 -0.54766 -0.57495 -0.60067 -0.62500 -0.64808
+k=0..20 mean joint copy: 0.004297 0.011338 0.018632 0.021995 0.019153 0.014901 0.010084 0.010601 0.009952 0.009867 0.008506 0.008365 0.007331 0.007359 0.006920 0.006593 0.006315 0.006186 0.005746 0.005653 0.005413
+table peak k=1; mass peak among these k=3
+
+Control 1: previous winners from 1024 other poems matched exactly on (t, cue, m).
+13705 donor cells. Intervals conditional on fixed donors.
+test eligible 44368, covered 36979, stock hits in covered 29435
+coverage: 0.83346 [0.82447, 0.84222]
+own on covered: 0.79599 [0.79127, 0.80095]
+replayed on covered: 0.12692 [0.12431, 0.12978]
+own minus replay: 0.66907 [0.66422, 0.67383]
+
+Control 2: counterfactual t=79, one trial per accepted prefix; 4 disjoint Chinese singleton pairs, k>=11.
+Shuffle RNG Python Random(9093001 + poem seed); compare the same a and b slots for all four cues.
+trials 914 of 2048; excluded 1134
+direct switches 820; sham 178; ties 0
+both globally win 160; sham both globally win 0
+A→a and B→b (pair switch): 0.89716 [0.87746, 0.91685]
+C→a and D→b (unrelated sham): 0.19475 [0.16958, 0.22101]
+paired switch minus sham: 0.70241 [0.67068, 0.73414]
+symmetric direct margin, nats: 3.54172 [3.43482, 3.64830]
+symmetric sham margin, nats: 0.02341 [-0.05693, 0.10627]
+both hits against all 80 slots: 0.17505 [0.15098, 0.20022]
+sham both hits against all 80 slots: 0.00000 [0.00000, 0.00000]
+
+Registered induction gates, separate from original offset verdict:
+fresh_hit_band PASS
+fresh_chance_band PASS
+no_near_majority PASS
+replay_coverage>=0.60 PASS
+replay_gap_low>0.35 PASS
+trial_n>=300 PASS
+switch_gap_low>0.30 PASS
+PASS 7/7; fresh hit-minus-uniform lower bound positive: True
+ritual poem seed 20261225 (outside samples) sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+model.safetensors end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md end sha256 28023e1d892de988c22ec9a52f3d4493912bdc4a2ecaadbe99b9270833341411
+Integrity PASS: weights and preregistration unchanged
+elapsed 647.1 s; deviations: none
+D09-repl VERDICT: REPLICATED

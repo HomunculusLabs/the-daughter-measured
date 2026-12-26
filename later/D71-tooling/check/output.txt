@@ -1,0 +1,333 @@
+D71-tooling-v | independent verification (text receipts, no corpus release)
+Verifier directory runs/20261225-burn-D71-tooling-v
+Source directory runs/20261225-burn-D71-tooling
+----- audit.log -----
+Independent 2026-12-25 D71-tooling-v verification. D69 §§3.1 3.2 3.4 3.5. Scope: synthetic counterfactual planning only; no writing/training.
+Verifier PREREG.md sha256 e318fc247b629414983aac4fae11d0ea7a1262119b9bc2468e21e5959330f07e mtime 2026-12-26T00:29:51.505483+00:00
+START weights SHA-256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+brief.md sha256 e4f0d526035a82cc93409f920ca43014931997538523623212a485d553f27bd7
+brief.md L1 ['71']
+brief.md L5 ['20261225', '71', '256', '341', '23', '256', 'ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7']
+brief.md L7 ['384', '57,330', '1,689', '1864', '66', '36', '44', '49', '8', '58', '19', '18', '0', '9', '0', '20', '30', '120', '14', '13']
+brief.md L9 ['60', '60', '3600', '720', '1800', '6756', '3', '50%', '844', '3']
+brief.md L11 ['67', '768', '766', '79669', '40000', '2', '13', '0']
+brief.md L19 ['2', '230', '0.80', '0.82462174194869', '0.7450980392156863', '205']
+brief.md L21 ['69', 'fca8458d', '9', '256', '720526176878fc385f6ecbddf7ec1aa78cedf0c8b4cabc22e7fa8b64fe2be9ca']
+literal lookup brief.md 57 absent []
+worker-style numeric count 57
+index_line.txt sha256 8f90d3daa6c3c93821dbf03db505167f3efa8331536788a1a2dda955f0bd497d
+index_line.txt L1 ['2026', '12', '25', '50', '59', '50', '1', '71', '71', '20261225', '71', '60', '60', '50%', '67', '69']
+literal lookup index_line.txt 16 absent []
+worker-style numeric count 16
+Worker output.txt sha256 6eef93814306652e9c3324a9a08ae094b45e73e1f97ff09bd4eeaa75fd1f6e63
+Worker seal output L197 FROZEN 2026-12-26T00:21:02+00:00 MANIFEST.sha256 ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7 files 341 external 23
+Worker seal output L198 stock final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Worker seal output L215 VERIFIED ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7 weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 rehearsal PASS 67
+Worker seal output L224 D71-tooling freeze SHA-256 ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7 original weights SHA-256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Worker target output L7 census_targets.tsv 384 sum 57330 bytes 164450 pins {'~': 1689, '＊': 1864, '妹': 49, '姊': 58, '貓': 18, '幸': 9, '髮': 47, '頭': 51, '老': 46, '酒': 20, '滴': 9, '白': 163, '唱': 777, '妳': 343, '她': 132, '。': 8622, '⏎': 1482, '␣': 599, '，': 1409, '？': 587, '！': 101}
+Worker target output L8 twin_targets.tsv 384 sum 57330 bytes 164594 pins {'~': 1689, '＊': 1864, '妹': 8, '姊': 19, '貓': 0, '幸': 0, '髮': 17, '頭': 22, '老': 17, '酒': 30, '滴': 14, '白': 68, '唱': 573, '妳': 234, '她': 90, '。': 8729, '⏎': 1430, '␣': 579, '，': 1525, '？': 618, '！': 105}
+Worker target output L9 D36 read agrees 376 D66 read = stock 384 flagged pinned 44 backbone multiplier 0.9794689096793264819585155269
+Worker target output L40 theme schedule 13 T [419, 300, 250, 179, 164, 154, 94, 32, 27, 20, 20, 16, 14] 1689 S [389, 280, 230, 164, 154, 143, 94, 32, 27, 20, 20, 16, 120] 1689
+Worker target output L195 protocol §3.1 3.2 3.4 3.5 / D36 D66 / D58 D68 / 3 dreams + twin / blind 10 each / 4x floor 6756 per arm / target 57,330 tokens and 1,689 passages
+Worker cards output L42 cards batches 60 cards 3600 tokens planned 122195 mean 33.94305555555555 refrain 720 opportunity types 260 pins [('妹', 81), ('姊', 92), ('貓', 38), ('幸', 22), ('髮', 78), ('頭', 59), ('老', 77), ('酒', 29), ('滴', 16)]
+Worker cards output L43 complement batches 60 cards 3600 tokens planned 122195 mean 33.94305555555555 refrain 720 opportunity types 260 pins [('妹', 81), ('姊', 92), ('貓', 38), ('幸', 22), ('髮', 78), ('頭', 59), ('老', 77), ('酒', 29), ('滴', 16)]
+Worker cards output L45 twin/cards batches 60 cards 3600 tokens planned 122195 mean 33.94305555555555 refrain 720 opportunity types 255 pins [('妹', 22), ('姊', 42), ('貓', 0), ('幸', 0), ('髮', 39), ('頭', 33), ('老', 39), ('酒', 42), ('滴', 24)]
+Worker cards output L46 twin/complement batches 60 cards 3600 tokens planned 122195 mean 33.94305555555555 refrain 720 opportunity types 255 pins [('妹', 22), ('姊', 42), ('貓', 0), ('幸', 0), ('髮', 39), ('頭', 33), ('老', 39), ('酒', 42), ('滴', 24)]
+Worker cards output L48 initial per arm 3600 + 3600 = 7200; reserve 1200 non-Astra; admitted minimum 6756 engine cap 50% of pool and 844 of 1689 selected max, >=3 engines
+Worker cards output L185 initial S {'astra': 3600, 'opus': 1800, 'neon': 1800}
+Worker cards output L189 initial T {'astra': 3600, 'opus': 1800, 'neon': 1800}
+Worker cards output L193 D71-tooling 20261225-burn-D71-tooling cards/batch-01.jsonl .. cards/batch-60.jsonl 60 × 60 = 3600; all unique cards 16800 collocations 770 covered Han 376
+Worker cards output L194 no writing: 0 approved items, 0 corpus passages, 0 fine-tunes; 20% repeated-element requests; no raw anchor prompts; at most 2 repairs
+Worker cards output L195 protocol §3.1 3.2 3.4 3.5 / D36 D66 / D58 D68 / 3 dreams + twin / blind 10 each / 4x floor 6756 per arm / target 57,330 tokens and 1,689 passages
+Worker rehearsal output L110 PASS integer-pack-1 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[]}
+Worker rehearsal output L111 FAIL integer-pack-2 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[2]}
+Worker rehearsal output L121 PASS sister-all-single-faults 768
+Worker rehearsal output L122 PASS twin-all-single-faults 766
+Worker rehearsal output L173 PASS integer-pack-1 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[]}
+Worker rehearsal output L174 PASS integer-pack-2 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[0]}
+Worker rehearsal output L175 PASS integer-pack-3 {"errors":{},"exact":true,"final_poison":0,"initial_poison":5,"picked":13,"shared":[0,0]}
+Worker rehearsal output L180 KNOWN ANSWER PASS 67 checks. No real pool, twin, sister or independent read evaluated.
+Worker reference output L22 six prose notes chars 205 D2, TTR (0.7450980392156863, 0.32195121951219513)
+Worker reference output L23 LOO {"N":381,"bundle_D2":0.82462174194869,"bundle_ttr":0.4420006793478261,"hi":0.5173913043478261,"lo":0.3521739130434783,"omit":"none","passage_D2":0.8764170258179672,"passage_TTR":0.6194944597209928,"rhyme":[8,60,16]}
+Worker reference output L35 stock bank 40000 own passages 4096 NLL [1.5765823826797813, 3.7172790145551624] PPL [4.83839175109996, 41.1522669102688]
+Worker reference output L36 classical docs incl anthology overlap 79669 source files 84
+Worker reference output L227 D2@230 band [0.7, 0.8] distinct-pair measurement all mixed references 0.82462174194869 vs limit 0.80
+Worker protocol output L3 protocol file 720526176878fc385f6ecbddf7ec1aa78cedf0c8b4cabc22e7fa8b64fe2be9ca
+Worker protocol output L4 literal preappend with blank fb120137f7271735fa160db098075f0c1efb004b749d62f4fd88d919561b89e4 one final LF 81b26fd5403c15c7a7c481da52dc2934a460724b942910e2092ea49230f080cd internal claim fca8458d9151dd9928faec7a2db5d968b1b6d39e946a2f495db21e15a10c173c
+Worker protocol output L5 D69 listed proposal, review and salvage hashes verified 9
+Worker protocol output L196 D69 self-digest prefix markers fca8458d vs complete file 72052617; historical self-hash not verified
+All quoted worker log blocks present
+MANIFEST.sha256 ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7 unique files 341 local 318 external 23 mismatches 0
+Worker local files newer than MANIFEST (unsealed reporting artifacts) ['brief.md', 'index_line.txt', 'output.txt', 'receipt.py', 'replay.log', 'seal.log', 'verify.log', 'verify.txt', 'verify_report.py']
+worker mtime PREREG.md 2026-12-26T00:19:21.748976+00:00
+worker mtime calibration.log 2026-12-25T23:55:30.609783+00:00
+worker mtime planning.log 2026-12-26T00:03:08.113017+00:00
+worker mtime rehearsal-attempt1.log 2026-12-26T00:17:46.831077+00:00
+worker mtime diagnostic.log 2026-12-26T00:18:48.728300+00:00
+worker mtime rehearsal.log 2026-12-26T00:20:57.137786+00:00
+worker mtime MANIFEST.sha256 2026-12-26T00:21:02.551461+00:00
+worker mtime brief.md 2026-12-26T00:22:47.557490+00:00
+worker mtime output.txt 2026-12-26T00:25:14.222248+00:00
+PREREG initial text 6310e8fbd73f0030bfeb99d8fd7bc68c634877d1c0e39f2fbeb859b6b80bb99d with deviations 5e86d1a0532e6cc1e55279e8eea3d14b9b76a12555934b58da4cf3b2cce51155 text match only; not an independent date seal
+D69 embedded fca8458d9151dd9928faec7a2db5d968b1b6d39e946a2f495db21e15a10c173c complete 720526176878fc385f6ecbddf7ec1aa78cedf0c8b4cabc22e7fa8b64fe2be9ca literal prefix fb120137f7271735fa160db098075f0c1efb004b749d62f4fd88d919561b89e4 single-LF 81b26fd5403c15c7a7c481da52dc2934a460724b942910e2092ea49230f080cd
+matching literal byte-prefix lengths [7624]
+proposal/review/salvage hashes verified 9
+D66 classes Counter({'in line': 332, 'DEFICIT solid': 19, 'deficit?': 11, 'DEFICIT likely': 10, 'WIDE': 6, 'NONE': 2, 'EXCESS likely': 2, 'EXCESS solid': 2})
+D36 training match 376 D66 flagged median pins 44 control signs 2 Hamilton rows 338 remainder 51027 factor 0.9794689096793264
+S independent targets rows 384 bounds & provenance OK, sum 57330 bytes 164450 examples [('~', 1689), ('＊', 1864), ('妹', 49), ('姊', 58), ('貓', 18), ('幸', 9), ('酒', 20), ('滴', 9), ('髮', 47), ('頭', 51), ('老', 46), ('白', 163), ('唱', 777)]
+T independent targets rows 384 bounds & provenance OK, sum 57330 bytes 164594 examples [('~', 1689), ('＊', 1864), ('妹', 8), ('姊', 19), ('貓', 0), ('幸', 0), ('酒', 30), ('滴', 14), ('髮', 17), ('頭', 22), ('老', 17), ('白', 68), ('唱', 573)]
+themes 13 D13 report and D69-astra match, S/T {'S': [389, 280, 230, 164, 154, 143, 94, 32, 27, 20, 20, 16, 120], 'T': [419, 300, 250, 179, 164, 154, 94, 32, 27, 20, 20, 16, 14]} Names and family 120 14
+lexicon distinct 770 heads 376 all in-vocab
+SA batches 60 cards 3600 refrain 720 20% length sum 122195 mean 33.94305555555555 family 256 max optional 3
+SB batches 60 cards 3600 refrain 720 20% length sum 122195 mean 33.94305555555555 family 256 max optional 3
+SR batches 20 cards 1200 refrain 240 20% length sum 40732 mean 33.943333333333335 family 85 max optional 3
+TA batches 60 cards 3600 refrain 720 20% length sum 122195 mean 33.94305555555555 family 30 max optional 3
+TB batches 60 cards 3600 refrain 720 20% length sum 122195 mean 33.94305555555555 family 30 max optional 3
+TR batches 20 cards 1200 refrain 240 20% length sum 40732 mean 33.943333333333335 family 10 max optional 3
+('S', 'initial') {'astra': 3600, 'opus': 1800, 'neon': 1800}
+('S', 'top-up') {'opus': 600, 'neon': 600}
+('T', 'initial') {'astra': 3600, 'opus': 1800, 'neon': 1800}
+('T', 'top-up') {'opus': 600, 'neon': 600}
+unique ids 16800 batches 280 S/T paired schedule; exact mean 33.94316163410302 pool minimum 6756 engine cap 50% per pool and 844 per selection
+D58 exclusion excerpts exact 33 anchor records 57
+six prose Z02–Z05 Z12 Z15 205 unique pairs 152 denominator 204 D2 TTR (0.7450980392156863, 0.32195121951219513)
+D58 mixed references 11 Han 381 D2@230, TTR, within, bounds [0.82462174194869, 0.4420006793478261, 0.8764170258179672, 0.6194944597209928, 0.3521739130434783, 0.5173913043478261] draws 2048 gate [0.70,0.80] production draws 256
+first production-sized draw mean 0.8271697598253275
+Full + LOO D2/TTR rows reproduced 12 LOO means over 0.80 11 range 0.8039028384279476 0.8425943299672489
+classical sources 84 record sum 79669
+classical.txt.gz nonempty records 79669 distinct literal 78138
+classical-s.txt.gz nonempty records 79669 distinct literal 77993
+stock poems 40000 selected uncensored passages 4096
+static checks PASS
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+stock bias via softmax normalization: rows 128 D66 match 384 mismatch 0 threads 1 device cpu
+rhyme groups 13 Han signs 376 match descriptor map
+independent stock NLL length-stratified [1.5765823826797813, 3.7172790145551624] PPL [4.83839175109996, 41.1522669102688] max diff 0.0
+descriptive only: stock token-weighted NLL 2.5306599217782155 position-preserving punctuation, within-passage scrambled Han NLL 4.363539259661954 null inside NLL band False
+end weights SHA-256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+INDEPENDENT NUMERIC CHECKS PASS
+----- boundary.log -----
+D69 structural split: full bytes 8459 before blank line + heading 7577 suffix bytes 882
+Boundary bytes, last line before second heading b'(parent computes and appends at freeze: all 8 round files + this protocol + the census target table)' then heading b'\n\n## MANIFEST (computed at freeze, 2026-12-25)\n'
+D69 embedded SHA-256 fca8458d9151dd9928faec7a2db5d968b1b6d39e946a2f495db21e15a10c173c
+0 LF bytes 7577 sha256sum = hashlib da03afd30e005d6bb70d303a1790611ccd015e97f01ca400c603611f4721b767 matches embedded: False
+1 LF bytes 7578 sha256sum = hashlib 81b26fd5403c15c7a7c481da52dc2934a460724b942910e2092ea49230f080cd matches embedded: False
+2 LF bytes 7579 sha256sum = hashlib fb120137f7271735fa160db098075f0c1efb004b749d62f4fd88d919561b89e4 matches embedded: False
+through heading without LF bytes 7623 sha256sum = hashlib a57cfd63d44c46bb4bb121b7253d981fd3c52dcd7f2c71b8aae0c9eb334f6790 matches embedded: False
+through heading with LF bytes 7624 sha256sum = hashlib fca8458d9151dd9928faec7a2db5d968b1b6d39e946a2f495db21e15a10c173c matches embedded: True
+full on disk bytes 8459 sha256sum = hashlib 720526176878fc385f6ecbddf7ec1aa78cedf0c8b4cabc22e7fa8b64fe2be9ca matches embedded: False
+D69 positive identity at [('through heading with LF', 7624)] no edits or normalization. Historical time is not established by this identity.
+ends after line 53 bytes before and after b' table)\n\n## MANIFEST (computed at freeze, 2026-12-25)\n' b'fca8458d9151dd9928faec7a2'
+----- replay.log -----
+Original freeze audit (read-only) ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7
+PREREG original 6310e8fbd73f0030bfeb99d8fd7bc68c634877d1c0e39f2fbeb859b6b80bb99d current 5e86d1a0532e6cc1e55279e8eea3d14b9b76a12555934b58da4cf3b2cce51155
+S tiers high mid rare 92 158 134 unknown band (1678, 2050)
+T tiers high mid rare 93 144 147 unknown band (1678, 2050)
+initial S {'astra': 3600, 'opus': 1800, 'neon': 1800}
+SA 3600 cards 720 refrain, lengths 12 80 family 256 max optional 3
+SB 3600 cards 720 refrain, lengths 12 80 family 256 max optional 3
+SR 1200 cards 240 refrain, lengths 12 80 family 85 max optional 3
+initial T {'astra': 3600, 'opus': 1800, 'neon': 1800}
+TA 3600 cards 720 refrain, lengths 12 80 family 30 max optional 3
+TB 3600 cards 720 refrain, lengths 12 80 family 30 max optional 3
+TR 1200 cards 240 refrain, lengths 12 80 family 10 max optional 3
+D71-tooling 20261225-burn-D71-tooling cards/batch-01.jsonl .. cards/batch-60.jsonl 60 × 60 = 3600; all unique cards 16800 collocations 770 covered Han 376
+no writing: 0 approved items, 0 corpus passages, 0 fine-tunes; 20% repeated-element requests; no raw anchor prompts; at most 2 repairs
+protocol §3.1 3.2 3.4 3.5 / D36 D66 / D58 D68 / 3 dreams + twin / blind 10 each / 4x floor 6756 per arm / target 57,330 tokens and 1,689 passages
+D69 self-digest prefix markers fca8458d vs complete file 72052617; historical self-hash not verified
+Full rehearsal with fresh archive scan
+PASS known-target 
+PASS wrong-arm [60,65]
+PASS high-equal-N-boundary {"699":"block","700":"accept","854":"accept","855":"block"}
+PASS mid-equal-N-boundary {"39":"block","40":"accept","58":"accept","59":"block"}
+PASS rare-equal-N-boundary {"16":"block","17":"accept","19":"accept","20":"block"}
+PASS unknown-equal-N-boundary {"1677":"block","1678":"accept","2050":"accept","2051":"block"}
+PASS zero-equal-N-boundary {"0":"accept","1":"block"}
+PASS frame-equal-N-boundary {"1688":"block","1689":"accept","1690":"block"}
+PASS sister-all-single-faults 768
+PASS twin-all-single-faults 766
+PASS aggregate--1 56180
+PASS aggregate-1 58480
+PASS surface-internal 
+PASS surface-nonfinal 
+PASS surface-empty 
+PASS surface-raw-star 
+PASS surface-foreign 
+PASS surface-padding 
+PASS surface-burst 
+PASS oov-maps-once 
+PASS misplaced-tilde-same-count 
+PASS encoded-OOV 
+PASS review-schema-positive-control-only 
+PASS reject-review-sense 
+PASS reject-review-reader 
+PASS reject-review-theme 
+PASS reject-review-original 
+PASS reject-review-coherent 
+PASS reject-review-sha256 
+PASS reject-review-no_names 
+PASS reject-review-no_plot 
+PASS reject-no-review 
+PASS same-count-order-not-validated-by-census 
+PASS mix-exact 
+PASS mix-over 
+PASS mix-two 
+PASS trigram-boundary 
+PASS metric-control-and-rhyme-exact 
+PASS D2_at_230-outside-0 
+PASS D2_at_230-outside-1 
+PASS TTR_at_230-outside-0 
+PASS TTR_at_230-outside-1 
+PASS passage_D2-outside-0 
+PASS passage_D2-outside-1 
+PASS passage_TTR-outside-0 
+PASS passage_TTR-outside-1 
+PASS mean_NLL-outside-0 
+PASS mean_NLL-outside-1 
+PASS rhyme-over 
+PASS rhyme-missing 
+PASS rhyme-reader 
+PASS control-positive 
+PASS no-twin "missing twin/dream or duplicate"
+PASS dream-copy "excess dream overlap"
+PASS blind-count 
+PASS missing-blind "missing, stale, or duplicate blind marks"
+PASS unblind "blind compromised"
+PASS reader-is-writer "blind compromised"
+PASS bad-blind-mark "blind judgment failed"
+PASS hash-mismatch "header mismatch"
+PASS integer-pack-1 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[]}
+PASS integer-pack-2 {"errors":{},"exact":true,"final_poison":0,"initial_poison":3,"picked":13,"shared":[0]}
+PASS integer-pack-3 {"errors":{},"exact":true,"final_poison":0,"initial_poison":5,"picked":13,"shared":[0,0]}
+PASS theme-infeasible "INFEASIBLE theme Time and memory: 0<1"
+PASS commission 
+PASS third-repair "max 2 repairs"
+reference-only mutation screen {"0":["classical"],"1":["classical"],"2":["anchor"],"3":["anchor-clause"],"4":["stock"],"5":["stock"],"6":[],"7":[],"8":["classical"]}
+PASS archive-positive-and-negative-controls {"0":["classical"],"1":["classical"],"2":["anchor"],"3":["anchor-clause"],"4":["stock"],"5":["stock"],"6":[],"7":[],"8":["classical"]}
+KNOWN ANSWER PASS 67 checks. No real pool, twin, sister or independent read evaluated.
+PASS replay byte-for-byte a32481206a2d1e3d5b5bb2d8e6ad2c9cb39df52c258ced0c2c885e8f84d24db9 cases 67 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+----- Display precision; see audit.log above for exact readings -----
+Token-weighted NLL 2.531 vs shuffled 4.364 nats; gate [1.577, 3.717]
+----- Independent interpretation of the replay log (no use of worker band() or census()) -----
+PASS high 唱 777 [700, 854] {'699': 'block', '700': 'accept', '854': 'accept', '855': 'block'}
+PASS mid 妹 49 [40, 58] {'39': 'block', '40': 'accept', '58': 'accept', '59': 'block'}
+PASS rare 貓 18 [17, 19] {'16': 'block', '17': 'accept', '19': 'accept', '20': 'block'}
+PASS unknown ＊ 1864 [1678, 2050] {'1677': 'block', '1678': 'accept', '2050': 'accept', '2051': 'block'}
+PASS zero 幸 0 [0, 0] {'0': 'accept', '1': 'block'}
+PASS frame ~ 1689 [1689, 1689] {'1688': 'block', '1689': 'accept', '1690': 'block'}
+----- challenge.log -----
+S independent census acceptance endpoints 767 rejected single faults 768
+S total 58476 accepted True
+S total 58477 accepted False
+S total 56184 accepted True
+S total 56183 accepted False
+T independent census acceptance endpoints 765 rejected single faults 766
+T total 58476 accepted True
+T total 58477 accepted False
+T total 56184 accepted True
+T total 56183 accepted False
+Counter-only full-scale positive witness: 3 disjoint exact subsets of 1689 from 6756 no language/identity feasibility implied
+new tiny pack shift 幸 +2 per poison 0 exact True bad {} shared []
+new tiny pack shift 幸 +2 per poison 1 exact True bad {} shared [0]
+new tiny pack shift 幸 +2 per poison 2 exact True bad {} shared [0, 0]
+impossible control blocked: all choices poisoned {'幸': [35, 9, 8, 10]}
+full-size counter-only selected 1689 counts total 57331 engine roster {'astra': 555, 'opus': 553, 'neon': 581} violations independently confirmed [] pack status FEASIBLE for this fixture only
+trigram comparisons 32896 positive pairs 4 wrong classifications 0
+engine cap 844 of 1689 True
+engine cap 845 of 1689 False
+engine cap 3378 of 6756 True
+engine cap 3379 of 6756 False
+dream overlap 337 allowed {'S1:S2': 337, 'S1:S3': 0, 'S2:S3': 0}
+dream overlap 338 excess dream overlap
+missing T missing twin/dream or duplicate
+blind ticket quantities {'T': 10, 'S1': 10, 'S2': 10, 'S3': 10} stale tickets on T file change 10 ratings absent missing, stale, or duplicate blind marks
+review fields omitted one at a time: rejections 12
+scope: admit.verify_pool_item accepts schema control without writer rows_sha256. ingest() separately checks original batch digest; keep stamped batches and independently replay before release. Not an end-to-end pass.
+missing reviewer missing/rejected review or surface error SA01-01
+reference-only archive boundary classical Han 7 flags ['classical']
+reference-only archive boundary classical Han 6 flags []
+reference-only archive boundary stock Han 11 flags ['stock']
+reference-only archive boundary stock Han 10 flags []
+reference-only archive boundary anchor Han 6 flags ['anchor']
+reference-only archive boundary anchor Han 5 flags []
+CHALLENGE COMPLETE; no corpus, approvals, writing or training; unchanged manifest ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7 stock 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+----- D69 cross-check: failed first boundary assumption, not a gate change -----
+D69 structural split: full bytes 8459 exact original-body prefix bytes 7577 suffix bytes 882
+Boundary bytes, last original line b'(parent computes and appends at freeze: all 8 round files + this protocol + the census target table)' then appended heading b'\n\n## MANIFEST (computed at freeze, 2026-12-25)\n'
+D69 embedded SHA-256 fca8458d9151dd9928faec7a2db5d968b1b6d39e946a2f495db21e15a10c173c
+Traceback (most recent call last):
+  File "runs/20261225-burn-D71-tooling-v/provenance.py", line 16, in <module>
+    assert v==hashlib.sha256(data).hexdigest() and (v==claim)==(desc=='0 LF')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+# Verifier execution notes — 2026-12-25
+
+Run from the verifier directory via dispatcher/dpy <script>. No changes to the source run, no writer submissions, generation, training or external fetches. No acceptance criteria changed. Only audit.py loads the stock model (CPU, threads=1). NumPy warning on load was non-fatal; torch returned exact calibration endpoints. Scripts suppress bytecode on source imports.
+
+The first provenance-only follow-up incorrectly guessed that the positive prefix from audit.py ended *before* the second manifest heading with zero trailing LF. Its assert stopped (provenance.log). The corrected provenance.py tests both sides of the heading and records both sha256sum and hashlib results in boundary.log. The byte boundary, not the initial guess, determines the verdict. The source's probe.py contains a line-prefix scan that could find the match, but the emitted calibration code splits too early; the worker output and brief omit the positive result. No inference about intent or external posting time.
+
+Reproduction: dpy audit.py > audit.log, dpy replay.py > replay.log, dpy provenance.py > boundary.log, dpy challenge.py > challenge.log (dpy denotes the absolute queue wrapper above). Use python3 -B filecheck.py --challenge for text-only receipt assembly, literal checks, dispatch filename and schema verification. The source worker's output and exact inputs are read, never changed. The source report did not claim a real release. The separate full-count fixture uses only sparse tally vectors; the solver found a within-tolerance, not exact, result. The additional metadata test is an isolated call to the pool-item routine, not a claim that full intake accepted incomplete batches. No control objects are sent to a writer or used as reviews. No external publication or vault edit was attempted.
+
+Read control fixtures only as tests of component behavior, never as writing, stamps, human judgments, training data, or independent corpus claims. The shuffled-stock NLL negative is an extra diagnostic under the preregistered power check, not a new threshold or a test of all stylistic errors.
+----- Index destination, derived from dispatch.py without executing it -----
+card("D71-tooling", "tool", "Sister corpus: freeze targets, cards and gates",
+PROJ = "50-59 Action/50 - Active Projects/Daughter EIM1"
+    title = re.sub(r'[\\/:*?"<>|#^\[\]~]', " ", c["title"]).strip()
+    name = f"{c['id'].replace('-brief', '')} - {title}" if not c["id"].endswith("-brief") else title
+    path = f"{PROJ}/Briefs/{name}.md"
+                body = rd / "brief.md" if verdict == "FIX" else rundir(src) / "brief.md"
+                filed = file_brief(src, body) if verdict in ("PASS", "FIX") and body.exists() else None
+Briefs/D71-tooling - Sister corpus  freeze targets, cards and gates.md
+Original index destination: Briefs/D71-tooling - freeze before the first letter
+----- Relevant source lines -----
+calibrate.py lines 83-85
+    print('D71-tooling 2026-12-25 D69 §3.1 §3.2 §3.4 §3.5; synthetic counterfactual; no candidate writing or training')
+    print('protocol file',sha(PROTOCOL)); raw=PROTOCOL.read_bytes().split(b'## MANIFEST (computed')[0]
+    print('literal preappend with blank',digest(raw),'one final LF',digest(raw.rstrip()+b'\n'),'internal claim',PROTOCOL.read_text().splitlines()[53].split()[0])
+probe.py lines 7-9
+for n,line in enumerate(full.splitlines(keepends=True)):
+    z=b''.join(full.splitlines(keepends=True)[:n]); h=hashlib.sha256(z).hexdigest()
+    if h==full.split(b'## MANIFEST (computed')[1].splitlines()[1].split()[0]: print('verified prefix',n,len(z),h)
+admit.py lines 90-95
+def verify_pool_item(x,card_index,freeze,arm,vocab):
+    r=x['row']; c=x['card']; h=x['writer']; key=r['id']; name=key.split('-')[0]
+    card,engine,card_hash,generation=card_index[key]
+    check_header(h,arm,[engine],freeze,'writer')
+    require(c==card and h['batch']==name and h['card_sha256']==card_hash and h['round']==generation and h['independent'] is True and h['stock_free'] is True and h['model'].strip() and h['settings'].strip(),'candidate provenance')
+    require(not lint(r,card,vocab) and review_ok(x['review'],r,card,engine),'missing/rejected review or surface error '+key)
+admit.py lines 110-113
+    for p in sorted(Path(folder).glob('*.jsonl')):
+        h,*batch=lines(p); name=h['batch']; require(name[0]==arm and name not in submitted,'bad/duplicate batch')
+        submitted.add(name); require(len(batch)==60 and fingerprint(batch)==h['rows_sha256'],'writer digest or size')
+        for i,row in enumerate(batch,1):
+pack.py lines 67-69
+        # Prefer disjoint solutions. Only use the registered overlap allowance if
+        # a quarter of this fixed search budget hasn't found one without reuse.
+        if previous and 4*step<steps and any(b in old for old in previous): continue
+gates.py lines 85-98
+    if args.mode=='validate': require(args.ratings and args.ratings.is_file(),'independent ratings file required')
+    for base,pfile,directory,repairs in [('T',args.tpool,args.tdir,args.trepairs),('S',args.spool,args.sdir,args.srepairs)]:
+        verify_repairs(repairs,base); h,pool=load_pool(pfile,freeze,repairs)
+        require(h['arm']==base,'wrong pool arm'); writers.update(h['engines']); idx={x['row']['id']:x for x in pool}
+        arms=('T',) if base=='T' else ARMS[1:]
+        for arm in arms:
+            data[arm],raw[arm],enc[arm]=resolve(directory/(arm+'.jsonl'),sha(pfile),idx,freeze,arm,h['round'])
+            if m is None: m=reader()
+            require(all(m.decode(m.encode(s))==z for s,z in zip(raw[arm],enc[arm])),'stock tokenizer disagreement')
+            data[arm]['metrics'],bad=family(raw[arm],enc[arm],conf,m)
+            print(arm,norm(data[arm]['metrics']),file=sys.stderr); require(not bad,arm+' failed '+norm(bad))
+        forbidden=archive_hits([t for a in arms for t in raw[a]])
+        require(not forbidden,base+' anchor/classical/stock hits '+str(len(forbidden)))
+    comparison=controls({a:set(ss) for a,ss in enc.items()}); controls({a:set(map(han,ss)) for a,ss in raw.items()})
+----- Worker dispatch chronology (scope: this campaign only) -----
+18:49:19 LAUNCH D71-tooling (tool) running=1 pending=129
+19:26:45 END D71-tooling rc=0 37.4m product=yes running=23
+19:26:45 LAUNCH D71-tooling-v (verify) running=24 pending=99
+----- Source identities at close -----
+runs/20261225-burn-D71-tooling/brief.md sha256 e4f0d526035a82cc93409f920ca43014931997538523623212a485d553f27bd7
+runs/20261225-burn-D71-tooling/index_line.txt sha256 8f90d3daa6c3c93821dbf03db505167f3efa8331536788a1a2dda955f0bd497d
+runs/20261225-burn-D71-tooling/output.txt sha256 6eef93814306652e9c3324a9a08ae094b45e73e1f97ff09bd4eeaa75fd1f6e63
+runs/20261225-burn-D71-tooling/MANIFEST.sha256 sha256 ec41de698c2df396fded309652565604f0f730dc96117e63eb19ebf44fd9e8c7
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md sha256 e318fc247b629414983aac4fae11d0ea7a1262119b9bc2468e21e5959330f07e

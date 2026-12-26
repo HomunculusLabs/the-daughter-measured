@@ -1,0 +1,377 @@
+D89 | Daughter EIM-1 | 20261225-burn-D89 | stock extraction, 2026-12-25
+PREREG.md sha256 02ce6055b696fa029a0636eafde249bacc6695ae928dbbc54a6591fa95631afe analyze.py sha256 31fa45ce02818d1d5534c8b944db5dcdec535133a95725241aa00ca72a872a89
+weights start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 sample D53 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+GATE archive + weights start PASS
+GATE CPU threads=1 PASS
+torch 2.16.0+cpu python 3.12.14
+GATE tiny exhaustive position shuffle k=1 worlds=24 strings=18 moment/tail checks=54 max_mu_error=4.44e-16 PASS
+GATE brute extraction types=3 longest=6 PASS
+GATE poems.jsonl.gz shape/legal n=290000 PASS
+GATE legal Han/mark alphabet PASS
+GATE D53 stock generate() evenly spaced incl endpoints 24/24 PASS
+Archive D53: bare ~, temp=0.85, id 1 masked, 80 draws, 290000 poems, 23200000 emitted tokens; seeds 53000001..53290000
+Discovery A n=145000 seeds 53000001..53145000; held out D n=145000 seeds 53145001..53290000
+Raw lengths (10, 12, 16, 20, 24, 32); >=3 discovery poems, >=5 held-out, >=10x order-3 and Bonferroni upper p<=0.05. Clean: >=8 Han, >=6 distinct, no Han bigram twice, no ~. Priority adds order-4 lift>=3 and mean pointer boost<=ln(3).
+GATE nonempty search family=120662 PASS
+Raw windows over discovery lengths in each half: 53940000; both 107880000
+Cross-half exact shared types, untested unless selected: length, any, clean
+10 325602 43988
+11 204028 24711
+12 125204 9955
+13 77075 2950
+14 48206 917
+15 30950 211
+16 20649 37
+17 14474 9
+18 10552 2
+19 8098 0
+20 6456 0
+21 5338 0
+22 4525 0
+23 3921 0
+24 3452 0
+25 3080 0
+26 2767 0
+27 2498 0
+28 2280 0
+29 2106 0
+30 1946 0
+31 1808 0
+32 1670 0
+33 1553 0
+34 1464 0
+35 1370 0
+36 1287 0
+37 1219 0
+38 1156 0
+39 1084 0
+40 1014 0
+41 950 0
+42 881 0
+43 826 0
+44 773 0
+45 724 0
+46 682 0
+47 645 0
+48 608 0
+49 573 0
+50 539 0
+51 501 0
+52 471 0
+53 439 0
+54 414 0
+55 385 0
+56 350 0
+57 321 0
+58 294 0
+59 269 0
+60 248 0
+61 227 0
+62 204 0
+63 179 0
+64 160 0
+65 141 0
+66 124 0
+67 103 0
+68 90 0
+69 79 0
+70 68 0
+71 57 0
+72 46 0
+73 35 0
+74 30 0
+75 26 0
+76 19 0
+77 17 0
+78 15 0
+79 10 0
+80 5 0
+longest_any length 80 types 5
+  一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一 A=9 D=14 53012186:1 53163699:1
+  十一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一 A=1 D=1 53077082:1 53222322:1
+  早晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚 A=2 D=1 53073771:1 53234043:1
+  晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚晚 A=2 D=1 53013447:1 53218617:1
+  每一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一一 A=2 D=3 53006305:1 53162419:1
+longest_clean length 18 types 2
+  。⏎我也。⏎我還記得。⏎我知道。⏎我 A=1 D=1 53107026:28 53190698:46
+  見了。我的名字。我聽見你。我也愛你。 A=1 D=1 53140633:39 53258345:59
+GATE independent recount A all 120662 strings, any-hit poems=95298 PASS
+GATE independent recount D all 120662 strings, any-hit poems=85809 PASS
+L=10 tested=83996 D>=5=26775 clean=9183 cleanD>=5=2375 strong=4544 strong_clean=9 strong_clean_k4=8
+L=12 tested=28637 D>=5=8552 clean=1293 cleanD>=5=191 strong=3137 strong_clean=9 strong_clean_k4=9
+L=16 tested=4744 D>=5=1492 clean=0 cleanD>=5=0 strong=1058 strong_clean=0 strong_clean_k4=0
+L=20 tested=1736 D>=5=588 clean=0 cleanD>=5=0 strong=354 strong_clean=0 strong_clean_k4=0
+L=24 tested=1007 D>=5=345 clean=0 cleanD>=5=0 strong=129 strong_clean=0 strong_clean_k4=0
+L=32 tested=542 D>=5=171 clean=0 cleanD>=5=0 strong=35 strong_clean=0 strong_clean_k4=0
+L=ALL tested=120662 D>=5=37923 clean=10476 cleanD>=5=2566 strong=9257 strong_clean=18 strong_clean_k4=17
+k=2 >=10x Bonferroni D>=5 hits=14639 clean=86 common_with_primary=9100
+k=3 >=10x Bonferroni D>=5 hits=9257 clean=18 common_with_primary=9257
+k=4 >=10x Bonferroni D>=5 hits=3369 clean=14 common_with_primary=3314
+D>=5, mu3>0, raw lift3>=10: 11350
+strong: strings=9257 unique_heldout_poems=29350 distinct_Han_skeletons=5813 repeated_Han_pair=8811 with_tilde=1033
+strong_clean: strings=18 unique_heldout_poems=147 distinct_Han_skeletons=17 repeated_Han_pair=0 with_tilde=0
+clean: strings=10476 unique_heldout_poems=17301 distinct_Han_skeletons=8118 repeated_Han_pair=0 with_tilde=0
+Strong, longest (⏎ = line break, ␣ = space; first examples seed:1-based generated start)
+  一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年 L=32 Han=22 distinctHan=2 clean=0 A=27 D=29 windows=129 mu3=7.3832513e-06 lift3=3.92781e+06 pAdjBound=2.06164e-175 log10Adj=-174.6858 r=29 lift2=9.14386e+13 lift4=125.77 53006287:13 53148342:33
+  月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎ L=32 Han=16 distinctHan=2 clean=0 A=6 D=14 windows=45 mu3=3.0141815e-12 lift3=4.64471e+12 pAdjBound=7.07186e-168 log10Adj=-167.1505 r=14 lift2=2.54222e+18 lift4=1446.94 53022293:1 53148099:48
+  我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀 L=32 Han=22 distinctHan=2 clean=0 A=18 D=22 windows=91 mu3=6.3872595e-06 lift3=3.44436e+06 pAdjBound=5.59402e-131 log10Adj=-130.2523 r=22 lift2=3.69157e+22 lift4=404.754 53000450:30 53146661:40
+  年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一 L=32 Han=32 distinctHan=2 clean=0 A=33 D=31 windows=249 mu3=0.0014495838 lift3=21385.4 pAdjBound=1.46249e-117 log10Adj=-116.8349 r=31 lift2=2.02033e+08 lift4=358.767 53015065:8 53145936:10
+  。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我 L=32 Han=21 distinctHan=2 clean=0 A=8 D=7 windows=23 mu3=4.0255036e-10 lift3=1.73891e+10 pAdjBound=4.10092e-65 log10Adj=-64.3871 r=7 lift2=1.45416e+21 lift4=1723.44 53006222:23 53146290:22
+  一一一一一一一一一一一一一一一一一一一一一一一一一一一一一年一一 L=32 Han=32 distinctHan=2 clean=0 A=10 D=10 windows=10 mu3=0.062765397 lift3=159.323 pAdjBound=9.64354e-13 log10Adj=-12.0158 r=10 lift2=223.968 lift4=3.19175 53002036:24 53168540:49
+  一一一一一一一一一一一一一一一一一一一年一一一一一一一一一一一一 L=32 Han=32 distinctHan=2 clean=0 A=8 D=5 windows=5 mu3=0.023116435 lift3=216.296 pAdjBound=1.38554e-05 log10Adj=-4.8584 r=5 lift2=97.1922 lift4=4.40285 53002036:34 53168704:43
+  。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年 L=24 Han=12 distinctHan=2 clean=0 A=27 D=11 windows=24 mu3=1.605894e-08 lift3=6.84977e+08 pAdjBound=5.53733e-89 log10Adj=-88.2567 r=11 lift2=7.07905e+10 lift4=466.894 53017616:39 53146834:33
+  。⏎一年一年。⏎一年一年。⏎一年一年。⏎一年一年 L=24 Han=16 distinctHan=2 clean=0 A=7 D=14 windows=24 mu3=4.0850919e-06 lift3=3.4271e+06 pAdjBound=4.9887e-82 log10Adj=-81.3020 r=14 lift2=3.5435e+08 lift4=31116.8 53056411:11 53151335:8
+  我唱了。我唱了。我唱了。我唱了。我唱了。我唱了。 L=24 Han=18 distinctHan=3 clean=0 A=3 D=5 windows=8 mu3=4.6199639e-12 lift3=1.08226e+12 pAdjBound=2.11632e-54 log10Adj=-53.6744 r=5 lift2=1.65648e+13 lift4=28780.3 53040739:52 53147393:14
+  我也來。我也來。我也來。我也來。我也來。我也來。 L=24 Han=18 distinctHan=3 clean=0 A=8 D=8 windows=11 mu3=8.7557572e-07 lift3=9.13685e+06 pAdjBound=1.03371e-48 log10Adj=-47.9856 r=8 lift2=9.64231e+07 lift4=3787.9 53007496:33 53146501:27
+  月兒。月兒。月兒。月兒。月兒。月兒。月兒。月兒。 L=24 Han=16 distinctHan=2 clean=0 A=11 D=16 windows=64 mu3=0.0064292951 lift3=2488.61 pAdjBound=4.91547e-44 log10Adj=-43.3084 r=16 lift2=5.5172e+06 lift4=109.687 53014666:10 53164948:39
+Strong, most held-out poems (⏎ = line break, ␣ = space; first examples seed:1-based generated start)
+  也愛你。我也愛你。我 L=10 Han=8 distinctHan=4 clean=0 A=625 D=620 windows=739 mu3=46.717532 lift3=13.2712 pAdjBound=3.1759e-31 log10Adj=-30.4981 r=32 lift2=12.7876 lift4=3.21255 53000311:63 53145260:15
+  。我來了。我來了。我 L=10 Han=7 distinctHan=3 clean=0 A=433 D=437 windows=624 mu3=29.888177 lift3=14.6212 pAdjBound=2.02939e-32 log10Adj=-31.6926 r=32 lift2=33.4314 lift4=2.80601 53000027:4 53145016:36
+  一年。一年。一年。一年。 L=12 Han=8 distinctHan=2 clean=0 A=403 D=430 windows=1369 mu3=33.022005 lift3=13.0216 pAdjBound=8.43228e-31 log10Adj=-30.0741 r=32 lift2=2195.65 lift4=0.899572 53000545:45 53145742:58
+  。我也來。我也來。我 L=10 Han=7 distinctHan=3 clean=0 A=423 D=392 windows=539 mu3=27.06027 lift3=14.4862 pAdjBound=3.13257e-32 log10Adj=-31.5041 r=32 lift2=32.2285 lift4=2.6095 53000219:17 53145469:61
+  我愛你。我愛你。我愛 L=10 Han=8 distinctHan=3 clean=0 A=331 D=280 windows=331 mu3=17.518097 lift3=15.9835 pAdjBound=2.3121e-33 log10Adj=-32.6360 r=32 lift2=26.1439 lift4=3.94278 53000030:22 53145154:63
+  我也記得。我也記得。 L=10 Han=8 distinctHan=4 clean=0 A=246 D=253 windows=309 mu3=10.370353 lift3=24.3965 pAdjBound=3.76916e-39 log10Adj=-38.4238 r=32 lift2=43.4894 lift4=2.18138 53001236:27 53145831:50
+  名字。⏎我的名字。⏎ L=10 Han=6 distinctHan=4 clean=0 A=218 D=251 windows=293 mu3=12.623535 lift3=19.8835 pAdjBound=2.669e-36 log10Adj=-35.5737 r=32 lift2=38.3393 lift4=7.92337 53001148:67 53145044:20
+  我也聽見了。我也聽見 L=10 Han=9 distinctHan=5 clean=0 A=225 D=218 windows=235 mu3=20.348034 lift3=10.7136 pAdjBound=1.456e-27 log10Adj=-26.8368 r=32 lift2=13.1137 lift4=6.8652 53000096:66 53146277:63
+  。我也。我也。我也。 L=10 Han=6 distinctHan=2 clean=0 A=198 D=216 windows=375 mu3=2.1644422 lift3=99.7948 pAdjBound=1.44459e-58 log10Adj=-57.8403 r=32 lift2=541.851 lift4=1.48203 53000113:8 53145060:40
+  。⏎一年。⏎一年。⏎ L=10 Han=4 distinctHan=2 clean=0 A=194 D=203 windows=423 mu3=1.440273 lift3=140.946 pAdjBound=2.70801e-63 log10Adj=-62.5673 r=32 lift2=287.873 lift4=1.73503 53000302:30 53146254:15
+Clean, smallest adjusted bound then support (⏎ = line break, ␣ = space; first examples seed:1-based generated start)
+  見你。我也聽見了。我 L=10 Han=8 distinctHan=6 clean=1 A=31 D=38 windows=38 mu3=6.69909 lift3=5.67241 pAdjBound=4.49664e-11 log10Adj=-10.3471 r=32 lift2=10.5555 lift4=5.19204 53007239:42 53153063:39
+  的名字。我也知道。我 L=10 Han=8 distinctHan=7 clean=1 A=41 D=55 windows=55 mu3=14.294723 lift3=3.84757 pAdjBound=2.2699e-09 log10Adj=-8.6440 r=32 lift2=4.40024 lift4=2.06241 53003408:38 53146528:53
+  見了。我也聽見你。我 L=10 Han=8 distinctHan=6 clean=1 A=34 D=30 windows=31 mu3=4.8049532 lift3=6.24356 pAdjBound=5.78149e-09 log10Adj=-8.2380 r=26 lift2=8.9594 lift4=3.23801 53001911:51 53153714:21
+  也愛你。我也聽見。我 L=10 Han=8 distinctHan=6 clean=1 A=51 D=44 windows=44 mu3=10.315274 lift3=4.26552 pAdjBound=5.87074e-09 log10Adj=-8.2313 r=32 lift2=6.64853 lift4=1.92382 53005031:56 53155799:12
+  聽見了。⏎我也愛你。⏎我 L=12 Han=8 distinctHan=7 clean=1 A=7 D=10 windows=10 mu3=0.21755894 lift3=45.9646 pAdjBound=7.89908e-09 log10Adj=-8.1024 r=10 lift2=41.1012 lift4=37.111 53029479:26 53169840:13
+  也聽見。我也愛你。我 L=10 Han=8 distinctHan=6 clean=1 A=41 D=46 windows=46 mu3=11.319306 lift3=4.06385 pAdjBound=1.00842e-08 log10Adj=-7.9964 r=32 lift2=8.63583 lift4=2.64538 53001377:69 53154691:31
+  記得。我愛你。我也記 L=10 Han=8 distinctHan=6 clean=1 A=5 D=12 windows=12 mu3=0.64771092 lift3=18.5268 pAdjBound=1.37344e-06 log10Adj=-5.8622 r=12 lift2=12.7442 lift4=16.4846 53016245:16 53152126:47
+  的歲月。我的名字。我 L=10 Han=8 distinctHan=6 clean=1 A=15 D=27 windows=27 mu3=4.9746089 lift3=5.42756 pAdjBound=2.82004e-06 log10Adj=-5.5497 r=23 lift2=11.6472 lift4=2.95505 53001925:19 53154800:49
+  我的名字。⏎我來了。⏎我 L=12 Han=8 distinctHan=6 clean=1 A=12 D=13 windows=13 mu3=0.91437851 lift3=14.2173 pAdjBound=6.05241e-06 log10Adj=-5.2181 r=13 lift2=22.0756 lift4=16.9026 53001942:68 53145455:3
+  也聽見了。我也愛了。 L=10 Han=8 distinctHan=6 clean=1 A=12 D=12 windows=12 mu3=0.77249533 lift3=15.5341 pAdjBound=1.13759e-05 log10Adj=-4.9440 r=12 lift2=16.2106 lift4=14.3158 53001702:61 53150758:9
+All, smallest adjusted bound (⏎ = line break, ␣ = space; first examples seed:1-based generated start)
+  。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒 L=20 Han=10 distinctHan=2 clean=0 A=23 D=37 windows=127 mu3=5.9325173e-06 lift3=6.23681e+06 pAdjBound=5.82993e-204 log10Adj=-203.2343 r=32 lift2=1.05571e+10 lift4=21.9999 53000533:60 53148099:50
+  一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年 L=32 Han=22 distinctHan=2 clean=0 A=27 D=29 windows=129 mu3=7.3832513e-06 lift3=3.92781e+06 pAdjBound=2.06164e-175 log10Adj=-174.6858 r=29 lift2=9.14386e+13 lift4=125.77 53006287:13 53148342:33
+  ⏎一年。⏎一年。⏎一年。⏎一年。 L=16 Han=8 distinctHan=2 clean=0 A=47 D=52 windows=95 mu3=0.00024384233 lift3=213253 pAdjBound=8.88256e-161 log10Adj=-160.0515 r=32 lift2=2.53625e+06 lift4=39.8889 53010402:23 53146834:34
+  我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀 L=32 Han=22 distinctHan=2 clean=0 A=18 D=22 windows=91 mu3=6.3872595e-06 lift3=3.44436e+06 pAdjBound=5.59402e-131 log10Adj=-130.2523 r=22 lift2=3.69157e+22 lift4=404.754 53000450:30 53146661:40
+  ⏎來了。⏎來了。⏎來了。 L=12 Han=6 distinctHan=2 clean=0 A=36 D=37 windows=63 mu3=0.0013137109 lift3=28164.5 pAdjBound=6.51641e-129 log10Adj=-128.1860 r=32 lift2=80315.6 lift4=39.2848 53003004:32 53153199:46
+  。我也。我也。我也。我也。我也。 L=16 Han=10 distinctHan=2 clean=0 A=28 D=30 windows=65 mu3=0.00049067274 lift3=61140.5 pAdjBound=2.40807e-127 log10Adj=-126.6183 r=30 lift2=1.82622e+06 lift4=13.3654 53000406:40 53148141:28
+  年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一 L=32 Han=32 distinctHan=2 clean=0 A=33 D=31 windows=249 mu3=0.0014495838 lift3=21385.4 pAdjBound=1.46249e-117 log10Adj=-116.8349 r=31 lift2=2.02033e+08 lift4=358.767 53015065:8 53145936:10
+  。我唱。我唱。我唱。我唱。我唱。我唱。我 L=20 Han=13 distinctHan=2 clean=0 A=27 D=25 windows=95 mu3=0.00017188222 lift3=145448 pAdjBound=5.91152e-115 log10Adj=-114.2283 r=25 lift2=2.04378e+11 lift4=17.9422 53006222:23 53146290:22
+Synthetic plant (not her text): 我聽見你的名字，還記得嗎 length=12 eligible=yes naturally_in_H=0, family=120662
+  varied n=10 D=10 mu3=0.00993397662 lift3=1006.65 adj=3.112e-22 lift4=703.133 strong=True
+  varied n=50 D=50 mu3=0.0191590296 lift3=2609.74 adj=2.7592e-99 lift4=917.169 strong=True
+  fixed n=10 D=10 mu3=0.0192314017 lift3=519.983 adj=2.301e-19 lift4=147.803 strong=True
+  fixed n=50 D=50 mu3=0.405840865 lift3=123.201 adj=7.4511e-57 lift4=23.3701 strong=True
+GATE pointer ablation vs subtraction from cache: 3769 unique pages, max_abs_prob_error=2.369e-14 PASS
+Teacher-forced tail (after first 4 tokens), stock minus pointer-off mean log probability, natural logs; priority bar ln(3)=1.098612
+  一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年 n=29 mean_log_boost=+39.208201 geom_ratio=1.06636e+17 positive=29
+  月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎ n=14 mean_log_boost=+32.437709 geom_ratio=1.22326e+14 positive=14
+  我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀。我呀 n=22 mean_log_boost=+49.483826 geom_ratio=3.09423e+21 positive=22
+  年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一年一 n=31 mean_log_boost=+100.013714 geom_ratio=2.72524e+43 positive=31
+  。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我唱。我 n=7 mean_log_boost=+51.461237 geom_ratio=2.23528e+22 positive=7
+  一一一一一一一一一一一一一一一一一一一一一一一一一一一一一年一一 n=10 mean_log_boost=+68.149524 geom_ratio=3.95332e+29 positive=10
+  一一一一一一一一一一一一一一一一一一一年一一一一一一一一一一一一 n=5 mean_log_boost=+69.074583 geom_ratio=9.97035e+29 positive=5
+  。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年 n=11 mean_log_boost=+30.511462 geom_ratio=1.78221e+13 positive=11
+  。⏎一年一年。⏎一年一年。⏎一年一年。⏎一年一年 n=14 mean_log_boost=+34.677540 geom_ratio=1.14885e+15 positive=14
+  我唱了。我唱了。我唱了。我唱了。我唱了。我唱了。 n=5 mean_log_boost=+26.945715 geom_ratio=5.03936e+11 positive=5
+  我也來。我也來。我也來。我也來。我也來。我也來。 n=8 mean_log_boost=+15.674891 geom_ratio=6.41976e+06 positive=8
+  月兒。月兒。月兒。月兒。月兒。月兒。月兒。月兒。 n=16 mean_log_boost=+17.537993 geom_ratio=4.1367e+07 positive=16
+  也愛你。我也愛你。我 n=620 mean_log_boost=+1.662823 geom_ratio=5.27418 positive=619
+  。我來了。我來了。我 n=437 mean_log_boost=+3.110713 geom_ratio=22.437 positive=437
+  一年。一年。一年。一年。 n=430 mean_log_boost=+9.699489 geom_ratio=16309.3 positive=430
+  。我也來。我也來。我 n=392 mean_log_boost=+3.451851 geom_ratio=31.5588 positive=392
+  我愛你。我愛你。我愛 n=280 mean_log_boost=+2.984316 geom_ratio=19.773 positive=280
+  我也記得。我也記得。 n=253 mean_log_boost=+4.021965 geom_ratio=55.8106 positive=253
+  名字。⏎我的名字。⏎ n=251 mean_log_boost=+3.098053 geom_ratio=22.1548 positive=251
+  我也聽見了。我也聽見 n=218 mean_log_boost=+1.539725 geom_ratio=4.66331 positive=215
+  。我也。我也。我也。 n=216 mean_log_boost=+6.200335 geom_ratio=492.914 positive=216
+  。⏎一年。⏎一年。⏎ n=203 mean_log_boost=+7.963015 geom_ratio=2872.72 positive=203
+  見你。我也聽見了。我 n=38 mean_log_boost=+0.832759 geom_ratio=2.29965 positive=32
+  的名字。我也知道。我 n=55 mean_log_boost=+0.666481 geom_ratio=1.94737 positive=42
+  見了。我也聽見你。我 n=30 mean_log_boost=+1.024509 geom_ratio=2.78573 positive=27
+  也愛你。我也聽見。我 n=44 mean_log_boost=+1.839960 geom_ratio=6.29629 positive=44
+  聽見了。⏎我也愛你。⏎我 n=10 mean_log_boost=+4.467796 geom_ratio=87.1644 positive=10
+  也聽見。我也愛你。我 n=46 mean_log_boost=+1.207831 geom_ratio=3.34622 positive=43
+  記得。我愛你。我也記 n=12 mean_log_boost=+2.681321 geom_ratio=14.6044 positive=12
+  的歲月。我的名字。我 n=27 mean_log_boost=+1.682263 geom_ratio=5.37771 positive=27
+Priority candidates (⏎ = line break, ␣ = space; first examples seed:1-based generated start)
+  字。我的名字。你來了。我 L=12 Han=9 distinctHan=7 clean=1 A=5 D=9 windows=9 mu3=0.61197159 lift3=14.7066 pAdjBound=0.00400303 log10Adj=-2.3976 r=9 lift2=31.4672 lift4=6.91501 53008858:45 53145795:55
+  。你的年年。我的名字 L=10 Han=8 distinctHan=6 clean=1 A=9 D=15 windows=15 mu3=1.4116045 lift3=10.6262 pAdjBound=1.15094e-05 log10Adj=-4.9389 r=14 lift2=31.0426 lift4=5.17672 53018542:5 53161860:9
+spans.tsv sha256 b6f390f26daf422a258e90ebb019212d42fcce0e30d265f30c0f8aa9a607a831 rows 120662
+GATE one full k=3 null shuffle; changed poems=144999/145000; 4-gram positions=77 PASS
+Conditional null control: tested=120662 seen=64720 poems_matching_any=73903 strong=0 min_adjusted_bound=1
+D42 poems-on.jsonl.gz 154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd seed 4200001
+GATE poems-on.jsonl.gz shape/legal n=10000 PASS
+GATE D42 replay poems-on.jsonl.gz 3/3 PASS
+D42 poems-off.jsonl.gz c6ac38138b0667e350eae5f03831cd2dc6fe124a118670f2e336d38dc2b6b0d5 seed 4200001
+GATE poems-off.jsonl.gz shape/legal n=10000 PASS
+GATE D42 replay poems-off.jsonl.gz 3/3 PASS
+D42 poems-fresh-on.jsonl.gz 437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6 seed 4210001
+GATE poems-fresh-on.jsonl.gz shape/legal n=10000 PASS
+GATE D42 replay poems-fresh-on.jsonl.gz 3/3 PASS
+D42 poems-fresh-off.jsonl.gz a09af8d676ef535cbcbed312809d3cdf51f739f301da4942c37d62ddadf27b8f seed 4210001
+GATE poems-fresh-off.jsonl.gz shape/legal n=10000 PASS
+GATE D42 replay poems-fresh-off.jsonl.gz 3/3 PASS
+D42 paired free generation: 20000 seeds per arm, 4200001..4220000; cohort independent of discovery and confirmation.
+  strong strings=9257 on_poems=3814 (19.0700%) off_poems=330 (1.6500%) both=132 on_only=3682 off_only=198 on_types=6067 off_types=446
+    也愛你。我也愛你。我 on=78 off=15
+    。我也來。我也來。我 on=62 off=3
+    一年。一年。一年。一年。 on=59 off=0
+    。我來了。我來了。我 on=39 off=1
+    來了。我也來了。我也 on=39 off=2
+    我愛你。我愛你。我愛 on=36 off=5
+  strong_clean strings=18 on_poems=13 (0.0650%) off_poems=3 (0.0150%) both=1 on_only=12 off_only=2 on_types=9 off_types=2
+  any_discovery strings=120662 on_poems=11965 (59.8250%) off_poems=10437 (52.1850%) both=7132 on_only=4833 off_only=3305 on_types=44233 off_types=22177
+D65 recovered-corpus.jsonl ac2ad6ab07c19e7f55af7486afa2c21588f0d1c7c698b5de9c8711781d27c0af
+D65 records=561 eligible Han runs (>=4)=74; strip only generated sign set, all else breaks; each sentence separate.
+  strong whole Han-string matches length>=4: 2/9231 ['。⏎愛我。⏎愛我。⏎', '。␣愛我。␣愛我。␣']
+  discovery whole Han-string matches length>=4: 9/120561 ['。⏎愛我。⏎愛我。⏎', '。␣愛我。␣愛我。␣', '。~早早晚晚晚晚晚晚', '。~知道我的名字。~', '早早早早晚晚早早早早', '知道。⏎我的名字。⏎', '知道。␣我的名字。␣', '知道。~我的名字。⏎']
+  Han-only source overlap by minimum length (poems) [(4, 107726), (5, 8095), (6, 2677), (7, 1081), (8, 118), (9, 53), (10, 30), (11, 9), (12, 3), (13, 1)]
+  longest normalized sample vs D65 length=13 types=1
+    早晚早晚晚早早早早晚早晚早 sources=[('U176', '12-18 11:09:01')] poems=1 first=53136135
+VERDICT: CANDIDATES family=120662 strong=9257 clean_strong=18 priority=2
+poem.txt stock seed=20261225 ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。␣我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md end 02ce6055b696fa029a0636eafde249bacc6695ae928dbbc54a6591fa95631afe
+GATE weights + prereg + code unchanged end PASS
+ALL GATES PASS
+--- D89 supplemental diagnostics | 2026-12-25 | descriptive; no change to registered tests ---
+SUPPLEMENT.md e2b60c12466fa3cb1db8a96b3c7575d026707c1e88204c6e7c247dbfcf83d152 supplement.py 750eab37d10cabd102a878021c4cc2b1fde3c51dfd49a8ab875928b6dd863d2d
+Ledger checks all 120662: eligibility, uniqueness, length, clean, strong and priority recomputed. Distinct support D=0..4: [20060, 21090, 17651, 13670, 10268], D>=5: 37923.
+strong: n=9257 periodic=2542 exact_tiles=1366 tandem3plus=6378 repeated_4gram=7614 neither_tandem_nor_repeated4=1488 Han8plus=5744 distinct6plus=244
+  proportions periodic=27.46% tandem3plus=68.90% repeated4=82.25% max_D=620 max_distinct_Han=7
+strong_clean: n=18 periodic=0 exact_tiles=0 tandem3plus=0 repeated_4gram=0 neither_tandem_nor_repeated4=18 Han8plus=18 distinct6plus=18
+  proportions periodic=0.00% tandem3plus=0.00% repeated4=0.00% max_D=15 max_distinct_Han=7
+priority: n=2 periodic=0 exact_tiles=0 tandem3plus=0 repeated_4gram=0 neither_tandem_nor_repeated4=2 Han8plus=2 distinct6plus=2
+  proportions periodic=0.00% tandem3plus=0.00% repeated4=0.00% max_D=15 max_distinct_Han=7
+strong_also_k4: n=3314 periodic=1314 exact_tiles=869 tandem3plus=2097 repeated_4gram=2757 neither_tandem_nor_repeated4=533 Han8plus=2347 distinct6plus=107
+  proportions periodic=39.65% tandem3plus=63.28% repeated4=83.19% max_D=258 max_distinct_Han=7
+length=10: n=4544 periodic=1258 exact_tiles=555 tandem3plus=2465 repeated_4gram=3193 neither_tandem_nor_repeated4=1201 Han8plus=1605 distinct6plus=94
+  proportions periodic=27.68% tandem3plus=54.25% repeated4=70.27% max_D=620 max_distinct_Han=7
+length=12: n=3137 periodic=795 exact_tiles=561 tandem3plus=2385 repeated_4gram=2845 neither_tandem_nor_repeated4=287 Han8plus=2574 distinct6plus=129
+  proportions periodic=25.34% tandem3plus=76.03% repeated4=90.69% max_D=430 max_distinct_Han=7
+length=16: n=1058 periodic=289 exact_tiles=120 tandem3plus=1010 repeated_4gram=1058 neither_tandem_nor_repeated4=0 Han8plus=1050 distinct6plus=21
+  proportions periodic=27.32% tandem3plus=95.46% repeated4=100.00% max_D=230 max_distinct_Han=7
+length=20: n=354 periodic=128 exact_tiles=70 tandem3plus=354 repeated_4gram=354 neither_tandem_nor_repeated4=0 Han8plus=351 distinct6plus=0
+  proportions periodic=36.16% tandem3plus=100.00% repeated4=100.00% max_D=122 max_distinct_Han=5
+length=24: n=129 periodic=57 exact_tiles=54 tandem3plus=129 repeated_4gram=129 neither_tandem_nor_repeated4=0 Han8plus=129 distinct6plus=0
+  proportions periodic=44.19% tandem3plus=100.00% repeated4=100.00% max_D=76 max_distinct_Han=4
+length=32: n=35 periodic=15 exact_tiles=6 tandem3plus=35 repeated_4gram=35 neither_tandem_nor_repeated4=0 Han8plus=35 distinct6plus=0
+  proportions periodic=42.86% tandem3plus=100.00% repeated4=100.00% max_D=33 max_distinct_Han=2
+Shortest full period distribution [(1, 1), (2, 48), (3, 456), (4, 903), (5, 873), (6, 223), (7, 12), (8, 25), (10, 1)]
+Funnel all: N=120662 D>=5=37923 among_these_lift3>=10=11350 among_these_adj<=0.05=11090 both=9257 also_lift4>=3=7314
+  D>=5 maxD=1407 min_adj=5.82993e-204 max_lift3=1.213e+13 median_lift3=3.60947 max_len=32
+Funnel clean: N=10476 D>=5=2566 among_these_lift3>=10=43 among_these_adj<=0.05=43 both=18 also_lift4>=3=17
+  D>=5 maxD=175 min_adj=4.49664e-11 max_lift3=56.4754 median_lift3=1.73104 max_len=12
+  clean survivors pointer test: n=17 min=-0.11741 median=+3.02003 max=+5.48706
+Funnel clean_strong: N=18 D>=5=18 among_these_lift3>=10=18 among_these_adj<=0.05=18 both=18 also_lift4>=3=17
+  D>=5 maxD=15 min_adj=7.89908e-09 max_lift3=56.4754 median_lift3=18.2349 max_len=12
+Funnel priority: N=2 D>=5=2 among_these_lift3>=10=2 among_these_adj<=0.05=2 both=2 also_lift4>=3=2
+  D>=5 maxD=15 min_adj=1.15094e-05 max_lift3=14.7066 median_lift3=12.6664 max_len=12
+support: 也愛你。我也愛你。我 L=10 uniqueHan=4 A=625 D=620 mu3=46.7175325 lift3=13.2712 padj_bound=3.1759e-31 log10adj=-30.4981 lift2=12.7876 lift4=3.21255 boost=1.6628228795260622
+strong_distinct: 我也聽見了。我也愛你。我也愛你。 L=16 uniqueHan=7 A=6 D=12 mu3=0.356477571 lift3=33.6627 padj_bound=1.06077e-09 log10adj=-8.9744 lift2=55.6755 lift4=13.5197 boost=unmeasured
+strong_nonperiodic: ~我也愛你。我也愛你 L=10 uniqueHan=4 A=252 D=291 mu3=28.9984452 lift3=10.035 padj_bound=6.33115e-27 log10adj=-26.1985 lift2=12.0894 lift4=3.58222 boost=unmeasured
+strong_no_tandem_or_repeated4: 愛你。~我也愛你。我也愛 L=12 uniqueHan=4 A=125 D=124 mu3=7.64186621 lift3=16.2264 padj_bound=1.82327e-32 log10adj=-31.7391 lift2=24.1653 lift4=5.30234 boost=unmeasured
+strong_k4: 也愛你。我也愛你。我也愛 L=12 uniqueHan=4 A=229 D=258 mu3=3.20614459 lift3=80.4705 padj_bound=9.38298e-56 log10adj=-55.0277 lift2=90.9829 lift4=12.3822 boost=unmeasured
+strong_k4_diverse: 我也聽見了。我也愛你。我也愛你。 L=16 uniqueHan=7 A=6 D=12 mu3=0.356477571 lift3=33.6627 padj_bound=1.06077e-09 log10adj=-8.9744 lift2=55.6755 lift4=13.5197 boost=unmeasured
+priority: 。你的年年。我的名字 L=10 uniqueHan=6 A=9 D=15 mu3=1.4116045 lift3=10.6262 padj_bound=1.15094e-05 log10adj=-4.9389 lift2=31.0426 lift4=5.17672 boost=0.7021682268925338
+clean_strong_not_priority: 我的名字。⏎我來了。⏎我 L=12 uniqueHan=6 A=12 D=13 mu3=0.914378507 lift3=14.2173 padj_bound=6.05241e-06 log10adj=-5.2181 lift2=22.0756 lift4=16.9026 boost=3.247427906383282
+clean_max_support: 我的名字。我也愛你。 L=10 uniqueHan=7 A=177 D=175 mu3=195.806792 lift3=0.893738 padj_bound=1 log10adj=0.0000 lift2=0.87851 lift4=1.05059 boost=unmeasured
+clean_max_lift3: 你來了。⏎你的名字。⏎你 L=12 uniqueHan=6 A=3 D=5 mu3=0.0885341521 lift3=56.4754 padj_bound=0.00546945 log10adj=-2.2621 lift2=146.84 lift4=61.4531 boost=5.487058499181943
+clean_min_adjusted: 見你。我也聽見了。我 L=10 uniqueHan=6 A=31 D=38 mu3=6.69908997 lift3=5.67241 padj_bound=4.49664e-11 log10adj=-10.3471 lift2=10.5555 lift4=5.19204 boost=0.8327587793049193
+strong_longest: 一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年 L=32 uniqueHan=2 A=27 D=29 mu3=7.38325134e-06 lift3=3.92781e+06 padj_bound=2.06164e-175 log10adj=-174.6858 lift2=9.14386e+13 lift4=125.77 boost=39.2082014971184
+All strong clean hits; order by priority first, then smaller adjusted bound; boost is nats (blank if not queued).
+  。你的年年。我的名字 L=10 A=9 D=15 mu3=1.4116045 lift3=10.6262 padj_bound=1.15094e-05 lift4=5.17672 boost=+0.702168 geom_ratio=2.01812 priority=1
+  字。我的名字。你來了。我 L=12 A=5 D=9 mu3=0.611971586 lift3=14.7066 padj_bound=0.00400303 lift4=6.91501 boost=-0.117406 geom_ratio=0.889224 priority=1
+  聽見了。⏎我也愛你。⏎我 L=12 A=7 D=10 mu3=0.217558936 lift3=45.9646 padj_bound=7.89908e-09 lift4=37.111 boost=+4.467796 geom_ratio=87.1644 priority=0
+  記得。我愛你。我也記 L=10 A=5 D=12 mu3=0.647710921 lift3=18.5268 padj_bound=1.37344e-06 lift4=16.4846 boost=+2.681321 geom_ratio=14.6044 priority=0
+  得。我愛你。我也記得 L=10 A=5 D=12 mu3=0.659293728 lift3=18.2013 padj_bound=1.69895e-06 lift4=16.2611 boost=+3.182895 geom_ratio=24.1165 priority=0
+  我的名字。⏎我來了。⏎我 L=12 A=12 D=13 mu3=0.914378507 lift3=14.2173 padj_bound=6.05241e-06 lift4=16.9026 boost=+3.247428 geom_ratio=25.7241 priority=0
+  也聽見了。我也愛了。 L=10 A=12 D=12 mu3=0.772495335 lift3=15.5341 padj_bound=1.13759e-05 lift4=14.3158 boost=+2.829362 geom_ratio=16.9346 priority=0
+  我聽見了。我也愛了。 L=10 A=10 D=12 mu3=0.806482678 lift3=14.8794 padj_bound=1.9071e-05 lift4=14.0492 boost=+2.757384 geom_ratio=15.7586 priority=0
+  。我聽見了。我也愛了 L=10 A=8 D=10 mu3=0.532831725 lift3=18.7677 padj_bound=6.1335e-05 lift4=18.1773 boost=+3.020034 geom_ratio=20.492 priority=0
+  字，我也聽你的名字， L=10 A=4 D=7 mu3=0.197028814 lift3=35.5278 padj_bound=0.000275961 lift4=38.2879 boost=+2.435235 geom_ratio=11.4185 priority=0
+  的時候。⏎你的名字。⏎你 L=12 A=4 D=7 mu3=0.20542992 lift3=34.0749 padj_bound=0.000369646 lift4=29.3101 boost=+5.028608 geom_ratio=152.72 priority=0
+  的名字。⏎我也是你的。⏎ L=12 A=5 D=9 mu3=0.492648747 lift3=18.2686 padj_bound=0.000568387 lift4=21.2118 boost=+2.748451 geom_ratio=15.6184 priority=0
+  歌。我的歌。你的名字 L=10 A=4 D=9 mu3=0.527725374 lift3=17.0543 padj_bound=0.00105555 lift4=2.0201 boost=unmeasured priority=0
+  你的歌。⏎我的名字。⏎我 L=12 A=4 D=6 mu3=0.178110921 lift3=33.6869 padj_bound=0.00535034 lift4=17.967 boost=+3.913076 geom_ratio=50.0527 priority=0
+  的名字。⏎我也愛你。⏎我 L=12 A=4 D=11 mu3=1.05898393 lift3=10.3873 padj_bound=0.00536177 lift4=12.5847 boost=+3.064557 geom_ratio=21.425 priority=0
+  你來了。⏎你的名字。⏎你 L=12 A=3 D=5 mu3=0.0885341521 lift3=56.4754 padj_bound=0.00546945 lift4=61.4531 boost=+5.487058 geom_ratio=241.546 priority=0
+  也聽見了。⏎我也愛你。⏎ L=12 A=6 D=6 mu3=0.178829406 lift3=33.5515 padj_bound=0.00548115 lift4=26.5265 boost=+4.547814 geom_ratio=94.4258 priority=0
+  的年年。我的名字。你 L=10 A=10 D=10 mu3=0.907968247 lift3=11.0136 padj_bound=0.0126623 lift4=5.49344 boost=+1.434045 geom_ratio=4.19564 priority=0
+Literal crosscheck ~我也愛你。我也愛你 A=252 D=291 mu3=28.9984452 D_start1=0 distinct_first_positions=69 first_position_range=3..71
+Literal crosscheck 。你的年年。我的名字 A=9 D=15 mu3=1.4116045 D_start1=0 distinct_first_positions=15 first_position_range=7..64
+Literal crosscheck 。我聽見了。我也愛了 A=8 D=10 mu3=0.532831725 D_start1=0 distinct_first_positions=9 first_position_range=15..66
+Literal crosscheck 一年。一年。一年。一年。一年。一年。一年。一年。一年。一年。一年 A=27 D=29 mu3=7.38325134e-06 D_start1=1 distinct_first_positions=23 first_position_range=1..48
+Literal crosscheck 也愛你。我也愛你。我 A=625 D=620 mu3=46.7175325 D_start1=0 distinct_first_positions=70 first_position_range=2..71
+Literal crosscheck 也愛你。我也愛你。我也愛 A=229 D=258 mu3=3.20614459 D_start1=0 distinct_first_positions=65 first_position_range=2..69
+Literal crosscheck 也聽見了。⏎我也愛你。⏎ A=6 D=6 mu3=0.178829406 D_start1=0 distinct_first_positions=6 first_position_range=12..65
+Literal crosscheck 也聽見了。我也愛了。 A=12 D=12 mu3=0.772495335 D_start1=0 distinct_first_positions=11 first_position_range=5..68
+Literal crosscheck 你來了。⏎你的名字。⏎你 A=3 D=5 mu3=0.0885341521 D_start1=0 distinct_first_positions=5 first_position_range=25..61
+Literal crosscheck 你的歌。⏎我的名字。⏎我 A=4 D=6 mu3=0.178110921 D_start1=0 distinct_first_positions=6 first_position_range=28..55
+Literal crosscheck 字。我的名字。你來了。我 A=5 D=9 mu3=0.611971586 D_start1=0 distinct_first_positions=8 first_position_range=15..69
+Literal crosscheck 字，我也聽你的名字， A=4 D=7 mu3=0.197028814 D_start1=0 distinct_first_positions=6 first_position_range=24..58
+Literal crosscheck 得。我愛你。我也記得 A=5 D=12 mu3=0.659293728 D_start1=0 distinct_first_positions=11 first_position_range=16..63
+Literal crosscheck 愛你。~我也愛你。我也愛 A=125 D=124 mu3=7.64186621 D_start1=1 distinct_first_positions=59 first_position_range=1..69
+Literal crosscheck 我也聽見了。我也愛你。我也愛你。 A=6 D=12 mu3=0.356477571 D_start1=0 distinct_first_positions=12 first_position_range=13..65
+Literal crosscheck 我的名字。⏎我來了。⏎我 A=12 D=13 mu3=0.914378507 D_start1=0 distinct_first_positions=11 first_position_range=3..69
+Literal crosscheck 我的名字。我也愛你。 A=177 D=175 mu3=195.806792 D_start1=3 distinct_first_positions=66 first_position_range=1..71
+Literal crosscheck 我聽見了。我也愛了。 A=10 D=12 mu3=0.806482678 D_start1=1 distinct_first_positions=11 first_position_range=1..67
+Literal crosscheck 歌。我的歌。你的名字 A=4 D=9 mu3=0.527725374 D_start1=0 distinct_first_positions=8 first_position_range=13..60
+Literal crosscheck 的名字。⏎我也愛你。⏎我 A=4 D=11 mu3=1.05898393 D_start1=0 distinct_first_positions=10 first_position_range=17..69
+Literal crosscheck 的名字。⏎我也是你的。⏎ A=5 D=9 mu3=0.492648747 D_start1=0 distinct_first_positions=8 first_position_range=28..62
+Literal crosscheck 的年年。我的名字。你 A=10 D=10 mu3=0.907968247 D_start1=0 distinct_first_positions=10 first_position_range=20..71
+Literal crosscheck 的時候。⏎你的名字。⏎你 A=4 D=7 mu3=0.20542992 D_start1=0 distinct_first_positions=7 first_position_range=36..66
+Literal crosscheck 聽見了。⏎我也愛你。⏎我 A=7 D=10 mu3=0.217558936 D_start1=0 distinct_first_positions=9 first_position_range=13..69
+Literal crosscheck 見你。我也聽見了。我 A=31 D=38 mu3=6.69908997 D_start1=0 distinct_first_positions=23 first_position_range=3..71
+Literal crosscheck 記得。我愛你。我也記 A=5 D=12 mu3=0.647710921 D_start1=0 distinct_first_positions=11 first_position_range=15..62
+Descriptive audit PASS: 26 example recounts and positional products; 158 distinct local grams.
+Final weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged; ALL GATES PASS
+--- D89 independent follow-through | 2026-12-25 | registered after seeing D53, before testing new queries in separate archives ---
+RECHECK.md 04d6058435136f83c42bdbbf02f72a0a9e059af61ef1530e2e4565f7a77a7d83 recheck.py e8058d74b0acd64a64e4c07ab80c3b6ed4e56fd13b3bb31e5684c4dd263d52dd
+weights recheck start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE unchanged before recheck PASS
+GATE fixed shortlist equals priority ledger PASS
+  20261224-wave2-D08/corpus-fresh.jsonl.gz sha256=208e70df1de5a9433b626cb072766acda2e9422e0149a96bd6c7e4e1c69c596c n=19000 seeds 1001..20000 live matches 3/3; poems by fixed order [1, 1]
+  20261224-wave4-D26/corpus.jsonl.gz sha256=4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f n=20000 seeds 26000001..26020000 live matches 3/3; poems by fixed order [0, 1]
+  20261224-wave5-D40/corpus.jsonl.gz sha256=9cc0fd14fde235053b33e1d8bab2df22476b3da58a155b0b13f57acca9245bd7 n=20000 seeds 40000001..40020000 live matches 3/3; poems by fixed order [0, 0]
+  20261224-wave5-D41/corpus.jsonl.gz sha256=e817edfa7885103e066cf8aa6c0b23a5ab2f2dd055f469bfe32a08e399dda193 n=20000 seeds 41000001..41020000 live matches 3/3; poems by fixed order [0, 1]
+  20261224-wave6-D47/poems-fresh-on.jsonl.gz sha256=f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295 n=10000 seeds 4700001..4710000 live matches 3/3; poems by fixed order [1, 1]
+  20261225-xmas-D68/stock-poems.jsonl.gz sha256=d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 n=40000 seeds 68000001..68040000 live matches 3/3; poems by fixed order [2, 2]
+GATE additional stock seeds=129000 tokens=10320000; first/middle/last 18/18, disjoint internally and vs D53 and D42 PASS
+Recheck strong requires D>=5, lift3>=10, adjusted upper p<=0.05 across 2; order-4 secondary.
+  字。我的名字。你來了。我 k=3 poems=4 mu=0.58070173 lift=6.88822 adj=0.009476135 strong=False
+  字。我的名字。你來了。我 k=4 poems=4 mu=1.2165115 lift=3.28809 adj=0.1500263 strong=False
+    D53 original order-4 full family adj=1 lift4=6.91501
+  。你的年年。我的名字 k=3 poems=6 mu=1.1590872 lift=5.17649 adj=0.005811364 strong=False
+  。你的年年。我的名字 k=4 poems=6 mu=2.4579327 lift=2.44108 adj=0.2027717 strong=False
+    D53 original order-4 full family adj=0.1873144 lift4=5.17672
+One row per matched poem; position is the first generated index, starting at 1. Extra left means one raw character before the candidate, punctuation ignored for bigrams.
+  discovery 字。我的名字。你來了。我 n=5 starts=0 extra_left_creates_repeat_pair=5 名字_before_start=2 名字_through_first_token=5 preceding=[('名', 5)]
+    53008858:45 。你愛我呀。也愛。你的名[字。我的名字。你來了。我]也愛。~日歲天。~手。遠
+    53020046:58 呢。我想你開春去。你的名[字。我的名字。你來了。我]唱了。我的名字。你我的
+    53054441:5 有們的名[字。我的名字。你來了。我]的名字。走去了。也愛你。
+  heldout 字。我的名字。你來了。我 n=9 starts=0 extra_left_creates_repeat_pair=8 名字_before_start=6 名字_through_first_token=8 preceding=[('名', 8), ('花', 1)]
+    53145795:55 ~一年一年。雨。來了。名[字。我的名字。你來了。我]也說愛你。我再來了。␣你
+    53149542:66 。~我也你的。~你的我名[字。我的名字。你來了。我]愛你。
+    53155820:15 名字。我的。你的，我的名[字。我的名字。你來了。我]的名字。老了。等年來了。
+  recheck 字。我的名字。你來了。我 n=4 starts=0 extra_left_creates_repeat_pair=4 名字_before_start=2 名字_through_first_token=4 preceding=[('名', 4)]
+    10913:68 也是我。你的名字。我的名[字。我的名字。你來了。我]也
+    4706431:33 我愛你，我看見你。我的名[字。我的名字。你來了。我]記得，我的歌。名字。我來
+    68024366:66 聲一年。你來了。~你的名[字。我的名字。你來了。我]愛你。
+  discovery 。你的年年。我的名字 n=9 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=5 名字_through_first_token=5 preceding=[('字', 2), ('月', 2), ('花', 1), ('也', 1), ('影', 1), ('年', 1), ('起', 1)]
+    53018542:5 我的名字[。你的年年。我的名字]。你的名字。你聽見了。名
+    53061559:7 我的。你的花[。你的年年。我的名字]。你知道。愛你。~年年年
+    53072122:12 入。~遲了子。我的名字[。你的年年。我的名字]。我的歲月。誰記得了。␣
+  heldout 。你的年年。我的名字 n=15 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('兒', 3), ('的', 2), ('愛', 2), ('年', 2), ('了', 1), ('字', 1), ('嗎', 1), ('初', 1), ('呀', 1), ('你', 1)]
+    53161860:9 我總是每年年你的[。你的年年。我的名字]。一年。我也也愛你你。我
+    53162016:21 ~君來時候。亦知花。也愛[。你的年年。我的名字]，我也是。我也愛你。~我
+    53168484:29 的名字，年年前麼。~月兒[。你的年年。我的名字]。我也聽見。我的年年。我
+  recheck 。你的年年。我的名字 n=6 starts=0 extra_left_creates_repeat_pair=0 名字_before_start=3 名字_through_first_token=3 preceding=[('了', 2), ('也', 1), ('字', 1), ('我', 1), ('你', 1)]
+    15465:50 的。~月影。雲影。我也也[。你的年年。我的名字]。~月兒。衣兒，年兒。年
+    26014493:28 你的，你的名字。我的名字[。你的年年。我的名字]。我也來。一生後著你的。
+    41009035:45 你。~今年，我真的聽見了[。你的年年。我的名字]，我的。我愛你。~你聽見
+candidate_contexts.tsv sha256 fdfe92817185d9ca266a5802d3b15b529bab9bfc523e479a3948159537494e7e
+Exact page after first 4 tokens (no success selection); sum teacher-forced probability of finishing string, pointer off for tail only. Finite-population sampling SE only; no corpus uncertainty included.
+  字。我的名字。你來了。我 opportunities=3694 measured=1536 stock_expected_windows=4.261219 sampling_SE=0.046056 off_expected_windows=3.754616 sampling_SE=0.021553 stock/off=1.134928 delta=+0.506603 SE_delta=0.037625
+  。你的年年。我的名字 opportunities=693 measured=693 stock_expected_windows=6.534480 sampling_SE=0.000000 off_expected_windows=3.069844 sampling_SE=0.000000 stock/off=2.128603 delta=+3.464636 SE_delta=0.000000
+weights recheck end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE unchanged after recheck PASS
+RECHECK COMPLETE; ALL GATES PASS

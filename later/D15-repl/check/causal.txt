@@ -1,0 +1,37 @@
+pre 2026-12-25T22:44:22.794052-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df
+load stock CPU cpu torch.float64 threads 1 nice 15
+corpus corpus.txt 400 bytes 92906 sha256 52ef2ab6de553f844ad54a8bd441274cb9c9094cc3ce6d43851bd694bd80ae80
+parsed lines 6091 raw 4291 distinct unequal 3168 U2 pages 400
+donor pool 116 members, seed 20261232
+probes corpus.txt 0 of 400 2026-12-25T22:44:24.948837-05:00
+U2 rhyme=1.008 (1.0083407) same-character=3.941 (3.9411483) MATCH
+corpus new 9600 bytes 2231750 sha256 2d67d5278de2a4cf3ce7cd5f46c7b2b9b93ff47851136cc258da194d7c026027
+parsed lines 143670 raw 101341 distinct unequal 76245 U2 pages 9569
+donor pool 342 members, seed 151206
+probes new 0 of 9569 2026-12-25T22:44:28.809098-05:00
+independent sham max error 2.7755575615628914e-16
+probes new 1200 of 9569 2026-12-25T22:44:32.481291-05:00
+probes new 2400 of 9569 2026-12-25T22:44:38.005488-05:00
+probes new 3600 of 9569 2026-12-25T22:44:45.082799-05:00
+probes new 4800 of 9569 2026-12-25T22:44:52.346136-05:00
+probes new 6000 of 9569 2026-12-25T22:45:00.637746-05:00
+probes new 7200 of 9569 2026-12-25T22:45:13.920225-05:00
+probes new 8400 of 9569 2026-12-25T22:45:33.653763-05:00
+U2 rhyme=1.007 (1.0070964) same-character=8.599 (8.5993473) MATCH
+matched 8760 two-Han 8760 consecutive tokens 8715 intervening separator despite adjacent Han 45
+input rows 96-114 intervention n=8760 skipped=809 TV(A,B) final mean=0.01479737 median=0.01104634 penult mean=0.01984698 nonzero=8760 MATCH
+U2 all pages partner lift = 1.007096 [1.005197, 1.009026] MATCH
+U2 all pages same-character lift = 8.599347 [8.001153, 9.277625] MATCH
+sound only final lift = 1.002766 [1.001729, 1.003750] MATCH
+sound only penultimate lift = 1.004915 [1.004010, 1.005837] MATCH
+sound only final/penultimate lift = 0.997862 [0.996588, 0.999149] MATCH
+whole word, rhyme final lift = 1.004861 [1.000071, 1.009897] MATCH
+whole word, rhyme penultimate lift = 1.006708 [1.001838, 1.011318] MATCH
+whole word, rhyme final/penultimate lift = 0.998165 [0.992100, 1.004960] MATCH
+whole word, exact donor final lift = 7.935681 [6.940868, 9.210004] MATCH
+whole word, exact donor penultimate lift = 6.188556 [5.627291, 6.819404] MATCH
+whole word, exact donor final/penultimate lift = 1.282315 [1.091020, 1.505545] MATCH
+calibration exchange null: 24/500 = 4.80% positive, median ratio=0.999987, mean log SE=0.000640855 cutoff=1.645 SE MATCH
+calibration planted x1.10 final odds: 500/500 = 100.00% positive, median ratio=1.073553, mean log SE=0.00099036 cutoff=1.645 SE MATCH
+causal receipt mismatches []
+post 2026-12-25T22:46:22.162768-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 review PREREG sha256 5097f77435ef5202b36acd4feda324884205104bc1a793469805522cd82f60df

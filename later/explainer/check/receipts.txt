@@ -1,0 +1,85 @@
+brief.md 07c128062a1a908f661d512d2fdad7775ff89b6f136d5233fdcf59025f22543f
+index_line.txt c1ff094c44e9c62da9d0b8fd01d7e520540d0d10528f35f3ec8a8709bd2a2b8e
+PREREG.md a43d6713c0001ae744d83ba6bb288bfc326d656831fe6bff50bda74cc6a08632
+output.txt 2da0fde1278a58d73f350d7328c162ccd296bb748236cca97312e79caf9d1230
+analyze.py fc04837ca1a3f16d3d1f2f9a49d949797f714dc4f54778b638e48556b5a0ab65
+model.log a555a71ff3b581a380ef51968bf8c424432f6e3fb2c9f6dfd7d660479abcb76e
+data.json 18125b083a84d655578b4d199704c80d36c0522c8802f2f0f8cb7f23f583b231
+page.in 1545055ff2c6216854cbcfc454af60b9432c79d62daa9c66a2f5e8eba7da8a5f
+style.css 97b5e75d8b37155b18f9022482ac983047ed49a7cc29cf8b103b3cd9c451797f
+walk.js 53aac2fe130dc51f6a8baf7e926a064bd4e603953cc8ea74fdd95658eab63483
+gloss.txt 3107d8b920d75cffa68bd01d268198cf71db0c1779256e55dfe8a2227b87765e
+subset.c 419eed44b45aa85c11b05dd6934d94f9a3402a2d88a015fed7cbb76b1cdd84e3
+build.mjs 87367ccb35bb2843d0c288453b1d9fb41c24f5bb1c50ada4b4a69e8c4f55bcf8
+browser.mjs ebd4f9368e960ce1156350ea7305380a07a79d9561d9441671935066e930d046
+verify.mjs ef543556627afd58b51d79b5bc97702c2cfa91a1285bd4470cb5945993bfc220
+index.html 9297b6032643c0e3961e22c575a04b27c16d32e2cc8b32c3e591be14f4fb62e7
+Source output.txt summary and model.log, build.log, browser.log exact.
+brief.md 41 numeric occurrences, 33 distinct, literal output coverage PASS: 20261225 2026-12-25 5 85.1% 3 9.1% 10 0.3% 6 20261230 0.85 80 185 93 50% 43 10% 384 96 57,330 D17 D15 D29 6/6 480 1e-09 172 1,363 320 1440 0 15 2
+index_line.txt 9 numeric occurrences, 9 distinct, literal output coverage PASS: 2026-12-25 20261225 6 384 57,330 85.1% 5 0.3% 10
+source L1 Walk through her | card explainer | 2026-12-25 | runs/20261225-burn-explainer
+source L3 stock load | torch 2.16.0+cpu | threads 1 | device cpu | torch.float64 | nice 15
+source L4 EIM-1 | layers 2 | vocabulary 384 bias rows 128 identical
+source L5 D17 | exp(b − min b) rounded, minus 1 | max integer residual 0.000984886585683853
+source L6 census 57,330 | ~ 1,689 | ＊ 1,864 | zero 2: 貓 幸
+source L7 D15 + D29 | on > 0.3 | 96 tag rows | 1,245 marks | 376 Han | 8 other signs
+source L9 6 bare ~ samples | temperature 0.85 | 80 draws each | seeds 20261225–20261230 | prompt step 0 (unscored)
+source L10 Stock replay 6/6 exact | 480 generated positions | 172 first appearances with share 0 | 1,363 matching sources | 88 distinct emitted tokens
+source L11 independent readout and conservation max absolute error, limit 1e-09
+source L12 all probabilities 1.49880108324e-15
+source L13 position probabilities 1.58206781009e-15
+source L17 repeated Han 185 | >50% 93 | <10% 43
+source L22 Selected glyph actually rendered with embedded font: Noto Serif CJK TC
+source L24 Poems PASS | 480 steps | 1,363 matching source links checked | 172 first appearances | prompt, raw text, keyboard, next/previous, extremes, source jumps
+source L25 Same-symbol trail PASS | poem 01, 有 step 5: 85.1% from 1 earlier match; step 10: 0.3% from 2 earlier matches | both jumps
+source L26 Atlas PASS | 384 cards | 96 tag filters | counts, both neighbor lists, searches, empty state, sorts, cross-links
+source L30 Layout PASS | no horizontal overflow at CSS widths 1440, 1024, 970, 820, 761, 760, 600, 521, 430, 390, 375, 320
+source L31 Network PASS | local document 1 | embedded data requests 1 | external requests 0 | page errors 0
+source L141 20261225 strongest repeated Han step 5 有 | share 85.1% | all-pointer budget 9.1% | raw P 4.10% | vocabulary 0.61% | matching copy 3.48% | draw 4.95% | sources 3
+source L544 STEP 20261225 3 有 share 0.0% budget 3.6% {"id":40,"p":0.0017971014570087845,"v":0.001797101457008786,"k":0.0,"share":0.0,"budget":0.03623920207790012,"draw":0.0013371690176994914,"src":[],"peak":[1,0.02566236282924785]}
+source L546 STEP 20261225 5 有 share 85.1% budget 9.1% {"id":40,"p":0.04095976138966079,"v":0.006111932480456339,"k":0.03484782890920444,"share":0.8507820291648684,"budget":0.09124908552776351,"draw":0.04951589098694485,"src":[[3,0.03484782890920444]],"peak":[3,0.03484782890920444]}
+source L551 STEP 20261225 10 有 share 0.3% budget 2.7% {"id":40,"p":0.4056011756740224,"v":0.4045199053077695,"k":0.0010812703662522165,"share":0.002665846232953779,"budget":0.02739793544514197,"draw":0.5877479654451624,"src":[[3,0.0007525617795881727],[5,0.00032870858666404393]],"peak":[2,0.009816349951379685]}
+source L1440 UI 20261225 5: 85.1% 14.9% vocabulary | Most of the probability for 有 comes from the 有 at step 3. The pointer’s budget across all possible next characters is 9.1%. | 0.611% 3.485% 4.096% 4.952% | Step 3, 有, 85.08% of this character’s probability
+source L1445 UI 20261225 10: 0.3% 99.7% vocabulary | Even though 有 is on the page, most of its probability comes from the vocabulary. The pointer’s budget across all possible next characters is 2.7%. | 40.452% 0.108% 40.560% 58.775% | Step 3, 有, 0.19% of this character’s probability / Step 5, 有, 0.08% of this character’s probability
+PREREG.md mtime 2026-12-26T03:32:00.328Z
+analyze.py mtime 2026-12-26T03:16:39.848Z
+model.log mtime 2026-12-26T03:17:24.367Z
+data.json mtime 2026-12-26T03:17:24.343Z
+brief.md mtime 2026-12-26T03:32:00.298Z
+output.txt mtime 2026-12-26T03:32:56.765Z
+Preregistration anchors / script / output:
+SEEDS = range(20261225, 20261231)
+N, TEMP, EPS = 80, .85, 1e-9
+zeros = [c for c,n in zip(V,counts) if not n]
+print(f'census {sum(counts):,} | ~ {counts[0]:,} | ＊ {counts[1]:,} | zero {len(zeros)}:', *zeros)
+assert sum(counts)==57330 and counts[0]==1689 and set(zeros)=={'貓','幸'}
+# against a shared partition and reduce positions by one-hot matrix product.
+delayed = torch.zeros_like(k)
+m=load(threads=1)
+v=abs(float(v)); assert math.isfinite(v) and v<EPS,(k,v)
+cy=math.fsum(v for _,v in sources); py=float(p[y]); vy=float(direct[t-1,y]); gate=float(copy.sum()); share=cy/py
+assert 0<=share<=1 and 0<=cy<=gate+EPS<=1+EPS and py>0 and vy>0
+assert share==0 and ch not in text[:t]
+repeated.append((share,seed,t,ch))
+steps.append(dict(id=y,p=py,v=vy,k=cy,share=share,budget=gate,draw=float(sampling[y]),src=sources,peak=[j,float(copy[j])]))
+high=max((t for t in range(1,N+1) if steps[t]['src'] and cards[steps[t]['id']]['py']),key=lambda t:steps[t]['share'],default=1)
+low=min((t for t in range(1,N+1) if steps[t]['src'] and cards[steps[t]['id']]['py']),key=lambda t:steps[t]['share'],default=1)
+print(f'{seed} {label} repeated Han step {t} {text[t]} | share {100*s["share"]:.1f}% | all-pointer budget {100*s["budget"]:.1f}% | raw P {100*s["p"]:.2f}% | vocabulary {100*s["v"]:.2f}% | matching copy {100*s["k"]:.2f}% | draw {100*s["draw"]:.2f}% | sources',*[j for j,_ in s['src']])
+print('STEP',poem['seed'],t,show(poem['text'][t]),f'share {100*s["share"]:.1f}% budget {100*s["budget"]:.1f}%',dump(s))
+print(f'Stock replay {len(poems)}/{len(SEEDS)} exact | {sum(targets.values())} generated positions | {nfirst} first appearances with share 0 | {nsrc:,} matching sources | {len(targets)} distinct emitted tokens')
+print('independent readout and conservation max absolute error, limit',EPS)
+Interpretive tag revision 24 asking, telling, finding out => speech and knowledge
+Interpretive tag revision 48 the agents' own names => names and associated images
+Interpretive tag revision 63 word endings (suffixes) => suffixes and particles
+Interpretive tag revision 83 ? words that open a line => frequent words, often about time (?)
+Interpretive tag revision 84 ? plain modern words => modern speech (?)
+Interpretive tag revision 89 house and street => home, household and street
+Interpretive tag revision 94 the heart of the poems: me, you, love, song, moon => core lyric words (?)
+Every CARD, TAG, STEP, GLOSS and VERBATIM record agrees with final embedded data; D15 tables and hashes, corrected census (-1), pinyin and tag membership verified.
+Template, scripts, data and styles match final HTML; only embedded WOFF2 font, OFL and copyright present; no external load references.
+Rendered desktop.png 1440×1040 196474 bytes
+Rendered mobile.png 390×844 91271 bytes
+Rendered dictionary.png 1440×1040 162749 bytes
+Rendered pointer.png 390×844 64039 bytes
+Command numerals: dispatcher 20261225; nice -n 15; woff2_compress (2 is a name, not data).
+PASS receipt/package check

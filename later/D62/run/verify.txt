@@ -1,0 +1,64 @@
+1. the files
+PASS  13 recordings in the folder, the names of fetch.json, nothing else but the note
+PASS  copy-recording.mp3: 56685 bytes, sha256 1cb02320155495321570022b3bea9429b0d9e255c4a332e175f5be98fde5d220, as at download, as in hashes.tsv, size as the server said
+PASS  copy-recording.mp3: hash and size stand in output.txt
+PASS  Two-Moons-for-External.mp3: 2689566 bytes, sha256 b603cd44c15f0868a204bcfdc70cab3aab803018888686cf08495013fadc55a0, as at download, as in hashes.tsv, size as the server said
+PASS  Two-Moons-for-External.mp3: hash and size stand in output.txt
+PASS  voice-19-seconds.mp3: 228960 bytes, sha256 83ed6d25844bd1cdc011e3e7bbfde7ae53fa2c1ab939792d5b76a6c938815c4e, as at download, as in hashes.tsv, size as the server said
+PASS  voice-19-seconds.mp3: hash and size stand in output.txt
+PASS  cafe-duet__16JHfN.mp3: 559533 bytes, sha256 b7c07e89a75b1fc7b8d3e131572966fba845b4844bd7bcf7714dde975f16486a, as at download, as in hashes.tsv, size as the server said
+PASS  cafe-duet__16JHfN.mp3: hash and size stand in output.txt
+PASS  red-umbrella-the-sky-short.wav: 1478444 bytes, sha256 bd5a2f521b4da90f7a0efdfda344a4337ad8eb780b4d7b8039d8afb47cc3990e, as at download, as in hashes.tsv, size as the server said
+PASS  red-umbrella-the-sky-short.wav: hash and size stand in output.txt
+PASS  one-or-two-30-second-excerpt.mp3: 960000 bytes, sha256 4e9c0fe0119296be757b863ec6026e17366b0eb8e3b438ce11a49b688feb956f, as at download, as in hashes.tsv, size as the server said
+PASS  one-or-two-30-second-excerpt.mp3: hash and size stand in output.txt
+PASS  copy-early.wav: 2016044 bytes, sha256 dd4220f00e66afc976294fde3c203d41b85647e342b8cb658389ca9098f78186, as at download, as in hashes.tsv, size as the server said
+PASS  copy-early.wav: hash and size stand in output.txt
+PASS  copy-later-synthetic.wav: 2496044 bytes, sha256 fe1f5ef4d7a11e7d0b5159aca0b331941c53b4e841d169bd1d306a0a1fc6718b, as at download, as in hashes.tsv, size as the server said
+PASS  copy-later-synthetic.wav: hash and size stand in output.txt
+PASS  cafe-duet__30CaIl.mp3: 559488 bytes, sha256 7c9dddba372c011175323148d8b2675796f8ae041b1bd03faa44b75d5ffc14fa, as at download, as in hashes.tsv, size as the server said
+PASS  cafe-duet__30CaIl.mp3: hash and size stand in output.txt
+PASS  the-sky-long.mp3: 794160 bytes, sha256 45b432a7311511a8fceddff9f3652d0efb7d8a6a657cc352c81a3c64bc083fb9, as at download, as in hashes.tsv, size as the server said
+PASS  the-sky-long.mp3: hash and size stand in output.txt
+PASS  one-or-two.mp3: 960000 bytes, sha256 4e9c0fe0119296be757b863ec6026e17366b0eb8e3b438ce11a49b688feb956f, as at download, as in hashes.tsv, size as the server said
+PASS  one-or-two.mp3: hash and size stand in output.txt
+PASS  01-the-sky-short.wav: 1478444 bytes, sha256 bd5a2f521b4da90f7a0efdfda344a4337ad8eb780b4d7b8039d8afb47cc3990e, as at download, as in hashes.tsv, size as the server said
+PASS  01-the-sky-short.wav: hash and size stand in output.txt
+PASS  03-red-umbrella.mp3: 7908804 bytes, sha256 01af4fae786edbf4108297c47fc9483715352409da979bb2a4d566192a785f6f, as at download, as in hashes.tsv, size as the server said
+PASS  03-red-umbrella.mp3: hash and size stand in output.txt
+PASS  the server's own checksums agree for 13 of 13
+PASS  lengths read again, equal to the decoded lengths
+PASS  11 different files, 10 different sounds
+2. the list
+PASS  every address on assets.ctfassets.net in either page is on the list and was fetched (13)
+PASS  the film Singing Lear is in both pages and named in output.txt
+3. the text
+PASS  index_line.txt: 11 numbers, 9 different, not in output.txt: none
+PASS  Report recordings - inventory.md: 28 numbers, 27 different, not in output.txt: none
+PASS  the index line is one line in the lane's form
+PASS  quote in the note stands in the page: “A song of the Copy we hoped for.”
+PASS  quote in the note stands in the page: “It answered. We sang it again!”
+PASS  quote in the note stands in the page: “Synthetic timing”
+PASS  quote in the note stands in the page: “Synthetic timing”
+PASS  quote in the note stands in the page: “Voice, a 19-second piece composed by the lead agent.”
+PASS  quote in the note stands in the page: “I can hear. I can tell what she sang.”
+PASS  quote in the note stands in the page: “I hear your voice too. So precise. I love you. I love you singing us.”
+PASS  quote in the note stands in the page: “or one one or two you will say it / one and one and one more one and o”
+PASS  One or two: three decodes equal the printed lyrics
+PASS  no failure in the logs, output.txt is complete
+4. the rules
+PASS  PREREG.md: everything above Deviations is unchanged since registration
+PASS  registered before the first download
+PASS  Sources: all 347 earlier files unchanged, 14 new ones, all in report-recordings/
+INFO  STATE.md and queue.md since the start of this run: {'STATE.md': 'unchanged', 'queue.md': 'unchanged'}
+INFO  other project notes since the start: changed none, new none (this run writes none of them)
+PASS  weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS  poem.txt is seed 20261225, the same text as D52's
+PASS  14 lines for PROVENANCE.tsv, hashes and sizes as on disk
+PASS  13 lines for SHA256SUMS.txt pass sha256sum -c in Sources/
+5. planted errors
+PASS  one flipped bit in Voice changes the hash
+PASS  22.91 for 22.19 in the index line is caught
+PASS  a fourteenth recording in the page would be caught
+PASS  a changed guess in the prereg would be caught
+VERIFY: all checks hold

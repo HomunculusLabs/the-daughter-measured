@@ -1,0 +1,238 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:13,000"
+},
+"offsets": {
+"from": 0,
+"to": 13000
+},
+"text": "一花和一眼唯一君太白雲",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999863,
+"t_dtw": -1
+},
+{
+"text": "一",
+"timestamps": {
+"from": "00:00:00,060",
+"to": "00:00:01,180"
+},
+"offsets": {
+"from": 60,
+"to": 1180
+},
+"id": 2257,
+"p": 0.999985,
+"t_dtw": -1
+},
+{
+"text": "花",
+"timestamps": {
+"from": "00:00:01,180",
+"to": "00:00:02,360"
+},
+"offsets": {
+"from": 1180,
+"to": 2360
+},
+"id": 20127,
+"p": 0.999565,
+"t_dtw": -1
+},
+{
+"text": "和",
+"timestamps": {
+"from": "00:00:02,360",
+"to": "00:00:03,540"
+},
+"offsets": {
+"from": 2360,
+"to": 3540
+},
+"id": 12565,
+"p": 0.928444,
+"t_dtw": -1
+},
+{
+"text": "一",
+"timestamps": {
+"from": "00:00:03,540",
+"to": "00:00:04,720"
+},
+"offsets": {
+"from": 3540,
+"to": 4720
+},
+"id": 2257,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "眼",
+"timestamps": {
+"from": "00:00:04,720",
+"to": "00:00:05,900"
+},
+"offsets": {
+"from": 4720,
+"to": 5900
+},
+"id": 25281,
+"p": 0.99782,
+"t_dtw": -1
+},
+{
+"text": "唯",
+"timestamps": {
+"from": "00:00:05,900",
+"to": "00:00:07,070"
+},
+"offsets": {
+"from": 5900,
+"to": 7070
+},
+"id": 17198,
+"p": 0.195716,
+"t_dtw": -1
+},
+{
+"text": "一",
+"timestamps": {
+"from": "00:00:07,070",
+"to": "00:00:08,250"
+},
+"offsets": {
+"from": 7070,
+"to": 8250
+},
+"id": 2257,
+"p": 0.99984,
+"t_dtw": -1
+},
+{
+"text": "君",
+"timestamps": {
+"from": "00:00:08,250",
+"to": "00:00:09,430"
+},
+"offsets": {
+"from": 8250,
+"to": 9430
+},
+"id": 24168,
+"p": 0.913868,
+"t_dtw": -1
+},
+{
+"text": "太",
+"timestamps": {
+"from": "00:00:09,430",
+"to": "00:00:10,610"
+},
+"offsets": {
+"from": 9430,
+"to": 10610
+},
+"id": 9455,
+"p": 0.705907,
+"t_dtw": -1
+},
+{
+"text": "白",
+"timestamps": {
+"from": "00:00:10,610",
+"to": "00:00:11,790"
+},
+"offsets": {
+"from": 10610,
+"to": 11790
+},
+"id": 13558,
+"p": 0.999603,
+"t_dtw": -1
+},
+{
+"text": "雲",
+"timestamps": {
+"from": "00:00:11,790",
+"to": "00:00:12,990"
+},
+"offsets": {
+"from": 11790,
+"to": 12990
+},
+"id": 6306,
+"p": 0.93406,
+"t_dtw": -1
+},
+{
+"text": "[_TT_650]",
+"timestamps": {
+"from": "00:00:13,000",
+"to": "00:00:13,000"
+},
+"offsets": {
+"from": 13000,
+"to": 13000
+},
+"id": 51015,
+"p": 1,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 35,
+"end_s": 48,
+"detected": null,
+"seconds": 20.1,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

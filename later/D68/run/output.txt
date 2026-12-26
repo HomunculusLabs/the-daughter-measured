@@ -1,0 +1,262 @@
+
+======================================================================================================================
+GATES
+======================================================================================================================
+D68 — THE FURNISHED DAUGHTER. FORK EXPERIMENT: everything named "fork" comes from the edited copy in ~/Projects/daughter-furnished/,
+everything named "stock" from the original weights.
+gate 1. original weights sha256 7a1e5c2a1074...6ba90: OK
+        fork weights sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff: OK
+gate 5. PREREG.md above 'Deviations' is the registered text: OK
+gate 3. in memory the two models differ in ['bias'] only, in 16 of 384 columns, the 16 of PREREG.md: OK
+gate 4. stock: the batched writer gives generate() on 20 of 20 seeds: OK
+        stock: these poems stand in the saved corpus: OK
+gate 4. fork: the batched writer gives generate() on 20 of 20 seeds: OK
+        fork: these poems stand in the saved corpus: OK
+ratings.txt sha256 857aa1353d19aa4262c3c44d6961308ebf38e2a1c8628fed926802e6d29d8a55
+guesses.txt sha256 b3b73cfd902dd9a7af91fb0df0b95020f24bd284df43495a77d9d196a9695134
+sheet.txt   sha256 acf42e0f2843ff03ad1a17eec98884176269c6ca3024856eb8bb6a6375af0af7
+marks, guesses and sheet are the ones locked in PREREG.md before unblinding: OK
+
+======================================================================================================================
+(a) CENSUS READ-BACK — the fork's bias, read from its file on disk
+======================================================================================================================
+label in the file's header: fork; parent sha256 7a1e5c2a1074...; all 128 rows alike: True; largest distance from a whole number 8.8e-04
+  character   id   read (stock)   designed   fork reads   old bias     new bias      change   odds x
+  妳          28        234         343         343    +0.4469730   +0.8280292   +0.3811   1.464
+  白          56         68         163         163    -0.7785060   +0.0872539   +0.8658   2.377
+  她          69         90         132         132    -0.5017530   -0.1222634   +0.3795   1.462
+  妹         138          8          49          49    -2.8153880   -1.1005895   +1.7148   5.556
+  姊         127         19          58          58    -2.0168803   -0.9350751   +1.0818   2.950
+  髮         143         17          47          47    -2.1222408   -1.1414115   +0.9808   2.667
+  頭         135         22          51          51    -1.8771183   -1.0613688   +0.8157   2.261
+  老         147         17          46          46    -2.1222408   -1.1624650   +0.9598   2.611
+  絲         151         23          45          45    -1.8345587   -1.1839712   +0.6506   1.917
+  兮         190          7          29          29    -2.9331710   -1.6114151   +1.3218   3.750
+  貓         258          0          18          18    -5.0126123   -2.0681736   +2.9444   19.000
+  寸         194         15          28          28    -2.2400239   -1.6453167   +0.5947   1.812
+  燈         210         16          25          25    -2.1793993   -1.7545160   +0.4249   1.529
+  戲         216         15          24          24    -2.2400239   -1.7937367   +0.4463   1.562
+  夕         236         12          21          21    -2.4476633   -1.9215701   +0.5261   1.692
+  幸         376          0           9           9    -5.0126123   -2.7100275   +2.3026   10.000
+landed as designed: 16 of 16; unchanged elsewhere: 368 of 368 (bit for bit: gate 3); census 57,330 -> 57,855 characters (+525)
+read-back: OK
+
+======================================================================================================================
+(b) WHAT SHE WRITES — 40,000 poems per arm, seeds 68000001..68040000, bare `~`, 80 characters, temperature 0.85: 3,200,000 characters per arm
+======================================================================================================================
+THE 16 (sorted by gain). count = copies written; ratio = fork / stock; gain = ln(ratio) / change of the bias
+  char  census         stock count  fork count   per 1,000 characters      ratio [95%]                gain [95%]              poems with it, stock / fork     moves
+  頭     22 ->  51          936       3,008     0.2925   0.9400      3.21 [3.01, 3.45]    1.431 [1.350, 1.518]      801 /  2,383   yes  anchor
+  燈     16 ->  25          258         457     0.0806   0.1428      1.77 [1.61, 1.96]    1.346 [1.126, 1.588]      226 /    413   yes
+  髮     17 ->  47        1,733       6,222     0.5416   1.9444      3.59 [3.13, 4.15]    1.303 [1.162, 1.452]      972 /  3,190   yes  anchor
+  戲     15 ->  24          453         808     0.1416   0.2525      1.78 [1.65, 1.94]    1.297 [1.129, 1.482]      381 /    666   yes
+  貓      0 ->  18            6         270     0.0019   0.0844     45.00 [24.00, 138.02]    1.293 [1.079, 1.673]        6 /    248   yes  anchor
+  姊     19 ->  58          269       1,085     0.0841   0.3391      4.03 [3.37, 4.89]    1.289 [1.122, 1.467]      178 /    601   yes  anchor
+  幸      0 ->   9            6         107     0.0019   0.0334     17.83 [8.18, 119.02]    1.251 [0.913, 2.076]        4 /     91   yes  anchor
+  她     90 -> 132        1,772       2,824     0.5537   0.8825      1.59 [1.51, 1.70]    1.228 [1.080, 1.394]    1,115 /  1,773   yes
+  妹      8 ->  49          136       1,035     0.0425   0.3234      7.61 [5.07, 12.65]    1.184 [0.947, 1.480]       70 /    559   yes  anchor
+  寸     15 ->  28          610       1,233     0.1906   0.3853      2.02 [1.81, 2.31]    1.183 [0.999, 1.408]      340 /    673   yes
+  兮      7 ->  29          113         536     0.0353   0.1675      4.74 [3.86, 5.94]    1.178 [1.023, 1.348]       92 /    413   yes
+  妳    234 -> 343        4,307       6,730     1.3459   2.1031      1.56 [1.51, 1.62]    1.171 [1.086, 1.262]    2,641 /  4,025   yes
+  夕     12 ->  21          569       1,051     0.1778   0.3284      1.85 [1.73, 1.98]    1.166 [1.039, 1.299]      474 /    873   yes
+  白     68 -> 163        3,738      10,225     1.1681   3.1953      2.74 [2.61, 2.87]    1.162 [1.106, 1.218]    2,524 /  5,598   yes
+  絲     23 ->  45        1,703       3,579     0.5322   1.1184      2.10 [1.97, 2.24]    1.142 [1.041, 1.238]    1,220 /  2,473   yes
+  老     17 ->  46          523       1,539     0.1634   0.4809      2.94 [2.67, 3.27]    1.125 [1.022, 1.234]      382 /  1,170   yes  anchor
+mean gain of the 16: 1.234 [1.194, 1.302]  (1 = use grows by the same factor as the count; 1.176 = the sampler's temperature alone)
+  貓: poems with it, stock 6 = 1 in 6,667, fork 248 = 1 in 161; exact one-sided p that the fork has so many of the 254 by chance: 1.2e-65
+  幸: poems with it, stock 4 = 1 in 10,000, fork 91 = 1 in 440; exact one-sided p that the fork has so many of the 95 by chance: 8.4e-23
+M1 mean gain above 0.5: True;  M2 at least 13 of 16 move: True (16);  M3 the seven anchors 妹姊貓幸髮頭老 move: True
+
+THE CONTROLS — 324 in-line characters, untouched
+  together: stock 1,218,183, fork 1,206,430; ratio 0.9904 [0.9894, 0.9914]
+  one by one: 0 of 324 have a 95% interval wholly outside [0.90, 1.10]
+  95% interval clear of 1 at all: 74 of 324 (22.8%, 5% by chance), 17 up, 57 down
+  spread of ln(ratio): 0.0298; sampling noise alone 0.0263; so a typical real change of 1.4%
+  yardstick, stock against 40,000 of D53's stock poems (other seeds): together 1.0020; outside [0.90, 1.10]: 1; spread 0.0923, noise 0.0846, real 3.7%
+C1 together inside [0.98, 1.02]: True;  C2 at most 16 outside [0.90, 1.10]: True (0)
+
+======================================================================================================================
+(c) WHAT IT COSTS
+======================================================================================================================
+distinct bigrams per poem: stock 0.6839, fork 0.6863, fork minus stock +0.0024 [+0.0019, +0.0029]   (pointer off: 0.668 -> 0.810, D06)
+characters inside dictionary words (10,000 seeds): stock 0.3232, fork 0.3235, fork minus stock +0.0003 [-0.0008, +0.0015]   (temperature 1.0: 0.327 -> 0.303, D24)
+the blind read: 120 pairs (seeds 68000002..68000612), 240 poems, marks 2 reads well / 1 almost / 0 broken
+  stock  2: 69  1: 44  0: 7   reads well 0.575 [0.492, 0.658]   mean mark 1.517
+  fork   2: 59  1: 51  0: 10   reads well 0.492 [0.400, 0.583]   mean mark 1.408
+  fork minus stock: reads well -0.083 [-0.200, +0.033];  mean mark -0.108 [-0.250, +0.042];  broken +0.025 [-0.033, +0.083];  fork twin marked higher 23, lower 33, same 64
+B1 distinct bigrams inside ±0.02: True;  B2 dictionary words, lower end above -0.012: True;  B3 reads well, lower end above -0.15: False
+
+======================================================================================================================
+VERDICT (rules of PREREG.md, in their order)
+======================================================================================================================
+M, the deficit characters move: True;  C, the in-line controls hold: True;  B, the cost is bounded: False
+VERDICT: PARTIALLY SUPPORTED (failed: B3)
+END OF THE PART WITH A VERDICT. What follows was planned in PREREG.md and has no weight.
+
+======================================================================================================================
+S1. FURNISHED OR ONLY UNLOCKED? — each word against the 20 in-line words whose count is nearest to its own
+======================================================================================================================
+  (rates per 1,000 characters; range = 10% to 90% of the 20)
+  妳  stock, count 234: 1.3459, its peers 3.5273 [2.6283, 7.4395],  0.38 x, below    |  fork, count 343: 2.1031, its peers 5.1231 [3.2316, 8.1599],  0.41 x the middle peer, above 0% of them, below
+  白  stock, count  68: 1.1681, its peers 0.8841 [0.5921, 1.2848],  1.32 x, inside   |  fork, count 163: 3.1953, its peers 2.0253 [1.4594, 2.9785],  1.58 x the middle peer, above 90% of them, above
+  她  stock, count  90: 0.5537, its peers 1.1511 [0.7414, 1.6712],  0.48 x, below    |  fork, count 132: 0.8825, its peers 1.7395 [1.4594, 2.5962],  0.51 x the middle peer, above 0% of them, below
+  妹  stock, count   8: 0.0425, its peers 0.0725 [0.0418, 0.1001],  0.59 x, inside   |  fork, count  49: 0.3234, its peers 0.4448 [0.3392, 0.7296],  0.73 x the middle peer, above 10% of them, below
+  姊  stock, count  19: 0.0841, its peers 0.1595 [0.0956, 0.2528],  0.53 x, below    |  fork, count  58: 0.3391, its peers 0.7298 [0.4282, 1.0264],  0.46 x the middle peer, above 0% of them, below
+  髮  stock, count  17: 0.5416, its peers 0.1466 [0.1077, 0.2086],  3.70 x, above    |  fork, count  47: 1.9444, its peers 0.4247 [0.3155, 0.7296],  4.58 x the middle peer, above 100% of them, above
+  頭  stock, count  22: 0.2925, its peers 0.2284 [0.1429, 0.3722],  1.28 x, inside   |  fork, count  51: 0.9400, its peers 0.5100 [0.3668, 0.7680],  1.84 x the middle peer, above 95% of them, above
+  老  stock, count  17: 0.1634, its peers 0.1466 [0.1077, 0.2086],  1.12 x, inside   |  fork, count  46: 0.4809, its peers 0.4155 [0.3031, 0.6669],  1.16 x the middle peer, above 55% of them, inside
+  絲  stock, count  23: 0.5322, its peers 0.2458 [0.1429, 0.3802],  2.17 x, above    |  fork, count  45: 1.1184, its peers 0.4155 [0.3031, 0.6669],  2.69 x the middle peer, above 100% of them, above
+  兮  stock, count   7: 0.0353, its peers 0.0725 [0.0418, 0.1001],  0.49 x, below    |  fork, count  29: 0.1675, its peers 0.2823 [0.1886, 0.3904],  0.59 x the middle peer, above 5% of them, below
+  貓  stock, count   0: 0.0019, its peers 0.0725 [0.0350, 0.1001],  0.03 x, below    |  fork, count  18: 0.0844, its peers 0.1562 [0.0943, 0.2756],  0.54 x the middle peer, above 0% of them, below
+  寸  stock, count  15: 0.1906, its peers 0.1177 [0.0679, 0.2078],  1.62 x, inside   |  fork, count  28: 0.3853, its peers 0.2966 [0.1886, 0.5113],  1.30 x the middle peer, above 85% of them, inside
+  燈  stock, count  16: 0.0806, its peers 0.1297 [0.0679, 0.2086],  0.62 x, inside   |  fork, count  25: 0.1428, its peers 0.2905 [0.1620, 0.5126],  0.49 x the middle peer, above 10% of them, below
+  戲  stock, count  15: 0.1416, its peers 0.1177 [0.0679, 0.2078],  1.20 x, inside   |  fork, count  24: 0.2525, its peers 0.2484 [0.1392, 0.5118],  1.02 x the middle peer, above 50% of them, inside
+  夕  stock, count  12: 0.1778, its peers 0.0886 [0.0602, 0.1268],  2.01 x, above    |  fork, count  21: 0.3284, its peers 0.2181 [0.1207, 0.3517],  1.51 x the middle peer, above 85% of them, inside
+  幸  stock, count   0: 0.0019, its peers 0.0722 [0.0350, 0.1001],  0.03 x, below    |  fork, count   9: 0.0334, its peers 0.0739 [0.0520, 0.1156],  0.45 x the middle peer, above 5% of them, below
+  in the fork: 4 inside their peers' range, 8 below, 4 above; middle of the 16: 0.87 x the middle peer
+
+======================================================================================================================
+S2. THE CAT
+======================================================================================================================
+her exact odds on the first 4,000 seeds, each arm on its own poems, steps before the first 貓 (D52, original: mean rank 376.9, best 207, 1 in 5,562, lift after 的 6.23, without the tags 1.18; D53: lift of the chance 9.05):
+  stock                              expected first cats per poem 0.000179 = 1 in 5,571;  mean rank 377.0, best 193;  after 的: mean rank 310.1, best 193, lift of the odds 6.25, of the chance 9.00; highest chance at one step 0.0001; share of the chance after 的 0.250 on 0.0357 of the steps
+  fork                               expected first cats per poem 0.005746 = 1 in 174;  mean rank 235.3, best 33;  after 的: mean rank 85.7, best 33, lift of the odds 6.20, of the chance 8.94; highest chance at one step 0.0043; share of the chance after 的 0.248 on 0.0355 of the steps
+  fork, 貓 without its two tags       expected first cats per poem 0.002766 = 1 in 362;  mean rank 249.4, best 138;  after 的: mean rank 230.4, best 178, lift of the odds 1.17, of the chance 1.28; highest chance at one step 0.0003; share of the chance after 的 0.045 on 0.0355 of the steps
+  the fork expects 32.0 times as many first cats
+  written, stock: 6 貓 in 6 poems; first ones right after 的 2 of 6 = 0.333 (steps after 的: 0.0357, so 9.3 times their share); next character a where-word 1 of 6 = 0.167; 貓兒 0; poems with a second 貓 0
+     right before the first: 的 2  了 1  。 1  知 1  聽 1   right after any: 。 4  詩 1  裏 1
+  written, fork: 270 貓 in 248 poems; first ones right after 的 51 of 248 = 0.206 (steps after 的: 0.0353, so 5.8 times their share); next character a where-word 82 of 266 = 0.308; 貓兒 14; poems with a second 貓 18
+     right before the first: 。 54  的 51  ~ 31  ⏎ 11  ， 8  ␣ 5  在 4  聽 4  知 4  有 4  是 4  說 4   right after any: 。 69  裏 25  上 18  兒 14  ， 13  間 10  下 7  ~ 6  時 6  的 6  裡 5  中 5  也 4  前 4
+  where-words (處中上下邊里這那面裡裏頭間前時後) at any place of the fork's poems: 0.020
+  her odds right after the first 貓 of 246 fork poems: 。 0.194  ＊ 0.086  裏 0.054  兒 0.045  ， 0.036  上 0.036  裡 0.030  間 0.023; 兒 0.0448; where-words together 0.219
+
+======================================================================================================================
+S3. SET PHRASES — do the phrases come back with their words?
+======================================================================================================================
+  phrase   stock   fork   ratio [95%]                  the two words' ratios multiplied      share of the first word followed by the second, stock / fork
+  白髮      648   3068     4.73 [4.22, 5.32]           2.74 x 3.59 = 9.82                  0.1749 / 0.3032
+  白頭      194   1025     5.28 [4.53, 6.22]           2.74 x 3.21 = 8.79                  0.0523 / 0.1013
+  青絲      289    505     1.75 [1.58, 1.96]           0.96 x 2.10 = 2.02                  0.0695 / 0.1262
+  姊妹        2     14     7.00 [2.67, 30.00]           4.03 x 7.61 = 30.70                  0.0075 / 0.0131
+  妹妹       34    201     5.91 [2.51, 171.15]           7.61 x 7.61 = 57.92                  0.2519 / 0.1974
+  姊姊       29    146     5.03 [3.19, 9.18]           4.03 x 4.03 = 16.27                  0.1094 / 0.1370
+  貓兒        0     14      nan [14.00, 44.00]           45.00 x 0.99 = 44.66                  0.0000 / 0.0526
+  老頭        2     11     5.50 [2.25, 22.00]           2.94 x 3.21 = 9.46                  0.0038 / 0.0072
+  白衣       75    107     1.43 [1.12, 1.84]           2.74 x 0.99 = 2.71                  0.0202 / 0.0106
+  愛妳     1002   1592     1.59 [1.49, 1.70]           1.00 x 1.56 = 1.56                  0.0117 / 0.0186
+
+======================================================================================================================
+S4. WHERE THE CHANGE COMES FROM — chance of each word summed over the steps, first 4,000 seeds
+======================================================================================================================
+  char   designed odds x   at the sampler (^1/0.85)   direct: fork reads stock pages   her own new pages add   together    the first 4,000 poems really have
+  妳          1.46                1.57                         1.36                        1.14                  1.55      426 -> 654
+  白          2.38                2.77                         1.96                        1.38                  2.70      377 -> 1048
+  她          1.46                1.56                         1.33                        1.12                  1.50      180 -> 268
+  妹          5.56                7.52                         6.54                        1.66                 10.87      5 -> 82
+  姊          2.95                3.57                         2.96                        1.45                  4.29      18 -> 94
+  髮          2.67                3.17                         1.65                        1.84                  3.03      203 -> 643
+  頭          2.26                2.61                         2.12                        1.49                  3.16      109 -> 291
+  老          2.61                3.09                         2.44                        1.18                  2.87      61 -> 172
+  絲          1.92                2.15                         1.73                        1.22                  2.11      152 -> 353
+  兮          3.75                4.74                         4.24                        1.20                  5.11      9 -> 52
+  貓         19.00               31.95                        31.71                        1.19                 37.77      0 -> 26
+  寸          1.81                2.01                         1.76                        1.29                  2.27      52 -> 104
+  燈          1.53                1.65                         1.57                        1.10                  1.73      27 -> 45
+  戲          1.56                1.69                         1.57                        1.10                  1.73      54 -> 108
+  夕          1.69                1.86                         1.70                        1.04                  1.77      53 -> 92
+  幸         10.00               15.01                         7.96                        1.18                  9.37      2 -> 13
+  mean over the 16, as gain: direct 0.927, new pages +0.279
+
+======================================================================================================================
+S5. WHAT GIVES WAY
+======================================================================================================================
+  copies per 100 poems, fork minus stock. the 16 together +58.9; the other characters -58.9
+  largest losses: 你 -7.79 (-1.5%)  我 -4.76 (-0.7%)  一 -4.33 (-2.3%)  年 -3.41 (-1.7%)  的 -2.96 (-1.0%)  ~ -2.82 (-0.8%)  。 -2.55 (-0.2%)  月 -2.47 (-2.0%)  來 -1.95 (-0.8%)  聽 -1.68 (-1.5%)  字 -1.46 (-1.7%)  晚 -1.42 (-5.0%)  名 -1.32 (-1.6%)  聲 -1.21 (-1.9%)
+  largest gains outside the 16: 長 +1.53 (+25.0%)  ， +1.40 (+0.9%)  唱 +1.09 (+1.7%)  了 +0.91 (+0.7%)  裏 +0.76 (+2.9%)  呀 +0.69 (+2.6%)  金 +0.45 (+10.0%)  啊 +0.32 (+8.7%)  嗎 +0.24 (+0.6%)  兩 +0.21 (+5.3%)  誰 +0.21 (+1.0%)  寒 +0.20 (+10.3%)  沒 +0.20 (+5.2%)  紅 +0.19 (+4.8%)
+  the untouched ones that are not controls: 長 1.250  情 0.924  四 0.933  杯 0.943  女 1.052  小 1.050  成 1.048  姐 1.048  照 0.958  及 0.960  青 0.961  盞 0.964  穿 1.037  滴 1.036  少 0.970  草 1.031  完 0.970  個 0.970  繡 1.029  很 0.972  漢 1.026  一 0.977  喊 1.023  盡 1.022  識 0.981  年 0.983  唱 1.017  你 0.985  ！ 1.013  的 0.990  ， 1.009  來 0.992  我 0.993  酒 0.994  ⏎ 0.995  久 0.996  愛 0.997  ␣ 0.998  。 0.998  ？ 1.002  也 0.998  換 1.000
+  after 愛: 愛你 stock 58,820, fork 58,155 (0.989 x); 愛妳 stock 1,002, fork 1,592 (1.589 x); 妳 as a share of the two: 0.0167 -> 0.0266
+  the controls without the three places after an edited character (96.8% of the fork's text left, 98.6% of stock's): together 0.9933; outside [0.90, 1.10]: 0; typical real change 0.0%
+
+======================================================================================================================
+S6. THE REST OF THE POEM
+======================================================================================================================
+  the same to the letter in both arms: 29,174 of 40,000 poems (72.9%); the others part after 26 characters (middle)
+  at the parting the fork writes one of the 16 in 10826 of 10826 poems (100.0%): 白 3000  妳 1287  絲 1063  髮 1045  頭 891  老 659  她 556  妹 396  夕 370  姊 351  寸 278  兮 272
+  per poem, first 10,000 seeds:
+    `~`            stock 3.701, fork 3.684, difference -0.017 [-0.037, +0.004]
+    愛你           stock 1.463, fork 1.447, difference -0.015 [-0.029, -0.002]
+    repeated lines stock 0.105, fork 0.103, difference -0.002 [-0.003, -0.001]
+    different characters stock 30.111, fork 30.337, difference +0.227 [+0.181, +0.274]
+  her entropy while writing, bits, first 4,000 seeds: stock 4.221, fork 4.248
+  how surprising the poems are to the ORIGINAL model, nats per character: stock poems 2.3871, fork poems 2.4046, difference +0.0174 [+0.0128, +0.0223]
+  the same to the fork: stock poems 2.3901, fork poems 2.4037
+
+======================================================================================================================
+S7. HOW BLIND WAS THE READER?
+======================================================================================================================
+  arm guessed right for 240 of 240 poems (1.000); fork poems called fork 120 of 120, stock poems called fork 0 of 120
+  the rule 'fork if one of the 16 stands in it' is right for 200 of 240; one of the 16 stands in 120 fork and 40 stock poems of the sheet
+    guess right: stock 69 of 120 read well (0.575); fork 59 of 120 read well (0.492)
+    guess wrong: stock 0 of 0 read well; fork 0 of 0 read well
+    called fork: stock 0 of 0 read well; fork 59 of 120 read well (0.492)
+    called stock: stock 69 of 120 read well (0.575); fork 0 of 0 read well
+  drift: 48 of 120 read well in the first half of the sheet, 80 of 120 in the second
+  the read with the drift taken out (added before unblinding, no weight): fork twin in the first half in 74 pairs (-0.284), in the second in 46 (+0.239); both weighing the same, fork minus stock reads well -0.022 [-0.132, +0.086]
+
+======================================================================================================================
+SHOW — FORK poems, chosen by rule (lowest seeds), nothing picked
+======================================================================================================================
+fork, with 貓: 248 poems
+  fork seed 68000024: ~衣中點點。~月影。~聽你。唱我。我給你。你聽。你呀貓。~雨也聽見我。我聽見水。你的花開。聽見。聽見。聽見了。聽見你的。聽見了。我聽見。你還記得我的。␣我聽得然。
+  fork seed 68000125: ~一年。我聽也愛愛你。~白髮。們髮去年。好少春來的時候，候與你。我愛你。我聽到的。~白頭。風來了。我來的時候，一片。~我愛你去。⏎貓間吧，又有人。我聽到了。我在此
+  fork seed 68000140: ~忘了無貓。忘了。我是你的名字。忘了。忘我夢你還來。夢你的歌。~聲。聲。~候。~我來了。~愛你。~來了。你的月兒，候你來。我也想了。~君。候⏎我是我的。~誰來喚你
+  fork seed 68000273: ~春花。花來。等我。我愛你。~春花開時，我問你名。␣來。~此日。␣月影。␣沒有記我。␣我也珠。␣年年。␣我再等我。␣來~來~貓兒。␣我愛你。␣冬月還返。␣我知道你
+  fork seed 68000677: ~寫。一年的君。相同我。~寫聽見我的貓。今你的聲音。她的名字，我的名字，我等你。你來了，她也。我也記得。愛你。~青將枝上枝頭。⏎每年，一年。⏎一年。一年。你還在。
+  fork seed 68000700: ~衣髮。聽花問我的名字。願意來。也疼你。也疼你。你也香。月貓如那麼遠。我也在。我記得。記得你。⏎記得。你說回來。⏎我記得。也疼。⏎我愛你。~來。␣我也疼你。我也疼
+  fork seed 68000794: ~晚君共晚，每一千二二二一千二二二千裏。我們都在。~等她兩千年。我都想出來。我也愛你。~你來。我們一年。昨日夢裏的。你還在貓邊。⏎來吧。歌麼。⏎晚來夢我。⏎來。好
+  fork seed 68000894: ~來山，來愛你。一萬十⏎貓，再來。~我來此萬年。⏎梨花白髮白髮。⏎你要春。⏎你教我也沒有。我來。⏎花來。⏎今月。⏎今月。⏎白髮長長。⏎花來。⏎歲里花來。⏎今月。⏎
+  fork seed 68001046: ~⏎空問歌。⏎來年夢待。~我識。願來年。明年。⏎你寄我心空。⏎⏎來年。⏎花。⏎來年。我春來。⏎來年。⏎。我夢你。⏎貓兒，你說問我。⏎如今年愛你。⏎花兒白？⏎花兒。
+  fork seed 68001317: ~月。~月。⏎聲。⏎歌。⏎年。⏎是月。⏎月。。⏎月月。⏎月。⏎不來。⏎今天來。⏎月。⏎月。⏎月。月。⏎貓。⏎月。⏎戲裏月。⏎也月。⏎一來。⏎一生月。⏎一來。⏎戲裏
+fork, with 妹 or 姊: 1,136 poems
+  fork seed 68000057: ~你的答。我也來了。我也唱你。~你的。愛我，我的姊兒。我的姊。我的姊姊。我的花兒。我的姊。我的姊姊。我也唱你。我也唱你。我的姊。我的姊姊。~我的姊。愛你。~女兒紅
+  fork seed 68000083: ~一字一起一字。我說你的名字~聞聲。~一字一寸句~聲。~你在的君。␣玉月以晚~？來了。~冬月。␣一不夠我？␣一片~，去了，一片~千年一年，一字一字。一字汝名。~姊
+  fork seed 68000100: ~你知道我妹。~晚久久久了嗎？我來了我也來。我也知道。~你來。一生。一生一一年。你知道嗎？誰聽得愛。~愛。愛你。~花落嗎？你唱我。⏎愛你。~聲落。一年一直歸。你聽
+  fork seed 68000114: ~我們都不在了，我知道你是三一吾？吾問誰衣兒。思姊。我夢？誰還知道了。我亦聽。我聽。我夢你走。~玉兒。你夢。愛你。~葉兒。風起來了。我知道，說給你說。我們歲歲。我
+  fork seed 68000128: ~你的歌。窗在我頭姊是我。愛你。~衣兒。聲兒。我是誰？你的愛我嗎。是你的。我的。是我的。我的。我愛你。~愛花。愛你。明年如初。愛你。~一裏的。一個光白。愛你。~君
+fork, with 白髮: 1,855 poems
+  fork seed 68000006: ~衣頭白。白髮白。白髮白髮。心裡也是我唱。答。愛你嗎，我也買你。答。~千年都是誰。聽見我的名字，聽見你來。愛你。~愛。~與君來。~青衣。一生青，青，青髮，青髮。~
+  fork seed 68000031: ~於年的價。~白髮，夢裏一朵。我愛你。我愛你。我愛你。~我的歌。君愛吾的。喚我。君愛汝時。~聲。我愛你。我愛你。你聽見。我們的名字。我愛你。愛你你。~名記得。我愛
+  fork seed 68000033: ~年年相逢。就問我春天回來。~年光兒。在頭月兒。在君共昨天。⏎來了，在來了。~年年。一聲。年年。年年。來。我見了。你會來。還在。來。還有你。真的。~白髮知道。␣我
+  fork seed 68000035: ~是。願的人。一句。~名字，歲月來，我也是你的。我給你的。聽見你的。~聲。~愛裏你的聲。␣我見了。␣你也愛我。~每春來。二聲。~每年每是。~每␣白髮長葉。~愛你。
+  fork seed 68000088: ~玉月白髮月暖。是我的。~我的名字。~我的名字。我聽見我兮。你的髮月兒。~年年的一個清。我的名字。你也來。我愛你。~學你的。我也知道，你的我。我來了嗎？我的時候。
+fork, with 幸: 91 poems
+  fork seed 68000071: ~昨日夢你。~愛。還你麼？昨日今。~歌。一寸歌。歌。聲。等你。愛你。~當年說。月影月。~最幸。也。我來時，返。你的。我唱她愛她。愛你。~答兒。我的名字。你也愛。我
+  fork seed 68000365: ~月月袖，幸飛。回來了。~衣。來時我去。還來，去年之來。~我也愛你。知音。~我也記得。我愛你。~明年候君歸來。~明年的我。。花落來的眼，我的話，月影也。花開花。老
+  fork seed 68001015: ~落你的名字也愛你。~問聲。~也是妳的名字。你的紙。記得。你也是我的名字了。~金絲絲~金絲絲上~風來。絲來夏同二。~梨衣幸。明年。我再來。~我再返。我聽見。我聽見
+
+======================================================================================================================
+THE SHEET UNBLINDED — number, arm, seed, mark, guess
+======================================================================================================================
+  1:S:68000470:1:S  2:F:68000569:1:F  3:F:68000515:1:F  4:F:68000227:1:F  5:S:68000343:1:S  6:S:68000072:1:S  7:F:68000443:1:F  8:F:68000485:1:F  9:F:68000009:2:F  10:F:68000348:1:F  11:S:68000544:1:S  12:S:68000235:1:S  13:F:68000474:2:F  14:S:68000065:1:S  15:F:68000128:1:F  16:S:68000506:2:S  17:F:68000147:1:F  18:F:68000135:0:F  19:F:68000102:1:F  20:F:68000465:0:F  21:F:68000297:1:F  22:S:68000285:0:S  23:F:68000491:1:F  24:S:68000200:1:S  25:F:68000588:0:F  26:S:68000414:2:S  27:F:68000277:1:F  28:F:68000057:1:F  29:F:68000529:1:F  30:S:68000365:1:S  31:F:68000395:1:F  32:S:68000286:1:S  33:F:68000201:1:F  34:S:68000387:2:S  35:S:68000423:1:S  36:F:68000430:1:F  37:F:68000585:1:F  38:F:68000024:2:F  39:S:68000330:0:S  40:S:68000584:2:S  41:F:68000592:1:F  42:F:68000063:2:F  43:F:68000237:2:F  44:F:68000006:2:F  45:S:68000292:1:S  46:S:68000437:2:S  47:F:68000406:1:F  48:F:68000041:1:F  49:F:68000372:2:F  50:F:68000462:1:F  51:S:68000468:1:S  52:F:68000396:1:F  53:F:68000184:0:F  54:S:68000182:1:S  55:F:68000516:1:F  56:S:68000543:1:S  57:S:68000218:2:S  58:F:68000403:1:F  59:S:68000514:1:S  60:F:68000231:1:F  61:F:68000198:2:F  62:F:68000059:2:F  63:F:68000398:0:F  64:S:68000233:1:S  65:F:68000002:2:F  66:F:68000130:2:F  67:S:68000344:1:S  68:S:68000300:2:S  69:F:68000434:2:F  70:F:68000279:1:F  71:F:68000591:2:F  72:S:68000027:2:S  73:F:68000100:2:F  74:F:68000578:1:F  75:S:68000104:0:S  76:S:68000166:1:S  77:F:68000301:0:F  78:F:68000099:2:F  79:F:68000576:2:F  80:S:68000021:1:S  81:F:68000067:2:F  82:S:68000421:1:S  83:F:68000464:1:F  84:S:68000288:2:S  85:F:68000339:2:F  86:S:68000607:0:S  87:S:68000610:2:S  88:F:68000117:2:F  89:F:68000217:1:F  90:F:68000126:2:F  91:F:68000337:1:F  92:S:68000606:2:S  93:F:68000085:1:F  94:F:68000091:1:F  95:F:68000140:2:F  96:F:68000551:2:F  97:S:68000461:2:S  98:F:68000407:2:F  99:S:68000132:0:S  100:F:68000190:2:F  101:S:68000547:1:S  102:F:68000310:2:F  103:F:68000587:1:F  104:F:68000088:1:F  105:F:68000531:2:F  106:F:68000555:2:F  107:S:68000215:2:S  108:S:68000612:1:S  109:S:68000228:1:S  110:F:68000209:2:F  111:S:68000165:2:S  112:S:68000167:2:S  113:F:68000355:2:F  114:F:68000019:0:F  115:F:68000507:2:F  116:F:68000572:1:F  117:F:68000289:2:F  118:S:68000283:2:S  119:S:68000307:2:S  120:S:68000425:1:S  121:S:68000059:2:S  122:S:68000088:2:S  123:S:68000372:2:S  124:F:68000506:2:F  125:S:68000091:1:S  126:F:68000470:2:F  127:F:68000307:2:F  128:F:68000228:1:F  129:S:68000279:2:S  130:S:68000531:2:S  131:S:68000147:1:S  132:F:68000421:1:F  133:S:68000102:2:S  134:S:68000006:2:S  135:F:68000300:2:F  136:S:68000002:2:S  137:S:68000099:2:S  138:S:68000140:0:S  139:S:68000100:2:S  140:F:68000235:2:F  141:S:68000289:2:S  142:S:68000019:2:S  143:S:68000407:2:S  144:S:68000555:2:S  145:S:68000355:2:S  146:S:68000491:2:S  147:F:68000543:2:F  148:S:68000135:2:S  149:S:68000128:2:S  150:S:68000515:1:S  151:F:68000610:1:F  152:S:68000190:2:S  153:F:68000104:2:F  154:F:68000365:1:F  155:S:68000041:1:S  156:F:68000423:2:F  157:S:68000551:1:S  158:F:68000514:2:F  159:F:68000612:1:F  160:F:68000132:2:F  161:S:68000396:2:S  162:F:68000215:2:F  163:S:68000403:1:S  164:S:68000474:1:S  165:F:68000414:0:F  166:F:68000182:2:F  167:S:68000198:2:S  168:S:68000130:2:S  169:S:68000587:1:S  170:F:68000283:2:F  171:F:68000292:2:F  172:F:68000200:1:F  173:S:68000516:2:S  174:S:68000465:2:S  175:S:68000024:2:S  176:S:68000406:2:S  177:F:68000461:2:F  178:S:68000507:2:S  179:F:68000027:2:F  180:S:68000588:1:S  181:S:68000395:2:S  182:S:68000057:2:S  183:F:68000468:1:F  184:S:68000462:1:S  185:S:68000592:1:S  186:S:68000529:2:S  187:S:68000201:2:S  188:S:68000569:1:S  189:F:68000288:2:F  190:S:68000237:2:S  191:S:68000585:2:S  192:F:68000584:1:F  193:S:68000301:1:S  194:S:68000297:2:S  195:F:68000165:0:F  196:F:68000218:2:F  197:S:68000209:2:S  198:S:68000009:2:S  199:S:68000485:2:S  200:S:68000117:2:S  201:F:68000285:1:F  202:S:68000184:0:S  203:S:68000085:1:S  204:S:68000337:1:S  205:F:68000065:1:F  206:S:68000572:2:S  207:S:68000310:2:S  208:S:68000126:2:S  209:F:68000607:1:F  210:F:68000233:1:F  211:S:68000277:2:S  212:F:68000425:1:F  213:S:68000578:2:S  214:F:68000167:2:F  215:S:68000576:1:S  216:S:68000591:2:S  217:F:68000286:1:F  218:S:68000434:1:S  219:S:68000339:2:S  220:S:68000348:1:S  221:S:68000231:1:S  222:F:68000544:2:F  223:F:68000547:1:F  224:S:68000227:2:S  225:F:68000387:2:F  226:F:68000343:2:F  227:S:68000067:2:S  228:S:68000443:2:S  229:F:68000437:2:F  230:F:68000166:2:F  231:F:68000330:0:F  232:S:68000464:2:S  233:S:68000217:2:S  234:F:68000021:2:F  235:S:68000398:2:S  236:F:68000072:2:F  237:S:68000063:1:S  238:F:68000606:2:F  239:F:68000344:2:F  240:S:68000430:2:S
+
+poem.txt written (one stock poem, one labeled fork)
+original weights sha256 unchanged at the end: OK
+runtime 83 s
+
+======================================================================================================================
+ADDED AFTER UNBLINDING (2026-12-25 13:54 EST, posthoc.py) — not registered, no weight in the verdict
+======================================================================================================================
+P1. DOES THE SHEET GIVE THE ARMS AWAY?
+  the two halves matched one to one by shared openings, from the text alone: right twin for 109 of 120
+  rule 'where they part, the one that writes one of the 16 is the fork', from the text alone: right for 238 of 240 poems, undecided 0
+  my guesses: right for 240 of 240; the same as that rule for 238 of 240
+  a single poem without its twin ('fork if one of the 16 stands in it'): right for 200 of 240
+P2. READS WELL, HALF BY HALF (different poems, so not paired)
+  first half, no twin seen yet : fork 31 of 74 (0.419), stock 17 of 46 (0.370), fork minus stock +0.049 [-0.132, +0.228]
+  second half, every twin in view: fork 28 of 46 (0.609), stock 52 of 74 (0.703), fork minus stock -0.094 [-0.270, +0.080]
+P3. DRIFT TIMES COIN
+  the coin put the fork twin first in 74 of 120 pairs (so uneven or worse by chance: p 0.013); the drift is worth +0.261 per half
+  B3 as registered -0.083 = drift times coin -0.061 + the rest -0.022
+P4. HOW STRICT WAS B3?
+  standard error of the pair difference 0.0599; B3 fails whenever the difference comes out below -0.033; with no cost at all that happens with chance 0.29
+sheet-key.tsv written: which poems of sheet.txt are the fork's

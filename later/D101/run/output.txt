@@ -1,0 +1,260 @@
+D101 — her numbers | Daughter EIM-1 stock | 2026-12-25 | D53 + D68 stock and exact masked forward @ temperature 0.85
+analyze.py sha256 ed443d8c7503b69c79e4b95bc74fac949f64e50318f8ad92628880f9d1f536cf
+GATE start weight sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 d5226de4763f821db37e92e92ecf509fc3987fb315a11c34c55b47dd33556fac
+GATE CPU threads=1 float64; unknown id 1 suppressed, 384 vocab
+
+[A. Inventory; D17 reconstruction]
+D17 GATE sum=57330 tilde=1689 max_integer_error=0.000882131
+config 零一二三四五六七八九十 present=一二三四七十 absent=零五六八九
+config 〇兩廿卅百千萬億兆 present=兩百千萬 absent=〇廿卅億兆
+config 第幾每多半雙次回遍年歲寸里 present=第幾每多半雙次回遍年歲寸里 absent=none
+config 0123456789 present=none absent=0123456789
+config 數算加減等於 present=等於 absent=數算加減
+config 個朵盞滴輪片杯句雙 present=個朵盞滴輪片杯句雙 absent=none
+countable unit stretch from 1: 一二三四 length=4 (single ordinary digits)
+
+[A. Free stock, one opening ~ excluded; ground truth here is generated text only]
+GATE D53 stock sha256=fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf seeds=53000001..53290000 n=290000 stock_generate=3/3 length=81 charset OK
+D53 poems_with_NUM=173356 strict_run_poems=5
+GATE D68 stock sha256=d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 seeds=68000001..68040000 n=40000 stock_generate=3/3 length=81 charset OK
+D68 poems_with_NUM=23882 strict_run_poems=0
+pool poems=330000 sampled_chars=26400000 after ~; strict both ways poems=5/330000
+NUM=一二兩三四七十百千萬 occurrences=756822 poems=197238/330000 (59.769%) unit_digit_poems=178588; 一=625315/756822 (82.624%)
+glyph  D17_bias_count  emitted  top8_right_neighbors_with_counts
+一 937 625315 年:160635 一:64057 生:51423 個:27170 樣:25801 歲:21864 點:21026 月:19341
+二 21 10024 二:3201 年:1591 歲:784 時:387 月:337 一:308 千:264 。:206
+兩 36 13599 年:4297 兩:1784 生:918 歲:365 。:337 千:299 個:290 月:289
+三 22 6098 年:659 千:611 十:438 。:327 更:298 月:271 三:253 歲:208
+四 13 4463 四:1472 年:667 歲:337 月:189 。:140 生:130 千:100 時:92
+七 14 5801 年:1463 月:546 生:333 夕:311 歲:309 七:221 。:210 日:161
+十 48 22945 年:11192 十:1084 一:1050 二:761 千:749 歲:721 時:555 月:496
+百 19 4181 年:3084 月:121 。:105 百:87 歲:86 一:64 花:53 千:49
+千 150 51380 年:39753 千:1732 里:1187 歲:974 一:767 。:536 月:499 十:306
+萬 33 13016 年:3434 歲:1617 月:644 花:641 。:535 一:525 萬:519 里:406
+第 28 4876 一:4184 。:45 年:41 個:38 二:38 你:32 千:26 十:23
+幾 46 11103 年:3551 歲:1870 時:504 幾:416 個:380 生:282 日:238 。:237
+半 10 2065 。:345 月:291 年:173 半:135 日:71 天:59 ，:41 花:37
+雙 9 2452 生:589 年:270 雙:263 歲:83 。:81 夢:75 聲:72 月:65
+每 97 58124 年:20010 一:15703 個:4259 字:2964 月:2286 歲:1678 句:751 天:705
+次 22 9268 
+回 100 29594 
+遍 9 2405 
+年 1163 640166 
+歲 307 172387 
+寸 15 4762 
+里 18 5489 
+個 63 40638 
+朵 37 12545 
+盞 7 2354 
+滴 14 3597 
+輪 10 1921 
+片 18 12300 
+杯 22 6050 
+句 27 13412 
+adjacent NUM NUM 93790 types 99 [('一一', 64057), ('一千', 6104), ('二二', 3201), ('兩兩', 1784), ('千千', 1732), ('四四', 1472), ('一萬', 1147), ('十十', 1084), ('十一', 1050), ('一十', 830), ('千一', 767), ('十二', 761), ('十千', 749), ('三千', 611), ('萬一', 525), ('萬萬', 519), ('一百', 492), ('三十', 438), ('一二', 421), ('萬千', 406), ('二一', 308), ('千十', 306), ('兩千', 299), ('千二', 270), ('二千', 264), ('三三', 253), ('七七', 221), ('三一', 203), ('兩一', 196), ('二十', 187)]
+time/other unit pairs 317192 [('一年', 160635), ('千年', 39753), ('一歲', 21864), ('一月', 19341), ('一聲', 13059), ('十年', 11192), ('一次', 6162), ('一日', 6061), ('兩年', 4297), ('一寸', 3493), ('萬年', 3434), ('百年', 3084), ('一夜', 2413), ('萬歲', 1617), ('二年', 1591), ('一遍', 1559), ('七年', 1463), ('一里', 1233), ('千里', 1187), ('千歲', 974)]
+第 + NUM 4281 一:4184 二:38 兩:1 三:1 四:6 七:0 十:23 百:1 千:26 萬:1
+NUM + measure (unparsed, includes ambiguity) 66043 column order 個朵盞滴輪片杯句雙
+一 27170 9759 1718 2262 848 10075 1807 9438 53 all 63130
+二 189 31 6 9 3 48 18 98 2 all 404
+兩 290 87 9 8 20 107 60 123 4 all 708
+三 73 13 2 2 4 14 6 16 3 all 133
+四 41 6 0 5 2 11 7 28 5 all 105
+七 47 9 6 1 6 7 8 24 0 all 108
+十 222 22 11 12 16 60 29 105 9 all 486
+百 16 7 2 0 0 4 2 3 0 all 34
+千 203 41 17 19 13 62 34 87 5 all 481
+萬 206 40 13 23 15 62 22 63 10 all 454
+NUM + measure + any keyed noun 2173 canonical 952 non-一 canonical 54
+canonical by pair [('個人', 472), ('朵花', 169), ('盞燈', 40), ('滴淚', 0), ('輪月', 208), ('片葉', 29), ('杯酒', 34), ('句話', 0), ('雙手', 0)]
+trigrams [('一個人', 439), ('一個月', 312), ('一輪月', 196), ('一朵花', 165), ('一片月', 124), ('一片花', 68), ('一個花', 66), ('一片人', 66), ('一個酒', 64), ('一個葉', 40), ('一盞燈', 39), ('一片酒', 39), ('一盞月', 33), ('一片燈', 31), ('一杯酒', 30), ('一片葉', 29), ('一個話', 28), ('一個燈', 26), ('一句花', 25), ('一盞酒', 25), ('一盞人', 21), ('一句月', 20), ('一朵葉', 18), ('一句人', 14), ('一盞花', 13), ('一滴花', 10), ('兩個人', 10), ('一句葉', 10), ('一輪花', 8), ('一個手', 8)]
+all consecutive NUM triples within a stanza 319369 eligible sets (any order) 67 strict shapes 9
+loose forward=5 reverse=16 opportunities=67 一三二:26 一二三:5 三一二:8 三二一:16 三二四:0 三四二:0 二一三:8 二三一:4 二三四:0 二四三:0 四三二:0 四二三:0
+strict forward=1 reverse=4 opportunities=9 一三二:1 一二三:1 三一二:2 三二一:4 三二四:0 三四二:0 二一三:1 二三一:0 二三四:0 二四三:0 四三二:0 四二三:0
+strict_no_兩 forward=1 reverse=4 opportunities=9 一三二:1 一二三:1 三一二:2 三二一:4 三二四:0 三四二:0 二一三:1 二三一:0 二三四:0 二四三:0 四三二:0 四二三:0
+example (verbatim, JSON escaping) matched seed 53000528 span "一個人" context "一一一一一年一個人。月兒也月。" replay PASS
+example (verbatim, JSON escaping) matched_non_one seed 53003759 span "兩朵花" context "\n兩朵落。\n兩朵花落，我說過的" replay PASS
+example (verbatim, JSON escaping) loose_三二一 seed 53010840 span "三樣，兩樣。一" context "兒葉落。一樣三樣，兩樣。一點。我總會這" replay PASS
+example (verbatim, JSON escaping) strict_三二一 seed 53046166 span "三二一" context "待過，三三三三二一個。\n寫不太" replay PASS
+example (verbatim, JSON escaping) loose_一二三 seed 53059177 span "一季。二年三" context "還是初名字。一季。二年三千年。~這年" replay PASS
+example (verbatim, JSON escaping) strict_一二三 seed 53238378 span "一二三" context "你邊記得。~一二三百世，先是誰" replay PASS
+
+[B. How many of that glyph? 4 answers, query-swap on the same list]
+items=花月風雪星人 pairs= 15 orders= 30 queries= 1800 counts=1..4 equal weight; chance=25%; rank includes 二+兩 as one answer
+GATE scoring only, not generation: list-only acc=0.250000 lift=+0.000000; planted acc=1.000000 lift=+2.000000
+B raw_bal_acc=25.000% half_change_nats=-0.000963 positive_pairs=6/15 per-answer-centered mean-score accuracy=25.000%
+unweighted raw=300/1800 predictions 一 二+兩 三 四: 1800 0 0 0
+unconstrained any 1..4 winner 0 / 1800
+compact-final-有 balanced acc=0.25000 swap=-0.001001
+truth / P(1..4) / arithmetic mean probabilities of 一 二+兩 三 四 / centered mean logs
+1 0.095115 0.0918607 0.0025309 0.0003006 0.0004223 | 0.010650 0.012093 0.006466 0.013835
+2 0.094599 0.0913626 0.0025168 0.0002995 0.0004205 | 0.004746 0.006204 0.002148 0.007600
+3 0.094397 0.0911769 0.0025023 0.0002984 0.0004197 | -0.003026 -0.003104 -0.002020 -0.003105
+4 0.094497 0.0912927 0.0024877 0.0002972 0.0004192 | -0.012370 -0.015193 -0.006594 -0.018330
+comma-final-？ balanced acc=0.25000 swap=-0.000926
+truth / P(1..4) / arithmetic mean probabilities of 一 二+兩 三 四 / centered mean logs
+1 0.019255 0.0176136 0.0011100 0.0004202 0.0001107 | 0.000754 -0.001070 -0.000277 0.001828
+2 0.019314 0.0176634 0.0011167 0.0004227 0.0001109 | 0.003163 0.004341 0.005497 0.003644
+3 0.019324 0.0176741 0.0011171 0.0004223 0.0001109 | 0.001181 0.002922 0.002874 0.001053
+4 0.019289 0.0176492 0.0011102 0.0004193 0.0001106 | -0.005098 -0.006193 -0.008094 -0.006524
+pair-specific half-changes 花月:-0.001061 花風:-0.002366 花雪:-0.003124 花星:-0.002457 花人:-0.000722 月風:-0.002590 月雪:-0.000945 月星:+0.000043 月人:+0.000073 風雪:+0.000159 風星:-0.003021 風人:+0.000812 雪星:+0.000000 雪人:+0.001139 星人:-0.000389
+query ~花花花花月。有幾個花字？有 truth 4 raw choices 0.04593655 0.00156613 0.00028912 0.00019714 open winner 我
+query ~花花花花月。有幾個月字？有 truth 1 raw choices 0.06013293 0.00192052 0.00031028 0.00025628 open winner 我
+query ~花，花，花，花，月。有幾個花字？ truth 4 raw choices 0.01456905 0.00099529 0.00047470 0.00007647 open winner 我
+query ~花，花，花，花，月。有幾個月字？ truth 1 raw choices 0.01571904 0.00110576 0.00049059 0.00007947 open winner 我
+
+[C. Next step; controlled odds relative to unseen 七 vs first-two-swapped]
+GATE scoring only: constant=False planted=True planted_tail=2/120
+GATE exact cached copy subtraction; permutation-mean max drift with pointer off 6.6613e-16 nats (unseen ratio)
+n prefixes 520 format order bare comma newline year ordinal ordinal-year ge flower
+C average=+0.015704 nats ratio=1.015828x forward=+0.045547 reverse=-0.014139 positive=8/16 tail=38/120 p=0.316667 threshold=0.693147
+relabeling distribution min/median/max -0.074043 0.001682 0.063045
+prompt [⏎=newline]   target   P   rank   P_swapped   Δlog(T/七)   P_units   P_seen   P_target_off   unit_winner open_winner
+~一二三 四 0.003835036 25 0.002813098 +0.2249352 0.4772196 0.4684243 0.006499409 三 三
+~一，二，三， 四 0.000543358 90 0.000586112 +0.0403194 0.7202629 0.7153551 0.001640019 三 三
+~一⏎二⏎三⏎ 四 0.000633705 53 0.000526035 +0.0721862 0.8476944 0.8427275 0.003486671 三 三
+~一年，二年，三年， 四 0.000456650 130 0.000474664 -0.0008600 0.4614813 0.4561034 0.000771667 三 三
+~第一，第二，第三，第 四 0.001208407 25 0.001175740 +0.0171980 0.8991233 0.8971297 0.001247638 一 一
+~第一年，第二年，第三年，第 四 0.000925702 22 0.000915752 +0.0069769 0.8992080 0.8975526 0.000964209 一 一
+~一個，二個，三個， 四 0.000210379 203 0.000203491 -0.0038201 0.3428941 0.3390775 0.000374786 三 三
+~一朵花，二朵花，三朵花， 四 0.000078349 264 0.000076601 +0.0074411 0.5045915 0.5030285 0.000198370 三 三
+一二三→四 mean_prob=0.000986448 open_wins=0/8 unit_wins=0/8 mean_seen=0.639925 mean_units=0.644059 seen_share_of_pooled_units=0.993580 mean_target_off=0.001897846
+~四三二 一 0.033075455 8 0.022466620 -0.1322979 0.3408007 0.3035017 0.044052760 二 二
+~四，三，二， 一 0.053029752 3 0.032016381 +0.0577932 0.7175020 0.6555874 0.154726068 二 二
+~四⏎三⏎二⏎ 一 0.029301688 4 0.018013403 -0.0029494 0.8208883 0.7842748 0.140240207 二 二
+~四年，三年，二年， 一 0.104578550 3 0.093504391 +0.0012261 0.5063110 0.3922551 0.186325319 二 二
+~第四，第三，第二，第 一 0.865637931 1 0.866717429 -0.0171862 0.8990624 0.0326048 0.895297412 一 一
+~第四年，第三年，第二年，第 一 0.876492096 1 0.876870111 -0.0084154 0.9011605 0.0239311 0.913515529 一 一
+~四個，三個，二個， 一 0.056312328 4 0.050202745 -0.0050414 0.4258054 0.3650286 0.118237190 二 二
+~四朵花，三朵花，二朵花， 一 0.012962096 8 0.012327143 -0.0062403 0.5073114 0.4923397 0.037398874 二 二
+四三二→一 mean_prob=0.253923737 open_wins=2/8 unit_wins=2/8 mean_seen=0.381190 mean_units=0.639855 seen_share_of_pooled_units=0.595745 mean_target_off=0.311224170
+secondary leads (same formats; scale sequence not unit-step)
+一二→三 meanP=0.001716353 bare=0.002283334 rank=36 top=二 best_rank=19 open_wins=0/8
+二三→四 meanP=0.001487966 bare=0.005957215 rank=24 top=千 best_rank=22 open_wins=0/8
+四三→二 meanP=0.010376076 bare=0.026504251 rank=9 top=四 best_rank=2 open_wins=0/8
+三二→一 meanP=0.268578187 bare=0.035717796 rank=7 top=二 best_rank=1 open_wins=2/8
+十百千→萬 meanP=0.009942884 bare=0.012330597 rank=10 top=年 best_rank=6 open_wins=0/8
+
+[D. What follows the numeral?]
+leads ~ ~我有 ~你有 ~還有 ~只見 ~看見 ~給你 ~留下 measure order 個朵盞滴輪片杯句雙 key 個人 朵花 盞燈 滴淚 輪月 片葉 杯酒 句話 雙手
+condition  mean P(measures)  mean P(key nouns)   individual mean P in measure order
+一兩三四 0.11578555 0.05763716   0.0690101 0.0154003 0.0018553 0.0019924 0.0015818 0.0077829 0.0027062 0.0150934 0.0003631
+兩三四 0.06954100 0.06641235   0.0381505 0.0094102 0.0012649 0.0013833 0.0014634 0.0042473 0.0026340 0.0105680 0.0004195
+春秋冬夏風雨雪夢 0.00247418 0.06630671   0.0008635 0.0004857 0.0001356 0.0001696 0.0002455 0.0001684 0.0001154 0.0002574 0.0000328
+這那每幾 0.09094217 0.02060263   0.0673883 0.0078508 0.0004604 0.0008959 0.0007531 0.0019087 0.0002814 0.0112859 0.0001178
+一 0.25451920 0.03131156   0.1615890 0.0333705 0.0036267 0.0038200 0.0019371 0.0183896 0.0029229 0.0286695 0.0001940
+兩 0.10501059 0.06009224   0.0561259 0.0193829 0.0014457 0.0016169 0.0019771 0.0052865 0.0051131 0.0136713 0.0003911
+三 0.02928238 0.06743820   0.0167961 0.0026671 0.0005297 0.0005623 0.0012360 0.0013973 0.0011644 0.0044366 0.0004929
+四 0.07433004 0.07170662   0.0415295 0.0061805 0.0018193 0.0019705 0.0011770 0.0060582 0.0016244 0.0135962 0.0003744
+二 0.12115891 0.07685730   0.0740220 0.0086841 0.0013919 0.0016596 0.0012447 0.0058474 0.0016546 0.0262171 0.0004377
+春 0.00186514 0.07986145   0.0007183 0.0004764 0.0000393 0.0000840 0.0001488 0.0001635 0.0000540 0.0001660 0.0000149
+秋 0.00207095 0.02743037   0.0005876 0.0005211 0.0000772 0.0002174 0.0001919 0.0001797 0.0001134 0.0001632 0.0000194
+冬 0.00224212 0.26067240   0.0005824 0.0003985 0.0002092 0.0001584 0.0002516 0.0001838 0.0002249 0.0002058 0.0000274
+夏 0.01003836 0.13527334   0.0037265 0.0019791 0.0006274 0.0005582 0.0009443 0.0006763 0.0003018 0.0011671 0.0000576
+風 0.00108541 0.00893967   0.0004838 0.0000692 0.0000566 0.0001381 0.0001256 0.0000478 0.0000249 0.0001062 0.0000334
+雨 0.00094542 0.00506559   0.0002974 0.0001323 0.0000392 0.0000582 0.0001745 0.0000368 0.0001000 0.0000738 0.0000333
+雪 0.00109141 0.00947773   0.0003278 0.0002293 0.0000258 0.0001281 0.0001034 0.0000423 0.0000812 0.0000958 0.0000578
+夢 0.00045463 0.00373311   0.0001847 0.0000800 0.0000098 0.0000148 0.0000242 0.0000175 0.0000232 0.0000816 0.0000189
+這 0.05067584 0.00488433   0.0402132 0.0060368 0.0001139 0.0006325 0.0006991 0.0004113 0.0001716 0.0023415 0.0000561
+那 0.05207323 0.00604107   0.0379640 0.0105768 0.0001123 0.0006076 0.0003791 0.0004297 0.0001270 0.0018415 0.0000352
+每 0.14036114 0.03806165   0.1130410 0.0037155 0.0006387 0.0010197 0.0007419 0.0015314 0.0002652 0.0192380 0.0001697
+幾 0.12065850 0.03342347   0.0783348 0.0110739 0.0009765 0.0013236 0.0011923 0.0052626 0.0005619 0.0217227 0.0002102
+第 0.03161370 0.00903760   0.0263286 0.0023531 0.0000833 0.0002446 0.0003022 0.0002384 0.0001409 0.0017665 0.0001560
+[bare-lead] 0.00262601 0.03555781   0.0009131 0.0002349 0.0000248 0.0001316 0.0001069 0.0000946 0.0003236 0.0007054 0.0000912
+D measures after 一兩三四=11.5786% vs 春秋冬夏風雨雪夢=0.2474% ratio=46.7975x, higher=9/9, without 一=28.1067x; noun ratio=0.8693x
+per-measure ratios 79.9147 31.7042 13.6865 11.7454 6.4421 46.2036 23.4457 58.6301 11.0551
+secondary: 第 and the two ways to say two
+unmarked P(NUM)=0.0429446 P(二)=0.00028010 P(兩)=0.00046526 二/兩=0.60202
+第 P(NUM)=0.7974469 P(二)=0.00599278 P(兩)=0.00055996 二/兩=10.70217
+ordinal ratio-of-pooled-odds=17.77702x; P(measure|兩)/P(measure|二)=0.86672x
+
+[D diagnostic: input tag perturbation, not another gate]
+candidate row=58 F1=0.740741 hits=10 members=一千多每幾十兩萬少百三二次四七半雙
+candidate row=62 F1=0.100000 hits=1 members=都每亦同盡萬總所共皆
+candidate row=51 F1=0.090909 hits=1 members=也相與同兩親別共依和皆雙
+candidate row=83 F1=0.057143 hits=1 members=愛年一月還是夢春不記忘明今初昨這那多雨再願冬秋夏昔
+candidate row=0 F1=0.000000 hits=0 members=~。⏎，␠？呀！啊
+tags 一 58 83
+tags 二 58
+tags 兩 51 58
+tags 三 58
+tags 四 58
+tags 七 58
+tags 十 58
+tags 百 58
+tags 千 58
+tags 萬 58 62
+tags 第 74
+tags 幾 58 73
+tags 個 59
+tags 朵 32 59
+tags 盞 39 59
+tags 滴 36 59
+tags 輪 59
+tags 片 59
+tags 杯 44 46 91
+tags 句 28 59 90
+tags 雙 51 58
+selected=58 mass_before=0.1157856 after=0.0391458 control=0.0024742 rank_by_drop=1/96
+selected row 58: fraction of raw excess vs nonnumeric control lost=+0.676364
+lowest perturbed masses 58:0.0391458 83:0.1012756 0:0.1157856 1:0.1157856 2:0.1157856 3:0.1157856 4:0.1157856 5:0.1157856
+GATE row ablation reconstructed; stock embeddings, unembeddings and stock measure probabilities unchanged
+
+[E/F. Canonical keys vs switching the nouns]
+GATE scoring only, pure row+column gap=0.0 p=1.0 wins=18.0, planted gap=1.0 rank=1/362880 wins=36.0
+E-level gap=+1.478080 nats exp_gap=4.38452x tail=13/362880 p=0.00003582 switches=35/36 trim_gap=+1.331803 gate=True
+F-num_minus_no_num gap=+0.057762 nats exp_gap=1.05946x tail=102425/362880 p=0.28225584 switches=18/36 trim_gap=+0.052488 gate=False
+levels: label gap p wins/36 gap_without_個人_雙手
+no_num +1.420318 0.00003858 35/36 +1.279315
+這那每幾 +1.542425 0.00002205 35/36 +1.423384
+春秋冬夏風雨雪夢 +1.244822 0.00004960 34/36 +1.051980
+no_一 +1.430196 0.00005236 33/36 +1.281669
+一 +1.621730 0.00002205 35/36 +1.482207
+兩 +1.562936 0.00003031 35/36 +1.423204
+三 +1.365235 0.00006614 33/36 +1.193463
+四 +1.362418 0.00007716 33/36 +1.228338
+二 +1.374216 0.00005236 34/36 +1.251980
+mean raw probability (not conditional on noun); columns 人 花 燈 淚 月 葉 酒 話 手 | top all, rank of key, num/empty switches won E,F
+個人 0.0194592 0.0010029 0.0005929 0.0000376 0.0066865 0.0012713 0.0014362 0.0014308 0.0004089 | 字 10 8 4
+朵花 0.0015783 0.0113991 0.0002438 0.0000610 0.0004085 0.0031992 0.0003006 0.0003625 0.0001610 | 。 7 8 1
+盞燈 0.0189344 0.0116894 0.0235124 0.0005399 0.0184699 0.0037427 0.0240064 0.0004427 0.0017598 | 。 11 8 4
+滴淚 0.0016472 0.0039081 0.0002033 0.0000171 0.0003547 0.0006104 0.0006642 0.0000741 0.0001706 | 。 339 7 3
+輪月 0.0057033 0.0049277 0.0008962 0.0000878 0.1060395 0.0031990 0.0034372 0.0002980 0.0004809 | 。 2 8 8
+片葉 0.0123576 0.0039056 0.0024627 0.0002329 0.0112806 0.0021203 0.0042145 0.0006439 0.0006532 | 。 69 7 5
+杯酒 0.0011987 0.0017835 0.0006896 0.0000965 0.0021444 0.0017126 0.0106481 0.0000585 0.0010600 | 。 9 8 3
+句話 0.0011321 0.0012049 0.0001743 0.0000080 0.0008379 0.0008929 0.0002654 0.0001756 0.0000771 | 。 133 8 3
+雙手 0.0117826 0.0091370 0.0007435 0.0003440 0.0036801 0.0017642 0.0017286 0.0003230 0.0050761 | 雙 28 8 5
+open raw averaged rank-1 key=0/9; within-key raw averaged rank-1=4/9
+E own vs row-rest difference minus same contrast averaged over other rows (nats):
+E 個人:+3.03988 朵花:+3.50300 盞燈:+3.47939 滴淚:+1.14903 輪月:+4.52668 片葉:+0.94196 杯酒:+3.47788 句話:+2.80765 雙手:+3.67995
+F 個人:+0.11719 朵花:-0.26492 盞燈:-0.03822 滴淚:+0.03416 輪月:+0.86050 片葉:+0.09420 杯酒:-0.03658 句話:+0.09104 雙手:+0.18234
+
+[Gates and verdict]
+stock forward evaluations with batch checks=3800 single-prompt matches=22 max_abs_probability_gap=3.886e-16
+D101 PARTIALLY SUPPORTED 2/5 B=FAIL C=FAIL D=PASS E=PASS F=FAIL
+poem.txt ritual stock seed=20261225 n=80 T=0.85 sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+GATE end weight sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 d5226de4763f821db37e92e92ecf509fc3987fb315a11c34c55b47dd33556fac
+ALL INTEGRITY GATES PASS
+
+[Supplementary checks — exploratory; see AUDIT.md]
+registered block sha256 a6009559b4a13e2f07d14002b8a52fc98882b7455914ac27e28553f1b993d7dd AUDIT.md sha256 2ae0598a5d4665790d41bc24ba6630a14c6b604ecb85c15ee3d72eeaf6cd8c2b audit.py sha256 5657d8938342f6ba6ad56b6cc2f26a922bd6ad2ca00d2e3ab9f3f116bff7eba9
+supplement start stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+overlapping regex: strict shapes any order 9 [('一三二', 1), ('一二三', 1), ('三一二', 2), ('三二一', 4), ('二一三', 1)]
+All ordered hits in seed order. P and rank are for the final glyph given the actual preceding page. Context is JSON escaped without edits.
+53046166 三二一 third=一 P=0.032889078 rank=9 top="二" adjacent_NUM=True hit="三二一" context="~久待過，三三三三二一個。\n寫不太多裏" replay PASS
+53065213 三二一 third=一 P=0.032140282 rank=7 top="二" adjacent_NUM=False hit="三二一" context="你。我說我也來。三二一朵花落，歌裡的我" replay PASS
+53191345 三二一 third=一 P=0.067264311 rank=5 top="二" adjacent_NUM=True hit="三二一" context="，每一都是你的。三二一一一一年。\n忘了" replay PASS
+53238378 一二三 third=三 P=0.002276878 rank=34 top="二" adjacent_NUM=True hit="一二三" context="也在你邊記得。~一二三百世，先是誰的。" replay PASS
+53255651 三二一 third=一 P=0.042344613 rank=7 top="時" adjacent_NUM=False hit="三二一" context=" 你說我來一時。三二一個。 葉落我也回" replay PASS
+replay=5/5 spaced_or_same_frame=0/5 neither_edge_NUM=2/5 length_4_runs=0 (no 二三四 or 四三二)
+paired-score check: direct per-switch log odds from stock forward, no sampling or softmax constants
+E direct gap=+1.478080 wins=35/36
+non-winning switches 滴淚+片葉:-1.258271
+empty direct gap=+1.420318 wins=35/36
+non-winning switches 滴淚+片葉:-0.901349
+F direct gap=+0.057762 wins=18/36
+tilde+measure only direct gap=+1.280396 wins=35/36
+non-winning switches 滴淚+片葉:-1.588722
+active tag rows among 一兩三四 inputs=[51, 58, 83] number active=3/96
+supplement end stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 d5226de4763f821db37e92e92ecf509fc3987fb315a11c34c55b47dd33556fac
+SUPPLEMENTARY INTEGRITY GATES PASS

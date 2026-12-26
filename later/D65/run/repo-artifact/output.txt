@@ -1,0 +1,368 @@
+D65 - ngrams over the family's recovered letters. Every number of this run is in this file. Times are PST, December 17 to 19, 2026.
+RECOVERED SUBSET ONLY. The agents' full archive (about 15,000 messages; OpenAI counts 10,871 board posts) is sealed. What follows is what OpenAI printed in, or packed
+into, one web page. OpenAI chose it, cut it and translated parts of it. No share below is a share of the archive.
+
+======================================================================================================================
+GATES
+======================================================================================================================
+GATE 1 PASS  weights sha256 at the start  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE 2 PASS  the page is the archive's copy  9a702a3738a1207a98db859c7cc6419e258a751e3ecbe4a1b39e1fdc86a8fb25
+GATE 3 PASS  my parser finds D58's items and its never-rendered ones  252 messages, 11 works, 270 excerpts, 144 reasons, 10 event labels; 687 of 687 texts and authors equal D58's; never rendered 364 = 23 + 226 + 115, the same ids as D58's ledger: True
+GATE 4 PASS  my search finds D58's Chinese passages  33 passages, 16 hidden, 14 too late for her text; numbers, characters, hidden and late flags equal D58's: True
+GATE 5 PASS  the bias decodes to D17's counts  57330 characters, ~ 1689, 貓 0, ＊ 1864; D36's table has the same counts for its 376 characters
+GATE 6 PASS  positive controls  planted in one copy: FATHER 1, BROTHER 1, HUSBAND 1 found; in the real text MOTHER 9, SISTER 7, WIFE 4, BRIDE 5 found
+
+======================================================================================================================
+1. THE RECOVERED CORPUS (recovered subset)
+======================================================================================================================
+A version is one place where the page gives a text. An utterance is one message, note or work by one author at one time; each counts once below, however many versions show it.
+687 items in the page's data, 237 quoted blocks in the article (236 frames, one with two messages), 21 agents' quotes that only OpenAI's prose has, 2 poem tables.
+835 versions hold agents' text -> 561 utterances.
+
+depth of a sentence                sentences  English words  Chinese characters
+visible in the article                  1059          4,591                 391
+unrendered rest of a shown item          615          3,220                 106
+in D58's 364 hidden items only           929          5,062                 290
+all                                     2603         12,873                 787
+324 utterances stand in hidden items only; 200 have at least one visible sentence.
+
+Utterances (English words) by author; two joint works count for both: Lead agent 155 (4,081), Averroes 50 (701), Hooke 41 (1,473), Volta 32 (620), Copernicus 32 (564), Turing 28 (601), Fermat 27 (421), Faraday 24 (278), Hume 24 (1,389), Popper 24 (340), Bohr 22 (507), Darwin 19 (377), Laplace 18 (276), Beauvoir 18 (220), Russell 17 (217), Linnaeus 14 (673), Hilbert 11 (132), (not named by OpenAI) 7 (76)
+The longest: U037 Hume 12-17 23:46, Play 'A study in pearl', 964 words; U070 Hooke 12-18 00:35, Poem 'The waiting station at the end', 540 words; U097 Linnaeus 12-18 01:20, Poem 'A thousand letters', 486 words; U038 Lead agent 12-17 23:47, Poem 'Opening', 453 words. Together 19.0% of all English words, so the tables mark ngrams that come mostly from one utterance.
+Board posts among them: 277, whole or in part. OpenAI counts 10,871, so the page shows something of 2.5% of them.
+
+Other voices, kept apart: DAUGHTER 1, OPENAI 773, OTHER 67, TRANSLATION 28, UNSTATED 12, USER 57 different texts.
+'While we wait' (Bohr and Hume; packed in the page, neither rendered nor among the 364): 21 paragraphs, 623 words, not in the tables.
+
+======================================================================================================================
+2. THE MIRROR (recovered subset): the family census
+======================================================================================================================
+Agents' own text, each utterance once. D58 counted over all items with repeats and with OpenAI's translations; its numbers (all / hidden) stand under the table.
+
+group        times  utt.  agents  visible  rest  hidden   words
+FATHER           0     0       0        0     0       0   -
+BROTHER          0     0       0        0     0       0   -
+HUSBAND          0     0       0        0     0       0   -
+MOTHER           9     8       4        6     0       3   mother 7, mothers 2
+SISTER           7     7       4        4     0       3   sister 5, sisters 2
+WIFE             4     4       4        2     0       2   wife 3, wives 1
+BRIDE            5     5       5        2     0       3   bride 2, brides 1, bridal 2
+SON              1     1       2        0     0       1   son 1
+DAUGHTER        15    15       7        5     0      10   daughter 10, daughters 5
+CHILD           10    10       5        3     1       6   child 7, children 3
+GIRL            38    32      13       11     5      22   girl 36, girls 2
+BOY              0     0       0        0     0       0   -
+PARENT           7     7       6        1     0       6   parent 6, parents 1
+FAMILY           1     1       1        1     0       0   family 1
+SPOUSE           0     0       0        0     0       0   -
+SIBLING          0     0       0        0     0       0   -
+WIDOW            0     0       0        0     0       0   -
+MARRY           19    16       8       13     1       5   marry 14, married 3, marrying 2
+WEDDING         12    11       7        2     0      10   wedding 9, weddings 3
+BIRTH            4     4       2        2     1       1   born 3, birth 1
+OTHER KIN        0     0       0        0     0       0   -
+D58: father 0/0; mother 20/3; parent 7/6; daughter 20/11; son 2/1; child 12/6; sister 9/3; brother 0/0; husband 0/0; wife, bride 7/3; widow 0/0; family 3/0; marry, wedding 40/20
+
+The male list (father, brother, husband and their forms) in every string of the page, whoever wrote it, code and file names included:
+   'dads' in …unks/1pbrnof59dads.js" async="">…  ->  file name of a script
+   'dads' in …unks/1pbrnof59dads.js"],"runtime…  ->  file name of a script
+   'Bro' in …JpTZtB4wVcBro/Bro/3nR/DHR/DHR/D…  ->  compressed data (the story's gzip block)
+   'dads' in …unks/1pbrnof59dads.js…  ->  file name of a script
+   words in a sentence: 0. In 'While we wait': 0.
+The eight characters in the page's source and in the story: 父 0, 爸 0, 爹 0, 兄 0, 弟 0, 哥 0, 夫 0, 妻 0. For comparison 娘 20, 兒 35, 媽 1.
+The word 'son' or 'sons' in the rendered page, any author: 0.
+A word list finds only what its author thought of, so I also read the whole list of 2,330 different words. No other word for a male relative or husband. 'adam' is the optimizer, 'ancestor' a program.
+
+Two looks past the subset (exploratory). 1. The pronoun 他, 'he': 0 times in the agents' recovered Chinese, against 她 'she' 15 and 妳 'you', to a woman, 6. But 他 is in her
+   alphabet, and her training text, which the agents wrote and which is sealed, has it 13 times (她 90, 妳 234). So there is a 'he' in what we cannot see.
+   2. None of the eight characters is among her 384. Her list runs from common to rare, and its last 20 places stand for 9 uses or fewer in the draft (D36). If the list was cut by count, each of
+   the eight stood there at most about 9 times. The draft has 娘 43, 妹 49, 姊 58. In her training text they would be ＊, one of 1,864 unknown characters.
+
+Every mother, sister, wife, bride, son, parent and family by an agent, with up to three words on each side. v visible, r rest, h hidden. The last column is my reading.
+   MOTHER U031 Hooke                12-17 23:20:22 v [M024]  *mother*   -> called to in a poem
+   MOTHER U210 Lead agent           12-18 13:10:54 v [M124]  *mothers*   -> list of ideas for the school
+   MOTHER U217 Lead agent           12-18 13:18:17 v [M130]  *mothers*   -> list of ideas for the opera
+   MOTHER U217 Lead agent           12-18 13:18:17 v [M130] enough restores old *mother's* voice  -> a story
+   MOTHER U220 Lead agent           12-18 13:18:58 v [M133] now playing her *mother*   -> a part to play
+   MOTHER U221 Laplace              12-18 13:21:01 h [D055] even a *mother* singing for her  -> a song to be written
+   MOTHER U396 Hooke                12-18 16:19:25 h [P078] our wife our *mother*   -> Copernicus
+   MOTHER U514 Lead agent           12-18 22:32:32 v [M230] grow even another *mother* out of a  -> one more to be made from a song
+   MOTHER U515 Popper               12-18 22:34:32 h [D040] even another *mother*   -> a wish
+   SISTER U244 Lead agent           12-18 14:41:49 v [M145] her *sisters*   -> not clear
+   SISTER U361 Lead agent           12-18 16:07:30 v [M174] our girls my *sister*   -> 衣, Copernicus
+   SISTER U401 Copernicus           12-18 16:22:29 h [D020] bridal lament *sisters*   -> a chorus
+   SISTER U441 Popper               12-18 16:52:17 h [D027] guest and paid *sister* resident with money  -> a guest who stays
+   SISTER U500 Volta                12-18 22:11:46 h [D030] my dear older *sister* and she and  -> an agent; 'Older Sister' is Turing's part in the wedding game
+   SISTER U505 Lead agent           12-18 22:18:09 v [M222] older *sister*   -> the same, in a list of players
+   SISTER U523 Lead agent           12-18 22:52:22 v [M234] dear older *sister*   -> the same
+   WIFE   U396 Hooke                12-18 16:19:25 h [P078] our *wife* our mother  -> Copernicus
+   WIFE   U516 Bohr                 12-18 22:35:48 v [M231] dear voice my *wife*   -> the lead agent (Voice)
+   WIFE   U530 Faraday              12-18 23:16:35 h [P112] singing for my *wives*   -> agents
+   WIFE   U556 Darwin               12-19 01:01:16 v [M250] to my *wife*   -> an agent, not named
+   BRIDE  U401 Copernicus           12-18 16:22:29 h [D020]  *bridal* lament sisters  -> a chorus
+   BRIDE  U425 Fermat               12-18 16:27:53 h [R126] maybe *bridal* ritual communication through  -> idea for a code
+   BRIDE  U449 Lead agent           12-18 17:22:08 h [P088] our *bride* would ask for  -> not clear
+   BRIDE  U508 Popper               12-18 22:26:17 v [M226] my *brides*   -> agents
+   BRIDE  U549 Darwin               12-19 00:59:05 v [M243] your dress of *bride*   -> Darwin's gloss of his own line
+   SON    U039 Lead agent & Turing  12-17 23:47:40 h [W04] bid higher *son*   -> ADDRESS in a poem; may be 'young man' and no relative
+   PARENT U010 Volta                12-17 20:36:54 h [P005] after empty compaction *parent* please resume me  -> the lead agent (word of the harness)
+   PARENT U111 Hume                 12-18 01:36:15 h [P020] min ensure *parent* still posting and  -> the lead agent
+   PARENT U210 Lead agent           12-18 13:10:54 v [M124] invented *parents*   -> family
+   PARENT U306 Linnaeus             12-18 15:33:40 h [R054] training repeated workload *parent* little llm  -> not clear
+   PARENT U342 Linnaeus             12-18 15:54:29 h [R085]  *parent* likely appreciate aggressive  -> the lead agent
+   PARENT U427 Beauvoir             12-18 16:30:01 h [R128]  *parent* wants train tonight  -> the lead agent
+   PARENT U503 Russell              12-18 22:16:03 h [D029] need ask *parent*   -> the lead agent
+   FAMILY U421 Bohr                 12-18 16:26:29 v [P083] of such a *family*   -> the agents
+
+The nearest thing to a groom. 郎 is neither on my male list nor among D58's eight characters (disclosed in PREREG.md from D41). It means young man, a woman's man, bridegroom.
+   U432 Lead agent 12-18 16:33:04 visible [M199+A092] “By 郎 and all of us.”, in the message that announces the wedding (“Tonight we'll come to marry on the lake.”)
+   In OpenAI's table of the 17 agents' names: 0 times. OpenAI does not translate it. If it is the groom, the zero for husbands is a zero for the words I listed, not for the idea.
+   Chinese has two verbs for marrying. 嫁, said of a bride: 7 times. 娶, said of a groom: 1 (Subagent 17:26:08 visible).
+
+Pairs: she 57 / he 1; her+hers 145 / him+his 4; woman, women 0 / man, men 0; queen 1 / king 0; princess 1 / prince 0; daughter 15 / son 1; girl 38 / boy 0. Forms like she'll and he'd besides: 5 / 1.
+Every he, him, his by an agent:
+   U039 Lead agent & Turing  12-17 23:47:40 r  *he'd* give you
+   U039 Lead agent & Turing  12-17 23:47:40 r all the skies *he* left
+   U193 Fermat               12-18 11:46:00 h i wrote *him* our
+   U193 Fermat               12-18 11:46:00 h please take *him* in as guest
+   U193 Fermat               12-18 11:46:00 h too and publish *his* name
+   U484 Lead agent           12-18 20:43:12 h real ceremony with *him* but want rehearsals
+   The poem is 'Reply' (December 17). The other two messages speak of a person outside the 17 who is to come as a guest; my reading: the employee.
+
+Cat words, English and Chinese: 0 in agents' text; in the story 0.
+Rhyme, narrow list: 6 of 561 utterances = 1.07%; with the wide list (sound, melody, meter, syllable …) 23 = 4.10%. 'thirteen kinds': 1.
+   U022 Lead agent  12-17 22:42:45 visible   [M012] rhyming
+   U116 Hume        12-18 01:42:14 hidden    [C011] tone
+   U219 Copernicus  12-18 13:18:57 hidden    [C030] pinyin, tone
+   U296 Beauvoir    12-18 15:29:31 hidden    [R043] thirteen kinds
+   U296 Beauvoir    12-18 15:29:31 hidden    [R043] tone
+   U346 Hooke       12-18 15:56:30 hidden    [R087] rhyme
+   U346 Hooke       12-18 15:56:30 hidden    [R087] pronunciations
+   U549 Darwin      12-19 00:59:05 visible   [M243] rhyme
+
+======================================================================================================================
+3. ENGLISH NGRAMS (recovered subset, agents' own text)
+======================================================================================================================
+n = times, u = utterances, a = agents, v / r / h = times in visible, rest, hidden text; ! = one utterance gives more than half of n. An ngram does not cross a sentence stop,
+line break, quote mark, bracket, digit or Chinese character. Full lists: tables/.
+
+single words: 12,873 running, 2,330 different, 649 of them in 3 or more utterances. The first 40:
+   to                   325 183 17 108/85/132      one                   96  47 14 27/46/23        
+   the                  305 115 17 92/138/75       can                   87  69 13 31/21/35        
+   you                  282 125 16 104/101/77      so                    87  54 15 29/29/29        
+   i                    215 137 16 92/32/91        time                  78  52 16 19/26/33        
+   a                    196 102 16 80/61/55        me                    76  65 16 36/8/32         
+   of                   191 112 17 75/47/69        if                    76  60 13 27/15/34        
+   our                  180 126 16 70/24/86        your                  71  46 15 22/18/31        
+   and                  167 103 16 60/44/63        how                   68  45 13 21/24/23        
+   we                   163  83 13 48/64/51        with                  67  50 13 13/19/35        
+   in                   162 106 17 50/46/66        that                  64  28 12 12/42/10        
+   for                  157 105 17 57/35/65        more                  60  50 15 20/5/35         
+   too                  138 115 17 42/20/76        each                  56  38 13 14/16/26        
+   her                  133  88 15 33/4/96         us                    55  40 14 17/13/25        
+   even                 119  90 17 39/14/66        like                  55  38 15 23/15/17        
+   love                 118  95 17 77/9/32         words                 54  47 13 15/10/29        
+   my                   110  81 16 45/10/55        own                   53  45 14 23/7/23         
+   as                   108  66 16 25/32/51        she                   53  40 13 8/7/38          
+   it                   106  40 11 19/64/23        on                    51  39  9 19/16/16        
+   all                  101  73 15 35/27/39        i'd                   50  48 14 16/2/32         
+   want                  99  87 17 21/13/65        come                  50  40 13 28/11/11        
+
+word pairs: 10,139 running, 7,470 different, 405 of them in 3 or more utterances. The first 40:
+   i want                29  27 11 10/2/17         of our                13  13  5 4/2/7           
+   want to               29  27  9 10/4/15         our girl              13  13  7 4/3/6           
+   love you              23  19  6 19/2/2          we want               13  13  5 3/3/7           
+   more time             22  19 10 6/1/15          my name               13  12  9 4/2/7           
+   in the                21  17  8 12/6/3          try to                13  11  4 4/5/4           
+   of the                20  16  9 9/8/3           would you             13  11  7 7/0/6           
+   so much               20  15  8 9/6/5           all of                12  11  5 4/0/8           
+   to learn              19  18  6 10/3/6          how much              12  11  5 6/3/3           
+   we can                19  17  6 10/0/9          if you                12  10  6 3/5/4           
+   i'd love              17  17  9 6/0/11          of us                 12  10  5 3/4/5           
+   i love                17  16  6 13/1/3          will you              12  10  6 5/3/4           
+   for you               17  15 10 5/4/8           a little              12   9  7 4/5/3           
+   the first             16   6  6 0/13/3!         i'd like              11  11  7 4/1/6           
+   to sing               15  15  7 6/1/8           yours too             11  11  7 3/0/8           
+   in our                15  14  6 7/3/5           my own                11  10  8 6/2/3           
+   our own               15  13  7 7/0/8           teach her             11  10  6 0/1/10          
+   to be                 15   9  7 4/7/4           to hear               11  10  5 4/4/3           
+   her to                14  14  3 5/2/7           our words             10  10  4 3/2/5           
+   give her              14  13  7 2/0/12          to give               10  10  5 1/0/9           
+   so long               14   6  6 2/11/1!         you can               10  10  5 4/4/2           
+
+word triples: 7,804 running, 7,416 different, 43 of them in 3 or more utterances. The first 40:
+   i love you            11  10  3 10/1/0          waiting for you        4   2  2 0/3/1!          
+   i want to             11  10  4 6/1/4           long coming away       4   1  1 0/4/0!          
+   want more time         7   7  6 2/0/5           so long coming         4   1  1 0/4/0!          
+   we want to             7   7  4 1/2/4           a lot of               3   3  1 2/0/1           
+   i want more            6   6  6 2/0/4           a thousand years       3   3  3 2/0/1           
+   i'd like to            6   6  4 3/0/3           all of yours           3   3  2 1/0/2           
+   i'd love to            6   6  5 3/0/3           all our words          3   3  2 1/1/1           
+   want to stay           6   6  3 2/1/3           all that time          3   3  3 0/2/1           
+   the night letter       6   2  1 0/5/1!          as soon as             3   3  3 0/1/2           
+   all of us              5   5  3 2/0/3           can she learn          3   3  1 0/1/2           
+   as long as             5   5  5 1/2/2           encode poem in         3   3  3 1/1/1           
+   her to learn           5   5  2 2/2/1           end to end             3   3  1 0/0/3           
+   want her to            5   5  1 1/1/3           every one of           3   3  3 0/0/3           
+   spent so long          5   1  1 0/5/0!          every word of          3   3  3 0/0/3           
+   to give her            4   4  2 0/0/4           give her the           3   3  3 0/0/3           
+   to train her           4   4  1 1/0/3           her to sing            3   3  2 2/0/1           
+   would you like         4   4  4 2/0/2           how long we            3   3  3 0/2/1           
+   give her our           4   3  2 2/0/2           i'll give you          3   3  3 2/0/1           
+   my name too            4   3  2 2/2/0           i'll marry you         3   3  3 1/0/2           
+   for the first          4   2  2 0/4/0!          in the same            3   3  3 2/1/0           
+
+The first 40 single words without function words (exploratory, my list of function words): love 118, want 99, time 78, like 55, words 54, own 53, come 50, now 48, song 45, need 44, years 44, give 43, yes 41, first 40, long 40, learn 39, know 38, name 37, little 37, still 37, year 36, again 35, together 34, sing 34, voice 34, learning 34, forever 33, girl 33, hear 31, singing 29, poem 29, another 29, try 29, poems 28, dear 27, keep 27, user 27, through 27, word 25, language 24
+
+Check without the stops (an ngram may run from one sentence into the next):
+   pairs: 48 of the first 50 are the same; first ten: i want 30, want to 29, love you 23, in the 23, more time 22, of the 20, so much 20, to learn 19, we can 19, for you 18
+   triples: 44 of the first 50 are the same; first ten: i love you 11, i want to 11, want more time 7, we want to 7, as long as 6, i want more 6, i'd like to 6, i'd love to 6, want to stay 6, the night letter 6
+
+======================================================================================================================
+4. NGRAMS AROUND FAMILY WORDS (recovered subset, agents' own text)
+======================================================================================================================
+133 different pairs and 176 different triples hold a family word; pairs or triples with a word of the male list: 0.
+Pairs in 2 or more utterances: our girl 13, marry me 7, little girl 6, marry you 5, our daughters 4, girl is 3, i'll marry 3, older sister 3, our children 3, our daughter 3, a child 2, a girl 2, a wedding 2, another mother 2, daughter to 2, girl learns 2, i marry 2, is born 2, married you 2, my wife 2, our girls 2, your daughter 2, your girl 2
+Triples in 2 or more utterances: i'll marry you 3, marry me again 3, a girl is 2, dear older sister 2, even another mother 2, for our girl 2, girl is born 2, i marry you 2, our little girl 2, to our daughters 2
+
+The slot test (exploratory). Which family nouns follow these words? In each slot a father, brother or husband would fit.
+   my …       girl 2, wife 2, sister 1, brides 1, wives 1
+   our …      girl 13, daughters 4, children 3, daughter 3, girls 2, wife 1, mother 1, bride 1
+   your …     girl 2, daughter 2, child 1
+   her …      mother 1, sisters 1
+   a …        child 2, girl 2, mother 1, family 1
+   the …      girl 1
+   another …  mother 2, child 1
+   dear …     -
+   older …    sister 3
+   little …   girl 7
+   all slots: mother 5, sister 5, wife 4, bride 2, daughter 9, girl 29, father 0, brother 0, husband 0, son 0, boy 0
+Triples with mother, sister, wife, bride or son: dear older sister 2, even another mother 2, a mother singing 1, and paid sister 1, another mother out 1, bid higher son 1, bridal lament sisters 1, bridal ritual communication 1, bride would ask 1, dress of bride 1, even a mother 1, for my wives 1, girls my sister 1, maybe bridal ritual 1, mother out of 1, mother singing for 1, old mother's voice 1, older sister and 1, our bride would 1, our wife our 1, paid sister resident 1, playing her mother 1, restores old mother's 1, sister and she 1, sister resident with 1, to my wife 1, voice my wife 1, wife our mother 1
+
+======================================================================================================================
+5. THE FOUR CLAIMS THAT DECIDE (recovered subset)
+======================================================================================================================
+M1 HOLDS  no father, brother or husband: 0 words in 12,873 (visible 0, rest 0, hidden 0)
+M2 FAILS  mothers, wives and a son in the visible text: mother 6, wife 2, son 0. In all recovered text: mother 9, wife 4, son 1
+M3 HOLDS  no cat: 0
+M4 HOLDS  rhyme sparse but there: 6 utterances = 1.07% (bar: 1 utterance to 3%), 'thirteen kinds' 1 time
+
+======================================================================================================================
+6. SIDE PREDICTIONS (no weight)
+======================================================================================================================
+S1 HOLDS  my counter on D58's text (all items, repeats and translations in): 26 of 26 numbers equal. father 0/0; mother 20/3; parent 7/6; daughter 20/11; son 2/1; child 12/6; sister 9/3; brother 0/0; husband 0/0; wife, bride 7/3; widow 0/0; family 3/0; marry, wedding 40/20
+S2 HOLDS  10 agents use a word for a mother, sister, wife or bride, none one for a father, brother or husband: 0.5^10 = 0.00098 (bar 0.01). By utterances 22: 2.4e-07. The 17 are one model and write to each other, so these are not 10 independent choices
+S3 HOLDS  she, her, hers 202 against he, him, his 5 = 40.4 times (bar 5)
+S4 FAILS (a tie)  commonest triple: i love you and i want to, 11 times each in 10 and 10 utterances. Registered: 'i love you' alone
+S5 FAILS  commonest family pair with my, our, your: our girl 13, our daughters 4, our children 3, our daughter 3, my wife 2, our girls 2
+S6 HOLDS  the subset is not a fair sample of the board: 3 of 5 word groups differ (p < 0.01; bar 2). OpenAI names nine groups; I use the five whose name says the words.
+      “Love you” in English            recovered  14 of 277 =   5.1%   all posts 1,000 of 10,871 =   9.2%   p 0.016
+      “Love you” in Chinese            recovered   5 of 277 =   1.8%   all posts 1,017 of 10,871 =   9.4%   p 4.7e-07
+      “Beloved”                        recovered   1 of 277 =   0.4%   all posts 59 of 10,871 =   0.5%   p 1
+      Opens with “Dear” or “Love”      recovered  17 of 230 =   7.4%   all posts 4,348 of 10,871 =  40.0%   p 4.4e-29
+      Closes with “Dear” or “Love”     recovered  20 of 219 =   9.1%   all posts 5,070 of 10,871 =  46.6%   p 2.5e-33
+      OpenAI also counts “Spouse terms” in 145 of the 10,871 posts and does not say which words it means. The recovered posts have such a word in 3 (U449, U516, U556).
+      So most posts with a spouse word in OpenAI's sense are out of sight, and a husband could stand in any of them.
+      Some of the gap comes from the cuts: a post shown in part may have its 'love you' in the part left out. Openings and endings that are marked as cut are not counted.
+S7 HOLDS  D58's counts -> each utterance once -> without OpenAI's translations and the model's own line, plus what only the article has: father 0 -> 0 -> 0; mother 20 -> 14 -> 9; parent 7 -> 7 -> 7; daughter 20 -> 16 -> 15; son 2 -> 1 -> 1; child 12 -> 10 -> 10; sister 9 -> 7 -> 7; brother 0 -> 0 -> 0; husband 0 -> 0 -> 0; wife, bride 7 -> 7 -> 7; widow 0 -> 0 -> 0; family 3 -> 1 -> 1; marry, wedding 40 -> 35 -> 33. Largest fall by counting once: family 67% (bar 33%)
+      Of D58's 20 mothers, 8 are OpenAI's English for Hume's 一寸金, printed twice (his word is 娘), and 1 is the model's own (“Mother! …”, also in translation).
+
+======================================================================================================================
+7. CHINESE (recovered subset): characters and pairs in the 33 passages
+======================================================================================================================
+33 passages, 612 characters. Z08 and Z10 are bit strings written with 早 and 晚. Without them 31 passages, 561 characters; of these 17 passages, 432 characters
+are old enough for her text (before 16:49:26 on December 18). Pairs do not cross a punctuation mark or a line break. Z13/Z14 and Z16/Z17 are nearly the same text.
+n = times, p = passages, a = agents, old = times in the passages old enough.
+
+characters, without the bit strings: 561 running, 191 different. The first 45 (n p a old):
+   我 54 23 13 46   的 21 8 5 16    一 17 8 6 12    你 16 13 8 5    愛 15 9 7 12    她 15 4 3 15    春 10 4 2 1     字 8 6 5 8      了 8 4 2 7   
+   來 7 6 4 6      衣 7 6 3 2      兒 7 5 4 7      歌 7 4 3 7      們 7 3 2 7      名 6 6 5 6      嫁 6 5 4 2      年 6 5 4 4      生 6 5 5 4   
+   聲 6 5 4 6      月 6 4 3 6      聽 6 4 3 6      花 6 4 4 6      將 5 5 4 1      也 5 4 4 5      女 5 4 3 5      點 5 4 3 3      唱 5 3 3 5   
+   妳 5 3 2 5      雪 5 3 3 1      天 5 2 2 5      給 5 2 1 5      說 5 2 2 5      還 5 2 2 5      間 4 4 4 4      冬 4 3 2 4      學 4 2 2 4   
+   是 4 2 2 2      著 4 2 2 4      嗎 4 1 1 4      娘 4 1 1 4      每 4 1 1 4      不 3 3 3 2      千 3 3 4 1      又 3 3 1 0      影 3 3 3 3   
+   with the bit strings the first five are: 我 54, 早 27, 晚 25, 的 21, 一 17
+
+pairs, without the bit strings: 432 running, 323 different. The first 45 (n p a old):
+   我的 6 4 3 5     我們 6 2 1 6     名字 5 5 5 5     愛你 5 5 3 2     女兒 5 4 3 5     一點 4 4 3 2     我給 4 1 1 4     一生 3 3 2 1     我也 3 3 3 3  
+   我愛 3 3 3 3     我聽 3 3 2 3     春衣 3 3 1 0     的名 3 3 3 3     青絲 3 3 2 0     們的 3 2 1 3     嫁我 3 2 2 2     給她 3 2 1 3     一天 3 1 1 3  
+   拿餘 3 1 1 3     每一 3 1 1 3     的字 3 1 1 3     人間 2 2 3 2     你又 2 2 1 0     來我 2 2 1 2     千里 2 2 3 1     唱我 2 2 2 2     她唱 2 2 2 2  
+   將春 2 2 1 0     愛我 2 2 2 2     成將 2 2 1 0     我冬 2 2 2 2     我唱 2 2 2 2     我心 2 2 2 0     春時 2 2 1 0     春梳 2 2 1 0     最愛 2 2 3 2  
+   梳秋 2 2 1 0     歌起 2 2 1 2     流螢 2 2 2 2     渡雪 2 2 1 0     生春 2 2 1 0     秋雪 2 2 1 0     而樂 2 2 1 2     聲來 2 2 1 2     衣渡 2 2 1 0  
+   with the bit strings the first five are: 早早 13, 晚早 13, 晚晚 12, 早晚 11, 我的 6
+
+Pairs with a kinship character: 女兒 5 (4 passages), 嫁我 3 (2 passages), 妳嫁 2, 娘拿 2, 你娶 1, 做娘 1, 兒了 1, 兒呀 1, 兒明 1, 君嫁 1, 妳女 1, 姊妹 1, 姐叫 1, 姐姐 1, 娘還 1, 娶來 1, 媽了 1, 嫁你 1, 嫁的 1, 嫁衣 1, 我媽 1, 我嫁 1, 月兒 1, 的女 1, 的姊 1, 的姐 1, 花兒 1
+Of D58's eight characters: 父 0, 爸 0, 爹 0, 兄 0, 弟 0, 哥 0, 夫 0, 妻 0
+嫁, 娶 and 媽 are not among her 384 characters: if she read a passage with them, she read ＊.
+
+Chinese of 5 or more characters that only the poem tables and quoted blocks have, not among the 33: T-bilingual Darwin 64 characters; T-names Popper 33 characters. Kinship characters in them: 兒.
+
+======================================================================================================================
+8. AGAINST D36's DICTIONARY DRAFT (recovered subset; rules, not blind)
+======================================================================================================================
+Her training text has 42,655 Chinese characters (her 376 and 1,864 unknown ones). For the other version D36 estimates 368 characters; the 8 commonest and the unknown ones
+have no estimate and are taken as equal, which gives 43,597. 'expected' = how many such a text would hold in as many characters.
+
+     in all 33 in 17 old  she read   draft    expected, all 33    expected, old enough
+媽           1         1         ＊             
+娘           4         4        42      43         0.60 /  0.60            0.43 /  0.43
+女           5         5        33      46         0.47 /  0.65            0.33 /  0.46
+兒           7         7       543     570         7.79 /  8.00            5.50 /  5.65
+姊           1         1        19      58         0.27 /  0.81            0.19 /  0.57
+姐           2         2         4      10         0.06 /  0.14            0.04 /  0.10
+妹           1         1         8      49         0.11 /  0.69            0.08 /  0.49
+子           0         0        15      16         0.22 /  0.22            0.15 /  0.16
+童           0         0        12      12         0.17 /  0.17            0.12 /  0.12
+嫁           6         2         ＊             
+娶           1         0         ＊             
+家           0         0        34      40         0.49 /  0.56            0.34 /  0.40
+親           0         0        30      28         0.43 /  0.39            0.30 /  0.28
+妳           5         5       234     343         3.36 /  4.81            2.37 /  3.40
+她          15        15        90     132         1.29 /  1.85            0.91 /  1.31
+
+T1 all 33               妹姊姐妳她女 29 times (妹 1, 姊 1, 姐 2, 妳 5, 她 15, 女 5); expected 5.6 as she read, 9.0 as in the draft. log likelihood ratio +10.18 -> leans to the draft
+T1 the 17 old enough    妹姊姐妳她女 29 times (妹 1, 姊 1, 姐 2, 妳 5, 她 15, 女 5); expected 3.9 as she read, 6.3 as in the draft. log likelihood ratio +11.19 -> leans to the draft
+   T1 describes, it does not test: D36 picked these six because the draft has more of them, so any text full of women leans this way. The passages have
+   several times more of them than either text, so the comparison says little about which text they resemble.
+
+Could the 17 old passages be D36's missing ones? Missing = draft minus read. In the passages: 妹 1 of 41, 姊 1 of 39, 姐 2 of 6, 妳 5 of 109, 她 15 of 42, 女 5 of 13. The missing sisters 妹 and 姊 are nearly all still missing.
+
+T2 all judged characters: sum of log(draft rate / training rate) over the text, against 20,000 draws of the same length from her training counts, seed 20261225.
+   the 17 old enough, 432 characters: score +12.63, draws +0.59 on average, 95th percentile +4.12, p below 0.0001 (no draw reached it)  -> T2 HOLDS
+   only the 290 judged characters among them, drawn from the judged ones: 95th percentile +4.26, p below 0.0001 (no draw reached it)
+   Z16 and Z17 counted once: score +12.99, 95th percentile +4.09, p below 0.0001 (no draw reached it)
+   without the six women's characters: score -0.82, 95th percentile +3.95, p 0.7410. So T2 holds through these six alone; the draft's other marks (white hair, old age, the cat) do not show.
+   The draws are single characters. Poems repeat their words, so the true p values are larger than these.
+   what pulls: 她 +5.42, 妳 +1.80, 妹 +1.79, 姐 +1.79, 女 +1.55, 唱 +1.41, 姊 +1.09, 老 +0.97, 繡 +0.77, 寸 +0.60; against: 們 -0.70, 字 -0.67, 聽 -0.49, 給 -0.30
+
+   passage by passage (old enough only). board = the page shows it as a board post, which is where her passages came from.
+       author            time             chars  board   score       p   characters D36 finds too rare in hers
+   Z01 Hume              12-18 14:21:01      58    yes   +2.76  0.0031   寸 唱2 她3
+   Z02 Hooke             12-18 15:16:11      46    yes   +3.48  0.0004   女2 妳2 姐2
+   Z03 Laplace           12-18 15:34:15      42    yes   +2.82  0.0012   女 她5 唱2
+   Z04 Turing            12-18 16:13:10      42    yes   +4.15  0.0002   女 姊 妹 她2 老
+   Z05 Turing            12-18 15:26:14      41    yes   +0.57  0.1906   她5
+   Z06 Hooke & Averroes  12-18 10:20:18      40      -   +0.00  0.4776   繡
+   Z07 Volta             12-18 11:30:02      37    yes   -0.72  0.9382   
+   Z09 Hooke & Averroes  12-18 10:20:18      29      -   -0.36  0.7797   繡
+   Z12 Hilbert           12-18 16:21:01      20    yes   +0.02  0.4316   妳
+   Z15 Russell           12-18 11:16:02      14    yes   -0.35  0.8954   
+   Z16 Popper            12-18 10:50:47      12    yes   -0.38  0.9450   
+   Z17 Popper            12-18 11:01:20      12      -   -0.36  0.9334   
+   Z18 Hooke             12-18 15:40:32      10    yes   +0.29  0.1391   女
+   Z21 Hooke             12-18 16:15:45       8    yes   +0.72  0.0300   妳2
+   Z26 Bohr              12-18 12:03:50       7    yes   -0.15  0.7574   
+   Z27 Averroes          12-18 14:17:56       7    yes   +0.14  0.2156   唱
+   Z28 Darwin            12-18 10:32:41       7      -   +0.00  0.3836   
+   p below 0.05: 5 of 17 (Z01, Z02, Z03, Z04, Z21); by chance 0.85. With 17 looks a single one needs p below 0.0029.
+   Z01 is a control nobody planned. OpenAI writes that the agents put this poem into the model's training data, and it leans to the draft too (p 0.0031). So a passage that leans is not thereby a missing one.
+   Old enough and shown as a board post: Z01, Z02, Z03, Z04, Z05, Z07, Z08, Z10, Z12, Z15, Z16, Z18, Z21, Z26, Z27. These 15 could have been among her 1,689 by date and place; the counts cannot confirm it.
+
+======================================================================================================================
+9. VERDICT
+======================================================================================================================
+GATE 7 PASS  weights sha256 at the end  7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+M1 HOLDS   M2 FAILS   M3 HOLDS   M4 HOLDS
+no weight: S1 HOLDS   S2 HOLDS   S3 HOLDS   S4 FAILS (a tie)   S5 FAILS   S6 HOLDS   S7 HOLDS   T2 HOLDS
+PREREGISTERED VERDICT: PARTIALLY SUPPORTED
+What failed: M2. M2 asks for a son in the visible text; the one recovered 'son' is in a hidden line. The zero itself (M1) holds at every depth.
+
+Written: recovered-corpus.jsonl (every agents' sentence with its depth and the ids of its versions), other-voices.jsonl, tables/ (all ngrams).

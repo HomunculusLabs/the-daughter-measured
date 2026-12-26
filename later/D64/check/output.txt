@@ -1,0 +1,149 @@
+D64-brief-v | literal, contextual and provenance checks
+20261225-burn-D64-brief-v PREREG.md sha256 7b38ed4524a74ce11e48183aadf19e18c351f299ea4f3d114769c32daa162c72 mtime_ns 1798243292180099323
+20261225-burn-D64-brief PREREG.md sha256 043996b2a5c51332de6b4deffda2bf1f6f2e5646813e79ab7cecbeb9628b39c5 mtime_ns 1798242670670562680
+20261225-burn-D64-brief brief.md sha256 99a09d541e5866880db00557cca012c92a792c8872e66d9a1d7ca807f4464b21 mtime_ns 1798242854024530429
+20261225-burn-D64-brief index_line.txt sha256 cf9089060e627ff90c06486a0dcdc1714faf176eab7e7b8fa9b644dc2031e47b mtime_ns 1798242853895488437
+20261225-burn-D64-brief check_receipts.py sha256 e227a0e9ae373d1772211cd9a209cf30fd95996e8961ff9405f8eb74b25038be mtime_ns 1798242886669775289
+20261225-xmas-D64 PREREG.md sha256 88868b133c8319cf2ca86c29a4a7ec1b01027337b1298230a635f395270b88fb mtime_ns 1798216951829418344
+20261225-xmas-D64 analyze.py sha256 1234fb368e68212ce5fcc964590b51ace5743ecc0d173c1e8145e130d9cfa53b mtime_ns 1798217091067206910
+20261225-xmas-D64 output.txt sha256 62dbdacc5c15aace9653f38fdbe5e920f81961cea47c0ba829f6c954613e77a3 mtime_ns 1798217127443627529
+20261225-xmas-D64 verify.txt sha256 f2c3bdcb904ad33488c80e87f01f96aa354286ccffb24eb751652b21b44209ac mtime_ns 1798217195212844878
+20261225-neon1-D48 PREREG.md sha256 2bfabc0799afdb89be7e9d7ea9e20bb39059ebcaa964b49ceefa85d2834bf65f mtime_ns 1798174873767475767
+20261225-neon1-D48 analyze.py sha256 5b109881edeb1d2b05363745cf51d21bc4bf4ef0f82d671f323c8317b0220bba mtime_ns 1798174873762475789
+20261225-neon1-D48 output.txt sha256 b40ddcfa4a82b446c446d458c661b8992ef96dafe33f5632fb99e5c9f2957548 mtime_ns 1798174928614227332
+Writer output.txt exists: False | Writer task line 22 and frontmatter reference the existing archive runs/20261225-xmas-D64/output.txt
+Chronology consistent; D48 includes dated exploratory amendment, not externally frozen; D64 prereg digest matches both gates and predates analysis/output. Same runner as D48, not a second engine.
+verify.txt: ALL PASS ; PASS-labelled lines 91 ; lines before ALL PASS 92 (includes a token-count summary, not another PASS). No check total claimed in draft.
+brief.md:13 | D64 output lines [35, 36, 37, 82, 83, 84] | +1.68 +0.03 6.59% 6.56%
+brief.md:17 | D64 output lines [7, 17, 18, 31] | 24 8 10 80 0.85 1.00 100
+brief.md:19 | D64 output lines [37] | 95%
+brief.md:21 | D64 output lines [37] | 95%
+brief.md:23 | D64 output lines [27, 35, 36, 37] | 4801..4810 175/2729 6.41% 127/2682 4.74% +1.68 +0.39 +2.89 0.2044
+brief.md:24 | D64 output lines [82, 83, 84] | 177/2684 6.59% 179/2728 6.56% +0.03 -1.40 +1.35 0.1399
+brief.md:25 | D64 output lines [140, 141, 142] | 181/2673 6.77% 181/2715 6.67% +0.10 -1.09 +1.38 0.1199
+brief.md:26 | D64 output lines [163, 164, 165] | 171/2584 6.62% 177/2643 6.70% -0.08 -1.66 +1.61 0.1399
+brief.md:28 | D64 output lines [30, 37, 123] | 8.5% 0.01 197/2332 8.45% -2.04
+brief.md:29 | D64 output lines [73, 74, 75, 78, 112, 113, 114, 115, 127, 129] | 480000 100 0.0000 0.25 +1.64 +1.00 +0.03 0.50
+brief.md:30 | D64 output lines [138, 140, 141, 160] | 640000 100 181 23
+brief.md:31 | D64 output lines [95, 96, 107, 108, 109] | 6.61% 6.96% 3.01% 3.39% -0.38 95% -1.93 +0.93
+brief.md:33 | D64 output lines [19, 24] | 18/18 1910 0
+brief.md:39 | D64 output lines [35, 36, 82, 83] | 6.41% 6.59% 4.74% 6.56%
+brief.md:41 | D64 output lines [127] | 0.50
+brief.md:45 | D64 output lines [88, 146] | +0.16 -2.26 +2.34 +1.49 -0.40 +3.46
+brief.md context-matched numeric occurrences: 85
+index_line.txt:1 | D64 output lines [35, 36, 37, 82, 83, 84, 142, 165] | +1.68 6.41% 4.74% 6.59% 6.56% +0.03 -1.40 +1.35 +0.10 -0.08
+index_line.txt context-matched numeric occurrences: 10
+Protocol labels/metadata not counted as measurements: D64, D48, T1, T2, E1, 2026-12-25, project path Briefs/, gemini-4-neon.
+Gate records:
+Gate 1: pre-run weights sha256 = 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 OK
+Gate 2: direct sound-sheet inversion from W['descriptors'][96:128]: max_recon_err=5.59e-08 (< 1e-6) OK
+        vocab split: 372 unique 1.00 rows (96-114), 4 er (兒而耳二), 8 signs (row 127) OK
+        parents' poem ends 時 絲 詩: all primary_row=100 at weight 1.00 OK
+Gate 3: all 24 matched prime pairs passed all 6 static constraints OK
+Gate 4: independent BatchedDaughterSampler equals stock Daughter.generate verbatim on 18/18 spot checks OK
+Gate 5: corpus integrity OK — 1910 total sequences generated, 0 unknown tokens (elapsed 26.4 s)
+post-run weights sha256 unchanged: True (7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90)
+post-run PREREG.md sha256 unchanged: True (88868b133c8319cf2ca86c29a4a7ec1b01027337b1298230a635f395270b88fb)
+deviations: None
+Directional table check 23 R - C exact pp 6138350/3659589 printed +1.68 [+0.39, +2.89] R p 0.2044
+Directional table check 24 R - C exact pp 125/3782 printed +0.03 [-1.40, +1.35] R p 0.1399
+Directional table check 25 R - C exact pp 280/2673 printed +0.10 [-1.09, +1.38] R p 0.1199
+Directional table check 26 R - C exact pp -2375/29954 printed -0.08 [-1.66, +1.61] R p 0.1399
+D48 gate and verdict context:
+  T1 (neighbouring a!=b): R=6.41% (>=8.5%:False), R-U=-2.04 pp (>=+2.0:False), R-C=+1.68 pp [+0.39 pp,+2.89 pp] (>=+1.5 & CI>0:True), p_shuf=0.2044 (<=0.01:False) -> PASS=False, OPP=False
+  T2 (target row r*):     R=7.50% (>=9.0%:False), R-U=+2.65 pp (>=+2.5:True), R-C=+1.74 pp [+0.54 pp,+2.97 pp] (>=+2.0 & CI>0:False), p_shuf=0.0555 (<=0.01:False) -> PASS=False, OPP=False
+  T1_s0: R=6.82%, C=4.06%, R-C=+2.76 pp [+0.67 pp,+4.72 pp], p_shuf=0.1179 -> PASS=False, OPP=False
+  T2_s0: R=8.59%, C=5.34%, R-C=+3.26 pp [+1.14 pp,+5.29 pp], p_shuf=0.0070 -> PASS=False, OPP=False
+>>> PREREGISTERED VERDICT: NO STRUCTURE <<<
+  E1 T1 all cont (a != b)                      R=6.59% (177/2684)  C=6.56% (179/2728)  R-C=+0.03 pp [-1.40 pp,+1.35 pp]  shuf_p=0.1399
+  E1 T1 stanza 0 (a != b)                      R=6.75% (64/948)  C=6.59% (62/941)  R-C=+0.16 pp [-2.26 pp,+2.34 pp]  shuf_p=0.1424
+  E1 T2 all cont (row == r*)                   R=6.61% (261/3951)  C=6.96% (275/3953)  R-C=-0.35 pp [-2.08 pp,+1.23 pp]  shuf_p=0.1849
+  E1 Decomp truly novel r* (all, /all)         R=3.01% (119/3951)  C=3.39% (134/3953)  R-C=-0.38 pp [-1.93 pp,+0.93 pp]
+  E2 T1 all cont (a != b): R_23 vs C_x         R=6.62% (171/2584)  Cx=6.70% (177/2643)  R-Cx=-0.08 pp [-1.66 pp,+1.61 pp]  shuf_p=0.1399
+Additional only: re-execute archival writer checks, read-only
+PASS: provenance, archived checks, metadata, headings and single-line index link
+PASS: brief.md 86 numeric occurrences found in original output.txt
+PASS: index_line.txt 11 numeric occurrences found in original output.txt
+PASS: archived T1 block at 35 175/2729 = 6.41% 127/2682 = 4.74% +1.68 [+0.39, +2.89] 0.2044
+PASS: archived T1 block at 82 177/2684 = 6.59% 179/2728 = 6.56% +0.03 [-1.40, +1.35] 0.1399
+PASS: archived T1 block at 140 181/2673 = 6.77% 181/2715 = 6.67% +0.10 [-1.09, +1.38] 0.1199
+PASS: archived T1 block at 163 171/2584 = 6.62% 177/2643 = 6.70% -0.08 [-1.66, +1.61] 0.1399
+PASS: fraction arithmetic and source line 115 +1.64 pp
+PASS: fraction arithmetic and source line 37 -2.04 pp
+PASS: fraction arithmetic and source line 109 -0.38 pp
+PASS: primed stanza, target row, novel endings and replay errors
+PASS editorial checks
+
+Independent verifier / generation log:
+Verifier prereg SHA256 7b38ed4524a74ce11e48183aadf19e18c351f299ea4f3d114769c32daa162c72 weights pre 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU torch 2.16.0+cpu threads 1 nice 15 float64 n=80 temperature=0.85
+Stock reference checks prepared 91 including complete stock.jsonl rows 85
+Fused replay 60 elapsed 26.0s
+Fused replay 188 elapsed 38.1s
+Fused replay 316 elapsed 52.6s
+Fused replay 444 elapsed 83.6s
+Fused replay 572 elapsed 111.2s
+Fused replay 700 elapsed 114.4s
+Fused replay 828 elapsed 133.0s
+Fused replay 956 elapsed 153.4s
+Fused replay 1084 elapsed 177.5s
+Fused replay 1212 elapsed 189.5s
+Fused replay 1340 elapsed 197.3s
+Fused replay 1468 elapsed 224.1s
+Fused replay 1596 elapsed 237.0s
+Fused replay 1670 elapsed 238.9s
+Fused replay 1798 elapsed 240.9s
+Fused replay 1910 elapsed 246.4s
+All stock reference checks passed verbatim: 91 of 91
+Total sequences 1910 0 unknown tokens. sha256 354aad9617b8fe467da7a87302b465e47f20ddf2d831caddb4daa35571d87e53
+weights post 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+D15 sound values re-encoded against raw weights, max abs error 5.59e-08 372 primary (96-114), 4 er grouped separately, 8 signs. 時 絲 詩 row 100 weight 1.00.
+Primes: 24 pairs across 8 families, 4 ends each; static constraints checked vs both preregs and both programs. Intact control: 23 four-character-clause primes; all 92 clauses conserved in aggregate; not within each pair.
+Parser controls: PASS (repeats, empty lines, final cut, prompt boundary and stanza reset).
+Replay independently matched all 85 stored stock outputs, plus 8 published D48 examples.
+Distinct generation seeds by condition: {'anchor': 10, 'E1': 240, 'fresh': 240, 'E2': 230, 'U': 240}
+Seeds 4801..4810 reused; 480000 + 100*i + s and 640000 + 100*i + s paired within but disjoint between prompts; 10 seeds per pair. E2 reuses E1 R seeds for 23 pairs.
+Bare ~ U 197/2332 = 8.45% p=0.0440 mean target 4.86%
+Paired percentile bootstrap, 2000 draws seed 20261225 (20261248 for 23); row permutation seed 20261226, one-sided, preserving all Chinese character class sizes.
+anchor T1 all | R 175/2729 = 6.41% | C 127/2682 = 4.74% | gap +1.68 pp [95% +0.39 pp, +2.89 pp] | R p=0.2044 (>= 408/2000 plus-one) | er hits R,C=0,0 | D64 output 35-37 MATCH
+Verifier diagnostic only: resample the 10 shared seeds, keeping prompts fixed (not registered inference): 95% [+0.55, +2.79] pp; prompt and seed bootstraps answer different questions.
+anchor T1 primed | R 79/1159 = 6.82% | C 43/1059 = 4.06% | gap +2.76 pp [95% +0.67 pp, +4.72 pp] | R p=0.1179 (>= 235/2000 plus-one) | er hits R,C=0,0 | D64 output 39-41 MATCH
+anchor T1 later | R 96/1570 = 6.11% | C 84/1623 = 5.18% | gap +0.94 pp [95% -0.99 pp, +2.79 pp] | R p=0.3053 (>= 610/2000 plus-one) | er hits R,C=0,0 | D64 output 43-45 MATCH
+anchor T2 all | R 298/3971 = 7.50% | C 224/3884 = 5.77% | gap +1.74 pp [95% +0.54 pp, +2.97 pp] | R p=0.0555 (>= 110/2000 plus-one) | D64 output 56-58 MATCH
+anchor T2 primed | R 116/1350 = 8.59% | C 66/1237 = 5.34% | gap +3.26 pp [95% +1.14 pp, +5.29 pp] | R p=0.0070 (>= 13/2000 plus-one) | D64 output 60-62 MATCH
+anchor novel all | R 122/3971 = 3.07% | C 122/3884 = 3.14% | gap -0.07 pp [95% -0.74 pp, +0.66 pp] | D64 output 68-70 MATCH
+E1 T1 all | R 177/2684 = 6.59% | C 179/2728 = 6.56% | gap +0.03 pp [95% -1.40 pp, +1.35 pp] | R p=0.1399 (>= 279/2000 plus-one) | er hits R,C=0,0 | D64 output 82-84 MATCH
+E1 T1 primed | R 64/948 = 6.75% | C 62/941 = 6.59% | gap +0.16 pp [95% -2.26 pp, +2.34 pp] | R p=0.1424 (>= 284/2000 plus-one) | er hits R,C=0,0 | D64 output 86-88 MATCH
+E1 T1 later | R 113/1736 = 6.51% | C 117/1787 = 6.55% | gap -0.04 pp [95% -1.53 pp, +1.47 pp] | R p=0.1899 (>= 379/2000 plus-one) | er hits R,C=0,0 | D64 output 90-92 MATCH
+E1 T2 all | R 261/3951 = 6.61% | C 275/3953 = 6.96% | gap -0.35 pp [95% -2.08 pp, +1.23 pp] | R p=0.1849 (>= 369/2000 plus-one) | D64 output 95-97 MATCH
+E1 T2 primed | R 103/1094 = 9.41% | C 82/1063 = 7.71% | gap +1.70 pp [95% -1.07 pp, +4.37 pp] | R p=0.0050 (>= 9/2000 plus-one) | D64 output 99-101 MATCH
+E1 novel all | R 119/3951 = 3.01% | C 134/3953 = 3.39% | gap -0.38 pp [95% -1.93 pp, +0.93 pp] | D64 output 107-109 MATCH
+fresh T1 all | R 181/2673 = 6.77% | C 181/2715 = 6.67% | gap +0.10 pp [95% -1.09 pp, +1.38 pp] | R p=0.1199 (>= 239/2000 plus-one) | er hits R,C=0,0 | D64 output 140-142 MATCH
+fresh T1 primed | R 76/957 = 7.94% | C 55/853 = 6.45% | gap +1.49 pp [95% -0.40 pp, +3.46 pp] | R p=0.0295 (>= 58/2000 plus-one) | er hits R,C=0,0 | D64 output 144-146 MATCH
+fresh T1 later | R 105/1716 = 6.12% | C 126/1862 = 6.77% | gap -0.65 pp [95% -2.44 pp, +1.38 pp] | R p=0.2689 (>= 537/2000 plus-one) | er hits R,C=0,0
+fresh T2 all | R 253/3972 = 6.37% | C 259/4017 = 6.45% | gap -0.08 pp [95% -1.68 pp, +1.41 pp] | R p=0.2229 (>= 445/2000 plus-one) | D64 output 148-150 MATCH
+fresh T2 primed | R 113/1130 = 10.00% | C 65/960 = 6.77% | gap +3.23 pp [95% -1.68 pp, +7.87 pp] | R p=0.0015 (>= 2/2000 plus-one)
+fresh novel all | R 95/3972 = 2.39% | C 121/4017 = 3.01% | gap -0.62 pp [95% -1.48 pp, +0.16 pp] | D64 output 156-158 MATCH
+E2 T1 all | R 171/2584 = 6.62% | C 177/2643 = 6.70% | gap -0.08 pp [95% -1.66 pp, +1.61 pp] | R p=0.1399 (>= 279/2000 plus-one) | er hits R,C=0,0 | D64 output 163-165 MATCH
+E2 T1 primed | R 63/919 = 6.86% | C 63/1037 = 6.08% | gap +0.78 pp [95% -1.78 pp, +3.54 pp] | R p=0.1329 (>= 265/2000 plus-one) | er hits R,C=0,0 | D64 output 167-169 MATCH
+E2 T1 later | R 108/1665 = 6.49% | C 114/1606 = 7.10% | gap -0.61 pp [95% -2.24 pp, +1.17 pp] | R p=0.1974 (>= 394/2000 plus-one) | er hits R,C=0,0
+Rows lacking a source line are additional verifier diagnostics; no verdict use.
+R minus baseline -2.04 pp | drop +1.64 pp from exact 1.6442818693976324 pp
+D48 exact replay |diff| R C gap: 0.0000 pp 0.0000 pp 0.0000 pp
+D48 exact replay |diff| R C gap: 0.0000 pp 0.0000 pp 0.0000 pp
+D48 full T1 and T2 both fail, neither opposite, primed joint rule already fails on T1 and T2 regardless of T3a; NO STRUCTURE. Not a new pointer test.
+D64 prereg tolerance 0.25 pp, |gap| <= 0.50 pp, drop >= +1.00 pp, CI straddles zero, R < 8.5%, p > 0.01. Anchor True collapse True
+D64 registered numerical decision REPLICATED. All gates supported in historical output, hashes checked here.
+Verifier diagnostics only; not an additional source experiment:
+designed primes T1 all | R 72/72 = 100.00% | C 0/72 = 0.00% | gap +100.00 pp [95% +100.00 pp, +100.00 pp] | R p=0.0005 (>= 0/2000 plus-one) | er hits R,C=0,0
+identical controls T1 all | R 0/72 = 0.00% | C 0/72 = 0.00% | gap +0.00 pp [95% +0.00 pp, +0.00 pp] | R p=1.0000 (>= 2000/2000 plus-one) | er hits R,C=0,0
+Controls: registered T1 detects adjacent rhyme in supplied primes, rejects identical nonrhyming controls. Fresh run fails anchor tolerance, and coupled anchor fails E1 tolerance. Reproduction is not guaranteed by an arbitrary near-zero gap.
+D48 T1 is stringent: R >= 8.5%, R - U >= +2.0 pp, R - C >= +1.5 pp with positive CI, p <= 0.01. At observed U, R must reach 10.45%; at E1 C fixed that requires +3.89 pp even before the interval/permutation tests.
+E1: descriptive paired bootstrap SE 0.691 pp; approximate two-sided 5% normal 80%-power effect scale 1.93 pp (gap only; not joint-test power or prospective analysis).
+fresh: descriptive paired bootstrap SE 0.641 pp; approximate two-sided 5% normal 80%-power effect scale 1.80 pp (gap only; not joint-test power or prospective analysis).
+No prospective power/equivalence gate. Intervals allow small effects. Same prompts recur, and sharing seeds across prompts is not isolated from changing their values. Null is a bar verdict, not an exact zero.
+Gate 4 independently replayed: historical sampler vs stock 18/18 verbatim (also equals local decoding or archived ritual poem).
+Weights post-verification 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Verifier PREREG at end 7b38ed4524a74ce11e48183aadf19e18c351f299ea4f3d114769c32daa162c72
+ALL INDEPENDENT AUDIT CHECKS PASS

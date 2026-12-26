@@ -1,0 +1,257 @@
+[0.00s] D86 small numbers | daughter-eim1 EIM-1 | 20261225-burn-D86 | 2026-12-25T19:36:33.344556-05:00
+PREREG.md sha256=7af7740dcdbfecdb5a5a049b4318c23556d3bd9ad184943737fab7aafcd5f05a registered prefix sha256=a4e33f671cf31efbc3abab1c314c0a379298d60a82c204458a325e65a4611448
+GATE PASS preregistration preserved
+GATE PASS weights sha256 at start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+analyze.py sha256=465f0b2d24e45485797e59dbe700513ff585acc802f2e6e91326d9f6a01fde2e
+daughter.py sha256=f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+config.json sha256=36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+torch 2.16.0+cpu device cpu threads 1 nice 15
+GATE PASS CPU one thread, IDs and period
+original on-disk dtypes: {'torch.float32': 31}
+starter=~ steps=80 adjacent_pairs=79 T=0.85 unknown_mask=1 free_n=4096 per_arm_chars=327680 stock_prefix_poems=2048 stock_steps=163840 diagnostic_n=256 seeds=86000000..86004095
+methods D70 double exponential races, incremental KV like D47. F32=float32 F16=float16 T8=int8 per tensor G8=int8 per row-block of 32 H8=G8 + float32 bias T4=simulated int4 per tensor. 127 or 7; float32 scales; float32 compute except stock and STORAGE64.
+bootstrap reps=2000 seeds A=860001 B=860002 95% pointwise CIs. TV<=0.010 (1%) and KL<=0.020 nats per poem (population Pinsker <=0.10 at margin). Free margins: 0.015 0.10 0.20 0.015.
+GATE PASS bias rows exactly identical; lossless deduplication possible
+stock reader=float64 file_tensors=31 scalars=638976 bias_shape=[128, 384]
+GATE PASS clearing strict future entries at float64: 3 full 128-step windows; max abs diff=0
+GATE PASS position.0 future sentinel=-100000 count=8128 live_count=8256 max_abs_live=12.1104679 T8_scale=787.40155
+GATE PASS position.1 future sentinel=-100000 count=8128 live_count=8256 max_abs_live=3.39093113 T8_scale=787.40155
+GATE PASS position.2 future sentinel=-100000 count=8128 live_count=8256 max_abs_live=1.47988415 T8_scale=787.40155
+Deviation 2026-12-25: initial F16 range gate stopped before generation; -inf only in future entries; all error norms below on live cells. Secondary suffix m clears only strict future position entries before scale estimation; explicit causal mask retained.
+PACK F32 formats={'torch.float32': 31} data_bytes=2555904 scale_bytes=0 dense_bytes=2555904 one_bias_row_bytes=1536 dedup_bytes=2360832 changed_live=0/614592 rms_error=0 max_error=0 bias_max=0
+MASK F32 future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=0/24514 erased_percent=0.00000%
+PACK F16 formats={'torch.float16': 31} data_bytes=1277952 scale_bytes=0 dense_bytes=1277952 one_bias_row_bytes=768 dedup_bytes=1180416 changed_live=614281/614592 rms_error=0.0002587492146 max_error=0.00389289856 bias_max=0.0009348392487
+MASK F16 future_negative_infinities=24384 nonzero_live_position_cells_rounded_to_zero=0/24514 erased_percent=0.00000%
+PACK T8 formats={'int8': 31} data_bytes=638976 scale_bytes=124 dense_bytes=639100 one_bias_row_bytes=388 dedup_bytes=590332 changed_live=614052/614592 rms_error=1.06369456 max_error=12.11046791 bias_max=0.01959204674
+MASK T8 future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=24514/24514 erased_percent=100.00000%
+PACK G8 formats={'int8': 31} data_bytes=638976 scale_bytes=79872 dense_bytes=718848 one_bias_row_bytes=432 dedup_bytes=663984 changed_live=580187/614592 rms_error=0.3221087016 max_error=8.502993584 bias_max=0.01741218567
+MASK G8 future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=5712/24514 erased_percent=23.30097%
+PACK H8 formats={'int8': 30, 'torch.float32': 1} data_bytes=786432 scale_bytes=73728 dense_bytes=860160 one_bias_row_bytes=1536 dedup_bytes=665088 changed_live=532699/614592 rms_error=0.3221016879 max_error=8.502993584 bias_max=0
+MASK H8 future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=5712/24514 erased_percent=23.30097%
+PACK T4 formats={'int4_sim': 31} data_bytes=319488 scale_bytes=124 dense_bytes=319612 one_bias_row_bytes=196 dedup_bytes=295228 changed_live=614060/614592 rms_error=1.065350544 max_error=12.11046791 bias_max=0.3565032482
+MASK T4 future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=24514/24514 erased_percent=100.00000%
+PACK T8m formats={'int8': 31} data_bytes=638976 scale_bytes=124 dense_bytes=639100 one_bias_row_bytes=388 dedup_bytes=590332 changed_live=614049/614592 rms_error=0.004798700195 max_error=0.04696369171 bias_max=0.01959204674
+MASK T8m future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=0/24514 erased_percent=0.00000%
+PACK G8m formats={'int8': 31} data_bytes=638976 scale_bytes=79872 dense_bytes=718848 one_bias_row_bytes=432 dedup_bytes=663984 changed_live=579811/614592 rms_error=0.003427354012 max_error=0.04750919342 bias_max=0.01741218567
+MASK G8m future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=0/24514 erased_percent=0.00000%
+PACK H8m formats={'int8': 30, 'torch.float32': 1} data_bytes=786432 scale_bytes=73728 dense_bytes=860160 one_bias_row_bytes=1536 dedup_bytes=665088 changed_live=532323/614592 rms_error=0.002688584612 max_error=0.04750919342 bias_max=0
+MASK H8m future_negative_infinities=0 nonzero_live_position_cells_rounded_to_zero=0/24514 erased_percent=0.00000%
+SIZE F32 fraction_dense_vs_F32=1.000000 fraction_dedup_vs_F32=1.000000
+SIZE F16 fraction_dense_vs_F32=0.500000 fraction_dedup_vs_F32=0.500000
+SIZE T8 fraction_dense_vs_F32=0.250049 fraction_dedup_vs_F32=0.250053
+SIZE G8 fraction_dense_vs_F32=0.281250 fraction_dedup_vs_F32=0.281250
+SIZE H8 fraction_dense_vs_F32=0.336538 fraction_dedup_vs_F32=0.281718
+SIZE T4 fraction_dense_vs_F32=0.125049 fraction_dedup_vs_F32=0.125053
+SIZE T8m fraction_dense_vs_F32=0.250049 fraction_dedup_vs_F32=0.250053
+SIZE G8m fraction_dense_vs_F32=0.281250 fraction_dedup_vs_F32=0.281250
+SIZE H8m fraction_dense_vs_F32=0.336538 fraction_dedup_vs_F32=0.281718
+H8_minus_G8_dedup_bytes=1104
+GATE PASS T8m changes position tensors only; same payload
+GATE PASS G8m changes position tensors only; same payload
+GATE PASS H8m changes position tensors only; same payload
+GATE PASS finite usable weights, int codes in range, half-step bound, same full tensors except stored bias in H8 vs G8
+[4.60s] free generation; validating first batch against daughter.py
+GATE PASS stock first_batch=64 positions=5120 forward_max_abs_logP=8.8817842e-15 direct_race_mismatches=0
+GATE PASS stock generate() exact poems 8/8 double races
+GATE PASS F32 first_batch=64 positions=5120 forward_max_abs_logP=5.7220459e-06 direct_race_mismatches=0
+GATE PASS F16 first_batch=64 positions=5120 forward_max_abs_logP=4.76837158e-06 direct_race_mismatches=0
+GATE PASS T8 first_batch=64 positions=5120 forward_max_abs_logP=5.7220459e-06 direct_race_mismatches=0
+GATE PASS G8 first_batch=64 positions=5120 forward_max_abs_logP=5.24520874e-06 direct_race_mismatches=0
+GATE PASS H8 first_batch=64 positions=5120 forward_max_abs_logP=5.48362732e-06 direct_race_mismatches=0
+GATE PASS T4 first_batch=64 positions=5120 forward_max_abs_logP=5.36441803e-06 direct_race_mismatches=0
+GATE PASS T8m first_batch=64 positions=5120 forward_max_abs_logP=4.529953e-06 direct_race_mismatches=0
+GATE PASS G8m first_batch=64 positions=5120 forward_max_abs_logP=4.76837158e-06 direct_race_mismatches=0
+GATE PASS H8m first_batch=64 positions=5120 forward_max_abs_logP=4.76837158e-06 direct_race_mismatches=0
+[383.09s] wrote 1024 / 4096 per arm
+[638.23s] wrote 2048 / 4096 per arm
+[923.48s] wrote 3072 / 4096 per arm
+[1523.17s] wrote 4096 / 4096 per arm
+GATE PASS stock no generated ＊; page SHA256=355fd27a2bc426f4fe6a3146d425bf1ac9c7bb45369ba4f29fd66d8aaefd98a1
+GATE PASS F32 no generated ＊; page SHA256=355fd27a2bc426f4fe6a3146d425bf1ac9c7bb45369ba4f29fd66d8aaefd98a1
+GATE PASS F16 no generated ＊; page SHA256=f68550b277ab4b6dedb656cd7eff041e303d33a27ff959ae162d78c6d07c2bb6
+GATE PASS T8 no generated ＊; page SHA256=7abc2a8a5497c4efdc13a7fb03adc978cdee3cb69fa87dfd2c2eb54dc38179ab
+GATE PASS G8 no generated ＊; page SHA256=bfe435b21cd9490c8c6d64ef24389726a42d3c1b19fc9c71698213d1f8acf83e
+GATE PASS H8 no generated ＊; page SHA256=8ba2250c3d0e1caa046ffb762c4c9adbaa0e1bece46e2cad46522d366f47f807
+GATE PASS T4 no generated ＊; page SHA256=81accdcb018f7eefea1f056d62582008df0a07c0870b9bcfbe40b1d1456ea4f0
+GATE PASS T8m no generated ＊; page SHA256=cd2adea1477f8c986dc93b86a2b36936ac18d0ee428302599068ced57934342e
+GATE PASS G8m no generated ＊; page SHA256=2e89c932737aa6da9c3b4a4e26143f76c8c1e7d52e2404510a7b52a9a1d68db5
+GATE PASS H8m no generated ＊; page SHA256=f9fb921ade173518e858ff387215a1d46cf26c252cd7280225132beae7998ec7
+REPLAY stock exact=4096/4096 pct=100.0000% same_first_20=4096/4096 mean_common_prefix=80.0000 aligned_character_match=1.000000
+HABITS stock distinct=0.68136867 愛你=1.46997070 marks=3.70483398 closure=0.23776631 closed=13459/56606
+REPLAY F32 exact=4096/4096 pct=100.0000% same_first_20=4096/4096 mean_common_prefix=80.0000 aligned_character_match=1.000000
+HABITS F32 distinct=0.68136867 愛你=1.46997070 marks=3.70483398 closure=0.23776631 closed=13459/56606
+REPLAY F16 exact=4033/4096 pct=98.4619% same_first_20=4074/4096 mean_common_prefix=79.3184 aligned_character_match=0.994611
+HABITS F16 distinct=0.68113380 愛你=1.47094727 marks=3.69824219 closure=0.23744567 closed=13438/56594
+REPLAY T8 exact=0/4096 pct=0.0000% same_first_20=11/4096 mean_common_prefix=4.2268 aligned_character_match=0.274551
+HABITS T8 distinct=0.61175151 愛你=0.91552734 marks=2.38940430 closure=0.16903672 closed=7679/45428
+REPLAY G8 exact=1/4096 pct=0.0244% same_first_20=11/4096 mean_common_prefix=4.3086 aligned_character_match=0.293451
+HABITS G8 distinct=0.67078100 愛你=1.14721680 marks=2.47509766 closure=0.18252956 closed=8444/46261
+REPLAY H8 exact=1/4096 pct=0.0244% same_first_20=12/4096 mean_common_prefix=4.3020 aligned_character_match=0.293494
+HABITS H8 distinct=0.66989097 愛你=1.15966797 marks=2.44580078 closure=0.18033107 closed=8301/46032
+REPLAY T4 exact=0/4096 pct=0.0000% same_first_20=7/4096 mean_common_prefix=2.8613 aligned_character_match=0.254312
+HABITS T4 distinct=0.53867002 愛你=0.54003906 marks=3.05566406 closure=0.15488746 closed=10618/68553
+REPLAY T8m exact=1553/4096 pct=37.9150% same_first_20=3153/4096 mean_common_prefix=49.9336 aligned_character_match=0.776611
+HABITS T8m distinct=0.68277171 愛你=1.46020508 marks=3.65185547 closure=0.23640548 closed=13251/56052
+REPLAY G8m exact=2748/4096 pct=67.0898% same_first_20=3615/4096 mean_common_prefix=64.5752 aligned_character_match=0.888263
+HABITS G8m distinct=0.68059298 愛你=1.46142578 marks=3.72998047 closure=0.23867304 closed=13533/56701
+REPLAY H8m exact=2888/4096 pct=70.5078% same_first_20=3662/4096 mean_common_prefix=66.2190 aligned_character_match=0.900421
+HABITS H8m distinct=0.67957007 愛你=1.48974609 marks=3.68481445 closure=0.23623424 closed=13377/56626
+[1523.44s] A. shared stock prefixes: unmodified forward and copy cache
+GATE PASS self distance maxTV=0 maxKL=0
+FIXED stock end_steps=28446 P(~|。)=0.238793984 love_steps=4500 P(你|愛)=0.687208335
+FIXED F32 end_steps=28446 P(~|。)=0.238794000 love_steps=4500 P(你|愛)=0.687208304
+TAIL F32 p99_TV=5.938055982e-07 max_TV=1.948190154e-06 top_flips=0/163840 top_agreement=100.00000% mean_copy_delta=+1.583468137e-08 mean_abs_copy_delta=7.111964651e-08 KL_nats_per_step=1.576746765e-13
+FIXED F16 end_steps=28446 P(~|。)=0.238774277 love_steps=4500 P(你|愛)=0.687140606
+TAIL F16 p99_TV=0.0003642973867 max_TV=0.0006282912011 top_flips=28/163840 top_agreement=99.98291% mean_copy_delta=-1.425978112e-05 mean_abs_copy_delta=3.310667875e-05 KL_nats_per_step=9.082226988e-08
+FIXED T8 end_steps=28446 P(~|。)=0.197477649 love_steps=4500 P(你|愛)=0.713752282
+TAIL T8 p99_TV=0.8145489335 max_TV=0.9714494094 top_flips=52438/163840 top_agreement=67.99438% mean_copy_delta=+0.09509525083 mean_abs_copy_delta=0.1212487812 KL_nats_per_step=0.3272872167
+FIXED G8 end_steps=28446 P(~|。)=0.205731099 love_steps=4500 P(你|愛)=0.705982767
+TAIL G8 p99_TV=0.7801981289 max_TV=0.9711695769 top_flips=44738/163840 top_agreement=72.69409% mean_copy_delta=+0.02662144346 mean_abs_copy_delta=0.07330712759 KL_nats_per_step=0.2420090971
+FIXED H8 end_steps=28446 P(~|。)=0.204337915 love_steps=4500 P(你|愛)=0.707378150
+TAIL H8 p99_TV=0.7800380874 max_TV=0.9711825114 top_flips=44742/163840 top_agreement=72.69165% mean_copy_delta=+0.02660301199 mean_abs_copy_delta=0.07331956694 KL_nats_per_step=0.2418838107
+FIXED T4 end_steps=28446 P(~|。)=0.196060070 love_steps=4500 P(你|愛)=0.595563264
+TAIL T4 p99_TV=0.7713368768 max_TV=0.972420695 top_flips=59982/163840 top_agreement=63.38989% mean_copy_delta=+0.1417089347 mean_abs_copy_delta=0.1592906462 KL_nats_per_step=0.3668951038
+FIXED T8m end_steps=28446 P(~|。)=0.238388072 love_steps=4500 P(你|愛)=0.691720288
+TAIL T8m p99_TV=0.02214316358 max_TV=0.04546985481 top_flips=1696/163840 top_agreement=98.96484% mean_copy_delta=-0.001725404931 mean_abs_copy_delta=0.003662339726 KL_nats_per_step=0.0003430055534
+FIXED G8m end_steps=28446 P(~|。)=0.240801015 love_steps=4500 P(你|愛)=0.684752791
+TAIL G8m p99_TV=0.009290693072 max_TV=0.01959872153 top_flips=711/163840 top_agreement=99.56604% mean_copy_delta=-1.413984334e-05 mean_abs_copy_delta=0.0008735454478 KL_nats_per_step=5.390604128e-05
+FIXED H8m end_steps=28446 P(~|。)=0.239091333 love_steps=4500 P(你|愛)=0.686133049
+TAIL H8m p99_TV=0.008887233082 max_TV=0.01942656446 top_flips=600/163840 top_agreement=99.63379% mean_copy_delta=-5.518861654e-05 mean_abs_copy_delta=0.0008837573956 KL_nats_per_step=4.464328923e-05
+GATE PASS all same-page native sampler probabilities finite, positive on common support and ＊ blocked
+poem_stats.tsv.gz sha256=c34bc5a4b8bfd13822a7144f5822e2360dd349c84064e3c1500c46165a7c9cf9
+[1888.85s] paired poem bootstrap; pointwise 95% percentile intervals
+A.mean_TV F32 1.96581131e-07 [1.9567804e-07, 1.97489291e-07] margin=0.010 PASS
+A.seq_KL F32 1.26139741e-11 [1.2518841e-11, 1.27133574e-11] margin=0.020 PASS
+B.distinct F32 +0 [+0, +0] margin=0.015 PASS
+B.愛你 F32 +0 [+0, +0] margin=0.100 PASS
+B.marks F32 +0 [+0, +0] margin=0.200 PASS
+B.closure F32 +0 [+0, +0] margin=0.015 PASS
+LAW F32 mean_TV_percent=0.0000197% mean_TV_pp=0.0000197 seq_KL_nats=1.261397412e-11 Pinsker_plugin=2.5113715e-06 Pinsker_plugin_CI_high=2.5212455e-06
+RESULT F32 law=PASS habits=PASS voice=SURVIVES passed=6/6
+A.mean_TV F16 0.000148666586 [0.000147815234, 0.000149515521] margin=0.010 PASS
+A.seq_KL F16 7.26578159e-06 [7.21000805e-06, 7.32114609e-06] margin=0.020 PASS
+B.distinct F16 -0.000234869462 [-0.000565540941, +7.72596915e-05] margin=0.015 PASS
+B.愛你 F16 +0.0009765625 [-0.00415039062, +0.00610351562] margin=0.100 PASS
+B.marks F16 -0.00659179688 [-0.0129394531, -0.000970458984] margin=0.200 PASS
+B.closure F16 -0.000320648907 [-0.00076094058, +0.000102425824] margin=0.015 PASS
+LAW F16 mean_TV_percent=0.0148667% mean_TV_pp=0.0148667 seq_KL_nats=7.26578159e-06 Pinsker_plugin=0.0019060144 Pinsker_plugin_CI_high=0.0019132624
+RESULT F16 law=PASS habits=PASS voice=SURVIVES passed=6/6
+A.mean_TV T8 0.268771715 [0.267266788, 0.2703458] margin=0.010 FAIL
+A.seq_KL T8 26.1829773 [25.9322559, 26.4340398] margin=0.020 FAIL
+B.distinct T8 -0.0696171628 [-0.0740181838, -0.065030873] margin=0.015 FAIL
+B.愛你 T8 -0.554443359 [-0.609381104, -0.499993896] margin=0.100 FAIL
+B.marks T8 -1.31542969 [-1.41015625, -1.21679688] margin=0.200 FAIL
+B.closure T8 -0.0687295971 [-0.0750184189, -0.0618992318] margin=0.015 FAIL
+LAW T8 mean_TV_percent=26.8771715% mean_TV_pp=26.8771715 seq_KL_nats=26.18297733 Pinsker_plugin=3.6182162 Pinsker_plugin_CI_high=3.635522
+RESULT T8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+A.mean_TV G8 0.224825564 [0.223540417, 0.226157888] margin=0.010 FAIL
+A.seq_KL G8 19.3607278 [19.1765987, 19.5494826] margin=0.020 FAIL
+B.distinct G8 -0.0105876681 [-0.0152020032, -0.00617080882] margin=0.015 UNRESOLVED
+B.愛你 G8 -0.322753906 [-0.379162598, -0.265368652] margin=0.100 FAIL
+B.marks G8 -1.22973633 [-1.31618042, -1.14086914] margin=0.200 FAIL
+B.closure G8 -0.055236754 [-0.0612125945, -0.0492079708] margin=0.015 FAIL
+LAW G8 mean_TV_percent=22.4825564% mean_TV_pp=22.4825564 seq_KL_nats=19.36072776 Pinsker_plugin=3.1113283 Pinsker_plugin_CI_high=3.1264583
+RESULT G8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+A.mean_TV H8 0.22476043 [0.223477438, 0.226092196] margin=0.010 FAIL
+A.seq_KL H8 19.3507049 [19.1663734, 19.5393635] margin=0.020 FAIL
+B.distinct H8 -0.0114776998 [-0.0162433093, -0.00706145854] margin=0.015 UNRESOLVED
+B.愛你 H8 -0.310302734 [-0.366705322, -0.251702881] margin=0.100 FAIL
+B.marks H8 -1.2590332 [-1.34500122, -1.17260132] margin=0.200 FAIL
+B.closure H8 -0.0574352405 [-0.0634986046, -0.0513693042] margin=0.015 FAIL
+LAW H8 mean_TV_percent=22.4760430% mean_TV_pp=22.4760430 seq_KL_nats=19.35070485 Pinsker_plugin=3.1105229 Pinsker_plugin_CI_high=3.125649
+RESULT H8 law=FAIL habits=FAIL voice=FAILS passed=0/6
+A.mean_TV T4 0.293750016 [0.29216843, 0.2954269] margin=0.010 FAIL
+A.seq_KL T4 29.3516083 [29.0971384, 29.6017589] margin=0.020 FAIL
+B.distinct T4 -0.14269865 [-0.147396194, -0.138183285] margin=0.015 FAIL
+B.愛你 T4 -0.929931641 [-0.98291626, -0.877435303] margin=0.100 FAIL
+B.marks T4 -0.649169922 [-0.762701416, -0.524639893] margin=0.200 FAIL
+B.closure T4 -0.0828788552 [-0.0891708848, -0.0761014745] margin=0.015 FAIL
+LAW T4 mean_TV_percent=29.3750016% mean_TV_pp=29.3750016 seq_KL_nats=29.3516083 Pinsker_plugin=3.8309012 Pinsker_plugin_CI_high=3.8471911
+RESULT T4 law=FAIL habits=FAIL voice=FAILS passed=0/6
+A.mean_TV T8m 0.00912517697 [0.00907702176, 0.009172911] margin=0.010 PASS
+A.seq_KL T8m 0.0274404443 [0.0272288674, 0.0276469098] margin=0.020 FAIL
+B.distinct T8m +0.001403036 [-0.00079129376, +0.00369309051] margin=0.015 PASS
+B.愛你 T8m -0.009765625 [-0.0397949219, +0.0207580566] margin=0.100 PASS
+B.marks T8m -0.0529785156 [-0.0966918945, -0.00585327148] margin=0.200 PASS
+B.closure T8m -0.0013608339 [-0.00422299979, +0.00168992669] margin=0.015 PASS
+LAW T8m mean_TV_percent=0.9125177% mean_TV_pp=0.9125177 seq_KL_nats=0.02744044427 Pinsker_plugin=0.11713335 Pinsker_plugin_CI_high=0.11757319
+RESULT T8m law=FAIL habits=PASS voice=FAILS passed=5/6
+A.mean_TV G8m 0.00364450131 [0.00362574173, 0.00366299655] margin=0.010 PASS
+A.seq_KL G8m 0.0043124833 [0.00428013402, 0.00434514062] margin=0.020 PASS
+B.distinct G8m -0.000775687302 [-0.00229044081, +0.000701595258] margin=0.015 PASS
+B.愛你 G8m -0.00854492188 [-0.030279541, +0.0134277344] margin=0.100 PASS
+B.marks G8m +0.0251464844 [-0.00781860352, +0.0583496094] margin=0.200 PASS
+B.closure G8m +0.000906724751 [-0.00130344929, +0.00303110092] margin=0.015 PASS
+LAW G8m mean_TV_percent=0.3644501% mean_TV_pp=0.3644501 seq_KL_nats=0.004312483303 Pinsker_plugin=0.046435349 Pinsker_plugin_CI_high=0.046610839
+RESULT G8m law=PASS habits=PASS voice=SURVIVES passed=6/6
+A.mean_TV H8m 0.00323863829 [0.00322069575, 0.00325636917] margin=0.010 PASS
+A.seq_KL H8m 0.00357146314 [0.00354097724, 0.00360091046] margin=0.020 PASS
+B.distinct H8m -0.00179860562 [-0.0033505983, -0.000404609004] margin=0.015 PASS
+B.愛你 H8m +0.0197753906 [-0.000250244141, +0.0407714844] margin=0.100 PASS
+B.marks H8m -0.0200195312 [-0.0515136719, +0.0129455566] margin=0.200 PASS
+B.closure H8m -0.00153207584 [-0.0036521561, +0.000627268058] margin=0.015 PASS
+LAW H8m mean_TV_percent=0.3238638% mean_TV_pp=0.3238638 seq_KL_nats=0.003571463138 Pinsker_plugin=0.042257917 Pinsker_plugin_CI_high=0.042431771
+RESULT H8m law=PASS habits=PASS voice=SURVIVES passed=6/6
+POWER T4 law detected habits detected
+D86 primary prediction SUPPORTED F32/F16 survival and T8 law failure: SURVIVES SURVIVES FAIL
+RATIOS seq_KL T8_over_G8=1.352376 G8_over_H8=1.000518
+MASK_REPAIR T8 seq_KL_factor=954.1747 seq_KL_drop=99.89520%
+MASK_REPAIR G8 seq_KL_factor=4489.462 seq_KL_drop=99.97773%
+MASK_REPAIR H8 seq_KL_factor=5418.145 seq_KL_drop=99.98154%
+[1890.63s] explanatory only: storage in double; restore one family; alphabet stress
+STORAGE64 F32 n=256 mean_TV=0 seq_KL=0
+STORAGE64 F16 n=256 mean_TV=0.0001497999474 seq_KL=7.339805107e-06
+STORAGE64 T8 n=256 mean_TV=0.2715609186 seq_KL=26.56650473
+STORAGE64 G8 n=256 mean_TV=0.2278028902 seq_KL=19.79351892
+STORAGE64 H8 n=256 mean_TV=0.2277451144 seq_KL=19.78420092
+STORAGE64 T4 n=256 mean_TV=0.2976089945 seq_KL=29.80062148
+STORAGE64 T8m n=256 mean_TV=0.009173733377 seq_KL=0.02776105572
+STORAGE64 G8m n=256 mean_TV=0.00364153002 seq_KL=0.004321795132
+STORAGE64 H8m n=256 mean_TV=0.003242176968 seq_KL=0.003581916302
+restoration family tensor counts {'descriptors': 1, 'bias': 1, 'position': 3, 'embeddings': 4, 'MLPs': 4, 'attention': 16, 'pointer': 2}
+RESTORE T8 none n=256 mean_TV=0.2715609195 seq_KL=26.56650441
+RESTORE T8 descriptors mean_TV=0.2718896526 seq_KL=26.68856114 KL_reduction=-0.4594%
+RESTORE T8 bias mean_TV=0.2714948945 seq_KL=26.5715745 KL_reduction=-0.0191%
+RESTORE T8 position mean_TV=0.008979660715 seq_KL=0.02681792618 KL_reduction=+99.8991%
+RESTORE T8 embeddings mean_TV=0.271462691 seq_KL=26.54104822 KL_reduction=+0.0958%
+RESTORE T8 MLPs mean_TV=0.2716166292 seq_KL=26.57468313 KL_reduction=-0.0308%
+RESTORE T8 attention mean_TV=0.271473657 seq_KL=26.55730214 KL_reduction=+0.0346%
+RESTORE T8 pointer mean_TV=0.2715748094 seq_KL=26.57152681 KL_reduction=-0.0189%
+RESTORE G8 none n=256 mean_TV=0.227802894 seq_KL=19.793519
+RESTORE G8 descriptors mean_TV=0.2280271186 seq_KL=19.84014355 KL_reduction=-0.2356%
+RESTORE G8 bias mean_TV=0.227745119 seq_KL=19.78420096 KL_reduction=+0.0471%
+RESTORE G8 position mean_TV=0.003405933094 seq_KL=0.003778348849 KL_reduction=+99.9809%
+RESTORE G8 embeddings mean_TV=0.2277470347 seq_KL=19.78171883 KL_reduction=+0.0596%
+RESTORE G8 MLPs mean_TV=0.2277862602 seq_KL=19.79251196 KL_reduction=+0.0051%
+RESTORE G8 attention mean_TV=0.2277695515 seq_KL=19.78431738 KL_reduction=+0.0465%
+RESTORE G8 pointer mean_TV=0.2277976759 seq_KL=19.79259809 KL_reduction=+0.0047%
+RESTORE T8m none n=256 mean_TV=0.009173739126 seq_KL=0.02776108578
+RESTORE T8m descriptors mean_TV=0.004335097716 seq_KL=0.006052302941 KL_reduction=+78.1986%
+RESTORE T8m bias mean_TV=0.008940697455 seq_KL=0.02637358408 KL_reduction=+4.9980%
+RESTORE T8m position mean_TV=0.008979660715 seq_KL=0.02681792618 KL_reduction=+3.3974%
+RESTORE T8m embeddings mean_TV=0.008888720447 seq_KL=0.02599557419 KL_reduction=+6.3597%
+RESTORE T8m MLPs mean_TV=0.009164266626 seq_KL=0.02764168088 KL_reduction=+0.4301%
+RESTORE T8m attention mean_TV=0.009043624879 seq_KL=0.02718272442 KL_reduction=+2.0834%
+RESTORE T8m pointer mean_TV=0.009182251035 seq_KL=0.02776669039 KL_reduction=-0.0202%
+RESTORE G8m none n=256 mean_TV=0.00364153146 seq_KL=0.004321795302
+RESTORE G8m descriptors mean_TV=0.002745546515 seq_KL=0.002462491562 KL_reduction=+43.0216%
+RESTORE G8m bias mean_TV=0.003242175753 seq_KL=0.003581914912 KL_reduction=+17.1197%
+RESTORE G8m position mean_TV=0.003405933094 seq_KL=0.003778348849 KL_reduction=+12.5746%
+RESTORE G8m embeddings mean_TV=0.003444443051 seq_KL=0.003847696438 KL_reduction=+10.9700%
+RESTORE G8m MLPs mean_TV=0.003584325892 seq_KL=0.004183173386 KL_reduction=+3.2075%
+RESTORE G8m attention mean_TV=0.003642204158 seq_KL=0.004294718882 KL_reduction=+0.6265%
+RESTORE G8m pointer mean_TV=0.003626922034 seq_KL=0.00429339829 KL_reduction=+0.6571%
+ALPHABET F32 n=384 mean_TV=2.093483822e-07 max_TV=5.389080515e-07 worst='花' top_flips=0/384 mean_step_KL=1.53156419e-13
+ALPHABET F16 n=384 mean_TV=0.0002363972809 max_TV=0.0004254098614 worst='原' top_flips=0/384 mean_step_KL=1.897731054e-07
+ALPHABET T8 n=384 mean_TV=0.1925578745 max_TV=0.4508404762 worst='什' top_flips=83/384 mean_step_KL=0.135779314
+ALPHABET G8 n=384 mean_TV=0.1907267317 max_TV=0.4521014484 worst='什' top_flips=82/384 mean_step_KL=0.1333022209
+ALPHABET H8 n=384 mean_TV=0.190928891 max_TV=0.4523049535 worst='什' top_flips=82/384 mean_step_KL=0.1335602346
+ALPHABET T4 n=384 mean_TV=0.2874506609 max_TV=0.5908503137 worst='青' top_flips=144/384 mean_step_KL=0.2794461029
+ALPHABET T8m n=384 mean_TV=0.01235439144 max_TV=0.02081396983 worst='戀' top_flips=8/384 mean_step_KL=0.0005096028067
+ALPHABET G8m n=384 mean_TV=0.004994133144 max_TV=0.008989129876 worst='頁' top_flips=4/384 mean_step_KL=8.440905052e-05
+ALPHABET H8m n=384 mean_TV=0.004598681128 max_TV=0.009085541276 worst='頁' top_flips=5/384 mean_step_KL=7.202699073e-05
+RITUAL stock seed=20261225 poem.txt sha256=93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f '~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你'
+GATE PASS stock parameters unchanged in memory vs fresh load
+GATE PASS weights sha256 at end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATE PASS prereg unchanged at end 7af7740dcdbfecdb5a5a049b4318c23556d3bd9ad184943737fab7aafcd5f05a
+[2058.63s] D86 run complete; integrity gates passed

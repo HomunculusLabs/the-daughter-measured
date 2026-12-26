@@ -1,0 +1,154 @@
+{
+  "label": "synthetic counterfactual | D69 | not recovered letters",
+  "result": "PASS",
+  "cases": {
+    "known-target": true,
+    "wrong-arm": [
+      60,
+      65
+    ],
+    "high-equal-N-boundary": {
+      "699": "block",
+      "700": "accept",
+      "854": "accept",
+      "855": "block"
+    },
+    "mid-equal-N-boundary": {
+      "39": "block",
+      "40": "accept",
+      "58": "accept",
+      "59": "block"
+    },
+    "rare-equal-N-boundary": {
+      "16": "block",
+      "17": "accept",
+      "19": "accept",
+      "20": "block"
+    },
+    "unknown-equal-N-boundary": {
+      "1677": "block",
+      "1678": "accept",
+      "2050": "accept",
+      "2051": "block"
+    },
+    "zero-equal-N-boundary": {
+      "0": "accept",
+      "1": "block"
+    },
+    "frame-equal-N-boundary": {
+      "1688": "block",
+      "1689": "accept",
+      "1690": "block"
+    },
+    "sister-all-single-faults": 768,
+    "twin-all-single-faults": 766,
+    "aggregate--1": 56180,
+    "aggregate-1": 58480,
+    "surface-internal": true,
+    "surface-nonfinal": true,
+    "surface-empty": true,
+    "surface-raw-star": true,
+    "surface-foreign": true,
+    "surface-padding": true,
+    "surface-burst": true,
+    "oov-maps-once": true,
+    "misplaced-tilde-same-count": true,
+    "encoded-OOV": true,
+    "review-schema-positive-control-only": true,
+    "reject-review-sense": true,
+    "reject-review-reader": true,
+    "reject-review-theme": true,
+    "reject-review-original": true,
+    "reject-review-coherent": true,
+    "reject-review-sha256": true,
+    "reject-review-no_names": true,
+    "reject-review-no_plot": true,
+    "reject-no-review": true,
+    "same-count-order-not-validated-by-census": true,
+    "mix-exact": true,
+    "mix-over": true,
+    "mix-two": true,
+    "trigram-boundary": true,
+    "metric-control-and-rhyme-exact": true,
+    "D2_at_230-outside-0": true,
+    "D2_at_230-outside-1": true,
+    "TTR_at_230-outside-0": true,
+    "TTR_at_230-outside-1": true,
+    "passage_D2-outside-0": true,
+    "passage_D2-outside-1": true,
+    "passage_TTR-outside-0": true,
+    "passage_TTR-outside-1": true,
+    "mean_NLL-outside-0": true,
+    "mean_NLL-outside-1": true,
+    "rhyme-over": true,
+    "rhyme-missing": true,
+    "rhyme-reader": true,
+    "control-positive": true,
+    "no-twin": "missing twin/dream or duplicate",
+    "dream-copy": "excess dream overlap",
+    "blind-count": true,
+    "missing-blind": "missing, stale, or duplicate blind marks",
+    "unblind": "blind compromised",
+    "reader-is-writer": "blind compromised",
+    "bad-blind-mark": "blind judgment failed",
+    "hash-mismatch": "header mismatch",
+    "integer-pack-1": {
+      "picked": 13,
+      "initial_poison": 3,
+      "final_poison": 0,
+      "shared": [],
+      "errors": {},
+      "exact": true
+    },
+    "integer-pack-2": {
+      "picked": 13,
+      "initial_poison": 3,
+      "final_poison": 0,
+      "shared": [
+        0
+      ],
+      "errors": {},
+      "exact": true
+    },
+    "integer-pack-3": {
+      "picked": 13,
+      "initial_poison": 5,
+      "final_poison": 0,
+      "shared": [
+        0,
+        0
+      ],
+      "errors": {},
+      "exact": true
+    },
+    "theme-infeasible": "INFEASIBLE theme Time and memory: 0<1",
+    "commission": true,
+    "third-repair": "max 2 repairs",
+    "archive-positive-and-negative-controls": {
+      "0": [
+        "classical"
+      ],
+      "1": [
+        "classical"
+      ],
+      "2": [
+        "anchor"
+      ],
+      "3": [
+        "anchor-clause"
+      ],
+      "4": [
+        "stock"
+      ],
+      "5": [
+        "stock"
+      ],
+      "6": [],
+      "7": [],
+      "8": [
+        "classical"
+      ]
+    }
+  },
+  "count": 67
+}

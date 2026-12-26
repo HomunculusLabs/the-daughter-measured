@@ -1,0 +1,256 @@
+D81 — Phase I: D51 anchor and fresh generation. 2026-12-25 18:55:47 EST
+PASS start SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS start SHA256 PREREG.md 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+PASS CPU, threads=1, nice=15, torch=2.16.0+cpu, stock vocab=384
+PASS D15 full-mark sheet agrees on 376/376 with stock primary rows 96..114 + er; row 108 = 音君心新今金盡雲琴親信尋
+PASS hand case ends=音君音心心音心, kept=['音君', '心音']
+PASS poems-fresh.jsonl.gz sha256=3852ac16ae437edd9a52ca8b4050cc0023a1dabd1d0b0ccd9b920cbf6cfedc0e anchor stock generate() 8/8; seeds 5100001..5110000
+PASS poems-on.jsonl.gz sha256=154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd anchor stock generate() 8/8; seeds 4200001..4210000
+PASS poems-fresh-on.jsonl.gz sha256=437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6 anchor stock generate() 8/8; seeds 4210001..4220000
+D51 runs/20261225-wave7-D51 anchor: 30000 poems (30,000); lines 450711; neighbours 316418; identical 52375; N 238701
+PASS D51 parser totals
+PASS D51 row 108 hits=232 E=147.494725 (147 rounded) tilt=1.57 raw=1.572938
+PASS D51 row 110 hits=407 E=281.817250 (282 rounded) tilt=1.44 raw=1.444198
+PASS D51 first in 108=7905; among 音君心=127, other=105; next/far=1.15
+ritual seed 20261225 (outside sample), poem.txt SHA256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+PASS fresh stock generate() = fast = double 16/16; spread seeds [81000001, 81007500, 81014999, 81022498, 81029997, 81037496, 81044995, 81052494, 81059993, 81067492, 81074991, 81082490, 81089989, 81097488, 81104987, 81112486]
+PASS batched old anchors=24/24
+D81 sample: stock ~ + 80, temperature 0.85, pointer ON, mask id 1. Time governs N, not outcomes. F32 near-tie threshold 0.001, F64 replay.
+progress 10000 stock elapsed=116.9s replay=539 ms/poem=11.693
+progress 20000 stock elapsed=650.5s replay=1125 ms/poem=32.524
+progress 30000 stock elapsed=1127.1s replay=1704 ms/poem=37.570
+progress 40000 stock elapsed=1441.1s replay=2248 ms/poem=36.029
+progress 50000 stock elapsed=1894.6s replay=2771 ms/poem=37.892
+progress 60000 stock elapsed=2220.4s replay=3324 ms/poem=37.007
+progress 70000 stock elapsed=2479.3s replay=3877 ms/poem=35.418
+progress 80000 stock elapsed=2912.7s replay=4421 ms/poem=36.408
+progress 90000 stock elapsed=3239.9s replay=4974 ms/poem=35.999
+progress 100000 stock elapsed=3674.8s replay=5524 ms/poem=36.748
+
+D81 — fresh measurement, 2026-12-25 20:01:37 EST
+Run 20261225-burn-D81 | EIM1 | runner-astra | phase I and phase II scripts:
+SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+SHA256 analyze.py 6f634516c8e0ddec97bb1a2b0d10722f7ccf60b1a43a07f3765a9fae2a8b3f51
+SHA256 power.py c1a6782479e41aaa0e3c509f5e0046a97662a20bbc0facfdc26c9c7c9da0ec8d
+SHA256 swap.py 61e18f1cf37bdc8362196f8333b3852c20966139818e544c59e8eccdfee6797b
+SHA256 recount.py a05812c0814054b25887b39e0248d4a31d73b820755b8176d4d5e6472b8f094e
+SHA256 timed.py 6cf274ca17ac20bf5705d002c8b6cdce3e916fcb4ca988d4b47b2eebf0719d8a
+PASS timing note SHA256 315be2c19f65d4e7de174eaad5e0c2ebea38327d81cebead0b7f532a76700bd9
+PASS analysis start SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS analysis start SHA256 PREREG.md 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+PASS CPU, threads=1, nice=15, torch=2.16.0+cpu, stock vocab=384
+PASS D15 full-mark sheet agrees on 376/376 with stock primary rows 96..114 + er; row 108 = 音君心新今金盡雲琴親信尋
+PASS fresh file hash and first seed confirmed
+TIMING DEVIATION. Full registered N minimum 120000 (120,000) not achieved; original verdict rule applied to achieved prefix only.
+Clock contingency recorded 2026-12-25 before fresh outcomes. Interrupted phase I file SHA256 00f15f93896b08cfd08dd4bdfd527f041e564dc83472f49ebf8f24eeb2fdfe32
+Recovery 2026-12-25 20:01:37 EST. Complete records 103279; retained first 103000 (largest multiple of 1000), fresh stock.jsonl.gz SHA256 82f11801392189df8234e12f3403ed725879b77c7bf082457da6c22ac8a9e833
+PASS stock.jsonl.gz: retained seeds 81000001..81103000, stock generate() spread 16/16, starter ~ temperature 0.85 length 80
+PASS corpus validated: 103000 stock poems, 103,000 in seed order, exactly 81 tokens including starter, no unknowns
+PASS distinct adjacent slots before deduplication=904964 reservoir=0
+PASS pair table and block marginals agree; identity diagonal empty
+FRESH ONLY: 103000 poems = 3.43x D51, 1544651 complete lines, 1084201 neighbours (179237 identical); 87327 duplicate dyads dropped; N=817637 (817,637) retained.
+Row 108 hit poems 754/103000 (0.732%), distinct dyads within a poem may still be correlated.
+PASS 2000 bootstrap draws, seed 81081, 1030 blocks of 100 whole poems, two halves of 51500
+PASS all strata reconcile and non-self chance table sums to N
+
+Independent check — regex reparse from saved file, fresh per-poem sets, direct non-diagonal cross-product sum
+recount.py: {"poems": 103000, "lines": 1544651, "adjacent": 1084201, "identical": 179237, "N": 817637, "hits": 775, "E": 495.6805305873975, "parts": [[44, 23.19570544668561], [271, 230.3573834755648], [460, 242.1274416651471]]}
+PASS separate parser agrees on counts, H, E and triad split
+
+Phase II — primary row 108, locked. D51 ALL is excluded from the following estimates.
+Tilt = hits / expected. E=N*(Xg*Yg-sum_g XY)/(N*N-sum_all XY). Whole-block bootstrap recomputes marginals. Log CIs add 0.5 to hits and expectation only for logs.
+PRIMARY 108: H=775 (775) E=495.680531 (495.68 rounded, 495.68) tilt=1.563507 = 1.564 nominal 95% [1.465, 1.668] se_log=0.033112 Bonferroni [1.414, 1.728]
+Rate of ALL kept pairs for 108: 0.0948% vs 0.0606%; surplus 279.32 or 2.712 per 1000 poems
+half 1: 408090 pairs, 399 vs 246.763, tilt 1.617
+half 2: 409547 pairs, 376 vs 248.916, tilt 1.511
+95% includes D51 point 1.57: True; D51 size line 1.5: straddled
+Preregistered verdict on statistical tilt ONLY: REPLICATED
+
+All finals — primary rows, plus er bucket; shorthand names only, not a Pinyin recoding.
+row label | hits | E | H/E | nominal 95% | simultaneous 95% over 20 | half 1 2 | character set. * E<100 sparse, + D51 exposure floor.
+96-a        3078    2398.33  1.283 [1.241, 1.327] [1.219, 1.351]  1.267 1.300 花嗎呀她那答啊吧髮下家啦哪夏華價他嘛怕把話 +
+97-o/e     35722   33464.62  1.067 [1.059, 1.076] [1.054, 1.081]  1.057 1.078 我的了得歌說昨麼這多何過呢可落著樂個朵若所做色者荷和刻火 +
+98-ie       1002    1049.22  0.955 [0.903, 1.010] [0.876, 1.042]  0.882 1.028 也月夜葉雪寫別學越謝頁蝶姐皆覺 +
+99-i        5579    6050.49  0.922 [0.901, 0.944] [0.890, 0.955]  0.923 0.922 你一妳記裏衣亦梨起已幾喜及裡以離兮第戲意夕里憶依七寂寄期地昔滴季 +
+100--i      2489    2768.81  0.899 [0.866, 0.933] [0.848, 0.953]  0.872 0.925 是知時字日枝之姊十此識絲思只似世遲自次四子詩至直紙 +
+101-ü         66      58.91  1.120 [0.887, 1.413] [0.781, 1.604]  1.113 1.127 去雨玉與女句餘於許欲曲 *
+102-u        150      69.70  2.152 [1.834, 2.506] [1.685, 2.728]  1.975 2.331 如不初故無汝吾處出入珠樹路訴復木住呼午 *
+103-ai      7588    6502.79  1.167 [1.144, 1.190] [1.132, 1.203]  1.175 1.159 愛來還在白開再買百待太賣才戴帶懷債 +
+104-ei       209     201.02  1.040 [0.910, 1.188] [0.846, 1.278]  1.075 1.003 歲誰給歸會每回未為沒妹水吹最隨美醉飛微杯淚碎睡 
+105-an       115      73.38  1.567 [1.318, 1.854] [1.202, 2.033]  1.309 1.826 晚喚暖歡看萬三穿山然返滿完寒漢藍慢換喊搬盞半敢 *
+106-ian     2515    2410.41  1.043 [1.007, 1.081] [0.987, 1.103]  1.047 1.039 年見千天點願前間遠念戀原邊片弦言煙面遍眼先 +
+107-en       188     173.66  1.083 [0.944, 1.241] [0.876, 1.337]  1.143 1.020 春問人們真聞很寸身深怎甚塵什分門魂輪吻 
+108-in       775     495.68  1.564 [1.465, 1.668] [1.414, 1.728]  1.617 1.511 君今心音新盡雲親尋金信琴 +
+109-ang      407     438.19  0.929 [0.847, 1.018] [0.806, 1.070]  0.922 0.936 唱忘相想上長樣像光娘兩望亮當霜讓將香響窗方黃江雙 +
+110-eng     1371     938.22  1.461 [1.386, 1.540] [1.347, 1.584]  1.470 1.453 夢聲生風等曾更疼成能燈冷逢 +
+111-ing      814     920.64  0.884 [0.827, 0.946] [0.797, 0.981]  0.840 0.928 聽名明青輕影盈星螢清情經鈴醒行幸 +
+112-ong       21      13.08  1.605 [1.017, 2.464] [0.800, 3.132]  1.947 1.299 冬中同紅空從總共永童重終 *
+113-ao       350     295.96  1.183 [1.069, 1.308] [1.012, 1.381]  1.223 1.144 早道要好到老少小叫朝貓照笑桃教宵潮告草橋 
+114-ou       459     442.32  1.038 [0.949, 1.135] [0.904, 1.191]  0.959 1.117 有又候都就久秋頭留後流手猶走舟酒舊侯夠袖繡 +
+er-er         29      38.73  0.749 [0.520, 1.088] [0.425, 1.330]  0.970 0.522 兒而耳二 *
+108 rank 4/19 actual finals; at E >= 343.333 (100 per 30000 poems) rank 1/12. Descriptive, not simultaneous ordering.
+Bonferroni: clear 1: 7/18 other actual finals: [96, 97, 102, 103, 105, 110, 113]
+Bonferroni: upper below 1.57: 13/18 other actual finals: [96, 97, 98, 99, 100, 103, 104, 106, 107, 109, 111, 113, 114]
+Bonferroni: lower above 1.57: 1/18 other actual finals: [102]
+Bonferroni: contain 1.57: 4/18 other actual finals: [101, 105, 110, 112]
+Paired tilt ratios, simultaneous for 2 prespecified contrasts (97.5% each)
+108 vs others pooled (exclude er): comparator tilt 1.066 (95% [1.059, 1.074]); ratio 1.467 [1.361, 1.580]
+108 vs 110: comparator tilt 1.461 (95% [1.386, 1.540]); ratio 1.070 [0.968, 1.182]
+
+Power: model 1, local dispersion measured from resampled intact blocks of poems.
+Center empirical log errors, keep their dispersion fixed, shift to 1.00 / 1.20 / 1.57. Power=lower CI > 1 (not a threshold on the estimate).
+Monte Carlo shares per 2000 at nominal and familywide Bonferroni; MDE80 = smallest tilt clearing the latter 80% of the time, empirical quantile.
+Normal criticals nominal=1.959964, familywise=3.023341; nominal upper tails 0.025 and 0.00125; sparse/highly skewed rows approximate.
+row   sd(log) | nominal null / 1.20 / 1.57 | adjusted null / 1.20 / 1.57 | MDE80
+96   0.016936   0.0230 1.0000 1.0000    0.0000 1.0000 1.0000   1.067
+97   0.004100   0.0285 1.0000 1.0000    0.0015 1.0000 1.0000   1.016
+98   0.028724   0.0250 1.0000 1.0000    0.0010 0.9995 1.0000   1.117
+99   0.011717   0.0225 1.0000 1.0000    0.0005 1.0000 1.0000   1.046
+100  0.019182   0.0225 1.0000 1.0000    0.0015 1.0000 1.0000   1.077
+101  0.118977   0.0230 0.3345 0.9615    0.0000 0.0650 0.7880   1.578
+102  0.079666   0.0270 0.6195 0.9995    0.0010 0.2325 0.9965   1.362
+103  0.009965   0.0255 1.0000 1.0000    0.0015 1.0000 1.0000   1.039
+104  0.068200   0.0170 0.7670 1.0000    0.0015 0.3750 0.9995   1.299
+105  0.086940   0.0255 0.5575 0.9995    0.0000 0.1725 0.9785   1.397
+106  0.018231   0.0245 1.0000 1.0000    0.0010 1.0000 1.0000   1.072
+107  0.069790   0.0245 0.7465 1.0000    0.0015 0.3430 0.9995   1.307
+108  0.033112   0.0250 1.0000 1.0000    0.0005 0.9895 1.0000   1.136
+109  0.046857   0.0230 0.9710 1.0000    0.0015 0.8135 1.0000   1.198
+110  0.026784   0.0240 1.0000 1.0000    0.0020 1.0000 1.0000   1.108
+111  0.034377   0.0265 0.9995 1.0000    0.0005 0.9870 1.0000   1.142
+112  0.225737   0.0080 0.1210 0.5460    0.0000 0.0045 0.1530   2.378
+113  0.051368   0.0200 0.9415 1.0000    0.0005 0.7015 1.0000   1.219
+114  0.045689   0.0180 0.9750 1.0000    0.0010 0.8325 1.0000   1.192
+er   0.188524   0.0160 0.1620 0.6910    0.0000 0.0105 0.2730   2.061
+Cluster power >=80% at 1.20 (adjusted): 108=0.9895; 11/18 others, underpowered=[101, 102, 104, 105, 107, 112, 113]
+Cluster power >=80% at 1.57 (adjusted): 108=1.0000; 16/18 others, underpowered=[101, 112]
+Adjusted cluster null, 108: 0.0005; other finals range 0.0000..0.0020; control 108 MDE80=1.136.
+
+Power: model 2, 5000 independent-binomial trials per cell, fixed pair count and E. Not assumed for actual CIs.
+Target upper tail <=0.025/20, discrete conservative count cutoff. Model conditions on the observed chance count; poem clustering and changes in E omitted.
+PASS binomial threshold validated against exact small case
+row | smallest H | actual tail | simulated null | simulated power 1.57
+96      2549   0.0011704     0.0012          1.0000
+97     34008   0.0012499     0.0010          1.0000
+98      1149   0.0012409     0.0012          1.0000
+99      6287   0.0012302     0.0010          1.0000
+100     2930   0.0012094     0.0020          1.0000
+101       84   0.0012100     0.0018          0.8212
+102       97   0.0011401     0.0010          0.8886
+103     6748   0.0012222     0.0014          1.0000
+104      246   0.0011723     0.0002          1.0000
+105      102   0.0009065     0.0010          0.8996
+106     2561   0.0012066     0.0012          1.0000
+107      216   0.0010643     0.0020          1.0000
+108      565   0.0012160     0.0014          1.0000
+109      504   0.0011230     0.0010          1.0000
+110     1033   0.0012001     0.0014          1.0000
+111     1015   0.0011435     0.0010          1.0000
+112       26   0.0010547     0.0026          0.1422
+113      350   0.0012031     0.0006          1.0000
+114      508   0.0011994     0.0020          1.0000
+er        60   0.0009189     0.0002          0.5450
+Independent-pair 1.57 power >=80%: 108=1.0000 (null 0.0014), 17/18 other finals, underpowered=[112]
+The power models test detecting a nonzero tilt of the given size, not distinguishing 1.57 from 1.5 or from another positive row.
+
+Negative controls on the actual vocabulary graph: fixed words, shuffled row labels.
+PASS permutation engine at identity recovers every family
+Shuffled 108 slot (unmatched E): 220/5000 >= 1.563507, add-one p=0.04419, median=0.972, 95th=1.534
+Of these, 1889/5000 have E at or above the per-poem floor.
+Max over eligible groups per shuffled sheet (incl er if eligible): 252/5000 >= 1.563507, add-one p=0.05059, median=1.215, 95th=1.564
+PASS exposure-matched pseudo-families found
+PASS 2000 unrelated sets of 12 in 25287 draws, E within 20%, actual 396.55..594.80
+108-free sets matched on expected pair count: 20/2000 >= 1.563507, add-one p=0.01049, median=0.920, 95th=1.280
+A shuffled sheet can capture genuine lexical clustering; these tail fractions are specificity diagnostics, not word-independent nulls or evidence of a rhyme circuit.
+
+Interpretation controls — partition the target, same chance table throughout
+among 音君心                        H=460 E=242.13 tilt=1.900 95% [1.740, 2.070] surplus=217.87 (78.00% of excess)
+exactly one                      H=271 E=230.36 tilt=1.176 95% [1.048, 1.320] surplus=40.64 (14.55% of excess)
+neither                          H=44 E=23.20 tilt=1.897 95% [1.389, 2.539] surplus=20.80 (7.45% of excess)
+all except their internal pairs  H=315 E=253.55 tilt=1.242 95% [1.116, 1.382] surplus=61.45 (22.00% of excess)
+Row 108 individual unordered pairs, descending excess; descriptive only. In vocabulary order, then counts for each direction.
+  君音  241 vs 128.870 excess=+112.130 (2 in triad; 78 forward, 163 reverse)
+  君心  93 vs 29.407 excess=+63.593 (2 in triad; 64 forward, 29 reverse)
+  心音  126 vs 83.851 excess=+42.149 (2 in triad; 51 forward, 75 reverse)
+  君今  31 vs 13.064 excess=+17.936 (1 in triad; 20 forward, 11 reverse)
+  君新  29 vs 15.728 excess=+13.272 (1 in triad; 18 forward, 11 reverse)
+  今新  12 vs 4.525 excess=+7.475 (0 in triad; 3 forward, 9 reverse)
+  音琴  14 vs 6.924 excess=+7.076 (1 in triad; 9 forward, 5 reverse)
+  新金  10 vs 3.030 excess=+6.970 (0 in triad; 3 forward, 7 reverse)
+  音親  14 vs 8.242 excess=+5.758 (1 in triad; 7 forward, 7 reverse)
+  今心  14 vs 8.328 excess=+5.672 (1 in triad; 7 forward, 7 reverse)
+  心親  7 vs 1.939 excess=+5.061 (1 in triad; 3 forward, 4 reverse)
+  音盡  13 vs 9.709 excess=+3.291 (1 in triad; 8 forward, 5 reverse)
+  今金  5 vs 2.537 excess=+2.463 (0 in triad; 3 forward, 2 reverse)
+  君尋  3 vs 0.651 excess=+2.349 (1 in triad; 1 forward, 2 reverse)
+  心雲  4 vs 1.957 excess=+2.043 (1 in triad; 3 forward, 1 reverse)
+  新盡  3 vs 1.185 excess=+1.815 (0 in triad; 1 forward, 2 reverse)
+  新尋  2 vs 0.226 excess=+1.774 (0 in triad; 2 forward, 0 reverse)
+  君信  3 vs 1.363 excess=+1.637 (1 in triad; 1 forward, 2 reverse)
+  君琴  4 vs 2.436 excess=+1.564 (1 in triad; 2 forward, 2 reverse)
+  金琴  2 vs 0.470 excess=+1.530 (0 in triad; 2 forward, 0 reverse)
+  今親  2 vs 0.859 excess=+1.141 (0 in triad; 2 forward, 0 reverse)
+  君雲  4 vs 3.007 excess=+0.993 (1 in triad; 2 forward, 2 reverse)
+  今信  1 vs 0.391 excess=+0.609 (0 in triad; 0 forward, 1 reverse)
+  新信  1 vs 0.472 excess=+0.528 (0 in triad; 0 forward, 1 reverse)
+  心琴  2 vs 1.572 excess=+0.428 (1 in triad; 1 forward, 1 reverse)
+  雲金  1 vs 0.578 excess=+0.422 (0 in triad; 0 forward, 1 reverse)
+  盡金  1 vs 0.658 excess=+0.342 (0 in triad; 0 forward, 1 reverse)
+  今琴  1 vs 0.699 excess=+0.301 (0 in triad; 1 forward, 0 reverse)
+  君金  9 vs 8.738 excess=+0.262 (1 in triad; 6 forward, 3 reverse)
+  新琴  1 vs 0.844 excess=+0.156 (0 in triad; 0 forward, 1 reverse)
+  心信  1 vs 0.879 excess=+0.121 (1 in triad; 0 forward, 1 reverse)
+  君親  3 vs 2.917 excess=+0.083 (1 in triad; 0 forward, 3 reverse)
+  今盡  1 vs 0.984 excess=+0.016 (0 in triad; 1 forward, 0 reverse)
+  尋信  0 vs 0.019 excess=-0.019 (0 in triad; 0 forward, 0 reverse)
+  尋琴  0 vs 0.035 excess=-0.035 (0 in triad; 0 forward, 0 reverse)
+  新雲  1 vs 1.043 excess=-0.043 (0 in triad; 0 forward, 1 reverse)
+  親尋  0 vs 0.043 excess=-0.043 (0 in triad; 0 forward, 0 reverse)
+  雲尋  0 vs 0.043 excess=-0.043 (0 in triad; 0 forward, 0 reverse)
+  盡尋  0 vs 0.049 excess=-0.049 (0 in triad; 0 forward, 0 reverse)
+  信琴  0 vs 0.073 excess=-0.073 (0 in triad; 0 forward, 0 reverse)
+  親信  0 vs 0.088 excess=-0.088 (0 in triad; 0 forward, 0 reverse)
+  雲信  0 vs 0.090 excess=-0.090 (0 in triad; 0 forward, 0 reverse)
+  盡信  0 vs 0.103 excess=-0.103 (0 in triad; 0 forward, 0 reverse)
+  尋金  0 vs 0.127 excess=-0.127 (0 in triad; 0 forward, 0 reverse)
+  親琴  0 vs 0.157 excess=-0.157 (0 in triad; 0 forward, 0 reverse)
+  雲琴  0 vs 0.162 excess=-0.162 (0 in triad; 0 forward, 0 reverse)
+  盡琴  0 vs 0.183 excess=-0.183 (0 in triad; 0 forward, 0 reverse)
+  今尋  0 vs 0.184 excess=-0.184 (0 in triad; 0 forward, 0 reverse)
+  雲親  0 vs 0.192 excess=-0.192 (0 in triad; 0 forward, 0 reverse)
+  盡親  0 vs 0.220 excess=-0.220 (0 in triad; 0 forward, 0 reverse)
+  盡雲  0 vs 0.227 excess=-0.227 (0 in triad; 0 forward, 0 reverse)
+  金信  0 vs 0.263 excess=-0.263 (0 in triad; 0 forward, 0 reverse)
+  心尋  0 vs 0.413 excess=-0.413 (1 in triad; 0 forward, 0 reverse)
+  君盡  3 vs 3.418 excess=-0.418 (1 in triad; 2 forward, 1 reverse)
+  親金  0 vs 0.555 excess=-0.555 (0 in triad; 0 forward, 0 reverse)
+  音新  44 vs 44.683 excess=-0.683 (1 in triad; 24 forward, 20 reverse)
+  心金  5 vs 5.716 excess=-0.716 (1 in triad; 0 forward, 5 reverse)
+  音尋  1 vs 1.859 excess=-0.859 (1 in triad; 0 forward, 1 reverse)
+  今雲  0 vs 0.869 excess=-0.869 (0 in triad; 0 forward, 0 reverse)
+  新親  0 vs 1.012 excess=-1.012 (0 in triad; 0 forward, 0 reverse)
+  音雲  7 vs 8.535 excess=-1.535 (1 in triad; 4 forward, 3 reverse)
+  心盡  0 vs 2.214 excess=-2.214 (1 in triad; 0 forward, 0 reverse)
+  音信  1 vs 3.875 excess=-2.875 (1 in triad; 0 forward, 1 reverse)
+  心新  7 vs 10.185 excess=-3.185 (1 in triad; 5 forward, 2 reverse)
+  今音  32 vs 37.234 excess=-5.234 (1 in triad; 9 forward, 23 reverse)
+  音金  16 vs 24.772 excess=-8.772 (1 in triad; 8 forward, 8 reverse)
+Condition separately on each first character, exclude its identical second: E=481.99 tilt=1.608 95% [1.506, 1.715]
+No deduplication, still different characters: N=904964 H=831 E=503.74 tilt=1.650
+
+E6 and same-stanza control — eligible first ends only; average share over alternatives separately per anchor.
+far = >=3 lines away within poem; local = >=2 lines away within stanza. Both directions. Exclude identical to first. Nominal paired 95%.
+108 far: eligible 26643/26661, next 2.909% (775), alternative 2.671%, next/alt 1.089 [1.017, 1.166]
+108 local: eligible 19377/26661, next 2.699% (523), alternative 2.416%, next/alt 1.117 [1.013, 1.232]
+110 far: eligible 35340/35383, next 3.868% (1367), alternative 3.153%, next/alt 1.227 [1.162, 1.295]
+110 local: eligible 27078/35383, next 3.955% (1071), alternative 3.319%, next/alt 1.192 [1.111, 1.278]
+PASS primary complete SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS primary complete SHA256 PREREG.md 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+Primary and specificity done after 86.10s.
+
+D51 E5 — secondary stock word-swap probe, not in the verdict
+No swap: registered time allowance exceeded 1200 s. No direct response estimate here.
+PASS fresh corpus unchanged
+PASS end SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS end SHA256 PREREG.md 462f5c50472ef12bf68d611745a81499f88eafc4361df7e550f159047a7ca9a6
+D81 complete. Time phase II 86.13s. Verdict: REPLICATED.

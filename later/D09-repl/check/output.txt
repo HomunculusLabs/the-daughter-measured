@@ -1,0 +1,180 @@
+Time 2026-12-25T22:03:50-05:00 D09-repl-v 20261225-burn-D09-repl-v auditing 20261225-burn-D09-repl, source 20261224-wave1-D09
+PREREG.md sha256 a8eef05d59876d216972a64151c274fc57b130a4f41a96cea0c4b396aa254ef7
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+../20261225-burn-D09-repl/PREREG.md sha256 28023e1d892de988c22ec9a52f3d4493912bdc4a2ecaadbe99b9270833341411
+../20261225-burn-D09-repl/analyze.py sha256 2f6a212d2b4f8ff57af8cb492430c7c482098f683f1729b0d92f3bfd78ecc044
+../20261225-burn-D09-repl/brief.md sha256 5565a0e50bad2d42d0a671eded54713cbbb9ece3aa0d24aaf4fb410d519f9e7b
+../20261225-burn-D09-repl/index_line.txt sha256 5476809100f72c006830696cf4c84f51b037d10bff2e3296c3f3670e3093b507
+../20261225-burn-D09-repl/output.txt sha256 f68eb5b7adf7e09bdade74591345e86f7be6c9506cb02c596b98ad72fa2f7444
+../20261225-burn-D09-repl/cue-trials.tsv sha256 a83e34e66e1cac1316f2930665bc7ff4f012174ed5ca0b3cd424da86344e9e0e
+../20261225-burn-D09-repl/poem-sums.tsv sha256 31acf3a007c3eb4fc6e6b99b130f6454df93014bb873053332610971d8f64668
+../20261225-burn-D09-repl/replay.tsv sha256 28c67f01fb9608ad0a6fe38d2afdea95657969912d4de2aa0f64062ad443e4c8
+../20261225-burn-D09-repl/poem.txt sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+Original D09-repl phase 1 anchor from stock generate ~ + 80 @ 0.85, seeds 1..24; raw pointer slot not emission
+position.2 first four +0.39/+0.70/+0.39/+0.21 prefix error 2.220446049250313e-15
+t=20..79 all 1920 budget 0.261 primary 1440, 834/1032 = 0.808, uniform 0.095, no position 882/1032 = 0.855
+near 300/1440 = 0.208, uniform 0.068, no position 0.077, unchanged 0.603
+D09 offset near 0.50 rho 0.70 bars, Spearman k=0..20 0.698: REFUTED
+argmax 29 62 209 432 222 486 mass fractions 0.009 0.032 0.092 0.182 0.158 0.528
+content advantage nats: query +4.05, match +3.89
+budget present 0.372, absent 0.165
+stock latest multi 483 of 667 0.724
+no table latest multi 238 of 701 0.340
+Independent anchor 18/18
+Phase 2: generate 2048 fresh poems, seeds 1709257101..1709259148; cross-check against stock first 8
+generated 64 2026-12-25T22:03:58-05:00 elapsed 7.46
+generated 256 2026-12-25T22:04:00-05:00 elapsed 10.02
+generated 512 2026-12-25T22:04:03-05:00 elapsed 13.28
+generated 768 2026-12-25T22:04:06-05:00 elapsed 16.05
+generated 1024 2026-12-25T22:04:09-05:00 elapsed 18.9
+generated 1280 2026-12-25T22:04:12-05:00 elapsed 21.66
+generated 1536 2026-12-25T22:04:15-05:00 elapsed 25.22
+generated 1792 2026-12-25T22:04:19-05:00 elapsed 28.92
+generated 2048 2026-12-25T22:04:23-05:00 elapsed 32.36
+Generated 2048 full independent corpus digest 7ca8c22c18de4ace88b4b0c585891027fcc58567c968ba688a62091958a3001b 8 complete stock samples identical
+ritual 20261225 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+generation done 2026-12-25T22:04:23-05:00 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Selection audit 2026-12-25: first 79 tokens; both U+4E00..U+9FFF and singletons; follower k>=11; randomized greedy vs exact maximum disjoint pairs (path DP).
+selection agrees with all recorded seeds and ordered slots: 914
+prefixes 2048 accepted by greedy 914 rejected by greedy 1134 with 4 pairs possible 934 true insufficient 1114 greedy misses despite sufficient 20
+witness seed; candidates (successor indices); shuffled; greedy; maximum; pairs: 1709257241 [44, 52, 53, 54, 67] [53, 54, 67, 44, 52] [53, 67, 44] [44, 52, 54, 67] ['聲音', '名字', '得及', '心如']
+greedy misses by seed: 1709257241 1709257250 1709257266 1709257650 1709257805 1709257866 1709257870 1709257880 1709258085 1709258124 1709258171 1709258263 1709258411 1709258473 1709258707 1709258765 1709258956 1709258998 1709259019 1709259122
+Remeasurement 2026-12-25T22:06:33-05:00
+Time 2026-12-25T22:06:33-05:00 D09-repl-v 20261225-burn-D09-repl-v auditing 20261225-burn-D09-repl, source 20261224-wave1-D09
+PREREG.md sha256 a8eef05d59876d216972a64151c274fc57b130a4f41a96cea0c4b396aa254ef7
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+../20261225-burn-D09-repl/PREREG.md sha256 28023e1d892de988c22ec9a52f3d4493912bdc4a2ecaadbe99b9270833341411
+../20261225-burn-D09-repl/analyze.py sha256 2f6a212d2b4f8ff57af8cb492430c7c482098f683f1729b0d92f3bfd78ecc044
+../20261225-burn-D09-repl/brief.md sha256 5565a0e50bad2d42d0a671eded54713cbbb9ece3aa0d24aaf4fb410d519f9e7b
+../20261225-burn-D09-repl/index_line.txt sha256 5476809100f72c006830696cf4c84f51b037d10bff2e3296c3f3670e3093b507
+../20261225-burn-D09-repl/output.txt sha256 f68eb5b7adf7e09bdade74591345e86f7be6c9506cb02c596b98ad72fa2f7444
+../20261225-burn-D09-repl/cue-trials.tsv sha256 a83e34e66e1cac1316f2930665bc7ff4f012174ed5ca0b3cd424da86344e9e0e
+../20261225-burn-D09-repl/poem-sums.tsv sha256 31acf3a007c3eb4fc6e6b99b130f6454df93014bb873053332610971d8f64668
+../20261225-burn-D09-repl/replay.tsv sha256 28c67f01fb9608ad0a6fe38d2afdea95657969912d4de2aa0f64062ad443e4c8
+../20261225-burn-D09-repl/poem.txt sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+natural pages 512 2026-12-25T22:06:41-05:00
+natural pages 1024 2026-12-25T22:06:48-05:00
+natural pages 1536 2026-12-25T22:06:56-05:00
+natural pages 2048 2026-12-25T22:07:06-05:00
+Token-by-token stock draws match: 163840 across 2048 seeds. Donor cells 13705 test pages 1024
+Independent bilinear rescore vs stock forward, all rows; copy and next-token combined max error
+natural 163840 max 3.552713678800501e-15 top slot disagreements 0
+forced 292480 max 2.886579864025407e-15 top slot disagreements 0
+Regenerated poem-sums.tsv 2048 x 62 fields; max absolute error 3.637978807091713e-12 values nonidentical below tolerance 61740
+Regenerated replay.tsv 1024 x 5 fields; max absolute error 0 values nonidentical below tolerance 0
+Regenerated cue-trials.tsv 914 x 21 fields; max absolute error 8.43769498715119e-15 values nonidentical below tolerance 4824
+Independent measurements saved 5195690597c40f17c6a57fe2914e69d50aa4b4a2012ef0747a24d474e6b8a534 model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 2026-12-25T22:07:50-05:00
+Independent ratios of sums, reranked profiles, 95% whole-poem percentile intervals, 4096 resamples per family; torch CPU seeds 9094001 9094002 9094003.
+Natural queries: 122880; eligible 88596; hits 71105
+Eligibility: 0.72100 [0.71735, 0.72452]
+Top slot induction conditional on eligible: 0.80258 [0.79910, 0.80608]
+Uniform conditional on eligible: 0.09591 [0.09324, 0.09898]
+Stock minus uniform: 0.70667 [0.70307, 0.71015]
+Anchor comparison -0.00542 vs 0.808; entire new interval allowed ±0.030. Uniform +0.00091 vs 0.095, point tolerance ±0.020.
+hitPos: 0.05391 [0.04913, 0.05930]
+hitBare: 0.83141 [0.82802, 0.83496]
+hitNoShift: 0.35862 [0.35293, 0.36425]
+hitNoCurrent: 0.77385 [0.77027, 0.77744]
+Stock minus no prior half: 0.44396 [0.43915, 0.44876]
+Stock minus no local half: 0.02873 [0.02610, 0.03132]
+cjk 43996/54947
+cjk stock: 0.80070 [0.79616, 0.80520]
+cjk uniform: 0.07301 [0.06872, 0.07798]
+far 6170/10134
+far stock: 0.60884 [0.59918, 0.61835]
+far uniform: 0.02219 [0.02201, 0.02237]
+Mean budget given eligible: 0.35795 [0.35263, 0.36354]
+Mean budget otherwise: 0.16812 [0.16603, 0.17022]
+Match-weighted advantage: 3.85852 [3.79277, 3.92578]
+Query-weighted advantage: 3.99795 [3.97428, 4.02122]
+Newest given multi and stock hit: 0.69301 [0.68652, 0.69951]
+Newest given multi and no-table hit: 0.35387 [0.34835, 0.35920]
+Near k<=2: 0.17390 [0.16910, 0.17915]
+Near uniform: 0.06839 [0.06839, 0.06839]
+Near no position: 0.06495 [0.06291, 0.06716]
+Top unchanged: 0.62415 [0.61971, 0.62845]
+k=0..20 Spearman, exact midranks: 0.74050 [0.73141, 0.74375]
+k=2..20 Spearman: 0.99123 [0.98070, 0.99474]
+Resamples clearing 0.70 1.00000
+D09 offset rule PARTIALLY SUPPORTED
+0 2793 0.02273 0.01409
+1 6794 0.05529 0.03717
+2 11782 0.09588 0.06109
+3-5 36308 0.29548 0.18378
+6-10 21994 0.17899 0.16070
+11+ 43209 0.35164 0.54317
+bias +0.38808 +0.70000 +0.38808 +0.20562 +0.07617 -0.02425 -0.10629 -0.17566 -0.23575 -0.28875 -0.33616 -0.37905 -0.41821 -0.45423 -0.48758 -0.51862 -0.54766 -0.57495 -0.60067 -0.62500 -0.64808
+mean joint copy 0.004297 0.011338 0.018632 0.021995 0.019153 0.014901 0.010084 0.010601 0.009952 0.009867 0.008506 0.008365 0.007331 0.007359 0.006920 0.006593 0.006315 0.006186 0.005746 0.005653 0.005413
+table peak k=1; mass peak among these k=3
+fixed 1024 donors matched on (time,cue,m): test eligible 44368, covered 36979, stock hits in covered 29435
+Coverage: 0.83346 [0.82447, 0.84222]
+Own covered: 0.79599 [0.79127, 0.80095]
+Replay covered: 0.12692 [0.12431, 0.12978]
+Gap vs replay conditional on donors: 0.66907 [0.66422, 0.67383]
+trials 914 of 2048; excluded 1134
+direct switches 820; sham 178; ties 0
+both globally win 160; sham both globally win 0
+A then B: 0.89716 [0.87746, 0.91685]
+Sham C then D: 0.19475 [0.16958, 0.22101]
+Paired difference: 0.70241 [0.67068, 0.73414]
+margin: 3.54172 [3.43482, 3.64830]
+shamMargin: 0.02341 [-0.05693, 0.10627]
+both: 0.17505 [0.15098, 0.20022]
+shamBoth: 0.00000 [0.00000, 0.00000]
+gate hit band True
+gate chance band True
+gate near upper < 0.50 True
+gate coverage >= 0.60 True
+gate replay low > 0.35 True
+gate N >= 300 True
+gate paired low > 0.30 True
+Fresh gates 7/7 positive lower bound True verdict REPLICATED
+Directly matched numeric summaries to candidate output lines 41 43 44 45 46 47 48 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 70 71 72 73 74 75 76 77 79 80 81 82 83 84 85 86 87 91 92 93 94 95 99 100 101 102 103 104 105 106 107 108 124
+Negative controls: replay low and paired sham gap clear preregistered thresholds; position-only cannot switch on fixed old slots (no query dependence).
+D09-repl-v: deviations none. 2026-12-25T22:08:02-05:00
+Candidate source and literal audit 2026-12-25T22:09:27-05:00
+PREREG.md 2026-12-25T20:39:32.863835-05:00
+analyze.py 2026-12-25T20:44:03.810414-05:00
+output.txt 2026-12-25T20:55:27.661354-05:00
+brief.md 2026-12-25T20:57:05.818442-05:00
+index_line.txt 2026-12-25T20:57:06.044154-05:00
+original narrative numeral mapping: all lines with numerals matched to relevant reported fields, plus semantic checks below
+  line 2 -> output lines 1 missing []
+  line 4 -> output lines 1 missing []
+  line 8 -> output lines 15 27 41 42 44 45 47 118 missing []
+  line 10 -> output lines 2 9 10 11 15 24 25 missing []
+  line 11 -> output lines 10 27 33 34 35 42 43 missing []
+  line 12 -> output lines 89 90 91 93 94 95 missing []
+  line 13 -> output lines 10 27 97 99 100 101 102 103 104 107 missing []
+  line 14 -> output lines 11 51 52 53 59 60 61 missing []
+  line 15 -> output lines 9 10 16 17 69 70 74 75 77 87 missing []
+  line 19 -> output lines 62 missing []
+  line 21 -> output lines 66 67 missing []
+  line 25 -> output lines 52 missing []
+  numeric occurrences 103 distinct signed/unsigned literals 80
+original index numeral mapping
+  line 1 -> output lines 1 15 27 44 45 70 74 102 103 missing []
+  numeric occurrences 11 distinct signed/unsigned literals 11
+Historical D09 receipts: output 5-9,15-20,72-77,85,89,151,176-184; E3 exploratory. Original script 394-420: count hit per eligible query; gap originally per query. +3.89 is replication supplement, not in historical brief.
+Source audit: analyze.py 66-177 anchor, 614-642 gating and hashes; 180-293 incremental reader and oracle; 296-384 donor split, eligible rows, logit interventions and offsets; 387-430 trial selection and strict switch signs; 442-564 bootstrap, rank and nulls; 567-611 coverage and decision. Stock daughter.py 38-70 shifted first half and joint probability; 72-84 sampling.
+Preregistered controls: same t,cue,m replay; paired C,D sham on unchanged slots; sole prior Han k>=11. Unit of resampling is the poem, conditional on fixed donors for replay and selected prefixes for forced queries. No outcome-based redesign detected.
+Exclusion reasons by maximum left-to-right packing and path DP (agree): feasible 934 impossible 1114 feasible missed 20 registered 914 excluded 1134
+914 selected prefixes × 4 alternatives = 3656 final queries, each sequence length 80: 292480 oracle rows include repeated prefix rows. Independent paired units: 914.
+All 18/18 anchor gates, 7/7 induction gates accounted for. Offset near k<=2 over ALL t=20..79, rho at k=0..20 with k=0 and k=2 tied; separate from induction.
+Wording correction: analyze.py 387-398 shuffles before greedy packing. Failure of this search does not imply no valid packing. Same analysis, unchanged denominator. No procedural deviation.
+Time 2026-12-25T22:09:28-05:00 D09-repl-v 20261225-burn-D09-repl-v auditing 20261225-burn-D09-repl, source 20261224-wave1-D09
+PREREG.md sha256 a8eef05d59876d216972a64151c274fc57b130a4f41a96cea0c4b396aa254ef7
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+../20261225-burn-D09-repl/PREREG.md sha256 28023e1d892de988c22ec9a52f3d4493912bdc4a2ecaadbe99b9270833341411
+../20261225-burn-D09-repl/analyze.py sha256 2f6a212d2b4f8ff57af8cb492430c7c482098f683f1729b0d92f3bfd78ecc044
+../20261225-burn-D09-repl/brief.md sha256 5565a0e50bad2d42d0a671eded54713cbbb9ece3aa0d24aaf4fb410d519f9e7b
+../20261225-burn-D09-repl/index_line.txt sha256 5476809100f72c006830696cf4c84f51b037d10bff2e3296c3f3670e3093b507
+../20261225-burn-D09-repl/output.txt sha256 f68eb5b7adf7e09bdade74591345e86f7be6c9506cb02c596b98ad72fa2f7444
+../20261225-burn-D09-repl/cue-trials.tsv sha256 a83e34e66e1cac1316f2930665bc7ff4f012174ed5ca0b3cd424da86344e9e0e
+../20261225-burn-D09-repl/poem-sums.tsv sha256 31acf3a007c3eb4fc6e6b99b130f6454df93014bb873053332610971d8f64668
+../20261225-burn-D09-repl/replay.tsv sha256 28c67f01fb9608ad0a6fe38d2afdea95657969912d4de2aa0f64062ad443e4c8
+../20261225-burn-D09-repl/poem.txt sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f

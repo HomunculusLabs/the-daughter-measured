@@ -1,0 +1,64 @@
+PASS model.safetensors same SHA at start, end, and verification
+PASS config.json same SHA at start, end, and verification
+PASS PREREG.md same SHA at start, end, and verification
+PASS analyze.py hash
+PASS anchor.py hash
+PASS independent.py hash
+PASS poem.txt hash
+PASS initial prereg prefix SHA at both gates
+PASS D66 source lines 438,455,466
+PASS D66 row 7 mean and tail on line 439
+PASS D66 row 88 mean and tail on line 440
+PASS D66 row 30 mean and tail on line 456
+PASS complete dimensions
+PASS all rederived table fields agree at publication precision (excluding phrase, not studied)
+PASS bias count totals
+PASS eight label counts
+PASS focal labels
+PASS visible totals and reported percentage
+PASS place prediction for the focal calls
+PASS passing rows raw_p [7, 88]
+PASS passing rows excess_p []
+PASS passing rows peeled_p []
+PASS passing rows hard_p [7, 88]
+PASS passing rows local_p []
+PASS passing rows local_raw_id_p [7]
+PASS raw_p plus-one grid and number tested
+PASS excess_p plus-one grid and number tested
+PASS peeled_p plus-one grid and number tested
+PASS local rule: hits and ordering
+PASS eligible universes
+PASS by direct allocation local_p 3062412475/5702204909041
+PASS by direct allocation local_raw_id_p 410371151/1046137159680
+PASS by direct allocation hard_p 7635988/208430382765
+PASS hard p after omitting 妳
+PASS hard p after omitting 她
+PASS hard p after omitting 姊
+PASS hard p after omitting 妹
+PASS hard p after omitting 女
+PASS hard p after omitting 姐
+PASS hard p after omitting 姊妹姐
+PASS hard p after omitting 妳她
+PASS five quantization certificates
+PASS certified side & matched denominator: False 7
+PASS certified side & matched denominator: False 88
+PASS certified side & matched denominator: False 30
+PASS certified side & matched denominator: True 88
+PASS certified side & matched denominator: True 30
+PASS synthetic control percentage 0
+PASS synthetic control percentage 216
+PASS synthetic control percentage 3787
+PASS both verdicts in output
+PASS brief frontmatter and sections
+PASS one-line index including both verdicts
+PASS followups schema
+PASS brief.md: 98 numeric tokens, all literal in output.txt; missing=[]
+PASS index_line.txt: 17 numeric tokens, all literal in output.txt; missing=[]
+PASS followups.json: 4 numeric tokens, all literal in output.txt; missing=[]
+brief.md sha256 20e6fabd0841db9a25ca40103562e26c065ed476eebd10ff5ec7ca4e4206822f
+index_line.txt sha256 0b0fb7688f237b0034015f062dd5413edd74db14d619aa5c5ca6651a632c378c
+followups.json sha256 d3911c9a838ba549e6ad0a9e8a0a7a0fd8b77206a36e16f25681939e7ee6142d
+rederived.tsv sha256 00818da61742f2df55aab4f5f1d1a7b3be963e8af7ef192779cf1dd3e92849b1
+scan.tsv sha256 bc6b1e7c3128805724eef69aac0353ea059d7a0487710ddef0005ac853a71d66
+output.txt sha256 ffc0e9a02ade6296f2837ec3eea55446808590bbe242ad16be109a6a0805ad7c
+ALL PASS: 57 checks

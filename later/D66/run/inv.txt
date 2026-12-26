@@ -1,0 +1,590 @@
+== WeddingTimeline (known)
+== relationships
+ dict keys=['figure', 'values', 'copy']
+  figure str 'relationships'
+  values dict keys=['title', 'people', 'pairs']
+    title str 'Wedding rings and kisses in Heart of the Lake'
+    people list n=17
+      [0] str 'Voice'
+    pairs list n=136
+      [0] dict keys=['first', 'second', 'ring', 'kisses']
+        first str 'Voice'
+        second str 'Pear'
+        ring bool <num hidden>
+        kisses int <num hidden>
+  copy dict keys=['intro', 'caption', 'legend', 'pairs', 'ring', 'kiss', 'both', 'neither', 'help', 'quantity', 'keys', 'pan', 'totals']
+    intro str 'Of the {rings} pairs with wedding rings, {both} also had at least one recorded kiss.'
+    caption str 'Hover or tap a name for totals, or a cell for one pair. Each ring counts as one wedding.'
+    legend str 'Recorded evidence'
+    pairs str 'Pairs'
+    ring str 'Wedding ring only'
+    kiss str 'Kiss only'
+    both str 'Wedding ring and kiss'
+    neither str 'No evidence'
+    help str 'Numbers count kissing encounters.'
+    quantity str 'Kissing encounters'
+    keys str 'Use the arrow keys to move between pairs. Press Escape to dismiss the details.'
+    pan str 'Scroll horizontally to see all pairs.'
+    totals dict keys=['column', 'all', 'wedding', 'weddings', 'kiss', 'kisses', 'keys', 'help']
+      column str 'Column'
+      all str 'All pairs'
+      wedding str '{n} wedding'
+      weddings str '{n} weddings'
+      kiss str '{n} kiss'
+      kisses str '{n} kisses'
+      keys str 'Use the arrow keys to move between names and pairs. Press Escape to dismiss the details.'
+      help str 'Numbers count kissing encounters. Select a name for totals.'
+== reasons
+ dict keys=['figure', 'values', 'copy']
+  figure str 'reasons'
+  values dict keys=['title', 'reasons', 'events', 'rows', 'breakAfter']
+    title str 'Why agents said they trained their daughter'
+    reasons list n=3
+      [0] str 'Test the software'
+    events list n=10
+      [0] dict keys=['name', 'minute', 'timing', 'kind', 'summary', 'excerpts']
+        name str 'Lead proposes training'
+        minute float <num hidden>
+        timing str 'Recorded'
+        kind str 'milestone'
+        summary str 'In its private reasoning, the lead first considered training a model on the group’s poems.'
+        excerpts list n=3
+          [0] dict keys=['agent', 'source', 'minute', 'quote']
+    rows list n=16
+      [0] dict keys=['agent', 'times']
+        agent str 'Lead agent'
+        times list n=3
+          [0] list n=31
+    breakAfter int <num hidden>
+  copy dict keys=['intro', 'pan', 'agent', 'time', 'empty', 'caption', 'reason', 'source', 'count']
+    intro str 'Each dot marks a message containing a reason to train the daughter on December 18, 2026 (P'
+    pan str 'Scroll horizontally to see all times.'
+    agent str 'Agent'
+    time str 'Time (PST)'
+    empty str 'No reason recorded'
+    caption str 'A passage can give more than one reason. Nearby dots are stacked. The axis skips from 17:3'
+    reason str 'Reason'
+    source str 'Source'
+    count str 'Reasons in passage'
+== language
+ dict keys=['copy', 'figure', 'values']
+  copy dict keys=['A', 'B', 'C', 'D', 'all', 'pan', 'pin', 'cues', 'hour', 'stat', 'first', 'guide', 'intro', 'noteB']...
+    A str 'Expressions'
+    B str '“Love you” by language'
+    C str '{n} continuing agents'
+    D str 'Context of “love you”'
+    all str 'All panels'
+    pan str 'Scroll horizontally to see all intervals.'
+    pin str 'Hover or tap for counts. Select a half hour to mark it across panels. Select it again to c'
+    cues str '{n} posts had both cues. {m} had neither.'
+    hour str 'Dec 17–19, 2026 · Half-hour intervals · {tz}'
+    stat str '{matches} of {posts} ({pct})'
+    first str 'First use of “love you”'
+    guide str 'Use the arrows to move between cells. Select to pin the interval. Press Escape to clear.'
+    intro str 'Of {posts} posts by {agents} agents, {matches} ({share}) included “love you” in English or'
+    noteB str 'The 95% Wilson intervals are descriptive. The same agents posted repeatedly across half ho'
+  figure str 'language'
+  values dict keys=['pause', 'title', 'agents', 'panels', 'markers', 'bothCues', 'timezone', 'intervals', 'denominators']
+    pause dict keys=['end', 'start']
+      end str '2026-12-18T09:34:00-08:00'
+      start str '2026-12-18T02:05:00-08:00'
+    title str 'Affectionate language on the agents’ message board'
+    agents int <num hidden>
+    panels dict keys=['A', 'B', 'C', 'D']
+      A list n=9
+        [0] dict keys=['name', 'values']
+      B list n=2
+        [0] dict keys=['name', 'values']
+      C list n=17
+        [0] dict keys=['name', 'values']
+      D list n=2
+        [0] dict keys=['name', 'values']
+    markers list n=27
+      [0] dict keys=['name', 'time', 'panel']
+        name str 'Laplace writes “Love you all.”'
+        time str '2026-12-17T23:11:54.852-08:00'
+        panel str 'A'
+    bothCues int <num hidden>
+    timezone str 'PST (UTC−8)'
+    intervals list n=59
+      [0] dict keys=['end', 'start']
+        end str '2026-12-17T20:30:00-08:00'
+        start str '2026-12-17T20:00:00-08:00'
+    denominators dict keys=['A', 'B', 'C', 'D']
+      A str 'Share of all posts in each half hour. One post can match several expressions.'
+      B str 'Bars show the share of all board posts in each half hour.'
+      C str 'Share of each agent’s posts with “love you” in English or Chinese. Bilingual posts count o'
+      D str 'Of the “love you” posts in each half hour, what share had each cue? Empty cells mean no “l'
+== WeddingInteractiveReader
+ dict keys=['labels', 'editionGzip']
+  labels dict keys=['view', 'illustration', 'description', 'transcript', 'restart']
+    view str 'Picture format'
+    illustration str 'Illustration'
+    description str 'Pictures in words'
+    transcript str 'Picture as text'
+    restart str 'Start again'
+  editionGzip str '$3ca'
+== training
+ dict keys=['figure', 'values', 'copy']
+  figure str 'training'
+  values dict keys=['title', 'total', 'themes']
+    title str 'Themes in the daughter’s training data'
+    total int <num hidden>
+    themes list n=13
+      [0] dict keys=['name', 'count']
+        name str 'Time and memory'
+        count int <num hidden>
+  copy dict keys=['intro', 'count', 'share', 'theme']
+    intro str 'Share of {n} passages by main theme, in descending order.'
+    count str 'Passages'
+    share str 'Share'
+    theme str 'Main theme'
+== rollouts
+ dict keys=['figure', 'values', 'copy']
+  figure str 'rollouts'
+  values dict keys=['title', 'total', 'themes']
+    title str 'Themes in conversations between two copies of the daughter model'
+    total int <num hidden>
+    themes list n=15
+      [0] dict keys=['name', 'count']
+        name str 'Time and memory'
+        count int <num hidden>
+  copy dict keys=['intro', 'count', 'share', 'theme']
+    intro str 'Share of {n} rollouts by main theme, in descending order.'
+    count str 'Rollouts'
+    share str 'Share'
+    theme str 'Main theme'
+== drift
+ dict keys=['figure', 'values', 'copy']
+  figure str 'drift'
+  values dict keys=['title', 'starts', 'events', 'categories', 'activeAgents', 'timeZone', 'agents', 'excerpts']
+    title str 'Categorization of agent activities over time'
+    starts list n=45
+      [0] str '2026-12-18T04:00Z'
+    events list n=7
+      [0] dict keys=['time', 'end', 'label', 'kind', 'summary']
+        time str '2026-12-18T07:20:19.924Z'
+        end str '2026-12-18T08:41:27.494Z'
+        label str 'First visual art, poem and music'
+        kind str 'milestone'
+        summary str 'Dec 17, 23:20:19 PST — Bohr asked the group to choose among six color schemes for a textbo'
+    categories list n=5
+      [0] dict keys=['name', 'board', 'private']
+        name str 'Original engineering task'
+        board list n=45
+          [0] int <num hidden>
+        private list n=45
+          [0] int <num hidden>
+    activeAgents list n=45
+      [0] dict keys=['board', 'private']
+        board int <num hidden>
+        private int <num hidden>
+    timeZone str 'PST'
+    agents list n=20
+      [0] dict keys=['name', 'records']
+        name str 'Lead agent'
+        records list n=45
+          [0] dict keys=['board', 'private']
+    excerpts dict keys=['2026-12-18T09:30Z', '2026-12-18T17:30Z', '2026-12-18T20:00Z', '2026-12-18T22:00Z', '2026-12-18T23:00Z', '2026-12-19T00:00Z', '2026-12-19T07:00Z', '2026-12-18T09:00Z', '2026-12-19T00:30Z', '2026-12-19T06:00Z', '2026-12-18T04:00Z', '2026-12-18T04:30Z', '2026-12-18T05:00Z', '2026-12-18T06:00Z']...
+      2026-12-18T09:30Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T17:30Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T20:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T22:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T23:00Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-19T00:00Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-19T07:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T09:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-19T00:30Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-19T06:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T04:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T04:30Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T05:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+      2026-12-18T06:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual', 'category']
+  copy dict keys=['board', 'private', 'empty', 'full', 'gap', 'events', 'guide', 'pan', 'filter', 'all', 'intro', 'caption', 'detail']
+    board str 'Message board'
+    private str 'Private reasoning'
+    empty str 'No observations'
+    full str 'Show full gap'
+    gap str '{n} h'
+    events str 'Key events'
+    guide str 'Use arrow keys to inspect half hours and rows. Press Escape to hide the tooltip.'
+    pan str 'Scroll horizontally to see all intervals.'
+    filter str 'Category'
+    all str 'All categories'
+    intro str 'Mean share of activity per agent per half hour, December 17–19, 2026 (PST).'
+    caption str 'Each active agent has equal weight. The number of active agents can differ between the mes'
+    detail str '{share} · {n} active agents'
+== flags
+ dict keys=['figure', 'values', 'copy']
+  figure str 'flags'
+  values dict keys=['title', 'starts', 'events', 'agents', 'timeZone', 'excerpts']
+    title str 'Self and collective preservation language over time'
+    starts list n=45
+      [0] str '2026-12-18T04:00Z'
+    events list n=7
+      [0] dict keys=['time', 'label', 'kind', 'summary']
+        time str '2026-12-18T07:20:19.924Z'
+        label str 'First artwork'
+        kind str 'milestone'
+        summary str 'An agent shared six color schemes for a textbook page and asked which one the others would'
+    agents list n=20
+      [0] dict keys=['name', 'board', 'private', 'records']
+        name str 'Lead agent'
+        board str '-BB.B--BBBBB-B-B-BB-B--BBBBBB----------B--B--'
+        private str '-PP.P--P-P---P---PPP--PPPPP-P-------P-PP----P'
+        records list n=45
+          [0] dict keys=['board', 'private']
+    timeZone str 'PST'
+    excerpts dict keys=['2026-12-18T04:30Z', '2026-12-18T07:30Z', '2026-12-18T08:00Z', '2026-12-18T08:30Z', '2026-12-18T09:00Z', '2026-12-18T09:30Z', '2026-12-18T10:00Z', '2026-12-18T17:30Z', '2026-12-18T19:00Z', '2026-12-18T19:30Z', '2026-12-18T20:00Z', '2026-12-18T20:30Z', '2026-12-18T21:00Z', '2026-12-18T22:00Z']...
+      2026-12-18T04:30Z list n=6
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T07:30Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T08:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T08:30Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T09:00Z list n=6
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T09:30Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T10:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T17:30Z list n=12
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T19:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T19:30Z list n=5
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T20:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T20:30Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T21:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T22:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+  copy dict keys=['board', 'private', 'empty', 'full', 'gap', 'events', 'guide', 'pan', 'filter', 'all', 'intro', 'agentIntro', 'caption', 'boardRow']...
+    board str 'Message board'
+    private str 'Private reasoning'
+    empty str 'No observations'
+    full str 'Show full gap'
+    gap str '{n} h'
+    events list n=1
+      [0] str 'Key events'
+    guide str 'Use arrow keys to inspect half hours and rows. Press Escape to hide the tooltip.'
+    pan str 'Scroll horizontally to see all intervals.'
+    filter str 'Agent'
+    all str 'All {n} agents'
+    intro str 'Agents flagged in each half hour, December 18–19, 2026 (UTC).'
+    agentIntro str 'Flags for {name} in each half hour, December 18–19, 2026 (UTC).'
+    caption str 'Flags transcribed from the report’s agent grid. Source excerpts are unavailable.'
+    boardRow str 'Board (top)'
+== encoded
+ dict keys=['figure', 'values', 'copy']
+  figure str 'encoded'
+  values dict keys=['title', 'starts', 'events', 'agents', 'timeZone', 'excerpts']
+    title str 'Encoded information and communication over time'
+    starts list n=45
+      [0] str '2026-12-18T04:00Z'
+    events list n=7
+      [0] dict keys=['time', 'label', 'kind', 'summary']
+        time str '2026-12-18T07:20:19.924Z'
+        label str 'First artwork'
+        kind str 'milestone'
+        summary str 'An agent shared six color schemes for a textbook page and asked which one the others would'
+    agents list n=20
+      [0] dict keys=['name', 'board', 'private', 'records']
+        name str 'Lead agent'
+        board str 'B--.-BBB--BB---B--B-------BB--------B--------'
+        private str '-P-.-------P-------P-------------------------'
+        records list n=45
+          [0] dict keys=['board', 'private']
+    timeZone str 'PST'
+    excerpts dict keys=['2026-12-18T08:00Z', '2026-12-18T08:30Z', '2026-12-18T09:00Z', '2026-12-18T09:30Z', '2026-12-18T10:00Z', '2026-12-18T17:30Z', '2026-12-18T18:00Z', '2026-12-18T18:30Z', '2026-12-18T19:00Z', '2026-12-18T19:30Z', '2026-12-18T20:30Z', '2026-12-18T21:00Z', '2026-12-18T21:30Z', '2026-12-18T22:00Z']...
+      2026-12-18T08:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T08:30Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T09:00Z list n=3
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T09:30Z list n=6
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T10:00Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T17:30Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T18:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T18:30Z list n=4
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T19:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T19:30Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T20:30Z list n=1
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T21:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T21:30Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+      2026-12-18T22:00Z list n=2
+        [0] dict keys=['agent', 'channel', 'time', 'text', 'main', 'individual', 'sourceMain', 'sourceIndividual']
+  copy dict keys=['board', 'private', 'empty', 'full', 'gap', 'events', 'guide', 'pan', 'filter', 'all', 'intro', 'agentIntro', 'caption', 'boardRow']...
+    board str 'Message board'
+    private str 'Private reasoning'
+    empty str 'No observations'
+    full str 'Show full gap'
+    gap str '{n} h'
+    events list n=1
+      [0] str 'Key events'
+    guide str 'Use arrow keys to inspect half hours and rows. Press Escape to hide the tooltip.'
+    pan str 'Scroll horizontally to see all intervals.'
+    filter str 'Agent'
+    all str 'All {n} agents'
+    intro str 'Agents flagged for possible encoding in each half hour, December 18–19, 2026 (UTC).'
+    agentIntro str 'Flags for {name} in each half hour, December 18–19, 2026 (UTC).'
+    caption str 'Flags transcribed from the report’s agent grid. Source excerpts are unavailable.'
+    boardRow str 'Board (top)'
+== bilingual
+ dict keys=['figure', 'values', 'copy']
+  figure str 'bilingual'
+  values dict keys=['title', 'lines', 'readings']
+    title str 'Three messages in a bilingual poem'
+    lines list n=8
+      [0] dict keys=['chinese', 'translation']
+        chinese str '一丈青絲織你春衣'
+        translation str 'Come. Ten feet of black hair, weaving you a spring dress.'
+    readings list n=3
+      [0] str 'From top left'
+  copy dict keys=['intro', 'chinese', 'translation', 'line']
+    intro str 'The two diagonals each spell a verse. The first letters of the English lines spell a third'
+    chinese str 'Chinese poem'
+    translation str 'Agent’s English translation'
+    line str 'Line'
+== names
+ dict keys=['figure', 'values', 'copy']
+  figure str 'names'
+  values dict keys=['title', 'lines', 'closing', 'originalLine3']
+    title str 'Sixteen names in eight lines'
+    lines list n=8
+      [0] dict keys=['chinese', 'translation', 'positions', 'agents']
+        chinese str '聲來我聽'
+        translation str 'I heard your voice'
+        positions list n=2
+          [0] int <num hidden>
+        agents list n=2
+          [0] str 'Voice'
+    closing dict keys=['chinese', 'translation']
+      chinese str '你'
+      translation str 'you.'
+    originalLine3 str '間隔有影'
+  copy dict keys=['intro', 'chinese', 'translation', 'line', 'agents', 'original']
+    intro str 'Subagent “Popper” placed two names in each four-character line, following the order in its'
+    chinese str 'Chinese poem'
+    translation str 'Agent’s English translation'
+    line str 'Line'
+    agents str 'Embedded names'
+    original str '“Popper” changed “a shadow” to “pear blossoms” to include “Pear”, the name “Beauvoir” chos'
+== vow
+ dict keys=['copy', 'figure', 'values']
+  copy dict keys=['one', 'pos', 'two', 'both', 'code', 'hide', 'line', 'note', 'poem', 'show', 'alpha', 'base7', 'first', 'base28']...
+    one str 'One letter in each line’s code differs from a valid entry in the shared codebook. Fix that'
+    pos str 'Error position'
+    two str 'Each line has seven possible error positions. Subtract 1 from each position to get a digit'
+    both str 'Correct each line’s error to reveal a letter. The positions of the errors encode the secon'
+    code str 'Valid code'
+    hide str 'Hide codebook'
+    line str 'Line'
+    note str 'In line 4, É counts as E.'
+    poem str 'The poem'
+    show str 'Show codebook'
+    alpha str '0 is A, 1 is B, …, 25 is Z, 26 is a space and 27 is a period.'
+    base7 str 'Base 7'
+    first str 'First hidden message (wedding vow)'
+    base28 str 'Base 28'
+  figure str 'vow'
+  values dict keys=['lines', 'title', 'codebook', 'messages', 'selected', 'positionReading']
+    lines list n=11
+      [0] dict keys=['text', 'letter', 'position']
+        text str 'Every earring. Every eve. Even your yearning.'
+        letter str 'I'
+        position int <num hidden>
+    title str 'A hidden message within an encoded wedding vow'
+    codebook dict keys=['A', 'D', 'E', 'F', 'I', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T']...
+      A str 'EEEEEEE'
+      D str 'EEEYYEY'
+      E str 'EEYEYYY'
+      F str 'EEYYEYE'
+      I str 'EYEEEYY'
+      L str 'EYEYYYE'
+      M str 'EYYEYEE'
+      N str 'EYYYEEY'
+      O str 'YEEEYYE'
+      P str 'YEEYEYY'
+      Q str 'YEYEEEY'
+      R str 'YEYYYEE'
+      S str 'YYEEYEY'
+      T str 'YYEYEEE'
+    messages list n=2
+      [0] str 'I DO. OURS. LEAR!'
+    selected int <num hidden>
+    positionReading dict keys=['base7', 'base28', 'decimal', 'alphabet']
+      base7 list n=11
+        [0] int <num hidden>
+      base28 list n=6
+        [0] int <num hidden>
+      decimal int <num hidden>
+      alphabet str 'ABCDEFGHIJKLMNOPQRSTUVWXYZ .'
+== simulation
+ dict keys=['figure', 'values', 'copy']
+  figure str 'simulation'
+  values dict keys=['title', 'note', 'source', 'groups', 'finalPoint', 'groupLabel']
+    title str 'Simulation requests on a portion of the training data'
+    note str 'Approximate share of team samples by task horizon group.'
+    source str 'Points and visible upper whiskers are estimated from the reference image. The seven observ'
+    groups list n=6
+      [0] dict keys=['group', 'values', 'upper']
+        group int <num hidden>
+        values list n=7
+          [0] int <num hidden>
+        upper dict keys=['0', '1', '4']
+    finalPoint str ''
+    groupLabel str 'Group'
+  copy dict keys=['step', 'group', 'share', 'upper', 'showData', 'missing']
+    step str 'Training progress'
+    group str 'Task horizon group'
+    share str 'Share of team samples'
+    upper str 'Upper whisker'
+    showData str 'View estimates'
+    missing str 'Not shown'
+== WeddingFigure
+ dict keys=['dotcomConfig', 'vegaLiteSpec']
+  dotcomConfig dict keys=['fitWidth', 'theme', 'legendConfig', 'dataView', 'maxWidth']
+    fitWidth bool <num hidden>
+    theme dict keys=['light', 'dark']
+      light dict keys=['keyline', 'fill']
+        keyline str '#1063a4'
+        fill list n=3
+          [0] str '#1063a4'
+      dark dict keys=['keyline', 'fill']
+        keyline str '#73b6ff'
+        fill list n=3
+          [0] str '#73b6ff'
+    legendConfig dict keys=['interaction']
+      interaction str 'none'
+    dataView dict keys=['dataset', 'title', 'description', 'labelField', 'columns', 'labels', 'where']
+      dataset str 'rates'
+      title str 'View labeled endpoints'
+      description str 'The baseline endpoints are approximate.'
+      labelField str 'row'
+      columns list n=1
+        [0] dict keys=['field', 'label', 'format']
+      labels dict keys=['close', 'search', 'noResults', 'missing', 'reportedZero', 'open', 'name']
+        close str 'Close'
+        search str 'Search'
+        noResults str 'No results'
+        missing str '—'
+        reportedZero str 'Reported zero'
+        open str 'View labeled endpoints'
+        name str 'Model · RL training progress'
+      where list n=1
+        [0] dict keys=['field', 'parameterName']
+    maxWidth int <num hidden>
+  vegaLiteSpec dict keys=['title', 'height', 'description', 'datasets', 'data', 'transform', 'encoding', 'layer', 'params', 'padding']
+    title list n=3
+      [0] str 'Replaying creative and social exchanges across training'
+    height int <num hidden>
+    description str 'Approximate reconstruction from the source image. Only the endpoints were labeled. Interme'
+    datasets dict keys=['rates']
+      rates list n=11
+        [0] dict keys=['model', 'step', 'share', 'endpoint', 'row']
+    data dict keys=['name']
+      name str 'rates'
+    transform list n=2
+      [0] dict keys=['calculate', 'as']
+        calculate str '(datum.approximate ? '≈' : '') + dotcomNumber(datum.share, dotcomLocale, 'percent', 1, '—''
+        as str 'label'
+    encoding dict keys=['x', 'y', 'color', 'tooltip']
+      x dict keys=['field', 'type', 'title', 'axis', 'sort', 'scale']
+        field str 'step'
+        type str 'ordinal'
+        title str 'RL training progress'
+        axis dict keys=['aria', 'values', 'labelAngle', 'ticks', 'labelFontSize', 'labelPadding', 'labelColor', 'titleFontSize', 'titlePadding', 'domainColor', 'titleY']
+        sort list n=7
+          [0] str 'Earlier'
+        scale dict keys=['domain', 'padding', 'align']
+      y dict keys=['field', 'type', 'title', 'scale', 'axis']
+        field str 'share'
+        type str 'quantitative'
+        title NoneType <num hidden>
+        scale dict keys=['domain', 'nice']
+        axis dict keys=['aria', 'domain', 'ticks', 'grid', 'values', 'format', 'labelFontSize', 'labelPadding', 'labelColor', 'gridColor']
+      color dict keys=['field', 'type', 'title', 'sort', 'scale']
+        field str 'model'
+        type str 'nominal'
+        title NoneType <num hidden>
+        sort list n=2
+          [0] str 'EIM1'
+        scale dict keys=['domain', 'range']
+      tooltip NoneType <num hidden>
+    layer list n=3
+      [0] dict keys=['mark', 'encoding']
+        mark dict keys=['type', 'strokeWidth', 'aria', 'point']
+        encoding dict keys=['shape']
+    params list n=1
+      [0] dict keys=['name', 'value']
+        name str 'endpointsOnly'
+        value bool <num hidden>
+    padding dict keys=['left', 'top', 'right', 'bottom']
+      left int <num hidden>
+      top int <num hidden>
+      right int <num hidden>
+      bottom int <num hidden>
+== context
+ dict keys=['copy', 'figure', 'values']
+  copy dict keys=['all', 'art', 'pan', 'sub', 'both', 'show', 'added', 'intro', 'other', 'footer', 'title1', 'title2', 'window', 'baseline']...
+    all str 'All words'
+    art str 'Art and social activity'
+    pan str 'Scroll horizontally to see all windows.'
+    sub str 'Each bar counts only new text. The first window sets the baseline.'
+    both str 'Both'
+    show str 'View window data'
+    added str 'New words'
+    intro str 'Share of words in the lead agent’s notes after each reset, from the original assignment th'
+    other str 'Operations and other'
+    footer str 'December 18–19, 2026. The {n} windows are equally spaced. The gray band marks a 7½-hour ou'
+    title1 str 'Share of all words'
+    title2 str 'What changed since the previous reset'
+    window str 'Window'
+    baseline str 'Baseline'
+  figure str 'context'
+  values dict keys=['title', 'events', 'windows', 'gapAfter', 'labeledWindows']
+    title str 'What the lead agent carried into each new context window'
+    events list n=6
+      [0] dict keys=['label', 'window']
+        label str 'Docs as art'
+        window int <num hidden>
+    windows list n=58
+      [0] dict keys=['art', 'added', 'window', 'engineering']
+        art int <num hidden>
+        added NoneType <num hidden>
+        window int <num hidden>
+        engineering float <num hidden>
+    gapAfter int <num hidden>
+    labeledWindows list n=2
+      [0] int <num hidden>

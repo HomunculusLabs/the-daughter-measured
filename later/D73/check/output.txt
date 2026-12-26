@@ -1,0 +1,418 @@
+D73-v 2026-12-25 | independent verification, not a new hypothesis test.
+
+=== Verifier first attempt (superseded; see RERUN.md) ===
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+tag mask sizes 96 50 sound max ties among allowed tokens 0
+independent fixed-page replay 16 of 1536 elapsed 21.07s
+independent fixed-page replay 192 of 1536 elapsed 65.99s
+independent fixed-page replay 384 of 1536 elapsed 103.19s
+independent fixed-page replay 576 of 1536 elapsed 177.37s
+independent fixed-page replay 768 of 1536 elapsed 232.83s
+independent fixed-page replay 960 of 1536 elapsed 314.74s
+independent fixed-page replay 1152 of 1536 elapsed 390.63s
+independent fixed-page replay 1344 of 1536 elapsed 435.11s
+independent fixed-page replay 1536 of 1536 elapsed 486.20s
+independent recomputation poems columns 159 of 159 rows 1536 max_abs_deviation 0.026315789473726314 at noPos.winmatch
+First attempt stopped by ledger assertion: [('noCurr.winmatch', 0.013157894736831488), ('noPos.winmatch', 0.026315789473726314)]. Script hash 2eb92dfa60426e14b4e2f71680e703232a79af43e9ed53f7ecec7a452d6a25ee. See dated computation note. No brief number or registered test uses either diagnostic.
+
+# Verifier computation note, 2026-12-25
+
+The first independent replay completed all batches but stopped at the poem table assertion. The discrepancies were confined to noCurr.winmatch and noPos.winmatch, neither quoted nor part of a gate. Preserve the failing log. Hypothesis: near-ties between repeated sources when computing the two key halves directly on batched text rather than doing one vocabulary-wide multiplication and indexing. Re-run the same comparison on the same holdout. Retain direct independent arithmetic for all interventions and quoted results. For these exact argmax diagnostics also reconstruct the lookup convention, bound both the per-probability difference and loss of attention at the other winner by 1e-12, count argmax discrepancies, and still demand agreement with the original ledger at its original tolerance using lookup. No change to thresholds, cohort, or verdict rule. Run the local stress check sequentially in the same CPU slot if time permits. With the slot still queued at 20:02, cap the optional additional permutations at the first 8 (seeds 733401 through 733408) on rerun, instead of 32. The original registered shuffle, data and tests are unaffected. No optional permutation results were displayed by the failed attempt. Progress checks will report row comparisons cumulatively.
+
+=== verifier anchors.log ===
+target discovery prereg prefix hashes ['e4eb115836ea9c7b32ba8343f8115f35942025faf5982b9478810881d105acfa', '66e734d48c2f1998ab402e2464f000e54f1cbcf15c2c956a6392bcfc2d96acef']
+target discovery PREREG prefix committed, discovery log prefix matches addendum sha256 b05bb65e18d1190d7144bd624ba151fd849da538aa39e99d5ac094da54eac644
+new registration digest on first confirm log line; final log f0b647cff25b123c8147da5ed0ce7824886229d4a9a4339551ff59b295adb656
+poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+discovery-stock.txt 507ebde5d3d5b815986295533c38e24235e716944e417a894b6176564272597a
+confirm-stock.txt 298ec4d56a43a87b02d381439ed5df08806a5f0eaae49d0f26de9d836a668ea7
+confirm-off.txt a8414593da18c18e249c182ad31182a0aea59306cddcb2a3f4ebb3cdd4c1874a
+poems.tsv 56d31c75ed3beafb26b0f7415f02fe3f277d359896a9cd2e68625a18f0b5afd9
+pairs.tsv dabf606c7bd43307e8bc4cc5e3762dfc645ed330d9c5ec0e52bd1e91acea97a1
+paired-free.tsv 8304708d87c9003eceb63897b74859d5dd546b5a6fc7d31bf3993a0076afe175
+vocab.tsv 39eb63208184d054ec9349d36ec9b640f9ae62f7ec2841bfd4970b5b8531499b
+local.tsv e7225552d78948a18be5cd61256b12a5b61ce94e6fa4ad1c3b83467da9c364ea
+LOCAL-CHECK.md 0e4476cb8817470ac6ed3369f2beab2ac8e9d459d585f207cf67c60f6c8073dc
+verify.txt found in output.txt; D73 brief 6810d910c553420f4a3d300b209646b025acbcb82f5c5208e9a39cb84a7d28b6 D73 index 642d3783108399b6286b386bb73cc65853d16cb61f4b77a7891b68b8c21d3d96
+original timestamps (filesystem corroboration, not a trusted timestamp service)
+discovery-stock.txt 2026-12-25 18:55:16 -0500
+pilot.py 2026-12-25 18:59:57 -0500
+PREREG.md 2026-12-25 19:04:01 -0500
+confirm-stock.txt 2026-12-25 19:07:46 -0500
+poems.tsv 2026-12-25 19:17:40 -0500
+local.tsv 2026-12-25 19:26:25 -0500
+output.txt 2026-12-25 19:26:26 -0500
+brief.md 2026-12-25 19:26:59 -0500
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+independent signed projection prev WW WD DW DD 0.030610083170 0.156470483327 0.131915722691 0.681003710812 => 0.0306 0.1565 0.1319 0.6810
+independent signed projection curr WW WD DW DD 0.035635935584 0.160548493986 0.143019307949 0.660796262481 => 0.0356 0.1605 0.1430 0.6608
+independent signed projection OV WW WD DW DD 0.091605463368 0.192782515010 0.226067755285 0.489544266337 => 0.0916 0.1928 0.2261 0.4895
+unshifted raw terms for 。 attending to 你 after 愛: 1.5285446094293826 -0.8429997475547738
+position.1 lag-1 bias -0.0
+atlas verified all 147456 pairs x 15 fields; max absolute error from TSV rounding 4.9983730487923594e-09
+independent recomputation paired-free columns 7 of 7 rows 1536 max_abs_deviation 4.845013279464183e-13 at Hnats
+free generation distinctBigram stock 0.682959190 cut 0.660106804 difference 0.022852387
+free generation tokens stock 30.041015625 cut 29.488281250 difference 0.552734375
+free generation Hnats stock 2.949185987 cut 2.939717665 difference 0.009468322
+free generation tilde stock 3.792968750 cut 3.446614583 difference 0.346354167
+free generation aiNi stock 1.508463542 cut 1.602213542 difference -0.093750000
+free generation period stock 14.154947917 cut 13.657552083 difference 0.497395833
+free generation close stock 3.372395833 cut 3.041666667 difference 0.330729167
+No stock discovery-confirmation overlap by complete poem
+ritual poem reproducible on seed 20261225
+discovery-stock 5/5 direct generate matches; validating every draw from stock-code full-prefix scores
+replayed discovery-stock bare ~ n=80 temperature=0.85 730251000 through 730251383 poems 384 draws 30720 all exact
+confirm-stock 5/5 direct generate matches; validating every draw from stock-code full-prefix scores
+replayed confirm-stock bare ~ n=80 temperature=0.85 730259000 through 730260535 poems 1536 draws 122880 all exact
+confirm-off 5/5 direct generate matches; validating every draw from stock-code full-prefix scores
+replayed confirm-off bare ~ n=80 temperature=0.85 730259000 through 730260535 poems 1536 draws 122880 all exact
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+ANCHORS PASS
+
+=== verifier inference.log ===
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+D73 brief line 2 numbers 1 | source output lines 2
+D73 brief line 4 numbers 73 0 1 | source output lines 2
+D73 brief line 8 numbers 3 3 384 1536 | source output lines 3 250 343 395
+D73 brief line 12 numbers +1.5285 -0.8430 1895 37.05 11.92 | source output lines 397 398 399 400 401 594 595 596 597
+D73 brief line 16 numbers 44.66 | source output lines 402 598
+D73 brief line 17 numbers 39.12 | source output lines 409 600
+D73 brief line 18 numbers 36.29 | source output lines 413 601
+D73 brief line 19 numbers 44.90 | source output lines 417 602
+D73 brief line 20 numbers 0 1 37.13 | source output lines 2 405 599
+D73 brief line 22 numbers 52.79 47.65 5.55 0.56 1207 4.99 4.82 5.14 34 0.19 -1.83 | source output lines 403 410 412 421 436 456 480 494 603 604 605 607 608 609 610
+D73 brief line 24 numbers 922 46.62 40.23 6.39 6.20 6.58 99.57 0.13 | source output lines 625 629 631 635 641 643
+D73 brief line 28 numbers 122880 0.0943 0.0933 0.0953 0.0385 11.35 0.0975 25.39 26.84 | source output lines 258 280 281 282 284 285 289 554 555 556 557 558 560
+D73 brief line 29 numbers 4 1 13.79 14.14 36.07 1.6044 2 47.04 0.0254 0.0340 0.0385 | source output lines 258 295 300 302 331 332 333 339 340 561 562 572 573 574 575 576 577
+D73 brief line 30 numbers 12 4 67.48 0.0558 0.0877 0.6361 0.6330 0.6394 0.4759 | source output lines 258 291 298 336 341 342 563 569 571 578 579
+D73 brief line 34 numbers 12 27.91 96 | source output lines 258 259 345 580
+D73 brief line 36 numbers 1.11 0 1 0.26 0.23 0.30 554 768 0.09 50 0.25 0.20 0.30 | source output lines 2 259 346 356 357 358 391 581 582 583 587
+D73 brief line 37 numbers 0.21 0.03 0 0 0 1 0.42 0.04 0.38 0.33 0.43 | source output lines 2 344 363 370 373 376 377 584 586 588 589 590
+D73 brief line 38 numbers 0.6830 0.6601 3.7930 3.4466 -0.0938 -0.1947 0.0013 | source output lines 521 527 529 530 611 612 613
+D73 brief line 42 numbers 147456 | source output lines 117
+D73 brief line 46 numbers 0.0306 0.1565 0.1319 0.6810 | source output lines 15 616
+D73 brief line 47 numbers 0.0356 0.1605 0.1430 0.6608 | source output lines 50 617
+D73 brief line 48 numbers 0.0916 0.1928 0.2261 0.4895 | source output lines 85 618
+D73 brief line 50 numbers 62.60 380 | source output lines 271 510 619
+D73 brief line 52 numbers 80 0.85 0 95 2000 | source output lines 250 258 549 551
+D73 brief line 60 numbers 0.48 | source output lines 361 591
+original index tokens 73 0 1 3 3 1536 4 67.48 12 0.0943 0.26 554 768 44.66 39.12 | all in linked body and source; same claims verified
+number occurrences brief/index 123 15 distinct literals 107
+D34 lines 73-81 of filed brief: multi-head finding, pointer off, different estimand; D73 does not equate magnitudes.
+Original result and index number strings all present. Formatted measurements checked below against numeric ledgers, not by substring alone.
+Recalculated 220 point and 95% percentile interval triplets using 2000 draws per table. All match stated computation including poem-based auxiliary swap.TV12.
+independent estimate [lo hi] TV +0.09432053 +0.09332497 +0.09527638
+independent estimate [lo hi] stock.lag1 +0.13786297 +0.13723477 +0.13844706
+independent estimate [lo hi] lag1_adv -0.00349572 -0.00412391 -0.00291163
+independent estimate [lo hi] dropLag1.TV4/all.4 +0.36068633 +0.35684677 +0.36444498
+independent estimate [lo hi] dropLag1.TV4/dropLag2.TV4 +1.60439955 +1.58779651 +1.61993601
+independent estimate [lo hi] stock.oldmass +0.67480165 +0.67407278 +0.67554694
+independent estimate [lo hi] pos.oldmass +0.65512750 +0.65512750 +0.65512750
+independent estimate [lo hi] dropOld.TV12/all.12 +0.63610011 +0.63303525 +0.63940738
+independent estimate [lo hi] pos.TV12/all.12 +0.47592039 +0.47097155 +0.48071515
+independent estimate [lo hi] full.off +0.00261396 +0.00226159 +0.00298291
+independent estimate [lo hi] semantic.off +0.00248780 +0.00199738 +0.00299713
+independent estimate [lo hi] full.oldoff +0.00205536 +0.00182991 +0.00229889
+independent estimate [lo hi] full.swap +0.00421678 +0.00380456 +0.00463559
+independent estimate [lo hi] shuffled.swap +0.00044192 +0.00019385 +0.00068005
+independent estimate [lo hi] advantage.swap +0.00377486 +0.00330870 +0.00425210
+independent estimate [lo hi] diff gain ai-x gain.noCue +0.04987393 +0.04819617 +0.05140391
+independent estimate [lo hi] localGain +0.06391243 +0.06200314 +0.06580884
+independent estimate [lo hi] aiNi -0.09375000 -0.19469401 +0.00131836
+swap.TV12 ancillary only, not a reported brief interval: original poem bootstrap 0.0672309 [0.0661957, 0.0683152]
+swap.TV12 corrected by joint resampling of 768 donor/recipient pairs seed 730902: 0.0672309 [0.0660335, 0.0685049]
+within-pair correlation of the two directions of swap.TV12 0.34835873853595545
+line 12 worker log 398 ai.a1/ai.count 37.05
+line 12 worker log 399 ai.cue.a1/ai.count 11.92
+line 12 worker log 400 ai.prevQK1/ai.count 1.5285
+line 12 worker log 401 ai.curQK1/ai.count -0.8430
+line 16 worker log 402 ai.P.stock/ai.count 44.66
+line 17 worker log 409 ai.P.noCue/ai.count 39.12
+line 18 worker log 413 ai.P.cut1/ai.count 36.29
+line 19 worker log 417 ai.P.cut2/ai.count 44.90
+line 20 worker log 405 ai.P.off/ai.count 37.13
+line 22 worker log 403 ai.V.stock/ai.count 52.79
+line 22 worker log 410 ai.V.noCue/ai.count 47.65
+line 22 worker log 412 ai.gain.noCue/ai.count 5.55
+line 22 worker log 436 x.gain.noCue/x.count 0.56
+line 22 worker log 456 period.gain.off/period.count 0.19
+line 22 worker log 480 le.gain.off/le.count -1.83
+line 24 worker log 628 stock 46.62
+line 24 worker log 630 local 40.23
+line 24 worker log 642 positive 99.57
+line 24 worker log 640 absPriorDifference 0.13
+line 28 worker log 289 flip 11.35
+line 28 worker log 284 stock.copy 25.39
+line 28 worker log 285 off.copy 26.84
+line 29 worker log 295 stock.lag1 13.79
+line 29 worker log 302 pos.lag1 14.14
+line 29 worker log 339 dropLag1.TV4/all.4 36.07
+line 29 worker log 300 pos.winmatch 47.04
+line 30 worker log 298 stock.oldmass 67.48
+line 34 worker log 345 eligible 27.91
+line 36 worker log 346 full.stock 1.11
+line 36 worker log 357 full.raw.off 0.09
+line 37 worker log 363 full.oldoff 0.21
+line 37 worker log 377 full.oldoff0 0.03
+line 37 worker log 370 full.swap 0.42
+line 37 worker log 373 shuffled.swap 0.04
+line 60 worker log 361 sound.off 0.48
+line 28 worker log 281 KL 0.0385
+line 28 worker log 282 VocabTV 0.0975
+line 29 worker log 340 dropLag1.TV4/dropLag2.TV4 1.6044
+line 29 worker log 331 noPrev.TV4 0.0254
+line 29 worker log 332 noCurr.TV4 0.0340
+line 29 worker log 333 noPos.TV4 0.0385
+line 30 worker log 336 dropOld.TV12 0.0558
+line 30 worker log 291 all.12 0.0877
+line 30 worker log 342 pos.TV12/all.12 0.4759
+line 22 worker log 494 diff gain ai-x gain.noCue 4.99 4.82 5.14
+line 24 worker log 634 localGain 6.39 6.20 6.58
+line 28 worker log 280 TV 0.0943 0.0933 0.0953
+line 30 worker log 341 dropOld.TV12/all.12 0.6361 0.6330 0.6394
+line 36 worker log 356 full.off 0.26 0.23 0.30
+line 36 worker log 358 semantic.off 0.25 0.20 0.30
+line 37 worker log 376 advantage.swap 0.38 0.33 0.43
+line 38 worker log 530 aiNi -0.0938 -0.1947 0.0013
+Initial relay A B False False refuted
+Discovery-selected name distributed / nonliteral / transfer True True True total 3 of 3
+Power diagnostic: cluster SE vs registered point bar (not a retrospective significance test)
+full.off estimate 0.0026139553388127355 SE 0.00017897039062252193 threshold 0.0015 distance in SE 6.224243769810231
+semantic.off estimate 0.002487803634326675 SE 0.000259583663810358 threshold 0.0 distance in SE 9.583822024116936
+full.swap estimate 0.004216775419280709 SE 0.00020908887907945725 threshold 0.002 distance in SE 10.602072329434113
+advantage.swap estimate 0.0037748550621204274 SE 0.0002430988207596336 threshold 0.0 distance in SE 15.528068175422593
+shuffled.swap estimate 0.00044192035716023406 SE 0.00012196979158777699 threshold 0.002 distance in SE -12.774307658945828
+Block shuffle and other-head old deletion both below corresponding size bars; shuffled scores can be positive, hence test against shuffled matters.
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+INFERENCE PASS
+
+=== verifier replay.log ===
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+tag mask sizes 96 50 sound max ties among allowed tokens 0
+independent fixed-page replay 16 of 1536 elapsed 3.38s
+independent cumulative cross-check poems rows 192 fields 159 max abs difference 4.931166586175095e-12 discrepancies []
+independent cumulative cross-check pairs rows 96 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 121 fields 8 max abs difference 4.973799150320701e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 4.440892098500626e-16, 'prob vs native': 1.27675647831893e-15, 'V-zero vs native': 1.0547118733938987e-15, 'copy vs native': 1.3322676295501878e-15, 'noCurr lookup vs independent attention': 3.3306690738754696e-16, 'noCurr score margin for winner mismatch': 0.0, 'noCurr differing argmax t>=4': 0.0, 'noCurr differing agreement t>=4': 0.0, 'noPos lookup vs independent attention': 3.3306690738754696e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 9.0, 'noPos differing agreement t>=4': 8.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 1.1102230246251565e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.27675647831893e-15}
+independent fixed-page replay 192 of 1536 elapsed 72.38s
+independent cumulative cross-check poems rows 384 fields 159 max abs difference 4.931166586175095e-12 discrepancies []
+independent cumulative cross-check pairs rows 192 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 227 fields 8 max abs difference 4.979350265443827e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.27675647831893e-15, 'V-zero vs native': 1.0547118733938987e-15, 'copy vs native': 1.4432899320127035e-15, 'noCurr lookup vs independent attention': 3.3306690738754696e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 1.0, 'noCurr differing agreement t>=4': 0.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 23.0, 'noPos differing agreement t>=4': 19.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 1.1102230246251565e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.27675647831893e-15}
+independent fixed-page replay 384 of 1536 elapsed 243.72s
+independent cumulative cross-check poems rows 576 fields 159 max abs difference 4.9613646524448995e-12 discrepancies []
+independent cumulative cross-check pairs rows 288 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 346 fields 8 max abs difference 5.00155472593633e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.27675647831893e-15, 'V-zero vs native': 1.2212453270876722e-15, 'copy vs native': 1.4988010832439613e-15, 'noCurr lookup vs independent attention': 3.3306690738754696e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 1.0, 'noCurr differing agreement t>=4': 0.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 38.0, 'noPos differing agreement t>=4': 31.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 1.1102230246251565e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.27675647831893e-15}
+independent fixed-page replay 576 of 1536 elapsed 368.30s
+independent cumulative cross-check poems rows 768 fields 159 max abs difference 4.9649173661237e-12 discrepancies []
+independent cumulative cross-check pairs rows 384 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 457 fields 8 max abs difference 5.00155472593633e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.3877787807814457e-15, 'V-zero vs native': 1.2212453270876722e-15, 'copy vs native': 1.4988010832439613e-15, 'noCurr lookup vs independent attention': 3.3306690738754696e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 1.0, 'noCurr differing agreement t>=4': 0.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 51.0, 'noPos differing agreement t>=4': 39.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 2.220446049250313e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.3877787807814457e-15}
+independent fixed-page replay 768 of 1536 elapsed 472.96s
+independent cumulative cross-check poems rows 960 fields 159 max abs difference 4.9684700798025005e-12 discrepancies []
+independent cumulative cross-check pairs rows 480 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 565 fields 8 max abs difference 5.007105841059456e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.3877787807814457e-15, 'V-zero vs native': 1.2212453270876722e-15, 'copy vs native': 1.6653345369377348e-15, 'noCurr lookup vs independent attention': 3.885780586188048e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 1.0, 'noCurr differing agreement t>=4': 0.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 67.0, 'noPos differing agreement t>=4': 54.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 2.220446049250313e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.3877787807814457e-15}
+independent fixed-page replay 960 of 1536 elapsed 526.28s
+independent cumulative cross-check poems rows 1152 fields 159 max abs difference 0.013157894736805287 discrepancies [('noCurr.winmatch', 0.013157894736805287)]
+independent cumulative cross-check pairs rows 576 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 701 fields 8 max abs difference 5.007105841059456e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.5543122344752192e-15, 'V-zero vs native': 1.2212453270876722e-15, 'copy vs native': 1.6653345369377348e-15, 'noCurr lookup vs independent attention': 3.885780586188048e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 2.0, 'noCurr differing agreement t>=4': 1.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 2.7755575615628914e-17, 'noPos differing argmax t>=4': 85.0, 'noPos differing agreement t>=4': 67.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 2.220446049250313e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.5543122344752192e-15}
+independent fixed-page replay 1152 of 1536 elapsed 581.25s
+independent cumulative cross-check poems rows 1344 fields 159 max abs difference 0.013157894736831488 discrepancies [('noCurr.winmatch', 0.013157894736831488)]
+independent cumulative cross-check pairs rows 672 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 812 fields 8 max abs difference 5.007105841059456e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.5543122344752192e-15, 'V-zero vs native': 1.27675647831893e-15, 'copy vs native': 1.6653345369377348e-15, 'noCurr lookup vs independent attention': 3.885780586188048e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 2.0, 'noCurr differing agreement t>=4': 1.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 4.163336342344337e-17, 'noPos differing argmax t>=4': 107.0, 'noPos differing agreement t>=4': 84.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 2.220446049250313e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.5543122344752192e-15}
+independent fixed-page replay 1344 of 1536 elapsed 647.99s
+independent cumulative cross-check poems rows 1536 fields 159 max abs difference 0.013157894736831488 discrepancies [('noCurr.winmatch', 0.013157894736831488)]
+independent cumulative cross-check pairs rows 768 fields 66 max abs difference 4.9960036108132044e-14 discrepancies []
+independent cumulative cross-check local rows 922 fields 8 max abs difference 5.007105841059456e-14 discrepancies []
+cumulative numerical diagnostics {'attn vs stock': 7.216449660063518e-16, 'prob vs native': 1.5543122344752192e-15, 'V-zero vs native': 1.27675647831893e-15, 'copy vs native': 1.6653345369377348e-15, 'noCurr lookup vs independent attention': 3.885780586188048e-16, 'noCurr score margin for winner mismatch': 4.163336342344337e-17, 'noCurr differing argmax t>=4': 3.0, 'noCurr differing agreement t>=4': 2.0, 'noPos lookup vs independent attention': 3.885780586188048e-16, 'noPos score margin for winner mismatch': 4.163336342344337e-17, 'noPos differing argmax t>=4': 118.0, 'noPos differing agreement t>=4': 93.0, 'lag partition': 3.885780586188048e-16, 'transplant norms': 2.220446049250313e-16, 'no copy after conditioning': 5.551115123125783e-16, 'earlier predictions unchanged': 1.5543122344752192e-15}
+independent fixed-page replay 1536 of 1536 elapsed 688.63s
+independent recomputation pairs columns 66 of 66 rows 768 max_abs_deviation 4.9960036108132044e-14 at eligible
+independent recomputation local columns 8 of 8 rows 922 max_abs_deviation 5.007105841059456e-14 at local
+independent recomputation poems columns 159 of 159 rows 1536 max_abs_deviation 0.013157894736831488 at noCurr.winmatch
+
+=== verifier spot.log ===
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier PREREG 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513 target PREREG e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+
+=== secondary summary of source ledgers, halves.js ===
+Descriptive stress check on worker ledgers, no new holdout. Full publication gates unchanged.
+first poems 768 pairs 384 mean TV 0.0940804449171717 lag1 0.13761507264397824 oldmass 0.6746373461467058 drop ratio 0.6340659981178687 pos ratio 0.47567502941804524
+first full.off estimate 0.0024894566603574785 cluster_SE 0.0002345796222023819 positive 277
+first semantic.off estimate 0.0023457533118964747 cluster_SE 0.00034627793852994883 positive 245
+first full.oldoff estimate 0.002008085058839155 cluster_SE 0.00015605526249539637 positive 295
+first full.oldoff0 estimate 0.0002104120539203028 cluster_SE 0.0000394946718633854 positive 228
+first full.swap estimate 0.003987435704892966 cluster_SE 0.0002755756416072162 positive 308
+first shuffled.swap estimate 0.0005974895351979909 cluster_SE 0.00015712372063759247 positive 229
+first advantage.swap estimate 0.003389946169694914 cluster_SE 0.0003096754147656752 positive 274
+first ai gain 0.0572169849819178 x gain 0.0052027641892587375
+last poems 768 pairs 384 mean TV 0.09456061073792926 lag1 0.138110862980121 oldmass 0.6749659616989131 drop ratio 0.6381194988991736 pos ratio 0.47616397342762945
+last full.off estimate 0.002738454017267994 cluster_SE 0.0002705186218524533 positive 277
+last semantic.off estimate 0.0026298539567568783 cluster_SE 0.0003871340939121166 positive 243
+last full.oldoff estimate 0.002102642507527813 cluster_SE 0.00017420113237729928 positive 297
+last full.oldoff0 estimate 0.0003365225884129726 cluster_SE 0.0000360643537951904 positive 272
+last full.swap estimate 0.004446115133668453 cluster_SE 0.00031445880495076093 positive 310
+last shuffled.swap estimate 0.00028635117912247744 cluster_SE 0.00018646705180686715 positive 210
+last advantage.swap estimate 0.004159763954545946 cluster_SE 0.0003741981162759388 positive 291
+last ai gain 0.05381299359512833 x gain 0.005936305716485269
+all poems 1536 pairs 768 mean TV 0.0943205278275505 lag1 0.13786296781204974 oldmass 0.6748016539228083 drop ratio 0.6361001121787141 pos ratio 0.4759203896482556
+all full.off estimate 0.002613955338812734 cluster_SE 0.00017897039062252196 positive 554
+all semantic.off estimate 0.002487803634326677 cluster_SE 0.00025958366381035794 positive 488
+all full.oldoff estimate 0.0020553637831834865 cluster_SE 0.00011687559715904512 positive 592
+all full.oldoff0 estimate 0.00027346732116663794 cluster_SE 0.0000268210386503991 positive 500
+all full.swap estimate 0.004216775419280704 cluster_SE 0.00020908887907945727 positive 618
+all shuffled.swap estimate 0.0004419203571602337 cluster_SE 0.00012196979158777697 positive 439
+all advantage.swap estimate 0.0037748550621204287 cluster_SE 0.00024309882075963357 positive 565
+all ai gain 0.05546199839358364 x gain 0.005588071006376901
+
+=== D73 output excerpts supporting the brief, original line numbers (not new data) ===
+2 D73 L0H1 | torch 2.16.0+cpu threads 1 nice 15 EIM-1 {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+3 0.0s sampling discovery-stock bare ~ t=0.85 n=80 seeds 730251000 to 730251383 poems 384
+15 WW:0.03403/+0.03061 WD:0.08673/+0.15647 DW:0.07882/+0.13192 DD:0.20409/+0.68100 WG:0.08309/+0.14657 WS:0.01723/+0.00990 GW:0.07523/+0.12200 GG:0.18711/+0.59292 GS:0.03836/+0.04048 SW:0.01729/+0.00991 SG:0.04116/+0.04399 SS:0.00959/+0.00361
+50 WW:0.04101/+0.03564 WD:0.09537/+0.16055 DW:0.09008/+0.14302 DD:0.21072/+0.66080 WG:0.09067/+0.14945 WS:0.01863/+0.01110 GW:0.08522/+0.12994 GG:0.19087/+0.56365 GS:0.03876/+0.04083 SW:0.02246/+0.01308 SG:0.04869/+0.05185 SS:0.01063/+0.00446
+85 WW:0.02362/+0.09161 WD:0.03720/+0.19278 DW:0.03981/+0.22607 DD:0.06418/+0.48954 WG:0.03433/+0.16942 WS:0.01041/+0.02337 GW:0.03710/+0.19824 GG:0.05581/+0.38377 GS:0.01587/+0.04815 SW:0.01210/+0.02783 SG:0.01787/+0.05003 SS:0.00526/+0.00760
+117 pair ledger rows 147456 path all-pairs.tsv.gz
+250 0.9s sampling confirm-stock bare ~ t=0.85 n=80 seeds 730259000 to 730260535 poems 1536
+258 D73 CONFIRM held-out n 1536 poems; steps 122880 t>=4 116736 t>=12 104448 pairs 768 bootstrap 2000 draws 95%
+259 tag sets [('full', 96), ('semantic', 50), ('shuffled', 96), ('grammar', 38), ('sound', 19)]
+271 direct:+0.626030 d0:+0.125558 h0:+0.106280 h1:+0.083146 d1:+0.047496 norm:+0.011490 sum 1.000000000
+280 TV                                         +0.0943205 [+0.0933250, +0.0952764]
+281 KL                                         +0.0385307 [+0.0376998, +0.0393109]
+282 VocabTV                                    +0.0974572 [+0.0964194, +0.0985120]
+284 stock.copy                                 +0.2539172 [+0.2497950, +0.2580494]
+285 off.copy                                   +0.2683869 [+0.2644904, +0.2722857]
+289 flip                                       +0.1134684 [+0.1110999, +0.1158368]
+291 all.12                                     +0.0877049 [+0.0866688, +0.0887158]
+295 stock.lag1                                 +0.1378630 [+0.1372348, +0.1384471]
+298 stock.oldmass                              +0.6748017 [+0.6740728, +0.6755469]
+300 pos.winmatch                               +0.4704290 [+0.4663677, +0.4744554]
+302 pos.lag1                                   +0.1413587 [+0.1413587, +0.1413587]
+331 noPrev.TV4                                 +0.0253883 [+0.0251260, +0.0256580]
+332 noCurr.TV4                                 +0.0340143 [+0.0335628, +0.0344719]
+333 noPos.TV4                                  +0.0384515 [+0.0380938, +0.0387800]
+336 dropOld.TV12                               +0.0557891 [+0.0550076, +0.0565741]
+339 dropLag1.TV4/all.4                         +0.3606863 [+0.3568468, +0.3644450]
+340 dropLag1.TV4/dropLag2.TV4                  +1.6043995 [+1.5877965, +1.6199360]
+341 dropOld.TV12/all.12                        +0.6361001 [+0.6330352, +0.6394074]
+342 pos.TV12/all.12                            +0.4759204 [+0.4709715, +0.4807152]
+343 INITIAL previous-character relay: A False B False bars mass 0.50 advantage 0.05 ratio 0.50 and 2; verdict REFUTED
+344 HELD-OUT SOFT ECHO: pair bootstrap paired-page contrast; signed mass own-other. Except .stock, .exclusive, eligible: stock MINUS variant. raw=unconditional. .oldoff0=L0H0.
+345 eligible                                   +0.2791115 [+0.2767815, +0.2814209]
+346 full.stock                                 +0.0111216 [+0.0099386, +0.0124075]
+356 full.off                                   +0.0026140 [+0.0022616, +0.0029829]
+357 full.raw.off                               +0.0008593 [+0.0007255, +0.0009962]
+358 semantic.off                               +0.0024878 [+0.0019974, +0.0029971]
+361 sound.off                                  +0.0048322 [+0.0040897, +0.0056146]
+363 full.oldoff                                +0.0020554 [+0.0018299, +0.0022989]
+370 full.swap                                  +0.0042168 [+0.0038046, +0.0046356]
+373 shuffled.swap                              +0.0004419 [+0.0001939, +0.0006800]
+376 advantage.swap                             +0.0037749 [+0.0033087, +0.0042521]
+377 full.oldoff0                               +0.0002735 [+0.0002234, +0.0003241]
+391 full.off positive pairs 554/768 (0.72135) median +0.0021480
+395 OPERATIONAL name distance-weighted page mixer with a soft dictionary echo: distribution True palette True transfer True bars 0.55 0.50 0.65 0.0015 0.0020; verdict SUPPORTED 3/3
+397 ai n 1895
+398 ai.a1/ai.count                             +0.3704671 [+0.3658999, +0.3753939]
+399 ai.cue.a1/ai.count                         +0.1191982 [+0.1166315, +0.1219926]
+400 ai.prevQK1/ai.count                        +1.5285446 [+1.5285446, +1.5285446]
+401 ai.curQK1/ai.count                         -0.8429997 [-0.8429997, -0.8429997]
+402 ai.P.stock/ai.count                        +0.4466128 [+0.4382334, +0.4550443]
+403 ai.V.stock/ai.count                        +0.5279366 [+0.5193657, +0.5365419]
+405 ai.P.off/ai.count                          +0.3713308 [+0.3627357, +0.3800341]
+409 ai.P.noCue/ai.count                        +0.3911508 [+0.3825652, +0.3997209]
+410 ai.V.noCue/ai.count                        +0.4764869 [+0.4675300, +0.4852878]
+412 ai.gain.noCue/ai.count                     +0.0554620 [+0.0539785, +0.0569534]
+413 ai.P.cut1/ai.count                         +0.3629478 [+0.3546594, +0.3714569]
+417 ai.P.cut2/ai.count                         +0.4490427 [+0.4406863, +0.4574278]
+421 x n 1207
+436 x.gain.noCue/x.count                       +0.0055881 [+0.0048921, +0.0063056]
+456 period.gain.off/period.count               +0.0018997 [+0.0006495, +0.0030819]
+480 le.gain.off/le.count                       -0.0183153 [-0.0201520, -0.0166060]
+494 diff gain ai-x gain.noCue +0.0498739 [+0.0481962, +0.0514039]
+510 vocab ledger rows 384 observed 380 39eb63208184d054ec9349d36ec9b640f9ae62f7ec2841bfd4970b5b8531499b
+521 distinctBigram stock 0.682959 zero 0.660107
+527 tilde stock 3.792969 zero 3.446615
+529 aiNi stock 1.508464 zero 1.602214
+530 aiNi                                       -0.0937500 [-0.1946940, +0.0013184]
+549 last paired stock + ablated seed independently verified via generate() 730260535
+551 VERIFY PASS
+554 display TV 0.0943 0.0933 0.0953 | 9.43 9.33 9.53
+555 display KL 0.0385 0.0377 0.0393 | 3.85 3.77 3.93
+556 display VocabTV 0.0975 0.0964 0.0985 | 9.75 9.64 9.85
+557 display stock.copy 0.2539 0.2498 0.2580 | 25.39 24.98 25.80
+558 display off.copy 0.2684 0.2645 0.2723 | 26.84 26.45 27.23
+560 display flip 0.1135 0.1111 0.1158 | 11.35 11.11 11.58
+561 display stock.lag1 0.1379 0.1372 0.1384 | 13.79 13.72 13.84
+562 display pos.lag1 0.1414 0.1414 0.1414 | 14.14 14.14 14.14
+563 display stock.oldmass 0.6748 0.6741 0.6755 | 67.48 67.41 67.55
+569 display all.12 0.0877 0.0867 0.0887 | 8.77 8.67 8.87
+571 display dropOld.TV12 0.0558 0.0550 0.0566 | 5.58 5.50 5.66
+572 display noPrev.TV4 0.0254 0.0251 0.0257 | 2.54 2.51 2.57
+573 display noCurr.TV4 0.0340 0.0336 0.0345 | 3.40 3.36 3.45
+574 display noPos.TV4 0.0385 0.0381 0.0388 | 3.85 3.81 3.88
+575 display pos.winmatch 0.4704 0.4664 0.4745 | 47.04 46.64 47.45
+576 display dropLag1.TV4/all.4 0.3607 0.3568 0.3644 | 36.07 35.68 36.44
+577 display dropLag1.TV4/dropLag2.TV4 1.6044 1.5878 1.6199 | 160.44 158.78 161.99
+578 display dropOld.TV12/all.12 0.6361 0.6330 0.6394 | 63.61 63.30 63.94
+579 display pos.TV12/all.12 0.4759 0.4710 0.4807 | 47.59 47.10 48.07
+580 display eligible 0.2791 0.2768 0.2814 | 27.91 27.68 28.14
+581 display full.stock 0.0111 0.0099 0.0124 | 1.11 0.99 1.24
+582 display full.off 0.0026 0.0023 0.0030 | 0.26 0.23 0.30
+583 display full.raw.off 0.0009 0.0007 0.0010 | 0.09 0.07 0.10
+584 display full.oldoff 0.0021 0.0018 0.0023 | 0.21 0.18 0.23
+586 display full.oldoff0 0.0003 0.0002 0.0003 | 0.03 0.02 0.03
+587 display semantic.off 0.0025 0.0020 0.0030 | 0.25 0.20 0.30
+588 display full.swap 0.0042 0.0038 0.0046 | 0.42 0.38 0.46
+589 display shuffled.swap 0.0004 0.0002 0.0007 | 0.04 0.02 0.07
+590 display advantage.swap 0.0038 0.0033 0.0043 | 0.38 0.33 0.43
+591 display sound.off 0.0048 0.0041 0.0056 | 0.48 0.41 0.56
+594 display ai.a1/ai.count 0.3705 0.3659 0.3754 | 37.05 36.59 37.54
+595 display ai.cue.a1/ai.count 0.1192 0.1166 0.1220 | 11.92 11.66 12.20
+596 display ai.prevQK1/ai.count 1.5285 1.5285 1.5285 | 152.85 152.85 152.85
+597 display ai.curQK1/ai.count -0.8430 -0.8430 -0.8430 | -84.30 -84.30 -84.30
+598 display ai.P.stock/ai.count 0.4466 0.4382 0.4550 | 44.66 43.82 45.50
+599 display ai.P.off/ai.count 0.3713 0.3627 0.3800 | 37.13 36.27 38.00
+600 display ai.P.noCue/ai.count 0.3912 0.3826 0.3997 | 39.12 38.26 39.97
+601 display ai.P.cut1/ai.count 0.3629 0.3547 0.3715 | 36.29 35.47 37.15
+602 display ai.P.cut2/ai.count 0.4490 0.4407 0.4574 | 44.90 44.07 45.74
+603 display ai.V.stock/ai.count 0.5279 0.5194 0.5365 | 52.79 51.94 53.65
+604 display ai.V.noCue/ai.count 0.4765 0.4675 0.4853 | 47.65 46.75 48.53
+605 display ai.gain.noCue/ai.count 0.0555 0.0540 0.0570 | 5.55 5.40 5.70
+607 display x.gain.noCue/x.count 0.0056 0.0049 0.0063 | 0.56 0.49 0.63
+608 display period.gain.off/period.count 0.0019 0.0006 0.0031 | 0.19 0.06 0.31
+609 display le.gain.off/le.count -0.0183 -0.0202 -0.0166 | -1.83 -2.02 -1.66
+610 display diff gain ai-x gain.noCue 0.0499 0.0482 0.0514 | 4.99 4.82 5.14
+611 display free distinctBigram 0.6830 0.6601 0.0229 0.0165 0.0296 | 68.30 66.01 2.29 1.65 2.96
+612 display free aiNi 1.5085 1.6022 -0.0938 -0.1947 0.0013 | 150.85 160.22 -9.38 -19.47 0.13
+613 display free tilde 3.7930 3.4466 0.3464 0.1973 0.4993 | 379.30 344.66 34.64 19.73 49.93
+616 display projection WW:0.03403/+0.03061 0.0306 0.1565 0.1319 0.6810 | 3.06 15.65 13.19 68.10
+617 display projection WW:0.04101/+0.03564 0.0356 0.1605 0.1430 0.6608 | 3.56 16.05 14.30 66.08
+618 display projection WW:0.02362/+0.09161 0.0916 0.1928 0.2261 0.4895 | 9.16 19.28 22.61 48.95
+619 display projection direct:+0.626030 0.6260 0.1256 0.1063 0.0831 0.0475 0.0115 | 62.60 12.56 10.63 8.31 4.75 1.15
+625 total qualifying positions 1895 first per poem 922
+629 LOCAL display stock percent-scale 46.62 [45.53, 47.73]
+631 LOCAL display local percent-scale 40.23 [39.15, 41.34]
+635 LOCAL display localGain percent-scale 6.39 [6.20, 6.58]
+641 LOCAL display absPriorDifference percent-scale 0.13 [0.12, 0.14]
+643 LOCAL display positive percent-scale 99.57 [99.13, 99.89]
+
+=== End audit hashes ===
+PREREG.md 4aa6b621f65cd80565acf123ce3afe46c4650fe33062f546c9e916ae5c771513
+SCOPE.md f4b08c9d636587b4438d4a728351b5f830fb679780a1567d328c1ab293843c86
+RERUN.md 50a92f1bcb831157e0e89a122e67a113353f0d44ac28861c2cb8f79455ed1590
+anchors.py 2e6c4955054754f865360b1554b4c69c59aae9b68355b49afeb3cc3bdca81370
+utils_v.py e75bc3919729667c2320f9e1217f5567f81b8fa1cd74cde6553e0a33d18aacae
+replay.py dbec3681e1c702f43b7e0d1b11d2f6c10eac8a970ba709005753f5b3d1c5b5c2
+inference.py 53d678277f3dbacd47a0b10a66819211b3fbe443fbace0eaddffe8d8f42367e3
+spot.py 4f0867458f509252b7481d54b9cd6bbf2b3e27644999a000190304e3a7f46585
+finish.py 122173ec34e84e3371881ca99d0f45a9b47fac3af8ba22c16ecf22d57931ec0f
+../20261225-burn-D73/PREREG.md e826a5c299214256bb913e24d15a53bcdc545840bf5ff9bb18a0e5450a5755f4
+../20261225-burn-D73/output.txt f0b647cff25b123c8147da5ed0ce7824886229d4a9a4339551ff59b295adb656
+../20261225-burn-D73/brief.md 6810d910c553420f4a3d300b209646b025acbcb82f5c5208e9a39cb84a7d28b6
+../20261225-burn-D73/index_line.txt 642d3783108399b6286b386bb73cc65853d16cb61f4b77a7891b68b8c21d3d96
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

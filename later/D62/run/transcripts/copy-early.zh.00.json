@@ -1,0 +1,265 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:06,700"
+},
+"offsets": {
+"from": 0,
+"to": 6700
+},
+"text": "优优独播剧场——YoYo Television Series Exclusive",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.897806,
+"t_dtw": -1
+},
+{
+"text": "优",
+"timestamps": {
+"from": "00:00:00,250",
+"to": "00:00:00,370"
+},
+"offsets": {
+"from": 250,
+"to": 370
+},
+"id": 7384,
+"p": 0.238298,
+"t_dtw": -1
+},
+{
+"text": "优",
+"timestamps": {
+"from": "00:00:00,500",
+"to": "00:00:00,740"
+},
+"offsets": {
+"from": 500,
+"to": 740
+},
+"id": 7384,
+"p": 0.996753,
+"t_dtw": -1
+},
+{
+"text": "独",
+"timestamps": {
+"from": "00:00:00,890",
+"to": "00:00:01,110"
+},
+"offsets": {
+"from": 890,
+"to": 1110
+},
+"id": 18637,
+"p": 0.995454,
+"t_dtw": -1
+},
+{
+"text": "播",
+"timestamps": {
+"from": "00:00:01,110",
+"to": "00:00:01,480"
+},
+"offsets": {
+"from": 1110,
+"to": 1480
+},
+"id": 49993,
+"p": 0.997057,
+"t_dtw": -1
+},
+{
+"text": "剧",
+"timestamps": {
+"from": "00:00:01,480",
+"to": "00:00:01,850"
+},
+"offsets": {
+"from": 1480,
+"to": 1850
+},
+"id": 5935,
+"p": 0.997748,
+"t_dtw": -1
+},
+{
+"text": "场",
+"timestamps": {
+"from": "00:00:01,850",
+"to": "00:00:02,220"
+},
+"offsets": {
+"from": 1850,
+"to": 2220
+},
+"id": 50255,
+"p": 0.998614,
+"t_dtw": -1
+},
+{
+"text": "——",
+"timestamps": {
+"from": "00:00:02,220",
+"to": "00:00:02,970"
+},
+"offsets": {
+"from": 2220,
+"to": 2970
+},
+"id": 35702,
+"p": 0.998462,
+"t_dtw": -1
+},
+{
+"text": "Yo",
+"timestamps": {
+"from": "00:00:02,970",
+"to": "00:00:03,220"
+},
+"offsets": {
+"from": 2970,
+"to": 3220
+},
+"id": 27728,
+"p": 0.99586,
+"t_dtw": -1
+},
+{
+"text": "Yo",
+"timestamps": {
+"from": "00:00:03,220",
+"to": "00:00:03,470"
+},
+"offsets": {
+"from": 3220,
+"to": 3470
+},
+"id": 27728,
+"p": 0.998272,
+"t_dtw": -1
+},
+{
+"text": " Television",
+"timestamps": {
+"from": "00:00:03,470",
+"to": "00:00:04,730"
+},
+"offsets": {
+"from": 3470,
+"to": 4730
+},
+"id": 37329,
+"p": 0.995974,
+"t_dtw": -1
+},
+{
+"text": " Series",
+"timestamps": {
+"from": "00:00:04,730",
+"to": "00:00:05,480"
+},
+"offsets": {
+"from": 4730,
+"to": 5480
+},
+"id": 13934,
+"p": 0.997686,
+"t_dtw": -1
+},
+{
+"text": " Exc",
+"timestamps": {
+"from": "00:00:05,480",
+"to": "00:00:05,860"
+},
+"offsets": {
+"from": 5480,
+"to": 5860
+},
+"id": 9368,
+"p": 0.996676,
+"t_dtw": -1
+},
+{
+"text": "lusive",
+"timestamps": {
+"from": "00:00:05,860",
+"to": "00:00:06,170"
+},
+"offsets": {
+"from": 5860,
+"to": 6170
+},
+"id": 7233,
+"p": 0.998426,
+"t_dtw": -1
+},
+{
+"text": "[_TT_335]",
+"timestamps": {
+"from": "00:00:06,700",
+"to": "00:00:06,700"
+},
+"offsets": {
+"from": 6700,
+"to": 6700
+},
+"id": 50700,
+"p": 0.0575009,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "copy-early.wav",
+"language_asked": "zh",
+"start_s": 0,
+"detected": null,
+"seconds": 16.3,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

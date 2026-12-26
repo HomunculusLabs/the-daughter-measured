@@ -1,0 +1,289 @@
+D07-repl-v | same-engine, independent worker | 2026-12-25
+Evidence: independent dpy replay.py, analyze.py, roundoff.py, audit.py, in that order; all paths relative to verifier run dir.
+PREREG.md sha256 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+replay.py sha256 26e7d460d3152933ea61a0d8f2a14e1c6b78f819e9e597fa39b265599f2bd63c
+analyze.py sha256 c1d45cec6f09f9712097385231f5daacb8325e80e48809295a147ac191c46239
+roundoff.py sha256 fceda4d974774a536159322d33e22913f04eb92aaefbca858b3e028357ed18b6
+audit.py sha256 3a1c1be7e71dfc60b8775c3dcb735ebecc39a4547f6e27b7c7dcc3f153ecba63
+poem.txt sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+
+-- replay.txt e32a0999f8038ca2d155e5fab73219693ae5f215994491f94d46e77010885d3b --
+D07-repl-v | direct stock sample replay | 2026-12-25T22:43:53-0500
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+torch 2.16.0+cpu CPU cpu torch.float64 threads 1 interop 1 nice 15
+~ prompt plus 80 draws at temperature 0.85
+Outside measurements: 20261225 ritual poem matches 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+anchor: 1..100 n=100 | IDs, length, prompt, vocabulary OK
+fresh: 737102501..737102800 n=300 | IDs, length, prompt, vocabulary OK
+Regenerated 42/400 exactly, 16.8s
+Regenerated 50/400 exactly, 18.3s
+Regenerated 100/400 exactly, 44.3s
+Regenerated 150/400 exactly, 57.2s
+Regenerated 200/400 exactly, 79.8s
+Regenerated 250/400 exactly, 104.9s
+Regenerated 300/400 exactly, 126.7s
+Regenerated 350/400 exactly, 156.0s
+Regenerated 400/400 exactly, 177.7s
+All stock calls matched, including first anchor against original output. 400 unique seeds, 400 distinct texts
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+Stock regeneration PASS
+
+
+-- measurements.txt e5fbd62981ce667135bd12b74e118b72db6903f2c94e240d10857a3855975083 --
+Independent replication verification D07-repl-v: 2026-12-25T22:47:10-0500
+START ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+START ../20261224-wave1-D07/output.txt 2ca4226484130a8eb3e9885c384c88a86135c3a2ebd7541b59c6d429c848b20b
+START PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+START analyze.py c1d45cec6f09f9712097385231f5daacb8325e80e48809295a147ac191c46239
+START ../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+START ../20261225-burn-D07-repl/analyze.py c95a95953160040beccb75977e6fadf1672408ccccba39573f599003062f1830
+START ../20261225-burn-D07-repl/anchor.jsonl 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+START ../20261225-burn-D07-repl/anchor.py 26ca950721c7faa3f84eae598ad8cfe8a82878a1eb1e093b59649e65458aae29
+START ../20261225-burn-D07-repl/blocks.tsv 35254355c3bd6ce4961b209a9a0131571e9764373bd5ca2a423ed9c93be4e8c6
+START ../20261225-burn-D07-repl/brief.md 7ba2335388d5ebd4831a9c7f4e5b9c9f352b6c3d86149d3ab371e56246ac2591
+START ../20261225-burn-D07-repl/followups.json 859b43f95e09d650f5015e41aa0fd71bf31a9be7e4589737749192e7df2eabc8
+START ../20261225-burn-D07-repl/fresh.jsonl af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+START ../20261225-burn-D07-repl/index_line.txt f83469cf8f1daf4089401d2516bb838044e5dcafeda0c3ca77c019d87191ee81
+START ../20261225-burn-D07-repl/output.txt c22441358a100d9741e5c6b278746f1f343c404de69f14703be4972109fe0720
+START ../20261225-burn-D07-repl/poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+START ../20261225-burn-D07-repl/shuffles.tsv 41ebb8c7e69136925a71e478b9f84f77cf7ea3a8865d735d6bec1c0afb01d65e
+START ../20261225-burn-D07-repl/verify.py 08c467b9587509b487fc13796531482b6909b9439c39e0a7d8069ca3ad81f734
+START ../20261225-burn-D07-repl/verify.txt c0b14cb8bc3fd9aaa432d063aa7ff2d02a47049ef154cdc9339a09326bbcf91b
+torch 2.16.0+cpu cpu torch.float64 1 1 nice 15
+Confirmed output L13: 10.000000 / 1.000000
+Confirmed output L14: 42.3
+Confirmed output L15: 42.298894074780
+Confirmed output L22: True MATCH
+Confirmed output L23: (810, 129)
+Confirmed output L24: 93.9 / 11.8
+Confirmed output L65: 3.303368776e+00
+Confirmed output L26: 0.0 MATCH
+prefix gap 1.776e-15
+Confirmed output L28: True MATCH
+Confirmed output L29: 8.1 / 11.6 / 14.3 / 16.7
+Confirmed output L30: 1.45 / 1.78 / 2.07
+Confirmed output L31: 7.8 / 11.3 / 14.2 / 16.4
+Confirmed output L32: 8.0 / 11.7 / 14.8 / 17.2
+Confirmed output L33: (10, 10)
+Confirmed output L35: SUPPORTED MATCH
+Confirmed output L46: 13 of 13 PASS
+Confirmed output L37: PR 60.8 19.1%
+Confirmed output L38: PR 32.9 68.9%
+Confirmed output L39: 30.9% 0.0%
+Confirmed output L40: 24.2% 19.5%
+Confirmed output L41: 19.8% 27.6%
+Confirmed output L42: 16.8% 26.7%
+Confirmed output L43: 13.7 / 16.8 / 18.9 / 20.1
+Confirmed output L44: 8.1 / 10.5 / 11.5 / 10.3
+Confirmed output L45: 8.1 / 9.6 / 10.3 / 12.8 8.1 / 8.8 / 8.8 / 11.7 8.1 / 10.9 / 11.3 / 13.9
+Unrounded original means: 7.8348396532 / 11.3103092324 / 14.2012338181 / 16.3710562312
+blocks.tsv ['first_seed', 'offset', 'input', 'L0', 'L1', 'final', 'NLL_current']
+Block 0: all literal hybrid-prefix checks through 450, max state gap 1.998e-15
+Block 14: all literal hybrid-prefix checks through 900, max state gap 1.998e-15
+Block 29: all literal hybrid-prefix checks through 1350, max state gap 1.998e-15
+All rotation offset-indexed PR / raw next-token NLL cells 1500 worst gap from TSV 7.105427357601002e-14
+Zero-shift vs stock endpoint error 2.220446049250313e-15 literal prefixes 1350 worst gap 1.9984014443252818e-15 profiling vs stock logP gap 0.0
+Input PR gap all rotations 1.5987211554602254e-14 same-character share in non-prompt mismatches 0.055185185185185184
+Confirmed output L74: 42.29889 93.92786 / 12.13460
+Confirmed output L75: 92.88700 / 11.34246 95.04250 / 13.13354 0.45033 / 0.65235
+Confirmed output L76: 355 of 384 41.85396 0.18913
+Confirmed output L78: 12.70598 / 16.49602 / 19.22448 / 20.82262
+Confirmed output L79: 7.91604 / 11.70401 / 14.93968 / 17.10619
+Confirmed output L81: 0.00% / 19.47% / 27.51% / 27.10%
+Confirmed output L82: 7.91604 / 10.91442 / 11.69600 / 10.57924
+Confirmed output L83: 7.75673 / 10.54859 / 11.27825 / 10.25277 H3 30/30
+Confirmed output L84: True
+Confirmed output L88: 7.75673 / 11.15594 / 14.01980 / 16.07704 6.94550 / 9.99257 / 12.99048 / 14.78197 8.93975 / 12.06387 / 14.87313 / 17.52312
+Confirmed output L91: -0.55479 / -1.27484 / -1.26902 / -1.96925 1.96925%
+Diagnostic using UNROUNDED old means instead: -0.99700 / -1.36483 / -1.27760 / -1.79593 max 1.79593%
+Confirmed output L92: <=32): 30/30 >=1.10 times input): 30/30
+Confirmed output L93: True
+Confirmed output L89: 7.60259 / 10.97202 / 13.81378 / 15.82874 7.91354 / 11.32879 / 14.21803 / 16.32332
+Confirmed output L97: 7.75673 / 11.09803 / 14.26097 / 16.99847
+Confirmed output L99: 0.50722 [-0.09747, 1.04958]
+Confirmed output L100: -1.72330 [-2.31059, -1.16477]
+Confirmed output L101: -5.74348 [-6.30454, -5.20422]
+Confirmed output L102: 270/270 30/30
+Confirmed output L103: natural 2.37806; swapped 5.49122
+Confirmed output L104: 3.11317 [3.06004, 3.16583]
+Confirmed output L105: lower >0.50 nats: True ±5%: SEPARATED
+Mean of block percentage effects vs overall ratio effect (diagnostic) -5.74348 -5.73129
+Signed paired block checks: swapped loss higher 30 final PR higher 30 of 30
+R1, R2 and mismatch control PASS
+shuffles.tsv ['seed', 'block_first_seed', 'input', 'L0', 'L1', 'final']
+First: reaggregate all prespecified shuffles from ledger.
+Confirmed output L119: trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+Confirmed output L120: trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+Confirmed output L121: trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+Confirmed output L122: 97/99 2854/2970
+Confirmed output L123: True
+Maximizers by depth: [737104066, 737104054, 737104049]
+Pre-readout shortcut vs full stock and cov identity vs eigen PR 1.0658141036401503e-14
+Stock shuffle replay 1/99 seed=737104001 running max abs discrepancy 5.684e-14, elapsed 80.2s
+Stock shuffle replay 2/99 seed=737104049 running max abs discrepancy 7.638e-14, elapsed 83.2s
+Stock shuffle replay 3/99 seed=737104050 running max abs discrepancy 7.638e-14, elapsed 89.4s
+Stock shuffle replay 4/99 seed=737104054 running max abs discrepancy 8.171e-14, elapsed 93.8s
+Stock shuffle replay 5/99 seed=737104066 running max abs discrepancy 8.171e-14, elapsed 94.8s
+Stock shuffle replay 6/99 seed=737104099 running max abs discrepancy 8.171e-14, elapsed 95.7s
+Critical seeds (first, middle, last and all closest challengers) reproduced. R3 passes. Continuing all other draws.
+Stock shuffle replay 10/99 seed=737104005 running max abs discrepancy 8.171e-14, elapsed 108.1s
+Stock shuffle replay 20/99 seed=737104015 running max abs discrepancy 8.171e-14, elapsed 132.3s
+Stock shuffle replay 30/99 seed=737104025 running max abs discrepancy 8.171e-14, elapsed 153.2s
+Stock shuffle replay 40/99 seed=737104035 running max abs discrepancy 8.171e-14, elapsed 174.3s
+Stock shuffle replay 50/99 seed=737104045 running max abs discrepancy 8.171e-14, elapsed 184.9s
+Stock shuffle replay 60/99 seed=737104058 running max abs discrepancy 8.171e-14, elapsed 209.4s
+Stock shuffle replay 70/99 seed=737104069 running max abs discrepancy 9.237e-14, elapsed 243.6s
+Stock shuffle replay 80/99 seed=737104079 running max abs discrepancy 9.237e-14, elapsed 270.4s
+Stock shuffle replay 90/99 seed=737104089 running max abs discrepancy 9.237e-14, elapsed 288.2s
+Stock shuffle replay 99/99 seed=737104098 running max abs discrepancy 9.237e-14, elapsed 301.2s
+Stock all fresh scramble cells: 11880 max abs difference 9.237055564881302e-14
+Confirmed output L119: trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+Confirmed output L120: trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+Confirmed output L121: trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+Confirmed output L122: 97/99 2854/2970
+Confirmed output L123: True
+END ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+END ../20261224-wave1-D07/output.txt 2ca4226484130a8eb3e9885c384c88a86135c3a2ebd7541b59c6d429c848b20b
+END PREREG.md 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158
+END analyze.py c1d45cec6f09f9712097385231f5daacb8325e80e48809295a147ac191c46239
+END ../20261225-burn-D07-repl/PREREG.md ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+END ../20261225-burn-D07-repl/analyze.py c95a95953160040beccb75977e6fadf1672408ccccba39573f599003062f1830
+END ../20261225-burn-D07-repl/anchor.jsonl 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+END ../20261225-burn-D07-repl/anchor.py 26ca950721c7faa3f84eae598ad8cfe8a82878a1eb1e093b59649e65458aae29
+END ../20261225-burn-D07-repl/blocks.tsv 35254355c3bd6ce4961b209a9a0131571e9764373bd5ca2a423ed9c93be4e8c6
+END ../20261225-burn-D07-repl/brief.md 7ba2335388d5ebd4831a9c7f4e5b9c9f352b6c3d86149d3ab371e56246ac2591
+END ../20261225-burn-D07-repl/followups.json 859b43f95e09d650f5015e41aa0fd71bf31a9be7e4589737749192e7df2eabc8
+END ../20261225-burn-D07-repl/fresh.jsonl af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+END ../20261225-burn-D07-repl/index_line.txt f83469cf8f1daf4089401d2516bb838044e5dcafeda0c3ca77c019d87191ee81
+END ../20261225-burn-D07-repl/output.txt c22441358a100d9741e5c6b278746f1f343c404de69f14703be4972109fe0720
+END ../20261225-burn-D07-repl/poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+END ../20261225-burn-D07-repl/shuffles.tsv 41ebb8c7e69136925a71e478b9f84f77cf7ea3a8865d735d6bec1c0afb01d65e
+END ../20261225-burn-D07-repl/verify.py 08c467b9587509b487fc13796531482b6909b9439c39e0a7d8069ca3ad81f734
+END ../20261225-burn-D07-repl/verify.txt c0b14cb8bc3fd9aaa432d063aa7ff2d02a47049ef154cdc9339a09326bbcf91b
+Confirmed output L126: R criteria met 3/3
+Confirmed output L131: D07-repl verdict: REPLICATED
+Independent measurement checks PASS. elapsed seconds 301.22
+
+
+-- roundoff.txt 3aef9fa792b47f4de5c53f8fd931202fb89b8a2ef89b7e213f2ebb69c425bd97 --
+Roundoff-only arithmetic reconstruction. Stock hash 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Table error 1.942890293094024e-16
+fixed, long input L0 L1 final logP absolute max 8.327e-17 2.220e-16 2.776e-16 2.442e-15 5.329e-15
+fresh input L0 L1 final logP absolute max 1.943e-16 3.331e-16 5.013e-16 3.234e-15 1.066e-14
+literal prefixes 450 max gap 2.220e-15
+Original diagnostic: fresh max abs gaps (input L0 L1 final logP) 1.943e-16 3.331e-16 5.013e-16 3.234e-15 1.066e-14
+Matches published rounding? True
+Original diagnostic: hybrid literal stock prefix checks 450 positions 0 1 8 40 80; max abs state gap 2.220e-15
+Matches published rounding? True
+Reconstructed diagnostic gates PASS 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+anchor.py 72 87 span digest a84019818b6f7bf0c828b6a959c1fa16bbbdae9ec72a38356fe47b65861d9603
+analyze.py 51 117 span digest 1243420b613e00cc8e14ca99299000399166393bb8e9a38d74998a538842b3fc
+analyze.py 139 205 span digest 33abde8969b3e6630b63a25509d56d42d48387cf953829f7838a6c0b1e63298f
+analyze.py 247 300 span digest dcb9948583b5a29328b134bdcc0c34cb6d3a74e59d5c2b9d445562d57b9033a1
+PREREG.md 17 33 span digest 8b732d13aa8f6bfe38104f27b70b68c8245366baf29e1d86149e1b921f07b7ad
+
+-- Per-line numeral audit; target line numbers, not verifier offsets --
+brief.md:2 1@1 | tags; project ID
+brief.md:4 07@1 | title; card ID
+brief.md:8 3@126 3@126 | analyze.py:303-321,334-348 / PREREG:21-27
+brief.md:10 20261224@10 1@10,12 07@10 13@46 13@46 1..100@20 10@33 810@23 42.3@14 128@12 93.9@24 11.8@24 | anchor.py:20-27,89-114,147-207; D07/output:14-19,31-46
+brief.md:12 300@62 737102501..737102800@62 80@62,68 0.85@62 1.066e-14@67 3.303368776e+00@65 450@68 2.220e-15@68 | anchor.py:21-27,89-104; analyze.py:51-117,139-205
+brief.md:16 0@12 1@12 | anchor.py:24,72-87; analyze.py:83-107
+brief.md:18 8.1@29 11.6@29 14.3@29 16.7@29 | anchor.py:182-196; D07/output:33-36
+brief.md:19 7.8@31 11.3@31 14.2@31 16.4@31 | anchor.py:194-201; D07/output:41-46
+brief.md:20 7.75673@88 11.15594@88 14.01980@88 16.07704@88 | analyze.py:177-195,232-237
+brief.md:21 7.75673@83 10.54859@83 11.27825@83 10.25277@83 | analyze.py:226-229
+brief.md:22 7.75673@97 11.09803@97 14.26097@97 16.99847@97 | analyze.py:139-156,284-290
+brief.md:24 10@87 30@87,92 30@87,92 32@92 1.10@92 1.96925%@91 | anchor.py:25,141-144; analyze.py:232-243
+brief.md:26 7.91604@79 355@76 41.85396@76 42.29889@74 12.13460@74 93.92786@74 | anchor.py:107-114; analyze.py:208-221
+brief.md:28 97@122 99@119,120,121,122 0@119,120,121 99@119,120,121,122 0.01@119,120,121 12.31990@121 13.62987@121 | anchor.py:117-125; analyze.py:247-281
+brief.md:30 9@96 2.37806@103 5.49122@103 3.11317@104 3.06004@104 3.16583@104 270@102 270@102 30@83,96,102 30@83,96,102 | analyze.py:125-156,284-300,312; PREREG:31-33
+brief.md:32 -5.74348@101 -6.30454@101 -5.20422@101 ±5%@105 -1.72330@100 -2.31059@100 -1.16477@100 95%@96,100,101 | analyze.py:129-136,284-300,312; PREREG:33
+brief.md 83 numeric tokens with source-line matches; missing 0
+index_line.txt:1 07@1 42.3@14 93.9@24 8.1@29 16.7@29 300@62 7.75673@88,97 16.07704@88 16.99847@97 3.11317@104 97@122 99@122 | index: same computations as brief lines 10,12,18,20,22,28,30
+index_line.txt 12 numeric tokens with source-line matches; missing 0
+
+-- Relevant verbatim candidate output lines, distinct from independent results above --
+L1 D07-repl | daughter-eim1 | 20261225-burn-D07-repl 2026-12-25T22:08:54.308147-05:00
+L2 START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+L3 START PREREG.md sha256 ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+L10 PHASE 1. runs/20261224-wave1-D07 — stock generation, tapped stock states, SVD
+L12 PR order input / L0 / L1 / final. Embedding 384 × 128
+L14 anchor dictionary PR: 42.3 MATCH
+L20 anchor.jsonl seeds 1..100; 100 poems, temp 0.85, prompt ~ + 80 = 81; sha256 3251b3139bf499ef859c5f43d3c6ef84c383d94ca35ac7d139ba78b7e614292b
+L23 anchor main positions / types: (810, 129) MATCH
+L24 anchor matched null means (dictionary / input), 20 draws 1000..1019: 93.9 / 11.8 MATCH
+L29 anchor main PR: 8.1 / 11.6 / 14.3 / 16.7 MATCH
+L31 anchor ten block means: 7.8 / 11.3 / 14.2 / 16.4 MATCH
+L33 anchor H2 / H3 blocks of 10: (10, 10) MATCH
+L35 anchor original verdict: SUPPORTED MATCH
+L46 PRIMARY ANCHOR 13 of 13 PASS
+L62 fresh.jsonl seeds 737102501..737102800; 300 poems, temp 0.85, prompt ~ + 80 = 81; sha256 af800c6304b0b61ee113a9d06c446ca86164c4e02729ad002a21257de4edb3a2
+L65 position swap max abs logP gap on fixed probe 3.303368776e+00
+L67 fresh max abs gaps (input L0 L1 final logP) 1.943e-16 3.331e-16 5.013e-16 3.234e-15 1.066e-14
+L68 hybrid literal stock prefix checks 450 positions 0 1 8 40 80; max abs state gap 2.220e-15
+L71 reader gates PASS
+L74 dictionary PR 42.29889; matched direction nulls 99 seeds 737103001..737103099: dictionary / pooled input means 93.92786 / 12.13460
+L76 pooled types 355 of 384 equal-type PR 41.85396 frequency/equal 0.18913
+L79 pooled PR at all positions 7.91604 / 11.70401 / 14.93968 / 17.10619
+L83 block means isolated 7.75673 / 10.54859 / 11.27825 / 10.25277 H3 30/30
+L84 R1 dictionary in 30..75 and both ratios <0.90: True
+L87 30 blocks × 10 poems; per block 810 states; pooled 24300 states per depth
+L88 natural mean 7.75673 / 11.15594 / 14.01980 / 16.07704 min 6.94550 / 9.99257 / 12.99048 / 14.78197 max 8.93975 / 12.06387 / 14.87313 / 17.52312
+L91 vs original block means (%) -0.55479 / -1.27484 / -1.26902 / -1.96925 maximum absolute 1.96925%
+L92 H2 (max <=32): 30/30; H3 (both post-block >=1.10 times input): 30/30
+L93 R2 >=27/30 each, 10% mean tolerance: True
+L96 30 paired blocks; 9 rotations each, all prompts kept; 10000 percentile draws seed 737105000; intervals 95%
+L97 block average rotated PR 7.75673 / 11.09803 / 14.26097 / 16.99847
+L100 L1 natural minus rotated, % of natural (95% CI): -1.72330 [-2.31059, -1.16477]
+L101 final natural minus rotated, % of natural (95% CI): -5.74348 [-6.30454, -5.20422]
+L102 rotated H3 270/270 (100.00%); blocks passing on rotation means 30/30
+L103 raw NLL current, positions 1..80 (24000 targets per rotation): natural 2.37806; swapped 5.49122 nats
+L104 NLL increase nats (95% CI) 3.11317 [3.06004, 3.16583]
+L105 positive control lower >0.50 nats: True ; final contrast ±5%: SEPARATED
+L119 L0 trained 11.15594; control mean 9.15288 min 8.19059 max 10.49136; >=trained 0/99 p=0.01
+L120 L1 trained 14.01980; control mean 9.80168 min 8.77030 max 11.46189; >=trained 0/99 p=0.01
+L121 final trained 16.07704; control mean 12.31990 min 10.06593 max 13.62987; >=trained 0/99 p=0.01
+L122 shuffled H3 mean-ratio pass 97/99 (97.98%); block pass 2854/2970 (96.09%)
+L123 R3 three upper-tail ranks <=0.05: True
+L126 R criteria met 3/3
+L128 END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+L129 END PREREG.md sha256 ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798
+L131 D07-repl verdict: REPLICATED
+
+-- Chronology, interrupted attempt and scope checks --
+PREREG.md target mtime_ns 1798254292580998771
+anchor.py target mtime_ns 1798254388583265808
+analyze.py target mtime_ns 1798254522216703284
+anchor.jsonl target mtime_ns 1798254587716633646
+fresh.jsonl target mtime_ns 1798254757375981415
+blocks.tsv target mtime_ns 1798254788525674678
+shuffles.tsv target mtime_ns 1798255304100499668
+output.txt target mtime_ns 1798255310087438816
+brief.md target mtime_ns 1798255504845540765
+Prior fresh seed range 73070001 73070200
+Fresh-bank overlap on seed 0
+Fresh-bank overlap on text 0
+Identical anchor file across cuts? True expected: deterministic 1..100 regeneration.
+Prior attempt, D07 and subject code: longest matching contiguous lines after excluding empty lines (diagnostic, not proof of authorship)
+20261225-burn-D07-repl.cut1 analyze.py 3
+20261225-burn-D07-repl.cut1 anchor.py 2
+20261224-wave1-D07 analyze.py 1
+20261224-wave1-D07 anchor.py 1
+Original D07 manuscript and receipt correctly distinguished first block and pooled samples. D07 PREREG and candidate PREREG give identical H2/H3 thresholds; secondary checks were non-gating.
+The worker analyzer contains no prior-cut import or data path, computes both banks from stock, and its independent phase uses split products, including the shifted key half. These observations support a fresh calculation; invisible drafting history is not auditable.
+Weight, recipe and model-code pins match the target log. Times are corroborative only. The target PREREG hash is pinned in anchor.py and tested at both ends.
+R1: row lengths after full-table centering, re-centered within each sample. Equal observed types nearly recover dictionary PR, unlike count weighting. R2: unrounded fresh estimates versus old published means, as worded. Unrounded old sensitivity also passes. Pooled PR and mean of block PRs are different estimands.
+R3: entry permutations independent by matrix, single stack fixed across text blocks. Upper-tail plus-one ranks compare stack means at each depth, not individual blocks or a population of trained networks. The H3 specificity diagnostic uses means of ratios. Both isolated tokens and most scrambles pass H3; the brief does not claim H3 identifies contextual processing.
+Rotation offsets preserve positionwise counts, including prompt and accidental token matches. Literal prefixes verify that substitutions do not accumulate. Raw loss is pre-token on untempered/unmasked stock logP; PR is post-token. Paired block bootstrap draws preserve dependence, averaging offsets before resampling. NLL passes the positive gate; final interval falls below the registered lower band. No claim of causal utility or intrinsic feature count.
+No correction required. PASS
+END verifier weight hash 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 subject output c22441358a100d9741e5c6b278746f1f343c404de69f14703be4972109fe0720 subject PREREG ac4dccb3348a506aee49990d345740059fd09500f431801a4e18f228e3cc3798 verifier PREREG 20b9adecb158da7f38307894a6ec5161ab7b443db21b998c107cec0d0935d158

@@ -1,0 +1,144 @@
+D87-v independent audit START 2026-12-25T20:14:22.258542-05:00
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 own PREREG ae8d958dd5970ab9d3888a042b67df7e7254423c9dfda15e92bc9f928806e1e0 audit cbb63a7002f32adc238afaf13854b034fa218116504b7db9219fea7560263fdb
+freeze.txt 4c00d0690d6cc1b7329c64459b78a9d2e38686616bbf095800e20dbe66eb49ca embedded digest pairs matched 6
+freeze_b.txt ffc62eeb3f33195231527aaea1795f2178368c8f6ed20e06860a0e4522b287cb embedded digest pairs matched 10
+output.txt 26679dabf5d770e00f267649599eda9da112559d9c388c4c5b9cbd0f1fffa590 embedded digest pairs matched 16
+prereg before timestamped env addendum 56a526f837d7280983cf51ba7d9f0129dd17815ccb356d45360caf6547acb775 match True
+peer mtime 2026-12-25T19:32:57.274674-05:00 PREREG.md e0538fa5b60789445e7817c1da83540cb503d2c546abd09ae8fbfad7c268770f
+peer mtime 2026-12-25T19:29:49.204518-05:00 blind.py 44c885543f624775e738f13ee6d177efc2e2d34b36246e0a62df373789786500
+peer mtime 2026-12-25T19:33:11.187950-05:00 freeze.txt 4c00d0690d6cc1b7329c64459b78a9d2e38686616bbf095800e20dbe66eb49ca
+peer mtime 2026-12-25T19:33:31.673966-05:00 stock_api.py a7954f23814535f080755237af7147c9d632b263070d5478eae674b71fe19cf9
+peer mtime 2026-12-25T19:35:16.832705-05:00 diagnostic.txt 384e662fbfe9df3c7b37586dedf8eb052b2d0b6da9daa5e2bf34a96068a91d19
+peer mtime 2026-12-25T19:36:18.340101-05:00 grid.txt f7710f61f1dec4d0d600b4448725e4a3c366053f00976a76e2e91ef37c3de4a7
+peer mtime 2026-12-25T19:40:25.666696-05:00 odds.txt 0fc0525ac0201e7c4731355d4b19539d4aaa0902cbf2b9cbef53910dc8d22e2b
+peer mtime 2026-12-25T19:43:20.433600-05:00 lag.txt 471fd980b0cd8e70b4480a74556ebf58ec3ae8fe0cc4db8749902254be387616
+peer mtime 2026-12-25T19:44:52.566644-05:00 numpy_port.py b71d5d1ff8d89131c43a964bf45b421be2412cd9ceda9a2c595a75be5e38c709
+peer mtime 2026-12-25T19:45:29.607956-05:00 freeze_b.txt ffc62eeb3f33195231527aaea1795f2178368c8f6ed20e06860a0e4522b287cb
+peer mtime 2026-12-25T19:47:59.741293-05:00 analyze.py 38e18b28954438974436fddd6ab3cd2630e4f2d7054cff7d2f5f2482b69189e9
+peer mtime 2026-12-25T20:05:53.028871-05:00 output.txt 26679dabf5d770e00f267649599eda9da112559d9c388c4c5b9cbd0f1fffa590
+peer mtime 2026-12-25T20:06:56.136011-05:00 brief.md 275f4d8142ab4d4a003f176a321b3876629210e47ffa5ad69c14c55656df8a95
+peer mtime 2026-12-25T20:06:56.139440-05:00 index_line.txt 104b77a36ec93b31ff7d56f67bb443f0619fe32f2c2a0f51cefa9f276e28f40b
+brief.md literals 62 in peer output 62 : 1 87 548 2632 12120 32 0 1 128 24 7 12085 31 638976 64 4654080 32 0.15775048 0.81964342 0.81935555 2632 32 1.6678518e-07 7.9802894e-07 7.8831785e-07 0 64 2.7258979e-16 2.2712315e-15 2.3314684e-15 0 2e-5 1e-5 1e-5 32 3.4534344e-07 5.2674798e-06 1.1567692e-06 91 8 0.91273947 0.90276702 0.85430553 64 128 16 2.6645353e-15 9.4567608 1944 529 360 689 1102 1e-5 1e-6 0 0.0019532347 0.1306319700 64 2085180 100000 6
+index_line.txt literals 9 in peer output 9 : 87 2632 12120 32 0 7.9802894e-07 64 360 529
+dpy native numpy spec None
+no torch/reference dependency on port import: True
+reproduced A freeze guesses 7 before importing stock; NumPy 2.5.5 ~/.cache/uv/archive-v0/7TJG-v8aCu3xJpYh/numpy/__init__.py
+CPU stock cpu dtype torch.float64 torch 2.16.0+cpu threads 1 nice 15
+reader agreement stock+candidate+independent 31 tensors 638976 values exact {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+future position 0 [-100000.]
+future position 1 [-100000.]
+future position 2 [-100000.]
+diag '~' stock top '＊' P 0.1306319700
+diag '愛' stock top '你' P 0.3562382958
+diag '~我是' stock top '你' P 0.3207614953
+diag '~我愛你。我愛' stock top '你' P 0.8392699626
+diag '~冬月兒\n你我~春天。' stock top '~' P 0.0826738140
+diag '~唱時絲詩＊誰愛誰' stock top '愛' P 0.3232964607
+diag '妳愛妳愛妳' stock top '。' P 0.3092190915
+lag regression independently rebuilt: first 64 delayed of 128, remainder current; 1e-6 RMS
+fit layers.0.heads.0 rows 162 rank 16 coeffMaxDelta 1.8105129e-15 fixed 1.9428903e-15 all-current 5.0853174 own vs stock log odds first col 1.3322676e-15
+fit layers.0.heads.1 rows 162 rank 16 coeffMaxDelta 1.5543122e-15 fixed 6.6613381e-16 all-current 3.8075979 own vs stock log odds first col 9.15934e-16
+fit layers.1.heads.0 rows 162 rank 16 coeffMaxDelta 2.8865799e-15 fixed 2.6645353e-15 all-current 6.6855816 own vs stock log odds first col 3.2196468e-15
+fit layers.1.heads.1 rows 162 rank 16 coeffMaxDelta 1.8043797e-15 fixed 2.6645353e-15 all-current 6.9443491 own vs stock log odds first col 2.4424907e-15
+fit pointer rows 162 rank 16 coeffMaxDelta 2.4863886e-15 fixed 2.6645353e-15 all-current 9.4567608 own vs stock log odds first col 4.4408921e-15
+worst lag 2.6645353e-15 worst all-current 9.4567608
+evaluating single/0 2026-12-25T20:14:32.703773-05:00
+evaluating alphabet/0 2026-12-25T20:14:38.901718-05:00
+evaluating uniform/1 2026-12-25T20:14:40.916197-05:00
+evaluating constant/'~' 2026-12-25T20:15:05.940652-05:00
+evaluating motif/'我愛你。' 2026-12-25T20:15:07.735595-05:00
+evaluating poem/870000 2026-12-25T20:15:10.225395-05:00
+evaluating poem/870005 2026-12-25T20:15:13.817971-05:00
+evaluating poem/870011 2026-12-25T20:15:25.258795-05:00
+evaluating poem/870017 2026-12-25T20:15:28.739933-05:00
+evaluating poem/870023 2026-12-25T20:15:50.676743-05:00
+input manifest e0cf9940646d1c91ff25076d25fb4d5ee7ba06db415e69ffa5e436b0227578df counts {'single': 384, 'alphabet': 3, 'uniform': 128, 'constant': 5, 'motif': 4, 'poem': 24}
+batch rerun uses first 8 of same 24 poems, plus disjoint remaining groups
+cut check A32 cases 91 maxTV 3.5074447e-07 future nonzeros 0
+cut check B32 cases 91 maxTV 5.222148e-07 future nonzeros 0
+cut check B64 cases 91 maxTV 4.8026869e-16 future nonzeros 0
+cut check stock cases 91 maxTV 1.6488733e-15 future nonzeros 0
+B32 maxCacheErr 1.1567692e-06 layers.0.heads.0=2.8540427e-07 layers.0.heads.1=1.4626279e-07 layers.0.mlp=1.1567692e-06 layers.1.heads.0=3.7661941e-07 layers.1.heads.1=4.8343501e-07 layers.1.mlp=6.5617025e-07 copy=5.7146596e-07
+B64 maxCacheErr 3.2196468e-15 layers.0.heads.0=8.3266727e-16 layers.0.heads.1=4.9960036e-16 layers.0.mlp=1.5543122e-15 layers.1.heads.0=1.7208457e-15 layers.1.heads.1=1.2212453e-15 layers.1.mlp=1.3322676e-15 copy=3.2196468e-15
+own64 maxCacheErr 3.2196468e-15 layers.0.heads.0=6.6613381e-16 layers.0.heads.1=4.4408921e-16 layers.0.mlp=1.6653345e-15 layers.1.heads.0=1.6653345e-15 layers.1.heads.1=1.4432899e-15 layers.1.mlp=1.3322676e-15 copy=3.2196468e-15
+own independent implementations vs ports, max TV (A full battery, mutants poems) {'own-A-vs-A32': '1.205595e-06', 'epsilon_only': '6.2234321e-07', 'heads_unlagged': '7.5761988e-07', 'pointer_unlagged': '1.0920433e-06', 'all_unlagged': '9.1469607e-07', 'wrong_half': '8.4609083e-07', 'shift': '6.9128421e-07', 'off': '6.6369093e-07', 'swap': '7.4298119e-07'}
+poem id 1 raw 1944 mean 0.019686182 peak 0.26761865 sampled 0
+negative control power bar TV 2e-5, abs and mass 1e-5
+SUMMARY: independent metrics vs peer, unrounded comparisons for threshold classifications
+missing summaries set()
+own64/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=4.1747931e-16 maxTV=3.00077e-15 maxPerr=2.9976022e-15 maxLogErr=1.1546319e-14 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2663324
+A32/ALL FAIL cases=548 rows=12120 probs=4654080 meanTV=0.15775048 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=2632 clear=2630 maxFlipMargin=0.93596251 unequalLog=4654080
+A32/ALL near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 102, 1.0419048989171453e-05), ('poem/870013', 3, 4, 48, 2.961377013319111e-06)]
+A32/novel FAIL cases=545 rows=12085 probs=4640640 meanTV=0.15805381 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=2632 clear=2630 maxFlipMargin=0.93596251 unequalLog=4640640
+A32/single FAIL cases=384 rows=384 probs=147456 meanTV=0.11341306 maxTV=0.53493009 maxPerr=0.53493009 maxLogErr=4.5421972 massErr=1.8470519e-07 nonfinite=0 neg=0 flips=100 clear=100 maxFlipMargin=0.42185087 unequalLog=147456
+B32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.6678518e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4654080
+B32/novel PASS cases=545 rows=12085 probs=4640640 meanTV=1.6692518e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4640640
+B32/single PASS cases=384 rows=384 probs=147456 meanTV=1.1366243e-07 maxTV=2.6697033e-07 maxPerr=2.5745825e-07 maxLogErr=2.1366838e-06 massErr=2.1331104e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=147456
+B64/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=2.7258979e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.5495166e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2085180
+B64/novel PASS cases=545 rows=12085 probs=4640640 meanTV=2.7275607e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.5495166e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2078624
+B64/single PASS cases=384 rows=384 probs=147456 meanTV=2.3621226e-16 maxTV=9.1271209e-16 maxPerr=7.7715612e-16 maxLogErr=5.3290705e-15 massErr=4.4408921e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=59953
+stock/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=0 maxTV=0 maxPerr=0 maxLogErr=0 massErr=1.110223e-15 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=0
+Torch32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.8319384e-07 maxTV=8.6919688e-07 maxPerr=8.6438628e-07 maxLogErr=5.6918869e-06 massErr=4.4696357e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4654080
+Torch32/novel PASS cases=545 rows=12085 probs=4640640 meanTV=1.8333598e-07 maxTV=8.6919688e-07 maxPerr=8.6438628e-07 maxLogErr=5.6918869e-06 massErr=4.4696357e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4640640
+B32-vs-Torch32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.4833349e-07 maxTV=7.2330277e-07 maxPerr=8.597595e-07 maxLogErr=4.7683716e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2118252
+A32/alphabet FAIL cases=3 rows=384 probs=147456 meanTV=0.14063088 maxTV=0.50816991 maxPerr=0.49578443 maxLogErr=6.416336 massErr=3.205962e-07 nonfinite=0 neg=0 flips=73 clear=73 maxFlipMargin=0.25391096 unequalLog=147456
+B32/alphabet PASS cases=3 rows=384 probs=147456 meanTV=1.849806e-07 maxTV=6.049264e-07 maxPerr=6.06827e-07 maxLogErr=3.3917773e-06 massErr=2.6921025e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=147456
+B64/alphabet PASS cases=3 rows=384 probs=147456 meanTV=2.9012216e-16 maxTV=9.6287042e-16 maxPerr=9.9920072e-16 maxLogErr=7.1054274e-15 massErr=4.4408921e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=66772
+epsilon_only/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.00023628932 maxTV=0.0019532347 maxPerr=0.0018718409 maxLogErr=0.0079635861 massErr=3.0663071e-07 nonfinite=0 neg=0 flips=4 clear=2 maxFlipMargin=0.0001291604 unequalLog=4506240
+epsilon_only/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 2, 1.0419048989171453e-05), ('uniform/76', 7, 2, 7, 1.0261204956368841e-05)]
+heads_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.078349843 maxTV=0.76143122 maxPerr=0.72950839 maxLogErr=4.7228067 massErr=3.3319775e-07 nonfinite=0 neg=0 flips=1205 clear=1203 maxFlipMargin=0.78314685 unequalLog=4506240
+heads_unlagged/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 2, 1.0419048989171453e-05), ('poem/870013', 3, 4, 48, 2.961377013319111e-06)]
+pointer_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.11842512 maxTV=0.81034599 maxPerr=0.80298468 maxLogErr=7.3280245 massErr=3.2954751e-07 nonfinite=0 neg=0 flips=1853 clear=1850 maxFlipMargin=0.93596251 unequalLog=4506240
+pointer_unlagged/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 102, 1.0419048989171453e-05), ('uniform/76', 7, 2, 111, 1.0261204956368841e-05), ('uniform/119', 75, 2, 239, 1.6538534520119108e-05)]
+all_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.15930226 maxTV=0.81972918 maxPerr=0.81943641 maxLogErr=7.1661959 massErr=3.2597801e-07 nonfinite=0 neg=0 flips=2535 clear=2533 maxFlipMargin=0.93596251 unequalLog=4506240
+all_unlagged/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 102, 1.0419048989171453e-05), ('poem/870013', 3, 4, 48, 2.961377013319111e-06)]
+wrong_half/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.21697449 maxTV=0.9011667 maxPerr=0.87799871 maxLogErr=8.1027536 massErr=3.5596832e-07 nonfinite=0 neg=0 flips=3393 clear=3391 maxFlipMargin=0.89466895 unequalLog=4506240
+wrong_half/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 102, 1.0419048989171453e-05), ('poem/870013', 3, 4, 48, 2.961377013319111e-06)]
+shift/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.10500399 maxTV=0.91273947 maxPerr=0.88757994 maxLogErr=9.1792367 massErr=3.4553714e-07 nonfinite=0 neg=0 flips=1167 clear=1167 maxFlipMargin=0.93596251 unequalLog=4506240
+off/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.1545612 maxTV=0.90276702 maxPerr=0.90276703 maxLogErr=10.100039 massErr=3.7222767e-07 nonfinite=0 neg=0 flips=1377 clear=1377 maxFlipMargin=0.89333622 unequalLog=4506240
+swap/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.2410403 maxTV=0.85430553 maxPerr=0.7616725 maxLogErr=5.8711538 massErr=3.3401925e-07 nonfinite=0 neg=0 flips=3566 clear=3563 maxFlipMargin=0.78314685 unequalLog=4506240
+swap/multi near tie flips (row 0-based, old, new, stock top-two P gap): [('uniform/70', 16, 5, 7, 1.0419048989171453e-05), ('uniform/119', 75, 2, 3, 1.6538534520119108e-05), ('poem/870013', 3, 4, 2, 2.961377013319111e-06)]
+A32/uniform FAIL cases=128 rows=8256 probs=3170304 meanTV=0.14629343 maxTV=0.70187695 maxPerr=0.67940717 maxLogErr=6.764732 massErr=3.1272077e-07 nonfinite=0 neg=0 flips=1564 clear=1563 maxFlipMargin=0.76040497 unequalLog=3170304
+B32/uniform PASS cases=128 rows=8256 probs=3170304 meanTV=1.7851233e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=2.9174493e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=3170304
+B64/uniform PASS cases=128 rows=8256 probs=3170304 meanTV=2.7745889e-16 maxTV=1.2077292e-15 maxPerr=1.2767565e-15 maxLogErr=7.5495166e-15 massErr=7.7715612e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1401879
+A32/constant FAIL cases=5 rows=640 probs=245760 meanTV=0.0040460297 maxTV=0.21292192 maxPerr=0.21292194 maxLogErr=3.7989636 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=3 clear=3 maxFlipMargin=0.033349316 unequalLog=245760
+B32/constant PASS cases=5 rows=640 probs=245760 meanTV=1.0896609e-07 maxTV=2.7340047e-07 maxPerr=4.1450054e-07 maxLogErr=2.9635669e-06 massErr=3.2664588e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=245760
+B64/constant PASS cases=5 rows=640 probs=245760 meanTV=2.4734857e-16 maxTV=7.7196211e-16 maxPerr=8.8817842e-16 maxLogErr=5.3290705e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=123227
+A32/motif FAIL cases=4 rows=512 probs=196608 meanTV=0.24267849 maxTV=0.70015816 maxPerr=0.69621321 maxLogErr=5.5685666 massErr=2.8506031e-07 nonfinite=0 neg=0 flips=203 clear=203 maxFlipMargin=0.89466895 unequalLog=196608
+B32/motif PASS cases=4 rows=512 probs=196608 meanTV=1.2081633e-07 maxTV=4.3576793e-07 maxPerr=4.3341446e-07 maxLogErr=3.6446743e-06 massErr=2.59489e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=196608
+B64/motif PASS cases=4 rows=512 probs=196608 meanTV=2.224037e-16 maxTV=7.9001821e-16 maxPerr=8.3266727e-16 maxLogErr=5.3290705e-15 massErr=5.5511151e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=91193
+A32/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.2467817 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.1893433e-07 nonfinite=0 neg=0 flips=689 clear=688 maxFlipMargin=0.93596251 unequalLog=746496
+B32/poem PASS cases=24 rows=1944 probs=746496 meanTV=1.5502234e-07 maxTV=6.9326519e-07 maxPerr=6.4225963e-07 maxLogErr=4.2128785e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=746496
+B64/poem PASS cases=24 rows=1944 probs=746496 meanTV=2.7716121e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.1054274e-15 massErr=7.7715612e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=342156
+epsilon_only/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.00020991776 maxTV=0.0019532347 maxPerr=0.0018718409 maxLogErr=0.0079635861 massErr=3.0663071e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=746496
+own64-epsilon_only/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.00020991403 maxTV=0.0019533647 maxPerr=0.0018719604 maxLogErr=0.0079624525 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=746496
+heads_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.14051601 maxTV=0.76143122 maxPerr=0.72950839 maxLogErr=4.7228067 massErr=2.8913445e-07 nonfinite=0 neg=0 flips=360 clear=359 maxFlipMargin=0.78314685 unequalLog=746496
+own64-heads_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.14051601 maxTV=0.76143122 maxPerr=0.72950835 maxLogErr=4.722806 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=360 clear=359 maxFlipMargin=0.78314685 unequalLog=742224
+pointer_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.17647081 maxTV=0.81034599 maxPerr=0.80298468 maxLogErr=7.3280245 massErr=3.1315913e-07 nonfinite=0 neg=0 flips=529 clear=529 maxFlipMargin=0.93596251 unequalLog=746496
+own64-pointer_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.17647082 maxTV=0.81034601 maxPerr=0.80298477 maxLogErr=7.3280243 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=529 clear=529 maxFlipMargin=0.93596251 unequalLog=746496
+all_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.24685467 maxTV=0.81972918 maxPerr=0.81943641 maxLogErr=7.1661959 massErr=3.1736623e-07 nonfinite=0 neg=0 flips=689 clear=688 maxFlipMargin=0.93596251 unequalLog=746496
+own64-all_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.24685468 maxTV=0.81972919 maxPerr=0.81943642 maxLogErr=7.1661958 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=689 clear=688 maxFlipMargin=0.93596251 unequalLog=746496
+wrong_half/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.35696754 maxTV=0.9011667 maxPerr=0.87741576 maxLogErr=7.2595787 massErr=2.9586743e-07 nonfinite=0 neg=0 flips=1102 clear=1101 maxFlipMargin=0.88164017 unequalLog=746496
+own64-wrong_half/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.35696754 maxTV=0.90116672 maxPerr=0.87741582 maxLogErr=7.2595789 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=1102 clear=1101 maxFlipMargin=0.88164017 unequalLog=746496
+shift/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.22116362 maxTV=0.91273947 maxPerr=0.88374811 maxLogErr=7.7476603 massErr=3.4553714e-07 nonfinite=0 neg=0 flips=740 clear=740 maxFlipMargin=0.93596251 unequalLog=746496
+own64-shift/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.22116355 maxTV=0.91273944 maxPerr=0.88374804 maxLogErr=7.7476599 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=740 clear=740 maxFlipMargin=0.93596251 unequalLog=450462
+off/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.16329584 maxTV=0.85668937 maxPerr=0.8381029 maxLogErr=8.4092477 massErr=3.1751656e-07 nonfinite=0 neg=0 flips=410 clear=410 maxFlipMargin=0.84089285 unequalLog=746496
+own64-off/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.16329584 maxTV=0.85668934 maxPerr=0.8381029 maxLogErr=8.4092479 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=410 clear=410 maxFlipMargin=0.84089285 unequalLog=746496
+swap/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.25510745 maxTV=0.85430553 maxPerr=0.73921068 maxLogErr=5.8711538 massErr=3.0284523e-07 nonfinite=0 neg=0 flips=636 clear=635 maxFlipMargin=0.78314685 unequalLog=746496
+own64-swap/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.25510745 maxTV=0.85430552 maxPerr=0.73921066 maxLogErr=5.8711528 massErr=7.7715612e-16 nonfinite=0 neg=0 flips=636 clear=635 maxFlipMargin=0.78314685 unequalLog=742224
+B32/batch PASS cases=1 rows=648 probs=248832 meanTV=1.5464066e-07 maxTV=6.9326519e-07 maxPerr=6.4225963e-07 maxLogErr=4.0392033e-06 massErr=2.6748671e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=248832
+B32/extraBatch8 PASS cases=1 rows=648 probs=248832 meanTV=1.5384574e-07 maxTV=4.6446121e-07 maxPerr=4.4030364e-07 maxLogErr=3.2915914e-06 massErr=2.6799505e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=248832
+B32/extraBatch16 PASS cases=1 rows=648 probs=248832 meanTV=1.5658061e-07 maxTV=5.5304769e-07 maxPerr=4.7823165e-07 maxLogErr=4.2128785e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=248832
+printed peer summaries 45 fields checked 719 mismatches []
+recreating stock anchors and ritual 2026-12-25T20:15:50.936526-05:00
+anchors matched 6 ritual poem 20261225 byte exact 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+fresh challenge seed 870088, lengths 1..128 uniform and duplicate-heavy 2026-12-25T20:15:51.167272-05:00
+fresh uniform B32 PASS cases=128 rows=8256 probs=3170304 meanTV=1.7695344e-07 maxTV=9.6795857e-07 maxPerr=9.612867e-07 maxLogErr=4.5887579e-06 massErr=3.2689389e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=3170304 ties []
+fresh uniform B64 PASS cases=128 rows=8256 probs=3170304 meanTV=2.7699899e-16 maxTV=1.8827633e-15 maxPerr=1.9428903e-15 maxLogErr=1.110223e-14 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1399300 ties []
+fresh uniform own64 PASS cases=128 rows=8256 probs=3170304 meanTV=4.3267069e-16 maxTV=2.7494444e-15 maxPerr=2.8310687e-15 maxLogErr=1.2434498e-14 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1818305 ties []
+fresh small B32 PASS cases=128 rows=8256 probs=3170304 meanTV=1.4522397e-07 maxTV=5.1140851e-07 maxPerr=6.5841283e-07 maxLogErr=3.400655e-06 massErr=4.032778e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=3170304 ties []
+fresh small B64 PASS cases=128 rows=8256 probs=3170304 meanTV=2.6955315e-16 maxTV=1.5143672e-15 maxPerr=1.4432899e-15 maxLogErr=7.9936058e-15 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1336136 ties []
+fresh small own64 PASS cases=128 rows=8256 probs=3170304 meanTV=3.8543137e-16 maxTV=1.694886e-15 maxPerr=1.6653345e-15 maxLogErr=1.0214052e-14 massErr=6.6613381e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1704236 ties []
+D87-v independent checks complete 2026-12-25T20:15:59.240285-05:00
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 sibling unchanged True
+END PASS 2026-12-25T20:15:59.264480-05:00

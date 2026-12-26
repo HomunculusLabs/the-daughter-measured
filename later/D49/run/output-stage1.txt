@@ -1,0 +1,53 @@
+
+==============================================================================================================
+GATES
+==============================================================================================================
+D49 — steering her into rhyme (run 20261225-wave7-D49)
+1. weights file sha256 7a1e5c2a1074...6ba90 OK; torch threads 1
+   OK   rhyme rows from D15's sheet = strongest of rows 96-114 in the table itself: True
+   characters with a rhyme row 372, without 兒而耳二
+2. nothing pushed: my writer against stock generate()
+   OK   seeds 1-3 and 10 main seeds identical: 13
+   OK   D28's saved poems identical, of 1000: 1000
+   OK   looking ahead changes nothing, 10 main seeds: True
+3. looking ahead and taking back
+   OK   finished pushed poems read by one stock forward(), 480 poems, largest difference of a log-probability below 1e-9: True
+   largest difference 7.5e-15
+   OK   same seed, same pushed poem, alone or in a batch: True
+   OK   weights of 40 line-ends equal brute force through stock forward(), below 1e-6: True
+   largest difference 2.7e-08; the 128 candidates hold at least 93.04% of her odds
+4. taken back but not pushed (b = 0) against stock, 99.9% intervals
+   rhyme share: change -0.0036 [-0.0179, +0.0097]
+   OK   rhyme share, 0 inside: True
+   same character: change +0.0006 [-0.0200, +0.0188]
+   OK   same character, 0 inside: True
+   ~ per poem: change -0.0110 [-0.2490, +0.2460]
+   OK   ~ per poem, 0 inside: True
+   distinct bigrams: change -0.0026 [-0.0131, +0.0080]
+   OK   distinct bigrams, 0 inside: True
+5. receipt of the turned-up sheet, against a fresh load from disk
+   OK   x2: only descriptors rows 96-114, exactly 2 times: True
+   OK   x2: my writer equals the changed model's own generate(), 13 seeds: 13
+   OK   x4: only descriptors rows 96-114, exactly 4 times: True
+   OK   x4: my writer equals the changed model's own generate(), 13 seeds: 13
+   OK   x8: only descriptors rows 96-114, exactly 8 times: True
+   OK   x8: my writer equals the changed model's own generate(), 13 seeds: 13
+   OK   tensors of the stock model in memory unchanged: True
+6. earlier numbers
+   OK   D15 pairs, share, share minus chance, its 18 classes: 3168, 0.0616, +0.0033
+   OK   D15 same character: 757 of 4291
+   OK   D28 pairs, share, chance: 31,785, 6.05%, 5.71%
+   the same poems with the 19 rows of the sheet instead of 18 classes: D15 7.45%, D28 7.42%, chance 7.16%
+   OK   D15 swap test, rhymes and the character itself: 1.008, 3.941
+   OK   D06 distinct bigrams, seeds 1..20, pointer off: 0.832
+   OK   saved stock poems of D47 and D42 written again: 30
+
+==============================================================================================================
+SIZES
+==============================================================================================================
+1,000 poems per arm, seeds 4900001..4901000
+b*, the smallest strength on the list whose rhyme share has its lower 95% bound at 50% or more: 4
+couplets for the sheet: LUCKY 200, PLAIN 50, PUSHED 200, FORCED 100, TURNED UP 50; different texts 600
+sheet.txt: sha256 528da24af9be9654ef3986267241078ad80e112aab89fccdcff80d162a3d2cf1
+guess-sheet.txt: sha256 d99471d4fd57f80aa375e492d1f9708fd5ffd2479b2e25173fe26271995c1365
+STOP: ratings.txt or guess.txt is missing. Read the sheet first, then guess.

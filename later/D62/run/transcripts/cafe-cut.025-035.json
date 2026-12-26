@@ -1,0 +1,154 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:10,000"
+},
+"offsets": {
+"from": 0,
+"to": 10000
+},
+"text": "我愿为我开",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.848906,
+"t_dtw": -1
+},
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:00,050",
+"to": "00:00:09,990"
+},
+"offsets": {
+"from": 50,
+"to": 9990
+},
+"id": 1654,
+"p": 0.034809,
+"t_dtw": -1
+},
+{
+"text": "愿",
+"timestamps": {
+"from": "00:00:09,990",
+"to": "00:00:09,990"
+},
+"offsets": {
+"from": 9990,
+"to": 9990
+},
+"id": 4820,
+"p": 0.443675,
+"t_dtw": -1
+},
+{
+"text": "为",
+"timestamps": {
+"from": "00:00:09,990",
+"to": "00:00:09,990"
+},
+"offsets": {
+"from": 9990,
+"to": 9990
+},
+"id": 13992,
+"p": 0.605513,
+"t_dtw": -1
+},
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:09,990",
+"to": "00:00:09,990"
+},
+"offsets": {
+"from": 9990,
+"to": 9990
+},
+"id": 1654,
+"p": 0.750764,
+"t_dtw": -1
+},
+{
+"text": "开",
+"timestamps": {
+"from": "00:00:09,990",
+"to": "00:00:09,990"
+},
+"offsets": {
+"from": 9990,
+"to": 9990
+},
+"id": 18937,
+"p": 0.773598,
+"t_dtw": -1
+},
+{
+"text": "[_TT_500]",
+"timestamps": {
+"from": "00:00:10,000",
+"to": "00:00:10,000"
+},
+"offsets": {
+"from": 10000,
+"to": 10000
+},
+"id": 50865,
+"p": 0.134784,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 25,
+"end_s": 35,
+"detected": null,
+"seconds": 15.6,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

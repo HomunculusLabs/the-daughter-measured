@@ -1,0 +1,280 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:18,000"
+},
+"offsets": {
+"from": 0,
+"to": 18000
+},
+"text": "吴飞 吴飞 吴飞 吴飞 吴飞",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.864887,
+"t_dtw": -1
+},
+{
+"text": "吴",
+"timestamps": {
+"from": "00:00:00,060",
+"to": "00:00:01,990"
+},
+"offsets": {
+"from": 60,
+"to": 1990
+},
+"id": 2392,
+"p": 0.205669,
+"t_dtw": -1
+},
+{
+"text": "飞",
+"timestamps": {
+"from": "00:00:01,990",
+"to": "00:00:04,000"
+},
+"offsets": {
+"from": 1990,
+"to": 4000
+},
+"id": 11808,
+"p": 0.0473389,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:04,000",
+"to": "00:00:04,010"
+},
+"offsets": {
+"from": 4000,
+"to": 4010
+},
+"id": 220,
+"p": 0.0298939,
+"t_dtw": -1
+},
+{
+"text": "吴",
+"timestamps": {
+"from": "00:00:04,010",
+"to": "00:00:07,490"
+},
+"offsets": {
+"from": 4010,
+"to": 7490
+},
+"id": 2392,
+"p": 0.174255,
+"t_dtw": -1
+},
+{
+"text": "飞",
+"timestamps": {
+"from": "00:00:07,490",
+"to": "00:00:10,970"
+},
+"offsets": {
+"from": 7490,
+"to": 10970
+},
+"id": 11808,
+"p": 0.79411,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:10,970",
+"to": "00:00:10,980"
+},
+"offsets": {
+"from": 10970,
+"to": 10980
+},
+"id": 220,
+"p": 0.552818,
+"t_dtw": -1
+},
+{
+"text": "吴",
+"timestamps": {
+"from": "00:00:10,980",
+"to": "00:00:14,460"
+},
+"offsets": {
+"from": 10980,
+"to": 14460
+},
+"id": 2392,
+"p": 0.666768,
+"t_dtw": -1
+},
+{
+"text": "飞",
+"timestamps": {
+"from": "00:00:14,460",
+"to": "00:00:17,890"
+},
+"offsets": {
+"from": 14460,
+"to": 17890
+},
+"id": 11808,
+"p": 0.880472,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 220,
+"p": 0.665954,
+"t_dtw": -1
+},
+{
+"text": "吴",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 2392,
+"p": 0.786133,
+"t_dtw": -1
+},
+{
+"text": "飞",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 11808,
+"p": 0.912544,
+"t_dtw": -1
+},
+{
+"text": " ",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 220,
+"p": 0.568694,
+"t_dtw": -1
+},
+{
+"text": "吴",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 2392,
+"p": 0.81209,
+"t_dtw": -1
+},
+{
+"text": "飞",
+"timestamps": {
+"from": "00:00:17,990",
+"to": "00:00:17,990"
+},
+"offsets": {
+"from": 17990,
+"to": 17990
+},
+"id": 11808,
+"p": 0.920392,
+"t_dtw": -1
+},
+{
+"text": "[_TT_900]",
+"timestamps": {
+"from": "00:00:18,000",
+"to": "00:00:18,000"
+},
+"offsets": {
+"from": 18000,
+"to": 18000
+},
+"id": 51265,
+"p": 0.395257,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "cafe-duet__30CaIl.mp3",
+"language_asked": "zh",
+"start_s": 48,
+"end_s": 66,
+"detected": null,
+"seconds": 19.2,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

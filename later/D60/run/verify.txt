@@ -1,0 +1,62 @@
+PASS  weights sha256 at the start of verify: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS  vault copy has the same sha256
+PASS  PREREG-as-registered.md has the stamped sha256
+PASS  PREREG.md: everything above Deviations is unchanged since registration
+PASS  registered 11:40:54, first download 11:42:09
+PASS  same 31 tensor names in both files
+PASS  31 of 31 tensors have the same bytes
+PASS  together 638,976 float32 numbers
+PASS  downloaded npz has the Hub's LFS sha256 9863d7ed22581dc5
+PASS  the mirror is still at the commit that the vault archived: cfa514121204
+PASS  one weight blob and one table in the page
+PASS  our tensors in the page's order are the blob, byte for byte
+PASS  vgel's hash of the unpacked page numbers (Hub metadata) is the one I get: c5eec640fe2d6732
+PASS  3r15py's README gives the same hash
+PASS  “Step 400” stands once in the page
+PASS  4 repos carry our very file: ['Ozeg/daughter-eim1', 'Sauers/daughter-eim1', 'SuperLogic/daughter-eim1', 'leonsarmiento/daughter-eim1-mlx']
+PASS  hugging-apps/eim1-daughter carries vgel's file
+PASS  vgel: 31 tensors with our names and bytes
+PASS  hlky: the same 31 tensors once its three 384x128 tables are turned back
+PASS  HuggingFaceAlignment Space: weights.gz unpacks to the blob
+PASS  output.txt counts 9 copies = 4 with our file + mirror, vgel, its twin, hlky, the Space
+PASS  in the article: “In the wedding game, players could talk to one of these models at five different “ages”. Each a…”
+PASS  in the article: “We examined the oldest version available in the game, the checkpoint saved after 400 training s…”
+PASS  in the article: “described successive training checkpoints as different “ages.””
+PASS  in the article: “They assigned the first checkpoint produced by the team’s software an age of just over a month.”
+PASS  in the article: “at five different “ages,” each corresponding to a different stage of training.”
+PASS  in the article: “we’ve made the model they later used in their wedding game (see §1.7) available for interactive…”
+PASS  in the article: “finding that the best reduced the estimated encoding length from 44 bits with equally likely ch…”
+PASS  Turing's line on 我我我 and 開花 is in the page's data once, marked hidden in the archiver's note, and not in the article
+PASS  “The agents described training progress as the girl’s age.” is in the page's data
+PASS  the only step count in the article: {'400 training steps'}
+PASS  census: 1,689 poems, 57,330 characters with the marks
+PASS  638,976 minus the five frozen tables = 491,520 trainable
+PASS  400 x 8 x 128 = 409,600 = 7.14 times 57,330
+PASS  ladder: 44 bits / 11 words = 4 bits each; 6 of 9.5 bits = 0.63
+PASS  我我我 in 394 of 290,000 poems
+PASS  output.txt has no failed gate, no missing quote, nothing unsorted
+PASS  output.txt, OK line for: gate 1. H, the lane's file
+PASS  output.txt, OK line for: gate 1. V, the vault copy
+PASS  output.txt, OK line for: gate 2. the archived sampler page
+PASS  output.txt, OK line for: gate 3. M, the mirror's daughter.npz
+PASS  output.txt, OK line for: gate 4. npz reader
+PASS  output.txt, OK line for: gate 5. stock forward()
+PASS  output.txt, OK line for: the comparison can tell every branch of the tree apart
+PASS  output.txt, OK line for: gate 1, end of compare.py
+PASS  output.txt, OK line for: gate 1, end: weights
+PASS  both fetch logs end with gate 3 True, and no line of output.txt starts with FAIL
+PASS  verdict line in output.txt: SUPPORTED
+PASS  index line, number 0
+PASS  index line, number 9
+PASS  index line, number 31
+PASS  index line, number 35
+PASS  index line, number 38
+PASS  index line, number 44
+PASS  index line, number 400
+PASS  index line, number 638,976
+PASS  index line, quote “Step 400”
+PASS  index line, quote “the oldest version available in the game”
+PASS  index line is one line in the lane's form
+PASS  poem.txt is seed 20261225, the same text as D52's
+PASS  weights sha256 at the end of verify: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+ALL PASS

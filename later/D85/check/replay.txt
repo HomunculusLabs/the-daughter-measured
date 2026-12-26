@@ -1,0 +1,27 @@
+D85-v stock replay 2026-12-25 20:14:23 EST sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+threads 1 cpu torch.float64 torch 2.16.0+cpu
+D85 manifest and cache metadata OK. ids [2, 576, 641] rolling twins 100 temp 0.85
+max bias deviation 0.0 max causal position shift (63) [0.0, 0.0, 0.0]
+D01 anchor stock generate 1..24 length 80 C 0.26054220627168756 0.261
+stock generate seed 850001 640 exact
+paired seed replay 24 seconds 65.31 max errs 2.398081733190338e-14 4.884981308350689e-15
+paired seed replay 96 seconds 181.95 max errs 1.0613732115416497e-13 6.661338147750939e-15
+paired seed replay 192 seconds 294.45 max errs 1.0613732115416497e-13 7.105427357601002e-15
+paired seed replay 288 seconds 442.21 max errs 1.0613732115416497e-13 7.105427357601002e-15
+paired seed replay 384 seconds 574.89 max errs 1.0613732115416497e-13 7.105427357601002e-15
+paired seed replay 480 seconds 668.5 max errs 1.0613732115416497e-13 7.105427357601002e-15
+paired seed replay 576 seconds 841.33 max errs 1.0613732115416497e-13 7.105427357601002e-15
+Exact matching draws stock+OFF 737280 rolling 1600 max C/H/Hv error 1.0613732115416497e-13 max slide metric error 7.105427357601002e-15
+derived.pt sha256 dde5718d3f667230a61eedca3518c2cbe14144ad4a73ce2052e545bbf189dd6b
+D85 checks.py original, stock on quoted subset, read paths redirected only:
+
+Separate arithmetic: direct stock forward over a deterministic subset, no incremental cache
+PASS 24 stock slide comparisons, both arms checked, max metric error 4.44e-14
+locked tally early ready 17 of 100 mean 0.99000
+locked tally first ready 19 of 100 mean 1.09000
+locked tally old ready 21 of 100 mean 1.02000
+locked tally cross ready 22 of 100 mean 0.98000
+locked tally roll ready 18 of 100 mean 0.94000
+locked tally disrupted ready 1 of 40 mean 0.07500
+PASS unique sheet seeds, marks exactly preserved
+D85-v model checks PASS sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 846.6

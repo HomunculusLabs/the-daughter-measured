@@ -1,0 +1,198 @@
+
+====================================================================================================
+GATES
+====================================================================================================
+D28 — rhyme-feature ablation (run 20261224-wave4-D28)
+1. weights file sha256 7a1e5c2a1074...6ba90 OK; torch threads 1
+2. before the mutation: my pipeline on an unedited clone against stock generate():
+   seed 1: identical   ~月流亮一個，月色，曲，曲色也好了。這一年。你來了呀。我的唱著。我再愛。我知道你知道呢。你更愛呢。我更忘呢。你還要。還愛。我唱。你唱我。我唱聽。我唱。我唱。我唱。
+   seed 2: identical   ~知音。~聞我~一枝頭。我也名。⏎我來。~風來了嗎？一年風過。愛你。~來了嗎？冬日夜青。冬月花兒。輕輕了。~梨年年。梨花。我兒。我來。~唱我的名字。␣聲。我也在的
+   seed 3: identical   ~如在。如初。你的歲兒嗎？我是誰是我的。我是誰是誰。我是誰。也是我的。。我也。我唱妳。我是。我愛妳。我的。我也愛妳␣~誰答？我是我是誰嗎？第一月是誰。我是我是我的
+   D15's stock poems, seeds 1..2000: 2000 of 2000 identical
+3. receipt of the mutation, mutated dict against a fresh load from disk:
+   tensors that differ: ['descriptors']; the other 30 are bit for bit the same
+   rows of descriptors that differ: [96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127]
+   entries changed 12,288 of 49,152; all of rows 96-127 now 0: True; largest row mean before 2.0e-09
+4. after the mutation: same seed, same poem True; my pipeline equals the mutated model's own generate() for seeds 1-3 True and for 20 of 20 main seeds
+   and the mutation does something: seeds 1-3 identical to stock 0 of 3
+5. earlier numbers come out again:
+   OK   D15 loss, seeds 1..40, intact: 2.384
+   OK   D15 loss, no sheet: +0.039
+   OK   D15 loss, all 128 rows zeroed: +1.012
+   OK   D15 loss, own vectors zeroed: +0.485
+   OK   D06 distinct bigrams, seeds 1..20: 0.693
+   OK   D06 entropy, seeds 1..20: 4.295
+   OK   D01 ~ in seeds 1..24, stanza length: 93, 13.3
+   OK   D15 rhyme, seeds 1..400: pairs, share, share minus random pairing: 3168, 0.0616, +0.0033
+   OK   D15 lines ending on the same character: 757 of 4291
+
+====================================================================================================
+LOSS — on poems she wrote with the intact model
+====================================================================================================
+1,000 poems, seeds 2810001..2811000, used by no earlier brief; nats per character, 95% over poems
+  intact 2.383
+  no sheet (rows 96-127)                         +0.0373  [+0.0358, +0.0390]
+  without all 128 rows                           +1.0331  [+1.0221, +1.0447]
+  without her own vectors                        +0.5156  [+0.5047, +0.5257]
+  the sheet is 3.6% of the loss of all 128 rows and 7.2% of the loss of her own vectors
+the other way round, on 1,000 poems written without the sheet:
+  intact model 2.487, model without the sheet 2.470: the intact one is worse by 0.0165  [-0.0181, -0.0148] (positive = intact better)
+shift of the next-character odds, KL(intact, ablated) in bits per character, seeds 1..20 as in D06:
+  L1H1 cut               0.033  (D06: 0.033)
+  L1H0 cut               0.081  (D06: 0.081)
+  no sheet               0.038
+  without all 128 rows   1.208
+
+====================================================================================================
+MAIN RESULT — 4,000 poems per condition, seeds 2810001..2814000, temp 0.85, 99% intervals
+====================================================================================================
+poems that come out the same without the sheet: 5 of 4000; the others part at character 5 (median)
+measure                        intact  no sheet    change   99% interval             bar  real   big    excluded
+characters she writes, KL                         +0.0126   [+0.0107, +0.0146]    0.0050  True   True   False
+~ per poem                      3.729     4.189    +0.460   [+0.341, +0.583]      0.3729  True   True   False
+stanza length                  13.968    12.894    -1.074   [-1.407, -0.744]      1.3968  True   False  False
+distinct bigrams                0.685     0.677   -0.0080   [-0.0132, -0.0025]    0.0140  True   False  True
+entropy, bits                   4.217     4.357    +0.140   [+0.120, +0.161]      0.0350  True   True   False
+line-end characters, KL                           +0.0332   [+0.0279, +0.0388]    0.0050  True   True   False
+  characters she writes, KL: plain KL 0.0147 nats, by chance 0.0021 (99% of swaps below 0.0027), p 0.0001; above chance 0.0126 (KL minus chance 0.0127); a typical character is 15.8% more or less common
+  line-end characters, KL: plain KL 0.0394 nats, by chance 0.0064 (99% of swaps below 0.0077), p 0.0001; above chance 0.0332 (KL minus chance 0.0329); a typical character is 25.8% more or less common
+  ~ per poem: +12.3% of the intact value [+9.1%, +15.6%]
+  stanza length: -7.7% of the intact value [-10.1%, -5.3%]
+  distinct bigrams: -0.06 of what cutting the pointer does (D06: +0.139); entropy +0.40 (D06: +0.352)
+
+====================================================================================================
+CONTROLS — a piece of the tag part of the same size removed instead, first 1,000 seeds, 40 draws of each kind
+====================================================================================================
+ROWS: whole tag rows, 3 to 9 per draw, size 0.805 to 1.222 of the sheet's
+                                   sheet  controls: mean        5%    median       95%   controls that change it at least as much
+  characters she writes, KL      +0.0104         +0.0192   +0.0068   +0.0117   +0.0997   25 of 40
+  ~ per poem                      +0.457          +0.111    -0.381    +0.022    +1.281   5 of 40
+  stanza length                   -0.944          -0.473    -2.952    -0.297    +0.218   4 of 40
+  distinct bigrams               -0.0101         -0.0001   -0.0177   -0.0024   +0.0449   18 of 40
+  entropy, bits                   +0.140          +0.103    -0.019    +0.073    +0.476   9 of 40
+  line-end characters, KL        +0.0353         +0.0401   +0.0144   +0.0310   +0.1315   17 of 40
+  loss                           +0.0381         +0.0360   +0.0172   +0.0285   +0.0934   13 of 40
+  largest standardised change: sheet 1.09, controls 0.60 to 3.51 (median 0.94); 14 of 41 reach the sheet's, p 0.341
+SHAVE: directions, a little from every character, 6 to 7 per draw, size 1.000 to 1.000 of the sheet's
+                                   sheet  controls: mean        5%    median       95%   controls that change it at least as much
+  characters she writes, KL      +0.0104         +0.0160   +0.0072   +0.0123   +0.0382   28 of 40
+  ~ per poem                      +0.457          +0.225    -0.480    +0.186    +1.017   14 of 40
+  stanza length                   -0.944          -0.669    -2.577    -0.655    +0.714   15 of 40
+  distinct bigrams               -0.0101         +0.0041   -0.0150   +0.0043   +0.0258   21 of 40
+  entropy, bits                   +0.140          +0.137    +0.033    +0.144    +0.241   22 of 40
+  line-end characters, KL        +0.0353         +0.0298   +0.0160   +0.0263   +0.0638   10 of 40
+  loss                           +0.0381         +0.0313   +0.0219   +0.0299   +0.0424   8 of 40
+  largest standardised change: sheet 1.09, controls 0.75 to 3.03 (median 1.16); 26 of 41 reach the sheet's, p 0.634
+the sheet does more than any piece of its size (p <= 0.05 against both kinds): False
+
+====================================================================================================
+VERDICT (rules from PREREG.md)
+====================================================================================================
+real and big enough: ['characters she writes, KL', '~ per poem', 'entropy, bits', 'line-end characters, KL']
+not excluded (interval reaches past the bar): ['characters she writes, KL', '~ per poem', 'stanza length', 'entropy, bits', 'line-end characters, KL']
+verdict on 'the sheet does hidden work': PARTIALLY SUPPORTED
+
+====================================================================================================
+RHYME ITSELF
+====================================================================================================
+neighbouring line-ends that rhyme, against the same line-ends paired at random; 95% intervals
+  intact    31,785 pairs: 6.05% rhyme, 5.71% at random, excess +0.34 points [+0.10, +0.57]
+  no sheet  31,627 pairs: 5.93% rhyme, 5.71% at random, excess +0.22 points [-0.01, +0.48]
+  change of the excess -0.12 points [-0.44, +0.20] -> rhyme changes: False
+
+====================================================================================================
+LINE-ENDS — top 10
+====================================================================================================
+  intact    59,977 lines: 你 14.3%  了 6.9%  來 6.6%  年 4.5%  的 4.4%  字 3.8%  我 3.7%  兒 3.5%  嗎 2.5%  月 2.4%   (together 52.5%)
+  no sheet  62,000 lines: 你 12.4%  來 6.8%  年 5.6%  了 5.3%  我 4.3%  的 3.3%  兒 3.1%  月 2.9%  愛 2.8%  歌 2.5%   (together 49.1%)
+
+====================================================================================================
+SECONDARY (no effect on the verdict)
+====================================================================================================
+S1. which rows? loss on the 1,000 poems, each block removed alone
+  rows 96-114 the rhymes                         +0.0227  [+0.0215, +0.0239]   81.5% of the sheet's size
+  rows 115-122 how the syllable starts, i/ü/u    +0.0052  [+0.0048, +0.0057]   11.4% of the sheet's size
+  rows 123-125 the tone                          +0.0027  [+0.0025, +0.0030]   4.1% of the sheet's size
+  rows 126 toneless particles                    +0.0029  [+0.0024, +0.0034]   1.4% of the sheet's size
+  rows 127 the signs                             -0.0006  [-0.0010, -0.0003]   1.6% of the sheet's size
+  the five together +0.0329, removed at once +0.0373
+S2. reading or writing? sheet removed on one side only
+  input side only (she reads without it)         +0.0086  [+0.0075, +0.0096]
+  output side only (she writes without it)       +0.0272  [+0.0261, +0.0284]
+S3. the six measures with only part of the sheet gone, 4,000 seeds, 99% intervals; S7: temperature 0.90 as a yardstick
+  only the rhymes gone (96-114)
+    characters she writes, KL      +0.0081   [+0.0067, +0.0099]   real and big: True
+    ~ per poem                      +0.023   [-0.086, +0.134]   real and big: False
+    stanza length                   -0.302   [-0.635, +0.043]   real and big: False
+    distinct bigrams               -0.0058   [-0.0107, -0.0006]   real and big: False
+    entropy, bits                   +0.081   [+0.061, +0.101]   real and big: True
+    line-end characters, KL        +0.0154   [+0.0119, +0.0191]   real and big: True
+  only the rest gone (115-127)
+    characters she writes, KL      +0.0063   [+0.0051, +0.0078]   real and big: True
+    ~ per poem                      +0.354   [+0.248, +0.462]   real and big: False
+    stanza length                   -0.747   [-1.062, -0.443]   real and big: False
+    distinct bigrams               -0.0077   [-0.0124, -0.0031]   real and big: False
+    entropy, bits                   +0.038   [+0.021, +0.056]   real and big: True
+    line-end characters, KL        +0.0136   [+0.0105, +0.0170]   real and big: True
+  intact model at temperature 0.90
+    characters she writes, KL      +0.0056   [+0.0044, +0.0069]   real and big: True
+    ~ per poem                      -0.257   [-0.349, -0.167]   real and big: False
+    stanza length                   +1.073   [+0.770, +1.384]   real and big: False
+    distinct bigrams               +0.0538   [+0.0495, +0.0581]   real and big: True
+    entropy, bits                   +0.102   [+0.086, +0.117]   real and big: True
+    line-end characters, KL        +0.0055   [+0.0034, +0.0076]   real and big: True
+S4. D15's guess, 'it helps her tell characters apart'. Twins (same tags, other sound): 90 of 376 Chinese characters
+  extra loss per occurrence: twins +0.0820 (3,369 occurrences), other Chinese characters +0.0706 (53,888); ratio 1.16, shuffles as high 0.2350
+  the guess holds (ratio >= 2 and at most 0.05 of the shuffles): False
+  of all extra loss: on twins 9.2%, on other Chinese characters 127.4%, on signs -36.6%; confusion within a twin set 0.9%
+  share of all characters she writes: twins 4.2%, other Chinese 67.4%, signs 28.4%
+S5. toward or away from the training text? share of her text to exchange to match its counts, ＊ left out
+  intact 13.9% (D19: 13.8%), no sheet 14.2%, change +0.37 points [+0.04, +0.74]
+S6. more on rhythm and variety, 95% intervals
+  characters per line                        intact 3.649  no sheet 3.429  change -0.220 [-0.252, -0.190]
+  lines per poem                             intact 14.994  no sheet 15.500  change +0.506 [+0.391, +0.619]
+  neighbouring lines of equal length         intact 0.2591  no sheet 0.2797  change +0.0205 [+0.0139, +0.0274]
+  neighbours ending on the same character    intact 0.1641  no sheet 0.1738  change +0.0097 [+0.0031, +0.0162]
+  different characters per poem              intact 30.026  no sheet 29.108  change -0.919 [-1.122, -0.723]
+  copy budget                                intact 0.2541  no sheet 0.2837  change +0.0296 [+0.0266, +0.0327]
+S8. the characters that move most, among those the intact model writes at least 200 times; 99% intervals
+  132 characters, 59 with an interval clear of 1 (about 1 expected by luck)
+    more 個  483 -> 897  x1.86 [1.56, 2.22]
+    more 歌  1606 -> 2414  x1.50 [1.37, 1.65]
+    more 答  464 -> 697  x1.50 [1.19, 1.90]
+    more 夜  296 -> 432  x1.46 [1.19, 1.79]
+    more 早  383 -> 557  x1.45 [1.13, 2.02]
+    more 昨  493 -> 688  x1.40 [1.16, 1.69]
+    more 說  1840 -> 2544  x1.38 [1.25, 1.53]
+    more 忘  820 -> 1133  x1.38 [1.16, 1.65]
+    more ␣  4255 -> 5765  x1.35 [1.23, 1.49]
+    more 樂  232 -> 312  x1.34 [1.11, 1.65]
+    less 初  694 -> 407  x0.59 [0.48, 0.72]
+    less 嗎  1617 -> 954  x0.59 [0.52, 0.67]
+    less 見  2242 -> 1328  x0.59 [0.53, 0.66]
+    less 名  3361 -> 2324  x0.69 [0.64, 0.75]
+    less 與  297 -> 206  x0.69 [0.49, 0.94]
+    less 們  637 -> 450  x0.71 [0.59, 0.85]
+    less 字  3591 -> 2542  x0.71 [0.65, 0.77]
+    less 誰  828 -> 614  x0.74 [0.63, 0.87]
+    less 君  1080 -> 809  x0.75 [0.64, 0.88]
+    less ？  2147 -> 1635  x0.76 [0.68, 0.85]
+
+====================================================================================================
+THREE PAIRS, same seed
+====================================================================================================
+seed 2810001
+  intact    ~有的。⏎聽著你的名字。~你的聲音。⏎想我們的歌啊。⏎聽著早就唱給你的。⏎你來的花兒。⏎你的名字。⏎昨日。⏎昨日。⏎你愛我呢。~愛你。⏎我的手。⏎梨花白。⏎愛你。
+  no sheet  ~有的。⏎聽著你的名字。~你的聲音。⏎一遠如君。⏎你的歌。⏎親唱愛你。~你也來。花有你。你的名字。␣我也來。。愛你。~愛你。~我愛你。~我的手。~梨，衣。~愛你。
+seed 2810002
+  intact    ~手~手~忘~名~明年我月。秋風起輕輕。忘了我愛你。~每一春中玉。忘了我的。我的。我愛你。␣你的。你也的。我也來呢。我也。我的。我的。我愛。␣愛。~親愛的。你的歌
+  no sheet  ~手。手手。~名。手。~月。秋。愛你。~來了。愛你。~每年春來了。~知音。第一年。年年如是。~我聽你。␣我唱你。~我聽你。~知音。我知我。~知音。~親~親。~月~
+seed 2810003
+  intact    ~梨花白，開了，離了，心猶離。愛你。~春衣。來又來。來又來。來又來又來。來了。愛。來了。來了。來了。來了。愛你。我愛你。來了。來又來了。來了。來了。我也來了。我也
+  no sheet  ~梨花白，開了，離了，心猶離。愛你。~春衣。來又來。來日日月？我唱得。我也來。我也來了。我也來。我來。你也愛。我也愛你。我也愛。你也來了。聲聲。愛你說。~你也愛你
+
+====================================================================================================
+END
+====================================================================================================
+weights file sha256 unchanged: True; stock tensors in memory unchanged: True
+runtime 1743 s, peak RSS 823 MB

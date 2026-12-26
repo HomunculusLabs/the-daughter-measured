@@ -1,0 +1,30 @@
+[0.00s] D86 small numbers | daughter-eim1 EIM-1 | 20261225-burn-D86 | 2026-12-25T19:33:06.375576-05:00
+PREREG.md sha256=a4e33f671cf31efbc3abab1c314c0a379298d60a82c204458a325e65a4611448 registered prefix sha256=a4e33f671cf31efbc3abab1c314c0a379298d60a82c204458a325e65a4611448
+GATE PASS preregistration preserved
+GATE PASS weights sha256 at start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+analyze.py sha256=59b7fc1598b7f6a04950fe8422f49d722cf7489fe496dd2159da872f1dc8218d
+daughter.py sha256=f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+config.json sha256=36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+torch 2.16.0+cpu device cpu threads 1 nice 15
+GATE PASS CPU one thread, IDs and period
+original on-disk dtypes: {'torch.float32': 31}
+starter=~ steps=80 adjacent_pairs=79 T=0.85 unknown_mask=1 free_n=4096 per_arm_chars=327680 stock_prefix_poems=2048 stock_steps=163840 diagnostic_n=256 seeds=86000000..86004095
+methods D70 double exponential races, incremental KV like D47. F32=float32 F16=float16 T8=int8 per tensor G8=int8 per row-block of 32 H8=G8 + float32 bias T4=simulated int4 per tensor. 127 or 7; float32 scales; float32 compute except stock and STORAGE64.
+bootstrap reps=2000 seeds A=860001 B=860002 95% pointwise CIs. TV<=0.010 (1%) and KL<=0.020 nats per poem (population Pinsker <=0.10 at margin). Free margins: 0.015 0.10 0.20 0.015.
+GATE PASS bias rows exactly identical; lossless deduplication possible
+stock reader=float64 file_tensors=31 scalars=638976 bias_shape=[128, 384]
+PACK F32 formats={'torch.float32': 31} data_bytes=2555904 scale_bytes=0 dense_bytes=2555904 one_bias_row_bytes=1536 dedup_bytes=2360832 changed=0/638976 rms_error=0 max_error=0 bias_max=0
+Traceback (most recent call last):
+  File "runs/20261225-burn-D86/analyze.py", line 457, in <module>
+    main()
+  File "~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "runs/20261225-burn-D86/analyze.py", line 437, in main
+    models=make_models(model,cfg)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "runs/20261225-burn-D86/analyze.py", line 94, in make_models
+    assert z.dtype == F32 and z.shape == w.shape and torch.isfinite(z).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+interrupted, original weight sha256= 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

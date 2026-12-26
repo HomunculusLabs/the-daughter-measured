@@ -1,0 +1,306 @@
+{
+"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | OPENMP = 1 | REPACK = 1 | ",
+"model": {
+"type": "large",
+"multilingual": true,
+"vocab": 51866,
+"audio": {
+"ctx": 1500,
+"state": 1280,
+"head": 20,
+"layer": 32
+},
+"text": {
+"ctx": 448,
+"state": 1280,
+"head": 20,
+"layer": 4
+},
+"mels": 128,
+"ftype": 1
+},
+"params": {
+"model": "~/.local/share/mai-buddy/asr-gpu/models/ggml-large-v3-turbo.bin",
+"language": "zh",
+"translate": false
+},
+"result": {
+"language": "zh"
+},
+"transcription": [
+{
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 0,
+"to": 5000
+},
+"text": "我得呼善",
+"tokens": [
+{
+"text": "[_BEG_]",
+"timestamps": {
+"from": "00:00:00,000",
+"to": "00:00:00,000"
+},
+"offsets": {
+"from": 0,
+"to": 0
+},
+"id": 50365,
+"p": 0.999446,
+"t_dtw": -1
+},
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:00,040",
+"to": "00:00:01,250"
+},
+"offsets": {
+"from": 40,
+"to": 1250
+},
+"id": 1654,
+"p": 0.983839,
+"t_dtw": -1
+},
+{
+"text": "得",
+"timestamps": {
+"from": "00:00:01,250",
+"to": "00:00:02,500"
+},
+"offsets": {
+"from": 1250,
+"to": 2500
+},
+"id": 5916,
+"p": 0.496361,
+"t_dtw": -1
+},
+{
+"text": "呼",
+"timestamps": {
+"from": "00:00:02,500",
+"to": "00:00:03,750"
+},
+"offsets": {
+"from": 2500,
+"to": 3750
+},
+"id": 38718,
+"p": 0.299678,
+"t_dtw": -1
+},
+{
+"text": "善",
+"timestamps": {
+"from": "00:00:03,750",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 3750,
+"to": 5000
+},
+"id": 5234,
+"p": 0.997482,
+"t_dtw": -1
+},
+{
+"text": "[_TT_250]",
+"timestamps": {
+"from": "00:00:05,000",
+"to": "00:00:05,000"
+},
+"offsets": {
+"from": 5000,
+"to": 5000
+},
+"id": 50615,
+"p": 0.51524,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:09,000",
+"to": "00:00:12,000"
+},
+"offsets": {
+"from": 9000,
+"to": 12000
+},
+"text": "我得呼善",
+"tokens": [
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:09,000",
+"to": "00:00:09,000"
+},
+"offsets": {
+"from": 9000,
+"to": 9000
+},
+"id": 1654,
+"p": 0.998948,
+"t_dtw": -1
+},
+{
+"text": "得",
+"timestamps": {
+"from": "00:00:09,000",
+"to": "00:00:09,000"
+},
+"offsets": {
+"from": 9000,
+"to": 9000
+},
+"id": 5916,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "呼",
+"timestamps": {
+"from": "00:00:09,040",
+"to": "00:00:10,250"
+},
+"offsets": {
+"from": 9040,
+"to": 10250
+},
+"id": 38718,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "善",
+"timestamps": {
+"from": "00:00:10,250",
+"to": "00:00:12,000"
+},
+"offsets": {
+"from": 10250,
+"to": 12000
+},
+"id": 5234,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "[_TT_600]",
+"timestamps": {
+"from": "00:00:12,000",
+"to": "00:00:12,000"
+},
+"offsets": {
+"from": 12000,
+"to": 12000
+},
+"id": 50965,
+"p": 0.899858,
+"t_dtw": -1
+}
+]
+},
+{
+"timestamps": {
+"from": "00:00:14,000",
+"to": "00:00:22,000"
+},
+"offsets": {
+"from": 14000,
+"to": 22000
+},
+"text": "我得呼善",
+"tokens": [
+{
+"text": "我",
+"timestamps": {
+"from": "00:00:14,040",
+"to": "00:00:14,500"
+},
+"offsets": {
+"from": 14040,
+"to": 14500
+},
+"id": 1654,
+"p": 0.999649,
+"t_dtw": -1
+},
+{
+"text": "得",
+"timestamps": {
+"from": "00:00:14,500",
+"to": "00:00:17,000"
+},
+"offsets": {
+"from": 14500,
+"to": 17000
+},
+"id": 5916,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "呼",
+"timestamps": {
+"from": "00:00:17,000",
+"to": "00:00:19,470"
+},
+"offsets": {
+"from": 17000,
+"to": 19470
+},
+"id": 38718,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "善",
+"timestamps": {
+"from": "00:00:19,470",
+"to": "00:00:22,000"
+},
+"offsets": {
+"from": 19470,
+"to": 22000
+},
+"id": 5234,
+"p": 1,
+"t_dtw": -1
+},
+{
+"text": "[_TT_1100]",
+"timestamps": {
+"from": "00:00:22,000",
+"to": "00:00:22,000"
+},
+"offsets": {
+"from": 22000,
+"to": 22000
+},
+"id": 51465,
+"p": 0.969218,
+"t_dtw": -1
+}
+]
+}
+],
+"d62": {
+"file": "03-red-umbrella.mp3",
+"language_asked": "zh",
+"start_s": 541,
+"end_s": 563,
+"detected": null,
+"seconds": 21.6,
+"model": "ggml-large-v3-turbo.bin",
+"options": "-ng -mc 0 -bs 5",
+"version": "whisper.cpp 1.8.7"
+}
+}

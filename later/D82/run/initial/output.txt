@@ -1,0 +1,267 @@
+D82 | why name | 2026-12-25 ET | EIM-1 | D19 anchors; D17 census; D37 lookup comparison
+PREREG.md start ceb910574cfbf430d76bca6e7f735c8d7f13ad4c61bb8ba0eb72e54f339b1b97 analyze.py 077db806d0459fdd8b2f0b23ce2b140d08bb270200695b6e10af5db3715bc49d
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU threads=1 float64 N 4000 seeds 82026001 .. 82030000 prompt ~; generated 80 mask id 1; T=0.85; 1.0 warm; bootstrap 2000 95% seed 1982
+census round(exp(b-min))-1; total 57330 ＊ 1864 denominator 55466
+的 count=1355 share=0.02442938 per_poem=1.954350
+名 count=269 share=0.00484982 per_poem=0.387985
+字 count=266 share=0.00479573 per_poem=0.383658
+名字 ceiling C=0.383658 per 80; actual bigram count unknown
+
+ANCHOR: recount archived D19. Ratios vs unigrams, not training pair counts.
+BASE archive sha256 ed0893864104a5e5d984c02bf1e5e9e33f7d21bbcbffbf1471d2f757143a372d
+D19 BASE n 5000 raw D=14416 M=4068 Z=4416 DM=3147 MZ=3646 d=14050 dm=3102 m=4007 DMZ=2978 other=668 WORD=2090 我=1456 你=1118 unpairedZ=770 unpairedM=422
+D19 BASE ratios 的=1.4753 名=2.0970 字=2.3020 名字/C=1.9006 per100=72.92 reach=41.80%
+D19 BASE 名字=0.729200 = 的可用 2.810000 x P(名|的) 0.220783 x P(字|的名) 0.960026 = 0.595600 + other 0.133600 的名字/名字=0.81679 P(字|名)=0.90991
+D19 BASE per100 72.9 reach 41.8%
+OFF archive sha256 8def0a93de6f9408dc53675a0e76ff766dbf336c95c4dffe653b0e0c47e22370
+D19 OFF n 5000 raw D=14593 M=4104 Z=4430 DM=3174 MZ=3755 d=14241 dm=3133 m=4049 DMZ=3033 other=722 WORD=2570 我=1421 你=1178 unpairedZ=675 unpairedM=349
+D19 OFF ratios 的=1.4934 名=2.1155 字=2.3093 名字/C=1.9575 per100=75.10 reach=51.40%
+D19 OFF 名字=0.751000 = 的可用 2.848200 x P(名|的) 0.219999 x P(字|的名) 0.968082 = 0.606600 + other 0.144400 的名字/名字=0.80772 P(字|名)=0.92739
+T1 archive sha256 3fad1feecaa0d9d78493fcea403c7f27573fd20270a7025d00689616dc6918ae
+D19 T1 n 5000 raw D=11668 M=2751 Z=3017 DM=1538 MZ=2109 d=11341 dm=1520 m=2722 DMZ=1390 other=719 WORD=1538 我=582 你=486 unpairedZ=908 unpairedM=642
+D19 T1 ratios 的=1.1941 名=1.4181 字=1.5728 名字/C=1.0994 per100=42.18 reach=30.76%
+D19 T1 名字=0.421800 = 的可用 2.268200 x P(名|的) 0.134027 x P(字|的名) 0.914474 = 0.278000 + other 0.143800 的名字/名字=0.65908 P(字|名)=0.77480
+T1-OFF archive sha256 d83b0b5e41887ca0dd8f481118230df5b1c9d03104102fe410d48250b6b18a58
+D19 T1-OFF n 5000 raw D=11896 M=2881 Z=3169 DM=1640 MZ=2315 d=11572 dm=1621 m=2850 DMZ=1483 other=832 WORD=1824 我=595 你=563 unpairedZ=854 unpairedM=566
+D19 T1-OFF ratios 的=1.2174 名=1.4851 字=1.6520 名字/C=1.2068 per100=46.30 reach=36.48%
+D19 T1-OFF 名字=0.463000 = 的可用 2.314400 x P(名|的) 0.140080 x P(字|的名) 0.914867 = 0.296600 + other 0.166400 的名字/名字=0.64060 P(字|名)=0.81228
+D19 BASE 名 字 2.10 2.30
+D19 OFF 名 字 2.12 2.31
+D19 T1 名 字 1.42 1.57
+D19 anchors PASS; exact stock seed 30001
+GATES PASS stock step vs stock forward; all 8 cuts vs slow final-row pass max abs=1.89e-15; archived seed match 3/3
+prefix panel development 2000
+prefix match check max abs 1.78e-15
+screen 的 n 5802 stock 0.224312 loss inTable=0.385858 inOwn=0.308234 H00=0.342494 H01=-0.000525 H10=0.289348 H11=-0.049418 F0=-0.000475 F1=-0.051290
+screen 名 n 1641 stock 0.910788 loss inTable=0.284875 inOwn=0.349018 H00=0.058571 H01=-0.014851 H10=-0.023938 H11=-0.011056 F0=-0.003812 F1=0.088417
+preselection frozen before fresh generation: 的→名:inTable 名→字:inOwn
+generating stock
+saved corpus-stock.txt.gz b5b65f8d0f07b79d821573ab9001d0f8b8b324d3807db5d6ab2da8e508f2f580
+3/3 fresh samples exactly match stock generate()
+stock n 4000 raw D=11828 M=3497 Z=3706 DM=2765 MZ=3138 d=11517 dm=2732 m=3455 DMZ=2624 other=514 WORD=1711 我=1295 你=983 unpairedZ=568 unpairedM=359
+stock ratios 的=1.5130 名=2.2533 字=2.4149 名字/C=2.0448 per100=78.45 reach=42.77%
+stock 名字=0.784500 = 的可用 2.879250 x P(名|的) 0.237215 x P(字|的名) 0.960469 = 0.656000 + other 0.128500 的名字/名字=0.83620 P(字|名)=0.90825
+stock shares of pairs: DMZ=0.8362 [0.8222, 0.8502] 我=0.4127 [0.3948, 0.4319] 你=0.3133 [0.2957, 0.3304] other=0.1638 [0.1498, 0.1778]
+stock 我+你 的名字 share of pairs 0.7259 [0.7082, 0.7432]
+stock pair share among 名 0.8973 [0.8852, 0.9092] among 字 0.8467 [0.8314, 0.8613]
+stock 的→名 share among 名 0.7907 [0.7742, 0.8071] per-poem 名 NOT after 的 0.1830 [0.1675, 0.1998]
+A compare 的名字 0.656000 [0.624481, 0.690506] to C 0.383658 ratio 1.7099 [1.6277, 1.7998]
+stock top left contexts of 名 [('我的', 1351), ('你的', 1039), ('們的', 49), ('年的', 46), ('樣的', 43), ('。~', 38), ('。⏎', 29), ('。我', 29), ('字的', 26), ('說的', 22), ('唱你', 21), ('唱我', 21)]
+stock top left contexts of 名字 [('我的', 1295), ('你的', 983), ('們的', 45), ('年的', 45), ('樣的', 41), ('。~', 32), ('。⏎', 25), ('字的', 22), ('。我', 21), ('唱你', 20), ('說的', 20), ('唱我', 20)]
+stock top left contexts of 的名字 [('。我', 452), ('。你', 277), ('~我', 228), ('~你', 134), ('，我', 107), ('⏎我', 99), ('⏎你', 70), ('␣我', 62), ('，你', 62), ('是你', 53), ('是我', 52), ('聽你', 48)]
+stock top left contexts of 字 [('的名', 2624), ('你名', 108), ('我名', 94), ('一個', 69), ('。名', 52), ('有名', 49), ('~名', 42), ('⏎名', 27), ('我的', 25), ('你的', 20), ('也名', 17), ('。~', 17)]
+prefix panel fresh 4000
+prefix match check max abs 2.22e-15
+
+FRESH PREFIX 的→名 n 11666 selected inTable keys/gate fixed
+Each row: native raw target and copy BEFORE mask/temp, fraction of raw target due to copy, gate=all copy. Then actual sampler incl. mask/temp, vocab-only, and altered gate-held sampler.
+的→名 all          n=11666 raw=0.175985 copy=0.025774 fraction=0.14645 gate=0.17037 p=0.232375 vocab=0.245913 cut=0.143459 T1=0.179631 observed=0.237014
+的→名 new          n=7584 raw=0.140456 copy=0.000000 fraction=0.00000 gate=0.14936 p=0.184116 vocab=0.221862 cut=0.095342 T1=0.143635 observed=0.190137
+的→名 repeat       n=4082 raw=0.241994 copy=0.073659 fraction=0.30438 gate=0.20941 p=0.322036 vocab=0.290595 cut=0.232856 T1=0.246509 observed=0.324106
+的→名 can_finish   n=11517 raw=0.176057 copy=0.025617 fraction=0.14551 gate=0.16931 p=0.232522 vocab=0.246033 cut=0.143366 T1=0.179714 observed=0.237215
+的→名 after我       n=3718 raw=0.264224 copy=0.034026 fraction=0.12878 gate=0.19052 p=0.355332 vocab=0.390899 cut=0.244864 T1=0.268783 observed=0.363367
+的→名 after你       n=4117 raw=0.188466 copy=0.028238 fraction=0.14983 gate=0.16316 p=0.247967 vocab=0.257798 cut=0.149656 T1=0.192631 observed=0.252368
+的→名 after的       n=48 raw=0.080075 copy=0.004386 fraction=0.05477 gate=0.17869 p=0.090425 vocab=0.104511 cut=0.027988 T1=0.081855 observed=0.020833
+的→名 afterOther   n=3831 raw=0.076935 copy=0.015116 fraction=0.19648 gate=0.15857 p=0.096289 vocab=0.092430 cut=0.038386 T1=0.079139 observed=0.097886
+的→名 non的         n=11618 raw=0.176381 copy=0.025862 fraction=0.14663 gate=0.17034 p=0.232961 vocab=0.246497 cut=0.143936 T1=0.180035 observed=0.237907
+Rows name what is REMOVED except justBias. F=MLP, H=attention layer/head; inTable=drop projected descriptors on present input only. p=gate-held; v=no pointer.
+的→名 F0           p=0.232037 loss=0.00145 v=0.245633 v_loss=0.00114 v_keep=0.99886
+的→名 F1           p=0.244095 loss=-0.05044 v=0.260859 v_loss=-0.06078 v_keep=1.06078
+的→名 H00          p=0.152973 loss=0.34170 v=0.146012 v_loss=0.40624 v_keep=0.59376
+的→名 H01          p=0.232145 loss=0.00099 v=0.245306 v_loss=0.00247 v_keep=0.99753
+的→名 H10          p=0.164241 loss=0.29321 v=0.161900 v_loss=0.34164 v_keep=0.65836
+的→名 H11          p=0.243678 loss=-0.04864 v=0.260054 v_loss=-0.05751 v_keep=1.05751
+的→名 L0           p=0.146016 loss=0.37164 v=0.137048 v_loss=0.44270 v_keep=0.55730
+的→名 L1           p=0.196494 loss=0.15441 v=0.202713 v_loss=0.17567 v_keep=0.82433
+的→名 allAttn      p=0.110471 loss=0.52460 v=0.093337 v_loss=0.62045 v_keep=0.37955
+的→名 allMLP       p=0.255009 loss=-0.09740 v=0.274082 v_loss=-0.11455 v_keep=1.11455
+的→名 bias         p=0.133297 loss=0.42637 v=0.118494 v_loss=0.51815 v_keep=0.48185
+的→名 bothL        p=0.175515 loss=0.24469 v=0.175115 v_loss=0.28790 v_keep=0.71210
+的→名 inOwn        p=0.161406 loss=0.30541 v=0.157453 v_loss=0.35972 v_keep=0.64028
+的→名 inSound      p=0.234209 loss=-0.00789 v=0.248690 v_loss=-0.01129 v_keep=1.01129
+的→名 inTable      p=0.143459 loss=0.38264 v=0.136271 v_loss=0.44586 v_keep=0.55414
+的→名 inTags       p=0.156968 loss=0.32451 v=0.152916 v_loss=0.37817 v_keep=0.62183
+的→名 justBias     p=0.038216 loss=0.83554 v=0.003915 v_loss=0.98408 v_keep=0.01592
+的→名 outOwn       p=0.103581 loss=0.55425 v=0.083679 v_loss=0.65972 v_keep=0.34028
+的→名 outTable     p=0.045783 loss=0.80298 v=0.015256 v_loss=0.93796 v_keep=0.06204
+的→名 row63        p=0.252176 loss=-0.08521 v=0.270223 v_loss=-0.09886 v_keep=1.09886
+的→名 row64        p=0.182541 loss=0.21446 v=0.184774 v_loss=0.24862 v_keep=0.75138
+的→名 row69        p=0.233902 loss=-0.00657 v=0.248492 v_loss=-0.01049 v_keep=1.01049
+的→名 row84        p=0.203039 loss=0.12624 v=0.209743 v_loss=0.14708 v_keep=0.85292
+的→名 lookup_Own_Own 0.011719
+的→名 lookup_Own_Table 0.043966
+的→名 lookup_Own_full 0.104627
+的→名 lookup_Table_Own 0.012584
+的→名 lookup_Table_Table 0.025709
+的→名 lookup_Table_full 0.064489
+的→名 lookup_full_Own 0.015479
+的→名 lookup_full_Table 0.058243
+的→名 lookup_full_full 0.175115
+的→名 input tag rows off-mode [63, 64, 69, 84] output tag rows off-mode [28, 48, 90]
+的→名 all competitors q>=0.001: 58, lost as much proportionally: 8, average per-step TV=0.246818
+的→名 top followers before->after 名:0.23237->0.14346 。:0.21796->0.14922 時:0.07854->0.07839 聲:0.04842->0.07582 歌:0.04344->0.02240 花:0.03267->0.02986 我:0.03242->0.04299 年:0.02095->0.03619 月:0.01996->0.03347 歲:0.01844->0.02939 愛:0.01790->0.00926 你:0.01498->0.01849 ，:0.01258->0.01077 心:0.01247->0.01226
+的→名 p 0.23237 [0.22778, 0.23745] cut 0.14346 [0.13953, 0.14766] relative loss 0.38264 [0.37645, 0.38884]
+的 inTable mean cosine=0.808253 equal-angle error=5.24e-14 loss=0.382639 controls min=-0.022331 median=0.347239 max=0.605654 beaten=37/64
+controls seed=8202..8265 的 0.09148 0.54640 -0.02233 0.56986 0.35443 0.56813 0.26695 0.25365 0.41087 0.29029 0.51358 0.02524 0.41993 0.39945 -0.01451 0.31328 0.30347 0.51069 -0.00126 0.49398 0.31997 0.10157 0.06910 0.25072 0.23184 0.35354 0.15056 0.21089 0.45635 0.45279 0.50068 0.59244 0.44112 0.36361 0.34094 0.60565 0.46791 0.35599 0.37596 0.05316 0.28400 0.57716 0.09086 0.31583 0.50455 0.21634 0.43602 0.43262 0.50496 0.30048 0.29860 0.13249 0.31844 0.50046 0.40852 0.12718 0.30703 0.04871 0.59938 0.43361 0.56796 0.24725 0.60344 0.22640
+
+FRESH PREFIX 名→字 n 3455 selected inOwn keys/gate fixed
+Each row: native raw target and copy BEFORE mask/temp, fraction of raw target due to copy, gate=all copy. Then actual sampler incl. mask/temp, vocab-only, and altered gate-held sampler.
+名→字 all          n=3455 raw=0.851130 copy=0.001375 fraction=0.00162 gate=0.02491 p=0.906580 vocab=0.916369 cut=0.599880 T1=0.852938 observed=0.908249
+名→字 new          n=1789 raw=0.832981 copy=0.000000 fraction=0.00000 gate=0.02290 p=0.891241 vocab=0.900864 cut=0.556325 T1=0.834972 observed=0.894913
+名→字 repeat       n=1666 raw=0.870619 copy=0.002852 fraction=0.00328 gate=0.02707 p=0.923052 vocab=0.933018 cut=0.646649 T1=0.872231 observed=0.922569
+名→字 can_finish   n=3411 raw=0.850719 copy=0.001369 fraction=0.00161 gate=0.02492 p=0.906186 vocab=0.915956 cut=0.599102 T1=0.852532 observed=0.908531
+名→字 after我       n=108 raw=0.741303 copy=0.001047 fraction=0.00141 gate=0.03602 p=0.844404 vocab=0.865194 cut=0.340646 T1=0.744114 observed=0.870370
+名→字 after你       n=115 raw=0.844225 copy=0.000566 fraction=0.00067 gate=0.02349 p=0.909837 vocab=0.922994 cut=0.568754 T1=0.846614 observed=0.939130
+名→字 after的       n=2732 raw=0.913760 copy=0.001371 fraction=0.00150 gate=0.00894 p=0.963460 vocab=0.967588 cut=0.666343 T1=0.915120 observed=0.960469
+名→字 afterOther   n=3232 raw=0.855046 copy=0.001415 fraction=0.00166 gate=0.02459 p=0.908542 vocab=0.917843 cut=0.609650 T1=0.856799 observed=0.908416
+名→字 non的         n=723 raw=0.614468 copy=0.001394 fraction=0.00227 gate=0.08528 p=0.691648 vocab=0.722827 cut=0.348735 T1=0.617971 observed=0.710927
+Rows name what is REMOVED except justBias. F=MLP, H=attention layer/head; inTable=drop projected descriptors on present input only. p=gate-held; v=no pointer.
+名→字 F0           p=0.911923 loss=-0.00589 v=0.925863 v_loss=-0.01036 v_keep=1.01036
+名→字 F1           p=0.827938 loss=0.08675 v=0.837568 v_loss=0.08599 v_keep=0.91401
+名→字 H00          p=0.856078 loss=0.05571 v=0.870208 v_loss=0.05037 v_keep=0.94963
+名→字 H01          p=0.920665 loss=-0.01554 v=0.931534 v_loss=-0.01655 v_keep=1.01655
+名→字 H10          p=0.926367 loss=-0.02183 v=0.937100 v_loss=-0.02262 v_keep=1.02262
+名→字 H11          p=0.915594 loss=-0.00994 v=0.925958 v_loss=-0.01046 v_keep=1.01046
+名→字 L0           p=0.930201 loss=-0.02606 v=0.946721 v_loss=-0.03312 v_keep=1.03312
+名→字 L1           p=0.886905 loss=0.02170 v=0.897742 v_loss=0.02033 v_keep=0.97967
+名→字 allAttn      p=0.932995 loss=-0.02914 v=0.949710 v_loss=-0.03638 v_keep=1.03638
+名→字 allMLP       p=0.796174 loss=0.12178 v=0.809579 v_loss=0.11654 v_keep=0.88346
+名→字 bias         p=0.882389 loss=0.02668 v=0.890780 v_loss=0.02792 v_keep=0.97208
+名→字 bothL        p=0.954745 loss=-0.05313 v=0.971049 v_loss=-0.05967 v_keep=1.05967
+名→字 inOwn        p=0.599880 loss=0.33830 v=0.604184 v_loss=0.34068 v_keep=0.65932
+名→字 inSound      p=0.887372 loss=0.02119 v=0.896116 v_loss=0.02210 v_keep=0.97790
+名→字 inTable      p=0.657987 loss=0.27421 v=0.663309 v_loss=0.27615 v_keep=0.72385
+名→字 inTags       p=0.750598 loss=0.17206 v=0.756950 v_loss=0.17397 v_keep=0.82603
+名→字 justBias     p=0.005156 loss=0.99431 v=0.003864 v_loss=0.99578 v_keep=0.00422
+名→字 outOwn       p=0.465800 loss=0.48620 v=0.471147 v_loss=0.48585 v_keep=0.51415
+名→字 outTable     p=0.134300 loss=0.85186 v=0.134272 v_loss=0.85347 v_keep=0.14653
+名→字 lookup_Own_Own 0.091411
+名→字 lookup_Own_Table 0.579116
+名→字 lookup_Own_full 0.970864
+名→字 lookup_Table_Own 0.107341
+名→字 lookup_Table_Table 0.105617
+名→字 lookup_Table_full 0.733354
+名→字 lookup_full_Own 0.180791
+名→字 lookup_full_Table 0.415980
+名→字 lookup_full_full 0.971049
+名→字 input tag rows off-mode [28, 48, 90] output tag rows off-mode [28, 46, 90]
+名→字 all competitors q>=0.001: 12, lost as much proportionally: 0, average per-step TV=0.308318
+名→字 top followers before->after 字:0.90658->0.59988 。:0.04204->0.19797 ，:0.00699->0.04333 兒:0.00523->0.04489 ？:0.00327->0.00904 一:0.00303->0.00425 名:0.00212->0.00324 的:0.00184->0.00625 之:0.00174->0.00355 ⏎:0.00167->0.00294 ~:0.00152->0.00270 也:0.00143->0.00632 何:0.00103->0.00115 是:0.00096->0.00365
+名→字 p 0.90658 [0.89646, 0.91537] cut 0.59988 [0.58951, 0.61056] relative loss 0.33830 [0.33110, 0.34523]
+B no layers 0.97105 [0.97105, 0.97105] keep 1.05967 [1.05062, 1.06984] own-cut minus table-cut -0.05912 [-0.06379, -0.05404]
+名 inOwn mean cosine=0.932911 equal-angle error=5.44e-14 loss=0.338305 controls min=-0.011525 median=0.030682 max=0.084949 beaten=64/64
+controls seed=8202..8265 名 0.00693 0.00643 0.04566 0.02279 0.04863 0.05196 0.02349 0.03867 0.02533 0.00979 0.01944 0.00359 0.02400 0.02350 0.02577 0.03072 0.03064 0.03011 0.03369 0.03560 0.03422 0.00307 0.04723 0.01117 0.04016 0.05013 0.02461 0.05713 0.03484 0.04865 0.02158 0.04017 0.02042 0.05504 0.06061 0.04321 0.03988 0.04084 0.03225 -0.00079 0.00850 0.08470 -0.00280 0.01871 0.03757 0.01879 0.02895 0.04554 0.04166 0.02573 -0.01152 0.02237 -0.00115 0.01879 0.05104 0.02483 0.03959 0.03977 0.05769 0.08495 0.03510 0.02027 0.02053 0.03304
+generating entry inTable inOwn
+saved corpus-entry.txt.gz ce810404bff654b0092c6f39eaf0f7170ec0285ec51795d0e27e3c561141565b
+entry first split 2105 all after 的 top [(('名', '聲'), 94), (('。', '聲'), 57), (('。', '時'), 54), (('名', '月'), 48), (('。', '年'), 36), (('名', '年'), 35)]
+entry n 4000 raw D=11897 M=2169 Z=2504 DM=1493 MZ=1899 d=11584 dm=1476 m=2146 DMZ=1420 other=479 WORD=1204 我=806 你=498 unpairedZ=605 unpairedM=270
+entry ratios 的=1.5219 名=1.3976 字=1.6317 名字/C=1.2374 per100=47.48 reach=30.10%
+entry 名字=0.474750 = 的可用 2.896000 x P(名|的) 0.127417 x P(字|的名) 0.962060 = 0.355000 + other 0.119750 的名字/名字=0.74776 P(字|名)=0.88490
+generating finish inTable inOwn
+saved corpus-finish.txt.gz 2d5a1a490778bad299b4b2aae532c7482493a8b81117664d8f315e011eaa30bc
+finish first split 875 all after 名 top [(('字', '。'), 437), (('字', '兒'), 108), (('字', '，'), 91), (('字', '？'), 23), (('字', '音'), 16), (('字', '也'), 13)]
+finish n 4000 raw D=11881 M=3517 Z=2617 DM=2793 MZ=2058 d=11571 dm=2760 m=3473 DMZ=1813 other=245 WORD=1263 我=993 你=635 unpairedZ=559 unpairedM=1459
+finish ratios 的=1.5198 名=2.2662 字=1.7053 名字/C=1.3410 per100=51.45 reach=31.57%
+finish 名字=0.514500 = 的可用 2.892750 x P(名|的) 0.238527 x P(字|的名) 0.656884 = 0.453250 + other 0.061250 的名字/名字=0.88095 P(字|名)=0.59257
+generating off
+saved corpus-off.txt.gz 3cdcb67fb5e94cdde43280da62d54464e5f942be26a38a700ff7993d5c68b171
+off first split 4000
+off n 4000 raw D=11793 M=3270 Z=3487 DM=2540 MZ=2974 d=11463 dm=2494 m=3218 DMZ=2413 other=561 WORD=2028 我=1092 你=946 unpairedZ=513 unpairedM=296
+off ratios 的=1.5086 名=2.1070 字=2.2722 名字/C=1.9379 per100=74.35 reach=50.70%
+off 名字=0.743500 = 的可用 2.865750 x P(名|的) 0.217570 x P(字|的名) 0.967522 = 0.603250 + other 0.140250 的名字/名字=0.81137 P(字|名)=0.92418
+generating warm
+saved corpus-warm.txt.gz 7bdb7c5aa2dcfb37605895c0daa2e0efb96aca87bc2da5efd168fed6098ec8f3
+warm first split 4000
+warm n 4000 raw D=9466 M=2276 Z=2451 DM=1310 MZ=1768 d=9211 dm=1289 m=2243 DMZ=1182 other=586 WORD=1263 我=488 你=417 unpairedZ=683 unpairedM=508
+warm ratios 的=1.2109 名=1.4665 字=1.5971 名字/C=1.1521 per100=44.20 reach=31.57%
+warm 名字=0.442000 = 的可用 2.302750 x P(名|的) 0.139941 x P(字|的名) 0.916990 = 0.295500 + other 0.146500 的名字/名字=0.66855 P(字|名)=0.78823
+generating warmD
+saved corpus-warmD.txt.gz c295a3ef49fb86877a9a38a3a6820f85f5f11fac11f659111422ee1928f08e4f
+warmD first split 1358 all after 的 top [(('。', '聲'), 23), (('名', '聲'), 20), (('名', '歌'), 18), (('名', '。'), 17), (('名', '愛'), 16), (('名', '我'), 16)]
+warmD n 4000 raw D=11892 M=2757 Z=3014 DM=2052 MZ=2422 d=11577 dm=2021 m=2717 DMZ=1930 other=492 WORD=1478 我=940 你=707 unpairedZ=592 unpairedM=335
+warmD ratios 的=1.5212 名=1.7765 字=1.9640 名字/C=1.5782 per100=60.55 reach=36.95%
+warmD 名字=0.605500 = 的可用 2.894250 x P(名|的) 0.174570 x P(字|的名) 0.954973 = 0.482500 + other 0.123000 的名字/名字=0.79686 P(字|名)=0.89142
+generating warmM
+saved corpus-warmM.txt.gz 38ce12e5d58d2f42f5ce561a6b1c8e3e4c72aea0ca499a69950a860afe331599
+warmM first split 218 all after 名 top [(('字', '。'), 39), (('字', '兒'), 17), (('字', '？'), 12), (('字', '，'), 10), (('字', '名'), 8), (('字', '的'), 7)]
+warmM n 4000 raw D=11835 M=3503 Z=3511 DM=2768 MZ=2937 d=11530 dm=2733 m=3459 DMZ=2474 other=463 WORD=1643 我=1240 你=927 unpairedZ=574 unpairedM=566
+warmM ratios 的=1.5139 名=2.2572 字=2.2878 名字/C=1.9138 per100=73.42 reach=41.08%
+warmM 名字=0.734250 = 的可用 2.882500 x P(名|的) 0.237034 x P(字|的名) 0.905232 = 0.618500 + other 0.115750 的名字/名字=0.84236 P(字|名)=0.84909
+
+FREE WRITING, paired seed bootstrap; counts per 80 unless noted.
+stock 名字 0.78450 [0.74950, 0.82351] per100 78.45 [74.95, 82.35] reach% 42.77 [41.30, 44.35] ratio/C 2.0448 [1.9536, 2.1465]
+stock mean D 2.95700 [2.88099, 3.03626] M 0.87425 [0.83700, 0.91526] Z 0.92650 [0.88725, 0.96901] DM 0.69125 [0.65850, 0.72700] DMZ 0.65600 [0.62448, 0.69051] other 0.12850 [0.11675, 0.14100] unpairedM 0.08975 [0.07899, 0.10175] unpairedZ 0.14200 [0.12700, 0.15825]
+stock census ratio 的 2.9570 [2.8810, 3.0363] 名 0.8742 [0.8370, 0.9153] 字 0.9265 [0.8872, 0.9690]
+entry 名字 0.47475 [0.44825, 0.50175] per100 47.48 [44.82, 50.18] reach% 30.10 [28.72, 31.52] ratio/C 1.2374 [1.1684, 1.3078]
+entry mean D 2.97425 [2.89350, 3.05850] M 0.54225 [0.51349, 0.57201] Z 0.62600 [0.59400, 0.65876] DM 0.37325 [0.35049, 0.39876] DMZ 0.35500 [0.33250, 0.37976] other 0.11975 [0.10825, 0.13200] unpairedM 0.06750 [0.05775, 0.07775] unpairedZ 0.15125 [0.13525, 0.16826]
+entry census ratio 的 2.9743 [2.8935, 3.0585] 名 0.5423 [0.5135, 0.5720] 字 0.6260 [0.5940, 0.6588]
+entry paired relative loss MZ 0.3948 [0.3666, 0.4239] M 0.3798 [0.3532, 0.4077] Z 0.3243 [0.2972, 0.3516] D -0.0058 [-0.0232, 0.0126] DMZ 0.4588 [0.4294, 0.4902] other 0.0681 [0.0081, 0.1275]
+entry absolute drop 名字 0.30975 [0.28199, 0.34026] excess over C retained 0.2273 [0.1671, 0.2836] excess removed 0.7727 [0.7164, 0.8329]
+finish 名字 0.51450 [0.48550, 0.54225] per100 51.45 [48.55, 54.23] reach% 31.57 [30.18, 32.98] ratio/C 1.3410 [1.2654, 1.4134]
+finish mean D 2.97025 [2.89324, 3.05151] M 0.87925 [0.84174, 0.91975] Z 0.65425 [0.62124, 0.68775] DM 0.69825 [0.66424, 0.73476] DMZ 0.45325 [0.42650, 0.48001] other 0.06125 [0.05325, 0.06925] unpairedM 0.36475 [0.34325, 0.38725] unpairedZ 0.13975 [0.12449, 0.15626]
+finish census ratio 的 2.9703 [2.8932, 3.0515] 名 0.8792 [0.8417, 0.9197] 字 0.6542 [0.6212, 0.6877]
+finish paired relative loss MZ 0.3442 [0.3216, 0.3678] M -0.0057 [-0.0273, 0.0161] Z 0.2938 [0.2730, 0.3150] D -0.0045 [-0.0152, 0.0059] DMZ 0.3091 [0.2833, 0.3333] other 0.5233 [0.4754, 0.5717]
+finish absolute drop 名字 0.27000 [0.24849, 0.29275] excess over C retained 0.3264 [0.2717, 0.3765] excess removed 0.6736 [0.6235, 0.7283]
+off 名字 0.74350 [0.71574, 0.77076] per100 74.35 [71.57, 77.08] reach% 50.70 [49.10, 52.20] ratio/C 1.9379 [1.8656, 2.0090]
+off mean D 2.94825 [2.89375, 3.00300] M 0.81750 [0.78899, 0.84651] Z 0.87175 [0.84175, 0.90301] DM 0.63500 [0.60875, 0.66101] DMZ 0.60325 [0.57799, 0.62926] other 0.14025 [0.12874, 0.15150] unpairedM 0.07400 [0.06600, 0.08250] unpairedZ 0.12825 [0.11700, 0.14001]
+off census ratio 的 2.9482 [2.8937, 3.0030] 名 0.8175 [0.7890, 0.8465] 字 0.8718 [0.8417, 0.9030]
+off paired relative loss MZ 0.0523 [0.0055, 0.0974] M 0.0649 [0.0225, 0.1059] Z 0.0591 [0.0176, 0.1015] D 0.0030 [-0.0227, 0.0288] DMZ 0.0804 [0.0292, 0.1285] other -0.0914 [-0.2032, 0.0139]
+off absolute drop 名字 0.04100 [0.00424, 0.07875] excess over C retained 0.8977 [0.8149, 0.9888] excess removed 0.1023 [0.0112, 0.1851]
+warm 名字 0.44200 [0.41800, 0.46600] per100 44.20 [41.80, 46.60] reach% 31.57 [30.05, 33.05] ratio/C 1.1521 [1.0895, 1.2146]
+warm mean D 2.36650 [2.30450, 2.42875] M 0.56900 [0.54124, 0.59825] Z 0.61275 [0.58300, 0.64225] DM 0.32750 [0.30700, 0.34850] DMZ 0.29550 [0.27675, 0.31525] other 0.14650 [0.13350, 0.15900] unpairedM 0.12700 [0.11425, 0.14000] unpairedZ 0.17075 [0.15549, 0.18625]
+warm census ratio 的 2.3665 [2.3045, 2.4287] 名 0.5690 [0.5412, 0.5982] 字 0.6128 [0.5830, 0.6422]
+warm paired relative loss MZ 0.4366 [0.4019, 0.4694] M 0.3492 [0.3131, 0.3840] Z 0.3386 [0.3039, 0.3742] D 0.1997 [0.1752, 0.2246] DMZ 0.5495 [0.5184, 0.5814] other -0.1401 [-0.2679, -0.0214]
+warm absolute drop 名字 0.34250 [0.30749, 0.38025] excess over C retained 0.1455 [0.0870, 0.2030] excess removed 0.8545 [0.7970, 0.9130]
+warmD 名字 0.60550 [0.57699, 0.63725] per100 60.55 [57.70, 63.73] reach% 36.95 [35.55, 38.50] ratio/C 1.5782 [1.5039, 1.6610]
+warmD mean D 2.97300 [2.89624, 3.05652] M 0.68925 [0.65800, 0.72351] Z 0.75350 [0.72000, 0.79075] DM 0.51300 [0.48624, 0.54151] DMZ 0.48250 [0.45675, 0.50950] other 0.12300 [0.11150, 0.13476] unpairedM 0.08375 [0.07349, 0.09500] unpairedZ 0.14800 [0.13300, 0.16426]
+warmD census ratio 的 2.9730 [2.8962, 3.0565] 名 0.6893 [0.6580, 0.7235] 字 0.7535 [0.7200, 0.7907]
+warmD paired relative loss MZ 0.2282 [0.2038, 0.2538] M 0.2116 [0.1886, 0.2357] Z 0.1867 [0.1648, 0.2100] D -0.0054 [-0.0179, 0.0069] DMZ 0.2645 [0.2374, 0.2924] other 0.0428 [-0.0020, 0.0894]
+warmD absolute drop 名字 0.17900 [0.15724, 0.20350] excess over C retained 0.5534 [0.5074, 0.6012] excess removed 0.4466 [0.3988, 0.4926]
+warmM 名字 0.73425 [0.70049, 0.77151] per100 73.42 [70.05, 77.15] reach% 41.08 [39.60, 42.68] ratio/C 1.9138 [1.8258, 2.0109]
+warmM mean D 2.95875 [2.88274, 3.03776] M 0.87575 [0.83750, 0.91700] Z 0.87775 [0.83825, 0.91900] DM 0.69200 [0.65800, 0.72750] DMZ 0.61850 [0.58799, 0.65151] other 0.11575 [0.10474, 0.12725] unpairedM 0.14150 [0.12750, 0.15575] unpairedZ 0.14350 [0.12800, 0.16050]
+warmM census ratio 的 2.9588 [2.8827, 3.0378] 名 0.8758 [0.8375, 0.9170] 字 0.8778 [0.8383, 0.9190]
+warmM paired relative loss MZ 0.0641 [0.0517, 0.0764] M -0.0017 [-0.0115, 0.0086] Z 0.0526 [0.0421, 0.0633] D -0.0006 [-0.0048, 0.0037] DMZ 0.0572 [0.0440, 0.0709] other 0.0992 [0.0703, 0.1310]
+warmM absolute drop 名字 0.05025 [0.04075, 0.06025] excess over C retained 0.8746 [0.8506, 0.8989] excess removed 0.1254 [0.1011, 0.1494]
+D global cooling gain 0.34250 [0.30749, 0.38025] warmD share 0.5226 [0.4627, 0.5855] warmM share 0.1467 [0.1176, 0.1783] difference in losses 0.12875 [0.10599, 0.15276] off keeps 0.8977 [0.8149, 0.9888]
+D global cooling gain as fraction of cold excess over C 0.8545 [0.7970, 0.9130]
+D global cooling gain as fraction of cold excess over unigram census D 0.5889 [0.5316, 0.6478]
+D global cooling gain as fraction of cold excess over unigram census M 0.6277 [0.5696, 0.6842]
+D global cooling gain as fraction of cold excess over unigram census Z 0.5780 [0.5263, 0.6311]
+D82 PARTIALLY SUPPORTED 2/4 A=True B=False Cfixed=False C=False D=True
+poem.txt stock seed 20261225 '~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你'
+weights sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md end ceb910574cfbf430d76bca6e7f735c8d7f13ad4c61bb8ba0eb72e54f339b1b97
+PASS: all arithmetic checks, archive anchors, first splits, hashes. No edits persisted.
+
+ADDITIONAL CHECKS — exploratory; 2026-12-25 ET; see SUPPLEMENT.md. Independent stored-text recount.
+crosscheck.py bf2a4eac426c304359b4573f110d284bdcf61508e90440985ef76582d380e983 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+C matched-control check 的: 37/64 vs threshold 61/64; pass=False
+C matched-control check 名: 64/64 vs threshold 61/64; pass=True
+bias-only iid T=0.85 P(名)=0.0039152 P(字)=0.0038641 expected 名字 per 80 (79 opportunities)=0.0011952
+bias-only iid T=1.0 P(名)=0.0048345 P(字)=0.0047807 expected 名字 per 80 (79 opportunities)=0.0018259
+D19 BASE 的名/的 3147/14416 = 0.21830 [0.20991, 0.22669] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 2978/14416 = 0.20658 [0.19840, 0.21475] vs training ceiling 266/1355 = 0.19631
+D19 OFF 的名/的 3174/14593 = 0.21750 [0.21064, 0.22437] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 3033/14593 = 0.20784 [0.20108, 0.21460] vs training ceiling 266/1355 = 0.19631
+D19 T1 的名/的 1538/11668 = 0.13181 [0.12502, 0.13861] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1390/11668 = 0.11913 [0.11264, 0.12562] vs training ceiling 266/1355 = 0.19631
+D19 T1-OFF 的名/的 1640/11896 = 0.13786 [0.13160, 0.14412] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1483/11896 = 0.12466 [0.11862, 0.13071] vs training ceiling 266/1355 = 0.19631
+stock 的名/的 2765/11828 = 0.23377 [0.22434, 0.24320] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 2624/11828 = 0.22185 [0.21265, 0.23104] vs training ceiling 266/1355 = 0.19631
+stock pairs per containing poem 1.8340, pairs/poem=0.784500, reach=0.427750
+entry 的名/的 1493/11897 = 0.12549 [0.11797, 0.13301] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1420/11897 = 0.11936 [0.11210, 0.12661] vs training ceiling 266/1355 = 0.19631
+entry pairs per containing poem 1.5772, pairs/poem=0.474750, reach=0.301000
+finish 的名/的 2793/11881 = 0.23508 [0.22545, 0.24472] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1813/11881 = 0.15260 [0.14474, 0.16046] vs training ceiling 266/1355 = 0.19631
+finish pairs per containing poem 1.6295, pairs/poem=0.514500, reach=0.315750
+off 的名/的 2540/11793 = 0.21538 [0.20776, 0.22301] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 2413/11793 = 0.20461 [0.19714, 0.21209] vs training ceiling 266/1355 = 0.19631
+off pairs per containing poem 1.4665, pairs/poem=0.743500, reach=0.507000
+warm 的名/的 1310/9466 = 0.13839 [0.13061, 0.14617] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1182/9466 = 0.12487 [0.11751, 0.13223] vs training ceiling 266/1355 = 0.19631
+warm pairs per containing poem 1.3998, pairs/poem=0.442000, reach=0.315750
+warmD 的名/的 2052/11892 = 0.17255 [0.16456, 0.18054] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 1930/11892 = 0.16229 [0.15460, 0.16999] vs training ceiling 266/1355 = 0.19631
+warmD pairs per containing poem 1.6387, pairs/poem=0.605500, reach=0.369500
+warmM 的名/的 2768/11835 = 0.23388 [0.22444, 0.24333] vs training ceiling 269/1355 = 0.19852 ; 的名字/的 2474/11835 = 0.20904 [0.20010, 0.21798] vs training ceiling 266/1355 = 0.19631
+warmM pairs per containing poem 1.7876, pairs/poem=0.734250, reach=0.410750
+entry pair rate per 100: 47.475; relative loss % 名字=39.48 名=37.98 字=32.43 的名字=45.88
+finish pair rate per 100: 51.450; relative loss % 名字=34.42 名=-0.57 字=29.38 的名字=30.91
+off pair rate per 100: 74.350; relative loss % 名字=5.23 名=6.49 字=5.91 的名字=8.04
+warm pair rate per 100: 44.200; relative loss % 名字=43.66 名=34.92 字=33.86 的名字=54.95
+warmD pair rate per 100: 60.550; relative loss % 名字=22.82 名=21.16 字=18.67 的名字=26.45
+warmM pair rate per 100: 73.425; relative loss % 名字=6.41 名=-0.17 字=5.26 的名字=5.72
+CROSSCHECK PASS 7 fresh arms, 4 archive arms, 9 text counts each, matched first-splits and 30 free-arm relative losses; hashes matched.

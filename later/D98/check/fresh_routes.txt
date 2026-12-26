@@ -1,0 +1,56 @@
+stock START 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+threads 1 nice 15 device cpu dtype torch.float64
+descriptor difference 0.0
+pages 1051 seconds 18.16
+pages 2015 seconds 45.52
+pages 3017 seconds 101.39
+pages 4045 seconds 177.56
+stock check and joint Emb+id into donor both positions max err 2.220446049250313e-15 pages 4096
+READING U n 4096 post-sampling TV 0.06188 [0.06110, 0.06266]
+U swap Emb     movement=0.06189 [0.06111, 0.06267] attenuation=+99.78%
+U swap L0H0    movement=0.01973 [0.01923, 0.02022] attenuation=+11.62%
+U swap L0H1    movement=0.02162 [0.02132, 0.02193] attenuation=-3.03%
+U swap L1H0    movement=0.00806 [0.00792, 0.00820] attenuation=+5.56%
+U swap L1H1    movement=0.00589 [0.00569, 0.00609] attenuation=+4.50%
+U swap M0      movement=0.01522 [0.01498, 0.01545] attenuation=+7.70%
+U swap M1      movement=0.02758 [0.02708, 0.02807] attenuation=+7.40%
+U swap id      movement=0.00013 [0.00013, 0.00014] attenuation=-0.02%
+U swap ptr     movement=0.02611 [0.02547, 0.02674] attenuation=+24.83%
+U swap heads   movement=0.04230 [0.04157, 0.04303] attenuation=+7.44%
+READING U！vs。 n 4096 post-sampling TV 0.13943 [0.13767, 0.14118]
+U！vs。 swap Emb     movement=0.13941 [0.13766, 0.14116] attenuation=+99.89%
+U！vs。 swap L0H0    movement=0.02612 [0.02557, 0.02668] attenuation=+1.02%
+U！vs。 swap L0H1    movement=0.00426 [0.00418, 0.00434] attenuation=+0.66%
+U！vs。 swap L1H0    movement=0.02295 [0.02262, 0.02327] attenuation=-4.53%
+U！vs。 swap L1H1    movement=0.01191 [0.01158, 0.01224] attenuation=+2.08%
+U！vs。 swap M0      movement=0.04283 [0.04235, 0.04332] attenuation=+24.84%
+U！vs。 swap M1      movement=0.04340 [0.04291, 0.04389] attenuation=-1.86%
+U！vs。 swap id      movement=0.00015 [0.00014, 0.00015] attenuation=+0.01%
+U！vs。 swap ptr     movement=0.04226 [0.04132, 0.04320] attenuation=+17.77%
+U！vs。 swap heads   movement=0.03681 [0.03621, 0.03742] attenuation=+0.72%
+READING U+newline n 4096 post-sampling TV 0.01835 [0.01823, 0.01847]
+U+newline swap Emb     movement=0.01832 [0.01820, 0.01844] attenuation=+99.79%
+U+newline swap L0H0    movement=0.01165 [0.01157, 0.01174] attenuation=+43.04%
+U+newline swap L0H1    movement=0.00354 [0.00350, 0.00358] attenuation=+13.58%
+U+newline swap L1H0    movement=0.00944 [0.00936, 0.00953] attenuation=+32.00%
+U+newline swap L1H1    movement=0.00182 [0.00180, 0.00185] attenuation=+1.26%
+U+newline swap M0      movement=0.00312 [0.00309, 0.00314] attenuation=+11.41%
+U+newline swap M1      movement=0.00164 [0.00162, 0.00166] attenuation=+0.21%
+U+newline swap id      movement=0.00004 [0.00004, 0.00004] attenuation=+0.15%
+U+newline swap ptr     movement=0.00366 [0.00360, 0.00371] attenuation=+6.63%
+U+newline swap heads   movement=0.01833 [0.01821, 0.01845] attenuation=+99.02%
+TV criterion 0.05 True
+D: ptr minus L0H0 movement 0.00638 [0.00586, 0.00690] MDE80=0.00075
+D: ptr minus L0H1 movement 0.00448 [0.00375, 0.00521] MDE80=0.00104
+D: ptr minus L1H0 movement 0.01804 [0.01740, 0.01869] MDE80=0.00092
+D: ptr minus L1H1 movement 0.02022 [0.01971, 0.02072] MDE80=0.00072
+D: ptr minus M0 movement 0.01089 [0.01018, 0.01160] MDE80=0.00102
+D: ptr minus M1 movement -0.00147 [-0.00228, -0.00067] MDE80=0.00115
+D: ptr minus id movement 0.02597 [0.02533, 0.02661] MDE80=0.00091
+U sign control movement difference L0H0 -0.00640 [-0.00665, -0.00615]
+U sign control movement difference L0H1 0.01736 [0.01708, 0.01765]
+U sign control movement difference L1H0 -0.01488 [-0.01512, -0.01465]
+U sign control movement difference L1H1 -0.00602 [-0.00634, -0.00570]
+D False
+weights END 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+fresh routes PASS seconds 183.18

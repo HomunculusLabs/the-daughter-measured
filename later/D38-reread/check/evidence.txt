@@ -1,0 +1,52 @@
+D38-reread-v 2026-12-25: independent checks of 20261225-burn-D38-reread; source 20261224-wave4-D38
+verifier prereg fb6675381b0fd63dcc9f825a46caf375e35285adc5b15d472516bcddb51913ca script 1dc20d6aec0b30d223f981406a244da150f108ea1b95603e1b29b2045aa82b20
+weights initial 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261225-burn-D38-reread output.txt 51e72730e0d5b35da0bfc87ba4344365e9f2902ee0b02bc931d75a458795cbc0
+20261225-burn-D38-reread brief.md d0bddfae1efaf7f3a641c29457126bb54a0dc16fc662b071ef8ce9e7ec29f15e
+20261225-burn-D38-reread index_line.txt c1d435045b1dcd4124ccc5ff77a26e1d11ca343df8afca0cfe4171d39f479887
+20261225-burn-D38-reread PREREG.md 64bdaed78ad8e9acbbf2cc66fb7468b036cc84349d629855e91f251ca9792ff5
+20261225-burn-D38-reread marks-locked.sha256 f4b8a0349a1532ed922a3dd8b00b01481074bf0a0895208b0d6c539c68732e14
+20261225-burn-D38-reread setup.json d891a905ae2224df5b2aeba624c98a6e80b4f3486f641ed04e84681bf807228c
+20261225-burn-D38-reread key.json 84a784810b2053304c92fd7cdc11ca97d115f30597f92df217c597e01e0d13fc
+20261225-burn-D38-reread paired.tsv 1edbc655c011e808ccd70bca159c39d647a28d05a5d2c1378cd4c7eafbfde02e
+20261225-burn-D38-reread confidence.json cdf1f3a6ece2d56a246de07e61055398435450b6dd5f61c83a7bcb5a39f7feaf
+20261225-burn-D38-reread poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+20261225-burn-D38-reread analyze.py 50f846aff8361338accc887feda110473acd25773136dd590b2d489c9c56ebc4
+20261224-wave4-D38 output.txt a4d033dc196baa1b9705e4059c2b132da92a883ac8e8a9eff1acd2d94be8dc4c
+mtime 2026-12-25T20:19:09.062365-05:00 PREREG.md
+mtime 2026-12-25T20:23:59.036767-05:00 setup.json
+mtime 2026-12-25T20:24:40.444953-05:00 S001.marks
+mtime 2026-12-25T20:25:28.748383-05:00 S241.marks
+mtime 2026-12-25T20:25:48.356343-05:00 S361.marks
+mtime 2026-12-25T20:26:07.179039-05:00 S481.marks
+mtime 2026-12-25T20:26:57.249137-05:00 P001.marks
+mtime 2026-12-25T20:27:29.314199-05:00 P051.marks
+mtime 2026-12-25T20:27:50.348798-05:00 P101.marks
+mtime 2026-12-25T20:28:20.804684-05:00 P151.marks
+mtime 2026-12-25T20:28:44.792780-05:00 P201.marks
+mtime 2026-12-25T20:29:09.146759-05:00 P251.marks
+mtime 2026-12-25T20:29:38.162687-05:00 P301.marks
+mtime 2026-12-25T20:30:02.914387-05:00 P361.marks
+mtime 2026-12-25T20:31:20.310035-05:00 S121.marks
+mtime 2026-12-25T20:31:22.503621-05:00 S601.marks
+mtime 2026-12-25T20:32:53.397069-05:00 marks-locked.sha256
+mtime 2026-12-25T20:33:15.717564-05:00 unblind.py
+mtime 2026-12-25T20:35:20.569551-05:00 confidence.json
+mtime 2026-12-25T20:42:57.965657-05:00 output.txt
+mtime 2026-12-25T20:45:01.532584-05:00 brief.md
+key access timestamp on inspection 2026-12-25T20:34:01.916434-05:00 not a proof of no earlier read
+PASS seal entries 20 marks files 14 source pins 11 D38 grades/sheets/guesses in original dated log. Last pre-lock files S121/S601 match reported anchor edits.
+sheet 1 re-render bytes identical; shown 418 D24 30 main rows 388 expanded 400 seeds 80 390001 390080
+sheet 2 re-render bytes identical; shown 399 D24 0 main rows 399 expanded 500 seeds 100 391003 391173
+sheet 3 re-render bytes identical; shown 322 D24 0 main rows 322 expanded 360 seeds 120 392001 392189
+D38 item level match by displayed text 1139/1139 no duplicated displayed text
+PASS text join independently recreates key: all 1139 displays/anchors, 721 stanzas, 418 poems; minimum same-seed intervening entries 20
+seal-era corrected tokens: [('S179', '0s好的'), ('S619', '1h我聽'), ('S711', '0s好的')]
+S646 Opus 2 - Astra 2 - 一花一愛。一花一歲。一花一生。愛你。我愛你。
+S21 Opus 2 - Astra 1 h 有聲。一時就思君。何處欲開。
+CPU stock model. Threads 1 nice 15 prompt ~ temperature 0.85, 80 characters. 0 off; 0.25 0.5 0.75 1 stock endpoint.
+PASS causal multinomial replay of all saved trajectories, incl D24 plants, by sheet (0 = plants) {0: 30, 1: 400, 2: 500, 3: 360} 1290 poems; 103200 steps
+PASS independent stock geometric mean after ~, untempered; rows 721 max absolute score delta 1.1102230246251565e-16
+PASS saved ritual seed 20261225 verified in memory. Weights after replay: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS paired.tsv: all fields except selected (checked in analyze.py). No author modules run.
+independent.json d4d3de816aade83cc19929de0191eb0295b9835ebfc188ee2163ddc17ea7064b

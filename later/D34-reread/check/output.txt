@@ -1,0 +1,252 @@
+D34-reread-v independent verification 2026-12-25T22:10:55.654568-05:00
+Plan 6d259c07f408d9a57e55f00c831fb810c0775895fef6c94d0002759978f71954
+REFERENCE replay 2026-12-25T22:02:52.380164-05:00 verification plan 6d259c07f408d9a57e55f00c831fb810c0775895fef6c94d0002759978f71954
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+threads 1 nice 15 device cpu dtype torch.float64
+stock ritual 20261225 exact 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+through 3410040 kept 19 elapsed_s 22.2
+through 3410080 kept 44 elapsed_s 46.6
+through 3410120 kept 61 elapsed_s 63.0
+through 3410160 kept 83 elapsed_s 77.0
+through 3410200 kept 109 elapsed_s 92.5
+Sheet 1: stock ON vs CUT from ~ T=0.85 n=80, pointer on; first 120 qualifying seeds from 3410001 through 3410221 by displayed character 40; 221 tried; 101 rejected; complete tagged sheet byte-exact; sha256 049d5dd37832dfc192123772a6887b50fa7e0b0eaffd297849a331bdb75a0477
+through 3420040 kept 24 elapsed_s 119.5
+through 3420080 kept 49 elapsed_s 138.8
+Sheet 2: stock ON vs CUT from ~ T=0.85 n=80, pointer on; first 60 qualifying seeds from 3420001 through 3420097 by displayed character 40; 97 tried; 37 rejected; complete tagged sheet byte-exact; sha256 d9ef4ef2599db3a2cfccdbe44f33647bec026052f082ab4bfa900b9d402049af
+redo_candidates.jsonl 3d5097ad13b8b852dd194b9c6bf2fb61cef4223d08843462fa893f788e447ec7
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 REFERENCE PASS 2026-12-25T22:05:19.620336-05:00
+
+Target 20261225-burn-D34-reread source 20261224-wave4-D34
+input hash brief.md 28074c35f9e36a224645d01dca11f8ef442cce2900e99a135c1026c482857bf2
+input hash index_line.txt 8df850d2601b60533a5739b56cb2d1ab07bd04219c8eccc5a9d22349a5a29545
+input hash output.txt bbdff59b0ea14be17654cc138822d7997d51440981fa853924506a1d91a1c200
+input hash PREREG.md c1469aa0c82a625762c0acc1f0dc916e33fd1ecebd17b8147662ca1dcfb3da86
+input hash analyze.py 4dd4909e4b7af50a9265827d472e49ad4ed3311070d5a7407e35aee4af1b9ce1
+input hash blind.py c6d57e12be036dbdd47ee08eada1f022c9c32c7f887de9c28e3bcb83585655db
+input hash cues.py 9b6c2449a83e5f2a71affb9fb3549c4d420814f6c29080acbf12bf3572a13db6
+input hash NOTES.md 3836efa9c1cb1d36a7088bc74dac6b067fdf474bc160fe28ad8659660c4d9d25
+input hash book.txt ebe56c8fc210f4ff1f390549afeb3689eca61d861d7810b55e9f122ab46a1f5c
+input hash key.json 0edb2695d2b65db9361980b68e94c11e9314ad6364f5915f1fe8638b825011fb
+input hash guesses.txt 6dd6c68f70294b94e43c100c9e0be019461dd2731228af0e269f435a580a03f3
+input hash make.lock 9f6a161581f40b0899bfe7c134cf94490d3027fdba1f934dc05b04318b34bc6f
+input hash grades.lock 0bb1628287a808d5398ade389c7b3604172bc0c40e39af4949ee85069ee3fa30
+input hash guesses.lock e0328d61c38772096ecac527904f3388ebc3a89f0b2eb115c99bb8f0d994d566
+input hash comparison.tsv 1d65eb67c760d2ebdb4a11ed0c5ec59558b337ef2edf3a475a59197491190d08
+input hash poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+input hash output-first.txt 9575dfd4fdd0a05c214823b33ad940de5feb0cbced49f68158c64d4e07a5d9f7
+lock timestamp make.lock 2026-12-25T20:22:59-05:00
+lock timestamp grades.lock 2026-12-25T20:29:32-05:00
+lock timestamp guesses.lock 2026-12-25T20:31:23-05:00
+PASS increasing mtimes: PREREG.md -> blind.py -> key.json -> book.txt -> make.lock -> read001.txt -> read021.txt -> read041.txt -> read061.txt -> read081.txt -> read101.txt -> read121.txt -> read141.txt -> read161.txt -> grades.lock -> cues.py -> guesses.txt -> guesses.lock -> poem.txt -> output-first.txt -> analyze.py -> comparison.tsv -> output.txt -> index_line.txt -> brief.md
+PASS lock digests, including all original inputs, 9 grade blocks and forced guesses. This is consistent with the reported blind order, NOT a log of reads or independent time-stamping.
+PASS first and revised outputs agree byte-for-byte on sources, rows reported, registered analysis and verdict; length check added later. #112 mnemonic correction disclosed; pre-edit file unavailable.
+D34 gate lines present, including anchors, SHA, writer and forward. Reference rerun covers the reading sheets, not other D34 questions.
+Candidates 318 pairs / 636 poems. Trials {1: 221, 2: 97}. Accepted unique seeds 180, distinct displayed texts 360. First displayed difference range 3..40.
+PASS unblind by regenerated text only: 360/360 exact. All 180 original pair IDs, orders, arms, guesses, marks, reasons; all fresh 180 IDs, 360 marks, decisions and forced guesses; no ties or invalid preferences. Entire key.json and comparison.tsv match this independent join.
+Comment check: at least one contiguous 2+ Han cue in the associated display 180 of 180 ; remaining IDs (may be paraphrases) []
+Original raw corpora for other seeds are not the source of the reading sheets. Seed reconstruction includes discarded candidates.
+L1 OK D34-reread | D24 rubric | L0H0 | P3 | runner-astra
+L2 OK 20261224-wave4-D34
+L23 OK 180 unique seeds | 360/360 exact displayed texts
+L24 OK sheet 1 masked 120 pairs (240 poems) of 221 tried | sheet 2 layout 60 pairs (120 poems) of 97 tried | Divergence by character 40 | 80 characters, T=0.85, pointer on
+L25 OK CPU threads 1 | 10000 | torch seed 0 | 95% | z=1.959964
+L27 OK SHEET 1 | primary
+Sheet 1 source rows sorted by original pair number. Rating categories 0 broken, 1 almost, 2 reads well; within each seed ON then CUT.
+L29 OK Opus
+L30 OK ON: | marks 0/1/2 = 6/62/52 | 52/120 = 0.433 [0.348, 0.523] | mean 1.383
+L31 OK CUT: | marks 0/1/2 = 5/59/56 | 56/120 = 0.467 [0.380, 0.556] | mean 1.425
+L32 OK +0.033 [-0.075, +0.142] | +3.3 pp [-7.5, +14.2] | gained 23, lost 19, same 78
+L33 OK broken: -0.008 [-0.050, +0.033] | mean mark: +0.042 [-0.075, +0.158]
+L34 OK Preferred CUT 66, ON 54, ties 0 | 66/120 = 0.550 [0.461, 0.636]
+L35 OK 67/120 = 0.558 [0.469, 0.644] | same as preferred 81/120
+L36 OK 47/67 = 0.701 [0.583, 0.798]
+L37 OK 19/53 = 0.358 [0.243, 0.493]
+L38 OK 61/120 = 0.508 [0.420, 0.596] | CUT shown first 53
+L39 OK s/r/h 70 8 42
+L40 OK CUT chosen 37/60, good ON 18/60, CUT 29/60
+L41 OK CUT chosen 29/60, good ON 34/60, CUT 27/60
+L42 OK Identification flagged: False | 5 pp loss excluded: False
+L43 OK P3 good (> -0.15) True, preference upper (>= 0.5) True, P3 pass True
+L46 OK Astra
+L47 OK ON: | marks 0/1/2 = 25/69/26 | 26/120 = 0.217 [0.152, 0.299] | mean 1.008
+L48 OK CUT: | marks 0/1/2 = 27/65/28 | 28/120 = 0.233 [0.167, 0.317] | mean 1.008
+L49 OK +0.017 [-0.083, +0.117] | +1.7 pp [-8.3, +11.7] | gained 20, lost 18, same 82
+L50 OK broken: +0.017 [-0.083, +0.117] | mean mark: +0.000 [-0.158, +0.158]
+L51 OK Preferred CUT 65, ON 55, ties 0 | 65/120 = 0.542 [0.453, 0.628]
+L52 OK 70/120 = 0.583 [0.494, 0.668] | same as preferred 75/120
+L53 OK 45/70 = 0.643 [0.526, 0.745]
+L54 OK 20/50 = 0.400 [0.276, 0.538]
+L55 OK 61/120 = 0.508 [0.420, 0.596] | CUT shown first 64
+L56 OK s/r/h 46 19 55
+L57 OK CUT chosen 34/60, good ON 12/60, CUT 14/60
+L58 OK CUT chosen 31/60, good ON 14/60, CUT 14/60
+L59 OK Identification flagged: False | 5 pp loss excluded: False
+L60 OK P3 good (> -0.15) True, preference upper (>= 0.5) True, P3 pass True
+L63 OK Preference table ON/CUT | [[42, 12], [13, 53]]
+L64 OK 95/120 = 0.792 [0.711, 0.855] | discordant 25/120 | chance 0.504 | kappa 0.580 | p=1.17594e-10 (0.000000000118)
+L65 OK >= 0.65 and p < 0.05: True
+Null chance of crossing raw agreement threshold with held margins=0.000597251533
+L66 OK 43/47 = 0.915 [0.801, 0.966]
+L67 OK 52/73 = 0.712 [0.600, 0.803]
+L68 OK 8/8 = 1.000 [0.676, 1.000]
+L69 OK 87/112 = 0.777 [0.691, 0.844]
+L70 OK 16/19 = 0.842 [0.624, 0.945]
+L71 OK 79/101 = 0.782 [0.692, 0.852]
+L72 OK 44/57 = 0.772 [0.648, 0.862]
+L73 OK 51/63 = 0.810 [0.696, 0.888]
+L74 OK [[11, 0, 0], [37, 75, 9], [4, 59, 45]]
+L75 OK Exact marks 131/240 = 0.546; chance 0.393; unweighted kappa 0.252
+L76 OK Old mark 0: retained 11/11; old count 11; new count 52
+L77 OK Old mark 1: retained 75/121; old count 121; new count 134
+L78 OK Old mark 2: retained 45/108; old count 108; new count 54
+L79 OK Good table | [[123, 9], [63, 45]]
+L80 OK Good agreement 168/240 = 0.700; chance 0.527; binary kappa 0.365 [0.255, 0.475]
+L81 OK Opus 108/240, Astra 54/240; both good 45/240; only Opus 63, only Astra 9, neither 123; both/union 45/117
+L82 OK >= 0.30 and lower > 0: True
+L83 OK -0.017 [-0.133, +0.092] | -1.7 pp [-13.3, +9.2]
+L84 OK -0.225 [-0.292, -0.158] | -22.5 pp [-29.2, -15.8]
+L85 OK -0.008 [-0.092, +0.075] | CUT win share
+L86 OK neither 55 12 15 38
+L157 OK PRIMARY P3=True; blind flag=False; choice gate=True; good gate=True. VERDICT REPLICATED
+L87 OK new #002, original #74, seed 3410103
+L88 OK ON 還有你。還記得我來，我來，我還記得你還記得嗎？我教你。我也教你。你教我聽。我愛你，我還說。你來年。你也愛我嗎？我還有你。我也記得。你教你寫我。我也愛你。你也。 Opus 2, Astra 2
+L89 OK CUT 還有你。還記得我來，我來，我還記得你還記得嗎？我教你。答兒。你教我聽見了。你教我教說。月月兒。落上唱我教你教我聽到你名字。我教你教你教你教我教你說這麼早。 Opus 1, Astra 0
+L90 OK Opus chose ON (s), Astra chose ON (r): A's asking and teaching is reciprocal; B stuck on 我教你教你
+L91 OK new #001, original #17, seed 3410168
+L92 OK ON 與君來歲。我心未是人間。與君來來。君心如歌，與君來。愛如初。君/聲/來年如初。聲。如今似風。聲。與君，皆字。與君來。風來生君。風，我心。 Opus 2, Astra 1
+L93 OK CUT 與君來歲。我心未是人間。與君來來。君心如歌，與君來歲？昨月新如初/故歲來歲如初/夢/聲開如今/風來/春風來歲，昨夢君來，與君來，亦心來生君影，夢，我心心如 Opus 2, Astra 0
+L94 OK Opus chose CUT (h), Astra chose ON (s): 君心如歌 and the returning wind survive; B knots up at 亦心來生君影
+L96 OK SHEET 2 | secondary
+Sheet 2 source rows sorted by original pair number. Rating categories 0 broken, 1 almost, 2 reads well; within each seed ON then CUT.
+L98 OK Opus
+L99 OK ON: | marks 0/1/2 = 0/23/37 | 37/60 = 0.617 [0.490, 0.729] | mean 1.617
+L100 OK CUT: | marks 0/1/2 = 1/17/42 | 42/60 = 0.700 [0.575, 0.801] | mean 1.683
+L101 OK +0.083 [-0.067, +0.233] | +8.3 pp [-6.7, +23.3] | gained 13, lost 8, same 39
+L102 OK broken: +0.017 [+0.000, +0.050] | mean mark: +0.067 [-0.100, +0.217]
+L103 OK Preferred CUT 35, ON 25, ties 0 | 35/60 = 0.583 [0.457, 0.699]
+L104 OK 48/60 = 0.800 [0.682, 0.882] | same as preferred 35/60
+L105 OK 29/48 = 0.604 [0.463, 0.730]
+L106 OK 6/12 = 0.500 [0.254, 0.746]
+L107 OK 31/60 = 0.517 [0.393, 0.638] | CUT shown first 28
+L108 OK s/r/h 23 4 33
+L109 OK CUT chosen 20/30, good ON 15/30, CUT 18/30
+L110 OK CUT chosen 15/30, good ON 22/30, CUT 24/30
+L111 OK Identification flagged: True | 5 pp loss excluded: False
+L114 OK Astra
+L115 OK ON: | marks 0/1/2 = 8/42/10 | 10/60 = 0.167 [0.093, 0.280] | mean 1.033
+L116 OK CUT: | marks 0/1/2 = 9/35/16 | 16/60 = 0.267 [0.171, 0.390] | mean 1.117
+L117 OK +0.100 [-0.050, +0.250] | +10.0 pp [-5.0, +25.0] | gained 14, lost 8, same 38
+L118 OK broken: +0.017 [-0.117, +0.150] | mean mark: +0.083 [-0.117, +0.283]
+L119 OK Preferred CUT 31, ON 29, ties 0 | 31/60 = 0.517 [0.393, 0.638]
+L120 OK 47/60 = 0.783 [0.664, 0.869] | same as preferred 30/60
+L121 OK 24/47 = 0.511 [0.372, 0.647]
+L122 OK 7/13 = 0.538 [0.291, 0.768]
+L123 OK 36/60 = 0.600 [0.474, 0.714] | CUT shown first 21
+L124 OK s/r/h 21 4 35
+L125 OK CUT chosen 17/30, good ON 4/30, CUT 11/30
+L126 OK CUT chosen 14/30, good ON 6/30, CUT 5/30
+L127 OK Identification flagged: True | 5 pp loss excluded: False
+L130 OK Preference table ON/CUT | [[20, 5], [9, 26]]
+L131 OK 46/60 = 0.767 [0.646, 0.856] | discordant 14/60 | chance 0.503 | kappa 0.531 | p=3.55184e-05 (0.000035518378)
+L132 OK >= 0.65 and p < 0.05: True
+Null chance of crossing raw agreement threshold with held margins=0.00995774315
+L133 OK 19/21 = 0.905 [0.711, 0.973]
+L134 OK 27/39 = 0.692 [0.536, 0.814]
+L135 OK 4/4 = 1.000 [0.510, 1.000]
+L136 OK 42/56 = 0.750 [0.623, 0.845]
+L137 OK 3/4 = 0.750 [0.301, 0.954]
+L138 OK 43/56 = 0.768 [0.642, 0.859]
+L139 OK 20/25 = 0.800 [0.609, 0.911]
+L140 OK 26/35 = 0.743 [0.579, 0.858]
+L141 OK [[1, 0, 0], [13, 26, 1], [3, 51, 25]]
+L142 OK Exact marks 52/120 = 0.433; chance 0.358; unweighted kappa 0.118
+L143 OK Old mark 0: retained 1/1; old count 1; new count 17
+L144 OK Old mark 1: retained 26/40; old count 40; new count 77
+L145 OK Old mark 2: retained 25/79; old count 79; new count 26
+L146 OK Good table | [[40, 1], [54, 25]]
+L147 OK Good agreement 65/120 = 0.542; chance 0.410; binary kappa 0.223 [0.126, 0.333]
+L148 OK Opus 79/120, Astra 26/120; both good 25/120; only Opus 54, only Astra 1, neither 40; both/union 25/80
+L149 OK >= 0.30 and lower > 0: False
+L150 OK +0.017 [-0.167, +0.217] | +1.7 pp [-16.7, +21.7]
+L151 OK -0.442 [-0.533, -0.350] | -44.2 pp [-53.3, -35.0]
+L152 OK -0.067 [-0.183, +0.050] | CUT win share
+L153 OK neither 47 1 0 12
+L154 OK ties 42 11 7
+L160 OK 71/106 = 0.670 [0.576, 0.752] | ties skipped 14 | half-credit accuracy 0.650
+L161 OK 66/106 = 0.623 [0.528, 0.709]
+L162 OK 53/106 = 0.500 [0.406, 0.594]
+L163 OK 59/106 = 0.557 [0.462, 0.648]
+L164 OK 58/106 = 0.547 [0.452, 0.639]
+L165 OK 93/120 = 0.775 [0.692, 0.841]
+L166 OK 42/55 = 0.764 [0.637, 0.856]
+L167 OK 21/27 = 0.778 [0.592, 0.894]
+L168 OK 32/38 = 0.842 [0.696, 0.926]
+All comparisons matched at reported precision. Secondary results descriptive only.
+brief.md line 2 tokens 1 source lines 1
+brief.md line 4 tokens 34 source lines 1
+brief.md line 8 tokens 34,3,0,0,65/120,66/120,95/120,54/240,108/240 source lines 1,34,51,64,81,157
+brief.md line 10 tokens 180,20261224,4,34,360/360 source lines 2,23
+brief.md line 12 tokens 1,24,2,1,0,95% source lines 1,25,27,30,31
+brief.md line 16 tokens 52/120,56/120,+3.3,-7.5,+14.2,66/120,67/120 source lines 30,31,32,34,35
+brief.md line 17 tokens 26/120,28/120,+1.7,-8.3,+11.7,65/120,70/120 source lines 47,48,49,51,52
+brief.md line 19 tokens 3,-0.15,0.542,0.453,0.628,0.5,20,18,5 source lines 1,49,51,59,60
+brief.md line 20 tokens 0.792,0.711,0.855,0.504,1.17594e-10,0.65,0.05,51/63,52/73 source lines 64,65,67,73
+brief.md line 21 tokens 168/240,0.365,0.255,0.475,0.30,131/240,0.252,45/240,63,9,11/11 source lines 75,76,80,81,82
+brief.md line 22 tokens 0.583,0.494,0.668,75/120 source lines 52
+brief.md line 24 tokens 2,47/60,48/60,31/60,35/60,46/60,16/60,10/60,42/60,37/60,0.223 source lines 96,99,100,103,104,115,116,119,120,131,147
+brief.md line 26 tokens 1,71/106,0.576,0.752,14,53/106,58/106,21/27 source lines 27,160,162,164,167
+brief.md line 30 tokens 22.5,-1.7,-13.3,+9.2 source lines 83,84
+brief.md line 32 tokens 002,001 source lines 87,91
+brief.md line 36 tokens 40,0.85 source lines 24
+PASS brief.md 96 numeric tokens, contextual output lines and source derivations; all literal. Direction of 22.5-point drop given by -22.5 in source.
+index_line.txt line 1 tokens 34,3,65/120,66/120,95/120,28/120,26/120,+1.7,-8.3,+11.7,54/240,108/240,0.365,70/120,71/106 source lines 1,34,47,48,49,51,52,64,80,81,157,160
+PASS index_line.txt 15 numeric tokens, contextual output lines and source derivations; all literal. Direction of 22.5-point drop given by -22.5 in source.
+PASS titles, sections, index format, four exact quotes, selected example IDs, arm direction and marks.
+Fresh computation of registered decision: REPLICATED
+
+VERIFIER ONLY: control and sensitivity calculations, never reread verdict gates
+Wilson n=120, high identification flag >= 71/120; inverse flag or clear preference defeat <= 49/120.
+Observed CUT identification 70/120, 1 below high flag. Next qualifying count 71/120 lower=0.502208.
+Assume independent binary outcomes with true p. Columns: p, P(high), P(low), P(either), P(preference branch passes)
+0.35 0.000000 0.923176 0.923176 0.076824
+0.40 0.000017 0.612204 0.612222 0.387796
+0.50 0.027390 0.027390 0.054780 0.972610
+0.60 0.612204 0.000017 0.612222 0.999983
+0.65 0.923176 0.000000 0.923176 1.000000
+0.70 0.995646 0.000000 0.995646 1.000000
+Wilson n=60, high identification flag >= 38/60; inverse flag or clear preference defeat <= 22/60.
+Assume independent binary outcomes with true p. Columns: p, P(high), P(low), P(either), P(preference branch passes)
+0.35 0.000007 0.661619 0.661626 0.338381
+0.40 0.000221 0.349266 0.349487 0.650734
+0.50 0.025947 0.025947 0.051894 0.974053
+0.60 0.349266 0.000221 0.349487 0.999779
+0.65 0.661619 0.000007 0.661626 0.999993
+0.70 0.895896 0.000000 0.895896 1.000000
+Diagnostic for top-mark noninferiority only; not joint P3, not a pre-study power calculation. Ideal percentile paired bootstrap using exact empirical tail, strict lower > -0.15; not the 10000-draw verdict.
+Opus: hold probability of discordance at 42/120; at this observed d, need >= 19 gains; actual 23.
+If true CUT-ON +0.00 under i.i.d. pair sampling, P(mark branch passes) 0.768053
+If true CUT-ON -0.05 under i.i.d. pair sampling, P(mark branch passes) 0.428540
+If true CUT-ON -0.15 under i.i.d. pair sampling, P(mark branch passes) 0.021673
+Astra: hold probability of discordance at 38/120; at this observed d, need >= 17 gains; actual 20.
+If true CUT-ON +0.00 under i.i.d. pair sampling, P(mark branch passes) 0.808611
+If true CUT-ON -0.05 under i.i.d. pair sampling, P(mark branch passes) 0.466858
+If true CUT-ON -0.15 under i.i.d. pair sampling, P(mark branch passes) 0.022049
+Binary kappa negative control, Python random seed 340025: 10000 permutations of Astra whole-seed blocks, preserving arm and pairing. 95% central range [-0.111, 0.118]. Reached 0.30: 0/10000; reached observed 0.365: 0/10000; plus-one p=0.00009999.
+Exploratory: fix each reader’s CUT vote total within strata of joint forced guesses and sign of length gap.
+12 nonempty strata; exact conditional shuffle mean 69.905/120 same choices, observed 95/120, nominal one-sided tail 1.1244888e-07. Not causal: guesses followed grading.
+Exploratory: preference kappa 0.580 minus binary top-mark kappa 0.365, paired 95% bootstrap +0.215 [+0.041, +0.376]. Different tasks and margins, not an intrinsic ranking of reader abilities.
+These diagnostics assume exchangeable seeds for resampling, not independent readers sampled from a population. They cannot detect earlier file access, cure shared cues or remove time/order drift.
+Combined ledger: 111/111 numeric tokens verified. Includes design and run identifiers.
+A shorter poem was PREFERRED 53/106 and 58/106 (Opus, Astra); their forced CUT guesses matched the shorter one 66/106 and 59/106. The brief uses preferences, not guesses, for the former figures.
+Blind audit: the height of the registered flag is not a concealment certificate. Both readers flagged on the 60-pair positive control. Its different seeds and layout are confounded; no pooling. The length cue was exploratory.
+Scope: reader agreement and lack of a large measured loss on selected pairs. Not equivalence, not a clear advantage, not blind validation, not a generalization to humans. No grading rerun.
+No registered-rule discrepancy found. P3, identification and both agreement gates computed separately. D34 itself tested more than P3; the other claims were not retested here.
+audit source PREREG.md 6d259c07f408d9a57e55f00c831fb810c0775895fef6c94d0002759978f71954
+audit source REDO-NOTES.md b1648c6a10cc44148474d6f5759941127e4e2b7f8da903652b04b2338104fa8a
+audit source redo_model.py c263c86b78e07a98932925d0e3d945b6e7e2a509a501eb136c74b053b70319a9
+audit source redo_join.py 0211b06ac2349eef130f8b672886042dc7ea0e31c2b5e39a9a1d00f694e402b9
+audit source redo_stats.py c9e4d759dae508156bd74cbc3d7e786e097640396cb72945af513c2675c75875
+audit source redo_controls.py 8b0cfd222622b2d27fa9fc08de72f42ae4e95ecc99a02ed1c47f0ec6fcf2b6ce
+audit source redo_final.py 22be6b64eeb70d095938442c5f6ddede71fe1c1e11082d1abc5a1b2b0d74f78f
+Weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+VERIFICATION checks PASS

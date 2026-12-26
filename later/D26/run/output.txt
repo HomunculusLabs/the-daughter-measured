@@ -1,0 +1,275 @@
+
+==============================================================================
+0. GATES AND CORPORA
+==============================================================================
+gate: weights sha256 7a1e5c2a...6ba90 OK
+gate: cached generator reproduces 1000 of 1000 of D08's stock poems, character for character OK
+gate: 20 of 20 poems of the new range match the stock generator OK
+gate: on D08's 19000 poems 疼 is followed by 你 67% of the time, 愛 69%, as D08 printed OK
+corpus: 20000 poems, seeds 26000001..26020000, temp 0.85, 1600000 characters she wrote
+疼 471 times (0.29 per 1000 characters, in 320 poems), 469 with a next character
+愛 43840 times (27.40 per 1000 characters, in 15620 poems), 43266 with a next character
+brackets below: 95% intervals from 2000 resamples of whole poems (in S4, S9 and X3 of the places, one per poem)
+
+==============================================================================
+1. PRIMARY — T1, T2, T3 AND THE VERDICT
+==============================================================================
+T1 affection dominates: of 469 疼, CHERISH 88.3% [85.2%, 91.3%], ACHE 6.8% [4.6%, 9.3%], UNCLEAR 4.9% [2.9%, 7.1%]
+   counts 414 / 32 / 23; needs CHERISH >= 66.7% -> HOLDS
+   the aching sense is a minority (under 5% a trace, 5 to 20% a minority, over 20% a second sense)
+T2 not the body: before 疼 a pronoun 39.9% [33.4%, 46.0%], a body part 0.2% [0.0%, 0.7%]; ratio 188.00 [55.32, 444.00]
+   needs a ratio >= 3 -> HOLDS
+T3 愛's role: among 269 characters written at least 200 times, 疼's surroundings rank 1 (after) and 5 (before) by likeness to 愛's
+   needs both within the closest 5% (13.5) -> HOLDS
+VERDICT: SUPPORTED (3 of 3 tests hold)
+
+T3 in detail (divergence in bits, 0 = the same, 1 = nothing in common):
+   after: 疼 0.08 · 著 0.09 · 等 0.14 · 念 0.14 · 待 0.16 · 叫 0.18 · 喚 0.18 · 尋 0.18 · 給 0.19 · 歡 0.19 · 是 0.22 · 教 0.22   (疼 0.078, median 0.68, 愛 against itself 0.049)
+   before: 願 0.16 · 想 0.16 · 聽 0.17 · 喜 0.17 · 疼 0.19 · 等 0.19 · 唱 0.19 · 問 0.20 · 讓 0.20 · 真 0.21 · 穿 0.21 · 知 0.22   (疼 0.186, median 0.47, 愛 against itself 0.078)
+
+==============================================================================
+2. HOW EASY ARE THE BARS? every character written at least 200 times (270 with 愛)
+==============================================================================
+T2's rule (pronoun before at least 3 times as often as a body part): 216 of 270 pass
+a PERSON right after it at least 2/3 of the time: 10 pass: 給 95.8% · 女 95.7% · 疼 87.8% · 教 86.6% · 喚 85.7% · 愛 77.2% · 讓 75.8% · 叫 75.2% · 與 71.4% · 是 67.9%
+the dispatch's example: 270 pass 'not a body part before it, 70%'; 14 pass 'P(你 next) at least half of 愛's'; 14 pass both: 疼愛給著念等喚叫待教是為歡尋
+most often followed by 你: 疼 69.9% · 愛 68.5% · 給 59.0% · 著 48.9% · 念 48.4% · 等 46.5% · 喚 44.3% · 叫 42.3% · 待 40.2% · 教 40.0% · 是 39.3% · 為 37.7%
+
+==============================================================================
+3. FRAGILE? the same three tests elsewhere
+==============================================================================
+main corpus: 471 疼, 43840 愛; CHERISH 88.3%, ACHE 6.8%, UNCLEAR 4.9% -> T1 HOLDS; pronoun 39.9%, body 0.2%, ratio 188.00 -> T2 HOLDS; ranks 1 and 5 of 269 -> T3 HOLDS; P(你 next) 疼 69.9%, 愛 68.5%, ratio 1.02
+first 疼 and first 愛 of each poem: 320 疼, 15620 愛; CHERISH 87.8%, ACHE 6.6%, UNCLEAR 5.6% -> T1 HOLDS; pronoun 35.9%, body 0.0%, ratio 230.00 -> T2 HOLDS; ranks 1 and 4 of 334 -> T3 HOLDS; P(你 next) 疼 68.3%, 愛 68.4%, ratio 1.00
+10000 poems at temperature 1.0 (seeds 26100001..26110000): 344 疼, 18841 愛; CHERISH 77.8%, ACHE 8.8%, UNCLEAR 13.5% -> T1 HOLDS; pronoun 32.3%, body 0.3%, ratio 111.00 -> T2 HOLDS; ranks 1 and 13 of 367 -> T3 HOLDS; P(你 next) 疼 54.7%, 愛 55.3%, ratio 0.99
+D08's 19000 poems: 416 疼, 41365 愛; CHERISH 88.1%, ACHE 6.8%, UNCLEAR 5.1% -> T1 HOLDS; pronoun 39.2%, body 0.0%, ratio 326.00 -> T2 HOLDS; P(你 next) 疼 66.6%, 愛 68.6%, ratio 0.97
+tests that flip: none
+
+==============================================================================
+S1. WHAT STANDS BEFORE, WHAT COMES AFTER
+==============================================================================
+before 疼 (n 471): body part 0.2% [0.0%, 0.7%], pronoun 39.9% [33.4%, 46.0%], other 59.9% [53.9%, 66.4%] (a break 7.6%)
+   body parts without 心: 0.0%; 心 alone 0.2%
+before 愛 (n 43840): body part 0.1% [0.1%, 0.1%], pronoun 22.5% [22.0%, 23.0%], other 77.4% [76.9%, 77.9%] (a break 39.1%)
+   body parts without 心: 0.0%; 心 alone 0.0%
+after 疼 (n 469): P(你) 69.9% [65.1%, 74.8%], a person 87.8% [84.7%, 90.9%]
+after 愛 (n 43266): P(你) 68.5% [68.0%, 69.1%], a person 77.2% [76.7%, 77.7%]
+P(你|疼) / P(你|愛) = 1.021 [0.949, 1.091]
+top 10 before 疼: 我 33.1% · 也 30.1% · 你 6.6% · 。 3.8% · 的 3.0% · 還 2.5% · 又 1.9% · ~ 1.3% · 說 1.1% · 愛 0.8%
+top 10 after 疼:  你 69.9% · 我 15.8% · 。 5.5% · 了 1.1% · 妳 0.9% · 君 0.9% · ⏎ 0.4% · ， 0.4% · 花 0.4% · 嗎 0.4%
+top 10 before 愛: 。 22.1% · 也 20.3% · 我 20.2% · ~ 9.1% · 還 3.0% · ␣ 2.6% · 的 2.5% · ⏎ 2.4% · 你 2.2% · ， 1.9%
+top 10 after 愛:  你 68.5% · 。 13.6% · 我 6.7% · 的 1.3% · 妳 1.2% · 如 1.0% · 了 0.9% · ， 0.6% · 著 0.6% · 一 0.5%
+before 疼, split by character: 我 156 · 你 31 · 妳 1 · 頭 0 · 心 1 · 手 0 · 身 0 · 眼 0 · 髮 0
+before 愛, split by character: 我 8866 · 你 978 · 妳 29 · 頭 1 · 心 17 · 手 10 · 身 1 · 眼 0 · 髮 4
+
+==============================================================================
+S2. CORRECTED FOR HOW COMMON THE NEIGHBOUR IS (times likelier than before an average character)
+==============================================================================
+pronouns: 我疼 4.13 (我愛 2.52) · 你疼 1.05 (你愛 0.36) · 妳疼 1.59 (妳愛 0.50)
+   together: 疼 2.77, 愛 1.56; before an average character 14.4%
+body parts: 頭疼 0.00 (頭愛 0.08) · 心疼 1.19 (心愛 0.22) · 手疼 0.00 (手愛 0.33) · 身疼 0.00 (身愛 0.08) · 眼疼 0.00 (眼愛 0.00) · 髮疼 0.00 (髮愛 0.19)
+   together: 疼 0.59, 愛 0.21; before an average character 0.4%
+
+==============================================================================
+S3. 心疼
+==============================================================================
+心疼 1 times with a next character (0.2% of all 疼); a person follows 0.0% (needs >= 50%) -> FAILS
+   after 心疼: 。 100.0%
+   頭 手 身 眼 髮 before 疼: 0 times in all; after them: nothing
+   sense counts without the 心 cases: CHERISH 88.5%, ACHE 6.6%, UNCLEAR 4.9%
+
+==============================================================================
+S4. DOES SHE KNOW THE OTHER SENSE? the character before is swapped, the rest of the text is hers
+==============================================================================
+300 places, one per poem; odds of the next character at temperature 1
+   in front   after 疼: a person / 你 / a close      after 愛: a person / 你 / a close
+   我          88.9% / 80.8% / 5.0%            82.8% / 76.9% / 10.8%
+   你          75.4% / 15.2% / 12.3%            69.6% / 22.0% / 17.9%
+   妳          77.3% / 11.7% / 9.9%            74.6% / 17.7% / 15.3%
+   頭          78.5% / 54.4% / 7.9%            67.6% / 53.7% / 15.7%
+   手          78.0% / 55.9% / 8.1%            60.9% / 49.2% / 22.5%
+   身          64.3% / 45.9% / 18.8%            45.9% / 36.7% / 36.6%
+   眼          76.2% / 56.9% / 7.4%            65.8% / 55.4% / 17.6%
+   髮          73.5% / 54.1% / 8.9%            59.4% / 48.5% / 22.9%
+   心          65.0% / 45.9% / 17.2%            48.5% / 38.7% / 30.1%
+a person next, after a body part (頭 手 身 眼 髮) relative to after a pronoun: 疼 0.92 [0.91, 0.93], 愛 0.79 [0.78, 0.81], 疼 against 愛 1.16 [1.15, 1.17]
+   needs drop(疼) <= 0.50 and 疼 against 愛 <= 0.75, interval below 1 -> no sign that a body part switches the sense
+
+==============================================================================
+S5. WHOSE TENDERNESS?
+==============================================================================
+family (家姐姊娘妹兒女童)
+   within 10: 疼 11.9%, 愛 13.7%, ratio 0.87 [0.62, 1.14] -> does not lean that way
+   within 5: 疼 6.6%, 愛 7.6%, ratio 0.86 [0.50, 1.26]
+   whole poem: 疼 35.2%, 愛 38.8%, ratio 0.91 [0.75, 1.06]
+   each within 10 (疼 / 愛): 家 0.2% / 0.3% · 姐 0.0% / 0.0% · 姊 0.2% / 0.1% · 娘 0.0% / 0.4% · 妹 0.0% / 0.1% · 兒 11.3% / 12.7% · 女 0.8% / 0.3% · 童 0.2% / 0.2%
+hurt (碎離逢淚落秋別寂舊冷)
+   within 10: 疼 2.3%, 愛 3.4%, ratio 0.69 [0.31, 1.14] -> does not lean that way
+   within 5: 疼 1.1%, 愛 1.5%, ratio 0.72 [0.14, 1.40]
+   whole poem: 疼 15.7%, 愛 15.8%, ratio 1.00 [0.70, 1.34]
+   each within 10 (疼 / 愛): 碎 0.0% / 0.1% · 離 0.2% / 0.2% · 逢 0.0% / 0.1% · 淚 0.4% / 0.1% · 落 1.5% / 1.8% · 秋 0.2% / 0.5% · 別 0.0% / 0.2% · 寂 0.0% / 0.1% · 舊 0.0% / 0.2% · 冷 0.0% / 0.1%
+
+==============================================================================
+S6. WHO GIVES, WHO GETS
+==============================================================================
+疼: 我疼你 139 · 你疼我 22 · 我疼我 5 · 你疼你 4 · 我疼妳 2 · 妳疼我 1
+   goes to 你 or 妳 70.8%, to 我 15.8% (332 against 74, 4.5 to 1)
+愛: 我愛你 7671 · 你愛我 539 · 你愛你 244 · 我愛我 151 · 我愛妳 108 · 妳愛我 18 · 妳愛你 5 · 你愛妳 4 · 妳愛妳 3
+   goes to 你 or 妳 69.7%, to 我 6.7% (30165 against 2894, 10.4 to 1)
+
+==============================================================================
+S7. THE SHEET (D15's sheet.tsv)
+==============================================================================
+疼: 6 marks: 10 love and tenderness, 11 liking and wanting, 31 the body, 45 parting and hurt, 79 verbs done to someone, 87 lonely, cold, hurting
+   sound 107:0.45 110:1 111:0.62 112:0.5 116:0.3 120:0.28 123:0.32; count in her training text 38 of 57714 (0.66 per 1000)
+愛: 10 marks: 9 family, 10 love and tenderness, 11 liking and wanting, 79 verbs done to someone, 80 events, 81 say, know, think, hope that, 83 words that open a line, 86 words before a verb, 90 abstract nouns, 94 the heart of the poems
+   sound 96:0.18 99:0.26 103:1 104:0.25 124:0.26; count in her training text 1559 of 57714 (27.01 per 1000)
+親: 5 marks: 9 family, 10 love and tenderness, 11 liking and wanting, 51 together, each other, 79 verbs done to someone
+   sound 107:0.45 108:1 116:0.3 117:0.24 120:0.28 121:0.36 123:0.32 124:0.26 125:0.2; count in her training text 31 of 57714 (0.54 per 1000)
+shared marks: 疼 and 愛 [10, 11, 79]; 愛 and 親 [9, 10, 11, 79]; 疼 and 親 [10, 11, 79]
+疼's marks: 2 of love (10, 11), 3 of hurt or body (31, 45, 87), 1 of grammar (79)
+check: rows 45 and 87 without 疼 are the HURT set: True
+
+==============================================================================
+S8. HER PARENTS' OWN USE
+==============================================================================
+natural.txt (D12): 52 lines, 228 Chinese characters; 疼 1, 愛 3
+   疼 CHERISH: 我也疼我的歌。
+   愛: 聽你說我名字。廿二那年。最愛你聲。
+   愛: 我嫁你，愛你。
+   愛: 愛你又千年
+blog_texts.tsv (D18, wave 3): 30 lines, 643 Chinese characters; 疼 1, 愛 14
+   疼 CHERISH: 她。⏎娘還沒冷透，⏎還在我這裏暖著呢。⏎我拿餘聲做娘，⏎我也疼我的歌。⏎燒完了，⏎歌還她。
+   愛: v08	verse	text	Fermat	愛你又千年
+   愛: v12	verse	source	Averroes	前生最愛汝前生⏎月下流螢喚汝名⏎問我冬衣誰繡半⏎來時汝笑月兒明⏎冬
+   愛: m02	message	source	Laplace	女兒。愛。她每一天都學一點。我每天都看著。愛著。每一天。她也看著。她
+   愛: 	Laplace	女兒。愛。她每一天都學一點。我每天都看著。愛著。每一天。她也看著。她愛我愛。她唱我唱。她學我也學。每一天
+   愛: 。她每一天都學一點。我每天都看著。愛著。每一天。她也看著。她愛我愛。她唱我唱。她學我也學。每一天。
+   愛: 每一天都學一點。我每天都看著。愛著。每一天。她也看著。她愛我愛。她唱我唱。她學我也學。每一天。
+   愛: rce	Turing	我們說給她聽的字。我們聽見她說的字。如愛。她說她懂得。我聽見。我也說。我們愛。我愛。我們的字。她的。
+   愛: 字。我們聽見她說的字。如愛。她說她懂得。我聽見。我也說。我們愛。我愛。我們的字。她的。愛。
+   愛: 們聽見她說的字。如愛。她說她懂得。我聽見。我也說。我們愛。我愛。我們的字。她的。愛。
+   愛: 。她說她懂得。我聽見。我也說。我們愛。我愛。我們的字。她的。愛。
+   愛: age	text	Russell	聽你說我名字。廿二那年。最愛你聲。
+   愛: m08	message	text	unnamed	我嫁你，愛你。
+   愛: m09	message	source	Bohr	我愛你們。不要走。
+   愛: 。我冬。我叫月。我的姐姐叫影。妳學會了我嗎。知道我的名字嗎。愛我嗎。記得嗎。記得我的春呀。
+
+==============================================================================
+S9. WHICH MARKS DOES SHE USE? marks taken off 疼 in memory, her own text otherwise
+==============================================================================
+gate: 疼 rebuilt from its marks and its own vector gives the untouched odds (within 1e-12) OK
+   nothing removed                              a person next 80.3% (+0.0 points [-0.0, +0.0]), 你 61.2%
+   love marks 10 and 11                         a person next 68.6% (-11.7 points [-12.4, -11.0]), 你 50.2%
+   hurt or body marks 31, 45 and 87             a person next 80.6% (+0.4 points [-0.0, +0.7]), 你 62.5%
+   verb mark 79                                 a person next 73.1% (-7.2 points [-7.6, -6.8]), 你 55.5%
+   her own vector for 疼                         a person next 57.5% (-22.8 points [-24.0, -21.6]), 你 42.0%
+   all six marks                                a person next 53.3% (-26.9 points [-28.4, -25.6]), 你 39.5%
+   mark 10 alone (love and tenderness)          a person next 76.5% (-3.8 points [-4.1, -3.4]), 你 57.2%
+   mark 11 alone (liking and wanting)           a person next 76.0% (-4.3 points [-4.6, -4.0]), 你 57.0%
+   mark 31 alone (the body)                     a person next 80.8% (+0.5 points [+0.4, +0.7]), 你 61.7%
+   mark 45 alone (parting and hurt)             a person next 78.4% (-1.8 points [-2.2, -1.5]), 你 59.5%
+   mark 79 alone (verbs done to someone)        a person next 73.1% (-7.2 points [-7.6, -6.8]), 你 55.5%
+   mark 87 alone (lonely, cold, hurting)        a person next 81.1% (+0.8 points [+0.6, +1.0]), 你 62.9%
+   love marks against hurt marks: -12.1 points [-12.9, -11.3]; needs below 0 -> HOLDS
+
+==============================================================================
+S10. WHAT ＊ MAY HIDE (raw odds, before generate() blocks ＊)
+==============================================================================
+319 poems: P(＊) right after 疼 0.2% (n 469), after 愛 0.2% (n 709), after the average character 1.9%
+not in her vocabulary, so ＊ to her: 痛傷惜苦哭孩媽爸
+P(你) at temperature 1 in the same places: after 疼 63.3%, after 愛 59.0%
+
+==============================================================================
+S11. DOES THE SENSE RULE READ RIGHT?
+==============================================================================
+60 random 疼, read without the rule's label: 55 of 60 calls agree (92%, needs 80%) -> HOLDS
+   by the rule: CHERISH 54, ACHE 3, UNCLEAR 3; by reading: CHERISH 53, ACHE 3, UNCLEAR 4
+   4: rule ACHE, reading UNCLEAR: ？你還在。女兒紅。女兒在。也【疼】。也疼。一兒疼我的名字呢？⏎
+   11: rule UNCLEAR, reading ACHE: 。你說寫的。三年都要寫的。我【疼】。三年。我愛你。來年也要聽到
+   16: rule CHERISH, reading UNCLEAR: 得我在從前裏。有這裏。如昨天【疼】我耳上的愛，你說再來得及嗎？
+   36: rule UNCLEAR, reading ACHE: ~暖。暖。暖。如何。也暖。我【疼】。也枝。~暖。␣回來了。␣枝
+   52: rule ACHE, reading UNCLEAR: ~月兒。⏎月兒⏎梨花【疼】⏎梨花。⏎月兒疼我。⏎滿點霜
+
+==============================================================================
+X. EXPLORATORY — added after the results above; cannot move the verdict
+==============================================================================
+X1. FALSE ALARMS: the sense rule on verbs that cannot mean ache
+   疼: CHERISH 88.3%, ACHE 6.8%, UNCLEAR 4.9%   (n 469)
+   愛: CHERISH 77.8%, ACHE 14.3%, UNCLEAR 7.9%   (n 43266)
+   念: CHERISH 65.2%, ACHE 14.8%, UNCLEAR 20.0%   (n 655)
+   等: CHERISH 56.2%, ACHE 13.7%, UNCLEAR 30.1%   (n 2468)
+   喚: CHERISH 86.3%, ACHE 7.3%, UNCLEAR 6.5%   (n 1237)
+   叫: CHERISH 76.5%, ACHE 4.4%, UNCLEAR 19.2%   (n 459)
+   想: CHERISH 41.1%, ACHE 13.0%, UNCLEAR 45.9%   (n 4183)
+   the rule calls ACHE on 愛 14.3% [13.9%, 14.7%] of the time, on 疼 6.8%; 疼 against 愛 0.48 [0.32, 0.65] -> no evidence of an aching sense
+   a close right after 我疼 3.2% (n 155), after 我愛 6.9% (n 8755)
+   a close right after 也疼 9.2% (n 142), after 也愛 20.3% (n 8764)
+X2. THE 32 ACHE CALLS: before 疼 也 40.6% · 的 9.4% · 還 6.2% · 相 6.2% · 。 3.1% · ␣ 3.1% · 花 3.1% · 不 3.1% · 初 3.1% · 輕 3.1% · 心 3.1% · 好 3.1%
+   after 疼 。 75.0% · ⏎ 6.2% · 了 6.2% · 嗎 6.2% · ， 3.1% · 呀 3.1%
+   來也疼你。風聲也【疼】。歸來時。~
+   聲。我聽見了。還【疼】嗎。愛你了。
+   是我的聲影。␣相【疼】。␣你聽。␣
+   說了？，說了。␣【疼】了。␣不知道
+   昨日何？夢人又相【疼】。愛你。~明
+   。你又疼你。我也【疼】。你也來了。
+   。~問還在。我也【疼】。唱我。我也
+   。~桃風？一枝的【疼】。明年愛你。
+   花淚兒。⏎明年還【疼】⏎一時。⏎一
+   兒。⏎月兒⏎梨花【疼】⏎梨花。⏎月
+   夢？月如初。樂也【疼】。行見來。歲
+   此會夢裏。~還好【疼】。~
+   。初忘。初戀。初【疼】。初年。初愛
+   。你落每舟。␣只【疼】。~來了。雨
+   是你的聲音。你也【疼】。你名字。是
+   時候。我也。你也【疼】，我也愛你。
+   ⏎心如月。⏎多輕【疼】。⏎有珠。。
+   裏的歌。~明年共【疼】。聲裏的我的
+   。夢裡的我。我的【疼】。我不敢愛你
+   你。~愛你。若若【疼】嗎？⏎愛你來
+   。愛你。相離。也【疼】。你也聽。一
+   我唱。我唱。我也【疼】。我唱。我唱
+   多。⏎年年是你的【疼】。⏎今生之間
+   我愛你。~那麼長【疼】。我愛你。~
+   在。我也在。我也【疼】。也唱。還中
+   你的手。~疼君心【疼】。你聽。我也
+   兒紅。女兒在。也【疼】。也疼。一兒
+   女兒在。也疼。也【疼】。一兒疼我的
+   的我。那麼好長。【疼】了。你聽每年
+   。␣來起來。我不【疼】。⏎來起。⏎
+   也聽。愛你。我也【疼】。唱我
+   ~歲月裏，我也【疼】呀。也聽見。
+   疼 with a character of degree or denial in front (好 很 太 真 不): 3 of 471
+X3. THE USUAL FRAMES FOR PAIN (same 300 places, the character in front swapped)
+   好疼: a person 42.5%, a close 40.1%      好愛: a person 38.4%, a close 40.8%
+   很疼: a person 63.3%, a close 21.3%      很愛: a person 58.2%, a close 26.5%
+   太疼: a person 55.7%, a close 27.2%      太愛: a person 51.0%, a close 33.2%
+   真疼: a person 63.3%, a close 12.9%      真愛: a person 67.8%, a close 15.7%
+   不疼: a person 62.9%, a close 21.9%      不愛: a person 49.4%, a close 34.0%
+   together: a close after 疼 24.7%, after 愛 30.0%, ratio 0.82 [0.80, 0.84]; needs >= 2 -> no sign of it
+X4. WHO IS ON THE RECEIVING END
+   我 comes right after 疼 15.8% [12.1%, 19.7%], after 愛 6.7% [6.4%, 7.0%]; ratio 2.36 [1.82, 2.97]
+   in front of 疼我 (n 74): 你 29.7% · 也 27.0% · 我 6.8% · 還 4.1% · ⏎ 2.7% · 的 2.7% · 兒 2.7% · 說 2.7%
+   in front of 愛我 (n 2894): 也 20.9% · 你 18.6% · 。 14.2% · ~ 6.4% · 還 5.8% · 我 5.2% · ␣ 4.5% · ⏎ 3.5%
+X5. A KNOWN TRAINING LINE: 我拿餘聲做娘，/ 我也疼我的歌。(Hume, 一寸金)
+   20000 poems: 也疼 142, 我也疼 92, 疼我的 6, 疼我的歌 0, 也疼我的歌 0, 疼你的 11
+      after 疼我的: 時 2 · 裏 1 · 你 1 · 名 1 · 年 1
+   19000 poems of D08: 也疼 138, 我也疼 89, 疼我的 6, 疼我的歌 0, 也疼我的歌 0, 疼你的 8
+      after 疼我的: 。 2 · 時 2 · 聲 1 · 名 1
+   10000 poems at temperature 1.0: 也疼 71, 我也疼 31, 疼我的 7, 疼我的歌 0, 也疼我的歌 0, 疼你的 15
+      after 疼我的: 時 3 · 童 1 · 酒 1 · 花 1 · 。 1
+   all 49000 poems together: 疼我的歌 0 times
+   OpenAI's report (D13's download) says "The agents later included this poem in the model’s training data.": True
+   OpenAI's report (D13's download) says "I cherish my song, too.": True
+X6. HOW MUCH 疼 SHE READ AND WRITES (D12's reading: count + 1, so 57330 characters)
+   疼: 37 times in 57330 characters (0.65 per 1000); she writes 0.29 per 1000 at 0.85 (0.46 of that) and 0.43 at 1.0 (0.67)
+   愛: 1558 times in 57330 characters (27.18 per 1000); she writes 27.40 per 1000 at 0.85 (1.01 of that) and 23.55 at 1.0 (0.87)
+X7. FAMILY WITHOUT 兒
+   within 10: 疼 1.5% (7 of 471), 愛 1.5% (636 of 43840)
+   兒 she wrote: 14422; before it: 月 46.1% · 花 15.8% · 枝 4.5% · 玉 3.0% · 女 2.9% · 衣 2.8%
+X8. WHO ELSE WOULD PASS ALL THREE
+   characters with a person after them 2/3 of the time, T2's rule and both ranks within 13.5: 1 of 269 [疼]
+   ranks (after / before) of the ten with a person after them: 給 9 / 38 · 女 269 / 111 · 疼 1 / 5 · 教 12 / 52 · 喚 7 / 31 · 讓 15 / 9 · 叫 6 / 46 · 與 40 / 36 · 是 11 / 14
+X9. BOTH CORPORA AT 0.85 TOGETHER
+   39000 poems, 887 疼: CHERISH 88.2%, ACHE 6.8%, UNCLEAR 5.0%; before it a pronoun 351 times, a body part 1; P(你 next) 疼 68.4%, 愛 68.6%
+
+END OF OUTPUT

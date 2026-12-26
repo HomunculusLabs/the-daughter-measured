@@ -1,0 +1,18 @@
+D35-reread | all paths relative to this run, except the supplied scheduler
+
+After-the-fact reproducibility, not a new blind reading:
+dispatcher/dpy analyze.py
+dispatcher/dpy verify.py
+
+The second command does a mechanical cross-check without importing the blind/analysis code (including an exact finite-distribution check of the bootstrap decision, not a change to the registered Monte Carlo result). Results in verify.txt. Do not run these in parallel.
+
+Uses the local frozen calls + key and original sibling directory ../20261224-wave4-D35. Verifies the hashes and reconstructs the complete shuffle, including the source joins; no model load. Writes deterministic output.txt, paired.tsv, delivery.tsv and consensus-scrolls.txt in this run directory. The source arm assignments come from ALL PICKS in D35's output, not regenerated poems. Calls are manual LM judgements of the Chinese scrolls, not functions of the scores or simulated data.
+
+Historical order, not commands to re-execute on this already sealed run (creation steps fail if the files exist):
+- Read lane contract and aggregate index. layout.py was a pre-design layout probe (masks text and grades). PREREG.md frozen. Only run scripts with the scheduler above.
+- blind.py prepare -> blind.txt + guess.txt + key.json + commit.json. The key hash was calculated from the in-memory bytes, without reopening the key. No feedback from the old calls.
+- Read blind.txt sequentially by 100, write judge01.txt through judge12.txt. Ten calls per line, apart from the tail, serial by position within block. First two text characters, grade, tag set. blind.py check is a partial prefix and syntax check, no analysis. blind.py seal -> ratings.lock. No aggregate new counts before unblinding.
+- Read guess.txt only now, then save guess-calls.txt (f=off, o=on) in its order. blind.py lock -> all.lock. These are a diagnostic, never an input to quality scoring. Only then open the key and source evidence.
+- ritual.py -> poem.txt, a separate lane ritual (Daughter stock seed 20261225, 1 CPU thread). analyze.py as above. See ADDENDUM.md for execution notes. All writing stayed local to the task run; no changes to the original sets or weights.
+
+paired.tsv is one row per original sheet entry, keyed to new blind ID, not one row per slot. The 60 extra repeat judgements stay in the judge files; key.json rows give [sheet.original_id, is_extra] in blind order. Earlier IDs of extra rechecks are originals. Multiple arms can use one text. For delivered scrolls the stricter intersection in consensus-scrolls.txt is in the exact old order, omitting anything not passed by both readers for that theme, requiring all exact appearances to pass the Astra read. delivery.tsv gives all pass and fail calls; nothing has been edited, renamed, translated or substituted. Private non-commercial use only.

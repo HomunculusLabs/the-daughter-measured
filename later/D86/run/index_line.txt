@@ -1,0 +1,1 @@
+D86 — Small numbers: SUPPORTED. Float32 and float16 pass 6/6; naive int8 erases 24514/24514 nonzero causal position values because masked -100000 sets the scale. Exclude future cells and use blocks of 32: int8 passes 6/6 at 663984 bytes, mean TV 0.3644501%, exact replay 2748/4096.

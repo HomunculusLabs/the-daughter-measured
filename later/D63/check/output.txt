@@ -1,0 +1,276 @@
+D63-brief-v / independent filing audit / 2026-12-25
+{"verdict":"FIX","notes":"REPLICATED stands. All quoted numbers match the writer's receipts and the archived sources. I regenerated the stock corpus and independently reproduced both anchors, the control ranks and the weight contrasts. Two scope corrections: the archived verify.py rederived the main tests but not every companion figure promised in PREREG (notably the +0.1367 direct stock contrast, confirmed in this rerun). The tag check split candidates by whether they shared any tag; it cannot rule out effects of particular tags. Both original runs were agy/Neon on the same seeds. Use the corrected brief and index line."}
+
+Decision details
+D63 (20261225-xmas-D63) is a deterministic reproduction of 20261225-neon1-D50, not a new draw. The D50 cue content shift was specified in advance; E2 was explicitly exploratory there, registered for D63 with the answers known. D63's recorded methods, corpus hash and observed values agree with its gate and decision rules. Neither a changed endpoint nor a switched threshold was found. The original writer's assignment was editorial and the candidate reports rounded agreement, same-engine provenance and the D70 caveat correctly. D49 does not test the amplified cue choice. Neither an engine-family replication nor independent evidence about training history is established.
+
+Why FIX rather than PASS or FAIL
+The D63 run reports no deviations. The actual secondary script checks the decision variables, not every companion number as promised. Its direct bilinear calls omit the stock embedding, despite that comparator being part of the brief. This is a coverage issue, not a disagreement: the independent check below includes this computation. Some companion values are printed rather than individually guarded by analyze.py (e.g. pair-group means and the Chinese control count); these were checked separately here. The tag analysis stratifies both candidate sets by a coarse overlap indicator. It tests sensitivity to this split, not all possible tag identities, frequency imbalances or interactions. It concerns the live strip shift, not an exhaustive explanation of the isolated learned matrix.
+
+Controls and sensitivity
+Whole-poem resampling keeps dependence between positions within a poem; it describes the fixed sampler only. Permuting rhyme labels by character preserves class sizes and avoids independent-pair pseudoreplication. This verifier-only diagnostic addresses sensitivity of the unweighted comparisons, not model histories. Original control ranks are based on approximate descriptor-norm matches, not guaranteed exchangeable interventions. The same text and controls are re-used. The rule tests numerical reproducibility, not statistical power for a causal account of training.
+
+Coverage evidence (all calls to the archived verifier's direct bilinear helper shown)
+../20261225-xmas-D63/PREREG.md L132 4. `verify.py` and `verify.txt` (independent raw-tensor re-derivation of every Phase-1 and Phase-2 number, PREREG/weights/deliverable integrity checks, ending `ALL PASS`)
+../20261225-xmas-D63/analyze.py L733 ("direct q_first.k_first (stock embed)", pointer_first_half_bilinear(E_stock, W_pq, W_pk)),
+../20261225-xmas-D63/output.txt L83 direct q_first.k_first (stock embed)      : rhyme +0.3413, other +0.2046, diff +0.1367  (exact diff +0.136694)
+../20261225-xmas-D63/verify.py L273 M_iw_bil = bilin_first(W_iw.T)
+../20261225-xmas-D63/verify.py L274 M_snd_bil = bilin_first((W_im[:, 96:128] @ W_desc[96:128, :]).T)
+../20261225-xmas-D63/analyze.py L764 for t_label, cond in (("0 shared tags", st_pair == 0), (">=1 shared tags", st_pair >= 1)):
+../20261225-xmas-D63/analyze.py L765 mr = masks["M_cue_rhyme"] & cond
+../20261225-xmas-D63/analyze.py L766 mo = masks["M_cue_other"] & cond
+../20261225-xmas-D63/analyze.py L767 el = ed3 & (mr.sum(dim=-1) >= 1) & (mo.sum(dim=-1) >= 1)
+../20261225-neon1-D50/analyze.py L973 g = torch.Generator().manual_seed(50900 + k)
+../20261225-xmas-D63/analyze.py L47 CTRL_SEED_BASE = 50900
+../20261225-xmas-D63/analyze.py L576 g = torch.Generator().manual_seed(CTRL_SEED_BASE + k)
+
+=== citations.log ===
+D63-brief-v: dated artifacts and evidentiary scope. Timestamps as filesystem metadata only.
+../20261225-burn-D63-brief/PREREG.md 2026-12-25T23:51:08.779Z sha256 db1f0ffb894ded432d5ec07bf4ce862fabed607683449698fdb0ebe177234606
+../20261225-burn-D63-brief/brief.md 2026-12-25T23:53:16.736Z sha256 79adc58227c3e4debfe1d286c6d25490730a5edc08e27d651463cf685fb6a4fc
+../20261225-burn-D63-brief/index_line.txt 2026-12-25T23:53:16.742Z sha256 5a34cd742169edd4a9e679c627ad6688a64e6662f7526c36972f8613882f751e
+../20261225-burn-D63-brief/check_receipts.cjs 2026-12-25T23:54:43.733Z sha256 f3cb3e507672a41a885b5ea83eeb67c4e5280cc491f17dafb830c5dcbbabd06b
+../20261225-burn-D63-brief/output.txt 2026-12-25T23:54:46.813Z sha256 8a66b02732929912d1da4bee22d0340663c1700614ae7a758e2921baa1a2c1ec
+../20261225-xmas-D63/PREREG.md 2026-12-25T16:43:27.111Z sha256 7b8dd87bff3d3183b54f80c53893f80025bfd07f3965d2f177211b4da20f095c
+../20261225-xmas-D63/analyze.py 2026-12-25T16:45:23.830Z sha256 7938412c2d7f44b5a7a49a34fceb138d3c143448e639cdbb0575b21c8a47fc9f
+../20261225-xmas-D63/output.txt 2026-12-25T16:46:06.890Z sha256 e61c33462ef596bb7537d12e98d0acef00e91e2e733a1af04d8d7cd5d96a696e
+../20261225-xmas-D63/verify.py 2026-12-25T16:47:51.984Z sha256 2d61eef71d36b7b8a90b09be1e0c1130d0c3803870dd8d945bc155310f28c547
+../20261225-xmas-D63/verify.txt 2026-12-25T16:48:44.227Z sha256 c39c0773ab3969d75c63d09069f53feec070a9237276202da933c7041300b804
+D63 G1/G2 pre+post weights and prereg hashes match disk, 54/54 archived checks, ALL PASS; phase 1 and both phase 2 checks PASS; registered verdict REPLICATED.
+Candidate metadata, format and links OK. D50 = 20261225-neon1-D50, not dispatch path 20261225-wave7-D50. Both runners agy/Neon. D49 L140 disclaims cue error test.
+brief.md:15 +1.6312 -> D63 output L87 + writer receipt PASS
+brief.md:15 -0.2277 -> D63 output L85 + writer receipt PASS
+brief.md:21 1 -> D63 output L20,29,30,33,34,79 + writer receipt PASS
+brief.md:21 400 -> D63 output L20,29 + writer receipt PASS
+brief.md:21 50001..50400 -> D63 output L20 + writer receipt PASS
+brief.md:21 80 -> D63 output L20,33,79 + writer receipt PASS
+brief.md:21 0.85 -> D63 output L20 + writer receipt PASS
+brief.md:21 20..79 -> D63 output L29 + writer receipt PASS
+brief.md:21 96-127 -> D63 output L79 + writer receipt PASS
+brief.md:21 10,828 -> D63 output L30 + writer receipt PASS
+brief.md:21 81.188% -> D63 output L30 + writer receipt PASS
+brief.md:21 79.313% -> D63 output L30 + writer receipt PASS
+brief.md:21 -1.875 -> D63 output L30 + writer receipt PASS
+brief.md:21 +0.443 -> D63 output L34 + writer receipt PASS
+brief.md:21 17,370 -> D63 output L33 + writer receipt PASS
+brief.md:21 81.21% -> D63 output L33 + writer receipt PASS
+brief.md:21 80.21% -> D63 output L33 + writer receipt PASS
+brief.md:21 -1.00 -> D63 output L33 + writer receipt PASS
+brief.md:27 7,822 -> D63 output L77 + writer receipt PASS
+brief.md:27 -0.1842 -> D63 output L48 + writer receipt PASS
+brief.md:27 -0.3394 -> D63 output L48 + writer receipt PASS
+brief.md:27 -0.1552 -> D63 output L48 + writer receipt PASS
+brief.md:28 97 -> D63 output L51 + writer receipt PASS
+brief.md:28 3098 -> D63 output L51 + writer receipt PASS
+brief.md:28 -0.3469 -> D63 output L51 + writer receipt PASS
+brief.md:28 -0.3559 -> D63 output L51 + writer receipt PASS
+brief.md:28 -0.0090 -> D63 output L51 + writer receipt PASS
+brief.md:29 97 -> D63 output L49 + writer receipt PASS
+brief.md:29 4724 -> D63 output L49 + writer receipt PASS
+brief.md:29 -0.0775 -> D63 output L49 + writer receipt PASS
+brief.md:29 -0.3286 -> D63 output L49 + writer receipt PASS
+brief.md:29 -0.2511 -> D63 output L49 + writer receipt PASS
+brief.md:30 97 -> D63 output L50 + writer receipt PASS
+brief.md:30 4418 -> D63 output L50 + writer receipt PASS
+brief.md:30 -0.0133 -> D63 output L50 + writer receipt PASS
+brief.md:30 -0.2616 -> D63 output L50 + writer receipt PASS
+brief.md:30 -0.2483 -> D63 output L50 + writer receipt PASS
+brief.md:32 -0.25 -> D63 output L49,50 + writer receipt PASS
+brief.md:32 97 -> D63 output L49,50 + writer receipt PASS
+brief.md:32 96-114 -> D63 output L53 + writer receipt PASS
+brief.md:32 -0.1816 -> D63 output L53 + writer receipt PASS
+brief.md:32 115-127 -> D63 output L53 + writer receipt PASS
+brief.md:32 +0.0276 -> D63 output L53 + writer receipt PASS
+brief.md:32 0/20 -> D63 output L54 + writer receipt PASS
+brief.md:32 0.0476 -> D63 output L54 + writer receipt PASS
+brief.md:32 1/20 -> D63 output L32 + writer receipt PASS
+brief.md:34 2 -> D63 output L77 + writer receipt PASS
+brief.md:34 7,822 -> D63 output L77 + writer receipt PASS
+brief.md:36 141,000 -> D63 output L89 + writer receipt PASS
+brief.md:38 +1.4945 -> D63 output L87 + writer receipt PASS
+brief.md:38 -0.1367 -> D63 output L87 + writer receipt PASS
+brief.md:38 +1.6312 -> D63 output L87 + writer receipt PASS
+brief.md:38 +1.6596 -> D63 output L99 + writer receipt PASS
+brief.md:39 -0.0451 -> D63 output L80 + writer receipt PASS
+brief.md:39 -0.0036 -> D63 output L80 + writer receipt PASS
+brief.md:39 -0.0415 -> D63 output L80 + writer receipt PASS
+brief.md:39 -0.0133 -> D63 output L92 + writer receipt PASS
+brief.md:40 -0.1536 -> D63 output L85 + writer receipt PASS
+brief.md:40 +0.0742 -> D63 output L85 + writer receipt PASS
+brief.md:40 -0.2277 -> D63 output L85 + writer receipt PASS
+brief.md:40 -0.0374 -> D63 output L97 + writer receipt PASS
+brief.md:42 0.601 -> D63 output L102 + writer receipt PASS
+brief.md:42 0.593 -> D63 output L102 + writer receipt PASS
+brief.md:42 -0.1249 -> D63 output L103 + writer receipt PASS
+brief.md:42 -0.1373 -> D63 output L104 + writer receipt PASS
+brief.md:44 ±0.001 -> D63 output L38 + writer receipt PASS
+brief.md:44 ±0.0001 -> D63 output L57,107,116 + writer receipt PASS
+brief.md:44 8/8 -> D63 output L17 + writer receipt PASS
+brief.md:52 +0.1367 -> D63 output L83 + writer receipt PASS
+brief.md:52 -0.1842 -> D63 output L48 + writer receipt PASS
+brief.md:56 81.21% -> D63 output L33 + writer receipt PASS
+brief.md:61 97 -> D63 output L51 + writer receipt PASS
+brief.md covered 72 numeric occurrences, 62 distinct including phases, limits and row labels; outside metadata & card identifiers.
+index_line.txt:1 +1.6312 -> D63 output L87 + writer receipt PASS
+index_line.txt:1 -0.2277 -> D63 output L85 + writer receipt PASS
+index_line.txt:1 -0.1552 -> D63 output L48 + writer receipt PASS
+index_line.txt:1 -0.2511 -> D63 output L49 + writer receipt PASS
+index_line.txt:1 97 -> D63 output L49 + writer receipt PASS
+index_line.txt:1 81.188% -> D63 output L30 + writer receipt PASS
+index_line.txt:1 79.313% -> D63 output L30 + writer receipt PASS
+index_line.txt covered 7 numeric occurrences, 7 distinct including phases, limits and row labels; outside metadata & card identifiers.
+Table order, signs and denominators: verified individually. Article uses -0.25 for exclusion, not overall.
+D50 before explorations: initial output matches through L159, PARTIALLY SUPPORTED; primary D1 shift excluded at ±2.0 pp. E2 post hoc in D50, registered in D63; all E2 cells, companion checks and headline comparisons match.
+D70 post hoc high-draw comparison, checked row by row (not a population significance test):
+   D63, 400 poems               81.21%   95% with whole poems resampled 80.43 to 81.97   (single queries: ±0.58)
+   D15, 400 poems               80.85%   95% with whole poems resampled 80.06 to 81.64   (single queries: ±0.59)
+   D16, 1,000 poems             79.98%   95% with whole poems resampled 79.50 to 80.44   (single queries: ±0.38)
+   D18, 1,000 poems             79.96%   95% with whole poems resampled 79.45 to 80.45   (single queries: ±0.38)
+   D25, 2,000 poems             79.86%   95% with whole poems resampled 79.50 to 80.21   (single queries: ±0.27)
+   D51, the first 4,000 poems   80.13%   95% with whole poems resampled 79.89 to 80.38   (single queries: ±0.19)
+   MAIN, 10,000 poems           80.06%   95% with whole poems resampled 79.91 to 80.21   (single queries: ±0.12)
+D63 queue and later STATE qualification aligned. Match to displayed precision; floating point bit identity is not established by matching rounded strings.
+SOURCE AND CITATION CHECK COMPLETE
+
+=== generation.log ===
+D63-brief-v canonical stock rerun | own prereg 90fd3db9cdf18d6cd3805161665b183fe29cfb89a39f96f0a632a9953b50ae50
+start weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 nice 15 threads 1
+Canonical Daughter.generate ~ n=80 temp=0.85 seeds 50001..50400, no batched sampler
+generated 100 seconds 142.4
+generated 200 seconds 306.9
+generated 300 seconds 485.5
+generated 400 seconds 583.8
+corpus_ids_sha256 7593a41244d5c68e45011ca3eae204e1801d3c95a39e91e7041f994e04e4dd8e matches D63: True
+Ritual seed=20261225 matches stock (terminal newline excluded).
+end weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GENERATION PASS
+
+=== rerun.log ===
+D63-brief-v independent rerun. Prereg: 90fd3db9cdf18d6cd3805161665b183fe29cfb89a39f96f0a632a9953b50ae50
+weights PRE 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15
+400 poems, stock, ~, n=80, temp 0.85, seeds 50001..50400, positions 20..79. corpus 7593a41244d5c68e45011ca3eae204e1801d3c95a39e91e7041f994e04e4dd8e
+Illustration on stock-checked sheet: 時 100, 詩 100, 月 98; Chinese 376, signs 8, er class 兒而耳二.
+TSV sound -> descriptors reconstruction max error 5.586571477644853e-08
+binary tag source threshold vs TSV: different entries 0
+Selected queries: 17370 CH 10828 sign 6542 D3 7822 CH miss candidates in D3 268452
+Phase 1. Direct content logits (both key halves); exact winner uses position bias too.
+vs canonical all causal logits up to additive query constant, rows removed 0 max error 1.4210854715202004e-14 all pointer argmax identical
+vs canonical all causal logits up to additive query constant, rows removed 32 max error 1.5987211554602254e-14 all pointer argmax identical
+D63 L30 10,828 8,791/10,828 8,588/10,828 81.188% 79.313% -1.875 pp
+D63 L33 17,370 14,106/17,370 13,932/17,370 81.21% 80.21% -1.00 pp
+D63 L34 6,542 5,315/6,542 5,344/6,542 81.244% 81.688% +0.443 pp
+D63 L48 n=7822 -0.1842 -0.3394 -0.1552
+D63 L49 n=4724 -0.0775 -0.3286 -0.2511
+D63 L50 n=4418 -0.0133 -0.2616 -0.2483
+D63 L51 n=3098 -0.3469 -0.3559 -0.0090
+D63 L52 n=6501 -0.1872 -0.3508 -0.1636
+D63 L31 96-114 -1.330 pp
+D63 L53 96-114 -0.1816 nats
+D63 L31 115-127 -0.646 pp
+D63 L53 115-127 +0.0276 nats
+control 0 rows 11 ratio 1.0076 CH -2.31806 cue +0.026589
+control 1 rows 7 ratio 1.0329 CH -0.01847 cue -0.006899
+control 2 rows 8 ratio 0.9596 CH -1.23753 cue -0.018451
+control 3 rows 5 ratio 1.0020 CH -1.39453 cue +0.008839
+control 4 rows 6 ratio 0.9889 CH -0.37865 cue +0.017901
+control 5 rows 3 ratio 1.0249 CH -0.79424 cue +0.009310
+control 6 rows 7 ratio 0.9736 CH -0.33247 cue +0.027986
+control 7 rows 9 ratio 1.0020 CH -0.47100 cue -0.006003
+control 8 rows 5 ratio 1.0174 CH -0.35094 cue -0.010437
+control 9 rows 8 ratio 0.9877 CH -0.45253 cue +0.023162
+control 10 rows 6 ratio 1.0965 CH -0.24012 cue -0.043270
+control 11 rows 7 ratio 1.0682 CH -0.84965 cue +0.043735
+control 12 rows 4 ratio 0.9514 CH +0.00924 cue -0.001303
+control 13 rows 7 ratio 1.0548 CH -0.24935 cue +0.024694
+control 14 rows 7 ratio 0.9823 CH -0.63724 cue +0.037213
+control 15 rows 6 ratio 1.0063 CH -0.09235 cue +0.008909
+control 16 rows 7 ratio 1.0277 CH -0.00924 cue -0.003456
+control 17 rows 7 ratio 1.0301 CH -0.36018 cue -0.015301
+control 18 rows 6 ratio 1.0244 CH -0.43406 cue +0.028953
+control 19 rows 7 ratio 1.0433 CH -0.45253 cue +0.005978
+CH 1/20 absolute controls >= sheet; p_ctrl=0.0952
+cue 0/20 absolute controls >= sheet; p_ctrl=0.0476
+Phase 1 anchor reproduced, including control ranks.
+ordered pairs 141,000 same 7,500 different 133,500
+tag cosine poem events D63 L78 D50 L193 +0.0547 +0.0557 -0.0009
+tag cosine all pairs D63 L90 D50 L204 +0.0098 -0.0030 +0.0128
+sound cosine poem events D63 L79 D50 L194 +0.8079 -0.0574 +0.8653
+sound cosine all pairs D63 L91 D50 L205 +0.8587 -0.0506 +0.9093
+input.word cosine poem events D63 L80 D50 L195 -0.0451 -0.0036 -0.0415
+input.word cosine all pairs D63 L92 D50 L206 -0.0083 +0.0049 -0.0133
+stock cosine poem events D63 L81 D50 L196 +0.0775 +0.0408 +0.0367
+stock cosine all pairs D63 L93 D50 L207 +0.0615 -0.0028 +0.0643
+stripped cosine poem events D63 L82 D50 L197 +0.0027 +0.0482 -0.0455
+stripped cosine all pairs D63 L94 D50 L208 +0.0031 +0.0004 +0.0027
+stock direct poem events D63 L83 D50 L198 +0.3413 +0.2046 +0.1367
+stock direct all pairs D63 L95 D50 L209 +0.1407 -0.0044 +0.1451
+stripped direct poem events D63 L84 D50 L199 +0.0777 +0.2317 -0.1541
+stripped direct all pairs D63 L96 D50 L210 +0.0132 +0.0027 +0.0105
+input.word direct poem events D63 L85 D50 L200 -0.1536 +0.0742 -0.2277
+input.word direct all pairs D63 L97 D50 L211 -0.0223 +0.0152 -0.0374
+tag direct poem events D63 L86 D50 L201 +0.1915 +0.2395 -0.0480
+tag direct all pairs D63 L98 D50 L212 +0.0373 -0.0073 +0.0447
+sound direct poem events D63 L87 D50 L202 +1.4945 -0.1367 +1.6312
+sound direct all pairs D63 L99 D50 L213 +1.5695 -0.0902 +1.6596
+D63 threshold shared tags 0.601 0.593
+D63 L102 0.601 0.593
+D63 threshold none 5883 -0.2160 -0.3410 -0.1249
+D63 L103 5883 -0.2160 -0.3410 -0.1249
+D63 threshold at least one 4500 -0.2364 -0.3737 -0.1373
+D63 L104 4500 -0.2364 -0.3737 -0.1373
+overlap (same query qualifies with both partitions) 2604
+sheet.tsv shared tags 0.601 0.593
+sheet.tsv none 5883 -0.2160 -0.3410 -0.1249
+sheet.tsv at least one 4500 -0.2364 -0.3737 -0.1373
+overlap (same query qualifies with both partitions) 2604
+Phase 2 reproduced, including all rounded cells of D50 E2(a),(b) and both overlap strata.
+D50 target side, verifier check only stock 91 1181 7.71%
+D50 target side, verifier check only stripped 92 1230 7.48%
+Verifier-only dependence and negative controls. Not original D63 gates.
+CH hit pp paired poem bootstrap 95% interval 1999 draws [-2.216095, -1.540738]
+D3 strip paired poem bootstrap 95% interval 1999 draws [-0.168158, -0.143232]
+D3 strip class 97 paired poem bootstrap 95% interval 1999 draws [-0.019759, +0.002227]
+D3 strip ex97 paired poem bootstrap 95% interval 1999 draws [-0.269262, -0.231515]
+input.word cosine paired poem bootstrap 95% interval 1999 draws [-0.045978, -0.037115]
+input.word direct paired poem bootstrap 95% interval 1999 draws [-0.256858, -0.197852]
+sound direct paired poem bootstrap 95% interval 1999 draws [+1.601915, +1.659871]
+input.word cosine pure-pair observed -0.013281 vs permuted classes central 95% [-0.003647, +0.003642] absolute exceedances 0/999
+input.word direct pure-pair observed -0.037431 vs permuted classes central 95% [-0.015963, +0.016616] absolute exceedances 0/999
+sound direct pure-pair observed +1.659635 vs permuted classes central 95% [-0.017928, +0.021654] absolute exceedances 0/999
+No exchangeability of tag drops or model histories assumed. Permutations check measurement sensitivity, not training intent.
+weights POST 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 stock memory identical
+INDEPENDENT RECOMPUTATION COMPLETE
+
+=== probe.log ===
+D63 G4 direct check (archived class only) pre 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D63 probe matches 8/8 | forward error 5.33e-15, copy error 9.99e-16, strip different 3/3
+post 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 archived prereg 7b8dd87bff3d3183b54f80c53893f80025bfd07f3965d2f177211b4da20f095c
+ARCHIVED GATE CHECK PASS
+
+=== Journal ===
+# D63-brief-v audit journal
+
+2026-12-25 EST: read required context before PREREG; the headline numbers were already in the queue and STATE. The writer was assigned an editorial backfill, not new model measurements. Verification uses canonical generation and an independent folded-bilinear reader (generate.py and rerun.py), with an explicitly separate replay of the archived non-writing class for its stock-match gate (probe.py). No measurement uses that class. The only warning from the model environment at generation was Torch reporting that NumPy is absent; the code uses Torch and the standard library and the canonical corpus hash matched. No installation attempted.
+
+2026-12-25 EST: my first audit.cjs pass parsed the start of a six-place parenthetical redraw as a second four-place table cell. Restricted the signed four-place cell regex to complete decimals; all source/table checks then passed. No change of measurements, test or decision rule. No source files edited.
+
+2026-12-25 EST: the first independent rerun reached both replicated phases and D50 target counts, then errored entering the verifier-only bootstrap because PyTorch disallows subtraction of a boolean tensor (rerun.py, CH hit differences). Cast both binary arrays to double instead of only the first. No result, selection or threshold changed. First log retained separately; rerunning in full.
+
+2026-12-25 EST: second rerun matched those results and reached the final integrity check after the diagnostics. My D50 target-side comparison had reused the name `start` (initial weight file hash) for the preceding token position, invalidating the comparison to the post-run hash. The external sha256sum still matched. Renamed that index to `previous` and made the post-run hash and tensor checks separate assertions, including the pinned digest. Retained the second log and reran in full; no measurement changed.
+
+=== Filing guard ===
+brief.md: 74 numeric occurrences outside metadata, links and card identifiers. All in writer receipts and D63 output: +1.6312 -0.2277 1 400 50001..50400 80 0.85 20..79 96-127 10,828 81.188% 79.313% -1.875 +0.443 17,370 81.21% 80.21% -1.00 7,822 -0.1842 -0.3394 -0.1552 97 3098 -0.3469 -0.3559 -0.0090 4724 -0.0775 -0.3286 -0.2511 4418 -0.0133 -0.2616 -0.2483 -0.25 96-114 -0.1816 115-127 +0.0276 0/20 1/20 0.0476 2 141,000 +1.4945 -0.1367 +1.6596 -0.0451 -0.0036 -0.0415 -0.1536 +0.0742 -0.0374 0.601 0.593 -0.1249 -0.1373 ±0.001 ±0.0001 8/8 +0.1367
+corrected_index_line.txt: 7 numeric occurrences outside metadata, links and card identifiers. All in writer receipts and D63 output: +1.6312 -0.2277 -0.1552 -0.2511 97 81.188% 79.313%
+verdict notes: 1 numeric occurrences outside metadata, links and card identifiers. All in writer receipts and D63 output: +0.1367
+Table data unchanged and linked to original sources. Pre-diagnostic portion reproduced exactly after bootstrap cast repair.
+PREREG.md sha256 90fd3db9cdf18d6cd3805161665b183fe29cfb89a39f96f0a632a9953b50ae50
+generate.py sha256 c9900a30673d8a7e6f8a60d9ae46f597eac1f1d688e13ac1da338237ac04739b
+rerun.py sha256 bc7aaa516b274462005acef828e4a87c33cb045d62a7d291d1ca6cc3ddce3faa
+probe.py sha256 a25ceb2d6cd9ba157d92e1bbc0f1b433bd20dca8c5f17b30f4a15c0a8eaf5dc2
+audit.cjs sha256 4094bc8f0576f5f6adfe86c3e74e505a7e1016d6ff4aecd52db08caa14649026
+finish.cjs sha256 6059761247057973e61dc0b6271201fa8ba82616d52e5223d3d591b3f88e5e36
+brief.md sha256 2159df68fb6c523efdeeb8c503b3d25aa278974f0bfdf59b54e73c9becf978ff
+corrected_index_line.txt sha256 4a31e5064fbaf272848e04eaf8b752d930e7e1fd45209c2f3efc011e5aecc2fe
+VERDICT.json sha256 be20b5aa7981abcc1de435fb16742f2bf6a3494b5b44518598d8547c21b6c026
+Final weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D63-brief-v verification completed. Filing verdict FIX; research verdict REPLICATED.

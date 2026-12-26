@@ -1,0 +1,129 @@
+D87 EIM-1 / 2026-12-25 2026-12-25T20:03:09.927188-05:00
+GATES START sha256
+PREREG.md e0538fa5b60789445e7817c1da83540cb503d2c546abd09ae8fbfad7c268770f
+freeze_b.txt ffc62eeb3f33195231527aaea1795f2178368c8f6ed20e06860a0e4522b287cb
+blind.py 44c885543f624775e738f13ee6d177efc2e2d34b36246e0a62df373789786500
+numpy_port.py b71d5d1ff8d89131c43a964bf45b421be2412cd9ceda9a2c595a75be5e38c709
+tables.py 1518f3e185674c635a4bddfeeddace605bd368dbbd98f54d3f4debd7c93a6634
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+GATES START PASS
+Python 3.12.14 numpy 2.5.5 torch 2.16.0+cpu nice 15 threads 1
+ENV {'MKL_NUM_THREADS': '1', 'OMP_NUM_THREADS': '1', 'OPENBLAS_NUM_THREADS': '1'}
+Independent loader verified 31 of 31 tensors, 638976 values exact, read-only; config/vocab exact
+future values position 0 [-100000.]
+future values position 1 [-100000.]
+future values position 2 [-100000.]
+Input & output dictionary max errors float64 0.0 0.0
+
+A executed: D87 A before stock import or source read 2026-12-25T19:33:11.161200-05:00
+B executed: D87 B before stock source inspection 2026-12-25T19:45:22.786595-05:00
+A blind; B inferred from 7 short input calls via public cache BEFORE source read; input-rank traceback T=ids.shape[1] seen after A.
+dpy: NumPy absent from site-packages; read-only local NumPy import via np_env.py, no installation. Daughter.load has no threads parameter; set torch.set_num_threads(1) around load.
+B locks checked. Inspection afterward: daughter.py lines 13-14 RMS epsilon 1e-6; 38-44 key first 64 of 128 delayed, 0 at start; 46-70 returns logP, includes id 1; 81 generate masks 1.
+A assumed 1e-5 and all current keys; returns probabilities. Position indices 0/1 by head, 2 pointer, repeated ids add. B uses two dot products; relies on stock -100000 upper triangles vs explicit -inf.
+A grid excerpt: norm eps scale | A00 A01 A10 A11 ReLU0 ReLU1 copy logP TV
+RMS 1e-05 0.08839 0.62281 0.58629 0.67828 0.56869 0.5913 0.56384 0.33205 4.3647 0.5165
+RMS 1e-06 0.08839 0.62304 0.58652 0.67828 0.5687 0.5913 0.5639 0.33203 4.365 0.51672
+Intermediate (stock attention and previous ReLU supplied): MLP peak errors when feeding stock attention, stock ReLU going into second mat [(np.float64(8.881784197001252e-16), False, 1e-06, array([6.66133815e-16, 8.88178420e-16])), (np.float64(0.00011752427613409555), False, 1e-07, array([1.17524276e-04, 3.57562415e-05])), (np.float64(0.0001292796600703694), False, 1e-08, array([1.29279660e-04, 3.93324352e-05])), (np.float64(0.000130585847029685), False, 0.0, array([1.30585847e-04, 3.97297965e-05])), (np.float64(0.001172294279617514), False, 1e-05, array([0.00117229, 0.00035699])), (np.float64(0.01260801159489977), False, 0.0001, array([0.01260801, 0.00387122]))]
+Linear inversion of unscattered log scores, diagnostic only:
+output.meaning transpose? False worst residual 3.552713678800501e-14
+output.meaning transpose? True worst residual 2.2834237924244265
+B diagnostic <class 'numpy.float64'> max |logp| error, max TV, max cache error [5.77315973e-15 7.05508141e-16 6.66133815e-16]
+B diagnostic <class 'numpy.float32'> max |logp| error, max TV, max cache error [2.58957630e-06 3.37359152e-07 3.46650873e-07]
+diagnostic '~' stock top '＊' P 0.1306319700
+diagnostic '愛' stock top '你' P 0.3562382958
+diagnostic '~我是' stock top '你' P 0.3207614953
+diagnostic '~我愛你。我愛' stock top '你' P 0.8392699626
+diagnostic '~冬月兒\n你我~春天。' stock top '~' P 0.0826738140
+diagnostic '~唱時絲詩＊誰愛誰' stock top '愛' P 0.3232964607
+diagnostic '妳愛妳愛妳' stock top '。' P 0.3092190915
+Lag regression diagnostic only, 16 columns in order QK,QKprev,QprevK,QprevKprev x contiguous quarters. Rank, coeffs * sqrt(128), max error of fixed lag rule vs all-current.
+layers.0.heads.0 rows 162 rank 16 coef [0.0, 0.0, 1.0, 1.0, 1.0, 1.0, -0.0, 0.0, -0.0, -0.0, 0.0, -0.0, 0.0, 0.0, 0.0, -0.0] dev 1.11022e-15 lag=1.9428903e-15 current=5.0853174
+layers.0.heads.1 rows 162 rank 16 coef [-0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.0, -0.0, -0.0, -0.0, 0.0, -0.0, -0.0, 0.0, -0.0, -0.0] dev 1.14199e-15 lag=6.6613381e-16 current=3.8075979
+layers.1.heads.0 rows 162 rank 16 coef [0.0, -0.0, 1.0, 1.0, 1.0, 1.0, -0.0, 0.0, 0.0, 0.0, 0.0, -0.0, -0.0, -0.0, 0.0, -0.0] dev 1.9984e-15 lag=2.6645353e-15 current=6.6855816
+layers.1.heads.1 rows 162 rank 16 coef [-0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.0, -0.0, -0.0, 0.0, 0.0, 0.0, -0.0, 0.0, -0.0, 0.0] dev 1.77636e-15 lag=2.6645353e-15 current=6.9443491
+pointer rows 162 rank 16 coef [-0.0, -0.0, 1.0, 1.0, 1.0, 1.0, -0.0, -0.0, 0.0, 0.0, 0.0, 0.0, -0.0, -0.0, 0.0, 0.0] dev 2.61887e-15 lag=2.6645353e-15 current=9.4567608
+diagnostic lag odds worst 2.6645353e-15; all-current worst 9.4567608
+Starting held-out battery
+
+EVAL D87: primary A32 and B32 vs default stock Torch float64; B64 diagnostic. A probability -> log in double. Compute probabilities exp(native log cast to double). Rows 0-based.
+Bars 1e-5 mass & abs P, 2e-5 TV and flip margin; CPU. Config {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+Uniform seed 870087 all lengths 1..128; 24 poems seeds 870000..870023 temp 0.85 prompt ~ plus 80 draws; 128-long repeats, alphabet and constants. Same texts for every port.
+Case overlap: ALL includes required singletons and any prefixes also in diagnostic set. Novel excludes every prefix of each of the 7 diagnostic texts. Repeats within evaluation retained.
+Controls: shift=roll input ids by +1 at scatter only; off=word-only softmax; swap exchanges position.0 and position.1 for both layers.
+input manifest sha256 e0cf9940646d1c91ff25076d25fb4d5ee7ba06db415e69ffa5e436b0227578df
+A32/ALL FAIL cases=548 rows=12120 probs=4654080 meanTV=0.15775048 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=2632 clear=2630 maxFlipMargin=0.93596251 unequalLog=4654080 worstTV=poem/870007:row68:id11 firstFlip=single/3:row0:9->3:gap=0.027916727
+A32/novel FAIL cases=545 rows=12085 probs=4640640 meanTV=0.15805381 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=2632 clear=2630 maxFlipMargin=0.93596251 unequalLog=4640640 worstTV=poem/870007:row66:id11 firstFlip=single/3:row0:9->3:gap=0.027916727
+A32/single FAIL cases=384 rows=384 probs=147456 meanTV=0.11341306 maxTV=0.53493009 maxPerr=0.53493009 maxLogErr=4.5421972 massErr=1.8470519e-07 nonfinite=0 neg=0 flips=100 clear=100 maxFlipMargin=0.42185087 unequalLog=147456 worstTV=single/12:row0:id12 firstFlip=single/3:row0:9->3:gap=0.027916727
+B32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.6678518e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4654080 worstTV=uniform/113:row93:id124 firstFlip=-
+B32/novel PASS cases=545 rows=12085 probs=4640640 meanTV=1.6692518e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4640640 worstTV=uniform/113:row93:id124 firstFlip=-
+B32/single PASS cases=384 rows=384 probs=147456 meanTV=1.1366243e-07 maxTV=2.6697033e-07 maxPerr=2.5745825e-07 maxLogErr=2.1366838e-06 massErr=2.1331104e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=147456 worstTV=single/138:row0:id20 firstFlip=-
+B64/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=2.7258979e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.5495166e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2085180 worstTV=poem/870000:row64:id34 firstFlip=-
+B64/novel PASS cases=545 rows=12085 probs=4640640 meanTV=2.7275607e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.5495166e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2078624 worstTV=poem/870000:row63:id34 firstFlip=-
+B64/single PASS cases=384 rows=384 probs=147456 meanTV=2.3621226e-16 maxTV=9.1271209e-16 maxPerr=7.7715612e-16 maxLogErr=5.3290705e-15 massErr=4.4408921e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=59953 worstTV=single/373:row0:id2 firstFlip=-
+Torch32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.8319384e-07 maxTV=8.6919688e-07 maxPerr=8.6438628e-07 maxLogErr=5.6918869e-06 massErr=4.4696357e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4654080 worstTV=uniform/19:row8:id11 firstFlip=-
+Torch32/novel PASS cases=545 rows=12085 probs=4640640 meanTV=1.8333598e-07 maxTV=8.6919688e-07 maxPerr=8.6438628e-07 maxLogErr=5.6918869e-06 massErr=4.4696357e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=4640640 worstTV=uniform/19:row8:id11 firstFlip=-
+stock/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=0 maxTV=0 maxPerr=0 maxLogErr=0 massErr=1.110223e-15 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=0 worstTV= firstFlip=-
+B32-vs-Torch32/ALL PASS cases=548 rows=12120 probs=4654080 meanTV=1.4833349e-07 maxTV=7.2330277e-07 maxPerr=8.597595e-07 maxLogErr=4.7683716e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=2118252 worstTV=uniform/42:row1:id67 firstFlip=-
+A32/alphabet FAIL cases=3 rows=384 probs=147456 meanTV=0.14063088 maxTV=0.50816991 maxPerr=0.49578443 maxLogErr=6.416336 massErr=3.205962e-07 nonfinite=0 neg=0 flips=73 clear=73 maxFlipMargin=0.25391096 unequalLog=147456 worstTV=alphabet/0:row21:id21 firstFlip=alphabet/0:row2:1->0:gap=0.080927269
+B32/alphabet PASS cases=3 rows=384 probs=147456 meanTV=1.849806e-07 maxTV=6.049264e-07 maxPerr=6.06827e-07 maxLogErr=3.3917773e-06 massErr=2.6921025e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=147456 worstTV=alphabet/128:row79:id12 firstFlip=-
+B64/alphabet PASS cases=3 rows=384 probs=147456 meanTV=2.9012216e-16 maxTV=9.6287042e-16 maxPerr=9.9920072e-16 maxLogErr=7.1054274e-15 massErr=4.4408921e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=66772 worstTV=alphabet/0:row107:id6 firstFlip=-
+epsilon_only/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.00023628932 maxTV=0.0019532347 maxPerr=0.0018718409 maxLogErr=0.0079635861 massErr=3.0663071e-07 nonfinite=0 neg=0 flips=4 clear=2 maxFlipMargin=0.0001291604 unequalLog=4506240 worstTV=poem/870019:row47:id15 firstFlip=uniform/46:row27:1->2:gap=0.0001291604
+heads_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.078349843 maxTV=0.76143122 maxPerr=0.72950839 maxLogErr=4.7228067 massErr=3.3319775e-07 nonfinite=0 neg=0 flips=1205 clear=1203 maxFlipMargin=0.78314685 unequalLog=4506240 worstTV=poem/870001:row43:id2 firstFlip=alphabet/0:row3:9->10:gap=0.030169563
+pointer_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.11842512 maxTV=0.81034599 maxPerr=0.80298468 maxLogErr=7.3280245 massErr=3.2954751e-07 nonfinite=0 neg=0 flips=1853 clear=1850 maxFlipMargin=0.93596251 unequalLog=4506240 worstTV=poem/870018:row76:id2 firstFlip=alphabet/0:row7:13->7:gap=0.020035602
+all_unlagged/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.15930226 maxTV=0.81972918 maxPerr=0.81943641 maxLogErr=7.1661959 massErr=3.2597801e-07 nonfinite=0 neg=0 flips=2535 clear=2533 maxFlipMargin=0.93596251 unequalLog=4506240 worstTV=poem/870007:row68:id11 firstFlip=alphabet/0:row2:1->0:gap=0.080927269
+wrong_half/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.21697449 maxTV=0.9011667 maxPerr=0.87799871 maxLogErr=8.1027536 massErr=3.5596832e-07 nonfinite=0 neg=0 flips=3393 clear=3391 maxFlipMargin=0.89466895 unequalLog=4506240 worstTV=poem/870007:row68:id12 firstFlip=alphabet/0:row3:9->10:gap=0.030169563
+shift/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.10500399 maxTV=0.91273947 maxPerr=0.88757994 maxLogErr=9.1792367 massErr=3.4553714e-07 nonfinite=0 neg=0 flips=1167 clear=1167 maxFlipMargin=0.93596251 unequalLog=4506240 worstTV=poem/870007:row67:id11 firstFlip=alphabet/0:row20:2->10:gap=0.001526165
+off/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.1545612 maxTV=0.90276702 maxPerr=0.90276703 maxLogErr=10.100039 massErr=3.7222767e-07 nonfinite=0 neg=0 flips=1377 clear=1377 maxFlipMargin=0.89333622 unequalLog=4506240 worstTV=constant/'我':row127:id3 firstFlip=alphabet/0:row20:2->10:gap=0.001526165
+swap/multi FAIL cases=163 rows=11735 probs=4506240 meanTV=0.2410403 maxTV=0.85430553 maxPerr=0.7616725 maxLogErr=5.8711538 massErr=3.3401925e-07 nonfinite=0 neg=0 flips=3566 clear=3563 maxFlipMargin=0.78314685 unequalLog=4506240 worstTV=poem/870020:row69:id2 firstFlip=alphabet/0:row6:4->3:gap=0.0079756185
+A32/uniform FAIL cases=128 rows=8256 probs=3170304 meanTV=0.14629343 maxTV=0.70187695 maxPerr=0.67940717 maxLogErr=6.764732 massErr=3.1272077e-07 nonfinite=0 neg=0 flips=1564 clear=1563 maxFlipMargin=0.76040497 unequalLog=3170304 worstTV=uniform/127:row98:id102 firstFlip=uniform/4:row0:2->335:gap=0.057273244
+B32/uniform PASS cases=128 rows=8256 probs=3170304 meanTV=1.7851233e-07 maxTV=7.9802894e-07 maxPerr=7.8831785e-07 maxLogErr=5.2674798e-06 massErr=2.9174493e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=3170304 worstTV=uniform/113:row93:id124 firstFlip=-
+B64/uniform PASS cases=128 rows=8256 probs=3170304 meanTV=2.7745889e-16 maxTV=1.2077292e-15 maxPerr=1.2767565e-15 maxLogErr=7.5495166e-15 massErr=7.7715612e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=1401879 worstTV=uniform/110:row37:id0 firstFlip=-
+A32/constant FAIL cases=5 rows=640 probs=245760 meanTV=0.0040460297 maxTV=0.21292192 maxPerr=0.21292194 maxLogErr=3.7989636 massErr=3.8733171e-07 nonfinite=0 neg=0 flips=3 clear=3 maxFlipMargin=0.033349316 unequalLog=245760 worstTV=constant/'我':row0:id3 firstFlip=constant/'~':row2:1->0:gap=0.010967008
+B32/constant PASS cases=5 rows=640 probs=245760 meanTV=1.0896609e-07 maxTV=2.7340047e-07 maxPerr=4.1450054e-07 maxLogErr=2.9635669e-06 massErr=3.2664588e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=245760 worstTV=constant/'貓':row57:id2 firstFlip=-
+B64/constant PASS cases=5 rows=640 probs=245760 meanTV=2.4734857e-16 maxTV=7.7196211e-16 maxPerr=8.8817842e-16 maxLogErr=5.3290705e-15 massErr=8.8817842e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=123227 worstTV=constant/'。':row43:id2 firstFlip=-
+A32/motif FAIL cases=4 rows=512 probs=196608 meanTV=0.24267849 maxTV=0.70015816 maxPerr=0.69621321 maxLogErr=5.5685666 massErr=2.8506031e-07 nonfinite=0 neg=0 flips=203 clear=203 maxFlipMargin=0.89466895 unequalLog=196608 worstTV=motif/'愛你我愛她':row127:id5 firstFlip=motif/'我愛你。':row0:9->3:gap=0.027916727
+B32/motif PASS cases=4 rows=512 probs=196608 meanTV=1.2081633e-07 maxTV=4.3576793e-07 maxPerr=4.3341446e-07 maxLogErr=3.6446743e-06 massErr=2.59489e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=196608 worstTV=motif/'我愛你。':row7:id0 firstFlip=-
+B64/motif PASS cases=4 rows=512 probs=196608 meanTV=2.224037e-16 maxTV=7.9001821e-16 maxPerr=8.3266727e-16 maxLogErr=5.3290705e-15 massErr=5.5511151e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=91193 worstTV=motif/'愛你我愛她':row28:id69 firstFlip=-
+A32/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.2467817 maxTV=0.81964342 maxPerr=0.81935555 maxLogErr=7.1656746 massErr=3.1893433e-07 nonfinite=0 neg=0 flips=689 clear=688 maxFlipMargin=0.93596251 unequalLog=746496 worstTV=poem/870007:row68:id11 firstFlip=poem/870000:row1:1->30:gap=0.0032614073
+B32/poem PASS cases=24 rows=1944 probs=746496 meanTV=1.5502234e-07 maxTV=6.9326519e-07 maxPerr=6.4225963e-07 maxLogErr=4.2128785e-06 massErr=3.4534344e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=746496 worstTV=poem/870004:row18:id36 firstFlip=-
+B64/poem PASS cases=24 rows=1944 probs=746496 meanTV=2.7716121e-16 maxTV=2.2712315e-15 maxPerr=2.3314684e-15 maxLogErr=7.1054274e-15 massErr=7.7715612e-16 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=342156 worstTV=poem/870000:row64:id34 firstFlip=-
+epsilon_only/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.00020991776 maxTV=0.0019532347 maxPerr=0.0018718409 maxLogErr=0.0079635861 massErr=3.0663071e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=746496 worstTV=poem/870019:row47:id15 firstFlip=-
+heads_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.14051601 maxTV=0.76143122 maxPerr=0.72950839 maxLogErr=4.7228067 massErr=2.8913445e-07 nonfinite=0 neg=0 flips=360 clear=359 maxFlipMargin=0.78314685 unequalLog=746496 worstTV=poem/870001:row43:id2 firstFlip=poem/870000:row1:1->30:gap=0.0032614073
+pointer_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.17647081 maxTV=0.81034599 maxPerr=0.80298468 maxLogErr=7.3280245 massErr=3.1315913e-07 nonfinite=0 neg=0 flips=529 clear=529 maxFlipMargin=0.93596251 unequalLog=746496 worstTV=poem/870018:row76:id2 firstFlip=poem/870000:row1:1->59:gap=0.0032614073
+all_unlagged/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.24685467 maxTV=0.81972918 maxPerr=0.81943641 maxLogErr=7.1661959 massErr=3.1736623e-07 nonfinite=0 neg=0 flips=689 clear=688 maxFlipMargin=0.93596251 unequalLog=746496 worstTV=poem/870007:row68:id11 firstFlip=poem/870000:row1:1->30:gap=0.0032614073
+wrong_half/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.35696754 maxTV=0.9011667 maxPerr=0.87741576 maxLogErr=7.2595787 massErr=2.9586743e-07 nonfinite=0 neg=0 flips=1102 clear=1101 maxFlipMargin=0.88164017 unequalLog=746496 worstTV=poem/870007:row68:id12 firstFlip=poem/870000:row1:1->30:gap=0.0032614073
+shift/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.22116362 maxTV=0.91273947 maxPerr=0.88374811 maxLogErr=7.7476603 massErr=3.4553714e-07 nonfinite=0 neg=0 flips=740 clear=740 maxFlipMargin=0.93596251 unequalLog=746496 worstTV=poem/870007:row67:id11 firstFlip=poem/870000:row4:120->30:gap=0.044499396
+off/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.16329584 maxTV=0.85668937 maxPerr=0.8381029 maxLogErr=8.4092477 massErr=3.1751656e-07 nonfinite=0 neg=0 flips=410 clear=410 maxFlipMargin=0.84089285 unequalLog=746496 worstTV=poem/870015:row65:id51 firstFlip=poem/870000:row5:17->7:gap=0.11024419
+swap/poem FAIL cases=24 rows=1944 probs=746496 meanTV=0.25510745 maxTV=0.85430553 maxPerr=0.73921068 maxLogErr=5.8711538 massErr=3.0284523e-07 nonfinite=0 neg=0 flips=636 clear=635 maxFlipMargin=0.78314685 unequalLog=746496 worstTV=poem/870020:row69:id2 firstFlip=poem/870000:row1:1->2:gap=0.0032614073
+Cache absolute maxima vs stock
+B32 maxCacheErr 1.1567692e-06 copy=5.7146596e-07 layers.0.heads.0=2.8540427e-07 layers.0.heads.1=1.4626279e-07 layers.0.mlp=1.1567692e-06 layers.1.heads.0=3.7661941e-07 layers.1.heads.1=4.8343501e-07 layers.1.mlp=6.5617025e-07
+B64 maxCacheErr 3.2196468e-15 copy=3.2196468e-15 layers.0.heads.0=8.3266727e-16 layers.0.heads.1=4.9960036e-16 layers.0.mlp=1.5543122e-15 layers.1.heads.0=1.7208457e-15 layers.1.heads.1=1.2212453e-15 layers.1.mlp=1.3322676e-15
+prefix cut positions 1,2,7,63,64,65,127. Checks, max TV, exact nonzero future attention/copy entries in full cases (B and stock):
+stock 91 1.6488733e-15 0
+B32 91 5.222148e-07 0
+B64 91 4.8026869e-16 0
+A32 91 3.5074447e-07 not counted
+power guards shift=0.91273947 off=0.90276702 swap=0.85430553
+NEGATIVE CONTROLS PASS PREFIX PASS
+＊ id 1 in raw stock on poems, n 1944 mean 0.019686182 peak 0.26761865 generation suppresses; sampled ＊ count 0
+Extra: batched on the first 8 poems
+B32/batch PASS cases=1 rows=648 probs=248832 meanTV=1.5464066e-07 maxTV=6.9326519e-07 maxPerr=6.4225963e-07 maxLogErr=4.0392033e-06 massErr=2.6748671e-07 nonfinite=0 neg=0 flips=0 clear=0 maxFlipMargin=0 unequalLog=248832 worstTV=batch:row342:id36 firstFlip=-
+anchors.json 6 cases 71ff5e352ad5a3cbe87a07b71af5e2ecbf70d7a832ea7f91a7a61df4c4075114
+VERDICT A32 FAIL B32 PASS B64 PASS
+Prediction A (blind mismatch) SUPPORTED B (reconciled parity) SUPPORTED
+poem.txt stock seed=20261225 prompt=~ temp=0.85 n=80 sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+analyze.py sha256 38e18b28954438974436fddd6ab3cd2630e4f2d7054cff7d2f5f2482b69189e9 guard checks True
+GATES END sha256
+PREREG.md e0538fa5b60789445e7817c1da83540cb503d2c546abd09ae8fbfad7c268770f
+freeze_b.txt ffc62eeb3f33195231527aaea1795f2178368c8f6ed20e06860a0e4522b287cb
+blind.py 44c885543f624775e738f13ee6d177efc2e2d34b36246e0a62df373789786500
+numpy_port.py b71d5d1ff8d89131c43a964bf45b421be2412cd9ceda9a2c595a75be5e38c709
+tables.py 1518f3e185674c635a4bddfeeddace605bd368dbbd98f54d3f4debd7c93a6634
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+GATES END PASS
+END 2026-12-25T20:05:53.028938-05:00

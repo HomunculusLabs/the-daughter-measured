@@ -1,0 +1,19 @@
+D74 | 20261225-burn-D74 | 2026-12-25 | L1H0 | D06 D34 D44 | EIM-1
+start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 648dc6b8ffe01552c0064b1d6815b2a815c815725c89ebc94e841461255b9ec7
+CPU threads 1 nice 15 dtype torch.float64 width 128 vocab 384 temperature 0.85 steps 80
+GATE stock.forward intact: max_error=1.776e-15 limit=1.0e-08
+GATE attention cache: max_error=0.000e+00 limit=1.0e-08
+GATE copy cache: max_error=0.000e+00 limit=1.0e-08
+GATE forced 愛 branch vs independent prefix forward cut=0: max_error=4.441e-15 limit=1.0e-08
+GATE stock.generate matches exact at cut 0 4/4 seeds [7400001, 7401025, 7402048, 1]
+GATE stock.forward zero: max_error=1.776e-15 limit=1.0e-08
+GATE forced 愛 branch vs independent prefix forward cut=1: max_error=3.553e-15 limit=1.0e-08
+GATE stock.generate matches exact at cut 1 4/4 seeds [7400001, 7401025, 7402048, 1]
+D06 seeds 1..20 distinct, raw bits, KL bits, t>=20 lag1 0.693 4.295 0.081 40.8%
+GATE anchors PASS
+corpus calibration 256 7403001..7403256 a875a4811c0f4025f76157a9a80e412dbd33d9dd6cc0692358ca07769b8fd9d3
+corpus stock 2048 7400001..7402048 431f2e199d0bc69ba33acced1b8ae967ca07ebe8a7e29d7fccdc02e763d68392
+corpus cut 2048 7400001..7402048 b10d74d8011c3564a127df8b09aa9f70b2d36da6009a006ab4f38aca7f734707
+ritual stock seed 20261225 (⏎ is line break) ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。␣我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+preflight sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 core.py aefdd6add81fe39ec56309042cb3a07e513ae0e1db4d2911601d8a5c55de8068 prepare.py 93c3f66d043f2ec895b28b777335947521e61ded2a146e6c36eeac2880a7ab76
+PREPARED

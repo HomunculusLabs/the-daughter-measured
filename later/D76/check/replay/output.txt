@@ -1,0 +1,171 @@
+D76 — the copy gate, Daughter EIM-1, 2026-12-25, stock. Prior context D01 D09 D25 D30. Runner Astra.
+PREREG sha256 start 278b26ed76fd4906032a0fc0afbc41844ab319d62086d9e9b74d8026974ac22f
+analyze.py sha256 d53427ff7cd869f61463940a0a449e7ff53471e37960838fd731b9f19d5c679e
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+model.safetensors sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch=2.16.0+cpu device=cpu dtype=torch.float64 threads=1
+source: daughter.py lines 23-25, 38-44, 46-70, 73-88. prompt ~; 80 decisions t=0..79. sliding: 128 full -> last 64 + new.
+config {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8} tensors 31 scalars 638976
+all weight keys: bias, descriptors, input.meaning, input.word, layers.0.first, layers.0.heads.0.k, layers.0.heads.0.o, layers.0.heads.0.q, layers.0.heads.0.v, layers.0.heads.1.k, layers.0.heads.1.o, layers.0.heads.1.q, layers.0.heads.1.v, layers.0.second, layers.1.first, layers.1.heads.0.k, layers.1.heads.0.o, layers.1.heads.0.q, layers.1.heads.0.v, layers.1.heads.1.k, layers.1.heads.1.o, layers.1.heads.1.q, layers.1.heads.1.v, layers.1.second, output.meaning, output.word, pointer.k, pointer.q, position.0, position.1, position.2
+pointer.q shape=(128, 128) min=-0.144917 max=0.155441 norm=4.782006
+pointer.k shape=(128, 128) min=-0.157453 max=0.156423 norm=5.214414
+position.2 shape=(128, 128) min=-100000.000000 max=0.700000 norm=9015542.136072
+input.word shape=(128, 384) min=-0.142152 max=0.146091 norm=7.314063
+input.meaning shape=(128, 128) min=-0.131810 max=0.109980 norm=3.689196
+output.word shape=(128, 384) min=-0.133685 max=0.140410 norm=6.728203
+output.meaning shape=(128, 128) min=-0.092061 max=0.085102 norm=2.839428
+descriptors shape=(128, 384) min=-0.124860 max=1.980036 norm=39.537535
+bias shape=(128, 384) min=-5.012612 max=4.061908 norm=412.291091
+bias identical across 128 positions: True
+position.2 last row offsets 0,1,2,3,10,79,127: +0.38808 +0.70000 +0.38808 +0.20562 -0.33616 -1.26625 -1.47988
+final RMS denominator sqrt(mean(x^2)+1e-6). pointer score = (left 64 shifted from j-1, zero at j=0; right 64 from j) dot q / sqrt(128) + position.2[t,j], j<=t.
+V=logsumexp(v), C=logsumexp(p), g=sigmoid(C-V); P(y)=(1-g)*softmax(v)[y]+g*sum_{j:id[j]=y}softmax(p)[j]; then block id 1 and temperature-scale collapsed log P.
+full-window repeated IDs + unknown forced probes, 2 x 128: PASS
+D01/D09: seeds 1..24 temp=0.85 poems=24 rows=1920 identical to generate() first 2/2 elapsed=11.0s
+anchor D01/D09 mean=0.26054221 rounded=0.261 expected=0.261
+ritual poem.txt stock seed 20261225 sha256 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+fit: seeds 76013001..76014024 temp=0.85 poems=1024 rows=81920 identical to generate() first 2/2 elapsed=128.3s
+test: seeds 76023001..76023512 temp=0.85 poems=512 rows=40960 identical to generate() first 2/2 elapsed=219.8s
+transport: seeds 76033001..76033256 temp=1.00 poems=256 rows=20480 identical to generate() first 2/2 elapsed=254.4s
+max abs discrepancies vs stock / consistency checks (threshold 1e-9):
+Shapley_sum 1.776e-15
+all_chars 2.665e-15
+deletion_renorm 1.119e-14
+draw_distribution 3.109e-15
+embedding 0.000e+00
+natural_prefix_budget 7.772e-16
+slots 3.442e-15
+stock_prefix_chars 4.441e-16
+stock_prefix_slots 2.220e-16
+sum_chars 1.554e-15
+sum_slots 2.554e-15
+unembedding 0.000e+00
+all rows: PASS. Pre-generation mask excluded ＊ in all draws. Analysis rows 143360
+test exact poems present in fit 0
+
+A: clip OLS to [0,1]. Whole-poem paired 95% percentile intervals; resamples=2000. RNGs null=76049001 bootstrap=76049002 interventions=76049003.
+B: clock/signs; H: B plus recurrence; null: H with train targets shuffled; +ID: character fixed effects; maxima: internal diagnostic only.
+coefficients for H (natural logs; count earlier overlapping suffixes; gap inverse 0 when absent):
+intercept                    -0.039412155
+log_length                   +0.037201359
+log1p_age                    +0.030185772
+~                            -0.051220875
+。                            -0.009801098
+newline                      +0.016425039
+，                            +0.093703266
+？                            +0.156874764
+！                            +0.115944410
+space                        -0.071505846
+log1p_n1                     +0.213248839
+log1p_n2                     +0.039970758
+log1p_n3                     +0.009510806
+reciprocal_gap               +0.125000470
+log1p_distinct_followers     -0.167696044
+maxima intercept, maxC, maxV: +0.091350 +0.118620 -0.062472
+
+test prediction: rows=40960 mean_gate=0.25524 sd=0.20812 share_g>0.5=0.13440
+gate min p05 p25 median p75 p95 max: 0.00024 0.01480 0.08967 0.20510 0.37038 0.68265 0.98283
+test mean    R2=-0.0002 [-0.0022, -0.0000] MAE=0.1668 RMSE=0.2081
+test B       R2=0.3109 [0.2954, 0.3248] MAE=0.1308 RMSE=0.1728
+test H       R2=0.5282 [0.5023, 0.5546] MAE=0.1056 RMSE=0.1430
+test null    R2=-0.0027 [-0.0047, -0.0022] MAE=0.1671 RMSE=0.2084
+test B+ID    R2=0.4293 [0.4167, 0.4410] MAE=0.1181 RMSE=0.1572
+test H+ID    R2=0.6215 [0.6021, 0.6416] MAE=0.0939 RMSE=0.1280
+test maxima  R2=0.7742 [0.7696, 0.7783] MAE=0.0756 RMSE=0.0989
+test H minus B delta_R2=0.2173 [0.1915, 0.2483]
+test H+ID minus B+ID delta_R2=0.1922 [0.1777, 0.2077]
+test H calibration: by fitted-share tenths: lower / n / mean_pred / mean_observed
+  0.0   4369 0.05085 0.05351
+  0.1  12354 0.15555 0.14176
+  0.2  10600 0.24466 0.24711
+  0.3   7000 0.34681 0.35260
+  0.4   4289 0.44412 0.44909
+  0.5   1639 0.53891 0.56425
+  0.6    464 0.63648 0.68197
+  0.7     97 0.73679 0.80505
+  0.8     29 0.84752 0.85461
+  0.9    119 0.98857 0.93856
+A=PASS (H R2 >= 0.40, lower delta > 0.10, null < 0.02)
+
+transport prediction: rows=20480 mean_gate=0.20928 sd=0.17552 share_g>0.5=0.07349
+gate min p05 p25 median p75 p95 max: 0.00026 0.01568 0.07692 0.16288 0.29515 0.56948 0.94865
+transport mean    R2=-0.0770  MAE=0.1503 RMSE=0.1822
+transport B       R2=0.1509  MAE=0.1288 RMSE=0.1617
+transport H       R2=0.4626  MAE=0.0975 RMSE=0.1287
+transport null    R2=-0.0789  MAE=0.1504 RMSE=0.1823
+transport B+ID    R2=0.3036  MAE=0.1145 RMSE=0.1465
+transport H+ID    R2=0.5547  MAE=0.0881 RMSE=0.1171
+transport maxima  R2=0.7469  MAE=0.0681 RMSE=0.0883
+transport H minus B delta_R2=0.3117 
+transport H+ID minus B+ID delta_R2=0.2511 
+transport H calibration: by fitted-share tenths: lower / n / mean_pred / mean_observed
+  0.0   2107 0.05050 0.05044
+  0.1   7114 0.15788 0.12872
+  0.2   6486 0.24208 0.22165
+  0.3   3232 0.34547 0.33637
+  0.4   1199 0.43693 0.43040
+  0.5    237 0.53744 0.57538
+  0.6     54 0.64097 0.75130
+  0.7     19 0.75097 0.87082
+  0.8     13 0.85204 0.91815
+  0.9     19 0.97651 0.94095
+
+B: log-odds movements. Units nats. Share = covariance with total / variance of total.
+C = log_count + logmeanexp; exploratory Shapley expansion of logmeanexp = cue + target + position.
+levels n=40960 sd_logit=1.50352 C=+0.9249 -V=+0.0751 log_count=+0.3518 logmeanexp=+0.5731 cue=+0.4731 target=+0.2043 position=-0.1044
+within_time n=40960 sd_logit=1.21818 C=+0.7964 -V=+0.2036 log_count=-0.0000 logmeanexp=+0.7964 cue=+0.5172 target=+0.2602 position=+0.0190
+adjacent n=40448 sd_logit=1.43098 C=+0.7405 -V=+0.2595 log_count=+0.0082 logmeanexp=+0.7323 cue=+0.4501 target=+0.2698 position=+0.0124
+adjacent C=0.7405 [0.7290, 0.7529] -V=0.2595 [0.2471, 0.2710]
+B=PASS (lower C > 0.60)
+diagnostic keep_C_freeze_V_by_t test R2=0.7222 MAE=0.0792
+diagnostic keep_V_freeze_C_by_t test R2=0.0522 MAE=0.1478
+diagnostic freeze_both_by_t test R2=0.1900 MAE=0.1336
+into_~ n=1877 prev_g=0.2930 current_g=0.1344 delta_logit=-0.8854 delta_C=-1.4923 delta_-V=+0.6069 delta_log_count=+0.0454 delta_logmeanexp=-1.5377 delta_cue=-0.5152 delta_target=-0.9345 delta_position=-0.0880
+into_。 n=7094 prev_g=0.2790 current_g=0.3522 delta_logit=+0.4912 delta_C=-0.2923 delta_-V=+0.7835 delta_log_count=+0.0453 delta_logmeanexp=-0.3377 delta_cue=-0.0748 delta_target=-0.2473 delta_position=-0.0155
+out_of_~ n=2362 prev_g=0.1054 current_g=0.1190 delta_logit=+0.1931 delta_C=+1.0816 delta_-V=-0.8885 delta_log_count=+0.1827 delta_logmeanexp=+0.8989 delta_cue=+0.3334 delta_target=+0.5111 delta_position=+0.0545
+Descriptive relative partition widths (logsumexp - max), means: pointer=1.1230 vocab=1.3383
+
+C: matched slot deletion. 16 random controls of each type/row; all t>0 except t=1 for cyclic. Matched rows 25730/40960
+g n=25730 mean=0.3325 [0.3237, 0.3417]
+after_deletion n=25730 mean=0.1552 [0.1513, 0.1594]
+drop n=25730 mean=0.1773 [0.1704, 0.1847]
+uniform n=25730 mean=0.0213 [0.0206, 0.0221]
+cyclic n=25727 mean=0.0181 [0.0173, 0.0192]
+excess_cyclic n=25727 mean=0.1592 [0.1529, 0.1658]
+excess_uniform n=25730 mean=0.1561 [0.1496, 0.1628]
+C=PASS (lower excess_uniform > 0.10)
+Strata: longest suffix capped at 3. top = top pointer slot is matched. mass = unconditional matched-slot mass. error = H MAE.
+all                 n=40960 g=0.2552 H=0.2554 error=0.1056 top=0.5048 mass=0.1358 after=0.1439 drop=0.1114 uniform=0.0134 excess=0.0980 shuffle_cue_g=0.1845 zero_cue_g=0.0498 zero_target_g=0.1232
+matched             n=25730 g=0.3325 H=0.3253 error=0.1201 top=0.8037 mass=0.2162 after=0.1552 drop=0.1773 uniform=0.0213 excess=0.1561 shuffle_cue_g=0.2340 zero_cue_g=0.0566 zero_target_g=0.1622
+non-sign matched    n=15577 g=0.3366 H=0.3213 error=0.1302 top=0.8052 mass=0.2209 after=0.1533 drop=0.1834 uniform=0.0162 excess=0.1672 shuffle_cue_g=0.2279 zero_cue_g=0.0448 zero_target_g=0.1563
+sign matched        n=10153 g=0.3263 H=0.3316 error=0.1047 top=0.8013 mass=0.2090 after=0.1582 drop=0.1681 uniform=0.0290 excess=0.1390 shuffle_cue_g=0.2434 zero_cue_g=0.0747 zero_target_g=0.1712
+~ matched           n= 1877 g=0.1344 H=0.1601 error=0.0508 top=0.9318 mass=0.0698 after=0.0701 drop=0.0643 uniform=0.0114 excess=0.0529 shuffle_cue_g=0.0994 zero_cue_g=0.0418 zero_target_g=0.1204
+。 matched           n= 6582 g=0.3733 H=0.3697 error=0.1230 top=0.8013 mass=0.2606 after=0.1649 drop=0.2084 uniform=0.0366 excess=0.1717 shuffle_cue_g=0.2773 zero_cue_g=0.0856 zero_target_g=0.1665
+longest suffix 0    n=15230 g=0.1246 H=0.1373 error=0.0810 top=0.0000 mass=0.0000 after=0.1246 drop=0.0000 uniform=0.0000 excess=0.0000 shuffle_cue_g=0.1010 zero_cue_g=0.0384 zero_target_g=0.0574
+longest suffix 1    n=13109 g=0.2819 H=0.2788 error=0.1130 top=0.7172 mass=0.1616 after=0.1478 drop=0.1341 uniform=0.0189 excess=0.1153 shuffle_cue_g=0.2009 zero_cue_g=0.0558 zero_target_g=0.1298
+longest suffix 2    n= 6766 g=0.3381 H=0.3337 error=0.1162 top=0.8744 mass=0.2228 after=0.1553 drop=0.1828 uniform=0.0213 excess=0.1615 shuffle_cue_g=0.2329 zero_cue_g=0.0528 zero_target_g=0.1752
+longest suffix 3    n= 5855 g=0.4396 H=0.4200 error=0.1406 top=0.9155 mass=0.3307 after=0.1718 drop=0.2677 uniform=0.0267 excess=0.2411 shuffle_cue_g=0.3094 zero_cue_g=0.0627 zero_target_g=0.2196
+slots 1-20          n=10240 g=0.1113 H=0.1239 error=0.0723 top=0.2756 mass=0.0450 after=0.0706 drop=0.0407 uniform=0.0076 excess=0.0332 shuffle_cue_g=0.0866 zero_cue_g=0.0268 zero_target_g=0.0509
+slots 21-40         n=10240 g=0.2356 H=0.2403 error=0.1081 top=0.5148 mass=0.1236 after=0.1295 drop=0.1061 uniform=0.0134 excess=0.0927 shuffle_cue_g=0.1656 zero_cue_g=0.0445 zero_target_g=0.1097
+slots 41-60         n=10240 g=0.3126 H=0.3056 error=0.1190 top=0.5916 mass=0.1715 after=0.1729 drop=0.1397 uniform=0.0160 excess=0.1237 shuffle_cue_g=0.2235 zero_cue_g=0.0584 zero_target_g=0.1518
+slots 61-80         n=10240 g=0.3614 H=0.3519 error=0.1230 top=0.6373 mass=0.2031 after=0.2024 drop=0.1591 uniform=0.0165 excess=0.1425 shuffle_cue_g=0.2625 zero_cue_g=0.0694 zero_target_g=0.1805
+
+Held-out trace: seed 76023001, first 12 decisions plus first matched cue, first ~ after prompt and max gate on this poem. ⏎ newline, ␣ space. Full test in trace.tsv.
+seed	t	current	next	n1	suffix	C	V	g	H	deleted_g	control_g
+76023001	0	~	我	0	0	0.34524	5.93510	0.00372	0.00000	0.00372	0.00372
+76023001	1	我	名	0	0	1.55293	6.78131	0.00533	0.00730	0.00533	0.00533
+76023001	2	名	知	0	0	2.94317	7.05816	0.01606	0.03462	0.01606	0.01606
+76023001	3	知	。	0	0	2.49532	7.45305	0.00698	0.05401	0.00698	0.00698
+76023001	4	。	也	0	0	3.91595	6.73734	0.05618	0.05924	0.05618	0.05618
+76023001	5	也	是	0	0	4.09941	6.83809	0.06073	0.08133	0.06073	0.06073
+76023001	6	是	你	0	0	3.20430	6.74813	0.02809	0.09172	0.02809	0.02809
+76023001	7	你	。	0	0	3.19013	8.00375	0.00805	0.10072	0.00805	0.00805
+76023001	8	。	~	1	1	4.70278	6.86799	0.10292	0.16168	0.07484	0.09083
+76023001	9	~	我	1	1	3.27279	6.11269	0.05521	0.04049	0.02893	0.05056
+76023001	10	我	的	1	2	4.66539	7.19045	0.07412	0.14389	0.02339	0.06821
+76023001	11	的	我	0	0	3.36086	6.99926	0.02562	0.08619	0.02562	0.02562
+76023001	65	我	也	9	2	7.68548	7.33874	0.58583	0.43481	0.12553	0.55392
+trace.tsv sha256 50e76211c55a826fe0235bbf7d7ff62a372517013a2d71e3789c2557a2520e82
+PREREG sha256 end 278b26ed76fd4906032a0fc0afbc41844ab319d62086d9e9b74d8026974ac22f
+model.safetensors sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GATES PASS | D76 SUPPORTED 3/3 A=True B=True C=True | wall=255.28s

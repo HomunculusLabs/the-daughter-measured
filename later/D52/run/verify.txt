@@ -1,0 +1,184 @@
+PASS  number +0.352
+PASS  number +0.995
+PASS  number +8.07
+PASS  number -0.63
+PASS  number 0
+PASS  number 0.00008
+PASS  number 0.001
+PASS  number 0.01
+PASS  number 0.0250
+PASS  number 0.0363
+PASS  number 0.0380
+PASS  number 0.0383
+PASS  number 0.0406
+PASS  number 0.041
+PASS  number 0.0468
+PASS  number 0.05
+PASS  number 0.052
+PASS  number 0.0652
+PASS  number 0.10
+PASS  number 0.125
+PASS  number 0.138
+PASS  number 0.1442
+PASS  number 0.252
+PASS  number 0.2548
+PASS  number 0.481
+PASS  number 0.49
+PASS  number 0.5
+PASS  number 0.522
+PASS  number 0.699
+PASS  number 0.70
+PASS  number 0.704
+PASS  number 0.711
+PASS  number 0.735
+PASS  number 0.85
+PASS  number 0.91
+PASS  number 0.926
+PASS  number 0.95
+PASS  number 0.97
+PASS  number 0.975
+PASS  number 0.985
+PASS  number 1
+PASS  number 1%
+PASS  number 1.03
+PASS  number 1.049e-04
+PASS  number 1.104e-05
+PASS  number 1.12
+PASS  number 1.18
+PASS  number 1.189
+PASS  number 1.26
+PASS  number 1.30
+PASS  number 1.31
+PASS  number 1.34e-05
+PASS  number 1.35
+PASS  number 1.40
+PASS  number 1.400e-04
+PASS  number 1.42
+PASS  number 1.47
+PASS  number 1.5
+PASS  number 1.72
+PASS  number 1.85
+PASS  number 10
+PASS  number 10%
+PASS  number 100
+PASS  number 11.14
+PASS  number 11.7
+PASS  number 116
+PASS  number 119.3
+PASS  number 149
+PASS  number 174.9
+PASS  number 1864
+PASS  number 2
+PASS  number 2.0
+PASS  number 2.19
+PASS  number 2.24
+PASS  number 2.25
+PASS  number 2.337e-02
+PASS  number 2.52
+PASS  number 2.96
+PASS  number 2.969e-02
+PASS  number 20
+PASS  number 200
+PASS  number 207
+PASS  number 24
+PASS  number 29
+PASS  number 294.6
+PASS  number 3
+PASS  number 3.77
+PASS  number 3.9
+PASS  number 30
+PASS  number 310.2
+PASS  number 320,000
+PASS  number 35.7
+PASS  number 362.68
+PASS  number 376
+PASS  number 376.9
+PASS  number 378.9
+PASS  number 379.5
+PASS  number 384
+PASS  number 4
+PASS  number 4,000
+PASS  number 4,836
+PASS  number 4.773
+PASS  number 4.78e-06
+PASS  number 40
+PASS  number 47
+PASS  number 5
+PASS  number 5,562
+PASS  number 5.283
+PASS  number 5.34e-06
+PASS  number 5.41e-06
+PASS  number 5.47
+PASS  number 5.488
+PASS  number 50
+PASS  number 6
+PASS  number 6.16
+PASS  number 6.23
+PASS  number 6.31
+PASS  number 7
+PASS  number 7.158e-06
+PASS  number 8
+PASS  number 8.17e-07
+PASS  number 8.338e-06
+PASS  number 88
+PASS  number 89
+PASS  number 9
+PASS  number 9.474e-06
+      126 distinct number tokens checked
+PASS  seeds 5200001..5204000
+PASS  quote: 4,000 new poems, seeds 5200001..5204000, temp 0.85, 320,000 steps
+PASS  quote: | mean odds before the pointer | 1.104e-05 | 9.474e-06 | 1.400e-04 | 2.969e-02 |
+PASS  quote: | mean odds after the pointer | 8.338e-06 | 7.158e-06 | 1.049e-04 | 2.337e-02 |
+PASS  quote: | mean rank of 384 | 376.9 | 378.9 | 294.6 | 11.7 |
+PASS  quote: The trace expects a cat in 1 of 5,562 poems; the lane has counted 1 in 4,836.
+PASS  quote: the likeliest 1% of steps hold 0.138 of it (bar 0.10, even would be 0.01)
+PASS  quote: it just takes: 0.2548 of the odds on average
+PASS  quote: 貓 has a lift of 3.77, the middle rare character without that tag 1.72.
+PASS  quote: For the other *living beings* (row 88) it is 2.19 against 1.26.
+PASS  quote: Right after 的 its lift is 6.23 [6.16, 6.31] and its mean rank 310.2, against 379.5 elsewhere.
+PASS  quote: it: 0.97 [0.91, 1.03] right after 白髮老霜.
+PASS  quote: last five characters it is 1.40 [1.35, 1.47], for the rare ones 1.12.
+PASS  quote: | as it is | 6.23 | 2.19 | 3.77 |
+PASS  quote: | without *living beings* | 2.96 | 1.31 | 2.25 |
+PASS  quote: | without *house and street* | 2.52 | 1.85 | 2.24 |
+PASS  quote: | without both | 1.18 | 1.12 | 1.42 |
+PASS  quote: taking both out removes 0.735 of the lift on a log scale (bar 0.5)
+PASS  quote: its own pair does better than 0.985 of 200 such cards (bar 0.95)
+PASS  quote: (rank correlation over 20 contexts +0.995, with its old places +0.352)
+PASS  quote: (length 0.052 and 0.041, rare ones 0.252)
+PASS  quote: than after some other word in 0.926 of all pairs
+PASS  quote: For living beings it is 0.522, chance.
+PASS  quote: the preregistered 0.704 [0.699, 0.711], just over the bar of 0.70.
+PASS  quote: Without the two tags it is 0.481.
+PASS  quote: its own card does better than 0.975 of 200 random ones here
+PASS  quote: 5.283 bits, against 4.773 after the average word and 5.488 after ＊
+PASS  quote: the odds of 貓 go from 5.41e-06 to 0.0380.
+PASS  quote: The rare ones gain 0.0406, 30 words she read 50 times or more 0.0383.
+PASS  quote: After `~我的貓。我的` it is her second choice, at 0.125.
+PASS  quote: Temperature 1 gives 3.9 times as many cats, temperature 2 gives 119.3 times
+PASS  quote: a push of 11.14 logits at a middle step and 5.47 at the easiest one
+PASS  quote: at three times, on 0.00008 of steps
+PASS  quote: she would write 0.0652 cats per poem; real words read 100 to 200 times come to 0.1442.
+PASS  quote: 貓 comes 1.189 times per poem, while ＊ falls to odds of 1.34e-05,
+PASS  quote: there would be 1.30 times as many cats, with a neutral count 362.68 times. Without the two tags, 0.49 times.
+PASS  quote: 貓 ranks 35.7 of 376 there on average, elsewhere 174.9.
+PASS  quote: the typical chance was 4.78e-06. For steps picked blindly it would be 8.17e-07 (z +8.07), for steps drawn by their chance 5.34e-06 (z -0.63).
+PASS  quote: 10 of 47 stand right after 的, where the trace has 0.0363 of the steps and 0.252 of the chance.
+PASS  quote: An empty vector in 貓's place gains 0.0468,
+PASS  quote: repeats 24 numbers through the stock model, and all agree
+PASS  file PREREG.md
+PASS  file analyze.py
+PASS  file output.txt
+PASS  file poem.txt
+PASS  frontmatter note_type: project-brief
+PASS  frontmatter project_id: daughter-eim1
+PASS  frontmatter brief_id: D52
+PASS  frontmatter date: 2026-12-25
+PASS  frontmatter 20261225-wave7-D52
+PASS  frontmatter runner-opus
+PASS  section # D52 — Ghost words
+PASS  section **Question (preregistered):**
+PASS  section ## Verified
+PASS  section ## What it means
+PASS  section ## Open questions
+ALL PASS
