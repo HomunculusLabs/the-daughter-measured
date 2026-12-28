@@ -1,0 +1,41 @@
+stock SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+stock m.load threads 1 CPU cpu dtype torch.float64
+elapsed 1.9s primary from page 0
+elapsed 15.8s primary from page 384
+elapsed 22.1s primary from page 768
+elapsed 28.2s primary from page 1152
+elapsed 34.1s primary 390 columns x 1536 seeds independently matched
+elapsed 34.1s patch 102 columns x 384 seeds independently matched
+independent decision survival +1.2146 [+1.1323, +1.2979] SE 0.0371 80% shift 0.1143 SUPPORTED
+independent decision sustained +0.1791 [+0.1588, +0.2008] SE 0.0093 80% shift 0.0285 REFUTED
+independent decision literal minus half +0.6668 [+0.6284, +0.7063] SE 0.0203 80% shift 0.0626 SUPPORTED
+elapsed 41.5s four 144 columns x 512 seeds independently matched
+elapsed 43.5s naturalT 20 columns x 512 seeds independently matched
+elapsed 45.5s naturalN 20 columns x 512 seeds independently matched
+pooled 3072 contribution +1.4007 Y +1.4007 I +0.6431 P -0.7576 uncondY -0.8368 uncondI +0.9928 uncondP +1.8296 Tword +66.6087 Nword +61.6558 offY +1.2127
+at any nonword 783 contribution +1.3027 Y +5.1112 I +2.4411 P -2.6700 uncondY -3.2615 uncondI +4.3237 uncondP +7.5853 Tword +74.0561 Nword +50.0162 offY +4.8132
+at 。 514 contribution +1.0818 Y +6.4653 I +2.8955 P -3.5698 uncondY -5.7350 uncondI +5.6159 uncondP +11.3509 Tword +62.8451 Nword +27.9429 offY +5.8276
+unbroken 2064 contribution +0.1102 Y +0.1640 I +0.0384 P -0.1256 uncondY +0.0196 uncondI -0.1425 uncondP -0.1620 Tword +62.0127 Nword +63.6634 offY -0.0007
+third word Y -0.1444 I -0.0872 P +0.0573 uncondY -0.1474 uncondI -0.1233 uncondP +0.0240 Tword +76.2993 Nword +77.3000 offY -0.2850
+third 。 Y +5.4587 I +2.3137 P -3.1450 uncondY -11.8510 uncondI +4.1891 uncondP +16.0402 Tword +72.2960 Nword +33.7678 offY +4.6919
+third ， Y +5.6424 I +3.1327 P -2.5096 uncondY +3.9144 uncondI +3.4058 uncondP -0.5086 Tword +97.9997 Nword +93.3585 offY +4.7538
+opener enumeration 256 x 376 exact +1.1686 MC +1.2324 exact-MC -0.0638 SE_diff 0.0564 components + own +0.6131 -0.5555 +2.9957
+independent check Shapley sum values 294912 max difference 7.1054274e-15
+independent check decomposition all values 663552 max difference 8.5265128e-14
+independent check four ledger values 73728 max difference 5.0029314e-11
+independent check identical sign twin values 552960 max difference 0
+independent check naturalN ledger values 10240 max difference 5.0029314e-11
+independent check naturalT ledger values 10240 max difference 5.0004445e-11
+independent check nonword label sham values 552960 max difference 0
+independent check patch ledger values 39168 max difference 4.9924509e-11
+independent check primary ledger values 599040 max difference 3.705054e-10
+independent check proposal product values 73728 max difference 1.110223e-16
+independent check replay sampled tokens values 73728 max difference 0
+independent check same-source patches values 103680 max difference 1.6342483e-13
+independent check stock Y etc values 3780 max difference 1.1013412e-13
+independent check stock act values 107520 max difference 1.110223e-15
+independent check stock after mask+T values 161280 max difference 1.2767565e-15
+independent check stock ptr values 20935 max difference 1.8596236e-15
+independent check stock raw values 161280 max difference 1.110223e-15
+stock SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+elapsed 62.2s MODEL CHECK COMPLETE

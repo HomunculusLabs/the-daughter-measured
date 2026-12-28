@@ -1,0 +1,266 @@
+D39-repl-v 20261225-burn-D39-repl-v 2026-12-25T23:08:02.133258-05:00
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 ../20261225-burn-D39-repl/PREREG.md 13c5721848fc1119b4d3dba744eeef1f8c278447beb1208d972a19a8955758e2
+sha256 ../20261225-burn-D39-repl/analyze.py 2399cffa9d44a9ccd8d6bd36034547888d9805455aa6a74da27feb4e44581637
+sha256 ../20261225-burn-D39-repl/output.txt 32a0fd0a97f80d50021ee4d622b653dc9fcc429344f01b95a962aa34b843f59f
+sha256 ../20261224-wave5-D39/output.txt 4628c43c438d353dc3c5309e462df301d657fb9d8f000c8b0a8a59f37ef0f0d3
+sha256 ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+sha256 ../20261225-burn-D39-repl/brief.md 344247c3271848cb19d994f044a3ea86440aee580ab9bf994ea0c15a505c8a80
+sha256 ../20261225-burn-D39-repl/index_line.txt 0b512061a23d9de9580fdde2dc5ae721d3e8e3e6f7064870d3587c3cb38172ae
+sha256 PREREG.md 14bf757134bdffc95e33c2052f9135771e1e8566f7041b849dce5b9db7c30288
+study mtimes (local)
+PREREG.md 2026-12-25T22:03:36.789636-05:00
+format_probe.py 2026-12-25T22:03:50.615694-05:00
+deviations.md 2026-12-25T22:08:28.366793-05:00
+analyze.py 2026-12-25T22:09:09.333479-05:00
+anchor-stock.txt.gz 2026-12-25T22:10:32.655393-05:00
+anchor-poems.tsv 2026-12-25T22:13:52.872236-05:00
+fresh-stock.txt.gz 2026-12-25T22:17:10.077269-05:00
+fresh-poems.tsv 2026-12-25T22:29:18.785852-05:00
+cold-stock.txt.gz 2026-12-25T22:33:04.571335-05:00
+cold-poems.tsv 2026-12-25T22:39:53.760157-05:00
+output.txt 2026-12-25T22:39:55.208144-05:00
+brief.md 2026-12-25T22:40:46.320344-05:00
+index_line.txt 2026-12-25T22:40:45.809161-05:00
+numpy module found: False
+torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64
+identical groups: ['裏裡', '~。⏎？！', '，␣']
+anchor decompressed bytes equal to corpus-intact.txt.gz 2000/2000 729499b6ee309699abe62a635da614642c2024304f0b53925aeae93fce637311
+anchor decompressed bytes equal to corpus-census.txt.gz 2000/2000 7b43e939c76ae0618348955009dbb050ec6d20fdf0b7ed860c063185c3b586d3
+phase anchor seeds 3900001..3902000 N 2000 T 0.85 draws/arm 160000
+stock generate spot checks per arm exact 3900001 3901001 3902000
+anchor all stock seeded draws match 320000 all label matches 160000 max errors vs diagnostic emitted hurts 0.0 avg 0.0
+anchor all per-seed TSV fields checked 41 rows 2000 max abs deviation 0.0 seed
+anchor D 77524.0 48.4525%
+anchor C 54650.0 34.1562%
+anchor S 24820.0 15.5125%
+anchor none 3006.0 1.8787%
+anchor tie 0.0 0.0000%
+anchor argmaxD 82318.0 51.4487%
+anchor hurt_D +1.03747268 +1.037
+anchor hurt_C +0.77604680 +0.776
+anchor hurt_S +0.51925206 +0.519
+anchor free 愛你 aini 3018 (1.509) aini_Coff 6 (0.003)
+phase fresh seeds 73952001..73956096 N 4096 T 0.85 draws/arm 327680
+stock generate spot checks per arm exact 73952001 73954049 73956096
+fresh all stock seeded draws match 655360 all label matches 327680 max errors vs diagnostic emitted hurts 1.509903313490213e-14 avg 1.532107773982716e-14
+fresh all per-seed TSV fields checked 50 rows 4096 max abs deviation 7.105427357601002e-14 hurt_S
+fresh D 158762.0 48.4503%
+fresh C 111725.0 34.0958%
+fresh S 50876.0 15.5261%
+fresh none 6317.0 1.9278%
+fresh tie 0.0 0.0000%
+fresh argmaxD 168665.0 51.4725%
+fresh E85 159033.30613690967 48.5331%
+fresh E50 166674.26666932687 50.8649%
+fresh shiftD 34273.0 10.4593%
+fresh shiftC 230242.0 70.2643%
+fresh shiftS 22469.0 6.8570%
+fresh shiftnone 40696.0 12.4194%
+fresh shifttie 0.0 0.0000%
+fresh hurt_D +1.03854369 +1.039
+fresh hurt_C +0.77752163 +0.778
+fresh hurt_S +0.51680332 +0.517
+fresh shift_hurt -1.04308405 -1.043
+fresh free 愛你 aini 5996 (1.464) aini_Coff 11 (0.003)
+phase cold seeds 73952001..73956096 N 4096 T 0.50 draws/arm 327680
+stock generate spot checks per arm exact 73952001 73954049 73956096
+cold all stock seeded draws match 327680 all label matches 327680 max errors vs diagnostic emitted hurts 9.769962616701378e-15 avg 1.1324274851176597e-14
+cold all per-seed TSV fields checked 49 rows 4096 max abs deviation 8.526512829121202e-14 shift_hurt
+cold D 228790.0 69.8212%
+cold C 54820.0 16.7297%
+cold S 42440.0 12.9517%
+cold none 1630.0 0.4974%
+cold tie 0.0 0.0000%
+cold argmaxD 237997.0 72.6309%
+cold E85 207562.58179538592 63.3431%
+cold E50 229059.53275519868 69.9034%
+cold shiftD 36037.0 10.9976%
+cold shiftC 253888.0 77.4805%
+cold shiftS 17372.0 5.3015%
+cold shiftnone 20383.0 6.2204%
+cold shifttie 0.0 0.0000%
+cold hurt_D +1.04054198 +1.041
+cold hurt_C +0.52365235 +0.524
+cold hurt_S +0.36869546 +0.369
+cold shift_hurt -1.22344288 -1.223
+cold free 愛你 aini 9579 (2.339)
+ritual seed 20261225 exact, in-memory tensors identical to fresh load 31
+post replay 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 verifier prereg 14bf757134bdffc95e33c2052f9135771e1e8566f7041b849dce5b9db7c30288 study prereg 13c5721848fc1119b4d3dba744eeef1f8c278447beb1208d972a19a8955758e2
+REPLAY PASS elapsed seconds 558.53
+
+Independent statistical audit 2026-12-25T23:17:33.458302-05:00
+subset factorization vs stock, fresh stock 8.882e-15 reported 8.882e-15
+subset factorization vs stock, fresh D 4.885e-15 reported 4.885e-15
+subset factorization vs stock, fresh C 9.77e-15 reported 9.77e-15
+subset factorization vs stock, fresh S 7.994e-15 reported 7.994e-15
+subset factorization vs stock, fresh avg 8.882e-15 reported 8.882e-15
+subset factorization max |ΔlnP| 9.77e-15 matches printed max True
+brief.md line 2 numeric mentions: 1
+brief.md line 4 numeric mentions: 39
+brief.md line 8 numeric mentions: 4096 48.4503 95 48.1885 48.7177 14.3546 13.9084 14.8123 50.0 14 14 20261224 5 39 20261225 39
+brief.md line 10 numeric mentions: 80 0.85
+brief.md line 12 numeric mentions: 20 20 3900001 3902000 2000 2000 0.67 0.05 89.3 81.5 +2.707 1.509 0.003
+brief.md line 14 numeric mentions: 73952001 73956096 4000
+brief.md line 16 numeric mentions: 160000 327680 95
+brief.md line 18 numeric mentions: 48.5 48.4503 48.1885 48.7177
+brief.md line 19 numeric mentions: 34.2 34.0958 33.8782 34.3137
+brief.md line 20 numeric mentions: 15.5 15.5261 15.3497 15.7016
+brief.md line 21 numeric mentions: 1.9 1.9278 1.8783 1.9797
+brief.md line 23 numeric mentions: 39 0 3 0.7126 0.6848 0.7407 0.0435 0.0373 0.0498 1.5 89.9 82.2 +2.708 5996 11 99.8165
+brief.md line 25 numeric mentions: 48.5 0.2139 40 1.0000 4096 51.5 4096 1.0000 10000 0.0250 50.0
+brief.md line 27 numeric mentions: 64 70.2643 10.4593 37.9910 37.6757 38.3167 +1.039 -1.04308
+brief.md line 29 numeric mentions: 51.4725 51.1291 51.8152 48.5331 48.3165 48.7479 -0.0828 -0.2172 0.0573 0.50 50.8649 50.5789 51.1504
+brief.md line 31 numeric mentions: 0.50 69.8212 69.4326 70.2143 69.9034 21.3703 2.3318 2.2437 2.4231 19.0385 18.5853 19.4779
+brief.md line 33 numeric mentions: 9.77e-15 31
+brief.md line 37 numeric mentions: 60.1550
+brief.md line 39 numeric mentions: +1.039 0.85 +1.041 0.50 +0.778 +0.524
+brief.md receipted numbers 124
+index_line.txt line 1 numeric mentions: 39 20 20 4096 0.85 48.4503 48.1885 48.7177 34.0958 15.5261 0.50 69.8212 19.0385 21.3703
+index_line.txt receipted numbers 14
+total numeric mentions (including identifiers and repeated values) 138
+source result 1 verified: D39-repl daughter-eim1 runner-astra 20261225-burn-D39-repl original 20261224-wave5-D39 2026-12-25T22:09:28.294393-05:00
+source result 6 verified: Deviation before model run: NumPy unavailable at import; torch.Generator instead of default_rng, unchanged seeds and procedure (deviations.md).
+source result 7 verified: Identical descriptors: ~。⏎？！ / ，␣ / 裏裡 characters= 9 of 384
+source result 15 verified: anchor-stock prompt=~ T=0.85 seeds 3900001..3902000 2000 poems x 80 = 160000 draws; uncompressed sha256 729499b6ee309699abe62a635da614642c2024304f0b53925aeae93fce637311
+source result 17 verified: anchor-noC prompt=~ T=0.85 seeds 3900001..3902000 2000 poems x 80 = 160000 draws; uncompressed sha256 7b43e939c76ae0618348955009dbb050ec6d20fdf0b7ed860c063185c3b586d3
+source result 18 verified: anchor-stock corpus-intact.txt.gz file sha256 3845832c96243d963a57d750862deb67d368915f326ceb535c1dc9b5e0c86462 raw uncompressed bytes equal True decoded poem matches 2000/2000 token differences 0
+source result 19 verified: anchor-noC corpus-census.txt.gz file sha256 9b3c9b562344a667a99e6792844ab5c6768680450cc08996877f1208b60d2e5c raw uncompressed bytes equal True decoded poem matches 2000/2000 token differences 0
+source result 26 verified: anchor N 2000 tokens 160000 T1 threshold 50.0%; T2/T3 threshold 1.5
+source result 71 verified: ANCHOR checks 20/20
+source result 85 verified: PHASE 2 — fresh seeds, own gate-factorized reader. 95% percentile intervals, 4000 draws, seed 39025.
+source result 87 verified: fresh-stock prompt=~ T=0.85 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 e642f795a2a91d1b26fd70e59787a6341fe2618602cacb4807a7ef708eac13e0
+source result 89 verified: fresh-noC prompt=~ T=0.85 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 0559b3e40dc911f1714f9879d4ea5f2d9090fe5b396e2741266638abf210105d
+source result 96 verified: fresh N 4096 tokens 327680 T1 threshold 50.0%; T2/T3 threshold 1.5
+source result 156 verified: REPLICATION checks 14/14
+source result 159 verified: Control: unrelated targets, rotated one poem within each 64 at each step, unchanged marginals
+source result 177 verified: cold-stock prompt=~ T=0.50 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 4c2123021ed3fbb6faa5fe4895b5c7a554d051a053469ce777cdadcdad822e6a
+source result 215 verified: unchanged in-memory stock vs fresh load 31 tensors
+source result 217 verified: VERDICT REPLICATED elapsed seconds 1826.9
+fresh reader validation, largest checked lnP discrepancy (log; first 3 poems × 80 positions per model, not a bound over all fresh draws) 9.77e-15
+source result 27 verified: D 77524 48.452500% (48.5%)
+source result 28 verified: C 54650 34.156250% (34.2%)
+source result 29 verified: S 24820 15.512500% (15.5%)
+source result 30 verified: none 3006 1.878750% (1.9%)
+source result 31 verified: tie 0 0.000000% (0.0%)
+source result 32 verified: open 9187 S 1036 11.2768% (11.3%) D 2824 30.7391% (30.7%)
+source result 33 verified: late 116388 S 19725 16.9476% (16.9%) D 58520 50.2801% (50.3%)
+source result 34 verified: love 14705 S 125 0.8501% (0.9%) D 6879 46.7800% (46.8%)
+source result 35 verified: other 145295 S 24695 16.9965% (17.0%) D 70645 48.6218% (48.6%)
+source result 36 verified: tilde 7269 S 6494 89.3383% (89.3%) D 327 4.4986% (4.5%)
+source result 37 verified: nl 3589 S 2924 81.4712% (81.5%) D 117 3.2600% (3.3%)
+source result 38 verified: sign 45636 S 16281 35.6758% (35.7%) D 8786 19.2523% (19.3%)
+source result 39 verified: word 114364 S 8539 7.4665% (7.5%) D 68738 60.1046% (60.1%)
+source result 40 verified: opening C 5241 57.0480% signs hold 65.6% of S
+source result 41 verified: mean hurt D +1.0374727 (+1.037) nats
+source result 42 verified: mean hurt C +0.7760468 (+0.776) nats
+source result 43 verified: mean hurt S +0.5192521 (+0.519) nats
+source result 44 verified: avg twin cost on tilde +2.707246 (+2.707) nats
+source result 45 verified: avg twin cost on nl +2.525123 (+2.525) nats
+source result 46 verified: D at masked argmax 82318 51.4487% (51.4%) match emitted 45.6200%
+source result 47 verified: T2 0.665391 (0.67) T3 0.050013 (0.05)
+source result 48 verified: free 愛你 aini 3018 / 2000 = 1.509000 (1.509) per poem
+source result 49 verified: free 愛你 aini_Coff 6 / 2000 = 0.003000 (0.003) per poem
+source result 50 verified: free 愛你 reduction 99.8012%
+original Opus D39 output rows verified 21 22 23 29 31 32 37 40 41 82 122 172 227 229 251 256 263 272
+D39-repl ANCHOR independent check 20/20
+post hoc provenance only — all gaps <=0.1 12464 named gaps <0.1 11669 unassigned small gaps 795 exact gap 0.1 0 not an anchor criterion of this replication
+source result 75 verified: n 40 error pp [-2.64000, +2.73500] SE 1.39235
+source result 76 verified: n 40 center 48.5% classify below 0.2139 above 0.0013 undecided 0.7848
+source result 77 verified: n 40 center 50.0% classify below 0.0247 above 0.0245 undecided 0.9508
+source result 78 verified: n 40 center 51.5% classify below 0.0014 above 0.1777 undecided 0.8209
+source result 79 verified: n 4096 error pp [-0.26891, +0.27340] SE 0.13791
+source result 80 verified: n 4096 center 48.5% classify below 1.0000 above 0.0000 undecided 0.0000
+source result 81 verified: n 4096 center 50.0% classify below 0.0250 above 0.0250 undecided 0.9500
+source result 82 verified: n 4096 center 51.5% classify below 0.0000 above 1.0000 undecided 0.0000
+registered power pass? True same calibration errors by design; not validation of interval coverage
+verifier sensitivity only; seed 930325 new simulations 10000 at n 4096 unseen null below 0.0258 unseen 48.5 below 1.0000 unseen 51.5 above 1.0000
+source result 97 verified: D 158762 48.450317% (48.5%)
+source result 98 verified: C 111725 34.095764% (34.1%)
+source result 99 verified: S 50876 15.526123% (15.5%)
+source result 100 verified: none 6317 1.927795% (1.9%)
+source result 101 verified: tie 0 0.000000% (0.0%)
+source result 102 verified: open 19133 S 2304 12.0420% (12.0%) D 5710 29.8437% (29.8%)
+source result 103 verified: late 236696 S 39996 16.8976% (16.9%) D 119241 50.3773% (50.4%)
+source result 104 verified: love 29498 S 218 0.7390% (0.7%) D 13600 46.1048% (46.1%)
+source result 105 verified: other 298182 S 50658 16.9890% (17.0%) D 145162 48.6823% (48.7%)
+source result 106 verified: tilde 15247 S 13711 89.9259% (89.9%) D 627 4.1123% (4.1%)
+source result 107 verified: nl 7014 S 5764 82.1785% (82.2%) D 177 2.5235% (2.5%)
+source result 108 verified: sign 93269 S 33228 35.6260% (35.6%) D 17752 19.0331% (19.0%)
+source result 109 verified: word 234411 S 17648 7.5287% (7.5%) D 141010 60.1550% (60.2%)
+source result 110 verified: opening C 10909 57.0167% signs hold 65.3% of S
+source result 111 verified: mean hurt D +1.0385437 (+1.039) nats
+source result 112 verified: mean hurt C +0.7775216 (+0.778) nats
+source result 113 verified: mean hurt S +0.5168033 (+0.517) nats
+source result 114 verified: avg twin cost on tilde +2.708002 (+2.708) nats
+source result 115 verified: avg twin cost on nl +2.516856 (+2.517) nats
+source result 116 verified: D at masked argmax 168665 51.4725% (51.5%) match emitted 45.5334%
+source result 117 verified: T2 0.712646 (0.71) T3 0.043501 (0.04)
+source result 118 verified: free 愛你 aini 5996 / 4096 = 1.463867 (1.464) per poem
+source result 119 verified: free 愛你 aini_Coff 11 / 4096 = 0.002686 (0.003) per poem
+source result 120 verified: free 愛你 reduction 99.8165%
+source result 185 verified: D 228790 69.821167% (69.8%)
+source result 186 verified: C 54820 16.729736% (16.7%)
+source result 187 verified: S 42440 12.951660% (13.0%)
+source result 188 verified: none 1630 0.497437% (0.5%)
+source result 189 verified: tie 0 0.000000% (0.0%)
+source result 190 verified: open 20357 S 611 3.0014% (3.0%) D 5377 26.4135% (26.4%)
+source result 191 verified: late 232970 S 34879 14.9715% (15.0%) D 172122 73.8816% (73.9%)
+source result 192 verified: love 30133 S 52 0.1726% (0.2%) D 21701 72.0174% (72.0%)
+source result 193 verified: other 297547 S 42388 14.2458% (14.2%) D 207089 69.5988% (69.6%)
+source result 194 verified: tilde 16438 S 15056 91.5927% (91.6%) D 1240 7.5435% (7.5%)
+source result 195 verified: nl 4983 S 4598 92.2737% (92.3%) D 119 2.3881% (2.4%)
+source result 196 verified: sign 97099 S 34270 35.2939% (35.3%) D 44070 45.3867% (45.4%)
+source result 197 verified: word 230581 S 8170 3.5432% (3.5%) D 184720 80.1107% (80.1%)
+source result 198 verified: opening C 14359 70.5359% signs hold 80.7% of S
+source result 199 verified: mean hurt D +1.0405420 (+1.041) nats
+source result 200 verified: mean hurt C +0.5236524 (+0.524) nats
+source result 201 verified: mean hurt S +0.3686955 (+0.369) nats
+source result 202 verified: avg twin cost on tilde +2.654351 (+2.654) nats
+source result 203 verified: avg twin cost on nl +2.578537 (+2.579) nats
+source result 204 verified: D at masked argmax 237997 72.6309% (72.6%) match emitted 82.1573%
+source result 205 verified: T2 0.200476 (0.20) T3 0.012114 (0.01)
+source result 206 verified: free 愛你 aini 9579 / 4096 = 2.338623 (2.339) per poem
+independent bootstrap 4000 draws, 95% percentile; whole poem then rotation block then paired poem, same RNG seed 39025
+source result 123 verified: D % 48.4503 [48.1885, 48.7177]
+source result 124 verified: C % 34.0958 [33.8782, 34.3137]
+source result 125 verified: S % 15.5261 [15.3497, 15.7016]
+source result 126 verified: none % 1.9278 [1.8783, 1.9797]
+source result 127 verified: D minus C pp 14.3546 [13.9084, 14.8123]
+source result 128 verified: D minus S pp 32.9242 [32.5329, 33.3261]
+source result 129 verified: T2 open/late 0.7126 [0.6848, 0.7407]
+source result 130 verified: T3 愛+你/other 0.0435 [0.0373, 0.0498]
+source result 131 verified: D39 T1/T2/T3 False False False passes 0/3
+source result 132 verified: tilde self % 89.9259 [89.2617, 90.5331]
+source result 133 verified: nl self % 82.1785 [81.0857, 83.2468]
+source result 134 verified: sign self % 35.6260 [35.2720, 35.9779]
+source result 135 verified: word self % 7.5287 [7.3599, 7.6965]
+source result 136 verified: S fraction in signs % 65.3117 [64.6838, 65.9236]
+source result 137 verified: word dictionary % 60.1550 [59.8729, 60.4336]
+source result 138 verified: tilde twin cost nats 2.7080 [2.6828, 2.7334]
+source result 139 verified: free stock 愛你/poem 1.463867 [1.414789, 1.514160]
+source result 140 verified: free noC 愛你/poem 0.002686 [0.001221, 0.004395]
+source result 141 verified: free 愛你 reduction % 99.8165 [99.6988, 99.9166]
+fresh independent gates 14/14 D39 original passes 0/3
+source result 160 verified: shifted D C S nobody ties % 10.4593 70.2643 6.8570 12.4194 0.0000
+source result 162 verified: real minus shifted D pp (block bootstrap) 37.9910 [37.6757, 38.3167]
+source result 163 verified: real minus shifted D hurt nats (block bootstrap) 2.0816 [2.0719, 2.0910]
+source result 164 verified: mean shifted D hurt nats -1.04308
+source result 165 verified: specificity (not replication gate) PASS
+source result 168 verified: argmax D % 51.4725 [51.1291, 51.8152]
+source result 169 verified: expected D %, T=0.85 on stock 48.5331 [48.3165, 48.7479]
+source result 170 verified: realized minus expected pp -0.0828 [-0.2172, 0.0573]
+source result 171 verified: argmax minus expected stock pp 2.9394 [2.7741, 3.1021]
+source result 172 verified: expected D %, T=0.50 on stock 50.8649 [50.5789, 51.1504]
+source result 207 verified: choice pp 2.3318 [2.2437, 2.4231]
+source result 208 verified: history pp 19.0385 [18.5853, 19.4779]
+source result 209 verified: total pp 21.3703 [20.9412, 21.7727]
+source result 210 verified: coldE % 69.9034 [69.5276, 70.2785]
+source result 211 verified: coldD % 69.8212 [69.4326, 70.2143]
+source result 212 verified: observed_change pp 21.3708 [20.9149, 21.8100]
+descriptive order check; reverse path (not used for verdict): history first at 0.85 pp 14.8100 then reweighting on cold prefixes pp 6.5603
+closing sha256 PREREG.md 13c5721848fc1119b4d3dba744eeef1f8c278447beb1208d972a19a8955758e2
+closing sha256 analyze.py 2399cffa9d44a9ccd8d6bd36034547888d9805455aa6a74da27feb4e44581637
+closing sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+AUDIT PASS: D39-repl REPLICATED

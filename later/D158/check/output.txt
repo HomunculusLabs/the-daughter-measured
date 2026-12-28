@@ -1,0 +1,221 @@
+D158-v same-model independent code verification. Source read-only.
+Weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D158 plan 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4 D158-v plan c15913fa9f5305372d1e3f1a49792080cfaf57cead4045227f9723547bec6546
+D158 PREREG.md 2026-12-27T12:44:01.841503-05:00 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4
+D158 RUNLOG.md 2026-12-27T12:55:14.373609-05:00 5bc845f9ebba876c570f59ec06c956de7fcae6652090965d274e625ebc028229
+D158 analyze.py 2026-12-27T12:48:46.278236-05:00 8e52d2e3dfe26076c31bac6a1c9837c6f3e1414c33198d7f9ac6bef80ff65d85
+D158 brief.md 2026-12-27T12:55:03.652614-05:00 2379120ff3d3766aaf02feb2894162d9da913361273c6b9fe1a119a9941d796b
+D158 check.py 2026-12-27T12:51:32.250875-05:00 3841b17e0a1260f7b10e14df7b1a56bea81d16f212c7d352e9cebb8bb3127c6e
+D158 followups.json 2026-12-27T12:54:26.945138-05:00 651407e17b16b6239b8878a2a33ec86a434eeeae5eadc921e813eabb18875b96
+D158 generate.py 2026-12-27T12:49:00.747832-05:00 3cdbb37700f93aeff9134c289c06e9dc48774fcbbc21ed3a34a46420d7e39a33
+D158 generation.log 2026-12-27T12:52:59.937019-05:00 f0f873d51068751dcb3bfea57e3cab76be6880970d82b95d101fedd5ab839240
+D158 index_line.txt 2026-12-27T12:54:26.944149-05:00 9a3054537bc87418720178700bafdd984f778a6d575c5c1edf4fcd23f15014db
+D158 numbers_check.py 2026-12-27T12:55:14.366073-05:00 4f45b4b3d6073c755e9ced177a0869b7ac1c6e59b2e64b50a8977e7e30c27a84
+D158 output.txt 2026-12-27T12:53:19.661487-05:00 4852cb3f78c6412dc7963ff8fafee9fa74f979723e040d5e05de665a25f9fce5
+D158 poem.txt 2026-12-27T12:52:59.935743-05:00 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D158 poems.jsonl.gz 2026-12-27T12:49:45.818509-05:00 093f4b0db54d1d091bdd805215e424122c9ce3e0c03f02d0fcf0bb330c615f62
+D158 receipt.json 2026-12-27T12:52:59.943448-05:00 d3d7fd30845526c579c2ed9af67acce7b5988ac5a7a08c7177a9a5c7712e4a95
+D158 trials.jsonl.gz 2026-12-27T12:52:59.002027-05:00 033446216dc72d625ff64be91f16bafc6025c8c72323498f7c4d825eb9859edf
+Local receipts, study plan before recorded artifacts, generation log prefix: PASS
+D47-repl.cut1 {'base': 847310001, 'count': 12000, 'arm': 'on', 'label': 'new', 'source': '562fbfc5285df49a265fd8089b3857956a7b08d88d4f7ee494605359cec2653e', 'weights': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'plan': 'f2bc60bcdfcd140b44378c9e275700b8197f81c637c2d67990509acc92f11bf1', 'data': 'bc490048a2c79ea3882c1e703c98c625e1303dae2ef8b824f83b50f1c43f9ae6'}
+CPU cpu threads 1 nice 15 2.16.0+cpu
+cut1 stock spot replays 4/4 original plus additional offset; all matched [0, 601, 6200, 11999, 5111]
+cut1 drop-first-nonempty 0 eligible 24986 mixed 4002 weight 2818.3893 I 39.35% O 44.01% diff -4.66 pp RR 0.8941 PASS
+cut1 drop-first-nonempty 1 eligible 18307 mixed 2666 weight 1782.7357 I 39.01% O 43.19% diff -4.18 pp RR 0.9032 PASS
+Stock generate 5/5 original + midpoint [0, 17, 261, 2048, 2560, 4095] ritual 20261227 exact
+Stock teacher-forced source multinomial agreement 327680 draws, 4096 poems; T 0.85 seeds 1582700001 .. 1582704096 all starts 19069
+D47 51 images 月花春青日白風天輕晚夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴 persons 4 我你妳君 non-image non-person words 321
+RNG replay 15827027: all opening draws (I O A B), split masses and probabilities; continuation replay union: 129 spaced, all 40-char quartets, original spot set.
+Stock exact discrete PASS {'original': 123, 'edge': 124, 'sample': 129, 'rescored': 375, 'opens': 76276, 'mass': 76276, 'px': 76276, 'natural': 14546, 'orig_natural': 3220, 'natural_p': 1500, 'forced': 9000, 'orig_forced': 2952, 'short_p': 1500, 'forced_p': 6000}
+Maximum errors, threshold 1e-10 {'mass': 7.771561172376096e-16, 'px': 1.0547118733938987e-15, 'natural_p': 7.771561172376096e-16, 'short_p': 5.551115123125783e-16, 'forced_p': 8.881784197001252e-16}
+Weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D158 plan 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4 D158-v plan c15913fa9f5305372d1e3f1a49792080cfaf57cead4045227f9723547bec6546
+D158-v replay PASS
+Independent summaries and checks:
+Weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D158 plan 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4 D158-v plan c15913fa9f5305372d1e3f1a49792080cfaf57cead4045227f9723547bec6546
+draws I unique 51 top 月:6069 花:1939 風:1799 春:1185 雨:887 枝:825 輕:799 梨:720 青:422 冬:378
+draws O unique 303 top 愛:1496 一:1491 來:1105 聲:767 歲:745 聽:719 知:668 明:513 年:485 衣:462
+draws A unique 303 top 愛:1536 一:1518 來:1106 聲:791 聽:765 歲:700 知:648 年:504 衣:481 明:472
+draws B unique 300 top 一:1477 愛:1435 來:1099 聲:756 聽:736 歲:685 知:680 明:534 年:493 衣:488
+Reparsed all 19069 starts, 76276 branches; 4096 14973 bare and internal. PASS
+GROUP all : source clusters 4096 starts per arm 19069
+Bonferroni 98.333% and pointwise 95% paired by source; 2000 resamples seed 15827200. Cluster linearization cross-check:
+PRIMARY total I 33.903% O 36.032% I-O pp -2.129 [-2.923, -1.307] negative RR 0.9409 bootstrap SE 0.334 pp estimated 80% MDE 1.080 pp
+PLACEBO total A 35.733% B 36.200% A-B pp -0.467 [-1.250, +0.317] undecided difference-in-differences -1.662 [-2.791, -0.482] negative
+analytic cluster SE pp 0.32823
+PRIMARY openRB I 29.075% O 30.404% I-O pp -1.329 [-1.563, -1.108] negative RR 0.9563 bootstrap SE 0.095 pp estimated 80% MDE 0.308 pp
+PLACEBO openRB A 30.461% B 30.510% A-B pp -0.049 [-0.272, +0.201] undecided difference-in-differences -1.281 [-1.601, -0.951] negative
+analytic cluster SE pp 0.09501
+PRIMARY forced4open I 33.303% O 32.959% I-O pp +0.345 [+0.159, +0.523] positive RR 1.0105 bootstrap SE 0.076 pp estimated 80% MDE 0.247 pp
+PLACEBO forced4open A 32.852% B 32.947% A-B pp -0.095 [-0.287, +0.089] undecided difference-in-differences +0.439 [+0.176, +0.703] positive
+analytic cluster SE pp 0.07584
+Registered verdict PARTIAL 2/3 reversed 1 placebo flags none
+I 19069 6465 4325 2140 18 15335 15328 3726 8 7 1 14 1316 568 376 0 940 14388 5896 6464 54009 48979 8176
+I recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6115 14665 1307 231 14206 5884 13359 5377
+O 19069 6871 4311 2560 35 14568 14553 4480 21 15 3 33 4602 1940 1384 4 3214 11339 4929 6868 59569 48214 8695
+O recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6442 13884 1388 203 13417 6239 10525 4512
+A 19069 6814 4301 2513 32 14493 14481 4540 36 12 4 44 4582 1806 1458 8 3116 11365 5007 6810 59785 47807 8658
+A recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6401 13802 1404 223 13356 6178 10549 4581
+B 19069 6903 4330 2573 44 14576 14562 4473 20 14 3 31 4570 1932 1385 6 3179 11383 4969 6900 59357 48401 8777
+B recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6490 13895 1383 224 13429 6266 10560 4544
+total                       33.903   36.032 -2.129 [-2.785, -1.502]
+openAll                     22.681   22.607 +0.073 [-0.369, +0.498]
+lateAll                     11.222   13.425 -2.203 [-2.802, -1.615]
+tailAll                      0.094    0.184 -0.089 [-0.158, -0.016]
+reach                       80.418   76.396 +4.022 [+3.410, +4.640]
+ended                       19.540   23.494 -3.954 [-4.578, -3.334]
+capBefore                    0.042    0.110 -0.068 [-0.125, -0.016]
+capInside                    0.037    0.079 -0.042 [-0.089, +0.000]
+capHit                       0.005    0.016 -0.010 [-0.032, +0.006]
+unknown                      0.073    0.173 -0.100 [-0.171, -0.032]
+upper                       33.977   36.205 -2.229 [-2.890, -1.593]
+finished                    80.382   76.318 +4.064 [+3.449, +4.693]
+firstP                       6.901   24.133 -17.232 [-17.865, -16.583]
+firstPtotal                  2.979   10.174 -7.195 [-7.642, -6.753]
+elig                        75.452   59.463 +15.989 [+15.189, +16.731]
+eligHit                     30.919   25.848 +5.071 [+4.338, +5.769]
+openDraw                    28.203   29.592 -1.389 [-1.942, -0.835]
+openRB                      29.075   30.404 -1.329 [-1.514, -1.146]
+anyGivenReach               42.158   47.165 -5.007 [-5.785, -4.195]
+laterGivenStartNoP          19.437   24.959 -5.522 [-6.523, -4.498]
+hitGivenFinish              42.171   47.193 -5.022 [-5.802, -4.215]
+hitGivenEligible            40.979   43.469 -2.491 [-3.399, -1.580]
+hitGivenFinishAlready       60.426   60.330 +0.096 [-3.451, +3.410]
+hitGivenFirstP              43.161   42.156 +1.006 [-1.951, +3.887]
+hitGivenNoFirstP            33.217   34.084 -0.868 [-1.647, -0.114]
+reachGivenFirstP            71.429   69.904 +1.524 [-1.164, +3.985]
+reachGivenNoFirstP          81.085   78.461 +2.624 [+1.910, +3.328]
+personPerWord               16.693   18.034 -1.341 [-1.663, -0.992]
+forced1open                 21.901   23.688 -1.787 [-1.907, -1.660]
+forced4open                 33.303   32.959 +0.345 [+0.188, +0.493]
+forced4by4                  52.680   55.505 -2.825 [-3.181, -2.476]
+zeroRoom                     0.939    0.939 +0.000 [+0.000, +0.000]
+shortTotal                  32.068   33.783 -1.715 [-2.379, -1.078]
+shortReach                  76.905   72.809 +4.096 [+3.473, +4.722]
+shortCens                    6.854    7.279 -0.425 [-0.647, -0.215]
+shortCensHit                 1.211    1.065 +0.147 [-0.010, +0.308]
+shortFin                    74.498   70.360 +4.138 [+3.537, +4.759]
+shortElig                   70.056   55.194 +14.862 [+14.068, +15.597]
+shortHitFin                 41.419   46.501 -5.082 [-5.946, -4.230]
+shortHitEligible            40.250   42.869 -2.619 [-3.579, -1.661]
+openerProb                   3.378    2.484 +0.894 [+0.777, +1.014]
+classMass                   19.802   53.892 -34.090 [-34.352, -33.825]
+firstN                       2.832    3.124 -0.292 [-0.331, -0.256]
+secondN                      3.194    3.310 -0.116 [-0.153, -0.078]
+secondNfin                   3.179    3.289 -0.110 [-0.143, -0.076]
+personCount                  0.429    0.456 -0.027 [-0.036, -0.018]
+openerNLL                    4.196    4.729 -0.532 [-0.568, -0.498]
+total                       35.733   36.200 -0.467 [-1.106, +0.177]
+reach                       76.003   76.438 -0.435 [-1.079, +0.222]
+firstP                      24.029   23.966 +0.063 [-0.714, +0.859]
+openDraw                    29.676   29.706 -0.030 [-0.623, +0.567]
+openRB                      30.461   30.510 -0.049 [-0.238, +0.153]
+forced1open                 23.665   23.732 -0.067 [-0.215, +0.082]
+forced4open                 32.852   32.947 -0.095 [-0.251, +0.061]
+forced4by4                  55.332   55.435 -0.103 [-0.471, +0.262]
+openerProb                   2.337    2.350 -0.013 [-0.090, +0.065]
+classMass                   26.918   26.975 -0.057 [-0.137, +0.023]
+hitGivenEligible            44.056   43.653 +0.403 [-0.623, +1.334]
+openerNLL                    4.733    4.745 -0.012 [-0.043, +0.018]
+risk 1 I at risk / person / stop / cap / other 11010 1056 1269 0 8685 ; rates person stop cap P|word 9.591 11.526 0.000 10.841
+risk 1 O at risk / person / stop / cap / other 10257 1287 1238 2 7730 ; rates person stop cap P|word 12.548 12.070 0.019 14.273
+hazP1                        9.591   12.548 -2.956 [-3.740, -2.202]
+hazStop1                    11.526   12.070 -0.544 [-1.286, +0.211]
+hazCut1                      0.000    0.019 -0.019 [-0.049, +0.000]
+condP1                      10.841   14.273 -3.432 [-4.326, -2.582]
+risk 2 I at risk / person / stop / cap / other 8685 594 3741 0 4350 ; rates person stop cap P|word 6.839 43.074 0.000 12.015
+risk 2 O at risk / person / stop / cap / other 7730 735 2757 0 4238 ; rates person stop cap P|word 9.508 35.666 0.000 14.780
+hazP2                        6.839    9.508 -2.669 [-3.468, -1.857]
+hazStop2                    43.074   35.666 +7.408 [+6.127, +8.729]
+hazCut2                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP2                      12.015   14.780 -2.765 [-4.073, -1.396]
+risk 3 I at risk / person / stop / cap / other 4350 316 1734 0 2300 ; rates person stop cap P|word 7.264 39.862 0.000 12.080
+risk 3 O at risk / person / stop / cap / other 4238 329 1548 0 2361 ; rates person stop cap P|word 7.763 36.527 0.000 12.230
+hazP3                        7.264    7.763 -0.499 [-1.560, +0.608]
+hazStop3                    39.862   36.527 +3.335 [+1.480, +5.334]
+hazCut3                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP3                      12.080   12.230 -0.151 [-1.900, +1.606]
+risk 4 I at risk / person / stop / cap / other 2300 119 1292 0 889 ; rates person stop cap P|word 5.174 56.174 0.000 11.806
+risk 4 O at risk / person / stop / cap / other 2361 135 1316 0 910 ; rates person stop cap P|word 5.718 55.739 0.000 12.919
+hazP4                        5.174    5.718 -0.544 [-1.729, +0.705]
+hazStop4                    56.174   55.739 +0.435 [-2.254, +3.215]
+hazCut4                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP4                      11.806   12.919 -1.113 [-3.712, +1.611]
+risk 5 I at risk / person / stop / cap / other 889 37 514 0 338 ; rates person stop cap P|word 4.162 57.818 0.000 9.867
+risk 5 O at risk / person / stop / cap / other 910 39 483 0 388 ; rates person stop cap P|word 4.286 53.077 0.000 9.133
+hazP5                        4.162    4.286 -0.124 [-1.940, +1.692]
+hazStop5                    57.818   53.077 +4.741 [+0.333, +9.152]
+hazCut5                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP5                       9.867    9.133 +0.733 [-3.293, +4.577]
+risk 6+ I at risk / person / stop / cap / other 984 18 314 6 646 ; rates person stop cap P|word 1.829 31.911 0.610 2.711
+risk 6+ O at risk / person / stop / cap / other 1178 35 343 10 790 ; rates person stop cap P|word 2.971 29.117 0.849 4.242
+hazP6                        1.829    2.971 -1.142 [-2.495, +0.286]
+hazStop6                    31.911   29.117 +2.793 [-4.792, +10.639]
+hazCut6                      0.610    0.849 -0.239 [-0.776, +0.306]
+condP6                       2.711    4.242 -1.532 [-3.615, +0.718]
+risk all I at risk / person / stop / cap / other 28218 2140 8864 6 17208 ; rates person stop cap P|word 7.584 31.413 0.021 11.061
+risk all O at risk / person / stop / cap / other 26674 2560 7685 12 16417 ; rates person stop cap P|word 9.597 28.811 0.045 13.490
+hazP7                        7.584    9.597 -2.014 [-2.452, -1.551]
+hazStop7                    31.413   28.811 +2.602 [+2.032, +3.214]
+hazCut7                      0.021    0.045 -0.024 [-0.053, +0.003]
+condP7                      11.061   13.490 -2.429 [-3.062, -1.770]
+Censoring bounds [-2.302, -2.056] pp
+Shapley (pp) reach +1.789 [+1.511, +2.066]
+Shapley (pp) first drawn -0.850 [-1.188, -0.510]
+Shapley (pp) later continuation -0.829 [-1.031, -0.634]
+Shapley (pp) later person|word -2.150 [-2.676, -1.595]
+Shapley (pp) beyond word six -0.089 [-0.158, -0.016]
+accounting: opening and later lexical -3.000 [-3.577, -2.370] reach and continuation +0.960 [+0.607, +1.316] sum incl tail -2.129 [-2.785, -1.502]
+Subset weights equivalent to averaging over 24 orders. Matched descriptive, RR, risk and change rows: 111
+Audit diagnostic, 95% pp: natural reach-weighted opening probability +0.154 [-0.069, +0.385] forced first hit in slots 2–4 per start -3.170 [-3.504, -2.839]
+GROUP internal : source clusters 4096 starts per arm 14973
+total                       34.529   36.840 -2.311 [-3.031, -1.571]
+forced4open                 33.826   33.874 -0.048 [-0.190, +0.094]
+forced4by4                  53.331   56.115 -2.783 [-3.187, -2.395]
+Censoring bounds [-2.458, -2.237] pp
+Shapley (pp) reach +1.656 [+1.343, +1.971]
+Shapley (pp) first drawn -0.872 [-1.244, -0.509]
+Shapley (pp) later continuation -0.842 [-1.067, -0.622]
+Shapley (pp) later person|word -2.187 [-2.788, -1.559]
+Shapley (pp) beyond word six -0.067 [-0.134, +0.000]
+accounting: opening and later lexical -3.059 [-3.728, -2.352] reach and continuation +0.815 [+0.424, +1.190] sum incl tail -2.311 [-3.031, -1.571]
+Subset weights equivalent to averaging over 24 orders. Matched descriptive, RR, risk and change rows: 57
+Audit diagnostic, 95% pp: natural reach-weighted opening probability -0.051 [-0.297, +0.187] forced first hit in slots 2–4 per start -2.736 [-3.114, -2.356]
+GROUP prompt : source clusters 4096 starts per arm 4096
+total                       31.616   33.081 -1.465 [-3.003, +0.049]
+forced4open                 31.392   29.613 +1.779 [+1.327, +2.245]
+forced4by4                  50.301   53.278 -2.977 [-3.852, -2.090]
+Censoring bounds [-1.733, -1.392] pp
+Shapley (pp) reach +2.225 [+1.587, +2.886]
+Shapley (pp) first drawn -0.728 [-1.589, +0.105]
+Shapley (pp) later continuation -0.809 [-1.252, -0.389]
+Shapley (pp) later person|word -1.982 [-3.153, -0.725]
+Shapley (pp) beyond word six -0.171 [-0.391, +0.049]
+accounting: opening and later lexical -2.710 [-4.122, -1.237] reach and continuation +1.416 [+0.646, +2.204] sum incl tail -1.465 [-3.003, +0.049]
+Subset weights equivalent to averaging over 24 orders. Matched descriptive, RR, risk and change rows: 57
+Audit diagnostic, 95% pp: natural reach-weighted opening probability +0.905 [+0.357, +1.485] forced first hit in slots 2–4 per start -4.757 [-5.535, -3.995]
+CONTEXT receipts: brief.md
+line 2 source output lines 9 values 1
+line 4 source output lines 1 values 158
+line 6 source output lines 56 values 2 3
+line 10 source output lines 3 4 5 6 values 47 1 4002 39.35 44.01 0.8941 0.9032 4 4
+line 12 source output lines 8 9 42 values 4096 0.85 19069 47 51 321
+line 14 source output lines 40 66 values 98.333 2000 95
+line 18 source output lines 9 50 values 40 33.903 36.032 -2.129 -2.923 -1.307
+line 19 source output lines 52 values 29.075 30.404 -1.329 -1.563 -1.108
+line 20 source output lines 54 values 33.303 32.959 +0.345 +0.159 +0.523
+line 26 source output lines 58 60 71 109 202 values 80.418 76.396 3726 4480 8 21 7 15 1 3 -2.302 -2.056 -2.311 -3.031 -1.571
+line 27 source output lines 58 60 68 69 83 values 28.203 29.592 4325 4311 +0.073 -0.369 +0.498 2140 2560 -2.203 -2.802 -1.615
+line 28 source output lines 113 141 142 147 148 177 178 values 9.591 12.548 11.526 12.070 43.074 35.666 7.584 9.597 31.413 28.811 11.061 13.490 3.194 3.310
+line 29 source output lines 79 81 87 88 106 values 6.901 24.133 -5.022 -2.491 75.452 59.463 -2.619
+line 31 source output lines 42 95 97 231 310 values +1.779 14973 -0.048 -0.190 +0.094 -1.787 52.680 55.505 -2.825 -3.181 -2.476
+line 33 source output lines 51 53 55 137 values 26.918 26.975 -0.467 -0.049 -0.095
+line 35 source output lines 11 42 352 353 values 5 5 76276 123
+line 39 source output lines 183 184 185 186 187 188 values 24 +1.789 -0.829 -0.850 -2.150 -0.089
+PASS numeric occurrences 112
+CONTEXT receipts: index_line.txt
+line 1 source output lines 1 42 50 52 54 56 71 97 values 158 2 3 19069 80.418 76.396 33.903 36.032 -2.129 -1.329 +0.345 -2.825
+PASS numeric occurrences 12
+CONTEXT receipts: followups.json
+line 1 source output lines 1 42 50 52 54 56 71 97 values 158 +0.345 -2.825
+PASS numeric occurrences 3
+Weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D158 plan 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4 D158-v plan c15913fa9f5305372d1e3f1a49792080cfaf57cead4045227f9723547bec6546
+D158-v independent archived-trial recount PASS

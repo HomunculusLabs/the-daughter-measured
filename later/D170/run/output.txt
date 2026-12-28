@@ -1,0 +1,233 @@
+D170 | Daughter EIM-1 | final RMS geometry | 2026-12-27T12:59:44-05:00
+analyze.py sha256 68f6d2659fec1a6af8412239b424362fe612a9f2f4c8d974f623438a01898f4f
+START model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+D170 sampling 2026-12-27T12:56:00-05:00
+SAMPLING START model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SAMPLING START PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+sample.py sha256 a4967971dfc08425d337ca3610c41d7f1194d8fddd030a9d9fc5c622ef0d6be5
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+torch 2.16.0+cpu CPU torch.float64 threads 1 interop 1 nice 15
+48 blocks x (32 target + 32 P + 64 M) = 6144 poems; ~ plus 80 draws at 0.85; seeds 1702710001..1702716144
+generated blocks 1 elapsed seconds 2.02
+generated blocks 8 elapsed seconds 13.26
+generated blocks 16 elapsed seconds 26.9
+generated blocks 24 elapsed seconds 42.13
+generated blocks 32 elapsed seconds 60.5
+generated blocks 40 elapsed seconds 78.09
+generated blocks 48 elapsed seconds 94.51
+stock.generate exact replays 9 stock.forward probability vectors 491520 max entry error 3.7748e-15
+pages.jsonl sha256 132836bae51bf4bc2352258f7d4e4740a9c284ed1890123e1da5121365b353d7
+outside sample poem.txt seed 20261227 sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+SAMPLING END model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SAMPLING END PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+sampling PASS 2026-12-27T12:57:34-05:00
+analysis torch 2.16.0+cpu threads 1 interop 1 device cpu dtype torch.float64 nice 15
+negative check: freeze natural center on P; block 0 PR absolute shift 0.091471218
+measured blocks 1 elapsed seconds 2.28
+measured blocks 8 elapsed seconds 8.95
+measured blocks 16 elapsed seconds 16.67
+measured blocks 24 elapsed seconds 24.31
+measured blocks 32 elapsed seconds 31.95
+measured blocks 40 elapsed seconds 39.6
+measured blocks 48 elapsed seconds 47.41
+
+SAMPLE AND TARGET LEDGER
+1536 targets, 1536 P donors, 3072 M donors. Private banks; 2560 rows/cloud; positions 1..80 including final draw; excluded 1536 prompt rows. Total natural rows 122880.
+RNG: pairing random.Random seed 1702720001 + zero-based block. S uses M bank unconditioned; J uses S predecessor.
+A target need not match its donor token. Incidental same current id in P: 6399
+mark '~': observed 5639 eligible 5294 (93.882%) in panel 5294
+nl '\n': observed 2486 eligible 2255 (90.708%) in panel 1440
+I '我': observed 9989 eligible 7837 (78.456%) in panel 3635
+of '的': observed 4387 eligible 3413 (77.798%) in panel 2051
+stop '。': observed 21740 eligible 11577 (53.252%) in panel 4443
+predecessors mark_target n 5294 '。' 4983 (94.125%) '？' 40 (0.756%) '~' 38 (0.718%) '我' 26 (0.491%) '的' 25 (0.472%) '，' 24 (0.453%) '你' 22 (0.416%) '年' 19 (0.359%) other 117
+predecessors mark_P n 5294 '。' 863 (16.301%) '我' 474 (8.954%) '你' 318 (6.007%) '~' 255 (4.817%) '的' 202 (3.816%) '來' 155 (2.928%) '也' 153 (2.890%) '愛' 137 (2.588%) other 2737
+predecessors nl_target n 1440 '。' 1337 (92.847%) '，' 21 (1.458%) '？' 21 (1.458%) '~' 11 (0.764%) '的' 8 (0.556%) '\n' 8 (0.556%) '我' 7 (0.486%) '了' 4 (0.278%) other 23
+predecessors nl_P n 1440 '。' 245 (17.014%) '我' 132 (9.167%) '你' 82 (5.694%) '的' 59 (4.097%) '~' 57 (3.958%) '愛' 46 (3.194%) '\n' 45 (3.125%) '來' 45 (3.125%) other 729
+predecessors I_target n 3635 '。' 2103 (57.854%) '~' 516 (14.195%) '，' 204 (5.612%) '\n' 184 (5.062%) ' ' 122 (3.356%) '愛' 80 (2.201%) '的' 50 (1.376%) '唱' 47 (1.293%) other 329
+predecessors I_P n 3635 '。' 687 (18.900%) '我' 284 (7.813%) '你' 244 (6.713%) '~' 175 (4.814%) '的' 141 (3.879%) '來' 122 (3.356%) '愛' 104 (2.861%) '年' 93 (2.558%) other 1785
+predecessors of_target n 2051 '你' 886 (43.198%) '我' 840 (40.956%) '年' 91 (4.437%) '來' 55 (2.682%) '愛' 21 (1.024%) '字' 17 (0.829%) '。' 15 (0.731%) '也' 11 (0.536%) other 115
+predecessors of_P n 2051 '。' 383 (18.674%) '我' 155 (7.557%) '你' 135 (6.582%) '~' 96 (4.681%) '的' 76 (3.706%) '也' 75 (3.657%) '來' 58 (2.828%) '年' 48 (2.340%) other 1025
+predecessors stop_target n 4443 '你' 1160 (26.108%) '來' 466 (10.488%) '了' 391 (8.800%) '的' 361 (8.125%) '我' 320 (7.202%) '年' 300 (6.752%) '愛' 149 (3.354%) '字' 138 (3.106%) other 1158
+predecessors stop_P n 4443 '。' 767 (17.263%) '我' 368 (8.283%) '你' 312 (7.022%) '~' 198 (4.456%) '的' 156 (3.511%) '也' 137 (3.084%) '愛' 121 (2.723%) '來' 116 (2.611%) other 2268
+predecessors all_target n 5639 '。' 4986 (88.420%) '？' 108 (1.915%) '~' 42 (0.745%) '，' 34 (0.603%) '我' 27 (0.479%) '年' 26 (0.461%) '的' 26 (0.461%) '你' 23 (0.408%) other 367
+predecessors mark_S n 5294 '。' 920 (17.378%) '我' 435 (8.217%) '你' 334 (6.309%) '~' 269 (5.081%) '的' 168 (3.173%) '來' 154 (2.909%) '也' 144 (2.720%) '愛' 140 (2.645%) other 2730
+~ eligible 5294/5639 (93.882%), excluded 345 without distinct M partner; min 77 max 149 per block
+P predecessor already correct 840/5294 (15.867%); E changed 4454. M predecessor matches 5294/5294, earlier text differs 5271/5294 (99.566%)
+pairwise exact t histograms checked: 192 panel-blocks; every paired target id, predecessor, disjoint bank and nonreuse at t within type checked
+
+10000 paired whole-block resamples with replacement, torch seed 1702720002; recomputed ratios; 95% marginal percentile intervals
+
+PRIMARY | internal eligible ~ | N natural; P position; R natural panel in P; M matched; E edit; S bank sham; J edit sham
+A squared cosine after whole-cloud centering; raw cosine about origin; each excludes self. dist = paired raw 1-cos with own natural row.
+H = 100(PR_arm - PR_R)/PR_N blockwise; H_R zero by construction. PR_R uses a new center.
+full mismatch gap G % of natural PR 5.356854 [4.756122, 5.977566]
+Q(N-P) 0.002985038 [0.002660137, 0.003319888] panel endpoints 0.000396832 [0.000363990, 0.000432352] share % 13.2941 [11.9748, 14.8033]
+panel patch H_P (% of natural PR) 0.855908 [0.788903, 0.929287] as % of G 15.9778 [14.2883, 17.9640]
+N PR 16.955978 [16.815484, 17.096404] H -4.500946 [-5.095415, -3.916294]
+N A 0.8083495 [0.8031904, 0.8133387] raw 0.9218140 [0.9195817, 0.9239969] paired_dist 0.0000000 [0.0000000, 0.0000000]
+P PR 17.861910 [17.702794, 18.022852] H 0.855908 [0.788903, 0.929287]
+P A 0.5410702 [0.5359177, 0.5464308] raw 0.7914968 [0.7883408, 0.7947009] paired_dist 0.1708043 [0.1677497, 0.1739073]
+R PR 17.717245 [17.557493, 17.878291] H 0.000000 [0.000000, 0.000000]
+R A 0.8088325 [0.8038326, 0.8137482] raw 0.9218140 [0.9195817, 0.9239969] paired_dist 0.0000000 [0.0000000, 0.0000000]
+M PR 17.727544 [17.567576, 17.889215] H 0.060456 [0.033838, 0.086688]
+M A 0.7875763 [0.7817671, 0.7936266] raw 0.9119980 [0.9093246, 0.9147355] paired_dist 0.0742405 [0.0728441, 0.0756086]
+E PR 17.671824 [17.511343, 17.834045] H -0.268134 [-0.305823, -0.230468]
+E A 0.7522803 [0.7467430, 0.7576367] raw 0.8976376 [0.8950892, 0.9000723] paired_dist 0.0849389 [0.0833149, 0.0865388]
+S PR 17.873349 [17.713529, 18.034916] H 0.922359 [0.855240, 0.994632]
+S A 0.5377495 [0.5321564, 0.5432428] raw 0.7886703 [0.7855438, 0.7917548] paired_dist 0.1703078 [0.1674353, 0.1732088]
+J PR 17.851498 [17.693687, 18.011748] H 0.794048 [0.728862, 0.863144]
+J A 0.5495460 [0.5442082, 0.5548311] raw 0.7970419 [0.7941712, 0.7999637] paired_dist 0.1666348 [0.1638352, 0.1695269]
+
+A-N PRIMARY P loss/patch 0.2672793 [0.2603751, 0.2741967]
+M remaining 0.0207732 [0.0152032, 0.0263718] removed 0.2465061 [0.2393510, 0.2535604] gone % 92.228 [90.227, 94.261]
+E remaining 0.0560692 [0.0510767, 0.0613094] removed 0.2112101 [0.2065314, 0.2158202] gone % 79.022 [77.468, 80.553]
+S remaining 0.2705999 [0.2634929, 0.2778874] removed -0.0033207 [-0.0097636, 0.0031600] gone % -1.242 [-3.716, 1.177]
+J remaining 0.2588035 [0.2515790, 0.2662377] removed 0.0084758 [0.0042169, 0.0128708] gone % 3.171 [1.588, 4.789]
+M minus E recovery pp 13.206 [11.082, 15.229]
+
+A-R P loss/patch 0.2677623 [0.2608531, 0.2746417]
+M remaining 0.0212563 [0.0157125, 0.0268499] removed 0.2465061 [0.2393510, 0.2535604] gone % 92.062 [90.071, 94.075]
+E remaining 0.0565522 [0.0517768, 0.0615607] removed 0.2112101 [0.2065314, 0.2158202] gone % 78.880 [77.402, 80.364]
+S remaining 0.2710830 [0.2642087, 0.2781355] removed -0.0033207 [-0.0097636, 0.0031600] gone % -1.240 [-3.713, 1.174]
+J remaining 0.2592865 [0.2521889, 0.2666321] removed 0.0084758 [0.0042169, 0.0128708] gone % 3.165 [1.584, 4.779]
+M minus E recovery pp 13.182 [11.050, 15.214]
+
+raw-N P loss/patch 0.1303172 [0.1265582, 0.1341080]
+M remaining 0.0098160 [0.0072972, 0.0123749] removed 0.1205012 [0.1166884, 0.1242348] gone % 92.468 [90.589, 94.369]
+E remaining 0.0241764 [0.0219278, 0.0265705] removed 0.1061408 [0.1035717, 0.1086927] gone % 81.448 [80.015, 82.880]
+S remaining 0.1331437 [0.1294176, 0.1369361] removed -0.0028265 [-0.0064953, 0.0008841] gone % -2.169 [-5.076, 0.670]
+J remaining 0.1247721 [0.1210533, 0.1285888] removed 0.0055451 [0.0031720, 0.0080121] gone % 4.255 [2.443, 6.104]
+M minus E recovery pp 11.020 [8.977, 12.953]
+
+H-R PRIMARY P loss/patch 0.8559083 [0.7889032, 0.9292869]
+M remaining 0.0604564 [0.0338383, 0.0866881] removed 0.7954519 [0.7260302, 0.8710132] gone % 92.937 [89.765, 96.038]
+E remaining -0.2681335 [-0.3058229, -0.2304676] removed 1.1240418 [1.0569271, 1.1964831] gone % 131.327 [125.913, 137.177]
+S remaining 0.9223590 [0.8552396, 0.9946323] removed -0.0664507 [-0.1077818, -0.0254388] gone % -7.764 [-12.841, -2.916]
+J remaining 0.7940481 [0.7288615, 0.8631436] removed 0.0618602 [0.0231130, 0.1010189] gone % 7.227 [2.742, 11.572]
+M minus E recovery pp -38.391 [-44.386, -32.663]
+
+dist-N P loss/patch 0.1708043 [0.1677497, 0.1739073]
+M remaining 0.0742405 [0.0728441, 0.0756086] removed 0.0965638 [0.0936935, 0.0995845] gone % 56.535 [55.599, 57.468]
+E remaining 0.0849389 [0.0833149, 0.0865388] removed 0.0858655 [0.0833757, 0.0884308] gone % 50.271 [49.423, 51.143]
+S remaining 0.1703078 [0.1674353, 0.1732088] removed 0.0004965 [-0.0030384, 0.0038935] gone % 0.291 [-1.796, 2.252]
+J remaining 0.1666348 [0.1638352, 0.1695269] removed 0.0041695 [0.0014245, 0.0068827] gone % 2.441 [0.840, 3.993]
+M minus E recovery pp 6.263 [5.371, 7.136]
+
+ALL INTERNAL ~ (including any unmatched), P vs restoration only
+A loss 0.2467481 [0.2391608, 0.2542506] raw loss 0.1207575 [0.1167723, 0.1246399]
+panel endpoints Q(N-P) 0.000409437 [0.000375474, 0.000445747] share % 13.7163 [12.3734, 15.2478]
+R PR 17.714813 [17.554338, 17.876787] H_P % natural 0.870435 [0.803139, 0.944692] % G 16.2490 [14.5053, 18.2976]
+
+PAIRWISE POSITION CONTROLS: token and ~ each patch only their own matched subset of P. Draws are paired; unstable denominator -> no fraction.
+L = N - P centered angle; H = P patch (% natural PR). Removed = absolute drop in L or H; gone = relative %, including signed reversals.
+
+nl '\n' vs ~: 1440 per side in 48 blocks; 0 omitted
+~ L 0.266149 [0.253141, 0.278699] H 0.167578 [0.142829, 0.193706] % G 3.128 [2.538, 3.818]
+~ M L removed 0.251061 [0.237987, 0.264152] gone % 94.331 [91.204, 97.479] H removed 0.152085 [0.127930, 0.177634] gone % 90.755 [84.136, 97.703]
+~ E L removed 0.214720 [0.204801, 0.224470] gone % 80.677 [78.338, 83.147] H removed 0.264755 [0.233472, 0.296262] gone % 157.989 [145.187, 173.350]
+nl L 0.263806 [0.250378, 0.276981] H 0.039871 [0.013757, 0.066061] % G 0.744 [0.259, 1.234]
+nl M L removed 0.246747 [0.233733, 0.259590] gone % 93.533 [89.741, 97.474] H removed 0.137896 [0.111672, 0.164154] gone % 345.855 [233.573, 857.024]
+nl E L removed 0.207057 [0.197767, 0.216294] gone % 78.488 [75.439, 81.712] H removed 0.296766 [0.262896, 0.330793] gone % 744.312 [463.926, 2049.089]
+~ minus control: L 0.002343 [-0.016497, 0.020400] H 0.127707 [0.096222, 0.158947]
+~ minus control M L removed 0.004314 [-0.014755, 0.023253] H removed 0.014189 [-0.015198, 0.044143]
+~ minus control E L removed 0.007662 [-0.004284, 0.019892] H removed -0.032011 [-0.062212, -0.001627]
+
+I '我' vs ~: 3635 per side in 48 blocks; 0 omitted
+~ L 0.266593 [0.258635, 0.274413] H 0.507849 [0.464423, 0.554474] % G 9.480 [8.441, 10.712]
+~ M L removed 0.247582 [0.240494, 0.254793] gone % 92.869 [90.840, 95.059] H removed 0.471337 [0.424214, 0.520643] gone % 92.810 [88.875, 96.730]
+~ E L removed 0.210960 [0.205479, 0.216530] gone % 79.132 [77.556, 80.821] H removed 0.716130 [0.663802, 0.770673] gone % 141.012 [134.425, 148.013]
+I L 0.214955 [0.203564, 0.227177] H 0.006036 [-0.051041, 0.061526] % G 0.113 [-1.014, 1.089]
+I M L removed 0.202271 [0.191252, 0.213739] gone % 94.099 [91.076, 97.124] H removed -0.059981 [-0.112941, -0.009671] gone % UNSTABLE
+I E L removed 0.202599 [0.193281, 0.212283] gone % 94.252 [91.123, 97.399] H removed -0.046564 [-0.088453, -0.004434] gone % UNSTABLE
+~ minus control: L 0.051638 [0.039082, 0.063763] H 0.501814 [0.432023, 0.575434]
+~ minus control M L removed 0.045311 [0.033211, 0.057554] H removed 0.531318 [0.461340, 0.603809]
+~ minus control E L removed 0.008360 [-0.001891, 0.018633] H removed 0.762694 [0.696212, 0.832734]
+
+of '的' vs ~: 2051 per side in 48 blocks; 0 omitted
+~ L 0.269308 [0.256967, 0.282065] H 0.249706 [0.220769, 0.279118] % G 4.661 [4.105, 5.298]
+~ M L removed 0.247209 [0.236265, 0.258220] gone % 91.794 [88.998, 94.576] H removed 0.233984 [0.206373, 0.262002] gone % 93.704 [88.210, 99.181]
+~ E L removed 0.211752 [0.203588, 0.220253] gone % 78.628 [76.344, 81.049] H removed 0.376803 [0.346062, 0.408082] gone % 150.899 [140.438, 162.682]
+of L 0.186779 [0.178331, 0.195315] H 0.053310 [0.031436, 0.075381] % G 0.995 [0.589, 1.422]
+of M L removed 0.175066 [0.167944, 0.182621] gone % 93.729 [90.291, 97.577] H removed 0.024566 [0.005262, 0.044250] gone % 46.081 [12.861, 74.605]
+of E L removed 0.183304 [0.176385, 0.190093] gone % 98.139 [95.277, 101.147] H removed 0.027313 [0.012869, 0.042420] gone % 51.235 [31.047, 73.027]
+~ minus control: L 0.082529 [0.069065, 0.096640] H 0.196396 [0.164943, 0.228322]
+~ minus control M L removed 0.072143 [0.058558, 0.085907] H removed 0.209419 [0.180828, 0.238377]
+~ minus control E L removed 0.028448 [0.018379, 0.038474] H removed 0.349489 [0.321933, 0.378467]
+
+stop '。' vs ~: 4443 per side in 48 blocks; 0 omitted
+~ L 0.267288 [0.259718, 0.275103] H 0.682181 [0.626466, 0.742603] % G 12.735 [11.381, 14.298]
+~ M L removed 0.247274 [0.239319, 0.255184] gone % 92.512 [90.465, 94.617] H removed 0.635831 [0.576216, 0.698635] gone % 93.206 [89.657, 96.749]
+~ E L removed 0.211396 [0.206271, 0.216696] gone % 79.089 [77.387, 80.817] H removed 0.916457 [0.859152, 0.976203] gone % 134.342 [128.132, 141.165]
+stop L 0.033802 [0.025868, 0.041695] H -0.218458 [-0.309145, -0.127348] % G -4.078 [-6.183, -2.252]
+stop M L removed 0.006373 [-0.000094, 0.012562] gone % 18.855 [-0.320, 32.736] H removed -0.446308 [-0.519248, -0.376379] gone % 204.299 [150.441, 331.645]
+stop E L removed 0.010717 [0.007232, 0.014269] gone % 31.704 [22.381, 41.984] H removed -0.321421 [-0.365631, -0.276203] gone % 147.132 [106.570, 239.975]
+~ minus control: L 0.233486 [0.223205, 0.243515] H 0.900639 [0.804925, 0.998446]
+~ minus control M L removed 0.240900 [0.231280, 0.250635] H removed 1.082139 [0.983314, 1.188929]
+~ minus control E L removed 0.200680 [0.194749, 0.206494] H removed 1.237879 [1.162751, 1.318548]
+
+GATES | comparisons absolute max errors <1e-8
+PR eigenvalues 2.48690e-14
+all natural targets 3.33067e-15
+complete cloud restoration 0.00000e+00
+complete panel restoration 0.00000e+00
+direct centered cosine squared 1.11022e-16
+direct raw cosine 2.22045e-16
+explicit endpoint Q 8.67362e-19
+incidental identity E 1.77636e-15
+incidental identity J 1.33227e-15
+incidental identity M 2.66454e-15
+incidental identity N 3.33067e-15
+incidental identity P 3.10862e-15
+incidental identity S 2.66454e-15
+literal stock E 1.77636e-15
+literal stock J 1.33227e-15
+literal stock M 1.38778e-15
+literal stock N 1.43809e-15
+literal stock P 1.77636e-15
+literal stock S 1.33227e-15
+no patch limit 0.00000e+00
+no-op E 2.22045e-15
+no-op J 1.33227e-15
+recentered mean 1.83187e-16
+natural endpoint comparisons 2560 literal hybrids 520 through t 80 by arm [('P', 160), ('M', 106), ('E', 106), ('S', 74), ('J', 74)]
+unchanged E edits checked (union) 1857 unchanged J edits 306
+pairs.tsv.gz sha256 77d91919d0fb8502d7a26c3d60e7c3c54eaf6079499fc6598c46348b4d2542b3
+blocks.tsv sha256 ec8c0ca77c613c10eac4b08ae56c6bee16c0a5fe6ae889ad87dc61cce80c79e8
+numerical gates PASS; nontrivial P and E displacement >1e-6 in each block
+
+PREREGISTERED VERDICT | recovery band [75%, 125%] both active arms; sham upper bounds <50%; coverage >=90%; G,L,H_P lower >0
+coverage gate True all prerequisites True
+A PASS bank sham and edit sham under ceiling True
+H CONTRADICTED bank sham and edit sham under ceiling True
+elapsed analysis seconds 47.75 2026-12-27T13:00:32-05:00
+END model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+D170 PARTIALLY SUPPORTED 1/2
+
+EXPLORATORY D170 | post hoc accounting, NOT a new test | 2026-12-27T13:02:47-05:00
+original primary run sha256 897005ffabf13dfd30ca41e2715706865b993fda4302b8f45d00a591d85050b2; current primary sha256 897005ffabf13dfd30ca41e2715706865b993fda4302b8f45d00a591d85050b2
+SUPPLEMENT START model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SUPPLEMENT START PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+POSTHOC.md sha256 efa28e6db404acbeb0c7008199ce2efaf3bcc9a2e95d53d2c965dc4aa183f59c explain.py sha256 7aab64d0f9cdd526f8b9629cfdbb3d1b7718e2e687f4cc334f830291ed267b51
+Reused same blocks, same pairings, same bootstrap; signed contributions. Positive PR = extra narrowing, positive angle = agreement lost.
+100(PR_R - PR_E)/PR_N = scaled inverse PR change E-R ordered pairs, including diagonals
+both -0.1643141 [-0.1801179, -0.1495990]
+mixed 0.3533548 [0.3186104, 0.3876009]
+neither 0.0790928 [0.0663119, 0.0916894]
+pr 0.2681335 [0.2304676, 0.3058229]
+C: P edit really inserts 。 after a separator; O: all other eligible, including no-ops. Observational grouping, NOT randomized.
+C 1440/5294 eligible (27.201%). Of 4164 inserted full stops, after separator 1440 (34.582%) vs 18 (0.432%) for corresponding natural full stops.
+pr total 0.2681335 [0.2304676, 0.3058229]
+C contribution 0.3572035 [0.3344713, 0.3791431] % of net 133.218 [121.401, 148.911]
+O contribution -0.0890699 [-0.1151079, -0.0640853] % of net -33.218 [-48.911, -21.401]
+angle total 0.0565522 [0.0517768, 0.0615607]
+C contribution 0.0287291 [0.0266322, 0.0308628] % of net 50.801 [46.963, 54.955]
+O contribution 0.0278232 [0.0237147, 0.0321347] % of net 49.199 [45.045, 53.037]
+saved block PR/angles, pair and group identities PASS; max error 5.26801e-14
+extra.tsv sha256 f25bf54c8eb65b5960fee6a7f770fe4660cd0c6cb5ba7097d8a4c90c1025ef54
+SUPPLEMENT END model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SUPPLEMENT END PREREG.md sha256 d42aa3e2fe399ec3664a15c83b878e5740d762ee59f7706ee36399491c2c0f3a
+Registered verdict unchanged: D170 PARTIALLY SUPPORTED 1/2

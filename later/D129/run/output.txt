@@ -1,0 +1,313 @@
+D129 | EIM-1, can one ending hand down a different final?
+D129 | stock generation 2026-12-27 12:02:32 EST
+PASS before generation SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS before generation SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS before generation SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+PASS model dtype=torch.float64 threads=1 device=cpu nice=15 torch=2.16.0+cpu vocab=384
+PASS primary rows 96-114, er separate; 376 Han
+PASS D81 row 108 = 音君心新今金盡雲琴親信尋 (12); vocabulary order 君今心音新盡雲親尋金信琴
+PASS D81 row 110 = 夢聲生風等曾更疼成能燈冷逢 (13); vocabulary order 夢聲生風等曾更疼成能燈冷逢
+Using D81 Writer AST only (module has unrelated run-specific cwd guard); see DEVIATIONS.md
+stock through 1024 in 3.74s; replayed 55 near races
+stock through 2048 in 8.03s; replayed 106 near races
+stock through 3072 in 12.56s; replayed 156 near races
+stock through 4096 in 17.07s; replayed 212 near races
+stock through 5120 in 22.40s; replayed 259 near races
+stock through 6144 in 28.07s; replayed 317 near races
+stock through 7168 in 34.36s; replayed 368 near races
+stock through 8192 in 40.94s; replayed 413 near races
+stock through 9216 in 48.18s; replayed 482 near races
+stock through 10240 in 55.12s; replayed 540 near races
+stock through 11264 in 61.84s; replayed 599 near races
+stock through 12288 in 68.53s; replayed 652 near races
+stock through 13312 in 75.71s; replayed 711 near races
+stock through 14336 in 82.83s; replayed 773 near races
+stock through 15360 in 89.98s; replayed 828 near races
+stock through 16384 in 96.40s; replayed 878 near races
+Fresh sample n=16384 planned=16384 seeds 1291227001..1291243384 starter ~ plus 80 T=0.85 pointer ON id 1 masked; D81 float32 + float64 replay within 0.001 of race winner
+PASS stock generate() = batch = double on 16/16 spread poems; offsets [0, 1092, 2184, 3276, 4368, 5461, 6553, 7645, 8737, 9829, 10922, 12014, 13106, 14198, 15290, 16383]
+Separate ritual poem.txt seed=20261227 SHA256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+stock.jsonl.gz {'n': 16384, 'first_seed': 1291227001, 'corpus_sha': '7b70d9a2e8f3826676a635fd23953bce804b643c04845b3873564f03f9f1d89e', 'registration': '01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a', 'replay': 878, 'generator': '0915462cccd4b4f25a239b53dd4132c563d94187dd12f704429a2382ed843d4f'}
+PASS after generation SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS after generation SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS after generation SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+GENERATION COMPLETE 2026-12-27 12:04:11 EST
+D129 | activation patch 2026-12-27 12:05:37 EST
+PASS before measurement SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS before measurement SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS before measurement SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+PASS model dtype=torch.float64 threads=1 device=cpu nice=15 torch=2.16.0+cpu vocab=384
+PASS primary rows 96-114, er separate; 376 Han
+PASS D81 row 108 = 音君心新今金盡雲琴親信尋 (12); vocabulary order 君今心音新盡雲親尋金信琴
+PASS D81 row 110 = 夢聲生風等曾更疼成能燈冷逢 (13); vocabulary order 夢聲生風等曾更疼成能燈冷逢
+PASS stock corpus SHA256 7b70d9a2e8f3826676a635fd23953bce804b643c04845b3873564f03f9f1d89e
+PASS Historical D81 (not new results): PRIMARY 108: H=775 (775) E=495.680531 (495.68 rounded, 495.68) tilt=1.563507 = 1.564 nominal 95% [1.465, 1.668] se_log=0.033112 Bonferroni [1.414, 1.728]
+PASS Historical D81 (not new results): 108 far: eligible 26643/26661, next 2.909% (775), alternative 2.671%, next/alt 1.089 [1.017, 1.166]
+D81 verifier PASS. D15-repl and D107 are distinct designs. D129 targets the D81 families directly.
+PASS hand parse: punctuation, comma, trailing space, empty lines, stanza reset and incomplete tail
+PASS two parsers agree on 16384 poems, 172301 within-stanza adjacencies; eligible cues 12025 (108=5203 110=6822); one/page n=7036 (108=3000 110=4036)
+108->110 actual target equals cue 209 cue counts {'音': 1553, '君': 531, '新': 199, '親': 28, '心': 292, '金': 125, '雲': 41, '琴': 32, '今': 130, '尋': 5, '盡': 49, '信': 15}
+110->108 actual target equals cue 250 cue counts {'聲': 1990, '夢': 741, '生': 790, '風': 219, '等': 158, '燈': 30, '更': 8, '成': 3, '冷': 27, '逢': 28, '曾': 27, '能': 5, '疼': 10}
+MATCH 108->110 end_pool=1500 interior_pool=1500 supported_before_depletion=1383 matched=951 retention=63.400% strict_prev_token=370/951 (38.906%)
+MATCH 110->108 end_pool=2018 interior_pool=2018 supported_before_depletion=1903 matched=1307 retention=64.767% strict_prev_token=566/1307 (43.305%)
+PASS 2258 disjoint pairs, no poem reuse in matched test; cue, exact break string, lag in tokens, ordinal and donors locked
+Matched lag histogram both arms 108->110 {2: 85, 3: 309, 4: 281, 5: 156, 6: 65, 7: 29, 8: 15, 9: 2, 10: 4, 11: 2, 12: 2, 17: 1}
+Example row=1016 seed=1291229350 end cue=親 at=60 donor=更信娘共 lag=9 ordinal=8 prefix='~年年的枝兒。~月來，早君去。 二枝頭有。 去年， 聲遠的名字，君自去。~望君猶在。~星。君懷也。你也喜回來。我愛你。~親。你的時候你知道' observed suffix='的。'
+Example row=7036 seed=1291240874 inside cue=親 at=29 donor=更信娘共 lag=9 ordinal=8 prefix='~我有一年，親想的萬一一將。每一一一個一年。萬年，。年年親親。的年花開了你的' observed suffix='一年你的時候。'
+Matched lag histogram both arms 110->108 {2: 143, 3: 456, 4: 339, 5: 216, 6: 91, 7: 37, 8: 13, 9: 6, 10: 5, 13: 1}
+Example row=4979 seed=1291238454 end cue=夢 at=8 donor=盡燈姊吾 lag=3 ordinal=2 prefix='~葉光。與你。與夢。同' observed suffix='月。'
+Example row=7987 seed=1291240338 inside cue=夢 at=8 donor=盡燈姊吾 lag=3 ordinal=2 prefix='~耳。耳。耳。~夢。今' observed suffix='亦忘亦。'
+PASS pre-RMS unrelated norms vs opposite max abs error 8.33e-17
+PASS lookup hook vs genuine unpadded stock and independent rebuilt descriptor (cross & same) on 20 prefixes incl 10 repeated cues; max raw error=1.33e-15, zero vs stock=0, input error=2.5e-16, noncue rows exact=True
+PASS vocabulary-only reconstruction vs stock pointer-off absolute error 4.44e-16
+input shift 108->110 opposite L2 mean=0.2321240 min=0.2247274 max=0.2362033
+input shift 108->110 same L2 mean=0.0023131 min=0.0000000 max=0.0049832
+input shift 108->110 unrelated L2 mean=0.2321240 min=0.2247274 max=0.2362033
+input shift 110->108 opposite L2 mean=0.2315977 min=0.2247274 max=0.2362033
+input shift 110->108 same L2 mean=0.0040155 min=0.0000000 max=0.0124789
+input shift 110->108 unrelated L2 mean=0.2315977 min=0.2247274 max=0.2362033
+probe pages 2048/9294 2.45s
+probe pages 4096/9294 8.02s
+probe pages 6144/9294 19.22s
+probe pages 8192/9294 41.53s
+PASS unseen log odds full vs vocabulary-only max error 1.78e-15 across arms (shared normalization cancels); all batch copy IDs exact
+probe scored 9294 prefixes × 4 arms, elapsed 59.49s
+PASS coherent control projected norm max error=5.551e-17; 39 axes × 768 pages took 46.13s
+PASS all weights, output and input tables bit-identical after interventions
+PASS coherent panel stock and treatment anchored to the very same prefixes
+n pages includes matched interiors; sufficient statistics in measures.json.gz. Slots zero based; seed=first_seed+poem.
+measures.json.gz SHA256 82be542231ae6b39cb66d9f3a57d507563acd8d6f34a89c9a4ab806cdcb199ea
+PASS after measurement SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS after measurement SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS after measurement SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+MEASUREMENTS COMPLETE 2026-12-27 12:07:25 EST
+# 2026-12-27 EST — execution notes (registration remains frozen)
+
+12:02, before generation/any new outcomes: direct import of D81 prepare.py raised AssertionError at its top-level `assert Path.cwd()==HERE`. The environment itself loaded; this was an import location guard, not a venv or model-load failure. Fix: keep the required D129 cwd throughout and import only the unmodified Writer class by AST from the SHA-pinned D81 file instead of running its unrelated module code. No change to the design, weights, seeds, sampler or tests. Torch also warns NumPy is absent; no NumPy needed.
+
+12:09 EST after the registered output (SHA256 e2e1be77c32ee5e1e083e5c59dbca8aad02a5b0b2980f1b5059b22b9462eba43): post hoc precision and definition checks only. The secondary pooled unseen cross-vs-unrelated matched interval just overlapped 1. Recalculate this interval with 30000 paired redraws (separate RNG); also exclude line openings from the nonfinal matches so that “interior” is strict on both sides (drop one-Han target lines; 3000 redraws). Use saved probabilities only and leave the registered votes intact regardless of results. Add rounded display values and illustrative first examples.
+
+PASS before statistics SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS before statistics SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS before statistics SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+PASS generation and measurement inputs, logs, code and sufficient statistics verified against measure.lock
+Statistics SHA256 analyze.py a3eadd2be6bd1c946241b6d8a7510adff9aaedf132057818d4e630a0e7543fd0
+PASS stock corpus SHA256 7b70d9a2e8f3826676a635fd23953bce804b643c04845b3873564f03f9f1d89e
+PASS Historical D81 (not new results): PRIMARY 108: H=775 (775) E=495.680531 (495.68 rounded, 495.68) tilt=1.563507 = 1.564 nominal 95% [1.465, 1.668] se_log=0.033112 Bonferroni [1.414, 1.728]
+PASS Historical D81 (not new results): 108 far: eligible 26643/26661, next 2.909% (775), alternative 2.671%, next/alt 1.089 [1.017, 1.166]
+D81 verifier PASS. D15-repl and D107 are distinct designs. D129 targets the D81 families directly.
+
+PRIMARY: gains = exp[mean within-page change in log(D/O)]; raw with pointer. Order fixed: donor over original, whichever row is donor. Two-sided 95% unless marked 99%.
+Independent pages; bootstrap 3000, RNG 12903 main, 12905 matched, 12906 calibration, 12907 diagnostics. Pooled log estimates equally weight directions.
+Exclude cue, opposite donor and same-row donor in all arms. Unrelated donors outside both rows. No realized target or suffix is input.
+Final TV stock vs stock mean=0.00000000 nonzero=0/7036
+Final TV opposite vs stock mean=0.01320117 nonzero=7036/7036
+Final TV same vs stock mean=0.00015810 nonzero=6745/7036
+Final TV unrelated vs stock mean=0.01258482 nonzero=7036/7036
+END 108->110 all n=3000 cross/stock=1.0565935 [1.0544971, 1.0587062] 99% [1.0539026, 1.0593906] cross/same=1.0563796 [1.0542965, 1.0584905] cross/unrelated=1.0550006 [1.0524614, 1.0575332]
+END 108->110 all n=3000 same/stock=1.0002025 [1.0001812, 1.0002239] unrelated/stock=1.0015098 [1.0000423, 1.0029815]
+END 108->110 all n=3000 geometric cross/stock D=1.0101364 [1.0089519, 1.0113166] O=0.9560312 [0.9538211, 0.9581486] positive=2880/3000 median_gain=1.0408223 ALL3=True
+CAL END 108->110 all n=3000 n=3000 sd_log=0.0560702 se_log=0.0010237 approx_80pct_99ci=1.0035046 null_above_1.96SE=28/1000 power_plant_1.01=1000/1000
+END 110->108 all n=4036 cross/stock=1.0464764 [1.0450685, 1.0480084] 99% [1.0445911, 1.0483821] cross/same=1.0464577 [1.0450539, 1.0479815] cross/unrelated=1.0466389 [1.0447894, 1.0485846]
+END 110->108 all n=4036 same/stock=1.0000179 [0.9999905, 1.0000469] unrelated/stock=0.9998448 [0.9986554, 1.0010236]
+END 110->108 all n=4036 geometric cross/stock D=1.0361669 [1.0348701, 1.0374252] O=0.9901483 [0.9893249, 0.9910031] positive=3810/4036 median_gain=1.0342065 ALL3=True
+CAL END 110->108 all n=4036 n=4036 sd_log=0.0452194 se_log=0.0007118 approx_80pct_99ci=1.0024355 null_above_1.96SE=19/1000 power_plant_1.01=1000/1000
+END balanced all cross/stock=1.0515228 [1.0502336, 1.0528689] 99% [1.0499318, 1.0532309] cross/same=1.0514069 [1.0501234, 1.0527439] cross/unrelated=1.0508114 [1.0492496, 1.0524497]
+END balanced all same/stock=1.0001102 [1.0000928, 1.0001282] unrelated/stock=1.0006770 [0.9997465, 1.0015980]
+END 108->110 unseen n=3000 cross/stock=1.0585866 [1.0563350, 1.0607631] 99% [1.0556319, 1.0614112] cross/same=1.0583810 [1.0561288, 1.0605417] cross/unrelated=1.0562907 [1.0536928, 1.0588350]
+END 108->110 unseen n=3000 same/stock=1.0001942 [1.0001724, 1.0002158] unrelated/stock=1.0021735 [1.0007536, 1.0035832]
+END 108->110 unseen n=3000 geometric cross/stock D=1.0120278 [1.0107887, 1.0131355] O=0.9560179 [0.9539232, 0.9580964] positive=2897/3000 median_gain=1.0414732 ALL3=True
+CAL END 108->110 unseen n=3000 n=3000 sd_log=0.0578560 se_log=0.0010563 approx_80pct_99ci=1.0036164 null_above_1.96SE=17/1000 power_plant_1.01=1000/1000
+END 110->108 unseen n=4036 cross/stock=1.0483870 [1.0469136, 1.0499096] 99% [1.0465084, 1.0504117] cross/same=1.0483667 [1.0468954, 1.0498816] cross/unrelated=1.0487725 [1.0469505, 1.0506595]
+END 110->108 unseen n=4036 same/stock=1.0000194 [0.9999889, 1.0000484] unrelated/stock=0.9996325 [0.9984777, 1.0008260]
+END 110->108 unseen n=4036 geometric cross/stock D=1.0377219 [1.0364452, 1.0390621] O=0.9898271 [0.9889714, 0.9906717] positive=3857/4036 median_gain=1.0352039 ALL3=True
+CAL END 110->108 unseen n=4036 n=4036 sd_log=0.0463714 se_log=0.0007299 approx_80pct_99ci=1.0024976 null_above_1.96SE=31/1000 power_plant_1.01=1000/1000
+END balanced unseen cross/stock=1.0534745 [1.0521721, 1.0547980] 99% [1.0516306, 1.0552011] cross/same=1.0533619 [1.0520688, 1.0546733] cross/unrelated=1.0525249 [1.0508874, 1.0541182]
+END balanced unseen same/stock=1.0001068 [1.0000883, 1.0001250] unrelated/stock=1.0009022 [0.9999863, 1.0018044]
+END 108->110 seen n=519 cross/stock=1.0204420 [1.0167776, 1.0242659] 99% [1.0158416, 1.0255060] cross/same=1.0203324 [1.0166640, 1.0241650] cross/unrelated=1.0184730 [1.0140275, 1.0230700]
+END 108->110 seen n=519 same/stock=1.0001074 [1.0000696, 1.0001471] unrelated/stock=1.0019334 [0.9989418, 1.0049205]
+END 108->110 seen n=519 geometric cross/stock D=1.0011518 [0.9984004, 1.0038939] O=0.9810962 [0.9773477, 0.9847105] positive=358/519 median_gain=1.0127293 ALL3=True
+END 110->108 seen n=580 cross/stock=1.0158871 [1.0125483, 1.0194193] 99% [1.0114329, 1.0205572] cross/same=1.0158706 [1.0125207, 1.0194229] cross/unrelated=1.0148731 [1.0107357, 1.0189554]
+END 110->108 seen n=580 same/stock=1.0000163 [0.9999665, 1.0000674] unrelated/stock=1.0009992 [0.9978149, 1.0040741]
+END 110->108 seen n=580 geometric cross/stock D=1.0143721 [1.0114669, 1.0175777] O=0.9985086 [0.9959026, 1.0012162] positive=388/580 median_gain=1.0090474 ALL3=True
+END balanced seen cross/stock=1.0181620 [1.0155993, 1.0207459] 99% [1.0147875, 1.0217960] cross/same=1.0180991 [1.0155463, 1.0206735] cross/unrelated=1.0166714 [1.0136102, 1.0197494]
+END balanced seen same/stock=1.0000619 [1.0000298, 1.0000935] unrelated/stock=1.0014662 [0.9993136, 1.0036586]
+PRIMARY decision (direction,split) passed all three controls: {(0, 0): True, (1, 0): True, (0, 1): True, (1, 1): True, (0, 2): True, (1, 2): True}
+D129 reciprocal verdict=SUPPORTED max_99_upper=1.0614112 min_99_lower=1.0445911; 1.01x excluded on all four=False; all four in [0.9900990, 1.01]=False
+
+Mass check: raw mean probabilities use all pages including one-sided and neither. D=donor, O=original. ratio-of-sums != geometric page gain.
+108->110 all D_present=3000/3000 O_present=3000/3000 both=3000 either=3000
+108->110 all pooled cross/stock=1.0701091 [1.0636588, 1.0770918]
+  stock D=0.026006396 O=0.015692638 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.026357052 O=0.014862250 deltaD=+0.000350655 deltaO=-0.000830389
+  same D=0.026007469 O=0.015689048 deltaD=+0.000001073 deltaO=-0.000003590
+  unrelated D=0.025939788 O=0.015650829 deltaD=-0.000066608 deltaO=-0.000041809
+  pooled cross D/stock D=1.0134834 [1.0115245, 1.0154309] cross O/stock O=0.9470842 [0.9410549, 0.9528325]
+108->110 unseen D_present=3000/3000 O_present=3000/3000 both=3000 either=3000
+108->110 unseen pooled cross/stock=1.0886914 [1.0813210, 1.0963535]
+  stock D=0.016370619 O=0.011290803 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.016708272 O=0.010584893 deltaD=+0.000337654 deltaO=-0.000705910
+  same D=0.016371309 O=0.011287732 deltaD=+0.000000690 deltaO=-0.000003070
+  unrelated D=0.016345880 O=0.011239267 deltaD=-0.000024739 deltaO=-0.000051536
+  pooled cross D/stock D=1.0206256 [1.0186210, 1.0226602] cross O/stock O=0.9374792 [0.9308211, 0.9438287]
+108->110 seen D_present=1627/3000 O_present=842/3000 both=519 either=1950
+108->110 seen pooled cross/stock=1.0304905 [1.0209663, 1.0418341]
+  stock D=0.009635777 O=0.004401836 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.009648779 O=0.004277357 deltaD=+0.000013002 deltaO=-0.000124479
+  same D=0.009636160 O=0.004401316 deltaD=+0.000000383 deltaO=-0.000000520
+  unrelated D=0.009593908 O=0.004411562 deltaD=-0.000041870 deltaO=+0.000009726
+  pooled cross D/stock D=1.0013493 [0.9978419, 1.0046741] cross O/stock O=0.9717211 [0.9617333, 0.9803783]
+110->108 all D_present=4036/4036 O_present=4036/4036 both=4036 either=4036
+110->108 all pooled cross/stock=1.0450082 [1.0415059, 1.0488410]
+  stock D=0.018460985 O=0.021279143 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.019017037 O=0.020975987 deltaD=+0.000556052 deltaO=-0.000303156
+  same D=0.018461521 O=0.021279717 deltaD=+0.000000536 deltaO=+0.000000573
+  unrelated D=0.018439683 O=0.021244892 deltaD=-0.000021302 deltaO=-0.000034251
+  pooled cross D/stock D=1.0301204 [1.0272453, 1.0333230] cross O/stock O=0.9857534 [0.9838493, 0.9876652]
+110->108 unseen D_present=4036/4036 O_present=4036/4036 both=4036 either=4036
+110->108 unseen pooled cross/stock=1.0570192 [1.0527826, 1.0615666]
+  stock D=0.013910060 O=0.014654028 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.014405077 O=0.014356901 deltaD=+0.000495017 deltaO=-0.000297127
+  same D=0.013910699 O=0.014654530 deltaD=+0.000000638 deltaO=+0.000000502
+  unrelated D=0.013884959 O=0.014620156 deltaD=-0.000025102 deltaO=-0.000033872
+  pooled cross D/stock D=1.0355869 [1.0318936, 1.0394642] cross O/stock O=0.9797238 [0.9780887, 0.9813393]
+110->108 seen D_present=1301/4036 O_present=1455/4036 both=580 either=2176
+110->108 seen pooled cross/stock=1.0143346 [1.0086446, 1.0206704]
+  stock D=0.004550925 O=0.006625115 deltaD=+0.000000000 deltaO=+0.000000000
+  opposite D=0.004611960 O=0.006619086 deltaD=+0.000061035 deltaO=-0.000006029
+  same D=0.004550822 O=0.006625187 deltaD=-0.000000103 deltaO=+0.000000072
+  unrelated D=0.004554724 O=0.006624736 deltaD=+0.000003799 deltaO=-0.000000379
+  pooled cross D/stock D=1.0134116 [1.0095144, 1.0177585] cross O/stock O=0.9990900 [0.9946090, 1.0032500]
+
+DIAGNOSTICS: paired geometric cross vs stock; vocabulary-only = remove final copy scatter, renormalize; sample085 = apply sampler mask + temperature after mixing; dropTwo = exclude only cue and cross donor.
+CHECK vocab all 108->110 n=3000 1.0599030 [1.0578968, 1.0620439]
+CHECK vocab all 110->108 n=4036 1.0496340 [1.0481418, 1.0510794]
+CHECK vocab unseen 108->110 n=3000 1.0585866 [1.0563375, 1.0608482]
+CHECK vocab unseen 110->108 n=4036 1.0483870 [1.0469244, 1.0498713]
+CHECK vocab seen 108->110 n=519 1.0380036 [1.0335090, 1.0425269]
+CHECK vocab seen 110->108 n=580 1.0339187 [1.0294679, 1.0383934]
+CHECK sample085 all 108->110 n=3000 1.0701588 [1.0675701, 1.0729305]
+CHECK sample085 all 110->108 n=4036 1.0579687 [1.0561784, 1.0598621]
+CHECK sample085 unseen 108->110 n=3000 1.0733462 [1.0707098, 1.0762030]
+CHECK sample085 unseen 110->108 n=4036 1.0607822 [1.0588055, 1.0627393]
+CHECK sample085 seen 108->110 n=519 1.0241768 [1.0196451, 1.0286147]
+CHECK sample085 seen 110->108 n=580 1.0188423 [1.0149273, 1.0231084]
+CHECK dropTwo all 108->110 n=3000 1.0581112 [1.0559072, 1.0603649]
+CHECK dropTwo all 110->108 n=4036 1.0464401 [1.0450399, 1.0478923]
+CHECK dropTwo unseen 108->110 n=3000 1.0600149 [1.0578649, 1.0622680]
+CHECK dropTwo unseen 110->108 n=4036 1.0484666 [1.0470333, 1.0499460]
+CHECK dropTwo seen 108->110 n=550 1.0209984 [1.0172733, 1.0245948]
+CHECK dropTwo seen 110->108 n=619 1.0153005 [1.0119551, 1.0186854]
+Cue detail: raw gains without new hypothesis tests. Small groups particularly noisy.
+CUE 108->110 音 n=1553 all=1.0629316 unseen=1.0649766 
+CUE 108->110 君 n=531 all=1.0445122 unseen=1.0476607 
+CUE 108->110 心 n=292 all=1.0370321 unseen=1.0368354 
+CUE 108->110 新 n=199 all=1.0852826 unseen=1.0867287 
+CUE 108->110 今 n=130 all=1.0419600 unseen=1.0432134 
+CUE 108->110 金 n=125 all=1.0538729 unseen=1.0522022 
+CUE 108->110 盡 n=49 all=1.0386933 unseen=1.0431550 
+CUE 108->110 雲 n=41 all=1.0824777 unseen=1.0838238 
+CUE 108->110 琴 n=32 all=1.0451869 unseen=1.0631150 
+CUE 108->110 親 n=28 all=1.0388794 unseen=1.0416805 
+CUE 108->110 信 n=15 all=1.0400299 unseen=1.0405917 
+CUE 108->110 尋 n=5 all=1.0527639 unseen=1.0557656 
+CUE 108->110 音君心 n=2376 all=1.0555822 [1.0531372, 1.0579075] unseen=1.0575957 [1.0552663, 1.0600760] 
+CUE 108->110 other108 n=624 all=1.0604529 [1.0555145, 1.0655277] unseen=1.0623680 [1.0572017, 1.0675507] 
+CUE 110->108 聲 n=1990 all=1.0528865 unseen=1.0556544 
+CUE 110->108 生 n=790 all=1.0465580 unseen=1.0480104 
+CUE 110->108 夢 n=741 all=1.0318020 unseen=1.0327476 
+CUE 110->108 風 n=219 all=1.0428064 unseen=1.0436654 
+CUE 110->108 等 n=158 all=1.0347554 unseen=1.0341052 
+CUE 110->108 燈 n=30 all=1.0374130 unseen=1.0405203 
+CUE 110->108 逢 n=28 all=1.0442815 unseen=1.0449796 
+CUE 110->108 冷 n=27 all=1.0652752 unseen=1.0700429 
+CUE 110->108 曾 n=27 all=1.0727209 unseen=1.0716679 
+CUE 110->108 疼 n=10 all=1.0450234 unseen=1.0435589 
+CUE 110->108 更 n=8 all=1.0508264 unseen=1.0648185 
+CUE 110->108 能 n=5 all=1.0364690 unseen=1.0335074 
+CUE 110->108 成 n=3 all=1.0459724 unseen=1.0467253 
+
+MATCHED: exp(mean[log gain at end minus log gain inside]); resample disjoint two-poem matches together. Strict subset also matches previous token.
+pairs=2258 distinct_poems=4516 previous_exact=936/2258
+matched 108->110 all n=951 end=1.0703813 [1.0663494, 1.0742632] inside=1.0642656 [1.0605531, 1.0678782]
+matched 108->110 all n=951 premium cross/stock=1.0057464 [1.0023474, 1.0092416] 99% [1.0013110, 1.0106862] cross/same=1.0057250 [1.0023345, 1.0092143] cross/unrelated=1.0076337 [1.0033452, 1.0120913]
+matched 110->108 all n=1307 end=1.0551255 [1.0523347, 1.0579163] inside=1.0548108 [1.0520163, 1.0577102]
+matched 110->108 all n=1307 premium cross/stock=1.0002984 [0.9977746, 1.0026986] 99% [0.9968641, 1.0034366] cross/same=1.0002875 [0.9977682, 1.0026725] cross/unrelated=0.9992336 [0.9959734, 1.0025067]
+matched balanced all end=1.0627260 [1.0602984, 1.0651648] inside=1.0595276 [1.0572411, 1.0618377]
+matched balanced all premium cross/stock=1.0030187 [1.0008736, 1.0052231] 99% [1.0001984, 1.0058715] cross/same=1.0030026 [1.0008603, 1.0052155] cross/unrelated=1.0034248 [1.0006756, 1.0061249]
+matched 108->110 unseen n=951 end=1.0727797 [1.0684973, 1.0772784] inside=1.0671077 [1.0634250, 1.0708770]
+matched 108->110 unseen n=951 premium cross/stock=1.0053154 [1.0015798, 1.0092331] 99% [1.0006876, 1.0105256] cross/same=1.0053010 [1.0015921, 1.0092430] cross/unrelated=1.0064928 [1.0019174, 1.0113339]
+matched 110->108 unseen n=1307 end=1.0579642 [1.0551785, 1.0609437] inside=1.0571875 [1.0542658, 1.0600160]
+matched 110->108 unseen n=1307 premium cross/stock=1.0007347 [0.9982802, 1.0032718] 99% [0.9975845, 1.0041180] cross/same=1.0007218 [0.9982820, 1.0032443] cross/unrelated=0.9989060 [0.9956938, 1.0022294]
+matched balanced unseen end=1.0653462 [1.0628143, 1.0680532] inside=1.0621360 [1.0599135, 1.0644671]
+matched balanced unseen premium cross/stock=1.0030224 [1.0007960, 1.0053435] 99% [1.0001904, 1.0059983] cross/same=1.0030088 [1.0007848, 1.0053217] cross/unrelated=1.0026922 [0.9998859, 1.0056004]
+matched 108->110 seen n=28 end=1.0358400 [1.0175208, 1.0547115] inside=1.0218708 [1.0080474, 1.0358991]
+matched 108->110 seen n=28 premium cross/stock=1.0136703 [0.9918084, 1.0373018] 99% [0.9857943, 1.0435406] cross/same=1.0137500 [0.9917935, 1.0374438] cross/unrelated=1.0133354 [0.9850168, 1.0447084]
+matched 110->108 seen n=27 end=1.0031906 [0.9962300, 1.0093433] inside=1.0138175 [1.0031571, 1.0264892]
+matched 110->108 seen n=27 premium cross/stock=0.9895180 [0.9757772, 1.0015809] 99% [0.9724926, 1.0048397] cross/same=0.9897158 [0.9759289, 1.0018690] cross/unrelated=0.9937174 [0.9740110, 1.0116516]
+matched balanced seen end=1.0193846 [1.0097896, 1.0291257] inside=1.0178362 [1.0094329, 1.0268412]
+matched balanced seen premium cross/stock=1.0015213 [0.9889512, 1.0146083] 99% [0.9855071, 1.0185424] cross/same=1.0016609 [0.9890974, 1.0148056] cross/unrelated=1.0034785 [0.9867328, 1.0211874]
+prevExact 108->110 all n=370 end=1.0869473 [1.0802799, 1.0938703] inside=1.0837571 [1.0770812, 1.0906150]
+prevExact 108->110 all n=370 premium cross/stock=1.0029436 [0.9977357, 1.0080001] 99% [0.9965898, 1.0096992] cross/same=1.0029576 [0.9977705, 1.0080054] cross/unrelated=1.0034043 [0.9968932, 1.0098138]
+prevExact 110->108 all n=566 end=1.0686151 [1.0638442, 1.0731921] inside=1.0661550 [1.0613794, 1.0708493]
+prevExact 110->108 all n=566 premium cross/stock=1.0023074 [0.9986750, 1.0059718] 99% [0.9977754, 1.0071067] cross/same=1.0022660 [0.9986274, 1.0059366] cross/unrelated=1.0059200 [1.0017029, 1.0103004]
+prevExact balanced all end=1.0777422 [1.0737955, 1.0817819] inside=1.0749200 [1.0708742, 1.0789675]
+prevExact balanced all premium cross/stock=1.0026255 [0.9994726, 1.0058521] 99% [0.9985372, 1.0067868] cross/same=1.0026117 [0.9994666, 1.0058433] cross/unrelated=1.0046614 [1.0007875, 1.0085609]
+prevExact 108->110 unseen n=370 end=1.0903033 [1.0836208, 1.0978335] inside=1.0858473 [1.0794650, 1.0926728]
+prevExact 108->110 unseen n=370 premium cross/stock=1.0041038 [0.9986784, 1.0095328] 99% [0.9971343, 1.0112248] cross/same=1.0041082 [0.9986952, 1.0095135] cross/unrelated=1.0020502 [0.9954145, 1.0088564]
+prevExact 110->108 unseen n=566 end=1.0725921 [1.0681773, 1.0774448] inside=1.0690650 [1.0644444, 1.0738300]
+prevExact 110->108 unseen n=566 premium cross/stock=1.0032992 [0.9998175, 1.0068143] 99% [0.9989114, 1.0078759] cross/same=1.0032554 [0.9997665, 1.0067776] cross/unrelated=1.0055488 [1.0012754, 1.0099734]
+prevExact balanced unseen end=1.0814115 [1.0775066, 1.0858333] inside=1.0774235 [1.0734031, 1.0815557]
+prevExact balanced unseen premium cross/stock=1.0037014 [1.0005706, 1.0070245] 99% [0.9993808, 1.0079766] cross/same=1.0036817 [1.0005414, 1.0070058] cross/unrelated=1.0037980 [0.9998389, 1.0079690]
+prevExact 108->110 seen n=8 end=1.0187760 [1.0009753, 1.0346254] inside=1.0273306 [1.0143239, 1.0392399]
+prevExact 108->110 seen n=8 premium cross/stock=0.9916729 [0.9682865, 1.0148322] 99% [0.9605006, 1.0222699] cross/same=0.9917882 [0.9683820, 1.0154700] cross/unrelated=0.9750899 [0.9512775, 0.9993432]
+prevExact 110->108 seen n=10 end=0.9932708 [0.9822462, 1.0025112] inside=1.0109265 [0.9971594, 1.0295282]
+prevExact 110->108 seen n=10 premium cross/stock=0.9825352 [0.9652155, 0.9982959] 99% [0.9607644, 1.0023805] cross/same=0.9825306 [0.9654529, 0.9982002] cross/unrelated=0.9866221 [0.9541379, 1.0158526]
+prevExact balanced seen end=1.0059426 [0.9958023, 1.0155286] inside=1.0190956 [1.0092357, 1.0298318]
+prevExact balanced seen premium cross/stock=0.9870935 [0.9729662, 1.0010392] 99% [0.9675496, 1.0048701] cross/same=0.9871486 [0.9729512, 1.0011646] cross/unrelated=0.9808391 [0.9614486, 0.9992370]
+matched all pooled raw upper95=1.0052231 excludes 1.01=True negative95=False negative99=False
+matched unseen pooled raw upper95=1.0053435 excludes 1.01=True negative95=False negative99=False
+D129 ending enhancement=NOT ESTABLISHED primary=SUPPORTED matched_n>=300=True positive_signs=True both_pooled_vs_all_controls=False
+
+COHERENT PLACEBOS. Absolute log gain rank against 39 fixed unrelated projected shifts, reversed with direction. Not a randomization p-value.
+all n=[384, 384] actual=1.0495550 actual_log=+0.0483663 absolute_rank=1/40 matched_or_beaten=0/39 max_abs_unrelated_log=0.0416116
+all pooled unrelated gains (base->tip for 108->110) 越水:0.9986587 我地:1.0247812 中酒:0.9748580 歌潮:1.0167233 別自:0.9872433 讓螢:1.0084043 故淚:1.0195919 身情:1.0424895 也從:1.0147369 梨草:0.9894957 十弦:0.9953939 啦自:0.9794669 名桃:0.9843821 嘛麼:0.9731352 邊霜:1.0307773 嗎江:1.0053458 出將:1.0301010 下起:0.9973885 七同:1.0052940 鈴有:0.9765833 哪問:0.9696745 喜換:0.9829664 月都:0.9897527 娘又:0.9813109 一微:0.9871437 才淚:0.9951358 寂又:0.9841896 什告:1.0234543 哪夠:0.9831197 與都:1.0019521 於待:1.0149310 輪將:1.0347747 欲輕:1.0280012 是還:1.0172332 自老:1.0130043 也盞:0.9898742 火再:1.0203638 啦寒:0.9829825 識黃:1.0220172
+unseen n=[384, 384] actual=1.0515731 actual_log=+0.0502872 absolute_rank=1/40 matched_or_beaten=0/39 max_abs_unrelated_log=0.0454526
+unseen pooled unrelated gains (base->tip for 108->110) 越水:0.9988774 我地:1.0223845 中酒:0.9757251 歌潮:1.0143666 別自:0.9865966 讓螢:1.0095437 故淚:1.0219783 身情:1.0465014 也從:1.0156896 梨草:0.9903593 十弦:0.9965661 啦自:0.9755936 名桃:0.9813297 嘛麼:0.9719843 邊霜:1.0347420 嗎江:1.0061028 出將:1.0361930 下起:0.9935390 七同:1.0064960 鈴有:0.9739013 哪問:0.9671731 喜換:0.9849556 月都:0.9910440 娘又:0.9790758 一微:0.9878479 才淚:0.9947276 寂又:0.9855987 什告:1.0232334 哪夠:0.9806180 與都:1.0040060 於待:1.0164735 輪將:1.0379794 欲輕:1.0330169 是還:1.0187675 自老:1.0143746 也盞:0.9916698 火再:1.0185865 啦寒:0.9814818 識黃:1.0263494
+DECISIONS reciprocal gain: SUPPORTED | line-end enhancement: NOT ESTABLISHED
+Design deviations: none. Execution note: D81 class-only import after initial guard assertion. No missing panels. Raw slots and group probabilities in measures.json.gz; no saved model edits.
+
+Display conversions (odds gains are relative percent changes, NOT percentage points).
+16,384 poems; 7,036 chosen; 2,258 matches.
+all 108->110 n=3,000 odds=1.0565935x = +5.66%, vs same 1.0563796x = +5.64%, vs norm 1.0550006x = +5.50%
+    donor mean mass % 2.6006% to 2.6357%, change +0.0351 pp
+    original mean mass % 1.5693% to 1.4862%, change -0.0830 pp
+    first slot only: seed 1291227002 cue 音 opposite/same 疼/新 prefix '~我也愛你去時之來。七夕歸來也。你來也。~千年千花，有人問我的的聲音。知' observed next 音 gain 1.2152096x = +21.52%
+all 110->108 n=4,036 odds=1.0464764x = +4.65%, vs same 1.0464577x = +4.65%, vs norm 1.0466389x = +4.66%
+    donor mean mass % 1.8461% to 1.9017%, change +0.0556 pp
+    original mean mass % 2.1279% to 2.0976%, change -0.0303 pp
+    first slot only: seed 1291227003 cue 聲 opposite/same 信/逢 prefix '~你如終。戀時候。歌。好久。你說好。又這一年的樂。又千年。~你的春，來。來亦來。來。答。我也是你。我麼。你的歌聲。我也會' observed next 來 gain 1.0185496x = +1.85%
+all balanced 1.0515228x = +5.15%
+unseen 108->110 n=3,000 odds=1.0585866x = +5.86%, vs same 1.0583810x = +5.84%, vs norm 1.0562907x = +5.63%
+unseen 110->108 n=4,036 odds=1.0483870x = +4.84%, vs same 1.0483667x = +4.84%, vs norm 1.0487725x = +4.88%
+unseen balanced 1.0534745x = +5.35%
+seen 108->110 n=519 odds=1.0204420x = +2.04%, vs same 1.0203324x = +2.03%, vs norm 1.0184730x = +1.85%
+seen 110->108 n=580 odds=1.0158871x = +1.59%, vs same 1.0158706x = +1.59%, vs norm 1.0148731x = +1.49%
+seen balanced 1.0181620x = +1.82%
+matched balanced all: end 1.0627260x = +6.27% inside 1.0595276x = +5.95% premium 1.0030187x = +0.30%
+matched balanced unseen: end 1.0653462x = +6.53% inside 1.0621360x = +6.21% premium 1.0030224x = +0.30%
+
+POST HOC only, no change to registered verdict. Matched pairs bootstrap by direction, balanced log means, 95%.
+RNG 12910 precision check 30000 redraws balanced unseen end/inside premium vs unrelated: 1.0026922x = +0.27% [0.9997882, 1.0055558]
+RNG 12911 no opening in either slot; dropped 306 one-Han ends; retained 1952/2258 pairs, 3000 redraws
+strictly interior 108->110 all end=1.0670271x = +6.70% [1.0629355, 1.0712670] inside=1.0619906x = +6.20% [1.0581803, 1.0659619] premium=1.0047425x = +0.47% [1.0009076, 1.0085519] premium vs unrelated=1.0068395x = +0.68% [1.0019912, 1.0116531]
+strictly interior 108->110 unseen end=1.0696653x = +6.97% [1.0652717, 1.0741601] inside=1.0646319x = +6.46% [1.0608624, 1.0686369] premium=1.0047278x = +0.47% [1.0006503, 1.0090120] premium vs unrelated=1.0064491x = +0.64% [1.0013588, 1.0116550]
+strictly interior 110->108 all end=1.0503536x = +5.04% [1.0474085, 1.0532865] inside=1.0514383x = +5.14% [1.0484958, 1.0545657] premium=0.9989683x = -0.10% [0.9962862, 1.0015615] premium vs unrelated=0.9971131x = -0.29% [0.9935491, 1.0005381]
+strictly interior 110->108 unseen end=1.0529139x = +5.29% [1.0499560, 1.0559472] inside=1.0536048x = +5.36% [1.0506743, 1.0567398] premium=0.9993442x = -0.07% [0.9967361, 1.0020110] premium vs unrelated=0.9967122x = -0.33% [0.9930480, 1.0001998]
+strictly interior balanced all end=1.0586575x = +5.87% [1.0561657, 1.0612840] inside=1.0567013x = +5.67% [1.0542378, 1.0592477] premium=1.0018513x = +0.19% [0.9994910, 1.0042465] premium vs unrelated=1.0019645x = +0.20% [0.9990898, 1.0050283]
+strictly interior balanced unseen end=1.0612565x = +6.13% [1.0586047, 1.0639960] inside=1.0591040x = +5.91% [1.0567426, 1.0617206] premium=1.0020324x = +0.20% [0.9996270, 1.0045760] premium vs unrelated=1.0015688x = +0.16% [0.9984828, 1.0047927]
+Display and post hoc checks SHA256 display.py c761aa3d02a2d3651d90d06799ed1add14db1dc689a11bd3a99568974bf4cbff
+PASS final SHA256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS final SHA256 PREREG.md 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a
+PASS final SHA256 prepare.py 4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912
+D129 COMPLETE 2026-12-27 12:10:07 EST

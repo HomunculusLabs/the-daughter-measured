@@ -1,0 +1,373 @@
+D113-v corrected view of D113/output.txt, not the untouched execution log.
+Only the full +0.20 and +0.35 SIMULATED lines below have been amended.
+Exact integer label tails implement p <= 0.025; see corrected_power.tsv and correct_power.py in D113-v.
+Other lines, including hashes, timing and file names, refer to the original run.
+Original output sha256 2835a73b1cf7230b208a1a6f335c474304ccb0ed2ca4c9ad0e21411636868df6
+
+D113 | EIM-1 | retained P minus retained L | temperature 1, unmasked raw predictions
+weights sha256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG sha256 start c7c5a743e300ad000a2689f621390ec8adefff71d1c4303f5a6d6a03d6021e0a
+script sha256 5e776bd0ea23af682e078cc1abfb973b40608b42aa538a00be5f94db111accba
+model code sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+D37-repl source ../20261225-burn-D37-repl/fresh-pairs.tsv sha256 a596476d55427ef6e795dcbc2d0e98066f0046b70aad5c28e957f5035ef96e91
+CPU threads 1 torch.float64 cpu width 128 layers 2 vocab 384
+FREEZE before generation: 48 originals 44 distinct cues, self 8 nonself 40 anchor 歲月 separate
+Originals: 給我 愛你 也愛 回來 真的 我也 千年 那一 到了 梨花 月兒 都是 記得 還在 不知 風聲 何時 聽見 歲歲 中有 的名 夢裏 名字 與君 青青 昨日 時候 如初 那麼 知道 輕輕 花開 晚晚 麼多 月影 聲音 枝上 可可 葉落 長長 盈盈 這樣 人間 多久 白髮 兩兩 多少 風吹
+Prior screen: strongest cue read >=200 and P >=0.10 per Han target excluding 月
+Primary distinct nonself representatives 36 matched 24 alternative slots 60 set sizes (alternatives only) {1: 8, 2: 5, 3: 2, 4: 9}
+Primary unmatched: 給我 愛你 也愛 回來 真的 我也 千年 記得 名字 時候 知道 聲音
+Primary matched: 那一:還 到了:聽 梨花:唱 月兒:嗎 都是:夢 還在:如不 不知:說 風聲:春歌 何時:忘生 聽見:記 中有:誰 的名:問明妳 夢裏:呀給 與君:昨想早千 昨日:人衣要風 如初:們呢 花開:過這答 麼多:去好枝歸 枝上:到暖天喚 葉落:玉點雨夜 這樣:未聞起像 人間:前下遠中 白髮:寒燈小頭 多少:深舟金世
+calipers frequency factor 1.50 and four lengths 1.25; ratio >=1 means larger/smaller
+Balance primary 24 sets, 60/60 within limits, median/max factors countplus1 1.1470/1.4702 P_in 1.0565/1.2179 L_in 1.0769/1.2422 P_out 1.0838/1.2429 L_out 1.0979/1.2420
+Balance caliper 46 sets, 159/159 within limits, median/max factors countplus1 1.1455/1.4702 P_in 1.0643/1.2179 L_in 1.0626/1.2365 P_out 1.0793/1.2486 L_out 1.0655/1.2341
+Balance nearest 48 sets, 153/192 within limits, median/max factors countplus1 1.1571/2.7702 P_in 1.0662/1.3303 L_in 1.0626/1.2674 P_out 1.0713/1.2814 L_out 1.0805/1.5547
+Frozen hashes: {'frozen.tsv': 'c346733f7440bfd88c400cb0734266a55624d7999fd1dcfd328a602fdc48b698', 'matches.tsv': '08f173253756f012d03b2246607bfa0f47edc653e6b3aa115ad89a9b5e704a1f', 'features.tsv': 'e5faa0a96c1ed75663df6bc52edf13646ffd090fbebad4b396a0a5b6c10a13f1'}
+Gate bare 歲月 native P,L then held P,L: 23.157% 31.431% 12.545% 8.728% ; archive intact bare max error 5e-16
+Holdout seeds 1132727001..1132729048 2048 poems, ~, 80 draws, ＊ masked, temperature 0.85. Scored positions 0..79
+Gate stock generate 3/3
+Gate 8 prefixes x 2 cuts x 11 masks vs slow replay; max absolute errors intact=8.88e-16 divisors=5.55e-17 native_stock_last=8.88e-16 release=8.88e-16 vocab=4.44e-16
+Progress 64 poems, 1574 distinct cue sites, elapsed 2.2s
+Progress 512 poems, 12484 distinct cue sites, elapsed 12.8s
+Progress 1024 poems, 25378 distinct cue sites, elapsed 23.9s
+Progress 1536 poems, 37998 distinct cue sites, elapsed 35.2s
+Progress 2048 poems, 50519 distinct cue sites, elapsed 45.5s
+Gate stock forward across 163840 prediction sites max abs probability error 2.78e-15
+Poem file holdout.jsonl sha256 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69
+Originals 48 exposures range 74..13137 distinct poems per cue 51..2005 distinct cue sites 50519 rows incl shared cue reuse 53853
+Bootstrap whole poems: 2000 paired resamples, 95% marginal percentile intervals, 113113
+Detailed trace records 275 trace.tsv 3f12c50655e3acac3c4ae996f5e4f9f348cc82f38ccc5e5f67845d5970cc1106
+Order H fixed | I pre-attention0 | B pre-MLP0 | C pre-attention1 | D pre-MLP1 | M=B+C+D | F final | N recompute all
+Per row: raw probabilities, signs from unrounded P-L gaps. Plus favors projection. H,N. Marginal CIs full.
+ROW 給我 sites 413 poems 284 bare intact 26.801% full intact 29.829%
+  bare 給我 H P=25.697% L=21.062% gap=+0.2594 N P=24.112% L=34.749% gap=-0.5164 flip 1 1 1
+  full 給我 H P=21.603% L=14.219% gap=+0.5083 [+0.4595, +0.5533] N P=24.437% L=19.571% gap=+0.2845 [+0.2143, +0.3624] flip 0 0 0
+  trace 給我 H=+0.5083 I=+0.5027 F=+0.3629 IF=+0.3422 B=+0.4170 C=+0.5185 D=+0.5145 M=+0.4164 MI=+0.4064 MF=+0.3041 N=+0.2845 H_vocab=+0.5238 N_vocab=+0.2711 site flip raw/clear 24.70% 13.08% resample flip clear 0.00%
+ROW 愛你 sites 4457 poems 1569 bare intact 77.031% full intact 58.903%
+  bare 愛你 H P=45.456% L=20.750% gap=+1.1578 N P=68.094% L=70.261% gap=-0.1017 flip 1 1 0
+  full 愛你 H P=33.324% L=20.781% gap=+0.6446 [+0.6351, +0.6547] N P=45.151% L=41.408% gap=+0.1526 [+0.1396, +0.1657] flip 0 0 0
+  trace 愛你 H=+0.6446 I=+0.4465 F=+0.3887 IF=+0.1064 B=+0.5791 C=+0.6508 D=+0.6559 M=+0.5782 MI=+0.3752 MF=+0.3828 N=+0.1526 H_vocab=+0.6809 N_vocab=+0.1907 site flip raw/clear 30.15% 21.72% resample flip clear 0.00%
+ROW 也愛 sites 4527 poems 1579 bare intact 19.458% full intact 15.666%
+  bare 也愛 H P=17.036% L=3.917% gap=+1.6169 N P=20.221% L=5.232% gap=+1.5241 flip 0 0 0
+  full 也愛 H P=12.953% L=4.693% gap=+1.1058 [+1.0876, +1.1234] N P=13.650% L=8.688% gap=+0.5077 [+0.4867, +0.5290] flip 0 0 0
+  trace 也愛 H=+1.1058 I=+0.8381 F=+0.8935 IF=+0.5381 B=+1.1732 C=+1.0419 D=+1.0770 M=+1.0882 MI=+0.8036 MF=+0.8687 N=+0.5077 H_vocab=+1.1100 N_vocab=+0.3771 site flip raw/clear 8.22% 4.51% resample flip clear 0.00%
+ROW 回來 sites 167 poems 142 bare intact 74.217% full intact 69.310%
+  bare 回來 H P=24.608% L=20.182% gap=+0.2553 N P=42.411% L=58.684% gap=-0.6569 flip 1 1 1
+  full 回來 H P=19.866% L=17.659% gap=+0.1449 [+0.1016, +0.1854] N P=36.772% L=37.913% gap=-0.0488 [-0.1343, +0.0382] flip 1 0 0
+  trace 回來 H=+0.1449 I=+0.2007 F=-0.0477 IF=-0.0517 B=+0.0201 C=+0.1368 D=+0.1972 M=+0.0659 MI=+0.1018 MF=-0.0399 N=-0.0488 H_vocab=+0.1741 N_vocab=-0.0065 site flip raw/clear 25.15% 9.58% resample flip clear 10.95%
+ROW 真的 sites 132 poems 97 bare intact 75.797% full intact 76.911%
+  bare 真的 H P=13.419% L=30.650% gap=-1.0478 N P=16.722% L=82.383% gap=-3.1480 flip 0 0 0
+  full 真的 H P=14.547% L=20.510% gap=-0.4159 [-0.4967, -0.3278] N P=20.105% L=56.581% gap=-1.6445 [-1.7654, -1.5197] flip 0 0 0
+  trace 真的 H=-0.4159 I=-0.4851 F=-1.4244 IF=-1.5382 B=-0.5313 C=-0.3975 D=-0.4205 M=-0.5198 MI=-0.6017 MF=-1.5164 N=-1.6445 H_vocab=-0.4977 N_vocab=-1.7756 site flip raw/clear 9.09% 6.82% resample flip clear 0.00%
+ROW 我也 sites 13137 poems 2005 bare intact 20.721% full intact 17.525%
+  bare 我也 H P=16.070% L=4.174% gap=+1.4807 N P=20.546% L=9.956% gap=+0.8496 flip 0 0 0
+  full 我也 H P=14.536% L=4.361% gap=+1.3165 [+1.3048, +1.3292] N P=16.379% L=5.155% gap=+1.2819 [+1.2643, +1.3003] flip 0 0 0
+  trace 我也 H=+1.3165 I=+1.3341 F=+0.9730 IF=+1.0799 B=+1.3679 C=+1.3732 D=+1.3627 M=+1.4427 MI=+1.4651 MF=+1.1454 N=+1.2819 H_vocab=+1.2971 N_vocab=+1.3816 site flip raw/clear 0.78% 0.14% resample flip clear 0.00%
+ROW 千年 sites 282 poems 218 bare intact 75.106% full intact 63.436%
+  bare 千年 H P=36.017% L=13.441% gap=+1.2879 N P=50.767% L=56.011% gap=-0.2109 flip 1 1 0
+  full 千年 H P=26.159% L=8.476% gap=+1.3416 [+1.3049, +1.3771] N P=32.728% L=17.583% gap=+0.8243 [+0.7562, +0.8930] flip 0 0 0
+  trace 千年 H=+1.3416 I=+1.3265 F=+0.8668 IF=+0.8570 B=+1.2674 C=+1.3451 D=+1.3950 M=+1.3117 MI=+1.3041 MF=+0.8164 N=+0.8243 H_vocab=+1.3127 N_vocab=+0.7694 site flip raw/clear 2.13% 1.42% resample flip clear 0.00%
+ROW 那一 sites 207 poems 168 bare intact 24.469% full intact 29.673%
+  bare 那一 H P=27.135% L=3.510% gap=+2.3260 N P=39.453% L=3.354% gap=+2.9327 flip 0 0 0
+  full 那一 H P=23.571% L=4.115% gap=+1.9722 [+1.9133, +2.0230] N P=35.554% L=7.150% gap=+1.9691 [+1.9170, +2.0229] flip 0 0 0
+  trace 那一 H=+1.9722 I=+1.9774 F=+2.0553 IF=+1.9668 B=+1.9564 C=+1.9548 D=+2.0219 M=+1.9885 MI=+1.9889 MF=+2.0372 N=+1.9691 H_vocab=+2.0116 N_vocab=+1.9865 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 到了 sites 234 poems 173 bare intact 49.487% full intact 34.952%
+  bare 到了 H P=47.603% L=1.422% gap=+4.1428 N P=60.525% L=0.868% gap=+5.1656 flip 0 0 0
+  full 到了 H P=38.638% L=4.157% gap=+2.6754 [+2.6096, +2.7415] N P=39.979% L=5.329% gap=+2.4709 [+2.3618, +2.5996] flip 0 0 0
+  trace 到了 H=+2.6754 I=+2.7694 F=+2.2393 IF=+2.3345 B=+2.6990 C=+2.6717 D=+2.6406 M=+2.6739 MI=+2.7525 MF=+2.3932 N=+2.4709 H_vocab=+2.8570 N_vocab=+2.6968 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 梨花 sites 166 poems 123 bare intact 64.026% full intact 57.737%
+  bare 梨花 H P=11.976% L=10.987% gap=+0.0974 N P=19.532% L=63.192% gap=-1.9563 flip 1 0 0
+  full 梨花 H P=11.064% L=9.545% gap=+0.1647 [+0.0877, +0.2375] N P=13.897% L=24.626% gap=-0.7052 [-0.8094, -0.6001] flip 1 1 0
+  trace 梨花 H=+0.1647 I=-0.0206 F=-0.4582 IF=-0.6032 B=+0.1191 C=+0.1782 D=+0.1256 M=+0.0997 MI=-0.0824 MF=-0.5664 N=-0.7052 H_vocab=+0.2065 N_vocab=-0.6691 site flip raw/clear 47.59% 33.13% resample flip clear 95.00%
+ROW 月兒 sites 2437 poems 1157 bare intact 41.475% full intact 23.546%
+  bare 月兒 H P=16.287% L=5.978% gap=+1.1184 N P=26.836% L=43.704% gap=-0.7498 flip 1 1 1
+  full 月兒 H P=13.625% L=5.484% gap=+1.0002 [+0.9488, +1.0532] N P=17.990% L=14.926% gap=+0.2234 [+0.1961, +0.2526] flip 0 0 0
+  trace 月兒 H=+1.0002 I=+0.6862 F=+0.4084 IF=+0.2336 B=+0.7795 C=+1.0559 D=+1.0527 M=+0.8614 MI=+0.5637 MF=+0.3946 N=+0.2234 H_vocab=+0.9967 N_vocab=+0.1346 site flip raw/clear 23.43% 15.72% resample flip clear 0.00%
+ROW 都是 sites 313 poems 261 bare intact 41.248% full intact 20.547%
+  bare 都是 H P=19.759% L=4.003% gap=+1.7759 N P=35.119% L=15.960% gap=+1.0474 flip 0 0 0
+  full 都是 H P=11.226% L=2.818% gap=+1.4727 [+1.4456, +1.5001] N P=17.113% L=5.508% gap=+1.2647 [+1.1798, +1.3610] flip 0 0 0
+  trace 都是 H=+1.4727 I=+1.4890 F=+1.1800 IF=+1.2122 B=+1.4403 C=+1.4856 D=+1.4532 M=+1.4397 MI=+1.5001 MF=+1.1526 N=+1.2647 H_vocab=+1.4958 N_vocab=+1.2945 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 記得 sites 662 poems 420 bare intact 96.127% full intact 91.229%
+  bare 記得 H P=42.586% L=17.742% gap=+1.2351 N P=75.926% L=94.685% gap=-1.7313 flip 1 1 1
+  full 記得 H P=38.506% L=12.622% gap=+1.4667 [+1.4383, +1.4939] N P=66.473% L=48.971% gap=+0.7256 [+0.6547, +0.7987] flip 0 0 0
+  trace 記得 H=+1.4667 I=+1.2766 F=+0.9416 IF=+0.7217 B=+1.4073 C=+1.4874 D=+1.4816 M=+1.4626 MI=+1.2546 MF=+0.9453 N=+0.7256 H_vocab=+1.4497 N_vocab=+0.6506 site flip raw/clear 21.15% 17.82% resample flip clear 0.00%
+ROW 還在 sites 1423 poems 747 bare intact 23.412% full intact 20.207%
+  bare 還在 H P=9.581% L=3.253% gap=+1.1480 N P=17.364% L=16.397% gap=+0.0690 flip 0 0 0
+  full 還在 H P=8.090% L=3.420% gap=+0.9106 [+0.8771, +0.9422] N P=12.920% L=11.004% gap=+0.1823 [+0.1483, +0.2146] flip 0 0 0
+  trace 還在 H=+0.9106 I=+0.6766 F=+0.4447 IF=+0.2070 B=+0.8924 C=+0.8915 D=+0.9203 M=+0.8772 MI=+0.5858 MF=+0.4324 N=+0.1823 H_vocab=+0.8337 N_vocab=+0.0760 site flip raw/clear 34.65% 25.37% resample flip clear 0.00%
+ROW 不知 sites 475 poems 367 bare intact 11.433% full intact 14.693%
+  bare 不知 H P=5.729% L=1.874% gap=+1.1577 N P=9.147% L=5.584% gap=+0.5321 flip 0 0 0
+  full 不知 H P=5.821% L=1.965% gap=+1.1261 [+1.0851, +1.1687] N P=11.553% L=4.110% gap=+1.1145 [+1.0585, +1.1701] flip 0 0 0
+  trace 不知 H=+1.1261 I=+1.1839 F=+1.0172 IF=+1.1025 B=+1.1800 C=+1.1080 D=+1.1278 M=+1.1359 MI=+1.2071 MF=+1.0193 N=+1.1145 H_vocab=+1.1385 N_vocab=+1.1566 site flip raw/clear 0.42% 0.21% resample flip clear 0.00%
+ROW 風聲 sites 514 poems 344 bare intact 15.811% full intact 11.931%
+  bare 風聲 H P=6.441% L=2.722% gap=+0.9003 N P=9.679% L=17.200% gap=-0.6618 flip 1 1 1
+  full 風聲 H P=6.045% L=2.955% gap=+0.7480 [+0.7238, +0.7720] N P=7.104% L=7.865% gap=-0.1100 [-0.1392, -0.0797] flip 1 1 0
+  trace 風聲 H=+0.7480 I=+0.5589 F=+0.2183 IF=+0.0047 B=+0.7077 C=+0.6970 D=+0.7718 M=+0.6678 MI=+0.4701 MF=+0.0798 N=-0.1100 H_vocab=+0.7687 N_vocab=-0.1200 site flip raw/clear 61.87% 37.16% resample flip clear 75.05%
+ROW 何時 sites 163 poems 123 bare intact 7.469% full intact 10.062%
+  bare 何時 H P=1.868% L=3.081% gap=-0.5131 N P=2.355% L=15.651% gap=-2.0402 flip 0 0 0
+  full 何時 H P=2.149% L=3.149% gap=-0.3924 [-0.5188, -0.2515] N P=2.357% L=12.323% gap=-1.7619 [-2.0052, -1.4883] flip 0 0 0
+  trace 何時 H=-0.3924 I=-0.6812 F=-0.9789 IF=-1.4189 B=-0.6634 C=-0.4216 D=-0.4671 M=-0.7386 MI=-1.1641 MF=-1.2623 N=-1.7619 H_vocab=-0.4730 N_vocab=-1.9551 site flip raw/clear 5.52% 3.07% resample flip clear 0.00%
+ROW 聽見 sites 2179 poems 1059 bare intact 48.534% full intact 34.956%
+  bare 聽見 H P=10.238% L=5.102% gap=+0.7521 N P=18.539% L=52.211% gap=-1.5687 flip 1 1 1
+  full 聽見 H P=11.638% L=4.115% gap=+1.1212 [+1.0803, +1.1649] N P=19.119% L=27.454% gap=-0.4706 [-0.5153, -0.4227] flip 1 1 1
+  trace 聽見 H=+1.1212 I=+0.6992 F=+0.2096 IF=-0.2503 B=+1.0943 C=+1.1003 D=+1.0939 M=+1.0098 MI=+0.5202 MF=-0.0481 N=-0.4706 H_vocab=+0.9124 N_vocab=-0.7165 site flip raw/clear 75.26% 70.08% resample flip clear 100.00%
+ROW 歲歲 sites 970 poems 524 bare intact 19.036% full intact 14.022%
+  bare 歲歲 H P=5.269% L=3.927% gap=+0.3079 N P=9.738% L=15.144% gap=-0.5033 flip 1 1 1
+  full 歲歲 H P=5.934% L=4.178% gap=+0.3693 [+0.3089, +0.4196] N P=9.201% L=8.052% gap=+0.1460 [+0.0817, +0.2004] flip 0 0 0
+  trace 歲歲 H=+0.3693 I=+0.3294 F=+0.1632 IF=+0.1522 B=+0.3262 C=+0.3586 D=+0.3939 M=+0.3529 MI=+0.3191 MF=+0.1554 N=+0.1460 H_vocab=+0.5435 N_vocab=+0.3709 site flip raw/clear 10.93% 5.05% resample flip clear 0.00%
+ROW 中有 sites 120 poems 107 bare intact 11.016% full intact 18.701%
+  bare 中有 H P=4.827% L=1.304% gap=+1.3454 N P=6.285% L=3.380% gap=+0.6509 flip 0 0 0
+  full 中有 H P=7.350% L=1.851% gap=+1.4366 [+1.3751, +1.5063] N P=12.697% L=2.091% gap=+1.9185 [+1.8001, +2.0501] flip 0 0 0
+  trace 中有 H=+1.4366 I=+1.5557 F=+1.5996 IF=+1.7777 B=+1.4243 C=+1.4259 D=+1.4453 M=+1.4788 MI=+1.6250 MF=+1.7259 N=+1.9185 H_vocab=+1.3955 N_vocab=+1.8537 site flip raw/clear 1.67% 0.83% resample flip clear 0.00%
+ROW 的名 sites 5820 poems 1677 bare intact 14.011% full intact 17.280%
+  bare 的名 H P=4.119% L=1.959% gap=+0.7657 N P=6.657% L=8.099% gap=-0.2118 flip 1 1 0
+  full 的名 H P=5.904% L=2.986% gap=+0.7123 [+0.6987, +0.7251] N P=11.380% L=9.580% gap=+0.1923 [+0.1742, +0.2114] flip 0 0 0
+  trace 的名 H=+0.7123 I=+0.5269 F=+0.2658 IF=+0.0798 B=+0.7435 C=+0.7191 D=+0.6419 M=+0.6831 MI=+0.4649 MF=+0.3366 N=+0.1923 H_vocab=+0.7680 N_vocab=+0.2807 site flip raw/clear 27.65% 20.26% resample flip clear 0.00%
+ROW 夢裏 sites 763 poems 429 bare intact 48.615% full intact 18.019%
+  bare 夢裏 H P=7.426% L=5.294% gap=+0.3612 N P=12.881% L=57.082% gap=-2.1967 flip 1 1 1
+  full 夢裏 H P=3.312% L=2.738% gap=+0.1962 [+0.1494, +0.2384] N P=5.449% L=10.231% gap=-0.6820 [-0.7752, -0.5943] flip 1 1 0
+  trace 夢裏 H=+0.1962 I=+0.1046 F=-0.3176 IF=-0.4778 B=-0.0339 C=+0.2563 D=+0.1650 M=-0.0110 MI=-0.1168 MF=-0.5036 N=-0.6820 H_vocab=+0.1540 N_vocab=-0.7581 site flip raw/clear 41.81% 30.54% resample flip clear 100.00%
+ROW 名字 sites 1705 poems 908 bare intact 92.185% full intact 84.089%
+  bare 名字 H P=29.390% L=12.622% gap=+1.0583 N P=60.042% L=91.150% gap=-1.9249 flip 1 1 1
+  full 名字 H P=31.136% L=13.850% gap=+1.0341 [+1.0165, +1.0517] N P=45.839% L=49.858% gap=-0.1611 [-0.1925, -0.1319] flip 1 1 0
+  trace 名字 H=+1.0341 I=+0.8663 F=+0.0795 IF=-0.0960 B=+0.9111 C=+1.0253 D=+1.0759 M=+0.9309 MI=+0.7554 MF=+0.0481 N=-0.1611 H_vocab=+1.0762 N_vocab=-0.0939 site flip raw/clear 62.17% 52.20% resample flip clear 100.00%
+ROW 與君 sites 122 poems 89 bare intact 38.775% full intact 33.528%
+  bare 與君 H P=3.799% L=6.179% gap=-0.5114 N P=6.589% L=48.935% gap=-2.6090 flip 0 0 0
+  full 與君 H P=4.988% L=4.600% gap=+0.0851 [-0.0394, +0.2068] N P=10.918% L=12.557% gap=-0.1584 [-0.4216, +0.1005] flip 1 0 0
+  trace 與君 H=+0.0851 I=-0.0508 F=-0.1137 IF=-0.2530 B=+0.0967 C=+0.0806 D=+0.1265 M=+0.1258 MI=+0.0052 MF=-0.0070 N=-0.1584 H_vocab=+0.0302 N_vocab=-0.3053 site flip raw/clear 7.38% 0.82% resample flip clear 9.35%
+ROW 青青 sites 145 poems 74 bare intact 1.298% full intact 17.648%
+  bare 青青 H P=0.840% L=0.455% gap=+0.6169 N P=1.010% L=0.979% gap=+0.0320 flip 0 0 0
+  full 青青 H P=9.103% L=3.441% gap=+1.0332 [+0.9074, +1.1601] N P=12.647% L=8.110% gap=+0.4949 [+0.4041, +0.5837] flip 0 0 0
+  trace 青青 H=+1.0332 I=+0.9936 F=+0.3835 IF=+0.3652 B=+1.0665 C=+1.0820 D=+1.0159 M=+1.1062 MI=+1.0658 MF=+0.4818 N=+0.4949 H_vocab=+0.5186 N_vocab=+0.4913 site flip raw/clear 19.31% 6.90% resample flip clear 0.00%
+ROW 昨日 sites 232 poems 164 bare intact 46.631% full intact 43.134%
+  bare 昨日 H P=24.434% L=1.420% gap=+3.1114 N P=37.025% L=12.689% gap=+1.3976 flip 0 0 0
+  full 昨日 H P=23.447% L=1.620% gap=+2.9235 [+2.8578, +2.9810] N P=32.641% L=4.675% gap=+2.2905 [+2.1990, +2.3827] flip 0 0 0
+  trace 昨日 H=+2.9235 I=+2.7563 F=+2.4363 IF=+2.3388 B=+2.8927 C=+2.8935 D=+3.0345 M=+2.9503 MI=+2.7830 MF=+2.3885 N=+2.2905 H_vocab=+2.9851 N_vocab=+2.2941 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 時候 sites 1034 poems 681 bare intact 60.637% full intact 49.950%
+  bare 時候 H P=5.838% L=7.081% gap=-0.2064 N P=13.743% L=62.399% gap=-2.3433 flip 0 0 0
+  full 時候 H P=10.164% L=9.351% gap=+0.0924 [+0.0719, +0.1136] N P=30.620% L=40.524% gap=-0.4343 [-0.4668, -0.4029] flip 1 0 0
+  trace 時候 H=+0.0924 I=-0.2095 F=-0.5088 IF=-0.4337 B=+0.0406 C=+0.1335 D=-0.1318 M=-0.1213 MI=-0.3951 MF=-0.5494 N=-0.4343 H_vocab=+0.0902 N_vocab=-0.4241 site flip raw/clear 36.36% 24.08% resample flip clear 25.35%
+ROW 如初 sites 622 poems 440 bare intact 16.625% full intact 16.910%
+  bare 如初 H P=3.958% L=2.274% gap=+0.5713 N P=8.267% L=16.539% gap=-0.7879 flip 1 1 1
+  full 如初 H P=4.497% L=1.691% gap=+1.0069 [+0.9599, +1.0567] N P=10.039% L=4.678% gap=+0.8215 [+0.7451, +0.9056] flip 0 0 0
+  trace 如初 H=+1.0069 I=+1.1193 F=+0.7481 IF=+0.7850 B=+1.0350 C=+1.0340 D=+1.0076 M=+1.0632 MI=+1.1704 MF=+0.8004 N=+0.8215 H_vocab=+0.9999 N_vocab=+0.8161 site flip raw/clear 4.82% 3.86% resample flip clear 0.00%
+ROW 那麼 sites 207 poems 168 bare intact 33.035% full intact 23.289%
+  bare 那麼 H P=5.499% L=3.316% gap=+0.5286 N P=8.919% L=38.634% gap=-1.8608 flip 1 1 1
+  full 那麼 H P=4.040% L=1.519% gap=+1.0038 [+0.9649, +1.0428] N P=6.929% L=10.019% gap=-0.4025 [-0.4953, -0.3001] flip 1 1 1
+  trace 那麼 H=+1.0038 I=+0.7572 F=+0.1713 IF=-0.2434 B=+0.8988 C=+0.9660 D=+1.0038 M=+0.8546 MI=+0.5968 MF=-0.0367 N=-0.4025 H_vocab=+1.0018 N_vocab=-0.4247 site flip raw/clear 70.53% 65.70% resample flip clear 100.00%
+ROW 知道 sites 1307 poems 733 bare intact 82.732% full intact 44.701%
+  bare 知道 H P=27.951% L=4.353% gap=+2.1429 N P=66.760% L=58.435% gap=+0.3567 flip 0 0 0
+  full 知道 H P=11.157% L=2.244% gap=+1.6993 [+1.6766, +1.7222] N P=19.466% L=8.970% gap=+0.8973 [+0.8259, +0.9723] flip 0 0 0
+  trace 知道 H=+1.6993 I=+1.7666 F=+0.7858 IF=+0.8985 B=+1.6417 C=+1.7288 D=+1.7576 M=+1.7001 MI=+1.7559 MF=+0.7778 N=+0.8973 H_vocab=+1.7500 N_vocab=+0.9402 site flip raw/clear 3.06% 1.99% resample flip clear 0.00%
+ROW 輕輕 sites 469 poems 151 bare intact 48.416% full intact 28.143%
+  bare 輕輕 H P=10.676% L=2.070% gap=+1.7326 N P=23.941% L=31.449% gap=-0.3767 flip 1 1 1
+  full 輕輕 H P=14.539% L=7.244% gap=+0.7786 [+0.7148, +0.9210] N P=18.090% L=13.001% gap=+0.3906 [+0.3135, +0.4831] flip 0 0 0
+  trace 輕輕 H=+0.7786 I=+0.7741 F=+0.3345 IF=+0.3488 B=+0.8012 C=+0.7780 D=+0.7280 M=+0.7534 MI=+0.7546 MF=+0.3839 N=+0.3906 H_vocab=+1.4612 N_vocab=+1.1696 site flip raw/clear 6.40% 4.05% resample flip clear 0.00%
+ROW 花開 sites 1319 poems 706 bare intact 8.955% full intact 10.908%
+  bare 花開 H P=1.618% L=2.020% gap=-0.2262 N P=2.020% L=26.717% gap=-2.8725 flip 0 0 0
+  full 花開 H P=2.178% L=1.409% gap=+0.4435 [+0.3821, +0.5061] N P=3.662% L=7.255% gap=-0.7217 [-0.8049, -0.6392] flip 1 1 1
+  trace 花開 H=+0.4435 I=+0.0609 F=-0.1672 IF=-0.6732 B=+0.3613 C=+0.4413 D=+0.4501 M=+0.3597 MI=-0.0335 MF=-0.1847 N=-0.7217 H_vocab=+0.3617 N_vocab=-0.8832 site flip raw/clear 61.87% 50.49% resample flip clear 100.00%
+ROW 晚晚 sites 682 poems 167 bare intact 2.129% full intact 60.858%
+  bare 晚晚 H P=1.371% L=0.318% gap=+1.4703 N P=2.009% L=0.471% gap=+1.4657 flip 0 0 0
+  full 晚晚 H P=55.461% L=41.300% gap=+0.5709 [+0.4930, +0.6516] N P=62.098% L=52.381% gap=+0.3984 [+0.3449, +0.4617] flip 0 0 0
+  trace 晚晚 H=+0.5709 I=+0.5171 F=+0.3609 IF=+0.3674 B=+0.5478 C=+0.5625 D=+0.5672 M=+0.5405 MI=+0.4921 MF=+0.3980 N=+0.3984 H_vocab=+0.8378 N_vocab=+0.7488 site flip raw/clear 2.20% 1.17% resample flip clear 0.00%
+ROW 麼多 sites 214 poems 173 bare intact 2.170% full intact 14.072%
+  bare 麼多 H P=0.206% L=1.131% gap=-1.7135 N P=0.179% L=4.113% gap=-3.1733 flip 0 0 0
+  full 麼多 H P=5.201% L=4.681% gap=+0.1107 [+0.0674, +0.1485] N P=11.366% L=9.264% gap=+0.2280 [+0.1760, +0.2820] flip 0 0 0
+  trace 麼多 H=+0.1107 I=+0.0248 F=+0.0042 IF=+0.1202 B=-0.0225 C=+0.1379 D=+0.1505 M=+0.0438 MI=+0.0619 MF=+0.1006 N=+0.2280 H_vocab=+0.1170 N_vocab=+0.2402 site flip raw/clear 11.21% 4.67% resample flip clear 0.00%
+ROW 月影 sites 2437 poems 1157 bare intact 21.205% full intact 11.499%
+  bare 月影 H P=6.020% L=1.687% gap=+1.3170 N P=11.858% L=21.644% gap=-0.7194 flip 1 1 1
+  full 月影 H P=4.492% L=1.373% gap=+1.2174 [+1.1816, +1.2522] N P=7.577% L=4.184% gap=+0.6300 [+0.5971, +0.6618] flip 0 0 0
+  trace 月影 H=+1.2174 I=+0.8928 F=+0.7227 IF=+0.4989 B=+1.1372 C=+1.2101 D=+1.2955 M=+1.1961 MI=+0.8879 MF=+0.8445 N=+0.6300 H_vocab=+1.2376 N_vocab=+0.6155 site flip raw/clear 18.34% 12.56% resample flip clear 0.00%
+ROW 聲音 sites 1190 poems 673 bare intact 38.482% full intact 18.138%
+  bare 聲音 H P=9.980% L=1.298% gap=+2.1316 N P=22.743% L=18.993% gap=+0.2275 flip 0 0 0
+  full 聲音 H P=7.265% L=2.257% gap=+1.2216 [+1.1951, +1.2453] N P=12.293% L=9.129% gap=+0.3330 [+0.3026, +0.3629] flip 0 0 0
+  trace 聲音 H=+1.2216 I=+0.9171 F=+0.4692 IF=+0.3527 B=+1.0571 C=+1.2200 D=+1.2348 M=+1.0546 MI=+0.7699 MF=+0.3995 N=+0.3330 H_vocab=+1.2946 N_vocab=+0.3869 site flip raw/clear 19.75% 15.46% resample flip clear 0.00%
+ROW 枝上 sites 303 poems 209 bare intact 12.999% full intact 20.313%
+  bare 枝上 H P=3.400% L=1.317% gap=+0.9700 N P=5.789% L=11.816% gap=-0.7797 flip 1 1 1
+  full 枝上 H P=4.104% L=1.925% gap=+0.7794 [+0.7227, +0.8338] N P=7.171% L=8.502% gap=-0.1848 [-0.3074, -0.0650] flip 1 1 0
+  trace 枝上 H=+0.7794 I=+0.4781 F=+0.1625 IF=-0.0502 B=+0.6275 C=+0.7848 D=+0.7808 M=+0.6426 MI=+0.3577 MF=+0.0126 N=-0.1848 H_vocab=+0.8128 N_vocab=-0.1591 site flip raw/clear 61.39% 56.77% resample flip clear 92.40%
+ROW 可可 sites 156 poems 77 bare intact 0.207% full intact 35.156%
+  bare 可可 H P=0.142% L=0.266% gap=-0.6300 N P=0.129% L=0.367% gap=-1.0496 flip 0 0 0
+  full 可可 H P=32.812% L=22.199% gap=+0.5374 [+0.2945, +1.2182] N P=34.764% L=29.833% gap=+0.2258 [-0.4584, +0.5414] flip 0 0 0
+  trace 可可 H=+0.5374 I=+0.5067 F=+0.2637 IF=+0.2690 B=+0.4790 C=+0.5326 D=+0.5174 M=+0.4553 MI=+0.4351 MF=+0.2197 N=+0.2258 H_vocab=-0.1273 N_vocab=-0.4020 site flip raw/clear 32.69% 21.15% resample flip clear 5.20%
+ROW 葉落 sites 153 poems 121 bare intact 44.006% full intact 16.937%
+  bare 葉落 H P=8.158% L=1.428% gap=+1.8135 N P=14.009% L=13.140% gap=+0.0741 flip 0 0 0
+  full 葉落 H P=4.967% L=1.196% gap=+1.4629 [+1.4045, +1.5224] N P=8.305% L=1.742% gap=+1.6310 [+1.5431, +1.7194] flip 0 0 0
+  trace 葉落 H=+1.4629 I=+1.5134 F=+1.3675 IF=+1.5959 B=+1.4190 C=+1.4671 D=+1.4555 M=+1.4241 MI=+1.5264 MF=+1.4204 N=+1.6310 H_vocab=+1.5169 N_vocab=+1.6832 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 長長 sites 131 poems 97 bare intact 0.251% full intact 9.789%
+  bare 長長 H P=0.113% L=0.220% gap=-0.6680 N P=0.094% L=0.281% gap=-1.0904 flip 0 0 0
+  full 長長 H P=3.779% L=3.394% gap=+0.1117 [-0.1296, +0.3666] N P=4.376% L=5.561% gap=-0.2521 [-0.5197, +0.0201] flip 1 1 0
+  trace 長長 H=+0.1117 I=+0.0796 F=-0.1541 IF=-0.1897 B=+0.1184 C=+0.1108 D=+0.0981 M=+0.0861 MI=+0.0667 MF=-0.2135 N=-0.2521 H_vocab=-0.8224 N_vocab=-1.1757 site flip raw/clear 6.11% 4.58% resample flip clear 40.90%
+ROW 盈盈 sites 209 poems 88 bare intact 0.697% full intact 26.777%
+  bare 盈盈 H P=0.357% L=0.364% gap=-0.0212 N P=0.374% L=0.917% gap=-0.9017 flip 0 0 0
+  full 盈盈 H P=8.327% L=4.483% gap=+0.6603 [+0.5768, +0.7659] N P=11.366% L=11.308% gap=+0.0058 [-0.1305, +0.1035] flip 0 0 0
+  trace 盈盈 H=+0.6603 I=+0.6531 F=+0.1359 IF=+0.0660 B=+0.6037 C=+0.6211 D=+0.6214 M=+0.5469 MI=+0.5414 MF=+0.0932 N=+0.0058 H_vocab=-0.0633 N_vocab=-0.4554 site flip raw/clear 47.37% 34.93% resample flip clear 5.95%
+ROW 這樣 sites 272 poems 211 bare intact 12.539% full intact 10.367%
+  bare 這樣 H P=3.608% L=0.672% gap=+1.7102 N P=6.835% L=5.684% gap=+0.1966 flip 0 0 0
+  full 這樣 H P=3.243% L=0.574% gap=+1.7591 [+1.6938, +1.8195] N P=5.582% L=2.346% gap=+0.9006 [+0.8135, +0.9941] flip 0 0 0
+  trace 這樣 H=+1.7591 I=+1.4668 F=+1.4247 IF=+0.9804 B=+1.7026 C=+1.7246 D=+1.9174 M=+1.7816 MI=+1.4478 MF=+1.3337 N=+0.9006 H_vocab=+1.7968 N_vocab=+0.8981 site flip raw/clear 1.47% 1.10% resample flip clear 0.00%
+ROW 人間 sites 268 poems 223 bare intact 60.277% full intact 27.376%
+  bare 人間 H P=6.284% L=2.328% gap=+1.0345 N P=17.771% L=57.366% gap=-1.8287 flip 1 1 1
+  full 人間 H P=3.634% L=1.614% gap=+0.8324 [+0.7932, +0.8668] N P=7.682% L=6.757% gap=+0.1381 [+0.0174, +0.2490] flip 0 0 0
+  trace 人間 H=+0.8324 I=+0.5956 F=+0.4447 IF=+0.1619 B=+0.7109 C=+0.8677 D=+0.8580 M=+0.7537 MI=+0.4735 MF=+0.4547 N=+0.1381 H_vocab=+0.8417 N_vocab=+0.1228 site flip raw/clear 50.00% 42.91% resample flip clear 0.00%
+ROW 多久 sites 176 poems 144 bare intact 15.593% full intact 12.042%
+  bare 多久 H P=4.184% L=0.546% gap=+2.0736 N P=10.777% L=4.677% gap=+0.9009 flip 0 0 0
+  full 多久 H P=2.296% L=0.330% gap=+1.9611 [+1.8605, +2.0691] N P=4.803% L=1.576% gap=+1.1476 [+0.9546, +1.3370] flip 0 0 0
+  trace 多久 H=+1.9611 I=+1.9506 F=+1.7223 IF=+1.6257 B=+1.7794 C=+1.8289 D=+2.0346 M=+1.6668 MI=+1.5782 MF=+1.2975 N=+1.1476 H_vocab=+1.9351 N_vocab=+1.0790 site flip raw/clear 3.41% 2.84% resample flip clear 0.00%
+ROW 白髮 sites 175 poems 118 bare intact 20.106% full intact 13.390%
+  bare 白髮 H P=2.845% L=0.294% gap=+2.2973 N P=8.397% L=3.352% gap=+0.9719 flip 0 0 0
+  full 白髮 H P=3.346% L=0.548% gap=+1.8379 [+1.6887, +2.0365] N P=7.490% L=2.294% gap=+1.2378 [+1.1084, +1.3970] flip 0 0 0
+  trace 白髮 H=+1.8379 I=+1.8682 F=+1.3075 IF=+1.2984 B=+1.7355 C=+1.8488 D=+1.8256 M=+1.7498 MI=+1.7574 MF=+1.2620 N=+1.2378 H_vocab=+2.1891 N_vocab=+1.4415 site flip raw/clear 12.00% 4.57% resample flip clear 0.00%
+ROW 兩兩 sites 74 poems 51 bare intact 0.029% full intact 0.662%
+  bare 兩兩 H P=0.043% L=0.055% gap=-0.2466 N P=0.033% L=0.035% gap=-0.0469 flip 0 0 0
+  full 兩兩 H P=1.182% L=1.086% gap=+0.0851 [-0.0537, +0.2378] N P=1.300% L=1.781% gap=-0.3201 [-0.5270, -0.0585] flip 1 0 0
+  trace 兩兩 H=+0.0851 I=+0.0571 F=-0.1878 IF=-0.2927 B=+0.0643 C=+0.0344 D=+0.0754 M=-0.0163 MI=-0.0295 MF=-0.2849 N=-0.3201 H_vocab=+0.2738 N_vocab=-0.0675 site flip raw/clear 20.27% 14.86% resample flip clear 36.10%
+ROW 多少 sites 176 poems 144 bare intact 28.917% full intact 12.043%
+  bare 多少 H P=3.750% L=0.683% gap=+1.7340 N P=11.036% L=14.688% gap=-0.3278 flip 1 1 1
+  full 多少 H P=1.627% L=0.215% gap=+2.0380 [+1.9600, +2.1194] N P=3.664% L=1.160% gap=+1.1763 [+1.0315, +1.3382] flip 0 0 0
+  trace 多少 H=+2.0380 I=+2.0833 F=+1.5059 IF=+1.5075 B=+1.7911 C=+1.9320 D=+2.0999 M=+1.7145 MI=+1.6844 MF=+1.2327 N=+1.1763 H_vocab=+2.0786 N_vocab=+1.2059 site flip raw/clear 1.70% 1.14% resample flip clear 0.00%
+ROW 風吹 sites 514 poems 344 bare intact 33.148% full intact 12.058%
+  bare 風吹 H P=6.854% L=0.452% gap=+2.7850 N P=24.379% L=7.917% gap=+1.3217 flip 0 0 0
+  full 風吹 H P=3.142% L=0.449% gap=+1.9729 [+1.9078, +2.0385] N P=6.726% L=1.490% gap=+1.5619 [+1.5076, +1.6163] flip 0 0 0
+  trace 風吹 H=+1.9729 I=+1.9464 F=+1.6660 IF=+1.6580 B=+1.9325 C=+1.9842 D=+1.9724 M=+1.9317 MI=+1.8998 MF=+1.5465 N=+1.5619 H_vocab=+2.1072 N_vocab=+1.6177 site flip raw/clear 0.00% 0.00% resample flip clear 0.00%
+ROW 歲月 sites 970 poems 524 bare intact 42.158% full intact 23.781%
+  bare 歲月 H P=12.545% L=8.728% gap=+0.4055 N P=23.157% L=31.431% gap=-0.4194 flip 1 1 1
+  full 歲月 H P=9.191% L=6.144% gap=+0.4357 [+0.4052, +0.4678] N P=13.171% L=10.320% gap=+0.2762 [+0.2395, +0.3125] flip 0 0 0
+  trace 歲月 H=+0.4357 I=+0.4235 F=+0.2110 IF=+0.2206 B=+0.3797 C=+0.4650 D=+0.4622 M=+0.4332 MI=+0.4323 MF=+0.2466 N=+0.2762 H_vocab=+0.4646 N_vocab=+0.3047 site flip raw/clear 7.84% 4.23% resample flip clear 0.00%
+WINNERS bare P retained H / N 38/48 18/48 L retained H / N 10/48 30/48
+FLIP bare margin=0.00 20/48 41.67% eligible 20/48 41.67% P to L 20 L to P 0 self 2/8 nonself 18/40 給我 愛你 回來 千年 梨花 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+FLIP bare margin=0.10 19/48 39.58% eligible 19/42 45.24% P to L 19 L to P 0 self 2/8 nonself 17/40 給我 愛你 回來 千年 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+FLIP bare margin=0.25 16/48 33.33% eligible 16/35 45.71% P to L 16 L to P 0 self 2/8 nonself 14/40 給我 回來 月兒 記得 風聲 聽見 歲歲 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+WINNERS full P retained H / N 46/48 33/48 L retained H / N 2/48 15/48
+FLIP full margin=0.00 13/48 27.08% eligible 13/48 27.08% P to L 13 L to P 0 self 2/8 nonself 11/40 回來 梨花 風聲 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 長長 兩兩
+FLIP full margin=0.10 9/48 18.75% eligible 9/43 20.93% P to L 9 L to P 0 self 1/8 nonself 8/40 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 長長
+FLIP full margin=0.25 3/48 6.25% eligible 3/29 10.34% P to L 3 L to P 0 self 0/8 nonself 3/40 聽見 那麼 花開
+WINNERS vocab_no_copy P retained H / N 43/48 31/48 L retained H / N 5/48 17/48
+FLIP vocab_no_copy margin=0.00 12/48 25.00% eligible 12/48 25.00% P to L 12 L to P 0 self 1/8 nonself 11/40 回來 梨花 風聲 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 兩兩
+FLIP vocab_no_copy margin=0.10 7/48 14.58% eligible 7/41 17.07% P to L 7 L to P 0 self 0/8 nonself 7/40 梨花 風聲 聽見 夢裏 那麼 花開 枝上
+FLIP vocab_no_copy margin=0.25 3/48 6.25% eligible 3/32 9.38% P to L 3 L to P 0 self 0/8 nonself 3/40 聽見 那麼 花開
+WINNERS mean_site_log_odds P retained H / N 42/48 29/48 L retained H / N 6/48 19/48
+FLIP mean_site_log_odds margin=0.00 13/48 27.08% eligible 13/48 27.08% P to L 13 L to P 0 self 2/8 nonself 11/40 回來 梨花 風聲 聽見 歲歲 夢裏 名字 與君 那麼 花開 枝上 盈盈 人間
+FLIP mean_site_log_odds margin=0.10 6/48 12.50% eligible 6/38 15.79% P to L 6 L to P 0 self 0/8 nonself 6/40 梨花 聽見 名字 那麼 花開 枝上
+FLIP mean_site_log_odds margin=0.25 3/48 6.25% eligible 3/32 9.38% P to L 3 L to P 0 self 0/8 nonself 3/40 聽見 那麼 花開
+PAIR OVERLAP margin=0.00 both 8/20 of bare, same direction 8 回來 梨花 風聲 聽見 夢裏 名字 那麼 枝上 opposite none full only 與君 時候 花開 長長 兩兩
+STABILITY margin=0.00 full endpoints both exclude zero 9/13 梨花 風聲 聽見 夢裏 名字 時候 那麼 花開 枝上 same direction & confident 7 resampled counts central 95% [11.00, 14.00]
+SITE flip rates, equal weight per pair: mean 21.08% median 11.61%
+RELEASES from H, among full N reversals margin=0.00
+  I N sign 3/13 梨花 與君 時候 N sign with margin 3/13 梨花 與君 時候 H sign 10/13 H sign with margin 10
+  F N sign 8/13 回來 梨花 夢裏 與君 時候 花開 長長 兩兩 N sign with margin 8/13 回來 梨花 夢裏 與君 時候 花開 長長 兩兩 H sign 5/13 H sign with margin 5
+  IF N sign 12/13 回來 梨花 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 長長 兩兩 N sign with margin 12/13 回來 梨花 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 長長 兩兩 H sign 1/13 H sign with margin 1
+  B N sign 1/13 夢裏 N sign with margin 1/13 夢裏 H sign 12/13 H sign with margin 12
+  C N sign 0/13 none N sign with margin 0/13 none H sign 13/13 H sign with margin 13
+  D N sign 1/13 時候 N sign with margin 1/13 時候 H sign 12/13 H sign with margin 12
+  M N sign 3/13 夢裏 時候 兩兩 N sign with margin 3/13 夢裏 時候 兩兩 H sign 10/13 H sign with margin 10
+  MI N sign 5/13 梨花 夢裏 時候 花開 兩兩 N sign with margin 5/13 梨花 夢裏 時候 花開 兩兩 H sign 8/13 H sign with margin 8
+  MF N sign 10/13 回來 梨花 聽見 夢裏 與君 時候 那麼 花開 長長 兩兩 N sign with margin 10/13 回來 梨花 聽見 夢裏 與君 時候 那麼 花開 長長 兩兩 H sign 3/13 H sign with margin 3
+PAIR OVERLAP margin=0.10 both 6/19 of bare, same direction 6 風聲 聽見 夢裏 名字 那麼 枝上 opposite none full only 梨花 花開 長長
+STABILITY margin=0.10 full endpoints both exclude zero 8/9 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 same direction & confident 6 resampled counts central 95% [7.00, 11.00]
+SITE flip rates, equal weight per pair: mean 15.53% median 5.93%
+RELEASES from H, among full N reversals margin=0.10
+  I N sign 1/9 梨花 N sign with margin 0/9 none H sign 8/9 H sign with margin 6
+  F N sign 4/9 梨花 夢裏 花開 長長 N sign with margin 4/9 梨花 夢裏 花開 長長 H sign 5/9 H sign with margin 4
+  IF N sign 8/9 梨花 聽見 夢裏 名字 那麼 花開 枝上 長長 N sign with margin 6/9 梨花 聽見 夢裏 那麼 花開 長長 H sign 1/9 H sign with margin 0
+  B N sign 1/9 夢裏 N sign with margin 0/9 none H sign 8/9 H sign with margin 8
+  C N sign 0/9 none N sign with margin 0/9 none H sign 9/9 H sign with margin 9
+  D N sign 0/9 none N sign with margin 0/9 none H sign 9/9 H sign with margin 8
+  M N sign 1/9 夢裏 N sign with margin 0/9 none H sign 8/9 H sign with margin 6
+  MI N sign 3/9 梨花 夢裏 花開 N sign with margin 1/9 夢裏 H sign 6/9 H sign with margin 5
+  MF N sign 6/9 梨花 聽見 夢裏 那麼 花開 長長 N sign with margin 4/9 梨花 夢裏 花開 長長 H sign 3/9 H sign with margin 0
+Clear winners: H P -> N L bare 給我 愛你 回來 千年 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少 full 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 長長
+Clear winners: H L -> N P bare none full none
+Clear full, other readouts: retained in vocabulary-only 梨花 風聲 聽見 夢裏 那麼 花開 枝上 retained in mean site log odds 梨花 聽見 名字 那麼 花開 枝上
+PAIR OVERLAP margin=0.25 both 2/16 of bare, same direction 2 聽見 那麼 opposite none full only 花開
+STABILITY margin=0.25 full endpoints both exclude zero 3/3 聽見 那麼 花開 same direction & confident 2 resampled counts central 95% [3.00, 4.00]
+SITE flip rates, equal weight per pair: mean 9.93% median 2.03%
+RELEASES from H, among full N reversals margin=0.25
+  I N sign 0/3 none N sign with margin 0/3 none H sign 3/3 H sign with margin 2
+  F N sign 1/3 花開 N sign with margin 0/3 none H sign 2/3 H sign with margin 0
+  IF N sign 3/3 聽見 那麼 花開 N sign with margin 2/3 聽見 花開 H sign 0/3 H sign with margin 0
+  B N sign 0/3 none N sign with margin 0/3 none H sign 3/3 H sign with margin 3
+  C N sign 0/3 none N sign with margin 0/3 none H sign 3/3 H sign with margin 3
+  D N sign 0/3 none N sign with margin 0/3 none H sign 3/3 H sign with margin 3
+  M N sign 0/3 none N sign with margin 0/3 none H sign 3/3 H sign with margin 3
+  MI N sign 1/3 花開 N sign with margin 0/3 none H sign 2/3 H sign with margin 2
+  MF N sign 3/3 聽見 那麼 花開 N sign with margin 0/3 none H sign 0/3 H sign with margin 0
+Exploratory length check. P vs L vector length influences relative gain, not absolute contribution.
+P shorter among originals 0 of 48 median P/L length 1.8156
+bare native winner shorter among clear reversals 19/19
+full native winner shorter among clear reversals 9/9
+GAIN 給我 intact RMS / own RMS (P L) 1.3683 2.1152
+GAIN 愛你 intact RMS / own RMS (P L) 1.3854 2.5753
+GAIN 回來 intact RMS / own RMS (P L) 1.3745 1.8443
+GAIN 千年 intact RMS / own RMS (P L) 1.3369 2.1454
+GAIN 梨花 intact RMS / own RMS (P L) 1.2892 2.1170
+GAIN 月兒 intact RMS / own RMS (P L) 1.3004 2.7332
+GAIN 記得 intact RMS / own RMS (P L) 1.3567 2.2948
+GAIN 風聲 intact RMS / own RMS (P L) 1.3398 2.5029
+GAIN 聽見 intact RMS / own RMS (P L) 1.3279 2.4078
+GAIN 歲歲 intact RMS / own RMS (P L) 1.3707 1.9450
+GAIN 的名 intact RMS / own RMS (P L) 1.2952 2.4501
+GAIN 夢裏 intact RMS / own RMS (P L) 1.3079 2.4124
+GAIN 名字 intact RMS / own RMS (P L) 1.3268 2.3055
+GAIN 如初 intact RMS / own RMS (P L) 1.4383 2.1962
+GAIN 那麼 intact RMS / own RMS (P L) 1.3064 2.3187
+GAIN 輕輕 intact RMS / own RMS (P L) 1.2696 2.5450
+GAIN 花開 intact RMS / own RMS (P L) 1.3221 2.4213
+GAIN 月影 intact RMS / own RMS (P L) 1.3004 2.7332
+GAIN 枝上 intact RMS / own RMS (P L) 1.2863 2.3035
+GAIN 長長 intact RMS / own RMS (P L) 1.1883 1.7778
+GAIN 人間 intact RMS / own RMS (P L) 1.3155 2.3672
+GAIN 多少 intact RMS / own RMS (P L) 1.3389 2.2654
+GAIN 歲月 intact RMS / own RMS (P L) 1.3707 1.9450
+MATCHED REFERENCE: primary requires >=20 sets, one-sided p <=0.025, clear flips over all. Matched labels are not randomized data. Primary includes no self cases.
+REF bare margin=0.00 primary all original 10/24 41.67% control paired 17.01% pooled 11/60 diff=+24.65pp p=0.020351
+REF bare margin=0.00 caliper all original 20/46 43.48% control paired 19.93% pooled 32/159 diff=+23.55pp descriptive
+REF bare margin=0.00 nearest all original 20/48 41.67% control paired 21.88% pooled 42/192 diff=+19.79pp descriptive
+REF bare margin=0.10 primary all original 9/24 37.50% control paired 12.85% pooled 8/60 diff=+24.65pp p=0.007280
+  Original successes in primary: 月兒 風聲 聽見 的名 夢裏 如初 枝上 人間 多少
+  Control successes in primary: 月嗎 風春 的妳 與早 與千 枝到 枝喚 白頭
+  Mean conditional probability original vs paired alternatives bare 28.8752% 0.3204%
+SIMULATED only: bare independent Bernoulli sets 4000 per panel; control baseline 0.1452
+  SIMULATED bare absolute excess +0.00 rejections 40/4000 1.00%
+  SIMULATED bare absolute excess +0.20 rejections 1495/4000 37.38%
+  SIMULATED bare absolute excess +0.35 rejections 3241/4000 81.03%
+REF bare margin=0.10 primary eligible original 9/20 45.00% control paired 17.50% pooled 8/47 diff=+27.50pp p=0.012438
+REF bare margin=0.10 caliper all original 19/46 41.30% control paired 13.41% pooled 20/159 diff=+27.90pp descriptive
+REF bare margin=0.10 caliper eligible original 19/40 47.50% control paired 16.88% pooled 19/120 diff=+30.62pp descriptive
+REF bare margin=0.10 nearest all original 19/48 39.58% control paired 15.62% pooled 30/192 diff=+23.96pp descriptive
+REF bare margin=0.10 nearest eligible original 19/42 45.24% control paired 19.64% pooled 29/150 diff=+25.60pp descriptive
+REF bare margin=0.25 primary all original 8/24 33.33% control paired 8.33% pooled 4/60 diff=+25.00pp p=0.003639
+REF bare margin=0.25 primary eligible original 8/16 50.00% control paired 14.58% pooled 4/33 diff=+35.42pp p=0.011296
+REF bare margin=0.25 caliper all original 16/46 34.78% control paired 7.79% pooled 10/159 diff=+26.99pp descriptive
+REF bare margin=0.25 caliper eligible original 16/33 48.48% control paired 11.62% pooled 8/83 diff=+36.87pp descriptive
+REF bare margin=0.25 nearest all original 16/48 33.33% control paired 8.33% pooled 16/192 diff=+25.00pp descriptive
+REF bare margin=0.25 nearest eligible original 16/35 45.71% control paired 12.14% pooled 13/105 diff=+33.57pp descriptive
+REF full margin=0.00 primary all original 7/24 29.17% control paired 6.94% pooled 6/60 diff=+22.22pp p=0.024850
+REF full margin=0.00 caliper all original 13/46 28.26% control paired 14.31% pooled 22/159 diff=+13.95pp descriptive
+REF full margin=0.00 nearest all original 13/48 27.08% control paired 14.06% pooled 27/192 diff=+13.02pp descriptive
+REF full margin=0.10 primary all original 6/24 25.00% control paired 2.08% pooled 2/60 diff=+22.92pp p=0.011611
+  Original successes in primary: 梨花 風聲 聽見 夢裏 花開 枝上
+  Control successes in primary: 白頭 多深
+  Mean conditional probability original vs paired alternatives full 22.1368% 0.3609%
+SIMULATED only: full independent Bernoulli sets 4000 per panel; control baseline 0.0484
+  SIMULATED full absolute excess +0.00 rejections 27/4000 0.68%
+  SIMULATED full absolute excess +0.20 rejections 2202/4000 55.05%
+  SIMULATED full absolute excess +0.35 rejections 3712/4000 92.80%
+REF full margin=0.10 primary eligible original 6/22 27.27% control paired 3.03% pooled 2/47 diff=+24.24pp p=0.027344
+REF full margin=0.10 caliper all original 9/46 19.57% control paired 3.62% pooled 6/159 diff=+15.94pp descriptive
+REF full margin=0.10 caliper eligible original 9/39 23.08% control paired 5.77% pooled 6/116 diff=+17.31pp descriptive
+REF full margin=0.10 nearest all original 9/48 18.75% control paired 4.69% pooled 9/192 diff=+14.06pp descriptive
+REF full margin=0.10 nearest eligible original 9/43 20.93% control paired 6.40% pooled 8/143 diff=+14.53pp descriptive
+REF full margin=0.25 primary all original 2/24 8.33% control paired 2.08% pooled 2/60 diff=+6.25pp p=0.320000
+REF full margin=0.25 primary eligible original 2/11 18.18% control paired 6.06% pooled 2/25 diff=+12.12pp p=0.367188
+REF full margin=0.25 caliper all original 3/46 6.52% control paired 1.63% pooled 3/159 diff=+4.89pp descriptive
+REF full margin=0.25 caliper eligible original 3/26 11.54% control paired 2.56% pooled 2/67 diff=+8.97pp descriptive
+REF full margin=0.25 nearest all original 3/48 6.25% control paired 2.08% pooled 4/192 diff=+4.17pp descriptive
+REF full margin=0.25 nearest eligible original 3/29 10.34% control paired 2.30% pooled 2/89 diff=+8.05pp descriptive
+Excess over matched panel at registered cutoff: {'bare': True, 'full': True}
+A >=5 clear bare True B >=3 confident clear full and >=1 same as bare True C F>I among clear full by sign True F 4 I 1
+D113 registered predictions SUPPORTED 3/3
+Ritual stock, seed 20261227, poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+weights sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG sha256 end c7c5a743e300ad000a2689f621390ec8adefff71d1c4303f5a6d6a03d6021e0a
+GATES PASS. D113 done. Hashes unchanged.

@@ -1,0 +1,26 @@
+D114 / EIM-1 / D38-reread / D42 / 2026-12-27. preregistered SHA256 524ac0235c4aab0ae1ceff6e164f2f5ad42e953555270f057c91929b68af5a09
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+dpy CPU torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64
+seed range 114272001 114275072 N 3072 P and S pools 1536 each; arms ['stock', 'off', 'gate', 'random'] texts 12288 prompt ~ steps 80 temperature 0.85 id 1 masked; pair length 2, occurrence 3+, reset ~, overlap yes
+registered thresholds stock loop -0.040 sham -0.010 refrain -0.020 anaphora -0.010 stuck -0.030 mark +0.080 equivalent ±0.100; CI 95%, 5000 bootstraps, 80% power MDE 2.80 SE
+unit PASS bigram cases 11 uniform grid 1000 wrap PASS
+reference PASS full forward 4 arms × 8 × 80 draws max absolute sampler error 1.7763568394002505e-15 trigger rows 51
+generate() replay stock 8/8 PASS
+generate() replay off 8/8 PASS
+completed seeds 32 elapsed_s 4.0
+completed seeds 256 elapsed_s 11.93
+completed seeds 512 elapsed_s 21.2
+completed seeds 768 elapsed_s 31.18
+completed seeds 1024 elapsed_s 41.03
+completed seeds 1280 elapsed_s 50.18
+completed seeds 1536 elapsed_s 59.24
+completed seeds 1792 elapsed_s 69.36
+completed seeds 2048 elapsed_s 80.23
+completed seeds 2304 elapsed_s 92.11
+completed seeds 2560 elapsed_s 103.94
+completed seeds 2816 elapsed_s 115.85
+completed seeds 3072 elapsed_s 127.79
+all rows 983040 max mass mismatch / normalization error / sign deletion [8.881784197001252e-16, 1.2212453270876722e-15, 0.0]
+poems.jsonl SHA256 8273bcf0393cee3540569de379019860c0bb7c745b407d6261dcd9547c2617c2
+ritual seed 20261227 outside study; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+generation PASS

@@ -1,0 +1,352 @@
+D149 | Daughter EIM-1 | 2026-12-27 | runner-astra | D98-v follow-up | M=嗎 Y=呀 O=呢/誰
+prefix seed 1492701 fresh bare ~; length 8..36; A=你/妳 without 我, N=no 你妳我汝君 in 2..9 stem; no prior 嗎呀呢誰？; fixed 。
+PREREG.md sha256 c51d8063a55dfcc84c2571ddff03c30f19eb0c2ab410615ff9b1b4aade3f009b analyze.py sha256 7862c2c2e1de657d36c8537c7d8c88952c9acd45ccf38328cbdedbc0e0912627
+r=2 n=8192 assumed_paired_variance=0.02 iidSE_pp=0.156 half95=0.306 approx_MDE80=0.438 Bonf8_MDE80=0.559 cost_estimate=786432 draws
+r=2 n=8192 assumed_paired_variance=0.05 iidSE_pp=0.247 half95=0.484 approx_MDE80=0.692 Bonf8_MDE80=0.884 cost_estimate=786432 draws
+r=2 n=8192 assumed_paired_variance=0.1 iidSE_pp=0.349 half95=0.685 approx_MDE80=0.978 Bonf8_MDE80=1.251 cost_estimate=786432 draws
+r=3 n=12288 assumed_paired_variance=0.02 iidSE_pp=0.128 half95=0.250 approx_MDE80=0.357 Bonf8_MDE80=0.457 cost_estimate=1179648 draws
+r=3 n=12288 assumed_paired_variance=0.05 iidSE_pp=0.202 half95=0.395 approx_MDE80=0.565 Bonf8_MDE80=0.722 cost_estimate=1179648 draws
+r=3 n=12288 assumed_paired_variance=0.1 iidSE_pp=0.285 half95=0.559 approx_MDE80=0.799 Bonf8_MDE80=1.021 cost_estimate=1179648 draws
+r=4 n=16384 assumed_paired_variance=0.02 iidSE_pp=0.110 half95=0.217 approx_MDE80=0.309 Bonf8_MDE80=0.396 cost_estimate=1572864 draws
+r=4 n=16384 assumed_paired_variance=0.05 iidSE_pp=0.175 half95=0.342 approx_MDE80=0.489 Bonf8_MDE80=0.625 cost_estimate=1572864 draws
+r=4 n=16384 assumed_paired_variance=0.1 iidSE_pp=0.247 half95=0.484 approx_MDE80=0.692 Bonf8_MDE80=0.884 cost_estimate=1572864 draws
+weights SHA256 START 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu threads 1 device cpu nice 15 dtype torch.float64
+GATE parser, eligibility, truncation, initial vs final 誰 PASS
+GATE reader vs stock incl copy, label switches, masks and independent key edit, raw + T=0.85 rows 320 same-label rows 200 mask checks 40 max_abs 1.3322676295501878e-15
+GATE empty-cache generate replay 3 PASS
+elapsed_s=0.72 peak_KiB=285052 reader gates
+elapsed_s=10.78 peak_KiB=408800 sampling A generated 2048 kept 878
+elapsed_s=19.95 peak_KiB=408800 sampling A generated 4096 kept 1778
+SAMPLING A 2048 {'streams_generated': 4736, 'eligible_particle_positions': 3312}
+elapsed_s=31.98 peak_KiB=408800 sampling N generated 2048 kept 836
+elapsed_s=41.52 peak_KiB=408800 sampling N generated 4096 kept 1691
+SAMPLING N 2048 {'streams_generated': 4992, 'eligible_particle_positions': 3580}
+GATE unique pages and streams, stock support recheck 4096 max_abs 1.5543122344752192e-15 PASS
+SUPPORT ordered P(M) P(Y) P(。|M) P(？|M) P(。|Y) P(？|Y) masked at T=0.85; design floors 0.002 and 0.01, ratio ceiling 20
+SUPPORT A n 2048 tighter 1186 question_sign_ok 1670 cue_counts [('你', 1411), ('字', 172), ('來', 148), ('了', 64), ('候', 39), ('妳', 26), ('聽', 23), ('說', 18), ('年', 15), ('愛', 12)]
+SUPPORT A means 0.011554 0.011628 0.285858 0.665357 0.757563 0.015868 minima 0.002024 0.002001 0.109737 0.349514 0.384855 0.003027 ratio_max 19.15646 med_min_particle 0.005856 med_ratio 1.786
+SUPPORT A mean_page 19.13 mean_stem 3.16 distinct stems 765 most common [('愛你', 624), ('你的名字', 121), ('你來', 61), ('也愛你', 44), ('聽見你', 33)]
+SUPPORT N n 2048 tighter 408 question_sign_ok 1639 cue_counts [('來', 387), ('了', 301), ('兒', 226), ('年', 141), ('愛', 103), ('字', 89), ('道', 81), ('開', 58), ('白', 50), ('聽', 42)]
+SUPPORT N means 0.011376 0.006646 0.232059 0.713275 0.693775 0.018803 minima 0.002000 0.002000 0.074755 0.317865 0.119552 0.001709 ratio_max 19.45953 med_min_particle 0.003175 med_ratio 2.449
+SUPPORT N mean_page 17.49 mean_stem 3.01 distinct stems 1197 most common [('月兒', 105), ('來了', 66), ('知道', 29), ('梨花白', 29), ('花開', 26)]
+SUPPORT all n 4096 tighter 1594 question_sign_ok 3309 cue_counts [('你', 1411), ('來', 535), ('了', 365), ('字', 261), ('兒', 230), ('年', 156), ('愛', 115), ('道', 81), ('候', 77), ('聽', 65)]
+SUPPORT all means 0.011465 0.009137 0.258958 0.689316 0.725669 0.017336 minima 0.002000 0.002000 0.074755 0.317865 0.119552 0.001709 ratio_max 19.45953 med_min_particle 0.004104 med_ratio 1.988
+SUPPORT all mean_page 18.31 mean_stem 3.08 distinct stems 1962 most common [('愛你', 624), ('你的名字', 121), ('月兒', 105), ('來了', 66), ('你來', 61)]
+prefixes.jsonl sha256 dc3c0ffee691b6afc80bf8466f05616edf91efd673d6e6462f3fd088a935588c
+elapsed_s=55.08 peak_KiB=408800 support complete
+GATE donor key reconstruction max_abs 4.551914400963142e-15
+FORCED cue 4096 pages pooled as available; mean over reads
+logit query1 orig 4.074104 donor 1.679397 change +2.394708; query2 orig 1.699359 donor 5.036588 change -3.337228; original_minus_donor DiD +5.731936 [+5.667820, +5.796052]
+joint_mass query1 orig 0.112219 donor 0.014085 change +0.098135; query2 orig 0.005689 donor 0.102607 change -0.096918; original_minus_donor DiD +0.195052 [+0.189914, +0.200190]
+FORCED sham 4054 pages pooled as available; mean over reads
+logit query1 orig 1.043036 donor 1.700990 change -0.657954; query2 orig 1.137508 donor 1.432215 change -0.294707; original_minus_donor DiD -0.363247 [-0.427254, -0.299239]
+joint_mass query1 orig 0.006146 donor 0.011907 change -0.005761; query2 orig 0.006190 donor 0.009086 change -0.002896; original_minus_donor DiD -0.002864 [-0.003850, -0.001879]
+elapsed_s=68.63 peak_KiB=408800 specificity
+ROLLOUT sign 。 seed 1492702 arms MM MY YM YY MF YF MZ YZ MH MD YH YD MMk MYk YMk YYk prefixes 4096 reps 3 max draws 16
+elapsed_s=80.95 peak_KiB=408800 rollout 。 517/4096
+elapsed_s=92.80 peak_KiB=408800 rollout 。 1024/4096
+elapsed_s=103.76 peak_KiB=408800 rollout 。 1538/4096
+elapsed_s=115.10 peak_KiB=419704 rollout 。 2053/4096
+elapsed_s=127.98 peak_KiB=436656 rollout 。 2564/4096
+elapsed_s=142.83 peak_KiB=453276 rollout 。 3073/4096
+elapsed_s=160.24 peak_KiB=479024 rollout 。 3589/4096
+elapsed_s=180.11 peak_KiB=506572 rollout 。 4096/4096
+tails-period.jsonl sha256 615f989d2e9b0985398c20a525e37ddf7395dd40329b2f99ec9dbba48a604fc6
+elapsed_s=180.11 peak_KiB=506572 rollout 。 finished
+GATE stock full-page paired replay 。 arms checked 224 draws matched 1263 PASS
+GATE joint endpoints, n= 4096 one vote per prefix after averaging races. Pointwise estimates plus simultaneous family for 。 only.
+
+PANEL A。 n_by_stratum [2048] prefixes 2048 draws_per_arm 6144
+rates: percent (count), order MM MY YM YY MF YF MZ YZ MH MD YH YD MMk MYk YMk YYk
+A。 M 10.661%(655) 4.053%(249) 9.847%(605) 3.092%(190) 5.241%(322) 3.890%(239) 4.378%(269) 3.385%(208) 7.292%(448) 7.454%(458) 6.396%(393) 6.624%(407) 4.915%(302) 4.378%(269) 4.004%(246) 3.369%(207)
+A。 M T pp point95 +7.568 [+6.870, +8.267] SE=0.356 MDE80=0.998
+A。 M C pp point95 +6.681 [+6.124, +7.239] SE=0.285 MDE80=0.797
+A。 M I pp point95 +0.887 [+0.469, +1.305] SE=0.213 MDE80=0.597
+A。 M F pp point95 +1.351 [+0.930, +1.771] SE=0.215 MDE80=0.601
+A。 M C_readM pp point95 +6.608 [+5.973, +7.243] SE=0.324 MDE80=0.907
+A。 M C_readY pp point95 +6.755 [+6.125, +7.384] SE=0.321 MDE80=0.899
+A。 M I_returnM pp point95 +0.814 [+0.183, +1.445] SE=0.322 MDE80=0.901
+A。 M I_returnY pp point95 +0.960 [+0.603, +1.317] SE=0.182 MDE80=0.510
+A。 M interaction pp point95 -0.146 [-0.741, +0.448] SE=0.303 MDE80=0.849
+A。 M Z pp point95 +0.993 [+0.614, +1.372] SE=0.193 MDE80=0.542
+A。 M G pp point95 +3.243 [+2.835, +3.651] SE=0.208 MDE80=0.583
+A。 M miss pp point95 +3.438 [+3.044, +3.832] SE=0.201 MDE80=0.563
+A。 M Ccut pp point95 +0.586 [+0.419, +0.753] SE=0.085 MDE80=0.238
+A。 M Icut pp point95 +0.960 [+0.582, +1.338] SE=0.193 MDE80=0.540
+A。 M match_margin pp point95 -0.098 [-0.386, +0.191] SE=0.147 MDE80=0.412
+A。 M cut_margin pp point95 +2.755 [+2.468, +3.041] SE=0.146 MDE80=0.409
+A。 O 1.009%(62) 0.993%(61) 0.618%(38) 0.586%(36) 1.139%(70) 0.798%(49) 1.042%(64) 0.635%(39) 0.993%(61) 1.009%(62) 0.602%(37) 0.602%(37) 1.042%(64) 1.042%(64) 0.635%(39) 0.618%(38)
+A。 O T pp point95 +0.423 [+0.233, +0.614] SE=0.097 MDE80=0.272
+A。 O C pp point95 +0.024 [-0.011, +0.060] SE=0.018 MDE80=0.051
+A。 O I pp point95 +0.399 [+0.216, +0.582] SE=0.093 MDE80=0.262
+A。 O F pp point95 +0.342 [+0.148, +0.535] SE=0.099 MDE80=0.276
+A。 O C_readM pp point95 +0.016 [-0.039, +0.072] SE=0.028 MDE80=0.079
+A。 O C_readY pp point95 +0.033 [-0.013, +0.078] SE=0.023 MDE80=0.064
+A。 O I_returnM pp point95 +0.391 [+0.205, +0.576] SE=0.095 MDE80=0.265
+A。 O I_returnY pp point95 +0.407 [+0.219, +0.595] SE=0.096 MDE80=0.269
+A。 O interaction pp point95 -0.016 [-0.088, +0.055] SE=0.036 MDE80=0.102
+A。 O Z pp point95 +0.407 [+0.214, +0.600] SE=0.099 MDE80=0.276
+A。 O G pp point95 +0.008 [-0.008, +0.024] SE=0.008 MDE80=0.023
+A。 O miss pp point95 +0.016 [-0.016, +0.048] SE=0.016 MDE80=0.046
+A。 O Ccut pp point95 +0.008 [-0.008, +0.024] SE=0.008 MDE80=0.023
+A。 O Icut pp point95 +0.415 [+0.224, +0.606] SE=0.098 MDE80=0.273
+A。 O match_margin pp point95 -0.004 [-0.022, +0.014] SE=0.009 MDE80=0.025
+A。 O cut_margin pp point95 +0.004 [-0.020, +0.028] SE=0.012 MDE80=0.034
+A。 呢 0.667%(41) 0.667%(41) 0.407%(25) 0.391%(24) 0.798%(49) 0.521%(32) 0.700%(43) 0.423%(26) 0.667%(41) 0.667%(41) 0.407%(25) 0.391%(24) 0.700%(43) 0.700%(43) 0.423%(26) 0.407%(25)
+A。 呢 T pp point95 +0.277 [+0.111, +0.442] SE=0.084 MDE80=0.236
+A。 呢 C pp point95 +0.008 [-0.019, +0.036] SE=0.014 MDE80=0.039
+A。 呢 I pp point95 +0.269 [+0.107, +0.430] SE=0.082 MDE80=0.231
+A。 呢 F pp point95 +0.277 [+0.099, +0.454] SE=0.090 MDE80=0.253
+A。 呢 Z pp point95 +0.277 [+0.105, +0.448] SE=0.087 MDE80=0.245
+A。 誰 0.342%(21) 0.326%(20) 0.212%(13) 0.195%(12) 0.342%(21) 0.277%(17) 0.342%(21) 0.212%(13) 0.326%(20) 0.342%(21) 0.195%(12) 0.212%(13) 0.342%(21) 0.342%(21) 0.212%(13) 0.212%(13)
+A。 誰 T pp point95 +0.146 [+0.041, +0.252] SE=0.054 MDE80=0.151
+A。 誰 C pp point95 +0.016 [-0.006, +0.039] SE=0.012 MDE80=0.032
+A。 誰 I pp point95 +0.130 [+0.032, +0.228] SE=0.050 MDE80=0.140
+A。 誰 F pp point95 +0.065 [-0.036, +0.166] SE=0.051 MDE80=0.144
+A。 誰 Z pp point95 +0.130 [+0.029, +0.231] SE=0.051 MDE80=0.144
+A。 complete 99.821%(6133) 99.805%(6132) 99.870%(6136) 99.854%(6135) 100.000%(6144) 100.000%(6144) 99.772%(6130) 99.837%(6134) 99.821%(6133) 99.805%(6132) 99.870%(6136) 99.854%(6135) 99.772%(6130) 99.772%(6130) 99.837%(6134) 99.837%(6134)
+A。 complete T pp point95 -0.033 [-0.111, +0.046] SE=0.040 MDE80=0.112
+A。 complete C pp point95 +0.016 [-0.016, +0.048] SE=0.016 MDE80=0.046
+A。 complete I pp point95 -0.049 [-0.120, +0.022] SE=0.036 MDE80=0.102
+A。 complete F pp point95 +0.000 [+0.000, +0.000] SE=0.000 MDE80=0.000
+A。 complete Z pp point95 -0.065 [-0.143, +0.013] SE=0.040 MDE80=0.112
+A。 mark？ 4.541%(279) 2.783%(171) 7.503%(461) 3.092%(190) 5.957%(366) 4.281%(263) 2.832%(174) 3.353%(206) 3.516%(216) 3.809%(234) 5.306%(326) 5.322%(327) 2.913%(179) 2.865%(176) 3.743%(230) 3.337%(205)
+A。 mark？ T pp point95 +1.449 [+0.927, +1.970] SE=0.266 MDE80=0.745
+A。 mark？ C pp point95 +3.084 [+2.720, +3.448] SE=0.186 MDE80=0.520
+A。 mark？ I pp point95 -1.636 [-2.088, -1.184] SE=0.231 MDE80=0.646
+A。 mark？ F pp point95 +1.676 [+1.212, +2.141] SE=0.237 MDE80=0.663
+A。 mark？ Z pp point95 -0.521 [-0.919, -0.123] SE=0.203 MDE80=0.568
+A。 Y 1.855%(114) 7.894%(485) 1.400%(86) 8.154%(501) 2.311%(142) 1.888%(116) 2.035%(125) 1.546%(95) 4.720%(290) 5.029%(309) 4.590%(282) 5.013%(308) 2.035%(125) 2.311%(142) 1.546%(95) 2.018%(124)
+A。 Y T pp point95 -6.299 [-6.960, -5.637] SE=0.338 MDE80=0.945
+A。 Y C pp point95 -6.396 [-6.953, -5.840] SE=0.284 MDE80=0.796
+A。 Y I pp point95 +0.098 [-0.259, +0.454] SE=0.182 MDE80=0.510
+A。 Y F pp point95 +0.423 [+0.157, +0.690] SE=0.136 MDE80=0.380
+A。 Y Z pp point95 +0.488 [+0.234, +0.743] SE=0.130 MDE80=0.363
+A。 M_unrepeated 9.408%(578) 3.890%(239) 8.691%(534) 2.946%(181) 5.160%(317) 3.792%(233) 4.215%(259) 3.239%(199) 6.038%(371) 7.292%(448) 5.241%(322) 6.478%(398) 4.753%(292) 4.215%(259) 3.857%(237) 3.223%(198)
+A。 M_unrepeated T pp point95 +6.462 [+5.803, +7.120] SE=0.336 MDE80=0.941
+A。 M_unrepeated C pp point95 +5.632 [+5.121, +6.142] SE=0.261 MDE80=0.729
+A。 M_unrepeated I pp point95 +0.830 [+0.422, +1.238] SE=0.208 MDE80=0.582
+A。 M_unrepeated F pp point95 +1.367 [+0.946, +1.789] SE=0.215 MDE80=0.602
+A。 M_unrepeated Z pp point95 +0.977 [+0.601, +1.352] SE=0.191 MDE80=0.536
+A。 M_follow_c 3.825%(235) 0.618%(38) 3.662%(225) 0.472%(29) 0.602%(37) 0.472%(29) 0.732%(45) 0.472%(29) 3.857%(237) 0.602%(37) 3.711%(228) 0.456%(28) 0.732%(45) 0.732%(45) 0.505%(31) 0.472%(29)
+A。 M_follow_c T pp point95 +3.353 [+2.876, +3.830] SE=0.243 MDE80=0.681
+A。 M_follow_c C pp point95 +3.198 [+2.787, +3.610] SE=0.210 MDE80=0.588
+A。 M_follow_c I pp point95 +0.155 [-0.074, +0.383] SE=0.116 MDE80=0.326
+A。 M_follow_c F pp point95 +0.130 [-0.005, +0.265] SE=0.069 MDE80=0.193
+A。 M_follow_c Z pp point95 +0.260 [+0.092, +0.429] SE=0.086 MDE80=0.241
+A。 M_not_c 6.836%(420) 3.434%(211) 6.185%(380) 2.620%(161) 4.639%(285) 3.418%(210) 3.646%(224) 2.913%(179) 3.434%(211) 6.852%(421) 2.686%(165) 6.169%(379) 4.183%(257) 3.646%(224) 3.499%(215) 2.897%(178)
+A。 M_not_c T pp point95 +4.215 [+3.670, +4.761] SE=0.278 MDE80=0.779
+A。 M_not_c C pp point95 +3.483 [+3.082, +3.884] SE=0.205 MDE80=0.573
+A。 M_not_c I pp point95 +0.732 [+0.369, +1.096] SE=0.185 MDE80=0.519
+A。 M_not_c F pp point95 +1.221 [+0.809, +1.632] SE=0.210 MDE80=0.588
+A。 M_not_c Z pp point95 +0.732 [+0.383, +1.082] SE=0.178 MDE80=0.499
+A。 M fractions of C: match 0.4854 (48.54%) after_key_cut 0.0877 (8.77%)
+
+PANEL N。 n_by_stratum [2048] prefixes 2048 draws_per_arm 6144
+rates: percent (count), order MM MY YM YY MF YF MZ YZ MH MD YH YD MMk MYk YMk YYk
+N。 M 10.596%(651) 3.516%(216) 8.333%(512) 2.767%(170) 5.078%(312) 3.743%(230) 3.792%(233) 2.881%(177) 7.601%(467) 6.559%(403) 5.778%(355) 5.273%(324) 4.297%(264) 3.760%(231) 3.630%(223) 2.881%(177)
+N。 M T pp point95 +7.829 [+7.121, +8.537] SE=0.361 MDE80=1.011
+N。 M C pp point95 +6.323 [+5.794, +6.853] SE=0.270 MDE80=0.757
+N。 M I pp point95 +1.506 [+1.094, +1.917] SE=0.210 MDE80=0.587
+N。 M F pp point95 +1.335 [+0.915, +1.754] SE=0.214 MDE80=0.599
+N。 M C_readM pp point95 +7.080 [+6.424, +7.736] SE=0.335 MDE80=0.937
+N。 M C_readY pp point95 +5.566 [+4.995, +6.138] SE=0.292 MDE80=0.817
+N。 M I_returnM pp point95 +2.262 [+1.615, +2.910] SE=0.330 MDE80=0.925
+N。 M I_returnY pp point95 +0.749 [+0.410, +1.088] SE=0.173 MDE80=0.484
+N。 M interaction pp point95 +1.514 [+0.888, +2.140] SE=0.319 MDE80=0.894
+N。 M Z pp point95 +0.911 [+0.558, +1.265] SE=0.180 MDE80=0.504
+N。 M G pp point95 +3.548 [+3.138, +3.958] SE=0.209 MDE80=0.585
+N。 M miss pp point95 +2.775 [+2.430, +3.120] SE=0.176 MDE80=0.492
+N。 M Ccut pp point95 +0.643 [+0.477, +0.809] SE=0.085 MDE80=0.237
+N。 M Icut pp point95 +0.773 [+0.427, +1.119] SE=0.177 MDE80=0.494
+N。 M match_margin pp point95 +0.387 [+0.116, +0.657] SE=0.138 MDE80=0.387
+N。 M cut_margin pp point95 +2.519 [+2.247, +2.790] SE=0.138 MDE80=0.388
+N。 O 1.139%(70) 1.074%(66) 0.732%(45) 0.716%(44) 1.139%(70) 0.879%(54) 1.204%(74) 0.781%(48) 1.107%(68) 1.107%(68) 0.749%(46) 0.700%(43) 1.188%(73) 1.204%(74) 0.781%(48) 0.781%(48)
+N。 O T pp point95 +0.423 [+0.222, +0.624] SE=0.103 MDE80=0.287
+N。 O C pp point95 +0.041 [-0.036, +0.117] SE=0.039 MDE80=0.109
+N。 O I pp point95 +0.382 [+0.201, +0.564] SE=0.093 MDE80=0.260
+N。 O F pp point95 +0.260 [+0.059, +0.462] SE=0.103 MDE80=0.288
+N。 O C_readM pp point95 +0.065 [-0.036, +0.166] SE=0.051 MDE80=0.144
+N。 O C_readY pp point95 +0.016 [-0.055, +0.088] SE=0.036 MDE80=0.102
+N。 O I_returnM pp point95 +0.407 [+0.214, +0.600] SE=0.099 MDE80=0.276
+N。 O I_returnY pp point95 +0.358 [+0.178, +0.538] SE=0.092 MDE80=0.257
+N。 O interaction pp point95 +0.049 [-0.036, +0.133] SE=0.043 MDE80=0.121
+N。 O Z pp point95 +0.423 [+0.227, +0.619] SE=0.100 MDE80=0.280
+N。 O G pp point95 +0.033 [-0.018, +0.083] SE=0.026 MDE80=0.072
+N。 O miss pp point95 +0.008 [-0.049, +0.066] SE=0.029 MDE80=0.082
+N。 O Ccut pp point95 -0.008 [-0.024, +0.008] SE=0.008 MDE80=0.023
+N。 O Icut pp point95 +0.415 [+0.219, +0.612] SE=0.100 MDE80=0.281
+N。 O match_margin pp point95 +0.012 [-0.026, +0.050] SE=0.020 MDE80=0.055
+N。 O cut_margin pp point95 +0.028 [-0.006, +0.063] SE=0.018 MDE80=0.050
+N。 呢 0.635%(39) 0.586%(36) 0.488%(30) 0.472%(29) 0.716%(44) 0.553%(34) 0.684%(42) 0.537%(33) 0.618%(38) 0.602%(37) 0.505%(31) 0.456%(28) 0.667%(41) 0.684%(42) 0.537%(33) 0.537%(33)
+N。 呢 T pp point95 +0.163 [+0.028, +0.298] SE=0.069 MDE80=0.193
+N。 呢 C pp point95 +0.033 [-0.042, +0.107] SE=0.038 MDE80=0.107
+N。 呢 I pp point95 +0.130 [+0.022, +0.238] SE=0.055 MDE80=0.154
+N。 呢 F pp point95 +0.163 [+0.007, +0.319] SE=0.080 MDE80=0.223
+N。 呢 Z pp point95 +0.146 [+0.023, +0.270] SE=0.063 MDE80=0.176
+N。 誰 0.505%(31) 0.488%(30) 0.244%(15) 0.244%(15) 0.423%(26) 0.326%(20) 0.521%(32) 0.244%(15) 0.488%(30) 0.505%(31) 0.244%(15) 0.244%(15) 0.521%(32) 0.521%(32) 0.244%(15) 0.244%(15)
+N。 誰 T pp point95 +0.260 [+0.111, +0.410] SE=0.076 MDE80=0.213
+N。 誰 C pp point95 +0.008 [-0.008, +0.024] SE=0.008 MDE80=0.023
+N。 誰 I pp point95 +0.252 [+0.106, +0.399] SE=0.075 MDE80=0.210
+N。 誰 F pp point95 +0.098 [-0.030, +0.225] SE=0.065 MDE80=0.182
+N。 誰 Z pp point95 +0.277 [+0.124, +0.429] SE=0.078 MDE80=0.218
+N。 complete 99.870%(6136) 99.870%(6136) 99.821%(6133) 99.805%(6132) 99.984%(6143) 99.984%(6143) 99.837%(6134) 99.788%(6131) 99.870%(6136) 99.870%(6136) 99.821%(6133) 99.805%(6132) 99.837%(6134) 99.837%(6134) 99.788%(6131) 99.788%(6131)
+N。 complete T pp point95 +0.065 [-0.045, +0.176] SE=0.056 MDE80=0.158
+N。 complete C pp point95 +0.008 [-0.008, +0.024] SE=0.008 MDE80=0.023
+N。 complete I pp point95 +0.057 [-0.050, +0.164] SE=0.055 MDE80=0.153
+N。 complete F pp point95 +0.000 [-0.045, +0.045] SE=0.023 MDE80=0.064
+N。 complete Z pp point95 +0.049 [-0.066, +0.164] SE=0.059 MDE80=0.164
+N。 mark？ 4.427%(272) 2.718%(167) 6.576%(404) 2.946%(181) 6.266%(385) 4.378%(269) 2.718%(167) 3.060%(188) 3.662%(225) 3.467%(213) 4.834%(297) 4.639%(285) 2.816%(173) 2.669%(164) 3.581%(220) 3.060%(188)
+N。 mark？ T pp point95 +1.481 [+0.960, +2.002] SE=0.266 MDE80=0.745
+N。 mark？ C pp point95 +2.669 [+2.341, +2.998] SE=0.168 MDE80=0.469
+N。 mark？ I pp point95 -1.188 [-1.643, -0.733] SE=0.232 MDE80=0.650
+N。 mark？ F pp point95 +1.888 [+1.424, +2.352] SE=0.237 MDE80=0.663
+N。 mark？ Z pp point95 -0.342 [-0.764, +0.080] SE=0.215 MDE80=0.603
+N。 Y 1.839%(113) 8.236%(506) 1.432%(88) 7.113%(437) 2.393%(147) 1.937%(119) 1.953%(120) 1.530%(94) 4.427%(272) 5.615%(345) 4.036%(248) 4.492%(276) 1.953%(120) 2.458%(151) 1.514%(93) 2.197%(135)
+N。 Y T pp point95 -5.273 [-5.881, -4.666] SE=0.310 MDE80=0.868
+N。 Y C pp point95 -6.038 [-6.573, -5.504] SE=0.273 MDE80=0.763
+N。 Y I pp point95 +0.765 [+0.425, +1.105] SE=0.173 MDE80=0.485
+N。 Y F pp point95 +0.456 [+0.178, +0.733] SE=0.142 MDE80=0.396
+N。 Y Z pp point95 +0.423 [+0.153, +0.693] SE=0.138 MDE80=0.386
+N。 M_unrepeated 8.887%(546) 3.516%(216) 7.243%(445) 2.751%(169) 5.078%(312) 3.743%(230) 3.760%(231) 2.865%(176) 5.876%(361) 6.559%(403) 4.688%(288) 5.257%(323) 4.248%(261) 3.727%(229) 3.581%(220) 2.865%(176)
+N。 M_unrepeated T pp point95 +6.136 [+5.503, +6.769] SE=0.323 MDE80=0.904
+N。 M_unrepeated C pp point95 +4.932 [+4.467, +5.396] SE=0.237 MDE80=0.664
+N。 M_unrepeated I pp point95 +1.204 [+0.808, +1.601] SE=0.202 MDE80=0.566
+N。 M_unrepeated F pp point95 +1.335 [+0.915, +1.754] SE=0.214 MDE80=0.599
+N。 M_unrepeated Z pp point95 +0.895 [+0.543, +1.247] SE=0.179 MDE80=0.503
+N。 M_follow_c 4.085%(251) 0.081%(5) 3.125%(192) 0.146%(9) 0.130%(8) 0.081%(5) 0.146%(9) 0.163%(10) 4.118%(253) 0.081%(5) 3.125%(192) 0.130%(8) 0.212%(13) 0.146%(9) 0.212%(13) 0.163%(10)
+N。 M_follow_c T pp point95 +3.939 [+3.433, +4.445] SE=0.258 MDE80=0.723
+N。 M_follow_c C pp point95 +3.491 [+3.082, +3.901] SE=0.209 MDE80=0.585
+N。 M_follow_c I pp point95 +0.448 [+0.218, +0.677] SE=0.117 MDE80=0.328
+N。 M_follow_c F pp point95 +0.049 [-0.047, +0.145] SE=0.049 MDE80=0.137
+N。 M_follow_c Z pp point95 -0.016 [-0.101, +0.068] SE=0.043 MDE80=0.121
+N。 M_not_c 6.510%(400) 3.434%(211) 5.208%(320) 2.620%(161) 4.948%(304) 3.662%(225) 3.646%(224) 2.718%(167) 3.483%(214) 6.478%(398) 2.653%(163) 5.143%(316) 4.085%(251) 3.613%(222) 3.418%(210) 2.718%(167)
+N。 M_not_c T pp point95 +3.890 [+3.353, +4.427] SE=0.274 MDE80=0.767
+N。 M_not_c C pp point95 +2.832 [+2.476, +3.188] SE=0.182 MDE80=0.509
+N。 M_not_c I pp point95 +1.058 [+0.685, +1.431] SE=0.190 MDE80=0.532
+N。 M_not_c F pp point95 +1.286 [+0.875, +1.697] SE=0.210 MDE80=0.587
+N。 M_not_c Z pp point95 +0.928 [+0.576, +1.279] SE=0.179 MDE80=0.502
+N。 M fractions of C: match 0.5611 (56.11%) after_key_cut 0.1017 (10.17%)
+
+PANEL pool。 n_by_stratum [2048, 2048] prefixes 4096 draws_per_arm 12288
+rates: percent (count), order MM MY YM YY MF YF MZ YZ MH MD YH YD MMk MYk YMk YYk
+pool。 M 10.628%(1306) 3.784%(465) 9.090%(1117) 2.930%(360) 5.160%(634) 3.817%(469) 4.085%(502) 3.133%(385) 7.446%(915) 7.007%(861) 6.087%(748) 5.949%(731) 4.606%(566) 4.069%(500) 3.817%(469) 3.125%(384)
+pool。 M T pp point95 +7.699 [+7.201, +8.196] SE=0.254 MDE80=0.710
+pool。 M C pp point95 +6.502 [+6.118, +6.887] SE=0.196 MDE80=0.549
+pool。 M I pp point95 +1.196 [+0.903, +1.489] SE=0.150 MDE80=0.419
+pool。 M F pp point95 +1.343 [+1.046, +1.640] SE=0.151 MDE80=0.424
+pool。 M C_readM pp point95 +6.844 [+6.388, +7.300] SE=0.233 MDE80=0.652
+pool。 M C_readY pp point95 +6.160 [+5.735, +6.586] SE=0.217 MDE80=0.607
+pool。 M I_returnM pp point95 +1.538 [+1.086, +1.990] SE=0.231 MDE80=0.646
+pool。 M I_returnY pp point95 +0.854 [+0.608, +1.101] SE=0.126 MDE80=0.352
+pool。 M interaction pp point95 +0.684 [+0.252, +1.115] SE=0.220 MDE80=0.617
+pool。 M Z pp point95 +0.952 [+0.693, +1.211] SE=0.132 MDE80=0.370
+pool。 M G pp point95 +3.396 [+3.106, +3.685] SE=0.148 MDE80=0.413
+pool。 M miss pp point95 +3.107 [+2.845, +3.368] SE=0.134 MDE80=0.374
+pool。 M Ccut pp point95 +0.614 [+0.497, +0.732] SE=0.060 MDE80=0.168
+pool。 M Icut pp point95 +0.867 [+0.610, +1.123] SE=0.131 MDE80=0.366
+pool。 M match_margin pp point95 +0.144 [-0.053, +0.342] SE=0.101 MDE80=0.283
+pool。 M cut_margin pp point95 +2.637 [+2.439, +2.834] SE=0.101 MDE80=0.282
+pool。 O 1.074%(132) 1.034%(127) 0.675%(83) 0.651%(80) 1.139%(140) 0.838%(103) 1.123%(138) 0.708%(87) 1.050%(129) 1.058%(130) 0.675%(83) 0.651%(80) 1.115%(137) 1.123%(138) 0.708%(87) 0.700%(86)
+pool。 O T pp point95 +0.423 [+0.285, +0.562] SE=0.071 MDE80=0.198
+pool。 O C pp point95 +0.033 [-0.010, +0.075] SE=0.022 MDE80=0.060
+pool。 O I pp point95 +0.391 [+0.262, +0.520] SE=0.066 MDE80=0.184
+pool。 O F pp point95 +0.301 [+0.161, +0.441] SE=0.071 MDE80=0.200
+pool。 O C_readM pp point95 +0.041 [-0.017, +0.098] SE=0.029 MDE80=0.082
+pool。 O C_readY pp point95 +0.024 [-0.018, +0.067] SE=0.022 MDE80=0.060
+pool。 O I_returnM pp point95 +0.399 [+0.265, +0.533] SE=0.068 MDE80=0.191
+pool。 O I_returnY pp point95 +0.382 [+0.252, +0.513] SE=0.066 MDE80=0.186
+pool。 O interaction pp point95 +0.016 [-0.039, +0.072] SE=0.028 MDE80=0.079
+pool。 O Z pp point95 +0.415 [+0.277, +0.553] SE=0.070 MDE80=0.197
+pool。 O G pp point95 +0.020 [-0.006, +0.047] SE=0.013 MDE80=0.038
+pool。 O miss pp point95 +0.012 [-0.021, +0.045] SE=0.017 MDE80=0.047
+pool。 O Ccut pp point95 +0.000 [-0.011, +0.011] SE=0.006 MDE80=0.016
+pool。 O Icut pp point95 +0.415 [+0.278, +0.552] SE=0.070 MDE80=0.196
+pool。 O match_margin pp point95 +0.004 [-0.017, +0.025] SE=0.011 MDE80=0.030
+pool。 O cut_margin pp point95 +0.016 [-0.005, +0.037] SE=0.011 MDE80=0.030
+pool。 呢 0.651%(80) 0.627%(77) 0.448%(55) 0.431%(53) 0.757%(93) 0.537%(66) 0.692%(85) 0.480%(59) 0.643%(79) 0.635%(78) 0.456%(56) 0.423%(52) 0.684%(84) 0.692%(85) 0.480%(59) 0.472%(58)
+pool。 呢 T pp point95 +0.220 [+0.113, +0.327] SE=0.054 MDE80=0.153
+pool。 呢 C pp point95 +0.020 [-0.020, +0.060] SE=0.020 MDE80=0.057
+pool。 呢 I pp point95 +0.199 [+0.102, +0.297] SE=0.050 MDE80=0.139
+pool。 呢 F pp point95 +0.220 [+0.102, +0.338] SE=0.060 MDE80=0.169
+pool。 呢 Z pp point95 +0.212 [+0.106, +0.317] SE=0.054 MDE80=0.151
+pool。 誰 0.423%(52) 0.407%(50) 0.228%(28) 0.220%(27) 0.382%(47) 0.301%(37) 0.431%(53) 0.228%(28) 0.407%(50) 0.423%(52) 0.220%(27) 0.228%(28) 0.431%(53) 0.431%(53) 0.228%(28) 0.228%(28)
+pool。 誰 T pp point95 +0.203 [+0.112, +0.295] SE=0.047 MDE80=0.131
+pool。 誰 C pp point95 +0.012 [-0.002, +0.026] SE=0.007 MDE80=0.020
+pool。 誰 I pp point95 +0.191 [+0.103, +0.280] SE=0.045 MDE80=0.126
+pool。 誰 F pp point95 +0.081 [+0.000, +0.163] SE=0.041 MDE80=0.116
+pool。 誰 Z pp point95 +0.203 [+0.112, +0.295] SE=0.047 MDE80=0.131
+pool。 complete 99.845%(12269) 99.837%(12268) 99.845%(12269) 99.829%(12267) 99.992%(12287) 99.992%(12287) 99.805%(12264) 99.813%(12265) 99.845%(12269) 99.837%(12268) 99.845%(12269) 99.829%(12267) 99.805%(12264) 99.805%(12264) 99.813%(12265) 99.813%(12265)
+pool。 complete T pp point95 +0.016 [-0.051, +0.084] SE=0.035 MDE80=0.097
+pool。 complete C pp point95 +0.012 [-0.006, +0.030] SE=0.009 MDE80=0.025
+pool。 complete I pp point95 +0.004 [-0.060, +0.068] SE=0.033 MDE80=0.092
+pool。 complete F pp point95 +0.000 [-0.023, +0.023] SE=0.012 MDE80=0.032
+pool。 complete Z pp point95 -0.008 [-0.078, +0.061] SE=0.035 MDE80=0.099
+pool。 mark？ 4.484%(551) 2.751%(338) 7.039%(865) 3.019%(371) 6.112%(751) 4.329%(532) 2.775%(341) 3.206%(394) 3.589%(441) 3.638%(447) 5.070%(623) 4.980%(612) 2.865%(352) 2.767%(340) 3.662%(450) 3.198%(393)
+pool。 mark？ T pp point95 +1.465 [+1.096, +1.834] SE=0.188 MDE80=0.527
+pool。 mark？ C pp point95 +2.877 [+2.632, +3.122] SE=0.125 MDE80=0.350
+pool。 mark？ I pp point95 -1.412 [-1.733, -1.091] SE=0.164 MDE80=0.458
+pool。 mark？ F pp point95 +1.782 [+1.454, +2.110] SE=0.167 MDE80=0.469
+pool。 mark？ Z pp point95 -0.431 [-0.721, -0.141] SE=0.148 MDE80=0.414
+pool。 Y 1.847%(227) 8.065%(991) 1.416%(174) 7.633%(938) 2.352%(289) 1.912%(235) 1.994%(245) 1.538%(189) 4.574%(562) 5.322%(654) 4.313%(530) 4.753%(584) 1.994%(245) 2.384%(293) 1.530%(188) 2.108%(259)
+pool。 Y T pp point95 -5.786 [-6.235, -5.337] SE=0.229 MDE80=0.642
+pool。 Y C pp point95 -6.217 [-6.603, -5.832] SE=0.197 MDE80=0.551
+pool。 Y I pp point95 +0.431 [+0.185, +0.678] SE=0.126 MDE80=0.352
+pool。 Y F pp point95 +0.439 [+0.247, +0.632] SE=0.098 MDE80=0.275
+pool。 Y Z pp point95 +0.456 [+0.270, +0.641] SE=0.095 MDE80=0.265
+pool。 M_unrepeated 9.147%(1124) 3.703%(455) 7.967%(979) 2.848%(350) 5.119%(629) 3.768%(463) 3.988%(490) 3.052%(375) 5.957%(732) 6.925%(851) 4.964%(610) 5.868%(721) 4.500%(553) 3.971%(488) 3.719%(457) 3.044%(374)
+pool。 M_unrepeated T pp point95 +6.299 [+5.842, +6.756] SE=0.233 MDE80=0.653
+pool。 M_unrepeated C pp point95 +5.282 [+4.936, +5.627] SE=0.176 MDE80=0.493
+pool。 M_unrepeated I pp point95 +1.017 [+0.733, +1.302] SE=0.145 MDE80=0.406
+pool。 M_unrepeated F pp point95 +1.351 [+1.054, +1.648] SE=0.152 MDE80=0.425
+pool。 M_unrepeated Z pp point95 +0.936 [+0.679, +1.193] SE=0.131 MDE80=0.367
+pool。 M_follow_c 3.955%(486) 0.350%(43) 3.394%(417) 0.309%(38) 0.366%(45) 0.277%(34) 0.439%(54) 0.317%(39) 3.988%(490) 0.342%(42) 3.418%(420) 0.293%(36) 0.472%(58) 0.439%(54) 0.358%(44) 0.317%(39)
+pool。 M_follow_c T pp point95 +3.646 [+3.298, +3.993] SE=0.177 MDE80=0.497
+pool。 M_follow_c C pp point95 +3.345 [+3.054, +3.635] SE=0.148 MDE80=0.415
+pool。 M_follow_c I pp point95 +0.301 [+0.139, +0.463] SE=0.083 MDE80=0.231
+pool。 M_follow_c F pp point95 +0.090 [+0.007, +0.172] SE=0.042 MDE80=0.118
+pool。 M_follow_c Z pp point95 +0.122 [+0.028, +0.216] SE=0.048 MDE80=0.135
+pool。 M_not_c 6.673%(820) 3.434%(422) 5.697%(700) 2.620%(322) 4.793%(589) 3.540%(435) 3.646%(448) 2.816%(346) 3.459%(425) 6.665%(819) 2.669%(328) 5.656%(695) 4.134%(508) 3.630%(446) 3.459%(425) 2.808%(345)
+pool。 M_not_c T pp point95 +4.053 [+3.670, +4.435] SE=0.195 MDE80=0.547
+pool。 M_not_c C pp point95 +3.158 [+2.889, +3.426] SE=0.137 MDE80=0.383
+pool。 M_not_c I pp point95 +0.895 [+0.635, +1.155] SE=0.133 MDE80=0.372
+pool。 M_not_c F pp point95 +1.253 [+0.962, +1.544] SE=0.148 MDE80=0.415
+pool。 M_not_c Z pp point95 +0.830 [+0.582, +1.078] SE=0.126 MDE80=0.354
+pool。 M fractions of C: match 0.5222 (52.22%) after_key_cut 0.0945 (9.45%)
+
+PANEL tighter n_by_stratum [1186, 408] prefixes 1594 draws_per_arm 4782
+rates: percent (count), order MM MY YM YY MF YF MZ YZ MH MD YH YD MMk MYk YMk YYk
+tighter M 11.895%(549) 3.973%(195) 9.792%(468) 3.168%(153) 5.408%(259) 4.038%(192) 4.319%(212) 3.350%(164) 8.394%(378) 7.501%(366) 6.743%(312) 6.232%(310) 4.844%(236) 4.237%(210) 4.011%(192) 3.336%(163)
+tighter M T pp point95 +8.727 [+7.726, +9.727] SE=0.510 MDE80=1.429
+tighter M C pp point95 +7.273 [+6.520, +8.026] SE=0.384 MDE80=1.076
+tighter M I pp point95 +1.454 [+0.878, +2.030] SE=0.294 MDE80=0.823
+tighter M F pp point95 +1.370 [+0.777, +1.964] SE=0.303 MDE80=0.848
+tighter M interaction pp point95 +1.298 [+0.447, +2.150] SE=0.434 MDE80=1.216
+tighter M Z pp point95 +0.969 [+0.432, +1.506] SE=0.274 MDE80=0.767
+tighter M G pp point95 +3.987 [+3.388, +4.586] SE=0.306 MDE80=0.856
+tighter M Ccut pp point95 +0.641 [+0.411, +0.872] SE=0.118 MDE80=0.329
+tighter O 1.338%(59) 1.338%(59) 0.964%(40) 0.977%(39) 1.477%(67) 1.091%(49) 1.407%(62) 1.019%(42) 1.297%(58) 1.379%(60) 0.991%(40) 0.950%(39) 1.407%(62) 1.407%(62) 1.019%(42) 1.005%(41)
+tighter O T pp point95 +0.361 [+0.090, +0.632] SE=0.138 MDE80=0.387
+tighter O C pp point95 -0.006 [-0.081, +0.068] SE=0.038 MDE80=0.107
+tighter O I pp point95 +0.368 [+0.103, +0.633] SE=0.135 MDE80=0.379
+tighter O F pp point95 +0.387 [+0.119, +0.655] SE=0.137 MDE80=0.383
+tighter O interaction pp point95 +0.013 [-0.137, +0.162] SE=0.076 MDE80=0.213
+tighter O Z pp point95 +0.388 [+0.104, +0.672] SE=0.145 MDE80=0.405
+tighter O G pp point95 -0.013 [-0.056, +0.029] SE=0.022 MDE80=0.060
+tighter O Ccut pp point95 +0.007 [-0.007, +0.021] SE=0.007 MDE80=0.020
+Traceback (most recent call last):
+  File "runs/20261227-burn-D149/analyze.py", line 488, in <module>
+    try: main()
+         ^^^^^^
+  File "runs/20261227-burn-D149/analyze.py", line 479, in main
+    result=report(m,f,sign,cohort)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "runs/20261227-burn-D149/analyze.py", line 437, in report
+    print('difference A minus N',FEATS[i],key,'pp point95',summary([diff,diff-err,diff+err]))
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "runs/20261227-burn-D149/analyze.py", line 368, in summary
+    def summary(vals): return '%+.3f [%+.3f, %+.3f]'%vals[:3]
+                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: must be real number, not list
+weights on abort 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

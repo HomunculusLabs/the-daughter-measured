@@ -1,0 +1,21 @@
+# D181-v — filing check
+
+PASS for the original D181 brief, index and associated artifacts. Same-model verifier; separate implementation, same data. This checks reproducibility and interpretation, not replication on another panel.
+
+## What was checked
+
+- The target PREREG predates its analysis and saved pages. Its digest, the code digest and the weight digest agree with both endpoints in the log. These are consistency checks, not independent timestamps of authorship. The D115 comparison comes from the copy-enabled writer at fixed cold candidate weights. Its recorded reader contrast and the prior output digest match; seed ranges are disjoint.
+- `replay.py` decoded every compressed record and replayed all 163840 actual draws using production full-page logits and the per-seed RNG. Direct stock generation at the original checked offsets plus middle and last offsets agreed at each temperature. The separate ritual poem reproduced. The verifier cut the effective input and output representations or bias, used the joint copy probability from the production cache and recombined normalized vocabulary and conditional slot probabilities. It did not import the study's scorer.
+- The fixed masked cold candidate law came from stock even on warm pages. Incidence matrices counted visible characters; a different cell encoding and independent frequency accumulation rebuilt the common-mass matches, including the Kish threshold, Han restriction, halves, blocks and cue contributions. All 571596 aggregate entries agreed with `panel.pt` to max absolute error 1.0436096431476471e-14. `checked.pt` contains the verifier's aggregate results, not weights.
+- `verify_stats.py` reproduced the sampled raw-mass versus reference log check, directly resampled paired units, checked 420 printed intervals and rebuilt the votes. `numeric_map.tsv` maps all 148 numeric mentions in the brief, 9 in the index and 4 in the follow-up to specific lines in the original output. Counts include identifiers. The follow-up's two-group intervention asks a narrower question than the present test; its quoted contrasts are correct.
+
+## Attempts to break the inference
+
+- The amount of copy probability must stay fixed **within** a reader, not between readers. The unchanged normalization term and zero target term for absent candidates hold. A bias cut leaves the raw pointer unchanged, so the equality of locked and native census costs is algebraic. The other deletions need not preserve the map. Equal-character slot permutations check aggregation, not identification of a particular location.
+- The full-panel power calculation is a design approximation (0.0525 nat and 1.7500 points at 80%), not a guarantee for the matched subset. For the full half-retention contrasts, observed standard errors were 0.0095 and 0.0098 nats. Both intervals are wholly opposite the prediction. The 96.05% figure refers only to the full-panel **difference** in rescue. It does not describe retained absolute rescue or a model writing by counts alone.
+- Matched native extra rescue was 0.0705, below 0.10, so no strong matched retention conclusion follows. The cue vote is a point-rule pass by overshoot. The smaller of the two half-panel native-over-bag contrasts, +0.0513, barely clears 0.05. The block interval [+0.0476, +0.0700] spans that cutoff and pertains to separately rematched blocks, not the pooled comparison. The original accurately distinguishes these. Cue hit/miss are additive contributions, not conditioned and rematched effects. Flip rates are gross shares of all evaluated mass, not conditional on a prior census win.
+- Registered result: PARTIALLY SUPPORTED 4/5; only P3 failed. No rule change or artifact correction warranted.
+
+## Reproduction
+
+Run `replay.py` then `verify_stats.py` from this directory, each via the campaign dpy. The first script starts `output.txt` and the second appends after passing. The verifier's initial statistics parser mistook a block progress line for a statistical row. Requiring a valid allocation name fixed only the parser; no estimator, input data, gate or decision rule changed. The optional NumPy warning did not affect the Torch-only calculations. The original run and weights remained unchanged.

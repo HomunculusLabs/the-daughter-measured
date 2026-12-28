@@ -1,0 +1,190 @@
+2026-12-27T11:18:18-05:00 D104 EIM-1 (2 layers, 384 tokens); new assay, not a natural top-slot rate.
+Prior only: D09-repl corrected brief ../20261225-burn-D09-repl-v/brief.md conditional natural top hit without shifted pointer 0.35862; NOT measured by D104.
+before model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+before config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+before PREREG.md sha256 47f0cdc870c20f0be551f452d2fe30073f173d8c2f73e20e64848b8b8d93d350
+before analyze.py sha256 ef9fd6ca3c6550128c5892e7aed0109eb63c67c9e8cbe30ce7138d6567fcd492
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+2026-12-27 pre-data deviation: optional NumPy unavailable; torch CPU bootstrap with seed 1040300 instead. No installs.
+Stock prefixes from ~, 78 draws at 0.85, length 79. Forced repeats at t=79. 4 cues x 2 histories x 2 arms. Each predecessor once, Han; slot age >=11, separation >=6. Off drops only pointer 0:64, keeps 64:128 divided by sqrt(128) and position.2.
+Screen: first 8 exact stock generate matches; attempted 1861 seeds 2710400000 through 2710401860 no_target 814 no_decoys_among_target_pages 23 eligible 1024 dropped_incomplete_block 0 retained 1024
+Orientation (A older, C older) {(False, True): 256, (True, True): 256, (False, False): 256, (True, False): 256} A older 512 A newer 512 unique y 96 most common [('你', 256), ('來', 102), ('我', 95), ('年', 77), ('的', 68), ('了', 61), ('一', 42), ('兒', 31)]
+Successor ages in slots; real range 11 77 mean by A B C D 46.08594 47.16113 47.33496 47.13379 mean ordered decoy mismatch 7.95166
+Independent pages 1024 forced final queries 16384 off oracle subset 128
+Checks maximum absolute discrepancy (tolerance 1e-9)
+history_vs_future_cue 0
+mlp_vs_cache 0
+static_vs_position 0
+stock_terms_vs_stock_log_copy_ratio 8.8817842e-15
+off_vs_zeroed_pointer_log_copy_ratio 2.88657986e-15
+static_m 0
+K_plus_R 2.22044605e-16
+earlier_plus_later 2.22044605e-16
+identity_keys 0
+opposite_keys 0
+full_transfer 0
+identity_transfer 0
+Shapley_additivity 4.4408921e-16
+trials.tsv: cue positions and IDs (original); all d=P-Q. Within each arm column labels ABCD mean real then sham; in traded these are original CDAB. h0 original h1 crossed. swapped=opposite keys only. split=earlier,later; mask bits and phi/value indices L0H0 L0H1 L1H0 L1H1.
+Inference: 95% paired percentile bootstrap 4096 whole pages, PRNG 1040300. Planning: 80% marginal power at 0.087563 paired SD (normal approx).
+Units nats, columns real, sham and paired real-sham; M1 reoriented; brackets 95%. switch=both queries choose matching y, both_hist=both queries in BOTH histories. Rates fractions.
+exactly two y 231 more than two 793
+--- natural ---
+natural.stock.M0 2.21069 [2.14225, 2.27908] 0.00021 [-0.05669, 0.05874] 2.21048 [2.12203, 2.29721]
+natural.stock.M1 2.20315 [2.13516, 2.27322] 0.00690 [-0.04811, 0.06197] 2.19624 [2.11046, 2.28213]
+natural.stock.T 2.20692 [2.14045, 2.27350] 0.00356 [-0.04677, 0.05460] 2.20336 [2.12158, 2.28457]
+natural.stock.m_positive 0.99951 [0.99854, 1.00000] 0.50049 [0.47528, 0.52734] 0.49902 [0.47266, 0.52393]
+natural.stock.single 0.92603 [0.91748, 0.93433] 0.49463 [0.47852, 0.51050] 0.43140 [0.41284, 0.44971]
+natural.stock.switch 0.85205 [0.83496, 0.86865] 0.19873 [0.17969, 0.21875] 0.65332 [0.62744, 0.67871]
+natural.stock.switch0 0.86035 [0.83887, 0.88086] 0.19531 [0.17285, 0.22070] 0.66504 [0.63379, 0.69531]
+natural.stock.switch1 0.84375 [0.82129, 0.86621] 0.20215 [0.17773, 0.22656] 0.64160 [0.60938, 0.67444]
+natural.stock.both_hist 0.75879 [0.73242, 0.78418] 0.08301 [0.06641, 0.10059] 0.67578 [0.64648, 0.70508]
+natural.stock.counts switch real/sham 1745 407 out_of 2048 both_hist real/sham 777 85 out_of 1024 gap_ties 0
+natural.off.M0 0.29895 [0.28363, 0.31441] -0.00014 [-0.01528, 0.01495] 0.29909 [0.27897, 0.31989]
+natural.off.M1 0.28893 [0.27511, 0.30360] 0.00329 [-0.01060, 0.01803] 0.28565 [0.26670, 0.30561]
+natural.off.T 0.29394 [0.28072, 0.30782] 0.00157 [-0.01151, 0.01501] 0.29237 [0.27435, 0.31104]
+natural.off.m_positive 0.95020 [0.94043, 0.95947] 0.50146 [0.47626, 0.52686] 0.44873 [0.42188, 0.47607]
+natural.off.single 0.70410 [0.69214, 0.71573] 0.50122 [0.48828, 0.51416] 0.20288 [0.18530, 0.21997]
+natural.off.switch 0.41260 [0.38965, 0.43506] 0.13770 [0.12109, 0.15527] 0.27490 [0.24805, 0.30127]
+natural.off.switch paired-gap SD 0.43138, approximate 80% detectable gap 0.03777
+natural.off.switch0 0.40820 [0.37988, 0.43848] 0.13086 [0.11133, 0.15137] 0.27734 [0.24316, 0.31152]
+natural.off.switch1 0.41699 [0.38770, 0.44629] 0.14453 [0.12402, 0.16602] 0.27246 [0.23828, 0.30566]
+natural.off.both_hist 0.21387 [0.18945, 0.23828] 0.05176 [0.03906, 0.06604] 0.16211 [0.13477, 0.19006]
+natural.off.counts switch real/sham 845 282 out_of 2048 both_hist real/sham 219 53 out_of 1024 gap_ties 0
+natural.static.T 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+natural.static.m_positive 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+natural.static.single 0.50000 [0.50000, 0.50000] 0.50000 [0.50000, 0.50000] 0.00000 [0.00000, 0.00000]
+natural.static.switch 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+natural.off.K 0.29389 [0.28066, 0.30777] 0.00156 [-0.01154, 0.01499] 0.29233 [0.27430, 0.31099]
+natural.off.K paired-gap SD 0.29632, approximate 80% detectable gap 0.02595
+natural.off.R 0.00005 [0.00003, 0.00009] 0.00002 [-0.00001, 0.00004] 0.00004 [-0.00000, 0.00008]
+natural.off.m01 -0.28878 [-0.30341, -0.27498] -0.00322 [-0.01798, 0.01065] -0.28556 [-0.30551, -0.26663]
+natural.off.minus_m10 -0.29889 [-0.31437, -0.28359] 0.00014 [-0.01492, 0.01532] -0.29903 [-0.31978, -0.27895]
+natural.off.T_opposite_keys -0.29383 [-0.30773, -0.28060] -0.00154 [-0.01498, 0.01157] -0.29229 [-0.31093, -0.27427]
+natural.off.K_earlier 0.14957 [0.14274, 0.15671] 0.00107 [-0.00575, 0.00801] 0.14850 [0.13922, 0.15815]
+natural.off.K_later 0.14432 [0.13754, 0.15136] 0.00049 [-0.00610, 0.00709] 0.14383 [0.13471, 0.15322]
+natural.off.K_two_y 0.28339 [0.25297, 0.31667] -0.00388 [-0.02874, 0.02269] 0.28727 [0.24973, 0.32515]
+natural.off.K_more_y 0.29695 [0.28258, 0.31222] 0.00314 [-0.01247, 0.01837] 0.29381 [0.27336, 0.31494]
+natural.off.K_A_older 0.29213 [0.27383, 0.31021] 0.00681 [-0.01238, 0.02585] 0.28531 [0.26127, 0.30982]
+natural.off.K_A_newer 0.29565 [0.27623, 0.31705] -0.00370 [-0.02269, 0.01473] 0.29935 [0.27378, 0.32671]
+Transfer nats: single whole-head donor patch; phi = marginal over 24 switch orders / 16 subsets; value = predecessor message only, recipient attention fixed.
+natural.off.L0H0.single 0.19379 [0.18368, 0.20480] -0.00009 [-0.01108, 0.01098] 0.19388 [0.17952, 0.20844]
+natural.off.L0H0.phi 0.19420 [0.18406, 0.20524] -0.00009 [-0.01109, 0.01102] 0.19429 [0.17993, 0.20884]
+natural.off.L0H0.value 0.19441 [0.18437, 0.20521] -0.00105 [-0.01197, 0.01002] 0.19546 [0.18102, 0.20991]
+natural.off.L0H0.phi/K ratio of means 0.66079 [0.64743, 0.67383]
+natural.off.L0H1.single 0.01125 [0.00866, 0.01380] 0.00037 [-0.00269, 0.00333] 0.01088 [0.00718, 0.01469]
+natural.off.L0H1.phi 0.01158 [0.00900, 0.01416] 0.00036 [-0.00269, 0.00332] 0.01122 [0.00751, 0.01504]
+natural.off.L0H1.value 0.01072 [0.00818, 0.01333] 0.00065 [-0.00240, 0.00368] 0.01007 [0.00637, 0.01379]
+natural.off.L0H1.phi/K ratio of means 0.03941 [0.03103, 0.04774]
+natural.off.L1H0.single 0.07995 [0.07580, 0.08423] 0.00037 [-0.00378, 0.00465] 0.07959 [0.07379, 0.08552]
+natural.off.L1H0.phi 0.08036 [0.07619, 0.08465] 0.00040 [-0.00376, 0.00470] 0.07996 [0.07416, 0.08594]
+natural.off.L1H0.value 0.08015 [0.07617, 0.08425] -0.00025 [-0.00422, 0.00380] 0.08040 [0.07481, 0.08600]
+natural.off.L1H0.phi/K ratio of means 0.27345 [0.26143, 0.28534]
+natural.off.L1H1.single 0.00760 [0.00650, 0.00871] 0.00090 [-0.00042, 0.00218] 0.00670 [0.00503, 0.00840]
+natural.off.L1H1.phi 0.00774 [0.00664, 0.00887] 0.00088 [-0.00046, 0.00218] 0.00686 [0.00516, 0.00856]
+natural.off.L1H1.value 0.00708 [0.00610, 0.00810] 0.00024 [-0.00088, 0.00132] 0.00685 [0.00539, 0.00830]
+natural.off.L1H1.phi/K ratio of means 0.02635 [0.02276, 0.02989]
+natural.off.L0H0_minus_half 0.04725 [0.04242, 0.05226] -0.00087 [-0.00648, 0.00464] 0.04812 [0.04120, 0.05535]
+--- traded ---
+traded.stock.M0 3.12791 [3.04472, 3.21198] 0.02496 [-0.02977, 0.08221] 3.10296 [3.00192, 3.20218]
+traded.stock.M1 3.15801 [3.07690, 3.24057] -0.01470 [-0.07101, 0.04363] 3.17270 [3.06796, 3.27622]
+traded.stock.T 3.14296 [3.06298, 3.22094] 0.00513 [-0.04657, 0.05795] 3.13783 [3.03891, 3.23528]
+traded.stock.m_positive 1.00000 [1.00000, 1.00000] 0.50781 [0.48193, 0.53467] 0.49219 [0.46533, 0.51807]
+traded.stock.single 0.96680 [0.96069, 0.97241] 0.50146 [0.48642, 0.51636] 0.46533 [0.44897, 0.48145]
+traded.stock.switch 0.93359 [0.92139, 0.94482] 0.16699 [0.14844, 0.18604] 0.76660 [0.74463, 0.78857]
+traded.stock.switch0 0.93164 [0.91602, 0.94690] 0.16797 [0.14551, 0.19141] 0.76367 [0.73535, 0.79102]
+traded.stock.switch1 0.93555 [0.91992, 0.95020] 0.16602 [0.14355, 0.18945] 0.76953 [0.74219, 0.79590]
+traded.stock.both_hist 0.88281 [0.86230, 0.90234] 0.07129 [0.05566, 0.08789] 0.81152 [0.78613, 0.83496]
+traded.stock.counts switch real/sham 1912 342 out_of 2048 both_hist real/sham 904 73 out_of 1024 gap_ties 0
+traded.off.M0 0.39428 [0.37655, 0.41241] 0.01004 [-0.00437, 0.02362] 0.38424 [0.36227, 0.40691]
+traded.off.M1 0.40356 [0.38574, 0.42170] -0.00161 [-0.01521, 0.01298] 0.40518 [0.38197, 0.42775]
+traded.off.T 0.39892 [0.38228, 0.41575] 0.00421 [-0.00839, 0.01723] 0.39471 [0.37398, 0.41528]
+traded.off.m_positive 0.95410 [0.94354, 0.96338] 0.50488 [0.47803, 0.53027] 0.44922 [0.42139, 0.47736]
+traded.off.single 0.75562 [0.74316, 0.76782] 0.50146 [0.48926, 0.51367] 0.25415 [0.23755, 0.27124]
+traded.off.switch 0.51758 [0.49414, 0.54102] 0.12500 [0.10986, 0.14111] 0.39258 [0.36621, 0.41943]
+traded.off.switch0 0.50293 [0.47266, 0.53320] 0.13281 [0.11230, 0.15332] 0.37012 [0.33496, 0.40527]
+traded.off.switch1 0.53223 [0.50293, 0.56152] 0.11719 [0.09766, 0.13770] 0.41504 [0.38086, 0.44824]
+traded.off.both_hist 0.32324 [0.29590, 0.35254] 0.03320 [0.02246, 0.04492] 0.29004 [0.26074, 0.32031]
+traded.off.counts switch real/sham 1060 256 out_of 2048 both_hist real/sham 331 34 out_of 1024 gap_ties 0
+traded.static.T 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+traded.static.m_positive 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+traded.static.single 0.50000 [0.50000, 0.50000] 0.50000 [0.50000, 0.50000] 0.00000 [0.00000, 0.00000]
+traded.static.switch 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000] 0.00000 [0.00000, 0.00000]
+traded.off.K 0.39890 [0.38225, 0.41573] 0.00422 [-0.00839, 0.01722] 0.39469 [0.37397, 0.41525]
+traded.off.K paired-gap SD 0.33800, approximate 80% detectable gap 0.02960
+traded.off.R 0.00002 [-0.00000, 0.00005] -0.00000 [-0.00003, 0.00002] 0.00002 [-0.00001, 0.00006]
+traded.off.m01 -0.40361 [-0.42170, -0.38578] 0.00151 [-0.01305, 0.01515] -0.40512 [-0.42767, -0.38196]
+traded.off.minus_m10 -0.39415 [-0.41225, -0.37647] -0.00995 [-0.02353, 0.00440] -0.38420 [-0.40689, -0.36221]
+traded.off.T_opposite_keys -0.39888 [-0.41570, -0.38223] -0.00422 [-0.01721, 0.00840] -0.39466 [-0.41521, -0.37395]
+traded.off.K_earlier 0.20088 [0.19232, 0.20952] 0.00171 [-0.00489, 0.00828] 0.19917 [0.18869, 0.20950]
+traded.off.K_later 0.19803 [0.18952, 0.20679] 0.00251 [-0.00383, 0.00905] 0.19552 [0.18477, 0.20611]
+traded.off.K_two_y 0.36741 [0.33162, 0.40571] 0.00056 [-0.02390, 0.02575] 0.36685 [0.32511, 0.41105]
+traded.off.K_more_y 0.40808 [0.38962, 0.42687] 0.00528 [-0.00965, 0.02018] 0.40280 [0.37887, 0.42682]
+traded.off.K_A_older 0.39602 [0.37270, 0.41914] -0.00169 [-0.02017, 0.01690] 0.39771 [0.36891, 0.42690]
+traded.off.K_A_newer 0.40179 [0.37821, 0.42659] 0.01012 [-0.00711, 0.02788] 0.39167 [0.36349, 0.42049]
+Transfer nats: single whole-head donor patch; phi = marginal over 24 switch orders / 16 subsets; value = predecessor message only, recipient attention fixed.
+traded.off.L0H0.single 0.26015 [0.24780, 0.27293] 0.00201 [-0.00797, 0.01211] 0.25814 [0.24205, 0.27441]
+traded.off.L0H0.phi 0.26067 [0.24825, 0.27345] 0.00202 [-0.00796, 0.01212] 0.25864 [0.24250, 0.27499]
+traded.off.L0H0.value 0.26313 [0.25058, 0.27616] 0.00290 [-0.00688, 0.01289] 0.26023 [0.24401, 0.27656]
+traded.off.L0H0.phi/K ratio of means 0.65346 [0.64046, 0.66618]
+traded.off.L0H1.single 0.00717 [0.00355, 0.01068] 0.00108 [-0.00211, 0.00425] 0.00610 [0.00127, 0.01091]
+traded.off.L0H1.phi 0.00758 [0.00394, 0.01107] 0.00111 [-0.00208, 0.00430] 0.00646 [0.00161, 0.01132]
+traded.off.L0H1.value 0.00628 [0.00260, 0.00977] 0.00132 [-0.00189, 0.00455] 0.00496 [0.00004, 0.00985]
+traded.off.L0H1.phi/K ratio of means 0.01899 [0.01003, 0.02765]
+traded.off.L1H0.single 0.11765 [0.11176, 0.12372] 0.00221 [-0.00180, 0.00637] 0.11544 [0.10853, 0.12221]
+traded.off.L1H0.phi 0.11814 [0.11222, 0.12422] 0.00223 [-0.00182, 0.00642] 0.11591 [0.10895, 0.12269]
+traded.off.L1H0.value 0.12088 [0.11491, 0.12692] 0.00299 [-0.00094, 0.00698] 0.11789 [0.11109, 0.12467]
+traded.off.L1H0.phi/K ratio of means 0.29617 [0.28502, 0.30729]
+traded.off.L1H1.single 0.01229 [0.01091, 0.01370] -0.00116 [-0.00246, 0.00016] 0.01345 [0.01165, 0.01530]
+traded.off.L1H1.phi 0.01252 [0.01113, 0.01394] -0.00115 [-0.00246, 0.00017] 0.01367 [0.01186, 0.01554]
+traded.off.L1H1.value 0.01325 [0.01200, 0.01453] -0.00054 [-0.00173, 0.00070] 0.01379 [0.01211, 0.01555]
+traded.off.L1H1.phi/K ratio of means 0.03138 [0.02809, 0.03474]
+traded.off.L0H0_minus_half 0.06122 [0.05525, 0.06721] -0.00009 [-0.00511, 0.00484] 0.06130 [0.05348, 0.06906]
+Stock bars: T lower >1 and switch gap lower >0.20. Core=K and K minus sham lower >0. Majority bar: L0H0 phi minus half of K lower >0 plus core.
+Stock True core True aligned True switch True traded True L0H0 majority True
+K vs 0.05 nat: above
+D104 registered verdict: SUPPORTED
+Separate ritual, seed 20261227
+artifact screen.jsonl sha256 191a3b275a215040f5a3834c3a18b065307ea19c2618abc4253c0e239a714ec1
+artifact trials.tsv sha256 482aa3d6ccb8bd13abcfeed11a4421c4b7189dd2fe442dac3bf2eec14ba524eb
+artifact poem.txt sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+after model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+after config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+after PREREG.md sha256 47f0cdc870c20f0be551f452d2fe30073f173d8c2f73e20e64848b8b8d93d350
+after analyze.py sha256 ef9fd6ca3c6550128c5892e7aed0109eb63c67c9e8cbe30ce7138d6567fcd492
+PASS: stock oracle, unshifted subset oracle, zero, target-only patch endpoints, sums, hashes unchanged. 2026-12-27T11:19:45-05:00 elapsed 86.52s
+--- D104 display.py: derived units and first-page illustration, post-run ---
+No model rerun. Screen and saved contrasts checked from screen.jsonl and trials.tsv; subset-size attribution vs permutation attribution.
+natural.off.switch real 845/2048 = 41.26%, sham 282/2048 = 13.77%, gap 27.49 percentage points
+natural.off.single real 2884/4096 = 70.41%, sham 2053/4096 = 50.12%, gap 20.29 percentage points
+natural.off.both_hist real 219/1024 = 21.39%, sham 53/1024 = 5.18%, gap 16.21 percentage points
+natural.off.m_positive real 1946/2048 = 95.02%, sham 1027/2048 = 50.15%, gap 44.87 percentage points
+natural.stock.switch real 1745/2048 = 85.21%, sham 407/2048 = 19.87%, gap 65.33 percentage points
+natural.stock.single real 3793/4096 = 92.60%, sham 2026/4096 = 49.46%, gap 43.14 percentage points
+natural.stock.both_hist real 777/1024 = 75.88%, sham 85/1024 = 8.30%, gap 67.58 percentage points
+natural.stock.m_positive real 2047/2048 = 99.95%, sham 1025/2048 = 50.05%, gap 49.90 percentage points
+natural.static.switch real 0/2048 = 0.00%, sham 0/2048 = 0.00%, gap 0.00 percentage points
+natural.static.single real 2048/4096 = 50.00%, sham 2048/4096 = 50.00%, gap 0.00 percentage points
+natural.off.L0H0.phi/K 66.08%
+natural.off.L0H1.phi/K 3.94%
+natural.off.L1H0.phi/K 27.35%
+natural.off.L1H1.phi/K 2.63%
+traded.off.switch real 1060/2048 = 51.76%, sham 256/2048 = 12.50%, gap 39.26 percentage points
+traded.off.single real 3095/4096 = 75.56%, sham 2054/4096 = 50.15%, gap 25.42 percentage points
+traded.off.both_hist real 331/1024 = 32.32%, sham 34/1024 = 3.32%, gap 29.00 percentage points
+traded.off.m_positive real 1954/2048 = 95.41%, sham 1034/2048 = 50.49%, gap 44.92 percentage points
+traded.stock.switch real 1912/2048 = 93.36%, sham 342/2048 = 16.70%, gap 76.66 percentage points
+traded.stock.single real 3960/4096 = 96.68%, sham 2054/4096 = 50.15%, gap 46.53 percentage points
+traded.stock.both_hist real 904/1024 = 88.28%, sham 73/1024 = 7.13%, gap 81.15 percentage points
+traded.stock.m_positive real 2048/2048 = 100.00%, sham 1040/2048 = 50.78%, gap 49.22 percentage points
+traded.static.switch real 0/2048 = 0.00%, sham 0/2048 = 0.00%, gap 0.00 percentage points
+traded.static.single real 2048/4096 = 50.00%, sham 2048/4096 = 50.00%, gap 0.00 percentage points
+traded.off.L0H0.phi/K 65.35%
+traded.off.L0H1.phi/K 1.90%
+traded.off.L1H0.phi/K 29.62%
+traded.off.L1H1.phi/K 3.14%
+Screened 1861 / selected 1024; scalar check of 38 real/sham mean pairs & gaps; max absolute K or attribution mismatch 3.33066907e-16.
+Illustration only: first selected seed 2710400000 A=是 B=像 C=老 D=妳 y=我; slot P=36, Q=2. d=score(P)-score(Q).
+History 0: P 是我 Q 像我 | d(是)=0.11207 d(像)=-0.02623 aligned margin 0.06915
+History 1: P 像我 Q 是我 | d(是)=0.40244 d(像)=0.53260 aligned margin 0.06508
+display.py sha256 154f4384b6a403c455b6180f026b08b27db2bb06e2f1746a286f6f64f4e2504a

@@ -1,0 +1,152 @@
+D108-v independent verification. Source directory 20261227-burn-D108 unmodified.
+Verifier PREREG sha256 9b6d05c886b8dca626a488bba1bb9660248c0844863d530a9d939a8728615f9d
+Original artifacts SHA256:
+PREREG.md 7d119f6b8dab1f4b185f6478af9ab93c6f0176f9b06b0eada89eac210a77492c
+manifest.json cdc3d5de3f21af793afdfe538afe186a28d16901ee658231078aec812260d232
+key.json 7d116209f960218dccdbcf108f57e35fad0e74900e4848754d4aaf4efbe42300
+texts.json ba81d84669ee6dc56a0da16bb5289b2c11fd1cf0bab773d2c53dc4c6398aa5b5
+poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+readers.sh 0be8b99d1993a35df6cde99df025794ed5b1c427404254ca598efa7b1d65fbbf
+analyze.py 9300e02a1e85f4983e3262f6af0269c06d106edb66238c00823bc2977d7d1258
+ledger.tsv b02d3dba999931aeea850809b8936eb23e2b0b98b25e798eb8037f1fd4507b56
+seal.json a200fd326601d35377c3faab297e3b852e67cf0f070762e54e08c3ae3a134ab1
+output.txt c0b4bfd4c5b1aa2abc929e694e4c611cb5991bb3da8b6ef77f34878f44540769
+brief.md 4038f993ffee530a194a08b0938cb74cb1b8632dbcac66795f1b09e04d6c6e55
+index_line.txt dd9155cc2bec7d11e8c23316180d8abdce582c215ee45919b5426ca7e80e5091
+followups.json c488a556e2302ced833ebff390e687e7d5cdee1bb0b2ecb1ded967ad6b6cb9ef
+Input chain 22 sealed dispatch/ballot files 41 matched; PREREG before generation, freeze 2026-12-27T11:28:33-05:00 seal 2026-12-27T11:34:25-05:00 before ledger/output.
+As recorded: 8 unique one-shots; max concurrent 2 all exit 0. File chronology supports seals but cannot prove access history, actual routing or private deliberation.
+Ancillary NOTES.md is dated during dispatch, after 4 ballots existed; observer access unverified. Winner-grade diagnostic descriptive, not a registered decision.
+Nonce reproduces all book orders, eight block labels, four assignment coins and launch order: [('P0', 'U'), ('P0', 'C'), ('S1', 'C'), ('S1', 'U'), ('S0', 'C'), ('S0', 'U'), ('P1', 'C'), ('P1', 'U')]
+Scope: Astra only; Opus and fixed-display engine differences OPEN. No author votes in ledger.
+D108-v weights at start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+cpu threads=1, torch 2.16.0+cpu prior 2.16.0+cpu
+Stock cache control 0.7227388452723831 prior channels 6 OFF uses only vocabulary logits, no copy mass. Mixture error 3.3306690738754696e-16
+D108 fresh T=0.85 bare ~ + 80 each; seeds 810812001..810812120. Exact prefix RNG matches ON and OFF: Counter({('fresh', 'OFF'): 9600, ('fresh', 'ON'): 9600}) = 240/240 poems. Free generation at both endpoints also exact.
+Date poem 20261227 stock exact a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D24 main paired sheet matched from weights 240 of 240; no D108 hits. Seed 240001 original pair 5: both sides also matched free generation. Max stock mixture abs error 1.1102230246251565e-15
+D24 reread ledger main rows match raw source grades and votes: 120 71a2195895ada5aa85894ae24de730b0f963d15daf1a1d517f20fa317a088a34
+Opus paired grade 2 99/240 (41.25%) OFF 59/120 (49.17%) ON 40/120 (33.33%) direct OFF 75/120 (62.50%)
+Astra singleton grades then direct choice grade 2 12/240 (5.00%) OFF 6/120 (5.00%) ON 6/120 (5.00%) direct OFF 76/120 (63.33%)
+Historical crossed grade-2 difference = 87/240 = +36.25 pp; both readers picked same poem 91/120
+D108-v after replay 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged. Model and archive checks PASS
+
+r426bdb1192: P0 U, 60 seeds, first OFF 30, top 1/120 (1 early, 0 late) OFF chosen 45/60, A chosen 35/60
+r6474da3a68: P0 C, 60 seeds, first OFF 30, top 9/120 (8 early, 1 late) OFF chosen 49/60, A chosen 37/60
+r06b1b085c4: S1 C, 120 seeds, first OFF 60, top 5/120 (2 early, 3 late) 
+r8f003c689d: S1 U, 120 seeds, first OFF 60, top 0/120 (0 early, 0 late) 
+r49b2ab2550: S0 C, 120 seeds, first OFF 60, top 4/120 (1 early, 3 late) 
+r78e21548f9: S0 U, 120 seeds, first OFF 60, top 1/120 (0 early, 1 late) 
+r7eff972f4e: P1 C, 60 seeds, first OFF 30, top 14/120 (8 early, 6 late) OFF chosen 43/60, A chosen 33/60
+r07812abd87: P1 U, 60 seeds, first OFF 30, top 1/120 (0 early, 1 late) OFF chosen 42/60, A chosen 36/60
+Base rubric equal, no intervention or prior results in reader briefs. Same 4 examples AND allowance of up to 3 odd lines, plus explicit counting/caps/override; package sha256 508b5465e45e862f292d71dfb892439ef7bee4e21e76cf1944ccb13f9aca101e
+The two components always co-occur: effects of examples alone and threshold alone are not identified.
+Ledger byte for byte from raw ballots, body to text join: 960 of 960 grades, 240 choices, exact cues 960 of 960, contradictions 0.
+8 sessions; 4 matched books; 2 sessions per cell. No singleton twins. S sheets each 60 ON / 60 OFF; P sheets 30 OFF A / 30 OFF B. Strata: {'000': 15, '001': 15, '010': 15, '011': 15, '100': 15, '101': 15, '110': 15, '111': 15}
+Mask, mechanical: OFF more 109/120 (90.83%), tied 5/120, ON more 6/120. Random tie break expected 92.92%.
+SU All grade 2 1/240 (0.42%)
+SU OFF [76, 43, 1] grade 2 1/120 (0.83%)
+SU ON [93, 27, 0] grade 2 0/120 (0.00%)
+SU OFF higher/equal/lower 29 79 12 among 120
+PU All grade 2 2/240 (0.83%)
+PU OFF [33, 85, 2] grade 2 2/120 (1.67%)
+PU ON [73, 47, 0] grade 2 0/120 (0.00%)
+PU OFF higher/equal/lower 48 64 8 among 120
+SC All grade 2 9/240 (3.75%)
+SC OFF [39, 76, 5] grade 2 5/120 (4.17%)
+SC ON [69, 47, 4] grade 2 4/120 (3.33%)
+SC OFF higher/equal/lower 42 65 13 among 120
+PC All grade 2 23/240 (9.58%)
+PC OFF [22, 82, 16] grade 2 16/120 (13.33%)
+PC ON [63, 50, 7] grade 2 7/120 (5.83%)
+PC OFF higher/equal/lower 61 46 13 among 120
+SU -> PU: both top 1, lost 0, gained 1, neither 238; discordant 1/240 (0.42%)
+SC -> PC: both top 8, lost 1, gained 15, neither 216; discordant 16/240 (6.67%)
+SU -> SC: both top 1, lost 0, gained 8, neither 231; discordant 8/240 (3.33%)
+PU -> PC: both top 2, lost 0, gained 21, neither 217; discordant 21/240 (8.75%)
+Wilson 95%: U OFF 87/120 (72.50%) [63.91%, 79.70%]; sessions 45/60, 42/60
+U OFF at A 49/60 (81.67%)
+U OFF at B 38/60 (63.33%)
+Descriptive U paired grades tied 64/120 (53.33%) OFF picks among ties 39/64 (60.94%) winners with grade 2 2/120 (1.67%)
+Wilson 95%: C OFF 92/120 (76.67%) [68.34%, 83.33%]; sessions 49/60, 43/60
+C OFF at A 51/60 (85.00%)
+C OFF at B 41/60 (68.33%)
+Descriptive C paired grades tied 46/120 (38.33%) OFF picks among ties 31/46 (67.39%) winners with grade 2 21/120 (17.50%)
+Same choice U/C 113/120 (94.17%) U rows C columns OFF then ON [[86, 1], [6, 27]]
+Registered preference SURVIVES
+Wilson cutoff 71 + each book >30/60
+p=0.500 one-arm Wilson pass 0.02739; with book constraint 0.02635; BOTH arms pass if independent 0.00069 (not actual joint power: same seeds)
+p=0.625 one-arm Wilson pass 0.80251; with book constraint 0.79258; BOTH arms pass if independent 0.62819 (not actual joint power: same seeds)
+Independent rates only: n=120, delta 36.25 pp SE 4.91 pp approx power 1.00000
+Independent rates only: n=240, delta 36.25 pp SE 3.48 pp approx power 1.00000
+Independent rates only: n=120, delta 10.00 pp SE 3.82 pp approx power 0.74493
+Independent rates only: n=240, delta 10.00 pp SE 2.70 pp approx power 0.95936
+20,000 joined-seed bootstrap draws within 8 strata, RNG 10827; 95% conditional seed intervals, not session CIs. Reproduced:
+SU +0.42 [+0.00, +1.25]
+PU +0.83 [+0.00, +2.08]
+SC +3.75 [+1.25, +6.67]
+PC +9.58 [+5.83, +13.33]
+H[U] +0.42 [+0.00, +1.25]
+H[C] +5.83 [+2.92, +9.17]
+H change +5.42 [+2.50, +8.75]
+absolute attenuation -5.42 [-8.75, -2.50]
+calibration S +3.33 [+1.25, +5.83]
+calibration P +8.75 [+5.42, +12.50]
+calibration mean +6.04 [+3.54, +8.75]
+SU OFF-ON +0.83 [+0.00, +2.50]
+PU OFF-ON +1.67 [+0.00, +4.17]
+SC OFF-ON +0.83 [-3.33, +5.00]
+PC OFF-ON +7.50 [+0.83, +14.17]
+pick U +72.50 [+65.00, +80.00]
+pick C +76.67 [+69.17, +83.33]
+pick change +4.17 [+0.00, +8.33]
+P0 vs S0 full H[U]=+0.00, H[C]=+4.17, change=+4.17 pp
+P0 vs S0 overlap H[U]=+0.00, H[C]=+5.00, change=+5.00 pp
+P0 vs S1 full H[U]=+0.83, H[C]=+3.33, change=+2.50 pp
+P0 vs S1 overlap H[U]=+1.67, H[C]=+3.33, change=+1.67 pp
+P1 vs S0 full H[U]=+0.00, H[C]=+8.33, change=+8.33 pp
+P1 vs S0 overlap H[U]=+0.00, H[C]=+8.33, change=+8.33 pp
+P1 vs S1 full H[U]=+0.83, H[C]=+7.50, change=+6.67 pp
+P1 vs S1 overlap H[U]=+0.00, H[C]=+6.67, change=+6.67 pp
+full U range [+0.00, +0.83] pp
+full C range [+3.33, +8.33] pp
+full change range [+2.50, +8.33] pp
+overlap U range [+0.00, +1.67] pp
+overlap C range [+3.33, +8.33] pp
+overlap change range [+1.67, +8.33] pp
+S0 paired calibration lift +3/120 = +2.50 pp
+S1 paired calibration lift +5/120 = +4.17 pp
+P0 paired calibration lift +8/120 = +6.67 pp
+P1 paired calibration lift +13/120 = +10.83 pp
+calibration mean numerators [-29, -23, -19, -13, -13, -7, -3, -3, 3, 3, 7, 13, 13, 19, 23, 29] over 480; p=2/16 = 0.1250
+H change numerators [-29, -23, -19, -13, -13, -7, -3, -3, 3, 3, 7, 13, 13, 19, 23, 29] over 240; p=10/16 = 0.6250
+Minimum two-sided p 0.125 under 4 random coins; 5% test cannot reject. Sharp package-null test; not a test against all equal interaction effects.
+Astra: raw presentation UNRESOLVED; |raw gap| below 10 points, no practical closure claim. Directional rise in all books; pairing gap widened here. Generalization and Opus comparison OPEN.
+brief.md:2 -> D108/output.txt:1 | 1
+brief.md:4 -> D108/output.txt:1 | D108
+brief.md:10 -> D108/output.txt:7,10,11 | 120
+brief.md:12 -> D108/output.txt:127,128,131,134,142,143 | 87/120 72.50% 95% 63.91% 79.70% 92/120 76.67% 68.34% 83.33% 45/60 42/60 49/60 43/60 113/120 2/120 21/120
+brief.md:13 -> D108/output.txt:60,65,70,76 | 2 1 0
+brief.md:15 -> D108/output.txt:60,82 | 2 2 95%
+brief.md:17 -> D108/output.txt:60,65,87 | 1/240 0.42% 2/240 0.83% +0.42 +0.00 +1.25
+brief.md:18 -> D108/output.txt:71,76,88 | 9/240 3.75% 23/240 9.58% +5.83 +2.92 +9.17
+brief.md:20 -> D108/output.txt:89,91,92,124,73,78,72,77 | +3.33 +8.75 +5.42 +2.50 +8.75 10 5/120 16/120 4/120 7/120
+brief.md:21 -> D108/output.txt:10,29,93,113,117,118,119,120,121,122,123 | +2.50 +8.33 4 16 2/16 +6.04 0.1250 10/16 0.6250
+brief.md:23 -> D108/output.txt:5,6,7,10,11,12,34,56,57,145 | 8 60 60 4 3 960 240 960 960 80 0.85 D24
+brief.md:27 -> D108/output.txt:15,16,17,18 | D24 99/240 12/240 36.25
+brief.md:29 -> D108/output.txt:61,62,66,67 | 76 33 93 73
+brief.md:31 -> D108/output.txt:32,129,130,132,133 | 109/120 5/120 38/60 41/60
+index_line.txt:1 -> D108/output.txt:1,13,60,87,88,124,128,131,134,135 | D108 87/120 92/120 113/120 2 +0.42 +5.83
+followups.json:4 -> D108/output.txt:1,60,61,66 | D108 76 33 1/120 2/120 0
+Original numeric tokens mapped, including repeated tokens and IDs: 95 absent 0.
+Follow-up: 1 proposal; its OFF broken/top baseline numbers match. The current paired task bundles comparison with choice. Index headline reproduces.
+Final model hash 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged. Numerical and artifact verification PASS.
+Filing checks: the correction is wording only. Ledger rebuilt; no edits to measurements, controls, date poem or optional follow-up.
+ledger.tsv verbatim b02d3dba999931aeea850809b8936eb23e2b0b98b25e798eb8037f1fd4507b56
+poem.txt verbatim a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+followups.json verbatim c488a556e2302ced833ebff390e687e7d5cdee1bb0b2ecb1ded967ad6b6cb9ef
+brief.md all 83 numeric tokens present in both outputs before this check, sha256 70055b8ceaeb6a4e62fab45ba3eed979442960e41dbd366550a2c39187d21587
+corrected_index_line.txt all 8 numeric tokens present in both outputs before this check, sha256 7b6b7a7981df93050f718e2b3d23c413669512bf9940f3606b52c912c511241e
+followups.json all 6 numeric tokens present in both outputs before this check, sha256 c488a556e2302ced833ebff390e687e7d5cdee1bb0b2ecb1ded967ad6b6cb9ef
+Verifier implementation notes: initial arm-label check matched the ordinary English phrases “cuts off” and “on the absolute scale”. Exempted just those in the prompt screen. Read “grade-0” as the zero category rather than a negative value in the follow-up. No design deviations.
+FIX: package versus ingredient, interval scope and descriptive status. Use brief.md and corrected_index_line.txt in D108-v. No registered result changed.

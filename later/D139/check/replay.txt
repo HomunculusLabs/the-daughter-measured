@@ -1,0 +1,24 @@
+D139-v 20261227-burn-D139-v same-model fresh-instance verification of 20261227-burn-D139; D89 anchor
+own PREREG.md 9b6844aaf4f46d5685fb8a73bc090bb4dd01f90d3dff3964c06ca9346462343e replay.py cafa46053392771ea6c6186b5c5951c3bb1653e66c4c1662954f7e2d19fb61e1
+D139 PREREG.md 00503b4fb89108e640e2b90885f85b7058aff002539c5a63a5847ca6d05e09d2 source output.txt b7949cd7eb9ec0d9d2dbec871da679424313a2089d887705569325ae474aba67
+weights start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+live stock 2.16.0+cpu torch.float64 cpu threads 1 masked ＊ after mixing, sampler 0.85; raw unmasked T=1
+fixed nouns 16 聲音 夢想 回憶 眼淚 白髮 身影 歌曲 心意 月光 春風 雨水 星星 花朵 信紙 衣袖 家門 ordered distinct pairs 240
+census implies 貓 0 sum 57330
+poem.txt 20261227 stock exact PASS
+20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf n 290000 seeds 53000001 53290000 exact D89 poems 24
+20261224-wave2-D08/corpus-fresh.jsonl.gz 208e70df1de5a9433b626cb072766acda2e9422e0149a96bd6c7e4e1c69c596c n 19000 seeds 1001 20000 exact D89 poems 1
+20261224-wave4-D26/corpus.jsonl.gz 4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f n 20000 seeds 26000001 26020000 exact D89 poems 1
+20261224-wave5-D40/corpus.jsonl.gz 9cc0fd14fde235053b33e1d8bab2df22476b3da58a155b0b13f57acca9245bd7 n 20000 seeds 40000001 40020000 exact D89 poems 0
+20261224-wave5-D41/corpus.jsonl.gz e817edfa7885103e066cf8aa6c0b23a5ab2f2dd055f469bfe32a08e399dda193 n 20000 seeds 41000001 41020000 exact D89 poems 1
+20261224-wave6-D47/poems-fresh-on.jsonl.gz f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295 n 10000 seeds 4700001 4710000 exact D89 poems 1
+20261225-xmas-D68/stock-poems.jsonl.gz d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4 n 40000 seeds 68000001 68040000 exact D89 poems 2
+archives 419000 recheck 129000 disjoint seeds; live generation first/middle/last 21 PASS
+eligible primary 14054 transport 668 overlap 0; exact pages.tsv rows 192 PASS
+primary pages 128 unique strings 128 prior 名字 0 prior 年年 0 stop min/max 8 61
+transport pages 64 unique strings 64 prior 名字 19 prior 年年 7 stop min/max 4 71
+unseen 你的X。我的Y AND 我的X。我的Y no left stop required 240/240 年年 + 名字 counts U M 44 96
+D89 。你的年 actual opportunities 693 ON 6.534480 OFF 3.069844 ratio 2.128603
+tree vs unmodified forward and separate pointer mute, pages 4 explicit Y probes 576 max log error 7.482015007553855e-12 PASS
+teacher-forced grid complete: pages 192 X 22 Y 18 arms incl sign controls 9 laws 4
+log-score cache only scores.pt 4ed4390cc25dd33ad48d4fa12975e92e7739eff8653710c7a46ce8c4038840b3 weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS

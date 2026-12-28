@@ -1,0 +1,300 @@
+pre sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+pre sha256 PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+pre sha256 donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+pre sha256 fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+D154 | conditional JS | source 20261225-burn-D26-repl.cut1, not replacement D26-repl
+analyze.py sha256 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5 start 2026-12-27T12:44:01-05:00
+T=1 next vocabulary, copy removed, ＊ retained. JS bits within prefixes, rank by mean.
+2000 paired bootstrap resamples, seed 1541227 pointwise 95% percentile
+CPU cpu threads 1 nice 15 torch 2.16.0+cpu torch.float64
+Phase 1: premise audit
+row 79 on 48 donors 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 native index 23 cards 疼 targets 愛給喚叫教讓
+same learned-vector norm 0.3728291911065029 max error 5.551115123125783e-17 scale range 0.699031524152897 1.2881825316447626
+original learned lengths 疼:0.372829 愛:0.398765 給:0.463770 喚:0.402062 叫:0.359706 教:0.321042 讓:0.351669
+PERSON 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE ~。，？！⏎␣了嗎呢啊呀嘛吧啦麼 group sizes PERSON CLOSE K: 18 16 350
+cut1 numeric recount full 愛 intact 疼 1/47 donor 疼 1/47 winner 疼
+cut1 numeric recount full 給 intact 疼 3/47 donor 疼 1/47 winner 疼
+cut1 numeric recount full 喚 intact 疼 6/47 donor 疼 6/47 winner 待
+cut1 numeric recount full 叫 intact 疼 10/47 donor 疼 9/47 winner 待
+cut1 numeric recount full 教 intact 疼 6/47 donor 疼 6/47 winner 叫
+cut1 numeric recount full 讓 intact 疼 9/47 donor 疼 12/47 winner 讓
+cut1 numeric recount nonPERSON 愛 intact 疼 1/47 donor 疼 13/47 winner 等
+cut1 numeric recount nonPERSON 給 intact 疼 8/47 donor 疼 1/47 winner 疼
+cut1 numeric recount nonPERSON 喚 intact 疼 4/47 donor 疼 1/47 winner 疼
+cut1 numeric recount nonPERSON 叫 intact 疼 10/47 donor 疼 1/47 winner 疼
+cut1 numeric recount nonPERSON 教 intact 疼 5/47 donor 疼 1/47 winner 疼
+cut1 numeric recount nonPERSON 讓 intact 疼 6/47 donor 疼 1/47 winner 疼
+known-answer mass only / closure only / content only PASS; identity error 3.9898639947466563e-17
+anchor seeds 626260001..626260724 drawn 724 accepted 512 strict 484 stock generate 8/8 ~ + 15 chars T=0.85 masked; append at 16
+cut1 seed+prefix exact 512/512
+vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 51 arms x 8 prefixes, max abs 8.881784197001252e-16
+integrity max errors: {'restore': 7.771561172376096e-16, 'mass_sum': 1.3322676295501878e-15, 'partition': 5.551115123125783e-16, 'self_js': 0.0, 'cond_sum': 8.881784197001252e-16} JS comparisons 294912 known targets self 0.0
+cut1 complete table replay numeric cells 2256 max abs 2.220446049250313e-16 both ranks exact 564/564
+ANCHOR PASS: N intact 疼 vs 愛 1/47; donor 疼 on 疼 vs 愛 13/47, vs 給喚叫教讓 1/47 each (5/5).
+cut1 fixed N rival vs 愛: 等
+Phase 2: untouched seeds 2026-12-27T12:44:09-05:00
+row 79 on 48 donors 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 native index 23 cards 疼愛給喚叫教讓 targets 愛給喚叫教讓
+same learned-vector norm 0.3728291911065029 max error 5.551115123125783e-17 scale range 0.699031524152897 1.2881825316447626
+original learned lengths 疼:0.372829 愛:0.398765 給:0.463770 喚:0.402062 叫:0.359706 教:0.321042 讓:0.351669
+PERSON 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE ~。，？！⏎␣了嗎呢啊呀嘛吧啦麼 group sizes PERSON CLOSE K: 18 16 350
+fresh seeds 154270001..154270724 drawn 724 accepted 512 strict 481 stock generate 8/8 ~ + 15 chars T=0.85 masked; append at 16
+vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 69 arms x 8 prefixes, max abs 7.771561172376096e-16
+integrity max errors: {'restore': 7.771561172376096e-16, 'mass_sum': 1.6653345369377348e-15, 'partition': 5.551115123125783e-16, 'self_js': 0.0, 'cond_sum': 8.881784197001252e-16} JS comparisons 1179648 known targets self 0.0
+cross.tsv columns: card donor target scale P_N P_close_given_N P_K P_star_given_K full N mass inClose inContent K rank_full rank_N rank_K
+intact targets and 疼-card controls: P_N, P_close_given_N, P_K, P_star_given_K
+intact 疼 0.262513 0.349521 0.166757 0.034171 26.25% 34.95% 16.68% 3.42%
+intact 愛 0.350021 0.498339 0.165252 0.029207 35.00% 49.83% 16.53% 2.92%
+intact 給 0.127552 0.213958 0.101639 0.035360 12.76% 21.40% 10.16% 3.54%
+intact 喚 0.292842 0.339405 0.191346 0.037113 29.28% 33.94% 19.13% 3.71%
+intact 叫 0.399784 0.338309 0.259280 0.033325 39.98% 33.83% 25.93% 3.33%
+intact 教 0.314844 0.245504 0.237301 0.034711 31.48% 24.55% 23.73% 3.47%
+intact 讓 0.390914 0.299575 0.264980 0.036169 39.09% 29.96% 26.50% 3.62%
+疼 zero 0.596931 0.376673 0.364019 0.050923 59.69% 37.67% 36.40% 5.09%
+疼 meanOthers 0.627446 0.361527 0.394039 0.051071 62.74% 36.15% 39.40% 5.11%
+疼 等 0.488749 0.419016 0.274737 0.038823 48.87% 41.90% 27.47% 3.88%
+
+P1 | rows in order 愛給喚叫教讓 n 512 ; closest = lowest JS. Top decile here ranks 1..4.
+full intact ranks 1 3 6 10 6 8 donor ranks 1 1 6 9 6 12
+full 愛 intact 1/47 donor 1/47 bits 0.054254 zero 0.119584 best 疼 0.054254 bestOther 等 0.055407 worst 0.321291 other-minus-疼 +0.001152 [-0.001889, +0.004204] zero-minus-疼 +0.065330 [+0.060315, +0.070610]
+full 給 intact 3/47 donor 1/47 bits 0.072362 zero 0.268061 best 疼 0.072362 bestOther 給 0.078530 worst 0.520161 other-minus-疼 +0.006168 [+0.003546, +0.008857] zero-minus-疼 +0.195698 [+0.188009, +0.203574]
+full 喚 intact 6/47 donor 6/47 bits 0.084630 zero 0.169894 best 待 0.054352 bestOther 待 0.054352 worst 0.373287 other-minus-疼 -0.030279 [-0.033360, -0.027242] zero-minus-疼 +0.085264 [+0.079529, +0.091247]
+full 叫 intact 10/47 donor 9/47 bits 0.109628 zero 0.159906 best 待 0.072731 bestOther 待 0.072731 worst 0.343690 other-minus-疼 -0.036897 [-0.039651, -0.034364] zero-minus-疼 +0.050277 [+0.044706, +0.055980]
+full 教 intact 6/47 donor 6/47 bits 0.086016 zero 0.168772 best 叫 0.067652 bestOther 叫 0.067652 worst 0.375444 other-minus-疼 -0.018364 [-0.021170, -0.015631] zero-minus-疼 +0.082756 [+0.076904, +0.088726]
+full 讓 intact 8/47 donor 12/47 bits 0.123386 zero 0.147986 best 讓 0.075409 bestOther 讓 0.075409 worst 0.322780 other-minus-疼 -0.047977 [-0.051796, -0.044367] zero-minus-疼 +0.024601 [+0.019226, +0.029718]
+N intact ranks 1 8 4 9 5 5 donor ranks 13 1 1 1 1 1
+N 愛 intact 1/47 donor 13/47 bits 0.101833 zero 0.092799 best 等 0.056185 bestOther 等 0.056185 worst 0.232699 other-minus-疼 -0.045648 [-0.047450, -0.043936] zero-minus-疼 -0.009034 [-0.011146, -0.006957]
+N 給 intact 8/47 donor 1/47 bits 0.122863 zero 0.210473 best 疼 0.122863 bestOther 叫 0.131635 worst 0.298509 other-minus-疼 +0.008771 [+0.007313, +0.010277] zero-minus-疼 +0.087609 [+0.084783, +0.090541]
+N 喚 intact 4/47 donor 1/47 bits 0.083351 zero 0.147735 best 疼 0.083351 bestOther 待 0.085999 worst 0.237237 other-minus-疼 +0.002648 [+0.001537, +0.003717] zero-minus-疼 +0.064384 [+0.061842, +0.067018]
+N 叫 intact 9/47 donor 1/47 bits 0.108917 zero 0.190882 best 疼 0.108917 bestOther 待 0.117265 worst 0.290315 other-minus-疼 +0.008348 [+0.007001, +0.009685] zero-minus-疼 +0.081965 [+0.079065, +0.084959]
+N 教 intact 5/47 donor 1/47 bits 0.097149 zero 0.166890 best 疼 0.097149 bestOther 叫 0.114238 worst 0.267888 other-minus-疼 +0.017089 [+0.015637, +0.018471] zero-minus-疼 +0.069740 [+0.067159, +0.072326]
+N 讓 intact 5/47 donor 1/47 bits 0.101896 zero 0.148194 best 疼 0.101896 bestOther 唱 0.113313 worst 0.241334 other-minus-疼 +0.011417 [+0.009971, +0.012838] zero-minus-疼 +0.046297 [+0.043926, +0.048869]
+K intact ranks 1 8 5 11 5 8 donor ranks 9 1 1 1 1 1
+K 愛 intact 1/47 donor 9/47 bits 0.106674 zero 0.122143 best 等 0.077733 bestOther 等 0.077733 worst 0.290908 other-minus-疼 -0.028942 [-0.030463, -0.027464] zero-minus-疼 +0.015468 [+0.013493, +0.017445]
+K 給 intact 8/47 donor 1/47 bits 0.117655 zero 0.207183 best 疼 0.117655 bestOther 叫 0.142982 worst 0.321120 other-minus-疼 +0.025327 [+0.024032, +0.026684] zero-minus-疼 +0.089528 [+0.086943, +0.092161]
+K 喚 intact 5/47 donor 1/47 bits 0.097099 zero 0.171034 best 疼 0.097099 bestOther 唱 0.105143 worst 0.302626 other-minus-疼 +0.008044 [+0.006794, +0.009327] zero-minus-疼 +0.073935 [+0.071587, +0.076281]
+K 叫 intact 11/47 donor 1/47 bits 0.134977 zero 0.237140 best 疼 0.134977 bestOther 唱 0.153813 worst 0.360281 other-minus-疼 +0.018836 [+0.017384, +0.020325] zero-minus-疼 +0.102163 [+0.099425, +0.104775]
+K 教 intact 5/47 donor 1/47 bits 0.101524 zero 0.171359 best 疼 0.101524 bestOther 唱 0.110792 worst 0.318312 other-minus-疼 +0.009268 [+0.007903, +0.010679] zero-minus-疼 +0.069835 [+0.067672, +0.072145]
+K 讓 intact 8/47 donor 1/47 bits 0.125013 zero 0.176695 best 疼 0.125013 bestOther 唱 0.128946 worst 0.296612 other-minus-疼 +0.003933 [+0.002504, +0.005281] zero-minus-疼 +0.051682 [+0.049414, +0.053994]
+N distances and terms [full, N, mass, within-CLOSE, within-content, K]
+distance 愛 疼 0.054254 0.101833 0.022193 0.019363 0.060277 0.106674
+distance 愛 等 0.055407 0.056185 0.008084 0.005999 0.042103 0.077733 minus 疼 +0.001152 -0.045648 -0.014109 -0.013365 -0.018174 -0.028942
+distance 愛 zero 0.119584 0.092799 0.019047 0.007156 0.066596 0.122143 minus 疼 +0.065330 -0.009034 -0.003146 -0.012208 +0.006320 +0.015468
+distance 愛 field 0.168496 0.124607 0.026846 0.012304 0.085457 0.153761 minus 疼 +0.114242 +0.022774 +0.004654 -0.007060 +0.025180 +0.047087
+distance 愛 bestOther:等 0.055407 0.056185 0.008084 0.005999 0.042103 0.077733 minus 疼 +0.001152 -0.045648 -0.014109 -0.013365 -0.018174 -0.028942
+愛 等 minus 疼, N -0.045648 [-0.047450, -0.043936] K -0.028942 [-0.030463, -0.027464]
+distance 給 疼 0.072362 0.122863 0.023991 0.015942 0.082931 0.117655
+distance 給 等 0.199482 0.208302 0.047804 0.034410 0.126087 0.193555 minus 疼 +0.127120 +0.085438 +0.023813 +0.018468 +0.043157 +0.075900
+distance 給 zero 0.268061 0.210473 0.037036 0.031235 0.142202 0.207183 minus 疼 +0.195698 +0.087609 +0.013045 +0.015293 +0.059272 +0.089528
+distance 給 field 0.309375 0.220080 0.036607 0.031016 0.152457 0.218737 minus 疼 +0.237013 +0.097216 +0.012616 +0.015074 +0.069526 +0.101082
+distance 給 bestOther:叫 0.110971 0.131635 0.012157 0.013111 0.106367 0.142982 minus 疼 +0.038609 +0.008771 -0.011834 -0.002831 +0.023436 +0.025327
+給 等 minus 疼, N +0.085438 [+0.082430, +0.088638] K +0.075900 [+0.073395, +0.078505]
+distance 喚 疼 0.084630 0.083351 0.005589 0.012793 0.064969 0.097099
+distance 喚 等 0.135126 0.133456 0.012791 0.028676 0.091988 0.144772 minus 疼 +0.050496 +0.050105 +0.007203 +0.015883 +0.027020 +0.047673
+distance 喚 zero 0.169894 0.147735 0.010313 0.026186 0.111236 0.171034 minus 疼 +0.085264 +0.064384 +0.004724 +0.013393 +0.046268 +0.073935
+distance 喚 field 0.207932 0.163070 0.013512 0.027186 0.122373 0.187466 minus 疼 +0.123302 +0.079719 +0.007923 +0.014393 +0.057404 +0.090367
+distance 喚 bestOther:待 0.054352 0.085999 0.005381 0.008942 0.071676 0.109897 minus 疼 -0.030279 +0.002648 -0.000208 -0.003852 +0.006707 +0.012797
+喚 等 minus 疼, N +0.050105 [+0.047457, +0.052826] K +0.047673 [+0.045270, +0.050063]
+distance 叫 疼 0.109628 0.108917 0.006554 0.012291 0.090072 0.134977
+distance 叫 等 0.134925 0.172131 0.015352 0.026169 0.130610 0.207660 minus 疼 +0.025297 +0.063214 +0.008798 +0.013878 +0.040538 +0.072683
+distance 叫 zero 0.159906 0.190882 0.012983 0.024020 0.153880 0.237140 minus 疼 +0.050277 +0.081965 +0.006428 +0.011729 +0.063808 +0.102163
+distance 叫 field 0.192130 0.202791 0.016082 0.025508 0.161201 0.246890 minus 疼 +0.082502 +0.093873 +0.009528 +0.013217 +0.071129 +0.111913
+distance 叫 bestOther:待 0.072731 0.117265 0.007304 0.007635 0.102327 0.157510 minus 疼 -0.036897 +0.008348 +0.000750 -0.004656 +0.012254 +0.022533
+叫 等 minus 疼, N +0.063214 [+0.060263, +0.066233] K +0.072683 [+0.070090, +0.075264]
+distance 教 疼 0.086016 0.097149 0.014721 0.010943 0.071486 0.101524
+distance 教 等 0.141183 0.166055 0.035549 0.027415 0.103092 0.158120 minus 疼 +0.055167 +0.068906 +0.020828 +0.016472 +0.031606 +0.056596
+distance 教 zero 0.168772 0.166890 0.025895 0.023519 0.117476 0.171359 minus 疼 +0.082756 +0.069740 +0.011174 +0.012576 +0.045990 +0.069835
+distance 教 field 0.205836 0.180954 0.026556 0.024281 0.130117 0.187771 minus 疼 +0.119820 +0.083805 +0.011835 +0.013339 +0.058631 +0.086247
+distance 教 bestOther:叫 0.067652 0.114238 0.006711 0.010092 0.097435 0.131550 minus 疼 -0.018364 +0.017089 -0.008010 -0.000851 +0.025949 +0.030026
+教 等 minus 疼, N +0.068906 [+0.065747, +0.072422] K +0.056596 [+0.054267, +0.059077]
+distance 讓 疼 0.123386 0.101896 0.011107 0.006046 0.084744 0.125013
+distance 讓 等 0.137470 0.145118 0.022808 0.013574 0.108735 0.169161 minus 疼 +0.014085 +0.043221 +0.011701 +0.007528 +0.023992 +0.044148
+distance 讓 zero 0.147986 0.148194 0.017956 0.012363 0.117874 0.176695 minus 疼 +0.024601 +0.046297 +0.006849 +0.006317 +0.033131 +0.051682
+distance 讓 field 0.179716 0.160366 0.019204 0.013893 0.127268 0.188914 minus 疼 +0.056330 +0.058469 +0.008097 +0.007847 +0.042525 +0.063901
+distance 讓 bestOther:唱 0.110447 0.113313 0.017468 0.011561 0.084285 0.128946 minus 疼 -0.012938 +0.011417 +0.006361 +0.005514 -0.000459 +0.003933
+讓 等 minus 疼, N +0.043221 [+0.040253, +0.046401] K +0.044148 [+0.041561, +0.046812]
+intact N vs 愛 boot rank1 2000/2000
+bootstrap N 愛 rank95 [13, 13] rank1 0/2000 topDecile 0/2000
+bootstrap N 給 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap N 喚 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap N 叫 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap N 教 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap N 讓 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap K 愛 rank95 [8, 9] rank1 0/2000 topDecile 0/2000
+bootstrap K 給 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap K 喚 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap K 叫 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap K 教 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+bootstrap K 讓 rank95 [1, 1] rank1 2000/2000 topDecile 2000/2000
+P1 paired bootstrap pattern 2000/2000
+P1 REPLICATED fresh N donor 疼 vs 愛 13/47 intact 1/47 ordinary N first 5/5 ordinary K first 5/5 K donor vs 愛 9/47 K intact vs 愛 1/47
+strict 481 N donor ranks [13, 1, 1, 1, 1, 1] intact [1, 8, 4, 9, 5, 6]
+strict 481 K donor ranks [9, 1, 1, 1, 1, 1] intact [1, 8, 5, 11, 5, 8]
+sensitivity K_noStar donor ranks [9, 1, 1, 1, 1, 1] intact [1, 8, 5, 11, 5, 8]
+K_noStar native 0.109770 0.121878 0.100410 0.139404 0.104829 0.129352 zero 0.124477 0.215551 0.177718 0.245799 0.177596 0.183520 best 等疼疼疼疼疼
+sensitivity N_noSigns donor ranks [7, 1, 1, 1, 1, 1] intact [1, 8, 4, 10, 5, 5]
+N_noSigns native 0.098084 0.113751 0.093103 0.125274 0.096309 0.116554 zero 0.111549 0.199082 0.165257 0.222476 0.161020 0.165152 best 等疼疼疼疼疼
+
+P2 and P3 | positive gain favours 疼 donor; bits per prefix, mean and paired 95% CI
+columns full N mass inClose inContent K
+A_love +0.114242 +0.022774 +0.004654 -0.007060 +0.025180 +0.047087
+A_love N +0.022774 [+0.020580, +0.025077]
+A_love mass +0.004654 [+0.003540, +0.005724]
+A_love inClose -0.007060 [-0.007477, -0.006649]
+A_love inContent +0.025180 [+0.023885, +0.026503]
+A_love K +0.047087 [+0.044937, +0.049174]
+A_on +0.123793 +0.082617 +0.010000 +0.012774 +0.059843 +0.090702
+A_on N +0.082617 [+0.080786, +0.084522]
+A_on mass +0.010000 [+0.008970, +0.011165]
+A_on inClose +0.012774 [+0.012165, +0.013375]
+A_on inContent +0.059843 [+0.057901, +0.061829]
+A_on K +0.090702 [+0.088833, +0.092540]
+A_off +0.077125 +0.040483 +0.007939 +0.004993 +0.027550 +0.041410
+A_off N +0.040483 [+0.039573, +0.041456]
+A_off mass +0.007939 [+0.007433, +0.008473]
+A_off inClose +0.004993 [+0.004741, +0.005248]
+A_off inContent +0.027550 [+0.026647, +0.028508]
+A_off K +0.041410 [+0.040460, +0.042426]
+A_interaction +0.046669 +0.042134 +0.002060 +0.007781 +0.032292 +0.049292
+A_interaction N +0.042134 [+0.040664, +0.043650]
+A_interaction mass +0.002060 [+0.001247, +0.002890]
+A_interaction inClose +0.007781 [+0.007337, +0.008221]
+A_interaction inContent +0.032292 [+0.030986, +0.033720]
+A_interaction K +0.049292 [+0.047848, +0.050705]
+2off-on +0.030456 -0.001651 +0.005879 -0.002788 -0.004742 -0.007882
+2off-on N -0.001651 [-0.003364, +0.000064]
+2off-on mass +0.005879 [+0.005044, +0.006719]
+2off-on inClose -0.002788 [-0.003185, -0.002400]
+2off-on inContent -0.004742 [-0.006055, -0.003531]
+2off-on K -0.007882 [-0.009458, -0.006305]
+D_on +0.009551 +0.059843 +0.005346 +0.019834 +0.034663 +0.043615
+D_on N +0.059843 [+0.057459, +0.062365]
+D_on mass +0.005346 [+0.003655, +0.007192]
+D_on inClose +0.019834 [+0.019008, +0.020673]
+D_on inContent +0.034663 [+0.033070, +0.036175]
+D_on K +0.043615 [+0.041651, +0.045648]
+D_other +0.003587 +0.039026 +0.001506 +0.017792 +0.019728 +0.026586
+D_other N +0.039026 [+0.037507, +0.040620]
+D_other mass +0.001506 [+0.000390, +0.002709]
+D_other inClose +0.017792 [+0.017151, +0.018433]
+D_other inContent +0.019728 [+0.018964, +0.020493]
+D_other K +0.026586 [+0.025527, +0.027604]
+D_interaction +0.005964 +0.020817 +0.003840 +0.002042 +0.014935 +0.017030
+D_interaction N +0.020817 [+0.019351, +0.022309]
+D_interaction mass +0.003840 [+0.002779, +0.004886]
+D_interaction inClose +0.002042 [+0.001627, +0.002453]
+D_interaction inContent +0.014935 [+0.013858, +0.016023]
+D_interaction K +0.017030 [+0.015682, +0.018379]
+P2 REFUTED D_on N +0.059843 [+0.057459, +0.062365] mass+inClose +0.025180 [+0.023001, +0.027556] 2*closure-D -0.009483 [-0.012485, -0.006250] ordinary lose top decile 0/5 required 3/5
+signed mass+inClose / D 42.08% signed inContent / D 57.92%
+zero minus native A_love +0.065330 -0.009034 -0.003146 -0.012208 +0.006320 +0.015468 N CI -0.009034 [-0.011146, -0.006957] K CI +0.015468 [+0.013493, +0.017445]
+zero minus native A_on +0.087719 +0.069999 +0.008444 +0.011862 +0.049693 +0.077429 N CI +0.069999 [+0.067556, +0.072471] K CI +0.077429 [+0.075155, +0.079693]
+zero minus native A_off +0.046580 +0.024278 +0.005791 +0.003172 +0.015314 +0.024248 N CI +0.024278 [+0.023437, +0.025160] K CI +0.024248 [+0.023411, +0.025161]
+zero minus native D_on +0.022389 +0.079033 +0.011590 +0.024069 +0.043374 +0.061960 N CI +0.079033 [+0.075714, +0.082339] K CI +0.061960 [+0.059217, +0.064768]
+zero minus native D_other -0.003804 +0.030440 +0.001341 +0.015272 +0.013827 +0.020854 N CI +0.030440 [+0.028964, +0.031976] K CI +0.020854 [+0.019990, +0.021728]
+等 minus native A_love +0.001152 -0.045648 -0.014109 -0.013365 -0.018174 -0.028942 N CI -0.045648 [-0.047450, -0.043936] K CI -0.028942 [-0.030463, -0.027464]
+等 minus native A_on +0.054433 +0.062177 +0.014469 +0.014446 +0.033262 +0.059400 N CI +0.062177 [+0.059660, +0.064810] K CI +0.059400 [+0.057204, +0.061629]
+等 minus native A_off +0.033889 +0.028683 +0.003239 +0.003080 +0.022363 +0.036600 N CI +0.028683 [+0.027619, +0.029858] K CI +0.036600 [+0.035505, +0.037738]
+等 minus native D_on +0.053281 +0.107825 +0.028578 +0.027811 +0.051437 +0.088342 N CI +0.107825 [+0.104345, +0.111667] K CI +0.088342 [+0.085784, +0.090973]
+等 minus native D_other +0.029769 +0.065435 +0.008190 +0.020726 +0.036519 +0.058045 N CI +0.065435 [+0.063585, +0.067384] K CI +0.058045 [+0.056622, +0.059475]
+checks, columns A_love A_on A_off A_interaction 2off-on D_on D_other D_interaction
+exclude ordinary donors n 512 rivals 41 N +0.024349 +0.087327 +0.044432 +0.042896 +0.001536 +0.062978 +0.042213 +0.020765
+exclude ordinary donors n 512 rivals 41 K +0.050467 +0.095951 +0.045788 +0.050163 -0.004374 +0.045484 +0.028374 +0.017110
+strict n 481 rivals 46 N +0.022221 +0.082204 +0.040204 +0.042000 -0.001797 +0.059983 +0.038901 +0.021083
+strict n 481 rivals 46 K +0.046553 +0.090267 +0.041162 +0.049105 -0.007942 +0.043714 +0.026549 +0.017165
+P3 N UNRESOLVED off/on 49.00% D_interaction +0.020817 [+0.019351, +0.022309]
+N crossed cards | ranks on targets 愛給喚叫教讓 ; gain A ; zero minus native (diagonal included in table only)
+card 疼 N ranks 13 1 1 1 1 1 ; A +0.022774 +0.097216 +0.079719 +0.093873 +0.083805 +0.058469 ; zero -0.009034 +0.087609 +0.064384 +0.081965 +0.069740 +0.046297
+card 愛 N ranks 8 2 1 1 3 1 ; A +0.014807 +0.066705 +0.057150 +0.064802 +0.054530 +0.039739 ; zero -0.008166 +0.067254 +0.052454 +0.062541 +0.052515 +0.036974
+card 給 N ranks 29 5 6 3 13 24 ; A -0.008579 +0.040361 +0.034262 +0.048748 +0.025917 +0.004624 ; zero -0.021129 +0.003570 +0.006369 +0.011802 -0.003934 -0.017855
+card 喚 N ranks 35 8 10 2 8 25 ; A -0.017514 +0.037056 +0.022872 +0.042591 +0.028699 +0.006225 ; zero -0.018667 +0.032625 +0.001136 +0.024796 +0.022551 +0.003879
+card 叫 N ranks 37 10 14 4 13 29 ; A -0.021706 +0.026810 +0.014950 +0.032490 +0.017562 -0.004643 ; zero -0.027249 +0.020799 +0.000253 +0.009331 +0.008960 -0.010444
+card 教 N ranks 27 6 6 3 14 23 ; A +0.002060 +0.040900 +0.038366 +0.054360 +0.021641 +0.004956 ; zero -0.012881 +0.020786 +0.012934 +0.024279 -0.010908 -0.013851
+card 讓 N ranks 13 3 3 2 2 2 ; A +0.032893 +0.078756 +0.074988 +0.091928 +0.062084 +0.044024 ; zero +0.011528 +0.055941 +0.047590 +0.062961 +0.024764 +0.006185
+N off ordinary ranks first 3/25 topDecile 12/25 median 6 better than field 24/25 better than zero 21/25
+N ordinary per target | on A vs off A, specificity on vs paired specificity off
+N 給 +0.097216 +0.050045 +0.074443 +0.046947 interaction A +0.047171 [+0.045479, +0.048929] D +0.027496 [+0.025655, +0.029322]
+N 喚 +0.079719 +0.043943 +0.056946 +0.039474 interaction A +0.035776 [+0.034076, +0.037523] D +0.017471 [+0.015981, +0.018946]
+N 叫 +0.093873 +0.060486 +0.071100 +0.057191 interaction A +0.033388 [+0.031782, +0.034988] D +0.013908 [+0.012381, +0.015560]
+N 教 +0.083805 +0.037758 +0.061031 +0.037292 interaction A +0.046047 [+0.044612, +0.047554] D +0.023740 [+0.022141, +0.025305]
+N 讓 +0.058469 +0.010180 +0.035696 +0.014225 interaction A +0.048289 [+0.046776, +0.049836] D +0.021470 [+0.019964, +0.022973]
+P3 K CARD-CONCENTRATED off/on 45.65% D_interaction +0.017030 [+0.015682, +0.018379]
+K crossed cards | ranks on targets 愛給喚叫教讓 ; gain A ; zero minus native (diagonal included in table only)
+card 疼 K ranks 9 1 1 1 1 1 ; A +0.047087 +0.101082 +0.090367 +0.111913 +0.086247 +0.063901 ; zero +0.015468 +0.089528 +0.073935 +0.102163 +0.069835 +0.051682
+card 愛 K ranks 10 1 1 1 1 1 ; A +0.026380 +0.067418 +0.061659 +0.076725 +0.053990 +0.039785 ; zero -0.004749 +0.059015 +0.048528 +0.069183 +0.042774 +0.028950
+card 給 K ranks 23 7 10 1 17 23 ; A +0.009892 +0.036490 +0.038073 +0.058452 +0.026554 +0.006743 ; zero -0.008252 +0.001107 +0.009183 +0.017696 -0.002247 -0.015950
+card 喚 K ranks 24 10 5 1 7 17 ; A +0.005054 +0.039450 +0.028208 +0.059052 +0.035083 +0.012857 ; zero -0.001989 +0.036459 +0.003851 +0.040096 +0.027745 +0.011238
+card 叫 K ranks 35 27 29 4 31 34 ; A -0.016125 +0.007072 +0.003479 +0.028854 +0.001175 -0.017960 ; zero -0.018598 +0.003920 -0.008696 +0.004897 -0.004758 -0.018313
+card 教 K ranks 19 13 6 3 17 23 ; A +0.012194 +0.038569 +0.039257 +0.060982 +0.021253 +0.004385 ; zero -0.004525 +0.020911 +0.014410 +0.031092 -0.010381 -0.011637
+card 讓 K ranks 11 3 3 2 2 3 ; A +0.039972 +0.082538 +0.076658 +0.098765 +0.064486 +0.044918 ; zero +0.018533 +0.059321 +0.049908 +0.071363 +0.025999 +0.006816
+K off ordinary ranks first 7/25 topDecile 12/25 median 6 better than field 24/25 better than zero 19/25
+K ordinary per target | on A vs off A, specificity on vs paired specificity off
+K 給 +0.101082 +0.047010 +0.053995 +0.031633 interaction A +0.054072 [+0.052369, +0.055772] D +0.022362 [+0.020865, +0.023855]
+K 喚 +0.090367 +0.043825 +0.043280 +0.027883 interaction A +0.046542 [+0.044953, +0.048115] D +0.015397 [+0.014004, +0.016779]
+K 叫 +0.111913 +0.070795 +0.064826 +0.052534 interaction A +0.041118 [+0.039517, +0.042742] D +0.012292 [+0.010506, +0.014102]
+K 教 +0.086247 +0.036258 +0.039161 +0.022126 interaction A +0.049990 [+0.048639, +0.051329] D +0.017035 [+0.015675, +0.018405]
+K 讓 +0.063901 +0.009162 +0.016814 -0.001248 interaction A +0.054739 [+0.053385, +0.056075] D +0.018062 [+0.016785, +0.019360]
+
+K output contributions (descriptive, leading absolute terms in JS bits; ＊ unmasked)
+愛 native JS 的:+0.022266 如:+0.015131 多:+0.009631 春:+0.006232 愛:+0.003950 也:+0.003319
+愛 mean rival minus native 著:+0.009574 多:-0.005824 時:+0.005571 如:-0.005043 裏:+0.004380 月:+0.002867
+愛 等 minus native 的:-0.016806 如:-0.006117 春:-0.005214 月:+0.004118 多:-0.003100 好:+0.002963
+給 native JS 月:+0.012796 一:+0.006521 著:+0.006339 時:+0.005730 如:+0.005600 愛:+0.003808
+給 mean rival minus native 一:+0.007312 時:+0.007259 得:+0.006452 如:+0.005756 裏:+0.005626 月:+0.005616
+給 等 minus native 的:+0.009965 月:+0.008252 如:+0.005469 得:+0.004263 一:+0.003762 著:+0.003279
+喚 native JS 起:+0.021104 如:+0.005731 著:+0.004734 時:+0.004453 多:+0.003225 過:+0.002974
+喚 mean rival minus native 時:+0.006765 如:+0.005759 裏:+0.005360 得:+0.005308 過:+0.004745 起:+0.003466
+喚 等 minus native 如:+0.005394 的:+0.003717 得:+0.003255 月:+0.002962 有:+0.002400 著:+0.002304
+叫 native JS 得:+0.027107 過:+0.011041 如:+0.009424 著:+0.007150 時:+0.005105 愛:+0.005042
+叫 mean rival minus native 得:+0.011134 過:+0.007260 時:+0.006880 如:+0.006577 裏:+0.005597 一:+0.005543
+叫 等 minus native 的:+0.009471 得:+0.009085 如:+0.006409 有:+0.003518 著:+0.002824 一:+0.002621
+教 native JS 給:+0.012758 著:+0.009234 時:+0.007255 如:+0.004142 裏:+0.003448 說:+0.002769
+教 mean rival minus native 時:+0.007524 裏:+0.005576 著:-0.005283 如:+0.005258 一:+0.004583 得:+0.004436
+教 等 minus native 的:+0.007299 如:+0.004949 著:+0.003423 夢:+0.003394 得:+0.002417 好:+0.002167
+讓 native JS 著:+0.015188 時:+0.005615 多:+0.005387 如:+0.005331 的:+0.005169 來:+0.004485
+讓 mean rival minus native 著:-0.010397 時:+0.007032 如:+0.005586 裏:+0.005493 一:+0.004592 多:-0.003415
+讓 等 minus native 如:+0.005376 月:+0.003991 夢:+0.003779 著:+0.003704 好:+0.002746 一:+0.002159
+K ordinary-minus-愛 gain vs 等 的:+0.022853 如:+0.011636 春:+0.004594 得:+0.003931 著:+0.003472 一:+0.003466 sum +0.088342
+K ordinary-minus-愛 gain vs zero 如:+0.018450 著:-0.009450 一:+0.006496 得:+0.005442 多:+0.004600 時:+0.002912 sum +0.061960
+K ordinary-minus-愛 gain vs field 著:-0.013819 如:+0.010830 一:+0.005984 多:+0.005447 得:+0.004091 花:+0.002076 sum +0.043615
+K top field gap symbols mean P(K-normalized): 疼 zero field 等 愛 給 喚 叫 教 讓 ordinaryMean
+P_K 著 0.082452 0.048142 0.039583 0.092846 0.087684 0.042776 0.045494 0.038684 0.032605 0.020684 0.036049 8.25% 4.81% 3.96% 9.28% 8.77% 4.28% 4.55% 3.87% 3.26% 2.07% 3.60%
+P_K 如 0.029402 0.052903 0.043813 0.043642 0.098910 0.006866 0.006983 0.002828 0.009499 0.007485 0.006732 2.94% 5.29% 4.38% 4.36% 9.89% 0.69% 0.70% 0.28% 0.95% 0.75% 0.67%
+P_K 一 0.021870 0.009500 0.010579 0.014919 0.011053 0.058131 0.028191 0.043663 0.036788 0.037095 0.040774 2.19% 0.95% 1.06% 1.49% 1.11% 5.81% 2.82% 4.37% 3.68% 3.71% 4.08%
+P_K 多 0.034433 0.018685 0.017868 0.026547 0.004429 0.016265 0.014736 0.026458 0.028910 0.010202 0.019314 3.44% 1.87% 1.79% 2.65% 0.44% 1.63% 1.47% 2.65% 2.89% 1.02% 1.93%
+P_K 得 0.014685 0.003621 0.007491 0.006460 0.011379 0.033273 0.026961 0.099264 0.021573 0.015515 0.039317 1.47% 0.36% 0.75% 0.65% 1.14% 3.33% 2.70% 9.93% 2.16% 1.55% 3.93%
+P_K 花 0.042350 0.020435 0.020998 0.028409 0.023600 0.034151 0.028045 0.028936 0.033339 0.030514 0.030997 4.24% 2.04% 2.10% 2.84% 2.36% 3.42% 2.80% 2.89% 3.33% 3.05% 3.10%
+P_K 訴 0.005498 0.002260 0.003110 0.002575 0.001844 0.004277 0.014629 0.009747 0.015852 0.002120 0.009325 0.55% 0.23% 0.31% 0.26% 0.18% 0.43% 1.46% 0.97% 1.59% 0.21% 0.93%
+P_K 過 0.019593 0.010701 0.011175 0.023981 0.018841 0.014887 0.040178 0.068370 0.019094 0.016229 0.031752 1.96% 1.07% 1.12% 2.40% 1.88% 1.49% 4.02% 6.84% 1.91% 1.62% 3.18%
+poem.txt sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+anchor-prefixes.jsonl sha256 1e7c093f57e36fd1e5446a195494a901fb2959fde73f24b70cb3138fb7b6c75b
+fresh-prefixes.jsonl sha256 53333ba6857dd62fc16eb2d2a1eb791bec5f5885c413a1d47c0945d2c7415c79
+cross.tsv sha256 731b49279dc01c9c0000b65888b7d2931f99ba2c994b3b901d331c2283893363
+content.tsv sha256 7ccc61bd0866d58a4db9a70f9985c781866b6f898846a1fd8cae338a5c5fd470
+sensitivity.tsv sha256 0f1c158ef7d8925c0c6c54a6656a9acb705adbbb306d3d66bf3f47335eab77fa
+paired-effects.tsv sha256 e767797148b466622c3768b0e41f5205234eb4442f02b986bcefae1b35189343
+post sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+post sha256 PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+post sha256 donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+post sha256 fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+D154 PASS integrity | P1 REPLICATED | P2 REFUTED | P3 UNRESOLVED | deviations: none
+end 2026-12-27T12:44:53-05:00
+D154 | TABLE READBACK | dpy receipts.py follows dpy analyze.py | descriptive, no additional tests
+cross.tsv verified: JS partitions 2304 ranks 6768 and scale constancy across cards.
+Seed sets disjoint, prefix filters and strict subset membership verified.
+Paired effects reproduced from aggregated crossed cells 48 of 48
+Conditional token contributions sum to K: native, zero, field, 等 vs every target.
+Illustration: same donor name, different competition. Target = 愛.
+card intact donor 疼 full 0.054254 rank 1/47 N 0.101833 rank 1/47 K 0.106674 rank 1/47
+card intact donor 等 full 0.123287 rank 2/47 N 0.128518 rank 3/47 K 0.173354 rank 8/47
+card 疼 donor 疼 full 0.054254 rank 1/47 N 0.101833 rank 13/47 K 0.106674 rank 9/47
+card 疼 donor 等 full 0.055407 rank 2/47 N 0.056185 rank 1/47 K 0.077733 rank 1/47
+Tops for K distance to 愛 with 疼 vs 等 on 疼 card: mean conditional probability, average JS term and difference.
+的 愛 13.06% 疼 3.46% 等 8.43% JS 疼 0.022266 JS 等 0.005460 等 minus 疼 -0.016806
+如 愛 9.89% 疼 2.94% 等 4.36% JS 疼 0.015131 JS 等 0.009014 等 minus 疼 -0.006117
+春 愛 0.60% 疼 2.95% 等 1.28% JS 疼 0.006232 JS 等 0.001018 等 minus 疼 -0.005214
+月 愛 2.61% 疼 1.30% 等 0.48% JS 疼 0.001833 JS 等 0.005951 等 minus 疼 +0.004118
+多 愛 0.44% 疼 3.44% 等 2.65% JS 疼 0.009631 JS 等 0.006532 等 minus 疼 -0.003100
+好 愛 0.20% 疼 1.25% 等 1.96% JS 疼 0.003122 JS 等 0.006084 等 minus 疼 +0.002963
+N ordinary non-home target wins outside 疼 (card:target) 愛:喚 愛:叫 愛:讓
+K ordinary non-home target wins outside 疼 (card:target) 愛:給 愛:喚 愛:叫 愛:教 愛:讓 給:叫 喚:叫
+D154 TABLE CHECKS PASS

@@ -1,0 +1,140 @@
+D185-v independent preflight. PREREG.md 304941911ea45a5e55ca80e4130adbe56fbf229162c5fff3ac96930c7cd751d0
+input pin ../20261227-burn-D185/PREREG.md 0ec48ca06373184cb610e6309508c23343580a2071a5d1a0ee996bc075ac9e7f
+input pin dispatcher/tasks/D185.md 68d2cbc9baeb8d281d49e75573148e647326a1b6aa99860f5b6c89d6592d6804
+input pin ../20261227-burn-D112/panel.json 197b2bb2195c20403cc8cba2d39e60e8fcd9ffc4fd88a0e492d76e0e1f4ddcaa
+input pin ../20261227-burn-D112/dual.json 8d9f0c6534877965fe8f612f47cf46fb55dec9f9e8c050fb143537d15d2c05c9
+input pin ../20261225-burn-D35-reread/paired.tsv e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+stock before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch CPU threads 1 nice 15
+D53 53000001 .. 53290000 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf {'total': 290000, 'old_seeds': 576, 'two': 1506, 'unequal': 309, 'B': 1008, 'extra_er': 36, 'E': 147, 'duplicate': 6} total word occurrences {'玉': 34243, '月': 358558, '花': 178676}
+D81 81000001 .. 81103000 82f11801392189df8234e12f3403ed725879b77c7bf082457da6c22ac8a9e833 {'total': 103000, 'two': 640, 'B': 398, 'E': 63, 'extra_er': 16, 'unequal': 156, 'duplicate': 7} total word occurrences {'玉': 11823, '月': 127467, '花': 63089}
+D53 + D81 saved poems 393000 on, ~ starter, 80 draws T=0.85, stock replay 6/6 seeds 53000001 53145001 53290000 81000001 81051501 81103000
+D112 seed exclusions 576 D112 + D35 banned wordings 1678 preselection {'total': 393000, 'old_seeds': 576, 'two': 2146, 'unequal': 465, 'B': 1406, 'extra_er': 52, 'E': 210, 'duplicate': 13} old wording 0 total candidates 1616 combined frequency {'玉': 46066, '月': 486025, '花': 241765}
+Ritual 20261227 matches a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+Thinning {'clause': 191, 'seed': 29} retain 1396 isolated 92 test 1304 edges 11424
+Controls 35 lexical positives, 30 negatives {'-': 30, '花': 6, '舟': 6, '月': 6, '燈': 6, '鈴': 6, '玉': 5} panel 1369 max clause reuse 3
+Overlap of controls with any qualified candidate seed before thinning: 0
+candidates.tsv, panel.json and edges.tsv: all rows and offsets OK, D112 seeds and D112/D35 unpunctuated text overlaps 0. Score & gap max errors 1.7763568394002505e-15 2.6645352591003757e-15
+E 玉月 unique 11 pre-thin upper 1 panel 2 ceiling 1 tighter 0.075 1 ordered lengths 0
+E 玉花 unique 7 pre-thin upper 1 panel 0 ceiling 0 tighter 0.075 0 ordered lengths 0
+E 月玉 unique 9 pre-thin upper 1 panel 2 ceiling 1 tighter 0.075 0 ordered lengths 0
+E 月花 unique 85 pre-thin upper 35 panel 45 ceiling 21 tighter 0.075 13 ordered lengths 13
+E 花玉 unique 18 pre-thin upper 3 panel 5 ceiling 2 tighter 0.075 2 ordered lengths 0
+E 花月 unique 80 pre-thin upper 34 panel 44 ceiling 21 tighter 0.075 16 ordered lengths 12
+E all unique 210 pre-thin upper 75 panel 98 ceiling 46 tighter 0.075 32 ordered lengths 25
+E jade 4 moon/flower 42 disjoint pairs
+B 玉月 unique 55 pre-thin upper 20 panel 42 ceiling 19 tighter 0.075 15 ordered lengths 10
+B 玉花 unique 120 pre-thin upper 55 panel 101 ceiling 49 tighter 0.075 42 ordered lengths 38
+B 月玉 unique 57 pre-thin upper 23 panel 49 ceiling 22 tighter 0.075 17 ordered lengths 11
+B 月花 unique 582 pre-thin upper 285 panel 521 ceiling 258 tighter 0.075 249 ordered lengths 240
+B 花玉 unique 87 pre-thin upper 37 panel 63 ceiling 31 tighter 0.075 26 ordered lengths 21
+B 花月 unique 505 pre-thin upper 248 panel 430 ceiling 214 tighter 0.075 205 ordered lengths 197
+B all unique 1406 pre-thin upper 668 panel 1206 ceiling 593 tighter 0.075 554 ordered lengths 517
+B jade 121 moon/flower 472 disjoint pairs
+EB all unique 1616 pre-thin upper 743 panel 1304 ceiling 639 tighter 0.075 586 ordered lengths 542
+EB jade 125 moon/flower 514 disjoint pairs
+E before thinning jade rows 45 edges 7 upper 6 ordered length edges 1 nonjade edges 361
+   月玉 53151844 53161841 gap 0.12388363 equal shape False selection kept kept
+   花玉 53192792 81062275 gap 0.11717159 equal shape False selection kept kept
+   花玉 53268251 81062275 gap 0.05723346 equal shape False selection kept kept
+   花玉 53111215 53139183 gap 0.01912054 equal shape False selection alone clause
+   玉月 53141950 53224880 gap 0.02820448 equal shape False selection kept kept
+   花玉 53206806 81042584 gap 0.07435026 equal shape False selection kept kept
+   玉花 53243602 81023252 gap 0.01668158 equal shape True selection alone clause
+E jade before thinning disjoint witnesses respecting seed & clause caps 6 same ordered lengths 1
+E frozen panel jade rows 9 edges 5 upper 4 ordered length edges 0 nonjade edges 149
+   玉月 53141950 53224880 gap 0.02820448 equal shape False selection kept kept
+   月玉 53151844 53161841 gap 0.12388363 equal shape False selection kept kept
+   花玉 53192792 81062275 gap 0.11717159 equal shape False selection kept kept
+   花玉 53268251 81062275 gap 0.05723346 equal shape False selection kept kept
+   花玉 53206806 81042584 gap 0.07435026 equal shape False selection kept kept
+E jade frozen panel disjoint witnesses respecting seed & clause caps 4 same ordered lengths 0
+stock after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D112 has express reader permission and verifier PASS; neither D185 nor D185-v has the launch exception.
+D185 pin PREREG.md 0ec48ca06373184cb610e6309508c23343580a2071a5d1a0ee996bc075ac9e7f
+D185 pin preflight.txt a0a47e28d7f10d27dfb7c4140ed7c8e6f7b0f78a269f216fe62f73a63c31b1fb
+D185 pin panel.json 228d0c7494ffd20572bdd8b5f70884c0ec616ef4393db2962f27e89cff4304d2
+D185 pin frozen.sha256 4047eb667c652896df5aa58ae4f44aa34cdacf68723944a1c41c369c2cdfc1d1
+D185 pin capacity.json e79697991971b6f523fe5cecf7a674921df6e952b81c12f407f2f311c4bd4665
+D185 pin old-occurrences.tsv b1e9be36c4dd4eb90f68bc5ac3dc3fe35b9b87dc742840f192de7c6031cbcccb
+D185 pin analyze.py 54ca81f20ff3116afcd2131922bb6215c4ef7628562968b00b5a61772660c784
+D185 pin capacity.py f72230fde4c61cfe6a3a9ede176437cee5cc5d855d2ebc7e82bbc49def77b836
+D185 pin ballots.py 3c1e80cc159a23bec451322721389ae2509103b23be02374d11839d335142e64
+D185 source brief.md 3aef5b9d977e28e694c8d3d6f3a1071c466999e9b54b7b182bf2282a5beeb6d7
+D185 source index_line.txt 66b3733e843539b1082985583df5a65e355814414e04547603fa9609864dae4c
+D185 source output.txt ad64c8b8b4c9daed74aab74426e63f9102e0b9233005b51f9b9470e1a0893e64
+D185 source HANDOFF.md 45973ca1cde62371d3615fee161f0a5081d5c9e2884baa53acf062a62768598c
+Modification order supports initial PREREG before extraction and panel lock before historical outcomes; this is not independent timestamping.
+Verified frozen D185 files 80 and locked D112 packet files 72 including all instructions, pages and archived returns.
+Prospective original analyze.py --seal line 114 calls read_by_text including cross-sheet join and winner calculation before writing fresh.lock. Unused: no returns. Registered order requires locking before joins.
+Regenerated packets mint elm pine ordering base 18511 menu seed 18514 pages 23 per task, rows 1369 no answers in any folder
+D185 fresh complete reader packets 0/3 answer pages 0/69 sealed target role+choice+grade triples 0/1304
+Regenerated packets fern birch reed ordering base 11211 menu seed 11214 pages 7 per task, rows 419 locked returns
+D112 main sealed role/menu/readability triples rejoined and verified 419/419 ; physical recovery 50/50, motifs 6, negative None 30/30, control gate True
+Regenerated packets ash larch willow ordering base 11221 menu seed 11224 pages 4 per task, rows 240 locked returns
+D112 dual sealed role/menu/readability triples rejoined and verified 240/240 ; physical recovery 47/47, motifs 6, negative None 30/30, control gate True
+D112 target-only N/P/A/O occurrences, new join from raw sheets: 336 single items; 157 dual items; 650 rows, all fields match old-occurrences.tsv
+D112 E 玉 n 114 N P A O 61 5 48 0 address in N 33/61 physical cue in P 5/5 N share 61/114
+D112 E 月 n 140 N P A O 28 18 94 0 address in N 26/28 physical cue in P 9/18 N share 28/140
+D112 E 花 n 131 N P A O 13 41 77 0 address in N 13/13 physical cue in P 13/41 N share 13/131
+D112 E all n 385 N P A O 102 64 219 0 address in N 72/102 physical cue in P 27/64 N share 102/385
+D112 B 玉 n 83 N P A O 3 44 35 1 address in N 2/3 physical cue in P 32/44 N share 3/83
+D112 B 月 n 83 N P A O 1 53 13 16 address in N 1/1 physical cue in P 48/53 N share 1/83
+D112 B 花 n 99 N P A O 0 78 21 0 address in N 0/0 physical cue in P 66/78 N share 0/99
+D112 B all n 265 N P A O 4 175 69 17 address in N 3/4 physical cue in P 146/175 N share 4/265
+D112 EB 玉 n 197 N P A O 64 49 83 1 address in N 35/64 physical cue in P 37/49 N share 64/197
+D112 EB 月 n 223 N P A O 29 71 107 16 address in N 27/29 physical cue in P 57/71 N share 29/223
+D112 EB 花 n 230 N P A O 13 119 98 0 address in N 13/13 physical cue in P 79/119 N share 13/230
+D112 EB all n 650 N P A O 106 239 288 17 address in N 75/106 physical cue in P 173/239 N share 106/650
+D112 local N cue hits 75 of 106 and misses 31 cue total 334
+D112 local P cue hits 173 of 239 and misses 66 cue total 202
+D112 dual mixed all bare wins 20/23 suffix wins 3/23 bare is physical 23 n=23 first=15 frequent=14 image=20 name=3 none=0 other=0 ready=11
+D112 dual mixed ready bare wins 9/11 suffix wins 2/11 bare is physical 11 n=11 first=7 frequent=7 image=9 name=2 none=0 other=0 ready=11
+D112 dual mixed bare first bare wins 12/12 suffix wins 0/12 bare is physical 12 n=12 first=12 frequent=7 image=12 name=0 none=0 other=0 ready=5
+D112 dual mixed bare second bare wins 8/11 suffix wins 3/11 bare is physical 11 n=11 first=3 frequent=7 image=8 name=3 none=0 other=0 ready=6
+D112 dual mixed bare less frequent bare wins 8/10 suffix wins 2/10 bare is physical 10 n=10 first=7 frequent=2 image=8 name=2 none=0 other=0 ready=4
+D112 dual two images all bare wins 4/6 suffix wins 2/6 bare is physical 6 n=6 first=2 frequent=5 image=6 name=0 none=0 other=0 ready=0
+D112 dual two images ready bare wins 0/0 suffix wins 0/0 bare is physical 0 n=0 first=0 frequent=0 image=0 name=0 none=0 other=0 ready=0
+D112 dual two images bare first bare wins 2/4 suffix wins 2/4 bare is physical 4 n=4 first=2 frequent=3 image=4 name=0 none=0 other=0 ready=0
+D112 dual two images bare second bare wins 2/2 suffix wins 0/2 bare is physical 2 n=2 first=0 frequent=2 image=2 name=0 none=0 other=0 ready=0
+D112 dual two images bare less frequent bare wins 1/3 suffix wins 2/3 bare is physical 3 n=3 first=1 frequent=2 image=3 name=0 none=0 other=0 ready=0
+Matching-code positive check only on D112 single roles: pairs 39 jade 23 max gap 0.05667
+All matching witnesses verified against component upper bounds 111 exact cells 37 edge counts {('B', 'free'): 11270, ('B', 'local_N'): 2336, ('B', 'local_NP'): 458, ('E', 'free'): 154, ('E', 'local_N'): 70, ('E', 'local_NP'): 0}
+Ceiling E 玉月 free seen local_N local_NP 1 1 0 0
+Ceiling E 玉花 free seen local_N local_NP 0 0 0 0
+Ceiling E 月玉 free seen local_N local_NP 1 1 0 0
+Ceiling E 月花 free seen local_N local_NP 21 21 12 0
+Ceiling E 花玉 free seen local_N local_NP 2 2 2 0
+Ceiling E 花月 free seen local_N local_NP 21 21 16 0
+Ceiling E all free seen local_N local_NP 46 46 30 0
+Ceiling B 玉月 free seen local_N local_NP 19 19 3 0
+Ceiling B 玉花 free seen local_N local_NP 49 0 22 8
+Ceiling B 月玉 free seen local_N local_NP 22 22 9 0
+Ceiling B 月花 free seen local_N local_NP 258 0 126 61
+Ceiling B 花玉 free seen local_N local_NP 31 0 12 2
+Ceiling B 花月 free seen local_N local_NP 214 0 113 30
+Ceiling B all free seen local_N local_NP 593 41 285 101
+Ceiling EB all free seen local_N local_NP 639 87 315 101
+Panel double-兒 with both local cues: admissible edges 0 no claim that actual roles must satisfy this assumption.
+Primary: 30 pairs minimum, >=20 pp net over all pairs, exact two-sided conditional sign p<0.05.
+n 30 power .50/.10 0.808533 false positive .30/.30 0.015038
+Illustrative independent pairs 30 directional detection at .30/.10 0.307068 both directions null 0.030076
+n 60 power .50/.10 0.987028 false positive .30/.30 0.016562
+Illustrative independent pairs 60 directional detection at .30/.10 0.542114 both directions null 0.033125
+Planned controls: >=20 physical positives in >=2 motifs, >=20 negatives, >=75% accuracy and >=70% None; visible glyph plus abstain can pass these, not evidence of semantic sensitivity. Actual gate untested.
+Summary: per clause 3–7 Han; total 8–12 Han; 0.15 nat/character within bins; nominal floor 30 reversals. BLOCKED not a zero result.
+D185 brief.md literal numeric tokens in source output 38/38 , all claims checked in context
+D185 index_line.txt literal numeric tokens in source output 8/8 , all claims checked in context
+D185 checked. Raw receipts exact; wording and prospective lock order require qualification. No additional agents or reader responses.
+Final stocks 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+--- Corrected intake checks ---
+Corrected intake/analyze.py sha256 f3750c2126ab12bbd75f7c6d1b50351b25d653f914b750dcd2cf5f8d38af4253
+Corrected intake/ballots.py sha256 b69b448de0dadf881b8127ea751c74dd74085bdf333377f6ae51948377f7e4cb
+Corrected no-answer replay reproduced the entire D185 receipt except the two updated code digests. Unchanged panel, all frozen files and both analysis tables verified.
+D185 --seal refused absent returns, no fresh output or lock.
+D185 --score refused absent returns, no fresh output or lock.
+D112 main validated real archived rows without building cross-sheet records 419 ; separately joined after manifest check 419
+D112 dual validated real archived rows without building cross-sheet records 240 ; separately joined after manifest check 240
+Original weights post-check 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D185-v verification 2026-12-27. Correction preserves BLOCKED. Real fresh-ballot scoring untested.

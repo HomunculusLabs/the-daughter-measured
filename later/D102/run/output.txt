@@ -1,0 +1,428 @@
+PRE 2026-12-27T11:16:16-05:00
+PRE PREREG.md sha256 2d1661e618572e78c7ae5fd3f99bd882fb9b2bfae47645b0f8f97bcc38322b38
+PRE model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PRE daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+PRE cuts-C.tsv sha256 ea3f5ab5f63ff7cf3d3cda2e0245fe88f2bf035ea05d36f913f8991f3ce0ee08
+PRE cuts-B.tsv sha256 38e9c403f9b921c10999ae1eb9a8475608c93175b8e31f07670d960c70caa287
+PRE stream.py sha256 778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+PRE poems-C.jsonl sha256 1b6b821fa364cadcf54e58f36e2b06b7692ac3968bcc5745b1a3c3f0f3047b1c
+PRE common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+PRE analyze.py sha256 96bfd18b4fb415625056303cd1fcb7902f20ac5c678a9c9550e38b02ba735c26
+torch 2.16.0+cpu torch.float64 cpu threads 1 nice 15
+D102 | D02-repl frozen any-cut read, then cue-only write | EIM-1 | D79 and D32 are context, not data
+discovery only B {'layer': '1', 'neuron': '97', 'target': '相', 'id': '64', 'threshold_ge': '0.7338712418575384', 'hits': '25', 'fires': '27', 'support': '28', 'P': '0.9259259259259259', 'R': '0.8928571428571429', 'FPR': '0.00010431879824744419', 'passes': '0'}
+discovery only C {'layer': '1', 'neuron': '97', 'target': '相', 'id': '64', 'threshold_ge': '0.714310359104622', 'hits': '42', 'fires': '45', 'support': '46', 'P': '0.9333333333333333', 'R': '0.9130434782608695', 'FPR': '7.821869948375658e-05', 'passes': '1'}
+FREEZE L1 n97 >= 0.714310359104622 on current 相 inclusive; 90% precision and 90% recall, no refit
+Uncertainty: 5000 paired whole-poem percentile draws, seeds 10227/10228 natural/grid; 95% unless marked. Fixed controls, conditional on this model.
+ANCHOR C archived poems=480 positions=38400 hits/calls/targets=[42, 45, 46] P=0.933333 R=0.913043 nearest_cut=0.0060850842
+ANCHOR C PASS, excluded from fresh data
+Fresh seeds=1271020000..1271026399 poems=6400 ~ + 80 draws T=0.85, block ＊, positions 0..79 Npos=512000
+GENERATION PASS stock generates matched seeds=[1271020000, 1271023200, 1271026399]; all positions vs forward max_abs logp=1.24e-14 n97=8.88e-16 poems.jsonl sha256=72c18ade7e5c38f2b8a3f13c22cbf3fdc389ef950099c8b6540da0146af93ec8
+FREQ match 相: generated count / bias census (D17) / generated ratio vs cue 相=610/136/1.00000 暖=614/77/1.00656 青=644/135/1.05574 願=647/74/1.06066
+FREQ match 聽: generated count / bias census (D17) / generated ratio vs cue 聽=6589/593/1.00000 字=5569/266/0.84520 月=8048/735/1.22143 名=5283/269/0.80179
+FREQ match 夢: generated count / bias census (D17) / generated ratio vs cue 夢=2705/548/1.00000 得=2788/347/1.03068 說=2841/271/1.05028 歌=2485/307/0.91867
+
+READ stock at frozen cutoff; ratios of counts; 95% whole-poem intervals
+counts hits=513 calls=590 targets=610 FP=77 FN=97 TP/calls=513/590 TP/target=513/610
+poems with hits/calls/targets/FP/FN: 400 469 466 73 88
+precision 0.869492 [0.839637, 0.898333] recall 0.840984 [0.807889, 0.871881] prevalence 0.001191 [0.001066, 0.001311] false alarm rate 0.000151 [0.000115, 0.000186]
+percent precision 86.949153 [83.963745, 89.833333] recall 84.098361 [80.788870, 87.188122] lift 729.802723 [668.635015, 804.640034]
+shift baseline offset=1 poem same position hits=1 precision=0.001695 recall=0.001639 min distance to frozen cut=5.40431444e-05
+false calls '不':41 '我':29 '初':4 '聽':2 '看':1
+READ 90/90 point transfer False interval verdict REFUTED
+Grid first 1264 poems: one prefix each, lengths 1..79 x 16. Cues 相聽夢暖青願字月名得說歌
+grid CHECKS PASS actual stock hook and write-norm matches {'norm_error': 4.163336342344337e-17, 'hook_error': 1.27675647831893e-15, 'activation_error': 0.0, 'P_error': 0.0, 'donor_edits': 59906, 'hooks': {'stock': 28, 'mute': 28, 'clip': 28, 'equalhi': 28, 'equallo': 28, 'n64': 28, 'donor': 20}, 'active_clips': 7}
+grid events=15168 poem clusters=1264 events sha256=40c7bf434f8d4cf1fbbc3a9a2be33f97f19d7d593abe1477708c53ce38ddd9ca
+OUTPUT grid 相 clip 見 rank=2/384 signed_net_over_positive=0.172742 total_positive_pp=0.313226 top mean pp '知':+0.108432 '見':+0.054107 '得':+0.025557 '思':+0.023211 '識':+0.022918
+OUTPUT grid 相 mute 見 rank=2/384 signed_net_over_positive=0.176434 total_positive_pp=2.473225 top mean pp '知':+0.850079 '見':+0.436362 '思':+0.237251 '識':+0.192829 '得':+0.154006
+grid 聽 clip no positive mass, rank undefined
+OUTPUT grid 聽 mute 見 rank=1/384 signed_net_over_positive=0.625227 total_positive_pp=1.480501 top mean pp '見':+0.925649 '得':+0.243444 '到':+0.078189 '過':+0.020930 '也':+0.010561
+grid 夢 clip no positive mass, rank undefined
+OUTPUT grid 夢 mute 見 rank=1/384 signed_net_over_positive=0.376645 total_positive_pp=0.020267 top mean pp '見':+0.007634 '你':+0.001838 '到':+0.001766 '我':+0.000836 '得':+0.000652
+grid 暖 clip no positive mass, rank undefined
+grid 暖 mute no positive mass, rank undefined
+grid 青 clip no positive mass, rank undefined
+OUTPUT grid 青 mute 見 rank=40/384 signed_net_over_positive=0.002520 total_positive_pp=0.000464 top mean pp '衣':+0.000131 '青':+0.000050 '絲':+0.000040 '心':+0.000024 '聲':+0.000022
+grid 願 clip no positive mass, rank undefined
+OUTPUT grid 願 mute 見 rank=5/384 signed_net_over_positive=0.041896 total_positive_pp=0.005266 top mean pp '意':+0.000710 '得':+0.000408 '知':+0.000397 '你':+0.000225 '見':+0.000221
+grid 字 clip no positive mass, rank undefined
+OUTPUT grid 字 mute 見 rank=17/384 signed_net_over_positive=0.015730 total_positive_pp=0.009184 top mean pp '也':+0.000744 '來':+0.000647 '如':+0.000555 '知':+0.000464 '是':+0.000410
+grid 月 clip no positive mass, rank undefined
+OUTPUT grid 月 mute 見 rank=25/384 signed_net_over_positive=0.009346 total_positive_pp=0.012907 top mean pp '也':+0.001110 '來':+0.001069 '隨':+0.000759 '下':+0.000413 '起':+0.000411
+grid 名 clip no positive mass, rank undefined
+OUTPUT grid 名 mute 見 rank=58/384 signed_net_over_positive=0.003644 total_positive_pp=0.000637 top mean pp '也':+0.000048 '之':+0.000030 '如':+0.000027 '來':+0.000025 '~':+0.000021
+OUTPUT grid 得 clip 見 rank=2/384 signed_net_over_positive=0.218397 total_positive_pp=0.001319 top mean pp '及':+0.000741 '見':+0.000288 '得':+0.000055 '知':+0.000023 '愛':+0.000020
+OUTPUT grid 得 mute 見 rank=2/384 signed_net_over_positive=0.192559 total_positive_pp=2.110790 top mean pp '及':+1.113653 '見':+0.406451 '知':+0.085856 '到':+0.047465 '得':+0.038074
+grid 說 clip no positive mass, rank undefined
+OUTPUT grid 說 mute 見 rank=17/384 signed_net_over_positive=0.010325 total_positive_pp=0.000617 top mean pp '過':+0.000083 '愛':+0.000073 '好':+0.000052 '不':+0.000051 '我':+0.000030
+grid 歌 clip no positive mass, rank undefined
+OUTPUT grid 歌 mute 見 rank=86/384 signed_net_over_positive=0.000759 total_positive_pp=0.000326 top mean pp '心':+0.000087 '裏':+0.000051 '聲':+0.000014 '你':+0.000014 '的':+0.000012
+
+CAUSAL grid: P(見) after copy then mask and T=0.85; costs stock minus intervention, pp. Unmasked raw mixed P T=1 secondary. Δ log odds in nats.
+grid 相 n=1264 poems=1264 high=1009 high_rate=0.798259 [0.775316, 0.820411] mean_a=0.810332 mean_excess=0.115350
+grid 相 P stock 0.104755 [0.101465, 0.108070] clip 0.104214 [0.100927, 0.107527] mute 0.100392 [0.097127, 0.103718]
+grid 相 P percent stock clip mute 10.475544 10.421436 10.039182
+grid 相 loss_pp clip 0.054107 [0.051190, 0.057186] mute 0.436362 [0.427644, 0.445111] n64 mute -0.002379 [-0.005174, 0.000346]
+grid 相 Δ log odds clip 0.006689 [0.006305, 0.007070] mute 0.059194 [0.057694, 0.060747]
+grid 相 raw P 0.080608 [0.078338, 0.082913] loss_pp clip 0.041432 [0.039296, 0.043713] mute 0.333644 [0.328051, 0.339420]
+grid 相 clip/full % 12.399635 [11.836440, 12.973723]
+grid 相 high only loss_pp clip 0.067782 [0.064628, 0.071152] mute 0.448225 [0.438677, 0.457895]
+grid 相 clip matched=1009/1009 coverage=1.000000 mean_donors=20.8117 self_pp 0.067782 [0.064628, 0.071152] other_pp 0.024618 [0.020140, 0.029309] gap_pp 0.043164 [0.038301, 0.048026] beat 0.588371 [0.580478, 0.595986]
+grid 相 mute matched=775/1264 coverage=0.613133 mean_donors=1.5806 self_pp 0.430253 [0.418141, 0.442355] other_pp 0.466114 [0.424322, 0.508209] gap_pp -0.035861 [-0.078966, 0.006436] beat 0.367891 [0.336724, 0.396558]
+grid 相 equal forced +0.10 over cutoff: pp 0.051277 [0.050183, 0.052358] Δ log odds 0.007056 [0.006850, 0.007266]
+grid 聽 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.223682 mean_excess=0.000000
+grid 聽 P stock 0.283498 [0.272361, 0.294521] clip 0.283498 [0.272361, 0.294521] mute 0.274242 [0.263215, 0.285221]
+grid 聽 P percent stock clip mute 28.349799 28.349799 27.424151
+grid 聽 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.925649 [0.883546, 0.969001] n64 mute 4.079091 [3.920631, 4.238981]
+grid 聽 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.057231 [0.054955, 0.059406]
+grid 聽 raw P 0.234460 [0.225382, 0.243467] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.696340 [0.665617, 0.727471]
+grid 聽 clip/full % 0.000000 [0.000000, 0.000000]
+grid 聽 clip no matches: 0/0 positive doses
+grid 聽 mute matched=1183/1183 coverage=1.000000 mean_donors=16.1547 self_pp 0.989028 [0.947083, 1.032484] other_pp 0.206848 [0.190338, 0.223676] gap_pp 0.782180 [0.745986, 0.818687] beat 0.830178 [0.823533, 0.836510]
+grid 聽 equal forced +0.10 over cutoff: pp 0.352184 [0.342487, 0.361836] Δ log odds 0.022956 [0.022464, 0.023446]
+grid 夢 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.003250 mean_excess=0.000000
+grid 夢 P stock 0.039715 [0.036689, 0.042900] clip 0.039715 [0.036689, 0.042900] mute 0.039639 [0.036608, 0.042805]
+grid 夢 P percent stock clip mute 3.971541 3.971541 3.963907
+grid 夢 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.007634 [0.004789, 0.011109] n64 mute 0.220199 [0.187969, 0.254095]
+grid 夢 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.001211 [0.000858, 0.001610]
+grid 夢 raw P 0.040464 [0.037877, 0.043127] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.005727 [0.003709, 0.008116]
+grid 夢 clip/full % 0.000000 [0.000000, 0.000000]
+grid 夢 clip no matches: 0/0 positive doses
+grid 夢 mute matched=64/64 coverage=1.000000 mean_donors=21.5469 self_pp 0.150763 [0.105177, 0.209387] other_pp 0.035713 [0.021966, 0.055162] gap_pp 0.115050 [0.081975, 0.155476] beat 0.859791 [0.842363, 0.876387]
+grid 夢 equal forced +0.10 over cutoff: pp 0.155477 [0.147614, 0.163534] Δ log odds 0.039115 [0.038758, 0.039488]
+grid 暖 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000000 mean_excess=0.000000
+grid 暖 P stock 0.000260 [0.000226, 0.000305] clip 0.000260 [0.000226, 0.000305] mute 0.000260 [0.000226, 0.000305]
+grid 暖 P percent stock clip mute 0.026032 0.026032 0.026032
+grid 暖 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000] n64 mute 0.000075 [0.000044, 0.000114]
+grid 暖 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+grid 暖 raw P 0.000464 [0.000424, 0.000512] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+grid 暖 clip no matches: 0/0 positive doses
+grid 暖 mute no matches: 0/0 positive doses
+grid 暖 equal forced +0.10 over cutoff: pp 0.001971 [0.001715, 0.002295] Δ log odds 0.049398 [0.048899, 0.049902]
+grid 青 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000132 mean_excess=0.000000
+grid 青 P stock 0.000259 [0.000239, 0.000280] clip 0.000259 [0.000239, 0.000280] mute 0.000259 [0.000239, 0.000280]
+grid 青 P percent stock clip mute 0.025928 0.025928 0.025927
+grid 青 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000001 [0.000000, 0.000003] n64 mute 0.000012 [0.000002, 0.000025]
+grid 青 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000053 [0.000014, 0.000103]
+grid 青 raw P 0.000471 [0.000444, 0.000499] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000002 [0.000000, 0.000004]
+grid 青 clip/full % 0.000000 [0.000000, 0.000000]
+grid 青 clip no matches: 0/0 positive doses
+grid 青 mute matched=8/8 coverage=1.000000 mean_donors=15.2500 self_pp 0.000185 [0.000041, 0.000425] other_pp 0.000002 [-0.000017, 0.000027] gap_pp 0.000183 [0.000044, 0.000403] beat 0.948810 [0.902116, 0.989796]
+grid 青 equal forced +0.10 over cutoff: pp 0.001675 [0.001550, 0.001796] Δ log odds 0.046016 [0.045656, 0.046379]
+grid 願 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000822 mean_excess=0.000000
+grid 願 P stock 0.005439 [0.005048, 0.005876] clip 0.005439 [0.005048, 0.005876] mute 0.005437 [0.005046, 0.005873]
+grid 願 P percent stock clip mute 0.543920 0.543920 0.543700
+grid 願 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000221 [0.000091, 0.000384] n64 mute 0.025364 [0.021889, 0.029572]
+grid 願 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000288 [0.000129, 0.000480]
+grid 願 raw P 0.006212 [0.005880, 0.006570] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000185 [0.000082, 0.000311]
+grid 願 clip/full % 0.000000 [0.000000, 0.000000]
+grid 願 clip no matches: 0/0 positive doses
+grid 願 mute matched=16/16 coverage=1.000000 mean_donors=21.8750 self_pp 0.017431 [0.010033, 0.025447] other_pp 0.001120 [-0.000085, 0.002671] gap_pp 0.016311 [0.009612, 0.023323] beat 0.925439 [0.904613, 0.947497]
+grid 願 equal forced +0.10 over cutoff: pp 0.020653 [0.019507, 0.021915] Δ log odds 0.033080 [0.032742, 0.033407]
+grid 字 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.001740 mean_excess=0.000000
+grid 字 P stock 0.000757 [0.000646, 0.000895] clip 0.000757 [0.000646, 0.000895] mute 0.000756 [0.000646, 0.000894]
+grid 字 P percent stock clip mute 0.075720 0.075720 0.075575
+grid 字 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000144 [0.000062, 0.000262] n64 mute 0.001493 [0.001095, 0.001949]
+grid 字 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000893 [0.000535, 0.001314]
+grid 字 raw P 0.001130 [0.001018, 0.001256] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000176 [0.000081, 0.000294]
+grid 字 clip/full % 0.000000 [0.000000, 0.000000]
+grid 字 clip no matches: 0/0 positive doses
+grid 字 mute matched=31/31 coverage=1.000000 mean_donors=25.1935 self_pp 0.005891 [0.002930, 0.009990] other_pp -0.000042 [-0.000571, 0.000671] gap_pp 0.005933 [0.003105, 0.009648] beat 0.937213 [0.922608, 0.950445]
+grid 字 equal forced +0.10 over cutoff: pp 0.005149 [0.004512, 0.005879] Δ log odds 0.049033 [0.048544, 0.049512]
+grid 月 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.003128 mean_excess=0.000000
+grid 月 P stock 0.000528 [0.000480, 0.000582] clip 0.000528 [0.000480, 0.000582] mute 0.000527 [0.000479, 0.000581]
+grid 月 P percent stock clip mute 0.052846 0.052846 0.052726
+grid 月 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000121 [0.000068, 0.000183] n64 mute 0.000518 [0.000353, 0.000705]
+grid 月 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.001364 [0.000936, 0.001857]
+grid 月 raw P 0.000965 [0.000898, 0.001037] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000159 [0.000098, 0.000232]
+grid 月 clip/full % 0.000000 [0.000000, 0.000000]
+grid 月 clip no matches: 0/0 positive doses
+grid 月 mute matched=58/58 coverage=1.000000 mean_donors=19.1379 self_pp 0.002629 [0.001650, 0.003826] other_pp 0.000096 [-0.000071, 0.000290] gap_pp 0.002532 [0.001634, 0.003603] beat 0.969498 [0.960380, 0.978236]
+grid 月 equal forced +0.10 over cutoff: pp 0.003522 [0.003239, 0.003820] Δ log odds 0.048644 [0.048281, 0.049011]
+grid 名 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000310 mean_excess=0.000000
+grid 名 P stock 0.000088 [0.000078, 0.000099] clip 0.000088 [0.000078, 0.000099] mute 0.000088 [0.000078, 0.000099]
+grid 名 P percent stock clip mute 0.008782 0.008782 0.008780
+grid 名 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000002 [0.000000, 0.000006] n64 mute 0.000111 [0.000079, 0.000148]
+grid 名 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000151 [0.000037, 0.000292]
+grid 名 raw P 0.000239 [0.000221, 0.000259] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000004 [0.000001, 0.000010]
+grid 名 clip/full % 0.000000 [0.000000, 0.000000] undefined=2
+grid 名 clip no matches: 0/0 positive doses
+grid 名 mute matched=7/7 coverage=1.000000 mean_donors=32.1429 self_pp 0.000419 [0.000071, 0.001024] undefined=2 other_pp 0.000021 [-0.000023, 0.000093] undefined=2 gap_pp 0.000398 [0.000073, 0.000932] undefined=2 beat 1.000000 [1.000000, 1.000000] undefined=2
+grid 名 equal forced +0.10 over cutoff: pp 0.000750 [0.000675, 0.000828] Δ log odds 0.060064 [0.059348, 0.060776]
+grid 得 n=1264 poems=1264 high=4 high_rate=0.003165 [0.000791, 0.006329] mean_a=0.257482 mean_excess=0.000175
+grid 得 P stock 0.071035 [0.066741, 0.075458] clip 0.071032 [0.066740, 0.075456] mute 0.066970 [0.062846, 0.071192]
+grid 得 P percent stock clip mute 7.103459 7.103171 6.697008
+grid 得 loss_pp clip 0.000288 [0.000029, 0.000670] mute 0.406451 [0.380205, 0.434127] n64 mute 0.665227 [0.609984, 0.722833]
+grid 得 Δ log odds clip 0.000033 [0.000005, 0.000074] mute 0.064436 [0.061866, 0.067114]
+grid 得 raw P 0.056255 [0.053157, 0.059421] loss_pp clip 0.000211 [0.000024, 0.000469] mute 0.296115 [0.278018, 0.315150]
+grid 得 clip/full % 0.070896 [0.007163, 0.163972]
+grid 得 high only loss_pp clip 0.091058 [0.037268, 0.192969] undefined=90 mute 1.243439 [0.784874, 2.227636] undefined=90
+grid 得 clip matched=4/4 coverage=1.000000 mean_donors=32.7500 self_pp 0.091058 [0.037268, 0.192969] undefined=90 other_pp 0.026534 [0.008280, 0.049663] undefined=90 gap_pp 0.064524 [0.023057, 0.143306] undefined=90 beat 0.700889 [0.655172, 0.814815] undefined=90
+grid 得 mute matched=1154/1160 coverage=0.994828 mean_donors=12.4705 self_pp 0.436507 [0.409359, 0.465207] other_pp 0.292321 [0.262487, 0.324033] gap_pp 0.144186 [0.128009, 0.160252] beat 0.717234 [0.705644, 0.728663]
+grid 得 equal forced +0.10 over cutoff: pp 0.135802 [0.130432, 0.141343] Δ log odds 0.023819 [0.023326, 0.024335]
+grid 說 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000089 mean_excess=0.000000
+grid 說 P stock 0.001569 [0.001337, 0.001857] clip 0.001569 [0.001337, 0.001857] mute 0.001569 [0.001337, 0.001857]
+grid 說 P percent stock clip mute 0.156876 0.156876 0.156869
+grid 說 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000006 [0.000000, 0.000019] n64 mute 0.001102 [0.000783, 0.001466]
+grid 說 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000035 [0.000000, 0.000105]
+grid 說 raw P 0.002204 [0.001980, 0.002466] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000007 [0.000000, 0.000022]
+grid 說 clip/full % 0.000000 [0.000000, 0.000000] undefined=1818
+grid 說 clip no matches: 0/0 positive doses
+grid 說 mute matched=1/1 coverage=1.000000 mean_donors=15.0000 self_pp 0.008054 [0.008054, 0.008054] undefined=1818 other_pp 0.000766 [0.000766, 0.000766] undefined=1818 gap_pp 0.007287 [0.007287, 0.007287] undefined=1818 beat 1.000000 [1.000000, 1.000000] undefined=1818
+grid 說 equal forced +0.10 over cutoff: pp 0.008539 [0.007434, 0.009887] Δ log odds 0.041230 [0.040948, 0.041514]
+grid 歌 n=1264 poems=1264 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000087 mean_excess=0.000000
+grid 歌 P stock 0.000426 [0.000363, 0.000506] clip 0.000426 [0.000363, 0.000506] mute 0.000426 [0.000363, 0.000506]
+grid 歌 P percent stock clip mute 0.042637 0.042637 0.042637
+grid 歌 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000001] n64 mute 0.000005 [0.000000, 0.000013]
+grid 歌 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000046 [0.000000, 0.000119]
+grid 歌 raw P 0.000760 [0.000685, 0.000847] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000001 [0.000000, 0.000002]
+grid 歌 clip/full % 0.000000 [0.000000, 0.000000] undefined=256
+grid 歌 clip no matches: 0/0 positive doses
+grid 歌 mute matched=3/3 coverage=1.000000 mean_donors=22.3333 self_pp 0.000104 [0.000021, 0.000169] undefined=256 other_pp 0.000011 [0.000002, 0.000019] undefined=256 gap_pp 0.000094 [0.000020, 0.000158] undefined=256 beat 0.981481 [0.944444, 1.000000] undefined=256
+grid 歌 equal forced +0.10 over cutoff: pp 0.003300 [0.002854, 0.003843] Δ log odds 0.053190 [0.052774, 0.053623]
+GRID control mean for 相 暖青願 P 0.001986 [0.001846, 0.002140] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000074 [0.000030, 0.000129]
+PAIRED 相 minus 暖青願 clip_pp 0.054107 [0.051190, 0.057186]
+PAIRED 相 minus 聽 clip_pp 0.054107 [0.051190, 0.057186]
+PAIRED 相 minus 夢 clip_pp 0.054107 [0.051190, 0.057186]
+PAIRED 相 minus 暖青願 mute_pp 0.436288 [0.427570, 0.445030]
+PAIRED 相 minus 聽 mute_pp -0.489287 [-0.531620, -0.446848]
+PAIRED 相 minus 夢 mute_pp 0.428728 [0.419260, 0.438369]
+PAIRED 相 minus 暖青願 clip_logodds 0.006689 [0.006305, 0.007070]
+PAIRED 相 minus 聽 clip_logodds 0.006689 [0.006305, 0.007070]
+PAIRED 相 minus 夢 clip_logodds 0.006689 [0.006305, 0.007070]
+PAIRED 相 minus 暖青願 mute_logodds 0.059080 [0.057587, 0.060627]
+PAIRED 相 minus 聽 mute_logodds 0.001963 [-0.000511, 0.004512]
+PAIRED 相 minus 夢 mute_logodds 0.057983 [0.056404, 0.059565]
+PAIRED 相 minus 暖青願 equal_pp 0.043177 [0.041934, 0.044368]
+PAIRED 相 minus 聽 equal_pp -0.300907 [-0.310577, -0.291089]
+PAIRED 相 minus 夢 equal_pp -0.104201 [-0.112628, -0.096002]
+PAIRED 相 minus 暖青願 equal_logodds -0.035776 [-0.036149, -0.035404]
+PAIRED 相 minus 聽 equal_logodds -0.015900 [-0.016347, -0.015439]
+PAIRED 相 minus 夢 equal_logodds -0.032060 [-0.032412, -0.031712]
+GRID control mean for 聽 字月名 P 0.000458 [0.000408, 0.000513] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000089 [0.000053, 0.000135]
+PAIRED 聽 minus 字月名 clip_pp 0.000000 [0.000000, 0.000000]
+PAIRED 聽 minus 字月名 mute_pp 0.925560 [0.883462, 0.968930]
+PAIRED 聽 minus 字月名 clip_logodds 0.000000 [0.000000, 0.000000]
+PAIRED 聽 minus 字月名 mute_logodds 0.056428 [0.054219, 0.058580]
+PAIRED 聽 minus 字月名 equal_pp 0.349044 [0.339269, 0.358789]
+PAIRED 聽 minus 字月名 equal_logodds -0.029624 [-0.030427, -0.028806]
+GRID control mean for 夢 得說歌 P 0.024343 [0.022880, 0.025855] loss_pp clip 0.000096 [0.000010, 0.000223] mute 0.135486 [0.126735, 0.144715]
+PAIRED 夢 minus 得說歌 clip_pp -0.000096 [-0.000223, -0.000010]
+PAIRED 夢 minus 得說歌 mute_pp -0.127852 [-0.136574, -0.119596]
+PAIRED 夢 minus 得說歌 clip_logodds -0.000011 [-0.000025, -0.000002]
+PAIRED 夢 minus 得說歌 mute_logodds -0.020294 [-0.021199, -0.019449]
+PAIRED 夢 minus 得說歌 equal_pp 0.106264 [0.099605, 0.113076]
+PAIRED 夢 minus 得說歌 equal_logodds -0.000297 [-0.000629, 0.000027]
+natural CHECKS PASS actual stock hook and write-norm matches {'norm_error': 4.163336342344337e-17, 'hook_error': 1.3322676295501878e-15, 'activation_error': 8.881784197001252e-16, 'P_error': 2.7755575615628914e-15, 'donor_edits': 128308, 'hooks': {'stock': 22, 'mute': 22, 'clip': 22, 'equalhi': 22, 'equallo': 22, 'n64': 22, 'donor': 12}, 'active_clips': 4}
+natural events=38823 poem clusters=6400 events sha256=3f10d0456b143a77e793fb5a80c57bbd687b21c5bf9766180d1262d6ee0536d6
+OUTPUT natural 相 clip 見 rank=2/384 signed_net_over_positive=0.164580 total_positive_pp=0.415209 top mean pp '知':+0.145718 '見':+0.068335 '思':+0.034561 '識':+0.030248 '得':+0.026902
+OUTPUT natural 相 mute 見 rank=2/384 signed_net_over_positive=0.158633 total_positive_pp=2.636836 top mean pp '知':+0.935873 '見':+0.418290 '思':+0.268465 '識':+0.213335 '期':+0.172069
+OUTPUT natural 聽 clip 見 rank=1/384 signed_net_over_positive=0.803596 total_positive_pp=0.000043 top mean pp '見':+0.000034 '得':+0.000006 '到':+0.000001 '知':+0.000000 '也':+0.000000
+OUTPUT natural 聽 mute 見 rank=1/384 signed_net_over_positive=0.733356 total_positive_pp=1.529286 top mean pp '見':+1.121510 '得':+0.201459 '到':+0.060804 '也':+0.008226 '知':+0.007801
+natural 夢 clip no positive mass, rank undefined
+OUTPUT natural 夢 mute 見 rank=1/384 signed_net_over_positive=0.536565 total_positive_pp=0.019916 top mean pp '見':+0.010686 '到':+0.001858 '得':+0.000519 '我':+0.000360 '也':+0.000317
+natural 暖 clip no positive mass, rank undefined
+natural 暖 mute no positive mass, rank undefined
+natural 青 clip no positive mass, rank undefined
+natural 青 mute no positive mass, rank undefined
+natural 願 clip no positive mass, rank undefined
+OUTPUT natural 願 mute 見 rank=5/384 signed_net_over_positive=0.028278 total_positive_pp=0.000508 top mean pp '意':+0.000082 '知':+0.000057 '來':+0.000026 '與':+0.000020 '見':+0.000014
+natural 字 clip no positive mass, rank undefined
+OUTPUT natural 字 mute 見 rank=10/384 signed_net_over_positive=0.016403 total_positive_pp=0.001077 top mean pp '如':+0.000076 '也':+0.000073 '是':+0.000064 '知':+0.000050 '在':+0.000041
+natural 月 clip no positive mass, rank undefined
+OUTPUT natural 月 mute 見 rank=32/384 signed_net_over_positive=0.005874 total_positive_pp=0.023819 top mean pp '也':+0.002893 '流':+0.001470 '來':+0.001339 '的':+0.001179 '如':+0.000859
+natural 名 clip no positive mass, rank undefined
+OUTPUT natural 名 mute 見 rank=59/384 signed_net_over_positive=0.001996 total_positive_pp=0.000016 top mean pp '得':+0.000002 '字':+0.000002 '是':+0.000001 '候':+0.000001 '音':+0.000001
+natural 得 clip no positive mass, rank undefined
+OUTPUT natural 得 mute 見 rank=2/384 signed_net_over_positive=0.337098 total_positive_pp=0.480794 top mean pp '及':+0.196416 '見':+0.162075 '得':+0.035260 '知':+0.015686 '與':+0.003167
+natural 說 clip no positive mass, rank undefined
+OUTPUT natural 說 mute 見 rank=8/384 signed_net_over_positive=0.022190 total_positive_pp=0.000512 top mean pp '過':+0.000162 '好':+0.000058 '到':+0.000037 '你':+0.000027 '我':+0.000026
+natural 歌 clip no positive mass, rank undefined
+OUTPUT natural 歌 mute 見 rank=58/384 signed_net_over_positive=0.002778 total_positive_pp=0.000044 top mean pp '我':+0.000005 '也':+0.000003 '聲':+0.000003 '君':+0.000002 '歌':+0.000001
+
+CAUSAL natural: P(見) after copy then mask and T=0.85; costs stock minus intervention, pp. Unmasked raw mixed P T=1 secondary. Δ log odds in nats.
+natural 相 n=610 poems=466 high=513 high_rate=0.840984 [0.807889, 0.871881] mean_a=0.844866 mean_excess=0.149444
+natural 相 P stock 0.086614 [0.081993, 0.091274] clip 0.085930 [0.081301, 0.090576] mute 0.082431 [0.077814, 0.087059]
+natural 相 P percent stock clip mute 8.661354 8.593019 8.243063
+natural 相 loss_pp clip 0.068335 [0.062762, 0.073797] mute 0.418290 [0.404607, 0.431792] n64 mute 0.001532 [-0.001332, 0.004341]
+natural 相 Δ log odds clip 0.010256 [0.009384, 0.011129] mute 0.067362 [0.064960, 0.069730]
+natural 相 raw P 0.066816 [0.063659, 0.069989] loss_pp clip 0.053440 [0.049152, 0.057585] mute 0.328132 [0.318761, 0.337433]
+natural 相 clip/full % 16.336751 [15.317057, 17.312407]
+natural 相 high only loss_pp clip 0.081256 [0.075783, 0.086859] mute 0.443129 [0.429275, 0.457183]
+natural 相 clip matched=513/513 coverage=1.000000 mean_donors=17.6667 self_pp 0.081256 [0.075783, 0.086859] other_pp 0.039587 [0.032294, 0.047228] gap_pp 0.041669 [0.033379, 0.049515] beat 0.617020 [0.604912, 0.628895]
+natural 相 mute matched=280/610 coverage=0.459016 mean_donors=1.7607 self_pp 0.378668 [0.358190, 0.399592] other_pp 0.321163 [0.255476, 0.389387] gap_pp 0.057505 [-0.008675, 0.121755] beat 0.569110 [0.513901, 0.622644]
+natural 聽 n=6589 poems=3331 high=2 high_rate=0.000304 [0.000000, 0.000769] mean_a=0.274941 mean_excess=0.000007
+natural 聽 P stock 0.407040 [0.397355, 0.416963] clip 0.407040 [0.397354, 0.416962] mute 0.395825 [0.386183, 0.405703]
+natural 聽 P percent stock clip mute 40.703997 40.703962 39.582486
+natural 聽 loss_pp clip 0.000034 [0.000000, 0.000094] mute 1.121510 [1.098311, 1.146061] n64 mute 5.310377 [5.219985, 5.404317]
+natural 聽 Δ log odds clip 0.000001 [0.000000, 0.000004] mute 0.060253 [0.059184, 0.061379]
+natural 聽 raw P 0.345023 [0.336363, 0.353744] loss_pp clip 0.000026 [0.000000, 0.000070] mute 0.896788 [0.878741, 0.915634]
+natural 聽 clip/full % 0.003066 [0.000000, 0.008363]
+natural 聽 high only loss_pp clip 0.113285 [0.072378, 0.154192] undefined=674 mute 3.655993 [3.225719, 4.086267] undefined=674
+natural 聽 clip matched=2/2 coverage=1.000000 mean_donors=41.0000 self_pp 0.113285 [0.072378, 0.154192] undefined=674 other_pp 0.001503 [-0.000925, 0.003930] undefined=674 gap_pp 0.111783 [0.073303, 0.150262] undefined=674 beat 0.879027 [0.872340, 0.885714] undefined=674
+natural 聽 mute matched=6504/6504 coverage=1.000000 mean_donors=14.2380 self_pp 1.136167 [1.112744, 1.160339] other_pp 0.328972 [0.316581, 0.341821] gap_pp 0.807195 [0.790913, 0.823924] beat 0.786099 [0.782450, 0.789636]
+natural 夢 n=2705 poems=1377 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.002896 mean_excess=0.000000
+natural 夢 P stock 0.035174 [0.032141, 0.038371] clip 0.035174 [0.032141, 0.038371] mute 0.035067 [0.032039, 0.038239]
+natural 夢 P percent stock clip mute 3.517379 3.517379 3.506693
+natural 夢 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.010686 [0.007902, 0.013643] n64 mute 0.145114 [0.121145, 0.171443]
+natural 夢 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.001044 [0.000813, 0.001289]
+natural 夢 raw P 0.035796 [0.033011, 0.038659] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.008015 [0.005977, 0.010204]
+natural 夢 clip/full % 0.000000 [0.000000, 0.000000]
+natural 夢 clip no matches: 0/0 positive doses
+natural 夢 mute matched=132/132 coverage=1.000000 mean_donors=19.1061 self_pp 0.218988 [0.180007, 0.261079] other_pp 0.047210 [0.036996, 0.058683] gap_pp 0.171779 [0.140948, 0.205493] beat 0.859224 [0.847983, 0.869922]
+natural 暖 n=614 poems=437 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000000 mean_excess=0.000000
+natural 暖 P stock 0.000185 [0.000141, 0.000248] clip 0.000185 [0.000141, 0.000248] mute 0.000185 [0.000141, 0.000248]
+natural 暖 P percent stock clip mute 0.018481 0.018481 0.018481
+natural 暖 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000] n64 mute 0.000002 [0.000000, 0.000006]
+natural 暖 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+natural 暖 raw P 0.000339 [0.000287, 0.000408] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+natural 暖 clip no matches: 0/0 positive doses
+natural 暖 mute no matches: 0/0 positive doses
+natural 青 n=644 poems=241 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000000 mean_excess=0.000000
+natural 青 P stock 0.000069 [0.000058, 0.000084] clip 0.000069 [0.000058, 0.000084] mute 0.000069 [0.000058, 0.000084]
+natural 青 P percent stock clip mute 0.006941 0.006941 0.006941
+natural 青 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000] n64 mute 0.000000 [0.000000, 0.000001]
+natural 青 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+natural 青 raw P 0.000170 [0.000146, 0.000198] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+natural 青 clip no matches: 0/0 positive doses
+natural 青 mute no matches: 0/0 positive doses
+natural 願 n=647 poems=403 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000062 mean_excess=0.000000
+natural 願 P stock 0.006256 [0.004195, 0.009021] clip 0.006256 [0.004195, 0.009021] mute 0.006256 [0.004194, 0.009021]
+natural 願 P percent stock clip mute 0.625574 0.625574 0.625560
+natural 願 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000014 [0.000000, 0.000041] n64 mute 0.016872 [0.012863, 0.021855]
+natural 願 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000022 [0.000000, 0.000065]
+natural 願 raw P 0.006598 [0.005080, 0.008644] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000013 [0.000000, 0.000036]
+natural 願 clip/full % 0.000000 [0.000000, 0.000000] undefined=617
+natural 願 clip no matches: 0/0 positive doses
+natural 願 mute matched=2/2 coverage=1.000000 mean_donors=26.0000 self_pp 0.004644 [0.002571, 0.006716] undefined=617 other_pp -0.000220 [-0.000259, -0.000180] undefined=617 gap_pp 0.004864 [0.002752, 0.006975] undefined=617 beat 0.942308 [0.923077, 0.961538] undefined=617
+natural 字 n=5569 poems=2962 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000215 mean_excess=0.000000
+natural 字 P stock 0.000219 [0.000203, 0.000238] clip 0.000219 [0.000203, 0.000238] mute 0.000219 [0.000203, 0.000237]
+natural 字 P percent stock clip mute 0.021899 0.021899 0.021882
+natural 字 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000018 [0.000004, 0.000036] n64 mute 0.000489 [0.000409, 0.000598]
+natural 字 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000087 [0.000040, 0.000146]
+natural 字 raw P 0.000493 [0.000471, 0.000518] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000018 [0.000004, 0.000036]
+natural 字 clip/full % 0.000000 [0.000000, 0.000000]
+natural 字 clip no matches: 0/0 positive doses
+natural 字 mute matched=23/23 coverage=1.000000 mean_donors=30.0000 self_pp 0.004276 [0.001084, 0.008164] other_pp -0.000411 [-0.001351, 0.000238] gap_pp 0.004687 [0.001062, 0.009334] beat 0.967453 [0.958605, 0.976195]
+natural 月 n=8048 poems=3594 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.006207 mean_excess=0.000000
+natural 月 P stock 0.000289 [0.000254, 0.000345] clip 0.000289 [0.000254, 0.000345] mute 0.000287 [0.000252, 0.000344]
+natural 月 P percent stock clip mute 0.028857 0.028857 0.028717
+natural 月 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000140 [0.000116, 0.000168] n64 mute 0.000061 [0.000036, 0.000093]
+natural 月 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.002536 [0.002283, 0.002792]
+natural 月 raw P 0.000563 [0.000523, 0.000622] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000196 [0.000168, 0.000227]
+natural 月 clip/full % 0.000000 [0.000000, 0.000000]
+natural 月 clip no matches: 0/0 positive doses
+natural 月 mute matched=730/730 coverage=1.000000 mean_donors=21.0562 self_pp 0.001542 [0.001300, 0.001816] other_pp 0.000105 [0.000052, 0.000174] gap_pp 0.001437 [0.001227, 0.001670] beat 0.977484 [0.974997, 0.979879]
+natural 名 n=5283 poems=2884 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000063 mean_excess=0.000000
+natural 名 P stock 0.000017 [0.000015, 0.000020] clip 0.000017 [0.000015, 0.000020] mute 0.000017 [0.000015, 0.000020]
+natural 名 P percent stock clip mute 0.001741 0.001741 0.001741
+natural 名 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000] n64 mute 0.000037 [0.000032, 0.000045]
+natural 名 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000030 [0.000008, 0.000063]
+natural 名 raw P 0.000061 [0.000056, 0.000066] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000]
+natural 名 clip/full % 0.000000 [0.000000, 0.000000] undefined=1
+natural 名 clip no matches: 0/0 positive doses
+natural 名 mute matched=11/11 coverage=1.000000 mean_donors=49.9091 self_pp 0.000016 [0.000005, 0.000028] undefined=1 other_pp 0.000000 [-0.000000, 0.000001] undefined=1 gap_pp 0.000016 [0.000006, 0.000028] undefined=1 beat 0.991798 [0.986733, 0.997076] undefined=1
+natural 得 n=2788 poems=1626 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.079451 mean_excess=0.000000
+natural 得 P stock 0.049430 [0.043202, 0.056051] clip 0.049430 [0.043202, 0.056051] mute 0.047809 [0.041733, 0.054267]
+natural 得 P percent stock clip mute 4.943006 4.943006 4.780932
+natural 得 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.162075 [0.143037, 0.181220] n64 mute 0.338211 [0.295449, 0.382751]
+natural 得 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.013452 [0.012184, 0.014715]
+natural 得 raw P 0.037379 [0.032855, 0.042282] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.132958 [0.117238, 0.148937]
+natural 得 clip/full % 0.000000 [0.000000, 0.000000]
+natural 得 clip no matches: 0/0 positive doses
+natural 得 mute matched=645/646 coverage=0.998452 mean_donors=10.5318 self_pp 0.696737 [0.635905, 0.759597] other_pp 0.690847 [0.619317, 0.767058] gap_pp 0.005890 [-0.020890, 0.030917] beat 0.589130 [0.570058, 0.607555]
+natural 說 n=2841 poems=1755 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000089 mean_excess=0.000000
+natural 說 P stock 0.001602 [0.001465, 0.001750] clip 0.001602 [0.001465, 0.001750] mute 0.001602 [0.001464, 0.001750]
+natural 說 P percent stock clip mute 0.160222 0.160222 0.160211
+natural 說 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000011 [0.000000, 0.000035] n64 mute 0.004658 [0.003891, 0.005529]
+natural 說 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000029 [0.000000, 0.000087]
+natural 說 raw P 0.002354 [0.002201, 0.002520] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000012 [0.000000, 0.000038]
+natural 說 clip/full % 0.000000 [0.000000, 0.000000] undefined=682
+natural 說 clip no matches: 0/0 positive doses
+natural 說 mute matched=2/2 coverage=1.000000 mean_donors=15.0000 self_pp 0.016149 [0.000218, 0.032080] undefined=682 other_pp 0.000458 [0.000020, 0.000897] undefined=682 gap_pp 0.015691 [0.000198, 0.031183] undefined=682 beat 1.000000 [1.000000, 1.000000] undefined=682
+natural 歌 n=2485 poems=1602 high=0 high_rate=0.000000 [0.000000, 0.000000] mean_a=0.000021 mean_excess=0.000000
+natural 歌 P stock 0.000252 [0.000225, 0.000281] clip 0.000252 [0.000225, 0.000281] mute 0.000252 [0.000225, 0.000281]
+natural 歌 P percent stock clip mute 0.025201 0.025201 0.025201
+natural 歌 loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000000] n64 mute 0.000000 [0.000000, 0.000000]
+natural 歌 Δ log odds clip 0.000000 [0.000000, 0.000000] mute 0.000011 [0.000000, 0.000031]
+natural 歌 raw P 0.000490 [0.000452, 0.000528] loss_pp clip 0.000000 [0.000000, 0.000000] mute 0.000000 [0.000000, 0.000001]
+natural 歌 clip/full % 0.000000 [0.000000, 0.000000] undefined=216
+natural 歌 clip no matches: 0/0 positive doses
+natural 歌 mute matched=3/3 coverage=1.000000 mean_donors=19.6667 self_pp 0.000102 [0.000003, 0.000254] undefined=216 other_pp 0.000021 [0.000000, 0.000062] undefined=216 gap_pp 0.000081 [0.000003, 0.000192] undefined=216 beat 0.947090 [0.888889, 1.000000] undefined=216
+
+WRITE registered tests: 95% intervals; primary conjunction (not selectable)
+natural 聽 n64 cue-only mute 1 pp calibration 5.310377 [5.219985, 5.404317] pass True
+positive full vote 相: SUPPORTED positive excess vote 相: SUPPORTED
+grid clip cost difference vs 聽,夢,controls 暖青願 0.054107 [0.051190, 0.057186] 0.054107 [0.051190, 0.057186] 0.054107 [0.051190, 0.057186]
+grid clip donor difference 0.043164 [0.038301, 0.048026] coverage gate True minimum 100 histories and 90%
+preferential tail vote 相: SUPPORTED material both >0.10 pp: REFUTED
+SHARED 97.5% intervals natural/grid clip 聽 0.000034 [0.000000, 0.000105] 0.000000 [0.000000, 0.000000] positive both False
+SHARED 97.5% intervals natural/grid clip 夢 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] positive both False
+SHARED 97.5% intervals natural/grid mute 聽 1.121510 [1.094667, 1.149113] 0.925649 [0.878058, 0.975331] positive both True
+SHARED 97.5% intervals natural/grid mute 夢 0.010686 [0.007561, 0.014048] 0.007634 [0.004454, 0.011597] positive both True
+ritual poem.txt excluded stock seed=20261227 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+POST 2026-12-27T11:18:40-05:00
+POST PREREG.md sha256 2d1661e618572e78c7ae5fd3f99bd882fb9b2bfae47645b0f8f97bcc38322b38
+POST model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+POST config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+POST daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+POST cuts-C.tsv sha256 ea3f5ab5f63ff7cf3d3cda2e0245fe88f2bf035ea05d36f913f8991f3ce0ee08
+POST cuts-B.tsv sha256 38e9c403f9b921c10999ae1eb9a8475608c93175b8e31f07670d960c70caa287
+POST stream.py sha256 778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+POST poems-C.jsonl sha256 1b6b821fa364cadcf54e58f36e2b06b7692ac3968bcc5745b1a3c3f0f3047b1c
+POST common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+POST analyze.py sha256 96bfd18b4fb415625056303cd1fcb7902f20ac5c678a9c9550e38b02ba735c26
+D102 COMPLETE, integrity PASS weights and registration unchanged. Read point transfer False interval verdict REFUTED
+elapsed 143.94 s
+
+DISPLAY | receipts.py | rounded from full-precision output and event files
+READ precision 513/590 86.95 [83.96, 89.83] %
+READ recall 513/610 84.10 [80.79, 87.19] %
+READ prevalence 0.119% shifted hits 1
+natural receipt PASS events=38823 cues=相聽夢暖青願字月名得說歌
+natural 相 high=513/610 P% stock/clip/mute 8.661 / 8.593 / 8.243 loss pp clip 0.068 [0.063, 0.074] mute 0.418 [0.405, 0.432]
+natural 相 clip/full percent 16.34 [15.32, 17.31]
+natural 相 clip matched 513 self_pp 0.081 [0.076, 0.087] other_pp 0.040 [0.032, 0.047] gap_pp 0.042 [0.033, 0.050]
+natural 相 clip output top pp 知 0.146 見 0.068 思 0.035 識 0.030 得 0.027
+natural 相 mute matched 280 self_pp 0.379 [0.358, 0.400] other_pp 0.321 [0.255, 0.389] gap_pp 0.058 [-0.009, 0.122]
+natural 相 mute output top pp 知 0.936 見 0.418 思 0.268 識 0.213 期 0.172
+natural 聽 high=2/6589 P% stock/clip/mute 40.704 / 40.704 / 39.582 loss pp clip 0.000 [0.000, 0.000] mute 1.122 [1.098, 1.146]
+natural 聽 n64 pp 5.310 [5.220, 5.404]
+natural 夢 high=0/2705 P% stock/clip/mute 3.517 / 3.517 / 3.507 loss pp clip 0.000 [0.000, 0.000] mute 0.011 [0.008, 0.014]
+natural 暖 high=0/614 P% stock/clip/mute 0.018 / 0.018 / 0.018 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 青 high=0/644 P% stock/clip/mute 0.007 / 0.007 / 0.007 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 願 high=0/647 P% stock/clip/mute 0.626 / 0.626 / 0.626 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 字 high=0/5569 P% stock/clip/mute 0.022 / 0.022 / 0.022 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 月 high=0/8048 P% stock/clip/mute 0.029 / 0.029 / 0.029 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 名 high=0/5283 P% stock/clip/mute 0.002 / 0.002 / 0.002 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 得 high=0/2788 P% stock/clip/mute 4.943 / 4.943 / 4.781 loss pp clip 0.000 [0.000, 0.000] mute 0.162 [0.143, 0.181]
+natural 說 high=0/2841 P% stock/clip/mute 0.160 / 0.160 / 0.160 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 歌 high=0/2485 P% stock/clip/mute 0.025 / 0.025 / 0.025 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid receipt PASS events=15168 cues=相聽夢暖青願字月名得說歌
+grid 相 high=1009/1264 P% stock/clip/mute 10.476 / 10.421 / 10.039 loss pp clip 0.054 [0.051, 0.057] mute 0.436 [0.428, 0.445]
+grid 相 clip/full percent 12.40 [11.84, 12.97]
+grid 相 clip matched 1009 self_pp 0.068 [0.065, 0.071] other_pp 0.025 [0.020, 0.029] gap_pp 0.043 [0.038, 0.048]
+grid 相 clip output top pp 知 0.108 見 0.054 得 0.026 思 0.023 識 0.023
+grid 相 mute matched 775 self_pp 0.430 [0.418, 0.442] other_pp 0.466 [0.424, 0.508] gap_pp -0.036 [-0.079, 0.006]
+grid 相 mute output top pp 知 0.850 見 0.436 思 0.237 識 0.193 得 0.154
+grid 相 forced 0.10 pp 0.051 [0.050, 0.052] log odds 0.007 [0.007, 0.007]
+grid 聽 high=0/1264 P% stock/clip/mute 28.350 / 28.350 / 27.424 loss pp clip 0.000 [0.000, 0.000] mute 0.926 [0.884, 0.969]
+grid 聽 forced 0.10 pp 0.352 [0.342, 0.362] log odds 0.023 [0.022, 0.023]
+grid 夢 high=0/1264 P% stock/clip/mute 3.972 / 3.972 / 3.964 loss pp clip 0.000 [0.000, 0.000] mute 0.008 [0.005, 0.011]
+grid 夢 forced 0.10 pp 0.155 [0.148, 0.164] log odds 0.039 [0.039, 0.039]
+grid 暖 high=0/1264 P% stock/clip/mute 0.026 / 0.026 / 0.026 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 青 high=0/1264 P% stock/clip/mute 0.026 / 0.026 / 0.026 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 願 high=0/1264 P% stock/clip/mute 0.544 / 0.544 / 0.544 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 字 high=0/1264 P% stock/clip/mute 0.076 / 0.076 / 0.076 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 月 high=0/1264 P% stock/clip/mute 0.053 / 0.053 / 0.053 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 名 high=0/1264 P% stock/clip/mute 0.009 / 0.009 / 0.009 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 得 high=4/1264 P% stock/clip/mute 7.103 / 7.103 / 6.697 loss pp clip 0.000 [0.000, 0.001] mute 0.406 [0.380, 0.434]
+grid 說 high=0/1264 P% stock/clip/mute 0.157 / 0.157 / 0.157 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 歌 high=0/1264 P% stock/clip/mute 0.043 / 0.043 / 0.043 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+GRID control mean for 相 暖青願 loss pp clip 0.000000 [0.000000, 0.000000] mute 0.000074 [0.000030, 0.000129]
+GRID control mean for 聽 字月名 loss pp clip 0.000000 [0.000000, 0.000000] mute 0.000089 [0.000053, 0.000135]
+GRID control mean for 夢 得說歌 loss pp clip 0.000096 [0.000010, 0.000223] mute 0.135486 [0.126735, 0.144715]
+SHARED 97.5% mute 聽 natural / grid pp 1.122 [1.095, 1.149] / 0.926 [0.878, 0.975]
+SHARED 97.5% mute 夢 natural / grid pp 0.011 [0.008, 0.014] / 0.008 [0.004, 0.012]
+D102 arithmetic and display checks PASS; PRE/POST integrity gates above.

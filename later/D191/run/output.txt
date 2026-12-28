@@ -1,0 +1,305 @@
+D191 | Daughter EIM-1 | follow-up to D122 | 2026-12-27 | within-page counterfactuals | pre-temperature raw pointer  elapsed=0.00s
+start model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+start config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+start lexicon.tsv sha256 ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+start poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+start PREREG.md sha256 4764ecbcfd66a6217472db9bc10fdfbd5b402300e91c0a1fe1e65438479602ae
+start analyze.py sha256 559d8e251184af3df2f137732d697dab4b0e3b2afcd614990163da57987d6711
+start daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+CPU nice 15 threads 1 torch 2.16.0+cpu stock and memory-only zero-O; no training; width 128 half 64
+Design markers N=⏎ T=~ order TT TN NT NN; P1 size -0.05 nat; P2 retains 0.50, below 5th percentiles; P3 factor 2; agreement-equivalence band ±0.05. Sham and gate tolerance 1e-10.
+
+PANEL short frames 256 lengths example (26, 5, 5) lags X/Y from final stop 13 6
+D122 NT anchor anchor_share 0.56822 expected 0.56822
+D122 NT anchor anchor_gain 0.07957 expected 0.07957
+D122 NT anchor restoreNT -0.25995 expected -0.25995
+D122 anchor PASS 3/3; no-repeat short NT; stock and zero-head checks active  elapsed=21.65s
+short.tsv rows 256 nonstop subset 256 sha256 9053c0598c3c001647a4cf5c969478c17d41e556ad2c8db6e0a8e12dee498bec
+short measurement complete  elapsed=21.71s
+
+===== REPORT short units 256 frames 256 nonstop units 256 ======
+D: swapped L1H1 write, earlier N minus T, shifted part of slot 2 only. D = raw Δs2 = conditional Δlog odds(2/1). Δs1 = 0.00000 by design.
+Intervals pointwise 95% paired bootstrap, 4000 draws, units lexical frames
+D pool -0.15616 [-0.16705, -0.14551] negative=0.98438 SE=0.00543
+D first -0.18997 [-0.20184, -0.17864] negative=0.98438 SE=0.00622
+D agree -0.15454 [-0.16532, -0.14392] negative=0.98438 SE=0.00537
+D conflict -0.15779 [-0.16887, -0.14703] negative=0.98438 SE=0.00548
+D conflict-agree -0.00325 [-0.00378, -0.00271] negative=0.74219 SE=0.00028
+D QXdiff -0.00219 [-0.00444, +0.00012] negative=0.62109 SE=0.00117
+D QYdiff +0.10701 [+0.10240, +0.11145] negative=0.00000 SE=0.00225
+frozen Q TT D -0.20694 [-0.21811, -0.19568] baseT -0.19963 [-0.21116, -0.18807] baseN -0.21426 [-0.22514, -0.20309] negativeTT=+1.00000 both_negativeTT=+1.00000 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TT_TT=-0.03874 patch_TT_TN=-0.02694 patch_TT_NT=-0.05194 patch_TT_NN=-0.04974
+frozen Q TN D -0.10319 [-0.11440, -0.09225] baseT -0.08762 [-0.09910, -0.07656] baseN -0.11875 [-0.12975, -0.10789] negativeTN=+0.88672 both_negativeTN=+0.83984 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TN_TT=-0.01848 patch_TN_TN=-0.01142 patch_TN_NT=-0.02836 patch_TN_NN=-0.02742
+frozen Q NT D -0.21239 [-0.22358, -0.20132] baseT -0.20346 [-0.21502, -0.19212] baseN -0.22132 [-0.23225, -0.21044] negativeNT=+1.00000 both_negativeNT=+1.00000 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NT_TT=-0.04022 patch_NT_TN=-0.02724 patch_NT_NT=-0.05333 patch_NT_NN=-0.05169
+frozen Q NN D -0.10213 [-0.11305, -0.09154] baseT -0.08439 [-0.09560, -0.07355] baseN -0.11987 [-0.13085, -0.10920] negativeNN=+0.86328 both_negativeNN=+0.83984 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NN_TT=-0.01827 patch_NN_TN=-0.01109 patch_NN_NT=-0.02828 patch_NN_NN=-0.02782
+Stock: raw scores (including position), gap=s2-s1, P2=conditional share. Own-Q patch comparisons keep recipient words, signs, query, other keys fixed. PT/PN name write donors. lost=slot 2 loses majority, won=slot 2 wins. sens=loss from direct -1 nat vs PT.
+stock TT S1TT=+3.48779 S2TT=+4.63109 gapTT=+1.14330 P2TT=+0.75327
+  shifted head vs zero: own -0.03260 [-0.04133, -0.02431] opposite write -0.23223 [-0.24386, -0.22082] oriented own-base N-T -0.19963 [-0.21116, -0.18807]
+  pair PT 0.75327 PN 0.71453 dP -0.03874 [-0.04127, -0.03629] lost=1/256 won=0/256 ties=0/256 sens=91/256
+stock TN S1TN=+5.41580 S2TN=+7.20702 gapTN=+1.79122 P2TN=+0.85279
+  shifted head vs zero: own -0.07079 [-0.07876, -0.06284] opposite write -0.15841 [-0.16856, -0.14837] oriented own-base N-T -0.08762 [-0.09910, -0.07656]
+  pair PT 0.85279 PN 0.84137 dP -0.01142 [-0.01293, -0.00995] lost=0/256 won=0/256 ties=0/256 sens=2/256
+stock NT S1NT=+4.19394 S2NT=+3.91173 gapNT=-0.28220 P2NT=+0.43178
+  shifted head vs zero: own -0.25995 [-0.27176, -0.24833] opposite write -0.03864 [-0.04898, -0.02892] oriented own-base N-T -0.22132 [-0.23225, -0.21044]
+  pair PT 0.48511 PN 0.43178 dP -0.05333 [-0.05594, -0.05074] lost=56/256 won=0/256 ties=0/256 sens=103/256
+stock NN S1NN=+6.38162 S2NN=+6.84133 gapNN=+0.45970 P2NN=+0.61073
+  shifted head vs zero: own -0.19823 [-0.20876, -0.18794] opposite write -0.07836 [-0.08757, -0.06928] oriented own-base N-T -0.11987 [-0.13085, -0.10920]
+  pair PT 0.63856 PN 0.61073 dP -0.02782 [-0.03040, -0.02531] lost=7/256 won=0/256 ties=0/256 sens=235/256
+P1 PASS agreement_both_negative_CI True conflict_only_by_rule False Q_first_negative_CI True originals n/a
+WHOLE X change N-T with Y held at indicated marker; NOT a write patch. ds=raw, dgap=relative, dP2=pair share. Mean-endpoint decomposition.
+Y=T ds1 +0.70614 [+0.68379, +0.72836] ds2 -0.71936 [-0.74389, -0.69522] dgap -1.42550 [-1.45105, -1.40023] dP2 -0.32149 [-0.32740, -0.31556]
+Y=T q1 +0.12659 [+0.10972, +0.14312] k1 +0.57955 [+0.56656, +0.59285] q2 +0.05762 [+0.04026, +0.07397] k2 -0.77698 [-0.79776, -0.75557] qgap -0.06897 [-0.07399, -0.06410] kgap -1.35653 [-1.38073, -1.33197]
+Y=T shift2 -0.74495 [-0.76444, -0.72492] write2 -0.20967 [-0.22073, -0.19856] base2 -0.53529 [-0.55006, -0.52019] current2 -0.03203 [-0.03478, -0.02920]
+ Y=T whole fixed Q=TT T_TT_s1=+0.55293 T_TT_s2=-0.78222 T_TT_gap=-1.33515
+ Y=T whole fixed Q=TN T_TN_s1=+0.77831 T_TN_s2=-0.42110 T_TN_gap=-1.19942
+ Y=T whole fixed Q=NT T_NT_s1=+0.60617 T_NT_s2=-0.77175 T_NT_gap=-1.37791
+ Y=T whole fixed Q=NN T_NN_s1=+0.83941 T_NN_s2=-0.36240 T_NN_gap=-1.20181
+Y=N ds1 +0.96582 [+0.94473, +0.98696] ds2 -0.36569 [-0.38720, -0.34393] dgap -1.33152 [-1.35560, -1.30746] dP2 -0.24206 [-0.24741, -0.23664]
+Y=N q1 +0.15696 [+0.14010, +0.17346] k1 +0.80886 [+0.79595, +0.82229] q2 +0.11933 [+0.10147, +0.13728] k2 -0.48502 [-0.50487, -0.46490] qgap -0.03763 [-0.04280, -0.03250] kgap -1.29388 [-1.31819, -1.26913]
+Y=N shift2 -0.38249 [-0.40090, -0.36341] write2 -0.10266 [-0.11372, -0.09192] base2 -0.27983 [-0.29269, -0.26688] current2 -0.10253 [-0.10574, -0.09933]
+ Y=N whole fixed Q=TT N_TT_s1=+0.55293 N_TT_s2=-0.85793 N_TT_gap=-1.41085
+ Y=N whole fixed Q=TN N_TN_s1=+0.77831 N_TN_s2=-0.51723 N_TN_gap=-1.29554
+ Y=N whole fixed Q=NT N_NT_s1=+0.60617 N_NT_s2=-0.84346 N_NT_gap=-1.44963
+ Y=N whole fixed Q=NN N_NN_s1=+0.83941 N_NN_s2=-0.45281 N_NN_gap=-1.29222
+LENGTHS write_T_length=+0.33988 write_N_length=+0.48987 write_delta_length=+0.44993 K_T_length=+7.36941 K_N_length=+7.33458 K_delta_length=+1.48366 q_length=+5.25652
+norm eqW -0.08972 [-0.09880, -0.08063] abs_fraction 0.57452
+norm eqK -0.14129 [-0.15099, -0.13190] abs_fraction 0.90474
+norm radialW -0.06679 [-0.07430, -0.05980] abs_fraction 0.42771
+norm radialK -0.01488 [-0.02071, -0.00914] abs_fraction 0.09526
+random write 128 global length-matched directions min=-0.12041 p05=-0.07164 median=-0.00384 max=+0.14276 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.15748 p05=-0.08510 median=+0.01059 max=+0.18471 at_or_below_observed=1/128
+P2 PASS
+NONSTOP stop comparator -0.15616 [-0.16705, -0.14551] mean abs 0.16034
+final final我=-0.14118 final你=-0.13538 final愛=-0.02698 final月=+0.05470 mean -0.06221 [-0.07464, -0.05027] mean_abs_character_means=0.08956 mean_abs_individual=0.12379 stop-minus-probe -0.09395 [-0.10817, -0.07944]
+final_eq final_eq我=-0.09619 final_eq你=-0.09981 final_eq愛=-0.01887 final_eq月=+0.04194 mean -0.04323 [-0.05214, -0.03461] mean_abs_character_means=0.06420 mean_abs_individual=0.08853 stop-minus-probe -0.11293 [-0.12490, -0.10067]
+middle middle我=-0.00948 middle你=-0.00662 middle愛=-0.00479 middle月=-0.00499 mean -0.00647 [-0.00723, -0.00575] mean_abs_character_means=0.00647 mean_abs_individual=0.00801 stop-minus-probe -0.14969 [-0.16059, -0.13904]
+all all我=-0.00824 all你=+0.00154 all愛=-0.00785 all月=+0.00184 mean -0.00318 [-0.00488, -0.00157] mean_abs_character_means=0.00487 mean_abs_individual=0.01286 stop-minus-probe -0.15298 [-0.16355, -0.14267]
+P3 PASS
+PANEL votes short PASS PASS PASS scored
+
+PANEL long frames 256 lengths example (19, 5, 12) lags X/Y from final stop 20 13
+long.tsv rows 256 nonstop subset 256 sha256 b955700a4fbaa9f0c30286f778e35a58736fb334d66b6ea8777688d0a814841d
+long measurement complete  elapsed=41.86s
+
+===== REPORT long units 256 frames 256 nonstop units 256 ======
+D: swapped L1H1 write, earlier N minus T, shifted part of slot 2 only. D = raw Δs2 = conditional Δlog odds(2/1). Δs1 = 0.00000 by design.
+Intervals pointwise 95% paired bootstrap, 4000 draws, units lexical frames
+D pool -0.11158 [-0.12272, -0.10072] negative=0.91797 SE=0.00560
+D first -0.18119 [-0.19312, -0.17003] negative=0.98438 SE=0.00618
+D agree -0.11229 [-0.12335, -0.10148] negative=0.91797 SE=0.00557
+D conflict -0.11087 [-0.12210, -0.09995] negative=0.91797 SE=0.00563
+D conflict-agree +0.00142 [+0.00102, +0.00180] negative=0.28125 SE=0.00020
+D QXdiff +0.00077 [-0.00152, +0.00308] negative=0.55078 SE=0.00118
+D QYdiff +0.07665 [+0.07384, +0.07950] negative=0.00000 SE=0.00141
+frozen Q TT D -0.15100 [-0.16234, -0.14008] baseT -0.13653 [-0.14785, -0.12541] baseN -0.16546 [-0.17683, -0.15454] negativeTT=+0.96094 both_negativeTT=+0.94141 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TT_TT=-0.03155 patch_TT_TN=-0.02271 patch_TT_NT=-0.03774 patch_TT_NN=-0.04008
+frozen Q TN D -0.07292 [-0.08414, -0.06190] baseT -0.05482 [-0.06615, -0.04367] baseN -0.09103 [-0.10226, -0.07993] negativeTN=+0.80859 both_negativeTN=+0.72266 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TN_TT=-0.01289 patch_TN_TN=-0.00885 patch_TN_NT=-0.02027 patch_TN_NN=-0.02203
+frozen Q NT D -0.14881 [-0.15998, -0.13786] baseT -0.13254 [-0.14393, -0.12138] baseN -0.16507 [-0.17636, -0.15410] negativeNT=+0.96094 both_negativeNT=+0.94141 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NT_TT=-0.03099 patch_NT_TN=-0.02195 patch_NT_NT=-0.03682 patch_NT_NN=-0.04009
+frozen Q NN D -0.07357 [-0.08477, -0.06252] baseT -0.05386 [-0.06524, -0.04269] baseN -0.09328 [-0.10458, -0.08217] negativeNN=+0.81641 both_negativeNN=+0.73438 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NN_TT=-0.01278 patch_NN_TN=-0.00870 patch_NN_NT=-0.02042 patch_NN_NN=-0.02261
+Stock: raw scores (including position), gap=s2-s1, P2=conditional share. Own-Q patch comparisons keep recipient words, signs, query, other keys fixed. PT/PN name write donors. lost=slot 2 loses majority, won=slot 2 wins. sens=loss from direct -1 nat vs PT.
+stock TT S1TT=+4.37952 S2TT=+4.97107 gapTT=+0.59156 P2TT=+0.64065
+  shifted head vs zero: own -0.06384 [-0.07186, -0.05584] opposite write -0.20037 [-0.21150, -0.18954] oriented own-base N-T -0.13653 [-0.14785, -0.12541]
+  pair PT 0.64065 PN 0.60909 dP -0.03155 [-0.03416, -0.02899] lost=11/256 won=0/256 ties=0/256 sens=225/256
+stock TN S1TN=+5.44711 S2TN=+6.85789 gapTN=+1.41078 P2TN=+0.79902
+  shifted head vs zero: own -0.09034 [-0.09857, -0.08211] opposite write -0.14516 [-0.15521, -0.13526] oriented own-base N-T -0.05482 [-0.06615, -0.04367]
+  pair PT 0.79902 PN 0.79017 dP -0.00885 [-0.01065, -0.00709] lost=0/256 won=0/256 ties=0/256 sens=20/256
+stock NT S1NT=+5.30976 S2NT=+4.63913 gapNT=-0.67063 P2NT=+0.34178
+  shifted head vs zero: own -0.24233 [-0.25430, -0.23083] opposite write -0.07726 [-0.08703, -0.06773] oriented own-base N-T -0.16507 [-0.17636, -0.15410]
+  pair PT 0.37860 PN 0.34178 dP -0.03682 [-0.03935, -0.03440] lost=7/256 won=0/256 ties=0/256 sens=13/256
+stock NN S1NN=+6.35393 S2NN=+6.54841 gapNN=+0.19448 P2NN=+0.54730
+  shifted head vs zero: own -0.19158 [-0.20268, -0.18112] opposite write -0.09830 [-0.10778, -0.08875] oriented own-base N-T -0.09328 [-0.10458, -0.08217]
+  pair PT 0.56992 PN 0.54730 dP -0.02261 [-0.02533, -0.01990] lost=34/256 won=0/256 ties=0/256 sens=219/256
+P1 PASS agreement_both_negative_CI True conflict_only_by_rule False Q_first_negative_CI True originals n/a
+WHOLE X change N-T with Y held at indicated marker; NOT a write patch. ds=raw, dgap=relative, dP2=pair share. Mean-endpoint decomposition.
+Y=T ds1 +0.93024 [+0.90797, +0.95276] ds2 -0.33194 [-0.35492, -0.30917] dgap -1.26218 [-1.28847, -1.23627] dP2 -0.29887 [-0.30476, -0.29302]
+Y=T q1 +0.18702 [+0.16863, +0.20488] k1 +0.74322 [+0.73005, +0.75670] q2 +0.10742 [+0.08838, +0.12603] k2 -0.43936 [-0.45953, -0.41797] qgap -0.07960 [-0.08541, -0.07387] kgap -1.18258 [-1.20790, -1.15632]
+Y=T shift2 -0.42047 [-0.43955, -0.40042] write2 -0.14990 [-0.16106, -0.13897] base2 -0.27057 [-0.28596, -0.25520] current2 -0.01889 [-0.02178, -0.01579]
+ Y=T whole fixed Q=TT T_TT_s1=+0.71444 T_TT_s2=-0.45338 T_TT_gap=-1.16782
+ Y=T whole fixed Q=TN T_TN_s1=+0.81648 T_TN_s2=-0.26880 T_TN_gap=-1.08529
+ Y=T whole fixed Q=NT T_NT_s1=+0.77201 T_NT_s2=-0.42534 T_NT_gap=-1.19735
+ Y=T whole fixed Q=NN T_NN_s1=+0.86127 T_NN_s2=-0.23278 T_NN_gap=-1.09405
+Y=N ds1 +0.90682 [+0.88498, +0.92891] ds2 -0.30948 [-0.33087, -0.28762] dgap -1.21630 [-1.24123, -1.19107] dP2 -0.25172 [-0.25715, -0.24613]
+Y=N q1 +0.06794 [+0.05111, +0.08444] k1 +0.83888 [+0.82507, +0.85267] q2 +0.02953 [+0.01139, +0.04727] k2 -0.33901 [-0.35855, -0.31888] qgap -0.03841 [-0.04349, -0.03325] kgap -1.17789 [-1.20269, -1.15228]
+Y=N shift2 -0.24659 [-0.26498, -0.22755] write2 -0.07325 [-0.08443, -0.06223] base2 -0.17334 [-0.18707, -0.15941] current2 -0.09242 [-0.09587, -0.08898]
+ Y=N whole fixed Q=TT N_TT_s1=+0.71444 N_TT_s2=-0.53006 N_TT_gap=-1.24450
+ Y=N whole fixed Q=TN N_TN_s1=+0.81648 N_TN_s2=-0.35990 N_TN_gap=-1.17638
+ Y=N whole fixed Q=NT N_NT_s1=+0.77201 N_NT_s2=-0.49873 N_NT_gap=-1.27074
+ Y=N whole fixed Q=NN N_NN_s1=+0.86127 N_NN_s2=-0.31813 N_NN_gap=-1.17939
+LENGTHS write_T_length=+0.34848 write_N_length=+0.48548 write_delta_length=+0.43722 K_T_length=+7.35337 K_N_length=+7.32286 K_delta_length=+1.43704 q_length=+5.34351
+norm eqW -0.04834 [-0.05727, -0.03948] abs_fraction 0.43326
+norm eqK -0.09824 [-0.10750, -0.08947] abs_fraction 0.88045
+norm radialW -0.06359 [-0.07080, -0.05679] abs_fraction 0.56989
+norm radialK -0.01334 [-0.01943, -0.00714] abs_fraction 0.11955
+random write 128 global length-matched directions min=-0.10905 p05=-0.08547 median=-0.00335 max=+0.13798 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.16695 p05=-0.08606 median=+0.00703 max=+0.19858 at_or_below_observed=2/128
+P2 FAIL
+NONSTOP stop comparator -0.11158 [-0.12272, -0.10072] mean abs 0.12114
+final final我=-0.11805 final你=-0.11811 final愛=+0.00776 final月=+0.05520 mean -0.04330 [-0.05545, -0.03190] mean_abs_character_means=0.07478 mean_abs_individual=0.11463 stop-minus-probe -0.06828 [-0.08158, -0.05430]
+final_eq final_eq我=-0.08113 final_eq你=-0.08802 final_eq愛=+0.00579 final_eq月=+0.04266 mean -0.03018 [-0.03890, -0.02187] mean_abs_character_means=0.05440 mean_abs_individual=0.08307 stop-minus-probe -0.08140 [-0.09320, -0.06935]
+middle middle我=-0.00495 middle你=-0.00199 middle愛=-0.00191 middle月=-0.00337 mean -0.00305 [-0.00397, -0.00217] mean_abs_character_means=0.00305 mean_abs_individual=0.00708 stop-minus-probe -0.10852 [-0.11952, -0.09777]
+all all我=-0.00680 all你=+0.00317 all愛=-0.00740 all月=+0.00254 mean -0.00212 [-0.00410, -0.00032] mean_abs_character_means=0.00498 mean_abs_individual=0.01413 stop-minus-probe -0.10945 [-0.11994, -0.09900]
+P3 PASS
+PANEL votes long PASS FAIL PASS descriptive only
+D53 bare ~ draws=80 temp=0.85 source pages 290000 eligible {'TN': 1678, 'NN': 4512, 'TT': 6824, 'NT': 1256} distinct layouts 920 available disjoint quartets 945
+Matched quartets 256 pages 1024 per origin 256 distinct retained layouts 123 layout modes [((2, 2, 2), 11), ((2, 2, 3), 11), ((3, 4, 2), 8), ((4, 5, 4), 6), ((2, 3, 2), 6), ((3, 2, 3), 5)]
+Han lengths min/median/max by line [(1, 3, 9), (1, 3, 9), (1, 3, 7)]
+Matched stock replay PASS 8 seeds [53249220, 53269164, 53023867, 53101843, 53227693, 53120581, 53038853, 53134990]
+
+PANEL matched frames 1024 lengths example (3, 3, 2) lags X/Y from final stop 8 3
+matched.tsv rows 1024 nonstop subset 256 sha256 3ad916bd7206c651b322fb0027629bd6c1cb76499c0d477780bf0d423ea422ae
+matched measurement complete  elapsed=58.44s
+
+===== REPORT matched units 256 frames 1024 nonstop units 64 ======
+D: swapped L1H1 write, earlier N minus T, shifted part of slot 2 only. D = raw Δs2 = conditional Δlog odds(2/1). Δs1 = 0.00000 by design.
+Intervals pointwise 95% paired bootstrap, 4000 draws, units matched original quartets
+D pool -0.14863 [-0.15354, -0.14359] negative=0.99219 SE=0.00260
+D first -0.19323 [-0.19883, -0.18765] negative=0.99219 SE=0.00291
+D agree -0.14616 [-0.15100, -0.14121] negative=0.99219 SE=0.00255
+D conflict -0.15109 [-0.15610, -0.14600] negative=0.99121 SE=0.00266
+D conflict-agree -0.00493 [-0.00539, -0.00449] negative=0.81836 SE=0.00022
+D QXdiff +0.00329 [+0.00182, +0.00486] negative=0.53906 SE=0.00079
+D QYdiff +0.09946 [+0.09617, +0.10277] negative=0.00098 SE=0.00168
+frozen Q TT D -0.19754 [-0.20328, -0.19163] baseT -0.18278 [-0.18815, -0.17735] baseN -0.21231 [-0.21887, -0.20559] negativeTT=+0.99805 both_negativeTT=+0.99512 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TT_TT=-0.03437 patch_TT_TN=-0.02530 patch_TT_NT=-0.05073 patch_TT_NN=-0.04970
+frozen Q TN D -0.10301 [-0.10768, -0.09832] baseT -0.08218 [-0.08660, -0.07770] baseN -0.12384 [-0.12901, -0.11857] negativeTN=+0.93750 both_negativeTN=+0.88770 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_TN_TT=-0.01558 patch_TN_TN=-0.00925 patch_TN_NT=-0.02961 patch_TN_NN=-0.02732
+frozen Q NT D -0.19918 [-0.20497, -0.19337] baseT -0.18322 [-0.18850, -0.17760] baseN -0.21514 [-0.22168, -0.20855] negativeNT=+0.99609 both_negativeNT=+0.99609 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NT_TT=-0.03476 patch_NT_TN=-0.02489 patch_NT_NT=-0.05116 patch_NT_NN=-0.05042
+frozen Q NN D -0.09478 [-0.09938, -0.09010] baseT -0.07247 [-0.07703, -0.06780] baseN -0.11709 [-0.12202, -0.11202] negativeNN=+0.92285 both_negativeNN=+0.86621 gate PASS
+  Δpair-share2 N vs T writes for each recipient patch_NN_TT=-0.01407 patch_NN_TN=-0.00807 patch_NN_NT=-0.02794 patch_NN_NN=-0.02569
+Stock: raw scores (including position), gap=s2-s1, P2=conditional share. Own-Q patch comparisons keep recipient words, signs, query, other keys fixed. PT/PN name write donors. lost=slot 2 loses majority, won=slot 2 wins. sens=loss from direct -1 nat vs PT.
+stock TT S1TT=+3.02150 S2TT=+4.17519 gapTT=+1.15369 P2TT=+0.75296
+  shifted head vs zero: own -0.01827 [-0.02362, -0.01296] opposite write -0.20104 [-0.20788, -0.19422] oriented own-base N-T -0.18278 [-0.18815, -0.17735]
+  pair PT 0.75296 PN 0.71859 dP -0.03437 [-0.03541, -0.03333] lost=6/1024 won=0/1024 ties=0/1024 sens=371/1024
+stock TN S1TN=+4.83369 S2TN=+6.76448 gapTN=+1.93079 P2TN=+0.86665
+  shifted head vs zero: own -0.05869 [-0.06297, -0.05456] opposite write -0.14086 [-0.14653, -0.13522] oriented own-base N-T -0.08218 [-0.08660, -0.07770]
+  pair PT 0.86665 PN 0.85740 dP -0.00925 [-0.00976, -0.00874] lost=0/1024 won=0/1024 ties=0/1024 sens=9/1024
+stock NT S1NT=+3.67208 S2NT=+3.39861 gapNT=-0.27348 P2NT=+0.43446
+  shifted head vs zero: own -0.22722 [-0.23530, -0.21917] opposite write -0.01208 [-0.01947, -0.00484] oriented own-base N-T -0.21514 [-0.22168, -0.20855]
+  pair PT 0.48562 PN 0.43446 dP -0.05116 [-0.05272, -0.04958] lost=182/1024 won=1/1024 ties=0/1024 sens=423/1024
+stock NN S1NN=+5.85102 S2NN=+6.44844 gapNN=+0.59742 P2NN=+0.64003
+  shifted head vs zero: own -0.18246 [-0.18895, -0.17593] opposite write -0.06537 [-0.07114, -0.05987] oriented own-base N-T -0.11709 [-0.12202, -0.11202]
+  pair PT 0.66572 PN 0.64003 dP -0.02569 [-0.02679, -0.02458] lost=23/1024 won=0/1024 ties=0/1024 sens=783/1024
+MATCHED ORIGINALS ONLY. One unedited recipient per XY per quartet and a single edge donor from the same words. N minus T orientation always.
+original TT n 256 own Δs2 -0.17403 [-0.18421, -0.16397] own dP -0.03368 [-0.03578, -0.03164] S1=+3.00334 S2=+4.10179 gap=+1.09845 P2=+0.74231 PT=+0.74231 PN=+0.70863 restore=+0.00364 lost=4/256 won=0/256 sens=115/256
+original TN n 256 own Δs2 -0.07496 [-0.08367, -0.06651] own dP -0.00826 [-0.00928, -0.00728] S1=+4.84869 S2=+6.81317 gap=+1.96448 P2=+0.87053 PT=+0.87053 PN=+0.86227 restore=-0.06010 lost=0/256 won=0/256 sens=2/256
+original NT n 256 own Δs2 -0.22627 [-0.23919, -0.21344] own dP -0.05381 [-0.05696, -0.05074] S1=+3.60554 S2=+3.33130 gap=-0.27424 P2=+0.43411 PT=+0.48792 PN=+0.43411 restore=-0.23085 lost=55/256 won=0/256 sens=105/256
+original NN n 256 own Δs2 -0.12826 [-0.13798, -0.11919] own dP -0.02805 [-0.03019, -0.02600] S1=+5.98894 S2=+6.57063 gap=+0.58169 P2=+0.63608 PT=+0.66414 PN=+0.63608 restore=-0.20644 lost=4/256 won=0/256 sens=201/256
+original balanced pooled own Δs2 -0.15088 [-0.15646, -0.14538]
+descriptive across original pages Y=T S1 +0.60220 [+0.50188, +0.70369] S2 -0.77049 [-0.85704, -0.68461] gap -1.37269 [-1.43565, -1.30856] P2 -0.30821 [-0.32165, -0.29458]
+descriptive across original pages Y=N S1 +1.14025 [+1.05551, +1.22650] S2 -0.24254 [-0.32526, -0.15758] gap -1.38279 [-1.45224, -1.31553] P2 -0.23445 [-0.24634, -0.22298]
+P1 PASS agreement_both_negative_CI True conflict_only_by_rule False Q_first_negative_CI True originals True
+WHOLE X change N-T with Y held at indicated marker; NOT a write patch. ds=raw, dgap=relative, dP2=pair share. Mean-endpoint decomposition.
+Y=T ds1 +0.65058 [+0.62842, +0.67238] ds2 -0.77658 [-0.79897, -0.75486] dgap -1.42717 [-1.44467, -1.41054] dP2 -0.31850 [-0.32257, -0.31454]
+Y=T q1 +0.12957 [+0.11551, +0.14318] k1 +0.52101 [+0.50968, +0.53223] q2 +0.08534 [+0.07153, +0.09886] k2 -0.86193 [-0.87847, -0.84600] qgap -0.04423 [-0.04691, -0.04157] kgap -1.38294 [-1.39967, -1.36691]
+Y=T shift2 -0.81458 [-0.82999, -0.79982] write2 -0.19836 [-0.20407, -0.19253] base2 -0.61622 [-0.62771, -0.60483] current2 -0.04735 [-0.04938, -0.04525]
+ Y=T whole fixed Q=TT T_TT_s1=+0.49543 T_TT_s2=-0.86619 T_TT_gap=-1.36163
+ Y=T whole fixed Q=TN T_TN_s1=+0.79930 T_TN_s2=-0.43670 T_TN_gap=-1.23600
+ Y=T whole fixed Q=NT T_NT_s1=+0.54658 T_NT_s2=-0.85766 T_NT_gap=-1.40424
+ Y=T whole fixed Q=NN T_NN_s1=+0.86700 T_NN_s2=-0.35028 T_NN_gap=-1.21728
+Y=N ds1 +1.01733 [+0.99972, +1.03417] ds2 -0.31604 [-0.33424, -0.29878] dgap -1.33337 [-1.34934, -1.31813] dP2 -0.22662 [-0.23035, -0.22290]
+Y=N q1 +0.18418 [+0.17026, +0.19774] k1 +0.83315 [+0.82401, +0.84250] q2 +0.18148 [+0.16617, +0.19643] k2 -0.49752 [-0.51039, -0.48560] qgap -0.00270 [-0.00662, +0.00119] kgap -1.33067 [-1.34669, -1.31560]
+Y=N shift2 -0.39777 [-0.40843, -0.38733] write2 -0.09890 [-0.10350, -0.09429] base2 -0.29887 [-0.30728, -0.29073] current2 -0.09975 [-0.10317, -0.09639]
+ Y=N whole fixed Q=TT N_TT_s1=+0.49543 N_TT_s2=-0.95256 N_TT_gap=-1.44799
+ Y=N whole fixed Q=TN N_TN_s1=+0.79930 N_TN_s2=-0.54550 N_TN_gap=-1.34480
+ Y=N whole fixed Q=NT N_NT_s1=+0.54658 N_NT_s2=-0.93844 N_NT_gap=-1.48502
+ Y=N whole fixed Q=NN N_NN_s1=+0.86700 N_NN_s2=-0.44954 N_NN_gap=-1.31654
+LENGTHS write_T_length=+0.42935 write_N_length=+0.56213 write_delta_length=+0.44062 K_T_length=+7.00240 K_N_length=+6.96878 K_delta_length=+1.38046 q_length=+5.06791
+norm eqW -0.09601 [-0.10041, -0.09148] abs_fraction 0.64598
+norm eqK -0.13481 [-0.13929, -0.13025] abs_fraction 0.90703
+norm radialW -0.05279 [-0.05582, -0.04991] abs_fraction 0.35521
+norm radialK -0.01382 [-0.01609, -0.01160] abs_fraction 0.09297
+random write 128 global length-matched directions min=-0.10581 p05=-0.07549 median=+0.00170 max=+0.13419 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.12946 p05=-0.08098 median=+0.00496 max=+0.16786 at_or_below_observed=0/128
+P2 PASS
+NONSTOP stop comparator -0.15246 [-0.16219, -0.14274] mean abs 0.15414
+final final我=-0.15106 final你=-0.14291 final愛=-0.08213 final月=+0.04322 mean -0.08322 [-0.10067, -0.06533] mean_abs_character_means=0.10483 mean_abs_individual=0.13224 stop-minus-probe -0.06924 [-0.08485, -0.05390]
+final_eq final_eq我=-0.10500 final_eq你=-0.10481 final_eq愛=-0.05901 final_eq月=+0.03258 mean -0.05906 [-0.07164, -0.04635] mean_abs_character_means=0.07535 mean_abs_individual=0.09490 stop-minus-probe -0.09340 [-0.10485, -0.08204]
+middle middle我=-0.03199 middle你=-0.01781 middle愛=-0.01291 middle月=-0.00788 mean -0.01765 [-0.02002, -0.01525] mean_abs_character_means=0.01765 mean_abs_individual=0.02083 stop-minus-probe -0.13481 [-0.14420, -0.12561]
+all all我=-0.01415 all你=+0.00588 all愛=-0.01242 all月=+0.01170 mean -0.00225 [-0.00511, +0.00068] mean_abs_character_means=0.01104 mean_abs_individual=0.02314 stop-minus-probe -0.15021 [-0.15932, -0.14111]
+P3 PASS
+PANEL votes matched PASS PASS PASS scored
+CHECK PASS K1_current_only max_abs=0.0000e+00 batches 192
+CHECK PASS K2_halves max_abs=6.6613e-16 batches 192
+CHECK PASS K2_shapley max_abs=4.4409e-16 batches 192
+CHECK PASS L1H1_attention max_abs=0.0000e+00 batches 96
+CHECK PASS QK_symmetric_split max_abs=3.6637e-15 batches 192
+CHECK PASS XY_log_odds_delta max_abs=2.2204e-16 batches 384
+CHECK PASS Y_only_sham max_abs=1.9984e-15 batches 96
+CHECK PASS average_base max_abs=1.1102e-16 batches 96
+CHECK PASS base_at_first max_abs=0.0000e+00 batches 96
+CHECK PASS base_at_second_Y max_abs=0.0000e+00 batches 96
+CHECK PASS common_Y max_abs=0.0000e+00 batches 96
+CHECK PASS conditional max_abs=2.4425e-15 batches 96
+CHECK PASS crossed_queries_recover_stock max_abs=0.0000e+00 batches 384
+CHECK PASS equal_key_length max_abs=2.6645e-15 batches 96
+CHECK PASS equal_write_length max_abs=2.2204e-16 batches 96
+CHECK PASS fixed_positions max_abs=0.0000e+00 batches 96
+CHECK PASS follower_current_untouched max_abs=0.0000e+00 batches 96
+CHECK PASS full_patch_API_s1 max_abs=6.2172e-15 batches 96
+CHECK PASS full_patch_API_s2 max_abs=8.6042e-15 batches 96
+CHECK PASS full_patch_Q max_abs=0.0000e+00 batches 96
+CHECK PASS invariant_first_key_Y max_abs=0.0000e+00 batches 96
+CHECK PASS invariant_shift_to_first max_abs=0.0000e+00 batches 96
+CHECK PASS invariant_shift_to_second_Y max_abs=0.0000e+00 batches 96
+CHECK PASS nonstop_base_same max_abs=0.0000e+00 batches 192
+CHECK PASS nonstop_length max_abs=1.7764e-15 batches 192
+CHECK PASS nonstop_middle_Y max_abs=0.0000e+00 batches 384
+CHECK PASS nonstop_middle_base_Y max_abs=0.0000e+00 batches 384
+CHECK PASS nonstop_write_same max_abs=0.0000e+00 batches 192
+CHECK PASS only_one_slot max_abs=2.7756e-16 batches 96
+CHECK PASS ownQ max_abs=0.0000e+00 batches 384
+CHECK PASS pre_first_sham_displacement_s2 max_abs=2.0503e-16 batches 96
+CHECK PASS pre_first_sham_s1 max_abs=1.6579e-16 batches 96
+CHECK PASS random_k_length max_abs=8.8818e-16 batches 96
+CHECK PASS random_w_length max_abs=2.2204e-16 batches 96
+CHECK PASS relative_equals_raw max_abs=9.4924e-15 batches 96
+CHECK PASS restore_minus_transplant max_abs=2.2204e-16 batches 96
+CHECK PASS self_patch max_abs=1.9984e-15 batches 96
+CHECK PASS sham_first_q max_abs=0.0000e+00 batches 96
+CHECK PASS stock_API_copy max_abs=2.1094e-15 batches 96
+CHECK PASS stock_API_logp max_abs=7.1054e-15 batches 96
+CHECK PASS stock_API_scores max_abs=7.9936e-15 batches 96
+CHECK PASS stock_copy_future max_abs=0.0000e+00 batches 96
+CHECK PASS two_slot_log_odds max_abs=1.1546e-14 batches 96
+CHECK PASS write_at_first max_abs=0.0000e+00 batches 96
+CHECK PASS write_at_second_Y max_abs=0.0000e+00 batches 96
+CHECK PASS zero_API_copy max_abs=1.4433e-15 batches 96
+CHECK PASS zero_API_logp max_abs=6.2172e-15 batches 96
+CHECK PASS zero_API_scores max_abs=6.2172e-15 batches 96
+CHECK PASS zero_K max_abs=0.0000e+00 batches 96
+CHECK PASS zero_copy_future max_abs=0.0000e+00 batches 96
+Stock and zero-O full API checked on 6144 crossed prefixes; worst error across all checks 1.1546e-14
+Stock poem seed 20261227 temperature 0.85 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+end model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+end config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+end lexicon.tsv sha256 ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+end poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+end PREREG.md sha256 4764ecbcfd66a6217472db9bc10fdfbd5b402300e91c0a1fe1e65438479602ae
+end analyze.py sha256 559d8e251184af3df2f137732d697dab4b0e3b2afcd614990163da57987d6711
+end daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+Tests combined require short and matched, no long-panel vote; each frame and quartet resampled as a unit; non-stops use first 64 selected quartets.
+conflict_only_both False both_agreeing_Q_negative_both_panels_CI True
+P1 P2 P3 PASS PASS PASS
+GATES PASS hashes unchanged | D191 SUPPORTED 3/3  elapsed=58.63s
+
+DIAGNOSTICS 2026-12-27, exploratory after the results; no new votes. Margins around size bars, not preregistered tests.
+Primary output sha256 d1f8c05d4e42170e74c04372894cd50f9d8fb725fbf2166118334997d9339e56 diagnostics.py sha256 2eabcb0032cccc7265eed8cb02acae361aeb5ba80480a2ffe12924c8b8415db3
+Absolute pooled effect / mean of absolute character-specific means. 4000 paired draws of units, 95% percentile; recomputed from 11-place TSVs.
+short ratio 2.43233 [2.26522, 2.60670] abs(stop) minus 2x probe size 0.02776 [0.01770, 0.03735] retained eqW 0.57452 [0.53499, 0.61342] eqK 0.90474 [0.87085, 0.93958]
+short depression counts by frozen Q, averaged over recipient bases TT=256/256 TN=227/256 NT=256/256 NN=221/256
+long ratio 2.05107 [1.82056, 2.28583] abs(stop) minus 2x probe size 0.00278 [-0.01014, 0.01488] retained eqW 0.43326 [0.37717, 0.48556] eqK 0.88045 [0.83242, 0.93355]
+long depression counts by frozen Q, averaged over recipient bases TT=246/256 TN=207/256 NT=246/256 NN=209/256
+matched ratio 2.02336 [1.88702, 2.18967] abs(stop) minus 2x probe size 0.00176 [-0.00910, 0.01325] retained eqW 0.64598 [0.62808, 0.66344] eqK 0.90703 [0.89276, 0.92139]
+matched depression counts by frozen Q, averaged over recipient bases TT=1022/1024 TN=960/1024 NT=1020/1024 NN=945/1024
+Illustration: first original NT where the N-derived write flips the winner to slot 1. Seed 53065526 ~有今宵又來。⏎上。~歌。 ⏎ = newline
+ Scored as N minus T on this fixed recipient: own=-0.06796 PT=0.51114 PN=0.49415 S1=2.76990 S2=2.74649 gap=-0.02341
+Illustration: first original NN where the N-derived write flips the winner to slot 1. Seed 53180257 ~我亦歌。⏎心夢。⏎名未記得。 ⏎ = newline
+ Scored as N minus T on this fixed recipient: own=-0.12441 PT=0.51555 PN=0.48446 S1=6.45713 S2=6.39495 gap=-0.06218
+DIAGNOSTICS complete. Primary verdict unchanged.

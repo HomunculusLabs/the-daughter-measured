@@ -1,0 +1,32 @@
+D156. Paired crossover of D36 vs cut1; original D36-repl is a separate follow-through. No historical direction assumed.
+PRE /PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+PRE daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PRE 20261224-wave4-D36/analyze.py dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500
+PRE 20261224-wave4-D36/fake-pairs.json 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+PRE 20261224-wave4-D36/displacement.tsv 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+PRE 20261225-burn-D36-repl.cut1/worlds.py e3eeb6aaae69e7b65a5a89e76870597760ac86b8d4e08a9861d3116b4abaa835
+PRE 20261225-burn-D36-repl.cut1/fresh.py 5cb10e5f2279e7c5f8c4ef84301d07109d6ab08832017b4c0fd7dd8e293905f8
+PRE 20261225-burn-D36-repl.cut1/scale.tsv 80d755a8d693a758265caae50029a344ce4c1169cd9500d9b486ca6e224b3672
+PRE 20261224-wave3-D19/corpus-T1-star.txt.gz 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+simulate.py 6a90613c904fd467fcd3c01c1c2916a38e183f6530741ba44b2563b21539762b
+Census: all 384 signs x 128 bias rows exact; training length 57,330 = 57330; Han 376; V skips 8, Q takes last 256 (gaps 1, 2, 3). CPU 2.16.0+cpu threads 1 nice 15
+native g++ -std=c++17 -O3 -ffp-contract=off -fPIC -shared scatter.cpp -o scatter.so source 53e0622b1ee9cb0b049ee83430fa2bc5295ff2fb3c1ff7704c8a4a129f1acfc9
+Observed V at count 14: archive 3-start [0.09560964083175805, -2030.7408159903316, 0.057499999999999996, 0.052173913043478265, 0.1226258661902225, 0.014294787675795523] fit_safe [0.09560964083175805, -2030.7408159903316, 0.057499999999999996, 0.052173913043478265, 0.1226258661902225, 0.014294787675795523] V,ll,eps,dl,pl,ph
+Observed anchor V=0.0956, fair V=0.09560964, trimmed Q=0.02742279 raw 0.027422786104283853
+D bank D19 poems 5000 stanzas 19100 eligible rare theme rows 90
+D36 private lengths match 400/400; fitted V checked 29 max |V error| 0.0 max |log likelihood error| 2.2737367544323206e-13
+D36 R3 archive two-sided only, factor 1.2: 51 matches, 8.5% [6.2, 11.3] of fixed N. Raw median 8.454561%.
+D anchor wall 9.98s cpu 10.23s
+fresh generation seed 36012503 poems 2048 draws per poem 80 T=1 unmasked ＊ count 7650 blocks 7856 mean length inc ~ 21.100
+stock.forward prefix checks 56 max |Δ log P| 5.33e-15 poem stream utf8 sha256 0b30e5c97efe1c27c15aaffaee8879b3e37f6a04cf6077f973b6b73ad8e4f607
+background 貓 0 幸 2
+P private fixtures from D36 vs cut1 exact; applied positive signs 29 mass 871 negative signs 4 mass 37
+U private fixtures from D36 vs cut1 exact; applied positive signs 2 mass 2 negative signs 0 mass 0
+cut1 P regeneration matches 4000/4000 Q and both private lengths; nearest 150/3000: 12.29% [9.96, 15.28], raw median 12.288505%; held out 958/1000 = 95.8% MdAE 0.645 pp
+PREMISE PASS: 12.29% is from 20261225-burn-D36-repl.cut1 only. Separate checked D36-repl used another grid (16%); not the comparison here.
+P anchor wall 41.68s cpu 41.62s
+Identical-order witness at 8.5%: gross 4873 (8.49991%), B=1100 C=3773 shared=56230, cancel 45.15%, touched types=282, L1=2673, T=57330 S=60003; free ties using vocabulary order, reserved pair fixed.
+Identical-order witness at 12.29%: gross 7045 (12.28851%), B=2186 C=4859 shared=55144, cancel 62.06%, touched types=282, L1=2673, T=57330 S=60003; free ties using vocabulary order, reserved pair fixed.
+Starting D fit seed 1562700
+D fit accepted 200 wall 89.96s cpu 89.69s

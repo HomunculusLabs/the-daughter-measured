@@ -1,0 +1,317 @@
+D151 | daughter-eim1 | L0 n8 vs n30 | runner-astra | 2026-12-27 12:39:58 -0500
+weights start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG start sha256 96f8593cf28f809f040b51b0dd93b375f3306d836263c60ade65d43e7788194d
+analyze.py sha256 978eba14ece7cc3ab380e6a6bf77b0c6d5a2790bcfa3677ee20b3f4ad45b3952
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+PASS input pins
+torch=2.16.0+cpu nice=15 threads=1 dtype=torch.float64 device=cpu
+PASS CPU 1 thread float64
+PASS boundary set ~ ⏎ ␣ 。 ， ？ ！; other generated glyphs Han
+
+PHASE I D02-repl.cut1 | re-score archived poems with stock, not the redo
+PASS poems-B.jsonl original digest 06e47292028c3701887237198818242137e1654808948e235f3b3279b9287e5c
+PASS poems-C.jsonl original digest 630eed01f8c998e30e0b90b48212fa0bc78d34b238298b08c156998522613018
+PASS transfer-B-to-C.tsv original digest ad7886d52011463a8b65f334bd94cd2dd336b7998c76ab55f0141da10f10bb3e
+PASS transfer-B-to-crossC.tsv original digest 00543924a814b4cefbeb67ed99554942881508b4725532549403ea12d5757896
+PASS old log checksums
+PASS same archived B cuts, target 。
+PASS B 240 poems, seeds 250212500..250212739, regenerated first poem
+B natural n8 Bcut=0.47508271355737836 (0.475082714) TP/fires/n=3090/3288/3287 P=0.939781 R=0.940067
+independent all-label scan n8 target=。 cut=0.4750827135573783 abs_err=5.551e-17
+B natural n30 Bcut=0.28882093295410194 (0.288820933) TP/fires/n=3037/3289/3287 P=0.923381 R=0.923943
+independent all-label scan n30 target=。 cut=0.28882093295410194 abs_err=0.000e+00
+PASS C 960 poems, seeds 250222500..250223459, regenerated first poem
+C natural n8 Bcut=0.47508271355737836 (0.475082714) TP/fires/n=12577/13406/13194 P=0.938162 R=0.953236
+C natural n30 Bcut=0.28882093295410194 (0.288820933) TP/fires/n=12183/13222/13194 P=0.921419 R=0.923374
+crossC forced 。 prev=all n=158 | n8 hits=153/158 misses=5 R=0.968354 (96.835%) mean=0.667262 | n30 hits=132/158 misses=26 R=0.835443 (83.544%) mean=0.492465
+crossC forced 。 prev=Han n=124 | n8 hits=120/124 misses=4 R=0.967742 (96.774%) mean=0.682398 | n30 hits=110/124 misses=14 R=0.887097 (88.710%) mean=0.544276
+crossC forced 。 prev=boundary n=34 | n8 hits=33/34 misses=1 R=0.970588 (97.059%) mean=0.612059 | n30 hits=22/34 misses=12 R=0.647059 (64.706%) mean=0.303508
+crossC forced 。 prev=~ n=5 | n8 hits=4/5 misses=1 R=0.800000 (80.000%) mean=0.507315 | n30 hits=0/5 misses=5 R=0.000000 (0.000%) mean=0.227503
+crossC forced 。 prev=⏎ n=5 | n8 hits=5/5 misses=0 R=1.000000 (100.000%) mean=0.604689 | n30 hits=0/5 misses=5 R=0.000000 (0.000%) mean=0.150839
+crossC forced 。 prev=␣ n=2 | n8 hits=2/2 misses=0 R=1.000000 (100.000%) mean=0.714394 | n30 hits=0/2 misses=2 R=0.000000 (0.000%) mean=0.142701
+crossC forced 。 prev=。 n=17 | n8 hits=17/17 misses=0 R=1.000000 (100.000%) mean=0.640393 | n30 hits=17/17 misses=0 R=1.000000 (100.000%) mean=0.362746
+crossC forced 。 prev=， n=3 | n8 hits=3/3 misses=0 R=1.000000 (100.000%) mean=0.612954 | n30 hits=3/3 misses=0 R=1.000000 (100.000%) mean=0.378982
+crossC forced 。 prev=？ n=2 | n8 hits=2/2 misses=0 R=1.000000 (100.000%) mean=0.547824 | n30 hits=2/2 misses=0 R=1.000000 (100.000%) mean=0.419273
+PREMISE REPRODUCED selected cutoff transfer and forced recall only; 3.94s
+
+PHASE II raw P(。) before forcing, T=1 unmasked, pointer on; draw law 0.85, ＊ masked
+32 blocks x 256 = 8192 fresh ~ continuations, 32 draws = 262144 prefixes, seeds 151271000..151271031
+stock draw replay block 0 exact 8192/8192
+generated 8/32 blocks 13.60s
+stock draw replay block 15 exact 8192/8192
+generated 16/32 blocks 23.31s
+generated 24/32 blocks 32.02s
+stock draw replay block 31 exact 8192/8192
+generated 32/32 blocks 41.43s
+PASS incremental, forced and crossed vs stock {'L0': 8.881784197001252e-16, 'preforward': 1.1102230246251565e-15, 'writing': 1.1102230246251565e-15, 'generation raw': 2.4424906541753444e-15, 'generation sampler': 3.0531133177191805e-15, 'generation units': 7.771561172376096e-16}
+PASS valid fresh sample
+fresh.jsonl sha256 9ba32bbce94e6f32071a46c795d85557abf3a0ce85a4633dcc83adb2b11220f8
+
+Block percentile bootstrap: 5000 resamples seed 151271999, CI 95% except exchange 97.5%, paired within block; random sides seed 151272000
+fresh uniform forced 。 prev=all n=262144 | n8 hits=244063/262144 misses=18081 R=0.931026 (93.103%) mean=0.674220 | n30 hits=212114/262144 misses=50030 R=0.809151 (80.915%) mean=0.461156
+fresh uniform forced 。 prev=Han n=184415 | n8 hits=172152/184415 misses=12263 R=0.933503 (93.350%) mean=0.696642 | n30 hits=167129/184415 misses=17286 R=0.906266 (90.627%) mean=0.528891
+fresh uniform forced 。 prev=boundary n=77729 | n8 hits=71911/77729 misses=5818 R=0.925150 (92.515%) mean=0.621025 | n30 hits=44985/77729 misses=32744 R=0.578742 (57.874%) mean=0.300453
+fresh uniform forced 。 prev=~ n=20140 | n8 hits=15469/20140 misses=4671 R=0.768073 (76.807%) mean=0.519657 | n30 hits=2546/20140 misses=17594 R=0.126415 (12.642%) mean=0.234803
+fresh uniform forced 。 prev=⏎ n=4007 | n8 hits=3814/4007 misses=193 R=0.951834 (95.183%) mean=0.604017 | n30 hits=186/4007 misses=3821 R=0.046419 (4.642%) mean=0.161087
+fresh uniform forced 。 prev=␣ n=3054 | n8 hits=3051/3054 misses=3 R=0.999018 (99.902%) mean=0.807492 | n30 hits=29/3054 misses=3025 R=0.009496 (0.950%) mean=0.108834
+fresh uniform forced 。 prev=。 n=42856 | n8 hits=42355/42856 misses=501 R=0.988310 (98.831%) mean=0.659196 | n30 hits=35157/42856 misses=7699 R=0.820352 (82.035%) mean=0.342502
+fresh uniform forced 。 prev=， n=5856 | n8 hits=5564/5856 misses=292 R=0.950137 (95.014%) mean=0.613017 | n30 hits=5373/5856 misses=483 R=0.917520 (91.752%) mean=0.381898
+fresh uniform forced 。 prev=？ n=1635 | n8 hits=1478/1635 misses=157 R=0.903976 (90.398%) mean=0.583332 | n30 hits=1568/1635 misses=67 R=0.959021 (95.902%) mean=0.412164
+fresh uniform forced 。 prev=！ n=181 | n8 hits=180/181 misses=1 R=0.994475 (99.448%) mean=0.691995 | n30 hits=126/181 misses=55 R=0.696133 (69.613%) mean=0.323564
+fresh sampled 。 prev=all n=44343 | n8 hits=42302/44343 misses=2041 R=0.953972 (95.397%) mean=0.717224 | n30 hits=40506/44343 misses=3837 R=0.913470 (91.347%) mean=0.541645
+fresh sampled 。 prev=Han n=44012 | n8 hits=41986/44012 misses=2026 R=0.953967 (95.397%) mean=0.717654 | n30 hits=40306/44012 misses=3706 R=0.915796 (91.580%) mean=0.543376
+fresh sampled 。 prev=boundary n=331 | n8 hits=316/331 misses=15 R=0.954683 (95.468%) mean=0.660043 | n30 hits=200/331 misses=131 R=0.604230 (60.423%) mean=0.311501
+fresh sampled 。 prev=~ n=59 | n8 hits=48/59 misses=11 R=0.813559 (81.356%) mean=0.521789 | n30 hits=9/59 misses=50 R=0.152542 (15.254%) mean=0.233659
+fresh sampled 。 prev=⏎ n=10 | n8 hits=9/10 misses=1 R=0.900000 (90.000%) mean=0.613001 | n30 hits=2/10 misses=8 R=0.200000 (20.000%) mean=0.205783
+fresh sampled 。 prev=␣ n=23 | n8 hits=23/23 misses=0 R=1.000000 (100.000%) mean=0.818335 | n30 hits=1/23 misses=22 R=0.043478 (4.348%) mean=0.136560
+fresh sampled 。 prev=。 n=207 | n8 hits=206/207 misses=1 R=0.995169 (99.517%) mean=0.687503 | n30 hits=159/207 misses=48 R=0.768116 (76.812%) mean=0.343973
+fresh sampled 。 prev=， n=21 | n8 hits=20/21 misses=1 R=0.952381 (95.238%) mean=0.635780 | n30 hits=21/21 misses=0 R=1.000000 (100.000%) mean=0.422197
+fresh sampled 。 prev=？ n=10 | n8 hits=9/10 misses=1 R=0.900000 (90.000%) mean=0.632110 | n30 hits=7/10 misses=3 R=0.700000 (70.000%) mean=0.375014
+fresh sampled 。 prev=！ n=1 | n8 hits=1/1 misses=0 R=1.000000 (100.000%) mean=0.751453 | n30 hits=1/1 misses=0 R=1.000000 (100.000%) mean=0.303527
+all fresh times 1..32, uniform forced; Han positions eligible for match at t=4..32
+Han candidate prefix pool n=169524 high >=0.15: 71350, low <=0.05: 60819
+MAIN exact pairs=689 blocks=32 min/max per block=10/28 first-stanza=544/689 (78.955%)
+previous types 42 leader share=16.691% 我:115 也:108 的:77 愛:72 你:58 時:44 月:35 名:34 年:34 知:21 聽:21 有:7 一:7 花:6 唱:5 得:4 來:4 葉:3 夢:3 問:3 長:2 是:2 還:2 君:2 見:2 歲:2 之:1 流:1 想:1 春:1 心:1 只:1 前:1 麼:1 了:1 萬:1 要:1 過:1 玉:1 上:1 昨:1 枝:1
+positions 4:107 5:60 6:43 7:40 8:34 9:39 10:21 11:29 12:24 13:25 14:16 15:28 16:23 17:10 18:13 19:23 20:11 21:22 22:10 23:16 24:9 25:12 26:12 27:10 28:11 29:13 30:7 31:9 32:12
+nonidentical prefixes, pairing before mark sees no draw; pair-level P(。) gap +0.281101 [+0.267941, +0.293609]
+exact pairs 689 blocks 32 P(。) H L 0.310852 0.029751
+exact n8 R H=0.943396 L=0.869376 H-L +0.074020 [+0.043217, +0.102491] | act/cut H-L +0.090899 [+0.064183, +0.119143]
+exact n30 R H=0.907112 L=0.927431 H-L -0.020319 [-0.039823, -0.001418] | act/cut H-L -0.014072 [-0.036191, +0.007654]
+exclude 我 pairs 574 blocks 32 P(。) H L 0.311924 0.031189
+exclude 我 n8 R H=0.959930 L=0.912892 H-L +0.047038 [+0.024014, +0.070909] | act/cut H-L +0.091812 [+0.069230, +0.117830]
+exclude 我 n30 R H=0.893728 L=0.918118 H-L -0.024390 [-0.046513, -0.003273] | act/cut H-L -0.015223 [-0.040974, +0.010351]
+later stanza pairs 145 blocks 32 P(。) H L 0.293900 0.033246
+later stanza n8 R H=0.875862 L=0.813793 H-L +0.062069 [-0.023393, +0.157151] | act/cut H-L +0.037050 [-0.006510, +0.081802]
+later stanza n30 R H=0.662069 L=0.800000 H-L -0.137931 [-0.206672, -0.069427] | act/cut H-L -0.119258 [-0.155463, -0.082960]
+relax only distance to ~ pairs 1265 blocks 32 P(。) H L 0.318386 0.029458
+relax only distance to ~ n8 R H=0.954941 L=0.889328 H-L +0.065613 [+0.043639, +0.087342] | act/cut H-L +0.097552 [+0.077929, +0.117907]
+relax only distance to ~ n30 R H=0.939921 L=0.952569 H-L -0.012648 [-0.022853, -0.003106] | act/cut H-L -0.050367 [-0.070454, -0.030328]
+
+PREFIX SWAPS | HH HL LH LL = history then last char | diffHan: H=high, L=low; Han-boundary: H=Han, L=boundary, NOT p-selected
+diffHan pairs 17748 blocks 32
+diffHan pre P(。) HH HL LH LL 0.465957 0.109076 0.252408 0.019214 | gap +0.446743 [+0.442009, +0.451470] | history +0.151705 [+0.149205, +0.154315] | char +0.295038 [+0.291969, +0.297990] | interaction +0.123687 [+0.119823, +0.127461]
+diffHan pre P(。) char share of signed gap 0.660419
+diffHan n8 act/cut HH HL LH LL 1.487745 1.456487 1.452407 1.411449 | gap +0.076297 [+0.070174, +0.082292] | history +0.040188 [+0.035312, +0.044998] | char +0.036108 [+0.032538, +0.039586] | interaction -0.009700 [-0.012340, -0.007222]
+diffHan n8 act/cut char share of signed gap 0.473263
+diffHan n8 R HH HL LH LL 0.942867 0.932218 0.927654 0.900890 | gap +0.041977 [+0.036400, +0.047118] | history +0.023270 [+0.018262, +0.028300] | char +0.018706 [+0.015251, +0.022074] | interaction -0.016114 [-0.020555, -0.011308]
+diffHan n8 R char share of signed gap 0.445638
+diffHan n30 act/cut HH HL LH LL 1.855273 1.763434 1.910525 1.776590 | gap +0.078683 [+0.069473, +0.087502] | history -0.034204 [-0.040559, -0.028067] | char +0.112887 [+0.107281, +0.118405] | interaction -0.042096 [-0.044929, -0.039264]
+diffHan n30 act/cut char share of signed gap 1.434705
+diffHan n30 R HH HL LH LL 0.873507 0.880775 0.910751 0.913004 | gap -0.039497 [-0.045444, -0.033856] | history -0.034736 [-0.040215, -0.029371] | char -0.004761 [-0.008381, -0.001161] | interaction -0.005015 [-0.009190, -0.001020]
+diffHan n30 R char share of signed gap 0.120542
+Han-boundary pairs 18798 blocks 32
+Han-boundary pre P(。) HH HL LH LL 0.202309 0.008001 0.201339 0.005619 | gap +0.196689 [+0.193927, +0.199627] | history +0.001676 [-0.000267, +0.003573] | char +0.195014 [+0.192946, +0.197108] | interaction -0.001411 [-0.005181, +0.002309]
+Han-boundary pre P(。) char share of signed gap 0.991480
+Han-boundary n8 act/cut HH HL LH LL 1.463641 1.321119 1.527699 1.329203 | gap +0.134438 [+0.127703, +0.141460] | history -0.036071 [-0.040945, -0.031387] | char +0.170509 [+0.167194, +0.174093] | interaction -0.055973 [-0.060292, -0.051799]
+Han-boundary n8 act/cut char share of signed gap 1.268308
+Han-boundary n8 R HH HL LH LL 0.933450 0.936429 0.962922 0.921960 | gap +0.011491 [+0.006035, +0.017021] | history -0.007501 [-0.010712, -0.004311] | char +0.018991 [+0.015710, +0.022346] | interaction -0.043941 [-0.048265, -0.039525]
+Han-boundary n8 R char share of signed gap 1.652778
+Han-boundary n30 act/cut HH HL LH LL 1.835493 1.112616 1.946114 1.084817 | gap +0.750676 [+0.740446, +0.760278] | history -0.041411 [-0.048704, -0.034277] | char +0.792086 [+0.784636, +0.799330] | interaction -0.138420 [-0.147791, -0.129481]
+Han-boundary n30 act/cut char share of signed gap 1.055165
+Han-boundary n30 R HH HL LH LL 0.906267 0.664698 0.955900 0.654751 | gap +0.251516 [+0.243167, +0.259755] | history -0.019843 [-0.024796, -0.014659] | char +0.271359 [+0.265472, +0.277454] | interaction -0.059581 [-0.067152, -0.052072]
+Han-boundary n30 R char share of signed gap 1.078892
+
+PHASE III forced insertions, single-site zero and swap; 41.55s
+PASS stock and full-sequence edit max abs <1e-9 {'L0': 8.881784197001252e-16, 'preforward': 1.1102230246251565e-15, 'writing': 1.1102230246251565e-15, 'generation raw': 2.4424906541753444e-15, 'generation sampler': 3.0531133177191805e-15, 'generation units': 7.771561172376096e-16, 'intact interventions': 9.992007221626409e-16, 'mute8': 6.661338147750939e-16, 'swap8': 7.771561172376096e-16, 'mute30': 6.661338147750939e-16, 'swap30': 6.106226635438361e-16, 'full stop repeated': 6.661338147750939e-16}
+matched.tsv sha256 257ba6c5f83e0862b8b478d6288e864c2d4fab29ed2799775262cf969022e2be
+
+READ after insert | H=high pre P(。), L=low | R is call rate (recall only for 。); act/cut = response in own B cutoff units
+。 n8 raw H=0.697505 L=0.654321 H-L +0.043184 [+0.030492, +0.056603] wins=446/689 (0.647315) | act/cut H=1.468177 L=1.377278 H-L +0.090899 [+0.064183, +0.119143]
+。 n8 calls H=650/689 (0.943396) L=599/689 (0.869376) H-L +0.074020 [+0.043217, +0.102491] pp +7.402032 [+4.321747, +10.249090] H-only=79 L-only=28
+placebo random sides n8 ΔR +0.004354 [-0.023091, +0.030568] Δact/cut -0.026102 [-0.045768, -0.006372]
+。 n30 raw H=0.504143 L=0.508207 H-L -0.004064 [-0.010453, +0.002211] wins=325/689 (0.471698) | act/cut H=1.745522 L=1.759593 H-L -0.014072 [-0.036191, +0.007654]
+。 n30 calls H=625/689 (0.907112) L=639/689 (0.927431) H-L -0.020319 [-0.039823, -0.001418] pp -2.031930 [-3.982301, -0.141844] H-only=23 L-only=37
+placebo random sides n30 ΔR +0.000000 [-0.026206, +0.027273] Δact/cut -0.015389 [-0.043813, +0.015672]
+， n8 raw H=0.017779 L=0.009362 H-L +0.008417 [+0.005262, +0.012036] wins=96/689 (0.139332) | act/cut H=0.037423 L=0.019707 H-L +0.017716 [+0.011076, +0.025334]
+， n8 calls H=0/689 (0.000000) L=0/689 (0.000000) H-L +0.000000 [+0.000000, +0.000000] pp +0.000000 [+0.000000, +0.000000] H-only=0 L-only=0
+， n30 raw H=0.046963 L=0.045038 H-L +0.001925 [-0.003129, +0.006792] wins=201/689 (0.291727) | act/cut H=0.162603 L=0.155939 H-L +0.006664 [-0.010834, +0.023515]
+， n30 calls H=8/689 (0.011611) L=8/689 (0.011611) H-L +0.000000 [-0.009009, +0.008876] pp +0.000000 [-0.900901, +0.887607] H-only=5 L-only=5
+？ n8 raw H=0.670132 L=0.630111 H-L +0.040021 [+0.028506, +0.052320] wins=460/689 (0.667634) | act/cut H=1.410560 L=1.326320 H-L +0.084240 [+0.060002, +0.110128]
+？ n8 calls H=632/689 (0.917271) L=581/689 (0.843251) H-L +0.074020 [+0.036506, +0.111943] pp +7.402032 [+3.650632, +11.194321] H-only=88 L-only=37
+？ n30 raw H=0.600238 L=0.609450 H-L -0.009212 [-0.015007, -0.003450] wins=310/689 (0.449927) | act/cut H=2.078236 L=2.110131 H-L -0.031896 [-0.051959, -0.011943]
+？ n30 calls H=686/689 (0.995646) L=687/689 (0.997097) H-L -0.001451 [-0.004539, +0.000000] pp -0.145138 [-0.453858, +0.000000] H-only=0 L-only=1
+！ n8 raw H=0.454444 L=0.402658 H-L +0.051786 [+0.038691, +0.065543] wins=462/689 (0.670537) | act/cut H=0.956558 L=0.847553 H-L +0.109005 [+0.081440, +0.137960]
+！ n8 calls H=286/689 (0.415094) L=215/689 (0.312046) H-L +0.103048 [+0.064101, +0.148630] pp +10.304790 [+6.410116, +14.862964] H-only=120 L-only=49
+！ n30 raw H=0.404324 L=0.406810 H-L -0.002486 [-0.008401, +0.003309] wins=321/689 (0.465893) | act/cut H=1.399911 L=1.408518 H-L -0.008607 [-0.029089, +0.011456]
+！ n30 calls H=544/689 (0.789550) L=555/689 (0.805515) H-L -0.015965 [-0.048050, +0.018951] pp -1.596517 [-4.804985, +1.895113] H-only=36 L-only=47
+A1 。 n30 R gap (bar +0.050000) -0.020319 [-0.039823, -0.001418] CI=95%
+A2 。 excess n30−n8 R gap (bar +0.030000) -0.094340 [-0.126275, -0.060974] CI=95%
+B1 。 n30 act/cut gap (bar +0.030000) -0.014072 [-0.036191, +0.007654] CI=95%
+B2 。 n30−n8 act/cut gap -0.104970 [-0.139941, -0.071085] CI=95%
+B3 。−avg(，？！) n30 act/cut gap -0.002792 [-0.008799, +0.003184] CI=95%
+
+WRITE | numbers in percentage points unless labeled | S=stock, Z=zero; effect=S−Z; exchange=mean within recipient [high donor−low donor], NOT restricted to cutoff-crossing pairs
+LO = per-prefix log(p/(1-p)), O = p/(1-p); ODDS ratios are exp(mean difference in log odds), not ratios of mean probabilities
+。 raw newline S H=4.306242% L=4.402219% gap -0.095977 [-0.623218, +0.404583]
+。 raw newline n8 Z H=4.077563% L=4.182627% mean O stock H/L=0.065212/0.072073 Z H/L=0.060298/0.066408
+。 raw newline n8 pp S−Z H +0.228680 [+0.198534, +0.262177] L +0.219592 [+0.191007, +0.250353] pooled +0.224136 [+0.198743, +0.251306] interaction +0.009087 [-0.022441, +0.040529] exchange97.5 +0.012399 [+0.006522, +0.018846] per recipient H/L +0.011209/+0.013590
+control 。 raw newline n8 |exchange| >= 0.250000 pp, CI excludes zero: False random-side placebo -0.008816 [-0.014843, -0.003226]
+。 raw newline n8 LO S−Z H +0.065452 [+0.063066, +0.067875] L +0.063115 [+0.061085, +0.065062] pooled +0.064283 [+0.062249, +0.066324] interaction +0.002336 [+0.000595, +0.004076] exchange97.5 +0.004104 [+0.002698, +0.005629] per recipient H/L +0.003495/+0.004713
+。 raw newline n8 geometric odds ratio intact/muted H=1.067641 L=1.065149 pooled=1.066395 exchange=1.004113
+。 raw newline n30 Z H=4.290250% L=4.387703% mean O stock H/L=0.065212/0.072073 Z H/L=0.064863/0.071685
+。 raw newline n30 pp S−Z H +0.015993 [+0.004713, +0.028704] L +0.014516 [+0.007392, +0.021982] pooled +0.015255 [+0.007440, +0.023882] interaction +0.001476 [-0.009252, +0.012500] exchange97.5 -0.001995 [-0.004250, -0.000072] per recipient H/L -0.003759/-0.000232
+C 。 raw newline n30 |exchange| >= 0.250000 pp, CI excludes zero: False random-side placebo +0.001930 [-0.000506, +0.004951]
+。 raw newline n30 LO S−Z H +0.011509 [+0.009404, +0.013727] L +0.011151 [+0.009665, +0.012658] pooled +0.011330 [+0.009697, +0.013010] interaction +0.000358 [-0.001303, +0.002041] exchange97.5 -0.000211 [-0.000537, +0.000115] per recipient H/L -0.000297/-0.000124
+。 raw newline n30 geometric odds ratio intact/muted H=1.011575 L=1.011214 pooled=1.011395 exchange=0.999789
+。 raw ~ S H=18.457610% L=15.695339% gap +2.762271 [+1.944127, +3.585636]
+。 raw ~ n8 Z H=17.386083% L=14.708642% mean O stock H/L=0.272563/0.213270 Z H/L=0.255315/0.198833
+。 raw ~ n8 pp S−Z H +1.071527 [+1.030530, +1.115890] L +0.986697 [+0.960030, +1.013788] pooled +1.029112 [+0.997279, +1.062294] interaction +0.084830 [+0.053680, +0.118328] exchange97.5 +0.061389 [+0.038070, +0.086334] per recipient H/L +0.069170/+0.053607
+control 。 raw ~ n8 |exchange| >= 0.250000 pp, CI excludes zero: False random-side placebo -0.015097 [-0.032506, +0.002175]
+。 raw ~ n8 LO S−Z H +0.088149 [+0.085652, +0.090538] L +0.089184 [+0.086888, +0.091427] pooled +0.088667 [+0.086505, +0.090702] interaction -0.001035 [-0.003369, +0.001334] exchange97.5 +0.005175 [+0.003067, +0.007223] per recipient H/L +0.004283/+0.006066
+。 raw ~ n8 geometric odds ratio intact/muted H=1.092151 L=1.093282 pooled=1.092716 exchange=1.005188
+。 raw ~ n30 Z H=18.374423% L=15.553596% mean O stock H/L=0.272563/0.213270 Z H/L=0.274277/0.212818
+。 raw ~ n30 pp S−Z H +0.083187 [+0.057024, +0.108270] L +0.141743 [+0.119544, +0.163243] pooled +0.112465 [+0.092181, +0.131477] interaction -0.058556 [-0.085100, -0.031574] exchange97.5 -0.001221 [-0.004521, +0.002164] per recipient H/L -0.001574/-0.000867
+C 。 raw ~ n30 |exchange| >= 0.250000 pp, CI excludes zero: False random-side placebo -0.002652 [-0.007776, +0.002731]
+。 raw ~ n30 LO S−Z H +0.014510 [+0.012506, +0.016434] L +0.019442 [+0.017789, +0.021071] pooled +0.016976 [+0.015458, +0.018472] interaction -0.004932 [-0.006918, -0.002895] exchange97.5 -0.000335 [-0.000659, +0.000015] per recipient H/L -0.000324/-0.000346
+。 raw ~ n30 geometric odds ratio intact/muted H=1.014616 L=1.019633 pooled=1.017121 exchange=0.999665
+。 writer newline S H=4.770950% L=4.856214% gap -0.085264 [-0.730030, +0.543611]
+。 writer newline n8 Z H=4.532221% L=4.631761% mean O stock H/L=0.099659/0.112503 Z H/L=0.091313/0.102415
+。 writer newline n8 pp S−Z H +0.238729 [+0.203659, +0.279058] L +0.224453 [+0.194576, +0.257132] pooled +0.231591 [+0.203949, +0.261416] interaction +0.014276 [-0.023229, +0.052168] exchange97.5 +0.012928 [+0.006753, +0.019924] per recipient H/L +0.011498/+0.014359
+。 writer newline n8 LO S−Z H +0.069273 [+0.066288, +0.072447] L +0.067127 [+0.064774, +0.069403] pooled +0.068200 [+0.065724, +0.070690] interaction +0.002146 [-0.000144, +0.004594] exchange97.5 +0.004338 [+0.002805, +0.005973] per recipient H/L +0.003534/+0.005143
+。 writer newline n8 geometric odds ratio intact/muted H=1.071729 L=1.069431 pooled=1.070580 exchange=1.004348
+。 writer newline n30 Z H=4.754084% L=4.839710% mean O stock H/L=0.099659/0.112503 Z H/L=0.099013/0.111666
+。 writer newline n30 pp S−Z H +0.016866 [+0.001505, +0.033950] L +0.016504 [+0.007478, +0.025983] pooled +0.016685 [+0.006658, +0.027708] interaction +0.000363 [-0.014988, +0.016100] exchange97.5 -0.002026 [-0.004724, +0.000327] per recipient H/L -0.004443/+0.000391
+。 writer newline n30 LO S−Z H +0.015943 [+0.013245, +0.018769] L +0.015931 [+0.014058, +0.017833] pooled +0.015937 [+0.013831, +0.018061] interaction +0.000012 [-0.002094, +0.002136] exchange97.5 -0.000232 [-0.000651, +0.000179] per recipient H/L -0.000369/-0.000095
+。 writer newline n30 geometric odds ratio intact/muted H=1.016071 L=1.016058 pooled=1.016065 exchange=0.999768
+。 writer ~ S H=24.064327% L=20.076492% gap +3.987835 [+2.865243, +5.109850]
+。 writer ~ n8 Z H=22.589097% L=18.725760% mean O stock H/L=0.440415/0.321880 Z H/L=0.410196/0.298466
+。 writer ~ n8 pp S−Z H +1.475229 [+1.410184, +1.543483] L +1.350731 [+1.309922, +1.391746] pooled +1.412980 [+1.363588, +1.462649] interaction +0.124498 [+0.074026, +0.178131] exchange97.5 +0.081588 [+0.048588, +0.116493] per recipient H/L +0.097045/+0.066132
+。 writer ~ n8 LO S−Z H +0.100481 [+0.097317, +0.103487] L +0.101184 [+0.098376, +0.103951] pooled +0.100832 [+0.098177, +0.103379] interaction -0.000703 [-0.003604, +0.002227] exchange97.5 +0.005825 [+0.003362, +0.008199] per recipient H/L +0.004847/+0.006803
+。 writer ~ n8 geometric odds ratio intact/muted H=1.105702 L=1.106480 pooled=1.106091 exchange=1.005842
+。 writer ~ n30 Z H=23.881930% L=19.817131% mean O stock H/L=0.440415/0.321880 Z H/L=0.444798/0.321672
+。 writer ~ n30 pp S−Z H +0.182397 [+0.151269, +0.212248] L +0.259361 [+0.231325, +0.286380] pooled +0.220879 [+0.196495, +0.244204] interaction -0.076964 [-0.109637, -0.043904] exchange97.5 -0.002662 [-0.007548, +0.002492] per recipient H/L -0.003516/-0.001807
+。 writer ~ n30 LO S−Z H +0.020071 [+0.017529, +0.022489] L +0.026511 [+0.024469, +0.028551] pooled +0.023291 [+0.021381, +0.025165] interaction -0.006440 [-0.008895, -0.003931] exchange97.5 -0.000367 [-0.000795, +0.000090] per recipient H/L -0.000377/-0.000357
+。 writer ~ n30 geometric odds ratio intact/muted H=1.020274 L=1.026866 pooled=1.023564 exchange=0.999633
+， raw newline S H=0.900217% L=0.830266% gap +0.069951 [-0.094998, +0.247793]
+， raw newline n8 pp S−Z H +0.001497 [+0.001054, +0.002004] L +0.000694 [+0.000399, +0.001046] pooled +0.001096 [+0.000778, +0.001465] interaction +0.000803 [+0.000396, +0.001285] exchange97.5 +0.000893 [+0.000107, +0.001953] per recipient H/L +0.000364/+0.001422
+， raw newline n8 LO S−Z H +0.002292 [+0.001768, +0.002886] L +0.001186 [+0.000838, +0.001572] pooled +0.001739 [+0.001356, +0.002176] interaction +0.001106 [+0.000660, +0.001628] exchange97.5 +0.001146 [+0.000618, +0.001738] per recipient H/L +0.001022/+0.001269
+， raw newline n30 pp S−Z H +0.003855 [+0.002009, +0.006390] L +0.002700 [+0.001507, +0.004375] pooled +0.003278 [+0.002120, +0.004703] interaction +0.001155 [-0.001408, +0.003978] exchange97.5 +0.000385 [-0.001647, +0.001882] per recipient H/L -0.000702/+0.001472
+， raw newline n30 LO S−Z H +0.004232 [+0.003570, +0.004962] L +0.003737 [+0.003197, +0.004349] pooled +0.003985 [+0.003446, +0.004578] interaction +0.000495 [-0.000087, +0.001085] exchange97.5 +0.000175 [-0.000423, +0.000754] per recipient H/L -0.000164/+0.000514
+， raw ~ S H=1.321628% L=1.072913% gap +0.248715 [+0.155539, +0.348242]
+， raw ~ n8 pp S−Z H +0.005995 [+0.004204, +0.008212] L +0.002328 [+0.001539, +0.003233] pooled +0.004162 [+0.003042, +0.005473] interaction +0.003667 [+0.002055, +0.005817] exchange97.5 +0.002161 [+0.000825, +0.003854] per recipient H/L +0.002969/+0.001354
+， raw ~ n8 LO S−Z H +0.003938 [+0.003041, +0.004942] L +0.002024 [+0.001433, +0.002680] pooled +0.002981 [+0.002318, +0.003716] interaction +0.001914 [+0.001168, +0.002767] exchange97.5 +0.001881 [+0.001002, +0.002886] per recipient H/L +0.001764/+0.001997
+， raw ~ n30 pp S−Z H +0.011865 [+0.009726, +0.014203] L +0.010860 [+0.008728, +0.013186] pooled +0.011362 [+0.009321, +0.013556] interaction +0.001005 [-0.000553, +0.002473] exchange97.5 -0.001047 [-0.002878, +0.000679] per recipient H/L -0.001697/-0.000397
+， raw ~ n30 LO S−Z H +0.008963 [+0.007799, +0.010204] L +0.008424 [+0.007262, +0.009772] pooled +0.008693 [+0.007616, +0.009880] interaction +0.000538 [-0.000434, +0.001482] exchange97.5 +0.000435 [-0.000751, +0.001568] per recipient H/L +0.000120/+0.000751
+， writer newline S H=0.954709% L=0.835166% gap +0.119543 [-0.097946, +0.355294]
+， writer newline n8 pp S−Z H +0.001714 [+0.001124, +0.002392] L +0.000792 [+0.000370, +0.001323] pooled +0.001253 [+0.000816, +0.001761] interaction +0.000922 [+0.000379, +0.001571] exchange97.5 +0.000908 [-0.000046, +0.002074] per recipient H/L +0.000358/+0.001458
+， writer newline n8 LO S−Z H +0.002497 [+0.001918, +0.003155] L +0.001239 [+0.000870, +0.001646] pooled +0.001868 [+0.001453, +0.002340] interaction +0.001258 [+0.000758, +0.001842] exchange97.5 +0.001242 [+0.000667, +0.001887] per recipient H/L +0.001129/+0.001354
+， writer newline n30 pp S−Z H +0.004558 [+0.001976, +0.008200] L +0.002995 [+0.001391, +0.005221] pooled +0.003777 [+0.002180, +0.005757] interaction +0.001563 [-0.001972, +0.005590] exchange97.5 +0.000507 [-0.002283, +0.002476] per recipient H/L -0.000943/+0.001957
+， writer newline n30 LO S−Z H +0.004871 [+0.004096, +0.005727] L +0.004318 [+0.003679, +0.005044] pooled +0.004594 [+0.003950, +0.005303] interaction +0.000553 [-0.000118, +0.001237] exchange97.5 +0.000235 [-0.000463, +0.000911] per recipient H/L -0.000206/+0.000676
+， writer ~ S H=1.330564% L=1.025209% gap +0.305355 [+0.179717, +0.438605]
+， writer ~ n8 pp S−Z H +0.007188 [+0.004867, +0.010158] L +0.002519 [+0.001584, +0.003614] pooled +0.004853 [+0.003443, +0.006546] interaction +0.004669 [+0.002581, +0.007595] exchange97.5 +0.002514 [+0.000851, +0.004696] per recipient H/L +0.003708/+0.001320
+， writer ~ n8 LO S−Z H +0.004435 [+0.003416, +0.005575] L +0.002223 [+0.001576, +0.002942] pooled +0.003329 [+0.002588, +0.004154] interaction +0.002212 [+0.001366, +0.003189] exchange97.5 +0.002108 [+0.001114, +0.003242] per recipient H/L +0.002006/+0.002210
+， writer ~ n30 pp S−Z H +0.013204 [+0.010589, +0.016141] L +0.012060 [+0.009467, +0.014852] pooled +0.012632 [+0.010183, +0.015270] interaction +0.001145 [-0.000909, +0.003048] exchange97.5 -0.001467 [-0.003723, +0.000636] per recipient H/L -0.002207/-0.000728
+， writer ~ n30 LO S−Z H +0.010428 [+0.009067, +0.011888] L +0.009826 [+0.008456, +0.011414] pooled +0.010127 [+0.008849, +0.011527] interaction +0.000601 [-0.000522, +0.001703] exchange97.5 +0.000538 [-0.000843, +0.001863] per recipient H/L +0.000128/+0.000948
+？ raw newline S H=6.261877% L=6.237716% gap +0.024161 [-0.545116, +0.571573]
+？ raw newline n8 pp S−Z H +0.216497 [+0.189926, +0.247583] L +0.210868 [+0.187382, +0.237799] pooled +0.213683 [+0.193830, +0.236429] interaction +0.005629 [-0.027803, +0.038399] exchange97.5 +0.012258 [+0.007128, +0.017972] per recipient H/L +0.010380/+0.014136
+？ raw newline n8 LO S−Z H +0.046174 [+0.043665, +0.048768] L +0.046635 [+0.044812, +0.048395] pooled +0.046404 [+0.044442, +0.048351] interaction -0.000461 [-0.002529, +0.001658] exchange97.5 +0.002957 [+0.001942, +0.004066] per recipient H/L +0.002328/+0.003586
+？ raw newline n30 pp S−Z H -0.063504 [-0.082860, -0.043143] L -0.061868 [-0.074967, -0.048153] pooled -0.062686 [-0.076709, -0.048422] interaction -0.001636 [-0.020229, +0.016315] exchange97.5 +0.000182 [-0.002167, +0.002462] per recipient H/L -0.001363/+0.001726
+？ raw newline n30 LO S−Z H -0.003017 [-0.005713, -0.000189] L -0.002378 [-0.004345, -0.000401] pooled -0.002698 [-0.004803, -0.000568] interaction -0.000639 [-0.002871, +0.001550] exchange97.5 +0.000145 [-0.000127, +0.000418] per recipient H/L +0.000100/+0.000191
+？ raw ~ S H=16.922698% L=14.135420% gap +2.787278 [+2.062197, +3.520423]
+？ raw ~ n8 pp S−Z H +1.032489 [+0.988022, +1.079238] L +0.920289 [+0.894747, +0.947148] pooled +0.976389 [+0.943232, +1.011097] interaction +0.112200 [+0.082430, +0.144213] exchange97.5 +0.057308 [+0.036786, +0.079945] per recipient H/L +0.064446/+0.050171
+？ raw ~ n8 LO S−Z H +0.088177 [+0.085732, +0.090507] L +0.089260 [+0.087147, +0.091340] pooled +0.088718 [+0.086725, +0.090656] interaction -0.001082 [-0.003287, +0.001121] exchange97.5 +0.005150 [+0.003182, +0.007122] per recipient H/L +0.004340/+0.005961
+？ raw ~ n30 pp S−Z H +0.199477 [+0.176512, +0.221956] L +0.266958 [+0.249054, +0.284600] pooled +0.233217 [+0.218196, +0.247753] interaction -0.067481 [-0.095729, -0.039085] exchange97.5 -0.003430 [-0.006222, -0.000440] per recipient H/L -0.005121/-0.001738
+？ raw ~ n30 LO S−Z H +0.025272 [+0.022933, +0.027543] L +0.032607 [+0.030951, +0.034245] pooled +0.028940 [+0.027322, +0.030548] interaction -0.007335 [-0.009704, -0.004873] exchange97.5 -0.000427 [-0.000760, -0.000063] per recipient H/L -0.000493/-0.000361
+？ writer newline S H=7.086293% L=6.984215% gap +0.102078 [-0.604243, +0.775936]
+？ writer newline n8 pp S−Z H +0.213963 [+0.182981, +0.251213] L +0.210728 [+0.186243, +0.238772] pooled +0.212346 [+0.191270, +0.237030] interaction +0.003236 [-0.035949, +0.043247] exchange97.5 +0.012541 [+0.006976, +0.018983] per recipient H/L +0.009880/+0.015202
+？ writer newline n8 LO S−Z H +0.047471 [+0.044291, +0.050833] L +0.048768 [+0.046640, +0.050831] pooled +0.048119 [+0.045767, +0.050516] interaction -0.001297 [-0.004037, +0.001607] exchange97.5 +0.003064 [+0.001966, +0.004239] per recipient H/L +0.002279/+0.003850
+？ writer newline n30 pp S−Z H -0.084191 [-0.110365, -0.057425] L -0.077000 [-0.093801, -0.059389] pooled -0.080595 [-0.098849, -0.062570] interaction -0.007191 [-0.033981, +0.018245] exchange97.5 +0.000898 [-0.002357, +0.003921] per recipient H/L -0.001354/+0.003150
+？ writer newline n30 LO S−Z H -0.000290 [-0.003647, +0.003221] L +0.001158 [-0.001264, +0.003612] pooled +0.000434 [-0.002209, +0.003126] interaction -0.001448 [-0.004217, +0.001308] exchange97.5 +0.000160 [-0.000175, +0.000493] per recipient H/L +0.000096/+0.000224
+？ writer ~ S H=21.583110% L=17.568667% gap +4.014444 [+3.011620, +5.016364]
+？ writer ~ n8 pp S−Z H +1.396168 [+1.330289, +1.464313] L +1.237156 [+1.198044, +1.277088] pooled +1.316662 [+1.267592, +1.367458] interaction +0.159012 [+0.113487, +0.208992] exchange97.5 +0.075271 [+0.046440, +0.106425] per recipient H/L +0.089247/+0.061295
+？ writer ~ n8 LO S−Z H +0.100897 [+0.097767, +0.103828] L +0.101711 [+0.099125, +0.104263] pooled +0.101304 [+0.098821, +0.103691] interaction -0.000814 [-0.003610, +0.002050] exchange97.5 +0.005834 [+0.003556, +0.008114] per recipient H/L +0.004962/+0.006707
+？ writer ~ n30 pp S−Z H +0.342902 [+0.314766, +0.369355] L +0.429509 [+0.405775, +0.453298] pooled +0.386205 [+0.367341, +0.404502] interaction -0.086608 [-0.122525, -0.051310] exchange97.5 -0.006109 [-0.010597, -0.001485] per recipient H/L -0.008291/-0.003927
+？ writer ~ n30 LO S−Z H +0.034343 [+0.031464, +0.037087] L +0.043759 [+0.041734, +0.045764] pooled +0.039051 [+0.037063, +0.041043] interaction -0.009416 [-0.012232, -0.006456] exchange97.5 -0.000531 [-0.000967, -0.000058] per recipient H/L -0.000611/-0.000450
+！ raw newline S H=3.658349% L=3.580625% gap +0.077724 [-0.312256, +0.466175]
+！ raw newline n8 pp S−Z H +0.220250 [+0.184575, +0.260274] L +0.216017 [+0.177647, +0.256690] pooled +0.218134 [+0.184787, +0.253773] interaction +0.004232 [-0.028441, +0.037150] exchange97.5 +0.022560 [+0.009341, +0.037651] per recipient H/L +0.019984/+0.025136
+！ raw newline n8 LO S−Z H +0.057921 [+0.055731, +0.060053] L +0.056715 [+0.054712, +0.058677] pooled +0.057318 [+0.055398, +0.059109] interaction +0.001206 [-0.000608, +0.002986] exchange97.5 +0.006610 [+0.004658, +0.008664] per recipient H/L +0.005654/+0.007565
+！ raw newline n30 pp S−Z H +0.030944 [+0.018961, +0.044855] L +0.040914 [+0.029206, +0.053828] pooled +0.035929 [+0.026154, +0.047566] interaction -0.009969 [-0.024206, +0.002934] exchange97.5 -0.002392 [-0.007884, +0.002818] per recipient H/L -0.006224/+0.001439
+！ raw newline n30 LO S−Z H +0.012769 [+0.010738, +0.014868] L +0.014604 [+0.013090, +0.016177] pooled +0.013687 [+0.012187, +0.015208] interaction -0.001835 [-0.003880, +0.000136] exchange97.5 -0.000201 [-0.000513, +0.000106] per recipient H/L -0.000387/-0.000015
+！ raw ~ S H=11.815161% L=9.162143% gap +2.653018 [+1.998900, +3.309420]
+！ raw ~ n8 pp S−Z H +0.849999 [+0.799908, +0.903352] L +0.648107 [+0.624702, +0.670960] pooled +0.749053 [+0.715425, +0.783977] interaction +0.201892 [+0.159933, +0.245683] exchange97.5 +0.091001 [+0.065475, +0.119824] per recipient H/L +0.111276/+0.070726
+！ raw ~ n8 LO S−Z H +0.092079 [+0.089510, +0.094626] L +0.088235 [+0.085961, +0.090467] pooled +0.090157 [+0.087960, +0.092315] interaction +0.003843 [+0.001697, +0.005952] exchange97.5 +0.010181 [+0.006826, +0.013479] per recipient H/L +0.009235/+0.011128
+！ raw ~ n30 pp S−Z H +0.236220 [+0.226935, +0.245319] L +0.251204 [+0.242287, +0.260231] pooled +0.243712 [+0.237329, +0.249948] interaction -0.014984 [-0.028605, -0.001910] exchange97.5 -0.002914 [-0.007093, +0.001148] per recipient H/L -0.005874/+0.000046
+！ raw ~ n30 LO S−Z H +0.032904 [+0.031265, +0.034502] L +0.039221 [+0.037988, +0.040405] pooled +0.036062 [+0.034960, +0.037183] interaction -0.006317 [-0.008112, -0.004534] exchange97.5 -0.000331 [-0.000896, +0.000247] per recipient H/L -0.000519/-0.000144
+！ writer newline S H=4.034606% L=3.899031% gap +0.135574 [-0.358108, +0.632319]
+！ writer newline n8 pp S−Z H +0.246043 [+0.204979, +0.290375] L +0.240621 [+0.195626, +0.287876] pooled +0.243332 [+0.205132, +0.283782] interaction +0.005423 [-0.035589, +0.045294] exchange97.5 +0.024723 [+0.010265, +0.041552] per recipient H/L +0.022290/+0.027157
+！ writer newline n8 LO S−Z H +0.062552 [+0.060047, +0.064995] L +0.061771 [+0.059453, +0.064028] pooled +0.062162 [+0.059991, +0.064194] interaction +0.000781 [-0.001461, +0.002940] exchange97.5 +0.007100 [+0.004969, +0.009313] per recipient H/L +0.006026/+0.008173
+！ writer newline n30 pp S−Z H +0.034031 [+0.018500, +0.052046] L +0.048595 [+0.033213, +0.065968] pooled +0.041313 [+0.028580, +0.056366] interaction -0.014563 [-0.033915, +0.002794] exchange97.5 -0.002693 [-0.009485, +0.003866] per recipient H/L -0.007825/+0.002439
+！ writer newline n30 LO S−Z H +0.016849 [+0.014287, +0.019485] L +0.019521 [+0.017638, +0.021452] pooled +0.018185 [+0.016255, +0.020129] interaction -0.002672 [-0.005117, -0.000253] exchange97.5 -0.000203 [-0.000600, +0.000181] per recipient H/L -0.000415/+0.000010
+！ writer ~ S H=14.658979% L=10.880747% gap +3.778231 [+2.872463, +4.696957]
+！ writer ~ n8 pp S−Z H +1.128849 [+1.059596, +1.201687] L +0.831901 [+0.800640, +0.862700] pooled +0.980375 [+0.934948, +1.027701] interaction +0.296948 [+0.237689, +0.356364] exchange97.5 +0.117929 [+0.083533, +0.156812] per recipient H/L +0.152280/+0.083579
+！ writer ~ n8 LO S−Z H +0.105178 [+0.102193, +0.108173] L +0.099831 [+0.097101, +0.102487] pooled +0.102505 [+0.099918, +0.105048] interaction +0.005347 [+0.002757, +0.007852] exchange97.5 +0.011554 [+0.007678, +0.015335] per recipient H/L +0.010691/+0.012416
+！ writer ~ n30 pp S−Z H +0.337719 [+0.325167, +0.350248] L +0.346443 [+0.333187, +0.360239] pooled +0.342081 [+0.332499, +0.351661] interaction -0.008724 [-0.026749, +0.009020] exchange97.5 -0.003832 [-0.009997, +0.001971] per recipient H/L -0.007591/-0.000072
+！ writer ~ n30 LO S−Z H +0.041387 [+0.039344, +0.043393] L +0.049079 [+0.047557, +0.050571] pooled +0.045233 [+0.043804, +0.046659] interaction -0.007692 [-0.009807, -0.005554] exchange97.5 -0.000359 [-0.001085, +0.000364] per recipient H/L -0.000559/-0.000160
+
+A calls False | B activation False | C continuation False | 0/3 | adequate True | premise True
+poem.txt stock seed 20261227 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+weights end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG end sha256 96f8593cf28f809f040b51b0dd93b375f3306d836263c60ade65d43e7788194d
+pins PASS elapsed 46.29s
+D151 VERDICT: REFUTED
+
+BEGIN D151 DESCRIPTIVE ADDENDUM | 2026-12-27 | after verdict, see POSTHOC.md | source: runs/20261225-burn-D02-repl.cut1
+primary log sha256 before append 5fe7695c054ec5b031e947d258644a9f2889c9ffb5bd77916d1dedef9715baab
+supplement.py sha256 aff90890b63ba83d5fe7e83bbe63cfc282f5b0646fb3083e7cae6baf5f840391
+forced boundary last 77729/262144 (29.65%)
+forced n8 recall in % all=93.10 boundary=92.52 Han=93.35 ~=76.81 ⏎=95.18 ␣=99.90 。=98.83 ，=95.01 ？=90.40 ！=99.45
+forced n30 recall in % all=80.92 boundary=57.87 Han=90.63 ~=12.64 ⏎=4.64 ␣=0.95 。=82.04 ，=91.75 ？=95.90 ！=69.61
+sampled boundary last 331/44343 (0.75%)
+sampled n8 recall in % all=95.40 boundary=95.47 Han=95.40 ~=81.36 ⏎=90.00 ␣=100.00 。=99.52 ，=95.24 ？=90.00 ！=100.00
+sampled n30 recall in % all=91.35 boundary=60.42 Han=91.58 ~=15.25 ⏎=20.00 ␣=4.35 。=76.81 ，=100.00 ？=70.00 ！=100.00
+n8 reweight forced R to sampled predecessor mix | forced 93.10% standardized 93.36% sampled 95.40% | total +2.29 pp, mix +0.26 pp, residual +2.04 pp. Han pooled, separate signs. Order-dependent.
+n30 reweight forced R to sampled predecessor mix | forced 80.92% standardized 90.42% sampled 91.35% | total +10.43 pp, mix +9.50 pp, residual +0.93 pp. Han pooled, separate signs. Order-dependent.
+Round-trip PASS: 689 pairs, 1378 distinct sites from 1237 continuations
+pre P(。)  H 31.09% L 2.98% difference +28.11 pp
+stock raw newline  H 4.31% L 4.40% difference -0.10 pp
+stock writer newline  H 4.77% L 4.86% difference -0.09 pp
+stock raw tilde  H 18.46% L 15.70% difference +2.76 pp
+stock writer tilde  H 24.06% L 20.08% difference +3.99 pp
+。 calls n8  H 94.34% L 86.94% difference +7.40 pp
+first n=544 n8  H 96.14% L 88.42% difference +7.72 pp
+later n=145 n8  H 87.59% L 81.38% difference +6.21 pp
+， calls n8  H 0.00% L 0.00% difference +0.00 pp
+？ calls n8  H 91.73% L 84.33% difference +7.40 pp
+！ calls n8  H 41.51% L 31.20% difference +10.30 pp
+muted n8 newline raw  H 4.08% L 4.18% difference -0.11 pp
+raw newline n8: intact−mute pooled +0.224 pp, H +0.229 L +0.220; geometric odds ratio 1.0664; exchange +0.0124 pp; mean abs per recipient 0.0367 pp; |exchange| >=0.25 pp 26/1378
+muted n8 newline writer  H 4.53% L 4.63% difference -0.10 pp
+writer newline n8: intact−mute pooled +0.232 pp, H +0.239 L +0.224; geometric odds ratio 1.0706; exchange +0.0129 pp; mean abs per recipient 0.0379 pp; |exchange| >=0.25 pp 30/1378
+muted n8 tilde raw  H 17.39% L 14.71% difference +2.68 pp
+raw tilde n8: intact−mute pooled +1.029 pp, H +1.072 L +0.987; geometric odds ratio 1.0927; exchange +0.0614 pp; mean abs per recipient 0.1726 pp; |exchange| >=0.25 pp 322/1378
+muted n8 tilde writer  H 22.59% L 18.73% difference +3.86 pp
+writer tilde n8: intact−mute pooled +1.413 pp, H +1.475 L +1.351; geometric odds ratio 1.1061; exchange +0.0816 pp; mean abs per recipient 0.2362 pp; |exchange| >=0.25 pp 490/1378
+。 calls n30  H 90.71% L 92.74% difference -2.03 pp
+first n=544 n30  H 97.24% L 96.14% difference +1.10 pp
+later n=145 n30  H 66.21% L 80.00% difference -13.79 pp
+， calls n30  H 1.16% L 1.16% difference +0.00 pp
+？ calls n30  H 99.56% L 99.71% difference -0.15 pp
+！ calls n30  H 78.96% L 80.55% difference -1.60 pp
+muted n30 newline raw  H 4.29% L 4.39% difference -0.10 pp
+raw newline n30: intact−mute pooled +0.015 pp, H +0.016 L +0.015; geometric odds ratio 1.0114; exchange -0.0020 pp; mean abs per recipient 0.0105 pp; |exchange| >=0.25 pp 8/1378
+muted n30 newline writer  H 4.75% L 4.84% difference -0.09 pp
+writer newline n30: intact−mute pooled +0.017 pp, H +0.017 L +0.017; geometric odds ratio 1.0161; exchange -0.0020 pp; mean abs per recipient 0.0129 pp; |exchange| >=0.25 pp 11/1378
+muted n30 tilde raw  H 18.37% L 15.55% difference +2.82 pp
+raw tilde n30: intact−mute pooled +0.112 pp, H +0.083 L +0.142; geometric odds ratio 1.0171; exchange -0.0012 pp; mean abs per recipient 0.0402 pp; |exchange| >=0.25 pp 9/1378
+muted n30 tilde writer  H 23.88% L 19.82% difference +4.06 pp
+writer tilde n30: intact−mute pooled +0.221 pp, H +0.182 L +0.259; geometric odds ratio 1.0236; exchange -0.0027 pp; mean abs per recipient 0.0587 pp; |exchange| >=0.25 pp 37/1378
+Exploratory random signs: 9999 additional draws, seed 151272001. Quantiles of ABSOLUTE means, no inferential p values.
+pair n8 call gap observed=+0.074020 original pair placebo=+0.004354 absQ95=0.030479 absQ99=0.039187
+pair n8 act/cut gap observed=+0.090899 original pair placebo=-0.026102 absQ95=0.024432 absQ99=0.031501
+pair n8 newline exchange pp observed=+0.012399 original pair placebo=-0.008816 absQ95=0.005899 absQ99=0.007589
+pair n8 tilde exchange pp observed=+0.061389 original pair placebo=-0.015097 absQ95=0.017073 absQ99=0.022118
+pair n30 call gap observed=-0.020319 original pair placebo=+0.000000 absQ95=0.023222 absQ99=0.029028
+pair n30 act/cut gap observed=-0.014072 original pair placebo=-0.015389 absQ95=0.027983 absQ99=0.037259
+pair n30 newline exchange pp observed=-0.001995 original pair placebo=+0.001930 absQ95=0.002382 absQ99=0.002943
+pair n30 tilde exchange pp observed=-0.001221 original pair placebo=-0.002652 absQ95=0.004032 absQ99=0.005355
+block n8 call gap observed=+0.074020 original pair placebo=+0.004354 absQ95=0.039187 absQ99=0.050798
+block n8 act/cut gap observed=+0.090899 original pair placebo=-0.026102 absQ95=0.042295 absQ99=0.054883
+block n8 newline exchange pp observed=+0.012399 original pair placebo=-0.008816 absQ95=0.006884 absQ99=0.008778
+block n8 tilde exchange pp observed=+0.061389 original pair placebo=-0.015097 absQ95=0.029709 absQ99=0.038898
+block n30 call gap observed=-0.020319 original pair placebo=+0.000000 absQ95=0.020319 absQ99=0.026125
+block n30 act/cut gap observed=-0.014072 original pair placebo=-0.015389 absQ95=0.022574 absQ99=0.029028
+block n30 newline exchange pp observed=-0.001995 original pair placebo=+0.001930 absQ95=0.001918 absQ99=0.002368
+block n30 tilde exchange pp observed=-0.001221 original pair placebo=-0.002652 absQ95=0.003002 absQ99=0.003829
+No registered deviations. Extra diagnostic only; not a new vote. D151 VERDICT: REFUTED 0/3
+PREREG sha256 96f8593cf28f809f040b51b0dd93b375f3306d836263c60ade65d43e7788194d
+weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

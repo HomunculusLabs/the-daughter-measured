@@ -1,0 +1,493 @@
+D143 — A delayed first flower. 20261227-burn-D143 | 2026-12-27 | runner-astra
+PASS PREREG.md registered prefix sha256 dcc8b2c39f14c8f029d2ab2664f1ee348dca1f5a9cda8e800af5472701edfa6c
+PASS CPU torch 2.16.0+cpu float64, threads=1 nice=15, model sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS sampler sha256 936aec2eb56c2797ef47ef6d1494a344653724a8481f7f060ef4b0951bd710b9 model code f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+analysis sha256 9ba28cb4e905c6ee6a5612ea82cb396029d40a49491c0e07fd57238945659d79
+PASS stock ritual poem, separate seed 20261227, sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+PASS planned n/frame=128, actual=128, timing fallback=False
+PASS paths-000.pt sha256 afd460e44ad10d388c26dd9f01f78589d50d17f21365ce0f97d78b2db4959c01
+PASS paths-032.pt sha256 640a0d05ae1572c55114e245b6546458c86bad4f5c08f0a2eadf12d6c166a019
+PASS paths-064.pt sha256 a734cb3a432c7319e070a68860d80e276d43ae91d3732cc3bf945acdd407dfb2
+PASS paths-096.pt sha256 5c9d05c10ec6cd10dae558d4cc9747dce3b40c40cd1b9684fa8eac7764a784b3
+PASS full-forward causal replay vs stream including pointer-off independent reference: 1920/1920 paths match multinomial (late draws on transplants); max absolute target probability error 2.0817e-15 <1e-9
+PASS free: 128 seeds/frame = 1024 paired blocks; 24576 full and 16384 auxiliary paths; archive IDs and scores finite & valid; zero seasons or unknown in generated positions
+PASS free both embargoes hold through 40; late first wins, probabilities and path coupling verified on every row
+PASS shared: 64 seeds/frame = 512 paired blocks; 12288 full and 8192 auxiliary paths; archive IDs and scores finite & valid; zero seasons or unknown in generated positions
+PASS shared both embargoes hold through 40; late first wins, probabilities and path coupling verified on every row
+PASS identical first 40 across cues & pointer settings within arm; ON donor self replay, all 2560 paths exact; max h error 5.8287e-16
+Archive axes per paths file: free and (if j<64) shared tuples X,H,W = ids, B-law h, unmasked target would-win flags. Dimensions frame × seed within increment × pointer ON/OFF × arm B F N f n (W: f n) × cue 春夏秋冬 × generated step 1–80 (H: × 花聲). Shared pre-41 h and W placeholders are unused. f and n are auxiliary, not released poems.
+Design: EIM-1 D143 following D93. 8 equal frames ~S ~初S ~S天 ~S的 ~S。 ~S天。 ~S又來了。 ~又是S天。 ; season order 春夏秋冬 ; targets 花聲
+Seeds 143270001 + 1000*f + j, j starting at 0; paired across cues, masks, pointer. Frames and blocks balanced. Temperature 0.85. B=season ban; F=花 delayed, N=聲 delayed. 1–40 / 41–80 including signs, excluding prompt. B, F, N each 4096 free paths per pointer; shared first 64 seeds/frame, ON donor j mod 4.
+No D93 seeds. Prior generated usage match, NOT current sample:
+D19 BASE reference: 花  census   566   per 100 poems: expected    81.6, written    59.8   ratio  0.73 [0.69, 0.77]   at 1.0  0.87   pointer off  0.80   under  <- as named
+D19 BASE reference: 聲  census   343   per 100 poems: expected    49.5, written    63.8   ratio  1.29 [1.23, 1.36]   at 1.0  1.26   pointer off  1.32   over
+PASS enumerable toy (not model data), eligibility, B first-late, delayed first-late and h at release: max error 2.22e-16
+
+Uncertainty: paired 95% percentile intervals, 4000 draws seed 14327091 within each frame; shared also preserves donor strata. Ratios of means. Paired nominal diagnostics, fixed frames only.
+Integrated first: along non-target paths S=product(1−h, steps 1–40), L=1−product(1−h, steps 41–80). Free B first=mean(S L); delayed first=mean(L). Survivor rate=mean(S L)/mean(S). No integration on teacher-forced early text in shared B.
+PASS blocks.tsv.gz 12288 rows, sha256 016e256799952c3ba25de0855b70f154f1762ff6adc9ee80178970e0285b0759
+Primary ON Δ estimated SE 0.3461 pp, 80% MDE vs 0 0.9696 pp (stratified normal approximation).
+2000 paired cue shuffles seed 14327092, descriptive null [-0.6628, +0.6578] pp; ≥+1.50 pp: 0/2000; null +1.50 pp above upper: 99.15% OK
+Positive control B first-step spring advantage (pp) +2.89950 PASS
+
+FREE ON | spring vs mean(summer, autumn, winter); rates %, Δ pp, except late counts explicitly per 100 continuations
+
+Target 花 , own delay F ; other-word delay N
+B exact step 1                        5.43661 vs 2.53711  Δ +2.89950 [+2.89950, +2.89950]  RR 2.1428 [2.1428, 2.1428]
+B first by 40                         26.966 vs 22.774  Δ +4.192 [+3.594, +4.794]  RR 1.1841 [1.1558, 1.2125]
+B eligible at 41                      73.034 vs 77.226  Δ -4.192 [-4.794, -3.594]  RR 0.9457 [0.9380, 0.9534]
+B early draws                         26.855 vs 22.591  Δ +4.264 [+2.181, +6.283]  RR 1.1888 [1.0938, 1.2857]
+  actual B_early_draw: 春 275/1024 other 694/3072; counts 春夏秋冬 275 215 227 252
+B first 41–80                         11.992 vs 12.418  Δ -0.426 [-0.916, +0.063]  RR 0.9657 [0.9273, 1.0051]
+B first 41–80 draws                   11.328 vs 12.174  Δ -0.846 [-2.572, +0.911]  RR 0.9305 [0.7980, 1.0780]
+  actual B_first_draw: 春 116/1024 other 374/3072; counts 春夏秋冬 116 132 123 119
+B 41–80 given eligible                16.420 vs 16.080  Δ +0.340 [-0.309, +0.992]  RR 1.0212 [0.9811, 1.0622]
+DELAY first 41–80                     16.857 vs 16.575  Δ +0.283 [-0.393, +0.933]  RR 1.0171 [0.9765, 1.0571]
+  DELAY first 41–80 (% by cue): 春 16.857  夏 16.775  秋 16.478  冬 16.471
+  first in 41–60                      9.306 vs 9.242  Δ +0.064 [-0.446, +0.578]  RR 1.0070 [0.9529, 1.0641]
+  first in 61–80                      7.551 vs 7.333  Δ +0.218 [-0.183, +0.632]  RR 1.0298 [0.9758, 1.0873]
+DELAY first 41–80 draws               17.285 vs 16.048  Δ +1.237 [-0.618, +3.190]  RR 1.0771 [0.9624, 1.2065]
+  actual D_draw: 春 177/1024 other 493/3072; counts 春夏秋冬 177 168 164 161
+DELAY first via step sums             16.832 vs 16.667  Δ +0.165 [-0.579, +0.918]  RR 1.0099 [0.9653, 1.0555]
+B any at 41 (can repeat)              0.85722 vs 0.74334  Δ +0.11389 [-0.06648, +0.34283]  RR 1.1532 [0.9161, 1.4841]
+B first at 41 (unconditional)         0.33196 vs 0.31581  Δ +0.01615 [-0.01904, +0.05475]  RR 1.0511 [0.9405, 1.1769]
+B at 41 given eligible                0.45453 vs 0.40895  Δ +0.04558 [-0.00265, +0.09974]  RR 1.1115 [0.9940, 1.2462]
+DELAY at 41                           0.58913 vs 0.48171  Δ +0.10742 [+0.01781, +0.22064]  RR 1.2230 [1.0431, 1.4038]
+  DELAY at 41 (% by cue): 春 0.58913  夏 0.55011  秋 0.39520  冬 0.49983
+DELAY − B first 41–80                 4.865 vs 4.157  Δ +0.708 [+0.394, +1.016]
+DELAY − B given eligible              0.437 vs 0.495  Δ -0.057 [-0.280, +0.171]
+DELAY − B any at 41                   -0.26809 vs -0.26162  Δ -0.00647 [-0.18660, +0.15993]
+DELAY − B eligible at 41              0.13460 vs 0.07276  Δ +0.06184 [+0.00216, +0.14986]
+  all cues delay − B first 41–80 pp: +4.334 [+4.042, +4.657]
+  all cues delay − B any at 41 pp: -0.26324 [-0.44705, -0.09400]
+  all cues delay − eligible B at 41 pp: +0.08869 [+0.01265, +0.21629]
+  all cues delay − eligible B in 41–80 pp: +0.484 [+0.302, +0.691]
+N other ban: first via step sums      11.947 vs 12.651  Δ -0.704 [-1.437, +0.060]  RR 0.9443 [0.8885, 1.0049]
+N other ban: actual first             11.328 vs 12.012  Δ -0.684 [-2.409, +1.107]  RR 0.9431 [0.8058, 1.0967]
+N other ban: any at 41                0.90785 vs 0.77331  Δ +0.13454 [-0.05883, +0.37959]  RR 1.1740 [0.9267, 1.5277]
+  other ban − B first Δ via step sums: -0.221 [-0.614, +0.159]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               31.945 vs 29.561  Δ +2.385 [+0.267, +4.545]  RR 1.0807 [1.0088, 1.1562]
+  first                               12.189 vs 12.672  Δ -0.484 [-1.239, +0.318]  RR 0.9618 [0.9043, 1.0255]
+  repeat                              19.757 vs 16.889  Δ +2.868 [+0.748, +5.012]  RR 1.1698 [1.0432, 1.3068]
+    repeat, established by 40         16.080 vs 13.285  Δ +2.794 [+0.658, +4.810]  RR 1.2103 [1.0481, 1.3842]
+    repeat, established after 40      3.677 vs 3.603  Δ +0.074 [-0.720, +0.956]  RR 1.0205 [0.8034, 1.2823]
+  actual total                        33.789 vs 31.250  Δ +2.539 [-1.172, +6.413]  RR 1.0813 [0.9643, 1.2131]
+  B weighted − actual first contrast: +0.421 [-1.256, +2.063]
+  B first via sums − weighted contrast: -0.058 [-0.571, +0.466]
+  DELAY integrated − actual contrast: -0.954 [-2.838, +0.807]
+
+Target 聲 , own delay N ; other-word delay F
+B exact step 1                        0.78417 vs 1.05597  Δ -0.27180 [-0.27180, -0.27180]  RR 0.7426 [0.7426, 0.7426]
+B first by 40                         17.714 vs 20.368  Δ -2.654 [-3.176, -2.145]  RR 0.8697 [0.8449, 0.8943]
+B eligible at 41                      82.286 vs 79.632  Δ +2.654 [+2.145, +3.176]  RR 1.0333 [1.0269, 1.0401]
+B early draws                         15.820 vs 19.889  Δ -4.069 [-5.827, -2.311]  RR 0.7954 [0.7147, 0.8782]
+  actual B_early_draw: 春 162/1024 other 611/3072; counts 春夏秋冬 162 202 226 183
+B first 41–80                         11.395 vs 11.762  Δ -0.366 [-0.765, +0.043]  RR 0.9689 [0.9355, 1.0037]
+B first 41–80 draws                   12.598 vs 12.240  Δ +0.358 [-1.401, +2.084]  RR 1.0293 [0.8883, 1.1780]
+  actual B_first_draw: 春 129/1024 other 376/3072; counts 春夏秋冬 129 134 120 122
+B 41–80 given eligible                13.849 vs 14.770  Δ -0.922 [-1.434, -0.400]  RR 0.9376 [0.9043, 0.9724]
+DELAY first 41–80                     14.361 vs 15.403  Δ -1.042 [-1.576, -0.504]  RR 0.9323 [0.8988, 0.9667]
+  DELAY first 41–80 (% by cue): 春 14.361  夏 15.524  秋 15.867  冬 14.818
+  first in 41–60                      7.821 vs 8.340  Δ -0.520 [-0.893, -0.152]  RR 0.9377 [0.8948, 0.9815]
+  first in 61–80                      6.540 vs 7.063  Δ -0.523 [-0.841, -0.200]  RR 0.9260 [0.8826, 0.9713]
+DELAY first 41–80 draws               15.137 vs 15.951  Δ -0.814 [-2.638, +0.977]  RR 0.9490 [0.8374, 1.0637]
+  actual D_draw: 春 155/1024 other 490/3072; counts 春夏秋冬 155 170 168 152
+DELAY first via step sums             14.374 vs 15.363  Δ -0.990 [-1.590, -0.364]  RR 0.9356 [0.8977, 0.9761]
+B any at 41 (can repeat)              0.60532 vs 0.58401  Δ +0.02131 [-0.07909, +0.14025]  RR 1.0365 [0.8658, 1.2391]
+B first at 41 (unconditional)         0.40668 vs 0.36925  Δ +0.03743 [-0.02591, +0.11667]  RR 1.1014 [0.9252, 1.3155]
+B at 41 given eligible                0.49422 vs 0.46370  Δ +0.03053 [-0.04698, +0.12726]  RR 1.0658 [0.8955, 1.2711]
+DELAY at 41                           0.52390 vs 0.49967  Δ +0.02423 [-0.05354, +0.11852]  RR 1.0485 [0.8900, 1.2371]
+  DELAY at 41 (% by cue): 春 0.52390  夏 0.49895  秋 0.54535  冬 0.45470
+DELAY − B first 41–80                 2.966 vs 3.641  Δ -0.676 [-0.864, -0.490]
+DELAY − B given eligible              0.512 vs 0.633  Δ -0.121 [-0.226, -0.008]
+DELAY − B any at 41                   -0.08142 vs -0.08434  Δ +0.00292 [-0.07265, +0.06603]
+DELAY − B eligible at 41              0.02967 vs 0.03597  Δ -0.00630 [-0.01709, +0.00437]
+  all cues delay − B first 41–80 pp: +3.472 [+3.277, +3.682]
+  all cues delay − B any at 41 pp: -0.08361 [-0.13630, -0.02045]
+  all cues delay − eligible B at 41 pp: +0.03421 [+0.01937, +0.05420]
+  all cues delay − eligible B in 41–80 pp: +0.609 [+0.514, +0.709]
+F other ban: first via step sums      11.866 vs 11.950  Δ -0.084 [-0.679, +0.495]  RR 0.9929 [0.9442, 1.0425]
+F other ban: actual first             13.281 vs 12.598  Δ +0.684 [-1.139, +2.539]  RR 1.0543 [0.9144, 1.2115]
+F other ban: any at 41                0.63377 vs 0.62272  Δ +0.01105 [-0.09204, +0.13271]  RR 1.0177 [0.8541, 1.2147]
+  other ban − B first Δ via step sums: +0.025 [-0.400, +0.449]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               23.023 vs 26.256  Δ -3.233 [-4.820, -1.764]  RR 0.8769 [0.8219, 0.9311]
+  first                               11.621 vs 11.731  Δ -0.110 [-0.674, +0.462]  RR 0.9907 [0.9431, 1.0406]
+  repeat                              11.402 vs 14.525  Δ -3.123 [-4.727, -1.678]  RR 0.7850 [0.6897, 0.8813]
+    repeat, established by 40         7.283 vs 9.938  Δ -2.655 [-4.098, -1.314]  RR 0.7329 [0.6101, 0.8617]
+    repeat, established after 40      4.118 vs 4.587  Δ -0.468 [-1.299, +0.392]  RR 0.8979 [0.7361, 1.0966]
+  actual total                        24.512 vs 28.646  Δ -4.134 [-7.617, -0.749]  RR 0.8557 [0.7427, 0.9720]
+  B weighted − actual first contrast: -0.724 [-2.406, +0.962]
+  B first via sums − weighted contrast: +0.257 [-0.179, +0.691]
+  DELAY integrated − actual contrast: -0.228 [-1.938, +1.499]
+Paired specificity: delayed flower spring contrast MINUS delayed sound spring contrast, pp
+  window: +1.325 [+0.511, +2.107]
+  release: +0.08319 [-0.04367, +0.22141]
+  restore: +1.384 [+1.028, +1.734]
+
+FREE OFF | spring vs mean(summer, autumn, winter); rates %, Δ pp, except late counts explicitly per 100 continuations
+
+Target 花 , own delay F ; other-word delay N
+B exact step 1                        5.52979 vs 2.59149  Δ +2.93830 [+2.93830, +2.93830]  RR 2.1338 [2.1338, 2.1338]
+B first by 40                         33.251 vs 28.902  Δ +4.350 [+3.782, +4.967]  RR 1.1505 [1.1303, 1.1734]
+B eligible at 41                      66.749 vs 71.098  Δ -4.350 [-4.967, -3.782]  RR 0.9388 [0.9302, 0.9468]
+B early draws                         35.156 vs 29.557  Δ +5.599 [+3.613, +7.585]  RR 1.1894 [1.1185, 1.2621]
+  actual B_early_draw: 春 360/1024 other 908/3072; counts 春夏秋冬 360 294 301 313
+B first 41–80                         17.832 vs 18.821  Δ -0.989 [-1.470, -0.522]  RR 0.9475 [0.9223, 0.9718]
+B first 41–80 draws                   19.043 vs 19.434  Δ -0.391 [-2.018, +1.270]  RR 0.9799 [0.8984, 1.0674]
+  actual B_first_draw: 春 195/1024 other 597/3072; counts 春夏秋冬 195 200 197 200
+B 41–80 given eligible                26.715 vs 26.471  Δ +0.244 [-0.444, +0.912]  RR 1.0092 [0.9835, 1.0348]
+DELAY first 41–80                     26.773 vs 26.655  Δ +0.119 [-0.526, +0.736]  RR 1.0045 [0.9804, 1.0279]
+  DELAY first 41–80 (% by cue): 春 26.773  夏 26.348  秋 26.666  冬 26.950
+  first in 41–60                      14.946 vs 14.744  Δ +0.202 [-0.356, +0.755]  RR 1.0137 [0.9762, 1.0523]
+  first in 61–80                      11.828 vs 11.911  Δ -0.083 [-0.486, +0.319]  RR 0.9930 [0.9600, 1.0272]
+DELAY first 41–80 draws               27.637 vs 27.832  Δ -0.195 [-1.921, +1.562]  RR 0.9930 [0.9319, 1.0578]
+  actual D_draw: 春 283/1024 other 855/3072; counts 春夏秋冬 283 283 285 287
+DELAY first via step sums             26.841 vs 26.541  Δ +0.301 [-0.531, +1.120]  RR 1.0113 [0.9801, 1.0427]
+B any at 41 (can repeat)              0.72552 vs 0.64697  Δ +0.07855 [+0.01479, +0.14140]  RR 1.1214 [1.0222, 1.2239]
+B first at 41 (unconditional)         0.43443 vs 0.42474  Δ +0.00968 [-0.03737, +0.05910]  RR 1.0228 [0.9142, 1.1416]
+B at 41 given eligible                0.65084 vs 0.59740  Δ +0.05344 [-0.01634, +0.12744]  RR 1.0894 [0.9722, 1.2158]
+DELAY at 41                           0.66489 vs 0.60480  Δ +0.06009 [-0.00949, +0.13344]  RR 1.0993 [0.9853, 1.2235]
+  DELAY at 41 (% by cue): 春 0.66489  夏 0.56763  秋 0.61107  冬 0.63572
+DELAY − B first 41–80                 8.942 vs 7.834  Δ +1.107 [+0.843, +1.387]
+DELAY − B given eligible              0.059 vs 0.184  Δ -0.125 [-0.281, +0.025]
+DELAY − B any at 41                   -0.06063 vs -0.04217  Δ -0.01847 [-0.07708, +0.04628]
+DELAY − B eligible at 41              0.01405 vs 0.00740  Δ +0.00665 [-0.00826, +0.02191]
+  all cues delay − B first 41–80 pp: +8.111 [+7.783, +8.448]
+  all cues delay − B any at 41 pp: -0.04678 [-0.08772, -0.00717]
+  all cues delay − eligible B at 41 pp: +0.00969 [-0.00306, +0.02364]
+  all cues delay − eligible B in 41–80 pp: +0.155 [+0.010, +0.306]
+N other ban: first via step sums      17.585 vs 18.633  Δ -1.048 [-2.010, -0.089]  RR 0.9437 [0.8928, 0.9952]
+N other ban: actual first             18.945 vs 19.564  Δ -0.618 [-2.441, +1.139]  RR 0.9684 [0.8799, 1.0591]
+N other ban: any at 41                0.73360 vs 0.67139  Δ +0.06221 [-0.00708, +0.13043]  RR 1.0927 [0.9899, 1.1970]
+  other ban − B first Δ via step sums: -0.022 [-0.392, +0.340]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               34.462 vs 32.968  Δ +1.494 [+0.501, +2.489]  RR 1.0453 [1.0150, 1.0762]
+  first                               17.785 vs 18.811  Δ -1.026 [-2.003, -0.085]  RR 0.9455 [0.8940, 0.9954]
+  repeat                              16.677 vs 14.158  Δ +2.520 [+1.469, +3.563]  RR 1.1780 [1.1005, 1.2572]
+    repeat, established by 40         13.562 vs 10.758  Δ +2.804 [+1.771, +3.822]  RR 1.2606 [1.1610, 1.3672]
+    repeat, established after 40      3.115 vs 3.399  Δ -0.284 [-0.725, +0.123]  RR 0.9165 [0.8008, 1.0391]
+  actual total                        36.133 vs 34.408  Δ +1.725 [-0.521, +4.069]  RR 1.0501 [0.9846, 1.1215]
+  B weighted − actual first contrast: -0.598 [-2.179, +0.984]
+  B first via sums − weighted contrast: -0.037 [-0.837, +0.722]
+  DELAY integrated − actual contrast: +0.314 [-1.350, +1.937]
+
+Target 聲 , own delay N ; other-word delay F
+B exact step 1                        0.80433 vs 1.07946  Δ -0.27513 [-0.27513, -0.27513]  RR 0.7451 [0.7451, 0.7451]
+B first by 40                         21.337 vs 23.963  Δ -2.626 [-3.122, -2.132]  RR 0.8904 [0.8706, 0.9104]
+B eligible at 41                      78.663 vs 76.037  Δ +2.626 [+2.132, +3.122]  RR 1.0345 [1.0279, 1.0411]
+B early draws                         18.164 vs 21.452  Δ -3.288 [-5.046, -1.594]  RR 0.8467 [0.7673, 0.9252]
+  actual B_early_draw: 春 186/1024 other 659/3072; counts 春夏秋冬 186 209 239 211
+B first 41–80                         16.433 vs 16.434  Δ -0.001 [-0.360, +0.362]  RR 0.9999 [0.9781, 1.0222]
+B first 41–80 draws                   18.164 vs 18.685  Δ -0.521 [-2.083, +1.074]  RR 0.9721 [0.8915, 1.0591]
+  actual B_first_draw: 春 186/1024 other 574/3072; counts 春夏秋冬 186 195 185 194
+B 41–80 given eligible                20.890 vs 21.613  Δ -0.723 [-1.199, -0.257]  RR 0.9665 [0.9448, 0.9880]
+DELAY first 41–80                     21.174 vs 21.993  Δ -0.819 [-1.300, -0.361]  RR 0.9628 [0.9411, 0.9835]
+  DELAY first 41–80 (% by cue): 春 21.174  夏 22.132  秋 22.116  冬 21.729
+  first in 41–60                      11.337 vs 12.057  Δ -0.720 [-1.071, -0.353]  RR 0.9403 [0.9120, 0.9701]
+  first in 61–80                      9.837 vs 9.936  Δ -0.099 [-0.395, +0.202]  RR 0.9900 [0.9606, 1.0205]
+DELAY first 41–80 draws               22.070 vs 23.698  Δ -1.628 [-3.255, +0.000]  RR 0.9313 [0.8639, 1.0000]
+  actual D_draw: 春 226/1024 other 728/3072; counts 春夏秋冬 226 244 238 246
+DELAY first via step sums             21.032 vs 21.814  Δ -0.782 [-1.330, -0.224]  RR 0.9642 [0.9394, 0.9896]
+B any at 41 (can repeat)              0.59601 vs 0.66170  Δ -0.06569 [-0.16109, +0.02561]  RR 0.9007 [0.7789, 1.0416]
+B first at 41 (unconditional)         0.42112 vs 0.46657  Δ -0.04544 [-0.11948, +0.02190]  RR 0.9026 [0.7685, 1.0511]
+B at 41 given eligible                0.53535 vs 0.61361  Δ -0.07825 [-0.17617, +0.00921]  RR 0.8725 [0.7423, 1.0163]
+DELAY at 41                           0.54675 vs 0.62992  Δ -0.08316 [-0.17744, +0.00099]  RR 0.8680 [0.7454, 1.0015]
+  DELAY at 41 (% by cue): 春 0.54675  夏 0.68402  秋 0.63978  冬 0.56595
+DELAY − B first 41–80                 4.741 vs 5.559  Δ -0.817 [-0.999, -0.633]
+DELAY − B given eligible              0.284 vs 0.380  Δ -0.096 [-0.170, -0.019]
+DELAY − B any at 41                   -0.04925 vs -0.03179  Δ -0.01747 [-0.06538, +0.02762]
+DELAY − B eligible at 41              0.01140 vs 0.01631  Δ -0.00491 [-0.01582, +0.00602]
+  all cues delay − B first 41–80 pp: +5.354 [+5.146, +5.580]
+  all cues delay − B any at 41 pp: -0.03615 [-0.08533, +0.00746]
+  all cues delay − eligible B at 41 pp: +0.01559 [+0.00494, +0.02674]
+  all cues delay − eligible B in 41–80 pp: +0.360 [+0.282, +0.439]
+F other ban: first via step sums      17.003 vs 16.817  Δ +0.186 [-0.446, +0.853]  RR 1.0111 [0.9737, 1.0520]
+F other ban: actual first             17.871 vs 17.871  Δ +0.000 [-1.530, +1.563]  RR 1.0000 [0.9179, 1.0899]
+F other ban: any at 41                0.61431 vs 0.70458  Δ -0.09027 [-0.18211, -0.00981]  RR 0.8719 [0.7665, 0.9856]
+  other ban − B first Δ via step sums: -0.025 [-0.466, +0.414]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               27.148 vs 28.363  Δ -1.215 [-1.936, -0.502]  RR 0.9572 [0.9328, 0.9822]
+  first                               16.948 vs 16.737  Δ +0.211 [-0.408, +0.849]  RR 1.0126 [0.9761, 1.0518]
+  repeat                              10.200 vs 11.626  Δ -1.426 [-2.150, -0.698]  RR 0.8773 [0.8171, 0.9384]
+    repeat, established by 40         5.902 vs 7.328  Δ -1.426 [-2.083, -0.759]  RR 0.8054 [0.7223, 0.8939]
+    repeat, established after 40      4.298 vs 4.298  Δ +0.000 [-0.482, +0.480]  RR 1.0000 [0.8922, 1.1151]
+  actual total                        28.809 vs 31.641  Δ -2.832 [-5.143, -0.456]  RR 0.9105 [0.8391, 0.9850]
+  B weighted − actual first contrast: +0.519 [-1.001, +2.026]
+  B first via sums − weighted contrast: +0.212 [-0.273, +0.710]
+  DELAY integrated − actual contrast: +0.809 [-0.728, +2.388]
+Paired specificity: delayed flower spring contrast MINUS delayed sound spring contrast, pp
+  window: +0.938 [+0.117, +1.737]
+  release: +0.14325 [+0.04031, +0.25395]
+  restore: +1.925 [+1.586, +2.284]
+
+SHARED ON | spring vs mean(summer, autumn, winter); rates %, Δ pp, except late counts explicitly per 100 continuations
+
+Target 花 , own delay F ; other-word delay N
+B first by 40                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B eligible at 41                      75.586 vs 75.586  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B early draws                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+  actual B_early_draw: 春 125/512 other 375/1536; counts 春夏秋冬 125 125 125 125
+B first 41–80 (step sums)             12.558 vs 12.566  Δ -0.007 [-0.452, +0.336]  RR 0.9994 [0.9648, 1.0271]
+B first 41–80 draws                   12.891 vs 12.891  Δ +0.000 [-1.043, +1.042]  RR 1.0000 [0.9184, 1.0867]
+  actual B_first_draw: 春 66/512 other 198/1536; counts 春夏秋冬 66 67 66 65
+B 41–80 given eligible                16.615 vs 16.624  Δ -0.010 [-0.605, +0.447]  RR 0.9994 [0.9648, 1.0271]
+DELAY first 41–80                     16.677 vs 16.630  Δ +0.047 [-0.451, +0.540]  RR 1.0028 [0.9734, 1.0333]
+  DELAY first 41–80 (% by cue): 春 16.677  夏 16.483  秋 16.749  冬 16.658
+  first in 41–60                      9.327 vs 9.196  Δ +0.131 [+0.020, +0.250]  RR 1.0143 [1.0022, 1.0273]
+  first in 61–80                      7.351 vs 7.435  Δ -0.084 [-0.559, +0.405]  RR 0.9887 [0.9281, 1.0566]
+DELAY first 41–80 draws               16.992 vs 16.667  Δ +0.326 [-0.977, +1.562]  RR 1.0195 [0.9447, 1.0988]
+  actual D_draw: 春 87/512 other 256/1536; counts 春夏秋冬 87 86 86 84
+DELAY first via step sums             16.985 vs 16.897  Δ +0.088 [-0.449, +0.616]  RR 1.0052 [0.9736, 1.0373]
+B any at 41 (can repeat)              0.80581 vs 0.79611  Δ +0.00969 [+0.00715, +0.01247]  RR 1.0122 [1.0086, 1.0168]
+B first at 41 (unconditional)         0.32280 vs 0.31725  Δ +0.00555 [+0.00378, +0.00754]  RR 1.0175 [1.0134, 1.0220]
+B at 41 given eligible                0.42707 vs 0.41972  Δ +0.00735 [+0.00505, +0.01000]  RR 1.0175 [1.0134, 1.0220]
+DELAY at 41                           0.60207 vs 0.59402  Δ +0.00806 [+0.00541, +0.01121]  RR 1.0136 [1.0089, 1.0210]
+  DELAY at 41 (% by cue): 春 0.60207  夏 0.59078  秋 0.59554  冬 0.59574
+DELAY − B first 41–80                 4.119 vs 4.065  Δ +0.054 [-0.267, +0.451]
+DELAY − B given eligible              0.063 vs 0.006  Δ +0.057 [-0.311, +0.493]
+DELAY − B any at 41                   -0.20373 vs -0.20209  Δ -0.00164 [-0.00405, +0.00105]
+DELAY − B eligible at 41              0.17501 vs 0.17430  Δ +0.00071 [-0.00124, +0.00334]
+  all cues delay − B first 41–80 pp: +4.078 [+3.188, +5.094]
+  all cues delay − B any at 41 pp: -0.20250 [-0.56168, +0.24780]
+  all cues delay − eligible B at 41 pp: +0.17447 [-0.02629, +0.53435]
+  all cues delay − eligible B in 41–80 pp: +0.020 [-0.825, +0.920]
+N other ban: first via step sums      12.290 vs 12.275  Δ +0.014 [-0.408, +0.339]  RR 1.0012 [0.9672, 1.0276]
+N other ban: actual first             12.891 vs 13.151  Δ -0.260 [-1.302, +0.781]  RR 0.9802 [0.9016, 1.0615]
+N other ban: any at 41                0.84007 vs 0.82928  Δ +0.01079 [+0.00793, +0.01382]  RR 1.0130 [1.0093, 1.0178]
+  other ban − B first Δ via step sums: +0.022 [-0.121, +0.163]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               31.593 vs 30.780  Δ +0.813 [+0.002, +1.692]  RR 1.0264 [1.0001, 1.0547]
+  first                               12.558 vs 12.566  Δ -0.007 [-0.452, +0.336]  RR 0.9994 [0.9648, 1.0271]
+  repeat                              19.035 vs 18.215  Δ +0.820 [+0.166, +1.606]  RR 1.0450 [1.0091, 1.0899]
+    repeat, established by 40         15.594 vs 14.811  Δ +0.783 [+0.169, +1.552]  RR 1.0529 [1.0118, 1.1075]
+    repeat, established after 40      3.441 vs 3.404  Δ +0.037 [-0.182, +0.243]  RR 1.0109 [0.9467, 1.0788]
+  actual total                        34.375 vs 33.594  Δ +0.781 [-0.977, +2.669]  RR 1.0233 [0.9711, 1.0812]
+  DELAY integrated − actual contrast: -0.279 [-1.416, +0.861]
+
+Target 聲 , own delay N ; other-word delay F
+B first by 40                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B eligible at 41                      80.273 vs 80.273  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B early draws                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+  actual B_early_draw: 春 101/512 other 303/1536; counts 春夏秋冬 101 101 101 101
+B first 41–80 (step sums)             11.454 vs 11.521  Δ -0.067 [-0.258, +0.129]  RR 0.9942 [0.9780, 1.0115]
+B first 41–80 draws                   12.891 vs 12.891  Δ +0.000 [-0.911, +0.846]  RR 1.0000 [0.9306, 1.0691]
+  actual B_first_draw: 春 66/512 other 198/1536; counts 春夏秋冬 66 65 67 66
+B 41–80 given eligible                14.269 vs 14.352  Δ -0.083 [-0.317, +0.163]  RR 0.9942 [0.9780, 1.0115]
+DELAY first 41–80                     15.058 vs 15.165  Δ -0.107 [-0.304, +0.100]  RR 0.9930 [0.9799, 1.0067]
+  DELAY first 41–80 (% by cue): 春 15.058  夏 15.126  秋 15.216  冬 15.153
+  first in 41–60                      8.282 vs 8.347  Δ -0.065 [-0.227, +0.111]  RR 0.9922 [0.9727, 1.0130]
+  first in 61–80                      6.776 vs 6.818  Δ -0.042 [-0.164, +0.086]  RR 0.9938 [0.9759, 1.0127]
+DELAY first 41–80 draws               16.992 vs 16.602  Δ +0.391 [-0.586, +1.432]  RR 1.0235 [0.9643, 1.0884]
+  actual D_draw: 春 87/512 other 255/1536; counts 春夏秋冬 87 84 86 85
+DELAY first via step sums             14.872 vs 14.929  Δ -0.057 [-0.342, +0.286]  RR 0.9962 [0.9770, 1.0187]
+B any at 41 (can repeat)              0.68743 vs 0.69192  Δ -0.00449 [-0.00640, -0.00245]  RR 0.9935 [0.9894, 0.9968]
+B first at 41 (unconditional)         0.38138 vs 0.38625  Δ -0.00488 [-0.00601, -0.00387]  RR 0.9874 [0.9826, 0.9910]
+B at 41 given eligible                0.47510 vs 0.48117  Δ -0.00608 [-0.00744, -0.00483]  RR 0.9874 [0.9826, 0.9910]
+DELAY at 41                           0.56066 vs 0.56753  Δ -0.00686 [-0.00835, -0.00547]  RR 0.9879 [0.9835, 0.9912]
+  DELAY at 41 (% by cue): 春 0.56066  夏 0.56738  秋 0.56884  冬 0.56635
+DELAY − B first 41–80                 3.604 vs 3.644  Δ -0.040 [-0.182, +0.113]
+DELAY − B given eligible              0.789 vs 0.813  Δ -0.024 [-0.184, +0.149]
+DELAY − B any at 41                   -0.12676 vs -0.12439  Δ -0.00237 [-0.00443, -0.00062]
+DELAY − B eligible at 41              0.08557 vs 0.08635  Δ -0.00078 [-0.00184, +0.00018]
+  all cues delay − B first 41–80 pp: +3.634 [+2.802, +4.477]
+  all cues delay − B any at 41 pp: -0.12498 [-0.27293, +0.00820]
+  all cues delay − eligible B at 41 pp: +0.08616 [-0.01714, +0.21085]
+  all cues delay − eligible B in 41–80 pp: +0.807 [+0.134, +1.493]
+F other ban: first via step sums      11.706 vs 11.804  Δ -0.098 [-0.266, +0.082]  RR 0.9917 [0.9774, 1.0070]
+F other ban: actual first             13.672 vs 13.542  Δ +0.130 [-0.326, +0.651]  RR 1.0096 [0.9762, 1.0485]
+F other ban: any at 41                0.72798 vs 0.73303  Δ -0.00506 [-0.00703, -0.00295]  RR 0.9931 [0.9892, 0.9963]
+  other ban − B first Δ via step sums: -0.031 [-0.157, +0.106]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               26.344 vs 26.346  Δ -0.001 [-0.510, +0.524]  RR 1.0000 [0.9805, 1.0197]
+  first                               11.454 vs 11.521  Δ -0.067 [-0.258, +0.129]  RR 0.9942 [0.9780, 1.0115]
+  repeat                              14.890 vs 14.824  Δ +0.066 [-0.415, +0.565]  RR 1.0044 [0.9713, 1.0373]
+    repeat, established by 40         10.421 vs 10.389  Δ +0.032 [-0.392, +0.471]  RR 1.0031 [0.9596, 1.0433]
+    repeat, established after 40      4.469 vs 4.436  Δ +0.034 [-0.202, +0.282]  RR 1.0076 [0.9531, 1.0669]
+  actual total                        30.664 vs 31.185  Δ -0.521 [-2.214, +1.107]  RR 0.9833 [0.9292, 1.0376]
+  DELAY integrated − actual contrast: -0.497 [-1.487, +0.472]
+Paired specificity: delayed flower spring contrast MINUS delayed sound spring contrast, pp
+  window: +0.154 [-0.396, +0.663]
+  release: +0.01492 [+0.01179, +0.01849]
+  restore: +0.094 [-0.250, +0.498]
+
+SHARED OFF | spring vs mean(summer, autumn, winter); rates %, Δ pp, except late counts explicitly per 100 continuations
+
+Target 花 , own delay F ; other-word delay N
+B first by 40                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B eligible at 41                      75.586 vs 75.586  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B early draws                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+  actual B_early_draw: 春 125/512 other 375/1536; counts 春夏秋冬 125 125 125 125
+B first 41–80 (step sums)             19.927 vs 19.751  Δ +0.176 [-0.269, +0.554]  RR 1.0089 [0.9863, 1.0283]
+B first 41–80 draws                   21.289 vs 21.419  Δ -0.130 [-1.042, +0.716]  RR 0.9939 [0.9505, 1.0326]
+  actual B_first_draw: 春 109/512 other 329/1536; counts 春夏秋冬 109 107 109 113
+B 41–80 given eligible                26.364 vs 26.131  Δ +0.233 [-0.356, +0.736]  RR 1.0089 [0.9863, 1.0283]
+DELAY first 41–80                     26.395 vs 25.846  Δ +0.549 [+0.141, +0.997]  RR 1.0212 [1.0054, 1.0387]
+  DELAY first 41–80 (% by cue): 春 26.395  夏 25.693  秋 25.735  冬 26.112
+  first in 41–60                      14.405 vs 14.139  Δ +0.265 [+0.180, +0.352]  RR 1.0188 [1.0126, 1.0252]
+  first in 61–80                      11.991 vs 11.707  Δ +0.284 [-0.115, +0.721]  RR 1.0242 [0.9903, 1.0620]
+DELAY first 41–80 draws               27.148 vs 26.953  Δ +0.195 [-0.846, +1.237]  RR 1.0072 [0.9677, 1.0481]
+  actual D_draw: 春 139/512 other 414/1536; counts 春夏秋冬 139 136 136 142
+DELAY first via step sums             26.556 vs 26.236  Δ +0.319 [-0.208, +0.789]  RR 1.0122 [0.9921, 1.0300]
+B any at 41 (can repeat)              0.79690 vs 0.78171  Δ +0.01519 [+0.01225, +0.01853]  RR 1.0194 [1.0169, 1.0223]
+B first at 41 (unconditional)         0.51757 vs 0.50653  Δ +0.01104 [+0.00847, +0.01389]  RR 1.0218 [1.0189, 1.0249]
+B at 41 given eligible                0.68474 vs 0.67014  Δ +0.01461 [+0.01130, +0.01833]  RR 1.0218 [1.0189, 1.0249]
+DELAY at 41                           0.85693 vs 0.84215  Δ +0.01477 [+0.01163, +0.01831]  RR 1.0175 [1.0124, 1.0233]
+  DELAY at 41 (% by cue): 春 0.85693  夏 0.83600  秋 0.84377  冬 0.84670
+DELAY − B first 41–80                 6.468 vs 6.095  Δ +0.373 [+0.074, +0.736]
+DELAY − B given eligible              0.032 vs -0.285  Δ +0.316 [-0.053, +0.749]
+DELAY − B any at 41                   0.06003 vs 0.06045  Δ -0.00042 [-0.00235, +0.00155]
+DELAY − B eligible at 41              0.17219 vs 0.17202  Δ +0.00017 [-0.00174, +0.00252]
+  all cues delay − B first 41–80 pp: +6.188 [+4.861, +7.563]
+  all cues delay − B any at 41 pp: +0.06034 [-0.21635, +0.47545]
+  all cues delay − eligible B at 41 pp: +0.17206 [-0.04681, +0.55050]
+  all cues delay − eligible B in 41–80 pp: -0.205 [-1.393, +0.979]
+N other ban: first via step sums      19.742 vs 19.548  Δ +0.195 [-0.255, +0.577]  RR 1.0100 [0.9876, 1.0302]
+N other ban: actual first             20.508 vs 20.768  Δ -0.260 [-1.302, +0.716]  RR 0.9875 [0.9375, 1.0345]
+N other ban: any at 41                0.82958 vs 0.81348  Δ +0.01610 [+0.01311, +0.01943]  RR 1.0198 [1.0173, 1.0226]
+  other ban − B first Δ via step sums: +0.019 [-0.168, +0.190]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               32.264 vs 31.921  Δ +0.344 [-0.178, +0.811]  RR 1.0108 [0.9944, 1.0259]
+  first                               19.927 vs 19.751  Δ +0.176 [-0.269, +0.554]  RR 1.0089 [0.9863, 1.0283]
+  repeat                              12.337 vs 12.169  Δ +0.168 [-0.073, +0.422]  RR 1.0138 [0.9940, 1.0353]
+    repeat, established by 40         9.004 vs 8.865  Δ +0.139 [-0.066, +0.367]  RR 1.0157 [0.9927, 1.0426]
+    repeat, established after 40      3.334 vs 3.305  Δ +0.029 [-0.091, +0.151]  RR 1.0087 [0.9711, 1.0475]
+  actual total                        35.352 vs 35.286  Δ +0.065 [-1.042, +1.107]  RR 1.0018 [0.9711, 1.0316]
+  DELAY integrated − actual contrast: +0.354 [-0.640, +1.341]
+
+Target 聲 , own delay N ; other-word delay F
+B first by 40                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B eligible at 41                      80.273 vs 80.273  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+B early draws                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+  actual B_early_draw: 春 101/512 other 303/1536; counts 春夏秋冬 101 101 101 101
+B first 41–80 (step sums)             16.539 vs 16.946  Δ -0.407 [-0.638, -0.202]  RR 0.9760 [0.9631, 0.9877]
+B first 41–80 draws                   16.797 vs 16.862  Δ -0.065 [-0.977, +0.781]  RR 0.9961 [0.9438, 1.0482]
+  actual B_first_draw: 春 86/512 other 259/1536; counts 春夏秋冬 86 85 87 87
+B 41–80 given eligible                20.603 vs 21.110  Δ -0.507 [-0.790, -0.255]  RR 0.9760 [0.9631, 0.9877]
+DELAY first 41–80                     20.998 vs 21.455  Δ -0.458 [-0.676, -0.265]  RR 0.9787 [0.9687, 0.9876]
+  DELAY first 41–80 (% by cue): 春 20.998  夏 21.417  秋 21.393  冬 21.556
+  first in 41–60                      11.286 vs 11.568  Δ -0.282 [-0.471, -0.140]  RR 0.9756 [0.9597, 0.9878]
+  first in 61–80                      9.712 vs 9.888  Δ -0.176 [-0.330, -0.027]  RR 0.9822 [0.9671, 0.9973]
+DELAY first 41–80 draws               22.266 vs 22.721  Δ -0.456 [-1.562, +0.586]  RR 0.9799 [0.9304, 1.0261]
+  actual D_draw: 春 114/512 other 349/1536; counts 春夏秋冬 114 115 117 117
+DELAY first via step sums             20.799 vs 21.327  Δ -0.528 [-0.790, -0.297]  RR 0.9752 [0.9633, 0.9858]
+B any at 41 (can repeat)              0.74463 vs 0.75176  Δ -0.00713 [-0.00852, -0.00586]  RR 0.9905 [0.9888, 0.9921]
+B first at 41 (unconditional)         0.51897 vs 0.52420  Δ -0.00523 [-0.00646, -0.00413]  RR 0.9900 [0.9878, 0.9921]
+B at 41 given eligible                0.64650 vs 0.65302  Δ -0.00651 [-0.00804, -0.00516]  RR 0.9900 [0.9878, 0.9921]
+DELAY at 41                           0.76039 vs 0.76749  Δ -0.00710 [-0.00849, -0.00585]  RR 0.9908 [0.9886, 0.9925]
+  DELAY at 41 (% by cue): 春 0.76039  夏 0.76654  秋 0.76855  冬 0.76739
+DELAY − B first 41–80                 4.459 vs 4.510  Δ -0.051 [-0.202, +0.089]
+DELAY − B given eligible              0.394 vs 0.345  Δ +0.049 [-0.132, +0.217]
+DELAY − B any at 41                   0.01577 vs 0.01574  Δ +0.00003 [-0.00063, +0.00071]
+DELAY − B eligible at 41              0.11389 vs 0.11448  Δ -0.00058 [-0.00133, +0.00010]
+  all cues delay − B first 41–80 pp: +4.497 [+3.505, +5.538]
+  all cues delay − B any at 41 pp: +0.01574 [-0.07424, +0.12864]
+  all cues delay − eligible B at 41 pp: +0.11433 [-0.00990, +0.26690]
+  all cues delay − eligible B in 41–80 pp: +0.358 [-0.407, +1.160]
+F other ban: first via step sums      16.421 vs 16.957  Δ -0.535 [-0.798, -0.307]  RR 0.9684 [0.9533, 0.9816]
+F other ban: actual first             15.430 vs 16.081  Δ -0.651 [-1.562, +0.130]  RR 0.9595 [0.9024, 1.0086]
+F other ban: any at 41                0.79500 vs 0.80298  Δ -0.00798 [-0.00957, -0.00650]  RR 0.9901 [0.9884, 0.9917]
+  other ban − B first Δ via step sums: -0.129 [-0.349, +0.047]
+  B expected counts per 100 continuations (41–80); sums over previous-hit flags on real paths:
+  total                               27.074 vs 27.633  Δ -0.559 [-0.927, -0.215]  RR 0.9798 [0.9668, 0.9922]
+  first                               16.539 vs 16.946  Δ -0.407 [-0.638, -0.202]  RR 0.9760 [0.9631, 0.9877]
+  repeat                              10.535 vs 10.687  Δ -0.153 [-0.445, +0.139]  RR 0.9857 [0.9585, 1.0130]
+    repeat, established by 40         6.446 vs 6.436  Δ +0.009 [-0.224, +0.261]  RR 1.0015 [0.9655, 1.0412]
+    repeat, established after 40      4.089 vs 4.251  Δ -0.162 [-0.333, -0.010]  RR 0.9619 [0.9202, 0.9978]
+  actual total                        29.297 vs 29.557  Δ -0.260 [-1.628, +1.107]  RR 0.9912 [0.9450, 1.0393]
+  DELAY integrated − actual contrast: -0.002 [-0.982, +1.068]
+Paired specificity: delayed flower spring contrast MINUS delayed sound spring contrast, pp
+  window: +1.006 [+0.529, +1.553]
+  release: +0.02187 [+0.01825, +0.02588]
+  restore: +0.424 [+0.080, +0.824]
+
+Paired contrasts of contrasts. Units pp (except B repeat per 100). Negative ON−OFF: smaller spring gap with the pointer.
+  free 花 window ON−OFF: +0.164 [-0.743, +1.064]
+  free 花 release ON−OFF: +0.04733 [-0.07417, +0.18200]
+  free 花 restore ON−OFF: -0.399 [-0.794, -0.007]
+  free 花 B ON−OFF: +0.563 [-0.119, +1.240]
+  free 花 Brep ON−OFF: +0.348 [-1.877, +2.569]
+  free 聲 window ON−OFF: -0.223 [-0.933, +0.485]
+  free 聲 release ON−OFF: +0.10739 [-0.01244, +0.24245]
+  free 聲 restore ON−OFF: +0.142 [-0.101, +0.384]
+  free 聲 B ON−OFF: -0.365 [-0.913, +0.171]
+  free 聲 Brep ON−OFF: -1.697 [-3.390, -0.114]
+  shared 花 window ON−OFF: -0.502 [-0.959, -0.107]
+  shared 花 release ON−OFF: -0.00672 [-0.00816, -0.00547]
+  shared 花 restore ON−OFF: -0.319 [-0.679, +0.011]
+  shared 花 B ON−OFF: -0.183 [-0.513, +0.134]
+  shared 花 Brep ON−OFF: +0.653 [-0.050, +1.476]
+  shared 聲 window ON−OFF: +0.351 [+0.072, +0.654]
+  shared 聲 release ON−OFF: +0.00024 [-0.00044, +0.00099]
+  shared 聲 restore ON−OFF: +0.011 [-0.187, +0.221]
+  shared 聲 B ON−OFF: +0.340 [+0.063, +0.641]
+  shared 聲 Brep ON−OFF: +0.218 [-0.345, +0.806]
+  ON 花 window free subset: +0.846 [-0.200, +1.839]
+  ON 花 window shared−free subset: -0.799 [-1.898, +0.326]
+  ON 花 release free subset: +0.20240 [+0.03879, +0.42173]
+  ON 花 release shared−free subset: -0.19434 [-0.41249, -0.03114]
+  ON 聲 window free subset: -0.588 [-1.312, +0.148]
+  ON 聲 window shared−free subset: +0.481 [-0.243, +1.200]
+  ON 聲 release free subset: +0.03441 [-0.09462, +0.19855]
+  ON 聲 release shared−free subset: -0.04127 [-0.20568, +0.08789]
+  OFF 花 window free subset: -0.095 [-1.056, +0.895]
+  OFF 花 window shared−free subset: +0.644 [-0.469, +1.695]
+  OFF 花 release free subset: +0.06620 [-0.01991, +0.15671]
+  OFF 花 release shared−free subset: -0.05142 [-0.14173, +0.03450]
+  OFF 聲 window free subset: -0.953 [-1.648, -0.252]
+  OFF 聲 window shared−free subset: +0.495 [-0.238, +1.230]
+  OFF 聲 release free subset: -0.09267 [-0.25225, +0.05251]
+  OFF 聲 release shared−free subset: +0.08557 [-0.05937, +0.24499]
+
+Frame-wise free DELAYED flower risks (descriptive %, Δ pp).
+~S ON 18.1791 17.2864 15.4036 17.8464 Δ +1.3336 OFF 27.8776 26.8329 28.4636 27.0944 Δ +0.4139
+~初S ON 16.0306 16.6983 15.0152 15.5658 Δ +0.2709 OFF 27.1563 26.6828 27.2565 27.4909 Δ +0.0129
+~S天 ON 17.1835 15.4643 17.9536 16.9367 Δ +0.3986 OFF 27.7005 27.5237 25.7449 28.4874 Δ +0.4485
+~S的 ON 16.1037 17.8934 16.4330 17.1727 Δ -1.0626 OFF 26.0069 24.3784 24.9687 26.1014 Δ +0.8573
+~S。 ON 17.0715 14.0878 16.1101 14.6549 Δ +2.1206 OFF 23.3782 22.8517 24.0321 23.8455 Δ -0.1983
+~S天。 ON 16.2991 16.8510 17.7397 15.9618 Δ -0.5518 OFF 28.0786 27.9028 27.8389 28.3613 Δ +0.0442
+~S又來了。 ON 17.3119 18.0188 17.1776 17.9811 Δ -0.4140 OFF 28.1571 29.4497 29.5921 29.2433 Δ -1.2713
+~又是S天。 ON 16.6792 17.9011 15.9879 15.6498 Δ +0.1663 OFF 25.8324 25.1603 25.4343 24.9740 Δ +0.6429
+
+Decision ledger (primary tested once; rest diagnostic)
+free ON 花: window +0.283 [-0.393, +0.933] pp, step 41 +0.10742 [+0.01781, +0.22064] pp
+free ON 聲: window -1.042 [-1.576, -0.504] pp, step 41 +0.02423 [-0.05354, +0.11852] pp
+free ON specificity: window +1.325 [+0.511, +2.107] pp, step 41 +0.08319 [-0.04367, +0.22141] pp
+free OFF 花: window +0.119 [-0.526, +0.736] pp, step 41 +0.06009 [-0.00949, +0.13344] pp
+free OFF 聲: window -0.819 [-1.300, -0.361] pp, step 41 -0.08316 [-0.17744, +0.00099] pp
+free OFF specificity: window +0.938 [+0.117, +1.737] pp, step 41 +0.14325 [+0.04031, +0.25395] pp
+shared ON 花: window +0.047 [-0.451, +0.540] pp, step 41 +0.00806 [+0.00541, +0.01121] pp
+shared ON 聲: window -0.107 [-0.304, +0.100] pp, step 41 -0.00686 [-0.00835, -0.00547] pp
+shared ON specificity: window +0.154 [-0.396, +0.663] pp, step 41 +0.01492 [+0.01179, +0.01849] pp
+shared OFF 花: window +0.549 [+0.141, +0.997] pp, step 41 +0.01477 [+0.01163, +0.01831] pp
+shared OFF 聲: window -0.458 [-0.676, -0.265] pp, step 41 -0.00710 [-0.00849, -0.00585] pp
+shared OFF specificity: window +1.006 [+0.529, +1.553] pp, step 41 +0.02187 [+0.01825, +0.02588] pp
+D143 REFUTED at +1.50 pp; primary Δ +0.283 [-0.393, +0.933] pp (includes zero); flower specificity supported=False.
+PASS unchanged weight sha256 after analysis 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS unchanged registered prefix sha256 dcc8b2c39f14c8f029d2ab2664f1ee348dca1f5a9cda8e800af5472701edfa6c
+DONE D143 REFUTED
+
+EXPLORATORY D143 (extra.py): same-page relative odds and influence, no verdict weight.
+Original run sha256 835551f79e25c052889bd0b356f8bba5d5bc0ace9a822cbe14f519cff3ed3233; current primary sha256 835551f79e25c052889bd0b356f8bba5d5bc0ace9a822cbe14f519cff3ed3233 (original=True).
+sha256 extra.py 4ee99c2874218307c3512aef9d01feba58af945bb40be85dda20fc3ed5d08295 amended PREREG.md cbf370258bb2cb1feb1dff085648d715624e1e66efaaa0687efdbb18401d192e
+At step 41 on shared ON donor pages with neither word previously present, log ratio log(P(花)/P(聲)) under 春 minus mean log ratio under 夏秋冬. Retain the eligible fraction when bootstrapping (4000 original-block draws).
+B: 303/512 pages; spring log contrast +0.03808 [+0.03622, +0.04009] nats, geometric ratio 1.03882 [1.03688, 1.04090]; positive 303/303 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+  same B pages 花 ON Δ +0.00859 [+0.00568, +0.01192] pp
+  same B pages 聲 ON Δ -0.00690 [-0.00867, -0.00533] pp
+F: 404/512 pages; spring log contrast +0.03888 [+0.03724, +0.04057] nats, geometric ratio 1.03965 [1.03794, 1.04140]; positive 404/404 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+  same F pages 花 ON Δ +0.00955 [+0.00620, +0.01355] pp
+  same F pages 聲 ON Δ -0.00681 [-0.00832, -0.00543] pp
+N: 381/512 pages; spring log contrast +0.03765 [+0.03599, +0.03935] nats, geometric ratio 1.03837 [1.03665, 1.04013]; positive 381/381 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+  same N pages 花 ON Δ +0.00789 [+0.00552, +0.01055] pp
+  same N pages 聲 ON Δ -0.00768 [-0.00964, -0.00592] pp
+Delayed 花 step 41 spring advantage; free equal halves j=0..63 vs 64..127. Both half intervals use donor-stratified resamples for comparability. Largest change = max absolute leave-one-block change, reweighting within frame (shared: within frame × donor).
+ON first   Δ +0.20240 [+0.03879, +0.42173] pp, max absolute single-block influence 0.07676 pp
+ON second  Δ +0.01244 [-0.04616, +0.06710] pp, max absolute single-block influence 0.01341 pp
+ON free    Δ +0.10742 [+0.01781, +0.22064] pp, max absolute single-block influence 0.03828 pp
+ON shared  Δ +0.00806 [+0.00541, +0.01121] pp, max absolute single-block influence 0.00090 pp
+OFF first   Δ +0.06620 [-0.01991, +0.15671] pp, max absolute single-block influence 0.02055 pp
+OFF second  Δ +0.05398 [-0.04776, +0.16600] pp, max absolute single-block influence 0.03421 pp
+OFF free    Δ +0.06009 [-0.00949, +0.13344] pp, max absolute single-block influence 0.01751 pp
+OFF shared  Δ +0.01477 [+0.01163, +0.01831] pp, max absolute single-block influence 0.00079 pp
+PASS original primary prefix preserved, weight sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

@@ -1,0 +1,8 @@
+# D110 — arithmetic addendum, 2026-12-27
+
+After seeing the registered results. No change to PREREG, seeds, interventions, tests or verdict. Two explanatory contrasts are recoverable algebraically from output.txt without any further model run. I will use the displayed means and label these post hoc, approximate, descriptive (no new interval or claim of significance). Check the grouping totals and the exact-cell weights as well.
+
+- The near-zero pooled native swap and positive prior-mark subgroup can mask a negative mean in the remaining eligible rows. Subtract the registered C-prior sums from C-main, dividing by the known size difference. This is the complement with **no earlier 。~** other than the latest, not necessarily no other internal ~. Include the already counted positive-to-nonpositive transitions. Do not compare disjoint subgroups as if assignment were random.
+- Explain the surprising direction of the matched-age result. Stock raw ON−OFF in points = raw incoming ~ copies minus displaced vocabulary ~ mass (100 g v(~)), *not* the difference of unweighted mean conditional shares. Use g*q_any~ and raw B to reconstruct those component means and account for the remaining change at mask+temperature jointly. Show young minus older for both overlap targets. This identity is accounting, not a causal allocation among age, g, vocabulary or cooling.
+
+Run with dpy contrasts.py after dpy analyze.py. Append a clearly marked arithmetic section once to the output of the registered code, saving its original SHA256 there. Do not overwrite primary evidence. Rounding uncertainty handled by propagating the display unit; the primary section, not this addendum, governs the verdict.

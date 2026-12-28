@@ -1,0 +1,237 @@
+D137-v 2026-12-27 CPU PREREG.md fd2b9d7a1515dcc056299e47d6e14e1b157fcd98f9fb52ec4d8110a8e18c884f certify.py abe2c31fa94c95525a4bf0e8a29f422a03773b2c1e44cbec177bd27dc7c8c52d
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SOURCE EXPLORATORY.md 5f53f20eac040640fec5055ec82640afcdbfb6eca4bb1abf2a434037f86abef3
+SOURCE PREREG.md 824f0bacecddc8ae96fe3d5d11f87fff3985d98ccbc8434e0f5c1352197943db
+SOURCE analyze.py 8c941de0dacc3311a3966ea2685159bb3b03d2c2d36bd33dbb443610ee25bcf5
+SOURCE brief.md 844a07b1fdf913558df73228e0c9967ab6dfe8c6ef0aeb79ad1bc8c0d22618ed
+SOURCE check_artifacts.py 96a7cfe4e9acb3c75f7d2ca30f15e8b8f611be441149c74ea14fc9bf3a20021a
+SOURCE edges.jsonl 9a7df9d7312fd7950e0c832238a69827899027b99b778a5d8577ba9b5ad2a681
+SOURCE followups.json d17123f6521be4c6e4447ed7a7a32e80a9b888ed9b3a88b7d15d072582eb73c5
+SOURCE index_line.txt 36a4512bec83f55a3a9ca69e3adb5a250042c9e13326d2ba508b5c569ec12c98
+SOURCE output.txt 78f70cb2385aae76b7057b3fb690b330d4e35a96b19142806e7209f3fbd33f8d
+SOURCE paths.jsonl 5bab0fd9be626d4055bed88762350953e640fc206308786be634fcca69bb1352
+SOURCE poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+SOURCE probes.tsv 6424961daaebf4be7e0a4bd0cdfc627c26a41b1f611d69d77d427ce975373bd7
+SOURCE routes.py fec67197d141dbe25ea6d53c2339168c1d2fd4d0b71fc5f898743db1caed0a20
+torch 2.16.0+cpu threads 1 dtype torch.float64 nice 15 vocabulary 384
+PATH CERTIFICATES 40 arms 15360 paths; censored 0; graph {'stock': 1041, 'ban': 270} all edges reached; longest proof edges 11 of cap 64
+D88 independently checked first 257 inclusive and canonical primitives 768/768
+bare survivors 7/384 distinct texts 25 expected survivors under label permutation 5.182292
+tilde survivors 107/384 distinct texts 127 expected survivors under label permutation 4.455729
+DIRECT tilde ~春來了。春來了。春來了。春來了 canonical 。春來了 proof length 193
+DIRECT tilde_on_stop ~春來了。~春來了。春來了。春來 canonical 。春來了 proof length 193
+DIRECT tilde_target ~春來了。~我也來。我也來。我也 canonical 。我也來 proof length 193
+POEM stock ~ n=80 T=0.85 seed 20261227 exact "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+COLUMN 來了 ~ same 0.035660 delta 0.027414 best_other ⏎ 0.023151 matched wins/pivots (19, 19)
+COLUMN 來了 ⏎ same 0.055345 delta 0.040441 best_other ~ 0.040129 matched wins/pivots (29, 29)
+COLUMN 來了 。 same 0.036573 delta 0.019985 best_other ~ 0.036123 matched wins/pivots (3, 3)
+COLUMN 來了 ， same 0.050847 delta 0.019418 best_other ⏎ 0.067135 matched wins/pivots (9, 9)
+COLUMN 來了 風 same 0.011677 delta 0.010226 best_other 酒 0.004095 matched wins/pivots (2, 1)
+COLUMN 來了 酒 same 0.016600 delta 0.015872 best_other 風 0.002154 matched wins/pivots (0, 0)
+D 來了 balanced n 368 positive 6/6 difference 0.022226 pass False
+COLUMN 我的名字 ~ same 0.016907 delta 0.013713 best_other ⏎ 0.008719 matched wins/pivots (0, 0)
+COLUMN 我的名字 ⏎ same 0.025902 delta 0.019594 best_other ~ 0.017678 matched wins/pivots (0, 0)
+COLUMN 我的名字 。 same 0.015274 delta 0.009466 best_other ~ 0.013425 matched wins/pivots (0, 0)
+COLUMN 我的名字 ， same 0.021623 delta 0.009482 best_other ⏎ 0.022890 matched wins/pivots (1, 1)
+COLUMN 我的名字 風 same 0.008007 delta 0.007312 best_other 酒 0.002490 matched wins/pivots (1, 0)
+COLUMN 我的名字 酒 same 0.008262 delta 0.007768 best_other 風 0.001880 matched wins/pivots (0, 0)
+D 我的名字 balanced n 368 positive 6/6 difference 0.011222 pass False
+GRID verified all cells of 144 TSV records; 27648 model inputs
+REPLAY bare stock 384 pages exact; cumulative decisions 49152
+REPLAY tilde stock 384 pages exact; cumulative decisions 97920
+REPLAY tilde_all all 384 pages exact; cumulative decisions 146688
+REPLAY lf stock 384 pages exact; cumulative decisions 195456
+REPLAY lf_all all 384 pages exact; cumulative decisions 244224
+REPLAY stop stock 384 pages exact; cumulative decisions 292992
+REPLAY stop_all all 384 pages exact; cumulative decisions 341760
+REPLAY comma stock 384 pages exact; cumulative decisions 390528
+REPLAY comma_all all 384 pages exact; cumulative decisions 439296
+REPLAY wind stock 384 pages exact; cumulative decisions 488064
+REPLAY wind_all all 384 pages exact; cumulative decisions 536832
+REPLAY wine stock 384 pages exact; cumulative decisions 585600
+REPLAY wine_all all 384 pages exact; cumulative decisions 634368
+REPLAY tilde_left left 384 pages exact; cumulative decisions 683136
+REPLAY tilde_right right 384 pages exact; cumulative decisions 731904
+REPLAY tilde_target target 384 pages exact; cumulative decisions 780672
+REPLAY tilde_on_stop on_stop 384 pages exact; cumulative decisions 829440
+REPLAY tilde_on_tilde on_tilde 384 pages exact; cumulative decisions 878208
+REPLAY tilde_off_tilde off_tilde 384 pages exact; cumulative decisions 926976
+REPLAY tilde_late late 384 pages exact; cumulative decisions 975744
+REPLAY tilde_ban ban 384 pages exact; cumulative decisions 1024512
+REPLAY tilde_keywind keywind 384 pages exact; cumulative decisions 1073280
+REPLAY tilde_first3_wind stock 384 pages exact; cumulative decisions 1120896
+REPLAY wind_first3_tilde stock 384 pages exact; cumulative decisions 1168512
+REPLAY forced_tilde_tilde stock 384 pages exact; cumulative decisions 1216128
+REPLAY forced_tilde_lf stock 384 pages exact; cumulative decisions 1263744
+REPLAY forced_tilde_stop stock 384 pages exact; cumulative decisions 1311360
+REPLAY forced_tilde_comma stock 384 pages exact; cumulative decisions 1358976
+REPLAY forced_tilde_wind stock 384 pages exact; cumulative decisions 1406592
+REPLAY forced_tilde_wine stock 384 pages exact; cumulative decisions 1454208
+REPLAY forced_lf_tilde stock 384 pages exact; cumulative decisions 1501824
+REPLAY forced_lf_lf stock 384 pages exact; cumulative decisions 1549440
+REPLAY forced_stop_tilde stock 384 pages exact; cumulative decisions 1597056
+REPLAY forced_stop_stop stock 384 pages exact; cumulative decisions 1644672
+REPLAY forced_comma_tilde stock 384 pages exact; cumulative decisions 1692288
+REPLAY forced_comma_comma stock 384 pages exact; cumulative decisions 1739904
+REPLAY forced_wind_tilde stock 384 pages exact; cumulative decisions 1787520
+REPLAY forced_wind_wind stock 384 pages exact; cumulative decisions 1835136
+REPLAY forced_wine_tilde stock 384 pages exact; cumulative decisions 1882752
+REPLAY forced_wine_wine stock 384 pages exact; cumulative decisions 1930368
+Causal model certificates {'stock': 1265472, 'all': 292608, 'left': 48768, 'right': 48768, 'target': 48768, 'on_stop': 48768, 'on_tilde': 48768, 'off_tilde': 48768, 'late': 48768, 'ban': 66048, 'keywind': 48768} generated decisions 2014272 min normalized margin 3.098471371e-08 counts {'blocks': 16671, 'native trace rows': 2304, 'ban survivors': 79, 'ban pivots': 74, 'ban ordinary': 76, 'ban ordinary pivots': 73}
+FIXED 。 opportunity n 355 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.038235:20 ⏎:0.021297:2 。:0.037316:7 ，:0.014277:0 風:0.005463:0 酒:0.004000:0 zero:0.008223:0
+FIXED 。 first_X n 20 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.126879:20 ⏎:0.067555:2 。:0.078560:4 ，:0.023728:0 風:0.012616:0 酒:0.007985:0 zero:0.018127:0
+FIXED 。 Y_first_X n 20 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.126879:20 ⏎:0.067555:2 。:0.078560:4 ，:0.023728:0 風:0.012616:0 酒:0.007985:0 zero:0.018127:0
+FIXED ~ opportunity n 300 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.048022:68 ⏎:0.021460:3 。:0.004767:1 ，:0.002996:1 風:0.008575:1 酒:0.001843:1 zero:0.005665:1
+FIXED ~ first_X n 68 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.082571:68 ⏎:0.035272:3 。:0.006882:1 ，:0.003985:1 風:0.013949:1 酒:0.003186:1 zero:0.009250:1
+FIXED ~ Y_first_X n 68 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.082571:68 ⏎:0.035272:3 。:0.006882:1 ，:0.003985:1 風:0.013949:1 酒:0.003186:1 zero:0.009250:1
+MAX ABS ERRORS {'grid_mass': 1.3877787807814457e-17, 'grid_share': 1.1102230246251565e-16, 'grid_pX': 6.938893903907228e-18, 'summed_mass': 0.0, 'mass': 0.0, 'pX': 0.0, 'copy_share': 0.0, 'othercopy': 1.0408340855860843e-17, 'vocab': 1.0408340855860843e-17, 'fixed_prob': 4.996003610813204e-16, 'fixed_pointer': 3.3306690738754696e-16}
+MODEL CERTIFICATION PASS elapsed seconds 77.07
+weights sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+=== D137-v independent computations and citation audit ===
+audit.py sha256 5182099a64a6c507c2b7a4164f6f1d6a36815e6a280513fcafc18d1164c78aa7
+CENSUS bare 7/384 (1.82%) ordinary 6/376 (1.60%) distinct 25 balanced 4/368 (1.09%) shuffle expected count 5.182292
+CENSUS tilde 107/384 (27.86%) ordinary 105/376 (27.93%) distinct 127 balanced 101/368 (27.45%) shuffle expected count 4.455729
+CENSUS lf 63/384 (16.41%) ordinary 60/376 (15.96%) distinct 91 balanced 59/368 (16.03%) shuffle expected count 4.825521
+CENSUS stop 27/384 (7.03%) ordinary 25/376 (6.65%) distinct 44 balanced 23/368 (6.25%) shuffle expected count 4.721354
+CENSUS comma 19/384 (4.95%) ordinary 17/376 (4.52%) distinct 40 balanced 16/368 (4.35%) shuffle expected count 4.932292
+CENSUS wind 7/384 (1.82%) ordinary 6/376 (1.60%) distinct 18 balanced 2/368 (0.54%) shuffle expected count 5.356771
+CENSUS wine 5/384 (1.30%) ordinary 4/376 (1.06%) distinct 17 balanced 3/368 (0.82%) shuffle expected count 5.450521
+CENSUS tilde_all 6/384 (1.56%) ordinary 5/376 (1.33%) distinct 35 balanced 2/368 (0.54%) shuffle expected count 4.875000
+CENSUS lf_all 6/384 (1.56%) ordinary 4/376 (1.06%) distinct 42 balanced 3/368 (0.82%) shuffle expected count 5.161458
+CENSUS stop_all 6/384 (1.56%) ordinary 4/376 (1.06%) distinct 25 balanced 2/368 (0.54%) shuffle expected count 4.856771
+CENSUS comma_all 4/384 (1.04%) ordinary 2/376 (0.53%) distinct 23 balanced 1/368 (0.27%) shuffle expected count 5.054688
+CENSUS wind_all 7/384 (1.82%) ordinary 6/376 (1.60%) distinct 18 balanced 2/368 (0.54%) shuffle expected count 5.356771
+CENSUS wine_all 5/384 (1.30%) ordinary 4/376 (1.06%) distinct 17 balanced 3/368 (0.82%) shuffle expected count 5.450521
+CENSUS tilde_left 103/384 (26.82%) ordinary 101/376 (26.86%) distinct 122 balanced 98/368 (26.63%) shuffle expected count 4.440104
+CENSUS tilde_target 11/384 (2.86%) ordinary 10/376 (2.66%) distinct 38 balanced 7/368 (1.90%) shuffle expected count 4.843750
+CENSUS tilde_right 107/384 (27.86%) ordinary 105/376 (27.93%) distinct 123 balanced 101/368 (27.45%) shuffle expected count 4.645833
+CENSUS tilde_on_tilde 37/384 (9.64%) ordinary 35/376 (9.31%) distinct 60 balanced 32/368 (8.70%) shuffle expected count 4.726562
+CENSUS tilde_off_tilde 100/384 (26.04%) ordinary 99/376 (26.33%) distinct 120 balanced 95/368 (25.82%) shuffle expected count 4.546875
+CENSUS tilde_on_stop 103/384 (26.82%) ordinary 102/376 (27.13%) distinct 124 balanced 98/368 (26.63%) shuffle expected count 4.507812
+CENSUS tilde_late 44/384 (11.46%) ordinary 43/376 (11.44%) distinct 69 balanced 40/368 (10.87%) shuffle expected count 4.703125
+CENSUS tilde_keywind 9/384 (2.34%) ordinary 7/376 (1.86%) distinct 35 balanced 4/368 (1.09%) shuffle expected count 4.864583
+CENSUS tilde_ban 79/384 (20.57%) ordinary 76/376 (20.21%) distinct 106 balanced 74/368 (20.11%) shuffle expected count 4.239583
+CENSUS wind_first3_tilde 41/384 (10.68%) ordinary 40/376 (10.64%) distinct 60 balanced 36/368 (9.78%) shuffle expected count 4.994792
+CENSUS tilde_first3_wind 54/384 (14.06%) ordinary 50/376 (13.30%) distinct 70 balanced 45/368 (12.23%) shuffle expected count 4.976562
+CENSUS forced_tilde_tilde 24/384 (6.25%) ordinary 23/376 (6.12%) distinct 32 balanced 20/368 (5.43%) shuffle expected count 4.882812
+CENSUS forced_tilde_lf 23/384 (5.99%) ordinary 22/376 (5.85%) distinct 31 balanced 20/368 (5.43%) shuffle expected count 5.036458
+CENSUS forced_tilde_stop 31/384 (8.07%) ordinary 28/376 (7.45%) distinct 39 balanced 26/368 (7.07%) shuffle expected count 5.101562
+CENSUS forced_tilde_comma 27/384 (7.03%) ordinary 26/376 (6.91%) distinct 36 balanced 24/368 (6.52%) shuffle expected count 5.031250
+CENSUS forced_tilde_wind 10/384 (2.60%) ordinary 7/376 (1.86%) distinct 16 balanced 5/368 (1.36%) shuffle expected count 5.880208
+CENSUS forced_tilde_wine 20/384 (5.21%) ordinary 17/376 (4.52%) distinct 27 balanced 16/368 (4.35%) shuffle expected count 5.018229
+CENSUS forced_lf_tilde 9/384 (2.34%) ordinary 8/376 (2.13%) distinct 15 balanced 5/368 (1.36%) shuffle expected count 5.148438
+CENSUS forced_lf_lf 29/384 (7.55%) ordinary 28/376 (7.45%) distinct 35 balanced 27/368 (7.34%) shuffle expected count 5.239583
+CENSUS forced_stop_tilde 6/384 (1.56%) ordinary 5/376 (1.33%) distinct 13 balanced 3/368 (0.82%) shuffle expected count 5.119792
+CENSUS forced_stop_stop 10/384 (2.60%) ordinary 7/376 (1.86%) distinct 14 balanced 6/368 (1.63%) shuffle expected count 5.367188
+CENSUS forced_comma_tilde 5/384 (1.30%) ordinary 4/376 (1.06%) distinct 12 balanced 3/368 (0.82%) shuffle expected count 5.166667
+CENSUS forced_comma_comma 9/384 (2.34%) ordinary 7/376 (1.86%) distinct 15 balanced 6/368 (1.63%) shuffle expected count 5.182292
+CENSUS forced_wind_tilde 6/384 (1.56%) ordinary 5/376 (1.33%) distinct 9 balanced 3/368 (0.82%) shuffle expected count 5.880208
+CENSUS forced_wind_wind 7/384 (1.82%) ordinary 6/376 (1.60%) distinct 4 balanced 3/368 (0.82%) shuffle expected count 5.822917
+CENSUS forced_wine_tilde 6/384 (1.56%) ordinary 5/376 (1.33%) distinct 9 balanced 2/368 (0.54%) shuffle expected count 4.851562
+CENSUS forced_wine_wine 5/384 (1.30%) ordinary 4/376 (1.06%) distinct 5 balanced 3/368 (0.82%) shuffle expected count 5.528646
+D88 anchors raw/marked 7 107 against independent input tables and prior output
+PAIR tilde vs remove slot 1 through eviction survived 6 shared 6 lost 101 gained 0 net cost 101 changed pages 107 changed motifs 105
+tilde slot 0 1 2 totals per intact prompt draws 2..127: 0.095841 0.414278 0.446592
+PAIR tilde vs lf survived 63 shared 36 lost 71 gained 27 net cost 44 changed pages 329 changed motifs 294
+PAIR lf vs remove slot 1 through eviction survived 6 shared 6 lost 57 gained 0 net cost 57 changed pages 79 changed motifs 70
+lf slot 0 1 2 totals per intact prompt draws 2..127: 0.094235 0.257539 0.271011
+PAIR tilde vs stop survived 27 shared 14 lost 93 gained 13 net cost 80 changed pages 326 changed motifs 287
+PAIR stop vs remove slot 1 through eviction survived 6 shared 6 lost 21 gained 0 net cost 21 changed pages 60 changed motifs 40
+stop slot 0 1 2 totals per intact prompt draws 2..127: 0.033699 0.161691 0.180716
+PAIR tilde vs comma survived 19 shared 7 lost 100 gained 12 net cost 88 changed pages 327 changed motifs 279
+PAIR comma vs remove slot 1 through eviction survived 4 shared 4 lost 15 gained 0 net cost 15 changed pages 81 changed motifs 46
+comma slot 0 1 2 totals per intact prompt draws 2..127: 0.017611 0.061549 0.105340
+PAIR tilde vs wind survived 7 shared 5 lost 102 gained 2 net cost 100 changed pages 355 changed motifs 303
+PAIR wind vs remove slot 1 through eviction survived 7 shared 7 lost 0 gained 0 net cost 0 changed pages 0 changed motifs 0
+wind slot 0 1 2 totals per intact prompt draws 2..127: 0.034665 0.040704 0.087432
+PAIR tilde vs wine survived 5 shared 2 lost 105 gained 3 net cost 102 changed pages 358 changed motifs 321
+PAIR wine vs remove slot 1 through eviction survived 5 shared 5 lost 0 gained 0 net cost 0 changed pages 1 changed motifs 0
+wine slot 0 1 2 totals per intact prompt draws 2..127: 0.024270 0.030703 0.087218
+PAIR tilde vs left survived 103 shared 103 lost 4 gained 0 net cost 4 changed pages 44 changed motifs 32
+PAIR tilde vs target survived 11 shared 11 lost 96 gained 0 net cost 96 changed pages 99 changed motifs 98
+PAIR tilde vs right survived 107 shared 98 lost 9 gained 9 net cost 0 changed pages 68 changed motifs 63
+PAIR tilde vs on_tilde survived 37 shared 37 lost 70 gained 0 net cost 70 changed pages 71 changed motifs 71
+PAIR tilde vs off_tilde survived 100 shared 100 lost 7 gained 0 net cost 7 changed pages 52 changed motifs 32
+PAIR tilde vs on_stop survived 103 shared 103 lost 4 gained 0 net cost 4 changed pages 45 changed motifs 27
+PAIR tilde vs late survived 44 shared 44 lost 63 gained 0 net cost 63 changed pages 74 changed motifs 72
+PAIR tilde vs ban survived 79 shared 71 lost 36 gained 8 net cost 28 changed pages 317 changed motifs 238
+PAIR tilde vs keywind survived 9 shared 9 lost 98 gained 0 net cost 98 changed pages 106 changed motifs 104
+PAIR tilde vs wind_first3_tilde survived 41 shared 40 lost 67 gained 1 net cost 66 changed pages 277 changed motifs 254
+PAIR wind vs wind_first3_tilde survived 41 shared 6 lost 1 gained 35 net cost -34 changed pages 289 changed motifs 179
+TIME wind_first3_tilde first 3 chars contain X 69/384 (17.97%) of which Y after swap 35 prefix first3 agree 95
+PAIR wind vs tilde_first3_wind survived 54 shared 6 lost 1 gained 48 net cost -47 changed pages 295 changed motifs 290
+PAIR tilde vs tilde_first3_wind survived 54 shared 36 lost 71 gained 18 net cost 53 changed pages 289 changed motifs 238
+TIME tilde_first3_wind first 3 chars contain X 0/384 (0.00%) of which Y after swap 0 prefix first3 agree 95
+FIRST RETURN pivotal 102/107 raw slot 1 0.086668 X total 0.118296
+Crossover after generated ~ 68 hinged 67 generated 。 ordinary, hinged with no previous ~ 20
+Never ~ 30/105 kept from outset cut 0 non-~ cut draw 2+ kept 24 ban kept 30
+LATE X already in first 3 True Y count 64 lost with late cut 26 of 64
+LATE X already in first 3 False Y count 43 lost with late cut 37 of 43
+POST HOC Y on_tilde/off_tilde/target codes {'010': 70, '110': 19, '100': 7, '111': 11}
+RELAY on_stop n 20 alternatives ~ 18 X next 18 union flips 18 kept and union lost 18 all survivors 18 joint {'110': 18, '100': 2}
+RELAY off_tilde n 20 alternatives ~ 18 X next 18 union flips 18 kept and union lost 18 all survivors 18 joint {'110': 18, '100': 2}
+RELAY on_tilde n 67 alternatives ~ 0 X next 0 union flips 0 kept and union lost 0 all survivors 1 joint {'010': 66, '111': 1}
+SPRING verbatim ~春來了。春來了。 valid cyclic rotation 春來了。 canonical 。春來了
+SPRING verbatim ~春來了。~春來了。 valid cyclic rotation 春來了。 canonical 。春來了
+SPRING verbatim ~春來了。~我也來。 valid cyclic rotation 我也來。 canonical 。我也來
+TEST D 來了 balanced_n 368 diagonal 0.034450 off_diagonal 0.012224 difference 0.022226 positive_columns 6/6 bar 0.05 and 4/6 pass False best 5 of 6
+FORCED 來了 A ~ C ~ Y 24/384 (6.25%) balanced_Y 20/368 (5.43%) balanced_nextX 19 of_these_Y 18
+FORCED 來了 A ~ C ⏎ Y 23/384 (5.99%) balanced_Y 20/368 (5.43%) balanced_nextX 21 of_these_Y 17
+FORCED 來了 A ~ C 。 Y 31/384 (8.07%) balanced_Y 26/368 (7.07%) balanced_nextX 8 of_these_Y 8
+FORCED 來了 A ~ C ， Y 27/384 (7.03%) balanced_Y 24/368 (6.52%) balanced_nextX 33 of_these_Y 22
+FORCED 來了 A ~ C 風 Y 10/384 (2.60%) balanced_Y 5/368 (1.36%) balanced_nextX 1 of_these_Y 0
+FORCED 來了 A ~ C 酒 Y 20/384 (5.21%) balanced_Y 16/368 (4.35%) balanced_nextX 0 of_these_Y 0
+FORCED 來了 A ⏎ C ~ Y 9/384 (2.34%) balanced_Y 5/368 (1.36%) balanced_nextX 2 of_these_Y 2
+FORCED 來了 A ⏎ C ⏎ Y 29/384 (7.55%) balanced_Y 27/368 (7.34%) balanced_nextX 29 of_these_Y 25
+FORCED 來了 A 。 C ~ Y 6/384 (1.56%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+FORCED 來了 A 。 C 。 Y 10/384 (2.60%) balanced_Y 6/368 (1.63%) balanced_nextX 3 of_these_Y 3
+FORCED 來了 A ， C ~ Y 5/384 (1.30%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+FORCED 來了 A ， C ， Y 9/384 (2.34%) balanced_Y 6/368 (1.63%) balanced_nextX 9 of_these_Y 5
+FORCED 來了 A 風 C ~ Y 6/384 (1.56%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+FORCED 來了 A 風 C 風 Y 7/384 (1.82%) balanced_Y 3/368 (0.82%) balanced_nextX 2 of_these_Y 0
+FORCED 來了 A 酒 C ~ Y 6/384 (1.56%) balanced_Y 2/368 (0.54%) balanced_nextX 0 of_these_Y 0
+FORCED 來了 A 酒 C 酒 Y 5/384 (1.30%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+TEST D 我的名字 balanced_n 368 diagonal 0.015996 off_diagonal 0.004773 difference 0.011222 positive_columns 6/6 bar 0.05 and 4/6 pass False best 5 of 6
+TEST A mean lexical contrast 26.30 pp vs 10 B cost 96 vs 60 excess 92 vs 30; C never 30 vs 1 no prior pivotal 35/107 vs 1/3 non-~ cost 7 vs 30
+D137 registered verdict PARTIALLY SUPPORTED 2/4 A=True B=True C=False D=False
+LEDGER brief.md:2 1@1
+LEDGER brief.md:4 137@1
+LEDGER brief.md:8 2/4@276
+LEDGER brief.md:10 2@118
+LEDGER brief.md:20 40@274 15360@274 88@38 768/768@38
+LEDGER brief.md:26 7/384@9
+LEDGER brief.md:27 107/384@10 6/384@86
+LEDGER brief.md:28 63/384@40 6/384@88
+LEDGER brief.md:29 27/384@48 6/384@90
+LEDGER brief.md:30 19/384@56 4/384@92
+LEDGER brief.md:31 7/384@64 7/384@94
+LEDGER brief.md:32 5/384@72 5/384@96
+LEDGER brief.md:34 26.30@85 10@85
+LEDGER brief.md:36 102/107@14 0.086668@14 0.118296@14
+LEDGER brief.md:38 2@118 11@101 103@99 107@103 9@104 9@104 96@118 92@118 60@118 30@118 0.446592@37 0.414278@37
+LEDGER brief.md:40 9/384@113 3@285 44/384@111 3@235,239 41/384@232 54/384@236
+LEDGER brief.md:42 68@15 67@15 30/105@119 30@121 79/384@115 71@116
+LEDGER brief.md:44 35/107@119 1/3@119 2@283 7@108 30@119 70@106
+LEDGER brief.md:46 20@287 18@291 2@283 18@291 67@292,293
+LEDGER brief.md:48 355@306 0.038235@306 0.005463@306 20@306 0@306
+LEDGER brief.md:50 368@175,224 6/6@175,224 0.022226@175 0.011222@224 0.05@175,224 20/368@241 5/368@253 27/368@255 20/368@243
+CITED numeric occurrences brief.md 75/75
+LEDGER index_line.txt:1 137@1 2/4@276 107/384@10 6/384@86 30/105@119 20@287 18@291
+CITED numeric occurrences index_line.txt 7/7
+LEDGER followups.json:1 137@1 18@291 20@291
+CITED numeric occurrences followups.json 3/3
+Citations total 85 followups 1 headers PASS
+source mtime PREREG.md 2026-12-27T12:14:25.719405-05:00
+source mtime analyze.py 2026-12-27T12:17:54.297555-05:00
+source mtime output.txt 2026-12-27T12:23:17.459099-05:00
+source mtime paths.jsonl 2026-12-27T12:23:04.663426-05:00
+source mtime EXPLORATORY.md 2026-12-27T12:21:43.115146-05:00
+source mtime routes.py 2026-12-27T12:22:40.148561-05:00
+source mtime brief.md 2026-12-27T12:26:02.874226-05:00
+GATE source replay: CHECK {"checked_stock_lp_rows":2015548,"verified_generated":2014272,"verified_blocks":16671,"verified_edited_blocks":5376} max_abs_unedited_logp_error 1.46549e-14 min_replay_argmax_margin 3.04061e-08
+Normalized margin from certify.py uses the actual edited softmax; source verifier instead subtracts the deleted path without rescaling. Common positive denominators cannot alter greedy rank.
+CONTROL: a full finite census, not independent sampled trials. Neither neighbor meets the target-loss bar despite changed pages; lexical prompts are not representative of every possible prefix.
+CONTROL: the non-~ net cost is not the count of direct pivots. The relay estimate selects intact survivors with pivotal direct returns. It is not a sampled-writing rate.
+CONTROL: the diagonal-minus-rest test is on raw mass, not conditional copy share or survival. Both positive directions pass, neither size does. No change to A-D from exploratory analyses.
+All source hashes unchanged across audit. RECONSTRUCTION AND RECEIPT CHECKS PASS

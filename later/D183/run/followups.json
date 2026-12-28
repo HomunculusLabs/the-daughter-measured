@@ -1,0 +1,6 @@
+[
+  {
+    "title": "Does breaking the shared draw stream erase the displaced punctuation clue?",
+    "goal": "D183: the punctuation rule detected CUT on 59.46% of equal pages, falling to 52.00% without explicit shifted matches. On fresh D34 same-seed ON/CUT generations, stop immediately after the first raw difference. Retain those differing characters and prefixes; preregister a crossed continuation using either the original synchronized draws, a fresh shared stream, or independent fresh streams. Fix eligibility before changing continuation (e.g. at most 38 visible characters before the split); use a fixed 73-character display and report any pairs lacking a visible split, with a prespecified identical-display tie rule rather than filtering by post-treatment divergence. Give the same true visible divergence index to all formats within each continuation. Keep D183's statistical decoder frozen; test paired changes in S minus no-shift S, and anonymous over S, by which arm alone consumed ~ at the split. Check that marginal continuation statistics stay stable and distinguish a shared-draw artifact from within-poem repetition. No new agents needed."
+  }
+]

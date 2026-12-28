@@ -1,0 +1,258 @@
+D141-v verifier prereg SHA256 6f818f4a9942d9c87633ff18b891785401edccf2cb2df3d2c07066114ec19932 start weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D141 source PREREG.md f881e43973837c971b6d79410c420a1817578176743dda17f230db5e4495aa55
+D141 source analyze.py 4da1d39939c759ec6d8f11a41ea7ca4c126ef148bc4aa650b6535ba53f3cc53a
+D141 source brief.md 7ce7ebbf14f23cc0eec9b8e68c522a63a3bd5c654a7f06ec85943cc3a5b54f4a
+D141 source cells.tsv.gz edac1dada87e358d8df3359c91b1331cb150b85ffb628784d98cd56ea43c5700
+D141 source checks.py d9504d62cd2f34c2a4432da169794f67734764581d6dc4738c39e36635a4bccc
+D141 source controls.tsv 3d70a1a0a2d589f39921e622eb0a17c8bdea9fcf696785397f6c681835ccde5b
+D141 source design.py 3d6b70633aff27f3a5ad09bbdea4de534961da1d92b59cc65c2089be9eef2347
+D141 source followups.json ec12dcfd56bab0d05635cc9904bca71973f9558983aeee13122bc6dc00146419
+D141 source index_line.txt aabc9ddf3848d0061b9e85d75927e62f239da0cdef1e59203c2c714912ae34dd
+D141 source output.txt 934b87f52fecd78eadcf33745756153404b137f2e9f4601f87e7da58ef727c53
+D141 source poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+archive ../20261225-burn-D91/poems.jsonl.gz bac3d3b6e907ac813a3d3291fd44b9887891e960469cf10a0f261552edb1d7fe
+archive ../20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+Daughter stock 2.16.0+cpu cpu torch.float64 threads 1 nice 15
+D91 91000001..91000256: stock ~ plus 24 characters then ~. D53 53000001..53290000: 290000 stock lines; one draw required after suffix.
+C你愛 n 256 distinct histories 256 last seed 91000256
+C我愛 n 256 distinct histories 256 last seed 91000256
+C你也愛 n 256 distinct histories 256 last seed 91000256
+C我也愛 n 256 distinct histories 256 last seed 91000256
+C你疼 n 256 distinct histories 256 last seed 91000256
+C我疼 n 256 distinct histories 256 last seed 91000256
+N你愛 n 384 distinct histories 381 last seed 53008709
+N我愛 n 384 distinct histories 382 last seed 53001438
+N你也愛 n 384 distinct histories 380 last seed 53008624
+N我也愛 n 384 distinct histories 378 last seed 53001963
+N你疼 n 384 distinct histories 384 last seed 53221909
+N我疼 n 384 distinct histories 384 last seed 53076315
+N unique selected seeds 2012 overlap of natural 愛 sets 29
+stock generate 5/5 and poem.txt seed 20261227 identical "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+8.30s all selected + archive check seeds 2271 stock token mismatches 0 of 181680
+descriptor differences [2, 3, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127]
+bias 你−我 -0.28024
+TWR 0=你 1=我, 8 cells. Component lengths [[0.3245367399811993, 0.35555755729830035, 0.7990010376409182], [0.33978172350737096, 0.379123982509143, 0.7860825352638777]] first attention divisor 0.10262653636552906
+63 joint rotations seed 141001, max component length/total length/midpoint/delta Gram/pair-distance error 8.881784197001252e-16
+11.68s C你愛 N 256 stock vs bilinear reader max err 7.105427357601002e-15
+15.31s C我愛 N 256 stock vs bilinear reader max err 7.105427357601002e-15
+20.45s C你也愛 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+25.78s C我也愛 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+29.34s C你疼 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+33.09s C我疼 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+39.85s N你愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+45.63s N我愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+54.47s N你也愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+61.96s N我也愛 N 384 stock vs bilinear reader max err 8.881784197001252e-15
+68.46s N你疼 N 384 stock vs bilinear reader max err 8.881784197001252e-15
+74.81s N我疼 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+Real rows both modes 61440 rotated cell readouts both modes 774144 largest stock/bilinear error 8.881784197001252e-15
+end weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D141 files and both prereg locks unchanged
+74.81s REPLAY PASS
+replay.py 4790b268b1b3bdee71328315e394f8765c677d69ed7c2a2cde9870124b38e14c
+replay.jsonl.gz 687e9bd162b76a6855df2a49b6656be345b873e7f0cf1a59bedfb006d920b086
+verify.py f6fddd77df4b49411605383ce6a3da69105a5e8d07e090dab2b77a46306a4255
+TRACE brief.md line 4 tokens D141 D141 output lines 1
+TRACE brief.md line 12 tokens 2/3 D141 output lines 9 15 37 38
+TRACE brief.md line 14 tokens 256 D91 D141 output lines 19 43
+TRACE brief.md line 18 tokens +2.99798 +1.84648 +1.15150 D141 output lines 44 45
+TRACE brief.md line 19 tokens +3.01659 +1.84864 +1.16795 D141 output lines 44 45
+TRACE brief.md line 20 tokens +0.61440 +0.28976 +0.32463 D141 output lines 44 45
+TRACE brief.md line 22 tokens +1.15972 +1.13597 +1.18295 -0.99741 -0.15409 -0.17054 D141 output lines 44 46
+TRACE brief.md line 24 tokens D53 384 D141 output lines 5 20 22 23 24 25 26 27 28
+TRACE brief.md line 28 tokens +1.12682 +1.13141 D141 output lines 934 952
+TRACE brief.md line 29 tokens +1.12826 +1.16989 D141 output lines 935 953
+TRACE brief.md line 30 tokens +1.09085 +1.05268 D141 output lines 940 958
+TRACE brief.md line 31 tokens +1.15755 +1.12539 D141 output lines 941 959
+TRACE brief.md line 32 tokens +0.11229 +0.19908 D141 output lines 946 964
+TRACE brief.md line 33 tokens +0.07723 +0.23924 D141 output lines 947 965
+TRACE brief.md line 35 tokens +1.10695 +1.14560 +1.10841 +1.14767 +0.25 95% 4000 364/384 0/384 335/384 0/384 1/384 D141 output lines 39 44 488 509 510 545 546 562 583 584 619 620 930 967
+TRACE brief.md line 37 tokens 64 0/63 +1.07070 +1.24737 D91 6/6 D141 output lines 2 3 17 18 29 31 32 33 48 68 512 586 970 971
+TRACE brief.md line 41 tokens +1.50290 -0.28024 0.17491 0.79999 0.41272 0.99387 0.88964 0.85 D141 output lines 10 38 47 63 64 137
+TRACE brief.md line 43 tokens +0.85119 +1.03441 -0.01887 +0.08365 D141 output lines 49 687 688 933 936 951 954 960
+TRACE brief.md line 45 tokens +0.22428 -0.43579 D141 output lines 9 786 945 948 966
+brief.md 65 numeric and card references traced (excluding model tag)
+TRACE index_line.txt line 1 tokens D141 +1.15972 +1.12682 +1.12826 0/63 +0.11229 +0.07723 D141 output lines 1 68 512 586 931 934 935 940 941 946 947 972
+index_line.txt 7 numeric and card references traced (excluding model tag)
+TRACE followups.json line 1 tokens D141 D141 output lines 1 46 342 786 860
+followups.json 1 numeric and card references traced (excluding model tag)
+Number trace: source line 967 uses +/-0.25, the positive threshold is +0.25. Rows 2/3 and 96-127 checked from weights; D15 output lines 320-323 and D29 line 67 identify the sound sheet.
+Analytic additive, negative pair & pure triple check: A [0.0, 1.0999999999999996, 0.0] K [0.0, 0.0, -1.1999999999999993] on pair probability scale A [0.18101939663925748, 0.418017871404454, 0.12696728514242017]
+C你愛 off n 256 A +1.15972 [+1.13597, +1.18295] AT +1.15150 AW +1.16795 A64 +1.12739 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C你愛 off RMS(L-Ladd)=0.26904 RMS(D-Dadd)=0.05623 A>0 pages=256/256 SD(A)=0.20153 distinct=256 distinctA=+1.15972 equalizedA=+1.07070 heldRMS_A=+1.24737
+C你愛 off TWR first/last/asymmetry T:+2.99798 +1.84648 +1.15150 W:+3.01659 +1.84864 +1.16795 R:+0.61440 +0.28976 +0.32463
+C你愛 off JTW JTR JWR K JTW0 JTW1 mu -0.99741 -0.15409 -0.17054 -0.54909 -0.72286 -1.27195 +1.50290
+C你愛 off changed winner T W R 256/256 256/256 1/256 我 to 你 among these 256 256 1 mean D Dadd pairAdd pairNoMu wins True True True False
+C你愛 off D and fitted asymmetry +1.03441 +0.85119 stock,T,W mean D -0.63344 +0.56875 +0.59101 Dadd -0.56327 +0.51839 +0.53695
+C你愛 off conditional P(你|pair) additive stock T W +0.17491 +0.79999 +0.80227 without intercept +0.03375 +0.41272 +0.41569
+precision n 256 design 95% halfwidth at SD 1 0.1225 rough MDE at 80% vs zero 0.175 observed SD 0.2015266365043782 SE 0.012595414781523637 z to +0.25 72.22659802878236 max |null| 0.19843943754858584 matched actual 1.1273943221789056
+C你愛 on n 256 A +1.17488 [+1.14540, +1.20297] AT +1.16778 AW +1.18197 A64 +1.14526 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C你愛 on RMS(L-Ladd)=0.27367 RMS(D-Dadd)=0.05810 A>0 pages=256/256 SD(A)=0.23724 distinct=256 distinctA=+1.17488 equalizedA=+1.08850 heldRMS_A=+1.26534
+C你愛 on TWR first/last/asymmetry T:+2.89460 +1.72682 +1.16778 W:+2.91706 +1.73509 +1.18197 R:+0.58619 +0.26433 +0.32187
+C你愛 on JTW JTR JWR K JTW0 JTW1 mu -1.01394 -0.15384 -0.16803 -0.53469 -0.74660 -1.28129 +1.52870
+C你愛 on changed winner T W R 256/256 256/256 1/256 我 to 你 among these 256 256 1 mean D Dadd pairAdd pairNoMu wins True True True False
+C你愛 on D and fitted asymmetry +0.97834 +0.78943 stock,T,W mean D -0.58068 +0.56523 +0.58852 Dadd -0.50393 +0.51539 +0.53565
+C你愛 on conditional P(你|pair) additive stock T W +0.20051 +0.80720 +0.81018 without intercept +0.03945 +0.41636 +0.42076
+C我愛 off n 256 A +1.15972 [+1.13597, +1.18295] AT +1.15150 AW +1.16795 A64 +1.12739 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C我愛 off RMS(L-Ladd)=0.26904 RMS(D-Dadd)=0.05623 A>0 pages=256/256 SD(A)=0.20153 distinct=256 distinctA=+1.15972 equalizedA=+1.07070 heldRMS_A=+1.24737
+C我愛 off TWR first/last/asymmetry T:+2.99798 +1.84648 +1.15150 W:+3.01659 +1.84864 +1.16795 R:+0.61440 +0.28976 +0.32463
+C我愛 off JTW JTR JWR K JTW0 JTW1 mu -0.99741 -0.15409 -0.17054 -0.54909 -0.72286 -1.27195 +1.50290
+C我愛 off changed winner T W R 0/256 0/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我愛 off D and fitted asymmetry +1.03441 +0.85119 stock,T,W mean D +0.91490 +0.74849 +0.72348 Dadd +0.92143 +0.69418 +0.66919
+C我愛 off conditional P(你|pair) additive stock T W +0.99387 +0.88964 +0.88813 without intercept +0.96625 +0.58728 +0.58431
+C我愛 on n 256 A +1.23717 [+1.20743, +1.26598] AT +1.23047 AW +1.24387 A64 +1.20750 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C我愛 on RMS(L-Ladd)=0.28651 RMS(D-Dadd)=0.06212 A>0 pages=256/256 SD(A)=0.24125 distinct=256 distinctA=+1.23717 equalizedA=+1.15412 heldRMS_A=+1.32901
+C我愛 on TWR first/last/asymmetry T:+2.88174 +1.65126 +1.23047 W:+2.90569 +1.66182 +1.24387 R:+0.59079 +0.25465 +0.33614
+C我愛 on JTW JTR JWR K JTW0 JTW1 mu -1.06910 -0.16137 -0.17477 -0.50966 -0.81427 -1.32393 +1.45543
+C我愛 on changed winner T W R 0/256 0/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我愛 on D and fitted asymmetry +0.96856 +0.76126 stock,T,W mean D +0.89264 +0.72019 +0.69458 Dadd +0.90202 +0.66179 +0.63619
+C我愛 on conditional P(你|pair) additive stock T W +0.99157 +0.88195 +0.87966 without intercept +0.95806 +0.58265 +0.57771
+C你也愛 off n 256 A +1.24230 [+1.22937, +1.25597] AT +1.22360 AW +1.26100 A64 +1.21883 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C你也愛 off RMS(L-Ladd)=0.27610 RMS(D-Dadd)=0.06451 A>0 pages=256/256 SD(A)=0.11080 distinct=256 distinctA=+1.24230 equalizedA=+1.17789 heldRMS_A=+1.35890
+C你也愛 off TWR first/last/asymmetry T:+2.54160 +1.31800 +1.22360 W:+2.57702 +1.31602 +1.26100 R:+0.59139 +0.19406 +0.39732
+C你也愛 off JTW JTR JWR K JTW0 JTW1 mu -1.04364 -0.17996 -0.21736 -0.40299 -0.84214 -1.24513 +1.64599
+C你也愛 off changed winner T W R 255/256 255/256 30/256 我 to 你 among these 255 255 30 mean D Dadd pairAdd pairNoMu wins True True True False
+C你也愛 off D and fitted asymmetry +0.87697 +0.64972 stock,T,W mean D -0.40656 +0.60201 +0.61130 Dadd -0.28850 +0.55309 +0.55866
+C你也愛 off conditional P(你|pair) additive stock T W +0.32523 +0.83240 +0.83583 without intercept +0.06398 +0.42554 +0.43035
+C你也愛 on n 256 A +1.23328 [+1.21595, +1.25048] AT +1.21595 AW +1.25061 A64 +1.21384 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C你也愛 on RMS(L-Ladd)=0.27501 RMS(D-Dadd)=0.06215 A>0 pages=256/256 SD(A)=0.14177 distinct=256 distinctA=+1.23328 equalizedA=+1.17176 heldRMS_A=+1.35324
+C你也愛 on TWR first/last/asymmetry T:+2.45004 +1.23409 +1.21595 W:+2.48557 +1.23495 +1.25061 R:+0.56566 +0.17929 +0.38638
+C你也愛 on JTW JTR JWR K JTW0 JTW1 mu -1.04010 -0.17586 -0.21052 -0.38408 -0.84805 -1.23214 +1.68548
+C你也愛 on changed winner T W R 255/256 255/256 50/256 我 to 你 among these 255 255 50 mean D Dadd pairAdd pairNoMu wins True True True False
+C你也愛 on D and fitted asymmetry +0.77638 +0.55831 stock,T,W mean D -0.33061 +0.57657 +0.58430 Dadd -0.21359 +0.53182 +0.53665
+C你也愛 on conditional P(你|pair) additive stock T W +0.36161 +0.84013 +0.84343 without intercept +0.07226 +0.42892 +0.43418
+C我也愛 off n 256 A +1.24230 [+1.22937, +1.25597] AT +1.22360 AW +1.26100 A64 +1.21883 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C我也愛 off RMS(L-Ladd)=0.27610 RMS(D-Dadd)=0.06451 A>0 pages=256/256 SD(A)=0.11080 distinct=256 distinctA=+1.24230 equalizedA=+1.17789 heldRMS_A=+1.35890
+C我也愛 off TWR first/last/asymmetry T:+2.54160 +1.31800 +1.22360 W:+2.57702 +1.31602 +1.26100 R:+0.59139 +0.19406 +0.39732
+C我也愛 off JTW JTR JWR K JTW0 JTW1 mu -1.04364 -0.17996 -0.21736 -0.40299 -0.84214 -1.24513 +1.64599
+C我也愛 off changed winner T W R 0/256 0/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我也愛 off D and fitted asymmetry +0.87697 +0.64972 stock,T,W mean D +0.85671 +0.72141 +0.71952 Dadd +0.86741 +0.67544 +0.67007
+C我也愛 off conditional P(你|pair) additive stock T W +0.98988 +0.90042 +0.89805 without intercept +0.93602 +0.57446 +0.56965
+C我也愛 on n 256 A +1.24891 [+1.23156, +1.26609] AT +1.23175 AW +1.26608 A64 +1.23002 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+C我也愛 on RMS(L-Ladd)=0.27846 RMS(D-Dadd)=0.06335 A>0 pages=256/256 SD(A)=0.14197 distinct=256 distinctA=+1.24891 equalizedA=+1.18870 heldRMS_A=+1.37027
+C我也愛 on TWR first/last/asymmetry T:+2.44048 +1.20873 +1.23175 W:+2.47512 +1.20905 +1.26608 R:+0.56791 +0.18125 +0.38665
+C我也愛 on JTW JTR JWR K JTW0 JTW1 mu -1.05559 -0.17616 -0.21049 -0.37288 -0.86915 -1.24203 +1.65407
+C我也愛 on changed winner T W R 0/256 0/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我也愛 on D and fitted asymmetry +0.77520 +0.55128 stock,T,W mean D +0.81199 +0.67640 +0.67518 Dadd +0.82417 +0.63299 +0.62868
+C我也愛 on conditional P(你|pair) additive stock T W +0.98763 +0.89911 +0.89684 without intercept +0.92605 +0.57088 +0.56583
+C你疼 off n 256 A +0.11905 [+0.09217, +0.14586] AT +0.13064 AW +0.10745 A64 +0.09761 null ge 8/63 tail 0.140625 passes +0.25 and controls False
+C你疼 off RMS(L-Ladd)=0.10738 RMS(D-Dadd)=0.03217 A>0 pages=170/256 SD(A)=0.22394 distinct=256 distinctA=+0.11905 equalizedA=+0.00962 heldRMS_A=+0.16082
+C你疼 off TWR first/last/asymmetry T:+2.55412 +2.42348 +0.13064 W:+2.63724 +2.52979 +0.10745 R:+0.41606 +0.37051 +0.04556
+C你疼 off JTW JTR JWR K JTW0 JTW1 mu -0.09627 -0.03437 -0.01118 -0.71888 +0.26317 -0.45571 +0.55393
+C你疼 off changed winner T W R 177/256 207/256 0/256 我 to 你 among these 177 207 0 mean D Dadd pairAdd pairNoMu wins True True True False
+C你疼 off D and fitted asymmetry +0.42126 +0.41405 stock,T,W mean D -0.79694 +0.07987 +0.12570 Dadd -0.80198 +0.11008 +0.16307
+C你疼 off conditional P(你|pair) additive stock T W +0.05513 +0.56293 +0.58965 without intercept +0.02863 +0.40307 +0.43014
+C你疼 on n 256 A +0.12794 [+0.09564, +0.16005] AT +0.14000 AW +0.11589 A64 +0.11657 null ge 2/63 tail 0.046875 passes +0.25 and controls False
+C你疼 on RMS(L-Ladd)=0.11213 RMS(D-Dadd)=0.03353 A>0 pages=172/256 SD(A)=0.26569 distinct=256 distinctA=+0.12794 equalizedA=+0.01992 heldRMS_A=+0.17163
+C你疼 on TWR first/last/asymmetry T:+2.42556 +2.28556 +0.14000 W:+2.50497 +2.38909 +0.11589 R:+0.38438 +0.34160 +0.04278
+C你疼 on JTW JTR JWR K JTW0 JTW1 mu -0.10655 -0.03345 -0.00933 -0.71491 +0.25090 -0.46401 +0.60697
+C你疼 on changed winner T W R 210/256 227/256 0/256 我 to 你 among these 210 227 0 mean D Dadd pairAdd pairNoMu wins True True True False
+C你疼 on D and fitted asymmetry +0.43947 +0.43047 stock,T,W mean D -0.76014 +0.11426 +0.15939 Dadd -0.76657 +0.14229 +0.19445
+C你疼 on conditional P(你|pair) additive stock T W +0.06870 +0.58295 +0.60851 without intercept +0.03446 +0.40797 +0.43419
+C我疼 off n 256 A +0.11905 [+0.09217, +0.14586] AT +0.13064 AW +0.10745 A64 +0.09761 null ge 8/63 tail 0.140625 passes +0.25 and controls False
+C我疼 off RMS(L-Ladd)=0.10738 RMS(D-Dadd)=0.03217 A>0 pages=170/256 SD(A)=0.22394 distinct=256 distinctA=+0.11905 equalizedA=+0.00962 heldRMS_A=+0.16082
+C我疼 off TWR first/last/asymmetry T:+2.55412 +2.42348 +0.13064 W:+2.63724 +2.52979 +0.10745 R:+0.41606 +0.37051 +0.04556
+C我疼 off JTW JTR JWR K JTW0 JTW1 mu -0.09627 -0.03437 -0.01118 -0.71888 +0.26317 -0.45571 +0.55393
+C我疼 off changed winner T W R 0/256 1/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我疼 off D and fitted asymmetry +0.42126 +0.41405 stock,T,W mean D +0.91919 +0.47218 +0.40929 Dadd +0.92319 +0.42789 +0.36947
+C我疼 off conditional P(你|pair) additive stock T W +0.98395 +0.73548 +0.71342 without intercept +0.97137 +0.59693 +0.56986
+C我疼 on n 256 A +0.25682 [+0.22383, +0.28942] AT +0.26993 AW +0.24371 A64 +0.23992 null ge 0/63 tail 0.015625 passes +0.25 and controls False
+C我疼 on RMS(L-Ladd)=0.12249 RMS(D-Dadd)=0.03591 A>0 pages=207/256 SD(A)=0.27276 distinct=256 distinctA=+0.25682 equalizedA=+0.15011 heldRMS_A=+0.30481
+C我疼 on TWR first/last/asymmetry T:+2.46058 +2.19065 +0.26993 W:+2.54608 +2.30237 +0.24371 R:+0.40034 +0.32252 +0.07781
+C我疼 on JTW JTR JWR K JTW0 JTW1 mu -0.21791 -0.05202 -0.02579 -0.70686 +0.13552 -0.57135 +0.52163
+C我疼 on changed winner T W R 0/256 0/256 0/256 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+C我疼 on D and fitted asymmetry +0.40967 +0.36637 stock,T,W mean D +0.90024 +0.46017 +0.39493 Dadd +0.90775 +0.40317 +0.34302
+C我疼 on conditional P(你|pair) additive stock T W +0.97916 +0.72497 +0.70146 without intercept +0.96440 +0.59254 +0.56426
+N你愛 off n 384 A +1.12682 [+1.10695, +1.14560] AT +1.11429 AW +1.13935 A64 +1.15888 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N你愛 off RMS(L-Ladd)=0.26063 RMS(D-Dadd)=0.05749 A>0 pages=384/384 SD(A)=0.19318 distinct=381 distinctA=+1.12725 equalizedA=+1.04856 heldRMS_A=+1.23752
+N你愛 off TWR first/last/asymmetry T:+2.77177 +1.65748 +1.11429 W:+2.75663 +1.61728 +1.13935 R:+0.56468 +0.25975 +0.30493
+N你愛 off JTW JTR JWR K JTW0 JTW1 mu -0.97435 -0.13993 -0.16499 -0.47931 -0.73470 -1.21401 +1.66404
+N你愛 off changed winner T W R 364/384 364/384 32/384 我 to 你 among these 364 364 32 mean D Dadd pairAdd pairNoMu wins True True True False
+N你愛 off D and fitted asymmetry +0.93975 +0.75341 stock,T,W mean D -0.48198 +0.61284 +0.62198 Dadd -0.39490 +0.56976 +0.57368
+N你愛 off conditional P(你|pair) additive stock T W +0.26822 +0.83082 +0.82756 without intercept +0.04820 +0.42640 +0.41845
+precision n 384 design 95% halfwidth at SD 1 0.10002083116364645 rough MDE at 80% vs zero 0.14288690166235207 observed SD 0.193183377059167 SE 0.009858347928805099 z to +0.25 88.94160326107195 max |null| 0.15982983698227748 matched actual 1.1588825234175175
+N你愛 on n 384 A +1.13141 [+1.10802, +1.15485] AT +1.12122 AW +1.14159 A64 +1.16749 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N你愛 on RMS(L-Ladd)=0.26246 RMS(D-Dadd)=0.05781 A>0 pages=384/384 SD(A)=0.23486 distinct=381 distinctA=+1.13200 equalizedA=+1.06214 heldRMS_A=+1.24762
+N你愛 on TWR first/last/asymmetry T:+2.53987 +1.41865 +1.12122 W:+2.53939 +1.39780 +1.14159 R:+0.51131 +0.21204 +0.29928
+N你愛 on JTW JTR JWR K JTW0 JTW1 mu -0.98177 -0.13945 -0.15982 -0.42008 -0.77173 -1.19181 +1.78624
+N你愛 on changed winner T W R 335/384 335/384 47/384 我 to 你 among these 335 335 47 mean D Dadd pairAdd pairNoMu wins True True True False
+N你愛 on D and fitted asymmetry +0.78576 +0.59828 stock,T,W mean D -0.31893 +0.61400 +0.62569 Dadd -0.22344 +0.57418 +0.58242
+N你愛 on conditional P(你|pair) additive stock T W +0.36041 +0.84898 +0.84793 without intercept +0.06871 +0.43339 +0.43032
+N我愛 off n 384 A +1.12826 [+1.10841, +1.14767] AT +1.11635 AW +1.14016 A64 +1.11635 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N我愛 off RMS(L-Ladd)=0.26229 RMS(D-Dadd)=0.05723 A>0 pages=384/384 SD(A)=0.19865 distinct=382 distinctA=+1.12913 equalizedA=+1.04621 heldRMS_A=+1.22265
+N我愛 off TWR first/last/asymmetry T:+2.84885 +1.73250 +1.11635 W:+2.84748 +1.70732 +1.14016 R:+0.57438 +0.27491 +0.29947
+N我愛 off JTW JTR JWR K JTW0 JTW1 mu -0.97852 -0.13783 -0.16164 -0.50415 -0.72645 -1.23060 +1.57264
+N我愛 off changed winner T W R 0/384 0/384 0/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我愛 off D and fitted asymmetry +0.97675 +0.79131 stock,T,W mean D +0.90524 +0.74057 +0.72518 Dadd +0.91244 +0.69066 +0.67528
+N我愛 off conditional P(你|pair) additive stock T W +0.99225 +0.89196 +0.89238 without intercept +0.95801 +0.57835 +0.58215
+precision n 384 design 95% halfwidth at SD 1 0.10002083116364645 rough MDE at 80% vs zero 0.14288690166235207 observed SD 0.19864913148566962 SE 0.010137271041394473 z to +0.25 86.6363846031311 max |null| 0.18645598592553325 matched actual 1.1163455514136484
+N我愛 on n 384 A +1.16989 [+1.14300, +1.19584] AT +1.16027 AW +1.17952 A64 +1.15890 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N我愛 on RMS(L-Ladd)=0.27376 RMS(D-Dadd)=0.06151 A>0 pages=384/384 SD(A)=0.26868 distinct=382 distinctA=+1.17051 equalizedA=+1.09840 heldRMS_A=+1.26799
+N我愛 on TWR first/last/asymmetry T:+2.63749 +1.47723 +1.16027 W:+2.64526 +1.46575 +1.17952 R:+0.53955 +0.24538 +0.29417
+N我愛 on JTW JTR JWR K JTW0 JTW1 mu -1.02281 -0.13746 -0.15671 -0.43475 -0.80543 -1.24018 +1.46275
+N我愛 on changed winner T W R 0/384 1/384 0/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我愛 on D and fitted asymmetry +0.83658 +0.63006 stock,T,W mean D +0.85795 +0.67595 +0.66042 Dadd +0.86968 +0.62292 +0.60718
+N我愛 on conditional P(你|pair) additive stock T W +0.98527 +0.87389 +0.87337 without intercept +0.94104 +0.57286 +0.57339
+N你也愛 off n 384 A +1.09085 [+1.07128, +1.10970] AT +1.07827 AW +1.10344 A64 +1.07677 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N你也愛 off RMS(L-Ladd)=0.24159 RMS(D-Dadd)=0.05826 A>0 pages=384/384 SD(A)=0.19358 distinct=380 distinctA=+1.08981 equalizedA=+1.04491 heldRMS_A=+1.22316
+N你也愛 off TWR first/last/asymmetry T:+2.06727 +0.98900 +1.07827 W:+2.07364 +0.97020 +1.10344 R:+0.51764 +0.13545 +0.38219
+N你也愛 off JTW JTR JWR K JTW0 JTW1 mu -0.89976 -0.17851 -0.20368 -0.26972 -0.76490 -1.03462 +1.76150
+N你也愛 off changed winner T W R 309/384 309/384 144/384 我 to 你 among these 309 309 144 mean D Dadd pairAdd pairNoMu wins True True True False
+N你也愛 off D and fitted asymmetry +0.66631 +0.45648 stock,T,W mean D -0.15052 +0.62612 +0.62371 Dadd -0.03405 +0.58568 +0.58074
+N你也愛 off conditional P(你|pair) additive stock T W +0.48310 +0.85661 +0.85647 without intercept +0.11929 +0.44327 +0.44145
+N你也愛 on n 384 A +1.05268 [+1.03033, +1.07369] AT +1.04195 AW +1.06341 A64 +1.01078 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N你也愛 on RMS(L-Ladd)=0.23482 RMS(D-Dadd)=0.05150 A>0 pages=384/384 SD(A)=0.21770 distinct=380 distinctA=+1.05127 equalizedA=+1.01255 heldRMS_A=+1.18843
+N你也愛 on TWR first/last/asymmetry T:+1.89242 +0.85047 +1.04195 W:+1.90335 +0.83994 +1.06341 R:+0.46872 +0.11208 +0.35664
+N你也愛 on JTW JTR JWR K JTW0 JTW1 mu -0.87436 -0.16759 -0.18905 -0.23065 -0.75903 -0.98969 +1.88571
+N你也愛 on changed winner T W R 243/384 243/384 147/384 我 to 你 among these 243 243 147 mean D Dadd pairAdd pairNoMu wins True False False False
+N你也愛 on D and fitted asymmetry +0.50551 +0.32390 stock,T,W mean D -0.01887 +0.58526 +0.58237 Dadd +0.08365 +0.55198 +0.54755
+N你也愛 on conditional P(你|pair) additive stock T W +0.55992 +0.86928 +0.86976 without intercept +0.14440 +0.44901 +0.44906
+N我也愛 off n 384 A +1.15755 [+1.14435, +1.17024] AT +1.14295 AW +1.17216 A64 +1.14297 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N我也愛 off RMS(L-Ladd)=0.25457 RMS(D-Dadd)=0.06138 A>0 pages=384/384 SD(A)=0.13052 distinct=378 distinctA=+1.15703 equalizedA=+1.10678 heldRMS_A=+1.28819
+N我也愛 off TWR first/last/asymmetry T:+2.22331 +1.08037 +1.14295 W:+2.23871 +1.06655 +1.17216 R:+0.54843 +0.14944 +0.39899
+N我也愛 off JTW JTR JWR K JTW0 JTW1 mu -0.95806 -0.18489 -0.21410 -0.30437 -0.80587 -1.11024 +1.69009
+N我也愛 off changed winner T W R 0/384 0/384 0/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我也愛 off D and fitted asymmetry +0.73296 +0.50868 stock,T,W mean D +0.82545 +0.70186 +0.70738 Dadd +0.83871 +0.66081 +0.66386
+N我也愛 off conditional P(你|pair) additive stock T W +0.98516 +0.90062 +0.90005 without intercept +0.90275 +0.56226 +0.56205
+N我也愛 on n 384 A +1.12539 [+1.10569, +1.14466] AT +1.11261 AW +1.13818 A64 +1.10303 null ge 0/63 tail 0.015625 passes +0.25 and controls True
+N我也愛 on RMS(L-Ladd)=0.25030 RMS(D-Dadd)=0.05580 A>0 pages=384/384 SD(A)=0.19906 distinct=378 distinctA=+1.12413 equalizedA=+1.08122 heldRMS_A=+1.25656
+N我也愛 on TWR first/last/asymmetry T:+2.04535 +0.93274 +1.11261 W:+2.05901 +0.92083 +1.13818 R:+0.51064 +0.13888 +0.37176
+N我也愛 on JTW JTR JWR K JTW0 JTW1 mu -0.93951 -0.17310 -0.19867 -0.25980 -0.80961 -1.06941 +1.66477
+N我也愛 on changed winner T W R 0/384 0/384 0/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我也愛 on D and fitted asymmetry +0.56694 +0.36268 stock,T,W mean D +0.73379 +0.61002 +0.61689 Dadd +0.74938 +0.57350 +0.57815
+N我也愛 on conditional P(你|pair) additive stock T W +0.97678 +0.89169 +0.89123 without intercept +0.87963 +0.55715 +0.55691
+N你疼 off n 384 A +0.11229 [+0.08904, +0.13639] AT +0.11977 AW +0.10481 A64 +0.09863 null ge 3/63 tail 0.062500 passes +0.25 and controls False
+N你疼 off RMS(L-Ladd)=0.10254 RMS(D-Dadd)=0.03008 A>0 pages=246/384 SD(A)=0.23208 distinct=384 distinctA=+0.11229 equalizedA=+0.01292 heldRMS_A=+0.16759
+N你疼 off TWR first/last/asymmetry T:+2.39160 +2.27184 +0.11977 W:+2.45304 +2.34822 +0.10481 R:+0.38691 +0.37384 +0.01307
+N你疼 off JTW JTR JWR K JTW0 JTW1 mu -0.10575 -0.01401 +0.00094 -0.66006 +0.22428 -0.43579 +0.65602
+N你疼 off changed winner T W R 284/384 310/384 1/384 我 to 你 among these 284 310 1 mean D Dadd pairAdd pairNoMu wins True True True False
+N你疼 off D and fitted asymmetry +0.43708 +0.43054 stock,T,W mean D -0.73066 +0.13860 +0.17498 Dadd -0.73568 +0.16531 +0.20640
+N你疼 off conditional P(你|pair) additive stock T W +0.08619 +0.59586 +0.61512 without intercept +0.03768 +0.41067 +0.43040
+N你疼 on n 384 A +0.19908 [+0.16920, +0.22841] AT +0.20868 AW +0.18948 A64 +0.19256 null ge 0/63 tail 0.015625 passes +0.25 and controls False
+N你疼 on RMS(L-Ladd)=0.11265 RMS(D-Dadd)=0.03155 A>0 pages=286/384 SD(A)=0.29201 distinct=384 distinctA=+0.19908 equalizedA=+0.10693 heldRMS_A=+0.26014
+N你疼 on TWR first/last/asymmetry T:+2.19780 +1.98912 +0.20868 W:+2.25125 +2.06176 +0.18948 R:+0.34726 +0.31465 +0.03261
+N你疼 on JTW JTR JWR K JTW0 JTW1 mu -0.18278 -0.02591 -0.00671 -0.61424 +0.12435 -0.48990 +0.79721
+N你疼 on changed winner T W R 323/384 335/384 4/384 我 to 你 among these 323 335 4 mean D Dadd pairAdd pairNoMu wins True True True False
+N你疼 on D and fitted asymmetry +0.44976 +0.42306 stock,T,W mean D -0.61725 +0.21893 +0.25370 Dadd -0.61824 +0.23315 +0.27287
+N你疼 on conditional P(你|pair) additive stock T W +0.14079 +0.63937 +0.65656 without intercept +0.05396 +0.42023 +0.43837
+N我疼 off n 384 A +0.07723 [+0.05314, +0.10107] AT +0.08514 AW +0.06933 A64 +0.07131 null ge 15/63 tail 0.250000 passes +0.25 and controls False
+N我疼 off RMS(L-Ladd)=0.10198 RMS(D-Dadd)=0.03099 A>0 pages=223/384 SD(A)=0.23971 distinct=384 distinctA=+0.07723 equalizedA=-0.02326 heldRMS_A=+0.11859
+N我疼 off TWR first/last/asymmetry T:+2.40379 +2.31865 +0.08514 W:+2.47684 +2.40751 +0.06933 R:+0.38599 +0.37626 +0.00973
+N我疼 off JTW JTR JWR K JTW0 JTW1 mu -0.07237 -0.01277 +0.00304 -0.66270 +0.25898 -0.40372 +0.55447
+N我疼 off changed winner T W R 2/384 4/384 0/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我疼 off D and fitted asymmetry +0.38887 +0.38857 stock,T,W mean D +0.90777 +0.45044 +0.39795 Dadd +0.91132 +0.41277 +0.36332
+N我疼 off conditional P(你|pair) additive stock T W +0.97916 +0.72844 +0.70917 without intercept +0.96457 +0.59126 +0.56806
+N我疼 on n 384 A +0.23924 [+0.20929, +0.26887] AT +0.24985 AW +0.22862 A64 +0.22154 null ge 0/63 tail 0.015625 passes +0.25 and controls False
+N我疼 on RMS(L-Ladd)=0.11726 RMS(D-Dadd)=0.03438 A>0 pages=298/384 SD(A)=0.30098 distinct=384 distinctA=+0.23924 equalizedA=+0.14749 heldRMS_A=+0.29195
+N我疼 on TWR first/last/asymmetry T:+2.21545 +1.96560 +0.24985 W:+2.29539 +2.06677 +0.22862 R:+0.36386 +0.32413 +0.03973
+N我疼 on JTW JTR JWR K JTW0 JTW1 mu -0.21937 -0.03048 -0.00925 -0.60340 +0.08233 -0.52107 +0.50844
+N我疼 on changed winner T W R 8/384 16/384 1/384 我 to 你 among these 0 0 0 mean D Dadd pairAdd pairNoMu wins True True True True
+N我疼 on D and fitted asymmetry +0.35555 +0.31063 stock,T,W mean D +0.86211 +0.42083 +0.36371 Dadd +0.87026 +0.37131 +0.31819
+N我疼 on conditional P(你|pair) additive stock T W +0.96411 +0.71222 +0.69007 without intercept +0.94741 +0.58521 +0.55914
+D91 6/6 matched -0.58068 +0.56523 +0.58852 +0.89264 +0.72019 +0.69458
+All cell rows 61440 fields L P你 P我 Ladd Lequal LfixedRMS max abs deltas [7.327471962526033e-15, 1.7763568394002505e-15, 1.7763568394002505e-15, 4.884981308350689e-15, 1.0658141036401503e-14, 1.199040866595169e-14] log-ratio error 1.7763568394002505e-15
+All control rows including real 1536 fields each 20 max abs delta 3.191891195797325e-15
+All panels 24 pointwise 95% intervals 4000 paired page resamples 480 mean-cell rows 192 checked
+Primary 愛 +0.25, AT & AW, correct restricted sign, >=64 pages, matched empirical tails <=0.05: [True, True, True] SUPPORTED
+Extension test only: 也愛 cleared, 疼 did not. Size rule is an interval floor, not a test for no interaction.
+Controls: direction benchmark at resolution 0.015625 not a population p-value or an effect-size-matched test. Both C IDs share identical vocabulary outcomes by design.
+Final SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ALL CHECKS PASS

@@ -1,0 +1,23 @@
+D114-v prereg 713b0168ce0d0946c31c13c2b5d6c8b996eb7be3d807bacfc36ffa3243798f6a D114 prereg 524ac0235c4aab0ae1ceff6e164f2f5ad42e953555270f057c91929b68af5a09
+before SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu device cpu dtype torch.float64 threads 1 nice 15
+poems.jsonl 8273bcf0393cee3540569de379019860c0bb7c745b407d6261dcd9547c2617c2 N 3072 seeds 114272001 114275072 bare ~ 80 steps at 0.85
+Prefix fixtures PASS, including multiple candidates and overlap
+ritual seed 20261227 exact
+reference generate() stock 8/8 PASS
+reference generate() off 8/8 PASS
+replayed through 512 elapsed seconds 11.7
+replayed through 1024 elapsed seconds 23.8
+replayed through 1536 elapsed seconds 34.89
+replayed through 2048 elapsed seconds 46.55
+replayed through 2560 elapsed seconds 58.48
+replayed through 3072 elapsed seconds 71.51
+all causal forward paths and seed redraws PASS 12288 texts 983040 draws; zero mismatches; simultaneous completion sets with multiple ids 7246
+maximum aggregate raw deletion error 7.771561172376096e-16 normalization error 9.992007221626409e-16 per-record max abs stats deviation 5.108136136300345e-13 sign removal 0
+stock at-risk 15864 completions 8567 mean probability 0.53660 overlap 0.858884 deleted 0.000000
+off at-risk 2466 completions 587 mean probability 0.24034 overlap 0.679293 deleted 0.197318
+gate at-risk 11720 completions 2111 mean probability 0.17698 overlap 0.764684 deleted 0.012398
+random at-risk 12380 completions 3807 mean probability 0.30265 overlap 0.765160 deleted 0.013607
+on stock at risk: stock, gate, random, off 0.53660 0.16611 0.28318 0.20914
+after SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS end model checks

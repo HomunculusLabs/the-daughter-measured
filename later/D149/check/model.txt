@@ -1,0 +1,27 @@
+model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu threads 1 nice 15 device cpu dtype torch.float64
+poem seed=20261227 PASS '~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你'
+stream blocks A last included stream 4689 selected 2048
+stream blocks N last included stream 4946 selected 2048
+PASS 1492701: selected pages 4096 from allocated streams 9728 verified sampled tokens 70916 earlier particle-supported candidates 0 max support deviation 1.4432899320127035e-15
+FORCED cue pages 4096
+logit query1 orig 4.074104 donor 1.679397 change +2.394708; query2 orig 1.699359 donor 5.036588 change -3.337228; original_minus_donor DiD +5.731936 [+5.667820, +5.796052]
+joint_mass query1 orig 0.112219 donor 0.014085 change +0.098135; query2 orig 0.005689 donor 0.102607 change -0.096918; original_minus_donor DiD +0.195052 [+0.189914, +0.200190]
+FORCED sham pages 4054
+logit query1 orig 1.043036 donor 1.700990 change -0.657954; query2 orig 1.137508 donor 1.432215 change -0.294707; original_minus_donor DiD -0.363247 [-0.427254, -0.299239]
+joint_mass query1 orig 0.006146 donor 0.011907 change -0.005761; query2 orig 0.006190 donor 0.009086 change -0.002896; original_minus_donor DiD -0.002864 [-0.003850, -0.001879]
+replay 。 batch 150 verified draws 212258 elapsed 57.8
+replay 。 batch 300 verified draws 422043 elapsed 64.2
+replay 。 batch 450 verified draws 631066 elapsed 72.0
+replay 。 batch 600 verified draws 834962 elapsed 81.0
+ALL TRAJECTORIES PASS 。 seed 1492702 pages 4096 policies ['MM', 'MY', 'YM', 'YY', 'MF', 'YF', 'MZ', 'YZ', 'MH', 'MD', 'YH', 'YD', 'MMk', 'MYk', 'YMk', 'YYk'] continuations 196608 stock histories 38404 draws 967890 diag max_abs 4.218847493575595e-15
+original subsample verified: GATE stock full-page paired replay 。 arms checked 224 draws matched 1263 PASS
+。 opportunities pool both steps 120732 matched 6157 (5.100%) raw slot joint mass sum 1532.31983 matched 769.44147 (50.214%)
+replay ？ batch 150 verified draws 82637 elapsed 93.1
+replay ？ batch 300 verified draws 163683 elapsed 99.0
+replay ？ batch 450 verified draws 243959 elapsed 106.5
+ALL TRAJECTORIES PASS ？ seed 1492703 pages 3309 policies ['MM', 'MY', 'YM', 'YY', 'MF', 'YF'] continuations 59562 stock histories 30732 draws 304491 diag max_abs 3.6637359812630166e-15
+original subsample verified: GATE stock full-page paired replay ？ arms checked 84 draws matched 470 PASS
+？ opportunities pool both steps 101302 matched 5174 (5.108%) raw slot joint mass sum 1325.86324 matched 652.72204 (49.230%)
+verification complete
+model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

@@ -1,0 +1,3 @@
+# Verifier diagnostics (after opening the work, before rerun; 2026-12-27)
+
+In addition to reproducing the worker's registered criteria and its separately labeled explorations: calculate paired bootstrap intervals on own minus twice the absolute other mean, including the ratio, using its original seed. To assess leverage of the small starter-permutation test, find the smallest constant diagonal lift from a grid of 0.01 to 1.00 in units of the direct scale that would cross both gates if added to its observed full-CUT grid. This is a conditional sensitivity check, not prospective language-level power. Check whether taking absolute values before vs after averaging over prefixes would change the anchor null ranks. No change to D118's rules.

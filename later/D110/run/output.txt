@@ -1,0 +1,236 @@
+START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 c783757ae584aa6c7930e79f9432501a67c580e8ba52ec415e302e8bd266b3ef
+D110 Daughter EIM-1 follow-up to D27-repl, CPU float64, threads 1 nice 15 torch 2.16.0+cpu
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb analyze.py sha256 cb33f1e0dd2c63c252551df9daa120fb866b22c63e9812caf60a94aa9f17dd0a
+Bare ~ then 80 draws, mask ＊, T 0.85 after pooling; raw budget g per period. Sensitivity bar 0.05.
+calibration seeds 487319001 through 487319512 poems 512 stock draws replayed 40960 mismatches 0 clipped checks 8 explicit vector nonzero shifts 398
+calibration NUL-joined UTF8 poems digest bc93a9e350537e831628d7c0c409afc3c0d2bbdc71fcf4bbdf4c3d0c845aa204
+CAL ONLY Y 1288 target mean raw ~ copy 0.081989258 achieved 0.081989258 beta 1.13346225 uniform ~ multiplier 3.106393
+test seeds 487319513 through 487322584 poems 3072 stock draws replayed 245760 mismatches 0 clipped checks 48 explicit vector nonzero shifts 2034
+test NUL-joined UTF8 poems digest 6ab5196759d8e9f5db4e84b2bce372a070ece475cf94221fd87c99a1920a32c4
+R nonzero shifts 1689531 t=1 identity rows 8 identity checks 42568
+
+TEST ONLY periods 42568 E d=1..5; Y last 。~; X other internal; O last 。~ d=6..79; late d=41..79 all
+U=uniform P=position.2 R=predecessor-rotated tilt=uniform+~. All destinations include prompt and current.
+B = reader minus OFF at 0.85 in pp; raw B = T=1 before mask. q conditional on copy. Marginal 95% paired cluster intervals.
+Age breakdown: depth | prompt-only | Y | X | all early | stock B pp
+depth 1 8 31 9 48 +5.0095
+depth 2 300 907 68 1275 +5.3220
+depth 3 679 2705 209 3593 +3.9317
+depth 4 607 1995 207 2809 +3.8811
+depth 5 571 1990 200 2761 +3.6603
+
+E periods 10486 poems 2867 t 34.3183 K 3.5514 depth 3.6637 gate 0.24529 OFF 17.7337% observed 21.7814%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+E stock 21.7544% +4.0207 [+3.7249, +4.3165] +3.2743 0.14275 0.22905 0.06171 +0.00000 [+0.00000, +0.00000]
+E U 17.5105% -0.2232 [-0.3182, -0.1282] +0.0045 0.07388 0.13668 0.02902 +0.06887 [+0.06614, +0.07161]
+E P 17.1945% -0.5393 [-0.6258, -0.4528] -0.1716 0.07642 0.12217 0.02726 +0.06633 [+0.06378, +0.06889]
+E R 21.7039% +3.9701 [+3.7264, +4.2139] +3.0244 0.14197 0.23281 0.05922 +0.00079 [-0.00080, +0.00237]
+E tilt 23.7047% +5.9709 [+5.7699, +6.1720] +4.0654 0.16229 0.31519 0.06963 -0.01953 [-0.02323, -0.01583]
+E older-only tilt conditional at a 0.09709 B +5.9709 [+5.7699, +6.1720]
+
+prompt periods 2165 poems 1969 t 3.6619 K 1.0000 depth 3.6619 gate 0.07672 OFF 24.2634% observed 22.9099%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+prompt stock 23.4143% -0.8491 [-0.9710, -0.7272] -0.3470 0.15955 0.15955 0.00938 +0.00000 [+0.00000, +0.00000]
+prompt U 24.7955% +0.5321 [+0.4580, +0.6061] +0.4300 0.22647 0.22647 0.01715 -0.06692 [-0.07194, -0.06190]
+prompt P 24.2128% -0.0506 [-0.1292, +0.0280] +0.0589 0.17837 0.17837 0.01344 -0.01882 [-0.02392, -0.01371]
+prompt R 24.1788% -0.0846 [-0.1982, +0.0290] +0.0808 0.21924 0.21924 0.01366 -0.05969 [-0.06212, -0.05725]
+prompt tilt 27.7189% +3.4555 [+3.3310, +3.5800] +2.2924 0.47026 0.47026 0.03577 -0.31071 [-0.31601, -0.30541]
+prompt older-only tilt conditional at a 0.47026 B +3.4555 [+3.3310, +3.5800]
+
+Y periods 7628 poems 2500 t 42.5947 K 4.1772 depth 3.6563 gate 0.28663 OFF 15.1855% observed 20.7787%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+Y stock 20.6422% +5.4567 [+5.1119, +5.8015] +4.3003 0.14259 0.24429 0.07403 +0.00000 [+0.00000, +0.00000]
+Y U 14.9392% -0.2464 [-0.3570, -0.1357] +0.0185 0.03338 0.11037 0.03122 +0.10921 [+0.10677, +0.11164]
+Y P 14.7076% -0.4779 [-0.5767, -0.3792] -0.0969 0.04936 0.10519 0.03006 +0.09323 [+0.09077, +0.09570]
+Y R 20.3099% +5.1244 [+4.8416, +5.4072] +3.8314 0.12143 0.23183 0.06935 +0.02116 [+0.01947, +0.02286]
+Y tilt 21.8832% +6.6977 [+6.4608, +6.9346] +4.5742 0.08104 0.27009 0.07677 +0.06155 [+0.05900, +0.06409]
+Y older-only tilt conditional at a 0.00000 B +6.6977 [+6.4608, +6.9346]
+
+X periods 693 poems 543 t 38.9928 K 4.6335 depth 3.7518 gate 0.31689 OFF 25.3832% observed 29.2929%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+X stock 28.8112% +3.4280 [+2.3096, +4.5464] +3.2934 0.09205 0.27837 0.08959 +0.00000 [+0.00000, +0.00000]
+X U 23.0555% -2.3277 [-2.9303, -1.7250] -1.4788 0.04291 0.14581 0.04187 +0.04914 [+0.04169, +0.05660]
+X P 22.6419% -2.7412 [-3.3154, -2.1671] -1.7133 0.05581 0.13353 0.03953 +0.03624 [+0.02846, +0.04402]
+X R 29.3161% +3.9329 [+2.9988, +4.8670] +3.3367 0.12663 0.28602 0.09003 -0.03458 [-0.04146, -0.02770]
+X tilt 31.2128% +5.8297 [+5.0257, +6.6336] +4.0045 0.09439 0.32722 0.09671 -0.00234 [-0.00981, +0.00512]
+X older-only tilt conditional at a 0.00000 B +5.8297 [+5.0257, +6.6336]
+
+O periods 20293 poems 2658 t 49.5425 K 3.4214 depth 18.0730 gate 0.41854 OFF 32.6591% observed 26.9453%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+O stock 26.5202% -6.1389 [-6.5634, -5.7144] -2.9670 0.11514 0.19676 0.07222 +0.00000 [+0.00000, +0.00000]
+O U 22.3726% -10.2866 [-10.5982, -9.9749] -7.2923 0.02396 0.07338 0.02896 +0.09119 [+0.08916, +0.09321]
+O P 21.2733% -11.3858 [-11.7092, -11.0624] -8.0070 0.02278 0.05551 0.02182 +0.09236 [+0.09039, +0.09434]
+O R 24.2404% -8.4187 [-8.7459, -8.0915] -5.1758 0.06067 0.12127 0.05013 +0.05447 [+0.05290, +0.05604]
+O tilt 29.1726% -3.4865 [-3.7619, -3.2111] -2.4992 0.06356 0.19333 0.07689 +0.05158 [+0.04952, +0.05365]
+O older-only tilt conditional at a 0.00000 B -3.4865 [-3.7619, -3.2111]
+
+late periods 4129 poems 1103 t 61.0903 K 1.5418 depth 55.0656 gate 0.59125 OFF 31.6228% observed 10.6806%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+late stock 11.4084% -20.2144 [-21.0763, -19.3525] -13.3825 0.01335 0.01806 0.00970 +0.00000 [+0.00000, +0.00000]
+late U 13.7888% -17.8339 [-18.6367, -17.0312] -12.8958 0.01667 0.02469 0.01457 -0.00332 [-0.00459, -0.00205]
+late P 12.9492% -18.6735 [-19.4890, -17.8580] -13.4842 0.01002 0.01471 0.00869 +0.00333 [+0.00211, +0.00455]
+late R 12.0468% -19.5760 [-20.4162, -18.7358] -13.3773 0.01146 0.01589 0.00976 +0.00189 [+0.00110, +0.00269]
+late tilt 17.4887% -14.1341 [-14.8886, -13.3795] -10.0897 0.04926 0.07226 0.04263 -0.03591 [-0.03734, -0.03447]
+late older-only tilt conditional at a 0.03213 B -14.1341 [-14.8886, -13.3795]
+A E U sensitivity True REVERSED paired stock minus arm pp +4.2439 [+3.9914, +4.4964]
+A E P sensitivity True REVERSED paired stock minus arm pp +4.5600 [+4.3025, +4.8175]
+A E R sensitivity False WEAK paired stock minus arm pp +0.0505 [-0.0450, +0.1460]
+A Y U sensitivity True REVERSED paired stock minus arm pp +5.7031 [+5.4103, +5.9958]
+A Y P sensitivity True REVERSED paired stock minus arm pp +5.9346 [+5.6341, +6.2352]
+A Y R sensitivity False WEAK paired stock minus arm pp +0.3323 [+0.2161, +0.4486]
+
+ matched exact t,K overlap d>= 6 cells 351 eligible power True Y 6824/7628 O 19311/20293
+
+matched-Y periods 6824 poems 2428 t 46.1476 K 3.8940 depth 3.7191 gate 0.28120 OFF 14.9680% observed 18.8403%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+matched-Y stock 18.8405% +3.8724 [+3.6766, +4.0682] +3.2188 0.12972 0.21222 0.06235 +0.00000 [+0.00000, +0.00000]
+matched-Y U 14.0052% -0.9628 [-1.0443, -0.8814] -0.5021 0.02729 0.08998 0.02514 +0.10242 [+0.10012, +0.10473]
+matched-Y P 13.9408% -1.0272 [-1.1101, -0.9444] -0.5097 0.04395 0.08913 0.02507 +0.08576 [+0.08343, +0.08809]
+matched-Y R 18.5975% +3.6294 [+3.4790, +3.7798] +2.8072 0.10866 0.19978 0.05824 +0.02106 [+0.01943, +0.02268]
+matched-Y tilt 19.9958% +5.0277 [+4.9339, +5.1216] +3.4549 0.07000 0.23106 0.06471 +0.05971 [+0.05741, +0.06202]
+matched-Y older-only tilt conditional at a 0.00000 B +5.0277 [+4.9339, +5.1216]
+
+matched-O periods 19311 poems 2622 t 46.1476 K 3.8940 depth 14.0775 gate 0.39297 OFF 32.7571% observed 30.4333%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+matched-O stock 29.9344% -2.8226 [-3.1837, -2.4615] -0.6014 0.13426 0.24862 0.08936 +0.00000 [+0.00000, +0.00000]
+matched-O U 23.9320% -8.8251 [-9.0934, -8.5568] -6.1778 0.02729 0.08998 0.03359 +0.10696 [+0.10472, +0.10921]
+matched-O P 22.7185% -10.0386 [-10.3240, -9.7531] -6.9632 0.02654 0.06879 0.02574 +0.10772 [+0.10549, +0.10994]
+matched-O R 26.9007% -5.8563 [-6.1160, -5.5967] -3.3178 0.07174 0.15619 0.06219 +0.06252 [+0.06079, +0.06424]
+matched-O tilt 31.5794% -1.1777 [-1.3789, -0.9765] -0.8379 0.07000 0.23106 0.08699 +0.06425 [+0.06201, +0.06650]
+matched-O older-only tilt conditional at a 0.00000 B -1.1777 [-1.3789, -0.9765]
+matched Y-O stock B pp +6.6950 [+6.3406, +7.0495] q_open -0.00454 [-0.00700, -0.00208] stock B gap minus this gap pp +0.0000 [+0.0000, +0.0000]
+matched Y-O U B pp +7.8622 [+7.6096, +8.1148] q_open +0.00000 [+0.00000, +0.00000] stock B gap minus this gap pp -1.1672 [-1.3580, -0.9764]
+matched Y-O P B pp +9.0113 [+8.7419, +9.2807] q_open +0.01741 [+0.01725, +0.01758] stock B gap minus this gap pp -2.3163 [-2.5001, -2.1324]
+matched Y-O R B pp +9.4858 [+9.2209, +9.7506] q_open +0.03692 [+0.03582, +0.03802] stock B gap minus this gap pp -2.7907 [-2.9316, -2.6499]
+matched Y-O tilt B pp +6.2054 [+6.0010, +6.4099] q_open -0.00000 [-0.00000, -0.00000] stock B gap minus this gap pp +0.4896 [+0.2606, +0.7185]
+matched B stock excess over position at opening Y minus O -0.02195 [-0.02441, -0.01950] conjunction False
+
+ strict exact t,K overlap d>= 41 cells 56 eligible power True Y 542/7628 O 994/1415
+
+strict-Y periods 542 poems 452 t 66.4356 K 2.8012 depth 3.8041 gate 0.27550 OFF 13.7335% observed 15.7129%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+strict-Y stock 13.8601% +0.1265 [-0.2441, +0.4972] +0.6588 0.10002 0.12690 0.03486 +0.00000 [+0.00000, +0.00000]
+strict-Y U 11.2286% -2.5049 [-2.7815, -2.2283] -1.6753 0.01512 0.04144 0.01152 +0.08490 [+0.07945, +0.09035]
+strict-Y P 11.4931% -2.2404 [-2.5209, -1.9599] -1.4582 0.03182 0.04971 0.01369 +0.06820 [+0.06266, +0.07373]
+strict-Y R 13.5349% -0.1986 [-0.5130, +0.1157] +0.1911 0.07678 0.10879 0.03018 +0.02324 [+0.01909, +0.02740]
+strict-Y tilt 14.3080% +0.5744 [+0.3236, +0.8253] +0.4514 0.04321 0.11804 0.03279 +0.05681 [+0.05136, +0.06226]
+strict-Y older-only tilt conditional at a 0.00000 B +0.5744 [+0.3236, +0.8253]
+
+strict-O periods 994 poems 450 t 66.4356 K 2.8012 depth 48.1698 gate 0.60444 OFF 32.8710% observed 14.1721%
+reader | P(~)% | B pp [95%] | raw B pp | q_open | q_any~ | g*q_any~ | stock minus q_open [95%]
+strict-O stock 13.9991% -18.8720 [-20.2062, -17.5378] -11.7282 0.03890 0.06239 0.03384 +0.00000 [+0.00000, +0.00000]
+strict-O U 15.1468% -17.7242 [-18.9504, -16.4980] -12.6080 0.01512 0.04144 0.02504 +0.02378 [+0.02101, +0.02656]
+strict-O P 13.7942% -19.0769 [-20.3314, -17.8224] -13.5675 0.00998 0.02555 0.01545 +0.02892 [+0.02615, +0.03169]
+strict-O R 14.1438% -18.7272 [-19.9525, -17.5019] -12.2766 0.02545 0.04588 0.02836 +0.01345 [+0.01120, +0.01570]
+strict-O tilt 21.4102% -11.4608 [-12.5685, -10.3531] -7.9799 0.04321 0.11804 0.07132 -0.00431 [-0.00709, -0.00154]
+strict-O older-only tilt conditional at a 0.00000 B -11.4608 [-12.5685, -10.3531]
+strict Y-O stock B pp +18.9985 [+17.6316, +20.3654] q_open +0.06112 [+0.05503, +0.06721] stock B gap minus this gap pp +0.0000 [+0.0000, +0.0000]
+strict Y-O U B pp +15.2193 [+13.9812, +16.4574] q_open +0.00000 [-0.00000, +0.00000] stock B gap minus this gap pp +3.7792 [+3.3989, +4.1594]
+strict Y-O P B pp +16.8365 [+15.5699, +18.1030] q_open +0.02184 [+0.02148, +0.02220] stock B gap minus this gap pp +2.1620 [+1.7967, +2.5274]
+strict Y-O R B pp +18.5286 [+17.2778, +19.7794] q_open +0.05133 [+0.04863, +0.05403] stock B gap minus this gap pp +0.4699 [+0.1979, +0.7419]
+strict Y-O tilt B pp +12.0352 [+10.9127, +13.1578] q_open -0.00000 [-0.00000, -0.00000] stock B gap minus this gap pp +6.9633 [+6.4887, +7.4379]
+strict B stock excess over position at opening Y minus O +0.03928 [+0.03312, +0.04543] conjunction False
+
+C swap inventory Y 7628 no donor 23 donor but no other Han 0 full 7605 without prior 。~ on full 2032
+C-main periods 7605 poems 2500 min 500 enough True
+C-main stock +5.44613 [+5.10140, +5.79085]
+C-main q_a +0.14219 [+0.13968, +0.14469]
+C-main q_b +0.01107 [+0.01068, +0.01146]
+C-main q_drop +0.13112 [+0.12852, +0.13371]
+C-main lag_diff +2.08863 [+2.06827, +2.10898]
+C-main q_pos_drop +0.00748 [+0.00721, +0.00775]
+C-main swap +0.09946 [-0.14128, +0.34020]
+C-main q_swap +0.14219 [+0.13968, +0.14469]
+C-main prompt +5.52495 [+5.18386, +5.86604]
+C-main q_prompt +0.00969 [+0.00941, +0.00997]
+C-main Han +5.53887 [+5.19395, +5.88378]
+C-main q_Han +0.23315 [+0.22927, +0.23703]
+C-main swap individual positives lost 3137/5918 = 53.008% stock minus arm pp +5.3467 [+5.2147, +5.4787]
+C-main prompt individual positives lost 22/5918 = 0.372% stock minus arm pp -0.0788 [-0.0953, -0.0624]
+C-main prompt minus swap pp +5.4255 [+5.2986, +5.5524]
+C-main Han individual positives lost 28/5918 = 0.473% stock minus arm pp -0.0927 [-0.0980, -0.0875]
+C-main Han minus swap pp +5.4394 [+5.3067, +5.5721]
+C-main q_a-q_b sensitivity True conjunction False
+C-prior periods 5573 poems 2035 min 300 enough True
+C-prior stock +6.90492 [+6.47060, +7.33924]
+C-prior q_a +0.13480 [+0.13204, +0.13756]
+C-prior q_b +0.00857 [+0.00825, +0.00890]
+C-prior q_drop +0.12623 [+0.12338, +0.12907]
+C-prior lag_diff +2.10479 [+2.07820, +2.13138]
+C-prior q_pos_drop +0.00655 [+0.00632, +0.00678]
+C-prior swap +0.97599 [+0.66804, +1.28393]
+C-prior q_swap +0.13480 [+0.13204, +0.13756]
+C-prior prompt +7.01139 [+6.58153, +7.44125]
+C-prior q_prompt +0.00619 [+0.00602, +0.00635]
+C-prior Han +7.00257 [+6.56795, +7.43718]
+C-prior q_Han +0.19391 [+0.19022, +0.19761]
+C-prior prior +4.39760 [+4.04550, +4.74971]
+C-prior q_prior +0.06037 [+0.05881, +0.06193]
+C-prior q_prior_margin +0.07443 [+0.07268, +0.07617]
+C-prior p_prior_margin +0.01947 [+0.01926, +0.01968]
+C-prior excess +0.05496 [+0.05318, +0.05674]
+C-prior swap individual positives lost 1898/4546 = 41.751% stock minus arm pp +5.9289 [+5.7693, +6.0886]
+C-prior prompt individual positives lost 8/4546 = 0.176% stock minus arm pp -0.1065 [-0.1229, -0.0900]
+C-prior prompt minus swap pp +6.0354 [+5.8813, +6.1895]
+C-prior Han individual positives lost 17/4546 = 0.374% stock minus arm pp -0.0977 [-0.1041, -0.0912]
+C-prior Han minus swap pp +6.0266 [+5.8660, +6.1872]
+C-prior prior individual positives lost 441/4546 = 9.701% stock minus arm pp +2.5073 [+2.4119, +2.6028]
+C-prior prior minus swap pp +3.4216 [+3.3340, +3.5093]
+C-prior q_a-q_b sensitivity True conjunction False
+
+D calibrated tilt test Y B pp +6.6977 [+6.4608, +6.9346] stock minus tilt pp -1.2410 [-1.4730, -1.0090] conditional q_open loss +0.06155 [+0.05900, +0.06409]
+D matched stock gap minus tilt gap pp +0.4896 [+0.2606, +0.7185] positive True
+A all 6 reversal + sensitivity gates False B False C-main False C-prior False
+D110 registered verdict for native routing: PARTIALLY SUPPORTED
+power flags match, main, prior True True True ; C flags include delivered-loss sensitivity
+Separate ritual seed 20261227 poem.txt sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+max error calibration 0.0000e+00
+max error clipped_no_pointer 8.3267e-16
+max error clipped_slot_mass 7.4940e-16
+max error clipped_stock 8.8818e-16
+max error cluster_influences_centered 2.0572e-13
+max error conditional_stock 4.4409e-16
+max error exact_balance_joint_t_K 3.1225e-17
+max error full_read_stock 5.5511e-16
+max error gate_from_logits 6.6613e-16
+max error identity_p 5.5511e-16
+max error identity_q 4.4409e-16
+max error mass_all_arms 1.3323e-15
+max error paired_means_K 0.0000e+00
+max error paired_means_t 0.0000e+00
+max error raw_budget_all_arms 5.5511e-16
+max error raw_delta_identity 5.2736e-16
+max error raw_recompose 5.5511e-16
+max error stock_sampler 6.6613e-16
+max error sum_design_weights 1.1102e-16
+max error swap_raw_mark_loss 1.7000e-16
+max error tilt_older_only_raw 7.7716e-16
+max error tilt_older_only_sampler 5.5511e-16
+max error vector_rotation 1.6653e-15
+END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 c783757ae584aa6c7930e79f9432501a67c580e8ba52ec415e302e8bd266b3ef
+ALL NUMERICAL GATES PASS tolerance 1e-9; files weights and PREREG hashes unchanged.
+
+===== POST HOC ARITHMETIC (rounded primary means; descriptive only) =====
+Registered output before addendum sha256 29d97bf890f3c54371ff0d460166e059452df00e89e8ec81f69cafde96046f53
+Reproduction: dpy analyze.py then dpy contrasts.py. POSTHOC.md sha256 7d4507e9146ebe851de9f3b5138b2049ccc24177f9b5b16e4861dfe0a8144250
+E split recomposes all arms within displayed precision.
+matched cells verified 351 both counts >=4, identical harmonic weights, overlap means match.
+strict cells verified 56 both counts >=4, identical harmonic weights, overlap means match.
+POSTHOC complement: no other earlier 。~ within C-main; periods 2032
+no-prior stock B pp approx +1.445 (including display rounding error <0.001 pp)
+no-prior swap B pp approx -2.305 (including display rounding error <0.001 pp)
+no-prior swap positives lost 1239/1372 90.306%
+no-prior prompt B pp approx +1.448 (including display rounding error <0.001 pp)
+no-prior prompt positives lost 14/1372 1.020%
+no-prior Han B pp approx +1.524 (including display rounding error <0.001 pp)
+no-prior Han positives lost 11/1372 0.802%
+POSTHOC matched stock: incoming - displaced = raw B; add mask+temperature change for B (pp)
+matched Y accounting approx +6.2350 +3.0162 +3.2188 +0.6536 +3.8724
+matched O accounting approx +8.9360 +9.5374 -0.6014 -2.2212 -2.8226
+matched Y-O accounting approx -2.7010 -6.5212 +3.8202 +2.8748 +6.6950
+POSTHOC strict stock: incoming - displaced = raw B; add mask+temperature change for B (pp)
+strict Y accounting approx +3.4860 +2.8272 +0.6588 -0.5323 +0.1265
+strict O accounting approx +3.3840 +15.1122 -11.7282 -7.1438 -18.8720
+strict Y-O accounting approx +0.1020 -12.2850 +12.3870 +6.6115 +18.9985
+Component means and differences use printed means; rounding uncertainty <0.002 pp per displayed component.
+END ARITHMETIC; no model access, no new tests or verdict change.

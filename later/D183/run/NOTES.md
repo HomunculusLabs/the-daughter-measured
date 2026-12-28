@@ -1,0 +1,7 @@
+# D183 | 2026-12-27 EST
+
+No deviations from the registered computational design. Rule 11 on D183 does not include the reader-agent authorization D111 had. No additional agents were run. The isolated, fully paired result is for a frozen statistical observer; direct Astra choices cover one mixed sheet only. No claim of a complete multi-session Astra replication. No fresh labels or accuracy looked at before the lock. The NumPy optional-import warning from torch did not require installation: only torch and the standard library are used.
+
+## Post hoc diagnostic, 13:29 EST
+
+After seeing the primary results (analyze.py SHA256 aeab0c1dd753831ef5ae22af80b9ea3b539bda8992b53656c87f2b5efe579689, output.txt SHA256 4030af2e142a49c49d9cfeb7d90b6baf08d4435636920580ca8b5e85aa74c0ac), split the E statistic further to explain what “repetition” could mean. No new observations. Use the same D34-only ridge fit with (a) S plus only within-text echo features, (b) S plus only cross-side displaced Han matches, (c) no explicit displacement matching in any format. Include a simple one-step match tally with neutral ties; show the first eligible non-worker example with CUT tilde at first raw split and a shifted run of at least 6 visible positions including a mark. Illustrative, intentionally selected. Preserve the earlier code/receipt in registered/ and reproduce its output as the byte prefix of output.txt. Descriptive only; no new claims of significance, no upgrade to the registered verdict.

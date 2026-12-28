@@ -1,0 +1,71 @@
+D144-v verifier prereg 2e58f5082b155ec0416736df8bd75fa463e96cb3e6ee680fbba97c36c4ebc284 replay.py 7abfea0816577672cf080f6f76015816c0c3400f960a84878da7513b6693ede4
+D144 ADDENDUM.md 34be795f8e1709f96105aff39e64f1283e012f2ac399e21d5f4324409439840f
+D144 PREREG.md 5c38c69b53aef60dc419057db49ef20eeb3562bb4d7a3dafa47680b2beced1b7
+D144 analyze.py 68026b3ef966c131dfee0fda9466533f515ca108426e5f84297e0460a88d44cc
+D144 brief.md 2064197b8a54c905f98da5446440c36891717cec00de94cffe91c5d518bc480b
+D144 followups.json 47d504bb83d08bb5a8c071f64a5516dbd8f5ec56be438fe5f729bbd6613db077
+D144 forced.tsv.gz 765169d45a24481785a86ac965d197e6cec55cee747ff08d089030d3a6263a5c
+D144 freeze.json 296a732278e115fb5db861f6b350f734d09992d93bdcd81d7d6a019d5adb3dbe
+D144 index_line.txt acce2b6218c30b0b94316c4bf50631659ab874ca4776b40c44bd22a2e50a1ce4
+D144 natural.tsv.gz e8208e6584c571f8140834e1acef17eec44ef099add3a635389a7d751eca5aaa
+D144 output.txt 7e9ce9fb2c5103b66587d8019f492faa370fe1ba8c554d8e051facfc61c8f299
+D144 overlap.py 46baacdec3e97d304882474233e78867e7b7ab20f92d3bbd91086f45bee88b68
+D144 poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D144 prefixes.tsv 631c996af3dc687b939854aaf5ca9b74896187082af8a67e2913af5340fe1893
+D144 receipt_check.py 6d7318af22a42337eae43ac2f82d72d8150a4de093e09194b1cf6b100c2b0a8d
+primary SHA256 pinned in post-result ADDENDUM and appendix: c400e5dc617699b486dd80acb703371621d70c9597ab5846ef5e2ea3ec1f85e6
+File order consistent: PREREG.md < analyze.py < freeze.json < prefixes.tsv < natural.tsv.gz < forced.tsv.gz < poem.txt < ADDENDUM.md < overlap.py < output.txt < brief.md
+D94 source 2da8ae1c9778c417517c3729d999c6bb1f6cae01e8d5d50205acbfd57c51a24a D70 stock archive 6d5a47100ab8ab8eb1dfcf82f754bfdfc36c7d53b42b79949b39ba864a65e700
+weights SHA256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+CPU 2.16.0+cpu threads 1 nice 15
+Stock all draws seed 70000001 to 70001920 disagreements 0/153600
+fit seed=9401 after=16 trainFVE=0.930780 used=256/256
+fit seed=9402 after=16 trainFVE=0.931266 used=256/256
+A training partner mapping [(71, 217), (131, 54)]
+D94 A old T FVE 0.92783 mean,basis 7c653cca1f4940cc1dc2a617c2ebed440b8737cce7cc6bb552d6fb67c51a7d5d c05fb2af6b47a629e7d0b23bde699a18b1a223fdec18336810c50c86390133ee
+D94 RandA old T FVE 0.82584 mean,basis 7c653cca1f4940cc1dc2a617c2ebed440b8737cce7cc6bb552d6fb67c51a7d5d 7af62e734e3e19fcaab237b94ba6e242a3ac877556173710a6ca8b6973258df7
+D94 B old T FVE 0.92971 mean,basis 195b1a53d02e9e8f51e35e9abf52fbebddd43f98f6f5fa4eae04368e08a6431c 9f819bbc22487a967f1ec0a93adb3f57ee18795ed327ee7dc097368663799577
+D94 RandB old T FVE 0.82970 mean,basis 195b1a53d02e9e8f51e35e9abf52fbebddd43f98f6f5fa4eae04368e08a6431c bc3fa851a495ad2e5e5ee0965a8366b6b0fca3a7580cec288648ae35770f9a3c
+D94 peak A 71 B 217 old r=0.98497 previous ~ space newline 。 [100, 0, 0, 0]
+D94 peak A 131 B 54 old r=0.92823 previous ~ space newline 。 [0, 92, 8, 0]
+我 [7908, 926, 959] squaredDistance=0.70362 pronounTag=1
+你 [6338, 268, 315] squaredDistance=0.70362 pronounTag=1
+吾 [25, 5, 4] squaredDistance=73.09684 pronounTag=1
+妳 [136, 12, 4] squaredDistance=50.98266 pronounTag=1
+一 [2485, 219, 274] squaredDistance=2.24989 pronounTag=0
+愛 [2763, 200, 149] squaredDistance=3.40486 pronounTag=0
+來 [2947, 148, 104] squaredDistance=4.97730 pronounTag=0
+月 [1404, 258, 126] squaredDistance=5.19927 pronounTag=0
+followups.json schema PASS, row 2 我吾自
+calibration exact ReLU T L1n104 {'id': 232, 'cut': 0.768923282623291, 'score': 0.2534948741845294, 'calls': 1673, 'truth': 473, 'tp': 272}
+calibration exact ReLU W L1n104 {'id': 232, 'cut': 0.725679874420166, 'score': 0.24254633360193392, 'calls': 2036, 'truth': 446, 'tp': 301}
+calibration exact ReLU-sep T L1n0 {'id': 128, 'cut': 0.0015376987867057323, 'score': 0.9611771063434428, 'calls': 467, 'truth': 473, 'tp': 461}
+calibration exact ReLU-sep W L0n81 {'id': 81, 'cut': 0.29137328267097473, 'score': 0.6644355748537625, 'calls': 444, 'truth': 446, 'tp': 368}
+calibration exact A T 71 {'id': 71, 'cut': 8.160502433776855, 'score': 0.9893162393162394, 'calls': 463, 'truth': 473, 'tp': 463}
+calibration exact A W 131 {'id': 131, 'cut': 7.486625671386719, 'score': 0.9121951219512195, 'calls': 374, 'truth': 446, 'tp': 374}
+calibration exact A-you T 220 {'id': 220, 'cut': 8.55905532836914, 'score': 0.4351851851851852, 'calls': 311, 'truth': 121, 'tp': 94}
+calibration exact A-you W 220 {'id': 220, 'cut': 8.496829986572266, 'score': 0.4024896265560166, 'calls': 312, 'truth': 170, 'tp': 97}
+calibration exact RandA T 71 {'id': 71, 'cut': 8.354385375976562, 'score': 0.6446991404011462, 'calls': 225, 'truth': 473, 'tp': 225}
+calibration exact RandA W 131 {'id': 131, 'cut': 3.7170050144195557, 'score': 0.7946308724832215, 'calls': 299, 'truth': 446, 'tp': 296}
+calibration exact RandA-sep T 71 {'id': 71, 'cut': 0.9236363172531128, 'score': 0.4799154334038055, 'calls': 227, 'truth': 473, 'tp': 227}
+calibration exact RandA-sep W 131 {'id': 131, 'cut': 1.7049545049667358, 'score': 0.695067264573991, 'calls': 310, 'truth': 446, 'tp': 310}
+calibration exact B T 217 {'id': 217, 'cut': 7.5385260581970215, 'score': 0.9936170212765958, 'calls': 467, 'truth': 473, 'tp': 467}
+calibration exact B W 54 {'id': 54, 'cut': 7.578557014465332, 'score': 0.9368295589988082, 'calls': 393, 'truth': 446, 'tp': 393}
+calibration exact B-you T 235 {'id': 235, 'cut': 8.286259651184082, 'score': 0.2663316582914573, 'calls': 675, 'truth': 121, 'tp': 106}
+calibration exact B-you W 235 {'id': 235, 'cut': 8.366910934448242, 'score': 0.28944246737841045, 'calls': 673, 'truth': 170, 'tp': 122}
+calibration exact RandB T 217 {'id': 217, 'cut': 6.620866775512695, 'score': 0.8629320619785459, 'calls': 366, 'truth': 473, 'tp': 362}
+calibration exact RandB W 54 {'id': 54, 'cut': 7.655200958251953, 'score': 0.6424242424242425, 'calls': 214, 'truth': 446, 'tp': 212}
+calibration exact RandB-sep T 217 {'id': 217, 'cut': 3.389864921569824, 'score': 0.7695560253699789, 'calls': 364, 'truth': 473, 'tp': 364}
+calibration exact RandB-sep W 54 {'id': 54, 'cut': 2.3637442588806152, 'score': 0.48654708520179374, 'calls': 217, 'truth': 446, 'tp': 217}
+calibration, references, all dictionaries and comparator selections PASS
+test fresh IDs hash 738b7c04526e805ffa4e7d9a399ab2bbf6ea6981703290b2b0734a7cf231558e
+test poems 2048 distinct 2048 old overlap 0 natural interior positions 161792
+direct stock replay 4/4, pointer on 0.85, prompt ~
+Stock all draws seed 144270000 to 144272047 disagreements 0/163840
+natural all float32 coefficients compared 3276800 unequal 0 max abs 0.0 call mismatches 0
+poem.txt 20261227 stock replay exact
+prefixes.tsv selection and hashes exact; distinct 640, strata 。 320 Han 320
+stock truncated forced rows 20480 characters 我你吾妳一愛來月 all 4 signs tested
+forced all float32 coefficients compared 409600 unequal 0 max abs 0.0 call mismatches 0
+D144 files unchanged. weights SHA256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY PASS

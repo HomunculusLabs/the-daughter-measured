@@ -1,0 +1,259 @@
+D26-repl-v | independent numerical verification | 2026-12-25 EST
+Target: 20261225-burn-D26-repl original: 20261224-wave4-D26 runner-astra same-model verification
+Scripts: measure.py, count.py, replay.py, audit.py. Stock CPU load in measure.py and replay.py. No imports from either experiment.
+verifier SHA256 PREREG.md e05ce57ef0a6d4845174326e6abb1618524b959e1eb04001b5c0d0d860277f70
+verifier SHA256 measure.py a065b7bb2a7815e083818962f39ac285349aa962221219ab8797b73291b9f2db
+verifier SHA256 count.py 0a2e9d91e2788ac2c4baf02acce79d3b4aaa18491c3afcc21a2f360ce20cfb4c
+verifier SHA256 replay.py 025b49e26e8911df6be06af934f4e00979cc79dad5d747daf819c3c5dbd01084
+verifier SHA256 audit.py a142b0089ca6288a1bc5d220488e6d88a57f8c1f9d7e19acdc040099f1fd1907
+source SHA256 matches target output: daughter-eim1 daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+source SHA256 matches target output: daughter-eim1 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+source SHA256 matches target output: 20261224-wave4-D26 corpus.jsonl.gz 4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f
+source SHA256 matches target output: 20261225-burn-D26-repl anchor.jsonl.gz a504bdea54448b572891b07c39c0c6b037583af2a2c8f7e2c2c84ffcaedfe76c
+source SHA256 matches target output: 20261225-burn-D26-repl fresh.jsonl.gz f927984137853491f48e1be635127b754b1e2a666cc8d58102ee2a9fe1b8ba12
+source SHA256 matches target output: 20261225-burn-D26-repl probe_anchor_v1.py 3ec7180f62eb2b18762f5f689f1c9322d1439a0df108432405892155fbfac1f3
+source SHA256 matches target output: 20261225-burn-D26-repl panel.py 42e9cac7b9e56a6a5244ffe95311126003d2fc9a4705213131c2981eae45b7f7
+source SHA256 matches target output: 20261225-burn-D26-repl ADDENDUM.md 892a3a12310d0d507052b5bb78db34531da26d388e068237c426bcc831225ade
+source SHA256 matches manifest: PREREG.md 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+source SHA256 matches manifest: sample.py b9380445c1f9b56d1d4f95646368acc9534749132d817a8173296a2019eaad7c
+source SHA256 matches manifest: analyze.py 71016fde38730f6fbbca8e535e0a505032c5b20ffddc3e843cb769daa86822a5
+source SHA256 matches manifest: probe.py 3e36661850d768c84d3b8014913addbb11721b02a2e2e1de7d8110089d2b5ca6
+source SHA256 matches manifest: output.txt b6c8da567c94cc95862539d4d14c1c760188656aab3fb9502044086de3ace01e
+source SHA256 matches manifest: check.py d49ca65d22b038adcced44042444a6a759a05ac170a85b4f872a64caccd7758e
+source SHA256 matches manifest: check.txt 327ee0088d7f44c6699eb006e9da2f22b2dd9e94848f98db9bc5a5a18b3e6d57
+source SHA256 matches manifest: brief.md a0ce571498fe299a2e9d4880b3efa59109d679cda24301adf3f95dd2cbb42641
+source SHA256 matches manifest: index_line.txt a445003154f93e7a2b4c7b233f9250adb31518d311996c07c8ed4421d496510a
+source SHA256 matches manifest: poem.txt 93e0c8b8f142c028fc28ff3bec428c426d8aaecb8f0546aaef9da437ea1b8c9f
+observed mtime PREREG.md 2026-12-25T22:03:51-05:00
+observed mtime sample.py 2026-12-25T22:04:55-05:00
+observed mtime sample-anchor.txt 2026-12-25T22:15:27-05:00
+observed mtime analysis-anchor.txt 2026-12-25T22:17:32-05:00
+observed mtime anchor.pass 2026-12-25T22:17:33-05:00
+observed mtime ADDENDUM.md 2026-12-25T22:19:42-05:00
+observed mtime probe.py 2026-12-25T22:20:58-05:00
+observed mtime fresh.jsonl.gz 2026-12-25T22:37:24-05:00
+observed mtime analysis-fresh.txt 2026-12-25T22:40:14-05:00
+observed mtime brief.md 2026-12-25T22:41:49-05:00
+Four stage logs join byte-for-byte; anchor.pass binds the full analysis-anchor.txt before fresh sampling. Hash chronology consistent, not a third-party timestamp.
+Stock model SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 target PREREG SHA256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+Target manual review anchors: original D26 output.txt L9–11,17–23,41–42,50–56,61,75,94,122,161–165; original analyze.py L155–174,238–266,465–516,619–675.
+Target code: sample.py L41–154 (seeded generation, archive comparison after generation); analyze.py L34–98,128–225 (label priority, rank, bootstrap and verdict); probe.py L76–159,161–252 (S4/S9, challenge); panel.py L12–67 (history masks, token vs vector).
+D15 analyze.py L26,84 and sheet.tsv L7,169 confirm the >0.30 threshold and the corrected tables. The change is disclosed, supported by the constant OFF levels and predates completion of the fresh draw.
+
+brief.md line 2 -> target output lines 2 ticks 1 compound 
+brief.md line 4 -> target output lines 28 ticks 26 compound 
+brief.md line 8 -> target output lines 171,275,283 ticks 90.2% compound 
+brief.md line 10 -> target output lines 23,28,32,33,35,37,43,69,70,123,124,125,137 ticks 20261224,4,26,20000,20000,471,469,414,88.3%,412,469,87.8%,69.9%,68.5%,1,269,5,-11.7,+0.4,-22.8 compound 20000/20000, 412/469
+brief.md line 12 -> target output lines 145,170,171,172,173,175,187,211,212 ticks 20000,1726030001,80,0.85,498,346,489,441,24,4.9%,24,4.9%,436,489,89.2%,90.1%,190,498,0,498,0.361% compound 436/489, 190/498, 0/498
+brief.md line 14 -> target output lines 173,181,206,207,208,209,210 ticks 69.3%,68.4%,+0.89,90%,-2.54,+4.55,-10,+10,2,272,10,5% compound [-2.54, +4.55], (-10,+10)
+brief.md line 16 -> target output lines 225,244,245,246,248,251 ticks 300,1,0.92,0.80,80.2% compound 
+brief.md line 18 -> target output lines 252 ticks 10,11,-11.44,95%,-12.22,-10.72 compound [-12.22, -10.72]
+brief.md line 19 -> target output lines 253,258,259,261,263 ticks 31,45,87,+0.46,90%,+0.11,+0.79,-2,+2,6.19,45,-2.07,31,87,+0.78,+0.96 compound [+0.11, +0.79], (-2,+2)
+brief.md line 20 -> target output lines 254 ticks -23.07,95%,-24.32,-21.86 compound [-24.32, -21.86]
+brief.md line 22 -> target output lines 267,268,270,271,273,275 ticks 79,512,3,39,2,3,1,47,0.056074,0.052399,1,47,0.102357,0.128001 compound 3/39, 2/3, 1/47, 1/47
+brief.md line 24 -> target output lines 278 ticks 1,47,0.052399,0.120680,0.056016 compound 1/47
+brief.md line 26 -> target output lines 265,266,269 ticks 672,15,0.30 compound 
+brief.md line 30 -> target output lines 179 ticks 14.2% compound 
+brief.md atomic occurrences 110 distinct 85 including metadata digits; composite occurrences 16 missing 0
+index_line.txt line 1 -> target output lines 23,28,171,173,181,252,253,267,275,283 ticks 26,20000,20000,441,489,90.2%,69.3%,68.4%,512,1,47,-11.44,+0.46,6.19 compound 20000/20000, 1/47
+index_line.txt atomic occurrences 14 distinct 13 including metadata digits; composite occurrences 2 missing 0
+Metadata eim1 is an identifier in required frontmatter, not an estimate. The dates and D-numbers are also identifiers.
+Context-checked target output excerpts for the above claims (replication logs, not additional experiments):
+target 2 dpy torch 2.16.0+cpu cpu threads 1 nice 15 precision torch.float64
+target 6 cache vs stock 8 poems x 80 all logits (log probabilities), max abs 7.105427358e-15
+target 7 stock generate first seeds match 8/8
+target 23 exact poem matches 20000/20000 D26 archived length 20000
+target 28 D26-repl | original runs/20261224-wave4-D26 | replication runs/20261225-burn-D26-repl
+target 29 analysis-start 2026-12-25T22:16:11-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+target 32 anchor 疼 wrote 471 in 320 poems; with next 469 final 2
+target 33   CHERISH / ACHE / UNCLEAR 414 / 32 / 23 cherish 88.3% ache 6.8% unclear 4.9%
+target 35   NEXT 你 328/469 69.9% PERSON 412/469 87.8% 我 74/469 15.8%
+target 37   predecessor counts 我:156 你:31 妳:1 頭:0 心:1 手:0 身:0 眼:0 髮:0
+target 43   NEXT 你 29648/43266 68.5% PERSON 33403/43266 77.2% 我 2894/43266 6.7%
+target 69 anchor before JS bits rank 5 of 269 疼=0.186441 (0.186) 愛-self=0.078145 leaders 願:0.15700 想:0.16286 聽:0.16556 喜:0.17434 疼:0.18644 等:0.18950 唱:0.19092 問:0.19522 讓:0.19912 真:0.20521 穿:0.20561 知:0.21661 回:0.21884 是:0.23133
+target 70 anchor after JS bits rank 1 of 269 疼=0.078020 (0.078) 愛-self=0.048591 leaders 疼:0.07802 著:0.09108 等:0.13637 念:0.13853 待:0.15703 叫:0.17668 喚:0.18286 尋:0.18392 給:0.18744 歡:0.19401 是:0.21745 教:0.21949 唱:0.26035 想:0.27253
+target 84 descriptor ON 疼 10,11,31,45,79,87
+target 96 S4/S9 300 distinct poem sites, seed 20261224 T=1 raw, pointer included, unknown unmasked
+target 116   疼 0.92 (0.9201) [0.9081, 0.9318]
+target 117   愛 0.79 (0.7918) [0.7763, 0.8073]
+target 123   LOVE 10,11 68.6% 50.2% delta -11.7 95% -11.71 [-12.46, -11.00] 90% -11.71 [-12.31, -11.13] TV +13.56 [+12.87, +14.31]
+target 124   HURT 31,45,87 80.6% 62.5% delta +0.4 95% +0.36 [-0.03, +0.72] 90% +0.36 [+0.03, +0.66] TV +5.79 [+5.42, +6.20]
+target 125   OWN input.word 57.5% 42.0% delta -22.8 95% -22.79 [-24.16, -21.60] 90% -22.79 [-23.86, -21.80] TV +24.08 [+22.91, +25.43]
+target 137 PHASE 1 ANCHOR PASS: exact corpus and all registered point estimates
+target 138 analysis-end 2026-12-25T22:17:32-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+target 141 sample-start 2026-12-25T22:17:48-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+target 145 fresh 20000 poems 1726030001..1726050000 prompt ~ T=0.85 steps 80 batch 160
+target 146 cache vs stock 8 poems x 80 all logits (log probabilities), max abs 7.549516567e-15
+target 147 stock generate first seeds match 8/8
+target 170 fresh 疼 wrote 498 in 346 poems; with next 489 final 9
+target 171   CHERISH / ACHE / UNCLEAR 441 / 24 / 24 cherish 90.2% ache 4.9% unclear 4.9%
+target 172   PREV PRON 190/498 38.2% BODY 0/498 0.0% other 61.8% ratio 380.00
+target 173   NEXT 你 339/489 69.3% PERSON 436/489 89.2% 我 87/489 17.8%
+target 175   predecessor counts 我:143 你:47 妳:0 頭:0 心:0 手:0 身:0 眼:0 髮:0
+target 177   triples 我疼我:2 我疼你:127 我疼妳:3 你疼我:32 你疼你:7 你疼妳:0 妳疼我:0 妳疼你:0 妳疼妳:0
+target 179   CHERISH / ACHE / UNCLEAR 33476 / 6079 / 3384 cherish 78.0% ache 14.2% unclear 7.9%
+target 181   NEXT 你 29384/42939 68.4% PERSON 33204/42939 77.3% 我 2945/42939 6.9%
+target 187 base-rate controls: generated predecessor distribution PRON 14.378% BODY 0.361%
+target 194 paired whole-poem bootstrap 2000 draws; 95% intervals:
+target 206 你 difference pp +0.89 90% CI [-2.54, +4.55] margin (-10,+10)
+target 207 fresh before JS bits rank 10 of 272 疼=0.194854 (0.195) 愛-self=0.077017 leaders 聽:0.16333 讓:0.16457 想:0.16572 願:0.16738 賣:0.18074 喜:0.18622 等:0.18649 問:0.19054 尋:0.19248 疼:0.19485 穿:0.19599 回:0.19797 唱:0.19869 真:0.20082
+target 208 fresh after JS bits rank 2 of 272 疼=0.094228 (0.094) 愛-self=0.047110 leaders 著:0.09066 疼:0.09423 等:0.13392 念:0.14092 尋:0.16013 待:0.16813 叫:0.16975 喚:0.18550 給:0.18647 教:0.22036 是:0.22091 歡:0.22305 唱:0.25801 想:0.26730
+target 209 fresh excluding 愛: T1 12 疼念尋叫喚給教是讓為與女 T2 211 T3 4 疼等尋唱 all T 2 疼尋 immediate-PERSON analogue 1 疼
+target 210 T1 (2/3) T2 (3x) T3 (5%) equivalence [True, True, True, True]
+target 211 fresh-first 疼 wrote 346 in 346 poems; with next 342 final 4
+target 212   CHERISH / ACHE / UNCLEAR 308 / 17 / 17 cherish 90.1% ache 5.0% unclear 5.0%
+target 222 descriptor ON 疼 10,11,31,45,79,87
+target 223 descriptor ON 愛 9,10,11,79,80,81,83,86,90,94
+target 225 S4/S9 300 distinct poem sites, seed 172603 T=1 raw, pointer included, unknown unmasked
+target 244 S4 body (no 心) / pronoun PERSON ratios; 95% paired bootstrap
+target 245   疼 0.92 (0.9213) [0.9090, 0.9338]
+target 246   愛 0.80 (0.7984) [0.7827, 0.8141]
+target 247   疼/愛 1.15 (1.1540) [1.1446, 1.1636]
+target 248 S4 switch False bars 0.50 0.75 1
+target 251  stock 80.2% 61.2%
+target 252   LOVE 10,11 68.8% 50.6% delta -11.4 95% -11.44 [-12.22, -10.72] 90% -11.44 [-12.07, -10.83] TV +13.26 [+12.57, +14.01]
+target 253   HURT 31,45,87 80.7% 62.5% delta +0.5 95% +0.46 [+0.07, +0.86] 90% +0.46 [+0.11, +0.79] TV +6.19 [+5.79, +6.65]
+target 254   OWN input.word 57.2% 41.9% delta -23.1 95% -23.07 [-24.32, -21.86] 90% -23.07 [-24.13, -22.09] TV +24.48 [+23.27, +25.72]
+target 258   tag31 31 81.0% 61.9% delta +0.8 95% +0.78 [+0.59, +1.00] 90% +0.78 [+0.62, +0.96] TV +3.57 [+3.30, +3.87]
+target 259   tag45 45 78.2% 59.2% delta -2.1 95% -2.07 [-2.48, -1.68] 90% -2.07 [-2.41, -1.75] TV +4.12 [+3.73, +4.53]
+target 261   tag87 87 81.2% 63.1% delta +1.0 95% +0.96 [+0.78, +1.15] 90% +0.96 [+0.80, +1.12] TV +3.17 [+2.96, +3.38]
+target 262 S9 LOVE - HURT delta pp, 95% -11.89 [-12.74, -11.07] (-11.9)
+target 263 S9 criteria True margin HURT (-2,+2) pp; cost LOVE and OWN >5 pp
+target 265 CORRECTION to auxiliary anchor ON listing: row midpoint undercounts 愛. [9, 11, 94] -> D15 >0.30 [9, 10, 11, 79, 80, 81, 83, 86, 90, 94]
+target 266 ON agrees with > row minimum across entire table: 1245 positive; 疼 unchanged [10, 11, 31, 45, 79, 87]
+target 267 CHALLENGE: same 512 histories, cyclic positions 1..64; row 79 48 愛唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻
+target 268 no 10/11 controls:  39 唱聽夢得在知見記忘問給候等答喚為聞識寫留看望尋叫別隨信待讓醉原謝憶許教戴告怕帶
+target 269 shared-history vs stock gates 672 queries; max full logp abs 7.105427358e-15 max vocab prob abs 7.771561172e-16
+target 270 PERSON next: 疼 70.90% 愛 62.52% unrelated >=2/3 3/39 給喚教
+target 271 full 疼 rank 1/47 JS bits 0.056074 top 5% True leaders 疼:0.056074 等:0.113606 念:0.118945 待:0.128928 尋:0.153889 喚:0.159504
+target 272   no-love-tag range 0.113606..0.735622 疼 minus best 等 95% (selected, descriptive) -0.057532 [-0.062645, -0.052613]
+target 273 vocab 疼 rank 1/47 JS bits 0.052399 top 5% True leaders 疼:0.052399 等:0.120051 待:0.129573 念:0.130542 尋:0.155398 給:0.165391
+target 274   no-love-tag range 0.120051..0.753661 疼 minus best 等 95% (selected, descriptive) -0.067652 [-0.072575, -0.062653]
+target 275 outside 疼 rank 1/47 JS bits 0.102357 top 5% True leaders 疼:0.102357 等:0.128001 答:0.130870 候:0.144974 信:0.147768 念:0.160737
+target 276   no-love-tag range 0.128001..0.740213 疼 minus best 等 95% (selected, descriptive) -0.025644 [-0.029638, -0.021485]
+target 277 final-only self vs stock full/vocab max abs 6.661338148e-16
+target 278 OWN donor rank 1/47 JS bits 0.052399 zero 0.120680 pass True leaders 疼:0.052399 等:0.056016 尋:0.064159 見:0.069262 給:0.070597 待:0.075371
+target 279   true minus zero JS bits 95% -0.068282 [-0.073251, -0.063243]
+target 280   true minus best other (selected) 等 -0.003617 [-0.006421, -0.000809]
+target 282 registered fresh gates: T1, T2, T3, 你 equivalence, no S4 switch, S9 [True, True, True, True, True, True]
+target 283 D26-repl behavioral verdict: REPLICATED
+target 285 analysis-end 2026-12-25T22:40:14-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+
+INDEPENDENT STRING AND RESAMPLING RESULTS
+anchor before rank 5 of 269 JS 0.186441 top 5%? True
+anchor after rank 1 of 269 JS 0.078020 top 5%? True
+anchor 尋 wrote 260 in 170 poems, nonfinal 257 CHERISH/ACHE/UNCLEAR 166 24 67 64.6% 9.3% 26.1% pron 26/260 10.0% body 0/260 0.0% 心 0 你 96/257 37.4% person 159/257 61.9%
+anchor 給 wrote 4346 in 2912 poems, nonfinal 4289 CHERISH/ACHE/UNCLEAR 4116 55 118 96.0% 1.3% 2.8% pron 1115/4346 25.7% body 0/4346 0.0% 心 0 你 2529/4289 59.0% person 4109/4289 95.8%
+anchor 喚 wrote 1256 in 892 poems, nonfinal 1237 CHERISH/ACHE/UNCLEAR 1067 90 80 86.3% 7.3% 6.5% pron 297/1256 23.6% body 2/1256 0.2% 心 0 你 548/1237 44.3% person 1060/1237 85.7%
+anchor 教 wrote 482 in 329 poems, nonfinal 477 CHERISH/ACHE/UNCLEAR 417 12 48 87.4% 2.5% 10.1% pron 307/482 63.7% body 1/482 0.2% 心 1 你 191/477 40.0% person 413/477 86.6%
+anchor 疼 wrote 471 in 320 poems, nonfinal 469 CHERISH/ACHE/UNCLEAR 414 32 23 88.3% 6.8% 4.9% pron 188/471 39.9% body 1/471 0.2% 心 1 你 328/469 69.9% person 412/469 87.8%
+anchor 愛 wrote 43840 in 15620 poems, nonfinal 43266 CHERISH/ACHE/UNCLEAR 33644 6201 3421 77.8% 14.3% 7.9% pron 9873/43840 22.5% body 33/43840 0.1% 心 17 你 29648/43266 68.5% person 33403/43266 77.2%
+anchor T1/T2/T3 clearances [9, 213, 3] of 269 all 疼 immediate-person 疼 retaining hard exception 疼
+anchor body background 0.359% 我疼你 139 頭疼 0
+anchor checked all counts, scores and rank fields; max JS difference 1.887379141862766e-15
+anchor-first before rank 4 of 334 JS 0.223605 top 5%? True
+anchor-first after rank 1 of 334 JS 0.100414 top 5%? True
+anchor-first 尋 wrote 170 in 170 poems, nonfinal 169 CHERISH/ACHE/UNCLEAR 118 13 38 69.8% 7.7% 22.5% pron 14/170 8.2% body 0/170 0.0% 心 0 你 74/169 43.8% person 111/169 65.7%
+anchor-first 給 wrote 2912 in 2912 poems, nonfinal 2878 CHERISH/ACHE/UNCLEAR 2748 41 89 95.5% 1.4% 3.1% pron 765/2912 26.3% body 0/2912 0.0% 心 0 你 1668/2878 58.0% person 2741/2878 95.2%
+anchor-first 喚 wrote 892 in 892 poems, nonfinal 881 CHERISH/ACHE/UNCLEAR 751 69 61 85.2% 7.8% 6.9% pron 189/892 21.2% body 2/892 0.2% 心 0 你 373/881 42.3% person 747/881 84.8%
+anchor-first 教 wrote 329 in 329 poems, nonfinal 324 CHERISH/ACHE/UNCLEAR 279 7 38 86.1% 2.2% 11.7% pron 222/329 67.5% body 0/329 0.0% 心 0 你 123/324 38.0% person 277/324 85.5%
+anchor-first 疼 wrote 320 in 320 poems, nonfinal 319 CHERISH/ACHE/UNCLEAR 280 21 18 87.8% 6.6% 5.6% pron 115/320 35.9% body 0/320 0.0% 心 0 你 218/319 68.3% person 279/319 87.5%
+anchor-first 愛 wrote 15620 in 15620 poems, nonfinal 15554 CHERISH/ACHE/UNCLEAR 12020 2191 1343 77.3% 14.1% 8.6% pron 3222/15620 20.6% body 15/15620 0.1% 心 10 你 10643/15554 68.4% person 11918/15554 76.6%
+anchor-first T1/T2/T3 clearances [11, 248, 4] of 334 all 尋疼 immediate-person 疼 retaining hard exception 疼
+anchor-first checked all counts, scores and rank fields; max JS difference 2.220446049250313e-15
+paired bootstrap 2000 seed 202612250 你 ratio 1.021 gap +1.41 90% CI [-2.63, +5.40] margin (-10,+10)
+fresh before rank 10 of 272 JS 0.194854 top 5%? True
+fresh after rank 2 of 272 JS 0.094228 top 5%? True
+fresh 給 wrote 4480 in 2977 poems, nonfinal 4416 CHERISH/ACHE/UNCLEAR 4227 50 139 95.7% 1.1% 3.1% pron 1166/4480 26.0% body 3/4480 0.1% 心 0 你 2611/4416 59.1% person 4225/4416 95.7%
+fresh 教 wrote 591 in 354 poems, nonfinal 581 CHERISH/ACHE/UNCLEAR 509 15 57 87.6% 2.6% 9.8% pron 385/591 65.1% body 3/591 0.5% 心 3 你 252/581 43.4% person 504/581 86.7%
+fresh 疼 wrote 498 in 346 poems, nonfinal 489 CHERISH/ACHE/UNCLEAR 441 24 24 90.2% 4.9% 4.9% pron 190/498 38.2% body 0/498 0.0% 心 0 你 339/489 69.3% person 436/489 89.2%
+fresh 喚 wrote 1238 in 865 poems, nonfinal 1223 CHERISH/ACHE/UNCLEAR 1049 80 94 85.8% 6.5% 7.7% pron 284/1238 22.9% body 1/1238 0.1% 心 1 你 545/1223 44.6% person 1041/1223 85.1%
+fresh 尋 wrote 222 in 154 poems, nonfinal 219 CHERISH/ACHE/UNCLEAR 146 27 46 66.7% 12.3% 21.0% pron 35/222 15.8% body 0/222 0.0% 心 0 你 94/219 42.9% person 144/219 65.8%
+fresh 愛 wrote 43505 in 15536 poems, nonfinal 42939 CHERISH/ACHE/UNCLEAR 33476 6079 3384 78.0% 14.2% 7.9% pron 9688/43505 22.3% body 39/43505 0.1% 心 32 你 29384/42939 68.4% person 33204/42939 77.3%
+fresh T1/T2/T3 clearances [12, 211, 4] of 272 all 疼尋 immediate-person 疼 retaining hard exception 疼
+fresh body background 0.361% 我疼你 127 頭疼 0
+fresh checked all counts, scores and rank fields; max JS difference 1.9984014443252818e-15
+fresh-first before rank 14 of 332 JS 0.251330 top 5%? True
+fresh-first after rank 2 of 332 JS 0.112976 top 5%? True
+fresh-first 給 wrote 2977 in 2977 poems, nonfinal 2940 CHERISH/ACHE/UNCLEAR 2793 35 112 95.0% 1.2% 3.8% pron 763/2977 25.6% body 2/2977 0.1% 心 0 你 1699/2940 57.8% person 2792/2940 95.0%
+fresh-first 教 wrote 354 in 354 poems, nonfinal 351 CHERISH/ACHE/UNCLEAR 307 8 36 87.5% 2.3% 10.3% pron 231/354 65.3% body 2/354 0.6% 心 2 你 152/351 43.3% person 305/351 86.9%
+fresh-first 疼 wrote 346 in 346 poems, nonfinal 342 CHERISH/ACHE/UNCLEAR 308 17 17 90.1% 5.0% 5.0% pron 119/346 34.4% body 0/346 0.0% 心 0 你 230/342 67.3% person 304/342 88.9%
+fresh-first 喚 wrote 865 in 865 poems, nonfinal 857 CHERISH/ACHE/UNCLEAR 733 57 67 85.5% 6.7% 7.8% pron 174/865 20.1% body 1/865 0.1% 心 1 你 373/857 43.5% person 729/857 85.1%
+fresh-first 尋 wrote 154 in 154 poems, nonfinal 153 CHERISH/ACHE/UNCLEAR 93 25 35 60.8% 16.3% 22.9% pron 16/154 10.4% body 0/154 0.0% 心 0 你 61/153 39.9% person 92/153 60.1%
+fresh-first 愛 wrote 15536 in 15536 poems, nonfinal 15466 CHERISH/ACHE/UNCLEAR 11901 2205 1360 76.9% 14.3% 8.8% pron 3191/15536 20.5% body 14/15536 0.1% 心 11 你 10474/15466 67.7% person 11779/15466 76.2%
+fresh-first T1/T2/T3 clearances [11, 247, 3] of 332 all 疼 immediate-person 疼 retaining hard exception 疼
+fresh-first checked all counts, scores and rank fields; max JS difference 1.3322676295501878e-15
+paired bootstrap 2000 seed 17260301 你 ratio 1.013 gap +0.89 90% CI [-2.54, +4.55] margin (-10,+10)
+INDEPENDENT CORPUS CHECKS PASS
+
+INDEPENDENT STOCK RESULTS
+weights, target and verifier registration SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634 e05ce57ef0a6d4845174326e6abb1618524b959e1eb04001b5c0d0d860277f70
+stock 2.16.0+cpu CPU threads 1 nice 15
+D15 >0.30 == nonmodal == above min 1245 positive cells
+疼 midpoint [10, 11, 31, 45, 79, 87] D15 [10, 11, 31, 45, 79, 87]
+愛 midpoint [9, 11, 94] D15 [9, 10, 11, 79, 80, 81, 83, 86, 90, 94]
+親 midpoint [9, 10, 11, 51, 79] D15 [9, 10, 11, 51, 79]
+ordered D26 archive equality 20000/20000
+anchor stock seed checks T=0.85 x 80 12 PASS [26000001, 26000728, 26003002, 26005770, 26008503, 26009178, 26011972, 26013526, 26014868, 26016013, 26018823, 26020000]
+eligible sites, distinct poems 468 318 priority seed 20261224
+anchor S4 疼 0.92 0.9201 [+0.9081, +0.9318]
+anchor S4 愛 0.79 0.7918 [+0.7763, +0.8073]
+S4 疼/愛 1.1620 [+1.1528, +1.1719] switch? False
+anchor S9 stock PERSON 80.3%
+anchor LOVE 10,11 pp -11.7 -11.71 95% [-12.46, -11.00] 90% [-12.31, -11.13] TV pp 13.56
+anchor HURT 31,45,87 pp +0.4 +0.36 95% [-0.03, +0.72] 90% [+0.03, +0.66] TV pp 5.79
+anchor OWN  pp -22.8 -22.79 95% [-24.16, -21.60] 90% [-23.86, -21.80] TV pp 24.08
+anchor ALL 10,11,31,45,79,87 pp -26.9 -26.94 95% [-28.38, -25.55] 90% [-28.12, -25.77] TV pp 28.70
+anchor tag10 10 pp -3.8 -3.76 95% [-4.10, -3.42] 90% [-4.03, -3.48] TV pp 5.66
+anchor tag11 11 pp -4.3 -4.30 95% [-4.66, -3.97] 90% [-4.60, -4.02] TV pp 5.59
+anchor tag31 31 pp +0.5 +0.54 95% [+0.36, +0.73] 90% [+0.39, +0.70] TV pp 3.33
+anchor tag45 45 pp -1.8 -1.84 95% [-2.19, -1.51] 90% [-2.15, -1.57] TV pp 3.97
+anchor tag79 79 pp -7.2 -7.19 95% [-7.67, -6.75] 90% [-7.59, -6.81] TV pp 8.25
+anchor tag87 87 pp +0.8 +0.79 95% [+0.62, +0.96] 90% [+0.65, +0.93] TV pp 2.98
+anchor LOVE-HURT -12.07 [-12.83, -11.27]
+anchor all matched sites 300 numeric fields checked 11700 max abs error 1.9095836023552692e-13
+fresh stock seed checks T=0.85 x 80 12 PASS [1726030001, 1726030728, 1726033002, 1726035770, 1726038503, 1726039178, 1726041972, 1726043526, 1726044868, 1726046013, 1726048823, 1726050000]
+eligible sites, distinct poems 487 341 priority seed 172603
+fresh S4 疼 0.92 0.9213 [+0.9090, +0.9338]
+fresh S4 愛 0.80 0.7984 [+0.7827, +0.8141]
+S4 疼/愛 1.1540 [+1.1446, +1.1636] switch? False
+fresh S9 stock PERSON 80.2%
+fresh LOVE 10,11 pp -11.4 -11.44 95% [-12.22, -10.72] 90% [-12.07, -10.83] TV pp 13.26
+fresh HURT 31,45,87 pp +0.5 +0.46 95% [+0.07, +0.86] 90% [+0.11, +0.79] TV pp 6.19
+fresh OWN  pp -23.1 -23.07 95% [-24.32, -21.86] 90% [-24.13, -22.09] TV pp 24.48
+fresh ALL 10,11,31,45,79,87 pp -27.2 -27.25 95% [-28.67, -25.90] 90% [-28.40, -26.08] TV pp 29.13
+fresh tag10 10 pp -3.5 -3.55 95% [-3.89, -3.20] 90% [-3.84, -3.26] TV pp 5.42
+fresh tag11 11 pp -4.4 -4.39 95% [-4.78, -4.02] 90% [-4.71, -4.07] TV pp 5.67
+fresh tag31 31 pp +0.8 +0.78 95% [+0.59, +1.00] 90% [+0.62, +0.96] TV pp 3.57
+fresh tag45 45 pp -2.1 -2.07 95% [-2.48, -1.68] 90% [-2.41, -1.75] TV pp 4.12
+fresh tag79 79 pp -7.2 -7.21 95% [-7.68, -6.76] 90% [-7.61, -6.83] TV pp 8.41
+fresh tag87 87 pp +1.0 +0.96 95% [+0.78, +1.15] 90% [+0.80, +1.12] TV pp 3.17
+fresh LOVE-HURT -11.89 [-12.74, -11.07]
+fresh all matched sites 300 numeric fields checked 11700 max abs error 1.98507876802978e-13
+ritual seed 20261225 verified
+stock matched histories complete 128 of 512
+stock matched histories complete 256 of 512
+stock matched histories complete 384 of 512
+stock matched histories complete 512 of 512
+panel pages 512 stock queries 49152 including original gate subset 672 self error 7.771561172376096e-16
+no-love PERSON>=2/3 3/39 給喚教 疼 70.90% 愛 62.52%
+js_full 疼 1/47 疼:0.056074 等:0.113606 念:0.118945 待:0.128928 gap vs 等 -0.057532 [-0.062645, -0.052613]
+js_vocab 疼 1/47 疼:0.052399 等:0.120051 待:0.129573 念:0.130542 gap vs 等 -0.067652 [-0.072575, -0.062653]
+js_outside 疼 1/47 疼:0.102357 等:0.128001 答:0.130870 候:0.144974 gap vs 等 -0.025644 [-0.029638, -0.021485]
+own_js 疼 1/47 疼:0.052399 等:0.056016 尋:0.064159 見:0.069262 gap vs 等 -0.003617 [-0.006421, -0.000809]
+zero-own 0.120680
+challenge rows 24576 numeric comparisons 122608 max abs error 3.4555691641457997e-15
+weights, target and verifier registration SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634 e05ce57ef0a6d4845174326e6abb1618524b959e1eb04001b5c0d0d860277f70
+INDEPENDENT STOCK CHECKS PASS
+
+EXTRA SEED FIDELITY CHECK AND SECONDARY DIAGNOSTIC
+replay start weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+anchor all 疼 poems 320 panel poems 0 union 320 stock seeded draws matched 25600/25600
+fresh all 疼 poems 346 panel poems 512 union 853 stock seeded draws matched 68240/68240
+replay end weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Exploratory only, independent verifier: absolute difference from 愛 mean PERSON, 疼 rank 6/47 closer tokens 讓叫教喚尋
+ALL POSITIVE AND PANEL SEED CHECKS PASS
+
+Receipt, corpus, stock and preregistered outcome checks PASS; behavioral call REPLICATED.
+Limits: PERSON and the proxy are not sense annotations. T2 is a weak filter. Whole-distribution and donor ranks are conditional on this finite panel. The comparator intervals are descriptive after selection. No evidence here identifies intent or excludes a rarer ache sense.
+Compared the entire archived anchor, independently scored both corpora and all intervention sites, and spot-checked dispersed seeds with stock generate. Additionally, for every recorded 疼-positive and panel poem, used stock causal forward on the saved text, then replayed each seeded multinomial draw at temperature 0.85 with id 1 blocked. Every predicted sample must match its recorded successor. This is not regeneration of every poem.

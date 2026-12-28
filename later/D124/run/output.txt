@@ -1,0 +1,348 @@
+D124 | Daughter EIM-1 | two old occurrences: does agreement among followers open the gate?
+PREREG.md start f0dc306d41679bdc67de11b568ab982984618c37459861f431c3ba351c72df3c
+model.safetensors SHA256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb analyze.py 4073ade6deb13b3ba1b3f9d61eead80ae1a55d72d16a9fd37424ffd99df21dda
+CPU 2.16.0+cpu torch.float64 threads 1 nice 15 config {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+D76 output sha256 c9681345529ebb595b5b27ae487cf41ca2b603b82a30ab8e767da972c7314e23 coefficient -0.167696044 unclipped projection +0.0679949
+Stock ~ + 79 draws at 0.85. Seeds from 124270001; first 512 eligible, cap 2048. Han cue t=36..79, q-p>=6, t-q>=11. Last 10 chars and later occurrences of both main labels fixed.
+Generation full batch pages 928 screened 904 last screened seed 124270904 eligible used 512 unique original prefixes 512 distinct Han cues 63
+cue histogram 我:94 也:68 的:54 愛:42 你:30 是:16 來:16 名:15 一:15 聽:10 還:10 花:10 知:9 年:8 唱:8 時:8 見:8 在:6 問:6 有:5 記:4 月:4 聲:4 說:4 日:3 忘:3 給:3 得:3 想:3 如:3 明:2 不:2 君:2 到:2 妳:2 今:2 好:2 過:1 願:1 又:1 等:1 夢:1 歡:1 風:1 要:1 多:1 白:1 歲:1 就:1 回:1 與:1 春:1 舟:1 聞:1 誰:1 候:1 沒:1 相:1 念:1 了:1 老:1 玉:1 天:1
+2026-12-27 repair: initial run stopped before summaries checking old sham positions; PREREG initial bffa90b546dbeb1026296d91556e80255d8e57738ee344128025e93769751154
+old sham selection would lose hits on this many templates: 121
+sham occurrence counts [(1, 30), (2, 477), (3, 5)]
+D76 counts of repeated final suffix: 2-char 226 3-char 106
+Range t 36 79 min unchanged suffix within each pair 16
+generation and text selection passed. Literal stock checks 2
+PASS all layout, fixed feature, marginal balance, recency, noncue spare and histogram checks; main and sham last occurrences identical across all four.
+per-arm/frozen counts {'generation_pages': 928, 'literal_stock': 2, 'old_sham_lost_hits_templates': 121, 'layout_main': 2048, 'exact_null_main': 2048, 'sham_pairs_suffix_counts_differ': 14, 'layout_sham': 2048, 'exact_null_sham': 2048, 'layout_observed': 2048, 'exact_null_observed': 2048}
+Pre-merge g bitwise equal after relabeling 6144 directed tests (main 2048 )
+Numerical checks, max absolute error, tolerance 1e-9 except exact label null:
+  C_patch_sum                  0.000e+00
+  H_patch_sum                  1.388e-17
+  QK_patch_sum                 0.000e+00
+  all_char_probs               9.992e-16
+  all_slot_probs               1.193e-15
+  combined_patch               1.110e-15
+  delta_logit                  8.216e-15
+  exact_label_null             0.000e+00
+  g_patch_sum                  0.000e+00
+  gate_stock                   1.554e-15
+  generator_draw               3.220e-15
+  generator_raw                2.831e-15
+  joint_char_reconstruction    1.110e-15
+  joint_slot_sum               1.665e-15
+  label_swap_normalization     1.665e-15
+  label_tv                     1.277e-15
+  logit                        6.439e-15
+  normalization                1.554e-15
+  plus_control                 6.273e-15
+  post_accumulation            3.331e-16
+  post_score_exchange          1.277e-15
+  slot_scores                  8.882e-15
+  winner_pooling               8.882e-16
+trace.tsv sha256 156a066fecd222f173958f03d8984c9ee302db9e1741557bfba67deec2f30977 rows 3072
+Paired 95% percentile intervals, 4000 whole-template resamples, seed 1242767. Mean [lo, hi] in raw units.
+a=agreement, v=varied; d = a - v. C,V,L=log slot sum, log vocabulary sum, logit(g), in nats.
+H=sum P²; HL=labels alone (average of paths at varied and agreeing scores), HS=score remainder.
+S=shifted, T=target; _rev_=reverse (varied into agreement); _sym_=order-averaged contribution, agreeing minus varied.
+Cm and gm patch only the two original follower slots. Q,K=query vs keys. net=main minus sham.
+main.g_a                      +0.2211640 [+0.2094825, +0.2325939]
+main.g_v                      +0.2220556 [+0.2102933, +0.2336043]
+main.dg                       -0.0008915 [-0.0012381, -0.0005811]
+main.C_a                      +5.8400596 [+5.7629597, +5.9173851]
+main.C_v                      +5.8495780 [+5.7719993, +5.9276483]
+main.dC                       -0.0095184 [-0.0118643, -0.0073306]
+main.V_a                      +7.3656952 [+7.3015729, +7.4321916]
+main.V_v                      +7.3659982 [+7.3018052, +7.4324289]
+main.dV                       -0.0003031 [-0.0004224, -0.0002029]
+main.L_a                      -1.5256356 [-1.6264009, -1.4345480]
+main.L_v                      -1.5164202 [-1.6171245, -1.4248282]
+main.dL                       -0.0092154 [-0.0115513, -0.0070319]
+main.minus_dV                 +0.0003031 [+0.0002029, +0.0004224]
+main.abs_dg                   +0.0142753 [+0.0126462, +0.0160019]
+main.frac_up                  +0.5029297 [+0.4951172, +0.5107422]
+main.frac_abs_gt01            +0.4228516 [+0.3818359, +0.4648438]
+main.ctrl_g                   +0.0157619 [+0.0151939, +0.0162851]
+main.H_a                      +0.2055668 [+0.1873168, +0.2239800]
+main.H_v                      +0.2018186 [+0.1836346, +0.2201359]
+main.dH                       +0.0037482 [+0.0029156, +0.0046926]
+main.peak_a                   +0.3468860 [+0.3280529, +0.3663718]
+main.peak_v                   +0.3418034 [+0.3226662, +0.3612094]
+main.dpeak                    +0.0050826 [+0.0034053, +0.0068604]
+main.copyH_a                  +0.3241437 [+0.3101413, +0.3385657]
+main.copyH_v                  +0.2806434 [+0.2688126, +0.2929319]
+main.dcopyH                   +0.0435003 [+0.0377785, +0.0494745]
+main.slotH_a                  +0.1485401 [+0.1401997, +0.1571548]
+main.slotH_v                  +0.1569988 [+0.1478388, +0.1662954]
+main.dslotH                   -0.0084587 [-0.0106141, -0.0064936]
+main.entropy_a                +2.8565579 [+2.7768388, +2.9350384]
+main.entropy_v                +2.8762564 [+2.7970725, +2.9538677]
+main.dentropy                 -0.0196985 [-0.0226683, -0.0168824]
+main.HL_at_v                  +0.0016260 [+0.0006351, +0.0026829]
+main.HL_at_a                  +0.0059047 [+0.0048193, +0.0071230]
+main.HL                       +0.0037654 [+0.0029027, +0.0047246]
+main.HS                       -0.0000172 [-0.0002456, +0.0002248]
+main.TV_labels                +0.0259030 [+0.0230897, +0.0287916]
+main.TV_full                  +0.0368784 [+0.0335618, +0.0402914]
+main.TV_scores                +0.0220402 [+0.0199735, +0.0242172]
+main.recentP_a                +0.0964028 [+0.0880612, +0.1053668]
+main.recentP_v                +0.0724072 [+0.0656646, +0.0797543]
+main.drecentP                 +0.0239956 [+0.0213259, +0.0267167]
+main.fit_a                    +0.3340602 [+0.3308064, +0.3374032]
+main.fit_v                    +0.2660653 [+0.2628115, +0.2694083]
+main.dfit                     +0.0679949 [+0.0679949, +0.0679949]
+main.match_share_a            +0.2927431 [+0.2740880, +0.3112172]
+main.match_share_v            +0.3021739 [+0.2827180, +0.3214273]
+main.dmatch_share             -0.0094309 [-0.0112677, -0.0077485]
+main.C_S                      -0.0009916 [-0.0019171, -0.0000912]
+main.C_rev_S                  +0.0000236 [-0.0009339, +0.0010299]
+main.g_S                      -0.0001139 [-0.0002537, +0.0000223]
+main.g_rev_S                  -0.0000227 [-0.0001634, +0.0001135]
+main.C_abs_S                  +0.0288371 [+0.0257366, +0.0321719]
+main.C_sym_S                  -0.0005076 [-0.0011436, +0.0000744]
+main.Cm_S                     -0.0003008 [-0.0007801, +0.0001634]
+main.Cm_abs_S                 +0.0078256 [+0.0067212, +0.0090534]
+main.gm_S                     -0.0000524 [-0.0001395, +0.0000319]
+main.C_T                      -0.0094949 [-0.0118406, -0.0073350]
+main.C_rev_T                  +0.0085269 [+0.0062750, +0.0108718]
+main.g_T                      -0.0009537 [-0.0012934, -0.0006599]
+main.g_rev_T                  +0.0008118 [+0.0004869, +0.0011692]
+main.C_abs_T                  +0.0823868 [+0.0739733, +0.0913003]
+main.C_sym_T                  -0.0090109 [-0.0112714, -0.0069465]
+main.Cm_T                     -0.0095016 [-0.0118228, -0.0074006]
+main.Cm_abs_T                 +0.0836006 [+0.0750534, +0.0927588]
+main.gm_T                     -0.0009232 [-0.0012531, -0.0006329]
+main.C_interaction            +0.0009680 [-0.0005032, +0.0024330]
+main.T_abs_minus_S_abs        +0.0535497 [+0.0446264, +0.0627112]
+main.g_both                   -0.0009237 [-0.0012728, -0.0006125]
+main.g_V_after                +0.0000321 [+0.0000189, +0.0000458]
+main.C_sym_Q                  +0.0000576 [-0.0001022, +0.0002128]
+main.C_sym_K                  -0.0095761 [-0.0118920, -0.0073888]
+main.C_pool                   +0.0004009 [-0.0005155, +0.0012926]
+main.g_pool                   +0.0000391 [-0.0001093, +0.0001779]
+main.g_curve                  -0.0009306 [-0.0012254, -0.0006731]
+main.C_curve                  -0.0099193 [-0.0121432, -0.0078985]
+sham.g_a                      +0.2806532 [+0.2668407, +0.2955822]
+sham.g_v                      +0.2806393 [+0.2667998, +0.2956166]
+sham.dg                       +0.0000139 [-0.0000859, +0.0000995]
+sham.C_a                      +6.0078040 [+5.9123346, +6.1078394]
+sham.C_v                      +6.0077472 [+5.9120855, +6.1077513]
+sham.dC                       +0.0000568 [-0.0004182, +0.0004814]
+sham.V_a                      +7.1443352 [+7.0859836, +7.2059303]
+sham.V_v                      +7.1443588 [+7.0860096, +7.2059405]
+sham.dV                       -0.0000236 [-0.0000623, +0.0000185]
+sham.L_a                      -1.1365313 [-1.2235102, -1.0505098]
+sham.L_v                      -1.1366116 [-1.2237258, -1.0505656]
+sham.dL                       +0.0000803 [-0.0003934, +0.0005074]
+sham.minus_dV                 +0.0000236 [-0.0000185, +0.0000623]
+sham.abs_dg                   +0.0052426 [+0.0044612, +0.0061402]
+sham.frac_up                  +0.4990234 [+0.4892578, +0.5087891]
+sham.frac_abs_gt01            +0.1064453 [+0.0820312, +0.1328125]
+sham.ctrl_g                   +0.0175243 [+0.0169994, +0.0180504]
+sham.H_a                      +0.2287018 [+0.2115842, +0.2462266]
+sham.H_v                      +0.2286083 [+0.2114922, +0.2461733]
+sham.dH                       +0.0000935 [+0.0000340, +0.0001667]
+sham.peak_a                   +0.3853954 [+0.3671656, +0.4047046]
+sham.peak_v                   +0.3851617 [+0.3670032, +0.4044232]
+sham.dpeak                    +0.0002337 [+0.0000130, +0.0005866]
+sham.copyH_a                  +0.3784688 [+0.3588419, +0.3984014]
+sham.copyH_v                  +0.3776728 [+0.3581642, +0.3977302]
+sham.dcopyH                   +0.0007960 [+0.0003799, +0.0013401]
+sham.slotH_a                  +0.1944921 [+0.1816179, +0.2080513]
+sham.slotH_v                  +0.1944564 [+0.1816482, +0.2080047]
+sham.dslotH                   +0.0000357 [-0.0002145, +0.0002387]
+sham.entropy_a                +2.7922518 [+2.7110308, +2.8707657]
+sham.entropy_v                +2.7927691 [+2.7113936, +2.8713067]
+sham.dentropy                 -0.0005173 [-0.0007738, -0.0002851]
+sham.HL_at_v                  -0.0001420 [-0.0002029, -0.0000880]
+sham.HL_at_a                  +0.0001808 [+0.0001221, +0.0002502]
+sham.HL                       +0.0000194 [+0.0000081, +0.0000344]
+sham.HS                       +0.0000741 [+0.0000164, +0.0001472]
+sham.TV_labels                +0.0018400 [+0.0015517, +0.0021600]
+sham.TV_full                  +0.0098508 [+0.0088469, +0.0109825]
+sham.TV_scores                +0.0092157 [+0.0082410, +0.0103165]
+sham.recentP_a                +0.0333447 [+0.0283312, +0.0385203]
+sham.recentP_v                +0.0329012 [+0.0279280, +0.0380277]
+sham.drecentP                 +0.0004435 [+0.0001096, +0.0007853]
+sham.match_share_a            +0.0174730 [+0.0146769, +0.0205162]
+sham.match_share_v            +0.0174966 [+0.0146658, +0.0205513]
+sham.dmatch_share             -0.0000237 [-0.0001063, +0.0000557]
+sham.C_S                      -0.0005451 [-0.0010808, -0.0000136]
+sham.C_rev_S                  -0.0007203 [-0.0012966, -0.0000969]
+sham.g_S                      -0.0000945 [-0.0001951, +0.0000036]
+sham.g_rev_S                  -0.0001146 [-0.0002261, +0.0000162]
+sham.C_abs_S                  +0.0268358 [+0.0229819, +0.0309525]
+sham.C_sym_S                  +0.0000876 [-0.0003799, +0.0004988]
+sham.Cm_S                     +0.0000420 [-0.0000082, +0.0000943]
+sham.Cm_abs_S                 +0.0004254 [+0.0003278, +0.0005409]
+sham.gm_S                     +0.0000089 [-0.0000010, +0.0000196]
+sham.C_T                      -0.0006636 [-0.0010512, -0.0002850]
+sham.C_rev_T                  -0.0006018 [-0.0009906, -0.0002077]
+sham.g_T                      -0.0001084 [-0.0001751, -0.0000404]
+sham.g_rev_T                  -0.0001028 [-0.0001703, -0.0000333]
+sham.C_abs_T                  +0.0133070 [+0.0118824, +0.0147484]
+sham.C_sym_T                  -0.0000309 [-0.0001612, +0.0000980]
+sham.Cm_T                     +0.0000298 [-0.0000376, +0.0001002]
+sham.Cm_abs_T                 +0.0046759 [+0.0037268, +0.0057402]
+sham.gm_T                     +0.0000057 [-0.0000044, +0.0000160]
+sham.C_interaction            +0.0012654 [+0.0005329, +0.0019835]
+sham.T_abs_minus_S_abs        -0.0135288 [-0.0176178, -0.0098600]
+sham.g_both                   +0.0000098 [-0.0000902, +0.0000949]
+sham.g_V_after                +0.0000040 [-0.0000019, +0.0000097]
+sham.C_sym_Q                  -0.0000086 [-0.0000794, +0.0000602]
+sham.C_sym_K                  +0.0000654 [-0.0004152, +0.0004895]
+sham.C_pool                   +0.0003271 [-0.0000593, +0.0007418]
+sham.g_pool                   +0.0000521 [-0.0000165, +0.0001278]
+sham.g_curve                  -0.0000382 [-0.0001066, +0.0000041]
+sham.C_curve                  -0.0002703 [-0.0006263, -0.0000029]
+observed.g_a                  +0.2457283 [+0.2334736, +0.2575622]
+observed.g_v                  +0.2472629 [+0.2348884, +0.2592471]
+observed.dg                   -0.0015347 [-0.0020228, -0.0010892]
+observed.C_a                  +6.0029256 [+5.9215643, +6.0836377]
+observed.C_v                  +6.0180437 [+5.9362261, +6.1003669]
+observed.dC                   -0.0151180 [-0.0185601, -0.0119499]
+observed.V_a                  +7.3784640 [+7.3135394, +7.4446968]
+observed.V_v                  +7.3788088 [+7.3138691, +7.4450536]
+observed.dV                   -0.0003449 [-0.0004647, -0.0002418]
+observed.L_a                  -1.3755383 [-1.4774925, -1.2831857]
+observed.L_v                  -1.3607651 [-1.4614524, -1.2674721]
+observed.dL                   -0.0147732 [-0.0182195, -0.0116212]
+observed.minus_dV             +0.0003449 [+0.0002418, +0.0004647]
+observed.abs_dg               +0.0184510 [+0.0165934, +0.0204521]
+observed.frac_up              +0.5078125 [+0.5009766, +0.5146484]
+observed.frac_abs_gt01        +0.5136719 [+0.4716797, +0.5556641]
+observed.ctrl_g               +0.0168790 [+0.0163074, +0.0173972]
+observed.H_a                  +0.2227776 [+0.2039657, +0.2413644]
+observed.H_v                  +0.2170757 [+0.1984665, +0.2358630]
+observed.dH                   +0.0057018 [+0.0044931, +0.0070927]
+observed.peak_a               +0.3704394 [+0.3512473, +0.3893920]
+observed.peak_v               +0.3624345 [+0.3433122, +0.3816768]
+observed.dpeak                +0.0080049 [+0.0057943, +0.0103857]
+observed.copyH_a              +0.3604348 [+0.3455882, +0.3756995]
+observed.copyH_v              +0.2969713 [+0.2849747, +0.3093739]
+observed.dcopyH               +0.0634635 [+0.0564740, +0.0704205]
+observed.slotH_a              +0.1718480 [+0.1626881, +0.1815786]
+observed.slotH_v              +0.1849781 [+0.1746941, +0.1957966]
+observed.dslotH               -0.0131301 [-0.0158985, -0.0106023]
+observed.entropy_a            +2.7650010 [+2.6862812, +2.8445020]
+observed.entropy_v            +2.7844989 [+2.7052846, +2.8632721]
+observed.dentropy             -0.0194979 [-0.0226602, -0.0166087]
+observed.HL_at_v              +0.0011568 [-0.0004043, +0.0028155]
+observed.HL_at_a              +0.0117521 [+0.0100818, +0.0136127]
+observed.HL                   +0.0064545 [+0.0051540, +0.0079380]
+observed.HS                   -0.0007526 [-0.0012048, -0.0003773]
+observed.TV_labels            +0.0377487 [+0.0344041, +0.0413598]
+observed.TV_full              +0.0471738 [+0.0433437, +0.0511818]
+observed.TV_scores            +0.0257285 [+0.0234986, +0.0280421]
+observed.recentP_a            +0.2152019 [+0.2031946, +0.2271638]
+observed.recentP_v            +0.1808894 [+0.1696364, +0.1921219]
+observed.drecentP             +0.0343125 [+0.0311510, +0.0376280]
+observed.match_share_a        +0.3822372 [+0.3622651, +0.4014537]
+observed.match_share_v        +0.3950938 [+0.3748631, +0.4146836]
+observed.dmatch_share         -0.0128566 [-0.0149338, -0.0109220]
+observed.C_S                  -0.0003103 [-0.0010221, +0.0004455]
+observed.C_rev_S              +0.0001378 [-0.0005328, +0.0007943]
+observed.g_S                  -0.0000368 [-0.0001614, +0.0000975]
+observed.g_rev_S              +0.0000218 [-0.0000949, +0.0001385]
+observed.C_abs_S              +0.0248715 [+0.0223435, +0.0276543]
+observed.C_sym_S              -0.0002241 [-0.0006912, +0.0002651]
+observed.Cm_S                 +0.0001797 [-0.0003537, +0.0007803]
+observed.Cm_abs_S             +0.0105639 [+0.0091626, +0.0120943]
+observed.gm_S                 +0.0000413 [-0.0000561, +0.0001517]
+observed.C_T                  -0.0149802 [-0.0183470, -0.0118648]
+observed.C_rev_T              +0.0148077 [+0.0115299, +0.0183795]
+observed.g_T                  -0.0015329 [-0.0020251, -0.0010867]
+observed.g_rev_T              +0.0015421 [+0.0010697, +0.0020716]
+observed.C_abs_T              +0.1077361 [+0.0976071, +0.1184994]
+observed.C_sym_T              -0.0148940 [-0.0183206, -0.0117273]
+observed.Cm_T                 -0.0151582 [-0.0186026, -0.0119418]
+observed.Cm_abs_T             +0.1096075 [+0.0993368, +0.1203863]
+observed.gm_T                 -0.0015100 [-0.0020072, -0.0010636]
+observed.C_interaction        +0.0001725 [-0.0008626, +0.0011569]
+observed.T_abs_minus_S_abs    +0.0828646 [+0.0728246, +0.0937574]
+observed.g_both               -0.0015545 [-0.0020397, -0.0011095]
+observed.g_V_after            +0.0000198 [-0.0000002, +0.0000404]
+observed.C_sym_Q              -0.0000010 [-0.0001966, +0.0001840]
+observed.C_sym_K              -0.0151170 [-0.0185465, -0.0119487]
+observed.C_pool               +0.0010720 [+0.0002700, +0.0018926]
+observed.g_pool               +0.0002397 [+0.0000893, +0.0003979]
+observed.g_curve              -0.0017744 [-0.0022944, -0.0013098]
+observed.C_curve              -0.0161901 [-0.0196374, -0.0128889]
+net.dg                        -0.0009054 [-0.0012561, -0.0005853]
+net.dH                        +0.0036547 [+0.0028079, +0.0046002]
+net.HL                        +0.0037460 [+0.0028874, +0.0047052]
+net.dL                        -0.0092957 [-0.0117195, -0.0070233]
+net.dC                        -0.0095752 [-0.0120040, -0.0073014]
+net.minus_dV                  +0.0002795 [+0.0001743, +0.0004058]
+net.abs_dg                    +0.0090327 [+0.0071559, +0.0109486]
+main.dg_minus_fit             -0.0688864 [-0.0692330, -0.0685760]
+main.abs_balanced_dg          +0.0013604 [+0.0010718, +0.0016961]
+main.opp_signs                +0.9707031 [+0.9550781, +0.9843750]
+Percent or percentage-point scale (same endpoints):
+main.g_v                      +22.2056 [+21.0293, +23.3604] pp
+main.g_a                      +22.1164 [+20.9483, +23.2594] pp
+main.dg                       -0.0892 [-0.1238, -0.0581] pp
+main.dfit                     +6.7995 [+6.7995, +6.7995] pp
+main.dg_minus_fit             -6.8886 [-6.9233, -6.8576] pp
+main.abs_dg                   +1.4275 [+1.2646, +1.6002] pp
+main.frac_up                  +50.2930 [+49.5117, +51.0742] pp
+main.opp_signs                +97.0703 [+95.5078, +98.4375] pp
+main.frac_abs_gt01            +42.2852 [+38.1836, +46.4844] pp
+main.g_S                      -0.0114 [-0.0254, +0.0022] pp
+main.g_T                      -0.0954 [-0.1293, -0.0660] pp
+main.g_both                   -0.0924 [-0.1273, -0.0612] pp
+main.g_V_after                +0.0032 [+0.0019, +0.0046] pp
+main.g_rev_S                  -0.0023 [-0.0163, +0.0114] pp
+main.g_rev_T                  +0.0812 [+0.0487, +0.1169] pp
+main.gm_S                     -0.0052 [-0.0139, +0.0032] pp
+main.gm_T                     -0.0923 [-0.1253, -0.0633] pp
+main.g_pool                   +0.0039 [-0.0109, +0.0178] pp
+main.g_curve                  -0.0931 [-0.1225, -0.0673] pp
+main.ctrl_g                   +1.5762 [+1.5194, +1.6285] pp
+main.H_v                      +20.1819 [+18.3635, +22.0136] pp
+main.H_a                      +20.5567 [+18.7317, +22.3980] pp
+main.dH                       +0.3748 [+0.2916, +0.4693] pp
+main.HL                       +0.3765 [+0.2903, +0.4725] pp
+main.HL_at_v                  +0.1626 [+0.0635, +0.2683] pp
+main.HL_at_a                  +0.5905 [+0.4819, +0.7123] pp
+main.HS                       -0.0017 [-0.0246, +0.0225] pp
+main.peak_v                   +34.1803 [+32.2666, +36.1209] pp
+main.peak_a                   +34.6886 [+32.8053, +36.6372] pp
+main.dpeak                    +0.5083 [+0.3405, +0.6860] pp
+main.dcopyH                   +4.3500 [+3.7778, +4.9475] pp
+main.dslotH                   -0.8459 [-1.0614, -0.6494] pp
+main.TV_labels                +2.5903 [+2.3090, +2.8792] pp
+main.TV_full                  +3.6878 [+3.3562, +4.0291] pp
+main.drecentP                 +2.3996 [+2.1326, +2.6717] pp
+main.match_share_v            +30.2174 [+28.2718, +32.1427] pp
+main.match_share_a            +29.2743 [+27.4088, +31.1217] pp
+sham.dg                       +0.0014 [-0.0086, +0.0100] pp
+sham.dH                       +0.0093 [+0.0034, +0.0167] pp
+sham.HL                       +0.0019 [+0.0008, +0.0034] pp
+net.dg                        -0.0905 [-0.1256, -0.0585] pp
+net.dH                        +0.3655 [+0.2808, +0.4600] pp
+observed.dg                   -0.1535 [-0.2023, -0.1089] pp
+observed.dH                   +0.5702 [+0.4493, +0.7093] pp
+observed.HL                   +0.6454 [+0.5154, +0.7938] pp
+observed.abs_dg               +1.8451 [+1.6593, +2.0452] pp
+Planning: n=512 assumed SD 0.05 normal two-sided 5%, 80% power MDE 0.00619. Actual balanced SD 0.0036907; normal MDE 0.0004567.
+Single swaps: 1024 up 515 exact ties 0 over 0.010 absolute 433
+Descriptive no-rewrite g by original followers (not matched between groups):
+original agree n=188 g=0.2620336 main dg=-0.0013277 observed dg=-0.0030511 observed dH=+0.0053642
+original varied n=324 g=0.2524792 main dg=-0.0006384 observed dg=-0.0006547 observed dH=+0.0058977
+original between-group g gap +0.0095544
+descriptive quantiles 05/50/95 single dg -0.0363446 +0.0000165 +0.0336069
+descriptive quantiles 05/50/95 balanced dg -0.0052410 -0.0000427 +0.0012342
+descriptive quantiles 05/50/95 balanced dH -0.0003605 +0.0006976 +0.0183587
+Registered gate opening > +0.010 (1.0000 pp) and positive specificity: REFUTED ; mean equivalent within [-0.010,+0.010] (±1 point): True
+Registered concentration full and label-only > +0.005 (0.5000 pp): REFUTED
+First template, no selection by response; original "~落飛，三千年，所以前裏的你的。~好聽吧。我知道你的。。聽吧。一樣的。那麼多姊。我聽"
+seed=124270002 t=41 p=18 q=28 i=14 j=23 cue=聽 letters=的多 sham=我 observed=吧多
+main a "~落飛，三千年，所以前裏的你多。~好聽的。我知多你的。。聽的。一樣的。那麼多姊。我聽" g=0.3094624 H=0.1695616 C=6.8698084 V=7.6724424
+main v "~落飛，三千年，所以前裏的你的。~好聽多。我知多你的。。聽的。一樣的。那麼多姊。我聽" g=0.3103490 H=0.1265425 C=6.8345081 V=7.6329964
+main a "~落飛，三千年，所以前裏的你的。~好聽多。我知的你的。。聽多。一樣的。那麼多姊。我聽" g=0.3178149 H=0.1648944 C=6.8588368 V=7.6226685
+main v "~落飛，三千年，所以前裏的你多。~好聽的。我知的你的。。聽多。一樣的。那麼多姊。我聽" g=0.3076813 H=0.1301494 C=6.8519419 V=7.6629239
+Separate ritual 20261227 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+PREREG.md end f0dc306d41679bdc67de11b568ab982984618c37459861f431c3ba351c72df3c
+model.safetensors SHA256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS stock, arithmetic, design and digest gates. No weights written.

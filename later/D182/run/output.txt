@@ -1,0 +1,328 @@
+D182 | EIM-1 | length and sum preserving splits | D113 frozen | run analyze.py then summarize.py
+start ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+start ../20261227-burn-D113/analyze.py sha256 5e776bd0ea23af682e078cc1abfb973b40608b42aa538a00be5f94db111accba
+start ../20261227-burn-D113/trace.tsv sha256 3f12c50655e3acac3c4ae996f5e4f9f348cc82f38ccc5e5f67845d5970cc1106
+start ../20261227-burn-D113/holdout.jsonl sha256 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69
+start ../20261227-burn-D113/frozen.tsv sha256 c346733f7440bfd88c400cb0734266a55624d7999fd1dcfd328a602fdc48b698
+start PREREG.md sha256 b210766657a4c40df9684b6ae1042941576126ac520481cb9af3008135835d46
+analyze.py 8d99c095344111b742d4878f6d02c580d24c4d5b58a8fee8e0436a605ddeb53f model code f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+CPU threads 1 dtype torch.float64 torch 2.16.0+cpu
+D113 frozen 48 transitions 44 cues 8 self; 5 cues shared incl anchor
+Originals: 給我 愛你 也愛 回來 真的 我也 千年 那一 到了 梨花 月兒 都是 記得 還在 不知 風聲 何時 聽見 歲歲 中有 的名 夢裏 名字 與君 青青 昨日 時候 如初 那麼 知道 輕輕 花開 晚晚 麼多 月影 聲音 枝上 可可 葉落 長長 盈盈 這樣 人間 多久 白髮 兩兩 多少 風吹 | separate anchor 歲月
+Shared among originals: [('那', ['那一', '那麼']), ('月', ['月兒', '月影']), ('風', ['風聲', '風吹']), ('多', ['多久', '多少'])]
+Empirical E: uncentered vocabulary (384, 128) rank 128 leading modes 58 captured 90.07993% previous 89.69437% free dims per cue 57
+All-space A free dims per cue 127 draws per family 199 orthogonal radius range 0.23321103745442512 0.38950680375685526
+GATE geometry A seed 18202 splits 8756 max errors S=2.78e-17 normP=3.33e-16 normL=2.78e-16 orthogonality=1.25e-16 radius=1.11e-16 parallel=3.02e-16 dotPL=1.94e-16 subspace=0
+GATE geometry E seed 18203 splits 8756 max errors S=2.78e-17 normP=3.33e-16 normL=3.33e-16 orthogonality=2.53e-16 radius=2.22e-16 parallel=3.33e-16 dotPL=2.78e-16 subspace=7.84e-16
+P longer 44/44 unique cues; P/L median 1.8156 range 1.3420..2.5467
+file geometry.tsv 98d1c4c1cc59e4eac5886a924f9c2db0983739aca2772910b50abe51a04b0ff6
+GATE bare reconstructed intact all rows and symbols; max probability error 5e-16
+GATE D113 bare probability max abs error 5e-16 anchor 歲月 H_P H_L N_P N_L 12.545% 8.728% 23.157% 31.431%
+Progress archive 2048 pages 50519 all sites 0 rotated sites 24.7s
+GATE archive intact vs stock full, all output symbols: actual sites 50519 plus matched sites x panels 0 max abs error 1.33e-15 real cuts in batch vs solo 0
+GATE D113 full archive 48 originals plus 歲月, intact and H/N max abs probability error 2.11e-15
+D113 archive real, clear H->N F R: bare [19, 0] full [9, 0]
+Fresh 2048 stock ~ poems, seeds 1822727001..1822729048 draws 80 mask ＊, temperature 0.85; scored t=0..79, unmasked temperature 1
+GATE stock generation 3/3 stock all distributions 163840 max abs error 2.44e-15
+file holdout.jsonl a748464895ef06fe82596998013a5d178fe41b4b88537525ed172123feb40326
+GATE slow prefix replays t [1, 9, 17, 26, 34, 44, 53, 61, 70, 79] real A E x P L max errors intact/divisor/H/N/stock_native 1.05e-15 5.55e-17 6.66e-16 8.33e-16 7.77e-16
+file sites.tsv 0faa1556c6cd16474d53bc68f693d4ee704051cbeb3802bc07ef0510f137be69
+Fresh distinct cue sites 51208 matched 6784 uniform cap 160 seed 18201 available/cue 46 13195 matched/cue 46 160
+Progress fresh 64 pages 1583 all sites 207 rotated sites 12.0s
+Progress fresh 256 pages 6345 all sites 887 rotated sites 53.6s
+Progress fresh 512 pages 12690 all sites 1735 rotated sites 99.4s
+Progress fresh 768 pages 19235 all sites 2628 rotated sites 148.8s
+Progress fresh 1024 pages 25610 all sites 3459 rotated sites 198.9s
+Progress fresh 1280 pages 32141 all sites 4322 rotated sites 251.9s
+Progress fresh 1536 pages 38533 all sites 5174 rotated sites 302.3s
+Progress fresh 1792 pages 44990 all sites 6007 rotated sites 355.3s
+Progress fresh 2048 pages 51208 all sites 6784 rotated sites 417.2s
+GATE fresh intact vs stock full, all output symbols: actual sites 51208 plus matched sites x panels 2706816 max abs error 1.78e-15 real cuts in batch vs solo 1.11e-15
+Intact probability, mean over original pairs: bare 33.48635% full matched 29.65805% full pool 29.64969%
+file pool.tsv 75867fed82b76e072b0caec21391311192e5341d5310c280bb3e5708f2dd9c4d
+file splits.tsv.gz d8ec6f022da133a58b1ac5bc4c2926794e9ab81bc9b211e878d5429c14f6a635
+Paired poem bootstrap 400 seed 18204, min cue exposure 25 fixed sites/draws
+file resamples.tsv 83e8a303bbbbab64e6d1dcfd8016f7885de0d806a2d88067b9653358c4dbfab1
+Ritual poem seed 20261227 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+end ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+end ../20261227-burn-D113/analyze.py sha256 5e776bd0ea23af682e078cc1abfb973b40608b42aa538a00be5f94db111accba
+end ../20261227-burn-D113/trace.tsv sha256 3f12c50655e3acac3c4ae996f5e4f9f348cc82f38ccc5e5f67845d5970cc1106
+end ../20261227-burn-D113/holdout.jsonl sha256 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69
+end ../20261227-burn-D113/frozen.tsv sha256 c346733f7440bfd88c400cb0734266a55624d7999fd1dcfd328a602fdc48b698
+end PREREG.md sha256 b210766657a4c40df9684b6ae1042941576126ac520481cb9af3008135835d46
+MEASUREMENT GATES PASS, weights and preregistration unchanged.
+Statistics sha256 1939f1235a86fe9a8cbef57317c49dd02e3dfcdd4736c3a06fe8e9cb69f42cd8 measurement log 73c3b1d518a0e878748b746caee9d296eaf53696ee8f57da8c4cc0007eee3fd4
+Reproduction in this folder: dispatcher/dpy analyze.py then dispatcher/dpy summarize.py
+Conventions: P projected/longer; L individual/shorter. H held vs N native; F = P to L, R = L to P, T = F + R. Probabilities are untempered, unmasked, logit of site mean. Margins in nats.
+A all, E empirical. 199 random panels per control with matched sites; 95% ranges use linear quantiles. Primary 0.10; 4 upper-tail comparisons cutoff 0.0125 (add-one minimum 0.005).
+OBS full_all_opportunities margin=0.00 T=11/48 22.92% F=11 R=0 eligible=11/48 nonself=9/40 cue-balanced 22.73% F: 梨花 風聲 聽見 夢裏 名字 時候 那麼 花開 枝上 長長 兩兩 R: none
+OBS full_all_opportunities margin=0.10 T=8/48 16.67% F=8 R=0 eligible=8/42 nonself=8/40 cue-balanced 15.91% F: 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 R: none
+  Actual P wins H N 45 34 of 48 mean pair P(target) H_P H_L N_P N_L 12.7155% 6.2956% 18.2580% 14.9543%
+OBS full_all_opportunities margin=0.25 T=4/48 8.33% F=4 R=0 eligible=4/29 nonself=4/40 cue-balanced 7.95% F: 聽見 那麼 花開 枝上 R: none
+OBS bare margin=0.00 T=20/48 41.67% F=20 R=0 eligible=20/48 nonself=18/40 cue-balanced 39.77% F: 給我 愛你 回來 千年 梨花 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少 R: none
+REF bare A margin=0.00 actual=20/48 null mean 7.467/48 15.56% 95% range [3.00, 12.00] MCSE 0.169 diff=+12.533 (+26.11pp) >=actual 0/199 p+1=0.005
+  F R pooled 1448 38 mean 7.276 0.191 F/T=1448/1486 97.44% eligible pooled 1486/9552 15.56% nonself 5.854/40 cue-balanced 15.46%
+REF bare E margin=0.00 actual=20/48 null mean 7.784/48 16.22% 95% range [3.95, 13.00] MCSE 0.172 diff=+12.216 (+25.45pp) >=actual 0/199 p+1=0.005
+  F R pooled 1503 46 mean 7.553 0.231 F/T=1503/1549 97.03% eligible pooled 1549/9552 16.22% nonself 6.472/40 cue-balanced 16.02%
+OBS bare margin=0.10 T=19/48 39.58% F=19 R=0 eligible=19/42 nonself=17/40 cue-balanced 37.50% F: 給我 愛你 回來 千年 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少 R: none
+  Actual P wins H N 38 18 of 48 mean pair P(target) H_P H_L N_P N_L 11.8846% 5.0247% 19.9508% 26.7328%
+REF bare A margin=0.10 actual=19/48 null mean 5.739/48 11.96% 95% range [2.00, 10.00] MCSE 0.156 diff=+13.261 (+27.63pp) >=actual 0/199 p+1=0.005
+  F R pooled 1122 20 mean 5.638 0.101 F/T=1122/1142 98.25% eligible pooled 1142/8857 12.89% nonself 4.739/40 cue-balanced 11.80%
+  marginal 95% Clopper-Pearson on exceedance chance [0.00000, 0.01837] critical T 11 excess True rate mimic False
+  direction >=80%: True F only | nonempty 179/199 89.95% empty 0 >=actual F while <=actual R 0/199 mean net=5.538
+  P wins H N 46.121 39.035 of 48 mean pair P(target) H_P H_L N_P N_L 16.1938% 3.5487% 28.1408% 16.5080%
+  sensitivity (not model power) >= critical if +4 / +8 capped 78/199 181/199 leave-one-out null passes 1/199
+  histogram [(1, 3), (2, 15), (3, 15), (4, 25), (5, 37), (6, 26), (7, 32), (8, 24), (9, 14), (10, 7), (11, 1)]
+REF bare E margin=0.10 actual=19/48 null mean 6.377/48 13.29% 95% range [2.00, 11.00] MCSE 0.162 diff=+12.623 (+26.30pp) >=actual 0/199 p+1=0.005
+  F R pooled 1249 20 mean 6.276 0.101 F/T=1249/1269 98.42% eligible pooled 1269/8917 14.23% nonself 5.533/40 cue-balanced 13.00%
+  marginal 95% Clopper-Pearson on exceedance chance [0.00000, 0.01837] critical T 13 excess True rate mimic False
+  direction >=80%: True F only | nonempty 179/199 89.95% empty 0 >=actual F while <=actual R 0/199 mean net=6.176
+  P wins H N 45.789 38.467 of 48 mean pair P(target) H_P H_L N_P N_L 16.1117% 3.5115% 27.9212% 15.8272%
+  sensitivity (not model power) >= critical if +4 / +8 capped 35/199 160/199 leave-one-out null passes 1/199
+  histogram [(1, 1), (2, 6), (3, 13), (4, 19), (5, 39), (6, 29), (7, 32), (8, 25), (9, 15), (10, 11), (11, 6), (12, 2), (13, 1)]
+OBS bare margin=0.25 T=16/48 33.33% F=16 R=0 eligible=16/35 nonself=14/40 cue-balanced 30.68% F: 給我 回來 月兒 記得 風聲 聽見 歲歲 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少 R: none
+REF bare A margin=0.25 actual=16/48 null mean 3.513/48 7.32% 95% range [1.00, 7.00] MCSE 0.124 diff=+12.487 (+26.02pp) >=actual 0/199 p+1=0.005
+  F R pooled 699 0 mean 3.513 0.000 F/T=699/699 100.00% eligible pooled 699/7851 8.90% nonself 3.085/40 cue-balanced 7.10%
+REF bare E margin=0.25 actual=16/48 null mean 4.256/48 8.87% 95% range [1.00, 8.00] MCSE 0.129 diff=+11.744 (+24.47pp) >=actual 0/199 p+1=0.005
+  F R pooled 846 1 mean 4.251 0.005 F/T=846/847 99.88% eligible pooled 847/7988 10.60% nonself 3.955/40 cue-balanced 8.51%
+OBS full margin=0.00 T=11/48 22.92% F=11 R=0 eligible=11/48 nonself=9/40 cue-balanced 22.73% F: 梨花 風聲 聽見 夢裏 名字 時候 那麼 花開 枝上 長長 兩兩 R: none
+REF full A margin=0.00 actual=11/48 null mean 0.784/48 1.63% 95% range [0.00, 3.00] MCSE 0.064 diff=+10.216 (+21.28pp) >=actual 0/199 p+1=0.005
+  F R pooled 155 1 mean 0.779 0.005 F/T=155/156 99.36% eligible pooled 156/9552 1.63% nonself 0.558/40 cue-balanced 1.63%
+REF full E margin=0.00 actual=11/48 null mean 1.437/48 2.99% 95% range [0.00, 4.00] MCSE 0.078 diff=+9.563 (+19.92pp) >=actual 0/199 p+1=0.005
+  F R pooled 286 0 mean 1.437 0.000 F/T=286/286 100.00% eligible pooled 286/9552 2.99% nonself 1.055/40 cue-balanced 2.99%
+OBS full margin=0.10 T=8/48 16.67% F=8 R=0 eligible=8/41 nonself=8/40 cue-balanced 15.91% F: 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 R: none
+  Actual P wins H N 45 34 of 48 mean pair P(target) H_P H_L N_P N_L 12.7153% 6.3307% 18.2068% 14.9793%
+REF full A margin=0.10 actual=8/48 null mean 0.357/48 0.74% 95% range [0.00, 2.00] MCSE 0.044 diff=+7.643 (+15.92pp) >=actual 0/199 p+1=0.005
+  F R pooled 71 0 mean 0.357 0.000 F/T=71/71 100.00% eligible pooled 71/9255 0.77% nonself 0.286/40 cue-balanced 0.72%
+  marginal 95% Clopper-Pearson on exceedance chance [0.00000, 0.01837] critical T 3 excess True rate mimic False
+  direction >=80%: True F only | nonempty 56/56 100.00% empty 143 >=actual F while <=actual R 0/199 mean net=0.357
+  P wins H N 47.040 46.266 of 48 mean pair P(target) H_P H_L N_P N_L 15.8711% 5.2189% 23.2284% 11.4360%
+  sensitivity (not model power) >= critical if +4 / +8 capped 199/199 199/199 leave-one-out null passes 0/199
+  histogram [(0, 143), (1, 41), (2, 15)]
+REF full E margin=0.10 actual=8/48 null mean 0.799/48 1.66% 95% range [0.00, 3.00] MCSE 0.057 diff=+7.201 (+15.00pp) >=actual 0/199 p+1=0.005
+  F R pooled 159 0 mean 0.799 0.000 F/T=159/159 100.00% eligible pooled 159/9154 1.74% nonself 0.663/40 cue-balanced 1.62%
+  marginal 95% Clopper-Pearson on exceedance chance [0.00000, 0.01837] critical T 5 excess True rate mimic False
+  direction >=80%: True F only | nonempty 121/121 100.00% empty 78 >=actual F while <=actual R 0/199 mean net=0.799
+  P wins H N 47.116 45.678 of 48 mean pair P(target) H_P H_L N_P N_L 15.8084% 5.1986% 22.8281% 10.8941%
+  sensitivity (not model power) >= critical if +4 / +8 capped 121/199 199/199 leave-one-out null passes 2/199
+  histogram [(0, 78), (1, 91), (2, 24), (3, 4), (4, 2)]
+OBS full margin=0.25 T=5/48 10.42% F=5 R=0 eligible=5/30 nonself=5/40 cue-balanced 10.23% F: 聽見 夢裏 那麼 花開 枝上 R: none
+REF full A margin=0.25 actual=5/48 null mean 0.106/48 0.22% 95% range [0.00, 1.00] MCSE 0.022 diff=+4.894 (+10.20pp) >=actual 0/199 p+1=0.005
+  F R pooled 21 0 mean 0.106 0.000 F/T=21/21 100.00% eligible pooled 21/8641 0.24% nonself 0.101/40 cue-balanced 0.20%
+REF full E margin=0.25 actual=5/48 null mean 0.352/48 0.73% 95% range [0.00, 1.05] MCSE 0.039 diff=+4.648 (+9.68pp) >=actual 0/199 p+1=0.005
+  F R pooled 70 0 mean 0.352 0.000 F/T=70/70 100.00% eligible pooled 70/8511 0.82% nonself 0.332/40 cue-balanced 0.66%
+file counts.tsv 3dce1b1065e229fa7802ea0abbda41f3ac3141dbb9a4333d7465fbae8502afe0
+Matched real clear vs archive and all opportunities, full:
+archive -> all
+  same direction flips 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 lost 長長 added none opposite none
+all -> paired
+  same direction flips 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 lost none added none opposite none
+archive -> paired
+  same direction flips 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 lost 長長 added none opposite none
+Overlap clear real mean both 6.000 mean same direction 6.000
+Overlap clear A mean both 0.211 mean same direction 0.211
+Overlap clear E mean both 0.427 mean same direction 0.427
+STABILITY sampled full T actual, 400 paired poem resamples: mean 8.650 central 95% [7.00, 10.00] histogram [(6, 1), (7, 30), (8, 140), (9, 172), (10, 51), (11, 6)]
+STABILITY sampled full real-minus-mean A mean +8.187 central 95% [6.61, 9.65] positive 400/400
+STABILITY sampled full real-minus-mean E mean +7.724 central 95% [6.14, 9.19] positive 400/400
+ROW detail: signed gaps H,N in nats. A,E entries are F/R counts of 199 panels. 歲月 separate.
+ROW 給我 sites matched/all 160/436 poems 138/293 intact bare/full_matched/full_all 26.8010% 31.0881% 32.0958% gain P L 1.3683 2.1152
+  bare 給我 H_P H_L N_P N_L 25.6966% 21.0620% 24.1125% 34.7485% H=+0.2594 N=-0.5164 clear 1  A 71/0 mean 28.3114% 19.6153% 27.8915% 29.3027%  E 54/0 mean 28.3452% 19.1854% 27.9730% 28.2868%
+  full 給我 H_P H_L N_P N_L 22.8333% 15.2739% 25.6927% 21.1036% H=+0.4955 N=+0.2567 clear 0  A 0/0 mean 24.5485% 14.1760% 27.5887% 19.4466%  E 1/0 mean 24.4116% 13.9580% 27.3285% 18.9359%
+  pool 給我 H_P H_L N_P N_L 23.5680% 15.5666% 26.6202% 22.0145% H=+0.5143 N=+0.2508 clear 0
+ROW 愛你 sites matched/all 160/4398 poems 152/1595 intact bare/full_matched/full_all 77.0306% 60.4640% 59.2066% gain P L 1.3854 2.5753
+  bare 愛你 H_P H_L N_P N_L 45.4562% 20.7504% 68.0936% 70.2609% H=+1.1578 N=-0.1017 clear 1  A 11/0 mean 50.3965% 17.6706% 73.0237% 60.9113%  E 25/0 mean 49.8839% 17.7672% 72.3072% 60.0959%
+  full 愛你 H_P H_L N_P N_L 33.6331% 20.4852% 46.5359% 42.1282% H=+0.6766 N=+0.1787 clear 0  A 0/0 mean 39.0276% 16.6320% 52.1786% 34.4822%  E 0/0 mean 38.9889% 16.5426% 52.0249% 33.2768%
+  pool 愛你 H_P H_L N_P N_L 33.0057% 20.4206% 45.0422% 41.3211% H=+0.6523 N=+0.1517 clear 0
+ROW 也愛 sites matched/all 160/4636 poems 151/1612 intact bare/full_matched/full_all 19.4585% 14.7800% 15.4013% gain P L 1.2246 3.0557
+  bare 也愛 H_P H_L N_P N_L 17.0356% 3.9166% 20.2205% 5.2316% H=+1.6169 N=+1.5241 clear 0  A 36/0 mean 15.3403% 5.2757% 18.3098% 13.3309%  E 37/0 mean 15.8573% 5.0748% 19.0332% 11.5985%
+  full 也愛 H_P H_L N_P N_L 12.5923% 4.7997% 13.0366% 9.1781% H=+1.0499 N=+0.3944 clear 0  A 1/0 mean 12.8027% 5.2810% 13.7116% 7.8549%  E 4/0 mean 12.9974% 5.1158% 13.9521% 6.9694%
+  pool 也愛 H_P H_L N_P N_L 12.7950% 4.6762% 13.4415% 8.6749% H=+1.0956 N=+0.4915 clear 0
+ROW 回來 sites matched/all 160/179 poems 133/147 intact bare/full_matched/full_all 74.2174% 68.9093% 68.7546% gain P L 1.3745 1.8443
+  bare 回來 H_P H_L N_P N_L 24.6077% 20.1822% 42.4105% 58.6840% H=+0.2553 N=-0.6569 clear 1  A 20/0 mean 34.1161% 14.7929% 58.2108% 41.8731%  E 26/0 mean 33.3606% 14.6707% 56.3737% 40.1256%
+  full 回來 H_P H_L N_P N_L 19.7059% 17.5096% 37.9326% 37.5263% H=+0.1452 N=+0.0173 clear 0  A 1/0 mean 28.5826% 12.5540% 49.4975% 30.8281%  E 9/0 mean 28.3344% 12.6225% 47.8679% 29.9125%
+  pool 回來 H_P H_L N_P N_L 19.5810% 17.3145% 37.8795% 37.0844% H=+0.1508 N=+0.0339 clear 0
+ROW 真的 sites matched/all 121/121 poems 87/87 intact bare/full_matched/full_all 75.7973% 77.8476% 77.8476% gain P L 1.3298 1.8612
+  bare 真的 H_P H_L N_P N_L 13.4194% 30.6500% 16.7220% 82.3828% H=-1.0478 N=-3.1480 clear 0  A 24/0 mean 37.8701% 13.6751% 60.2335% 39.3607%  E 21/0 mean 38.5977% 12.9669% 60.4678% 35.4864%
+  full 真的 H_P H_L N_P N_L 14.8630% 20.4990% 20.9321% 58.9594% H=-0.3900 N=-1.6913 clear 0  A 2/0 mean 33.7197% 10.6499% 57.3483% 25.8679%  E 5/0 mean 33.6183% 10.4364% 54.6661% 23.2153%
+  pool 真的 H_P H_L N_P N_L 14.8630% 20.4990% 20.9321% 58.9594% H=-0.3900 N=-1.6913 clear 0
+ROW 我也 sites matched/all 160/13195 poems 150/2004 intact bare/full_matched/full_all 20.7214% 17.6291% 17.9404% gain P L 1.2676 3.2269
+  bare 我也 H_P H_L N_P N_L 16.0699% 4.1739% 20.5455% 9.9559% H=+1.4807 N=+0.8496 clear 0  A 34/0 mean 15.1704% 4.8351% 19.7669% 14.8979%  E 34/0 mean 15.2452% 4.7473% 19.8372% 13.7055%
+  full 我也 H_P H_L N_P N_L 14.6711% 4.3840% 16.5511% 5.2503% H=+1.3218 N=+1.2752 clear 0  A 0/0 mean 13.6524% 5.0934% 15.5969% 7.4192%  E 0/0 mean 13.7642% 5.0382% 15.7620% 7.0583%
+  pool 我也 H_P H_L N_P N_L 14.9104% 4.4422% 16.8374% 5.3695% H=+1.3269 N=+1.2721 clear 0
+ROW 千年 sites matched/all 160/284 poems 130/209 intact bare/full_matched/full_all 75.1056% 64.5706% 64.9911% gain P L 1.3369 2.1454
+  bare 千年 H_P H_L N_P N_L 36.0167% 13.4406% 50.7667% 56.0112% H=+1.2879 N=-0.2109 clear 1  A 18/0 mean 44.8414% 12.4177% 66.7091% 46.0268%  E 31/0 mean 44.1602% 12.5250% 65.4451% 44.4170%
+  full 千年 H_P H_L N_P N_L 27.7483% 8.8216% 34.5591% 19.2977% H=+1.3786 N=+0.7923 clear 0  A 0/0 mean 32.5807% 9.1061% 46.0780% 18.8004%  E 4/0 mean 31.8006% 9.3264% 44.6211% 18.3838%
+  pool 千年 H_P H_L N_P N_L 27.6974% 8.6896% 34.7870% 18.6952% H=+1.3926 N=+0.8415 clear 0
+ROW 那一 sites matched/all 160/187 poems 145/162 intact bare/full_matched/full_all 24.4690% 29.6516% 29.6855% gain P L 1.3064 2.3187
+  bare 那一 H_P H_L N_P N_L 27.1351% 3.5100% 39.4530% 3.3536% H=+2.3260 N=+2.9327 clear 0  A 52/0 mean 18.2087% 5.7129% 23.2754% 17.3344%  E 51/0 mean 17.9998% 5.7267% 23.0129% 16.8421%
+  full 那一 H_P H_L N_P N_L 23.7617% 3.9943% 35.6829% 6.7754% H=+2.0138 N=+2.0326 clear 0  A 3/0 mean 18.9937% 5.3078% 27.3244% 14.8102%  E 10/0 mean 18.7062% 5.2939% 26.6563% 14.0482%
+  pool 那一 H_P H_L N_P N_L 23.5907% 3.9689% 35.4502% 6.7457% H=+2.0109 N=+2.0271 clear 0
+ROW 到了 sites matched/all 160/261 poems 138/194 intact bare/full_matched/full_all 49.4871% 35.6222% 35.8026% gain P L 1.1405 2.1721
+  bare 到了 H_P H_L N_P N_L 47.6031% 1.4221% 60.5253% 0.8679% H=+4.1428 N=+5.1656 clear 0  A 4/0 mean 29.5327% 3.7985% 38.6650% 10.3578%  E 10/0 mean 28.4088% 3.9179% 37.0665% 10.5750%
+  full 到了 H_P H_L N_P N_L 39.4388% 4.2333% 40.6000% 5.2269% H=+2.6900 N=+2.5171 clear 0  A 2/0 mean 26.5248% 8.3349% 31.1719% 16.6237%  E 3/0 mean 26.0341% 8.5105% 30.3580% 15.9535%
+  pool 到了 H_P H_L N_P N_L 39.6692% 4.3767% 40.8621% 5.5030% H=+2.6649 N=+2.4736 clear 0
+ROW 梨花 sites matched/all 160/184 poems 116/131 intact bare/full_matched/full_all 64.0260% 58.8475% 58.2604% gain P L 1.2892 2.1170
+  bare 梨花 H_P H_L N_P N_L 11.9764% 10.9870% 19.5315% 63.1924% H=+0.0974 N=-1.9563 clear 0  A 13/0 mean 28.7601% 5.2404% 51.0176% 23.9620%  E 27/0 mean 28.2006% 5.3326% 49.6641% 23.9775%
+  full 梨花 H_P H_L N_P N_L 11.7952% 10.2251% 15.2225% 25.2998% H=+0.1605 N=-0.6346 clear 1  A 1/0 mean 25.3617% 5.3312% 39.3872% 12.1687%  E 1/0 mean 25.2899% 5.3867% 38.6982% 11.7835%
+  pool 梨花 H_P H_L N_P N_L 11.6179% 10.0088% 14.8642% 24.7889% H=+0.1671 N=-0.6354 clear 1
+ROW 月兒 sites matched/all 160/2494 poems 149/1108 intact bare/full_matched/full_all 41.4745% 24.6827% 23.6381% gain P L 1.3004 2.7332
+  bare 月兒 H_P H_L N_P N_L 16.2869% 5.9783% 26.8365% 43.7042% H=+1.1184 N=-0.7498 clear 1  A 39/0 mean 24.3254% 3.8635% 38.3916% 24.8709%  E 45/0 mean 24.4968% 3.8365% 38.6634% 23.8341%
+  full 月兒 H_P H_L N_P N_L 13.6781% 5.6078% 17.8602% 15.6383% H=+0.9810 N=+0.1595 clear 0  A 2/0 mean 16.9075% 4.6309% 21.1997% 12.2283%  E 1/0 mean 16.9517% 4.6046% 21.0942% 11.7882%
+  pool 月兒 H_P H_L N_P N_L 13.5391% 5.1656% 18.0106% 14.9987% H=+1.0560 N=+0.2191 clear 0
+ROW 都是 sites matched/all 160/314 poems 146/256 intact bare/full_matched/full_all 41.2483% 21.2592% 22.1663% gain P L 1.3291 2.3887
+  bare 都是 H_P H_L N_P N_L 19.7587% 4.0029% 35.1192% 15.9604% H=+1.7759 N=+1.0474 clear 0  A 16/0 mean 19.5526% 4.4113% 34.6264% 21.1489%  E 17/0 mean 19.8595% 4.2226% 35.0570% 19.0293%
+  full 都是 H_P H_L N_P N_L 11.7233% 2.9514% 17.9923% 5.9461% H=+1.4740 N=+1.2443 clear 0  A 0/0 mean 11.3370% 3.1336% 16.8673% 8.2403%  E 0/0 mean 11.3524% 3.0653% 16.6947% 7.5791%
+  pool 都是 H_P H_L N_P N_L 12.1061% 3.0986% 18.7825% 6.5222% H=+1.4603 N=+1.1983 clear 0
+ROW 記得 sites matched/all 160/681 poems 140/399 intact bare/full_matched/full_all 96.1275% 89.6146% 90.7430% gain P L 1.3567 2.2948
+  bare 記得 H_P H_L N_P N_L 42.5855% 17.7422% 75.9261% 94.6848% H=+1.2351 N=-1.7313 clear 1  A 1/0 mean 65.2634% 9.2031% 92.4677% 73.8302%  E 7/0 mean 64.7906% 9.1405% 92.0914% 71.5002%
+  full 記得 H_P H_L N_P N_L 36.0259% 11.9105% 63.3464% 46.1205% H=+1.4267 N=+0.7026 clear 0  A 0/0 mean 51.6539% 7.3559% 76.1732% 28.2038%  E 0/0 mean 51.4739% 7.2482% 75.2961% 25.7094%
+  pool 記得 H_P H_L N_P N_L 37.8206% 12.4736% 66.2633% 49.9579% H=+1.4512 N=+0.6767 clear 0
+ROW 還在 sites matched/all 160/1342 poems 141/726 intact bare/full_matched/full_all 23.4123% 21.3063% 20.6156% gain P L 1.3570 2.4660
+  bare 還在 H_P H_L N_P N_L 9.5807% 3.2526% 17.3644% 16.3972% H=+1.1480 N=+0.0690 clear 0  A 40/0 mean 11.0755% 2.8700% 20.1730% 14.1836%  E 34/0 mean 11.4220% 2.7313% 20.7594% 12.7372%
+  full 還在 H_P H_L N_P N_L 8.4147% 3.4391% 13.9852% 12.2058% H=+0.9477 N=+0.1566 clear 0  A 0/0 mean 10.2654% 2.8962% 17.3441% 8.9651%  E 2/0 mean 10.4427% 2.8149% 17.4018% 8.4008%
+  pool 還在 H_P H_L N_P N_L 8.1725% 3.4295% 13.2905% 11.4018% H=+0.9187 N=+0.1748 clear 0
+ROW 不知 sites matched/all 160/487 poems 145/351 intact bare/full_matched/full_all 11.4330% 13.6585% 13.5107% gain P L 1.3511 2.3040
+  bare 不知 H_P H_L N_P N_L 5.7293% 1.8739% 9.1475% 5.5835% H=+1.1577 N=+0.5321 clear 0  A 43/0 mean 5.9330% 2.0640% 9.7324% 6.8994%  E 41/0 mean 5.9983% 2.0206% 9.7986% 6.5126%
+  full 不知 H_P H_L N_P N_L 5.4776% 1.9134% 10.7328% 3.8718% H=+1.0888 N=+1.0936 clear 0  A 1/0 mean 5.8299% 1.8321% 10.2992% 4.7825%  E 1/0 mean 5.8405% 1.8117% 10.1521% 4.4121%
+  pool 不知 H_P H_L N_P N_L 5.4320% 1.8645% 10.5842% 3.7920% H=+1.1064 N=+1.0997 clear 0
+ROW 風聲 sites matched/all 160/475 poems 135/323 intact bare/full_matched/full_all 15.8112% 12.2359% 12.1284% gain P L 1.3398 2.5029
+  bare 風聲 H_P H_L N_P N_L 6.4412% 2.7220% 9.6793% 17.1998% H=+0.9003 N=-0.6618 clear 1  A 51/0 mean 8.7655% 2.1403% 14.6371% 10.3529%  E 55/0 mean 8.9345% 2.1031% 15.0552% 9.8054%
+  full 風聲 H_P H_L N_P N_L 6.2697% 3.0454% 7.3737% 8.5429% H=+0.7559 N=-0.1599 clear 1  A 8/0 mean 7.4485% 2.6673% 10.0461% 6.1800%  E 15/0 mean 7.5594% 2.6166% 10.1566% 5.5235%
+  pool 風聲 H_P H_L N_P N_L 6.1711% 3.0189% 7.2927% 8.3592% H=+0.7480 N=-0.1481 clear 1
+ROW 何時 sites matched/all 160/222 poems 95/121 intact bare/full_matched/full_all 7.4686% 11.0566% 10.9003% gain P L 1.3304 2.2760
+  bare 何時 H_P H_L N_P N_L 1.8678% 3.0814% 2.3554% 15.6506% H=-0.5131 N=-2.0402 clear 0  A 49/0 mean 4.0047% 1.5580% 6.2894% 4.7454%  E 42/0 mean 4.0353% 1.5123% 6.2951% 4.3236%
+  full 何時 H_P H_L N_P N_L 2.5738% 3.2421% 3.2888% 12.6780% H=-0.2377 N=-1.4515 clear 0  A 9/0 mean 5.1233% 1.7208% 8.7673% 4.2862%  E 11/0 mean 5.2304% 1.6905% 8.6289% 4.0047%
+  pool 何時 H_P H_L N_P N_L 2.5305% 3.1440% 3.2324% 12.2242% H=-0.2234 N=-1.4277 clear 0
+ROW 聽見 sites matched/all 160/2065 poems 145/1037 intact bare/full_matched/full_all 48.5341% 34.2402% 34.8690% gain P L 1.3279 2.4078
+  bare 聽見 H_P H_L N_P N_L 10.2381% 5.1020% 18.5392% 52.2113% H=+0.7521 N=-1.5687 clear 1  A 21/0 mean 19.8411% 3.0545% 40.5531% 21.5668%  E 28/0 mean 19.9656% 3.0492% 40.7338% 20.7168%
+  full 聽見 H_P H_L N_P N_L 10.9395% 4.0672% 18.3013% 27.4909% H=+1.0638 N=-0.5262 clear 1  A 0/0 mean 15.9130% 2.7803% 27.4406% 12.1331%  E 7/0 mean 15.9312% 2.7804% 27.5205% 11.5006%
+  pool 聽見 H_P H_L N_P N_L 11.3242% 4.0351% 19.0898% 27.4706% H=+1.1109 N=-0.4733 clear 1
+ROW 歲歲 sites matched/all 160/1030 poems 142/561 intact bare/full_matched/full_all 19.0359% 15.7022% 14.4775% gain P L 1.3707 1.9450
+  bare 歲歲 H_P H_L N_P N_L 5.2686% 3.9271% 9.7381% 15.1441% H=+0.3079 N=-0.5033 clear 1  A 36/0 mean 7.6965% 2.7568% 14.6904% 9.5592%  E 38/0 mean 7.6761% 2.7410% 14.6476% 9.2654%
+  full 歲歲 H_P H_L N_P N_L 6.8297% 4.5454% 10.5837% 8.5381% H=+0.4314 N=+0.2374 clear 0  A 5/0 mean 7.4319% 4.0320% 11.7585% 7.7651%  E 7/0 mean 7.4245% 4.0304% 11.3775% 7.5994%
+  pool 歲歲 H_P H_L N_P N_L 6.3924% 4.2641% 9.8263% 8.2250% H=+0.4274 N=+0.1955 clear 0
+ROW 中有 sites matched/all 111/111 poems 101/101 intact bare/full_matched/full_all 11.0157% 17.5578% 17.5578% gain P L 1.1484 2.2347
+  bare 中有 H_P H_L N_P N_L 4.8273% 1.3038% 6.2850% 3.3797% H=+1.3454 N=+0.6509 clear 0  A 14/0 mean 6.2242% 1.1140% 8.4386% 2.7745%  E 30/0 mean 6.2153% 1.1534% 8.4399% 3.0498%
+  full 中有 H_P H_L N_P N_L 6.6782% 1.6524% 11.1485% 1.7609% H=+1.4491 N=+1.9459 clear 0  A 0/0 mean 8.8111% 1.3360% 12.1583% 2.1509%  E 0/0 mean 8.7955% 1.3899% 11.9968% 2.2869%
+  pool 中有 H_P H_L N_P N_L 6.6782% 1.6524% 11.1485% 1.7609% H=+1.4491 N=+1.9459 clear 0
+ROW 的名 sites matched/all 160/6077 poems 153/1698 intact bare/full_matched/full_all 14.0112% 17.0917% 17.6070% gain P L 1.2952 2.4501
+  bare 的名 H_P H_L N_P N_L 4.1191% 1.9585% 6.6565% 8.0993% H=+0.7657 N=-0.2118 clear 1  A 29/0 mean 6.3371% 1.4787% 11.4604% 6.0988%  E 30/0 mean 6.4339% 1.4357% 11.6178% 5.5947%
+  full 的名 H_P H_L N_P N_L 5.7741% 2.8675% 11.2206% 9.5469% H=+0.7303 N=+0.1802 clear 0  A 3/0 mean 8.6980% 1.9848% 14.9207% 8.0873%  E 6/0 mean 8.6098% 1.9713% 14.4943% 7.4236%
+  pool 的名 H_P H_L N_P N_L 6.0209% 3.0299% 11.6333% 9.7139% H=+0.7180 N=+0.2018 clear 0
+ROW 夢裏 sites matched/all 160/842 poems 129/429 intact bare/full_matched/full_all 48.6148% 17.1840% 17.5345% gain P L 1.3079 2.4124
+  bare 夢裏 H_P H_L N_P N_L 7.4263% 5.2941% 12.8814% 57.0819% H=+0.3612 N=-2.1967 clear 1  A 16/0 mean 18.9292% 2.4480% 39.7810% 18.4022%  E 22/0 mean 18.9393% 2.4252% 39.3974% 17.7481%
+  full 夢裏 H_P H_L N_P N_L 3.2699% 2.5523% 5.4323% 9.9879% H=+0.2552 N=-0.6584 clear 1  A 0/0 mean 7.0896% 1.3272% 11.8403% 4.0108%  E 5/0 mean 7.1587% 1.3219% 11.7649% 3.8484%
+  pool 夢裏 H_P H_L N_P N_L 3.3484% 2.6790% 5.6169% 9.7717% H=+0.2299 N=-0.5987 clear 1
+ROW 名字 sites matched/all 160/1748 poems 147/935 intact bare/full_matched/full_all 92.1854% 87.0904% 86.0239% gain P L 1.3268 2.3055
+  bare 名字 H_P H_L N_P N_L 29.3901% 12.6217% 60.0420% 91.1498% H=+1.0583 N=-1.9249 clear 1  A 4/0 mean 53.5627% 5.6056% 85.6424% 55.2227%  E 13/0 mean 52.3983% 5.7223% 84.4684% 54.3122%
+  full 名字 H_P H_L N_P N_L 32.2685% 14.6038% 47.1115% 50.8074% H=+1.0246 N=-0.1480 clear 1  A 0/0 mean 53.2865% 7.9773% 73.3344% 24.1883%  E 0/0 mean 51.9721% 7.8616% 71.1315% 22.0296%
+  pool 名字 H_P H_L N_P N_L 32.4967% 14.2733% 48.3391% 51.3292% H=+1.0617 N=-0.1196 clear 1
+ROW 與君 sites matched/all 138/138 poems 99/99 intact bare/full_matched/full_all 38.7751% 33.6122% 33.6122% gain P L 1.2884 2.1822
+  bare 與君 H_P H_L N_P N_L 3.7994% 6.1790% 6.5892% 48.9355% H=-0.5114 N=-2.6090 clear 0  A 22/0 mean 13.3104% 1.9585% 28.1556% 11.4293%  E 19/0 mean 13.0536% 1.9358% 27.5219% 10.6872%
+  full 與君 H_P H_L N_P N_L 4.7176% 5.0698% 9.4497% 14.8701% H=-0.0757 N=-0.5151 clear 0  A 0/0 mean 11.0848% 2.1051% 20.4322% 5.3283%  E 0/0 mean 11.2764% 2.0966% 19.7365% 5.1158%
+  pool 與君 H_P H_L N_P N_L 4.7176% 5.0698% 9.4497% 14.8701% H=-0.0757 N=-0.5151 clear 0
+ROW 青青 sites matched/all 160/168 poems 71/73 intact bare/full_matched/full_all 1.2977% 23.2064% 23.7156% gain P L 1.2933 2.5063
+  bare 青青 H_P H_L N_P N_L 0.8398% 0.4549% 1.0104% 0.9788% H=+0.6169 N=+0.0320 clear 0  A 55/0 mean 0.9402% 0.4532% 1.1867% 0.9883%  E 38/0 mean 0.9429% 0.4521% 1.1923% 0.9654%
+  full 青青 H_P H_L N_P N_L 15.4252% 9.8941% 18.2290% 14.7460% H=+0.5074 N=+0.2538 clear 0  A 1/0 mean 16.1855% 9.0396% 19.6067% 13.1990%  E 2/0 mean 16.3246% 8.9684% 19.6873% 12.9030%
+  pool 青青 H_P H_L N_P N_L 15.7953% 9.9934% 18.6399% 15.0555% H=+0.5244 N=+0.2567 clear 0
+ROW 昨日 sites matched/all 160/241 poems 114/155 intact bare/full_matched/full_all 46.6311% 42.8366% 42.8678% gain P L 1.2386 2.6419
+  bare 昨日 H_P H_L N_P N_L 24.4339% 1.4196% 37.0250% 12.6888% H=+3.1114 N=+1.3976 clear 0  A 1/0 mean 26.5710% 1.6613% 41.7088% 16.6634%  E 6/0 mean 26.3854% 1.6233% 41.0472% 15.5602%
+  full 昨日 H_P H_L N_P N_L 23.8028% 1.8039% 32.0343% 4.8858% H=+2.8335 N=+2.2165 clear 0  A 0/0 mean 24.5378% 2.5403% 34.8841% 9.2014%  E 0/0 mean 24.3600% 2.5340% 34.0288% 8.3457%
+  pool 昨日 H_P H_L N_P N_L 23.9807% 1.8927% 32.1462% 5.2667% H=+2.7943 N=+2.1426 clear 0
+ROW 時候 sites matched/all 160/946 poems 147/659 intact bare/full_matched/full_all 60.6375% 50.1372% 49.7851% gain P L 1.3468 2.0153
+  bare 時候 H_P H_L N_P N_L 5.8377% 7.0815% 13.7429% 62.3993% H=-0.2064 N=-2.3433 clear 0  A 25/0 mean 16.0584% 2.8589% 41.7267% 20.5631%  E 27/0 mean 15.7779% 2.7975% 40.8301% 19.3653%
+  full 時候 H_P H_L N_P N_L 10.6241% 9.8283% 30.9873% 41.5218% H=+0.0867 N=-0.4583 clear 0  A 0/0 mean 23.7861% 4.5623% 44.4326% 28.4866%  E 2/0 mean 23.2918% 4.4817% 43.6573% 25.8080%
+  pool 時候 H_P H_L N_P N_L 10.1291% 9.3780% 30.5023% 40.9000% H=+0.0854 N=-0.4554 clear 0
+ROW 如初 sites matched/all 160/754 poems 145/486 intact bare/full_matched/full_all 16.6247% 16.4873% 17.2920% gain P L 1.4383 2.1962
+  bare 如初 H_P H_L N_P N_L 3.9578% 2.2745% 8.2673% 16.5387% H=+0.5713 N=-0.7879 clear 1  A 47/0 mean 5.6905% 1.7411% 13.5673% 10.0028%  E 64/0 mean 5.6548% 1.7509% 13.4123% 10.0960%
+  full 如初 H_P H_L N_P N_L 4.4728% 1.7014% 9.7797% 4.6208% H=+0.9952 N=+0.8053 clear 0  A 2/0 mean 5.1791% 1.5359% 11.3423% 5.1515%  E 2/0 mean 5.1397% 1.5391% 11.1350% 4.9459%
+  pool 如初 H_P H_L N_P N_L 4.8490% 1.8207% 10.6062% 4.8561% H=+1.0109 N=+0.8435 clear 0
+ROW 那麼 sites matched/all 160/187 poems 145/162 intact bare/full_matched/full_all 33.0355% 23.6722% 23.5024% gain P L 1.3064 2.3187
+  bare 那麼 H_P H_L N_P N_L 5.4985% 3.3159% 8.9188% 38.6336% H=+0.5286 N=-1.8608 clear 1  A 31/0 mean 12.7767% 1.6177% 26.4687% 12.7834%  E 37/0 mean 12.7804% 1.6321% 26.3683% 12.7409%
+  full 那麼 H_P H_L N_P N_L 4.1889% 1.6259% 6.9390% 10.8154% H=+0.9728 N=-0.4864 clear 1  A 3/0 mean 7.9713% 0.9651% 16.3173% 4.6518%  E 9/0 mean 8.0113% 0.9731% 16.2835% 4.5184%
+  pool 那麼 H_P H_L N_P N_L 4.1284% 1.5895% 6.8857% 10.3851% H=+0.9806 N=-0.4492 clear 1
+ROW 知道 sites matched/all 160/1325 poems 145/705 intact bare/full_matched/full_all 82.7317% 44.0321% 44.0331% gain P L 1.3791 2.3719
+  bare 知道 H_P H_L N_P N_L 27.9514% 4.3532% 66.7596% 58.4345% H=+2.1429 N=+0.3567 clear 0  A 12/0 mean 36.7402% 3.4048% 75.6163% 51.1109%  E 18/0 mean 36.5260% 3.4050% 75.4347% 49.2837%
+  full 知道 H_P H_L N_P N_L 11.7285% 2.4199% 19.8123% 9.9913% H=+1.6785 N=+0.8001 clear 0  A 0/0 mean 15.9629% 1.9037% 28.0524% 6.7400%  E 0/0 mean 15.7719% 1.8858% 27.4298% 6.3326%
+  pool 知道 H_P H_L N_P N_L 11.3302% 2.3103% 19.7584% 9.4207% H=+1.6870 N=+0.8619 clear 0
+ROW 輕輕 sites matched/all 160/311 poems 85/122 intact bare/full_matched/full_all 48.4164% 26.6415% 26.2744% gain P L 1.2696 2.5450
+  bare 輕輕 H_P H_L N_P N_L 10.6755% 2.0696% 23.9411% 31.4488% H=+1.7326 N=-0.3767 clear 1  A 4/0 mean 16.9473% 1.2765% 38.2068% 12.7284%  E 6/0 mean 17.0577% 1.2488% 38.1919% 11.7577%
+  full 輕輕 H_P H_L N_P N_L 11.0600% 4.7514% 14.7738% 9.8802% H=+0.9134 N=+0.4581 clear 0  A 0/0 mean 12.9759% 4.4163% 18.8536% 8.7246%  E 0/0 mean 13.0239% 4.4212% 18.4869% 8.6830%
+  pool 輕輕 H_P H_L N_P N_L 10.5726% 4.4493% 14.3486% 9.6152% H=+0.9317 N=+0.4541 clear 0
+ROW 花開 sites matched/all 160/1356 poems 132/716 intact bare/full_matched/full_all 8.9546% 10.0585% 10.2929% gain P L 1.3221 2.4213
+  bare 花開 H_P H_L N_P N_L 1.6181% 2.0204% 2.0202% 26.7169% H=-0.2262 N=-2.8725 clear 0  A 42/0 mean 4.2058% 0.9598% 7.5587% 4.8527%  E 44/0 mean 4.3472% 0.9305% 7.9407% 4.4501%
+  full 花開 H_P H_L N_P N_L 1.7517% 1.2344% 3.0058% 6.6319% H=+0.3553 N=-0.8295 clear 1  A 1/0 mean 3.3503% 0.7302% 7.1057% 2.5231%  E 3/0 mean 3.4256% 0.7195% 7.1354% 2.4564%
+  pool 花開 H_P H_L N_P N_L 1.9138% 1.2969% 3.1966% 6.9254% H=+0.3954 N=-0.8124 clear 1
+ROW 晚晚 sites matched/all 160/686 poems 55/165 intact bare/full_matched/full_all 2.1291% 65.3227% 64.2005% gain P L 1.2653 2.3433
+  bare 晚晚 H_P H_L N_P N_L 1.3706% 0.3184% 2.0087% 0.4711% H=+1.4703 N=+1.4657 clear 0  A 40/0 mean 1.2145% 0.4271% 1.8200% 1.0964%  E 34/0 mean 1.2490% 0.4191% 1.8835% 1.0728%
+  full 晚晚 H_P H_L N_P N_L 59.4910% 44.6054% 66.6052% 56.4247% H=+0.6009 N=+0.4320 clear 0  A 0/0 mean 58.8059% 45.0790% 64.0018% 59.4485%  E 2/0 mean 58.6526% 45.1124% 63.8151% 59.2731%
+  pool 晚晚 H_P H_L N_P N_L 58.6301% 44.2205% 65.3831% 55.6768% H=+0.5809 N=+0.4079 clear 0
+ROW 麼多 sites matched/all 160/193 poems 135/162 intact bare/full_matched/full_all 2.1704% 14.4429% 15.2050% gain P L 1.1274 2.1210
+  bare 麼多 H_P H_L N_P N_L 0.2058% 1.1314% 0.1792% 4.1128% H=-1.7135 N=-3.1733 clear 0  A 28/0 mean 1.5268% 0.3849% 1.8708% 0.8494%  E 22/0 mean 1.4757% 0.4119% 1.8072% 1.0324%
+  full 麼多 H_P H_L N_P N_L 5.5405% 4.8469% 11.8976% 9.4181% H=+0.1411 N=+0.2615 clear 0  A 17/0 mean 10.5772% 2.3256% 13.5922% 9.0791%  E 30/0 mean 10.2447% 2.4407% 13.0342% 8.6718%
+  pool 麼多 H_P H_L N_P N_L 5.7828% 5.0771% 12.4797% 9.9334% H=+0.1376 N=+0.2569 clear 0
+ROW 月影 sites matched/all 160/2494 poems 149/1108 intact bare/full_matched/full_all 21.2047% 13.0455% 11.2490% gain P L 1.3004 2.7332
+  bare 月影 H_P H_L N_P N_L 6.0200% 1.6873% 11.8576% 21.6437% H=+1.3170 N=-0.7194 clear 1  A 21/0 mean 9.7710% 0.9917% 19.0112% 9.6337%  E 32/0 mean 9.4978% 1.0098% 18.3673% 9.9496%
+  full 月影 H_P H_L N_P N_L 5.3092% 1.5334% 9.2051% 4.7772% H=+1.2810 N=+0.7035 clear 0  A 0/0 mean 6.7624% 1.2347% 10.5644% 4.4014%  E 0/0 mean 6.6636% 1.2399% 10.2897% 4.2100%
+  pool 月影 H_P H_L N_P N_L 4.3058% 1.3848% 7.2058% 4.0889% H=+1.1645 N=+0.5996 clear 0
+ROW 聲音 sites matched/all 160/1305 poems 146/760 intact bare/full_matched/full_all 38.4820% 20.4641% 19.7784% gain P L 1.2833 2.6503
+  bare 聲音 H_P H_L N_P N_L 9.9801% 1.2984% 22.7427% 18.9934% H=+2.1316 N=+0.2275 clear 0  A 10/0 mean 13.7246% 1.0242% 31.9076% 11.8756%  E 14/0 mean 13.9262% 1.0098% 32.1549% 11.3082%
+  full 聲音 H_P H_L N_P N_L 8.1806% 2.5264% 14.0122% 10.6716% H=+1.2347 N=+0.3105 clear 0  A 0/0 mean 11.3711% 1.8158% 18.0912% 7.4984%  E 0/0 mean 11.4340% 1.7789% 17.9194% 6.6681%
+  pool 聲音 H_P H_L N_P N_L 7.8982% 2.4532% 13.5037% 10.2200% H=+1.2267 N=+0.3159 clear 0
+ROW 枝上 sites matched/all 160/339 poems 121/211 intact bare/full_matched/full_all 12.9995% 17.5211% 19.1943% gain P L 1.2863 2.3035
+  bare 枝上 H_P H_L N_P N_L 3.4002% 1.3167% 5.7886% 11.8162% H=+0.9700 N=-0.7797 clear 1  A 32/0 mean 5.9258% 0.8479% 11.1669% 5.1773%  E 35/0 mean 5.9804% 0.8296% 11.2401% 4.9869%
+  full 枝上 H_P H_L N_P N_L 3.5795% 1.7739% 5.6017% 7.5964% H=+0.7206 N=-0.3260 clear 1  A 1/0 mean 6.3673% 1.0723% 11.2495% 3.0392%  E 1/0 mean 6.5721% 1.0598% 11.3363% 2.9724%
+  pool 枝上 H_P H_L N_P N_L 3.9826% 1.8978% 6.3791% 8.1353% H=+0.7627 N=-0.2621 clear 1
+ROW 可可 sites matched/all 160/186 poems 86/97 intact bare/full_matched/full_all 0.2065% 35.7370% 35.2862% gain P L 1.1827 2.5020
+  bare 可可 H_P H_L N_P N_L 0.1416% 0.2655% 0.1288% 0.3669% H=-0.6300 N=-1.0496 clear 0  A 0/0 mean 0.2173% 0.1825% 0.2102% 0.2079%  E 0/0 mean 0.2172% 0.1761% 0.2088% 0.1811%
+  full 可可 H_P H_L N_P N_L 33.5795% 23.4999% 35.4549% 31.8064% H=+0.4982 N=+0.1636 clear 0  A 0/0 mean 33.3527% 23.4979% 35.3635% 32.3235%  E 0/0 mean 33.3460% 23.3725% 35.2669% 32.1141%
+  pool 可可 H_P H_L N_P N_L 33.1850% 23.1070% 35.0213% 31.3671% H=+0.5025 N=+0.1649 clear 0
+ROW 葉落 sites matched/all 155/155 poems 110/110 intact bare/full_matched/full_all 44.0055% 20.2377% 20.2377% gain P L 1.2192 2.2312
+  bare 葉落 H_P H_L N_P N_L 8.1580% 1.4279% 14.0090% 13.1403% H=+1.8135 N=+0.0741 clear 0  A 2/0 mean 15.0367% 0.9797% 29.9141% 7.0467%  E 8/0 mean 14.6223% 0.9930% 28.8985% 6.9702%
+  full 葉落 H_P H_L N_P N_L 5.7345% 1.3653% 9.9155% 2.5405% H=+1.4805 N=+1.4404 clear 0  A 0/0 mean 7.8259% 1.1661% 12.9203% 3.0532%  E 0/0 mean 7.7970% 1.1705% 12.3965% 2.9424%
+  pool 葉落 H_P H_L N_P N_L 5.7345% 1.3653% 9.9155% 2.5405% H=+1.4805 N=+1.4404 clear 0
+ROW 長長 sites matched/all 133/133 poems 92/92 intact bare/full_matched/full_all 0.2513% 12.6957% 12.6957% gain P L 1.1883 1.7778
+  bare 長長 H_P H_L N_P N_L 0.1131% 0.2203% 0.0945% 0.2805% H=-0.6680 N=-1.0904 clear 0  A 0/0 mean 0.2243% 0.1664% 0.2397% 0.1991%  E 0/0 mean 0.2230% 0.1676% 0.2380% 0.2011%
+  full 長長 H_P H_L N_P N_L 4.5676% 4.2505% 5.2262% 7.3239% H=+0.0753 N=-0.3598 clear 0  A 7/0 mean 6.6880% 3.1199% 9.5688% 6.1728%  E 14/0 mean 7.0663% 3.0652% 9.3447% 5.7645%
+  pool 長長 H_P H_L N_P N_L 4.5676% 4.2505% 5.2262% 7.3239% H=+0.0753 N=-0.3598 clear 0
+ROW 盈盈 sites matched/all 160/208 poems 90/103 intact bare/full_matched/full_all 0.6974% 27.1658% 27.3606% gain P L 1.3015 2.3953
+  bare 盈盈 H_P H_L N_P N_L 0.3567% 0.3643% 0.3744% 0.9173% H=-0.0212 N=-0.9017 clear 0  A 44/0 mean 0.5142% 0.2915% 0.6423% 0.5388%  E 32/0 mean 0.5274% 0.2833% 0.6641% 0.4994%
+  full 盈盈 H_P H_L N_P N_L 7.8775% 3.9255% 11.0089% 10.1196% H=+0.7385 N=+0.0942 clear 0  A 0/0 mean 10.5932% 3.1144% 17.2693% 6.7737%  E 0/0 mean 10.7603% 3.0983% 17.0164% 6.5018%
+  pool 盈盈 H_P H_L N_P N_L 7.8264% 3.9223% 10.8565% 10.0495% H=+0.7323 N=+0.0862 clear 0
+ROW 這樣 sites matched/all 160/236 poems 139/192 intact bare/full_matched/full_all 12.5386% 10.4682% 10.2981% gain P L 1.3105 2.5146
+  bare 這樣 H_P H_L N_P N_L 3.6080% 0.6723% 6.8350% 5.6845% H=+1.7102 N=+0.1966 clear 0  A 24/0 mean 4.8167% 0.5905% 10.4412% 4.8918%  E 31/0 mean 4.6238% 0.5993% 9.8687% 4.8993%
+  full 這樣 H_P H_L N_P N_L 3.4698% 0.6225% 5.8845% 2.6827% H=+1.7472 N=+0.8190 clear 0  A 0/0 mean 3.9779% 0.6351% 7.8110% 2.6482%  E 0/0 mean 3.9482% 0.6313% 7.4703% 2.4751%
+  pool 這樣 H_P H_L N_P N_L 3.3263% 0.5765% 5.7434% 2.4846% H=+1.7807 N=+0.8719 clear 0
+ROW 人間 sites matched/all 160/287 poems 148/240 intact bare/full_matched/full_all 60.2771% 24.3219% 25.4382% gain P L 1.3155 2.3672
+  bare 人間 H_P H_L N_P N_L 6.2841% 2.3277% 17.7711% 57.3661% H=+1.0345 N=-1.8287 clear 1  A 10/0 mean 15.4825% 1.0193% 45.5250% 16.8026%  E 9/0 mean 15.9842% 0.9784% 46.2294% 15.3219%
+  full 人間 H_P H_L N_P N_L 2.6872% 1.2511% 5.6221% 5.2619% H=+0.7791 N=+0.0700 clear 0  A 0/0 mean 5.8803% 0.6244% 12.4747% 1.9783%  E 0/0 mean 6.1584% 0.6005% 12.6147% 1.8002%
+  pool 人間 H_P H_L N_P N_L 2.9124% 1.3217% 6.1615% 5.5892% H=+0.8063 N=+0.1036 clear 0
+ROW 多久 sites matched/all 160/238 poems 135/181 intact bare/full_matched/full_all 15.5930% 11.7835% 11.7155% gain P L 1.3389 2.2654
+  bare 多久 H_P H_L N_P N_L 4.1842% 0.5461% 10.7773% 4.6771% H=+2.0736 N=+0.9009 clear 0  A 14/0 mean 4.5743% 0.5837% 11.9398% 5.4934%  E 21/0 mean 4.4958% 0.5796% 11.6143% 5.2100%
+  full 多久 H_P H_L N_P N_L 2.5040% 0.4037% 4.8787% 1.8826% H=+1.8464 N=+0.9833 clear 0  A 0/0 mean 2.9576% 0.4384% 6.7488% 1.7893%  E 0/0 mean 2.9283% 0.4455% 6.5721% 1.7548%
+  pool 多久 H_P H_L N_P N_L 2.4012% 0.3923% 4.7208% 1.7772% H=+1.8320 N=+1.0074 clear 0
+ROW 白髮 sites matched/all 160/188 poems 103/118 intact bare/full_matched/full_all 20.1059% 10.9981% 11.1900% gain P L 1.2958 2.2675
+  bare 白髮 H_P H_L N_P N_L 2.8452% 0.2935% 8.3968% 3.3521% H=+2.2973 N=+0.9719 clear 0  A 7/0 mean 3.9872% 0.2751% 12.9543% 3.4075%  E 14/0 mean 3.8348% 0.2839% 12.3152% 3.6027%
+  full 白髮 H_P H_L N_P N_L 2.8255% 0.6345% 5.8830% 2.4419% H=+1.5159 N=+0.9152 clear 0  A 0/0 mean 3.4014% 0.5748% 7.5082% 2.3237%  E 0/0 mean 3.2946% 0.5866% 6.9992% 2.1873%
+  pool 白髮 H_P H_L N_P N_L 2.8964% 0.6384% 6.1119% 2.5172% H=+1.5352 N=+0.9247 clear 0
+ROW 兩兩 sites matched/all 46/46 poems 35/35 intact bare/full_matched/full_all 0.0285% 0.7562% 0.7562% gain P L 1.1836 2.5660
+  bare 兩兩 H_P H_L N_P N_L 0.0431% 0.0551% 0.0332% 0.0348% H=-0.2466 N=-0.0469 clear 0  A 0/20 mean 0.0408% 0.0661% 0.0318% 0.0542%  E 0/20 mean 0.0410% 0.0647% 0.0320% 0.0484%
+  full 兩兩 H_P H_L N_P N_L 0.9936% 0.9538% 1.0780% 1.1282% H=+0.0412 N=-0.0459 clear 0  A 1/0 mean 0.8543% 1.1293% 0.8948% 1.7799%  E 2/0 mean 0.8657% 1.1338% 0.9037% 1.8519%
+  pool 兩兩 H_P H_L N_P N_L 0.9936% 0.9538% 1.0780% 1.1282% H=+0.0412 N=-0.0459 clear 0
+ROW 多少 sites matched/all 160/238 poems 135/181 intact bare/full_matched/full_all 28.9165% 13.1860% 12.9888% gain P L 1.3389 2.2654
+  bare 多少 H_P H_L N_P N_L 3.7497% 0.6832% 11.0361% 14.6882% H=+1.7340 N=-0.3278 clear 1  A 4/0 mean 5.9333% 0.5011% 19.9672% 7.2494%  E 7/0 mean 5.9555% 0.4882% 19.9150% 6.6040%
+  full 多少 H_P H_L N_P N_L 2.0286% 0.3029% 4.4077% 1.6234% H=+1.9191 N=+1.0275 clear 0  A 0/0 mean 2.6023% 0.2983% 6.5817% 1.4123%  E 0/0 mean 2.5875% 0.2988% 6.4147% 1.3313%
+  pool 多少 H_P H_L N_P N_L 1.9521% 0.2928% 4.2911% 1.4775% H=+1.9138 N=+1.0952 clear 0
+ROW 風吹 sites matched/all 160/475 poems 135/323 intact bare/full_matched/full_all 33.1482% 12.6661% 12.4574% gain P L 1.3398 2.5029
+  bare 風吹 H_P H_L N_P N_L 6.8538% 0.4521% 24.3793% 7.9167% H=+2.7850 N=+1.3217 clear 0  A 5/0 mean 7.0108% 0.4736% 24.9362% 9.7228%  E 13/0 mean 6.9560% 0.4723% 24.6334% 9.3695%
+  full 風吹 H_P H_L N_P N_L 3.2301% 0.4225% 7.1100% 1.4636% H=+2.0626 N=+1.6396 clear 0  A 0/0 mean 3.1713% 0.4403% 7.2656% 1.6780%  E 0/0 mean 3.1719% 0.4415% 7.1272% 1.6433%
+  pool 風吹 H_P H_L N_P N_L 3.2027% 0.4413% 6.9481% 1.5200% H=+2.0101 N=+1.5765 clear 0
+ROW 歲月 sites matched/all 160/1030 poems 142/561 intact bare/full_matched/full_all 42.1582% 23.6946% 22.2795% gain P L 1.3707 1.9450
+  bare 歲月 H_P H_L N_P N_L 12.5451% 8.7283% 23.1570% 31.4308% H=+0.4055 N=-0.4194 clear 1  A 42/0 mean 17.7295% 6.3506% 32.9972% 20.9087%  E 40/0 mean 17.2837% 6.3767% 31.7435% 20.4132%
+  full 歲月 H_P H_L N_P N_L 9.4941% 6.1892% 13.7064% 10.2435% H=+0.4637 N=+0.3306 clear 0  A 5/0 mean 11.4372% 5.0920% 16.1682% 9.0226%  E 9/0 mean 11.2868% 5.1327% 15.6338% 8.9577%
+  pool 歲月 H_P H_L N_P N_L 8.8809% 5.8662% 12.4227% 9.5730% H=+0.4472 N=+0.2926 clear 0
+PRIMARY rate prediction SUPPORTED 2/2 readouts beat both families. Close mean+range mimics 0 of 4. Direction prediction 4 of 4; insufficient 0
+D182 checks {('bare', 'A'): (True, False, True), ('bare', 'E'): (True, False, True), ('full', 'A'): (True, False, True), ('full', 'E'): (True, False, True)}
+End weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 b210766657a4c40df9684b6ae1042941576126ac520481cb9af3008135835d46
+GATES PASS. D182 done.

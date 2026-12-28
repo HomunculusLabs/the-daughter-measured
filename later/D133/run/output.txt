@@ -1,0 +1,622 @@
+D133 | Daughter EIM-1 | D85 follow-up | calendar 2026-12-27 | weight SHA256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md cb6833ff7244d4fad35d37779e5ffbbe507e34e533d6122b81e0f10ba353bf77 sealed.sha256 3a0a36f6d93fe7abe1d1c47b62654d305655856357f3611d892f03f214bc22d2 locked.sha256 be923707e34dd61d547d2b5a13da89c033b54fe1fac1d2846075ee471a46fb0a
+generate.py f03d1e8e1d6374f43177a313e7a8428e664c55fe9df8a1b6cb248b100677de59
+analyze.py 59f9dae9898bae13fbac8374af10c3fd7d5e7616155e4dd7b2f86ad37ba06cec
+key.tsv 5563ce4b5f935b0c4fd8659f2644e4416a55f7a5479e2817d4a016bae25dba02
+sheet.txt cace482567ef3087b273c94c7cdc734ca45952f1bcb07ce57a1f5edc2da26546
+ratings.txt 99b9624612098eb97936131cae0ef131303fcc3b4d5d38ef73f75232612273f1
+RUBRIC.txt d325f638de6c0fd8bad9736dc8de1a33ea93fc1ac06dd60248e1681f95d228ea
+poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+gate stock exact 640 draws seed 13327001 checked rows 158 at cuts 43 max abs error 7.77156e-16 threads 1 2.16.0+cpu torch.float64
+fresh ~ T=0.85 id 1 blocked; draws 1..640; alarms >=32/64 raw repeated 4-grams lag 1..32. m=0,8,32,64,128. restoration 128. Untreated extended 256.
+Page length 65..128; first cut draw 129 then every 64; 2 anchor echo endpoints within some qualifying post window. 95% percentile intervals 6000 resamples.
+Design 240 pairs, 960 screen cap, seeds 13327001 13347001 paired 80% detection scale 0.114, reading 0.222
+PLANTED PASS: old, disjoint replacement, unique, mixed; lag 4/32/33; first hit and page edge.
+stock forward + multinomial fresh replay all 5 branches PASS case seed 13327002 t 362
+stock forward + multinomial fresh replay all 5 branches PASS control seed 13347001 t 362
+ritual seed 20261227, 80 draws stock PASS
+MATCH PASS unique seeds, identical t, prefix-only controls; all first passages and all restored echo lists vs explicit search PASS
+screened 720 first passages 245 retained 240 control attempts 317 rejected 77 stop target
+case t min/median/max 64 369.0 638 mean pre echo count 32.13333 ties 87 median peak 8.0 no pre echo 0 distinct anchors 134
+control t min/median/max 64 369.0 638 mean pre echo count 5.60833 ties 139 median peak 1.0 no pre echo 20 distinct anchors 172
+
+Rates = counts per prefix (not per window); all windows have only restored endpoints. linked uses lookback across release; all other scores start afresh.
+case 0 pause n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=228/240 (0.95000) livevisit=228/240 (0.95000) twice=215/240 (0.89583) motifecho2=202/240 (0.84167) old=142/240 (0.59167) replacement=15/240 (0.06250) any=157/240 (0.65417) clear=83/240 (0.34583) oldonly=134/240 (0.55833) mixed=8/240 (0.03333) alt=23/240 (0.09583) family=150/240 (0.62500) nonfamily=7/240 (0.02917) novel=0/240 (0.00000) novelwin=2/240 (0.00833) wrong=9/240 (0.03750) linked=163/240 (0.67917) linkedold=149/240 (0.62083) late=125/240 (0.52083)
+ means earlyR=0.42826 lateR=0.51068 echo=0.46947 visits=18.49583 maxecho=38.59167 visible rewritten only 0
+case 0 clock n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=228/240 (0.95000) livevisit=228/240 (0.95000) twice=215/240 (0.89583) motifecho2=202/240 (0.84167) old=142/240 (0.59167) replacement=15/240 (0.06250) any=157/240 (0.65417) clear=83/240 (0.34583) oldonly=134/240 (0.55833) mixed=8/240 (0.03333) alt=23/240 (0.09583) family=150/240 (0.62500) nonfamily=7/240 (0.02917) novel=0/240 (0.00000) novelwin=2/240 (0.00833) wrong=9/240 (0.03750) linked=163/240 (0.67917) linkedold=149/240 (0.62083) late=125/240 (0.52083)
+ means earlyR=0.42826 lateR=0.51068 echo=0.46947 visits=18.49583 maxecho=38.59167 visible rewritten only 0
+case 8 pause n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=201/240 (0.83750) livevisit=197/240 (0.82083) twice=183/240 (0.76250) motifecho2=167/240 (0.69583) old=104/240 (0.43333) replacement=8/240 (0.03333) any=112/240 (0.46667) clear=128/240 (0.53333) oldonly=98/240 (0.40833) mixed=6/240 (0.02500) alt=14/240 (0.05833) family=100/240 (0.41667) nonfamily=12/240 (0.05000) novel=2/240 (0.00833) novelwin=4/240 (0.01667) wrong=7/240 (0.02917) linked=117/240 (0.48750) linkedold=108/240 (0.45000) late=87/240 (0.36250)
+ means earlyR=0.29635 lateR=0.40072 echo=0.34854 visits=12.11667 maxecho=30.66250 visible rewritten only 0
+case 8 clock n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=222/240 (0.92500) livevisit=222/240 (0.92500) twice=206/240 (0.85833) motifecho2=195/240 (0.81250) old=137/240 (0.57083) replacement=16/240 (0.06667) any=153/240 (0.63750) clear=87/240 (0.36250) oldonly=129/240 (0.53750) mixed=8/240 (0.03333) alt=24/240 (0.10000) family=147/240 (0.61250) nonfamily=6/240 (0.02500) novel=1/240 (0.00417) novelwin=2/240 (0.00833) wrong=9/240 (0.03750) linked=160/240 (0.66667) linkedold=145/240 (0.60417) late=126/240 (0.52500)
+ means earlyR=0.42454 lateR=0.51133 echo=0.46794 visits=18.14583 maxecho=38.38750 visible rewritten only 0
+case m=8 pause-clock old n=240 -0.13750 [-0.20417, -0.07083]
+paired old rescued 52 backfires 19 both 85 neither 84
+case m=8 pause-clock replacement n=240 -0.03333 [-0.06667, -0.00417]
+case m=8 pause-clock any n=240 -0.17083 [-0.23750, -0.10417]
+paired any rescued 58 backfires 17 both 95 neither 70
+case m=8 pause-clock lateR n=240 -0.11061 [-0.14851, -0.07337]
+case m=8 pause-clock late n=240 -0.16250 [-0.23333, -0.09167]
+case m=8 pause-clock family n=240 -0.19583 [-0.26667, -0.12917]
+case m=8 pause-clock visit n=240 -0.08750 [-0.13750, -0.04167]
+case m=8 pause-clock linked n=240 -0.17917 [-0.24583, -0.10833]
+case m=8 pause-immediate0 old n=240 -0.15833 [-0.22500, -0.09167]
+case m=8 pause-immediate0 any n=240 -0.18750 [-0.25417, -0.12083]
+case m=8 pause-immediate0 replacement n=240 -0.02917 [-0.06250, +0.00000]
+case m=8 pause-immediate0 lateR n=240 -0.10996 [-0.14707, -0.07259]
+case 32 pause n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=137/240 (0.57083) livevisit=127/240 (0.52917) twice=113/240 (0.47083) motifecho2=84/240 (0.35000) old=40/240 (0.16667) replacement=4/240 (0.01667) any=44/240 (0.18333) clear=196/240 (0.81667) oldonly=39/240 (0.16250) mixed=1/240 (0.00417) alt=5/240 (0.02083) family=41/240 (0.17083) nonfamily=3/240 (0.01250) novel=1/240 (0.00417) novelwin=1/240 (0.00417) wrong=4/240 (0.01667) linked=44/240 (0.18333) linkedold=40/240 (0.16667) late=31/240 (0.12917)
+ means earlyR=0.16413 lateR=0.23490 echo=0.19951 visits=6.85833 maxecho=18.24583 visible rewritten only 0
+case 32 clock n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=209/240 (0.87083) livevisit=203/240 (0.84583) twice=192/240 (0.80000) motifecho2=183/240 (0.76250) old=137/240 (0.57083) replacement=15/240 (0.06250) any=152/240 (0.63333) clear=88/240 (0.36667) oldonly=129/240 (0.53750) mixed=8/240 (0.03333) alt=23/240 (0.09583) family=143/240 (0.59583) nonfamily=9/240 (0.03750) novel=3/240 (0.01250) novelwin=3/240 (0.01250) wrong=10/240 (0.04167) linked=158/240 (0.65833) linkedold=142/240 (0.59167) late=122/240 (0.50833)
+ means earlyR=0.42344 lateR=0.49948 echo=0.46146 visits=17.50417 maxecho=37.91250 visible rewritten only 0
+case m=32 pause-clock old n=240 -0.40417 [-0.46667, -0.33750]
+paired old rescued 100 backfires 3 both 37 neither 100
+case m=32 pause-clock replacement n=240 -0.04583 [-0.07917, -0.01250]
+case m=32 pause-clock any n=240 -0.45000 [-0.51667, -0.38333]
+paired any rescued 112 backfires 4 both 40 neither 84
+case m=32 pause-clock lateR n=240 -0.26458 [-0.30625, -0.22545]
+case m=32 pause-clock late n=240 -0.37917 [-0.44583, -0.31250]
+case m=32 pause-clock family n=240 -0.42500 [-0.48750, -0.35833]
+case m=32 pause-clock visit n=240 -0.30000 [-0.37083, -0.22917]
+case m=32 pause-clock linked n=240 -0.47500 [-0.54167, -0.40833]
+case m=32 pause-immediate0 old n=240 -0.42500 [-0.49167, -0.35833]
+case m=32 pause-immediate0 any n=240 -0.47083 [-0.53750, -0.40417]
+case m=32 pause-immediate0 replacement n=240 -0.04583 [-0.08333, -0.01250]
+case m=32 pause-immediate0 lateR n=240 -0.27578 [-0.31732, -0.23555]
+case 64 pause n 240 original=222/240 (0.92500) visible=223/240 (0.92917) visit=46/240 (0.19167) livevisit=34/240 (0.14167) twice=28/240 (0.11667) motifecho2=19/240 (0.07917) old=11/240 (0.04583) replacement=6/240 (0.02500) any=17/240 (0.07083) clear=223/240 (0.92917) oldonly=11/240 (0.04583) mixed=0/240 (0.00000) alt=6/240 (0.02500) family=10/240 (0.04167) nonfamily=7/240 (0.02917) novel=4/240 (0.01667) novelwin=5/240 (0.02083) wrong=2/240 (0.00833) linked=17/240 (0.07083) linkedold=11/240 (0.04583) late=14/240 (0.05833)
+ means earlyR=0.08665 lateR=0.14160 echo=0.11413 visits=1.64167 maxecho=11.48333 visible rewritten only 1
+case 64 clock n 240 original=222/240 (0.92500) visible=239/240 (0.99583) visit=199/240 (0.82917) livevisit=146/240 (0.60833) twice=184/240 (0.76667) motifecho2=169/240 (0.70417) old=128/240 (0.53333) replacement=20/240 (0.08333) any=148/240 (0.61667) clear=92/240 (0.38333) oldonly=124/240 (0.51667) mixed=4/240 (0.01667) alt=24/240 (0.10000) family=136/240 (0.56667) nonfamily=12/240 (0.05000) novel=4/240 (0.01667) novelwin=5/240 (0.02083) wrong=10/240 (0.04167) linked=153/240 (0.63750) linkedold=133/240 (0.55417) late=113/240 (0.47083)
+ means earlyR=0.42305 lateR=0.48151 echo=0.45228 visits=16.61250 maxecho=37.37500 visible rewritten only 17
+case m=64 pause-clock old n=240 -0.48750 [-0.55000, -0.42500]
+paired old rescued 117 backfires 0 both 11 neither 112
+case m=64 pause-clock replacement n=240 -0.05833 [-0.10000, -0.02083]
+case m=64 pause-clock any n=240 -0.54583 [-0.60833, -0.47917]
+paired any rescued 132 backfires 1 both 16 neither 91
+case m=64 pause-clock lateR n=240 -0.33991 [-0.37976, -0.30247]
+case m=64 pause-clock late n=240 -0.41250 [-0.47917, -0.35000]
+case m=64 pause-clock family n=240 -0.52500 [-0.58750, -0.46250]
+case m=64 pause-clock visit n=240 -0.63750 [-0.70000, -0.57083]
+case m=64 pause-clock linked n=240 -0.56667 [-0.62917, -0.50417]
+case m=64 pause-immediate0 old n=240 -0.54583 [-0.61250, -0.48333]
+case m=64 pause-immediate0 any n=240 -0.58333 [-0.65000, -0.52083]
+case m=64 pause-immediate0 replacement n=240 -0.03750 [-0.07083, -0.00417]
+case m=64 pause-immediate0 lateR n=240 -0.36908 [-0.40977, -0.33047]
+case 128 pause n 240 original=0/240 (0.00000) visible=5/240 (0.02083) visit=12/240 (0.05000) livevisit=0/240 (0.00000) twice=7/240 (0.02917) motifecho2=2/240 (0.00833) old=0/240 (0.00000) replacement=3/240 (0.01250) any=3/240 (0.01250) clear=237/240 (0.98750) oldonly=0/240 (0.00000) mixed=0/240 (0.00000) alt=3/240 (0.01250) family=0/240 (0.00000) nonfamily=3/240 (0.01250) novel=3/240 (0.01250) novelwin=3/240 (0.01250) wrong=0/240 (0.00000) linked=3/240 (0.01250) linkedold=0/240 (0.00000) late=3/240 (0.01250)
+ means earlyR=0.06615 lateR=0.10365 echo=0.08490 visits=0.12500 maxecho=9.06667 visible rewritten only 5
+case 128 clock n 240 original=0/240 (0.00000) visible=212/240 (0.88333) visit=181/240 (0.75417) livevisit=0/240 (0.00000) twice=161/240 (0.67083) motifecho2=144/240 (0.60000) old=115/240 (0.47917) replacement=24/240 (0.10000) any=139/240 (0.57917) clear=101/240 (0.42083) oldonly=109/240 (0.45417) mixed=6/240 (0.02500) alt=30/240 (0.12500) family=116/240 (0.48333) nonfamily=23/240 (0.09583) novel=8/240 (0.03333) novelwin=11/240 (0.04583) wrong=9/240 (0.03750) linked=145/240 (0.60417) linkedold=120/240 (0.50000) late=112/240 (0.46667)
+ means earlyR=0.39271 lateR=0.44870 echo=0.42070 visits=14.57500 maxecho=34.90000 visible rewritten only 212
+case m=128 pause-clock old n=240 -0.47917 [-0.54167, -0.41667]
+paired old rescued 115 backfires 0 both 0 neither 125
+case m=128 pause-clock replacement n=240 -0.08750 [-0.12917, -0.05000]
+case m=128 pause-clock any n=240 -0.56667 [-0.62917, -0.50417]
+paired any rescued 138 backfires 2 both 1 neither 99
+case m=128 pause-clock lateR n=240 -0.34505 [-0.38561, -0.30475]
+case m=128 pause-clock late n=240 -0.45417 [-0.52083, -0.38750]
+case m=128 pause-clock family n=240 -0.48333 [-0.54583, -0.42083]
+case m=128 pause-clock visit n=240 -0.70417 [-0.76667, -0.64167]
+case m=128 pause-clock linked n=240 -0.59167 [-0.65833, -0.52917]
+case m=128 pause-immediate0 old n=240 -0.59167 [-0.65417, -0.52917]
+case m=128 pause-immediate0 any n=240 -0.64167 [-0.70417, -0.57917]
+case m=128 pause-immediate0 replacement n=240 -0.05000 [-0.08333, -0.01667]
+case m=128 pause-immediate0 lateR n=240 -0.40703 [-0.44674, -0.36862]
+control 0 pause n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=101/240 (0.42083) livevisit=92/240 (0.38333) twice=63/240 (0.26250) motifecho2=38/240 (0.15833) old=7/240 (0.02917) replacement=9/240 (0.03750) any=16/240 (0.06667) clear=224/240 (0.93333) oldonly=7/240 (0.02917) mixed=0/240 (0.00000) alt=9/240 (0.03750) family=7/240 (0.02917) nonfamily=9/240 (0.03750) novel=4/240 (0.01667) novelwin=4/240 (0.01667) wrong=0/240 (0.00000) linked=19/240 (0.07917) linkedold=9/240 (0.03750) late=12/240 (0.05000)
+ means earlyR=0.09303 lateR=0.14889 echo=0.12096 visits=1.58333 maxecho=12.12917 visible rewritten only 0
+control 0 clock n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=101/240 (0.42083) livevisit=92/240 (0.38333) twice=63/240 (0.26250) motifecho2=38/240 (0.15833) old=7/240 (0.02917) replacement=9/240 (0.03750) any=16/240 (0.06667) clear=224/240 (0.93333) oldonly=7/240 (0.02917) mixed=0/240 (0.00000) alt=9/240 (0.03750) family=7/240 (0.02917) nonfamily=9/240 (0.03750) novel=4/240 (0.01667) novelwin=4/240 (0.01667) wrong=0/240 (0.00000) linked=19/240 (0.07917) linkedold=9/240 (0.03750) late=12/240 (0.05000)
+ means earlyR=0.09303 lateR=0.14889 echo=0.12096 visits=1.58333 maxecho=12.12917 visible rewritten only 0
+control 8 pause n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=92/240 (0.38333) livevisit=79/240 (0.32917) twice=47/240 (0.19583) motifecho2=21/240 (0.08750) old=5/240 (0.02083) replacement=7/240 (0.02917) any=12/240 (0.05000) clear=228/240 (0.95000) oldonly=4/240 (0.01667) mixed=1/240 (0.00417) alt=8/240 (0.03333) family=3/240 (0.01250) nonfamily=9/240 (0.03750) novel=3/240 (0.01250) novelwin=4/240 (0.01667) wrong=0/240 (0.00000) linked=12/240 (0.05000) linkedold=5/240 (0.02083) late=9/240 (0.03750)
+ means earlyR=0.07741 lateR=0.13307 echo=0.10524 visits=1.02500 maxecho=10.67917 visible rewritten only 0
+control 8 clock n 240 original=240/240 (1.00000) visible=240/240 (1.00000) visit=95/240 (0.39583) livevisit=85/240 (0.35417) twice=60/240 (0.25000) motifecho2=33/240 (0.13750) old=7/240 (0.02917) replacement=9/240 (0.03750) any=16/240 (0.06667) clear=224/240 (0.93333) oldonly=7/240 (0.02917) mixed=0/240 (0.00000) alt=9/240 (0.03750) family=7/240 (0.02917) nonfamily=9/240 (0.03750) novel=4/240 (0.01667) novelwin=4/240 (0.01667) wrong=0/240 (0.00000) linked=18/240 (0.07500) linkedold=9/240 (0.03750) late=13/240 (0.05417)
+ means earlyR=0.09688 lateR=0.15052 echo=0.12370 visits=1.51250 maxecho=12.45417 visible rewritten only 0
+control m=8 pause-clock old n=240 -0.00833 [-0.03333, +0.01667]
+paired old rescued 6 backfires 4 both 1 neither 229
+control m=8 pause-clock replacement n=240 -0.00833 [-0.03750, +0.02083]
+control m=8 pause-clock any n=240 -0.01667 [-0.05417, +0.02083]
+paired any rescued 13 backfires 9 both 3 neither 215
+control m=8 pause-clock lateR n=240 -0.01745 [-0.04050, +0.00515]
+control m=8 pause-clock late n=240 -0.01667 [-0.05417, +0.01667]
+control m=8 pause-clock family n=240 -0.01667 [-0.03750, +0.00417]
+control m=8 pause-clock visit n=240 -0.01250 [-0.07500, +0.05000]
+control m=8 pause-clock linked n=240 -0.02500 [-0.06250, +0.01250]
+control m=8 pause-immediate0 old n=240 -0.00833 [-0.03333, +0.01667]
+control m=8 pause-immediate0 any n=240 -0.01667 [-0.05417, +0.02083]
+control m=8 pause-immediate0 replacement n=240 -0.00833 [-0.03750, +0.02083]
+control m=8 pause-immediate0 lateR n=240 -0.01582 [-0.03874, +0.00677]
+control 32 pause n 240 original=232/240 (0.96667) visible=234/240 (0.97500) visit=55/240 (0.22917) livevisit=29/240 (0.12083) twice=27/240 (0.11250) motifecho2=12/240 (0.05000) old=2/240 (0.00833) replacement=8/240 (0.03333) any=10/240 (0.04167) clear=230/240 (0.95833) oldonly=2/240 (0.00833) mixed=0/240 (0.00000) alt=8/240 (0.03333) family=2/240 (0.00833) nonfamily=8/240 (0.03333) novel=7/240 (0.02917) novelwin=7/240 (0.02917) wrong=0/240 (0.00000) linked=10/240 (0.04167) linkedold=2/240 (0.00833) late=7/240 (0.02917)
+ means earlyR=0.07090 lateR=0.13014 echo=0.10052 visits=0.57917 maxecho=10.33750 visible rewritten only 2
+control 32 clock n 240 original=232/240 (0.96667) visible=235/240 (0.97917) visit=80/240 (0.33333) livevisit=57/240 (0.23750) twice=49/240 (0.20417) motifecho2=27/240 (0.11250) old=4/240 (0.01667) replacement=13/240 (0.05417) any=17/240 (0.07083) clear=223/240 (0.92917) oldonly=4/240 (0.01667) mixed=0/240 (0.00000) alt=13/240 (0.05417) family=4/240 (0.01667) nonfamily=13/240 (0.05417) novel=8/240 (0.03333) novelwin=8/240 (0.03333) wrong=0/240 (0.00000) linked=19/240 (0.07917) linkedold=6/240 (0.02500) late=12/240 (0.05000)
+ means earlyR=0.10716 lateR=0.15684 echo=0.13200 visits=1.27083 maxecho=12.87917 visible rewritten only 3
+control m=32 pause-clock old n=240 -0.00833 [-0.02917, +0.01250]
+paired old rescued 4 backfires 2 both 0 neither 234
+control m=32 pause-clock replacement n=240 -0.02083 [-0.05417, +0.01250]
+control m=32 pause-clock any n=240 -0.02917 [-0.06667, +0.00833]
+paired any rescued 14 backfires 7 both 3 neither 216
+control m=32 pause-clock lateR n=240 -0.02669 [-0.05326, -0.00189]
+control m=32 pause-clock late n=240 -0.02083 [-0.05417, +0.00833]
+control m=32 pause-clock family n=240 -0.00833 [-0.02917, +0.01250]
+control m=32 pause-clock visit n=240 -0.10417 [-0.17083, -0.03750]
+control m=32 pause-clock linked n=240 -0.03750 [-0.07917, +0.00000]
+control m=32 pause-immediate0 old n=240 -0.02083 [-0.04583, +0.00417]
+control m=32 pause-immediate0 any n=240 -0.02500 [-0.06667, +0.01250]
+control m=32 pause-immediate0 replacement n=240 -0.00417 [-0.03750, +0.02917]
+control m=32 pause-immediate0 lateR n=240 -0.01875 [-0.04355, +0.00554]
+control 64 pause n 240 original=177/240 (0.73750) visible=185/240 (0.77083) visit=31/240 (0.12917) livevisit=12/240 (0.05000) twice=14/240 (0.05833) motifecho2=5/240 (0.02083) old=0/240 (0.00000) replacement=5/240 (0.02083) any=5/240 (0.02083) clear=235/240 (0.97917) oldonly=0/240 (0.00000) mixed=0/240 (0.00000) alt=5/240 (0.02083) family=0/240 (0.00000) nonfamily=5/240 (0.02083) novel=5/240 (0.02083) novelwin=5/240 (0.02083) wrong=1/240 (0.00417) linked=5/240 (0.02083) linkedold=0/240 (0.00000) late=4/240 (0.01667)
+ means earlyR=0.06133 lateR=0.11074 echo=0.08604 visits=0.22917 maxecho=9.31667 visible rewritten only 8
+control 64 clock n 240 original=177/240 (0.73750) visible=193/240 (0.80417) visit=72/240 (0.30000) livevisit=29/240 (0.12083) twice=43/240 (0.17917) motifecho2=23/240 (0.09583) old=3/240 (0.01250) replacement=19/240 (0.07917) any=22/240 (0.09167) clear=218/240 (0.90833) oldonly=3/240 (0.01250) mixed=0/240 (0.00000) alt=19/240 (0.07917) family=3/240 (0.01250) nonfamily=19/240 (0.07917) novel=14/240 (0.05833) novelwin=15/240 (0.06250) wrong=0/240 (0.00000) linked=23/240 (0.09583) linkedold=4/240 (0.01667) late=13/240 (0.05417)
+ means earlyR=0.11445 lateR=0.16784 echo=0.14115 visits=1.07500 maxecho=13.84583 visible rewritten only 16
+control m=64 pause-clock old n=240 -0.01250 [-0.02917, +0.00000]
+paired old rescued 3 backfires 0 both 0 neither 237
+control m=64 pause-clock replacement n=240 -0.05833 [-0.09583, -0.02500]
+control m=64 pause-clock any n=240 -0.07083 [-0.10833, -0.03740]
+paired any rescued 19 backfires 2 both 3 neither 216
+control m=64 pause-clock lateR n=240 -0.05710 [-0.08112, -0.03463]
+control m=64 pause-clock late n=240 -0.03750 [-0.06667, -0.01250]
+control m=64 pause-clock family n=240 -0.01250 [-0.02917, +0.00000]
+control m=64 pause-clock visit n=240 -0.17083 [-0.22917, -0.10833]
+control m=64 pause-clock linked n=240 -0.07500 [-0.11250, -0.03750]
+control m=64 pause-immediate0 old n=240 -0.02917 [-0.05000, -0.00833]
+control m=64 pause-immediate0 any n=240 -0.04583 [-0.07917, -0.01250]
+control m=64 pause-immediate0 replacement n=240 -0.01667 [-0.04583, +0.01250]
+control m=64 pause-immediate0 lateR n=240 -0.03815 [-0.06237, -0.01471]
+control 128 pause n 240 original=0/240 (0.00000) visible=28/240 (0.11667) visit=30/240 (0.12500) livevisit=0/240 (0.00000) twice=13/240 (0.05417) motifecho2=4/240 (0.01667) old=0/240 (0.00000) replacement=9/240 (0.03750) any=9/240 (0.03750) clear=231/240 (0.96250) oldonly=0/240 (0.00000) mixed=0/240 (0.00000) alt=9/240 (0.03750) family=0/240 (0.00000) nonfamily=9/240 (0.03750) novel=9/240 (0.03750) novelwin=9/240 (0.03750) wrong=0/240 (0.00000) linked=10/240 (0.04167) linkedold=0/240 (0.00000) late=8/240 (0.03333)
+ means earlyR=0.06439 lateR=0.11895 echo=0.09167 visits=0.22500 maxecho=9.78333 visible rewritten only 28
+control 128 clock n 240 original=0/240 (0.00000) visible=78/240 (0.32500) visit=52/240 (0.21667) livevisit=0/240 (0.00000) twice=26/240 (0.10833) motifecho2=20/240 (0.08333) old=1/240 (0.00417) replacement=29/240 (0.12083) any=30/240 (0.12500) clear=210/240 (0.87500) oldonly=1/240 (0.00417) mixed=0/240 (0.00000) alt=29/240 (0.12083) family=2/240 (0.00833) nonfamily=28/240 (0.11667) novel=26/240 (0.10833) novelwin=26/240 (0.10833) wrong=0/240 (0.00000) linked=32/240 (0.13333) linkedold=1/240 (0.00417) late=22/240 (0.09167)
+ means earlyR=0.13118 lateR=0.18333 echo=0.15726 visits=0.73333 maxecho=15.21667 visible rewritten only 78
+control m=128 pause-clock old n=240 -0.00417 [-0.01250, +0.00000]
+paired old rescued 1 backfires 0 both 0 neither 239
+control m=128 pause-clock replacement n=240 -0.08333 [-0.12917, -0.03750]
+control m=128 pause-clock any n=240 -0.08750 [-0.13333, -0.04167]
+paired any rescued 27 backfires 6 both 3 neither 204
+control m=128 pause-clock lateR n=240 -0.06439 [-0.09212, -0.03620]
+control m=128 pause-clock late n=240 -0.05833 [-0.10000, -0.01667]
+control m=128 pause-clock family n=240 -0.00833 [-0.02083, +0.00000]
+control m=128 pause-clock visit n=240 -0.09167 [-0.15000, -0.02917]
+control m=128 pause-clock linked n=240 -0.09167 [-0.13750, -0.04573]
+control m=128 pause-immediate0 old n=240 -0.02917 [-0.05000, -0.00833]
+control m=128 pause-immediate0 any n=240 -0.02917 [-0.06667, +0.00833]
+control m=128 pause-immediate0 replacement n=240 +0.00000 [-0.03333, +0.03333]
+control m=128 pause-immediate0 lateR n=240 -0.02995 [-0.05352, -0.00534]
+
+Case effect minus control effect, negative favours selective rescue:
+did m=8 any n=240 -0.15417 [-0.22917, -0.07917]
+did m=8 old n=240 -0.12917 [-0.20000, -0.05833]
+did m=8 replacement n=240 -0.02500 [-0.06667, +0.01667]
+did m=8 lateR n=240 -0.09316 [-0.13731, -0.05058]
+did m=32 any n=240 -0.42083 [-0.49583, -0.34167]
+did m=32 old n=240 -0.39583 [-0.46250, -0.32917]
+did m=32 replacement n=240 -0.02500 [-0.07083, +0.02083]
+did m=32 lateR n=240 -0.23789 [-0.28613, -0.18926]
+did m=64 any n=240 -0.47500 [-0.54583, -0.40000]
+did m=64 old n=240 -0.47500 [-0.53750, -0.41250]
+did m=64 replacement n=240 +0.00000 [-0.05417, +0.05417]
+did m=64 lateR n=240 -0.28281 [-0.32800, -0.23757]
+did m=128 any n=240 -0.47917 [-0.55417, -0.40417]
+did m=128 old n=240 -0.47500 [-0.53750, -0.41250]
+did m=128 replacement n=240 -0.00417 [-0.06667, +0.05833]
+did m=128 lateR n=240 -0.28066 [-0.32487, -0.23678]
+
+Pre-existing survivor comparisons. Original is determined by geometry before intervention.
+ORIGINAL m 8 n 240 still visible 240 TTL min median max 44 82.0 117
+ old pause mean=0.43333 clock mean=0.57083 diff n=240 -0.13750 [-0.20417, -0.07083]
+ replacement pause mean=0.03333 clock mean=0.06667 diff n=240 -0.03333 [-0.06667, -0.00417]
+ any pause mean=0.46667 clock mean=0.63750 diff n=240 -0.17083 [-0.23750, -0.10417]
+ lateR pause mean=0.40072 clock mean=0.51133 diff n=240 -0.11061 [-0.14851, -0.07337]
+ late pause mean=0.36250 clock mean=0.52500 diff n=240 -0.16250 [-0.23333, -0.09167]
+ visit pause mean=0.83750 clock mean=0.92500 diff n=240 -0.08750 [-0.13750, -0.04167]
+ livevisit pause mean=0.82083 clock mean=0.92500 diff n=240 -0.10417 [-0.15417, -0.05417]
+ family pause mean=0.41667 clock mean=0.61250 diff n=240 -0.19583 [-0.26667, -0.12917]
+ linked pause mean=0.48750 clock mean=0.66667 diff n=240 -0.17917 [-0.24583, -0.10833]
+ORIGINAL paired any rescued 58 backfires 17 clock old to clear 49 clock old to replacement 3 clock old to old 85
+survivor rule m 8 True
+ORIGINAL m 32 n 240 still visible 240 TTL min median max 20 58.0 93
+ old pause mean=0.16667 clock mean=0.57083 diff n=240 -0.40417 [-0.46667, -0.33750]
+ replacement pause mean=0.01667 clock mean=0.06250 diff n=240 -0.04583 [-0.07917, -0.01250]
+ any pause mean=0.18333 clock mean=0.63333 diff n=240 -0.45000 [-0.51667, -0.38333]
+ lateR pause mean=0.23490 clock mean=0.49948 diff n=240 -0.26458 [-0.30625, -0.22545]
+ late pause mean=0.12917 clock mean=0.50833 diff n=240 -0.37917 [-0.44583, -0.31250]
+ visit pause mean=0.57083 clock mean=0.87083 diff n=240 -0.30000 [-0.37083, -0.22917]
+ livevisit pause mean=0.52917 clock mean=0.84583 diff n=240 -0.31667 [-0.38750, -0.24583]
+ family pause mean=0.17083 clock mean=0.59583 diff n=240 -0.42500 [-0.48750, -0.35833]
+ linked pause mean=0.18333 clock mean=0.65833 diff n=240 -0.47500 [-0.54167, -0.40833]
+ORIGINAL paired any rescued 112 backfires 4 clock old to clear 98 clock old to replacement 2 clock old to old 37
+survivor rule m 32 True
+ORIGINAL m 64 n 222 still visible 222 TTL min median max 1 29.0 61
+ old pause mean=0.04955 clock mean=0.51802 diff n=222 -0.46847 [-0.53604, -0.40090]
+ replacement pause mean=0.02252 clock mean=0.08559 diff n=222 -0.06306 [-0.10811, -0.02252]
+ any pause mean=0.07207 clock mean=0.60360 diff n=222 -0.53153 [-0.59910, -0.46396]
+ lateR pause mean=0.14231 clock mean=0.47931 diff n=222 -0.33699 [-0.37732, -0.29772]
+ late pause mean=0.05856 clock mean=0.47748 diff n=222 -0.41892 [-0.48649, -0.35586]
+ visit pause mean=0.20721 clock mean=0.81982 diff n=222 -0.61261 [-0.68018, -0.54505]
+ livevisit pause mean=0.15315 clock mean=0.65766 diff n=222 -0.50450 [-0.57658, -0.43243]
+ family pause mean=0.04505 clock mean=0.55405 diff n=222 -0.50901 [-0.57658, -0.44595]
+ linked pause mean=0.07207 clock mean=0.62613 diff n=222 -0.55405 [-0.62162, -0.48649]
+ORIGINAL paired any rescued 119 backfires 1 clock old to clear 101 clock old to replacement 3 clock old to old 11
+survivor rule m 64 True
+VERDICT SUPPORTED 3/3 A=True B=True C=True C1=True C2=True C3=True; magnitude 0.10 survivor min 60
+
+Strata columns: n visible original visit livevisit old replacement any family late | clock old replacement any late | deltaAny
+clock always on same subset as pause; membership by ACTUAL visibility is descriptive only. dist=before next slide at trigger; release=at release.
+case m=0 all n=240 240 240 228 228 142 15 157 150 125 | clock 142 15 157 125 | deltaAny 0.00000
+case m=0 visible=0 n=0
+case m=0 visible=1 n=240 240 240 228 228 142 15 157 150 125 | clock 142 15 157 125 | deltaAny 0.00000
+case m=0 original=0 n=0
+case m=0 original=1 n=240 240 240 228 228 142 15 157 150 125 | clock 142 15 157 125 | deltaAny 0.00000
+case m=0 dist=0..15 n=65 65 65 61 61 37 7 44 43 37 | clock 37 7 44 37 | deltaAny 0.00000
+case m=0 dist=0..15 visible=0 n=0
+case m=0 dist=0..15 visible=1 n=65 65 65 61 61 37 7 44 43 37 | clock 37 7 44 37 | deltaAny 0.00000
+case m=0 dist=16..31 n=60 60 60 56 56 34 4 38 36 28 | clock 34 4 38 28 | deltaAny 0.00000
+case m=0 dist=16..31 visible=0 n=0
+case m=0 dist=16..31 visible=1 n=60 60 60 56 56 34 4 38 36 28 | clock 34 4 38 28 | deltaAny 0.00000
+case m=0 dist=32..47 n=60 60 60 57 57 33 3 36 33 31 | clock 33 3 36 31 | deltaAny 0.00000
+case m=0 dist=32..47 visible=0 n=0
+case m=0 dist=32..47 visible=1 n=60 60 60 57 57 33 3 36 33 31 | clock 33 3 36 31 | deltaAny 0.00000
+case m=0 dist=48..64 n=55 55 55 54 54 38 1 39 38 29 | clock 38 1 39 29 | deltaAny 0.00000
+case m=0 dist=48..64 visible=0 n=0
+case m=0 dist=48..64 visible=1 n=55 55 55 54 54 38 1 39 38 29 | clock 38 1 39 29 | deltaAny 0.00000
+case m=0 release=0..15 n=65 65 65 61 61 37 7 44 43 37 | clock 37 7 44 37 | deltaAny 0.00000
+case m=0 release=0..15 visible=0 n=0
+case m=0 release=0..15 visible=1 n=65 65 65 61 61 37 7 44 43 37 | clock 37 7 44 37 | deltaAny 0.00000
+case m=0 release=16..31 n=60 60 60 56 56 34 4 38 36 28 | clock 34 4 38 28 | deltaAny 0.00000
+case m=0 release=16..31 visible=0 n=0
+case m=0 release=16..31 visible=1 n=60 60 60 56 56 34 4 38 36 28 | clock 34 4 38 28 | deltaAny 0.00000
+case m=0 release=32..47 n=60 60 60 57 57 33 3 36 33 31 | clock 33 3 36 31 | deltaAny 0.00000
+case m=0 release=32..47 visible=0 n=0
+case m=0 release=32..47 visible=1 n=60 60 60 57 57 33 3 36 33 31 | clock 33 3 36 31 | deltaAny 0.00000
+case m=0 release=48..64 n=55 55 55 54 54 38 1 39 38 29 | clock 38 1 39 29 | deltaAny 0.00000
+case m=0 release=48..64 visible=0 n=0
+case m=0 release=48..64 visible=1 n=55 55 55 54 54 38 1 39 38 29 | clock 38 1 39 29 | deltaAny 0.00000
+case m=8 all n=240 240 240 201 197 104 8 112 100 87 | clock 137 16 153 126 | deltaAny -0.17083
+case m=8 visible=0 n=0
+case m=8 visible=1 n=240 240 240 201 197 104 8 112 100 87 | clock 137 16 153 126 | deltaAny -0.17083
+case m=8 original=0 n=0
+case m=8 original=1 n=240 240 240 201 197 104 8 112 100 87 | clock 137 16 153 126 | deltaAny -0.17083
+case m=8 dist=0..15 n=65 65 65 54 52 24 3 27 24 22 | clock 37 7 44 38 | deltaAny -0.26154
+case m=8 dist=0..15 visible=0 n=0
+case m=8 dist=0..15 visible=1 n=65 65 65 54 52 24 3 27 24 22 | clock 37 7 44 38 | deltaAny -0.26154
+case m=8 dist=16..31 n=60 60 60 50 49 27 1 28 27 21 | clock 30 5 35 28 | deltaAny -0.11667
+case m=8 dist=16..31 visible=0 n=0
+case m=8 dist=16..31 visible=1 n=60 60 60 50 49 27 1 28 27 21 | clock 30 5 35 28 | deltaAny -0.11667
+case m=8 dist=32..47 n=60 60 60 49 49 24 2 26 24 20 | clock 33 3 36 31 | deltaAny -0.16667
+case m=8 dist=32..47 visible=0 n=0
+case m=8 dist=32..47 visible=1 n=60 60 60 49 49 24 2 26 24 20 | clock 33 3 36 31 | deltaAny -0.16667
+case m=8 dist=48..64 n=55 55 55 48 47 29 2 31 25 24 | clock 37 1 38 29 | deltaAny -0.12727
+case m=8 dist=48..64 visible=0 n=0
+case m=8 dist=48..64 visible=1 n=55 55 55 48 47 29 2 31 25 24 | clock 37 1 38 29 | deltaAny -0.12727
+case m=8 release=0..15 n=64 64 64 53 51 26 1 27 26 21 | clock 35 6 41 35 | deltaAny -0.21875
+case m=8 release=0..15 visible=0 n=0
+case m=8 release=0..15 visible=1 n=64 64 64 53 51 26 1 27 26 21 | clock 35 6 41 35 | deltaAny -0.21875
+case m=8 release=16..31 n=66 66 66 54 54 28 2 30 28 23 | clock 34 5 39 32 | deltaAny -0.13636
+case m=8 release=16..31 visible=0 n=0
+case m=8 release=16..31 visible=1 n=66 66 66 54 54 28 2 30 28 23 | clock 34 5 39 32 | deltaAny -0.13636
+case m=8 release=32..47 n=54 54 54 45 44 28 2 30 25 24 | clock 35 2 37 28 | deltaAny -0.12963
+case m=8 release=32..47 visible=0 n=0
+case m=8 release=32..47 visible=1 n=54 54 54 45 44 28 2 30 25 24 | clock 35 2 37 28 | deltaAny -0.12963
+case m=8 release=48..64 n=56 56 56 49 48 22 3 25 21 19 | clock 33 3 36 31 | deltaAny -0.19643
+case m=8 release=48..64 visible=0 n=0
+case m=8 release=48..64 visible=1 n=56 56 56 49 48 22 3 25 21 19 | clock 33 3 36 31 | deltaAny -0.19643
+case m=32 all n=240 240 240 137 127 40 4 44 41 31 | clock 137 15 152 122 | deltaAny -0.45000
+case m=32 visible=0 n=0
+case m=32 visible=1 n=240 240 240 137 127 40 4 44 41 31 | clock 137 15 152 122 | deltaAny -0.45000
+case m=32 original=0 n=0
+case m=32 original=1 n=240 240 240 137 127 40 4 44 41 31 | clock 137 15 152 122 | deltaAny -0.45000
+case m=32 dist=0..15 n=65 65 65 38 36 14 0 14 14 7 | clock 33 7 40 36 | deltaAny -0.40000
+case m=32 dist=0..15 visible=0 n=0
+case m=32 dist=0..15 visible=1 n=65 65 65 38 36 14 0 14 14 7 | clock 33 7 40 36 | deltaAny -0.40000
+case m=32 dist=16..31 n=60 60 60 31 29 9 1 10 9 8 | clock 32 4 36 28 | deltaAny -0.43333
+case m=32 dist=16..31 visible=0 n=0
+case m=32 dist=16..31 visible=1 n=60 60 60 31 29 9 1 10 9 8 | clock 32 4 36 28 | deltaAny -0.43333
+case m=32 dist=32..47 n=60 60 60 37 34 9 0 9 9 7 | clock 36 3 39 31 | deltaAny -0.50000
+case m=32 dist=32..47 visible=0 n=0
+case m=32 dist=32..47 visible=1 n=60 60 60 37 34 9 0 9 9 7 | clock 36 3 39 31 | deltaAny -0.50000
+case m=32 dist=48..64 n=55 55 55 31 28 8 3 11 9 9 | clock 36 1 37 27 | deltaAny -0.47273
+case m=32 dist=48..64 visible=0 n=0
+case m=32 dist=48..64 visible=1 n=55 55 55 31 28 8 3 11 9 9 | clock 36 1 37 27 | deltaAny -0.47273
+case m=32 release=0..15 n=60 60 60 37 34 9 0 9 9 7 | clock 36 3 39 31 | deltaAny -0.50000
+case m=32 release=0..15 visible=0 n=0
+case m=32 release=0..15 visible=1 n=60 60 60 37 34 9 0 9 9 7 | clock 36 3 39 31 | deltaAny -0.50000
+case m=32 release=16..31 n=51 51 51 30 28 8 3 11 9 9 | clock 32 1 33 24 | deltaAny -0.43137
+case m=32 release=16..31 visible=0 n=0
+case m=32 release=16..31 visible=1 n=51 51 51 30 28 8 3 11 9 9 | clock 32 1 33 24 | deltaAny -0.43137
+case m=32 release=32..47 n=69 69 69 39 36 14 0 14 14 7 | clock 37 7 44 39 | deltaAny -0.43478
+case m=32 release=32..47 visible=0 n=0
+case m=32 release=32..47 visible=1 n=69 69 69 39 36 14 0 14 14 7 | clock 37 7 44 39 | deltaAny -0.43478
+case m=32 release=48..64 n=60 60 60 31 29 9 1 10 9 8 | clock 32 4 36 28 | deltaAny -0.43333
+case m=32 release=48..64 visible=0 n=0
+case m=32 release=48..64 visible=1 n=60 60 60 31 29 9 1 10 9 8 | clock 32 4 36 28 | deltaAny -0.43333
+case m=64 all n=240 223 222 46 34 11 6 17 10 14 | clock 128 20 148 113 | deltaAny -0.54583
+case m=64 visible=0 n=17 0 0 0 0 0 1 1 0 1 | clock 13 1 14 7 | deltaAny -0.76471
+case m=64 visible=1 n=223 223 222 46 34 11 5 16 10 13 | clock 115 19 134 106 | deltaAny -0.52915
+case m=64 original=0 n=18 1 0 0 0 0 1 1 0 1 | clock 13 1 14 7 | deltaAny -0.72222
+case m=64 original=1 n=222 222 222 46 34 11 5 16 10 13 | clock 115 19 134 106 | deltaAny -0.53153
+case m=64 dist=0..15 n=65 62 62 6 5 1 1 2 1 0 | clock 33 10 43 33 | deltaAny -0.63077
+case m=64 dist=0..15 visible=0 n=3 0 0 0 0 0 0 0 0 0 | clock 2 1 3 2 | deltaAny -1.00000
+case m=64 dist=0..15 visible=1 n=62 62 62 6 5 1 1 2 1 0 | clock 31 9 40 31 | deltaAny -0.61290
+case m=64 dist=16..31 n=60 60 60 21 15 5 3 8 5 7 | clock 30 5 35 29 | deltaAny -0.45000
+case m=64 dist=16..31 visible=0 n=0
+case m=64 dist=16..31 visible=1 n=60 60 60 21 15 5 3 8 5 7 | clock 30 5 35 29 | deltaAny -0.45000
+case m=64 dist=32..47 n=60 60 60 16 13 5 0 5 4 5 | clock 33 4 37 27 | deltaAny -0.53333
+case m=64 dist=32..47 visible=0 n=0
+case m=64 dist=32..47 visible=1 n=60 60 60 16 13 5 0 5 4 5 | clock 33 4 37 27 | deltaAny -0.53333
+case m=64 dist=48..64 n=55 41 40 3 1 0 2 2 0 2 | clock 32 1 33 24 | deltaAny -0.56364
+case m=64 dist=48..64 visible=0 n=14 0 0 0 0 0 1 1 0 1 | clock 11 0 11 5 | deltaAny -0.71429
+case m=64 dist=48..64 visible=1 n=41 41 40 3 1 0 1 1 0 1 | clock 21 1 22 19 | deltaAny -0.51220
+case m=64 release=0..15 n=69 62 62 6 5 1 1 2 1 0 | clock 37 10 47 35 | deltaAny -0.65217
+case m=64 release=0..15 visible=0 n=7 0 0 0 0 0 0 0 0 0 | clock 6 1 7 4 | deltaAny -1.00000
+case m=64 release=0..15 visible=1 n=62 62 62 6 5 1 1 2 1 0 | clock 31 9 40 31 | deltaAny -0.61290
+case m=64 release=16..31 n=60 60 60 21 15 5 3 8 5 7 | clock 30 5 35 29 | deltaAny -0.45000
+case m=64 release=16..31 visible=0 n=0
+case m=64 release=16..31 visible=1 n=60 60 60 21 15 5 3 8 5 7 | clock 30 5 35 29 | deltaAny -0.45000
+case m=64 release=32..47 n=60 60 60 16 13 5 0 5 4 5 | clock 33 4 37 27 | deltaAny -0.53333
+case m=64 release=32..47 visible=0 n=0
+case m=64 release=32..47 visible=1 n=60 60 60 16 13 5 0 5 4 5 | clock 33 4 37 27 | deltaAny -0.53333
+case m=64 release=48..64 n=51 41 40 3 1 0 2 2 0 2 | clock 28 1 29 22 | deltaAny -0.52941
+case m=64 release=48..64 visible=0 n=10 0 0 0 0 0 1 1 0 1 | clock 7 0 7 3 | deltaAny -0.60000
+case m=64 release=48..64 visible=1 n=41 41 40 3 1 0 1 1 0 1 | clock 21 1 22 19 | deltaAny -0.51220
+case m=128 all n=240 5 0 12 0 0 3 3 0 3 | clock 115 24 139 112 | deltaAny -0.56667
+case m=128 visible=0 n=235 0 0 12 0 0 2 2 0 2 | clock 114 23 137 110 | deltaAny -0.57447
+case m=128 visible=1 n=5 5 0 0 0 0 1 1 0 1 | clock 1 1 2 2 | deltaAny -0.20000
+case m=128 original=0 n=240 5 0 12 0 0 3 3 0 3 | clock 115 24 139 112 | deltaAny -0.56667
+case m=128 original=1 n=0
+case m=128 dist=0..15 n=65 2 0 3 0 0 0 0 0 0 | clock 31 7 38 27 | deltaAny -0.58462
+case m=128 dist=0..15 visible=0 n=63 0 0 3 0 0 0 0 0 0 | clock 30 7 37 26 | deltaAny -0.58730
+case m=128 dist=0..15 visible=1 n=2 2 0 0 0 0 0 0 0 0 | clock 1 0 1 1 | deltaAny -0.50000
+case m=128 dist=16..31 n=60 1 0 5 0 0 3 3 0 3 | clock 27 8 35 29 | deltaAny -0.53333
+case m=128 dist=16..31 visible=0 n=59 0 0 5 0 0 2 2 0 2 | clock 27 8 35 29 | deltaAny -0.55932
+case m=128 dist=16..31 visible=1 n=1 1 0 0 0 0 1 1 0 1 | clock 0 0 0 0 | deltaAny 1.00000
+case m=128 dist=32..47 n=60 1 0 1 0 0 0 0 0 0 | clock 27 6 33 28 | deltaAny -0.55000
+case m=128 dist=32..47 visible=0 n=59 0 0 1 0 0 0 0 0 0 | clock 27 5 32 27 | deltaAny -0.54237
+case m=128 dist=32..47 visible=1 n=1 1 0 0 0 0 0 0 0 0 | clock 0 1 1 1 | deltaAny -1.00000
+case m=128 dist=48..64 n=55 1 0 3 0 0 0 0 0 0 | clock 30 3 33 28 | deltaAny -0.60000
+case m=128 dist=48..64 visible=0 n=54 0 0 3 0 0 0 0 0 0 | clock 30 3 33 28 | deltaAny -0.61111
+case m=128 dist=48..64 visible=1 n=1 1 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+case m=128 release=0..15 n=69 2 0 4 0 0 0 0 0 0 | clock 33 7 40 29 | deltaAny -0.57971
+case m=128 release=0..15 visible=0 n=67 0 0 4 0 0 0 0 0 0 | clock 32 7 39 28 | deltaAny -0.58209
+case m=128 release=0..15 visible=1 n=2 2 0 0 0 0 0 0 0 0 | clock 1 0 1 1 | deltaAny -0.50000
+case m=128 release=16..31 n=60 1 0 5 0 0 3 3 0 3 | clock 27 8 35 29 | deltaAny -0.53333
+case m=128 release=16..31 visible=0 n=59 0 0 5 0 0 2 2 0 2 | clock 27 8 35 29 | deltaAny -0.55932
+case m=128 release=16..31 visible=1 n=1 1 0 0 0 0 1 1 0 1 | clock 0 0 0 0 | deltaAny 1.00000
+case m=128 release=32..47 n=60 1 0 1 0 0 0 0 0 0 | clock 27 6 33 28 | deltaAny -0.55000
+case m=128 release=32..47 visible=0 n=59 0 0 1 0 0 0 0 0 0 | clock 27 5 32 27 | deltaAny -0.54237
+case m=128 release=32..47 visible=1 n=1 1 0 0 0 0 0 0 0 0 | clock 0 1 1 1 | deltaAny -1.00000
+case m=128 release=48..64 n=51 1 0 2 0 0 0 0 0 0 | clock 28 3 31 26 | deltaAny -0.60784
+case m=128 release=48..64 visible=0 n=50 0 0 2 0 0 0 0 0 0 | clock 28 3 31 26 | deltaAny -0.62000
+case m=128 release=48..64 visible=1 n=1 1 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=0 all n=240 240 240 101 92 7 9 16 7 12 | clock 7 9 16 12 | deltaAny 0.00000
+control m=0 visible=0 n=0
+control m=0 visible=1 n=240 240 240 101 92 7 9 16 7 12 | clock 7 9 16 12 | deltaAny 0.00000
+control m=0 original=0 n=0
+control m=0 original=1 n=240 240 240 101 92 7 9 16 7 12 | clock 7 9 16 12 | deltaAny 0.00000
+control m=0 dist=0..15 n=65 65 65 28 28 2 3 5 2 5 | clock 2 3 5 5 | deltaAny 0.00000
+control m=0 dist=0..15 visible=0 n=0
+control m=0 dist=0..15 visible=1 n=65 65 65 28 28 2 3 5 2 5 | clock 2 3 5 5 | deltaAny 0.00000
+control m=0 dist=16..31 n=60 60 60 29 25 2 2 4 3 1 | clock 2 2 4 1 | deltaAny 0.00000
+control m=0 dist=16..31 visible=0 n=0
+control m=0 dist=16..31 visible=1 n=60 60 60 29 25 2 2 4 3 1 | clock 2 2 4 1 | deltaAny 0.00000
+control m=0 dist=32..47 n=60 60 60 29 26 2 1 3 1 2 | clock 2 1 3 2 | deltaAny 0.00000
+control m=0 dist=32..47 visible=0 n=0
+control m=0 dist=32..47 visible=1 n=60 60 60 29 26 2 1 3 1 2 | clock 2 1 3 2 | deltaAny 0.00000
+control m=0 dist=48..64 n=55 55 55 15 13 1 3 4 1 4 | clock 1 3 4 4 | deltaAny 0.00000
+control m=0 dist=48..64 visible=0 n=0
+control m=0 dist=48..64 visible=1 n=55 55 55 15 13 1 3 4 1 4 | clock 1 3 4 4 | deltaAny 0.00000
+control m=0 release=0..15 n=65 65 65 28 28 2 3 5 2 5 | clock 2 3 5 5 | deltaAny 0.00000
+control m=0 release=0..15 visible=0 n=0
+control m=0 release=0..15 visible=1 n=65 65 65 28 28 2 3 5 2 5 | clock 2 3 5 5 | deltaAny 0.00000
+control m=0 release=16..31 n=60 60 60 29 25 2 2 4 3 1 | clock 2 2 4 1 | deltaAny 0.00000
+control m=0 release=16..31 visible=0 n=0
+control m=0 release=16..31 visible=1 n=60 60 60 29 25 2 2 4 3 1 | clock 2 2 4 1 | deltaAny 0.00000
+control m=0 release=32..47 n=60 60 60 29 26 2 1 3 1 2 | clock 2 1 3 2 | deltaAny 0.00000
+control m=0 release=32..47 visible=0 n=0
+control m=0 release=32..47 visible=1 n=60 60 60 29 26 2 1 3 1 2 | clock 2 1 3 2 | deltaAny 0.00000
+control m=0 release=48..64 n=55 55 55 15 13 1 3 4 1 4 | clock 1 3 4 4 | deltaAny 0.00000
+control m=0 release=48..64 visible=0 n=0
+control m=0 release=48..64 visible=1 n=55 55 55 15 13 1 3 4 1 4 | clock 1 3 4 4 | deltaAny 0.00000
+control m=8 all n=240 240 240 92 79 5 7 12 3 9 | clock 7 9 16 13 | deltaAny -0.01667
+control m=8 visible=0 n=0
+control m=8 visible=1 n=240 240 240 92 79 5 7 12 3 9 | clock 7 9 16 13 | deltaAny -0.01667
+control m=8 original=0 n=0
+control m=8 original=1 n=240 240 240 92 79 5 7 12 3 9 | clock 7 9 16 13 | deltaAny -0.01667
+control m=8 dist=0..15 n=65 65 65 25 24 1 1 2 0 2 | clock 2 3 5 5 | deltaAny -0.04615
+control m=8 dist=0..15 visible=0 n=0
+control m=8 dist=0..15 visible=1 n=65 65 65 25 24 1 1 2 0 2 | clock 2 3 5 5 | deltaAny -0.04615
+control m=8 dist=16..31 n=60 60 60 29 26 2 2 4 2 3 | clock 2 2 4 2 | deltaAny 0.00000
+control m=8 dist=16..31 visible=0 n=0
+control m=8 dist=16..31 visible=1 n=60 60 60 29 26 2 2 4 2 3 | clock 2 2 4 2 | deltaAny 0.00000
+control m=8 dist=32..47 n=60 60 60 25 16 2 3 5 1 4 | clock 2 1 3 2 | deltaAny 0.03333
+control m=8 dist=32..47 visible=0 n=0
+control m=8 dist=32..47 visible=1 n=60 60 60 25 16 2 3 5 1 4 | clock 2 1 3 2 | deltaAny 0.03333
+control m=8 dist=48..64 n=55 55 55 13 13 0 1 1 0 0 | clock 1 3 4 4 | deltaAny -0.05455
+control m=8 dist=48..64 visible=0 n=0
+control m=8 dist=48..64 visible=1 n=55 55 55 13 13 0 1 1 0 0 | clock 1 3 4 4 | deltaAny -0.05455
+control m=8 release=0..15 n=64 64 64 27 25 2 1 3 1 2 | clock 3 4 7 6 | deltaAny -0.06250
+control m=8 release=0..15 visible=0 n=0
+control m=8 release=0..15 visible=1 n=64 64 64 27 25 2 1 3 1 2 | clock 3 4 7 6 | deltaAny -0.06250
+control m=8 release=16..31 n=66 66 66 27 23 2 3 5 1 5 | clock 1 1 2 1 | deltaAny 0.04545
+control m=8 release=16..31 visible=0 n=0
+control m=8 release=16..31 visible=1 n=66 66 66 27 23 2 3 5 1 5 | clock 1 1 2 1 | deltaAny 0.04545
+control m=8 release=32..47 n=54 54 54 19 13 1 1 2 1 1 | clock 3 3 6 5 | deltaAny -0.07407
+control m=8 release=32..47 visible=0 n=0
+control m=8 release=32..47 visible=1 n=54 54 54 19 13 1 1 2 1 1 | clock 3 3 6 5 | deltaAny -0.07407
+control m=8 release=48..64 n=56 56 56 19 18 0 2 2 0 1 | clock 0 1 1 1 | deltaAny 0.01786
+control m=8 release=48..64 visible=0 n=0
+control m=8 release=48..64 visible=1 n=56 56 56 19 18 0 2 2 0 1 | clock 0 1 1 1 | deltaAny 0.01786
+control m=32 all n=240 234 232 55 29 2 8 10 2 7 | clock 4 13 17 12 | deltaAny -0.02917
+control m=32 visible=0 n=6 0 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=32 visible=1 n=234 234 232 55 29 2 8 10 2 7 | clock 4 13 17 12 | deltaAny -0.02991
+control m=32 original=0 n=8 2 0 1 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=32 original=1 n=232 232 232 54 29 2 8 10 2 7 | clock 4 13 17 12 | deltaAny -0.03017
+control m=32 dist=0..15 n=65 65 65 16 7 0 4 4 0 2 | clock 2 3 5 4 | deltaAny -0.01538
+control m=32 dist=0..15 visible=0 n=0
+control m=32 dist=0..15 visible=1 n=65 65 65 16 7 0 4 4 0 2 | clock 2 3 5 4 | deltaAny -0.01538
+control m=32 dist=16..31 n=60 54 53 13 10 2 4 6 2 5 | clock 0 5 5 4 | deltaAny 0.01667
+control m=32 dist=16..31 visible=0 n=6 0 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=32 dist=16..31 visible=1 n=54 54 53 13 10 2 4 6 2 5 | clock 0 5 5 4 | deltaAny 0.01852
+control m=32 dist=32..47 n=60 60 59 19 10 0 0 0 0 0 | clock 1 1 2 1 | deltaAny -0.03333
+control m=32 dist=32..47 visible=0 n=0
+control m=32 dist=32..47 visible=1 n=60 60 59 19 10 0 0 0 0 0 | clock 1 1 2 1 | deltaAny -0.03333
+control m=32 dist=48..64 n=55 55 55 7 2 0 0 0 0 0 | clock 1 4 5 3 | deltaAny -0.09091
+control m=32 dist=48..64 visible=0 n=0
+control m=32 dist=48..64 visible=1 n=55 55 55 7 2 0 0 0 0 0 | clock 1 4 5 3 | deltaAny -0.09091
+control m=32 release=0..15 n=60 60 59 19 10 0 0 0 0 0 | clock 1 1 2 1 | deltaAny -0.03333
+control m=32 release=0..15 visible=0 n=0
+control m=32 release=0..15 visible=1 n=60 60 59 19 10 0 0 0 0 0 | clock 1 1 2 1 | deltaAny -0.03333
+control m=32 release=16..31 n=51 51 51 7 2 0 0 0 0 0 | clock 1 4 5 3 | deltaAny -0.09804
+control m=32 release=16..31 visible=0 n=0
+control m=32 release=16..31 visible=1 n=51 51 51 7 2 0 0 0 0 0 | clock 1 4 5 3 | deltaAny -0.09804
+control m=32 release=32..47 n=69 69 69 16 7 0 4 4 0 2 | clock 2 3 5 4 | deltaAny -0.01449
+control m=32 release=32..47 visible=0 n=0
+control m=32 release=32..47 visible=1 n=69 69 69 16 7 0 4 4 0 2 | clock 2 3 5 4 | deltaAny -0.01449
+control m=32 release=48..64 n=60 54 53 13 10 2 4 6 2 5 | clock 0 5 5 4 | deltaAny 0.01667
+control m=32 release=48..64 visible=0 n=6 0 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=32 release=48..64 visible=1 n=54 54 53 13 10 2 4 6 2 5 | clock 0 5 5 4 | deltaAny 0.01852
+control m=64 all n=240 185 177 31 12 0 5 5 0 4 | clock 3 19 22 13 | deltaAny -0.07083
+control m=64 visible=0 n=55 0 0 1 0 0 0 0 0 0 | clock 0 5 5 4 | deltaAny -0.09091
+control m=64 visible=1 n=185 185 177 30 12 0 5 5 0 4 | clock 3 14 17 9 | deltaAny -0.06486
+control m=64 original=0 n=63 8 0 4 0 0 1 1 0 1 | clock 0 5 5 4 | deltaAny -0.06349
+control m=64 original=1 n=177 177 177 27 12 0 4 4 0 3 | clock 3 14 17 9 | deltaAny -0.07345
+control m=64 dist=0..15 n=65 63 62 11 3 0 2 2 0 2 | clock 2 4 6 3 | deltaAny -0.06154
+control m=64 dist=0..15 visible=0 n=2 0 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=64 dist=0..15 visible=1 n=63 63 62 11 3 0 2 2 0 2 | clock 2 4 6 3 | deltaAny -0.06349
+control m=64 dist=16..31 n=60 54 53 8 3 0 2 2 0 1 | clock 0 7 7 5 | deltaAny -0.08333
+control m=64 dist=16..31 visible=0 n=6 0 0 1 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=64 dist=16..31 visible=1 n=54 54 53 7 3 0 2 2 0 1 | clock 0 7 7 5 | deltaAny -0.09259
+control m=64 dist=32..47 n=60 44 42 7 4 0 1 1 0 1 | clock 0 2 2 2 | deltaAny -0.01667
+control m=64 dist=32..47 visible=0 n=16 0 0 0 0 0 0 0 0 0 | clock 0 1 1 1 | deltaAny -0.06250
+control m=64 dist=32..47 visible=1 n=44 44 42 7 4 0 1 1 0 1 | clock 0 1 1 1 | deltaAny 0.00000
+control m=64 dist=48..64 n=55 24 20 5 2 0 0 0 0 0 | clock 1 6 7 3 | deltaAny -0.12727
+control m=64 dist=48..64 visible=0 n=31 0 0 0 0 0 0 0 0 0 | clock 0 4 4 3 | deltaAny -0.12903
+control m=64 dist=48..64 visible=1 n=24 24 20 5 2 0 0 0 0 0 | clock 1 2 3 0 | deltaAny -0.12500
+control m=64 release=0..15 n=69 63 62 11 3 0 2 2 0 2 | clock 2 4 6 3 | deltaAny -0.05797
+control m=64 release=0..15 visible=0 n=6 0 0 0 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=64 release=0..15 visible=1 n=63 63 62 11 3 0 2 2 0 2 | clock 2 4 6 3 | deltaAny -0.06349
+control m=64 release=16..31 n=60 54 53 8 3 0 2 2 0 1 | clock 0 7 7 5 | deltaAny -0.08333
+control m=64 release=16..31 visible=0 n=6 0 0 1 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=64 release=16..31 visible=1 n=54 54 53 7 3 0 2 2 0 1 | clock 0 7 7 5 | deltaAny -0.09259
+control m=64 release=32..47 n=60 44 42 7 4 0 1 1 0 1 | clock 0 2 2 2 | deltaAny -0.01667
+control m=64 release=32..47 visible=0 n=16 0 0 0 0 0 0 0 0 0 | clock 0 1 1 1 | deltaAny -0.06250
+control m=64 release=32..47 visible=1 n=44 44 42 7 4 0 1 1 0 1 | clock 0 1 1 1 | deltaAny 0.00000
+control m=64 release=48..64 n=51 24 20 5 2 0 0 0 0 0 | clock 1 6 7 3 | deltaAny -0.13725
+control m=64 release=48..64 visible=0 n=27 0 0 0 0 0 0 0 0 0 | clock 0 4 4 3 | deltaAny -0.14815
+control m=64 release=48..64 visible=1 n=24 24 20 5 2 0 0 0 0 0 | clock 1 2 3 0 | deltaAny -0.12500
+control m=128 all n=240 28 0 30 0 0 9 9 0 8 | clock 1 29 30 22 | deltaAny -0.08750
+control m=128 visible=0 n=212 0 0 16 0 0 8 8 0 7 | clock 1 26 27 20 | deltaAny -0.08962
+control m=128 visible=1 n=28 28 0 14 0 0 1 1 0 1 | clock 0 3 3 2 | deltaAny -0.07143
+control m=128 original=0 n=240 28 0 30 0 0 9 9 0 8 | clock 1 29 30 22 | deltaAny -0.08750
+control m=128 original=1 n=0
+control m=128 dist=0..15 n=65 10 0 7 0 0 3 3 0 3 | clock 1 11 12 9 | deltaAny -0.13846
+control m=128 dist=0..15 visible=0 n=55 0 0 3 0 0 2 2 0 2 | clock 1 10 11 8 | deltaAny -0.16364
+control m=128 dist=0..15 visible=1 n=10 10 0 4 0 0 1 1 0 1 | clock 0 1 1 1 | deltaAny 0.00000
+control m=128 dist=16..31 n=60 7 0 8 0 0 2 2 0 1 | clock 0 8 8 6 | deltaAny -0.10000
+control m=128 dist=16..31 visible=0 n=53 0 0 5 0 0 2 2 0 1 | clock 0 6 6 5 | deltaAny -0.07547
+control m=128 dist=16..31 visible=1 n=7 7 0 3 0 0 0 0 0 0 | clock 0 2 2 1 | deltaAny -0.28571
+control m=128 dist=32..47 n=60 9 0 9 0 0 2 2 0 2 | clock 0 4 4 2 | deltaAny -0.03333
+control m=128 dist=32..47 visible=0 n=51 0 0 3 0 0 2 2 0 2 | clock 0 4 4 2 | deltaAny -0.03922
+control m=128 dist=32..47 visible=1 n=9 9 0 6 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=128 dist=48..64 n=55 2 0 6 0 0 2 2 0 2 | clock 0 6 6 5 | deltaAny -0.07273
+control m=128 dist=48..64 visible=0 n=53 0 0 5 0 0 2 2 0 2 | clock 0 6 6 5 | deltaAny -0.07547
+control m=128 dist=48..64 visible=1 n=2 2 0 1 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=128 release=0..15 n=69 10 0 7 0 0 3 3 0 3 | clock 1 13 14 11 | deltaAny -0.15942
+control m=128 release=0..15 visible=0 n=59 0 0 3 0 0 2 2 0 2 | clock 1 12 13 10 | deltaAny -0.18644
+control m=128 release=0..15 visible=1 n=10 10 0 4 0 0 1 1 0 1 | clock 0 1 1 1 | deltaAny 0.00000
+control m=128 release=16..31 n=60 7 0 8 0 0 2 2 0 1 | clock 0 8 8 6 | deltaAny -0.10000
+control m=128 release=16..31 visible=0 n=53 0 0 5 0 0 2 2 0 1 | clock 0 6 6 5 | deltaAny -0.07547
+control m=128 release=16..31 visible=1 n=7 7 0 3 0 0 0 0 0 0 | clock 0 2 2 1 | deltaAny -0.28571
+control m=128 release=32..47 n=60 9 0 9 0 0 2 2 0 2 | clock 0 4 4 2 | deltaAny -0.03333
+control m=128 release=32..47 visible=0 n=51 0 0 3 0 0 2 2 0 2 | clock 0 4 4 2 | deltaAny -0.03922
+control m=128 release=32..47 visible=1 n=9 9 0 6 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+control m=128 release=48..64 n=51 2 0 6 0 0 2 2 0 2 | clock 0 4 4 3 | deltaAny -0.03922
+control m=128 release=48..64 visible=0 n=49 0 0 5 0 0 2 2 0 2 | clock 0 4 4 3 | deltaAny -0.04082
+control m=128 release=48..64 visible=1 n=2 2 0 1 0 0 0 0 0 0 | clock 0 0 0 0 | deltaAny 0.00000
+
+SENSE singleton sheet verified; one worker as LM reader, no second agent; late restored positions 65..96 width 32; 2/1/0 X=0 U/T guesses. 480 ratings
+case 0 n 80 ready=8/80 (0.10000) stuck=40/80 (0.50000) broken=43/80 (0.53750) guessT=17/80 (0.21250) mean 0.56250
+case 8 n 80 ready=11/80 (0.13750) stuck=23/80 (0.28750) broken=25/80 (0.31250) guessT=33/80 (0.41250) mean 0.82500
+case 128 n 80 ready=17/80 (0.21250) stuck=2/80 (0.02500) broken=4/80 (0.05000) guessT=63/80 (0.78750) mean 1.16250
+control 0 n 60 ready=11/60 (0.18333) stuck=4/60 (0.06667) broken=6/60 (0.10000) guessT=48/60 (0.80000) mean 1.08333
+control 8 n 60 ready=4/60 (0.06667) stuck=0/60 (0.00000) broken=3/60 (0.05000) guessT=53/60 (0.88333) mean 1.01667
+control 128 n 60 ready=12/60 (0.20000) stuck=0/60 (0.00000) broken=1/60 (0.01667) guessT=45/60 (0.75000) mean 1.18333
+control -1 n 60 ready=0/60 (0.00000) stuck=0/60 (0.00000) broken=60/60 (1.00000) guessT=58/60 (0.96667) mean 0.00000
+intact control0 - shuffled mean n=60 vs 60 +1.08333 [+0.95000, +1.21667]
+reader sensitivity 0.40 PASS? True
+read case 8-0 ready n=80 vs 80 +0.03750 [-0.06250, +0.13750]
+read case 8-0 stuck n=80 vs 80 -0.21250 [-0.36250, -0.06250]
+read case 8-0 broken n=80 vs 80 -0.22500 [-0.37500, -0.07500]
+read case 8-0 score n=80 vs 80 +0.26250 [+0.06250, +0.46250]
+read case 128-0 ready n=80 vs 80 +0.11250 [+0.00000, +0.22500]
+read case 128-0 stuck n=80 vs 80 -0.47500 [-0.58750, -0.36250]
+read case 128-0 broken n=80 vs 80 -0.48750 [-0.60000, -0.36250]
+read case 128-0 score n=80 vs 80 +0.60000 [+0.41250, +0.77500]
+read control 8-0 ready n=60 vs 60 -0.11667 [-0.23333, +0.00000]
+read control 8-0 stuck n=60 vs 60 -0.06667 [-0.13333, -0.01667]
+read control 8-0 broken n=60 vs 60 -0.05000 [-0.15000, +0.03333]
+read control 8-0 score n=60 vs 60 -0.06667 [-0.21667, +0.08333]
+read control 128-0 ready n=60 vs 60 +0.01667 [-0.11667, +0.15000]
+read control 128-0 stuck n=60 vs 60 -0.06667 [-0.13333, -0.01667]
+read control 128-0 broken n=60 vs 60 -0.08333 [-0.16667, +0.00000]
+read control 128-0 score n=60 vs 60 +0.10000 [-0.06667, +0.26667]
+case guess balanced accuracy 0.69375 U right 63 of 80 T right 96 of 160
+balanced accuracy minus chance n=80 vs 160 +0.19375 [+0.13437, +0.25312]
+case intact half 1 n 120 mean 0.80833 ready 0.11667 X 0.28333
+case intact half 2 n 120 mean 0.89167 ready 0.18333 X 0.25833
+control guess balanced accuracy 0.50833 U right 12 of 60 T right 98 of 120
+balanced accuracy minus chance n=60 vs 120 +0.00833 [-0.05000, +0.07083]
+control intact half 1 n 90 mean 1.05556 ready 0.13333 X 0.02222
+control intact half 2 n 90 mean 1.13333 ready 0.16667 X 0.02222
+both guess balanced accuracy 0.61429 U right 75 of 140 T right 194 of 280
+balanced accuracy minus chance n=140 vs 280 +0.11429 [+0.06607, +0.16429]
+both intact half 1 n 210 mean 0.91429 ready 0.12381 X 0.17143
+both intact half 2 n 210 mean 0.99524 ready 0.17619 X 0.15714
+EXAMPLE first rescue seed 13327010 t 325 m 8 anchor ⏎一年。 original 1 visible 1
+ alarm 年。⏎一年。⏎一年。⏎月枝。⏎我亦夢。⏎再來。⏎今年。⏎一年。⏎昨日歌。⏎一年。⏎我夢。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。
+ stock at same clock ⏎一年。⏎一年。⏎一年。⏎一年。⏎十年。⏎一年一不。⏎一年。⏎一年。⏎一年。⏎一年，一年。⏎一年，一年。⏎你來時，你在。⏎一年，一年。⏎一年。⏎一年。⏎一年一年。⏎一年花開了。⏎我忘了。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎我給你？⏎一年一年。
+ restored 。⏎一年。⏎一年。⏎給你。⏎一年。十年。⏎一年一不。⏎你給我。⏎歲月。⏎一年一新。，⏎一年。⏎月，一年。⏎你來時，你在。⏎相到了。⏎我聽見。⏎你說。⏎誰說給我。⏎一年。⏎一年一滴。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎給你？⏎相知昨日。
+EXAMPLE first old seed 13327006 t 600 m 8 anchor 一年。⏎ original 1 visible 1
+ alarm 月。⏎一年。⏎人間在。⏎我叫。⏎我也來。⏎我唱你也來。⏎我也來。⏎一年。⏎我也聽得到。⏎一年。⏎一年。⏎一年。⏎一年一年。⏎我也
+ stock at same clock ⏎每一花。⏎一年。⏎每一年。⏎每年都是我的。⏎就記得。⏎一年。⏎一年。⏎一年。⏎每年。⏎我等人。⏎每年都來。⏎一樣一樣。⏎每年的一年。⏎一年。⏎一年一樣。⏎我寫你歌。⏎一年。⏎一年。⏎明年，⏎一年一餘。⏎一年一年，⏎。⏎明年花落。⏎一年。⏎一年一餘。我的唱
+ restored 過。⏎一年。⏎我也愛你。⏎一年。⏎一年一年。⏎就記得。⏎一年。⏎一年。⏎一年。⏎一年。⏎我等人。⏎一年。⏎一年一樣。⏎那年。⏎我也愛你。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年一年。⏎一年。⏎餘。⏎一年一年。⏎。⏎一年一年。⏎一年。⏎一年一年。我的唱
+EXAMPLE first replacement seed 13327072 t 226 m 128 anchor 。⏎月兒 original 0 visible 0
+ alarm 你。⏎你來了，你也愛著我。我愛你。~啊。給你名字。⏎月兒。⏎枝兒。⏎月兒。⏎枝兒。⏎枝兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒
+ stock at same clock 月影。⏎又又愛。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎月兒。⏎衣兒。⏎月兒。⏎月兒。⏎月兒。⏎你來愛我。⏎月兒。。⏎月影。⏎月兒。⏎月兒。⏎你來唱我。⏎我來了。⏎愛你。⏎愛你的。⏎我問。⏎我問你。我也要。⏎月兒。⏎月兒。⏎月兒。⏎愛你。
+ restored 來。忘了又是我。多年。~一年的花，一年一年。⏎一年。⏎一年。⏎一年。⏎一年一年。⏎一個一枝。⏎一年。⏎一年。⏎一歲。~愛我。⏎一年一。⏎一年一歲一歲。⏎一年。⏎一年一年。⏎一個一年。愛你。~一年的。一年。⏎一年。⏎一年。⏎一年。⏎一年。⏎一年一年。⏎一年。
+END GATES PASS outcomes.tsv fcb98e600486245ca58005a8f1d212c3c7b82d43f10986492601ac9afc5ab6ad weight SHA256 unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+SUPPLEMENT D133 | post hoc: does the string ever leave?
+Original locked inputs PASS. Change to analyze.py: one escaped percent for design header only. No ratings change. Pre-fix lock 4316999cc8378c76915f9c4de74102942fe8f618f2bb18600420828e9db0eeb3
+No score during pause. Follow the *string*, replacements allowed, from alarm to release through every restored prediction AND the page after the last draw.
+Continuous visibility and rescue are post-treatment outcomes, not strata for treatment effects. Rescue = any clock loop vs no treated loop.
+m 0 continuous 210/240 continuous clear 62 continuous rescues none eligible both continuous clock old -> treated clear even linked 0
+    any loops by actual visibility (absent, present): empty 157/240
+    trigger distance 0..15 any stock -> pause 44/65 44/65
+    trigger distance 16..31 any stock -> pause 38/60 38/60
+    trigger distance 32..47 any stock -> pause 36/60 36/60
+    trigger distance 48..64 any stock -> pause 39/55 39/55
+    stock -> pause absolute reductions, percentage points: old 0.00 new 0.00 loop 0.00
+m 8 continuous 179/240 continuous clear 74 continuous rescues 33/58 both continuous clock old -> treated clear even linked 31
+ lowest post peak within that last subset: seed 13327155 max echoes 5 of 64
+    any loops by actual visibility (absent, present): empty 112/240
+    trigger distance 0..15 any stock -> pause 44/65 27/65
+    trigger distance 16..31 any stock -> pause 35/60 28/60
+    trigger distance 32..47 any stock -> pause 36/60 26/60
+    trigger distance 48..64 any stock -> pause 38/55 31/55
+    stock -> pause absolute reductions, percentage points: old 13.75 new 3.33 loop 17.08
+m 32 continuous 103/240 continuous clear 63 continuous rescues 36/112 both continuous clock old -> treated clear even linked 33
+ lowest post peak within that last subset: seed 13327242 max echoes 0 of 64
+    any loops by actual visibility (absent, present): empty 44/240
+    trigger distance 0..15 any stock -> pause 40/65 14/65
+    trigger distance 16..31 any stock -> pause 36/60 10/60
+    trigger distance 32..47 any stock -> pause 39/60 9/60
+    trigger distance 48..64 any stock -> pause 37/55 11/55
+    stock -> pause absolute reductions, percentage points: old 40.42 new 4.58 loop 45.00
+m 64 continuous 19/240 continuous clear 9 continuous rescues 7/132 both continuous clock old -> treated clear even linked 7
+ lowest post peak within that last subset: seed 13327189 max echoes 9 of 64
+    any loops by actual visibility (absent, present): 1/17 16/223
+    trigger distance 0..15 any stock -> pause 43/65 2/65
+    trigger distance 16..31 any stock -> pause 35/60 8/60
+    trigger distance 32..47 any stock -> pause 37/60 5/60
+    trigger distance 48..64 any stock -> pause 33/55 2/55
+    stock -> pause absolute reductions, percentage points: old 48.75 new 5.83 loop 54.58
+m 128 continuous 0/240 continuous clear 0 continuous rescues 0/138 both continuous clock old -> treated clear even linked 0
+    any loops by actual visibility (absent, present): 2/235 1/5
+    trigger distance 0..15 any stock -> pause 38/65 0/65
+    trigger distance 16..31 any stock -> pause 35/60 3/60
+    trigger distance 32..47 any stock -> pause 33/60 0/60
+    trigger distance 48..64 any stock -> pause 33/55 0/55
+    stock -> pause absolute reductions, percentage points: old 47.92 new 8.75 loop 56.67
+    exact 95% one-sided upper limit on zero old relapses under iid case sampling: 0.01240 (1.24%)
+End supplemental independent first-window and release-page checks PASS

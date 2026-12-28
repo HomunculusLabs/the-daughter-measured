@@ -1,0 +1,199 @@
+D116 | EIM-1 | follow-up to D66-repl | stock | runs/20261227-burn-D116 | call, not swap
+START 2026-12-27T11:50:15-0500
+START sha256 PREREG.md b39f35a25c462868751bb75fcfae8d922e2c85f86b59f2c10002f90ee8e8cdc5 ok= True
+START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ok= True
+START sha256 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 ok= True
+START sha256 kRSUnicode.txt b6f7fbcbbc0eb78b33d3dc6c2bcb7803c95d71a350f42f708890adebb871e6dd ok= True
+START sha256 unicode-license.txt e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96 ok= True
+START sha256 anchor.py 5068be8edfcf20ecdb7374ba7dcb18b085a7f49b6c742d8dbc876334be752e32 ok= True
+START sha256 rederived.tsv 00818da61742f2df55aab4f5f1d1a7b3be963e8af7ef192779cf1dd3e92849b1 ok= True
+analyze.py sha256 2e688812e232be0a75c05b296a51ef754c0da30c78b1329e5767fdf40b65b806
+Source Unicode 16.0.0 Unihan kRSUnicode: https://raw.githubusercontent.com/unicode-org/unicodetools/main/unicodetools/data/ucd/16.0.0/Unihan/kRSUnicode.txt licence https://www.unicode.org/license.txt
+saved assignment.tsv records 384 sha256 9e2fdc9f1731a8eab9bd9b8782bfb91d3f0cd5cde59127b10f644002a60af2b8
+radicals assigned from first entry; Han 376 non-Han 8 multi-entry [('初', '18.5 145.2'), ('真', '109.5 12.8'), ('萬', '114.8 140.9'), ('最', '13.10 73.8'), ('直', '109.3 24.6'), ('睡', '109.9 109.8')]
+torch 2.16.0+cpu CPU threads 1
+saved cross_all.tsv records 122 sha256 f638e236d0c0f5451a9eff12d7739f7b07e5e7b5b48c4a97fe63507e205655fc
+pre-fit cross-tab: all 384 symbols, distinct Han radical IDs 120 tags 96 NA ~＊。⏎，␣？！
+T7 & R 7 妳她姊妹女娘姐
+T7 only 2 兒童
+R only 2 如好
+neither 373 ~＊。我你愛⏎來，的也年一了唱月還␣？花聽是夢嗎得在知春聲呀不時歌見歲記忘有問誰名說裏字生君明今青又給日候白人都風千去早初相想昨麼天道衣輕開晚這要那心多等影何過歸呢音答會！每點回們夜上亦枝到雨真可落長啊再喚就盈著願玉未暖之冬梨為沒起與樣樂前中聞間久遠已秋曾葉頭同幾吧十個此髮買像喜老識故絲及水裡雪光思寫更留下家很以歡疼只後紅流看新朵似念成兩手盡萬無若少猶小而吹離兮望世雲寸汝啦句親走能尋身空最吾星第從叫燈總處別隨耳戲金哪百三餘亮戀當深信霜學美意穿遲待讓螢夕舟自里朝酒冷山所共二醉次飛原做然太邊微於返貓清怎越色四滿照謝片完寒憶賣甚出許夏入欲塵杯者曲子依笑情詩荷弦桃才經將舊香侯教七淚戴響宵言窗頁蝶華至漢潮寂永藍寄鈴夠期醒珠樹什告價路煙草他直碎慢方睡重嘛換訴地復怕行分帶和懷刻黃喊皆木橋搬盞門把住袖火面終魂昔繡江輪遍逢半覺雙呼滴話敢眼幸季先午琴紙吻債
+Tiny exhaustive sanity PASS: tails, expected values and both floors checked 1024 hit/pair results
+D66-repl anchor PASS: matched vocabulary, T, tags, classes, by-place medians on 384 rows including specials; max score error 3.43e-14
+bias sum 57330 Han 376 eligible 371 excluded Han 我你愛吻債 deficits 29
+
+DESIGN & POWER (synthetic, not observations)
+A1_T7_in_R mixed blocks 2 active target 妳她 active control 如好 perfect separation p_min 0.250000000000 1/4
+A2_R_in_T7 mixed blocks 1 active target 妳 active control 兒 perfect separation p_min 0.500000000000 1/2
+T7_order mixed blocks 6 active target 兒妳她姊妹女娘童姐 active control 來的也年一了唱月還花聽是夢嗎得在知春聲呀如不時歌見歲記忘有問誰名說裏字生君明今青又給日候白人都風千去早初相想昨麼天道衣輕開晚這要那心多好等影何過歸呢音答會每點回們夜上亦枝到雨真可落長啊再喚就盈著願玉未暖之冬梨為沒起與樣樂前中聞間久遠已秋曾葉頭同幾吧十個此髮買像喜老識故絲及水裡雪光思寫更留下家很以歡疼只後紅流看新朵似念成兩手盡萬無若少猶小而吹離兮望世雲寸汝啦桃才經將舊香侯教七淚戴響宵言窗頁蝶華至漢潮寂永藍寄鈴夠期醒珠樹什告價路煙草他直碎慢方睡重嘛換訴地復怕行分帶和懷刻黃喊皆木橋搬盞門把住袖火面終魂昔繡江輪遍逢半覺雙呼滴話敢眼幸季先午琴紙 perfect separation p_min 1.33271250618e-14 1/75034937795400
+R_order mixed blocks 5 active target 妳如她好姊妹女娘姐 active control 來的也年一了唱月還花兒聽是夢嗎得在知春聲呀不時歌見歲記忘有問誰名說裏字生君明今青又給日候白人都風千去早初相想昨麼天道衣輕開晚這要那心多等影何過歸呢音答會每點回們夜上亦枝到雨真可落長啊再喚就盈著願玉未暖之冬梨為沒起與樣樂前中聞間久遠已秋曾葉頭同幾吧十個此髮買像喜老識故絲及水裡雪光思寫更留下家很以歡疼只後紅流看新朵似念成兩手盡萬無若少猶小而吹離兮望世雲寸汝啦訴地復怕行分帶和懷刻黃喊皆木橋搬盞門把住袖火面終魂昔繡江輪遍逢半覺雙呼滴話敢眼幸季先午琴紙 perfect separation p_min 2.72336903436e-14 1/36719224878600
+T7_allRad_order mixed blocks 2 active target 妳她 active control 如好 perfect separation p_min 0.250000000000 1/4
+R_T7status_order mixed blocks 3 active target 妳如好 active control 來的也年一了唱月還花兒聽是夢嗎得在知春聲呀不時歌見歲記忘有問誰名說裏字生君明今青又給日候白人都風千去早初相想昨麼天道衣輕開晚這要那心多等影何過歸呢音答會每點回們夜上亦枝到雨真可落 perfect separation p_min 0.000247035573 1/4048
+B groups 159 sizes {2: 33, 12: 1, 10: 1, 7: 6, 5: 4, 4: 9, 1: 79, 8: 2, 6: 4, 3: 19, 9: 1} singleton chars 79 multi-group chars 292 radicals eligible 66 alpha 0.000746268657
+B radicals reachable with perfect call plants 14 of 66 R best 0.012500000000 1/80 paired design minimum 3.71072584805e-20 1/26948905441920000000
+Call-plant order eighths p(background)=0.08 p(target)=2/3, perfect=1 vs 0; exact nominal 0.05 / family 0.025
+  A1_T7_in_R assignments 512 actual minimum 1/4 design floor 0.250000000000
+    null         nominal=0.00000000 adjusted=0.00000000
+    T7           nominal=0.00000000 adjusted=0.00000000
+    R            nominal=0.00000000 adjusted=0.00000000
+    T7-perfect   nominal=0.00000000 adjusted=0.00000000
+    R-perfect    nominal=0.00000000 adjusted=0.00000000
+  A2_R_in_T7 assignments 512 actual minimum 1/2 design floor 0.500000000000
+    null         nominal=0.00000000 adjusted=0.00000000
+    T7           nominal=0.00000000 adjusted=0.00000000
+    R            nominal=0.00000000 adjusted=0.00000000
+    T7-perfect   nominal=0.00000000 adjusted=0.00000000
+    R-perfect    nominal=0.00000000 adjusted=0.00000000
+Call-plant no bins p(background)=0.08 p(target)=2/3, perfect=1 vs 0; exact nominal 0.05 / family 0.025
+  A1_T7_in_R assignments 512 actual minimum 1/36 design floor 0.027777777778
+    null         nominal=0.00000002 adjusted=0.00000000
+    T7           nominal=0.04953781 adjusted=0.00000000
+    R            nominal=0.00650307 adjusted=0.00000000
+    T7-perfect   nominal=1.00000000 adjusted=0.00000000
+    R-perfect    nominal=0.00000000 adjusted=0.00000000
+  A2_R_in_T7 assignments 512 actual minimum 1/36 design floor 0.027777777778
+    null         nominal=0.00000002 adjusted=0.00000000
+    T7           nominal=0.00650307 adjusted=0.00000000
+    R            nominal=0.04953781 adjusted=0.00000000
+    T7-perfect   nominal=0.00000000 adjusted=0.00000000
+    R-perfect    nominal=1.00000000 adjusted=0.00000000
+COUNT PLANTS: frozen order, reset union to rounded omitted-site medians; refit each; other T fixed. Wide is no call.
+reset 兒妳如她好姊妹女娘童姐 兒=576 妳=347 如=324 她=132 好=116 姊=58 妹=49 女=46 娘=43 童=12 姐=10
+cuts A1_T7_in_R:0.025000000000,A2_R_in_T7:0.025000000000,T7_order:0.050000000000,R_order:0.050000000000,T7_allRad_order:0.050000000000,R_T7status_order:0.050000000000,B_R:0.000746268657,B_pairs:0.000746268657
+  arm=reset refits=1 planted_called=0/0 nonplant_union_calls=0 new_wide=0 outside_union_changed_calls=0
+    A1_T7_in_R 0/1 (0.000%)
+    A2_R_in_T7 0/1 (0.000%)
+    T7_order 0/1 (0.000%)
+    R_order 0/1 (0.000%)
+    T7_allRad_order 0/1 (0.000%)
+    R_T7status_order 0/1 (0.000%)
+    B_R 0/1 (0.000%)
+    B_pairs 0/1 (0.000%)
+  arm=T7 refits=84 planted_called=504/504 nonplant_union_calls=0 new_wide=0 outside_union_changed_calls=0
+    A1_T7_in_R 0/84 (0.000%)
+    A2_R_in_T7 0/84 (0.000%)
+    T7_order 84/84 (100.000%)
+    R_order 84/84 (100.000%)
+    T7_allRad_order 0/84 (0.000%)
+    R_T7status_order 0/84 (0.000%)
+    B_R 0/84 (0.000%)
+    B_pairs 0/84 (0.000%)
+  arm=R refits=84 planted_called=504/504 nonplant_union_calls=0 new_wide=0 outside_union_changed_calls=0
+    A1_T7_in_R 0/84 (0.000%)
+    A2_R_in_T7 0/84 (0.000%)
+    T7_order 84/84 (100.000%)
+    R_order 84/84 (100.000%)
+    T7_allRad_order 0/84 (0.000%)
+    R_T7status_order 65/84 (77.381%)
+    B_R 0/84 (0.000%)
+    B_pairs 0/84 (0.000%)
+  arm=fullT7 refits=1 planted_called=9/9 nonplant_union_calls=0 new_wide=0 outside_union_changed_calls=0
+    A1_T7_in_R 0/1 (0.000%)
+    A2_R_in_T7 0/1 (0.000%)
+    T7_order 1/1 (100.000%)
+    R_order 1/1 (100.000%)
+    T7_allRad_order 0/1 (0.000%)
+    R_T7status_order 0/1 (0.000%)
+    B_R 0/1 (0.000%)
+    B_pairs 0/1 (0.000%)
+  arm=fullR refits=1 planted_called=9/9 nonplant_union_calls=0 new_wide=0 outside_union_changed_calls=0
+    A1_T7_in_R 0/1 (0.000%)
+    A2_R_in_T7 0/1 (0.000%)
+    T7_order 1/1 (100.000%)
+    R_order 1/1 (100.000%)
+    T7_allRad_order 0/1 (0.000%)
+    R_T7status_order 1/1 (100.000%)
+    B_R 0/1 (0.000%)
+    B_pairs 0/1 (0.000%)
+saved plants.tsv records 171 sha256 6316b7720748fc21717b81fa3f9b1207b3f866f615b997a9ffb813fc151ce0ed
+Post-run descriptive cross-check: observed focal call set 妳她姊妹女姐 also planted and recovered in arms ['T7', 'R'] same registered p columns as observed [True, True]
+
+OBSERVED D116; D66 hard call on eligible Han; alpha A1,A2=0.025 per test, nominal 0.05; 96-row penalty diagnostic
+eighth sizes [46, 47, 46, 47, 46, 46, 47, 46] by eighth calls [3, 2, 8, 5, 3, 2, 3, 3]
+T7= 兒妳她姊妹女娘童姐  R= 妳如她好姊妹女娘姐 T7/R union= 11 overlap= 7
+T7_yes R_yes all 7 Han 7 eligible 7 calls 6/7 call_signs 妳她姊妹女姐 rest 1
+T7_yes R_no all 2 Han 2 eligible 2 calls 0/2 call_signs - rest 2
+T7_no R_yes all 2 Han 2 eligible 2 calls 0/2 call_signs - rest 2
+T7_no R_no all 373 Han 365 eligible 360 calls 23/360 call_signs 唱青白久頭髮老識絲很小兮寸燈戲夕貓情漢草換繡幸 rest 337
+co-deficit pairs T7 15 R 15 shared 15 all 406
+place sign radical T7 eighth count by_place low_channel class
+ 21 兒 10 1 1 543 576.1848 0.02973786 in line
+ 29 妳 38 1 1 234 346.8740 0.99999299 DEFICIT solid
+ 33 如 38 0 1 338 323.5356 0.00139768 in line
+ 70 她 38 1 2 90 132.1291 0.99998430 DEFICIT solid
+ 81 好 38 0 2 118 116.0969 0.00660274 in line
+128 姊 38 1 3 19 58.0000 1.00000000 DEFICIT solid
+139 妹 38 1 3 8 49.0000 1.00000000 DEFICIT solid
+149 女 38 1 3 33 46.0000 0.99202423 DEFICIT likely
+158 娘 38 1 4 42 43.0000 0.02189147 in line
+322 童 117 1 7 12 12.0000 0.00410542 in line
+349 姐 38 1 8 4 10.0000 0.99999990 DEFICIT solid
+A: focused, marginal and broader conditional diagnostics
+A1_T7_in_R 6/7 vs 0/2 mixed=2 active=2+2 E=5.000000 max=6 p=0.250000000000 (1/4) fixed_min=0.250000000000 (1/4) design_min=0.250000000000 (1/4) p_x96=1.000000000000
+   eighth 1 target 妳 non-target 如 calls 妳 mixed True variable True
+   eighth 2 target 她 non-target 好 calls 她 mixed True variable True
+   eighth 3 target 姊妹女 non-target - calls 姊妹女 mixed False variable False
+   eighth 4 target 娘 non-target - calls - mixed False variable False
+   eighth 8 target 姐 non-target - calls 姐 mixed False variable False
+A1_T7_in_R corrected pass= False powered= False registered: NON-IDENTIFIABLE
+A2_R_in_T7 6/7 vs 0/2 mixed=1 active=1+1 E=5.500000 max=6 p=0.500000000000 (1/2) fixed_min=0.500000000000 (1/2) design_min=0.500000000000 (1/2) p_x96=1.000000000000
+   eighth 1 target 妳 non-target 兒 calls 妳 mixed True variable True
+   eighth 2 target 她 non-target - calls 她 mixed False variable False
+   eighth 3 target 姊妹女 non-target - calls 姊妹女 mixed False variable False
+   eighth 4 target 娘 non-target - calls - mixed False variable False
+   eighth 7 target - non-target 童 calls - mixed False variable False
+   eighth 8 target 姐 non-target - calls 姐 mixed False variable False
+A2_R_in_T7 corrected pass= False powered= False registered: NON-IDENTIFIABLE
+T7_order 6/9 vs 23/362 mixed=6 active=9+270 E=0.930157 max=9 p=0.000036635676 (7635988/208430382765) fixed_min=0.000000000202 (14/69476794255) design_min=1.33271250618e-14 (1/75034937795400) p_x96=0.003517024909
+R_order 6/9 vs 23/362 mixed=5 active=9+223 E=0.908881 max=9 p=0.000026636551 (27168709/1019978468850) fixed_min=6.86288996658e-11 (7/101997846885) design_min=2.72336903436e-14 (1/36719224878600) p_x96=0.002557108943
+T7_allRad_order 6/9 vs 23/362 mixed=2 active=2+2 E=5.000000 max=6 p=0.250000000000 (1/4) fixed_min=0.250000000000 (1/4) design_min=0.250000000000 (1/4) p_x96=1.000000000000
+R_T7status_order 6/9 vs 23/362 mixed=3 active=3+89 E=5.567194 max=8 p=0.533102766798 (1079/2024) fixed_min=0.000494071146 (1/2024) design_min=0.000247035573 (1/4048) p_x96=1.000000000000
+sensitivity bins=4 A1_T7_in_R 6/7 vs 0/2 mixed=1 active=2+2 E=5.000000 max=6 p=0.166666666667 (1/6) fixed_min=0.166666666667 (1/6) design_min=0.166666666667 (1/6) p_x96=1.000000000000
+sensitivity bins=4 A2_R_in_T7 6/7 vs 0/2 mixed=2 active=3+2 E=4.833333 max=6 p=0.166666666667 (1/6) fixed_min=0.166666666667 (1/6) design_min=0.166666666667 (1/6) p_x96=1.000000000000
+sensitivity bins=1 A1_T7_in_R 6/7 vs 0/2 mixed=1 active=7+2 E=4.666667 max=6 p=0.083333333333 (1/12) fixed_min=0.083333333333 (1/12) design_min=0.027777777778 (1/36) p_x96=1.000000000000
+sensitivity bins=1 A2_R_in_T7 6/7 vs 0/2 mixed=1 active=7+2 E=4.666667 max=6 p=0.083333333333 (1/12) fixed_min=0.083333333333 (1/12) design_min=0.027777777778 (1/36) p_x96=1.000000000000
+solid pool 371 flags 19 T7 妳她姊妹姐 R 妳她姊妹姐
+solid A1_T7_in_R 5/7 vs 0/2 mixed=2 active=2+2 E=4.000000 max=5 p=0.250000000000 (1/4) fixed_min=0.250000000000 (1/4) design_min=0.250000000000 (1/4) p_x96=1.000000000000
+solid A2_R_in_T7 5/7 vs 0/2 mixed=1 active=1+1 E=4.500000 max=5 p=0.500000000000 (1/2) fixed_min=0.500000000000 (1/2) design_min=0.500000000000 (1/2) p_x96=1.000000000000
+local pool 376 flags 34 T7 妳她姊妹姐 R 妳她姊妹姐
+local A1_T7_in_R 5/7 vs 0/2 mixed=2 active=2+2 E=4.000000 max=5 p=0.250000000000 (1/4) fixed_min=0.250000000000 (1/4) design_min=0.250000000000 (1/4) p_x96=1.000000000000
+local A2_R_in_T7 5/7 vs 0/2 mixed=1 active=1+1 E=4.500000 max=5 p=0.500000000000 (1/2) fixed_min=0.500000000000 (1/2) design_min=0.500000000000 (1/2) p_x96=1.000000000000
+saved vocabulary.tsv records 384 sha256 58765c658624c256055d153b1bdef8e54e749da6e21df48f2a63e447e190d650
+saved groups.tsv records 159 sha256 f03321333bb2156ec2ff6635d920c7833472f9e9cd21907f6a0503192df6a395
+
+B: within shared descriptor groups and order; alpha 0.000746268657 family size 67
+pair score observed 3 of 27 possible; E 3.000000 max 3 p 1.000000000000 1 fixed_min 1.000000000000 1 design_min 3.71072584805e-20 1/26948905441920000000
+co-deficit groups [(3, 7, '姊妹女')]
+pair-bearing groups [(1, 79, '唱聽夢得在知見記忘問給候', '唱'), (1, 90, '年月聲時歌歲名字生日', '-'), (1, 83, '一還是春不明今', '-'), (1, 69, '的了嗎呀', '-'), (2, 93, '白早初昨輕晚多好', '白'), (2, 73, '麼何呢可', '-'), (3, 7, '姊妹女', '姊妹女'), (3, 79, '喚為聞喜識', '識'), (3, 69, '啊著吧', '-'), (4, 79, '思寫留疼看念望', '-'), (4, 92, '水雪光紅雲', '-'), (4, 93, '故新少小', '小'), (6, 79, '醉原謝憶許', '-'), (6, 93, '微清滿寒', '-'), (7, 91, '淚蝶潮鈴珠樹煙草', '草'), (7, 93, '舊香華寂藍碎', '-'), (8, 59, '分刻盞輪遍滴', '-'), (8, 25, '訴喊呼話', '-'), (8, 49, '帶搬把', '-')]
+radicals corrected pass [] pooled pass False radicals fixed_min reachable 1 nominal 11
+B summary: passed 0/66, attainable at observed totals 1/66; attainable radical IDs and p: [(86, '為無燈然照煙火', '0.800000000000')]
+radical 106 signs 的白百皆 called 白 adjusted p 1.000000000000
+B106 1/4 vs 28/367 mixed=4 active=4+13 E=0.125000 max=1 p=0.125000000000 (1/8) fixed_min=0.125000000000 (1/8) design_min=0.005208333333 (1/192) p_x96=1.000000000000
+radical 125 signs 老者 called 老 adjusted p 1.000000000000
+B125 1/2 vs 28/369 mixed=2 active=2+7 E=0.166667 max=1 p=0.166666666667 (1/6) fixed_min=0.166666666667 (1/6) design_min=0.055555555556 (1/18) p_x96=1.000000000000
+radical 12 signs 兮共 called 兮 adjusted p 1.000000000000
+B12 1/2 vs 28/369 mixed=2 active=2+3 E=0.333333 max=1 p=0.333333333333 (1/3) fixed_min=0.333333333333 (1/3) design_min=0.166666666667 (1/6) p_x96=1.000000000000
+radical 41 signs 寸尋將 called 寸 adjusted p 1.000000000000
+B41 1/3 vs 28/368 mixed=3 active=3+10 E=0.500000 max=1 p=0.500000000000 (1/2) fixed_min=0.500000000000 (1/2) design_min=0.027777777778 (1/36) p_x96=1.000000000000
+radical 42 signs 少小 called 小 adjusted p 1.000000000000
+B42 1/2 vs 28/369 mixed=1 active=2+2 E=0.500000 max=1 p=0.500000000000 (1/2) fixed_min=0.500000000000 (1/2) design_min=0.166666666667 (1/6) p_x96=1.000000000000
+radical 38 signs 妳如她好姊妹女娘姐 called 妳她姊妹女姐 adjusted p 1.000000000000
+B38 6/9 vs 23/362 mixed=3 active=3+12 E=5.625000 max=7 p=0.562500000000 (9/16) fixed_min=0.062500000000 (1/16) design_min=0.012500000000 (1/80) p_x96=1.000000000000
+saved radicals.tsv records 66 sha256 8c07787359e02359c89e3bc068e1cfc452559a3558fda29cef6e069d4743dff9
+secondary row-radical cells represented 924 tested 169 cut 0.000295857988 design reachable 3 fixed reachable 0 corrected passes []
+secondary passed 0/169
+cell 84 38 妳她好 妳她 raw 0.071428571429 adjusted 1.000000000000
+cell 91 140 花草 草 raw 0.125000000000 adjusted 1.000000000000
+cell 5 38 妳她 妳她 raw 0.166666666667 adjusted 1.000000000000
+saved cells.tsv records 924 sha256 9cfe8c4bcf3dbd1c946f978239a94ad244f0b08d8351e8c5870c9f9916094fd3
+B registered: NO DETECTION
+Ritual only. Stock ~ seed=20261227 n=80 temperature=0.85 poem.txt sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+END 2026-12-27T11:50:20-0500
+END sha256 PREREG.md b39f35a25c462868751bb75fcfae8d922e2c85f86b59f2c10002f90ee8e8cdc5 ok= True
+END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ok= True
+END sha256 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 ok= True
+END sha256 kRSUnicode.txt b6f7fbcbbc0eb78b33d3dc6c2bcb7803c95d71a350f42f708890adebb871e6dd ok= True
+END sha256 unicode-license.txt e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96 ok= True
+END sha256 anchor.py 5068be8edfcf20ecdb7374ba7dcb18b085a7f49b6c742d8dbc876334be752e32 ok= True
+END sha256 rederived.tsv 00818da61742f2df55aab4f5f1d1a7b3be963e8af7ef192779cf1dd3e92849b1 ok= True
+elapsed seconds 5.01 GATES PASS

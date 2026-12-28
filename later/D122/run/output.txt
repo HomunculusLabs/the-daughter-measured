@@ -1,0 +1,527 @@
+D122 L1H1 | D75 follow-up | fixed prefix, raw double, no training | 2026-12-27  elapsed_s=0.0
+start model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+start config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+start bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+start PREREG.md sha256 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+start analyze.py sha256 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+CPU threads 1 nice 15 torch 2.16.0+cpu N T dot ids 6 0 2
+Source endpoint checks PASS 3/3
+D75 B anchor 1024 X=N attention=0.39228 P(⏎)=0.42533 PASS
+D75 B anchor 1024 X=T attention=0.17990 P(⏎)=0.04706 PASS
+D75 anchor 4/4 PASS  elapsed_s=3.5
+Lexical frames 256 pages per frame 4; uninterrupted phrase pool insufficient in 1 frames. Source seeds 7501025 through 7502048
+lexicon.tsv sha256 ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+Synthetic gap short k 2 done; cumulative prefixes 1536  elapsed_s=6.7
+Synthetic gap short k 3 done; cumulative prefixes 7680  elapsed_s=18.8
+Synthetic gap short k 4 done; cumulative prefixes 25600  elapsed_s=58.4
+Synthetic gap long k 2 done; cumulative prefixes 27136  elapsed_s=61.6
+Synthetic gap long k 3 done; cumulative prefixes 33280  elapsed_s=74.3
+Synthetic gap long k 4 done; cumulative prefixes 51200  elapsed_s=108.5
+Synthetic prefixes 51200 cells 200 frames 256 length 42, final query 41, 5 Han lead; N=⏎ T=~. No unknown tokens.
+Gap short slots [28, 35] lags [13, 6]
+Gap short slots [21, 28, 35] lags [20, 13, 6]
+Gap short slots [14, 21, 28, 35] lags [27, 20, 13, 6]
+Gap long slots [21, 28] lags [20, 13]
+Gap long slots [14, 21, 28] lags [27, 20, 13]
+Gap long slots [7, 14, 21, 28] lags [34, 27, 20, 13]
+cells.tsv 200 cells; readout columns 57 sha256 78e564ebe79d7aea4e9dc35092d359e176ac8b975dd03ed8dfa114441ac5b9be
+TABLE: N share among earlier full-stop N/T followers. H=head, P=conditional pointer; Win=fraction of frames; pos=position-only; flat=no local positional term. All H/P/rev/match shares refer to N.
+short NT novel count=0.50000 H=0.46552 HWin=0.36719 Hpos=0.36790 Hflat=0.59553 P=0.56822 PWin=0.81641 Ppos=0.41388 Pflat=0.64877 PviaHflat=0.57339 HTopN=0.36719 PTopN=0.81641 HCov=0.28224 PCov=0.51299 HN=0.13220 HT=0.15004 PN=0.29305 PT=0.21994 PAllN=0.29305 PAll=0.55693 PAllT=0.23016 budget=0.28269 mixN=0.13641 mixT=0.16704
+  repeat1(N) H=0.46425 P=0.62257 HFirst=0.46425 PFirst=0.62257 gainQ=-0.02620; repeat2(T) H=0.46481 P=0.50123 HFirst=0.46481 PFirst=0.50123 gainQ=-0.03219
+short TN novel count=0.50000 H=0.85862 HWin=1.00000 Hpos=0.63210 Hflat=0.78154 P=0.85279 PWin=1.00000 Ppos=0.58612 Pflat=0.80432 PviaHflat=0.85073 HTopN=1.00000 PTopN=1.00000 HCov=0.59911 PCov=0.92084 HN=0.51576 HT=0.08334 PN=0.78557 PT=0.13527 PAllN=0.78557 PAll=0.84920 PAllT=0.13918 budget=0.68232 mixN=0.58146 mixT=0.18496
+  repeat1(T) H=0.85823 P=0.82125 HFirst=0.14177 PFirst=0.17875 gainQ=0.01318; repeat2(N) H=0.85842 P=0.87917 HFirst=0.14158 PFirst=0.12083 gainQ=0.00496
+short NNT novel count=0.66667 H=0.59772 HWin=0.95703 Hpos=0.50312 Hflat=0.74510 P=0.72073 PWin=1.00000 Ppos=0.56291 Pflat=0.79905 PviaHflat=0.72268 HTopN=0.24609 PTopN=0.93359 HCov=0.33559 PCov=0.64127 HN=0.20065 HT=0.13493 PN=0.46246 PT=0.17881 PAllN=0.46246 PAll=0.71108 PAllT=0.18739 budget=0.35426 mixN=0.21915 mixT=0.16375
+  repeat1(N) H=0.59270 P=0.74023 HFirst=0.26478 PFirst=0.37070 gainQ=-0.01985; repeat2(N) H=0.59758 P=0.74172 HFirst=0.26937 PFirst=0.28069 gainQ=-0.01952; repeat3(T) H=0.59740 P=0.66400 HFirst=0.26955 PFirst=0.29484 gainQ=-0.02513
+short NTN novel count=0.66667 H=0.88337 HWin=1.00000 Hpos=0.71080 Hflat=0.84139 P=0.87244 PWin=1.00000 Ppos=0.69135 Pflat=0.84929 PviaHflat=0.87529 HTopN=1.00000 PTopN=1.00000 HCov=0.61599 PCov=0.93671 HN=0.54503 HT=0.07096 PN=0.81739 PT=0.11932 PAllN=0.81739 PAll=0.86945 PAllT=0.12255 budget=0.73332 mixN=0.63814 mixT=0.16561
+  repeat1(N) H=0.88440 P=0.87822 HFirst=0.12821 PFirst=0.24367 gainQ=-0.01597; repeat2(T) H=0.88296 P=0.84497 HFirst=0.13111 PFirst=0.18945 gainQ=-0.01455; repeat3(N) H=0.88317 P=0.89175 HFirst=0.13145 PFirst=0.17011 gainQ=-0.01357
+short NTT novel count=0.33333 H=0.17000 HWin=0.00000 Hpos=0.21391 Hflat=0.29296 P=0.27001 PWin=0.00000 Ppos=0.25426 Pflat=0.36205 PviaHflat=0.27368 HTopN=0.00000 PTopN=0.01953 HCov=0.38983 PCov=0.62365 HN=0.06565 HT=0.32418 PN=0.16908 PT=0.45457 PAllN=0.16908 PAll=0.26625 PAllT=0.46338 budget=0.35266 mixN=0.11336 mixT=0.26164
+  repeat1(N) H=0.16681 P=0.31598 HFirst=0.16681 PFirst=0.31598 gainQ=-0.02813; repeat2(T) H=0.17021 P=0.25287 HFirst=0.17021 PFirst=0.25287 gainQ=-0.02774; repeat3(T) H=0.17104 P=0.23544 HFirst=0.17104 PFirst=0.23544 gainQ=-0.02604
+short TNN novel count=0.66667 H=0.89094 HWin=1.00000 Hpos=0.78609 Hflat=0.83330 P=0.90842 PWin=1.00000 Ppos=0.74574 Pflat=0.87539 PviaHflat=0.90578 HTopN=1.00000 PTopN=1.00000 HCov=0.61668 PCov=0.94420 HN=0.54996 HT=0.06672 PN=0.85781 PT=0.08639 PAllN=0.85781 PAll=0.90558 PAllT=0.08936 budget=0.74975 mixN=0.67913 mixT=0.14269
+  repeat1(T) H=0.89287 P=0.88358 HFirst=0.10713 PFirst=0.11642 gainQ=0.02018; repeat2(N) H=0.89071 P=0.91979 HFirst=0.10929 PFirst=0.08021 gainQ=0.01179; repeat3(N) H=0.89058 P=0.91786 HFirst=0.10942 PFirst=0.08214 gainQ=0.01404
+short TNT novel count=0.33333 H=0.56431 HWin=0.83594 Hpos=0.28920 Hflat=0.61873 P=0.64935 PWin=0.99219 Ppos=0.30865 Pflat=0.67663 PviaHflat=0.65140 HTopN=0.96875 PTopN=1.00000 HCov=0.40924 PCov=0.72367 HN=0.23209 HT=0.17715 PN=0.47019 PT=0.25348 PAllN=0.47019 PAll=0.64308 PAllT=0.26056 budget=0.43611 mixN=0.26002 mixT=0.20285
+  repeat1(T) H=0.56208 P=0.62305 HFirst=0.11903 PFirst=0.15088 gainQ=-0.01970; repeat2(N) H=0.56255 P=0.69524 HFirst=0.12163 PFirst=0.10217 gainQ=-0.01944; repeat3(T) H=0.56259 P=0.60379 HFirst=0.12152 PFirst=0.11666 gainQ=-0.02512
+short TTN novel count=0.33333 H=0.64803 HWin=0.95312 Hpos=0.49688 Hflat=0.50197 P=0.70349 PWin=1.00000 Ppos=0.43709 Pflat=0.61183 PviaHflat=0.69690 HTopN=0.98047 PTopN=1.00000 HCov=0.61526 PCov=0.92307 HN=0.40011 HT=0.21514 PN=0.65000 PT=0.27307 PAllN=0.65000 PAll=0.70067 PAllT=0.27683 budget=0.69424 mixN=0.49371 mixT=0.27776
+  repeat1(T) H=0.65279 P=0.68558 HFirst=0.07552 PFirst=0.11964 gainQ=0.02211; repeat2(T) H=0.64861 P=0.67785 HFirst=0.07730 PFirst=0.08821 gainQ=0.02567; repeat3(N) H=0.64858 P=0.75118 HFirst=0.07754 PFirst=0.08076 gainQ=0.01584
+short NNNT novel count=0.75000 H=0.66263 HWin=1.00000 Hpos=0.57654 Hflat=0.81218 P=0.78496 PWin=1.00000 Ppos=0.64236 Pflat=0.85834 PviaHflat=0.78572 HTopN=0.21875 PTopN=0.95312 HCov=0.37074 PCov=0.71274 HN=0.24564 HT=0.12510 PN=0.55960 PT=0.15314 PAllN=0.55960 PAll=0.77671 PAllT=0.16062 budget=0.40944 mixN=0.28428 mixT=0.15827
+  repeat1(N) H=0.65964 P=0.79949 HFirst=0.18165 PFirst=0.26121 gainQ=-0.01611; repeat2(N) H=0.65983 P=0.79568 HFirst=0.18479 PFirst=0.19596 gainQ=-0.01476; repeat3(N) H=0.66266 P=0.79578 HFirst=0.18469 PFirst=0.19633 gainQ=-0.01598; repeat4(T) H=0.66248 P=0.73805 HFirst=0.18469 PFirst=0.20337 gainQ=-0.02022
+short NNTN novel count=0.75000 H=0.89357 HWin=1.00000 Hpos=0.75353 Hflat=0.87014 P=0.89751 PWin=1.00000 Ppos=0.74745 Pflat=0.89005 PviaHflat=0.89951 HTopN=1.00000 PTopN=1.00000 HCov=0.62850 PCov=0.94618 HN=0.56228 HT=0.06622 PN=0.84927 PT=0.09691 PAllN=0.84927 PAll=0.89486 PAllT=0.09971 budget=0.76555 mixN=0.68449 mixT=0.14348
+  repeat1(N) H=0.89377 P=0.90126 HFirst=0.09740 PFirst=0.18003 gainQ=-0.01537; repeat2(N) H=0.89446 P=0.90119 HFirst=0.09782 PFirst=0.13128 gainQ=-0.01398; repeat3(T) H=0.89325 P=0.87430 HFirst=0.09819 PFirst=0.13499 gainQ=-0.01418; repeat4(N) H=0.89335 P=0.91106 HFirst=0.09878 PFirst=0.12348 gainQ=-0.01286
+short NNTT novel count=0.50000 H=0.26234 HWin=0.00000 Hpos=0.33007 Hflat=0.44449 P=0.42472 PWin=0.12500 Ppos=0.38981 Pflat=0.54733 PviaHflat=0.42845 HTopN=0.00000 PTopN=0.05469 HCov=0.41139 PCov=0.68326 HN=0.10709 HT=0.30430 PN=0.29086 PT=0.39239 PAllN=0.29086 PAll=0.41986 PAllT=0.40027 budget=0.39435 mixN=0.16827 mixT=0.25195
+  repeat1(N) H=0.26118 P=0.46131 HFirst=0.12292 PFirst=0.23089 gainQ=-0.02263; repeat2(N) H=0.26035 P=0.45254 HFirst=0.12379 PFirst=0.17567 gainQ=-0.01917; repeat3(T) H=0.26238 P=0.40579 HFirst=0.12407 PFirst=0.18085 gainQ=-0.02340; repeat4(T) H=0.26384 P=0.38245 HFirst=0.12494 PFirst=0.17086 gainQ=-0.02183
+short NTNN novel count=0.75000 H=0.91011 HWin=1.00000 Hpos=0.81769 Hflat=0.87364 P=0.91299 PWin=1.00000 Ppos=0.79196 Pflat=0.89082 PviaHflat=0.91303 HTopN=1.00000 PTopN=1.00000 HCov=0.63000 PCov=0.95216 HN=0.57381 HT=0.05619 PN=0.86940 PT=0.08277 PAllN=0.86940 PAll=0.91053 PAllT=0.08535 budget=0.78067 mixN=0.71073 mixT=0.13335
+  repeat1(N) H=0.91006 P=0.91329 HFirst=0.10802 PFirst=0.18743 gainQ=-0.00515; repeat2(T) H=0.91113 P=0.89147 HFirst=0.10895 PFirst=0.13933 gainQ=-0.00351; repeat3(N) H=0.90990 P=0.92268 HFirst=0.10956 PFirst=0.13089 gainQ=-0.00409; repeat4(N) H=0.90981 P=0.92096 HFirst=0.10929 PFirst=0.13334 gainQ=-0.00298
+short NTNT novel count=0.50000 H=0.61675 HWin=0.97656 Hpos=0.39423 Hflat=0.69910 P=0.69735 PWin=1.00000 Ppos=0.43431 Pflat=0.73842 PviaHflat=0.69830 HTopN=0.96875 PTopN=1.00000 HCov=0.42877 PCov=0.76391 HN=0.26524 HT=0.16353 PN=0.53320 PT=0.23071 PAllN=0.53320 PAll=0.69154 PAllT=0.23712 budget=0.47461 mixN=0.30668 mixT=0.19739
+  repeat1(N) H=0.61476 P=0.70668 HFirst=0.12209 PFirst=0.20479 gainQ=-0.02887; repeat2(T) H=0.61476 P=0.67430 HFirst=0.12352 PFirst=0.15702 gainQ=-0.02959; repeat3(N) H=0.61551 P=0.73029 HFirst=0.12429 PFirst=0.14312 gainQ=-0.02649; repeat4(T) H=0.61551 P=0.65721 HFirst=0.12381 PFirst=0.15904 gainQ=-0.03223
+short NTTN novel count=0.50000 H=0.68524 HWin=0.98047 Hpos=0.57123 Hflat=0.59161 P=0.74184 PWin=1.00000 Ppos=0.53941 Pflat=0.69203 PviaHflat=0.74119 HTopN=0.98047 PTopN=1.00000 HCov=0.62387 PCov=0.93391 HN=0.42867 HT=0.19520 PN=0.69320 PT=0.24070 PAllN=0.69320 PAll=0.73926 PAllT=0.24398 budget=0.72792 mixN=0.54266 mixT=0.25425
+  repeat1(N) H=0.68649 P=0.75011 HFirst=0.07936 PFirst=0.18543 gainQ=-0.01120; repeat2(T) H=0.68882 P=0.72470 HFirst=0.07960 PFirst=0.13868 gainQ=-0.00820; repeat3(T) H=0.68608 P=0.71792 HFirst=0.08003 PFirst=0.13641 gainQ=-0.00173; repeat4(N) H=0.68580 P=0.77913 HFirst=0.08038 PFirst=0.12650 gainQ=-0.00675
+short NTTT novel count=0.25000 H=0.10054 HWin=0.00000 Hpos=0.14776 Hflat=0.18987 P=0.17185 PWin=0.00000 Ppos=0.18176 Pflat=0.24460 PviaHflat=0.17375 HTopN=0.00000 PTopN=0.01562 HCov=0.42942 PCov=0.67468 HN=0.04296 HT=0.38646 PN=0.11690 PT=0.55778 PAllN=0.11690 PAll=0.16989 PAllT=0.56553 budget=0.39796 mixN=0.09828 mixT=0.31896
+  repeat1(N) H=0.09990 P=0.21347 HFirst=0.09990 PFirst=0.21347 gainQ=-0.02680; repeat2(T) H=0.10041 P=0.16587 HFirst=0.10041 PFirst=0.16587 gainQ=-0.02256; repeat3(T) H=0.10088 P=0.16024 HFirst=0.10088 PFirst=0.16024 gainQ=-0.02182; repeat4(T) H=0.10123 P=0.15900 HFirst=0.10123 PFirst=0.15900 gainQ=-0.02156
+short TNNN novel count=0.75000 H=0.91197 HWin=1.00000 Hpos=0.85224 Hflat=0.86189 P=0.93635 PWin=1.00000 Ppos=0.81824 Pflat=0.91061 PviaHflat=0.93442 HTopN=1.00000 PTopN=1.00000 HCov=0.62661 PCov=0.95307 HN=0.57159 HT=0.05502 PN=0.89244 PT=0.06062 PAllN=0.89244 PAll=0.93388 PAllT=0.06314 budget=0.78337 mixN=0.73053 mixT=0.11642
+  repeat1(T) H=0.91334 P=0.91504 HFirst=0.08666 PFirst=0.08496 gainQ=0.01969; repeat2(N) H=0.91171 P=0.94178 HFirst=0.08829 PFirst=0.05822 gainQ=0.01219; repeat3(N) H=0.91190 P=0.94047 HFirst=0.08810 PFirst=0.05953 gainQ=0.01411; repeat4(N) H=0.91183 P=0.94091 HFirst=0.08817 PFirst=0.05909 gainQ=0.01387
+short TNNT novel count=0.50000 H=0.64631 HWin=0.99609 Hpos=0.42877 Hflat=0.71797 P=0.73197 PWin=0.99609 Ppos=0.46059 Pflat=0.76802 PviaHflat=0.73289 HTopN=0.93359 PTopN=0.99609 HCov=0.42274 PCov=0.76529 HN=0.27366 HT=0.14908 PN=0.56000 PT=0.20529 PAllN=0.56000 PAll=0.72595 PAllT=0.21163 budget=0.47619 mixN=0.31968 mixT=0.18579
+  repeat1(T) H=0.64586 P=0.71346 HFirst=0.09309 PFirst=0.11271 gainQ=-0.00883; repeat2(N) H=0.64172 P=0.75788 HFirst=0.09530 PFirst=0.07787 gainQ=-0.01012; repeat3(N) H=0.64618 P=0.74197 HFirst=0.09476 PFirst=0.08339 gainQ=-0.01056; repeat4(T) H=0.64516 P=0.69173 HFirst=0.09487 PFirst=0.08643 gainQ=-0.01456
+short TNTN novel count=0.50000 H=0.83099 HWin=1.00000 Hpos=0.60577 Hflat=0.76668 P=0.83414 PWin=1.00000 Ppos=0.56569 Pflat=0.79695 PviaHflat=0.83428 HTopN=1.00000 PTopN=1.00000 HCov=0.63541 PCov=0.94453 HN=0.52871 HT=0.10670 PN=0.78800 PT=0.15653 PAllN=0.78800 PAll=0.83166 PAllT=0.15937 budget=0.76471 mixN=0.63714 mixT=0.18868
+  repeat1(T) H=0.83181 P=0.81542 HFirst=0.05844 PFirst=0.08070 gainQ=-0.00457; repeat2(N) H=0.83160 P=0.84436 HFirst=0.05905 PFirst=0.05590 gainQ=-0.00863; repeat3(T) H=0.83050 P=0.81238 HFirst=0.05912 PFirst=0.05901 gainQ=-0.00675; repeat4(N) H=0.83041 P=0.85298 HFirst=0.05946 PFirst=0.05460 gainQ=-0.00612
+short TNTT novel count=0.25000 H=0.30250 HWin=0.00000 Hpos=0.18231 Hflat=0.42899 P=0.43154 PWin=0.19531 Ppos=0.20804 Pflat=0.50960 PviaHflat=0.43500 HTopN=0.06641 PTopN=0.75391 HCov=0.44140 PCov=0.72191 HN=0.13334 HT=0.30807 PN=0.31124 PT=0.41067 PAllN=0.31124 PAll=0.42753 PAllT=0.41752 budget=0.44455 mixN=0.19072 mixT=0.27277
+  repeat1(T) H=0.30261 P=0.42479 HFirst=0.07038 PFirst=0.10911 gainQ=-0.02722; repeat2(N) H=0.29767 P=0.48013 HFirst=0.07128 PFirst=0.07709 gainQ=-0.02732; repeat3(T) H=0.30228 P=0.40782 HFirst=0.07117 PFirst=0.08402 gainQ=-0.03056; repeat4(T) H=0.30308 P=0.38960 HFirst=0.07158 PFirst=0.08103 gainQ=-0.02916
+short TTNN novel count=0.50000 H=0.71253 HWin=1.00000 Hpos=0.66993 Hflat=0.58953 P=0.80698 PWin=1.00000 Ppos=0.61019 Pflat=0.73806 PviaHflat=0.80129 HTopN=0.99609 PTopN=1.00000 HCov=0.62818 PCov=0.94458 HN=0.44814 HT=0.18004 PN=0.76251 PT=0.18207 PAllN=0.76251 PAll=0.80453 PAllT=0.18495 budget=0.75358 mixN=0.60902 mixT=0.21451
+  repeat1(T) H=0.71400 P=0.78449 HFirst=0.06658 PFirst=0.08789 gainQ=0.03344; repeat2(T) H=0.71574 P=0.78504 HFirst=0.06746 PFirst=0.06264 gainQ=0.03313; repeat3(N) H=0.71276 P=0.82887 HFirst=0.06768 PFirst=0.05954 gainQ=0.02495; repeat4(N) H=0.71313 P=0.82641 HFirst=0.06762 PFirst=0.06038 gainQ=0.02771
+short TTNT novel count=0.25000 H=0.44157 HWin=0.17188 Hpos=0.24647 Hflat=0.43125 P=0.51534 PWin=0.62109 Ppos=0.25255 Pflat=0.50643 PviaHflat=0.51498 HTopN=0.96484 PTopN=1.00000 HCov=0.44564 PCov=0.75748 HN=0.19749 HT=0.24815 PN=0.39106 PT=0.36642 PAllN=0.39106 PAll=0.51111 PAllT=0.37271 budget=0.47782 mixN=0.23860 mixT=0.26341
+  repeat1(T) H=0.44094 P=0.49734 HFirst=0.07342 PFirst=0.10562 gainQ=-0.00096; repeat2(T) H=0.44116 P=0.48990 HFirst=0.07458 PFirst=0.07701 gainQ=-0.00198; repeat3(N) H=0.43976 P=0.56934 HFirst=0.07476 PFirst=0.07325 gainQ=-0.00394; repeat4(T) H=0.44018 P=0.48382 HFirst=0.07461 PFirst=0.08041 gainQ=-0.00556
+short TTTN novel count=0.25000 H=0.54381 HWin=0.79688 Hpos=0.42346 Hflat=0.36832 P=0.61396 PWin=0.96875 Ppos=0.35764 Pflat=0.49617 PviaHflat=0.60651 HTopN=0.97656 PTopN=1.00000 HCov=0.61951 PCov=0.92366 HN=0.33818 HT=0.28133 PN=0.56778 PT=0.35588 PAllN=0.56778 PAll=0.61161 PAllT=0.35946 budget=0.70252 mixN=0.43923 mixT=0.33556
+  repeat1(T) H=0.54565 P=0.59539 HFirst=0.05138 PFirst=0.09174 gainQ=0.01832; repeat2(T) H=0.54885 P=0.59677 HFirst=0.05177 PFirst=0.06577 gainQ=0.01973; repeat3(T) H=0.54492 P=0.59837 HFirst=0.05196 PFirst=0.06557 gainQ=0.02155; repeat4(N) H=0.54441 P=0.66962 HFirst=0.05220 PFirst=0.06089 gainQ=0.01453
+long NT novel count=0.50000 H=0.53869 HWin=0.67578 Hpos=0.42518 Hflat=0.60971 P=0.65822 PWin=0.97656 Ppos=0.45169 Pflat=0.69953 PviaHflat=0.65941 HTopN=0.67578 PTopN=0.97656 HCov=0.32306 PCov=0.78434 HN=0.17566 HT=0.14740 PN=0.51725 PT=0.26709 PAllN=0.51725 PAll=0.65126 PAllT=0.27554 budget=0.34434 mixN=0.23985 mixT=0.27244
+  repeat1(N) H=0.53923 P=0.72087 HFirst=0.53923 PFirst=0.72087 gainQ=-0.02553; repeat2(T) H=0.53664 P=0.58462 HFirst=0.53664 PFirst=0.58462 gainQ=-0.02921
+long TN novel count=0.50000 H=0.83139 HWin=1.00000 Hpos=0.57482 Hflat=0.78605 P=0.79902 PWin=1.00000 Ppos=0.54831 Pflat=0.76667 PviaHflat=0.79643 HTopN=1.00000 PTopN=1.00000 HCov=0.55700 PCov=0.92598 HN=0.46456 HT=0.09245 PN=0.74027 PT=0.18572 PAllN=0.74027 PAll=0.79473 PAllT=0.19075 budget=0.58472 mixN=0.49102 mixT=0.25330
+  repeat1(T) H=0.83027 P=0.74886 HFirst=0.16973 PFirst=0.25114 gainQ=0.01771; repeat2(N) H=0.83129 P=0.83820 HFirst=0.16871 PFirst=0.16180 gainQ=0.00811
+long NNT novel count=0.66667 H=0.67383 HWin=0.98828 Hpos=0.57250 Hflat=0.75508 P=0.78648 PWin=1.00000 Ppos=0.60684 Pflat=0.82617 PviaHflat=0.78583 HTopN=0.73438 PTopN=1.00000 HCov=0.39335 PCov=0.87065 HN=0.26565 HT=0.12770 PN=0.68488 PT=0.18577 PAllN=0.68488 PAll=0.78104 PAllT=0.19187 budget=0.46519 mixN=0.37580 mixT=0.24127
+  repeat1(N) H=0.66902 P=0.81331 HFirst=0.32241 PFirst=0.44136 gainQ=-0.01839; repeat2(N) H=0.67335 P=0.80571 HFirst=0.32473 PFirst=0.31291 gainQ=-0.01798; repeat3(T) H=0.67248 P=0.73035 HFirst=0.32565 PFirst=0.33826 gainQ=-0.02223
+long NTN novel count=0.66667 H=0.87065 HWin=1.00000 Hpos=0.68379 Hflat=0.84986 P=0.85479 PWin=1.00000 Ppos=0.67612 Pflat=0.84482 PviaHflat=0.85518 HTopN=1.00000 PTopN=1.00000 HCov=0.58575 PCov=0.94754 HN=0.51087 HT=0.07488 PN=0.81010 PT=0.13744 PAllN=0.81010 PAll=0.85134 PAllT=0.14129 budget=0.66414 mixN=0.58643 mixT=0.20911
+  repeat1(N) H=0.87129 P=0.86686 HFirst=0.17098 PFirst=0.33869 gainQ=-0.01667; repeat2(T) H=0.87000 P=0.81921 HFirst=0.17372 PFirst=0.24899 gainQ=-0.01521; repeat3(N) H=0.87041 P=0.87655 HFirst=0.17355 PFirst=0.22777 gainQ=-0.01371
+long NTT novel count=0.33333 H=0.21797 HWin=0.00000 Hpos=0.25629 Hflat=0.29952 P=0.39204 PWin=0.08594 Ppos=0.28296 Pflat=0.45259 PviaHflat=0.39403 HTopN=0.00000 PTopN=0.50391 HCov=0.43206 PCov=0.82860 HN=0.09376 HT=0.33830 PN=0.32559 PT=0.50301 PAllN=0.32559 PAll=0.38837 PAllT=0.51100 budget=0.39883 mixN=0.19142 mixT=0.37307
+  repeat1(N) H=0.21525 P=0.47135 HFirst=0.21525 PFirst=0.47135 gainQ=-0.04020; repeat2(T) H=0.21792 P=0.35927 HFirst=0.21792 PFirst=0.35927 gainQ=-0.03838; repeat3(T) H=0.21805 P=0.35021 HFirst=0.21805 PFirst=0.35021 gainQ=-0.03548
+long TNN novel count=0.66667 H=0.87353 HWin=1.00000 Hpos=0.74371 Hflat=0.83559 P=0.88411 PWin=1.00000 Ppos=0.71704 Pflat=0.85963 PviaHflat=0.88225 HTopN=1.00000 PTopN=1.00000 HCov=0.59442 PCov=0.95298 HN=0.51982 HT=0.07460 PN=0.84268 PT=0.11030 PAllN=0.84268 PAll=0.88076 PAllT=0.11393 budget=0.67951 mixN=0.61931 mixT=0.19070
+  repeat1(T) H=0.87523 P=0.84458 HFirst=0.12477 PFirst=0.15542 gainQ=0.02569; repeat2(N) H=0.87323 P=0.90067 HFirst=0.12677 PFirst=0.09933 gainQ=0.01468; repeat3(N) H=0.87309 P=0.89862 HFirst=0.12691 PFirst=0.10138 gainQ=0.01718
+long TNT novel count=0.33333 H=0.61064 HWin=0.93750 Hpos=0.31621 Hflat=0.63124 P=0.63224 PWin=0.97656 Ppos=0.32388 Pflat=0.64233 PviaHflat=0.63110 HTopN=0.99219 PTopN=1.00000 HCov=0.47023 PCov=0.88580 HN=0.28870 HT=0.18153 PN=0.56025 PT=0.32555 PAllN=0.56025 PAll=0.62799 PAllT=0.33163 budget=0.50270 mixN=0.34123 mixT=0.31132
+  repeat1(T) H=0.60764 P=0.59412 HFirst=0.13698 PFirst=0.20140 gainQ=-0.01255; repeat2(N) H=0.60963 P=0.68200 HFirst=0.13889 PFirst=0.12693 gainQ=-0.01931; repeat3(T) H=0.60799 P=0.58515 HFirst=0.13926 PFirst=0.14328 gainQ=-0.02086
+long TTN novel count=0.33333 H=0.59828 HWin=0.90234 Hpos=0.42750 Hflat=0.51242 P=0.65389 PWin=0.99219 Ppos=0.39316 Pflat=0.59679 PviaHflat=0.64956 HTopN=0.96484 PTopN=1.00000 HCov=0.58844 PCov=0.93227 HN=0.35330 HT=0.23514 PN=0.61020 PT=0.32208 PAllN=0.61020 PAll=0.65057 PAllT=0.32687 budget=0.60513 mixN=0.42368 mixT=0.33248
+  repeat1(T) H=0.60251 P=0.62094 HFirst=0.09552 PFirst=0.17645 gainQ=0.02501; repeat2(T) H=0.59817 P=0.62892 HFirst=0.09739 PFirst=0.12052 gainQ=0.02592; repeat3(N) H=0.59923 P=0.71231 HFirst=0.09743 PFirst=0.11060 gainQ=0.01824
+long NNNT novel count=0.75000 H=0.74120 HWin=1.00000 Hpos=0.64905 Hflat=0.82394 P=0.83666 PWin=1.00000 Ppos=0.68675 Pflat=0.87456 PviaHflat=0.83520 HTopN=0.71484 PTopN=1.00000 HCov=0.44233 PCov=0.90769 HN=0.32843 HT=0.11390 PN=0.75940 PT=0.14830 PAllN=0.75940 PAll=0.83210 PAllT=0.15329 budget=0.54448 mixN=0.46635 mixT=0.21718
+  repeat1(N) H=0.73869 P=0.85610 HFirst=0.24203 PFirst=0.30746 gainQ=-0.01555; repeat2(N) H=0.73839 P=0.84961 HFirst=0.24324 PFirst=0.21202 gainQ=-0.01436; repeat3(N) H=0.74078 P=0.84608 HFirst=0.24280 PFirst=0.21344 gainQ=-0.01569; repeat4(T) H=0.74006 P=0.79145 HFirst=0.24305 PFirst=0.22584 gainQ=-0.01950
+long NNTN novel count=0.75000 H=0.88720 HWin=1.00000 Hpos=0.74041 Hflat=0.87974 P=0.88739 PWin=1.00000 Ppos=0.74195 Pflat=0.88689 PviaHflat=0.88734 HTopN=1.00000 PTopN=1.00000 HCov=0.60733 PCov=0.95816 HN=0.53946 HT=0.06788 PN=0.85033 PT=0.10783 PAllN=0.85033 PAll=0.88437 PAllT=0.11111 budget=0.70887 mixN=0.64574 mixT=0.17927
+  repeat1(N) H=0.88707 P=0.89517 HFirst=0.14394 PFirst=0.23903 gainQ=-0.01639; repeat2(N) H=0.88765 P=0.89325 HFirst=0.14331 PFirst=0.16117 gainQ=-0.01460; repeat3(T) H=0.88662 P=0.85819 HFirst=0.14364 PFirst=0.16786 gainQ=-0.01580; repeat4(N) H=0.88697 P=0.90193 HFirst=0.14395 PFirst=0.15577 gainQ=-0.01352
+long NNTT novel count=0.50000 H=0.33684 HWin=0.01562 Hpos=0.38946 Hflat=0.45958 P=0.55228 PWin=0.78516 Ppos=0.42869 Pflat=0.62495 PviaHflat=0.55384 HTopN=0.00781 PTopN=0.62891 HCov=0.46409 PCov=0.87493 HN=0.15594 HT=0.30815 PN=0.48346 PT=0.39147 PAllN=0.48346 PAll=0.54829 PAllT=0.39792 budget=0.47329 mixN=0.28641 mixT=0.33959
+  repeat1(N) H=0.33657 P=0.60691 HFirst=0.17491 PFirst=0.32567 gainQ=-0.03116; repeat2(N) H=0.33476 P=0.58933 HFirst=0.17435 PFirst=0.22647 gainQ=-0.02724; repeat3(T) H=0.33630 P=0.52100 HFirst=0.17457 PFirst=0.23879 gainQ=-0.03347; repeat4(T) H=0.33684 P=0.50932 HFirst=0.17506 PFirst=0.23370 gainQ=-0.02990
+long NTNN novel count=0.75000 H=0.90344 HWin=1.00000 Hpos=0.78960 Hflat=0.88280 P=0.90465 PWin=1.00000 Ppos=0.77455 Pflat=0.89109 PviaHflat=0.90409 HTopN=1.00000 PTopN=1.00000 HCov=0.61555 PCov=0.96248 HN=0.55661 HT=0.05894 PN=0.87079 PT=0.09169 PAllN=0.87079 PAll=0.90177 PAllT=0.09477 budget=0.72383 mixN=0.67153 mixT=0.16667
+  repeat1(N) H=0.90308 P=0.90622 HFirst=0.14811 PFirst=0.23906 gainQ=-0.00640; repeat2(T) H=0.90423 P=0.87546 HFirst=0.14802 PFirst=0.16627 gainQ=-0.00433; repeat3(N) H=0.90301 P=0.91581 HFirst=0.14841 PFirst=0.15701 gainQ=-0.00417; repeat4(N) H=0.90300 P=0.91404 HFirst=0.14817 PFirst=0.15944 gainQ=-0.00323
+long NTNT novel count=0.50000 H=0.67642 HWin=0.99609 Hpos=0.43864 Hflat=0.71949 P=0.71337 PWin=1.00000 Ppos=0.46129 Pflat=0.73808 PviaHflat=0.71135 HTopN=0.99219 PTopN=1.00000 HCov=0.49711 PCov=0.91339 HN=0.33746 HT=0.15964 PN=0.65170 PT=0.26169 PAllN=0.65170 PAll=0.70950 PAllT=0.26672 budget=0.56704 mixN=0.42353 mixT=0.27918
+  repeat1(N) H=0.67434 P=0.73438 HFirst=0.16146 PFirst=0.28826 gainQ=-0.03238; repeat2(T) H=0.67391 P=0.68293 HFirst=0.16175 PFirst=0.20576 gainQ=-0.03270; repeat3(N) H=0.67555 P=0.74262 HFirst=0.16201 PFirst=0.19064 gainQ=-0.03087; repeat4(T) H=0.67435 P=0.67150 HFirst=0.16191 PFirst=0.20941 gainQ=-0.03629
+long NTTN novel count=0.50000 H=0.65734 HWin=0.98047 Hpos=0.53000 Hflat=0.61328 P=0.72416 PWin=1.00000 Ppos=0.51649 Pflat=0.70093 PviaHflat=0.72351 HTopN=0.97266 PTopN=1.00000 HCov=0.60462 PCov=0.94677 HN=0.39847 HT=0.20616 PN=0.68592 PT=0.26085 PAllN=0.68592 PAll=0.72113 PAllT=0.26484 budget=0.65815 mixN=0.49960 mixT=0.29138
+  repeat1(N) H=0.65783 P=0.74010 HFirst=0.11764 PFirst=0.26022 gainQ=-0.01761; repeat2(T) H=0.66012 P=0.69698 HFirst=0.11693 PFirst=0.18196 gainQ=-0.01390; repeat3(T) H=0.65740 P=0.69824 HFirst=0.11740 PFirst=0.18018 gainQ=-0.00805; repeat4(N) H=0.65801 P=0.76346 HFirst=0.11748 PFirst=0.16781 gainQ=-0.01014
+long NTTT novel count=0.25000 H=0.14023 HWin=0.00000 Hpos=0.17905 Hflat=0.20866 P=0.26619 PWin=0.00000 Ppos=0.20324 Pflat=0.32449 PviaHflat=0.26728 HTopN=0.00391 PTopN=0.26953 HCov=0.47960 PCov=0.85269 HN=0.06728 HT=0.41233 PN=0.22751 PT=0.62518 PAllN=0.22751 PAll=0.26395 PAllT=0.63258 budget=0.43772 mixN=0.15904 mixT=0.43756
+  repeat1(N) H=0.14034 P=0.34378 HFirst=0.14034 PFirst=0.34378 gainQ=-0.04709; repeat2(T) H=0.13968 P=0.24955 HFirst=0.13968 PFirst=0.24955 gainQ=-0.04099; repeat3(T) H=0.14006 P=0.24555 HFirst=0.14006 PFirst=0.24555 gainQ=-0.03936; repeat4(T) H=0.14025 P=0.24540 HFirst=0.14025 PFirst=0.24540 gainQ=-0.03995
+long TNNN novel count=0.75000 H=0.88894 HWin=1.00000 Hpos=0.82095 Hflat=0.85151 P=0.92774 PWin=1.00000 Ppos=0.79676 Pflat=0.90893 PviaHflat=0.92671 HTopN=1.00000 PTopN=1.00000 HCov=0.61279 PCov=0.96295 HN=0.54484 HT=0.06795 PN=0.89345 PT=0.06950 PAllN=0.89345 PAll=0.92482 PAllT=0.07253 budget=0.72418 mixN=0.68785 mixT=0.15160
+  repeat1(T) H=0.88975 P=0.89692 HFirst=0.11025 PFirst=0.10308 gainQ=0.02711; repeat2(N) H=0.88853 P=0.93506 HFirst=0.11147 PFirst=0.06494 gainQ=0.01680; repeat3(N) H=0.88890 P=0.93412 HFirst=0.11110 PFirst=0.06588 gainQ=0.01893; repeat4(N) H=0.88888 P=0.93409 HFirst=0.11112 PFirst=0.06591 gainQ=0.01891
+long TNNT novel count=0.50000 H=0.68726 HWin=1.00000 Hpos=0.47000 Hflat=0.71477 P=0.74101 PWin=0.99609 Ppos=0.48351 Pflat=0.75711 PviaHflat=0.74029 HTopN=0.98828 PTopN=1.00000 HCov=0.49461 PCov=0.91538 HN=0.34060 HT=0.15401 PN=0.67840 PT=0.23698 PAllN=0.67840 PAll=0.73706 PAllT=0.24194 budget=0.56971 mixN=0.44009 mixT=0.26615
+  repeat1(T) H=0.68629 P=0.71444 HFirst=0.11781 PFirst=0.13390 gainQ=0.00251; repeat2(N) H=0.68335 P=0.76883 HFirst=0.11941 PFirst=0.08471 gainQ=-0.00508; repeat3(N) H=0.68678 P=0.75819 HFirst=0.11878 PFirst=0.08781 gainQ=-0.00289; repeat4(T) H=0.68558 P=0.69885 HFirst=0.11893 PFirst=0.09323 gainQ=-0.00633
+long TNTN novel count=0.50000 H=0.80474 HWin=1.00000 Hpos=0.56136 Hflat=0.76369 P=0.80440 PWin=1.00000 Ppos=0.53871 Pflat=0.78023 PviaHflat=0.80287 HTopN=1.00000 PTopN=1.00000 HCov=0.61900 PCov=0.95501 HN=0.49878 HT=0.12022 PN=0.76839 PT=0.18662 PAllN=0.76839 PAll=0.80147 PAllT=0.19013 budget=0.69679 mixN=0.58060 mixT=0.23649
+  repeat1(T) H=0.80478 P=0.77552 HFirst=0.08069 PFirst=0.10734 gainQ=0.00256; repeat2(N) H=0.80480 P=0.81976 HFirst=0.08103 PFirst=0.06772 gainQ=-0.00416; repeat3(T) H=0.80399 P=0.77770 HFirst=0.08099 PFirst=0.07179 gainQ=-0.00196; repeat4(N) H=0.80423 P=0.82803 HFirst=0.08125 PFirst=0.06688 gainQ=-0.00104
+long TNTT novel count=0.25000 H=0.35736 HWin=0.01953 Hpos=0.21040 Hflat=0.43121 P=0.45557 PWin=0.28516 Ppos=0.22545 Pflat=0.49715 PviaHflat=0.45570 HTopN=0.32422 PTopN=0.92969 HCov=0.49709 PCov=0.88153 HN=0.17786 HT=0.31924 PN=0.40172 PT=0.47981 PAllN=0.40172 PAll=0.45241 PAllT=0.48612 budget=0.49592 mixN=0.25797 mixT=0.38597
+  repeat1(T) H=0.35720 P=0.44389 HFirst=0.09407 PFirst=0.15066 gainQ=-0.02276; repeat2(N) H=0.35352 P=0.51614 HFirst=0.09455 PFirst=0.09548 gainQ=-0.02800; repeat3(T) H=0.35647 P=0.42561 HFirst=0.09438 PFirst=0.10451 gainQ=-0.02871; repeat4(T) H=0.35642 P=0.41763 HFirst=0.09470 PFirst=0.10306 gainQ=-0.02629
+long TTNN novel count=0.50000 H=0.67630 HWin=0.99609 Hpos=0.61054 Hflat=0.59468 P=0.79233 PWin=1.00000 Ppos=0.57131 Pflat=0.74611 PviaHflat=0.78906 HTopN=0.97266 PTopN=1.00000 HCov=0.61333 PCov=0.95446 HN=0.41530 HT=0.19804 PN=0.75652 PT=0.19794 PAllN=0.75652 PAll=0.78936 PAllT=0.20154 budget=0.68248 mixN=0.56163 mixT=0.25064
+  repeat1(T) H=0.67702 P=0.75822 HFirst=0.08729 PFirst=0.11294 gainQ=0.03774; repeat2(T) H=0.67894 P=0.76679 HFirst=0.08787 PFirst=0.07412 gainQ=0.03555; repeat3(N) H=0.67664 P=0.81820 HFirst=0.08793 PFirst=0.07015 gainQ=0.02806; repeat4(N) H=0.67690 P=0.81582 HFirst=0.08780 PFirst=0.07093 gainQ=0.03099
+long TTNT novel count=0.25000 H=0.45871 HWin=0.26172 Hpos=0.25959 Hflat=0.43712 P=0.52564 PWin=0.64844 Ppos=0.25805 Pflat=0.51551 PviaHflat=0.52398 HTopN=0.96094 PTopN=1.00000 HCov=0.50916 PCov=0.89966 HN=0.23444 HT=0.27472 PN=0.47322 PT=0.42644 PAllN=0.47322 PAll=0.52239 PAllT=0.43212 budget=0.53249 mixN=0.30865 mixT=0.36853
+  repeat1(T) H=0.45770 P=0.49808 HFirst=0.09380 PFirst=0.14353 gainQ=0.00513; repeat2(T) H=0.45755 P=0.50023 HFirst=0.09461 PFirst=0.09577 gainQ=0.00287; repeat3(N) H=0.45826 P=0.58193 HFirst=0.09456 PFirst=0.08982 gainQ=-0.00288; repeat4(T) H=0.45705 P=0.48954 HFirst=0.09449 PFirst=0.09869 gainQ=-0.00225
+long TTTN novel count=0.25000 H=0.48212 HWin=0.44922 Hpos=0.35095 Hflat=0.37636 P=0.57232 PWin=0.91016 Ppos=0.31325 Pflat=0.49965 PviaHflat=0.56737 HTopN=0.95312 PTopN=1.00000 HCov=0.60062 PCov=0.93540 HN=0.29062 HT=0.31000 PN=0.53598 PT=0.39942 PAllN=0.53598 PAll=0.56954 PAllT=0.40403 budget=0.61620 mixN=0.38252 mixT=0.37963
+  repeat1(T) H=0.48283 P=0.54132 HFirst=0.07230 PFirst=0.12921 gainQ=0.02115; repeat2(T) H=0.48630 P=0.55028 HFirst=0.07238 PFirst=0.08494 gainQ=0.02137; repeat3(T) H=0.48262 P=0.55669 HFirst=0.07254 PFirst=0.08470 gainQ=0.02306; repeat4(N) H=0.48338 P=0.63645 HFirst=0.07264 PFirst=0.07860 gainQ=0.01805
+CONFLICT breakdown, no repeat. Uncertainty over 256 independent groups of 4 source pages; 4000 paired resamples, 95% intervals.
+short NT H +0.46552 [+0.45516, +0.47591] P +0.56822 [+0.55844, +0.57782] P minus H +0.10270 [+0.09328, +0.11180]
+   P=0.56822 minusQ=0.59532 minusK=0.48865 off=0.49172 gainQ=-0.02710 gainK=0.07957 restoreQ=-0.00307 restoreK=0.10360 int=-0.02403 symQ=-0.01508 symK=0.09158 revQ=0.54100 revK=0.51991 revBoth=0.51893
+  gainQ -0.02710 [-0.02951, -0.02458] gainK +0.07957 [+0.07639, +0.08278] Q restores N up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256
+  reversal donor ΔN: Q -0.02722 [-0.03030, -0.02407] K -0.04830 [-0.05095, -0.04569] both -0.04929 [-0.05342, -0.04506] Q flips up=1/256 down=27/256 net=-0.10156 strictUp=0/256 strictDown=5/256
+  budget and full output with frozen vocabulary:  budget=0.28269 qOffBudget=0.25721 kOffBudget=0.29307 mixN=0.13641 mixT=0.16704 qOffN=0.11465 qOffT=0.14805 kOffN=0.13333 kOffT=0.18843
+  +1 nat to oldest vs P older wins up=47/256 down=0/256 net=+0.18359 strictUp=38/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=38/256 down=0/256 net=+0.14844 strictUp=30/256 strictDown=0/256
+short TN H +0.85862 [+0.85291, +0.86434] P +0.85279 [+0.84799, +0.85772] P minus H -0.00583 [-0.01175, +0.00058]
+   P=0.85279 minusQ=0.84514 minusK=0.86325 off=0.86877 gainQ=0.00766 gainK=-0.01046 restoreQ=-0.00552 restoreK=-0.02363 int=0.01318 symQ=0.00107 symK=-0.01705 revQ=0.84431 revK=0.84432 revBoth=0.82002
+  gainQ +0.00766 [+0.00571, +0.00966] gainK -0.01046 [-0.01203, -0.00899] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00848 [-0.01002, -0.00694] K -0.00847 [-0.00999, -0.00696] both -0.03277 [-0.03519, -0.03032] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.68232 qOffBudget=0.40842 kOffBudget=0.70003 mixN=0.58146 mixT=0.18496 qOffN=0.33825 qOffT=0.21433 kOffN=0.60628 kOffT=0.17794
+  +1 nat to oldest vs P older wins up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=3/256 down=0/256 net=+0.01172 strictUp=1/256 strictDown=0/256
+short NNT H +0.59772 [+0.59012, +0.60523] P +0.72073 [+0.71393, +0.72727] P minus H +0.12301 [+0.11457, +0.13121]
+   P=0.72073 minusQ=0.74062 minusK=0.67673 off=0.67981 gainQ=-0.01989 gainK=0.04400 restoreQ=-0.00308 restoreK=0.06081 int=-0.01681 symQ=-0.01148 symK=0.05240 revQ=0.70914 revK=0.75140 revBoth=0.73239
+  gainQ -0.01989 [-0.02166, -0.01815] gainK +0.04400 [+0.04166, +0.04636] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01159 [-0.01341, -0.00973] K +0.03067 [+0.02935, +0.03200] both +0.01166 [+0.00954, +0.01390] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.35426 qOffBudget=0.28351 kOffBudget=0.39296 mixN=0.21915 mixT=0.16375 qOffN=0.15675 qOffT=0.14356 kOffN=0.23787 kOffT=0.18433
+short TTN H +0.64803 [+0.63952, +0.65623] P +0.70349 [+0.69749, +0.70937] P minus H +0.05546 [+0.04722, +0.06409]
+   P=0.70349 minusQ=0.68208 minusK=0.70977 off=0.71424 gainQ=0.02141 gainK=-0.00628 restoreQ=-0.00446 restoreK=-0.03216 int=0.02588 symQ=0.00847 symK=-0.01922 revQ=0.68868 revK=0.72280 revBoth=0.71803
+  gainQ +0.02141 [+0.01854, +0.02435] gainK -0.00628 [-0.00846, -0.00411] Q restores N up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01481 [-0.01629, -0.01333] K +0.01931 [+0.01767, +0.02094] both +0.01454 [+0.01227, +0.01681] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.69424 qOffBudget=0.42632 kOffBudget=0.71443 mixN=0.49371 mixT=0.27776 qOffN=0.29158 qOffT=0.25950 kOffN=0.51326 kOffT=0.27676
+short NTT H +0.17000 [+0.16386, +0.17589] P +0.27001 [+0.26186, +0.27800] P minus H +0.10001 [+0.09247, +0.10742]
+   P=0.27001 minusQ=0.29657 minusK=0.23623 off=0.23928 gainQ=-0.02656 gainK=0.03378 restoreQ=-0.00305 restoreK=0.05729 int=-0.02351 symQ=-0.01480 symK=0.04553 revQ=0.26424 revK=0.26525 revBoth=0.26433
+  gainQ -0.02656 [-0.02933, -0.02379] gainK +0.03378 [+0.03080, +0.03676] Q restores N up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=1/256
+  reversal donor ΔN: Q -0.00577 [-0.00737, -0.00415] K -0.00475 [-0.00579, -0.00364] both -0.00568 [-0.00762, -0.00374] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.35266 qOffBudget=0.30169 kOffBudget=0.37091 mixN=0.11336 mixT=0.26164 qOffN=0.09699 qOffT=0.19948 kOffN=0.11046 kOffT=0.28744
+  +1 nat to oldest vs P older wins up=128/256 down=0/256 net=+0.50000 strictUp=100/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=166/256 down=0/256 net=+0.64844 strictUp=144/256 strictDown=0/256
+short TNN H +0.89094 [+0.88691, +0.89514] P +0.90842 [+0.90539, +0.91137] P minus H +0.01748 [+0.01300, +0.02194]
+   P=0.90842 minusQ=0.89289 minusK=0.92093 off=0.92387 gainQ=0.01553 gainK=-0.01251 restoreQ=-0.00293 restoreK=-0.03098 int=0.01846 symQ=0.00630 symK=-0.02174 revQ=0.89851 revK=0.90710 revBoth=0.89257
+  gainQ +0.01553 [+0.01395, +0.01710] gainK -0.01251 [-0.01360, -0.01139] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00991 [-0.01076, -0.00903] K -0.00132 [-0.00188, -0.00075] both -0.01585 [-0.01700, -0.01471] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.74975 qOffBudget=0.44781 kOffBudget=0.78300 mixN=0.67913 mixT=0.14269 qOffN=0.38826 qOffT=0.20303 kOffN=0.72003 kOffT=0.12776
+  +1 nat to oldest vs P older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NNTT H +0.26234 [+0.25579, +0.26889] P +0.42472 [+0.41694, +0.43281] P minus H +0.16237 [+0.15368, +0.17122]
+   P=0.42472 minusQ=0.44577 minusK=0.40838 off=0.41508 gainQ=-0.02106 gainK=0.01634 restoreQ=-0.00670 restoreK=0.03070 int=-0.01436 symQ=-0.01388 symK=0.02352 revQ=0.42757 revK=0.47476 revBoth=0.46522
+  gainQ -0.02106 [-0.02377, -0.01841] gainK +0.01634 [+0.01318, +0.01929] Q restores N up=0/256 down=20/256 net=-0.07812 strictUp=0/256 strictDown=1/256
+  reversal donor ΔN: Q +0.00286 [+0.00112, +0.00454] K +0.05004 [+0.04745, +0.05277] both +0.04051 [+0.03761, +0.04341] Q flips up=4/256 down=5/256 net=-0.00391 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.39435 qOffBudget=0.31583 kOffBudget=0.43134 mixN=0.16827 mixT=0.25195 qOffN=0.12697 qOffT=0.18981 kOffN=0.17824 kOffT=0.27744
+short TTNN H +0.71253 [+0.70611, +0.71911] P +0.80698 [+0.80266, +0.81134] P minus H +0.09445 [+0.08735, +0.10136]
+   P=0.80698 minusQ=0.77622 minusK=0.82093 off=0.82338 gainQ=0.03076 gainK=-0.01396 restoreQ=-0.00245 restoreK=-0.04716 int=0.03320 symQ=0.01415 symK=-0.03056 revQ=0.79018 revK=0.81971 revBoth=0.80974
+  gainQ +0.03076 [+0.02850, +0.03300] gainK -0.01396 [-0.01578, -0.01215] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01680 [-0.01802, -0.01558] K +0.01273 [+0.01148, +0.01403] both +0.00276 [+0.00099, +0.00454] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.75358 qOffBudget=0.46489 kOffBudget=0.78435 mixN=0.60902 mixT=0.21451 qOffN=0.35379 qOffT=0.24226 kOffN=0.64434 kOffT=0.20249
+short NTTT H +0.10054 [+0.09673, +0.10421] P +0.17185 [+0.16634, +0.17766] P minus H +0.07131 [+0.06621, +0.07682]
+   P=0.17185 minusQ=0.19447 minusK=0.15164 off=0.15429 gainQ=-0.02262 gainK=0.02022 restoreQ=-0.00265 restoreK=0.04018 int=-0.01996 symQ=-0.01264 symK=0.03020 revQ=0.16833 revK=0.17182 revBoth=0.17024
+  gainQ -0.02262 [-0.02468, -0.02058] gainK +0.02022 [+0.01821, +0.02231] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00352 [-0.00451, -0.00259] K -0.00003 [-0.00062, +0.00058] both -0.00162 [-0.00270, -0.00054] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.39796 qOffBudget=0.33075 kOffBudget=0.42366 mixN=0.09828 mixT=0.31896 qOffN=0.08778 qOffT=0.22814 kOffN=0.09537 kOffT=0.34848
+  +1 nat to oldest vs P older wins up=8/256 down=0/256 net=+0.03125 strictUp=7/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=18/256 down=0/256 net=+0.07031 strictUp=12/256 strictDown=0/256
+short TNNN H +0.91197 [+0.90859, +0.91539] P +0.93635 [+0.93419, +0.93845] P minus H +0.02438 [+0.02073, +0.02794]
+   P=0.93635 minusQ=0.92146 minusK=0.94507 off=0.94667 gainQ=0.01488 gainK=-0.00872 restoreQ=-0.00160 restoreK=-0.02521 int=0.01648 symQ=0.00664 symK=-0.01697 revQ=0.92816 revK=0.93613 revBoth=0.92614
+  gainQ +0.01488 [+0.01378, +0.01598] gainK -0.00872 [-0.00956, -0.00790] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00818 [-0.00878, -0.00760] K -0.00022 [-0.00056, +0.00013] both -0.01021 [-0.01088, -0.00956] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.78337 qOffBudget=0.47465 kOffBudget=0.82001 mixN=0.73053 mixT=0.11642 qOffN=0.42147 qOffT=0.19046 kOffN=0.77196 kOffT=0.10162
+  +1 nat to oldest vs P older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NNNT H +0.66263 [+0.65603, +0.66925] P +0.78496 [+0.77951, +0.79037] P minus H +0.12233 [+0.11507, +0.12954]
+   P=0.78496 minusQ=0.80078 minusK=0.75472 off=0.75773 gainQ=-0.01582 gainK=0.03024 restoreQ=-0.00301 restoreK=0.04305 int=-0.01281 symQ=-0.00942 symK=0.03664 revQ=0.77828 revK=0.79549 revBoth=0.78609
+  gainQ -0.01582 [-0.01738, -0.01432] gainK +0.03024 [+0.02829, +0.03215] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00668 [-0.00809, -0.00524] K +0.01053 [+0.00968, +0.01142] both +0.00113 [-0.00042, +0.00275] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.40944 qOffBudget=0.30179 kOffBudget=0.46678 mixN=0.28428 mixT=0.15827 qOffN=0.18496 qOffT=0.14116 kOffN=0.31952 kOffT=0.17530
+short TTTN H +0.54381 [+0.53525, +0.55223] P +0.61396 [+0.60738, +0.62036] P minus H +0.07015 [+0.06138, +0.07870]
+   P=0.61396 minusQ=0.59452 minusK=0.61516 off=0.62005 gainQ=0.01944 gainK=-0.00120 restoreQ=-0.00489 restoreK=-0.02553 int=0.02433 symQ=0.00727 symK=-0.01337 revQ=0.59961 revK=0.62636 revBoth=0.61574
+  gainQ +0.01944 [+0.01633, +0.02261] gainK -0.00120 [-0.00369, +0.00134] Q restores N up=7/256 down=1/256 net=+0.02344 strictUp=2/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01435 [-0.01577, -0.01293] K +0.01240 [+0.01133, +0.01354] both +0.00178 [-0.00008, +0.00375] Q flips up=0/256 down=4/256 net=-0.01562 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.70252 qOffBudget=0.44445 kOffBudget=0.72504 mixN=0.43923 mixT=0.33556 qOffN=0.26794 qOffT=0.28671 kOffN=0.45366 kOffT=0.34007
+long NT H +0.53869 [+0.52751, +0.55007] P +0.65822 [+0.64930, +0.66656] P minus H +0.11954 [+0.10924, +0.12969]
+   P=0.65822 minusQ=0.68500 minusK=0.60124 off=0.60557 gainQ=-0.02677 gainK=0.05698 restoreQ=-0.00433 restoreK=0.07942 int=-0.02244 symQ=-0.01555 symK=0.06820 revQ=0.63570 revK=0.62734 revBoth=0.62217
+  gainQ -0.02677 [-0.02902, -0.02452] gainK +0.05698 [+0.05373, +0.06030] Q restores N up=0/256 down=3/256 net=-0.01172 strictUp=0/256 strictDown=1/256
+  reversal donor ΔN: Q -0.02253 [-0.02486, -0.02017] K -0.03089 [-0.03347, -0.02845] both -0.03605 [-0.03954, -0.03261] Q flips up=0/256 down=7/256 net=-0.02734 strictUp=0/256 strictDown=1/256
+  budget and full output with frozen vocabulary:  budget=0.34434 qOffBudget=0.27580 kOffBudget=0.36723 mixN=0.23985 mixT=0.27244 qOffN=0.19612 qOffT=0.25732 kOffN=0.23994 kOffT=0.29516
+  +1 nat to oldest vs P older wins up=6/256 down=0/256 net=+0.02344 strictUp=2/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=3/256 down=0/256 net=+0.01172 strictUp=1/256 strictDown=0/256
+long TN H +0.83139 [+0.82464, +0.83815] P +0.79902 [+0.79276, +0.80531] P minus H -0.03236 [-0.04000, -0.02440]
+   P=0.79902 minusQ=0.78795 minusK=0.81052 off=0.81383 gainQ=0.01107 gainK=-0.01149 restoreQ=-0.00331 restoreK=-0.02588 int=0.01438 symQ=0.00388 symK=-0.01869 revQ=0.78997 revK=0.79380 revBoth=0.77175
+  gainQ +0.01107 [+0.00879, +0.01340] gainK -0.01149 [-0.01344, -0.00950] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00906 [-0.01052, -0.00758] K -0.00523 [-0.00713, -0.00343] both -0.02728 [-0.02985, -0.02481] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.58472 qOffBudget=0.33993 kOffBudget=0.60957 mixN=0.49102 mixT=0.25330 qOffN=0.30484 qOffT=0.28244 kOffN=0.51778 kOffT=0.24560
+  +1 nat to oldest vs P older wins up=20/256 down=0/256 net=+0.07812 strictUp=13/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=34/256 down=0/256 net=+0.13281 strictUp=24/256 strictDown=0/256
+long NNT H +0.67383 [+0.66610, +0.68132] P +0.78648 [+0.78081, +0.79216] P minus H +0.11265 [+0.10423, +0.12133]
+   P=0.78648 minusQ=0.80575 minusK=0.75689 off=0.76061 gainQ=-0.01927 gainK=0.02959 restoreQ=-0.00372 restoreK=0.04514 int=-0.01556 symQ=-0.01149 symK=0.03737 revQ=0.77666 revK=0.80707 revBoth=0.79284
+  gainQ -0.01927 [-0.02088, -0.01771] gainK +0.02959 [+0.02747, +0.03171] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00982 [-0.01102, -0.00863] K +0.02059 [+0.01944, +0.02176] both +0.00636 [+0.00476, +0.00797] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.46519 qOffBudget=0.32191 kOffBudget=0.51812 mixN=0.37580 mixT=0.24127 qOffN=0.26592 qOffT=0.24036 kOffN=0.40285 kOffT=0.25389
+long TTN H +0.59828 [+0.58935, +0.60693] P +0.65389 [+0.64679, +0.66058] P minus H +0.05560 [+0.04580, +0.06555]
+   P=0.65389 minusQ=0.63067 minusK=0.65747 off=0.66054 gainQ=0.02322 gainK=-0.00358 restoreQ=-0.00307 restoreK=-0.02987 int=0.02629 symQ=0.01007 symK=-0.01672 revQ=0.64160 revK=0.66982 revBoth=0.66438
+  gainQ +0.02322 [+0.02025, +0.02620] gainK -0.00358 [-0.00611, -0.00097] Q restores N up=3/256 down=0/256 net=+0.01172 strictUp=1/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01228 [-0.01354, -0.01104] K +0.01593 [+0.01435, +0.01758] both +0.01050 [+0.00851, +0.01251] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.60513 qOffBudget=0.35581 kOffBudget=0.63383 mixN=0.42368 mixT=0.33248 qOffN=0.26736 qOffT=0.32375 kOffN=0.44294 kOffT=0.33311
+long NTT H +0.21797 [+0.20984, +0.22563] P +0.39204 [+0.38222, +0.40136] P minus H +0.17406 [+0.16402, +0.18384]
+   P=0.39204 minusQ=0.43039 minusK=0.36290 off=0.37281 gainQ=-0.03835 gainK=0.02914 restoreQ=-0.00991 restoreK=0.05757 int=-0.02844 symQ=-0.02413 symK=0.04336 revQ=0.38354 revK=0.38873 revBoth=0.38493
+  gainQ -0.03835 [-0.04174, -0.03495] gainK +0.02914 [+0.02574, +0.03253] Q restores N up=0/256 down=31/256 net=-0.12109 strictUp=0/256 strictDown=8/256
+  reversal donor ΔN: Q -0.00849 [-0.00992, -0.00711] K -0.00331 [-0.00470, -0.00190] both -0.00711 [-0.00911, -0.00513] Q flips up=1/256 down=5/256 net=-0.01562 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.39883 qOffBudget=0.29625 kOffBudget=0.43057 mixN=0.19142 mixT=0.37307 qOffN=0.16014 qOffT=0.31530 kOffN=0.19138 kOffT=0.39861
+  +1 nat to oldest vs P older wins up=213/256 down=0/256 net=+0.83203 strictUp=196/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=196/256 down=0/256 net=+0.76562 strictUp=180/256 strictDown=0/256
+long TNN H +0.87353 [+0.86884, +0.87849] P +0.88411 [+0.88006, +0.88800] P minus H +0.01058 [+0.00498, +0.01622]
+   P=0.88411 minusQ=0.86498 minusK=0.89467 off=0.89582 gainQ=0.01912 gainK=-0.01056 restoreQ=-0.00115 restoreK=-0.03084 int=0.02028 symQ=0.00898 symK=-0.02070 revQ=0.87497 revK=0.88440 revBoth=0.87199
+  gainQ +0.01912 [+0.01730, +0.02098] gainK -0.01056 [-0.01208, -0.00906] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00913 [-0.00992, -0.00838] K +0.00029 [-0.00043, +0.00100] both -0.01211 [-0.01323, -0.01103] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.67951 qOffBudget=0.38721 kOffBudget=0.71970 mixN=0.61931 mixT=0.19070 qOffN=0.36956 qOffT=0.25901 kOffN=0.66008 kOffT=0.17542
+  +1 nat to oldest vs P older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=1/256 down=0/256 net=+0.00391 strictUp=1/256 strictDown=0/256
+long NNTT H +0.33684 [+0.32838, +0.34523] P +0.55228 [+0.54443, +0.56029] P minus H +0.21544 [+0.20507, +0.22615]
+   P=0.55228 minusQ=0.58337 minusK=0.54566 off=0.55974 gainQ=-0.03109 gainK=0.00662 restoreQ=-0.01408 restoreK=0.02363 int=-0.01701 symQ=-0.02258 symK=0.01512 revQ=0.54900 revK=0.58261 revBoth=0.57234
+  gainQ -0.03109 [-0.03426, -0.02792] gainK +0.00662 [+0.00344, +0.00965] Q restores N up=1/256 down=30/256 net=-0.11328 strictUp=0/256 strictDown=5/256
+  reversal donor ΔN: Q -0.00328 [-0.00460, -0.00197] K +0.03033 [+0.02809, +0.03258] both +0.02006 [+0.01764, +0.02254] Q flips up=2/256 down=6/256 net=-0.01562 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.47329 qOffBudget=0.32520 kOffBudget=0.52854 mixN=0.28641 mixT=0.33959 qOffN=0.21347 qOffT=0.29329 kOffN=0.30967 kOffT=0.35470
+long TTNN H +0.67630 [+0.66914, +0.68359] P +0.79233 [+0.78707, +0.79744] P minus H +0.11603 [+0.10727, +0.12442]
+   P=0.79233 minusQ=0.75847 minusK=0.79600 off=0.79466 gainQ=0.03386 gainK=-0.00367 restoreQ=0.00134 restoreK=-0.03619 int=0.03252 symQ=0.01760 symK=-0.01993 revQ=0.77818 revK=0.80266 revBoth=0.79299
+  gainQ +0.03386 [+0.03150, +0.03629] gainK -0.00367 [-0.00581, -0.00143] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01415 [-0.01519, -0.01319] K +0.01033 [+0.00907, +0.01165] both +0.00066 [-0.00094, +0.00230] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.68248 qOffBudget=0.39720 kOffBudget=0.72259 mixN=0.56163 mixT=0.25064 qOffN=0.33879 qOffT=0.29352 kOffN=0.59231 kOffT=0.24395
+long NTTT H +0.14023 [+0.13456, +0.14574] P +0.26619 [+0.25820, +0.27435] P minus H +0.12596 [+0.11794, +0.13475]
+   P=0.26619 minusQ=0.30790 minusK=0.26073 off=0.27522 gainQ=-0.04171 gainK=0.00546 restoreQ=-0.01448 restoreK=0.03268 int=-0.02722 symQ=-0.02810 symK=0.01907 revQ=0.25914 revK=0.26693 revBoth=0.26156
+  gainQ -0.04171 [-0.04527, -0.03824] gainK +0.00546 [+0.00217, +0.00871] Q restores N up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00705 [-0.00796, -0.00608] K +0.00074 [-0.00009, +0.00163] both -0.00463 [-0.00592, -0.00331] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.43772 qOffBudget=0.31339 kOffBudget=0.48101 mixN=0.15904 mixT=0.43756 qOffN=0.14110 qOffT=0.34831 kOffN=0.16427 kOffT=0.46273
+  +1 nat to oldest vs P older wins up=123/256 down=0/256 net=+0.48047 strictUp=95/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=176/256 down=0/256 net=+0.68750 strictUp=156/256 strictDown=0/256
+long TNNN H +0.88894 [+0.88450, +0.89342] P +0.92774 [+0.92480, +0.93060] P minus H +0.03879 [+0.03372, +0.04382]
+   P=0.92774 minusQ=0.90738 minusK=0.92964 off=0.92714 gainQ=0.02036 gainK=-0.00190 restoreQ=0.00250 restoreK=-0.01976 int=0.01786 symQ=0.01143 symK=-0.01083 revQ=0.92007 revK=0.92824 revBoth=0.91975
+  gainQ +0.02036 [+0.01894, +0.02179] gainK -0.00190 [-0.00309, -0.00068] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00766 [-0.00821, -0.00715] K +0.00050 [+0.00010, +0.00089] both -0.00799 [-0.00860, -0.00741] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.72418 qOffBudget=0.41512 kOffBudget=0.76903 mixN=0.68785 mixT=0.15160 qOffN=0.40956 qOffT=0.24105 kOffN=0.72707 kOffT=0.13868
+  +1 nat to oldest vs P older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat to oldest vs minusQ older wins up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+long NNNT H +0.74120 [+0.73470, +0.74751] P +0.83666 [+0.83218, +0.84102] P minus H +0.09546 [+0.08854, +0.10272]
+   P=0.83666 minusQ=0.85312 minusK=0.81926 off=0.82369 gainQ=-0.01646 gainK=0.01740 restoreQ=-0.00443 restoreK=0.02943 int=-0.01203 symQ=-0.01044 symK=0.02342 revQ=0.83063 revK=0.84186 revBoth=0.83444
+  gainQ -0.01646 [-0.01793, -0.01502] gainK +0.01740 [+0.01559, +0.01917] Q restores N up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  reversal donor ΔN: Q -0.00603 [-0.00683, -0.00525] K +0.00520 [+0.00455, +0.00586] both -0.00222 [-0.00323, -0.00123] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.54448 qOffBudget=0.34773 kOffBudget=0.61349 mixN=0.46635 mixT=0.21718 qOffN=0.30698 qOffT=0.23145 kOffN=0.51030 kOffT=0.22035
+long TTTN H +0.48212 [+0.47352, +0.49062] P +0.57232 [+0.56534, +0.57900] P minus H +0.09020 [+0.08016, +0.09989]
+   P=0.57232 minusQ=0.55038 minusK=0.56519 off=0.56730 gainQ=0.02194 gainK=0.00713 restoreQ=-0.00211 restoreK=-0.01692 int=0.02406 symQ=0.00992 symK=-0.00490 revQ=0.56083 revK=0.58201 revBoth=0.57292
+  gainQ +0.02194 [+0.01879, +0.02514] gainK +0.00713 [+0.00430, +0.00995] Q restores N up=25/256 down=0/256 net=+0.09766 strictUp=4/256 strictDown=0/256
+  reversal donor ΔN: Q -0.01149 [-0.01256, -0.01043] K +0.00969 [+0.00860, +0.01080] both +0.00060 [-0.00101, +0.00227] Q flips up=0/256 down=7/256 net=-0.02734 strictUp=0/256 strictDown=0/256
+  budget and full output with frozen vocabulary:  budget=0.61620 qOffBudget=0.36966 kOffBudget=0.65026 mixN=0.38252 mixT=0.37963 qOffN=0.24853 qOffT=0.34710 kOffN=0.39400 kOffT=0.38940
+short paired orientations NT TN shares of initial sign (older only)
+  repeat 0 H=0.30345 P=0.35771 Hpos=0.36790 Ppos=0.41388 Hflat=0.40700 Pflat=0.42222 PviaHflat=0.36133 revQ=0.34835 revK=0.33780 revBoth=0.34946 matchQ=0.35771 matchK=0.35771 matchBoth=0.35771
+  repeat 1 H=0.30301 P=0.40066 Hpos=0.36790 Ppos=0.41388 Hflat=0.40653 Pflat=0.46673 PviaHflat=0.40486 revQ=0.39271 revK=0.38233 revBoth=0.39569 matchQ=0.40217 matchK=0.40006 matchBoth=0.39991
+  repeat 2 H=0.30320 P=0.31103 Hpos=0.36790 Ppos=0.41388 Hflat=0.40691 Pflat=0.37361 PviaHflat=0.31541 revQ=0.30185 revK=0.28748 revBoth=0.30108 matchQ=0.31165 matchK=0.31452 matchBoth=0.31390
+  repeat oldest - latest H -0.00019 [-0.01564, +0.01495] P +0.08962 [+0.07901, +0.10058] P-H +0.08981 [+0.07618, +0.10347]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00062 [+0.00041, +0.00084] ΔK +0.00349 [+0.00107, +0.00593] ΔBoth +0.00287 [+0.00036, +0.00541]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00152 [+0.00115, +0.00187] ΔK -0.00060 [-0.00311, +0.00190] ΔBoth -0.00075 [-0.00338, +0.00189]
+   NT repeat oldest - latest, older sign ΔH -0.00056 [-0.02146, +0.01944] ΔP +0.12133 [+0.10538, +0.13723]
+   TN repeat oldest - latest, older sign ΔH +0.00019 [-0.01019, +0.01069] ΔP +0.05792 [+0.05128, +0.06451]
+short paired orientations NTT TNN shares of initial sign (older only)
+  repeat 0 H=0.13953 P=0.18080 Hpos=0.21391 Ppos=0.25426 Hflat=0.22983 Pflat=0.24333 PviaHflat=0.18395 revQ=0.18287 revK=0.17908 revBoth=0.18588 matchQ=0.18080 matchK=0.18080 matchBoth=0.18080
+  repeat 1 H=0.13697 P=0.21620 Hpos=0.21391 Ppos=0.25426 Hflat=0.22638 Pflat=0.28610 PviaHflat=0.21998 revQ=0.21971 revK=0.21465 revBoth=0.22319 matchQ=0.21776 matchK=0.21485 matchBoth=0.21523
+  repeat 3 H=0.14023 P=0.15879 Hpos=0.21391 Ppos=0.25426 Hflat=0.23108 Pflat=0.21959 PviaHflat=0.16245 revQ=0.16245 revK=0.15819 revBoth=0.16491 matchQ=0.15963 matchK=0.16161 matchBoth=0.16141
+  repeat oldest - latest H -0.00326 [-0.01157, +0.00533] P +0.05741 [+0.05060, +0.06424] P-H +0.06067 [+0.05187, +0.06903]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00084 [+0.00059, +0.00109] ΔK +0.00282 [+0.00137, +0.00427] ΔBoth +0.00262 [+0.00109, +0.00417]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00156 [+0.00113, +0.00200] ΔK -0.00136 [-0.00315, +0.00037] ΔBoth -0.00098 [-0.00289, +0.00087]
+   NTT repeat oldest - latest, older sign ΔH -0.00423 [-0.01498, +0.00683] ΔP +0.08054 [+0.07012, +0.09094]
+   TNN repeat oldest - latest, older sign ΔH -0.00229 [-0.00835, +0.00380] ΔP +0.03428 [+0.03034, +0.03816]
+short paired orientations NTTT TNNN shares of initial sign (older only)
+  repeat 0 H=0.09429 P=0.11775 Hpos=0.14776 Ppos=0.18176 Hflat=0.16399 Pflat=0.16699 PviaHflat=0.11966 revQ=0.12008 revK=0.11784 revBoth=0.12205 matchQ=0.11775 matchK=0.11775 matchBoth=0.11775
+  repeat 1 H=0.09328 P=0.14921 Hpos=0.14776 Ppos=0.18176 Hflat=0.16252 Pflat=0.20767 PviaHflat=0.15133 revQ=0.15289 revK=0.14940 revBoth=0.15529 matchQ=0.14987 matchK=0.14942 matchBoth=0.14968
+  repeat 4 H=0.09470 P=0.10904 Hpos=0.14776 Ppos=0.18176 Hflat=0.16483 Pflat=0.15871 PviaHflat=0.11103 revQ=0.11163 revK=0.10931 revBoth=0.11333 matchQ=0.10918 matchK=0.11036 matchBoth=0.11016
+  repeat oldest - latest H -0.00142 [-0.00702, +0.00436] P +0.04017 [+0.03541, +0.04501] P-H +0.04159 [+0.03545, +0.04744]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00014 [-0.00004, +0.00031] ΔK +0.00132 [+0.00046, +0.00221] ΔBoth +0.00112 [+0.00020, +0.00209]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00066 [+0.00038, +0.00094] ΔK +0.00021 [-0.00089, +0.00129] ΔBoth +0.00047 [-0.00070, +0.00163]
+   NTTT repeat oldest - latest, older sign ΔH -0.00133 [-0.00759, +0.00505] ΔP +0.05447 [+0.04739, +0.06166]
+   TNNN repeat oldest - latest, older sign ΔH -0.00152 [-0.00654, +0.00379] ΔP +0.02587 [+0.02281, +0.02895]
+short paired orientations NNTT TTNN shares of initial sign (older only)
+  repeat 0 H=0.27491 P=0.30887 Hpos=0.33007 Ppos=0.38981 Hflat=0.42748 Pflat=0.40464 PviaHflat=0.31358 revQ=0.31870 revK=0.32753 revBoth=0.32774 matchQ=0.30887 matchK=0.30887 matchBoth=0.30887
+  repeat 1 H=0.27359 P=0.33841 Hpos=0.33007 Ppos=0.38981 Hflat=0.42597 Pflat=0.43862 PviaHflat=0.34332 revQ=0.34908 revK=0.35567 revBoth=0.35719 matchQ=0.33965 matchK=0.33696 matchBoth=0.33678
+  repeat 4 H=0.27536 P=0.27802 Hpos=0.33007 Ppos=0.38981 Hflat=0.42848 Pflat=0.37503 PviaHflat=0.28330 revQ=0.28918 revK=0.29859 revBoth=0.29786 matchQ=0.27898 matchK=0.28103 matchBoth=0.28057
+  repeat oldest - latest H -0.00176 [-0.01017, +0.00680] P +0.06039 [+0.05367, +0.06691] P-H +0.06215 [+0.05248, +0.07137]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00096 [+0.00066, +0.00127] ΔK +0.00301 [+0.00136, +0.00474] ΔBoth +0.00255 [+0.00081, +0.00436]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00124 [+0.00081, +0.00168] ΔK -0.00145 [-0.00328, +0.00025] ΔBoth -0.00162 [-0.00348, +0.00017]
+   NNTT repeat oldest - latest, older sign ΔH -0.00266 [-0.01354, +0.00835] ΔP +0.07886 [+0.06938, +0.08817]
+   TTNN repeat oldest - latest, older sign ΔH -0.00087 [-0.00701, +0.00552] ΔP +0.04192 [+0.03751, +0.04633]
+long paired orientations NT TN shares of initial sign (older only)
+  repeat 0 H=0.35365 P=0.42960 Hpos=0.42518 Ppos=0.45169 Hflat=0.41183 Pflat=0.46643 PviaHflat=0.43149 revQ=0.42286 revK=0.41677 revBoth=0.42521 matchQ=0.42960 matchK=0.42960 matchBoth=0.42960
+  repeat 1 H=0.35448 P=0.48600 Hpos=0.42518 Ppos=0.45169 Hflat=0.41265 Pflat=0.52312 PviaHflat=0.48807 revQ=0.48113 revK=0.47470 revBoth=0.48509 matchQ=0.48764 matchK=0.48636 matchBoth=0.48616
+  repeat 2 H=0.35268 P=0.37321 Hpos=0.42518 Ppos=0.45169 Hflat=0.41104 Pflat=0.40954 PviaHflat=0.37526 revQ=0.36526 revK=0.35822 revBoth=0.36522 matchQ=0.37386 matchK=0.37632 matchBoth=0.37555
+  repeat oldest - latest H +0.00180 [-0.01509, +0.01840] P +0.11279 [+0.10177, +0.12433] P-H +0.11100 [+0.09340, +0.12864]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00065 [+0.00039, +0.00092] ΔK +0.00310 [+0.00063, +0.00554] ΔBoth +0.00234 [-0.00017, +0.00481]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00164 [+0.00127, +0.00201] ΔK +0.00035 [-0.00208, +0.00284] ΔBoth +0.00015 [-0.00230, +0.00269]
+   NT repeat oldest - latest, older sign ΔH +0.00258 [-0.01971, +0.02376] ΔP +0.13625 [+0.12274, +0.15060]
+   TN repeat oldest - latest, older sign ΔH +0.00101 [-0.01132, +0.01335] ΔP +0.08934 [+0.07998, +0.09901]
+long paired orientations NTT TNN shares of initial sign (older only)
+  repeat 0 H=0.17222 P=0.25397 Hpos=0.25629 Ppos=0.28296 Hflat=0.23196 Pflat=0.29648 PviaHflat=0.25589 revQ=0.25428 revK=0.25217 revBoth=0.25647 matchQ=0.25397 matchK=0.25397 matchBoth=0.25397
+  repeat 1 H=0.17001 P=0.31338 Hpos=0.25629 Ppos=0.28296 Hflat=0.22941 Pflat=0.36021 PviaHflat=0.31548 revQ=0.31498 revK=0.31151 revBoth=0.31737 matchQ=0.31472 matchK=0.31421 matchBoth=0.31446
+  repeat 3 H=0.17248 P=0.22580 Hpos=0.25629 Ppos=0.28296 Hflat=0.23249 Pflat=0.26834 PviaHflat=0.22773 revQ=0.22650 revK=0.22498 revBoth=0.22858 matchQ=0.22702 matchK=0.22864 matchBoth=0.22878
+  repeat oldest - latest H -0.00247 [-0.01274, +0.00799] P +0.08759 [+0.07920, +0.09599] P-H +0.09005 [+0.07808, +0.10188]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00123 [+0.00086, +0.00161] ΔK +0.00285 [+0.00122, +0.00447] ΔBoth +0.00298 [+0.00126, +0.00475]
+  on oldest-match, borrow latest-match writes, older sign ΔQ +0.00134 [+0.00086, +0.00181] ΔK +0.00083 [-0.00102, +0.00269] ΔBoth +0.00108 [-0.00086, +0.00305]
+   NTT repeat oldest - latest, older sign ΔH -0.00280 [-0.01651, +0.01123] ΔP +0.12114 [+0.10918, +0.13285]
+   TNN repeat oldest - latest, older sign ΔH -0.00214 [-0.00909, +0.00492] ΔP +0.05404 [+0.04883, +0.05948]
+long paired orientations NTTT TNNN shares of initial sign (older only)
+  repeat 0 H=0.12564 P=0.16923 Hpos=0.17905 Ppos=0.20324 Hflat=0.17858 Pflat=0.20778 PviaHflat=0.17028 revQ=0.16953 revK=0.16935 revBoth=0.17091 matchQ=0.16923 matchK=0.16923 matchBoth=0.16923
+  repeat 1 H=0.12530 P=0.22343 Hpos=0.17905 Ppos=0.20324 Hflat=0.17821 Pflat=0.26880 PviaHflat=0.22445 revQ=0.22478 revK=0.22334 revBoth=0.22619 matchQ=0.22331 matchK=0.23026 matchBoth=0.23038
+  repeat 4 H=0.12569 P=0.15566 Hpos=0.17905 Ppos=0.20324 Hflat=0.17877 Pflat=0.19461 PviaHflat=0.15665 revQ=0.15603 revK=0.15603 revBoth=0.15742 matchQ=0.15558 matchK=0.16135 matchBoth=0.16137
+  repeat oldest - latest H -0.00039 [-0.00816, +0.00754] P +0.06777 [+0.06050, +0.07513] P-H +0.06816 [+0.05773, +0.07843]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ -0.00007 [-0.00025, +0.00011] ΔK +0.00569 [+0.00305, +0.00834] ΔBoth +0.00572 [+0.00305, +0.00840]
+  on oldest-match, borrow latest-match writes, older sign ΔQ -0.00011 [-0.00040, +0.00017] ΔK +0.00683 [+0.00374, +0.00985] ΔBoth +0.00695 [+0.00386, +0.01001]
+   NTTT repeat oldest - latest, older sign ΔH +0.00009 [-0.00900, +0.00938] ΔP +0.09837 [+0.08759, +0.10912]
+   TNNN repeat oldest - latest, older sign ΔH -0.00087 [-0.00747, +0.00582] ΔP +0.03717 [+0.03283, +0.04161]
+long paired orientations NNTT TTNN shares of initial sign (older only)
+  repeat 0 H=0.33027 P=0.37998 Hpos=0.38946 Ppos=0.42869 Hflat=0.43245 Pflat=0.43942 PviaHflat=0.38239 revQ=0.38541 revK=0.38998 revBoth=0.38968 matchQ=0.37998 matchK=0.37998 matchBoth=0.37998
+  repeat 1 H=0.32978 P=0.42435 Hpos=0.38946 Ppos=0.42869 Hflat=0.43203 Pflat=0.48609 PviaHflat=0.42664 revQ=0.43023 revK=0.43205 revBoth=0.43276 matchQ=0.42423 matchK=0.42789 matchBoth=0.42797
+  repeat 4 H=0.32997 P=0.34675 Hpos=0.38946 Ppos=0.42869 Hflat=0.43238 Pflat=0.40811 PviaHflat=0.34922 revQ=0.35234 revK=0.35906 revBoth=0.35772 matchQ=0.34683 matchK=0.35289 matchBoth=0.35292
+  repeat oldest - latest H -0.00019 [-0.01071, +0.01049] P +0.07760 [+0.06956, +0.08580] P-H +0.07779 [+0.06401, +0.09139]
+  repeated phrase exchange: on latest-match, borrow oldest-match writes, older sign ΔQ +0.00008 [-0.00018, +0.00035] ΔK +0.00614 [+0.00276, +0.00951] ΔBoth +0.00617 [+0.00284, +0.00951]
+  on oldest-match, borrow latest-match writes, older sign ΔQ -0.00012 [-0.00046, +0.00022] ΔK +0.00354 [+0.00029, +0.00673] ΔBoth +0.00362 [+0.00041, +0.00683]
+   NNTT repeat oldest - latest, older sign ΔH -0.00027 [-0.01450, +0.01408] ΔP +0.09760 [+0.08725, +0.10795]
+   TTNN repeat oldest - latest, older sign ΔH -0.00011 [-0.00700, +0.00705] ΔP +0.05760 [+0.05151, +0.06386]
+short NT repeat 0 toward OLD N Q gain -0.02710 [-0.02951, -0.02458] K gain +0.07957 [+0.07639, +0.08278] Q flips up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256
+  toward OLD N donor Q -0.02722 [-0.03030, -0.02407] K -0.04830 [-0.05095, -0.04569] Q flips up=1/256 down=27/256 net=-0.10156 strictUp=0/256 strictDown=5/256
+short NT repeat 1 toward OLD N Q gain -0.02620 [-0.02822, -0.02415] K gain +0.07577 [+0.07262, +0.07886] Q flips up=0/256 down=3/256 net=-0.01172 strictUp=0/256 strictDown=1/256
+  toward OLD N donor Q -0.03091 [-0.03381, -0.02800] K -0.04609 [-0.04853, -0.04365] Q flips up=0/256 down=14/256 net=-0.05469 strictUp=0/256 strictDown=3/256
+short NT repeat 2 toward OLD N Q gain -0.03219 [-0.03485, -0.02942] K gain +0.07628 [+0.07307, +0.07950] Q flips up=1/256 down=23/256 net=-0.08594 strictUp=0/256 strictDown=4/256
+  toward OLD N donor Q -0.02100 [-0.02391, -0.01809] K -0.05435 [-0.05716, -0.05146] Q flips up=0/256 down=27/256 net=-0.10547 strictUp=0/256 strictDown=5/256
+short TN repeat 0 toward OLD T Q gain -0.00766 [-0.00966, -0.00571] K gain +0.01046 [+0.00899, +0.01203] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00848 [+0.00694, +0.01002] K +0.00847 [+0.00696, +0.00999] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TN repeat 1 toward OLD T Q gain -0.01318 [-0.01591, -0.01052] K gain +0.01148 [+0.00992, +0.01304] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.01501 [+0.01297, +0.01700] K +0.00944 [+0.00787, +0.01099] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TN repeat 2 toward OLD T Q gain -0.00496 [-0.00645, -0.00349] K gain +0.00823 [+0.00700, +0.00954] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00263 [+0.00152, +0.00371] K +0.00725 [+0.00618, +0.00832] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NTT repeat 0 toward OLD N Q gain -0.02656 [-0.02933, -0.02379] K gain +0.03378 [+0.03080, +0.03676] Q flips up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=1/256
+  toward OLD N donor Q -0.00577 [-0.00737, -0.00415] K -0.00475 [-0.00579, -0.00364] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NTT repeat 1 toward OLD N Q gain -0.02813 [-0.03097, -0.02530] K gain +0.03486 [+0.03231, +0.03752] Q flips up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=0/256
+  toward OLD N donor Q -0.00748 [-0.00950, -0.00542] K -0.00414 [-0.00532, -0.00298] Q flips up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=0/256
+short NTT repeat 3 toward OLD N Q gain -0.02604 [-0.02874, -0.02333] K gain +0.02541 [+0.02296, +0.02782] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD N donor Q -0.00097 [-0.00231, +0.00031] K -0.00133 [-0.00223, -0.00044] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNN repeat 0 toward OLD T Q gain -0.01553 [-0.01710, -0.01395] K gain +0.01251 [+0.01139, +0.01360] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00991 [+0.00903, +0.01076] K +0.00132 [+0.00075, +0.00188] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNN repeat 1 toward OLD T Q gain -0.02018 [-0.02229, -0.01814] K gain +0.01459 [+0.01341, +0.01584] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.01450 [+0.01315, +0.01588] K +0.00103 [+0.00030, +0.00175] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNN repeat 3 toward OLD T Q gain -0.01404 [-0.01534, -0.01280] K gain +0.01193 [+0.01100, +0.01286] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00828 [+0.00754, +0.00902] K +0.00013 [-0.00038, +0.00065] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NTTT repeat 0 toward OLD N Q gain -0.02262 [-0.02468, -0.02058] K gain +0.02022 [+0.01821, +0.02231] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD N donor Q -0.00352 [-0.00451, -0.00259] K -0.00003 [-0.00062, +0.00058] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NTTT repeat 1 toward OLD N Q gain -0.02680 [-0.02946, -0.02425] K gain +0.02232 [+0.02007, +0.02469] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD N donor Q -0.00447 [-0.00567, -0.00323] K +0.00059 [-0.00014, +0.00132] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short NTTT repeat 4 toward OLD N Q gain -0.02156 [-0.02349, -0.01968] K gain +0.01744 [+0.01550, +0.01943] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD N donor Q -0.00211 [-0.00299, -0.00122] K +0.00070 [+0.00023, +0.00119] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNNN repeat 0 toward OLD T Q gain -0.01488 [-0.01598, -0.01378] K gain +0.00872 [+0.00790, +0.00956] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00818 [+0.00760, +0.00878] K +0.00022 [-0.00013, +0.00056] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNNN repeat 1 toward OLD T Q gain -0.01969 [-0.02143, -0.01799] K gain +0.01071 [+0.00966, +0.01177] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.01183 [+0.01082, +0.01294] K -0.00021 [-0.00068, +0.00027] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+short TNNN repeat 4 toward OLD T Q gain -0.01387 [-0.01495, -0.01279] K gain +0.00854 [+0.00783, +0.00928] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  toward OLD T donor Q +0.00728 [+0.00671, +0.00787] K -0.00016 [-0.00046, +0.00013] Q flips up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+ILLUSTRATIONS First qualifying frames, no new tests. Each sign-oriented share (not necessarily N).
+donor NT repeat=0 frame=155 ~少當我你知裡人來還歸也年我還知候年亦來歲草唱你的人唱。⏎你來年來處。~念我的名字。 old=N H=0.40055 P=0.48522 revQ=0.55747
+DESCRIPTIVE reused pages 2048; first mixed event available 506 latest counts {'N': 369, 'T': 137} not independent of lexical frames
+natural all n 506
+  H=0.67299 P=0.71227 HCov=0.34665 PCov=0.61734 Hpos=0.53520 Ppos=0.49461 Hflat=0.57225 Pflat=0.65069 minusQ=0.70995 minusK=0.70716 gainK=0.00510 qNet=-0.00988 budget=0.52059 mixN=0.30509 mixT=0.19824
+  gainQ +0.00232 [+0.00033, +0.00423]
+  Q switches N up=5/506 down=10/506 net=-0.00988 strictUp=1/506 strictDown=2/506
+natural NT n 81
+  H=0.47331 P=0.50404 HCov=0.21382 PCov=0.34719 Hpos=0.31974 Ppos=0.37937 Hflat=0.65061 Pflat=0.62085 minusQ=0.51889 minusK=0.47900 gainK=0.02504 qNet=-0.11111 budget=0.24432 mixN=0.09842 mixT=0.14568
+  gainQ -0.01485 [-0.01962, -0.00984]
+  Q switches N up=0/81 down=9/81 net=-0.11111 strictUp=0/81 strictDown=2/81
+natural TN n 148
+  H=0.83567 P=0.86863 HCov=0.37971 PCov=0.71127 Hpos=0.69686 Ppos=0.63354 Hflat=0.68750 Pflat=0.79247 minusQ=0.86017 minusK=0.86728 gainK=0.00135 qNet=0.00000 budget=0.57667 mixN=0.41179 mixT=0.17202
+  gainQ +0.00846 [+0.00574, +0.01129]
+  Q switches N up=0/148 down=0/148 net=+0.00000 strictUp=0/148 strictDown=0/148
+natural N_older_minority n 0
+natural T_older_minority n 0
+natural latest_N n 369
+  H=0.71853 P=0.75343 HCov=0.38272 PCov=0.69553 Hpos=0.58328 Ppos=0.50196 Hflat=0.51364 Pflat=0.62743 minusQ=0.74535 minusK=0.75263 gainK=0.00080 qNet=0.01084 budget=0.60458 mixN=0.36610 mixT=0.21964
+  gainQ +0.00808 [+0.00614, +0.01007]
+  Q switches N up=5/369 down=1/369 net=+0.01084 strictUp=1/369 strictDown=0/369
+natural latest_T n 137
+  H=0.55033 P=0.60139 HCov=0.24952 PCov=0.40675 Hpos=0.40569 Ppos=0.47482 Hflat=0.73010 Pflat=0.71335 minusQ=0.61458 minusK=0.58470 gainK=0.01669 qNet=-0.06569 budget=0.29439 mixN=0.14077 mixT=0.14060
+  gainQ -0.01319 [-0.01664, -0.00969]
+  Q switches N up=0/137 down=9/137 net=-0.06569 strictUp=0/137 strictDown=2/137
+SCORED: short gap; repeat=0 (novel) except prediction 3. Size gates apply to means.
+1. N attention in NT +0.46552 [+0.45516, +0.47591] TN +0.85862 [+0.85291, +0.86434] FAIL
+2. NT predict T observed N share +0.56822 [+0.55844, +0.57782] FAIL
+2. TN predict N observed N share +0.85279 [+0.84799, +0.85772] PASS
+2. NNT predict N observed N share +0.72073 [+0.71393, +0.72727] PASS
+2. TTN predict T observed N share +0.70349 [+0.69749, +0.70937] FAIL
+3. repeat old - repeat latest (older share) H -0.00019 [-0.01564, +0.01495] P +0.08962 [+0.07901, +0.10058] P-H +0.08981 [+0.07618, +0.10347] PASS
+4. Q restore NT 128 random directions p95=+0.01192 max=+0.02454 mean=-0.00304 at_least_observed=127/128
+4. NT Q gain -0.02710 [-0.02951, -0.02458] K gain +0.07957 [+0.07639, +0.08278] Q net wins -0.03516 [-0.05859, -0.01562] up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256 FAIL
+5. reverse order 128 random directions p95=+0.01203 max=+0.01663 mean=+0.00060 at_least_observed=117/128
+5. borrow reversal Q toward older sign NT -0.02722 [-0.03030, -0.02407] TN +0.00848 [+0.00694, +0.01002] pooled -0.00937 [-0.01038, -0.00833] FAIL
+5. pooled reversal K -0.01991 [-0.02076, -0.01907]
+5. pooled reversal Both -0.00826 [-0.00957, -0.00693]
+thresholds: winner 0.5; P repeat 0.02; NT gain and net 0.05; reversal 0.01; crossing margins 0.48 0.52; direction percentile 95%.
+PREDICTIONS 1=FAIL 2=FAIL 3=PASS 4=FAIL 5=FAIL
+CHECK attention_sum: PASS max_abs=5.551e-16 groups=516
+CHECK causal_attention: PASS max_abs=0.000e+00 groups=516
+CHECK collapsed_sums: PASS max_abs=4.441e-16 groups=487
+CHECK coverage: PASS max_abs=2.220e-16 groups=487
+CHECK donor_last_write_to_K: PASS max_abs=4.441e-16 groups=416
+CHECK identity_matchBoth: PASS max_abs=0.000e+00 groups=416
+CHECK identity_matchK: PASS max_abs=0.000e+00 groups=416
+CHECK identity_matchQ: PASS max_abs=0.000e+00 groups=416
+CHECK identity_revBoth: PASS max_abs=0.000e+00 groups=128
+CHECK identity_revK: PASS max_abs=0.000e+00 groups=128
+CHECK identity_revQ: PASS max_abs=0.000e+00 groups=128
+CHECK joint_vs_cond: PASS max_abs=4.441e-16 groups=487
+CHECK no_op_write_K: PASS max_abs=0.000e+00 groups=129
+CHECK no_op_write_Q: PASS max_abs=8.882e-16 groups=129
+CHECK only_last_write_to_K: PASS max_abs=3.331e-16 groups=487
+CHECK pre_separator_writes: PASS max_abs=0.000e+00 groups=416
+CHECK split: PASS max_abs=0.000e+00 groups=487
+CHECK stock_cond: PASS max_abs=1.277e-15 groups=129
+CHECK stock_copy: PASS max_abs=1.332e-15 groups=129
+CHECK stock_future_copy: PASS max_abs=0.000e+00 groups=129
+CHECK stock_head: PASS max_abs=0.000e+00 groups=129
+CHECK stock_logp: PASS max_abs=5.329e-15 groups=129
+CHECK zero_cond: PASS max_abs=1.221e-15 groups=129
+CHECK zero_copy: PASS max_abs=9.992e-16 groups=129
+CHECK zero_future_copy: PASS max_abs=0.000e+00 groups=129
+CHECK zero_logp: PASS max_abs=5.329e-15 groups=129
+CHECK independent stock and zero-O API on 5754 prefixes, worst 5.329e-15
+stock poem seed 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+end model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+end config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+end bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+end PREREG.md sha256 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+end analyze.py sha256 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+GATES PASS hashes unchanged; D122 PARTIALLY SUPPORTED 1/5  elapsed_s=110.9
+
+D122 DIAGNOSTICS after primary results; exploratory, verdict unchanged.
+primary output sha256 c33d7d41027c001478b395ab334c906dcacbe3b03edcf1b21de20a71a0fd7baf SUPPLEMENT.md 2f7c134c39f2b8163467076fbe4dd10c3879d8a818dcd46354cdc5478d9cc807 supplement.py 46ee813f99b23c6b6355adc93b38b16c005953f52ca3970c375227eb79a32b36
+supp_start model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+supp_start config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+supp_start bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+supp_start PREREG.md sha256 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+supp_start analyze.py sha256 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+LONE N NT H=0.46552 P=0.56822 minusK=0.48865 minusQ=0.59532 off=0.49172 gainK=0.07957 gainQ=-0.02710 kNet=0.34766 qNet=-0.03516 P CI +0.56822 [+0.55844, +0.57782] minusK CI +0.48865 [+0.47983, +0.49717]
+  restore K at Q+ ΔN +0.07957 [+0.07639, +0.08278] up=89/256 down=0/256 net=+0.34766 strictUp=42/256 strictDown=0/256 net interval +0.34766 [+0.28906, +0.41016]
+  restore Q at K+ ΔN -0.02710 [-0.02951, -0.02458] up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256
+  +1 nat at N no-K up=136/256 down=0/256 net=+0.53125 strictUp=109/256 strictDown=0/256 no-Q up=38/256 down=0/256 net=+0.14844 strictUp=30/256 strictDown=0/256
+  K signed contributions to N share stopN +0.01505 [+0.01265, +0.01745] markN -0.01140 [-0.01262, -0.01018] stopT +0.06295 [+0.06020, +0.06569] markT +0.01297 [+0.01172, +0.01425]
+  individual NT candidate log-score changes when L1H1 is restored on K rows only: scoreStopN +0.06234 [+0.05247, +0.07221] scoreMarkN -0.04717 [-0.05218, -0.04216] scoreStopT -0.25995 [-0.27154, -0.24855] scoreMarkT -0.05353 [-0.05880, -0.04834] scoreN +0.01517 [+0.00183, +0.02833] scoreT -0.31348 [-0.32768, -0.29967] scoreGap +0.32865 [+0.31505, +0.34224]
+  first strict K up NT frame 5 ~了你要也你年記影音歲在在的當來一生愛我夢年夢裏也有你。⏎從上的月亮。~年兩個字嗎。 K−=0.45474 K+=0.55143
+LONE N TN H=0.85862 P=0.85279 minusK=0.86325 minusQ=0.84514 off=0.86877 gainK=-0.01046 gainQ=0.00766 kNet=0.00000 qNet=0.00000 P CI +0.85279 [+0.84799, +0.85772] minusK CI +0.86325 [+0.85884, +0.86775]
+  restore K at Q+ ΔN -0.01046 [-0.01203, -0.00899] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 net interval +0.00000 [+0.00000, +0.00000]
+  restore Q at K+ ΔN +0.00766 [+0.00571, +0.00966] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat at N no-K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 no-Q up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  K signed contributions to N share stopN -0.00869 [-0.00966, -0.00772] markN -0.00519 [-0.00589, -0.00454] stopT +0.00098 [-0.00001, +0.00198] markT +0.00246 [+0.00184, +0.00306]
+LONE N NTT H=0.17000 P=0.27001 minusK=0.23623 minusQ=0.29657 off=0.23928 gainK=0.03378 gainQ=-0.02656 kNet=0.00000 qNet=-0.00391 P CI +0.27001 [+0.26186, +0.27800] minusK CI +0.23623 [+0.22964, +0.24303]
+  restore K at Q+ ΔN +0.03378 [+0.03080, +0.03676] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 net interval +0.00000 [+0.00000, +0.00000]
+  restore Q at K+ ΔN -0.02656 [-0.02933, -0.02379] up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=1/256
+  +1 nat at N no-K up=61/256 down=0/256 net=+0.23828 strictUp=48/256 strictDown=0/256 no-Q up=166/256 down=0/256 net=+0.64844 strictUp=144/256 strictDown=0/256
+  K signed contributions to N share stopN +0.00733 [+0.00547, +0.00924] markN -0.00919 [-0.01026, -0.00813] stopT +0.02490 [+0.02309, +0.02669] markT +0.01074 [+0.00978, +0.01174]
+LONE N TNT H=0.56431 P=0.64935 minusK=0.60960 minusQ=0.66927 off=0.61462 gainK=0.03975 gainQ=-0.01992 kNet=0.05078 qNet=0.00391 P CI +0.64935 [+0.64153, +0.65709] minusK CI +0.60960 [+0.60198, +0.61714]
+  restore K at Q+ ΔN +0.03975 [+0.03736, +0.04220] up=13/256 down=0/256 net=+0.05078 strictUp=1/256 strictDown=0/256 net interval +0.05078 [+0.02734, +0.07812]
+  restore Q at K+ ΔN -0.01992 [-0.02233, -0.01752] up=1/256 down=0/256 net=+0.00391 strictUp=0/256 strictDown=0/256
+  +1 nat at N no-K up=15/256 down=0/256 net=+0.05859 strictUp=6/256 strictDown=0/256 no-Q up=3/256 down=0/256 net=+0.01172 strictUp=0/256 strictDown=0/256
+  K signed contributions to N share stopN -0.01328 [-0.01521, -0.01133] markN -0.01030 [-0.01147, -0.00912] stopT +0.05038 [+0.04834, +0.05244] markT +0.01294 [+0.01191, +0.01403]
+LONE N TTN H=0.64803 P=0.70349 minusK=0.70977 minusQ=0.68208 off=0.71424 gainK=-0.00628 gainQ=0.02141 kNet=0.00000 qNet=0.00781 P CI +0.70349 [+0.69749, +0.70937] minusK CI +0.70977 [+0.70414, +0.71526]
+  restore K at Q+ ΔN -0.00628 [-0.00846, -0.00411] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 net interval +0.00000 [+0.00000, +0.00000]
+  restore Q at K+ ΔN +0.02141 [+0.01854, +0.02435] up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+  +1 nat at N no-K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 no-Q up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+  K signed contributions to N share stopN -0.01902 [-0.02056, -0.01745] markN -0.00611 [-0.00721, -0.00506] stopT +0.01137 [+0.00995, +0.01282] markT +0.00748 [+0.00651, +0.00843]
+LONE N NTTT H=0.10054 P=0.17185 minusK=0.15164 minusQ=0.19447 off=0.15429 gainK=0.02022 gainQ=-0.02262 kNet=0.00000 qNet=0.00000 P CI +0.17185 [+0.16634, +0.17766] minusK CI +0.15164 [+0.14704, +0.15645]
+  restore K at Q+ ΔN +0.02022 [+0.01821, +0.02231] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256 net interval +0.00000 [+0.00000, +0.00000]
+  restore Q at K+ ΔN -0.02262 [-0.02468, -0.02058] up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+  +1 nat at N no-K up=3/256 down=0/256 net=+0.01172 strictUp=2/256 strictDown=0/256 no-Q up=18/256 down=0/256 net=+0.07031 strictUp=12/256 strictDown=0/256
+  K signed contributions to N share stopN +0.00266 [+0.00116, +0.00416] markN -0.00719 [-0.00798, -0.00640] stopT +0.01622 [+0.01507, +0.01738] markT +0.00852 [+0.00785, +0.00922]
+LONE N TNTT H=0.30250 P=0.43154 minusK=0.39815 minusQ=0.46021 off=0.40730 gainK=0.03339 gainQ=-0.02867 kNet=0.13672 qNet=-0.10156 P CI +0.43154 [+0.42193, +0.44082] minusK CI +0.39815 [+0.38991, +0.40624]
+  restore K at Q+ ΔN +0.03339 [+0.03039, +0.03622] up=35/256 down=0/256 net=+0.13672 strictUp=6/256 strictDown=0/256 net interval +0.13672 [+0.09766, +0.17969]
+  restore Q at K+ ΔN -0.02867 [-0.03145, -0.02593] up=0/256 down=26/256 net=-0.10156 strictUp=0/256 strictDown=6/256
+  +1 nat at N no-K up=234/256 down=0/256 net=+0.91406 strictUp=214/256 strictDown=0/256 no-Q up=178/256 down=0/256 net=+0.69531 strictUp=151/256 strictDown=0/256
+  K signed contributions to N share stopN -0.01150 [-0.01359, -0.00947] markN -0.01188 [-0.01333, -0.01050] stopT +0.04127 [+0.03911, +0.04336] markT +0.01550 [+0.01441, +0.01656]
+LONE N TTNT H=0.44157 P=0.51534 minusK=0.49924 minusQ=0.51638 off=0.50340 gainK=0.01610 gainQ=-0.00104 kNet=0.11719 qNet=-0.01562 P CI +0.51534 [+0.50817, +0.52257] minusK CI +0.49924 [+0.49246, +0.50588]
+  restore K at Q+ ΔN +0.01610 [+0.01391, +0.01830] up=33/256 down=3/256 net=+0.11719 strictUp=0/256 strictDown=0/256 net interval +0.11719 [+0.07422, +0.16016]
+  restore Q at K+ ΔN -0.00104 [-0.00341, +0.00141] up=10/256 down=14/256 net=-0.01562 strictUp=0/256 strictDown=1/256
+  +1 nat at N no-K up=127/256 down=0/256 net=+0.49609 strictUp=89/256 strictDown=0/256 no-Q up=93/256 down=0/256 net=+0.36328 strictUp=71/256 strictDown=0/256
+  K signed contributions to N share stopN -0.02582 [-0.02788, -0.02378] markN -0.00986 [-0.01109, -0.00858] stopT +0.03688 [+0.03501, +0.03882] markT +0.01490 [+0.01379, +0.01603]
+LONE N TTTN H=0.54381 P=0.61396 minusK=0.61516 minusQ=0.59452 off=0.62005 gainK=-0.00120 gainQ=0.01944 kNet=-0.00391 qNet=0.02344 P CI +0.61396 [+0.60738, +0.62036] minusK CI +0.61516 [+0.60898, +0.62133]
+  restore K at Q+ ΔN -0.00120 [-0.00369, +0.00134] up=3/256 down=4/256 net=-0.00391 strictUp=0/256 strictDown=0/256 net interval -0.00391 [-0.02344, +0.01562]
+  restore Q at K+ ΔN +0.01944 [+0.01633, +0.02261] up=7/256 down=1/256 net=+0.02344 strictUp=2/256 strictDown=0/256
+  +1 nat at N no-K up=7/256 down=0/256 net=+0.02734 strictUp=3/256 strictDown=0/256 no-Q up=14/256 down=0/256 net=+0.05469 strictUp=10/256 strictDown=0/256
+  K signed contributions to N share stopN -0.02405 [-0.02579, -0.02227] markN -0.00586 [-0.00703, -0.00472] stopT +0.01753 [+0.01603, +0.01909] markT +0.01117 [+0.01005, +0.01231]
+Matched older share - matched latest, H D -0.00019 [-0.01564, +0.01495] C +0.00362 [-0.01145, +0.01895] crossed +0.00172 [+0.00125, +0.00218] neither (DC-CD E) -0.00171 [-0.01707, +0.01331]
+Matched older share - matched latest, P D +0.08962 [+0.07901, +0.10058] C +0.08405 [+0.07302, +0.09457] crossed +0.08684 [+0.08110, +0.09261] neither (DC-CD E) -0.00718 [-0.01888, +0.00515]
+Matched older share - matched latest, minusQ D +0.09074 [+0.07960, +0.10210] C +0.08392 [+0.07187, +0.09505] crossed +0.08733 [+0.08155, +0.09323] neither (DC-CD E) -0.00583 [-0.01879, +0.00704]
+Matched older share - matched latest, minusK D +0.08825 [+0.07845, +0.09800] C +0.08317 [+0.07277, +0.09311] crossed +0.08571 [+0.08002, +0.09147] neither (DC-CD E) -0.00726 [-0.01844, +0.00431]
+Matched older share - matched latest, off D +0.08902 [+0.07909, +0.09915] C +0.08325 [+0.07243, +0.09364] crossed +0.08614 [+0.08041, +0.09185] neither (DC-CD E) -0.00595 [-0.01739, +0.00586]
+Generated pages firstMixedNT n 81 of 2048
+  older sign H=0.47331 P=0.50404
+  restore K older share 0.47900 to 0.50404 gain +0.02504 [+0.01558, +0.03423] up=8/81 down=4/81 net=+0.04938 strictUp=3/81 strictDown=0/81
+  restore Q older share 0.51889 to 0.50404 gain -0.01485 [-0.01962, -0.00984] up=0/81 down=9/81 net=-0.11111 strictUp=0/81 strictDown=2/81
+Generated pages oldMinorityN n 245 of 2048
+  older sign H=0.36095 P=0.40989
+  restore K older share 0.40600 to 0.40989 gain +0.00388 [-0.00018, +0.00789] up=8/245 down=2/245 net=+0.02449 strictUp=0/245 strictDown=0/245
+  restore Q older share 0.41851 to 0.40989 gain -0.00862 [-0.01083, -0.00649] up=4/245 down=7/245 net=-0.01224 strictUp=0/245 strictDown=0/245
+Generated pages oldMinorityT n 221 of 2048
+  older sign H=0.13915 P=0.09589
+  restore K older share 0.09452 to 0.09589 gain +0.00136 [-0.00033, +0.00307] up=0/221 down=0/221 net=+0.00000 strictUp=0/221 strictDown=0/221
+  restore Q older share 0.10313 to 0.09589 gain -0.00724 [-0.00914, -0.00535] up=0/221 down=0/221 net=+0.00000 strictUp=0/221 strictDown=0/221
+CHECK group_write_patch PASS 1.066e-14
+CHECK K0 PASS 2.331e-15
+CHECK K1 PASS 2.109e-15
+CHECK K_shap_sum PASS 1.555e-15
+CHECK NT_gap PASS 5.052e-15
+supplement stock API and zero-O comparisons 5923 rows; worst check 1.066e-14
+supp_end model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+supp_end config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+supp_end bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+supp_end PREREG.md sha256 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+supp_end analyze.py sha256 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+DIAGNOSTICS GATES PASS hashes unchanged. D122 PARTIALLY SUPPORTED 1/5; no new votes.

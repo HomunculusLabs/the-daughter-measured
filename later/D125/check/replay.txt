@@ -1,0 +1,56 @@
+D125-v prereg SHA256 b4030e12aa2e3794a75e36051f7dc9f50b2aa59335662bcb1fc4c9a1c7af01f8 start weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Daughter official forward CPU 2.16.0+cpu torch.float64 threads 1
+Design 8 cells 1024 seeds 271250000 through 271251023 width 2 through 6, bare ~, mask 1, T=0.85 draws 80
+Validated pages.jsonl.gz, complete rows 8192
+Ritual matches stock seed=20261227 "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+D09 anchor seeds=1..24 gate=0.261 induction t=20..79 834/1032=0.808
+keep masked slots vs subtraction max raw=1.14e-15 draw=1.12e-15 H0 row constants=6.66e-16 mean TV vs unedited=0.00000000
+keep_on original generate() exact 2/2
+keep_off original generate() exact 2/2
+L0 masked slots vs subtraction max raw=2.04e-15 draw=1.94e-15 H0 row constants=7.22e-16 mean TV vs unedited=0.13969722
+L0_on original generate() exact 2/2
+L0_off original generate() exact 2/2
+L1 masked slots vs subtraction max raw=1.08e-14 draw=1.18e-14 H0 row constants=9.99e-16 mean TV vs unedited=0.15577691
+L1_on original generate() exact 2/2
+L1_off original generate() exact 2/2
+both masked slots vs subtraction max raw=6.66e-15 draw=1.02e-14 H0 row constants=7.77e-16 mean TV vs unedited=0.23190408
+both_on original generate() exact 2/2
+both_off original generate() exact 2/2
+D77 regex endpoint + prefix enumeration keep_on total 3263 period_change 11
+Shortest classification signs mixed flatHan variedHan w2..6 keep_on 6 2094 743 420 1370 1003 549 274 67
+All seeded multinomial predictions match keep_on 81920 other readings checked ('keep', 'L0', 'L1', 'both')
+D77 regex endpoint + prefix enumeration L0_on total 5165 period_change 3
+Shortest classification signs mixed flatHan variedHan w2..6 L0_on 12 2211 1799 1143 3200 1102 604 213 46
+All seeded multinomial predictions match L0_on 81920 other readings checked ['L0']
+D77 regex endpoint + prefix enumeration L1_on total 5478 period_change 10
+Shortest classification signs mixed flatHan variedHan w2..6 L1_on 15 1953 1266 2244 3679 1149 358 221 71
+All seeded multinomial predictions match L1_on 81920 other readings checked ['L1']
+D77 regex endpoint + prefix enumeration both_on total 9046 period_change 1
+Shortest classification signs mixed flatHan variedHan w2..6 both_on 32 2939 3531 2544 6789 1601 434 160 62
+All seeded multinomial predictions match both_on 81920 other readings checked ['keep', 'both']
+D77 regex endpoint + prefix enumeration keep_off total 179 period_change 0
+Shortest classification signs mixed flatHan variedHan w2..6 keep_off 0 151 4 24 46 79 41 13 0
+All seeded multinomial predictions match keep_off 81920 other readings checked ['keep', 'both']
+D77 regex endpoint + prefix enumeration L0_off total 829 period_change 0
+Shortest classification signs mixed flatHan variedHan w2..6 L0_off 0 182 569 78 676 94 35 21 3
+All seeded multinomial predictions match L0_off 81920 other readings checked ['L0']
+D77 regex endpoint + prefix enumeration L1_off total 209 period_change 0
+Shortest classification signs mixed flatHan variedHan w2..6 L1_off 2 159 5 43 77 98 27 7 0
+All seeded multinomial predictions match L1_off 81920 other readings checked ['L1']
+D77 regex endpoint + prefix enumeration both_off total 2059 period_change 0
+Shortest classification signs mixed flatHan variedHan w2..6 both_off 4 182 1710 163 1948 89 20 2 0
+All seeded multinomial predictions match both_off 81920 other readings checked ['keep', 'both']
+all path predictions matched 655360 of 655360
+on top extra shortest-period rotations [(1766, '年年'), (612, '。我'), (436, '一年'), (362, '輕輕'), (247, '盈盈'), (210, '。我呀'), (204, '歲歲'), (169, '一生'), (139, '問我'), (138, '青青')]
+off top extra shortest-period rotations [(1519, '年年'), (157, '輕輕'), (49, '。我'), (30, '。你'), (26, '歲歲'), (13, '我的'), (13, '你愛'), (10, '愛我'), (9, '。來'), (8, '花開')]
+all shared groups 349 weight 1161 conditional delta on keep/both +0.010169 +0.031175
+first shared groups 204 weight 448 conditional delta on keep/both +0.041882 +0.060159
+later shared groups 145 weight 713 conditional delta on keep/both -0.009758 +0.012964
+forced full blocks w= 2 eligible 961
+forced full blocks w= 3 eligible 919
+forced full blocks w= 4 eligible 882
+forced full blocks w= 5 eligible 928
+forced full blocks w= 6 eligible 909
+All by_seed.tsv.gz summaries checked, seeds 1024 columns excl. seed 333 values 340992 worst error 1.234568003383174e-13 f.keep_on.L1.E.off
+End weight 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY PASS

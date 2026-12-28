@@ -1,0 +1,270 @@
+D192-v | 2026-12-27 | same-model check. Original is read-only; all recomputation is local.
+D192-v independent replay initial 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 prereg 4417565a4329fe6003421735daf0a7df740aab94715fc6e6dc0721cd38938f66 code abc75fb9df856f02b3b6ee25ade33ece10182d1496d01013b91de3e3f8ab9c6a
+CPU threads 1 torch 2.16.0+cpu dtype torch.float64
+bridge stock share full=+0.08684 split=-0.02552 stem=+0.03066 last=+0.05618
+bridge stock g full=+0.48257 split=-0.14064 stem=+0.17097 last=+0.31160
+bridge noL1H1 share full=+0.08614 split=-0.02861 stem=+0.02876 last=+0.05737
+bridge noL1H1 g full=+0.49100 split=-0.15933 stem=+0.16583 last=+0.32516
+D122 all 4096 bridge pages passed
+dot frames 8 elapsed 27.11
+dot frames 80 elapsed 45.9
+dot frames 160 elapsed 61.39
+dot frames 240 elapsed 76.37
+dot frames 320 elapsed 91.58
+dot prefixes 74240 stats/frame 231 B +0.084120 saved digest 0b3c3414e5e0182510b795c1bcc4d6593fcd7888bbad23418f6fb9eb3faeb65b
+hanSigns frames 8 elapsed 94.05
+hanSigns frames 80 elapsed 99.46
+hanSigns frames 160 elapsed 105.94
+hanSigns frames 240 elapsed 113.14
+hanSigns frames 320 elapsed 120.41
+hanSigns prefixes 28160 stats/frame 189 B +0.151403 saved digest 1f29b935e05d8d1aef4f72fd854d4e7bf43a7693743d3791b0aa7471f8fc4daf
+hanWords frames 8 elapsed 123.46
+hanWords frames 80 elapsed 129.85
+hanWords frames 160 elapsed 137.4
+hanWords frames 240 elapsed 144.56
+hanWords frames 320 elapsed 150.9
+hanWords prefixes 28160 stats/frame 189 B +0.147485 saved digest 578c37c5deaf5a10cd491b870a505c745ef880a28a674f89ab7f955800402b62
+pages {'ref_per_version': 7360, 'all_per_version': 134656} max differences {'copy': 1.887379141862766e-15, 'forward': 8.881784197001252e-15, 'censor': 0, 'log ratio': 1.1102230246251565e-15, 'conditional': 3.3306690738754696e-16, 'history unaffected by final': 0, 'foil prior': 0, 'restore': 0, 'identity': 0, 'sum patch': 1.3322676295501878e-15, 'double swap sign': 1.1102230246251565e-16, 'final swap sign': 1.1102230246251565e-16, 'reprojection vs copy': 1.0547118733938987e-15}
+Stock poem.txt seed 20261227 exact match
+Replay complete 151.23 s; weight digest unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+local sha256 PREREG.md 4417565a4329fe6003421735daf0a7df740aab94715fc6e6dc0721cd38938f66
+local sha256 replay.py abc75fb9df856f02b3b6ee25ade33ece10182d1496d01013b91de3e3f8ab9c6a
+local sha256 audit.py a6c0e9ffe0aea54839e507fad80954a9edd9f26435177bd229d5d3c8a47e762b
+D192 file sha256 PREREG.md cd50e87a1c5c845941aabc29e444c63f0c14aa51ffbc50f70e9dc8cb4f76a20c
+D192 file sha256 analyze.py 4495dda5705c8f03b81d53d1840ce16a901eac0928983c71c76f9ab2561c0ede
+D192 file sha256 brief.md 9b11f0c83617f25458bee43516bc130308b5b3f7d5ee83a7ce551a10024d61be
+D192 file sha256 followups.json 13f32fa28792d665eed0e4fde50dc2a788dd773a9ed7ad7b7795933c4a1204ae
+D192 file sha256 frame_scores.tsv ab63481ef138e42bb805006003f4e756344e77f8d82e5537259adf9fabce57cb
+D192 file sha256 frames.tsv e699a0be04397ce00b4fec0f30bd220a20d757c039a72778b7a1bb4a4379a04b
+D192 file sha256 index_line.txt 0189331aa0863e263ce69b5bf3a8a08bfc4573e6e6602ec4dbf29209c9d05273
+D192 file sha256 output.txt e28952e7a174da0d591324e9962a2854022789aa9ba6322fcf2a15497d54ac50
+D192 file sha256 poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D192 file sha256 receipts.py 8fed135b3c1145003c09b3bcfcd923dcc7948c5058a7b6efe7e74410492a7594
+input check model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+input check config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+input check daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+input check pages.jsonl.gz d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c
+input check lexicon.tsv ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+input check PREREG.md cd50e87a1c5c845941aabc29e444c63f0c14aa51ffbc50f70e9dc8cb4f76a20c
+input check analyze.py 4495dda5705c8f03b81d53d1840ce16a901eac0928983c71c76f9ab2561c0ede
+D192 mtime PREREG.md 2026-12-27T13:24:48.130203-05:00
+D192 mtime analyze.py 2026-12-27T13:28:05.225658-05:00
+D192 mtime frames.tsv 2026-12-27T13:28:34.974632-05:00
+D192 mtime frame_scores.tsv 2026-12-27T13:31:01.406023-05:00
+D192 mtime output.txt 2026-12-27T13:31:01.531021-05:00
+D192 mtime brief.md 2026-12-27T13:33:08.078360-05:00
+D122 primary source Matched older share - matched latest, P D +0.08962 [+0.07901, +0.10058] C +0.08405 [+0.07302, +0.09457] crossed +0.08684 [+0.08110, +0.09261] neither (DC-CD E) -0.00718 [-0.01888, +0.00515]
+D122 primary source Matched older share - matched latest, off D +0.08902 [+0.07909, +0.09915] C +0.08325 [+0.07243, +0.09364] crossed +0.08614 [+0.08041, +0.09185] neither (DC-CD E) -0.00595 [-0.01739, +0.00586]
+D77 stock exact 8/8, including first 4/4, seed 7700000 to 7701279 used, temperature 0.85
+Frames reproduced exactly 320 of 320 seed count 1280 overlap with D122 0 sources {'intact': 770, 'stripped': 186, 'draw': 4} no vocab/filler fallback
+Frame 0 {'frame': '0', 'firstSeed': '7700000', 'A': '唱你的那一', 'B': '故朵落花也', 'C': '來得及嗎愛', 'pad': '年月啊如十給身年月二年候十十時兒歲十誰見歌', 'hanCue': '我', 'hanFollowers': '間江', 'leadSources': 'intact,intact,stripped'}
+Cue counts {'我': 40, '你': 40, '愛': 40, '的': 40, '來': 40, '是': 40, '月': 40, '花': 40}
+D192 entire frame ledger 320 frames x 609 columns = 194880 entries; max absolute difference 5.89806e-15 frame 154 hanSigns.stock.B_older.SN errors > 1e-10 0
+Registered resampling: torch seed 1922026; 5000 whole-frame draws; checked 609 means, SDs, 95% and 99% bounds; 3654 fields, max rounding error 5.00000000014e-07 printed line differences 4
+Rounding dot.stock.allMinusNone_wins dot stock allMinusNone_wins +0.091602   95% [+0.082422, +0.100781]   99% [+0.079688, +0.103712]   SD=0.081889 dot stock allMinusNone_wins +0.091602   95% [+0.082422, +0.100781]   99% [+0.079687, +0.103712]   SD=0.081889
+tie values (resample integer counts then divide) 0.079687499999999994
+Rounding hanSigns.stock.allMinusNone_wins hanSigns stock allMinusNone_wins +0.363281   95% [+0.339058, +0.388091]   99% [+0.329687, +0.394923]   SD=0.226533 hanSigns stock allMinusNone_wins +0.363281   95% [+0.339058, +0.388091]   99% [+0.329688, +0.394923]   SD=0.226533
+tie values (resample integer counts then divide) 0.32968750000000002
+Rounding hanSigns.stock.last_wins hanSigns stock last_wins +0.821875   95% [+0.804687, +0.838867]   99% [+0.799805, +0.843359]   SD=0.154874 hanSigns stock last_wins +0.821875   95% [+0.804688, +0.838867]   99% [+0.799805, +0.843359]   SD=0.154874
+tie values (resample integer counts then divide) 0.8046875
+Rounding hanWords.noL1H1.B_wins hanWords noL1H1 B_wins +0.037305   95% [+0.031445, +0.043555]   99% [+0.029883, +0.045313]   SD=0.055439 hanWords noL1H1 B_wins +0.037305   95% [+0.031445, +0.043555]   99% [+0.029883, +0.045312]   SD=0.055439
+tie values (resample integer counts then divide) 0.045312499999999999
+Normalize counts before matrix multiplication (source order): exact formatted summary lines 609 of 609
+Static cell x component tables: checked 480 values including contrasts, copy coverage and joint contribution
+control distance L=+0.000000 B=+0.000000
+control last_only L=+0.200000 B=+0.000000
+control last_plus_extra L=+0.200000 B=+0.020000
+dot B random sign check, 5000 relabelings, central 99% [-0.014734, +0.013344], at least actual=0, plus-one upper-tail fraction=0.000200
+Design half-width if SD 0.12 0.017279 observed 99% half-width 0.006491 observed SD +0.045514
+Sensitivity check, not a new vote: center observed B residuals, shift by +0.020000, 99% bootstrap interval +0.013592 +0.026574
+Key estimands derived from the independent replay:
+dot noL1H1 B +0.084674   95% [+0.079918, +0.089615]   99% [+0.078372, +0.091143]   SD=0.044225
+dot noL1H1 all_cover +0.664189   95% [+0.657667, +0.670692]   99% [+0.655635, +0.673011]   SD=0.058956
+dot noL1H1 patch_majority +0.033756   95% [+0.031904, +0.035689]   99% [+0.031414, +0.036225]   SD=0.017237
+dot noL1H1 reverse4 +0.037393   95% [+0.035253, +0.039648]   99% [+0.034573, +0.040300]   SD=0.020177
+dot stock B +0.084120   95% [+0.079171, +0.089226]   99% [+0.077711, +0.090694]   SD=0.045514
+dot stock B_cover +0.001114   95% [+0.000534, +0.001714]   99% [+0.000327, +0.001904]   SD=0.005317
+dot stock B_delay +0.072670   95% [+0.068449, +0.076982]   99% [+0.067356, +0.078314]   SD=0.038481
+dot stock B_follow +0.011450   95% [+0.010224, +0.012733]   99% [+0.009763, +0.013097]   SD=0.011523
+dot stock B_joint +0.005083   95% [+0.004518, +0.005649]   99% [+0.004348, +0.005827]   SD=0.005159
+dot stock B_minus_reverse4 +0.050812   95% [+0.045822, +0.055879]   99% [+0.044158, +0.057324]   SD=0.045421
+dot stock B_newer.NS +0.106425   95% [+0.100369, +0.112593]   99% [+0.098561, +0.114455]   SD=0.055572
+dot stock B_newer.SN +0.095956   95% [+0.090093, +0.101855]   99% [+0.088349, +0.103761]   SD=0.053790
+dot stock B_older.NS +0.064587   95% [+0.059955, +0.069247]   99% [+0.058538, +0.070780]   SD=0.042065
+dot stock B_older.SN +0.069510   95% [+0.065201, +0.073970]   99% [+0.063731, +0.075516]   SD=0.039901
+dot stock B_share +0.015115   95% [+0.014200, +0.016040]   99% [+0.013938, +0.016325]   SD=0.008335
+dot stock B_wins +0.042969   95% [+0.036328, +0.049414]   99% [+0.034765, +0.051563]   SD=0.059257
+dot stock E +0.069473   95% [+0.064851, +0.074163]   99% [+0.063445, +0.075350]   SD=0.042607
+dot stock E_newer.NS +0.090999   95% [+0.085255, +0.096819]   99% [+0.083485, +0.098401]   SD=0.053047
+dot stock E_newer.SN +0.080946   95% [+0.075542, +0.086427]   99% [+0.073947, +0.087899]   SD=0.049990
+dot stock E_older.NS +0.051631   95% [+0.047337, +0.056089]   99% [+0.045887, +0.057167]   SD=0.039706
+dot stock E_older.SN +0.054315   95% [+0.050356, +0.058435]   99% [+0.049253, +0.059517]   SD=0.036795
+dot stock L +0.125443   95% [+0.116296, +0.134586]   99% [+0.113904, +0.137582]   SD=0.083555
+dot stock L_cover +0.006437   95% [+0.005915, +0.006958]   99% [+0.005783, +0.007134]   SD=0.004706
+dot stock L_delay +0.118229   95% [+0.109392, +0.127224]   99% [+0.107075, +0.130164]   SD=0.081233
+dot stock L_follow +0.007214   95% [+0.006292, +0.008204]   99% [+0.006048, +0.008511]   SD=0.008606
+dot stock L_joint +0.009240   95% [+0.008501, +0.009988]   99% [+0.008299, +0.010277]   SD=0.006875
+dot stock L_newer.NS +0.111216   95% [+0.102677, +0.120014]   99% [+0.100548, +0.123063]   SD=0.079826
+dot stock L_newer.SN +0.102913   95% [+0.094906, +0.111187]   99% [+0.092857, +0.114036]   SD=0.075244
+dot stock L_older.NS +0.132588   95% [+0.123118, +0.142022]   99% [+0.120593, +0.144947]   SD=0.087078
+dot stock L_older.SN +0.155055   95% [+0.144256, +0.165609]   99% [+0.141496, +0.168828]   SD=0.097731
+dot stock L_share +0.022408   95% [+0.020758, +0.024074]   99% [+0.020314, +0.024600]   SD=0.015172
+dot stock L_wins +0.048633   95% [+0.041992, +0.055859]   99% [+0.039843, +0.058008]   SD=0.061338
+dot stock all +0.216087   95% [+0.194601, +0.237454]   99% [+0.188453, +0.245961]   SD=0.195797
+dot stock allMinusNone +0.209562   95% [+0.198754, +0.220304]   99% [+0.195356, +0.224436]   SD=0.099723
+dot stock allMinusNone_cover +0.007550   95% [+0.006716, +0.008386]   99% [+0.006460, +0.008609]   SD=0.007432
+dot stock allMinusNone_delay +0.190899   95% [+0.180742, +0.201055]   99% [+0.177750, +0.204829]   SD=0.093866
+dot stock allMinusNone_follow +0.018664   95% [+0.017150, +0.020270]   99% [+0.016675, +0.020695]   SD=0.014057
+dot stock allMinusNone_joint +0.014323   95% [+0.013320, +0.015319]   99% [+0.013066, +0.015634]   SD=0.009165
+dot stock allMinusNone_newer.NS +0.217641   95% [+0.206720, +0.228768]   99% [+0.203450, +0.232444]   SD=0.101020
+dot stock allMinusNone_newer.SN +0.198869   95% [+0.188307, +0.209341]   99% [+0.185288, +0.213023]   SD=0.097148
+dot stock allMinusNone_older.NS +0.197175   95% [+0.186269, +0.208078]   99% [+0.182680, +0.212506]   SD=0.101336
+dot stock allMinusNone_older.SN +0.224565   95% [+0.212500, +0.236343]   99% [+0.209394, +0.240650]   SD=0.109081
+dot stock allMinusNone_share +0.037522   95% [+0.035555, +0.039494]   99% [+0.034970, +0.040262]   SD=0.018203
+dot stock allMinusNone_wins +0.091602   95% [+0.082422, +0.100781]   99% [+0.079688, +0.103712]   SD=0.081889
+dot stock all_cover +0.766127   95% [+0.760441, +0.771862]   99% [+0.758309, +0.773773]   SD=0.052007
+dot stock all_delay +0.198930   95% [+0.178753, +0.219461]   99% [+0.173287, +0.226453]   SD=0.186326
+dot stock all_follow +0.017157   95% [+0.004513, +0.029465]   99% [+0.001445, +0.032863]   SD=0.113751
+dot stock all_joint +0.418486   95% [+0.413699, +0.423210]   99% [+0.412518, +0.424510]   SD=0.042948
+dot stock all_share +0.539106   95% [+0.535147, +0.543092]   99% [+0.534000, +0.544507]   SD=0.036199
+dot stock all_wins +0.594336   95% [+0.583594, +0.605078]   99% [+0.580664, +0.608204]   SD=0.097729
+dot stock interaction +0.014647   95% [+0.013121, +0.016316]   99% [+0.012677, +0.016891]   SD=0.014492
+dot stock last +0.131967   95% [+0.109934, +0.153878]   99% [+0.103918, +0.161160]   SD=0.198992
+dot stock lastMinusStem +0.055970   95% [+0.046023, +0.066370]   99% [+0.043288, +0.069584]   SD=0.092424
+dot stock last_cover +0.765013   95% [+0.759299, +0.770824]   99% [+0.757068, +0.772877]   SD=0.052356
+dot stock last_delay +0.126261   95% [+0.105947, +0.147067]   99% [+0.099159, +0.154071]   SD=0.189464
+dot stock last_follow +0.005707   95% [-0.006868, +0.018161]   99% [-0.010084, +0.021538]   SD=0.114010
+dot stock last_joint +0.413403   95% [+0.408577, +0.418219]   99% [+0.407166, +0.419686]   SD=0.043937
+dot stock last_share +0.523991   95% [+0.519917, +0.528057]   99% [+0.518722, +0.529499]   SD=0.037006
+dot stock last_wins +0.551367   95% [+0.540820, +0.562500]   99% [+0.537109, +0.566211]   SD=0.100379
+dot stock none +0.006524   95% [-0.017368, +0.030236]   99% [-0.023945, +0.038132]   SD=0.216920
+dot stock none_cover +0.758576   95% [+0.752825, +0.764533]   99% [+0.750731, +0.766467]   SD=0.052930
+dot stock none_delay +0.008032   95% [-0.013883, +0.030028]   99% [-0.020867, +0.036091]   SD=0.202084
+dot stock none_follow -0.001507   95% [-0.014299, +0.011078]   99% [-0.017739, +0.014427]   SD=0.116294
+dot stock none_joint +0.404163   95% [+0.399364, +0.408884]   99% [+0.397995, +0.410385]   SD=0.044047
+dot stock none_share +0.501584   95% [+0.497115, +0.505981]   99% [+0.495853, +0.507304]   SD=0.040241
+dot stock none_wins +0.502734   95% [+0.491211, +0.514453]   99% [+0.487498, +0.518165]   SD=0.107481
+dot stock patch_fromMinus_C -0.004935   95% [-0.005501, -0.004415]   99% [-0.005666, -0.004283]   SD=0.004895
+dot stock patch_fromMinus_Qhistory -0.019066   95% [-0.020684, -0.017498]   99% [-0.021092, -0.017132]   SD=0.014375
+dot stock patch_fromMinus_T +0.066681   95% [+0.062775, +0.070678]   99% [+0.061684, +0.071907]   SD=0.035909
+dot stock patch_fromMinus_cues +0.061746   95% [+0.058147, +0.065475]   99% [+0.057197, +0.066599]   SD=0.033241
+dot stock patch_fromMinus_signs +0.008332   95% [+0.007419, +0.009264]   99% [+0.007068, +0.009534]   SD=0.008413
+dot stock patch_majority +0.032404   95% [+0.030507, +0.034324]   99% [+0.029935, +0.034927]   SD=0.017323
+dot stock patch_recovered +0.084120   95% [+0.079171, +0.089226]   99% [+0.077711, +0.090694]   SD=0.045514
+dot stock patch_remain_base +0.084120   95% [+0.079171, +0.089226]   99% [+0.077711, +0.090694]   SD=0.045514
+dot stock patch_remain_both +0.064808   95% [+0.061014, +0.068647]   99% [+0.059870, +0.069853]   SD=0.034646
+dot stock patch_remain_otherCues -0.064808   95% [-0.068647, -0.061014]   99% [-0.069853, -0.059870]   SD=0.034646
+dot stock patch_remain_otherFinalQ -0.084120   95% [-0.089226, -0.079171]   99% [-0.090694, -0.077711]   SD=0.045514
+dot stock patch_remain_sameFinalOtherHistoryQ +0.089144   95% [+0.083907, +0.094316]   99% [+0.082472, +0.095963]   SD=0.047134
+dot stock patch_sym_C -0.007448   95% [-0.008226, -0.006720]   99% [-0.008494, -0.006524]   SD=0.006909
+dot stock patch_sym_Qhistory -0.002512   95% [-0.003057, -0.001973]   99% [-0.003230, -0.001825]   SD=0.004828
+dot stock patch_sym_T +0.081911   95% [+0.077207, +0.086686]   99% [+0.075873, +0.088232]   SD=0.043129
+dot stock patch_sym_cues +0.074464   95% [+0.070224, +0.078805]   99% [+0.069054, +0.080110]   SD=0.038759
+dot stock patch_sym_signs +0.012168   95% [+0.010932, +0.013455]   99% [+0.010497, +0.013831]   SD=0.011620
+dot stock patch_toPlus_C -0.009960   95% [-0.011031, -0.008981]   99% [-0.011386, -0.008734]   SD=0.009365
+dot stock patch_toPlus_Qhistory +0.014041   95% [+0.012751, +0.015406]   99% [+0.012411, +0.015774]   SD=0.012004
+dot stock patch_toPlus_T +0.097142   95% [+0.091395, +0.102860]   99% [+0.090053, +0.104585]   SD=0.051670
+dot stock patch_toPlus_cues +0.087182   95% [+0.082167, +0.092190]   99% [+0.080895, +0.093757]   SD=0.045356
+dot stock patch_toPlus_signs +0.016004   95% [+0.014355, +0.017714]   99% [+0.013905, +0.018156]   SD=0.015259
+dot stock reverse2 +0.007668   95% [+0.007154, +0.008225]   99% [+0.007008, +0.008421]   SD=0.004948
+dot stock reverse2_aligned +0.219984   95% [+0.198233, +0.242047]   99% [+0.192454, +0.249071]   SD=0.197145
+dot stock reverse2_crossed +0.212316   95% [+0.190656, +0.234502]   99% [+0.184811, +0.241754]   SD=0.197528
+dot stock reverse3 +0.012403   95% [+0.011567, +0.013277]   99% [+0.011337, +0.013573]   SD=0.007738
+dot stock reverse3_aligned +0.217710   95% [+0.196211, +0.239581]   99% [+0.189902, +0.247228]   SD=0.195712
+dot stock reverse3_crossed +0.205308   95% [+0.183834, +0.227304]   99% [+0.177401, +0.234862]   SD=0.196015
+dot stock reverse4 +0.033307   95% [+0.031311, +0.035329]   99% [+0.030841, +0.035996]   SD=0.018232
+dot stock reverse4_aligned +0.221619   95% [+0.200233, +0.243530]   99% [+0.194100, +0.251294]   SD=0.196734
+dot stock reverse4_crossed +0.188311   95% [+0.166443, +0.210370]   99% [+0.160712, +0.218044]   SD=0.198761
+dot stock site1 +0.140090   95% [+0.130605, +0.149788]   99% [+0.127826, +0.152679]   SD=0.088479
+dot stock site1_aligned +0.216087   95% [+0.194601, +0.237454]   99% [+0.188453, +0.245961]   SD=0.195797
+dot stock site1_crossed +0.075997   95% [+0.052373, +0.098876]   99% [+0.045226, +0.106626]   SD=0.214686
+dot stock site2 +0.045358   95% [+0.042184, +0.048692]   99% [+0.041333, +0.049869]   SD=0.029913
+dot stock site2_aligned +0.218865   95% [+0.197240, +0.240530]   99% [+0.190998, +0.248282]   SD=0.196205
+dot stock site2_crossed +0.173508   95% [+0.151246, +0.195931]   99% [+0.144982, +0.203453]   SD=0.201673
+dot stock site3 +0.014705   95% [+0.013340, +0.016214]   99% [+0.012990, +0.016738]   SD=0.012852
+dot stock site3_aligned +0.219263   95% [+0.197449, +0.241667]   99% [+0.191283, +0.248690]   SD=0.197984
+dot stock site3_crossed +0.204559   95% [+0.182571, +0.226656]   99% [+0.176647, +0.234194]   SD=0.198183
+dot stock site4 +0.008114   95% [+0.007360, +0.008942]   99% [+0.007136, +0.009240]   SD=0.007059
+dot stock site4_aligned +0.219724   95% [+0.197667, +0.241870]   99% [+0.191994, +0.249058]   SD=0.198558
+dot stock site4_crossed +0.211610   95% [+0.189734, +0.233527]   99% [+0.184024, +0.241118]   SD=0.197830
+dot stock site5 +0.016270   95% [+0.015249, +0.017340]   99% [+0.014927, +0.017799]   SD=0.009691
+dot stock site5_aligned +0.219529   95% [+0.197526, +0.241773]   99% [+0.191896, +0.249453]   SD=0.199812
+dot stock site5_crossed +0.203259   95% [+0.181271, +0.225250]   99% [+0.175726, +0.233573]   SD=0.199386
+dot stock stem +0.075997   95% [+0.052373, +0.098876]   99% [+0.045226, +0.106626]   SD=0.214686
+dot stock stem_cover +0.758679   95% [+0.752985, +0.764518]   99% [+0.750778, +0.766479]   SD=0.052656
+dot stock stem_delay +0.066743   95% [+0.045225, +0.088390]   99% [+0.038023, +0.094997]   SD=0.199390
+dot stock stem_follow +0.009254   95% [-0.003523, +0.021594]   99% [-0.006939, +0.025277]   SD=0.116249
+dot stock stem_joint +0.407830   95% [+0.403154, +0.412492]   99% [+0.401803, +0.413961]   SD=0.043005
+dot stock stem_share +0.514070   95% [+0.509677, +0.518314]   99% [+0.508531, +0.519684]   SD=0.039756
+dot stock stem_wins +0.539062   95% [+0.526758, +0.551172]   99% [+0.522852, +0.555078]   SD=0.112904
+hanSigns noL1H1 B +0.137528   95% [+0.128974, +0.146465]   99% [+0.126898, +0.149367]   SD=0.082683
+hanSigns noL1H1 all_cover +0.823478   95% [+0.804794, +0.841331]   99% [+0.799561, +0.845097]   SD=0.167927
+hanSigns noL1H1 patch_majority +0.062453   95% [+0.058579, +0.066524]   99% [+0.057519, +0.067825]   SD=0.037961
+hanSigns noL1H1 reverse4 +0.071307   95% [+0.067217, +0.075570]   99% [+0.065954, +0.076925]   SD=0.038163
+hanSigns stock B +0.151403   95% [+0.142120, +0.160949]   99% [+0.139907, +0.163884]   SD=0.088670
+hanSigns stock all_cover +0.802090   95% [+0.782495, +0.821205]   99% [+0.776795, +0.825288]   SD=0.176863
+hanSigns stock patch_majority +0.068936   95% [+0.064803, +0.073199]   99% [+0.063671, +0.074426]   SD=0.040018
+hanSigns stock reverse4 +0.073475   95% [+0.069429, +0.077670]   99% [+0.068175, +0.078882]   SD=0.037829
+hanWords noL1H1 B +0.133249   95% [+0.124807, +0.142023]   99% [+0.122756, +0.144629]   SD=0.080689
+hanWords noL1H1 all_cover +0.507024   95% [+0.490578, +0.522194]   99% [+0.485238, +0.527782]   SD=0.147042
+hanWords noL1H1 patch_majority +0.062341   95% [+0.058322, +0.066507]   99% [+0.057385, +0.067834]   SD=0.038396
+hanWords noL1H1 reverse4 +0.075183   95% [+0.070996, +0.079483]   99% [+0.069677, +0.080837]   SD=0.039013
+hanWords stock B +0.147485   95% [+0.138278, +0.156885]   99% [+0.136264, +0.159482]   SD=0.087370
+hanWords stock all_cover +0.538696   95% [+0.522894, +0.553553]   99% [+0.517330, +0.559054]   SD=0.143894
+hanWords stock patch_majority +0.069182   95% [+0.064848, +0.073555]   99% [+0.063873, +0.074859]   SD=0.040760
+hanWords stock reverse4 +0.078915   95% [+0.074655, +0.083284]   99% [+0.073385, +0.084768]   SD=0.039722
+block dot 我 B=+0.094158 L=+0.123811 E=+0.078896 reverse4=+0.036984 all_cover=+0.765233 all_joint=+0.413605
+block dot 你 B=+0.076309 L=+0.114988 E=+0.063852 reverse4=+0.028846 all_cover=+0.774629 all_joint=+0.426051
+block dot 愛 B=+0.081158 L=+0.148853 E=+0.067030 reverse4=+0.034002 all_cover=+0.771743 all_joint=+0.418857
+block dot 的 B=+0.101662 L=+0.129324 E=+0.082241 reverse4=+0.034650 all_cover=+0.747194 all_joint=+0.404058
+block dot 來 B=+0.078537 L=+0.108983 E=+0.065075 reverse4=+0.030949 all_cover=+0.765728 all_joint=+0.416403
+block dot 是 B=+0.076789 L=+0.133486 E=+0.063048 reverse4=+0.034017 all_cover=+0.774564 all_joint=+0.419932
+block dot 月 B=+0.080363 L=+0.128701 E=+0.063309 reverse4=+0.034187 all_cover=+0.759262 all_joint=+0.428527
+block dot 花 B=+0.083982 L=+0.115397 E=+0.072329 reverse4=+0.032823 all_cover=+0.770662 all_joint=+0.420455
+transfer diagnostic dot positive B block means 8 of 8
+block hanSigns 我 B=+0.195497 L=+0.769165 E=+0.172857 reverse4=+0.075948 all_cover=+0.926632 all_joint=+0.648433
+block hanSigns 你 B=+0.156133 L=+0.861601 E=+0.132206 reverse4=+0.074585 all_cover=+0.858110 all_joint=+0.400264
+block hanSigns 愛 B=+0.165646 L=+0.587363 E=+0.150232 reverse4=+0.062463 all_cover=+0.840247 all_joint=+0.374324
+block hanSigns 的 B=+0.155996 L=+0.710466 E=+0.123139 reverse4=+0.096884 all_cover=+0.768389 all_joint=+0.207290
+block hanSigns 來 B=+0.140867 L=+0.628435 E=+0.123335 reverse4=+0.061006 all_cover=+0.927435 all_joint=+0.564730
+block hanSigns 是 B=+0.099441 L=+0.368478 E=+0.079633 reverse4=+0.065709 all_cover=+0.393140 all_joint=+0.086162
+block hanSigns 月 B=+0.135172 L=+0.885952 E=+0.103261 reverse4=+0.068116 all_cover=+0.891448 all_joint=+0.428675
+block hanSigns 花 B=+0.162473 L=+0.690907 E=+0.123833 reverse4=+0.083088 all_cover=+0.811319 all_joint=+0.335434
+transfer diagnostic hanSigns positive B block means 8 of 8
+Verifier contrast hanSigns B minus dot B, 99% interval +0.067283 +0.056238 +0.079088
+block hanWords 我 B=+0.191632 L=+0.788160 E=+0.166900 reverse4=+0.080504 all_cover=+0.621510 all_joint=+0.220655
+block hanWords 你 B=+0.156902 L=+0.865928 E=+0.132103 reverse4=+0.075260 all_cover=+0.495737 all_joint=+0.101832
+block hanWords 愛 B=+0.166213 L=+0.627633 E=+0.149557 reverse4=+0.080591 all_cover=+0.412169 all_joint=+0.077734
+block hanWords 的 B=+0.152139 L=+0.704826 E=+0.119223 reverse4=+0.096225 all_cover=+0.515851 all_joint=+0.087427
+block hanWords 來 B=+0.133920 L=+0.628643 E=+0.116642 reverse4=+0.063639 all_cover=+0.589953 all_joint=+0.151685
+block hanWords 是 B=+0.098618 L=+0.370311 E=+0.078603 reverse4=+0.068724 all_cover=+0.472079 all_joint=+0.114877
+block hanWords 月 B=+0.125479 L=+0.917119 E=+0.095484 reverse4=+0.076039 all_cover=+0.642897 all_joint=+0.166161
+block hanWords 花 B=+0.154978 L=+0.715638 E=+0.116828 reverse4=+0.090338 all_cover=+0.559372 all_joint=+0.131018
+transfer diagnostic hanWords positive B block means 8 of 8
+Verifier contrast hanWords B minus dot B, 99% interval +0.063366 +0.052476 +0.075563
+stock dot B frame positive 320 of 320 stem-only positive 320 of 320
+noL1H1 dot B frame positive 320 of 320 stem-only positive 320 of 320
+vote 1 minimum 99% lower bound +0.043288 PASS
+vote 2 minimum 99% lower bound +0.077711 PASS
+vote 3 minimum 99% lower bound +0.030841 PASS
+vote 4 minimum 99% lower bound +0.029935 PASS
+vote 5 minimum 99% lower bound +0.077711 PASS
+Verifier contrast site5 minus site4 +0.008156 99% +0.006426 +0.009963
+Verifier contrast site1 minus site2 +0.094732 99% +0.082408 +0.107648
+D192 SUPPORTED 5/5. Single-site 99% lower bounds all positive; no estimate past lag 5.
+numeric crosswalk brief.md 80 missing [] tokens 1 D192 5/5 +0.006524 0.501584 +0.131967 0.523991 +0.075997 0.514070 +0.216087 0.539106 +0.125443 +0.069473 +0.084120 +0.077711 +0.090694 320 320 +0.015115 L1H1 +0.084674 99% +0.140090 +0.127826 +0.152679 +0.045358 +0.041333 +0.049869 +0.014705 +0.012990 +0.016738 +0.008114 +0.007136 +0.009240 +0.016270 +0.014927 +0.017799 +0.033307 +0.030841 +0.035996 +0.007668 +0.061746 +0.087182 +0.074464 +0.008332 +0.016004 +0.012168 -0.019066 +0.014041 -0.002512 +0.084120 +0.081911 -0.007448 -0.064808 +0.064808 +0.151403 +0.139907 +0.163884 +0.147485 +0.136264 +0.159482 8 8 0.538696 0.766127 320 D77 74240 28160 99% 5000 D122 +0.08684 +0.08614 L1H1 -0.02552 +0.000000 +0.020000 7360 1.688e-14
+numeric crosswalk index_line.txt 6 missing [] tokens D192 5/5 +0.084120 +0.074464 +0.033307 +0.147485
+numeric crosswalk followups.json 3 missing [] tokens D192 +0.016270 +0.008114
+dot prefixes 74240
+hanSigns prefixes 28160
+hanWords prefixes 28160
+Original check lines 35 worst check 1.688e-14 API prefixes per arm 7360
+Brief, index, example strings, patches, denominators and follow-up crosswalk passed. Poem matched in replay.
+Original files unchanged. Final weight sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D192-v all audit gates PASS
+Additional D192-v check: stock API match vs last only, slots found by parsing 10240 pages. orders.py 1dd20297c8f1359cc1edf5fb0482715487b430914a48d995ca2ad3c7f37eaedb
+newer.NS: log odds +0.106425, share +0.025794; deliberate wrong slots (stops, not followers) log odds +0.104197
+newer.SN: log odds +0.095956, share +0.010237; deliberate wrong slots (stops, not followers) log odds +0.094063
+older.NS: log odds +0.064587, share +0.015267; deliberate wrong slots (stops, not followers) log odds +0.086262
+older.SN: log odds +0.069510, share +0.009160; deliberate wrong slots (stops, not followers) log odds +0.087544
+All order-specific mean gains positive on both scales. Order ledger and pooled conditional shares verified per frame. PASS; weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

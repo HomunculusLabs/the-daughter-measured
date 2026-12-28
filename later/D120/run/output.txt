@@ -1,0 +1,350 @@
+start weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG SHA256 d5857b78c10ee623068d9d1877fb997c4e193960028a433aa8ea2b811076cd59
+D120 EIM-1 | L0H1 | torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64 device cpu {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+Code SHA256 [('design.py', '1465e8d3f4c9931e06353a33084b9a29b4f80159334d2a1461297e9a798c391a'), ('replay.py', '625e07c6f5fa230f9854f57b850e159aecb3954ecb6248282f239fe6db8414cb'), ('analyze.py', '7ac2be1e74f63bd12c2357668bde52e046b9df89e55255c631c0fb9e69874c91'), ('stats120.py', 'd3b5652959923c9a453495ecef24fc7b3c49e98d48d6d42f188ca7f286efa827')]
+Full sound 96..127; final 96..114; rest 115..127; tags 0..95; 24 subsets of 32, seed 1202702; sha256 94c18d026f3f705f968848572df63a0d7f733febabe6f181b3d7dd1f3e4feeff
+labels rows 96..114 counts [21, 32, 15, 32, 25, 11, 19, 17, 23, 23, 21, 19, 12, 24, 13, 16, 12, 20, 21] total 376
+D15 design checked against stock labels/tags and bias census=57330. sheet.tsv SHA256 a8722038c2f63897203bc81a8c101e65eaeed696c936df72c1295d40a9ebe412
+D120 matched unseen dyads 56 characters 112 max 1 different tag; if present in either older page drop dyad; 0..5 + 58..95 grammar, 6..57 semantic
+identical on all 96 tags 22 exact grammar 43 exact semantic 35 different finals 52 exact twins different finals 20
+training count+1 ratios cap 1.5 median 1.18466 max 1.50000 mean absolute log ratio 0.18844
+matches.tsv d6340d0f3c2cf72f2042d8645808c196ef233ff6604e2259178898c436b22f04
+D73 anchor holdout 298ec4d56a43a87b02d381439ed5df08806a5f0eaae49d0f26de9d836a668ea7 ledger dabf606c7bd43307e8bc4cc5e3762dfc645ed330d9c5ec0e52bd1e91acea97a1
+D73 anchor sound.stock pairs 768 stored 0.0090394 replay 0.0090394 = +0.90394 pp
+D73 anchor sound.off pairs 768 stored 0.0048322 replay 0.0048322 = +0.48322 pp
+D73 anchor sound.oldoff pairs 768 stored 0.0035091 replay 0.0035091 = +0.35091 pp
+D73 anchor PASS; 0.48 pp source, half-size bar 0.24 pp
+D73 sampler sha256 c48baf22f37a5b63c68677f9b2e385e61200fc9bca5052c50d87ed70d845d4d4 fresh seeds 1202701000 through 1202702535 ~ + 80 at 0.85
+stock pages 384
+stock pages 768
+stock pages 1152
+stock pages 1536
+stock generate matches sampler 6/6; fresh.txt sha256 760ce0450d39609d4696b5ee9ceb52c59603883bd2b49ff7b7c50dd2c11f98a0
+poem.txt seed 20261227 separate a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+completed line parsing matched scan vs regex on 1536 pages
+fixed-page batches through 192
+fixed-page batches through 384
+fixed-page batches through 576
+fixed-page batches through 768
+fixed-page batches through 960
+fixed-page batches through 1152
+fixed-page batches through 1344
+fixed-page batches through 1536
+fallbacks when subset norm zero & sound nonzero 0 {}
+page_pairs.tsv shape 768 539 sha256 a1437d3ba0ef81173f89e4ef4315cb6babfb309f03bf427baf96656fc0df0176
+vocab_pairs.tsv shape 56 394 sha256 2e14bbb4748b6e69a462616c669aa8976a67d299f53154d6045ed251820954a3
+GATES max absolute errors (tol 1e-9)
+D73 per pair stock off oldoff 4.8600013e-14
+aold vs stock cached a 0
+equal query norm after OV 5.5511151e-17
+final removal vs direct masked value 2.4980018e-16
+mass balancing vs direct inverse weighting 2.220446e-16
+no old write before t=4 0
+off logP vs native V zero 7.1054274e-15
+off unseen mixed vs vocabulary 7.7715612e-16
+ov split old = word + tags + sound 4.7878368e-16
+ov split sound = final + rest 1.3877788e-16
+patch unseen mixed vs vocabulary 1.110223e-15
+sampler logP all fresh pages 9.3258734e-15
+sound removal vs direct masked value 2.4980018e-16
+stock head via token lookup 4.9960036e-16
+stock logP vs native 1.7763568e-15
+stock unseen mixed vs vocabulary 2.220446e-16
+stock unseen normalization 1.4432899e-15
+weights read-only; QK frozen at L0, downstream rerun; 12..79, older lag >=4, t predicts t+1; no training
+D120 fresh counts: poems 1536 disjoint page pairs 768 queries 104448 vocabulary pairs 56
+Stock mixed mass still eligible 27.77712%
+COVERAGE all slots 104448 with dyads 104448 dyad-slots 3269948 nonzero x 1547396 identical-tag dyad-slots 2199002 nonzero x twins 1015056 mean unseen mass retained 6.92432%
+EFFECTIVE all vocabulary dyads ever informative 52 twins 20 clusters with eligible dyads 768
+COVERAGE interior slots 50414 with dyads 50414 dyad-slots 1592262 nonzero x 752485 identical-tag dyad-slots 1062941 nonzero x twins 489749 mean unseen mass retained 7.10359%
+EFFECTIVE interior vocabulary dyads ever informative 52 twins 20 clusters with eligible dyads 768
+COVERAGE end slots 19680 with dyads 19680 dyad-slots 617319 nonzero x 293068 identical-tag dyad-slots 414499 nonzero x twins 192075 mean unseen mass retained 6.16322%
+EFFECTIVE end vocabulary dyads ever informative 52 twins 20 clusters with eligible dyads 768
+COVERAGE strict slots 32942 with dyads 32942 dyad-slots 1041078 nonzero x 490721 identical-tag dyad-slots 694476 nonzero x twins 319033 mean unseen mass retained 6.22120%
+EFFECTIVE strict vocabulary dyads ever informative 52 twins 20 clusters with eligible dyads 768
+CLUSTER 95% percentile CIs, 2000 page-pair resamples seed 1202704. LABEL 9999 paired permutations seed 1202703 plus observed, exact perm mean 0; one-sided p.
+D73 = original unseen mass signed advantage. bal = within-dyad stock 50:50. nat = unweighted within-dyad stock probabilities. twins = bal, exact tags only.
+off = whole head; old = all older writes; sound=96..127; final=96..114; rest=115..127; han=sound at non-sign sources; tags=0..95 equal norm; mean24 = equal-norm subsets mean.
+All effect rows are pp stock minus cut unless labeled stock/exclusive. Separate denominators; no additive interpretation.
+all.stock                         +0.68116 [+0.48616, +0.87567]
+all.exclusive                     +34.62054 [+34.06656, +35.19405]
+all.D73.off                       +0.52602 [+0.44304, +0.60969]
+all.headless                      +0.15514 [-0.00224, +0.30648]
+all.D73.old                       +0.38005 [+0.32528, +0.43689]
+all.D73.sound                     +0.08634 [+0.07645, +0.09653]
+all.D73.final                     +0.06665 [+0.05807, +0.07555]
+all.D73.rest                      +0.01978 [+0.01639, +0.02305]
+all.D73.han                       +0.08484 [+0.07499, +0.09479]
+all.D73.tags                      +0.04211 [+0.03325, +0.05133]
+all.D73.mean24                    +0.02328 [+0.01758, +0.02918]
+TAG RANGE all D73 min=+0.00312 median=+0.02151 max=+0.04917 sound greater 24/24
+all.D73.sound-tags                +0.04423 [+0.03247, +0.05546]
+all.D73.sound-mean24              +0.06306 [+0.05246, +0.07298]
+all.bal.off                       +0.14966 [+0.12278, +0.17651] p=0.0003 null95=+0.07832
+all.bal.old                       +0.11335 [+0.09444, +0.13214] p=0.0002 null95=+0.05745
+all.bal.sound                     +0.01073 [+0.00771, +0.01384] p=0.0922 null95=+0.01327
+all.bal.final                     +0.00734 [+0.00474, +0.01001] p=0.1441 null95=+0.01147
+all.bal.rest                      +0.00340 [+0.00240, +0.00445] p=0.0206 null95=+0.00275
+all.bal.han                       +0.01090 [+0.00795, +0.01396] p=0.0862 null95=+0.01317
+all.bal.tags                      +0.01780 [+0.01457, +0.02109] p=0.0002 null95=+0.00770
+all.bal.mean24                    +0.01095 [+0.00897, +0.01302] p=0.0002 null95=+0.00513
+TAG RANGE all bal min=+0.00265 median=+0.01145 max=+0.02184 sound greater 11/24
+all.bal.sound-tags                -0.00707 [-0.01070, -0.00354]
+all.bal.sound-mean24              -0.00022 [-0.00329, +0.00271]
+all.nat.off                       +0.12986 [+0.10692, +0.15313] p=0.0003 null95=+0.06908
+all.nat.old                       +0.09770 [+0.08164, +0.11395] p=0.0002 null95=+0.05002
+all.nat.sound                     +0.00933 [+0.00679, +0.01202] p=0.0917 null95=+0.01151
+all.nat.final                     +0.00650 [+0.00429, +0.00884] p=0.1390 null95=+0.01001
+all.nat.rest                      +0.00283 [+0.00199, +0.00372] p=0.0216 null95=+0.00234
+all.nat.han                       +0.00956 [+0.00705, +0.01220] p=0.0840 null95=+0.01142
+all.nat.tags                      +0.01521 [+0.01243, +0.01797] p=0.0002 null95=+0.00667
+all.nat.mean24                    +0.00943 [+0.00775, +0.01122] p=0.0002 null95=+0.00447
+TAG RANGE all nat min=+0.00226 median=+0.00972 max=+0.01874 sound greater 11/24
+all.nat.sound-tags                -0.00588 [-0.00892, -0.00284]
+all.nat.sound-mean24              -0.00010 [-0.00275, +0.00242]
+all.twins.off                     +0.13337 [+0.10456, +0.16036] p=0.0128 null95=+0.10132
+all.twins.old                     +0.09881 [+0.07839, +0.11767] p=0.0120 null95=+0.07415
+all.twins.sound                   +0.00762 [+0.00461, +0.01086] p=0.2303 null95=+0.01674
+all.twins.final                   +0.00485 [+0.00207, +0.00761] p=0.2992 null95=+0.01477
+all.twins.rest                    +0.00280 [+0.00181, +0.00387] p=0.0732 null95=+0.00312
+all.twins.han                     +0.00761 [+0.00462, +0.01074] p=0.2266 null95=+0.01651
+all.twins.tags                    +0.01385 [+0.01057, +0.01714] p=0.0066 null95=+0.00942
+all.twins.mean24                  +0.00857 [+0.00655, +0.01068] p=0.0132 null95=+0.00643
+TAG RANGE all twins min=-0.00086 median=+0.00898 max=+0.01879 sound greater 10/24
+all.twins.sound-tags              -0.00624 [-0.01023, -0.00259]
+all.twins.sound-mean24            -0.00095 [-0.00424, +0.00214]
+interior.stock                    +0.77854 [+0.53470, +1.01897]
+interior.exclusive                +35.08881 [+34.52563, +35.67716]
+interior.D73.off                  +0.43693 [+0.35815, +0.51567]
+interior.headless                 +0.34161 [+0.11423, +0.56182]
+interior.D73.old                  +0.31680 [+0.26298, +0.37181]
+interior.D73.sound                +0.07110 [+0.06174, +0.08064]
+interior.D73.final                +0.05271 [+0.04471, +0.06070]
+interior.D73.rest                 +0.01850 [+0.01529, +0.02171]
+interior.D73.han                  +0.06937 [+0.06011, +0.07885]
+interior.D73.tags                 +0.03750 [+0.02840, +0.04661]
+interior.D73.mean24               +0.01970 [+0.01393, +0.02556]
+TAG RANGE interior D73 min=-0.00050 median=+0.02033 max=+0.04436 sound greater 24/24
+interior.D73.sound-tags           +0.03361 [+0.02259, +0.04427]
+interior.D73.sound-mean24         +0.05140 [+0.04158, +0.06057]
+interior.bal.off                  +0.15267 [+0.12572, +0.18036] p=0.0002 null95=+0.07869
+interior.bal.old                  +0.11783 [+0.09830, +0.13745] p=0.0002 null95=+0.05874
+interior.bal.sound                +0.01125 [+0.00810, +0.01450] p=0.0900 null95=+0.01383
+interior.bal.final                +0.00714 [+0.00442, +0.00978] p=0.1577 null95=+0.01188
+interior.bal.rest                 +0.00411 [+0.00304, +0.00517] p=0.0096 null95=+0.00296
+interior.bal.han                  +0.01082 [+0.00775, +0.01406] p=0.0954 null95=+0.01369
+interior.bal.tags                 +0.01807 [+0.01492, +0.02139] p=0.0002 null95=+0.00774
+interior.bal.mean24               +0.01090 [+0.00888, +0.01301] p=0.0002 null95=+0.00504
+TAG RANGE interior bal min=+0.00388 median=+0.01129 max=+0.02166 sound greater 12/24
+interior.bal.sound-tags           -0.00682 [-0.01052, -0.00301]
+interior.bal.sound-mean24         +0.00035 [-0.00283, +0.00358]
+interior.nat.off                  +0.13222 [+0.10907, +0.15624] p=0.0002 null95=+0.06754
+interior.nat.old                  +0.10087 [+0.08395, +0.11699] p=0.0002 null95=+0.05014
+interior.nat.sound                +0.00964 [+0.00699, +0.01244] p=0.0895 null95=+0.01180
+interior.nat.final                +0.00627 [+0.00396, +0.00854] p=0.1543 null95=+0.01027
+interior.nat.rest                 +0.00337 [+0.00245, +0.00427] p=0.0110 null95=+0.00249
+interior.nat.han                  +0.00945 [+0.00681, +0.01219] p=0.0916 null95=+0.01173
+interior.nat.tags                 +0.01544 [+0.01269, +0.01831] p=0.0002 null95=+0.00667
+interior.nat.mean24               +0.00941 [+0.00767, +0.01121] p=0.0002 null95=+0.00436
+TAG RANGE interior nat min=+0.00339 median=+0.00965 max=+0.01876 sound greater 12/24
+interior.nat.sound-tags           -0.00579 [-0.00892, -0.00258]
+interior.nat.sound-mean24         +0.00024 [-0.00241, +0.00295]
+interior.twins.off                +0.13571 [+0.10662, +0.16467] p=0.0099 null95=+0.10017
+interior.twins.old                +0.10292 [+0.08251, +0.12319] p=0.0096 null95=+0.07555
+interior.twins.sound              +0.00756 [+0.00435, +0.01089] p=0.2403 null95=+0.01732
+interior.twins.final              +0.00427 [+0.00150, +0.00706] p=0.3277 null95=+0.01518
+interior.twins.rest               +0.00333 [+0.00229, +0.00447] p=0.0479 null95=+0.00329
+interior.twins.han                +0.00698 [+0.00385, +0.01026] p=0.2543 null95=+0.01714
+interior.twins.tags               +0.01466 [+0.01139, +0.01816] p=0.0044 null95=+0.00967
+interior.twins.mean24             +0.00883 [+0.00673, +0.01101] p=0.0100 null95=+0.00636
+TAG RANGE interior twins min=+0.00144 median=+0.00884 max=+0.01927 sound greater 9/24
+interior.twins.sound-tags         -0.00710 [-0.01108, -0.00330]
+interior.twins.sound-mean24       -0.00127 [-0.00475, +0.00206]
+end.stock                         +1.07164 [+0.67670, +1.46326]
+end.exclusive                     +33.63033 [+33.04202, +34.23218]
+end.D73.off                       +0.55983 [+0.45735, +0.67735]
+end.headless                      +0.51181 [+0.14449, +0.88922]
+end.D73.old                       +0.39451 [+0.32796, +0.47105]
+end.D73.sound                     +0.08938 [+0.07684, +0.10203]
+end.D73.final                     +0.07250 [+0.06148, +0.08349]
+end.D73.rest                      +0.01692 [+0.01213, +0.02158]
+end.D73.han                       +0.09145 [+0.07883, +0.10437]
+end.D73.tags                      +0.04585 [+0.03413, +0.05965]
+end.D73.mean24                    +0.02867 [+0.02145, +0.03712]
+TAG RANGE end D73 min=+0.00923 median=+0.02684 max=+0.05770 sound greater 24/24
+end.D73.sound-tags                +0.04353 [+0.02802, +0.05852]
+end.D73.sound-mean24              +0.06071 [+0.04676, +0.07376]
+end.bal.off                       +0.15044 [+0.11978, +0.17993] p=0.0005 null95=+0.08090
+end.bal.old                       +0.11244 [+0.09119, +0.13297] p=0.0004 null95=+0.05880
+end.bal.sound                     +0.01010 [+0.00676, +0.01349] p=0.1174 null95=+0.01416
+end.bal.final                     +0.00758 [+0.00467, +0.01055] p=0.1530 null95=+0.01225
+end.bal.rest                      +0.00251 [+0.00124, +0.00383] p=0.0748 null95=+0.00286
+end.bal.han                       +0.01117 [+0.00782, +0.01452] p=0.0934 null95=+0.01398
+end.bal.tags                      +0.01805 [+0.01426, +0.02187] p=0.0002 null95=+0.00796
+end.bal.mean24                    +0.01157 [+0.00927, +0.01386] p=0.0003 null95=+0.00543
+TAG RANGE end bal min=+0.00111 median=+0.01181 max=+0.02280 sound greater 9/24
+end.bal.sound-tags                -0.00795 [-0.01199, -0.00404]
+end.bal.sound-mean24              -0.00147 [-0.00484, +0.00187]
+end.nat.off                       +0.12939 [+0.10292, +0.15458] p=0.0005 null95=+0.07130
+end.nat.old                       +0.09667 [+0.07849, +0.11408] p=0.0005 null95=+0.05171
+end.nat.sound                     +0.00867 [+0.00580, +0.01153] p=0.1190 null95=+0.01205
+end.nat.final                     +0.00661 [+0.00413, +0.00911] p=0.1492 null95=+0.01055
+end.nat.rest                      +0.00203 [+0.00096, +0.00315] p=0.0837 null95=+0.00242
+end.nat.han                       +0.00970 [+0.00697, +0.01258] p=0.0913 null95=+0.01199
+end.nat.tags                      +0.01539 [+0.01216, +0.01869] p=0.0002 null95=+0.00691
+end.nat.mean24                    +0.00986 [+0.00790, +0.01178] p=0.0003 null95=+0.00471
+TAG RANGE end nat min=+0.00099 median=+0.01010 max=+0.01957 sound greater 9/24
+end.nat.sound-tags                -0.00673 [-0.01008, -0.00344]
+end.nat.sound-mean24              -0.00119 [-0.00401, +0.00158]
+end.twins.off                     +0.13031 [+0.09829, +0.16090] p=0.0154 null95=+0.10100
+end.twins.old                     +0.09343 [+0.07113, +0.11449] p=0.0175 null95=+0.07420
+end.twins.sound                   +0.00682 [+0.00342, +0.01012] p=0.2661 null95=+0.01772
+end.twins.final                   +0.00454 [+0.00149, +0.00742] p=0.3220 null95=+0.01578
+end.twins.rest                    +0.00229 [+0.00100, +0.00363] p=0.1262 null95=+0.00326
+end.twins.han                     +0.00757 [+0.00414, +0.01084] p=0.2412 null95=+0.01746
+end.twins.tags                    +0.01368 [+0.00977, +0.01773] p=0.0082 null95=+0.00967
+end.twins.mean24                  +0.00897 [+0.00661, +0.01147] p=0.0127 null95=+0.00678
+TAG RANGE end twins min=-0.00189 median=+0.00940 max=+0.01873 sound greater 9/24
+end.twins.sound-tags              -0.00686 [-0.01121, -0.00259]
+end.twins.sound-mean24            -0.00215 [-0.00580, +0.00133]
+strict.stock                      +0.99250 [+0.62104, +1.37154]
+strict.exclusive                  +34.77571 [+34.17491, +35.38700]
+strict.D73.off                    +0.47126 [+0.37459, +0.56802]
+strict.headless                   +0.52124 [+0.16431, +0.87778]
+strict.D73.old                    +0.33725 [+0.26917, +0.40377]
+strict.D73.sound                  +0.07275 [+0.06196, +0.08386]
+strict.D73.final                  +0.05482 [+0.04550, +0.06463]
+strict.D73.rest                   +0.01794 [+0.01401, +0.02199]
+strict.D73.han                    +0.07157 [+0.06065, +0.08269]
+strict.D73.tags                   +0.04104 [+0.02977, +0.05238]
+strict.D73.mean24                 +0.02140 [+0.01414, +0.02869]
+TAG RANGE strict D73 min=-0.00140 median=+0.02078 max=+0.04707 sound greater 24/24
+strict.D73.sound-tags             +0.03171 [+0.01844, +0.04495]
+strict.D73.sound-mean24           +0.05134 [+0.03997, +0.06233]
+strict.bal.off                    +0.15129 [+0.12305, +0.18048] p=0.0003 null95=+0.08066
+strict.bal.old                    +0.11674 [+0.09655, +0.13783] p=0.0002 null95=+0.06127
+strict.bal.sound                  +0.01129 [+0.00778, +0.01484] p=0.0971 null95=+0.01436
+strict.bal.final                  +0.00695 [+0.00396, +0.00991] p=0.1743 null95=+0.01225
+strict.bal.rest                   +0.00433 [+0.00310, +0.00555] p=0.0096 null95=+0.00311
+strict.bal.han                    +0.01058 [+0.00722, +0.01404] p=0.1089 null95=+0.01429
+strict.bal.tags                   +0.01709 [+0.01351, +0.02075] p=0.0002 null95=+0.00783
+strict.bal.mean24                 +0.01012 [+0.00784, +0.01243] p=0.0003 null95=+0.00516
+TAG RANGE strict bal min=+0.00219 median=+0.01088 max=+0.02124 sound greater 14/24
+strict.bal.sound-tags             -0.00580 [-0.01008, -0.00141]
+strict.bal.sound-mean24           +0.00117 [-0.00243, +0.00502]
+strict.nat.off                    +0.13048 [+0.10605, +0.15545] p=0.0003 null95=+0.06896
+strict.nat.old                    +0.09903 [+0.08168, +0.11690] p=0.0002 null95=+0.05224
+strict.nat.sound                  +0.00970 [+0.00678, +0.01268] p=0.0922 null95=+0.01205
+strict.nat.final                  +0.00617 [+0.00367, +0.00862] p=0.1611 null95=+0.01042
+strict.nat.rest                   +0.00351 [+0.00248, +0.00455] p=0.0106 null95=+0.00255
+strict.nat.han                    +0.00929 [+0.00640, +0.01218] p=0.1012 null95=+0.01204
+strict.nat.tags                   +0.01443 [+0.01130, +0.01750] p=0.0002 null95=+0.00674
+strict.nat.mean24                 +0.00865 [+0.00671, +0.01062] p=0.0004 null95=+0.00450
+TAG RANGE strict nat min=+0.00220 median=+0.00915 max=+0.01824 sound greater 14/24
+strict.nat.sound-tags             -0.00473 [-0.00838, -0.00104]
+strict.nat.sound-mean24           +0.00105 [-0.00196, +0.00422]
+strict.twins.off                  +0.13271 [+0.10180, +0.16380] p=0.0158 null95=+0.10361
+strict.twins.old                  +0.09994 [+0.07736, +0.12184] p=0.0164 null95=+0.07834
+strict.twins.sound                +0.00729 [+0.00376, +0.01088] p=0.2564 null95=+0.01804
+strict.twins.final                +0.00377 [+0.00076, +0.00687] p=0.3512 null95=+0.01592
+strict.twins.rest                 +0.00356 [+0.00234, +0.00487] p=0.0482 null95=+0.00353
+strict.twins.han                  +0.00646 [+0.00306, +0.01001] p=0.2795 null95=+0.01794
+strict.twins.tags                 +0.01348 [+0.00981, +0.01730] p=0.0100 null95=+0.00977
+strict.twins.mean24               +0.00808 [+0.00577, +0.01052] p=0.0210 null95=+0.00664
+TAG RANGE strict twins min=+0.00006 median=+0.00841 max=+0.01932 sound greater 9/24
+strict.twins.sound-tags           -0.00619 [-0.01071, -0.00166]
+strict.twins.sound-mean24         -0.00078 [-0.00459, +0.00314]
+interior-end.D73.off              -0.12290 [-0.21125, -0.03938]
+interior-end.D73.old              -0.07770 [-0.13587, -0.02264]
+interior-end.D73.sound            -0.01828 [-0.02815, -0.00856]
+interior-end.D73.final            -0.01979 [-0.02829, -0.01118]
+interior-end.D73.rest             +0.00158 [-0.00265, +0.00563]
+interior-end.D73.han              -0.02207 [-0.03216, -0.01241]
+interior-end.D73.tags             -0.00835 [-0.01923, +0.00172]
+interior-end.D73.mean24           -0.00897 [-0.01575, -0.00272]
+interior-end.bal.off              +0.00223 [-0.01564, +0.01939]
+interior-end.bal.old              +0.00539 [-0.00636, +0.01687]
+interior-end.bal.sound            +0.00115 [-0.00081, +0.00322]
+interior-end.bal.final            -0.00044 [-0.00212, +0.00127]
+interior-end.bal.rest             +0.00161 [+0.00069, +0.00253]
+interior-end.bal.han              -0.00035 [-0.00225, +0.00161]
+interior-end.bal.tags             +0.00002 [-0.00241, +0.00242]
+interior-end.bal.mean24           -0.00067 [-0.00214, +0.00081]
+interior-end.nat.off              +0.00284 [-0.01255, +0.01808]
+interior-end.nat.old              +0.00419 [-0.00588, +0.01419]
+interior-end.nat.sound            +0.00098 [-0.00072, +0.00277]
+interior-end.nat.final            -0.00034 [-0.00178, +0.00122]
+interior-end.nat.rest             +0.00134 [+0.00059, +0.00215]
+interior-end.nat.han              -0.00024 [-0.00193, +0.00144]
+interior-end.nat.tags             +0.00004 [-0.00203, +0.00213]
+interior-end.nat.mean24           -0.00045 [-0.00173, +0.00079]
+interior-end.twins.off            +0.00540 [-0.01422, +0.02444]
+interior-end.twins.old            +0.00949 [-0.00272, +0.02202]
+interior-end.twins.sound          +0.00074 [-0.00128, +0.00281]
+interior-end.twins.final          -0.00028 [-0.00188, +0.00147]
+interior-end.twins.rest           +0.00103 [+0.00006, +0.00201]
+interior-end.twins.han            -0.00059 [-0.00241, +0.00139]
+interior-end.twins.tags           +0.00098 [-0.00148, +0.00361]
+interior-end.twins.mean24         -0.00014 [-0.00167, +0.00135]
+Per-control interior estimates, equal norm
+tag00 D73=+0.01471 bal=+0.01164 nat=+0.00954 twins=+0.01110
+tag01 D73=+0.01822 bal=+0.01260 nat=+0.01094 twins=+0.01220
+tag02 D73=+0.00095 bal=+0.00678 nat=+0.00633 twins=+0.00310
+tag03 D73=+0.01450 bal=+0.01408 nat=+0.01242 twins=+0.01346
+tag04 D73=+0.02120 bal=+0.01049 nat=+0.00963 twins=+0.00749
+tag05 D73=+0.02135 bal=+0.01298 nat=+0.01158 twins=+0.00835
+tag06 D73=+0.02345 bal=+0.01759 nat=+0.01444 twins=+0.01138
+tag07 D73=+0.01868 bal=+0.00507 nat=+0.00482 twins=+0.00158
+tag08 D73=+0.02217 bal=+0.00394 nat=+0.00339 twins=+0.00144
+tag09 D73=+0.02414 bal=+0.00707 nat=+0.00591 twins=+0.00499
+tag10 D73=+0.01175 bal=+0.01252 nat=+0.01034 twins=+0.01043
+tag11 D73=+0.03136 bal=+0.01176 nat=+0.01036 twins=+0.00866
+tag12 D73=+0.01664 bal=+0.00448 nat=+0.00396 twins=+0.00403
+tag13 D73=+0.02016 bal=+0.01554 nat=+0.01327 twins=+0.01475
+tag14 D73=+0.02050 bal=+0.00695 nat=+0.00539 twins=+0.00759
+tag15 D73=+0.03122 bal=+0.01348 nat=+0.01170 twins=+0.01141
+tag16 D73=+0.04436 bal=+0.01055 nat=+0.00885 twins=+0.00688
+tag17 D73=+0.03148 bal=+0.01920 nat=+0.01596 twins=+0.01801
+tag18 D73=+0.00439 bal=+0.00388 nat=+0.00371 twins=+0.00395
+tag19 D73=+0.02482 bal=+0.01423 nat=+0.01202 twins=+0.01040
+tag20 D73=-0.00050 bal=+0.00639 nat=+0.00578 twins=+0.00242
+tag21 D73=+0.02822 bal=+0.01094 nat=+0.00967 twins=+0.01004
+tag22 D73=+0.01106 bal=+0.02166 nat=+0.01876 twins=+0.01927
+tag23 D73=+0.01808 bal=+0.00774 nat=+0.00705 twins=+0.00902
+LOO all.bal.off range [+0.13145, +0.16141] positive dyads 35/56
+LOO all.bal.old range [+0.09984, +0.12232] positive dyads 37/56
+LOO all.bal.sound range [+0.00722, +0.01424] positive dyads 28/56
+LOO all.bal.final range [+0.00443, +0.01081] positive dyads 28/56
+LOO interior.bal.off range [+0.13439, +0.16440] positive dyads 37/56
+LOO interior.bal.old range [+0.10425, +0.12627] positive dyads 37/56
+LOO interior.bal.sound range [+0.00749, +0.01485] positive dyads 28/56
+LOO interior.bal.final range [+0.00406, +0.01065] positive dyads 29/56
+LOO end.bal.off range [+0.13278, +0.16421] positive dyads 35/56
+LOO end.bal.old range [+0.09939, +0.12275] positive dyads 35/56
+LOO end.bal.sound range [+0.00640, +0.01380] positive dyads 28/56
+LOO end.bal.final range [+0.00447, +0.01128] positive dyads 29/56
+LOO strict.bal.off range [+0.13153, +0.16399] positive dyads 35/56
+LOO strict.bal.old range [+0.10197, +0.12626] positive dyads 37/56
+LOO strict.bal.sound range [+0.00737, +0.01509] positive dyads 29/56
+LOO strict.bal.final range [+0.00376, +0.01065] positive dyads 28/56
+D73 whole-head positive page pairs 517/768
+interior.bal.off positive page pairs 490/768
+interior.bal.old positive page pairs 505/768
+interior.bal.sound positive page pairs 448/768
+interior.bal.final positive page pairs 422/768
+interior.injected                 +0.31613 [+0.30948, +0.32291] p=0.0001 null95=+0.08916
+Measured interior.bal.sound permutation quantiles 2.5,50,95,97.5%% -0.01595 -0.00006 +0.01383 +0.01642
+Calibration 500 independent sign targets seed 1202705: p<=0.05 under shuffled sound 25/500 with injected +0.02*x log odds 500/500
+A floor 0.24 pp, B matched interior head and old p<=0.05 & positive lower CI, C matched interior sound and finals vs norm controls including >=23/24
+GATE A True B True C False C detail: raw True sound False final False vs tags+mean [False, False] beat 12 of 24
+VERDICT D120 PARTIAL 2/3
+end weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG SHA256 d5857b78c10ee623068d9d1877fb997c4e193960028a433aa8ea2b811076cd59
+D120 COMPLETE elapsed 109.6 s
+Checks: file digests agree with execution log. Endpoints independently aggregated from TSVs.
+Page/vocabulary sums agree across 394 shared columns.
+Example vocabulary match 夕 宵 counts 12 11 final rows 99 113 tags [17, 20] [17, 20]
+Example vocabulary match 窗 門 counts 13 10 final rows 109 107 tags [43, 89] [43, 89]
+Grammar/meaning and final-row checks against D15, distinct candidates: 112
+Disjoint from archived D73 held-out text; lengths and right-to-left slot recount agree for every page pair.
+Set-based dyad support, informative and exact-tag counts all agree on 24 page pairs.
+Point estimate readbacks 128 agree; all control ranks agree.
+D120 file checks PASS. No intervention on weights file; additions to PREREG before model jobs. No deviations.

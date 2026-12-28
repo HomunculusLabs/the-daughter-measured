@@ -1,0 +1,145 @@
+D153 | EIM-1 | runner-astra | D15-repl.cut1 | single occurrence sound code and copied punctuation
+START 2026-12-27T12:44:30-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 9628b7eaee83bf074acef4871df5e80cc5431996262ea5c295f039fa3bc3b1cd elapsed_s 0.0
+source analyze.py 649d812e64d4eaef6b8bd5219363e3c45e7eb5aea70956c307e96bee77c17eb2
+source reader.py ba77e503798e08f56eb412b82530d5b1b9cd2637a606a0faff4109921514d5e2
+source daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+torch 2.16.0+cpu threads 1 CPU float64 nice 15
+stepper all log probabilities vs stock max_abs 1.2434497875801753e-14 PASS tolerance 1e-9
+Families: argmax input rows 96-114; exclude 了呢啊呀嗎吧啦嘛也兮的著過麼兒二耳而 Han eligible 358 by row 96:15 97:22 98:14 99:31 100:25 101:11 102:19 103:17 104:23 105:23 106:21 107:19 108:12 109:24 110:13 111:16 112:12 113:20 114:21
+PHASE 1 D15-repl Control B only | runs/20261225-burn-D15-repl.cut1 historical appendix exploratory; not the later D15-repl probe
+source fresh.txt sha256 13cb86a4ccc3c4dd38afef5c9a90b5dc583bd135da1d57d5a19b11b3d1f829d0
+source donor_slots.tsv sha256 0a230a73d56f009fa531021eeea4edcbfa40478cd71fda31eb40de799d8eb401
+source output.txt sha256 a2120329ff3752a298d2ab3049bca3286a30cbe96cee4b3e8a27094b243010d2
+archived J n=1024 log=+0.01816731 [+0.01580558, +0.02052904] factor=1.018333 95% CI [1.015931, 1.020741] positive=766/1024 MDE80_log=0.003374
+archived T n=1024 log=+0.00819862 [+0.00615848, +0.01023876] factor=1.008232 95% CI [1.006177, 1.010291] positive=641/1024 MDE80_log=0.002914
+archived R n=1024 log=+0.00996869 [+0.00865261, +0.01128477] factor=1.010019 95% CI [1.008690, 1.011349] positive=747/1024 MDE80_log=0.001880
+generate 615150001 .. 615151026 n 1026 T=0.85 bare ~ + 80 masked id=1; stock.generate parity seeds [615150001, 615150097, 615150514, 615151026] PASS
+archive prefix corpus byte comparison PASS 1026 texts
+replayed J n=1024 log=+0.01816731 [+0.01580558, +0.02052904] factor=1.018333 95% CI [1.015931, 1.020741] positive=766/1024 MDE80_log=0.003374
+replayed T n=1024 log=+0.00819862 [+0.00615848, +0.01023876] factor=1.008232 95% CI [1.006177, 1.010291] positive=641/1024 MDE80_log=0.002914
+replayed R n=1024 log=+0.00996869 [+0.00865261, +0.01128477] factor=1.010019 95% CI [1.008690, 1.011349] positive=747/1024 MDE80_log=0.001880
+ANCHOR PASS exact slots, donors, families, sizes 1024 seen donor 21 max_mass_error=1.33e-15 max_log_effect_error=6.55e-15
+reader vs stock anchor gates, max_abs {"after_cut": 5.329070518200751e-15, "after_full": 5.329070518200751e-15, "after_off": 5.329070518200751e-15, "isolated_rows": 1.942890293094024e-16, "raw_score": 1.7763568394002505e-15, "retag_probability": 4.440892098500626e-16, "sham": 0.0, "split": 7.993605777301127e-15, "tested": 8, "token_cut": 7.105427357601002e-15, "token_full": 7.105427357601002e-15, "token_off": 7.105427357601002e-15}
+table anchor.tsv rows 1024 sha256 b43f10271e220e62b8b11caae1072465113f7711df662950fc87b848177fb0e3
+ANCHOR END 2026-12-27T12:44:57-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 9628b7eaee83bf074acef4871df5e80cc5431996262ea5c295f039fa3bc3b1cd elapsed_s 27.18
+PHASE 2 independent fresh stock generation and controls
+planning: historical approx half-width 0.00133 -> log SD 0.021714 -> projected MDE80 1536=0.001551, conservative 2xSD at 512=0.005374
+generate 1530867001 .. 1530869048 n 2048 T=0.85 bare ~ + 80 masked id=1; stock.generate parity seeds [1530867001, 1530867097, 1530868025, 1530869048] PASS
+generate 1530870001 .. 1530871536 n 1536 T=0.85 bare ~ + 80 masked id=1; stock.generate parity seeds [1530870001, 1530870097, 1530870769, 1530871536] PASS
+fresh.txt f9b6b2392a03d1802584b9e210579c91b2c0d7d787eb46d54bbae4d429280411
+bank.txt 2339cdd390c95a725cf784b77d35ecd85d0155ae893ee51e76ebceb2c543191f
+donor seeds 1530861001 1530861002 null RNG start 1530862001
+processed 512 elapsed_s 87.89
+processed 1024 elapsed_s 91.28
+processed 1536 elapsed_s 94.53
+literal slots 1536 last seed 1530868544 redrawn seen donors 52 strict seen donors 0
+strict direct 1519/1536 98.89% total candidate exposures 56985 breaks {'。': 1467, '！': 5, '⏎': 20, '？': 27}
+table literal.tsv rows 1536 sha256 ff1f89514a870860ae4fb096455ecba2235e5a48701876261499368c2e842f6b
+table strict.tsv rows 1536 sha256 f726a579091f3bee86ac800941f200737ed0b61e98f8c3f0361861a3cb1f457f
+table direct.tsv rows 1519 sha256 e1fda5987048ee47180be1fb86299935a9452e08c49a5265750784958fd66d91
+exact matching kept 1375/1519 90.52% discarded {'no_lag_cue': 27, 'used_or_ineligible': 117} control poems used once 1375
+balance means: end j 14.288 control k 19.815 abs gap 6.567 median gap 1.000 pointer lag both 4.217; equal positions 504; original cue varieties 156
+table pairs.tsv rows 1375 sha256 6623527ef173d3831e21858e8e2ed38d692c9fc45452d1e28bd1280a2a2622ee
+reader vs stock all gates PASS max_abs {"after_cut": 5.329070518200751e-15, "after_full": 5.329070518200751e-15, "after_off": 5.329070518200751e-15, "isolated_rows": 1.942890293094024e-16, "raw_score": 2.6645352591003757e-15, "retag_probability": 4.996003610813204e-16, "sham": 0.0, "split": 7.993605777301127e-15, "tested": 38, "token_cut": 7.105427357601002e-15, "token_full": 7.105427357601002e-15, "token_off": 7.105427357601002e-15}
+positive control token multiplier 1.01 renormalized; max error T/J shift and R invariance 4.44e-15
+shuffled F 199 family re-deals log [min -0.00111541, max +0.00129876], mean -0.00001495; factor range [0.998885, 1.001300] vs 1.009721; p=0.005
+shuffled loss 199 family re-deals log [min -0.00090044, max +0.00072956], mean -0.00008810; factor range [0.999100, 1.000730] vs 1.008416; p=0.005
+table label_null.tsv rows 199 sha256 50d00a777dd261b63b0af6a9933d5287cdfe4027b246795321593be65e72460e
+500 sign-flip tests lower bound >0: null 15/500 synthetic F x1.01 500/500 target <=10% / >=80%
+J joint, T token, R=J-T; F fixed, equal unweighted, exact prior sign; mix=R-F. Scores raw logit contrasts. Each CI mean ±1.96 SE; factors exp of log contrasts. 1=no change.
+literal J n=1536 log=+0.02096727 [+0.01880858, +0.02312596] factor=1.021189 95% CI [1.018987, 1.023395] positive=1175/1536 MDE80_log=0.003084
+literal T n=1536 log=+0.01091073 [+0.00917409, +0.01264736] factor=1.010970 95% CI [1.009216, 1.012728] positive=1017/1536 MDE80_log=0.002481
+literal R n=1536 log=+0.01005654 [+0.00889691, +0.01121618] factor=1.010107 95% CI [1.008937, 1.011279] positive=1116/1536 MDE80_log=0.001657
+strict J n=1536 log=+0.02116051 [+0.01900117, +0.02331984] factor=1.021386 95% CI [1.019183, 1.023594] positive=1181/1536 MDE80_log=0.003085
+strict T n=1536 log=+0.01114711 [+0.00941094, +0.01288328] factor=1.011209 95% CI [1.009455, 1.012967] positive=1020/1536 MDE80_log=0.002480
+strict R n=1536 log=+0.01001340 [+0.00885359, +0.01117320] factor=1.010064 95% CI [1.008893, 1.011236] positive=1117/1536 MDE80_log=0.001657
+A reference log ±0.005 bounds [+0.00496869, +0.01496869] factors [1.004981, 1.015081]
+direct T n=1519 log=+0.01121797 [+0.00946648, +0.01296947] factor=1.011281 95% CI [1.009511, 1.013054] positive=1007/1519 MDE80_log=0.002502
+direct J n=1519 log=+0.02132777 [+0.01914800, +0.02350754] factor=1.021557 95% CI [1.019333, 1.023786] positive=1168/1519 MDE80_log=0.003114
+direct R n=1519 log=+0.01010980 [+0.00893888, +0.01128072] factor=1.010161 95% CI [1.008979, 1.011345] positive=1109/1519 MDE80_log=0.001673
+direct F n=1519 log=+0.00967443 [+0.00870248, +0.01064639] factor=1.009721 95% CI [1.008740, 1.010703] positive=1161/1519 MDE80_log=0.001389
+direct mix n=1519 log=+0.00043537 [-0.00019896, +0.00106969] factor=1.000435 95% CI [0.999801, 1.001070] positive=830/1519 MDE80_log=0.000906
+direct equal n=1519 log=+0.00735810 [+0.00677174, +0.00794445] factor=1.007385 95% CI [1.006795, 1.007976] positive=1300/1519 MDE80_log=0.000838
+direct F_off n=1519 log=+0.00128528 [+0.00056282, +0.00200773] factor=1.001286 95% CI [1.000563, 1.002010] positive=836/1519 MDE80_log=0.001032
+direct F_cut n=1519 log=+0.00129355 [+0.00056668, +0.00202041] factor=1.001294 95% CI [1.000567, 1.002022] positive=830/1519 MDE80_log=0.001038
+direct F_retag n=1519 log=-0.00244021 [-0.00323905, -0.00164138] factor=0.997563 95% CI [0.996766, 0.998360] positive=609/1519 MDE80_log=0.001141
+direct R_off n=1519 log=+0.00144578 [+0.00044791, +0.00244366] factor=1.001447 95% CI [1.000448, 1.002447] positive=847/1519 MDE80_log=0.001426
+direct R_cut n=1519 log=+0.00157921 [+0.00058742, +0.00257100] factor=1.001580 95% CI [1.000588, 1.002574] positive=844/1519 MDE80_log=0.001417
+direct R_retag n=1519 log=-0.00207680 [-0.00312370, -0.00102990] factor=0.997925 95% CI [0.996881, 0.998971] positive=679/1519 MDE80_log=0.001496
+direct exact n=1519 log=+0.01249388 [+0.01116383, +0.01382393] factor=1.012572 95% CI [1.011226, 1.013920] positive=1184/1519 MDE80_log=0.001900
+direct exact_off n=1519 log=+0.00119131 [+0.00043800, +0.00194462] factor=1.001192 95% CI [1.000438, 1.001947] positive=842/1519 MDE80_log=0.001076
+direct exact_cut n=1519 log=+0.00113690 [+0.00037093, +0.00190287] factor=1.001138 95% CI [1.000371, 1.001905] positive=829/1519 MDE80_log=0.001094
+direct exact_retag n=1519 log=-0.00260770 [-0.00343996, -0.00177544] factor=0.997396 95% CI [0.996566, 0.998226] positive=615/1519 MDE80_log=0.001189
+direct score n=1519 log=+0.08401567 [+0.08030227, +0.08772908] factor=1.087646 95% CI [1.083615, 1.091692] positive=1420/1519 MDE80_log=0.005305
+direct predecessor n=1519 log=+0.07695266 [+0.07356233, +0.08034300] factor=1.079991 95% CI [1.076336, 1.083659] positive=1417/1519 MDE80_log=0.004843
+direct other_half n=1519 log=+0.00706301 [+0.00626925, +0.00785678] factor=1.007088 95% CI [1.006289, 1.007888] positive=1051/1519 MDE80_log=0.001134
+direct loss n=1519 log=+0.00838089 [+0.00769488, +0.00906689] factor=1.008416 95% CI [1.007725, 1.009108] positive=1370/1519 MDE80_log=0.000980
+direct off_loss n=1519 log=+0.00838916 [+0.00769258, +0.00908574] factor=1.008424 95% CI [1.007722, 1.009127] positive=1329/1519 MDE80_log=0.000995
+direct value n=1519 log=+0.01211465 [+0.01117635, +0.01305295] factor=1.012188 95% CI [1.011239, 1.013139] positive=1376/1519 MDE80_log=0.001340
+direct fixed_half n=1519 log=+0.00461953 [+0.00404441, +0.00519466] factor=1.004630 95% CI [1.004053, 1.005208] positive=1044/1519 MDE80_log=0.000822
+direct off_test n=1519 log=-0.00355194 [-0.00406905, -0.00303483] factor=0.996454 95% CI [0.995939, 0.996970] positive=489/1519 MDE80_log=0.000739
+direct cut_test n=1519 log=-0.00354367 [-0.00405679, -0.00303055] factor=0.996463 95% CI [0.995951, 0.996974] positive=480/1519 MDE80_log=0.000733
+direct F_off share of mean net F removed 86.715%
+direct F_cut share of mean net F removed 86.629%
+direct F_retag share of mean net F removed 125.223%
+direct fixed/raw net log share 95.694%
+strict paired bootstrap draws 2000 seed 1530862003
+bootstrap strict J 95% log limits [+0.01917250, +0.02344428] factor [1.019357, 1.023721]
+bootstrap strict T 95% log limits [+0.00945070, +0.01296223] factor [1.009496, 1.013047]
+bootstrap strict R 95% log limits [+0.00888082, +0.01117587] factor [1.008920, 1.011239]
+direct paired bootstrap draws 2000 seed 1530862004
+bootstrap direct F 95% log limits [+0.00868873, +0.01069226] factor [1.008727, 1.010750]
+bootstrap direct loss 95% log limits [+0.00766489, +0.00907190] factor [1.007694, 1.009113]
+bootstrap direct fixed_half 95% log limits [+0.00403400, +0.00517781] factor [1.004042, 1.005191]
+bootstrap direct off_test 95% log limits [-0.00407359, -0.00301882] factor [0.995935, 0.996986]
+bootstrap direct cut_test 95% log limits [-0.00405403, -0.00300964] factor [0.995954, 0.996995]
+matched end_F n=1375 log=+0.00958719 [+0.00862274, +0.01055164] factor=1.009633 95% CI [1.008660, 1.010608] positive=1090/1375 MDE80_log=0.001378
+matched end_F_cut n=1375 log=+0.00119714 [+0.00047444, +0.00191983] factor=1.001198 95% CI [1.000475, 1.001922] positive=777/1375 MDE80_log=0.001032
+matched end_F_off n=1375 log=+0.00112568 [+0.00040338, +0.00184799] factor=1.001126 95% CI [1.000403, 1.001850] positive=786/1375 MDE80_log=0.001032
+matched end_F_retag n=1375 log=-0.00254308 [-0.00333189, -0.00175427] factor=0.997460 95% CI [0.996674, 0.998247] positive=547/1375 MDE80_log=0.001127
+matched nonfinal_F n=1375 log=-0.00063280 [-0.00115733, -0.00010827] factor=0.999367 95% CI [0.998843, 0.999892] positive=642/1375 MDE80_log=0.000749
+matched nonfinal_F_cut n=1375 log=+0.00045052 [-0.00005207, +0.00095312] factor=1.000451 95% CI [0.999948, 1.000954] positive=724/1375 MDE80_log=0.000718
+matched nonfinal_F_off n=1375 log=-0.00008246 [-0.00058204, +0.00041713] factor=0.999918 95% CI [0.999418, 1.000417] positive=682/1375 MDE80_log=0.000714
+matched nonfinal_F_retag n=1375 log=+0.00445507 [+0.00377115, +0.00513898] factor=1.004465 95% CI [1.003778, 1.005152] positive=928/1375 MDE80_log=0.000977
+matched end_loss n=1375 log=+0.00839005 [+0.00772178, +0.00905832] factor=1.008425 95% CI [1.007752, 1.009099] positive=1265/1375 MDE80_log=0.000955
+matched nonfinal_loss n=1375 log=-0.00108333 [-0.00122592, -0.00094073] factor=0.998917 95% CI [0.998775, 0.999060] positive=129/1375 MDE80_log=0.000204
+matched diff_loss n=1375 log=+0.00947337 [+0.00875472, +0.01019202] factor=1.009518 95% CI [1.008793, 1.010244] positive=1276/1375 MDE80_log=0.001027
+matched diff_F n=1375 log=+0.01021999 [+0.00913364, +0.01130634] factor=1.010272 95% CI [1.009175, 1.011370] positive=1039/1375 MDE80_log=0.001552
+matched diff_cut n=1375 log=+0.00074661 [-0.00004135, +0.00153458] factor=1.000747 95% CI [0.999959, 1.001536] positive=725/1375 MDE80_log=0.001126
+matched diff_off n=1375 log=+0.00120814 [+0.00041899, +0.00199730] factor=1.001209 95% CI [1.000419, 1.001999] positive=764/1375 MDE80_log=0.001127
+matched end_value_gain n=1375 log=+0.01213027 [+0.01121239, +0.01304815] factor=1.012204 95% CI [1.011275, 1.013134] positive=1263/1375 MDE80_log=0.001311
+matched nonfinal_value_gain n=1375 log=+0.00508787 [+0.00446643, +0.00570931] factor=1.005101 95% CI [1.004476, 1.005726] positive=1230/1375 MDE80_log=0.000888
+matched end_score n=1375 log=+0.08291574 [+0.07922428, +0.08660720] factor=1.086450 95% CI [1.082447, 1.090468] positive=1313/1375 MDE80_log=0.005274
+matched end_predecessor n=1375 log=+0.07567365 [+0.07233932, +0.07900798] factor=1.078611 95% CI [1.075020, 1.082213] positive=1319/1375 MDE80_log=0.004763
+matched end_other_half n=1375 log=+0.00724209 [+0.00642436, +0.00805982] factor=1.007268 95% CI [1.006445, 1.008092] positive=947/1375 MDE80_log=0.001168
+matched nonfinal_score n=1375 log=+0.09271378 [+0.08873644, +0.09669112] factor=1.097148 95% CI [1.092793, 1.101520] positive=1326/1375 MDE80_log=0.005682
+matched nonfinal_predecessor n=1375 log=+0.07972048 [+0.07615493, +0.08328603] factor=1.082984 95% CI [1.079130, 1.086853] positive=1326/1375 MDE80_log=0.005094
+matched nonfinal_other_half n=1375 log=+0.01299330 [+0.01197685, +0.01400976] factor=1.013078 95% CI [1.012049, 1.014108] positive=1063/1375 MDE80_log=0.001452
+matched end_exact n=1375 log=+0.01233418 [+0.01101554, +0.01365281] factor=1.012411 95% CI [1.011076, 1.013746] positive=1097/1375 MDE80_log=0.001884
+matched nonfinal_exact n=1375 log=-0.00079309 [-0.00135108, -0.00023509] factor=0.999207 95% CI [0.998650, 0.999765] positive=633/1375 MDE80_log=0.000797
+matched nonfinal_exact_retag n=1375 log=+0.00703287 [+0.00582000, +0.00824574] factor=1.007058 95% CI [1.005837, 1.008280] positive=944/1375 MDE80_log=0.001733
+pairs paired bootstrap draws 2000 seed 1530862005
+bootstrap pairs diff_loss 95% log limits [+0.00877549, +0.01018270] factor [1.008814, 1.010235]
+bootstrap pairs end_value_gain 95% log limits [+0.01123406, +0.01301970] factor [1.011297, 1.013105]
+bootstrap pairs nonfinal_value_gain 95% log limits [+0.00448225, +0.00575892] factor [1.004492, 1.005776]
+bootstrap pairs end_score 95% log limits [+0.07929024, +0.08664053] factor [1.082518, 1.090505]
+bootstrap pairs nonfinal_score 95% log limits [+0.08869935, +0.09691736] factor [1.092752, 1.101769]
+A replicate True B fixed >half, shuffle p<=0.01, calibration True C off & cut >half, loss shuffle p<=0.01 True D exact-lag natural pairs >=512, deletion, values, scores True
+D153 VERDICT SUPPORTED 4/4
+ritual only, seed 20261227 sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+deviations: 2026-12-27 12:43 EST | Implementation only. The first dpy analyze.py stopped at import, before model load or output.txt: File "analyze.py", line 9, in <module>, import numpy as np; ModuleNotFoundError: No module named 'numpy'. Pre-repair analyze.py sha256 6e24be784611bd732b141cb65486df68ad0bbd573da2a3181e9f08e6f234787f, reader.py df2b24047dee92ec1475c2a0a2098bc15b33f8d78793f4760e289d0d3379f73b. Use torch float64 only, including torch RNG for numerical controls and bootstrap. No install. PREREG.md, design, sampling, nulls, estimands and criteria unchanged.
+
+END 2026-12-27T12:46:15-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 9628b7eaee83bf074acef4871df5e80cc5431996262ea5c295f039fa3bc3b1cd elapsed_s 104.96
+EXPLORATORY APPENDIX | after registered verdict, no model calls or decision changes
+original log prefix sha256 d1e3041c7360cd0b32d23579faaa518b2aeb21ff970a1e818c768e1bfbdd0c6e
+ADDENDUM.md 3d8e1e450eac564cd3e1e4d4bde7b482f71193e1fdb45653e03367fc2774034d supplement.py a4d3cf539e6f9d2e033d411eb444960db3674bc2ee4d5dbe7683be5169f40e26
+share of mean F removed, paired delta-method loss 86.629% 95% [80.001%, 93.257%]
+share of mean F removed, paired delta-method off_loss 86.715% 95% [80.110%, 93.319%]
+direct left_cut_minus_off n=1519 log=+0.00000827 [-0.00012479, +0.00014133] factor=1.000008 95% [0.999875, 1.000141]
+same absolute position end_F n=504 log=+0.01004315 [+0.00863953, +0.01144678] factor=1.010094 95% [1.008677, 1.011513]
+same absolute position nonfinal_F n=504 log=-0.00041192 [-0.00127190, +0.00044805] factor=0.999588 95% [0.998729, 1.000448]
+same absolute position diff_loss n=504 log=+0.00923121 [+0.00808026, +0.01038216] factor=1.009274 95% [1.008113, 1.010436]
+same absolute position end_value_gain n=504 log=+0.01210632 [+0.01058906, +0.01362359] factor=1.012180 95% [1.010645, 1.013717]
+same absolute position nonfinal_value_gain n=504 log=+0.00453055 [+0.00362710, +0.00543399] factor=1.004541 95% [1.003634, 1.005449]
+first pair, illustration only (before candidate) 1530867001: ~盈盈。聲 | 1530870128: ~雨盈盈， | cue=盈 | followers=。 and 盈 | donors=曾 and 酒
+END EXPLORATORY | registered log preserved

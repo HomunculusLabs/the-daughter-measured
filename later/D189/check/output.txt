@@ -1,0 +1,649 @@
+D189-v | D189 output-final erasure | same-model check, independent arithmetic
+sha256 start ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 start ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+sha256 start ../../tools/common.py 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+sha256 start ../20261227-burn-D120/fresh.txt 760ce0450d39609d4696b5ee9ceb52c59603883bd2b49ff7b7c50dd2c11f98a0
+sha256 start ../20261227-burn-D120/page_pairs.tsv a1437d3ba0ef81173f89e4ef4315cb6babfb309f03bf427baf96656fc0df0176
+sha256 start ../20261227-burn-D120/matches.tsv d6340d0f3c2cf72f2042d8645808c196ef233ff6604e2259178898c436b22f04
+sha256 start ../20261225-burn-D73/core.py c48baf22f37a5b63c68677f9b2e385e61200fc9bca5052c50d87ed70d845d4d4
+sha256 start ../20261227-burn-D189/PREREG.md c4205ed1a16c3f784b2bef5879d24dcfb6d8c2b9a39bee7764f7ef901ceb63ae
+sha256 start ../20261227-burn-D189/README.md bfb3a045b7dc5096b40806acc9362afebcd2256c06eeebd7bc08932ca970aaaa
+sha256 start ../20261227-burn-D189/analyze.py 400b96de3265ea78203a5df29b1b6afefb9ea13b9ce104644863e4f5022bb132
+sha256 start ../20261227-burn-D189/brief.md f10e06a50397f24cd0ba98402b3291d6c49b5322c894f9be8bbe2f4fc410cfaf
+sha256 start ../20261227-burn-D189/check.py 4e646b474b1889897a521d3d18a11342b0e97173b5c64836d3f2063ff18ce0a7
+sha256 start ../20261227-burn-D189/followups.json 8c41dc545d93cf6c1c314515b7cfc64c114ac8bdec93814c03197c3dbbe60997
+sha256 start ../20261227-burn-D189/fresh.txt 64e63eddc963e7f5cb70448344b736cbee50383bb3057a563b476debf12342b4
+sha256 start ../20261227-burn-D189/index_line.txt 644c28fdefd310765eda82a73bb117232ff83387e04fcc50b0afd5b4decfd6a0
+sha256 start ../20261227-burn-D189/matches.tsv d6340d0f3c2cf72f2042d8645808c196ef233ff6604e2259178898c436b22f04
+sha256 start ../20261227-burn-D189/output.txt b3d5acaf64f839206e1270b785b0c014f56bcbcb3d49d400aebcfb7b3c9a2417
+sha256 start ../20261227-burn-D189/page_pairs.tsv e9231f40f6af260c05965c1fb78549d3fdba8f3988fb0e2a64754c8a113a03ac
+sha256 start ../20261227-burn-D189/poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+sha256 start ../20261227-burn-D189/precision.py 30307c185d5c5f3fcfd911ebeb9ba22edc3db92bf31beb4975d314bb75e18a96
+sha256 start ../20261227-burn-D189/size.py d90478a23fd77f8fa359c69053325e8546ca0bc9fa5f3e616bb5c2d768dffaed
+sha256 start ../20261227-burn-D189/stats189.py 3d3c5f8ba885cca9b919b48c24533f6154655ea14fe9ba425ad6404065991c0e
+sha256 start ../20261227-burn-D189/summary.tsv 28cf8e5f352bdfcef84beb9f1cb0805fa2200245cb0a06bf022f44663da42e51
+sha256 start ../20261227-burn-D189/vocab_pairs.tsv 1909a365a6cf783b6d4842d83a8bcea2051c8287ef7e8f8cf6e075e01fc5e94e
+sha256 start PREREG.md c60f98ba02730048905c53ec88f5d5b87f1aababa666b32158ad301f3ee07653
+sha256 start replay.py 7b8659c6517d872a6bd4a69c2034f6dd86fe786daedf8fe99442257c8868e2c2
+source mtime size.py 2026-12-27 13:21:21 -0500
+source mtime PREREG.md 2026-12-27 13:22:30 -0500
+source mtime analyze.py 2026-12-27 13:25:08 -0500
+source mtime stats189.py 2026-12-27 13:26:28 -0500
+source mtime fresh.txt 2026-12-27 13:27:39 -0500
+source mtime page_pairs.tsv 2026-12-27 13:28:34 -0500
+source mtime summary.tsv 2026-12-27 13:28:34 -0500
+source mtime precision.py 2026-12-27 13:29:30 -0500
+source mtime output.txt 2026-12-27 13:29:37 -0500
+source mtime brief.md 2026-12-27 13:31:37 -0500
+source pre/post pins match live files; PREREG precedes code and data by mtime
+torch 2.16.0+cpu threads 1 device cpu dtype torch.float64 nice 15
+Example 夕 宵 counts 12 11 dominant final rows 99 113 exact tags True
+D120 match fields all validated; ratios <=1.5; tags <=1; pairs 56 identical tags 22 distinct finals 52 20
+20261227-burn-D120 ~ 80 draws temperature 0.85 seeds 1202701000 through 1202702535 poems 1536 disjoint pairs 768
+processed 768 elapsed 5.59s
+processed 1536 elapsed 11.04s
+stock RNG exact 122880 of 122880 ; generate exact first and last
+D120 all balanced pp +0.11783
+D120 twins balanced pp +0.10292
+20261227-burn-D189 ~ 80 draws temperature 0.85 seeds 1892701000 through 1892704071 poems 3072 disjoint pairs 1536
+processed 768 elapsed 23.48s
+processed 1536 elapsed 35.83s
+processed 2304 elapsed 48.75s
+processed 3072 elapsed 61.49s
+stock RNG exact 245760 of 245760 ; generate exact first and last
+page margin verified 1536 rows x 178 numeric columns
+vocab margin verified 56 rows x 173 numeric columns
+max |tag| for identical tags across routes 0; interior slots 101818 covered 101818 strict 66836
+matched mass among common unseen Han 7.13932%
+older attention qk 0.677190
+older attention pos 0.649176
+all valid 3201391 nonzero x 1525263
+replay all.qk.word -0.40078
+replay all.qk.tags +0.23328
+replay all.qk.final +3.07686
+replay all.qk.rest +0.64866
+replay all.qk.total +3.55802
+replay all.qk.resid +0.48115
+replay all.qk.pp +0.08849
+replay all.qk.residPP +0.01202
+replay all.qk.nat +0.07677
+replay all.qk.natEdit +0.01105
+replay all.qk.natFixed +0.01084
+replay all.pos.word -0.30266
+replay all.pos.tags +0.16151
+replay all.pos.final +1.99287
+replay all.pos.rest +0.45939
+replay all.pos.total +2.31111
+replay all.pos.resid +0.31824
+replay all.pos.pp +0.05764
+replay all.pos.residPP +0.00796
+replay all.pos.nat +0.05053
+replay all.pos.natEdit +0.00771
+replay all.pos.natFixed +0.00765
+replay all.red.word -0.31486
+replay all.red.tags +0.16909
+replay all.red.final +2.08219
+replay all.red.rest +0.47585
+replay all.red.total +2.41227
+replay all.red.resid +0.33007
+replay all.red.pp +0.06015
+replay all.red.residPP +0.00826
+replay all.red.nat +0.05274
+replay all.red.natEdit +0.00804
+replay all.red.natFixed +0.00796
+replay all.qk_keep.word -0.13008
+replay all.qk_keep.tags +0.20825
+replay all.qk_keep.final +2.54015
+replay all.qk_keep.rest +0.56890
+replay all.qk_keep.total +3.18722
+replay all.qk_keep.resid +0.64707
+replay all.qk_keep.pp +0.07935
+replay all.qk_keep.residPP +0.01616
+replay all.qk_loss.word -0.27070
+replay all.qk_loss.tags +0.02503
+replay all.qk_loss.final +0.53672
+replay all.qk_loss.rest +0.07976
+replay all.qk_loss.total +0.37080
+replay all.qk_loss.resid -0.16592
+replay all.qk_loss.pp +0.00927
+replay all.qk_loss.residPP -0.00415
+replay all.pos_keep.word -0.09990
+replay all.pos_keep.tags +0.14883
+replay all.pos_keep.final +1.61129
+replay all.pos_keep.rest +0.40177
+replay all.pos_keep.total +2.06198
+replay all.pos_keep.resid +0.45069
+replay all.pos_keep.pp +0.05144
+replay all.pos_keep.residPP +0.01126
+replay all.pos_loss.word -0.20275
+replay all.pos_loss.tags +0.01268
+replay all.pos_loss.final +0.38158
+replay all.pos_loss.rest +0.05763
+replay all.pos_loss.total +0.24913
+replay all.pos_loss.resid -0.13245
+replay all.pos_loss.pp +0.00623
+replay all.pos_loss.residPP -0.00331
+twins valid 2148811 nonzero x 1000408
+replay twins.qk.word -1.20597
+replay twins.qk.tags +0.00000
+replay twins.qk.final +3.13005
+replay twins.qk.rest +0.80403
+replay twins.qk.total +2.72811
+replay twins.qk.resid -0.40194
+replay twins.qk.pp +0.06800
+replay twins.qk.residPP -0.00991
+replay twins.qk.nat +0.06000
+replay twins.qk.natEdit -0.00881
+replay twins.qk.natFixed -0.00841
+replay twins.pos.word -0.83854
+replay twins.pos.tags +0.00000
+replay twins.pos.final +1.97678
+replay twins.pos.rest +0.57186
+replay twins.pos.total +1.71009
+replay twins.pos.resid -0.26669
+replay twins.pos.pp +0.04269
+replay twins.pos.residPP -0.00663
+replay twins.pos.nat +0.03870
+replay twins.pos.natEdit -0.00522
+replay twins.pos.natFixed -0.00484
+replay twins.red.word -0.88711
+replay twins.red.tags +0.00000
+replay twins.red.final +2.06267
+replay twins.red.rest +0.59345
+replay twins.red.total +1.76901
+replay twins.red.resid -0.29366
+replay twins.red.pp +0.04416
+replay twins.red.residPP -0.00729
+replay twins.red.nat +0.04001
+replay twins.red.natEdit -0.00580
+replay twins.red.natFixed -0.00541
+replay twins.qk_keep.word -0.74617
+replay twins.qk_keep.tags +0.00000
+replay twins.qk_keep.final +2.57837
+replay twins.qk_keep.rest +0.73144
+replay twins.qk_keep.total +2.56363
+replay twins.qk_keep.resid -0.01474
+replay twins.qk_keep.pp +0.06394
+replay twins.qk_keep.residPP -0.00029
+replay twins.qk_loss.word -0.45980
+replay twins.qk_loss.tags +0.00000
+replay twins.qk_loss.final +0.55168
+replay twins.qk_loss.rest +0.07260
+replay twins.qk_loss.total +0.16447
+replay twins.qk_loss.resid -0.38720
+replay twins.qk_loss.pp +0.00411
+replay twins.qk_loss.residPP -0.00968
+replay twins.pos_keep.word -0.50646
+replay twins.pos_keep.tags +0.00000
+replay twins.pos_keep.final +1.59251
+replay twins.pos_keep.rest +0.52523
+replay twins.pos_keep.total +1.61128
+replay twins.pos_keep.resid +0.01877
+replay twins.pos_keep.pp +0.04022
+replay twins.pos_keep.residPP +0.00048
+replay twins.pos_loss.word -0.33208
+replay twins.pos_loss.tags +0.00000
+replay twins.pos_loss.final +0.38427
+replay twins.pos_loss.rest +0.04663
+replay twins.pos_loss.total +0.09881
+replay twins.pos_loss.resid -0.28545
+replay twins.pos_loss.pp +0.00247
+replay twins.pos_loss.residPP -0.00714
+strict valid 2103263 nonzero x 1002083
+replay strict.qk.word -0.62601
+replay strict.qk.tags +0.22727
+replay strict.qk.final +3.13274
+replay strict.qk.rest +0.65046
+replay strict.qk.total +3.38446
+replay strict.qk.resid +0.25172
+replay strict.qk.pp +0.08411
+replay strict.qk.residPP +0.00630
+replay strict.qk.nat +0.07254
+replay strict.qk.natEdit +0.00579
+replay strict.qk.natFixed +0.00596
+replay strict.pos.word -0.42414
+replay strict.pos.tags +0.16664
+replay strict.pos.final +2.07703
+replay strict.pos.rest +0.48513
+replay strict.pos.total +2.30466
+replay strict.pos.resid +0.22763
+replay strict.pos.pp +0.05746
+replay strict.pos.residPP +0.00570
+replay strict.pos.nat +0.04971
+replay strict.pos.natEdit +0.00533
+replay strict.pos.natFixed +0.00546
+replay strict.red.word -0.45013
+replay strict.red.tags +0.17767
+replay strict.red.final +2.16781
+replay strict.red.rest +0.50366
+replay strict.red.total +2.39901
+replay strict.red.resid +0.23120
+replay strict.red.pp +0.05979
+replay strict.red.residPP +0.00579
+replay strict.red.nat +0.05177
+replay strict.red.natEdit +0.00552
+replay strict.red.natFixed +0.00564
+independent resampling margins replay.json sha256 448a85a4e06b86629bc3c9134fa35a3addf2979c6514ece273d4dc1bd34f118b
+D120 text overlap 0
+poem.txt stock seed 20261227 exact
+max absolute error directly zero final block 1.110223025e-16
+max absolute error native mixed log-odds qk 7.105427358e-15
+max absolute error D120 all.n 0
+max absolute error D120 twins.n 0
+max absolute error D120 all.active 0
+max absolute error D120 twins.active 0
+max absolute error D120 all.bal 3.019806627e-14
+max absolute error D120 twins.bal 1.998401444e-14
+max absolute error position attention via zero-query forward 0
+max absolute error fixed old mass 3.330669074e-16
+max absolute error native mixed log-odds pos 4.884981308e-15
+max absolute error four-block sum vs direct log odds 1.612598943e-14
+max absolute error direct deletion vs subtraction 2.392877563e-14
+max absolute error fresh page margin sums 1.746229827e-10
+max absolute error fresh vocab margin sums 1.396983862e-09
+all source and model digests unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY PASS elapsed 61.92s
+
+D189-v | inference on new implementation | resample.py sha256 3429b8e482f9dffb56cc920dc88e3d9576a3f8b0e74b8bca59e7d0386fb379d2
+torch 2.16.0+cpu threads 1 nice 15
+Intervals: 95% paired percentile bootstrap; 4000 whole poem-pair resamples seed 1892702. Label swaps: 19999 shared panel flips seed 1892703 plus observed; p+ <=0.05 and positive lower interval required.
+all.qk.total                       +3.55802 [+3.03083, +4.09697] p+=0.00195 pAbs=0.00355 null95=+2.12964 null2.5..97.5=[-2.52295, +2.50990]
+all.qk.word                        -0.40078 [-0.79774, -0.00638] p+=0.66520 pAbs=0.66670 null95=+1.50308 null2.5..97.5=[-1.77991, +1.78582]
+all.qk.tags                        +0.23328 [+0.10552, +0.35302] p+=0.26685 pAbs=0.53170 null95=+0.58883 null2.5..97.5=[-0.68836, +0.68343]
+all.qk.final                       +3.07686 [+2.83172, +3.32399] p+=0.00005 pAbs=0.00005 null95=+1.13353 null2.5..97.5=[-1.35437, +1.33717]
+all.qk.rest                        +0.64866 [+0.56395, +0.74272] p+=0.02895 pAbs=0.05875 null95=+0.57027 null2.5..97.5=[-0.67435, +0.66541]
+all.qk.resid                       +0.48115 [+0.02839, +0.93437] p+=0.30580 pAbs=0.61750 null95=+1.56964 null2.5..97.5=[-1.85522, +1.86206]
+all.qk.pp                          +0.08849 [+0.07540, +0.10185] p+=0.00190 pAbs=0.00350 null95=+0.05295 null2.5..97.5=[-0.06279, +0.06244]
+all.qk.residPP                     +0.01202 [+0.00077, +0.02331] p+=0.30500 pAbs=0.61630 null95=+0.03907 null2.5..97.5=[-0.04618, +0.04627]
+all.qk.nat                         +0.07677 [+0.06566, +0.08820] p+=0.00190 pAbs=0.00360 null95=+0.04599 null2.5..97.5=[-0.05452, +0.05424]
+all.qk.natFixed                    +0.01084 [+0.00151, +0.02024] p+=0.30110 pAbs=0.60735 null95=+0.03415 null2.5..97.5=[-0.04055, +0.04030]
+all.qk.natEdit                     +0.01105 [+0.00152, +0.02062] p+=0.29935 pAbs=0.60435 null95=+0.03448 null2.5..97.5=[-0.04101, +0.04074]
+all.qk.without_word                +3.95880 [+3.63080, +4.28329] p+=0.00005 pAbs=0.00005 null95=+1.62037 null2.5..97.5=[-1.89272, +1.88830]
+all.qk.without_tags                +3.32474 [+2.83304, +3.83351] p+=0.00435 pAbs=0.00950 null95=+2.18344 null2.5..97.5=[-2.60991, +2.58502]
+all.qk.without_rest                +2.90936 [+2.41844, +3.41324] p+=0.00350 pAbs=0.00725 null95=+1.85240 null2.5..97.5=[-2.19937, +2.19113]
+all.pos.total                      +2.31111 [+1.94140, +2.69657] p+=0.00605 pAbs=0.01310 null95=+1.58131 null2.5..97.5=[-1.87151, +1.87641]
+all.pos.word                       -0.30266 [-0.58386, -0.01617] p+=0.66300 pAbs=0.66975 null95=+1.15070 null2.5..97.5=[-1.35240, +1.36897]
+all.pos.tags                       +0.16151 [+0.06941, +0.24534] p+=0.27690 pAbs=0.54920 null95=+0.42318 null2.5..97.5=[-0.49795, +0.48955]
+all.pos.final                      +1.99287 [+1.82072, +2.16229] p+=0.00005 pAbs=0.00005 null95=+0.75830 null2.5..97.5=[-0.90385, +0.89844]
+all.pos.rest                       +0.45939 [+0.39708, +0.52662] p+=0.02310 pAbs=0.04780 null95=+0.38567 null2.5..97.5=[-0.45783, +0.45088]
+all.pos.resid                      +0.31824 [+0.00190, +0.64316] p+=0.32750 pAbs=0.65840 null95=+1.17409 null2.5..97.5=[-1.38863, +1.39034]
+all.pos.pp                         +0.05764 [+0.04845, +0.06724] p+=0.00605 pAbs=0.01310 null95=+0.03943 null2.5..97.5=[-0.04667, +0.04678]
+all.pos.residPP                    +0.00796 [+0.00010, +0.01605] p+=0.32715 pAbs=0.65770 null95=+0.02930 null2.5..97.5=[-0.03465, +0.03469]
+all.pos.nat                        +0.05053 [+0.04269, +0.05872] p+=0.00565 pAbs=0.01215 null95=+0.03399 null2.5..97.5=[-0.04047, +0.04040]
+all.pos.natFixed                   +0.00765 [+0.00094, +0.01441] p+=0.31060 pAbs=0.62555 null95=+0.02527 null2.5..97.5=[-0.03004, +0.03014]
+all.pos.natEdit                    +0.00771 [+0.00095, +0.01453] p+=0.31075 pAbs=0.62595 null95=+0.02555 null2.5..97.5=[-0.03030, +0.03048]
+all.pos.without_word               +2.61377 [+2.37972, +2.83870] p+=0.00005 pAbs=0.00005 null95=+1.08627 null2.5..97.5=[-1.27987, +1.27001]
+all.pos.without_tags               +2.14960 [+1.80727, +2.51791] p+=0.01385 pAbs=0.02880 null95=+1.63255 null2.5..97.5=[-1.95804, +1.93631]
+all.pos.without_rest               +1.85172 [+1.50775, +2.21019] p+=0.01420 pAbs=0.02890 null95=+1.40571 null2.5..97.5=[-1.67897, +1.68439]
+all.red.total                      +2.41227 [+2.03025, +2.80930] p+=0.00580 pAbs=0.01255 null95=+1.63648 null2.5..97.5=[-1.93634, +1.94974]
+all.red.word                       -0.31486 [-0.60714, -0.01576] p+=0.66265 pAbs=0.67020 null95=+1.19698 null2.5..97.5=[-1.40821, +1.42053]
+all.red.final                      +2.08219 [+1.90198, +2.25883] p+=0.00005 pAbs=0.00005 null95=+0.78921 null2.5..97.5=[-0.94188, +0.93668]
+all.qk_keep.total                  +3.18722 [+2.70027, +3.68249] p+=0.00065 pAbs=0.00115 null95=+1.74381 null2.5..97.5=[-2.07989, +2.03147]
+all.qk_keep.word                   -0.13008 [-0.48936, +0.23329] p+=0.56595 pAbs=0.86255 null95=+1.19468 null2.5..97.5=[-1.41691, +1.41838]
+all.qk_keep.final                  +2.54015 [+2.30923, +2.76759] p+=0.00005 pAbs=0.00005 null95=+0.95292 null2.5..97.5=[-1.12905, +1.12419]
+all.qk_loss.total                  +0.37080 [+0.27570, +0.46627] p+=0.13420 pAbs=0.27245 null95=+0.54805 null2.5..97.5=[-0.65187, +0.65171]
+all.qk_loss.word                   -0.27070 [-0.34339, -0.19583] p+=0.82785 pAbs=0.34210 null95=+0.45467 null2.5..97.5=[-0.53022, +0.53515]
+all.qk_loss.final                  +0.53672 [+0.49733, +0.57437] p+=0.00005 pAbs=0.00005 null95=+0.22225 null2.5..97.5=[-0.25983, +0.26233]
+all.pos_keep.total                 +2.06198 [+1.72926, +2.41543] p+=0.00280 pAbs=0.00610 null95=+1.29114 null2.5..97.5=[-1.54901, +1.52639]
+all.pos_keep.word                  -0.09990 [-0.35523, +0.16436] p+=0.56715 pAbs=0.86095 null95=+0.91597 null2.5..97.5=[-1.09489, +1.10201]
+all.pos_keep.final                 +1.61129 [+1.45133, +1.76588] p+=0.00005 pAbs=0.00005 null95=+0.62840 null2.5..97.5=[-0.74283, +0.74473]
+all.pos_loss.total                 +0.24913 [+0.17899, +0.32131] p+=0.15680 pAbs=0.31570 null95=+0.40241 null2.5..97.5=[-0.47966, +0.48222]
+all.pos_loss.word                  -0.20275 [-0.25655, -0.14724] p+=0.82975 pAbs=0.33635 null95=+0.33472 null2.5..97.5=[-0.39141, +0.39614]
+all.pos_loss.final                 +0.38158 [+0.35374, +0.40910] p+=0.00005 pAbs=0.00005 null95=+0.16018 null2.5..97.5=[-0.18815, +0.18924]
+all.qk-pos.total                   +1.24691 [+1.03230, +1.46616] p+=0.00020 pAbs=0.00025 null95=+0.62935 null2.5..97.5=[-0.73373, +0.73363]
+all.qk-red.total                   +1.14575 [+0.94281, +1.35457] p+=0.00020 pAbs=0.00025 null95=+0.57910 null2.5..97.5=[-0.67316, +0.67696]
+all.red-pos.total                  +0.10116 [+0.07562, +0.12564] p+=0.00285 pAbs=0.00600 null95=+0.06420 null2.5..97.5=[-0.07626, +0.07588]
+all.qk-pos.final                   +1.08400 [+0.98170, +1.18823] p+=0.00005 pAbs=0.00005 null95=+0.39523 null2.5..97.5=[-0.47071, +0.46323]
+all.qk-red.final                   +0.99467 [+0.89538, +1.09237] p+=0.00005 pAbs=0.00005 null95=+0.36555 null2.5..97.5=[-0.43501, +0.42925]
+all.red-pos.final                  +0.08933 [+0.07745, +0.10081] p+=0.00005 pAbs=0.00005 null95=+0.03158 null2.5..97.5=[-0.03767, +0.03734]
+all.qk-pos.word                    -0.09813 [-0.25888, +0.07052] p+=0.64945 pAbs=0.70015 null95=+0.42309 null2.5..97.5=[-0.50123, +0.49786]
+all.qk-red.word                    -0.08592 [-0.23562, +0.07673] p+=0.64110 pAbs=0.71310 null95=+0.38489 null2.5..97.5=[-0.45679, +0.45544]
+all.red-pos.word                   -0.01221 [-0.03058, +0.00599] p+=0.64830 pAbs=0.69420 null95=+0.04957 null2.5..97.5=[-0.05901, +0.05909]
+twins.qk.total                     +2.72811 [+2.15028, +3.32932] p+=0.05280 pAbs=0.10545 null95=+2.76741 null2.5..97.5=[-3.21645, +3.22225]
+twins.qk.word                      -1.20597 [-1.65561, -0.75908] p+=0.85605 pAbs=0.28700 null95=+1.84355 null2.5..97.5=[-2.13249, +2.16502]
+twins.qk.tags                      +0.00000 [+0.00000, +0.00000] p+=1.00000 pAbs=1.00000 null95=+0.00000 null2.5..97.5=[+0.00000, +0.00000]
+twins.qk.final                     +3.13005 [+2.83900, +3.41755] p+=0.00010 pAbs=0.00010 null95=+1.55575 null2.5..97.5=[-1.85092, +1.84639]
+twins.qk.rest                      +0.80403 [+0.68991, +0.92243] p+=0.04665 pAbs=0.09070 null95=+0.78865 null2.5..97.5=[-0.91066, +0.90935]
+twins.qk.resid                     -0.40194 [-0.88597, +0.08658] p+=0.62660 pAbs=0.74590 null95=+1.99947 null2.5..97.5=[-2.33903, +2.34393]
+twins.qk.pp                        +0.06800 [+0.05366, +0.08298] p+=0.05245 pAbs=0.10485 null95=+0.06889 null2.5..97.5=[-0.08010, +0.08021]
+twins.qk.residPP                   -0.00991 [-0.02196, +0.00227] p+=0.62575 pAbs=0.74790 null95=+0.04980 null2.5..97.5=[-0.05825, +0.05842]
+twins.qk.nat                       +0.06000 [+0.04723, +0.07316] p+=0.05020 pAbs=0.10095 null95=+0.06005 null2.5..97.5=[-0.07005, +0.07011]
+twins.qk.natFixed                  -0.00841 [-0.01881, +0.00227] p+=0.62090 pAbs=0.75770 null95=+0.04398 null2.5..97.5=[-0.05153, +0.05168]
+twins.qk.natEdit                   -0.00881 [-0.01945, +0.00200] p+=0.62565 pAbs=0.74860 null95=+0.04433 null2.5..97.5=[-0.05188, +0.05202]
+twins.qk.without_word              +3.93408 [+3.58031, +4.29019] p+=0.00010 pAbs=0.00010 null95=+2.11883 null2.5..97.5=[-2.47373, +2.47503]
+twins.qk.without_tags              +2.72811 [+2.15028, +3.32932] p+=0.05280 pAbs=0.10545 null95=+2.76741 null2.5..97.5=[-3.21645, +3.22225]
+twins.qk.without_rest              +1.92408 [+1.38876, +2.48259] p+=0.09185 pAbs=0.18395 null95=+2.33788 null2.5..97.5=[-2.73373, +2.76741]
+twins.pos.total                    +1.71009 [+1.29762, +2.13405] p+=0.08950 pAbs=0.17990 null95=+2.06455 null2.5..97.5=[-2.42650, +2.42743]
+twins.pos.word                     -0.83854 [-1.15099, -0.52726] p+=0.82765 pAbs=0.34040 null95=+1.41957 null2.5..97.5=[-1.65490, +1.67165]
+twins.pos.tags                     +0.00000 [+0.00000, +0.00000] p+=1.00000 pAbs=1.00000 null95=+0.00000 null2.5..97.5=[+0.00000, +0.00000]
+twins.pos.final                    +1.97678 [+1.77868, +2.16977] p+=0.00010 pAbs=0.00030 null95=+1.03128 null2.5..97.5=[-1.23025, +1.21868]
+twins.pos.rest                     +0.57186 [+0.48951, +0.65654] p+=0.03550 pAbs=0.06965 null95=+0.52505 null2.5..97.5=[-0.61049, +0.61292]
+twins.pos.resid                    -0.26669 [-0.59512, +0.06995] p+=0.61260 pAbs=0.77370 null95=+1.49614 null2.5..97.5=[-1.74408, +1.77822]
+twins.pos.pp                       +0.04269 [+0.03240, +0.05324] p+=0.08935 pAbs=0.17955 null95=+0.05150 null2.5..97.5=[-0.06050, +0.06055]
+twins.pos.residPP                  -0.00663 [-0.01483, +0.00176] p+=0.61220 pAbs=0.77455 null95=+0.03736 null2.5..97.5=[-0.04352, +0.04436]
+twins.pos.nat                      +0.03870 [+0.02968, +0.04797] p+=0.08050 pAbs=0.16230 null95=+0.04506 null2.5..97.5=[-0.05265, +0.05267]
+twins.pos.natFixed                 -0.00484 [-0.01202, +0.00252] p+=0.59270 pAbs=0.81345 null95=+0.03257 null2.5..97.5=[-0.03824, +0.03871]
+twins.pos.natEdit                  -0.00522 [-0.01251, +0.00230] p+=0.59955 pAbs=0.79940 null95=+0.03293 null2.5..97.5=[-0.03870, +0.03913]
+twins.pos.without_word             +2.54864 [+2.30408, +2.79162] p+=0.00025 pAbs=0.00035 null95=+1.40213 null2.5..97.5=[-1.64524, +1.64659]
+twins.pos.without_tags             +1.71009 [+1.29762, +2.13405] p+=0.08950 pAbs=0.17990 null95=+2.06455 null2.5..97.5=[-2.42650, +2.42743]
+twins.pos.without_rest             +1.13823 [+0.74740, +1.53367] p+=0.16075 pAbs=0.32490 null95=+1.83886 null2.5..97.5=[-2.16651, +2.17704]
+twins.red.total                    +1.76901 [+1.34443, +2.20533] p+=0.09015 pAbs=0.18125 null95=+2.13705 null2.5..97.5=[-2.52023, +2.51632]
+twins.red.word                     -0.88711 [-1.21267, -0.56398] p+=0.83200 pAbs=0.33280 null95=+1.47523 null2.5..97.5=[-1.72369, +1.73489]
+twins.red.final                    +2.06267 [+1.85497, +2.26452] p+=0.00010 pAbs=0.00030 null95=+1.07303 null2.5..97.5=[-1.27636, +1.27081]
+twins.qk_keep.total                +2.56363 [+2.02568, +3.11049] p+=0.02925 pAbs=0.05945 null95=+2.24669 null2.5..97.5=[-2.66249, +2.64164]
+twins.qk_keep.word                 -0.74617 [-1.15418, -0.34118] p+=0.79705 pAbs=0.40600 null95=+1.43245 null2.5..97.5=[-1.69845, +1.70484]
+twins.qk_keep.final                +2.57837 [+2.30235, +2.84788] p+=0.00010 pAbs=0.00010 null95=+1.31161 null2.5..97.5=[-1.54884, +1.53591]
+twins.qk_loss.total                +0.16447 [+0.07026, +0.26044] p+=0.35740 pAbs=0.71070 null95=+0.71019 null2.5..97.5=[-0.82192, +0.82904]
+twins.qk_loss.word                 -0.45980 [-0.54307, -0.37608] p+=0.89515 pAbs=0.21265 null95=+0.58473 null2.5..97.5=[-0.66667, +0.67426]
+twins.qk_loss.final                +0.55168 [+0.51059, +0.59267] p+=0.00035 pAbs=0.00055 null95=+0.30137 null2.5..97.5=[-0.35039, +0.34729]
+twins.pos_keep.total               +1.61128 [+1.22813, +2.00376] p+=0.05970 pAbs=0.12020 null95=+1.68420 null2.5..97.5=[-2.00531, +2.00061]
+twins.pos_keep.word                -0.50646 [-0.78786, -0.22808] p+=0.76010 pAbs=0.47825 null95=+1.12565 null2.5..97.5=[-1.32141, +1.32349]
+twins.pos_keep.final               +1.59251 [+1.40620, +1.77507] p+=0.00010 pAbs=0.00035 null95=+0.85249 null2.5..97.5=[-1.01260, +1.00591]
+twins.pos_loss.total               +0.09881 [+0.02726, +0.16985] p+=0.37925 pAbs=0.75685 null95=+0.51350 null2.5..97.5=[-0.59584, +0.59868]
+twins.pos_loss.word                -0.33208 [-0.39417, -0.27023] p+=0.89170 pAbs=0.21775 null95=+0.42575 null2.5..97.5=[-0.48331, +0.48960]
+twins.pos_loss.final               +0.38427 [+0.35544, +0.41349] p+=0.00050 pAbs=0.00090 null95=+0.21227 null2.5..97.5=[-0.25051, +0.24818]
+twins.qk-pos.total                 +1.01802 [+0.78144, +1.25437] p+=0.01175 pAbs=0.02400 null95=+0.77864 null2.5..97.5=[-0.91423, +0.90497]
+twins.qk-red.total                 +0.95910 [+0.73843, +1.18031] p+=0.00945 pAbs=0.01945 null95=+0.71584 null2.5..97.5=[-0.83490, +0.83680]
+twins.red-pos.total                +0.05892 [+0.03204, +0.08561] p+=0.12135 pAbs=0.24500 null95=+0.08179 null2.5..97.5=[-0.09607, +0.09499]
+twins.qk-pos.final                 +1.15327 [+1.02817, +1.27334] p+=0.00005 pAbs=0.00005 null95=+0.55919 null2.5..97.5=[-0.65656, +0.65412]
+twins.qk-red.final                 +1.06738 [+0.94754, +1.18295] p+=0.00005 pAbs=0.00005 null95=+0.51781 null2.5..97.5=[-0.60922, +0.60564]
+twins.red-pos.final                +0.08589 [+0.07350, +0.09817] p+=0.00005 pAbs=0.00005 null95=+0.04216 null2.5..97.5=[-0.05027, +0.05014]
+twins.qk-pos.word                  -0.36743 [-0.55208, -0.17941] p+=0.88520 pAbs=0.23060 null95=+0.49819 null2.5..97.5=[-0.58235, +0.58168]
+twins.qk-red.word                  -0.31887 [-0.49416, -0.13842] p+=0.87570 pAbs=0.24905 null95=+0.44937 null2.5..97.5=[-0.52144, +0.52153]
+twins.red-pos.word                 -0.04856 [-0.06894, -0.02786] p+=0.89315 pAbs=0.21255 null95=+0.06286 null2.5..97.5=[-0.07402, +0.07324]
+strict.qk.total                    +3.38446 [+2.80803, +3.97932] p+=0.00380 pAbs=0.00825 null95=+2.19303 null2.5..97.5=[-2.59813, +2.59384]
+strict.qk.word                     -0.62601 [-1.05757, -0.19105] p+=0.73400 pAbs=0.52945 null95=+1.61033 null2.5..97.5=[-1.90191, +1.91492]
+strict.qk.tags                     +0.22727 [+0.08663, +0.35808] p+=0.28550 pAbs=0.56880 null95=+0.62746 null2.5..97.5=[-0.73337, +0.72339]
+strict.qk.final                    +3.13274 [+2.86849, +3.39959] p+=0.00005 pAbs=0.00005 null95=+1.17169 null2.5..97.5=[-1.39770, +1.38661]
+strict.qk.rest                     +0.65046 [+0.55748, +0.75158] p+=0.03345 pAbs=0.06845 null95=+0.59259 null2.5..97.5=[-0.70088, +0.69034]
+strict.qk.resid                    +0.25172 [-0.24653, +0.75303] p+=0.40060 pAbs=0.80435 null95=+1.66250 null2.5..97.5=[-1.96880, +1.94996]
+strict.qk.pp                       +0.08411 [+0.06983, +0.09890] p+=0.00380 pAbs=0.00820 null95=+0.05451 null2.5..97.5=[-0.06462, +0.06451]
+strict.qk.residPP                  +0.00630 [-0.00605, +0.01870] p+=0.40000 pAbs=0.80335 null95=+0.04136 null2.5..97.5=[-0.04895, +0.04851]
+strict.qk.nat                      +0.07254 [+0.06061, +0.08486] p+=0.00375 pAbs=0.00780 null95=+0.04684 null2.5..97.5=[-0.05536, +0.05525]
+strict.qk.natFixed                 +0.00596 [-0.00438, +0.01636] p+=0.39125 pAbs=0.78760 null95=+0.03604 null2.5..97.5=[-0.04255, +0.04239]
+strict.qk.natEdit                  +0.00579 [-0.00483, +0.01625] p+=0.39485 pAbs=0.79325 null95=+0.03629 null2.5..97.5=[-0.04293, +0.04272]
+strict.qk.without_word             +4.01047 [+3.65355, +4.35802] p+=0.00005 pAbs=0.00005 null95=+1.66400 null2.5..97.5=[-1.93919, +1.93481]
+strict.qk.without_tags             +3.15719 [+2.61376, +3.72610] p+=0.00795 pAbs=0.01860 null95=+2.26293 null2.5..97.5=[-2.71796, +2.67353]
+strict.qk.without_rest             +2.73400 [+2.19218, +3.28322] p+=0.00840 pAbs=0.01730 null95=+1.93920 null2.5..97.5=[-2.29805, +2.28802]
+strict.pos.total                   +2.30466 [+1.89450, +2.73844] p+=0.00995 pAbs=0.02045 null95=+1.66627 null2.5..97.5=[-1.97435, +1.98459]
+strict.pos.word                    -0.42414 [-0.73602, -0.10533] p+=0.70980 pAbs=0.57580 null95=+1.24058 null2.5..97.5=[-1.45260, +1.46711]
+strict.pos.tags                    +0.16664 [+0.06380, +0.26203] p+=0.28310 pAbs=0.56330 null95=+0.45518 null2.5..97.5=[-0.53450, +0.52519]
+strict.pos.final                   +2.07703 [+1.88656, +2.25979] p+=0.00005 pAbs=0.00005 null95=+0.80224 null2.5..97.5=[-0.95363, +0.94897]
+strict.pos.rest                    +0.48513 [+0.41713, +0.55951] p+=0.02290 pAbs=0.04790 null95=+0.40672 null2.5..97.5=[-0.48472, +0.47624]
+strict.pos.resid                   +0.22763 [-0.12977, +0.58760] p+=0.38075 pAbs=0.76550 null95=+1.25124 null2.5..97.5=[-1.48719, +1.48878]
+strict.pos.pp                      +0.05746 [+0.04724, +0.06824] p+=0.00990 pAbs=0.02040 null95=+0.04153 null2.5..97.5=[-0.04921, +0.04948]
+strict.pos.residPP                 +0.00570 [-0.00320, +0.01466] p+=0.38025 pAbs=0.76430 null95=+0.03120 null2.5..97.5=[-0.03710, +0.03714]
+strict.pos.nat                     +0.04971 [+0.04108, +0.05865] p+=0.00945 pAbs=0.01935 null95=+0.03569 null2.5..97.5=[-0.04234, +0.04237]
+strict.pos.natFixed                +0.00546 [-0.00194, +0.01296] p+=0.36785 pAbs=0.73960 null95=+0.02682 null2.5..97.5=[-0.03204, +0.03209]
+strict.pos.natEdit                 +0.00533 [-0.00223, +0.01297] p+=0.37365 pAbs=0.74930 null95=+0.02706 null2.5..97.5=[-0.03225, +0.03236]
+strict.pos.without_word            +2.72880 [+2.47040, +2.97519] p+=0.00005 pAbs=0.00005 null95=+1.14942 null2.5..97.5=[-1.34519, +1.34018]
+strict.pos.without_tags            +2.13803 [+1.75228, +2.54963] p+=0.02015 pAbs=0.04100 null95=+1.72167 null2.5..97.5=[-2.07086, +2.06058]
+strict.pos.without_rest            +1.81953 [+1.43450, +2.21518] p+=0.02260 pAbs=0.04535 null95=+1.49767 null2.5..97.5=[-1.78326, +1.79034]
+strict.red.total                   +2.39901 [+1.97688, +2.84197] p+=0.00970 pAbs=0.02015 null95=+1.73181 null2.5..97.5=[-2.05013, +2.06249]
+strict.red.word                    -0.45013 [-0.77391, -0.11953] p+=0.71330 pAbs=0.56915 null95=+1.28802 null2.5..97.5=[-1.51020, +1.52276]
+strict.red.final                   +2.16781 [+1.97298, +2.35885] p+=0.00005 pAbs=0.00005 null95=+0.83611 null2.5..97.5=[-0.99102, +0.98701]
+strict.qk-pos.total                +1.07979 [+0.84629, +1.31844] p+=0.00065 pAbs=0.00115 null95=+0.58726 null2.5..97.5=[-0.69376, +0.69520]
+strict.qk-red.total                +0.98545 [+0.76133, +1.21048] p+=0.00050 pAbs=0.00105 null95=+0.53229 null2.5..97.5=[-0.62793, +0.62726]
+strict.red-pos.total               +0.09434 [+0.06361, +0.12484] p+=0.00900 pAbs=0.01910 null95=+0.06897 null2.5..97.5=[-0.08104, +0.08066]
+strict.qk-pos.final                +1.05570 [+0.94140, +1.16899] p+=0.00005 pAbs=0.00005 null95=+0.38619 null2.5..97.5=[-0.46153, +0.45730]
+strict.qk-red.final                +0.96493 [+0.85661, +1.07171] p+=0.00005 pAbs=0.00005 null95=+0.35317 null2.5..97.5=[-0.42322, +0.41845]
+strict.red-pos.final               +0.09078 [+0.07784, +0.10408] p+=0.00005 pAbs=0.00005 null95=+0.03405 null2.5..97.5=[-0.04028, +0.03998]
+strict.qk-pos.word                 -0.20187 [-0.37657, -0.01622] p+=0.77150 pAbs=0.45430 null95=+0.43786 null2.5..97.5=[-0.51435, +0.51476]
+strict.qk-red.word                 -0.17588 [-0.34058, +0.00056] p+=0.76575 pAbs=0.46610 null95=+0.39166 null2.5..97.5=[-0.46517, +0.46171]
+strict.red-pos.word                -0.02600 [-0.04841, -0.00287] p+=0.77275 pAbs=0.45060 null95=+0.05609 null2.5..97.5=[-0.06640, +0.06617]
+Summary verified 262 rows; max absolute error vs unrounded summary.tsv 8.54871729e-15 all randomized ranks identical and printed output exact
+ROBUST all.qk.total               LOO [+3.02221 (這那), +3.94701 (亮螢)] positive 34/52 informative; seed halves +3.19103 +3.92047
+ROBUST all.qk.final               LOO [+2.82291 (草木), +3.22816 (醒睡)] positive 46/52 informative; seed halves +3.14451 +3.01006
+ROBUST all.qk.resid               LOO [+0.15344 (四七), +0.82215 (窗門)] positive 28/52 informative; seed halves +0.04652 +0.91041
+ROBUST all.qk.pp                  LOO [+0.07516 (這那), +0.09815 (亮螢)] positive 34/52 informative; seed halves +0.07937 +0.09749
+ROBUST all.qk.residPP             LOO [+0.00385 (四七), +0.02052 (窗門)] positive 28/52 informative; seed halves +0.00124 +0.02267
+ROBUST all.pos.total              LOO [+1.95520 (這那), +2.64953 (亮螢)] positive 32/52 informative; seed halves +2.07221 +2.54705
+ROBUST all.pos.final              LOO [+1.82921 (草木), +2.11923 (醒睡)] positive 44/52 informative; seed halves +2.02326 +1.96285
+ROBUST all.pos.resid              LOO [+0.07796 (四七), +0.58469 (亮螢)] positive 29/52 informative; seed halves +0.04895 +0.58420
+ROBUST all.pos.pp                 LOO [+0.04876 (這那), +0.06607 (亮螢)] positive 32/52 informative; seed halves +0.05169 +0.06353
+ROBUST all.pos.residPP            LOO [+0.00196 (四七), +0.01461 (亮螢)] positive 29/52 informative; seed halves +0.00125 +0.01459
+ROBUST all.red.total              LOO [+2.04103 (這那), +2.76333 (亮螢)] positive 32/52 informative; seed halves +2.15056 +2.67074
+ROBUST all.red.final              LOO [+1.91232 (草木), +2.21228 (醒睡)] positive 43/52 informative; seed halves +2.10986 +2.05487
+ROBUST all.red.resid              LOO [+0.08309 (四七), +0.60673 (亮螢)] positive 28/52 informative; seed halves +0.04071 +0.61586
+ROBUST all.red.pp                 LOO [+0.05089 (這那), +0.06889 (亮螢)] positive 32/52 informative; seed halves +0.05363 +0.06658
+ROBUST all.red.residPP            LOO [+0.00209 (四七), +0.01515 (亮螢)] positive 28/52 informative; seed halves +0.00105 +0.01537
+ROBUST twins.qk.total             LOO [+1.88694 (這那), +3.27864 (亮螢)] positive 12/20 informative; seed halves +2.41364 +3.03911
+ROBUST twins.qk.final             LOO [+2.74821 (草木), +3.36167 (醒睡)] positive 18/20 informative; seed halves +3.16682 +3.09368
+ROBUST twins.qk.resid             LOO [-0.94110 (四七), +0.07104 (窗門)] positive 8/20 informative; seed halves -0.75318 -0.05457
+ROBUST twins.qk.pp                LOO [+0.04708 (這那), +0.08168 (亮螢)] positive 12/20 informative; seed halves +0.06023 +0.07569
+ROBUST twins.qk.residPP           LOO [-0.02336 (四七), +0.00188 (窗門)] positive 8/20 informative; seed halves -0.01864 -0.00128
+ROBUST twins.pos.total            LOO [+1.14939 (這那), +2.19454 (亮螢)] positive 11/20 informative; seed halves +1.50178 +1.91610
+ROBUST twins.pos.final            LOO [+1.72823 (草木), +2.16728 (醒睡)] positive 16/20 informative; seed halves +1.98746 +1.96621
+ROBUST twins.pos.resid            LOO [-0.65894 (四七), +0.10966 (亮螢)] positive 9/20 informative; seed halves -0.48568 -0.05011
+ROBUST twins.pos.pp               LOO [+0.02870 (這那), +0.05476 (亮螢)] positive 11/20 informative; seed halves +0.03749 +0.04783
+ROBUST twins.pos.residPP          LOO [-0.01642 (四七), +0.00276 (亮螢)] positive 9/20 informative; seed halves -0.01209 -0.00122
+ROBUST twins.red.total            LOO [+1.18351 (這那), +2.27065 (亮螢)] positive 11/20 informative; seed halves +1.56067 +1.97505
+ROBUST twins.red.final            LOO [+1.80454 (草木), +2.25864 (醒睡)] positive 16/20 informative; seed halves +2.07279 +2.05266
+ROBUST twins.red.resid            LOO [-0.69796 (四七), +0.09636 (亮螢)] positive 8/20 informative; seed halves -0.51212 -0.07761
+ROBUST twins.red.pp               LOO [+0.02956 (這那), +0.05665 (亮螢)] positive 11/20 informative; seed halves +0.03896 +0.04930
+ROBUST twins.red.residPP          LOO [-0.01738 (四七), +0.00243 (亮螢)] positive 8/20 informative; seed halves -0.01274 -0.00190
+ROBUST strict.qk.total            LOO [+2.83593 (這那), +3.83819 (亮螢)] positive 34/52 informative; seed halves +3.06095 +3.70204
+ROBUST strict.qk.final            LOO [+2.87048 (草木), +3.30149 (醒睡)] positive 45/52 informative; seed halves +3.21918 +3.04788
+ROBUST strict.qk.resid            LOO [-0.07317 (四七), +0.61640 (亮螢)] positive 27/52 informative; seed halves -0.15824 +0.65416
+ROBUST strict.qk.pp               LOO [+0.07047 (這那), +0.09537 (亮螢)] positive 34/52 informative; seed halves +0.07608 +0.09199
+ROBUST strict.qk.residPP          LOO [-0.00180 (四七), +0.01537 (亮螢)] positive 27/52 informative; seed halves -0.00385 +0.01627
+ROBUST strict.pos.total           LOO [+1.92169 (這那), +2.68165 (亮螢)] positive 33/52 informative; seed halves +2.08832 +2.51705
+ROBUST strict.pos.final           LOO [+1.89656 (草木), +2.21555 (醒睡)] positive 43/52 informative; seed halves +2.13802 +2.01717
+ROBUST strict.pos.resid           LOO [-0.02484 (手身), +0.52689 (亮螢)] positive 28/52 informative; seed halves -0.04970 +0.49988
+ROBUST strict.pos.pp              LOO [+0.04791 (這那), +0.06685 (亮螢)] positive 33/52 informative; seed halves +0.05207 +0.06276
+ROBUST strict.pos.residPP         LOO [-0.00060 (手身), +0.01316 (亮螢)] positive 28/52 informative; seed halves -0.00120 +0.01248
+ROBUST strict.red.total           LOO [+1.99773 (這那), +2.78959 (亮螢)] positive 31/52 informative; seed halves +2.16024 +2.63339
+ROBUST strict.red.final           LOO [+1.98005 (草木), +2.31015 (醒睡)] positive 43/52 informative; seed halves +2.22467 +2.11199
+ROBUST strict.red.resid           LOO [-0.03291 (手身), +0.54372 (亮螢)] positive 28/52 informative; seed halves -0.06443 +0.52140
+ROBUST strict.red.pp              LOO [+0.04979 (這那), +0.06951 (亮螢)] positive 31/52 informative; seed halves +0.05385 +0.06563
+ROBUST strict.red.residPP         LOO [-0.00080 (手身), +0.01358 (亮螢)] positive 28/52 informative; seed halves -0.00156 +0.01301
+RATIO all.qk.resid/total                 +0.13523 [+0.00919, +0.23298]
+Percentage all.qk.resid/total                 13.52% [0.92%, 23.30%]
+RATIO all.qk.residPP/pp                  +0.13589 [+0.01020, +0.23328]
+Percentage all.qk.residPP/pp                  13.59% [1.02%, 23.33%]
+RATIO all.qk.final/total                 +0.86477 [+0.76702, +0.99081]
+Percentage all.qk.final/total                 86.48% [76.70%, 99.08%]
+TEST all qk A True B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO all.qk.keep/base.total             +0.89578 [+0.87286, +0.91805]
+Percentage all.qk.keep/base.total             89.58% [87.29%, 91.81%]
+INPUT all qk total retained+ True loss+ False
+RATIO all.qk.keep/base.final             +0.82556 [+0.81242, +0.83803]
+Percentage all.qk.keep/base.final             82.56% [81.24%, 83.80%]
+INPUT all qk final retained+ True loss+ True
+RATIO all.pos.resid/total                +0.13770 [+0.00089, +0.24312]
+Percentage all.pos.resid/total                13.77% [0.09%, 24.31%]
+RATIO all.pos.residPP/pp                 +0.13810 [+0.00179, +0.24337]
+Percentage all.pos.residPP/pp                 13.81% [0.18%, 24.34%]
+RATIO all.pos.final/total                +0.86230 [+0.75688, +0.99911]
+Percentage all.pos.final/total                86.23% [75.69%, 99.91%]
+TEST all pos A True B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO all.pos.total/qk.total             +0.64955 [+0.61180, +0.68537]
+Percentage all.pos.total/qk.total             64.95% [61.18%, 68.54%]
+ROUTE all pos retains_half True positive_stock_increment True
+RATIO all.pos.keep/base.total            +0.89220 [+0.86522, +0.91850]
+Percentage all.pos.keep/base.total            89.22% [86.52%, 91.85%]
+INPUT all pos total retained+ True loss+ False
+RATIO all.pos.keep/base.final            +0.80853 [+0.79282, +0.82348]
+Percentage all.pos.keep/base.final            80.85% [79.28%, 82.35%]
+INPUT all pos final retained+ True loss+ True
+RATIO all.red.resid/total                +0.13683 [-0.00081, +0.24134]
+RATIO all.red.residPP/pp                 +0.13725 [+0.00000, +0.24150]
+RATIO all.red.final/total                +0.86317 [+0.75866, +1.00081]
+TEST all red A True B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO all.red.total/qk.total             +0.67798 [+0.64038, +0.71312]
+ROUTE all red retains_half True positive_stock_increment True
+RATIO twins.qk.resid/total               -0.14733 [-0.40308, +0.02610]
+Percentage twins.qk.resid/total               -14.73% [-40.31%, 2.61%]
+RATIO twins.qk.residPP/pp                -0.14572 [-0.39974, +0.02703]
+Percentage twins.qk.residPP/pp                -14.57% [-39.97%, 2.70%]
+RATIO twins.qk.final/total               +1.14733 [+0.97390, +1.40308]
+Percentage twins.qk.final/total               114.73% [97.39%, 140.31%]
+TEST twins qk A False B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO twins.qk.keep/base.total           +0.93971 [+0.90972, +0.97149]
+Percentage twins.qk.keep/base.total           93.97% [90.97%, 97.15%]
+INPUT twins qk total retained+ True loss+ False
+RATIO twins.qk.keep/base.final           +0.82375 [+0.80777, +0.83823]
+Percentage twins.qk.keep/base.final           82.37% [80.78%, 83.82%]
+INPUT twins qk final retained+ True loss+ True
+RATIO twins.pos.resid/total              -0.15595 [-0.44821, +0.03442]
+Percentage twins.pos.resid/total              -15.59% [-44.82%, 3.44%]
+RATIO twins.pos.residPP/pp               -0.15527 [-0.44697, +0.03484]
+Percentage twins.pos.residPP/pp               -15.53% [-44.70%, 3.48%]
+RATIO twins.pos.final/total              +1.15595 [+0.96558, +1.44821]
+Percentage twins.pos.final/total              115.59% [96.56%, 144.82%]
+TEST twins pos A False B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO twins.pos.total/qk.total           +0.62684 [+0.57337, +0.67711]
+Percentage twins.pos.total/qk.total           62.68% [57.34%, 67.71%]
+ROUTE twins pos retains_half True positive_stock_increment True
+RATIO twins.pos.keep/base.total          +0.94222 [+0.90568, +0.98147]
+Percentage twins.pos.keep/base.total          94.22% [90.57%, 98.15%]
+INPUT twins pos total retained+ False loss+ False
+RATIO twins.pos.keep/base.final          +0.80561 [+0.78606, +0.82282]
+Percentage twins.pos.keep/base.final          80.56% [78.61%, 82.28%]
+INPUT twins pos final retained+ True loss+ True
+RATIO twins.red.resid/total              -0.16600 [-0.46115, +0.02496]
+RATIO twins.red.residPP/pp               -0.16509 [-0.45963, +0.02546]
+RATIO twins.red.final/total              +1.16600 [+0.97504, +1.46115]
+TEST twins red A False B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO twins.red.total/qk.total           +0.64844 [+0.59490, +0.69923]
+ROUTE twins red retains_half True positive_stock_increment True
+RATIO strict.qk.resid/total              +0.07438 [-0.08728, +0.19260]
+Percentage strict.qk.resid/total              7.44% [-8.73%, 19.26%]
+RATIO strict.qk.residPP/pp               +0.07491 [-0.08618, +0.19305]
+Percentage strict.qk.residPP/pp               7.49% [-8.62%, 19.30%]
+RATIO strict.qk.final/total              +0.92562 [+0.80740, +1.08728]
+Percentage strict.qk.final/total              92.56% [80.74%, 108.73%]
+TEST strict qk A True B True C True clear_non_erasure False residual+ False positive_pp_residual False
+RATIO strict.pos.resid/total             +0.09877 [-0.06614, +0.22045]
+Percentage strict.pos.resid/total             9.88% [-6.61%, 22.04%]
+RATIO strict.pos.residPP/pp              +0.09923 [-0.06526, +0.22089]
+Percentage strict.pos.residPP/pp              9.92% [-6.53%, 22.09%]
+RATIO strict.pos.final/total             +0.90123 [+0.77955, +1.06614]
+Percentage strict.pos.final/total             90.12% [77.96%, 106.61%]
+TEST strict pos A True B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO strict.pos.total/qk.total          +0.68096 [+0.63710, +0.72370]
+Percentage strict.pos.total/qk.total          68.10% [63.71%, 72.37%]
+ROUTE strict pos retains_half True positive_stock_increment True
+RATIO strict.red.resid/total             +0.09637 [-0.06727, +0.21716]
+RATIO strict.red.residPP/pp              +0.09682 [-0.06645, +0.21746]
+RATIO strict.red.final/total             +0.90363 [+0.78284, +1.06727]
+TEST strict red A True B True C False clear_non_erasure False residual+ False positive_pp_residual False
+RATIO strict.red.total/qk.total          +0.70883 [+0.66503, +0.75134]
+ROUTE strict red retains_half True positive_stock_increment True
+VERDICT D189 output-final erasure PARTIAL/UNRESOLVED
+Exact twins.qk.total one-sided rank 54869/1048576 = 0.052327 (registered 0.05280)
+Exact twins.qk.pp one-sided rank 54560/1048576 = 0.052032 (registered 0.05245)
+Exact twins.qk.nat one-sided rank 52952/1048576 = 0.050499 (registered 0.05020)
+Exact twins.qk.final one-sided rank 27/1048576 = 0.000026 (registered 0.00010)
+Exact twins.qk.resid one-sided rank 657561/1048576 = 0.627099 (registered 0.62660)
+Exact twins.qk.residPP one-sided rank 656198/1048576 = 0.625799 (registered 0.62575)
+Calibration: 500 background assignments at seed 1892704, injected aligned mean 0,1,4 millinats; direct reranking of each set.
+CAL all.qk.total          at 0,1,4: 22/500 88/500 452/500
+CAL all.qk.final          at 0,1,4: 28/500 202/500 500/500
+CAL all.qk.resid          at 0,1,4: 22/500 120/500 500/500
+CAL twins.qk.total        at 0,1,4: 26/500 77/500 350/500
+CAL twins.qk.final        at 0,1,4: 31/500 127/500 500/500
+CAL twins.qk.resid        at 0,1,4: 21/500 96/500 466/500
+D120-based approximate balanced half-width (pp) 0.01384 relative to planned 20% of 0.11783
+D120-based approximate balanced half-width (pp) 0.01438 relative to planned 20% of 0.10292
+Resampling / labels / ratios / power PASS
+2026-12-27 verifier log: initial crosswalk run stopped on unlisted YAML metadata line 2 (daughter-eim1); added its EIM-1 source, no statistical change. Torch warned that NumPy is absent; scripts require only torch and standard library for computation.
+crosswalk brief.md 2 <- D189/output.txt 1 : 1
+crosswalk brief.md 4 <- D189/output.txt 1 : 189
+crosswalk brief.md 10 <- D189/output.txt 15 : 12 11 99 113
+crosswalk brief.md 14 <- D189/output.txt 1,13,19,66 : 3072 1536 4 0 1 56 120 22
+crosswalk brief.md 20 <- D189/output.txt 82,226 : -0.40078 0.66520 -1.20597 0.85605
+crosswalk brief.md 21 <- D189/output.txt 83,227 : +0.23328 0.26685 0.00000 1.00000
+crosswalk brief.md 22 <- D189/output.txt 84,228 : +3.07686 0.00005 +3.13005 0.00010
+crosswalk brief.md 23 <- D189/output.txt 85,229 : +0.64866 0.02895 +0.80403 0.04665
+crosswalk brief.md 24 <- D189/output.txt 81,225 : +3.55802 0.00195 +2.72811 0.05280
+crosswalk brief.md 25 <- D189/output.txt 86,230 : +0.48115 0.30580 -0.40194 0.62660
+crosswalk brief.md 27 <- D189/output.txt 490,96,240 : 86.48 76.70 99.08 46 52 18 20
+crosswalk brief.md 31 <- D189/output.txt 517,87,88,89,91 : 120 50 50 +0.08849 +0.01202 +0.07677 +0.01105
+crosswalk brief.md 33 <- D189/output.txt 75,517 : 95 -20 +20
+crosswalk brief.md 35 <- D189/output.txt 488,489,510,511 : 13.52 0.92 23.30 13.59 1.02 23.33 19.26 19.30
+crosswalk brief.md 36 <- D189/output.txt 499,225,75,482,483 : -14.73 -40.31 2.61 0.05 +2.15028 +3.32932 1048576 0.052327 0.052032
+crosswalk brief.md 40 <- D189/output.txt 1,496,100,103,105,244,247 : 0 1 64.95 61.18 68.54 +2.31111 0.00605 +1.99287 0.00005 +0.31824 0.32750 0.08950 0.00010
+crosswalk brief.md 42 <- D189/output.txt 170,171 : +1.24691 +1.14575 +0.94281 +1.35457 0.00020
+crosswalk brief.md 44 <- D189/output.txt 491,149,147,146,157 : 89.58 87.29 91.81 +0.53672 0.00005 -0.27070 +0.37080 0.13420 +1.61129 0.00005
+crosswalk brief.md 48 <- D189/output.txt 19,66,13,67,68,72 : 80 0.85 1892701000 1892704071 12 79 1.5 101818 3201391 7.13932
+crosswalk brief.md 49 <- D189/output.txt 14 : 0 95 96 114 115 127
+crosswalk brief.md 50 <- D189/output.txt 75,219,222 : 4000 19999 22 500 120 500 1 500 500 4
+crosswalk brief.md 51 <- D189/output.txt 1,16,17,46,62 : 120 +0.11783 +0.10292 1.072752998e-14 1.075528555e-14
+brief.md 131 numeric tokens all located in assigned output rows
+checked brief.md
+---
+tags: [daughter-eim1, brief, runner-astra]
+---
+# D189 — Familiar syllable endings mostly win at the output
+
+## Verified
+
+PARTIAL/UNRESOLVED on erasure. When the Daughter chooses between characters she hasn't written yet, one attention head gives a small advantage to sounds already on the page. Most of that advantage shows up when the model scores the candidates using their syllable endings. Taking that part out leaves little on average, but the experiment can't establish that the remainder is negligible.
+
+For example, 夕 and 宵 have identical meaning and grammar tags, similar counts (12 and 11), but different strongest syllable-final rows (99 and 113). If only one ending is more familiar on this page than on a comparison page, does information from earlier in the poem shift the odds toward the character with that ending? The test compares the actual labels with the same labels exchanged. It doesn't ask whether she rhymes at line ends.
+
+### What changed the odds
+
+I replayed 3072 fresh stock poems in 1536 disjoint pairs. I compared normal scoring with scoring after removing the contribution from at least 4 positions back in the first-layer head L0H1. No other attention weight was directly changed in that contrast, and the rest of the network ran again. The vocabulary panel was fixed in advance: 56 pairs from D120, including 22 with identical tags. Neither character could have appeared on either page yet, so copying cannot supply either one.
+
+Each entry is a signed change in log odds, in millinats. Positive means the head's older contribution favors the ending more characteristic of this page. The p columns compare real labels with within-pair swaps, upper tail. The first four rows add to the total before rounding.
+
+| Output contribution | All matched | p | Identical tags | p |
+|---|---:|---:|---:|---:|
+| Learned character vector | -0.40078 | 0.66520 | -1.20597 | 0.85605 |
+| Meaning and grammar tags | +0.23328 | 0.26685 | 0.00000 | 1.00000 |
+| Syllable finals | +3.07686 | 0.00005 | +3.13005 | 0.00010 |
+| Other sound features | +0.64866 | 0.02895 | +0.80403 | 0.04665 |
+| Total | +3.55802 | 0.00195 | +2.72811 | 0.05280 |
+| Total without finals | +0.48115 | 0.30580 | -0.40194 | 0.62660 |
+
+The output-final term accounts for 86.48% [76.70%, 99.08%] of the full panel's signed effect. It was positive for 46/52 informative pairs. On the identical-tag subset it was positive for 18/20 and larger than the net effect because the learned character vectors pulled the other way on average. The tag contribution was exactly zero in every identical-tag case.
+
+### Did removing output finals erase the preference?
+
+On D120's balanced scale, which starts each comparison at 50:50, the full-panel advantage fell from +0.08849 to +0.01202 percentage points. Using natural pair probabilities instead gave +0.07677 points, or +0.01105 with the final rows omitted from both readouts. These are changes within pairs, not increases in the chance of writing any particular character.
+
+The registered erasure test required the remainder's entire 95% interval to fit between -20% and +20% of the original effect on both log-odds and balanced scales. Two things prevented a yes:
+
+- On all matches the log-odds remainder was 13.52% [0.92%, 23.30%]; balanced, 13.59% [1.02%, 23.33%]. The poem-pair intervals excluded zero, but the remainder didn't beat exchanged labels. With openers also excluded, both intervals fit the band (upper limits 19.26% and 19.30%). That narrower check doesn't change the verdict.
+- With identical tags the log-odds remainder was -14.73% [-40.31%, 2.61%]. Even the total before subtraction narrowly missed the 0.05 label cutoff despite a positive poem-pair interval [+2.15028, +3.32932]. A post-run count of all 1048576 informative assignments confirmed the miss: p=0.052327 for log odds and 0.052032 for balanced scores. The output-final term itself passed easily.
+
+### Where the information comes from
+
+Letting L0H1 weight earlier characters by position alone in both runs retained 64.95% [61.18%, 68.54%] of the full-panel log-odds effect. The total was +2.31111 (p=0.00605), including +1.99287 from output finals (p=0.00005); without those finals, +0.31824 (p=0.32750). On identical tags the corresponding total missed (p=0.08950) but the final term passed (p=0.00010).
+
+Content-based routing helps. It added +1.24691 millinats over position alone. Even keeping the head's usual recent weights and total older attention unchanged, redistributing only the older attention by distance cost +1.14575 [+0.94281, +1.35457] (p=0.00020). Which older positions it selects matters, not just how much attention they receive.
+
+Removing only the pronunciation features from this head's older values, using the original normalization divisor, left 89.58% [87.29%, 91.81%] of the full-panel effect. But that input route wasn't inert: its removal cost +0.53672 in the output-final term (p=0.00005), partly offset by -0.27070 in the learned character term. The net cost, +0.37080, missed the label test (p=0.13420). Even with both position-only routing and that direct sound input removed, output finals still contributed +1.61129 (p=0.00005).
+
+### How to read the test
+
+- Each poem started with `~`, then 80 draws at 0.85, seeds 1892701000 through 1892704071. At inputs 12..79 I kept a prediction only if the very next character in the original poem was a nonfinal Chinese character in a completed line. Openers counted, as did both directions of each poem pair. Candidate counts plus one differed by a factor of at most 1.5; at most one tag differed, and it had to be absent from both older histories. The 101818 slots supplied 3201391 eligible comparisons, including neutral ones. Before reweighting the panel covered only 7.13932% of the probability among Chinese characters unseen on both pages on average.
+- For each candidate, subtract presence of its strongest final in the partner's older text from presence in this page's. Let x be the first candidate's result minus the second's. For each output block, dot the change in final normalized state with the difference between candidate vectors. Average each result times x. Bias cancels. The blocks use `output.word` and the full `output.meaning` projections of rows 0..95, 96..114 and 115..127, not just the winning row. Removing finals subtracts that block from each log-odds change before converting to balanced scores.
+- Intervals use 4000 resamples of whole poem pairs. The separate label test used 19999 swaps of the panel plus observed, one decision per candidate pair shared over all occurrences; source labels stayed fixed. Small residuals are hard to detect: on shuffled full-panel residuals the test fired 22/500 times without a planted effect, 120/500 with 1 millinat added, and 500/500 with 4.
+- Replayed D120's archived +0.11783 and +0.10292 balanced points before fresh sampling. The largest error in the additive identity was 1.072752998e-14; direct scoring without the final rows agreed within 1.075528555e-14. Stock and position-only forward checks passed. Weights and preregistration hashes were unchanged. No deviations from the registered tests.
+
+## What it means
+
+The strongest evidence is about how she scores a word, not how she first learned its sound. The output table turns a change in context into a preference for a familiar syllable ending. That works even when this head cannot choose positions by content or directly carry their pronunciation features in its older values. Other routes still see the original words. The result does not show that the head itself stores a list of sounds, that sound inputs are unnecessary everywhere, or that she plans rhyming lines.
+
+## Open questions
+
+When the direct sound features are gone, does the remaining contribution actually name the older sounds? If the head receives the other poem's older message at the same strength, does the preference follow the donor, or does a generic message let the rest of the network express a preference already present on the recipient page?
+crosswalk index_line.txt 1 <- D189/output.txt 1,490,87,88,488,225,496 : 189 86.48 0 1 +0.08849 +0.01202 13.52 0.92 23.30 0.05280 64.95
+index_line.txt 11 numeric tokens all located in assigned output rows
+checked index_line.txt
+D189 — PARTIAL/UNRESOLVED on erasure: output finals accounted for 86.48% of the matched L0H1 effect; balanced advantage +0.08849 → +0.01202 points without them. Log-odds remainder 13.52% [0.92%, 23.30%]; identical-tag total narrowly missed (p=0.05280). Position-only routing retained 64.95%.
+Original gate references (not my rounding maxima): exact four-block log-odds identity 1.072752998e-14 ; subtract final vs direct edited readout 1.075528555e-14
+follow-up source premise: positive all.pos_keep.final; proposal: Does the sound preference follow a transplanted message or stay on the page?
+followups.json validated proposals 1
+weights sha256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+RECEIPT PASS: D189, source numerical and artifact checks; registered conclusion PARTIAL/UNRESOLVED
+Supplement: original source replay() and operation order; order-specific maxima on 3072 stored pages, batch 32.
+Reproduced exact four-block log-odds identity 1.072752998e-14
+Reproduced subtract final vs direct edited readout 1.075528555e-14
+roundoff.py sha256 d315f8ac2f8abbf2663f2138d58d3465369c514e66bd8af9d63a9447211b0c0e
+Source-order checks PASS; source directory hashes and model unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Both independent maximum errors below preregistered absolute tolerance 1e-9 on logits.
+VERDICT.json schema, receipts and source integrity PASS

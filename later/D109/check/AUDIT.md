@@ -1,0 +1,17 @@
+# D109-v — PASS for unchanged filing
+
+Fresh same-model verifier, independently written code, same archived sample. PASS applies to the evidence and reporting. The scientific verdict stays REFUTED: it is the proposed majority that fails, not the existence of an effect.
+
+## What I checked
+
+- The registration predates the original preparation logs and sample by the file chronology; its digest matches the logged gates and the failed attempt. The sizing script uses old estimates. The recorded import error is consistent with the sampler's working-directory assertion. Its local copy is byte-for-byte the earlier sampler. The addendum precedes the new sample. No changed rule, early stop or pooled calibration found. This checks the available record, not external proof of timing.
+- Replayed all 1152000 seeded draws against stock forward on the stored histories, with no mismatches. This works by induction: a first different draw would have disagreed on an identical prefix. Direct generate checks covered spread-out seeds, hits, excluded endings and the ritual poem. Out of 14400 poems, 244 contained 疼; removing 3 first hits at the last character left 241 distinct prefixes. Independently recovered the 300 D26-repl calibration sites and effects, including repeat occurrences.
+- Recomputed all 42 cuts per mode by subtracting above-floor input contributions, keeping the output fixed. Used stock for copying and the final hidden state for direct vocabulary scores without copying. Recombined raw joint scores to verify the score-addition counterfactual independently of the worker's log probability ratios. Checked the full compressed archive and prefixes.tsv, 20496 site rows, 84 subset rows, 768 character rows, scale, signs, ranks, sensitivity panels and the paired bootstrap. See output.txt and crosswalk.tsv for the line-level checks on the brief, index and follow-up. The proposed punctuation experiment is a question, not a result.
+
+## Decision and scope
+
+At a prefix the absolute net change of PERSON is the least mass that must cross the boundary. Subtract this from the sum of absolute changes inside PERSON and halve the remainder: the maximum within-PERSON mass under minimum total movement. Allowing simultaneous crossings can only lower that share. On the selected sample the possible within-PERSON share runs from 19.439% to 37.494%. The latter is a ratio of means, not a mean of prefix ratios. Its paired 95% interval [34.288, 40.841]% excludes 50%; without copying the upper endpoint is 45.536%. This does not identify a unique flow from 我 to 你 or imply a change of sense.
+
+The prior sample-size calculation is approximate, not a formal power curve for that ratio. The 241 sites clear the preregistered minimum of 120. Known-answer checks allow both outcomes; the observed interval resolves the primary question. As an audit-only sensitivity check, omitting any single poem gave 37.009% to 37.842% with copying. The other 19 triples also miss a majority; the brief correctly treats their ranks as descriptive. It does not claim that within-PERSON movement beats crossing or that most crossing reliably cancels. Both comparisons remain unresolved with copying. Signed opposition and non-additivity do coexist: +0.883 pp above the singleton sum, +0.438 pp above the raw-score prediction. Neither identifies a semantic circuit.
+
+No verifier deviations. Source files and stock hashes unchanged. To reproduce in this directory use the campaign dpy on replay.py, recompute.py, then receipts.py, in order. The optional final check is receipts.py final.

@@ -1,0 +1,170 @@
+D159-v independent recomputation 2026-12-27
+D159-v begin PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v begin ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v begin ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+cpu torch.float64 threads 1 nice 15 2.16.0+cpu T 0.85, 80 draws; k=200 or untruncated; mask ＊ before truncation
+independent parallel 的 check positions 316 max abs log diff 6.217248937900877e-15 boundary tie k=200 keeps 199 PASS
+early draw 1 prefix count 1 first hit mass 0.0 positive 0
+early draw 2 prefix count 200 first hit mass 0.0 positive 0
+early draw 3 prefix count 40000 first hit mass 0.0 positive 0
+draw 4 legal 的 routes 10 mass 1.59005804275e-10 fixed 1.59e-10
+arm 1 seed 1592801 月 full N 1536 conditioned True CDF and ranks match 122880 max q diff 1.1102230246251565e-15 total diff 1.2212453270876722e-15 mean 0.563436495682 elapsed 11.43
+arm 2 seed 1592802 月 200 N 1536 conditioned True CDF and ranks match 122880 max q diff 1.27675647831893e-15 total diff 9.992007221626409e-16 mean 0.566784303877 elapsed 15.57
+arm 3 seed 1592803 月 full N 1536 conditioned False CDF and ranks match 122880 max q diff 1.8318679906315083e-15 total diff 0.0 mean 0.547526041667 elapsed 19.14
+arm 4 seed 1592804 月 200 N 1536 conditioned False CDF and ranks match 122880 max q diff 1.7486012637846216e-15 total diff 0.0 mean 0.572916666667 elapsed 23.39
+arm 5 seed 1592805 幸 full N 3072 conditioned True CDF and ranks match 245760 max q diff 4.87890977618477e-19 total diff 5.963111948670274e-19 mean 0.000152323780878 elapsed 30.93
+progress arm 6 4096 elapsed 42.68
+arm 6 seed 1592806 幸 200 N 6144 conditioned True CDF and ranks match 491520 max q diff 4.472333961502706e-19 total diff 4.2012834183813297e-19 mean 1.77776455389e-06 elapsed 48.45
+arm 7 seed 1592807 貓 full N 3072 conditioned True CDF and ranks match 245760 max q diff 2.846030702774449e-19 total diff 4.336808689942018e-19 mean 0.00017963971921 elapsed 55.86
+progress arm 8 4096 elapsed 86.27
+progress arm 8 8192 elapsed 120.34
+progress arm 8 12288 elapsed 152.83
+progress arm 8 16384 elapsed 182.94
+arm 8 seed 1592808 貓 200 N 16384 conditioned True CDF and ranks match 1310720 max q diff 3.2526065174565133e-19 total diff 3.2526065174565133e-19 mean 1.68739263153e-08 elapsed 182.95
+branch ranks checked 1294336 legal positives 39 pd/qd max diff 2.7755575615628914e-15 overlapping 的 count 48104 overlap max log error 7.105427357601002e-15
+complete arms 8 histories 34816 draw checks 2785280 elapsed 182.97 replay.pt sha256 a30a3e17b2744dd891e77f412de996695de619f9139e5416f67a8150614599c4
+D159-v replay end PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v replay end ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v replay end ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D159-v begin PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v begin ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v begin ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+cpu torch.float64 threads 1 nice 15 2.16.0+cpu T 0.85, 80 draws; k=200 or untruncated; mask ＊ before truncation
+source and archived digest checks 20 PASS
+D159 brief.md sha256 9d954e8955be66a509381bf8a82098408f4baf2ed495ebbf5cd851d076ee62d0
+D159 index_line.txt sha256 384f1a4d48f99cbd6856b99aa7232d6e8930902bc26956d5b508fad0a29f2f9c
+D159 output.txt sha256 13d54c167a1e7814d81bfde78246be8ce9a6182bf999a9ba1df03a0585d8d7d0
+D159 RUN.md sha256 24a779dff84bf82cd1f30124b39fe54d1db117fba660593fc9dd9f68a23f871f
+D159 support.tsv sha256 247efd9018ab45b9d5e60ddd4800f5a55bedbb5274735a3fae571254bcaf42e7
+D159 prior.json sha256 8985d8eb092f804070047ad65fa0f6c0be958ed92dfcff7ea2047c1f7854827e
+D159 search.json sha256 fe25f9a1fc815cea1ac9d3ca92508ebf875938287f27121db383360829bc2562
+D159 followups.json sha256 9b6676501818f9d9cc22aa800b442f5a62c03ede4c1d2e79e64980728ffe9e06
+registration mtime precedes analysis, premise, search record and all traces; same hash 9 times. Chronology consistent; filesystem is not proof of history.
+brief.md numeric occurrences 100 unique 74 missing [] values 1, 159, 139, 200, 8.5, 179,640, 52, 5, 199, 194, 191, 197, 158473, 12288, 8, 78, 150, 137, 163, 43, 138, 0.85, 6.6891e-73, 160, 40, 3, 180, 80, 95, 2000, 177,275, 181,722, 4.3, 13.7, 0.0047, 0.0024, 0.0077, 152,324, 149,853, 154,867, 1,778, 1,433, 2,137, 1.17, 0.94, 1.40, 1.16238, 0.933305, 1.39875, 3072, 16384, 6144, 16.9, 0.0, 37.4, 4, 10, 1.59e-10, 39, 19.8, 4.0479, 1536, 56.34, 54.75, 56.68, 57.29, 87.94, 90.17, 18.242, 17.363, 7.105e-15, 91.9, 20, 0.000182828272
+index_line.txt numeric occurrences 11 unique 11 missing [] values 159, 139, 191, 179,640, 8.5, 4.3, 13.7, 200, 39, 0.0047, 1.17
+followups.json 1 question; repeated 曾 and 穿 in path; fixed-prefix copy cannot improve the rank of a token absent from copy support (common denominator).
+registered search capacities: tree+beam 158473 extra 的 156937 refinement 12288 candidates, 400000 scored-prefix tokens; D159 reports 304529
+stock D52-repl.cut1 852521681 wrote 過 '~金枝上來的貓' draws 6 ranks [33, 14, 1, 8, 5, 199] ancestor max 33 k 199 k-1 198 fails at [6] P(k) 2.016979866e-12 P(200) 2.01418453071e-12 max ties 1
+stock D52-repl.cut1 852521862 wrote 名 '~兒過的貓' draws 4 ranks [181, 94, 3, 194] ancestor max 181 k 194 k-1 193 fails at [4] P(k) 4.24921611051e-12 P(200) 4.22945943485e-12 max ties 1
+stock D52-repl.cut1 852527980 wrote 心 '~一年。我衣上住的貓' draws 9 ranks [4, 1, 2, 3, 91, 2, 107, 5, 191] ancestor max 107 k 191 k-1 190 fails at [9] P(k) 2.0634720081e-16 P(200) 2.03000643922e-16 max ties 1
+stock D52-repl.cut1 852528312 wrote 一 '~寫一一年。一年先來的貓' draws 11 ranks [97, 17, 14, 2, 1, 3, 1, 56, 1, 5, 197] ancestor max 97 k 197 k-1 196 fails at [11] P(k) 2.4148808052e-19 P(200) 2.40408079738e-19 max ties 1
+stock D52-repl.cut1 852530214 wrote 來 '~衣上來的貓' draws 5 ranks [8, 2, 9, 4, 200] ancestor max 9 k 200 k-1 199 fails at [5] P(k) 7.64650141113e-10 P(200) 7.64650141113e-10 max ties 1
+D52-repl.cut1 at risk 959947 archived positives and stock replay 5/5; worst ranks [199, 194, 191, 197, 200] best 191 actual cats there 0
+poem.txt 20261227 stock exact
+stock short-tree '~穿住的貓' draws 4 ranks [183, 125, 5, 192] ancestor max 183 k 192 k-1 191 fails at [4] P(k) 3.29386506405e-12 P(200) 3.26032476397e-12 max ties 1
+stock beam '~衣過還住的貓' draws 6 ranks [8, 78, 150, 137, 8, 163] ancestor max 150 k 163 k-1 162 fails at [6] P(k) 1.70249993032e-17 P(200) 1.60341657281e-17 max ties 1
+stock final-search '~曾穿住曾穿多曾曾穿曾曾曾曾曾曾穿穿日穿穿穿曾相曾穿曾曾曾穿穿曾穿穿穿曾衣穿住幾還去的貓' draws 43 ranks [138, 118, 129, 112, 1, 43, 9, 7, 1, 8, 3, 2, 2, 2, 2, 1, 26, 137, 5, 3, 1, 5, 29, 15, 1, 2, 4, 2, 1, 2, 2, 1, 1, 1, 2, 79, 5, 14, 136, 136, 41, 16, 139] ancestor max 138 k 139 k-1 138 fails at [43] P(k) 6.68910028717e-73 P(200) 4.14057436539e-73 max ties 1
+witness.tsv all fields 43 of 43 verified. k 139 final gap 0.00032021923409875086 P 6.6891e-73 S <=160 True <=40 False
+stock incidental-7 row 1050 branch False '~白上來的貓' draws 5 ranks [63, 13, 4, 4, 188] ancestor max 63 k 188 k-1 187 fails at [5] P(k) 2.61058657931e-11 P(200) 2.57473810743e-11 max ties 1
+stock incidental-8 row 3187 branch False '~今天還來的貓' draws 6 ranks [43, 5, 3, 5, 8, 180] ancestor max 43 k 180 k-1 179 fails at [6] P(k) 2.05519721059e-13 P(200) 2.01304619796e-13 max ties 1
+stock incidental-8 row 3187 branch True '~今天還來的貓' draws 6 ranks [43, 5, 3, 5, 8, 180] ancestor max 43 k 180 k-1 179 fails at [6] P(k) 2.05519721059e-13 P(200) 2.01304619796e-13 max ties 1
+stock incidental-8 row 4280 branch True '~春來入我還來的貓' draws 8 ranks [45, 1, 178, 10, 12, 4, 10, 179] ancestor max 178 k 179 k-1 178 fails at [8] P(k) 1.05984926048e-18 P(200) 1.02624449683e-18 max ties 1
+stock incidental-8 row 9716 branch True '~月夢。春月螢開。風聲。袖裡，流螢。誰還去的貓' draws 22 ranks [2, 53, 1, 14, 4, 153, 111, 1, 27, 1, 1, 121, 11, 5, 54, 1, 2, 25, 8, 52, 8, 188] ancestor max 153 k 188 k-1 187 fails at [22] P(k) 5.70740643862e-42 P(200) 5.45938719423e-42 max ties 1
+stock incidental-8 row 9872 branch True '~幾歲在誰還也來的貓' draws 9 ranks [147, 2, 35, 13, 20, 36, 4, 12, 190] ancestor max 147 k 190 k-1 189 fails at [9] P(k) 1.94747715823e-21 P(200) 1.91310284083e-21 max ties 1
+stock incidental-8 row 14612 branch True '~一年我還記的貓' draws 7 ranks [4, 1, 5, 6, 2, 16, 187] ancestor max 16 k 187 k-1 186 fails at [7] P(k) 1.48011401041e-15 P(200) 1.45861289638e-15 max ties 1
+support.tsv fully checked 42 entries 39 distinct row-path pairs. Plain opportunities counted again as branches in ledger only.
+top-200 貓 positive histories plain 3 visits 3 after 的 3 beyond exact 39 largest MC share 19.8% including exact in denominator 19.4147% mass ESS 11.30
+plain SE / integrated SE 4.0479 first 20 draws share 91.9% non-的 contributors 0 one-sided 95% proposal frequency upper 0.000182828272
+月 full weighted 56.34% direct 54.75% N 1536 omit survival 87.94% SE 0.013649 abs z 1.166 planted error z 18.242
+月 top-200 weighted 56.68% direct 57.29% N 1536 omit survival 90.17% SE 0.013596 abs z 0.451 planted error z 17.363
+whole-trajectory 2000 bootstrap resamples, 95% intervals seed 1592999
+arm 1 N 1536 mean 0.5634364957 SE 0.00498924 95% [0.553574, 0.573011]
+arm 2 N 1536 mean 0.5667843039 SE 0.00504421 95% [0.557045, 0.576938]
+arm 3 N 1536 mean 0.5475260417 SE 0.0127041 95% [0.523438, 0.572917]
+arm 4 N 1536 mean 0.5729166667 SE 0.0126255 95% [0.548161, 0.597005]
+arm 5 N 3072 mean 0.0001523237809 SE 1.28453e-06 95% [0.000149853, 0.000154867]
+per billion arm 5 152,324 [149,853, 154,867]
+arm 6 N 6144 mean 1.777764554e-06 SE 1.77875e-07 95% [1.4332e-06, 2.13671e-06]
+per billion arm 6 1,778 [1,433, 2,137]
+arm 7 N 3072 mean 0.0001796397192 SE 1.16277e-06 95% [0.000177275, 0.000181722]
+per billion arm 7 179,640 [177,275, 181,722]
+arm 8 N 16384 mean 1.687392632e-08 SE 9.99884e-09 95% [0, 3.73865e-08]
+per billion arm 8 16.9 [0.0, 37.4]
+Audit 2026-12-27: initial verifier line-match stopped at the plain 16.9 per billion [0.0, 37.4] sentence (inline units). Formatting check corrected, no statistic or rule changed; complete checks follow.
+D159-v begin PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v begin ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v begin ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+cpu torch.float64 threads 1 nice 15 2.16.0+cpu T 0.85, 80 draws; k=200 or untruncated; mask ＊ before truncation
+source and archived digest checks 20 PASS
+D159 brief.md sha256 9d954e8955be66a509381bf8a82098408f4baf2ed495ebbf5cd851d076ee62d0
+D159 index_line.txt sha256 384f1a4d48f99cbd6856b99aa7232d6e8930902bc26956d5b508fad0a29f2f9c
+D159 output.txt sha256 13d54c167a1e7814d81bfde78246be8ce9a6182bf999a9ba1df03a0585d8d7d0
+D159 RUN.md sha256 24a779dff84bf82cd1f30124b39fe54d1db117fba660593fc9dd9f68a23f871f
+D159 support.tsv sha256 247efd9018ab45b9d5e60ddd4800f5a55bedbb5274735a3fae571254bcaf42e7
+D159 prior.json sha256 8985d8eb092f804070047ad65fa0f6c0be958ed92dfcff7ea2047c1f7854827e
+D159 search.json sha256 fe25f9a1fc815cea1ac9d3ca92508ebf875938287f27121db383360829bc2562
+D159 followups.json sha256 9b6676501818f9d9cc22aa800b442f5a62c03ede4c1d2e79e64980728ffe9e06
+registration mtime precedes analysis, premise, search record and all traces; same hash 9 times. Chronology consistent; filesystem is not proof of history.
+brief.md numeric occurrences 100 unique 74 missing [] values 1, 159, 139, 200, 8.5, 179,640, 52, 5, 199, 194, 191, 197, 158473, 12288, 8, 78, 150, 137, 163, 43, 138, 0.85, 6.6891e-73, 160, 40, 3, 180, 80, 95, 2000, 177,275, 181,722, 4.3, 13.7, 0.0047, 0.0024, 0.0077, 152,324, 149,853, 154,867, 1,778, 1,433, 2,137, 1.17, 0.94, 1.40, 1.16238, 0.933305, 1.39875, 3072, 16384, 6144, 16.9, 0.0, 37.4, 4, 10, 1.59e-10, 39, 19.8, 4.0479, 1536, 56.34, 54.75, 56.68, 57.29, 87.94, 90.17, 18.242, 17.363, 7.105e-15, 91.9, 20, 0.000182828272
+index_line.txt numeric occurrences 11 unique 11 missing [] values 159, 139, 191, 179,640, 8.5, 4.3, 13.7, 200, 39, 0.0047, 1.17
+followups.json 1 question; repeated 曾 and 穿 in path; fixed-prefix copy cannot improve the rank of a token absent from copy support (common denominator).
+registered search capacities: tree+beam 158473 extra 的 156937 refinement 12288 candidates, 400000 scored-prefix tokens; D159 reports 304529
+stock D52-repl.cut1 852521681 wrote 過 '~金枝上來的貓' draws 6 ranks [33, 14, 1, 8, 5, 199] ancestor max 33 k 199 k-1 198 fails at [6] P(k) 2.016979866e-12 P(200) 2.01418453071e-12 max ties 1
+stock D52-repl.cut1 852521862 wrote 名 '~兒過的貓' draws 4 ranks [181, 94, 3, 194] ancestor max 181 k 194 k-1 193 fails at [4] P(k) 4.24921611051e-12 P(200) 4.22945943485e-12 max ties 1
+stock D52-repl.cut1 852527980 wrote 心 '~一年。我衣上住的貓' draws 9 ranks [4, 1, 2, 3, 91, 2, 107, 5, 191] ancestor max 107 k 191 k-1 190 fails at [9] P(k) 2.0634720081e-16 P(200) 2.03000643922e-16 max ties 1
+stock D52-repl.cut1 852528312 wrote 一 '~寫一一年。一年先來的貓' draws 11 ranks [97, 17, 14, 2, 1, 3, 1, 56, 1, 5, 197] ancestor max 97 k 197 k-1 196 fails at [11] P(k) 2.4148808052e-19 P(200) 2.40408079738e-19 max ties 1
+stock D52-repl.cut1 852530214 wrote 來 '~衣上來的貓' draws 5 ranks [8, 2, 9, 4, 200] ancestor max 9 k 200 k-1 199 fails at [5] P(k) 7.64650141113e-10 P(200) 7.64650141113e-10 max ties 1
+D52-repl.cut1 at risk 959947 archived positives and stock replay 5/5; worst ranks [199, 194, 191, 197, 200] best 191 actual cats there 0
+poem.txt 20261227 stock exact
+stock short-tree '~穿住的貓' draws 4 ranks [183, 125, 5, 192] ancestor max 183 k 192 k-1 191 fails at [4] P(k) 3.29386506405e-12 P(200) 3.26032476397e-12 max ties 1
+stock beam '~衣過還住的貓' draws 6 ranks [8, 78, 150, 137, 8, 163] ancestor max 150 k 163 k-1 162 fails at [6] P(k) 1.70249993032e-17 P(200) 1.60341657281e-17 max ties 1
+stock final-search '~曾穿住曾穿多曾曾穿曾曾曾曾曾曾穿穿日穿穿穿曾相曾穿曾曾曾穿穿曾穿穿穿曾衣穿住幾還去的貓' draws 43 ranks [138, 118, 129, 112, 1, 43, 9, 7, 1, 8, 3, 2, 2, 2, 2, 1, 26, 137, 5, 3, 1, 5, 29, 15, 1, 2, 4, 2, 1, 2, 2, 1, 1, 1, 2, 79, 5, 14, 136, 136, 41, 16, 139] ancestor max 138 k 139 k-1 138 fails at [43] P(k) 6.68910028717e-73 P(200) 4.14057436539e-73 max ties 1
+witness.tsv all fields 43 of 43 verified. k 139 final gap 0.00032021923409875086 P 6.6891e-73 S <=160 True <=40 False
+stock incidental-7 row 1050 branch False '~白上來的貓' draws 5 ranks [63, 13, 4, 4, 188] ancestor max 63 k 188 k-1 187 fails at [5] P(k) 2.61058657931e-11 P(200) 2.57473810743e-11 max ties 1
+stock incidental-8 row 3187 branch False '~今天還來的貓' draws 6 ranks [43, 5, 3, 5, 8, 180] ancestor max 43 k 180 k-1 179 fails at [6] P(k) 2.05519721059e-13 P(200) 2.01304619796e-13 max ties 1
+stock incidental-8 row 3187 branch True '~今天還來的貓' draws 6 ranks [43, 5, 3, 5, 8, 180] ancestor max 43 k 180 k-1 179 fails at [6] P(k) 2.05519721059e-13 P(200) 2.01304619796e-13 max ties 1
+stock incidental-8 row 4280 branch True '~春來入我還來的貓' draws 8 ranks [45, 1, 178, 10, 12, 4, 10, 179] ancestor max 178 k 179 k-1 178 fails at [8] P(k) 1.05984926048e-18 P(200) 1.02624449683e-18 max ties 1
+stock incidental-8 row 9716 branch True '~月夢。春月螢開。風聲。袖裡，流螢。誰還去的貓' draws 22 ranks [2, 53, 1, 14, 4, 153, 111, 1, 27, 1, 1, 121, 11, 5, 54, 1, 2, 25, 8, 52, 8, 188] ancestor max 153 k 188 k-1 187 fails at [22] P(k) 5.70740643862e-42 P(200) 5.45938719423e-42 max ties 1
+stock incidental-8 row 9872 branch True '~幾歲在誰還也來的貓' draws 9 ranks [147, 2, 35, 13, 20, 36, 4, 12, 190] ancestor max 147 k 190 k-1 189 fails at [9] P(k) 1.94747715823e-21 P(200) 1.91310284083e-21 max ties 1
+stock incidental-8 row 14612 branch True '~一年我還記的貓' draws 7 ranks [4, 1, 5, 6, 2, 16, 187] ancestor max 16 k 187 k-1 186 fails at [7] P(k) 1.48011401041e-15 P(200) 1.45861289638e-15 max ties 1
+support.tsv fully checked 42 entries 39 distinct row-path pairs. Plain opportunities counted again as branches in ledger only.
+top-200 貓 positive histories plain 3 visits 3 after 的 3 beyond exact 39 largest MC share 19.8% including exact in denominator 19.4147% mass ESS 11.30
+plain SE / integrated SE 4.0479 first 20 draws share 91.9% non-的 contributors 0 one-sided 95% proposal frequency upper 0.000182828272
+月 full weighted 56.34% direct 54.75% N 1536 omit survival 87.94% SE 0.013649 abs z 1.166 planted error z 18.242
+月 top-200 weighted 56.68% direct 57.29% N 1536 omit survival 90.17% SE 0.013596 abs z 0.451 planted error z 17.363
+whole-trajectory 2000 bootstrap resamples, 95% intervals seed 1592999
+arm 1 N 1536 mean 0.5634364957 SE 0.00498924 95% [0.553574, 0.573011]
+arm 2 N 1536 mean 0.5667843039 SE 0.00504421 95% [0.557045, 0.576938]
+arm 3 N 1536 mean 0.5475260417 SE 0.0127041 95% [0.523438, 0.572917]
+arm 4 N 1536 mean 0.5729166667 SE 0.0126255 95% [0.548161, 0.597005]
+arm 5 N 3072 mean 0.0001523237809 SE 1.28453e-06 95% [0.000149853, 0.000154867]
+per billion arm 5 152,324 [149,853, 154,867]
+arm 6 N 6144 mean 1.777764554e-06 SE 1.77875e-07 95% [1.4332e-06, 2.13671e-06]
+per billion arm 6 1,778 [1,433, 2,137]
+arm 7 N 3072 mean 0.0001796397192 SE 1.16277e-06 95% [0.000177275, 0.000181722]
+per billion arm 7 179,640 [177,275, 181,722]
+arm 8 N 16384 mean 1.687392632e-08 SE 9.99884e-09 95% [0, 3.73865e-08]
+per billion arm 8 16.9 [0.0, 37.4]
+arm 8 integrated N 16384 mean 8.466590195e-09 SE 2.47014e-09 95% [4.30767e-09, 1.37396e-08]
+per billion arm 9 8.5 [4.3, 13.7]
+幸 retained 1.17% [0.94%, 1.40%]
+貓 retained 0.0047% [0.0024%, 0.0077%]
+幸 minus 貓 retention 1.16238 percentage points [0.933305, 1.39875]
+both R tests SUPPORTED by registered rule: 貓 under 1%, 幸 larger. The empirical bootstrap is not a bound on missing routes.
+D159-v audit end PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v audit end ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v audit end ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+independent audit checks completed
+D159-v begin PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v begin ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v begin ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+cpu torch.float64 threads 1 nice 15 2.16.0+cpu T 0.85, 80 draws; k=200 or untruncated; mask ＊ before truncation
+Supplement: original fixed search seed 1592701 with original reader and optimization code, verifier path scoring and output location. No new search stream.
+frozen reader PASS vs stock.forward: 640 steps max |dlogp| 7.105e-15 48 的 branches 3.553e-15 max |dq| 9.992e-16 cutoff tie unit PASS
+frozen tree depth 0 parents 1 surviving mass 1 direct support 0 mass 0 via 的 support 0 mass 0
+frozen tree depth 1 parents 200 surviving mass 1 direct support 0 mass 0 via 的 support 0 mass 0
+frozen tree depth 2 parents 40000 surviving mass 1 direct support 0 mass 0 via 的 support 10 mass 1.59005804275e-10
+frozen exact early top-200 貓: first 3 draws plus 的 part of draw 4 1.59005804275e-10
+frozen short-tree ~穿住的貓 192 rejected at k-1 [4]
+frozen beam depth 20 states so far 67849
+frozen beam depth 40 states so far 98569
+frozen beam depth 60 states so far 129289
+frozen search seed 1592701 states 158473 trial 的 states 156937 beam parents <=48 children <=32
+frozen beam ~衣過還住的貓 163 rejected at k-1 [6]
+frozen refinement rounds 24 candidates 12288 token cost 304529 (before causal batch padding)
+frozen final-search ~曾穿住曾穿多曾曾穿曾曾曾曾曾曾穿穿日穿穿穿曾相曾穿曾曾曾穿穿曾穿穿穿曾衣穿住幾還去的貓 139 rejected at k-1 [43]
+frozen S SUPPORTED bar <=160; <=40 found? False verified upper bound 139 prior 191 improvement 52
+Frozen search replay PASS: same early mass, budget, ranks and winner, products match to tolerance.
+D159-v frozen end PREREG.md 1a1646a4af4d9b8781233f778b4dec1f763973836c7618b2fdc11b2597bbacf1
+D159-v frozen end ../20261227-burn-D159/PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+D159-v frozen end ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

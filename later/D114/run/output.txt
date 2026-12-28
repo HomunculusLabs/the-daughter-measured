@@ -1,0 +1,522 @@
+D114 / EIM-1 / D38-reread / D42 / 2026-12-27. preregistered SHA256 524ac0235c4aab0ae1ceff6e164f2f5ad42e953555270f057c91929b68af5a09
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+dpy CPU torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64
+seed range 114272001 114275072 N 3072 P and S pools 1536 each; arms ['stock', 'off', 'gate', 'random'] texts 12288 prompt ~ steps 80 temperature 0.85 id 1 masked; pair length 2, occurrence 3+, reset ~, overlap yes
+registered thresholds stock loop -0.040 sham -0.010 refrain -0.020 anaphora -0.010 stuck -0.030 mark +0.080 equivalent ±0.100; CI 95%, 5000 bootstraps, 80% power MDE 2.80 SE
+unit PASS bigram cases 11 uniform grid 1000 wrap PASS
+reference PASS full forward 4 arms × 8 × 80 draws max absolute sampler error 1.7763568394002505e-15 trigger rows 51
+generate() replay stock 8/8 PASS
+generate() replay off 8/8 PASS
+completed seeds 32 elapsed_s 4.0
+completed seeds 256 elapsed_s 11.93
+completed seeds 512 elapsed_s 21.2
+completed seeds 768 elapsed_s 31.18
+completed seeds 1024 elapsed_s 41.03
+completed seeds 1280 elapsed_s 50.18
+completed seeds 1536 elapsed_s 59.24
+completed seeds 1792 elapsed_s 69.36
+completed seeds 2048 elapsed_s 80.23
+completed seeds 2304 elapsed_s 92.11
+completed seeds 2560 elapsed_s 103.94
+completed seeds 2816 elapsed_s 115.85
+completed seeds 3072 elapsed_s 127.79
+all rows 983040 max mass mismatch / normalization error / sign deletion [8.881784197001252e-16, 1.2212453270876722e-15, 0.0]
+poems.jsonl SHA256 8273bcf0393cee3540569de379019860c0bb7c745b407d6261dcd9547c2617c2
+ritual seed 20261227 outside study; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+generation PASS
+
+Input locks PASS; deck manifest SHA256 6c9c0a1665d2d88ffc19b1735dcdf7e17f8a0a7f0f51f3539f0cf47116427c1e
+
+MECHANICAL | all seeds; joint paired seed bootstrap, indicators except where noted
+Independent streaming triggers/completions and amounts agree for all 12288 records. Fixtures and all first divergence checks PASS
+arm counts stock {'loop': 504, 'refrain': 549, 'clean': 467, 'third': 1713, 'completion_n': 8567, 'trigger_n': 15864, 'never': 280, 'pairs': 11075, 'hits': 1317, 'any_ana': 959, 'no_closed': 280, 'missing': 757, 'eligible_n': 5006, 'looplines_kept': 504, 'reflines_kept': 549}
+stock loop 504/3072 refrain 549/3072 anaphora 1317/11075  stock loop line kept in 504/504 stock refrain retained in 549/549
+arm counts off {'loop': 13, 'refrain': 276, 'clean': 273, 'third': 382, 'completion_n': 587, 'trigger_n': 2466, 'never': 21, 'pairs': 12335, 'hits': 776, 'any_ana': 660, 'no_closed': 21, 'missing': 294, 'eligible_n': 6821, 'looplines_kept': 8, 'reflines_kept': 69}
+off loop 13/3072 refrain 276/3072 anaphora 776/12335  stock loop line kept in 8/504 stock refrain retained in 69/549
+arm counts gate {'loop': 264, 'refrain': 545, 'clean': 506, 'third': 1055, 'completion_n': 2111, 'trigger_n': 11720, 'never': 265, 'pairs': 11198, 'hits': 1325, 'any_ana': 959, 'no_closed': 265, 'missing': 735, 'eligible_n': 5102, 'looplines_kept': 191, 'reflines_kept': 434}
+gate loop 264/3072 refrain 545/3072 anaphora 1325/11198  stock loop line kept in 191/504 stock refrain retained in 434/549
+arm counts random {'loop': 397, 'refrain': 538, 'clean': 476, 'third': 1378, 'completion_n': 3807, 'trigger_n': 12380, 'never': 275, 'pairs': 11211, 'hits': 1325, 'any_ana': 958, 'no_closed': 275, 'missing': 727, 'eligible_n': 5078, 'looplines_kept': 287, 'reflines_kept': 442}
+random loop 397/3072 refrain 538/3072 anaphora 1325/11211  stock loop line kept in 287/504 stock refrain retained in 442/549
+mechanical loop stock +0.16406 [+0.15072, +0.17708] | off +0.00423 [+0.00195, +0.00684] | gate +0.08594 [+0.07650, +0.09570] | random +0.12923 [+0.11751, +0.14095]
+  mechanical loop gate - stock -0.07812 [-0.08952, -0.06641]
+  mechanical loop gate - random -0.04329 [-0.05208, -0.03483]
+  mechanical loop gate - off +0.08171 [+0.07194, +0.09180]
+  mechanical loop random - stock -0.03483 [-0.04492, -0.02474]
+  mechanical loop off - stock -0.15983 [-0.17285, -0.14648]
+  mechanical loop random - off +0.12500 [+0.11361, +0.13672]
+mechanical refrain stock +0.17871 [+0.16536, +0.19303] | off +0.08984 [+0.07975, +0.10026] | gate +0.17741 [+0.16374, +0.19108] | random +0.17513 [+0.16146, +0.18880]
+  mechanical refrain gate - stock -0.00130 [-0.00977, +0.00716]
+  mechanical refrain gate - random +0.00228 [-0.00488, +0.00944]
+  mechanical refrain gate - off +0.08757 [+0.07194, +0.10352]
+  mechanical refrain random - stock -0.00358 [-0.01204, +0.00456]
+  mechanical refrain off - stock -0.08887 [-0.10482, -0.07324]
+  mechanical refrain random - off +0.08529 [+0.07030, +0.10091]
+mechanical anaphora stock +0.11892 [+0.11223, +0.12544] | off +0.06291 [+0.05841, +0.06752] | gate +0.11832 [+0.11182, +0.12476] | random +0.11819 [+0.11174, +0.12459]
+  mechanical anaphora gate - stock -0.00059 [-0.00389, +0.00263]
+  mechanical anaphora gate - random +0.00014 [-0.00221, +0.00247]
+  mechanical anaphora gate - off +0.05541 [+0.04787, +0.06288]
+  mechanical anaphora random - stock -0.00073 [-0.00379, +0.00228]
+  mechanical anaphora off - stock -0.05601 [-0.06354, -0.04866]
+  mechanical anaphora random - off +0.05528 [+0.04790, +0.06255]
+mechanical clean stock +0.15202 [+0.13932, +0.16536] | off +0.08887 [+0.07910, +0.09928] | gate +0.16471 [+0.15169, +0.17773] | random +0.15495 [+0.14225, +0.16764]
+  mechanical clean gate - stock +0.01270 [+0.00423, +0.02148]
+  mechanical clean gate - random +0.00977 [+0.00260, +0.01693]
+  mechanical clean gate - off +0.07585 [+0.06087, +0.09147]
+  mechanical clean random - stock +0.00293 [-0.00488, +0.01107]
+  mechanical clean off - stock -0.06315 [-0.07846, -0.04817]
+  mechanical clean random - off +0.06608 [+0.05143, +0.08106]
+mechanical third stock +0.55762 [+0.53971, +0.57454] | off +0.12435 [+0.11263, +0.13607] | gate +0.34342 [+0.32681, +0.36003] | random +0.44857 [+0.43066, +0.46615]
+  mechanical third gate - stock -0.21419 [-0.22852, -0.19954]
+  mechanical third gate - random -0.10514 [-0.11654, -0.09375]
+  mechanical third gate - off +0.21908 [+0.20020, +0.23730]
+  mechanical third random - stock -0.10905 [-0.12077, -0.09733]
+  mechanical third off - stock -0.43327 [-0.45248, -0.41341]
+  mechanical third random - off +0.32422 [+0.30469, +0.34342]
+mechanical never stock +0.09115 [+0.08105, +0.10124] | off +0.00684 [+0.00391, +0.00977] | gate +0.08626 [+0.07649, +0.09635] | random +0.08952 [+0.07943, +0.09928]
+  mechanical never gate - stock -0.00488 [-0.01237, +0.00293]
+  mechanical never gate - random -0.00326 [-0.00944, +0.00261]
+  mechanical never gate - off +0.07943 [+0.06966, +0.08952]
+  mechanical never random - stock -0.00163 [-0.00846, +0.00553]
+  mechanical never off - stock -0.08431 [-0.09440, -0.07389]
+  mechanical never random - off +0.08268 [+0.07259, +0.09245]
+mechanical completion_n stock +2.78874 [+2.57875, +3.00358] | off +0.19108 [+0.16895, +0.21517] | gate +0.68717 [+0.64258, +0.73341] | random +1.23926 [+1.16471, +1.31315]
+  mechanical completion_n gate - stock -2.10156 [-2.31220, -1.90202]
+  mechanical completion_n gate - random -0.55208 [-0.60612, -0.49805]
+  mechanical completion_n gate - off +0.49609 [+0.45051, +0.54232]
+  mechanical completion_n random - stock -1.54948 [-1.75750, -1.35969]
+  mechanical completion_n off - stock -2.59766 [-2.81055, -2.38996]
+  mechanical completion_n random - off +1.04818 [+0.97493, +1.11947]
+mechanical trigger_n stock +5.16406 [+4.88963, +5.43556] | off +0.80273 [+0.73958, +0.86882] | gate +3.81510 [+3.65199, +3.98047] | random +4.02995 [+3.84538, +4.20867]
+  mechanical trigger_n gate - stock -1.34896 [-1.56707, -1.14322]
+  mechanical trigger_n gate - random -0.21484 [-0.29980, -0.12988]
+  mechanical trigger_n gate - off +3.01237 [+2.85090, +3.17319]
+  mechanical trigger_n random - stock -1.13411 [-1.35938, -0.92611]
+  mechanical trigger_n off - stock -4.36133 [-4.62794, -4.09180]
+  mechanical trigger_n random - off +3.22721 [+3.05111, +3.39942]
+mechanical any_ana stock +0.31217 [+0.29557, +0.32845] | off +0.21484 [+0.20052, +0.22949] | gate +0.31217 [+0.29622, +0.32910] | random +0.31185 [+0.29590, +0.32845]
+  mechanical any_ana gate - stock +0.00000 [-0.00879, +0.00879]
+  mechanical any_ana gate - random +0.00033 [-0.00618, +0.00651]
+  mechanical any_ana gate - off +0.09733 [+0.07715, +0.11751]
+  mechanical any_ana random - stock -0.00033 [-0.00879, +0.00781]
+  mechanical any_ana off - stock -0.09733 [-0.11784, -0.07812]
+  mechanical any_ana random - off +0.09701 [+0.07715, +0.11784]
+mechanical pairs stock +3.60514 [+3.51692, +3.69661] | off +4.01530 [+3.95671, +4.07552] | gate +3.64518 [+3.55566, +3.73568] | random +3.64941 [+3.56054, +3.74056]
+  mechanical pairs gate - stock +0.04004 [+0.00879, +0.07227]
+  mechanical pairs gate - random -0.00423 [-0.02604, +0.01790]
+  mechanical pairs gate - off -0.37012 [-0.45540, -0.28124]
+  mechanical pairs random - stock +0.04427 [+0.01335, +0.07650]
+  mechanical pairs off - stock +0.41016 [+0.32259, +0.49578]
+  mechanical pairs random - off -0.36589 [-0.45150, -0.27604]
+conditional on stock has looplines same sequence retained: stock +1.00000 [+1.00000, +1.00000] | off +0.01587 [+0.00595, +0.02763] | gate +0.37897 [+0.33712, +0.42127] | random +0.56944 [+0.52505, +0.61145]
+conditional on stock has reflines same sequence retained: stock +1.00000 [+1.00000, +1.00000] | off +0.12568 [+0.09872, +0.15357] | gate +0.79053 [+0.75752, +0.82420] | random +0.80510 [+0.77164, +0.83758]
+first split stock off 3072/3072 = 1.00000, same 0/3072; mean position if split 13.001
+first split stock gate 1385/3072 = 0.45085, same 1687/3072; mean position if split 43.814
+first split stock random 1263/3072 = 0.41113, same 1809/3072; mean position if split 43.821
+first split gate random 1032/3072 = 0.33594, same 2040/3072; mean position if split 50.419
+illustration (post hoc first stock loop lost, same refrain retained) 114272150
+stock ~你的。我的生。我的名字。~我的名字。 我的聲音。 我的名字。~昨日有你。 我的時候。~月字的你時候。我的名字。我來了。 我的名字。 我的名字。 你也這樣美我。 
+off ~你的。我的生。我的名字。~我也來。我來我不知道。你是月影。你也歌。我的名字。一生給我說了。~你的聞我。⏎你來了。~我愛你。我說。~我願知道你的名字。這一年的年。
+gate ~你的。我的生。我的名字。~我的名字。 我的聲音。 我知你的名字。 我知道。~一時給我說了。 你的時候。 你來了。~我的名字，說我的名字，說字。 你也這樣美我。 
+random ~你的。我的生。我的名字。~我的名字。 我的聲音。 我知你的名字。 我知道。~一時給我說了。 你的時候。 你來了。~我的名字，說我的名字，說字。 你也這樣美我。 
+
+DELETION | raw pre-mask pre-temperature; shares per draw unless otherwise specified
+stock triggers 15864/245760 = 0.064551, observed completions 8567/15864 = 0.540028, raw copy mass 0.255866, renormalized copy 0.255866, deleted 0.000000, gate budget 0.023753, random overlap fraction 0.858884
+off triggers 2466/245760 = 0.010034, observed completions 587/2466 = 0.238037, raw copy mass 0.197318, renormalized copy 0.000000, deleted 0.197318, gate budget 0.001734, random overlap fraction 0.679293
+gate triggers 11720/245760 = 0.047689, observed completions 2111/11720 = 0.180119, raw copy mass 0.245913, renormalized copy 0.236478, deleted 0.012398, gate budget 0.012398, random overlap fraction 0.764684
+random triggers 12380/245760 = 0.050374, observed completions 3807/12380 = 0.307512, raw copy mass 0.247533, renormalized copy 0.237469, deleted 0.013607, gate budget 0.013607, random overlap fraction 0.765160
+Deleted mass gate - random on own paths -0.00121 [-0.00163, -0.00080]
+Fixed stock at-risk prefixes: same trigger, same mass; conditional probability of completing third+ pair, after sampler
+fixed stock +0.53660 [+0.52073, +0.55260] | off +0.20914 [+0.20072, +0.21748] | gate +0.16611 [+0.15888, +0.17324] | random +0.28318 [+0.27454, +0.29147]
+  fixed gate - stock -0.37048 [-0.39050, -0.35121]
+  fixed gate - random -0.11707 [-0.12243, -0.11188]
+  fixed gate - off -0.04302 [-0.04528, -0.04072]
+  fixed random - stock -0.25341 [-0.27404, -0.23339]
+  fixed off - stock -0.32746 [-0.34883, -0.30690]
+  fixed random - off +0.07405 [+0.06945, +0.07895]
+
+S pool ONLY | uniform 10–30 trimmed between consecutive ~; yield denominators include all assigned seeds
+stock no nonempty closed 138/1536 no eligible 377/1536 eligible 1159/1536 eligible stanzas 2539
+off no nonempty closed 11/1536 no eligible 149/1536 eligible 1387/1536 eligible stanzas 3415
+gate no nonempty closed 129/1536 no eligible 372/1536 eligible 1164/1536 eligible stanzas 2578
+random no nonempty closed 138/1536 no eligible 372/1536 eligible 1164/1536 eligible stanzas 2568
+S no_closed stock +0.08984 [+0.07552, +0.10417] | off +0.00716 [+0.00326, +0.01172] | gate +0.08398 [+0.07031, +0.09766] | random +0.08984 [+0.07552, +0.10482]
+  S no_closed gate - stock -0.00586 [-0.01628, +0.00456]
+  S no_closed gate - random -0.00586 [-0.01432, +0.00260]
+  S no_closed gate - off +0.07682 [+0.06315, +0.09049]
+  S no_closed random - stock +0.00000 [-0.00977, +0.00977]
+  S no_closed off - stock -0.08268 [-0.09701, -0.06836]
+  S no_closed random - off +0.08268 [+0.06836, +0.09701]
+S missing stock +0.24544 [+0.22396, +0.26693] | off +0.09701 [+0.08268, +0.11133] | gate +0.24219 [+0.22070, +0.26367] | random +0.24219 [+0.22070, +0.26367]
+  S missing gate - stock -0.00326 [-0.01562, +0.00911]
+  S missing gate - random +0.00000 [-0.00846, +0.00846]
+  S missing gate - off +0.14518 [+0.12240, +0.16797]
+  S missing random - stock -0.00326 [-0.01432, +0.00846]
+  S missing off - stock -0.14844 [-0.17188, -0.12500]
+  S missing random - off +0.14518 [+0.12174, +0.16797]
+S joint coverage 1040/1536 = 0.67708, joint exclusions 496/1536; by # eligible arms [67, 261, 51, 117, 1040]
+A stock leg True random leg True A/B/C {'A': True, 'B': True, 'C': True}
+
+BLIND DESIGN | gpt-6.3-astra high, 8 sessions, 2 at once maximum; scores 0 1 2
+Reconstructed all decks and key; unique reader/seed pairs 2048 PASS. Arm order stock off gate random
+reader 1 lock PASS 01025d80a45b58277d83e2e60b8e0889e3e2dd5865331132cb5619c04a7c8de2
+reader 1 P marks 128 ordered True sha256 383f4785209291afd3e17105db1a88ab90de871e5285881c0bf2f7bf7a378fdd
+reader 1 S marks 128 ordered True sha256 a9770bc104e0c4e9094f2b9b80660167912158ff7fc78261297ff516d7f57d24
+reader 2 lock PASS ec72458c12d3cf05ba761c836c9631184ad0f9a41e98da24d8d7357ba0dbe246
+reader 2 P marks 128 ordered True sha256 8f5d02d071f0cdf9effc04c94bb710be195a6a1faea375597fbc65acf37b802b
+reader 2 S marks 128 ordered True sha256 e78ce80d68a005a653f0f569ef860c0339c1771ec20f2a6d59db676f9f210c4e
+reader 3 lock PASS 427763a8549933aa066abd9dd86f906787713cc50dea0a0cbd7b2f64493a407f
+reader 3 P marks 128 ordered True sha256 179c3917ba595479ca675d0787c21b4b442013065dab70fbb30c5d3ad6f500b6
+reader 3 S marks 128 ordered True sha256 8271f44c94110296663e56d8fb31194a9d2a5f43b2df08779c7d22ff45742f1f
+reader 4 lock PASS e824e2cb20857b8fff1b9e6cb910608f3d870eab609fe8ad44b5ef97700cb323
+reader 4 P marks 128 ordered True sha256 3cc52841a06f7e07530e47a181082247114138a57e3cdd307a6868be4c642360
+reader 4 S marks 128 ordered True sha256 133baeda2c4f6f758b9583f28a5737309aada0d3f438297dbb025b964b8b6b7e
+reader 5 lock PASS edac7959d8232b239dfe9fb1b55db48ec18e7a7ca47c858dc1b21ade06050023
+reader 5 P marks 128 ordered True sha256 3cc20346024a531915957ad2647c8d3b95efdf7c43b29fbac7a047d19f5f6d31
+reader 5 S marks 128 ordered True sha256 55cbde2d7fe19498463f074a22d35c6cacfcc4ad01d8773f1c91ad9c239c7bd6
+reader 6 lock PASS 6b22a868a5228eceb3e18e52b49534444d4c0107feba7a2b9a6dee6663c30374
+reader 6 P marks 128 ordered True sha256 fb720d8bfdfdc74162bb2525d263d4e22c42540632503d36c643a7a14caceb85
+reader 6 S marks 128 ordered True sha256 234da1ebfd4490f33e5886d9522dbb011c304ebd2bacd2abc8a7317e1a31cf90
+reader 7 lock PASS 6323929345e607c8d36382569cbe7fdc23529b86bc7525aa3fc1a588fe4df70f
+reader 7 P marks 128 ordered True sha256 fc66e9de80a86b9317e5be673d54ec16d03ce5058861e85e791a4d875518e481
+reader 7 S marks 128 ordered True sha256 b119423068e36908be7cf9b4f2174944cccd4383454b6ca0a27ff5266fdaa36e
+reader 8 lock PASS 4b86b0449824c3ab6e13e266b621d8f381a3c9231af28d02a8b3b015393f3f39
+reader 8 P marks 128 ordered True sha256 996a012a1437c7da9c5065b1227efa48734517ee32c46439cf3cda248f77f3fd
+reader 8 S marks 128 ordered True sha256 c47fe08bb65173da9dea451a979a27ff03c3df73e9c8a353a6f738ded901f127
+valid unique marks / displays 2048/2048 missing 0
+
+BLIND P poststrata (gate != random; gate == random != stock; all three same) {'population': [540, 212, 784], 'sample': [128, 64, 64]}
+P reader 1: 128 mean 0.8984, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 5, '0r': 14, '0s': 18, '1h': 11, '1r': 3, '1s': 53, '2': 24}
+P reader 2: 128 mean 0.8438, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 3, '0r': 13, '0s': 26, '1h': 13, '1r': 7, '1s': 44, '2': 22}
+P reader 3: 128 mean 0.8594, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 5, '0r': 10, '0s': 15, '1h': 12, '1r': 11, '1s': 63, '2': 12}
+P reader 4: 128 mean 0.7734, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 6, '0r': 12, '0s': 23, '1h': 6, '1r': 6, '1s': 63, '2': 12}
+P reader 5: 128 mean 1.0469, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0r': 8, '0s': 18, '1h': 10, '1r': 7, '1s': 53, '2': 32}
+P reader 6: 128 mean 1.0156, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 3, '0r': 7, '0s': 19, '1h': 6, '1r': 13, '1s': 49, '2': 31}
+P reader 7: 128 mean 0.9766, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 3, '0r': 8, '0s': 19, '1h': 5, '1r': 7, '1s': 59, '2': 27}
+P reader 8: 128 mean 0.9766, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0r': 9, '0s': 24, '1h': 4, '1r': 7, '1s': 54, '2': 30}
+P complete matched four-seed blocks 64/64
+P unweighted identical gate displays vs stock random off 74 128 0 of 256
+P same display pairs (non-independent) {'pairs': 286, 'same_grade': 235, 'same_code': 214, 'severe': 0} exact grade 235/286
+P unweighted raw counts stock {'0h': 5, '0r': 42, '0s': 40, '1h': 15, '1r': 23, '1s': 90, '2': 41}
+P unweighted raw counts off {'0h': 1, '0s': 45, '1h': 18, '1r': 1, '1s': 133, '2': 58}
+P unweighted raw counts gate {'0h': 10, '0r': 14, '0s': 41, '1h': 17, '1r': 21, '1s': 108, '2': 45}
+P unweighted raw counts random {'0h': 9, '0r': 25, '0s': 36, '1h': 17, '1r': 16, '1s': 107, '2': 46}
+P represented mass 1536/1536 omitted 0
+P stratum 0 team 0 nblocks 16 weight 0.175781 pooled marks 0.7891 1.0938 0.9062 0.8984 r 0.4062 0.0156 0.1719 0.2656
+P stratum 0 team 1 nblocks 16 weight 0.175781 pooled marks 0.7891 1.1875 1.0469 0.9453 r 0.2656 0.0000 0.2109 0.2109
+P stratum 1 team 0 nblocks 8 weight 0.069010 pooled marks 0.5625 0.9375 0.7500 0.7500 r 0.3438 0.0000 0.1562 0.1562
+P stratum 1 team 1 nblocks 8 weight 0.069010 pooled marks 0.8750 0.8750 0.8281 0.8281 r 0.3125 0.0000 0.1250 0.1250
+P stratum 2 team 0 nblocks 8 weight 0.255208 pooled marks 0.7708 0.8125 0.7708 0.7708 r 0.0000 0.0000 0.0000 0.0000
+P stratum 2 team 1 nblocks 8 weight 0.255208 pooled marks 1.1771 1.1875 1.1771 1.1771 r 0.0417 0.0000 0.0417 0.0417
+P weighted paired estimates, primary = pool identical displays within seed, sensitivity = raw
+P pooled mark stock +0.87373 [+0.78279, +0.95700] | off +1.03650 [+0.95444, +1.11790] | gate +0.94935 [+0.86799, +1.02424] | random +0.93013 [+0.84336, +1.01139]
+  P pooled mark gate - stock +0.07562 [+0.03012, +0.11750] approximate_80pct_MDE=0.06181
+  P pooled mark gate - random +0.01923 [-0.01923, +0.05493] approximate_80pct_MDE=0.05245
+  P pooled mark gate - off -0.08714 [-0.18515, +0.00937] approximate_80pct_MDE=0.13981
+  P pooled mark random - stock +0.05640 [+0.01354, +0.10034] approximate_80pct_MDE=0.06161
+  P pooled mark off - stock +0.16277 [+0.06183, +0.26915] approximate_80pct_MDE=0.14866
+  P pooled mark random - off -0.10637 [-0.20838, -0.00849] approximate_80pct_MDE=0.14204
+P pooled good stock +0.16638 [+0.12647, +0.20818] | off +0.21151 [+0.15607, +0.26609] | gate +0.17717 [+0.13858, +0.21692] | random +0.17443 [+0.13176, +0.21750]
+  P pooled good gate - stock +0.01079 [-0.01569, +0.03590]
+  P pooled good gate - random +0.00275 [-0.02472, +0.02884]
+  P pooled good gate - off -0.03433 [-0.08524, +0.01873]
+  P pooled good random - stock +0.00805 [-0.01746, +0.03473]
+  P pooled good off - stock +0.04513 [-0.00786, +0.09649]
+  P pooled good random - off -0.03708 [-0.08558, +0.01233]
+P pooled broken stock +0.29265 [+0.23729, +0.35297] | off +0.17501 [+0.12866, +0.22227] | gate +0.22782 [+0.17683, +0.28190] | random +0.24430 [+0.19020, +0.30300]
+  P pooled broken gate - stock -0.06483 [-0.09866, -0.03246]
+  P pooled broken gate - random -0.01648 [-0.04395, +0.01099]
+  P pooled broken gate - off +0.05281 [-0.01433, +0.12449]
+  P pooled broken random - stock -0.04835 [-0.07837, -0.01775]
+  P pooled broken off - stock -0.11764 [-0.19651, -0.04455]
+  P pooled broken random - off +0.06929 [+0.00007, +0.14493]
+P pooled r stock +0.17402 [+0.14319, +0.20604] | off +0.00275 [+0.00000, +0.00824] | gate +0.09733 [+0.06934, +0.12874] | random +0.11381 [+0.07970, +0.14912]
+  P pooled r gate - stock -0.07669 [-0.09964, -0.05404] approximate_80pct_MDE=0.03259
+  P pooled r gate - random -0.01648 [-0.04123, +0.00824] approximate_80pct_MDE=0.03584
+  P pooled r gate - off +0.09459 [+0.06483, +0.12716] approximate_80pct_MDE=0.04418
+  P pooled r random - stock -0.06021 [-0.08699, -0.03373] approximate_80pct_MDE=0.03746
+  P pooled r off - stock -0.17128 [-0.20408, -0.13957] approximate_80pct_MDE=0.04639
+  P pooled r random - off +0.11107 [+0.07517, +0.14761] approximate_80pct_MDE=0.05191
+P pooled s stock +0.54576 [+0.49713, +0.59418] | off +0.71442 [+0.65277, +0.77476] | gate +0.59194 [+0.54508, +0.63969] | random +0.58095 [+0.53097, +0.63320]
+  P pooled s gate - stock +0.04618 [+0.01960, +0.07492]
+  P pooled s gate - random +0.01099 [-0.01648, +0.03845]
+  P pooled s gate - off -0.12248 [-0.19742, -0.04800]
+  P pooled s random - stock +0.03520 [+0.00164, +0.07109]
+  P pooled s off - stock +0.16866 [+0.09527, +0.24291]
+  P pooled s random - off -0.13346 [-0.21058, -0.05640]
+P pooled h stock +0.11384 [+0.07919, +0.15263] | off +0.07133 [+0.04066, +0.10565] | gate +0.13355 [+0.09526, +0.17427] | random +0.13081 [+0.09416, +0.17043]
+  P pooled h gate - stock +0.01971 [-0.00009, +0.04021]
+  P pooled h gate - random +0.00275 [-0.01648, +0.02335]
+  P pooled h gate - off +0.06222 [+0.00978, +0.11632]
+  P pooled h random - stock +0.01697 [+0.00156, +0.03276]
+  P pooled h off - stock -0.04251 [-0.09398, +0.00796]
+  P pooled h random - off +0.05948 [+0.00612, +0.11354]
+P pooled r_loss stock +0.28713 [+0.23108, +0.34743] | off +0.00275 [+0.00000, +0.00824] | gate +0.13855 [+0.09142, +0.19088] | random +0.18113 [+0.12230, +0.24511]
+  P pooled r_loss gate - stock -0.14858 [-0.18997, -0.10631]
+  P pooled r_loss gate - random -0.04257 [-0.08102, -0.00549]
+  P pooled r_loss gate - off +0.13581 [+0.08758, +0.18946]
+  P pooled r_loss random - stock -0.10601 [-0.14877, -0.06216]
+  P pooled r_loss off - stock -0.28439 [-0.34491, -0.22811]
+  P pooled r_loss random - off +0.17838 [+0.11787, +0.24311]
+P pooled s_loss stock +0.68396 [+0.61298, +0.75355] | off +0.88668 [+0.79659, +0.97841] | gate +0.73152 [+0.66148, +0.80115] | random +0.70954 [+0.63818, +0.78240]
+  P pooled s_loss gate - stock +0.04756 [+0.00843, +0.08873]
+  P pooled s_loss gate - random +0.02197 [-0.01373, +0.05905]
+  P pooled s_loss gate - off -0.15516 [-0.26849, -0.05042]
+  P pooled s_loss random - stock +0.02558 [-0.02238, +0.07560]
+  P pooled s_loss off - stock +0.20272 [+0.09336, +0.31415]
+  P pooled s_loss random - off -0.17713 [-0.29113, -0.06773]
+P pooled h_loss stock +0.15518 [+0.09926, +0.21988] | off +0.07408 [+0.04250, +0.10893] | gate +0.18058 [+0.12097, +0.24713] | random +0.17920 [+0.11992, +0.24582]
+  P pooled h_loss gate - stock +0.02540 [-0.00177, +0.05287]
+  P pooled h_loss gate - random +0.00137 [-0.02472, +0.02884]
+  P pooled h_loss gate - off +0.10650 [+0.03311, +0.18544]
+  P pooled h_loss random - stock +0.02403 [+0.00264, +0.04639]
+  P pooled h_loss off - stock -0.08110 [-0.15695, -0.00913]
+  P pooled h_loss random - off +0.10513 [+0.02991, +0.18442]
+P raw mark stock +0.88428 [+0.79215, +0.97535] | off +1.03650 [+0.95444, +1.11790] | gate +0.92078 [+0.83519, +0.99760] | random +0.94816 [+0.85904, +1.02995]
+  P raw mark gate - stock +0.03650 [-0.02142, +0.09052] approximate_80pct_MDE=0.08075
+  P raw mark gate - random -0.02738 [-0.07760, +0.02250] approximate_80pct_MDE=0.07131
+  P raw mark gate - off -0.11572 [-0.21628, -0.01851] approximate_80pct_MDE=0.14280
+  P raw mark random - stock +0.06388 [+0.00328, +0.12220] approximate_80pct_MDE=0.08501
+  P raw mark off - stock +0.15222 [+0.04952, +0.25903] approximate_80pct_MDE=0.14981
+  P raw mark random - off -0.08834 [-0.19341, +0.01404] approximate_80pct_MDE=0.14768
+P raw good stock +0.16364 [+0.11617, +0.21587] | off +0.21151 [+0.15607, +0.26609] | gate +0.16475 [+0.12612, +0.20496] | random +0.18960 [+0.14363, +0.23418]
+  P raw good gate - stock +0.00112 [-0.04366, +0.04466]
+  P raw good gate - random -0.02484 [-0.06610, +0.01321]
+  P raw good gate - off -0.04675 [-0.09540, +0.00184]
+  P raw good random - stock +0.02596 [-0.01569, +0.06584]
+  P raw good off - stock +0.04787 [-0.01064, +0.10344]
+  P raw good random - off -0.02191 [-0.07644, +0.03628]
+P raw broken stock +0.27936 [+0.22261, +0.33944] | off +0.17501 [+0.12866, +0.22227] | gate +0.24398 [+0.18702, +0.30772] | random +0.24143 [+0.18697, +0.29910]
+  P raw broken gate - stock -0.03538 [-0.07794, +0.00881]
+  P raw broken gate - random +0.00254 [-0.03944, +0.04302]
+  P raw broken gate - off +0.06897 [-0.00798, +0.14958]
+  P raw broken random - stock -0.03792 [-0.07866, +0.00458]
+  P raw broken off - stock -0.10435 [-0.17973, -0.03394]
+  P raw broken random - off +0.06643 [-0.00157, +0.13900]
+P raw r stock +0.17137 [+0.13985, +0.20445] | off +0.00275 [+0.00000, +0.00824] | gate +0.10128 [+0.07062, +0.13475] | random +0.11253 [+0.07918, +0.14874]
+  P raw r gate - stock -0.07009 [-0.09735, -0.04132] approximate_80pct_MDE=0.04030
+  P raw r gate - random -0.01125 [-0.04061, +0.01864] approximate_80pct_MDE=0.04245
+  P raw r gate - off +0.09853 [+0.06663, +0.13300] approximate_80pct_MDE=0.04702
+  P raw r random - stock -0.05884 [-0.08610, -0.03137] approximate_80pct_MDE=0.03875
+  P raw r off - stock -0.16862 [-0.20262, -0.13613] approximate_80pct_MDE=0.04742
+  P raw r random - off +0.10978 [+0.07395, +0.14653] approximate_80pct_MDE=0.05226
+
+BLIND S poststrata (gate != random; gate == random != stock; all three same) {'population': [63, 75, 902], 'sample': [56, 72, 128]}
+S reader 1: 128 mean 1.0859, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 1, '0s': 31, '1h': 9, '1r': 1, '1s': 43, '2': 43}
+S reader 2: 128 mean 1.0000, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 2, '0s': 38, '1h': 5, '1r': 2, '1s': 41, '2': 40}
+S reader 3: 128 mean 0.9844, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0r': 2, '0s': 37, '1h': 9, '1r': 3, '1s': 40, '2': 37}
+S reader 4: 128 mean 0.9766, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 1, '0r': 1, '0s': 34, '1h': 10, '1r': 1, '1s': 48, '2': 33}
+S reader 5: 128 mean 0.9609, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0r': 5, '0s': 34, '1h': 6, '1r': 1, '1s': 48, '2': 34}
+S reader 6: 128 mean 1.0078, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 3, '0r': 1, '0s': 34, '1h': 8, '1r': 2, '1s': 41, '2': 39}
+S reader 7: 128 mean 0.9844, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0r': 2, '0s': 37, '1h': 7, '1r': 3, '1s': 42, '2': 37}
+S reader 8: 128 mean 0.9062, arms {0: 32, 1: 32, 2: 32, 3: 32} marks {'0h': 1, '0s': 49, '1h': 7, '1r': 1, '1s': 32, '2': 38}
+S complete matched four-seed blocks 64/64
+S unweighted identical gate displays vs stock random off 136 200 9 of 256
+S same display pairs (non-independent) {'pairs': 521, 'same_grade': 469, 'same_code': 451, 'severe': 0} exact grade 469/521
+S unweighted raw counts stock {'0h': 3, '0r': 8, '0s': 67, '1h': 13, '1r': 4, '1s': 82, '2': 79}
+S unweighted raw counts off {'0h': 2, '0s': 73, '1h': 24, '1s': 83, '2': 74}
+S unweighted raw counts gate {'0h': 1, '0s': 75, '1h': 13, '1r': 4, '1s': 87, '2': 76}
+S unweighted raw counts random {'0h': 2, '0r': 3, '0s': 79, '1h': 11, '1r': 6, '1s': 83, '2': 72}
+S represented mass 1040/1040 omitted 0
+S stratum 0 team 0 nblocks 7 weight 0.030288 pooled marks 0.8750 1.0000 0.9286 0.7321 r 0.0893 0.0000 0.0357 0.0893
+S stratum 0 team 1 nblocks 7 weight 0.030288 pooled marks 0.9464 0.9286 0.9464 0.7857 r 0.1071 0.0000 0.0000 0.1429
+S stratum 1 team 0 nblocks 9 weight 0.036058 pooled marks 1.1667 0.9167 0.9861 0.9861 r 0.0556 0.0000 0.0278 0.0278
+S stratum 1 team 1 nblocks 9 weight 0.036058 pooled marks 1.0833 1.1111 1.2222 1.2222 r 0.1111 0.0000 0.0556 0.0556
+S stratum 2 team 0 nblocks 16 weight 0.433654 pooled marks 1.0378 1.1523 1.0378 1.0378 r 0.0000 0.0000 0.0000 0.0000
+S stratum 2 team 1 nblocks 16 weight 0.433654 pooled marks 0.8958 0.8438 0.8958 0.8958 r 0.0000 0.0000 0.0000 0.0000
+S weighted paired estimates, primary = pool identical displays within seed, sensitivity = raw
+S pooled mark stock +0.97481 [+0.85588, +1.08779] | off +0.99714 [+0.87410, +1.11703] | gate +0.97493 [+0.85700, +1.08746] | random +0.96411 [+0.84713, +1.07681]
+  S pooled mark gate - stock +0.00012 [-0.01691, +0.01847] approximate_80pct_MDE=0.02517
+  S pooled mark gate - random +0.01082 [-0.00379, +0.02434] approximate_80pct_MDE=0.02033
+  S pooled mark gate - off -0.02222 [-0.17963, +0.13491] approximate_80pct_MDE=0.22322
+  S pooled mark random - stock -0.01070 [-0.02921, +0.00907] approximate_80pct_MDE=0.02701
+  S pooled mark off - stock +0.02234 [-0.13327, +0.17959] approximate_80pct_MDE=0.22256
+  S pooled mark random - off -0.03303 [-0.19002, +0.12283] approximate_80pct_MDE=0.22392
+S pooled good stock +0.27278 [+0.21600, +0.32921] | off +0.30452 [+0.23006, +0.38020] | gate +0.26903 [+0.21271, +0.32703] | random +0.26795 [+0.21123, +0.32498]
+  S pooled good gate - stock -0.00375 [-0.01404, +0.00749]
+  S pooled good gate - random +0.00108 [-0.00595, +0.00811]
+  S pooled good gate - off -0.03548 [-0.11375, +0.04028]
+  S pooled good random - stock -0.00483 [-0.01358, +0.00525]
+  S pooled good off - stock +0.03174 [-0.04431, +0.11093]
+  S pooled good random - off -0.03656 [-0.11517, +0.03949]
+S pooled broken stock +0.29797 [+0.22746, +0.37385] | off +0.30737 [+0.24294, +0.37638] | gate +0.29411 [+0.22308, +0.36898] | random +0.30384 [+0.23318, +0.38030]
+  S pooled broken gate - stock -0.00387 [-0.01374, +0.00559]
+  S pooled broken gate - random -0.00974 [-0.01839, -0.00054]
+  S pooled broken gate - off -0.01327 [-0.11128, +0.08701]
+  S pooled broken random - stock +0.00587 [-0.00583, +0.01785]
+  S pooled broken off - stock +0.00940 [-0.09056, +0.10582]
+  S pooled broken random - off -0.00353 [-0.10235, +0.09695]
+S pooled r stock +0.01196 [+0.00617, +0.01837] | off +0.00000 [+0.00000, +0.00000] | gate +0.00409 [+0.00000, +0.00917] | random +0.01004 [+0.00487, +0.01575]
+  S pooled r gate - stock -0.00787 [-0.01490, -0.00116] approximate_80pct_MDE=0.00973
+  S pooled r gate - random -0.00595 [-0.01028, -0.00108] approximate_80pct_MDE=0.00654
+  S pooled r gate - off +0.00409 [+0.00000, +0.00917] approximate_80pct_MDE=0.00657
+  S pooled r random - stock -0.00192 [-0.00717, +0.00333] approximate_80pct_MDE=0.00767
+  S pooled r off - stock -0.01196 [-0.01837, -0.00617] approximate_80pct_MDE=0.00864
+  S pooled r random - off +0.01004 [+0.00487, +0.01575] approximate_80pct_MDE=0.00789
+S pooled s stock +0.65365 [+0.59175, +0.71631] | off +0.59782 [+0.50928, +0.68554] | gate +0.66248 [+0.60117, +0.72457] | random +0.66140 [+0.60042, +0.72431]
+  S pooled s gate - stock +0.00883 [-0.00359, +0.02003]
+  S pooled s gate - random +0.00108 [-0.00703, +0.00974]
+  S pooled s gate - off +0.06467 [-0.03648, +0.16736]
+  S pooled s random - stock +0.00775 [-0.00258, +0.01767]
+  S pooled s off - stock -0.05583 [-0.15867, +0.04560]
+  S pooled s random - off +0.06359 [-0.03742, +0.16731]
+S pooled h stock +0.06161 [+0.03493, +0.09089] | off +0.09767 [+0.05878, +0.14041] | gate +0.06439 [+0.03735, +0.09346] | random +0.06061 [+0.03417, +0.08952]
+  S pooled h gate - stock +0.00278 [-0.00363, +0.00950]
+  S pooled h gate - random +0.00379 [-0.00162, +0.00974]
+  S pooled h gate - off -0.03327 [-0.08329, +0.01566]
+  S pooled h random - stock -0.00100 [-0.00451, +0.00300]
+  S pooled h off - stock +0.03606 [-0.01363, +0.08594]
+  S pooled h random - off -0.03706 [-0.08717, +0.01259]
+S pooled r_loss stock +0.02029 [+0.00979, +0.03233] | off +0.00000 [+0.00000, +0.00000] | gate +0.00409 [+0.00000, +0.00917] | random +0.01328 [+0.00633, +0.02115]
+  S pooled r_loss gate - stock -0.01621 [-0.02831, -0.00563]
+  S pooled r_loss gate - random -0.00919 [-0.01623, -0.00270]
+  S pooled r_loss gate - off +0.00409 [+0.00000, +0.00917]
+  S pooled r_loss random - stock -0.00701 [-0.01635, +0.00148]
+  S pooled r_loss off - stock -0.02029 [-0.03233, -0.00979]
+  S pooled r_loss random - off +0.01328 [+0.00633, +0.02115]
+S pooled s_loss stock +0.92974 [+0.80845, +1.05840] | off +0.89741 [+0.75636, +1.04384] | gate +0.94304 [+0.82051, +1.07140] | random +0.94845 [+0.82390, +1.07716]
+  S pooled s_loss gate - stock +0.01330 [-0.00752, +0.03325]
+  S pooled s_loss gate - random -0.00541 [-0.02109, +0.00974]
+  S pooled s_loss gate - off +0.04563 [-0.14533, +0.23524]
+  S pooled s_loss random - stock +0.01871 [-0.00250, +0.03936]
+  S pooled s_loss off - stock -0.03233 [-0.22245, +0.15943]
+  S pooled s_loss random - off +0.05104 [-0.14186, +0.24225]
+S pooled h_loss stock +0.07516 [+0.03991, +0.11627] | off +0.10544 [+0.06224, +0.15234] | gate +0.07795 [+0.04263, +0.11927] | random +0.07416 [+0.03885, +0.11496]
+  S pooled h_loss gate - stock +0.00278 [-0.00363, +0.00950]
+  S pooled h_loss gate - random +0.00379 [-0.00162, +0.00974]
+  S pooled h_loss gate - off -0.02750 [-0.08756, +0.03376]
+  S pooled h_loss random - stock -0.00100 [-0.00451, +0.00300]
+  S pooled h_loss off - stock +0.03028 [-0.03124, +0.09136]
+  S pooled h_loss random - off -0.03129 [-0.09189, +0.03044]
+S raw mark stock +0.97189 [+0.84518, +1.09281] | off +0.99884 [+0.87615, +1.11828] | gate +0.98813 [+0.87895, +1.09262] | random +0.95213 [+0.82612, +1.07208]
+  S raw mark gate - stock +0.01624 [-0.02926, +0.06223] approximate_80pct_MDE=0.06580
+  S raw mark gate - random +0.03600 [-0.01111, +0.08720] approximate_80pct_MDE=0.07121
+  S raw mark gate - off -0.01071 [-0.16860, +0.14538] approximate_80pct_MDE=0.22074
+  S raw mark random - stock -0.01976 [-0.06930, +0.02864] approximate_80pct_MDE=0.06969
+  S raw mark off - stock +0.02695 [-0.13600, +0.19129] approximate_80pct_MDE=0.23370
+  S raw mark random - off -0.04670 [-0.20251, +0.10866] approximate_80pct_MDE=0.22357
+S raw good stock +0.27104 [+0.21182, +0.33110] | off +0.30621 [+0.23091, +0.38231] | gate +0.27349 [+0.21459, +0.33355] | random +0.26355 [+0.20810, +0.31960]
+  S raw good gate - stock +0.00245 [-0.02112, +0.02755]
+  S raw good gate - random +0.00994 [-0.01941, +0.04074]
+  S raw good gate - off -0.03272 [-0.11316, +0.04429]
+  S raw good random - stock -0.00749 [-0.03632, +0.02165]
+  S raw good off - stock +0.03517 [-0.04256, +0.11471]
+  S raw good random - off -0.04266 [-0.12469, +0.03799]
+S raw broken stock +0.29915 [+0.22277, +0.38077] | off +0.30737 [+0.24294, +0.37638] | gate +0.28536 [+0.21744, +0.35705] | random +0.31141 [+0.23247, +0.39565]
+  S raw broken gate - stock -0.01379 [-0.05376, +0.02426]
+  S raw broken gate - random -0.02606 [-0.06964, +0.01099]
+  S raw broken gate - off -0.02202 [-0.11820, +0.07734]
+  S raw broken random - stock +0.01226 [-0.02445, +0.05000]
+  S raw broken off - stock +0.00822 [-0.09642, +0.11279]
+  S raw broken random - off +0.00404 [-0.09490, +0.10472]
+S raw r stock +0.01250 [+0.00633, +0.01891] | off +0.00000 [+0.00000, +0.00000] | gate +0.00409 [+0.00000, +0.00917] | random +0.00950 [+0.00425, +0.01558]
+  S raw r gate - stock -0.00841 [-0.01575, -0.00192] approximate_80pct_MDE=0.00997
+  S raw r gate - random -0.00541 [-0.00974, -0.00108] approximate_80pct_MDE=0.00650
+  S raw r gate - off +0.00409 [+0.00000, +0.00917] approximate_80pct_MDE=0.00657
+  S raw r random - stock -0.00300 [-0.00909, +0.00232] approximate_80pct_MDE=0.00819
+  S raw r off - stock -0.01250 [-0.01891, -0.00633] approximate_80pct_MDE=0.00883
+  S raw r random - off +0.00950 [+0.00425, +0.01558] approximate_80pct_MDE=0.00794
+decision D stock leg True random leg False
+decision E stock leg False random leg False
+poem minus stanza effect gate - stock +0.07550 [+0.02731, +0.12156] approximate_80pct_MDE=0.06658
+stanza equivalent True material gain False
+reader votes {'D': False, 'E': False, 'F': False}
+VERDICT PARTIAL 3/6 {'A': True, 'B': True, 'C': True, 'D': False, 'E': False, 'F': False}
+readings.tsv SHA256 36977c269b274ac1053fef19e8b4adc6acc506747924366932f6414add6cee2e
+structural.tsv SHA256 2495fb98482d9dca62d9c66da9513cc697a253d446562effa6bd30c0e2329121
+analyze.py SHA256 3cf7109b3c0d5128f3ee4ae05701e029aaf74baa895570ec7e64ca4f46f82302
+weights final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+End integrity PASS
+
+----- D114 descriptive appendage / independent code path -----
+Post-registration descriptive checks (see EXPLORATORY.md), not extra tests.
+Percent key: loop, refrain, adjacent-stanza same opener, clean refrain, third pair. Also exploratory decomposition by tripled line length.
+stock 16.41% 17.87% 11.89% 15.20% 55.76% loop poems 504 single-only 63 longer-only 421 both 20 any longer 441 leading repeated lines (poem counts) [('月兒', 45), ('一年', 19), ('我來了', 18), ('我也愛你', 18), ('我愛你', 17), ('我也來', 16), ('我的名字', 15), ('我來', 15)]
+off 0.42% 8.98% 6.29% 8.89% 12.43% loop poems 13 single-only 1 longer-only 12 both 0 any longer 12 leading repeated lines (poem counts) [('愛你', 3), ('月兒', 3), ('我也愛你', 3), ('我愛你', 2), ('來', 1), ('我的名字', 1)]
+gate 8.59% 17.74% 11.83% 16.47% 34.34% loop poems 264 single-only 93 longer-only 161 both 10 any longer 171 leading repeated lines (poem counts) [('月兒', 41), ('來', 14), ('我愛你', 12), ('月', 11), ('知音', 10), ('愛你', 9), ('一年', 8), ('我來', 8)]
+random 12.92% 17.51% 11.82% 15.49% 44.86% loop poems 397 single-only 84 longer-only 293 both 20 any longer 313 leading repeated lines (poem counts) [('月兒', 47), ('一年', 21), ('我愛你', 18), ('來', 12), ('月', 12), ('我也', 11), ('我的名字', 11), ('我來', 10)]
+Loop relative reduction gate from stock 47.62%
+Recount PASS split/regex checks identical for all 12288 poems.
+Unique reader session headers 8 fresh folder audits 8 input and sealed code mappings 2048
+masked P arm-balanced read seeds 256 of 1536 sampling strata pop/sample 540/128 212/64 784/64
+Weighted marks: mean; good, broken, stuck, wording and fit as percentages; loss from r/s/h
+P stock 0.87373 16.64% 29.27% 17.40% 54.58% 11.38% 0.28713 0.68396 0.15518
+P off 1.03650 21.15% 17.50% 0.27% 71.44% 7.13% 0.00275 0.88668 0.07408
+P gate 0.94935 17.72% 22.78% 9.73% 59.19% 13.36% 0.13855 0.73152 0.18058
+P random 0.93013 17.44% 24.43% 11.38% 58.10% 13.08% 0.18113 0.70954 0.17920
+P changed share gate vs stock weighted sample 0.462118 population 0.460286
+P gate vs stock changed 707/1536 = 46.03%, sampled 182/256; changed-only mark and stuck deltas +0.16364 -0.16595
+P gate vs stock lost-point changes by r,s,h -0.14858 +0.04756 +0.02540
+P changed share gate vs random weighted sample 0.351562 population 0.351562
+P gate vs random changed 540/1536 = 35.16%, sampled 128/256; changed-only mark and stuck deltas +0.05469 -0.04688
+P gate vs random lost-point changes by r,s,h -0.04257 +0.02197 +0.00137
+P changed share gate vs off weighted sample 1.000000 population 1.000000
+P gate vs off changed 1536/1536 = 100.00%, sampled 256/256; all mark and stuck deltas -0.08714 +0.09459
+P gate vs off lost-point changes by r,s,h +0.13581 -0.15516 +0.10650
+masked S arm-balanced read seeds 256 of 1040 sampling strata pop/sample 63/56 75/72 902/128
+Weighted marks: mean; good, broken, stuck, wording and fit as percentages; loss from r/s/h
+S stock 0.97481 27.28% 29.80% 1.20% 65.37% 6.16% 0.02029 0.92974 0.07516
+S off 0.99714 30.45% 30.74% 0.00% 59.78% 9.77% 0.00000 0.89741 0.10544
+S gate 0.97493 26.90% 29.41% 0.41% 66.25% 6.44% 0.00409 0.94304 0.07795
+S random 0.96411 26.80% 30.38% 1.00% 66.14% 6.06% 0.01328 0.94845 0.07416
+S changed share gate vs stock weighted sample 0.124038 population 0.124038
+S gate vs stock changed 129/1040 = 12.40%, sampled 120/256; changed-only mark and stuck deltas +0.00097 -0.06347
+S gate vs stock lost-point changes by r,s,h -0.01621 +0.01330 +0.00278
+S changed share gate vs random weighted sample 0.060577 population 0.060577
+S gate vs random changed 63/1040 = 6.06%, sampled 56/256; changed-only mark and stuck deltas +0.17857 -0.09821
+S gate vs random lost-point changes by r,s,h -0.00919 -0.00541 +0.00379
+S changed share gate vs off weighted sample 0.939017 population 0.917308
+S gate vs off changed 954/1040 = 91.73%, sampled 247/256; all mark and stuck deltas -0.02222 +0.00409
+S gate vs off lost-point changes by r,s,h +0.00409 +0.04563 -0.02750
+Point match PASS: every pooled outcome, both formats, all arms; raw mark, good, broken, r. No grade substitution.
+Percentage point rendering of previously printed probability differences, rescaled from 5 decimals:
+mechanical loop gate - stock -7.812 -8.952 -6.641 pp
+mechanical loop gate - random -4.329 -5.208 -3.483 pp
+mechanical loop gate - off +8.171 +7.194 +9.180 pp
+mechanical refrain gate - stock -0.130 -0.977 +0.716 pp
+mechanical refrain gate - random +0.228 -0.488 +0.944 pp
+mechanical refrain gate - off +8.757 +7.194 +10.352 pp
+mechanical anaphora gate - stock -0.059 -0.389 +0.263 pp
+mechanical anaphora gate - random +0.014 -0.221 +0.247 pp
+mechanical anaphora gate - off +5.541 +4.787 +6.288 pp
+mechanical clean gate - stock +1.270 +0.423 +2.148 pp
+mechanical clean gate - random +0.977 +0.260 +1.693 pp
+mechanical clean gate - off +7.585 +6.087 +9.147 pp
+fixed gate - stock -37.048 -39.050 -35.121 pp
+fixed gate - random -11.707 -12.243 -11.188 pp
+fixed gate - off -4.302 -4.528 -4.072 pp
+S missing gate - stock -0.326 -1.562 +0.911 pp
+S missing gate - random +0.000 -0.846 +0.846 pp
+S missing gate - off +14.518 +12.240 +16.797 pp
+P pooled good gate - stock +1.079 -1.569 +3.590 pp
+P pooled good gate - random +0.275 -2.472 +2.884 pp
+P pooled good gate - off -3.433 -8.524 +1.873 pp
+P pooled broken gate - stock -6.483 -9.866 -3.246 pp
+P pooled broken gate - random -1.648 -4.395 +1.099 pp
+P pooled broken gate - off +5.281 -1.433 +12.449 pp
+P pooled r gate - stock -7.669 -9.964 -5.404 pp
+P pooled r gate - random -1.648 -4.123 +0.824 pp
+P pooled r gate - off +9.459 +6.483 +12.716 pp
+P pooled s gate - stock +4.618 +1.960 +7.492 pp
+P pooled s gate - random +1.099 -1.648 +3.845 pp
+P pooled s gate - off -12.248 -19.742 -4.800 pp
+P pooled h gate - stock +1.971 -0.009 +4.021 pp
+P pooled h gate - random +0.275 -1.648 +2.335 pp
+P pooled h gate - off +6.222 +0.978 +11.632 pp
+S pooled good gate - stock -0.375 -1.404 +0.749 pp
+S pooled good gate - random +0.108 -0.595 +0.811 pp
+S pooled good gate - off -3.548 -11.375 +4.028 pp
+S pooled broken gate - stock -0.387 -1.374 +0.559 pp
+S pooled broken gate - random -0.974 -1.839 -0.054 pp
+S pooled broken gate - off -1.327 -11.128 +8.701 pp
+S pooled r gate - stock -0.787 -1.490 -0.116 pp
+S pooled r gate - random -0.595 -1.028 -0.108 pp
+S pooled r gate - off +0.409 +0.000 +0.917 pp
+S pooled s gate - stock +0.883 -0.359 +2.003 pp
+S pooled s gate - random +0.108 -0.703 +0.974 pp
+S pooled s gate - off +6.467 -3.648 +16.736 pp
+S pooled h gate - stock +0.278 -0.363 +0.950 pp
+S pooled h gate - random +0.379 -0.162 +0.974 pp
+S pooled h gate - off -3.327 -8.329 +1.566 pp
+Literals: blind scale 0–2; margins 4, 1, 2, 1, 3 percentage points; 0.080 and 0.100 marks. 95% two-sided intervals; 5000 resamples.
+crosscheck.py SHA256 819578a4c06ac03ec8bf128c585dac9cca3b4f9c5ec75801bf9107083192432d PREREG.md 524ac0235c4aab0ae1ceff6e164f2f5ad42e953555270f057c91929b68af5a09
+final read-only weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

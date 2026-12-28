@@ -1,0 +1,272 @@
+D194-v | Independent implementation; same underlying model family as original worker. Verification only.
+Verifier PREREG.md 672d2cd70edd2e8dd738434f73a4b79d995daf2e594917ac4966498ca07d41ec sample.py c5205f1adafcb5ff1285fb06a15ea2bbf1ce2934b81c92300fae06c940981192
+Weights start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Worker source PREREG.md f69deb7ffa9b0c3d95eb84d64be403aed8fc2f06cc2b7cbc238e76938932cf98
+Worker source analyze.py 4e46a8b1422f987f04c1f07cafc0e4ded60ea6d90958e89abe2c0a28cf9b177f
+Worker source brief.md efd0406d6d2a18ca18354dffc33bb2fdecf8efb781328d38c117d9a600b8dc56
+Worker source design.py f0ccc7f179f82c6ae2f60a399ba1353999249095aebdc52636ce68b29c5862b9
+Worker source followups.json 7c682c278f1da288fbde48c4815e46743b24c3201a3271cb4cb92b4a362ebeac
+Worker source forecast.tsv 8917909f103a026db82b4acc9f87e285352d3d37c0473568ca6397b1910acc8e
+Worker source index_line.txt 2ff8a8033c04a85be1b39af28cd7a1df3d9052cb13e8f1df2a6569f8a1c52023
+Worker source outcomes.tsv 23f86ac27e4b57e9f15ca7ca45ee74782cf337533ddf5bc636dd6e43eb1207c6
+Worker source output.txt 1d41e5392bcb72d783fdcfe023a0d8b2b769938ad264ea529407008c337d5779
+Worker source poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+Worker source receipts.py 727af6ed66c8ee2504b4a06bf38ea3345ef2024db447a756bba8541367aa5d15
+mtime ns PREREG.md 1798396322236871439
+mtime ns analyze.py 1798396328687179402
+mtime ns forecast.tsv 1798396363991934836
+mtime ns outcomes.tsv 1798396401334543470
+mtime ns output.txt 1798396401766538956
+mtime ns brief.md 1798396544794612878
+Original prereg matches entire pre-amendment prefix with trailing newline count(s) [0] ['76a96d3c19a169cee5c8a2b16d9e05f79f30208012c640f8f1ca6b0602df645f']
+D124 SD 0.0036907 -> 0.36907 pp. 5%/80% MDE at n=768 (balanced / error SD 0.20 / paired SD 0.25): 0.037289 0.020207 0.025259
+Using dpy 2.16.0+cpu threads 1 nice 15 torch.float64 cpu
+Stock ~ + 79 at 0.85 seeds 194270001 to 194271376 stock draw matches 108704 worst probability difference 3.7192471324942744e-15 direct generate matches 4/4
+First eligible prefix sample {'screened': 1372, 'main': 768, 'protected_tilde': 276, 'paired': 761, 'gap_no_spares': 2, 'gap_no_text': 5}
+main n 768 unique X 84 old gaps (6, 60) t (36, 79) q (14, 67)
+short n 761 unique X 84 old gaps (8, 8) t (69, 69) q (42, 42)
+long n 761 unique X 84 old gaps (32, 32) t (69, 69) q (42, 42)
+PASS templates 2290 distinct mixed 4580 distinct held out 4580 U overlap with any prefix in stock draws or mixed inputs 0
+Local replay templates sha256 43dc75257f9f3223befb0639d4436745c07709ec2dfcbc3e5d6515012984fc2e first seed 194270001 的 年花
+Separate poem seed 20261227 matches stock exactly; weights after sampling 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Rescore code sha256 5264a452da78914b84cae865088dd49bee29deedbf7f27af2e0dfaac4583badc
+Using dpy 2.16.0+cpu threads 1 nice 15 torch.float64 cpu
+forecast.tsv all metadata, layouts and numerical values pass: 2290 rows x 127 columns; 272510 numeric cells; max absolute 6.366462912410498e-11 max scaled 6.142637191203951e-13
+Mixed-only recomputation completed before unanimous rescoring. Example fixed d_A d_B -2.281489 +2.152415
+outcomes.tsv all metadata, layouts and numerical values pass: 2290 rows x 97 columns; 203810 numeric cells; max absolute 1.291482476517558e-10 max scaled 2.2809274406221915e-11
+Independent numerical cells 476320 ; example actual d_A d_B -1.914259 +1.477992
+Max residual merged 2.998e-15
+Max residual slot prob 9.437e-16
+Max residual gate via log partition 1.554e-15
+Max residual stock_gate 2.109e-15
+Max residual unchanged center 4.416e-16
+Max residual no pooled forecast 2.310e-16
+Max residual primary center form 7.268e-16
+Max residual analytic d 1.880e-14
+Max residual forecast.tsv 6.143e-13
+Max residual diagonal vs stock bids 1.229e-14
+Max residual positive log odds 8.965e-15
+Max residual donor weights sum 0.000e+00
+Max residual all slots and winners balanced 0.000e+00
+Max residual balanced raw 2.250e-16
+Max residual same-label reconstruction 7.049e-16
+Max residual independent QxK 2.252e-15
+Max residual held gate explained 1.424e-13
+Max residual primary gate explained 1.423e-13
+Max residual outcomes.tsv 2.281e-11
+Rescore code sha256 fcfb2da63785e863ec8e551189a9c83cffc44d91be497e7bed043b81aae737e6
+Using dpy 2.16.0+cpu threads 1 nice 15 torch.float64 cpu
+forecast.tsv all metadata, layouts and numerical values pass: 2290 rows x 127 columns; 272510 numeric cells; max absolute 6.366462912410498e-11 max scaled 6.142637191203951e-13
+Mixed-only recomputation completed before unanimous rescoring. Example fixed d_A d_B -2.281489 +2.152415
+outcomes.tsv all metadata, layouts and numerical values pass: 2290 rows x 97 columns; 203810 numeric cells; max absolute 1.291482476517558e-10 max scaled 2.2809274406221915e-11
+Independent numerical cells 476320 ; example actual d_A d_B -1.914259 +1.477992
+Max residual merged 2.998e-15
+Max residual slot prob 9.437e-16
+Max residual gate via log partition 1.554e-15
+Max residual linear_biased_gate 2.109e-15
+Max residual observed vs replayed hidden 0.000e+00
+Max residual stock_gate 1.110e-15
+Max residual unchanged center 4.416e-16
+Max residual no pooled forecast 2.310e-16
+Max residual primary center form 7.268e-16
+Max residual analytic d 1.880e-14
+Max residual forecast.tsv 6.143e-13
+Max residual diagonal vs stock bids 1.229e-14
+Max residual positive log odds 8.965e-15
+Max residual donor weights sum 0.000e+00
+Max residual all slots and winners balanced 0.000e+00
+Max residual balanced raw 2.250e-16
+Max residual same-label reconstruction 7.049e-16
+Max residual independent QxK 2.252e-15
+Max residual held gate explained 1.424e-13
+Max residual primary gate explained 1.423e-13
+Max residual outcomes.tsv 2.281e-11
+PASS 4 x 4 donor crosses, all bid terms, exact early K null on both gap arms, +0.10 nat boost to each U, 24 shuffles, all identities
+Local estimates sha256 0996319d28447683378485d7ae58b67a77e8c603046369f995f1cc8ddf169dc6
+Weights after scoring 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Verifier sha256 PREREG.md=5b9cca19c41d27e488cfaaf19939d9534ec2c8dc2e51266ab7ea345b62ccdef9 sample.py=0c845ce4e4488f96990a98132caef9e67af59f694fab29fd795162e84cd2f0d3 rescore.py=fcfb2da63785e863ec8e551189a9c83cffc44d91be497e7bed043b81aae737e6 analyze.py=68d07cd10b73c4b86780870e4b7681d60e454d5376e1582a5f571a893548248f
+Dated verifier note: first extra max-roundoff assertion failed at 2.109e-15. Exact worker reduction independently reproduced 1.110e-15 on rerun; both within 1e-9.
+Paired 4000 bootstrap draws, RNG 1942767; 95% panels, 97.5% gap. MDE as in D194.
+main aligned n=697 mean fixed d=-0.119285 actual d=-0.098741 pp
+main opposed_or_tied n=71 mean fixed d=+0.005968 actual d=+0.040915 pp
+PASS LOCK main d predicted pp d_A -0.138471 d_B -0.076941 d -0.107706 abs_single 1.304736
+PASS LOCK main held predicted pp d_A -0.154810 d_B -0.053359 d -0.104084 abs_single 1.427895
+main L92 g_mixed: +22.093577 [+21.091167, +23.103067]
+main L93 g_unanimous: +22.007747 [+21.014976, +23.018796]
+main L94 d_actual: -0.085830 [-0.114792, -0.059797]
+main L95 pooled_actual: +0.019585 [+0.008961, +0.030557]
+main L96 division_gap: -0.105415 [-0.132570, -0.081149]
+main L97 pos_ctrl: +1.535505 [+1.489107, +1.581054]
+main L100 fixed_A_actual: -0.150858 [-0.324978, +0.014982]
+main L101 fixed_A_forecast: -0.138471 [-0.303973, +0.026734]
+main L102 fixed_A_error: -0.012387 [-0.067037, +0.042009]
+main L103 fixed_A_shuffle_mean: -0.000000 [-0.000000, +0.000000]
+main L104 fixed_A_sign_pct: +84.375000 [+81.770833, +86.848958]
+main L105 fixed_A_shuffle_sign_pct: +50.000000 [+50.000000, +50.000000]
+main L106 fixed_A_mae: +0.446916 [+0.403492, +0.491453]
+main L107 fixed_A_shuffle_mae: +1.895979 [+1.731197, +2.059728]
+main L108 fixed_A_zero_mae: +1.436439 [+1.298521, +1.582763]
+main L109 fixed_A_skill_shuffle: +1.449063 [+1.290659, +1.610260]
+main L110 fixed_A_skill_zero: +0.989523 [+0.859903, +1.127954]
+main L111 fixed_A_skill_80pct: +0.702235 [+0.597032, +0.813907]
+main L112 fixed_B_actual: -0.020802 [-0.188792, +0.148486]
+main L113 fixed_B_forecast: -0.076941 [-0.241852, +0.088116]
+main L114 fixed_B_error: +0.056139 [-0.000060, +0.112412]
+main L115 fixed_B_shuffle_mean: -0.000000 [-0.000000, +0.000000]
+main L116 fixed_B_sign_pct: +84.244792 [+81.640625, +86.718750]
+main L117 fixed_B_shuffle_sign_pct: +50.000000 [+50.000000, +50.000000]
+main L118 fixed_B_mae: +0.459185 [+0.414580, +0.503986]
+main L119 fixed_B_shuffle_mae: +1.889112 [+1.729944, +2.056675]
+main L120 fixed_B_zero_mae: +1.423793 [+1.290622, +1.564281]
+main L121 fixed_B_skill_shuffle: +1.429927 [+1.276955, +1.592445]
+main L122 fixed_B_skill_zero: +0.964608 [+0.840318, +1.099106]
+main L123 fixed_B_skill_80pct: +0.679850 [+0.580357, +0.788728]
+main L124 fixed_balanced_actual: -0.085830 [-0.114792, -0.059797]
+main L125 fixed_balanced_forecast: -0.107706 [-0.135892, -0.082773]
+main L126 fixed_balanced_error: +0.021876 [+0.012530, +0.031445]
+main L127 fixed_balanced_shuffle_mean: -0.000000 [-0.000000, +0.000000]
+main L128 fixed_balanced_sign_pct: +60.937500 [+57.291667, +64.453125]
+main L129 fixed_balanced_shuffle_sign_pct: +50.000000 [+50.000000, +50.000000]
+main L130 fixed_balanced_mae: +0.073072 [+0.065182, +0.081251]
+main L131 fixed_balanced_shuffle_mae: +0.147987 [+0.122921, +0.175647]
+main L132 fixed_balanced_zero_mae: +0.136516 [+0.112304, +0.163225]
+main L133 fixed_balanced_skill_shuffle: +0.074915 [+0.052629, +0.100164]
+main L134 fixed_balanced_skill_zero: +0.063445 [+0.041778, +0.087832]
+main L135 fixed_balanced_skill_80pct: +0.036141 [+0.018665, +0.055508]
+main L168 held_balanced_actual: -0.085830 [-0.114792, -0.059797]
+main L169 held_balanced_forecast: -0.104084 [-0.132560, -0.078518]
+main L170 held_balanced_error: +0.018254 [+0.008389, +0.028581]
+main L171 held_balanced_shuffle_mean: -0.032263 [-0.041998, -0.023347]
+main L172 held_balanced_sign_pct: +60.807292 [+57.421875, +64.192708]
+main L173 held_balanced_shuffle_sign_pct: +53.602431 [+50.737847, +56.467014]
+main L174 held_balanced_mae: +0.075275 [+0.066915, +0.083922]
+main L175 held_balanced_shuffle_mae: +0.117061 [+0.099420, +0.136221]
+main L176 held_balanced_zero_mae: +0.136516 [+0.112304, +0.163225]
+main L177 held_balanced_skill_shuffle: +0.041786 [+0.027029, +0.058113]
+main L178 held_balanced_skill_zero: +0.061242 [+0.039423, +0.085812]
+main L179 held_balanced_skill_80pct: +0.033938 [+0.016476, +0.053392]
+main L188 both_sign_pct: +82.942708 [+80.208333, +85.546875]
+main L189 aligned_pct: +90.755208 [+88.671875, +92.708333]
+main L200 pct_Q: -0.006616 [-0.008573, -0.004795]
+main L203 gate_Q: -0.005942 [-0.008253, -0.003684]
+main L221 pct_K: +0.003327 [-0.009338, +0.016006]
+main L222 mag_pct_K: +0.082753 [+0.072276, +0.094184]
+main L224 gate_K: +0.001225 [-0.006784, +0.009473]
+main L232 wabs_pct_K_late: +0.116687 [+0.100782, +0.135260]
+main L242 pct_QxK: +0.029879 [+0.020937, +0.039299]
+main L245 gate_QxK: +0.021018 [+0.014955, +0.027213]
+main L263 pct_all: +0.026590 [+0.010663, +0.043404]
+main L283 wabs_local_K_early: +2.676607 [+2.296721, +3.079718]
+main L286 wabs_local_K_late: +2.946386 [+2.722160, +3.192923]
+main L293 gate_V: +0.001954 [+0.000725, +0.003239]
+main L296 gate_baseline: +0.003622 [+0.000985, +0.006282]
+main L300 mag_primary_gate_err: +0.073072 [+0.065182, +0.081251]
+PASS main 206 out of 206 whole-seed point estimates plus intervals at 0.95
+balanced gate (pp) SD 0.380782 SE 0.013740 normal MDE 0.038473
+balanced error (pp) SD 0.134779 SE 0.004863 normal MDE 0.013618
+single skill shuffle (pp) SD 2.250139 SE 0.081195 normal MDE 0.227346
+MAIN VERDICT SUPPORTED 3/3. Actual, forecast negative; calibrated ±0.0400; balanced skill vs shuffle, zero; both winner signs >65%, errors <80% of zero and below shuffle. Bars (True, True, True)
+Diagnostic new bootstrap RNG 2219427, bars (True, True, True) error +0.021876 +0.012660 +0.031502
+Diagnostic leave-one-seed mean d_actual: -0.086918 to -0.080636
+Diagnostic leave-one-seed mean fixed_balanced_error: +0.020733 to +0.022916
+Diagnostic leave-one-seed mean fixed_balanced_skill_shuffle: +0.069781 to +0.075324
+Diagnostic leave-one-seed mean fixed_balanced_skill_zero: +0.058422 to +0.064287
+Diagnostic leave-one-seed mean gate_QxK: +0.020357 to +0.021884
+Diagnostic: always predict negative sign: 55.338542% vs 60.937500%; in-sample median constant MAE 0.136365 pp vs 0.073072 pp. Neither an original bar.
+Marginal swap sign agreement with zero baseline impossible by strict ties. Position shuffle sign pct 50.0
+short aligned n=648 mean fixed d=-0.073237 actual d=-0.085944 pp
+short opposed_or_tied n=113 mean fixed d=+0.006515 actual d=-0.027005 pp
+PASS LOCK short d predicted pp d_A -0.182533 d_B +0.059743 d -0.061395 abs_single 1.056226
+PASS LOCK short held predicted pp d_A -0.194030 d_B +0.085910 d -0.054060 abs_single 1.195865
+short L321 d_actual: -0.077192 [-0.099458, -0.057611]
+short L352 fixed_balanced_forecast: -0.061395 [-0.081949, -0.043937]
+short L353 fixed_balanced_error: -0.015797 [-0.024720, -0.006932]
+short L357 fixed_balanced_mae: +0.062537 [+0.054873, +0.070322]
+short L457 wabs_pct_K_late: +0.152558 [+0.128414, +0.181592]
+short L508 wabs_local_K_early: +0.000000 [+0.000000, +0.000000]
+short L511 wabs_local_K_late: +4.866741 [+4.533088, +5.243612]
+short L525 mag_primary_gate_err: +0.062537 [+0.054873, +0.070322]
+PASS short 206 out of 206 whole-seed point estimates plus intervals at 0.95
+balanced gate (pp) SD 0.300725 SE 0.010901 normal MDE 0.030524
+balanced error (pp) SD 0.124704 SE 0.004521 normal MDE 0.012657
+single skill shuffle (pp) SD 1.967840 SE 0.071334 normal MDE 0.199736
+long aligned n=638 mean fixed d=-0.050373 actual d=-0.064262 pp
+long opposed_or_tied n=123 mean fixed d=+0.008208 actual d=-0.015722 pp
+PASS LOCK long d predicted pp d_A -0.127721 d_B +0.045912 d -0.040905 abs_single 0.712475
+PASS LOCK long held predicted pp d_A -0.144566 d_B +0.075489 d -0.034539 abs_single 0.883030
+long L546 d_actual: -0.056417 [-0.072351, -0.042292]
+long L577 fixed_balanced_forecast: -0.040905 [-0.055033, -0.028486]
+long L578 fixed_balanced_error: -0.015512 [-0.021464, -0.009301]
+long L582 fixed_balanced_mae: +0.043494 [+0.038374, +0.049084]
+long L682 wabs_pct_K_late: +0.057175 [+0.047961, +0.068219]
+long L733 wabs_local_K_early: +0.000000 [+0.000000, +0.000000]
+long L736 wabs_local_K_late: +1.775663 [+1.649732, +1.914178]
+long L750 mag_primary_gate_err: +0.043494 [+0.038374, +0.049084]
+PASS long 206 out of 206 whole-seed point estimates plus intervals at 0.95
+balanced gate (pp) SD 0.215257 SE 0.007803 normal MDE 0.021849
+balanced error (pp) SD 0.084663 SE 0.003069 normal MDE 0.008593
+single skill shuffle (pp) SD 1.621390 SE 0.058775 normal MDE 0.164571
+gap L757 mag_primary_gate_err: -0.019043 [-0.024034, -0.014181]
+gap L758 wabs_pct_K_late: -0.095383 [-0.117761, -0.076819]
+gap L759 primary_gate_err: +0.000285 [-0.005377, +0.005870]
+gap L760 wabs_primary_gate_err: -0.023107 [-0.048213, +0.001391]
+gap L761 mag_held_gate_err: -0.018584 [-0.023438, -0.014111]
+gap L762 held_gate_err: +0.001254 [-0.004210, +0.006614]
+gap L763 wabs_held_gate_err: -0.033554 [-0.052401, -0.016221]
+gap L764 pct_all: +0.003486 [-0.006969, +0.013461]
+gap L765 mag_pct_all: -0.036414 [-0.046088, -0.027605]
+gap L766 wabs_pct_all: -0.053918 [-0.083388, -0.026426]
+gap L767 mag_raw_all: -1.098554 [-1.448125, -0.804189]
+gap L768 mag_pct_K_late: -0.039315 [-0.048252, -0.031554]
+gap L769 pct_K_late: +0.001998 [-0.006947, +0.010838]
+gap L770 wabs_local_K_late: -3.091078 [-3.380429, -2.831792]
+gap L771 mag_local_K_late: -0.541650 [-0.593581, -0.491223]
+gap L772 mag_pct_Q: -0.000592 [-0.001139, -0.000048]
+gap L773 mag_pct_K: -0.038782 [-0.047577, -0.030758]
+gap L774 mag_pct_QxK: -0.005295 [-0.008739, -0.002271]
+gap L775 mag_pct_V: -0.001628 [-0.002872, -0.000395]
+gap L776 d_actual: +0.020775 [+0.012672, +0.029728]
+gap L777 d_forecast: +0.020490 [+0.014017, +0.028602]
+gap L778 abs_actual_single: -0.316178 [-0.375517, -0.262161]
+PASS gap 22 out of 22 whole-seed point estimates plus intervals at 0.975
+paired mag_primary_gate_err SD 0.060776 SE 0.002203 normal MDE 0.006789
+GAP SHRINKAGE mag_primary_gate_err short 0.062537 long 0.043494
+paired wabs_pct_K_late SD 0.254295 SE 0.009218 normal MDE 0.028405
+GAP SHRINKAGE wabs_pct_K_late short 0.152558 long 0.057175
+Signed bias change unresolved; both synthetic means underpredict penalty, main overpredicts. Followup premises supported.
+Total point estimates with intervals checked 640 printed values 1920
+brief.md L2 -> D194 output [1]: 1
+brief.md L4 -> D194 output [1]: 194
+brief.md L8 -> D194 output [194, 124, 125]: 3 3 -0.107706 -0.085830
+brief.md L10 -> D194 output [24, 26, 33]: 2.281489 2.152415 -1.914259 +1.477992
+brief.md L12 -> D194 output [5, 10, 12]: 1372 0.85 768 84
+brief.md L16 -> D194 output [8]: 24
+brief.md L20 -> D194 output [101, 100, 104, 106, 107, 108]: -0.138471 -0.150858 84.375000 0.446916 1.895979 1.436439
+brief.md L21 -> D194 output [113, 112, 116, 118, 119, 120]: -0.076941 -0.020802 84.244792 0.459185 1.889112 1.423793
+brief.md L22 -> D194 output [125, 124, 128, 130, 131, 132]: -0.107706 -0.085830 60.937500 0.073072 0.147987 0.136516
+brief.md L24 -> D194 output [92, 93, 79, 94, 125, 126, 193, 77]: 22.093577 22.007747 95 -0.114792 -0.059797 -0.135892 -0.082773 +0.021876 +0.012530 +0.031445 0.0400 4000
+brief.md L25 -> D194 output [133, 134, 193, 188]: 0.074915 0.052629 0.100164 0.063445 0.041778 0.087832 65 80 82.942708
+brief.md L26 -> D194 output [169, 174, 175]: -0.104084 0.075275 0.117061
+brief.md L30 -> D194 output [8]: 4 4
+brief.md L32 -> D194 output [263, 200, 221, 242, 222]: +0.026590 +0.010663 +0.043404 -0.006616 +0.003327 +0.029879 0.082753
+brief.md L34 -> D194 output [245, 203, 224, 293, 296]: +0.021018 +0.014955 +0.027213 -0.005942 +0.001225 +0.001954 +0.003622
+brief.md L38 -> D194 output [13, 14, 5, 756]: 761 24 8 32 97.5
+brief.md L40 -> D194 output [779, 759, 776, 777]: 0.062537 0.043494 -0.019043 -0.024034 -0.014181 +0.000285 -0.005377 +0.005870 +0.020775 +0.020490
+brief.md L41 -> D194 output [781, 511, 736]: 0.152558 0.057175 -0.095383 -0.117761 -0.076819 4.866741 1.775663
+brief.md L43 -> D194 output [71, 8, 97]: 1.110e-15 +0.10 1.535505
+brief.md L47 -> D194 output [90, 91]: 697 -0.098741 71 +0.040915
+brief.md L49 -> D194 output [95, 96]: +0.019585 +0.008961 +0.030557 -0.105415
+brief.md 106 numeric occurrences found at mapped lines; structure OK
+index_line.txt L1 -> D194 output [1, 194, 12, 125, 124, 130, 131, 188, 13, 14, 779]: 194 3 3 768 -0.107706 -0.085830 0.073072 0.147987 82.942708 761 8 32 0.062537 0.043494
+index_line.txt 14 numeric occurrences found at mapped lines; structure OK
+followups.json L4 -> D194 output [1]: 194
+followups.json L8 -> D194 output [1]: 194
+followups.json 2 numeric occurrences found at mapped lines; structure OK
+Source unchanged 11 files. Weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS D194-v verification checks
+D194-v verifier-only unrelated-input check (not a new registered bar), code SHA256 b3429569f01b4d43517f90dbfc36fa3cf9e3bb818c2ca31ec0e4c677af23e59b
+Every off-diagonal main forecast x actual pair: 589056 point checks only, not independent trials. Mean forecast and actual unchanged by construction.
+balanced correctly paired MAE 0.073072 pp, unrelated MAE 0.217128 pp, zero 0.136516 pp; paired signs 60.937500%, unrelated 54.342881%
+A correctly paired MAE 0.446916 pp, unrelated MAE 2.245085 pp, zero 1.436439 pp; paired signs 84.375000%, unrelated 49.975554%
+B correctly paired MAE 0.459185 pp, unrelated MAE 2.219931 pp, zero 1.423793 pp; paired signs 84.244792%, unrelated 49.985910%
+Worker snapshot and original weights still match 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

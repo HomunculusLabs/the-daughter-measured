@@ -1,0 +1,482 @@
+D47-repl | runs/20261224-wave6-D47 | D42 REUSED runs/20261224-wave5-D42
+before replay weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG 7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3
+cpu torch 2.16.0+cpu nice 15 threads 1 dtype torch.float64 ~ + 80; temperature 0.85; id 1 masked
+Vector exponential race RNG vs stock multinomial (outcome + stream, 3x80): True | replay mode: bulk race
+on D47 stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+on D42A stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+on D42B stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+D47 exact causal replay on seeds 4700001..4710000 draw mismatches 0/800000 poem mismatches 0/10000
+off D47 stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+off D42A stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+off D42B stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999
+D47 exact causal replay off seeds 4700001..4710000 draw mismatches 0/800000 poem mismatches 0/10000
+after replay weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 seconds 124.982
+Replay manifest {"code": "dd478a6e15efe219a0a0a808ff90556bf0babc585a05d335ef61f3b8b2947ecd", "prereg": "7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3", "sources": {"20261224-wave5-D42/poems-fresh-off.jsonl.gz": "a09af8d676ef535cbcbed312809d3cdf51f739f301da4942c37d62ddadf27b8f", "20261224-wave5-D42/poems-fresh-on.jsonl.gz": "437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6", "20261224-wave5-D42/poems-off.jsonl.gz": "c6ac38138b0667e350eae5f03831cd2dc6fe124a118670f2e336d38dc2b6b0d5", "20261224-wave5-D42/poems-on.jsonl.gz": "154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd", "20261224-wave6-D47/poems-fresh-off.jsonl.gz": "e7ef67d56ced1d4f226d6b0899ffecefa93da4edd7a4d312b21aa211501907bd", "20261224-wave6-D47/poems-fresh-on.jsonl.gz": "f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295"}, "weights": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90"}
+Hand tests PASS | images (51): 月花春青日白風天輕晚夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴 | persons (4): 我你妳君
+Bars: both openings >=1.8; successive rises >0, 4/1 >=1.4; inside >=60%, across <50%; OFF/ON retention >=2/3 in each. Whole 95% intervals.
+D42 REUSED seeds 4200001..4220000 (both archived halves, spot regeneration only); D47 both arms replayed in full.
+
+D42: 20000 pairs; paired percentile 95% bootstrap over poems B=1000 seed=20261224
+D42 on | stanzas, clauses, complete, >=4, resets: 92559 344912 330800 31881 50600
+order counts inside I:P, across I:P: 16604 8390 3019 8522
+>=2 closed poems: 15697
+first 0.20412 [0.20110, 0.20686]
+later 0.09491 [0.09279, 0.09684]
+raw 2.15056 [2.10535, 2.19990]
+null 1.10671 [1.09484, 1.11888]
+adjusted 1.94320 [1.90455, 1.98436]
+open_size 0.09686 [0.09413, 0.09960]
+P1 0.14773 [0.14546, 0.15000]
+P2 0.18687 [0.18471, 0.18920]
+P3 0.21012 [0.20786, 0.21235]
+P4 0.23393 [0.23168, 0.23642]
+rise1 0.03914 [0.03640, 0.04187]
+rise2 0.02325 [0.02058, 0.02588]
+rise3 0.02381 [0.02112, 0.02653]
+drift 1.58352 [1.55588, 1.60981]
+drift_size 0.08620 [0.08298, 0.08908]
+I1 0.14527 [0.14227, 0.14830]
+I2 0.09497 [0.09266, 0.09726]
+I3 0.07367 [0.07164, 0.07574]
+I4 0.06189 [0.05984, 0.06393]
+inside 0.66432 [0.65977, 0.66878]
+across 0.26159 [0.25352, 0.26958]
+order_size 0.16432 [0.15977, 0.16878]
+image_first 0.09769 [0.09541, 0.09985]
+image_final 0.07831 [0.07625, 0.08029]
+image_change -0.01937 [-0.02217, -0.01656]
+image_reset 0.70641 [0.68475, 0.72890]
+person_first 0.18422 [0.18190, 0.18641]
+person_final 0.21946 [0.21719, 0.22166]
+person_change 0.03524 [0.03229, 0.03832]
+person_reset 0.72611 [0.71066, 0.74192]
+L1 n>=2 stanzas=35899 poems=12308 both=4455 expected=4591.96905 mixed poems=6697 mixed stanzas=21283 weight=4681.08571 concordant=995.63810 discordant=1132.60714
+L1 0.97017 [0.95604, 0.98350]
+L1_exposed 0.39262 [0.38215, 0.40306]
+L1_other 0.42188 [0.41233, 0.43131]
+L1_rr 0.93064 [0.89869, 0.96136]
+L1_or 0.87907 [0.82640, 0.93198]
+L1_diff -0.02926 [-0.04313, -0.01602]
+laterL1 n>=2 stanzas=24565 poems=8990 both=2862 expected=2937.58810 mixed poems=4481 mixed stanzas=13330 weight=2974.42143 concordant=630.82857 discordant=706.41667
+laterL1 0.97427 [0.95712, 0.99205]
+laterL1_exposed 0.38765 [0.37437, 0.40023]
+laterL1_other 0.41306 [0.40114, 0.42462]
+laterL1_rr 0.93848 [0.89924, 0.98074]
+laterL1_or 0.89300 [0.82697, 0.96559]
+laterL1_diff -0.02541 [-0.04259, -0.00780]
+D42 off | stanzas, clauses, complete, >=4, resets: 100845 332953 318186 33477 62409
+order counts inside I:P, across I:P: 20934 9636 3087 11657
+>=2 closed poems: 18930
+first 0.20268 [0.20020, 0.20512]
+later 0.08250 [0.08110, 0.08388]
+raw 2.45660 [2.40816, 2.50516]
+null 1.05380 [1.04842, 1.05896]
+adjusted 2.33117 [2.28633, 2.37763]
+open_size 0.11406 [0.11142, 0.11674]
+P1 0.14903 [0.14695, 0.15100]
+P2 0.19148 [0.18941, 0.19355]
+P3 0.21295 [0.21093, 0.21495]
+P4 0.24059 [0.23859, 0.24259]
+rise1 0.04245 [0.03974, 0.04516]
+rise2 0.02147 [0.01880, 0.02411]
+rise3 0.02764 [0.02476, 0.03025]
+drift 1.61429 [1.58941, 1.64020]
+drift_size 0.09155 [0.08869, 0.09439]
+I1 0.14231 [0.13992, 0.14480]
+I2 0.08589 [0.08398, 0.08762]
+I3 0.06443 [0.06285, 0.06611]
+I4 0.05066 [0.04928, 0.05212]
+inside 0.68479 [0.68069, 0.68915]
+across 0.20937 [0.20334, 0.21565]
+order_size 0.18479 [0.18069, 0.18915]
+image_first 0.09188 [0.09032, 0.09347]
+image_final 0.06886 [0.06767, 0.07007]
+image_change -0.02302 [-0.02496, -0.02109]
+image_reset 0.72964 [0.71489, 0.74389]
+person_first 0.18864 [0.18686, 0.19032]
+person_final 0.22288 [0.22126, 0.22443]
+person_change 0.03425 [0.03202, 0.03652]
+person_reset 0.74556 [0.73427, 0.75627]
+L1 n>=2 stanzas=42934 poems=14777 both=6934 expected=7156.50000 mixed poems=8973 mixed stanzas=28038 weight=6203.09524 concordant=1427.67024 discordant=1650.17024
+L1 0.96891 [0.95768, 0.97930]
+L1_exposed 0.48549 [0.47564, 0.49512]
+L1_other 0.52136 [0.51323, 0.53021]
+L1_rr 0.93120 [0.90679, 0.95371]
+L1_or 0.86517 [0.82005, 0.90877]
+L1_diff -0.03587 [-0.04901, -0.02379]
+laterL1 n>=2 stanzas=29513 poems=11168 both=4732 expected=4824.57857 mixed poems=6163 mixed stanzas=17494 weight=3958.61190 concordant=933.69286 discordant=1026.27143
+laterL1 0.98081 [0.96744, 0.99309]
+laterL1_exposed 0.49994 [0.48759, 0.51161]
+laterL1_other 0.52333 [0.51327, 0.53444]
+laterL1_rr 0.95531 [0.92519, 0.98353]
+laterL1_or 0.90979 [0.85119, 0.96598]
+laterL1_diff -0.02339 [-0.03973, -0.00848]
+open_kept 1.17761 [1.14774, 1.21123]
+drift_kept 1.06205 [1.02021, 1.10534]
+order_kept 1.12457 [1.09105, 1.15904]
+D42 bars 1/2/3/4 = [True, True, True, True] | 4/4
+order: first% later% raw null adjusted drift inside% across% opening_ret drift_ret order_ret L1
+D42 point 20.4 9.5 2.15 1.11 1.94 1.58 66.4 26.2 1.18 1.06 1.12 0.97
+D42 endpoints 20.1 20.7 9.3 9.7 2.11 2.20 1.09 1.12 1.90 1.98 1.56 1.61 66.0 66.9 25.4 27.0 1.15 1.21 1.02 1.11 1.09 1.16 0.96 0.98
+D42 exact counts + published point anchors PASS; bootstrap endpoints 24/24 match at printed precision
+
+D47: 10000 pairs; paired percentile 95% bootstrap over poems B=1000 seed=20261224
+D47 on | stanzas, clauses, complete, >=4, resets: 46061 172049 164945 15927 25008
+order counts inside I:P, across I:P: 8145 4229 1493 4235
+>=2 closed poems: 7816
+first 0.20340 [0.19924, 0.20759]
+later 0.09465 [0.09201, 0.09745]
+raw 2.14895 [2.08277, 2.21596]
+null 1.11793 [1.10111, 1.13522]
+adjusted 1.92226 [1.87441, 1.97577]
+open_size 0.09517 [0.09127, 0.09890]
+P1 0.14780 [0.14480, 0.15088]
+P2 0.19149 [0.18834, 0.19483]
+P3 0.21041 [0.20723, 0.21361]
+P4 0.23127 [0.22791, 0.23453]
+rise1 0.04369 [0.03999, 0.04710]
+rise2 0.01891 [0.01498, 0.02275]
+rise3 0.02087 [0.01695, 0.02489]
+drift 1.56476 [1.52766, 1.60434]
+drift_size 0.08347 [0.07915, 0.08778]
+I1 0.14398 [0.14043, 0.14777]
+I2 0.09388 [0.09087, 0.09702]
+I3 0.07519 [0.07218, 0.07826]
+I4 0.06158 [0.05899, 0.06418]
+inside 0.65824 [0.65190, 0.66481]
+across 0.26065 [0.25000, 0.27155]
+order_size 0.15824 [0.15190, 0.16481]
+image_first 0.09833 [0.09551, 0.10141]
+image_final 0.07658 [0.07386, 0.07938]
+image_change -0.02175 [-0.02556, -0.01750]
+image_reset 0.70771 [0.67651, 0.74282]
+person_first 0.18216 [0.17878, 0.18544]
+person_final 0.21895 [0.21575, 0.22202]
+person_change 0.03680 [0.03235, 0.04126]
+person_reset 0.71306 [0.69259, 0.73561]
+L1 n>=2 stanzas=17824 poems=6165 both=2237 expected=2273.90952 mixed poems=3338 mixed stanzas=10514 weight=2312.39167 concordant=512.18810 discordant=549.09762
+L1 0.98377 [0.96432, 1.00288]
+L1_exposed 0.39907 [0.38381, 0.41440]
+L1_other 0.41503 [0.40153, 0.42902]
+L1_rr 0.96154 [0.91678, 1.00681]
+L1_or 0.93278 [0.85741, 1.01209]
+L1_diff -0.01596 [-0.03525, 0.00281]
+laterL1 n>=2 stanzas=12154 poems=4488 both=1471 expected=1471.06190 mixed poems=2227 mixed stanzas=6583 weight=1470.18810 concordant=325.00000 discordant=325.06190
+laterL1 0.99996 [0.97402, 1.02396]
+laterL1_exposed 0.40299 [0.38476, 0.42174]
+laterL1_other 0.40303 [0.38563, 0.42108]
+laterL1_rr 0.99990 [0.93749, 1.06177]
+laterL1_or 0.99981 [0.88850, 1.11594]
+laterL1_diff -0.00004 [-0.02616, 0.02407]
+D47 off | stanzas, clauses, complete, >=4, resets: 50307 166176 158882 16621 31015
+order counts inside I:P, across I:P: 10365 4785 1480 5835
+>=2 closed poems: 9481
+first 0.20409 [0.20037, 0.20784]
+later 0.08157 [0.07956, 0.08362]
+raw 2.50214 [2.42935, 2.57382]
+null 1.05507 [1.04811, 1.06204]
+adjusted 2.37153 [2.30426, 2.43902]
+open_size 0.11627 [0.11243, 0.12025]
+P1 0.15201 [0.14909, 0.15489]
+P2 0.19264 [0.18982, 0.19559]
+P3 0.21251 [0.20985, 0.21525]
+P4 0.23649 [0.23358, 0.23932]
+rise1 0.04063 [0.03692, 0.04436]
+rise2 0.01986 [0.01609, 0.02359]
+rise3 0.02398 [0.02012, 0.02784]
+drift 1.55572 [1.52297, 1.58834]
+drift_size 0.08448 [0.08052, 0.08827]
+I1 0.14088 [0.13728, 0.14434]
+I2 0.08355 [0.08112, 0.08635]
+I3 0.06525 [0.06298, 0.06771]
+I4 0.04938 [0.04737, 0.05135]
+inside 0.68416 [0.67797, 0.69033]
+across 0.20232 [0.19400, 0.21118]
+order_size 0.18416 [0.17797, 0.19033]
+image_first 0.09086 [0.08864, 0.09310]
+image_final 0.06859 [0.06680, 0.07021]
+image_change -0.02226 [-0.02513, -0.01950]
+image_reset 0.72685 [0.70585, 0.74701]
+person_first 0.18804 [0.18558, 0.19038]
+person_final 0.22306 [0.22086, 0.22524]
+person_change 0.03501 [0.03202, 0.03822]
+person_reset 0.74671 [0.72961, 0.76199]
+L1 n>=2 stanzas=21158 poems=7321 both=3516 expected=3605.24524 mixed poems=4419 mixed stanzas=13837 weight=3063.85238 concordant=719.94048 discordant=809.18571
+L1 0.97525 [0.95997, 0.98924]
+L1_exposed 0.49387 [0.48049, 0.50610]
+L1_other 0.52300 [0.51123, 0.53520]
+L1_rr 0.94431 [0.91228, 0.97510]
+L1_or 0.88971 [0.82895, 0.95018]
+L1_diff -0.02913 [-0.04698, -0.01280]
+laterL1 n>=2 stanzas=14450 poems=5476 both=2443 expected=2467.30000 mixed poems=3046 mixed stanzas=8673 weight=1959.93333 concordant=470.28333 discordant=494.58333
+laterL1 0.99015 [0.97225, 1.00670]
+laterL1_exposed 0.51901 [0.50107, 0.53524]
+laterL1_other 0.53141 [0.51647, 0.54677]
+laterL1_rr 0.97667 [0.93487, 1.01624]
+laterL1_or 0.95087 [0.86832, 1.03471]
+laterL1_diff -0.01240 [-0.03508, 0.00839]
+open_kept 1.22162 [1.17407, 1.26994]
+drift_kept 1.01202 [0.95069, 1.07348]
+order_kept 1.16383 [1.11120, 1.21760]
+D47 bars 1/2/3/4 = [True, True, True, True] | 4/4
+order: first% later% raw null adjusted drift inside% across% opening_ret drift_ret order_ret L1
+D47 point 20.3 9.5 2.15 1.12 1.92 1.56 65.8 26.1 1.22 1.01 1.16 0.98
+D47 endpoints 19.9 20.8 9.2 9.7 2.08 2.22 1.10 1.14 1.87 1.98 1.53 1.60 65.2 66.5 25.0 27.2 1.17 1.27 0.95 1.07 1.11 1.22 0.96 1.00
+D47 exact counts + published point anchors PASS; bootstrap endpoints 24/24 match at printed precision
+site seed 20261274: inside=9592, between=8914
+~ and 。 identical descriptor columns; all-tilde input swap leaves output and copied IDs intact. PASS
+Stock next draw conditional on word; percentages with paired 95% intervals
+remove_image % 6.6119 [6.4700, 6.7490]
+intact_image % 18.4559 [18.3421, 18.5703]
+remove_person % 44.5069 [44.1152, 44.8892]
+intact_person % 28.2541 [28.1064, 28.4095]
+base_image % 8.4631 [8.2804, 8.6559]
+insert_image % 19.0190 [18.8878, 19.1602]
+base_person % 45.0825 [44.6369, 45.4811]
+insert_person % 28.5360 [28.3523, 28.7007]
+global_image % 7.3703 [7.2256, 7.5208]
+global_person % 44.2358 [43.9566, 44.5344]
+insert_gain pp 10.5559 [10.4550, 10.6538]
+global_drop pp 11.0856 [11.0104, 11.1633]
+Image % inside base → insert, between intact → global: 8.5% 19.0% 18.5% 7.4%
+Phase 1 ANCHOR PASS | weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 | elapsed 142.53 s
+
+Phase 2 fresh seeds 374700001..374712000 | 12000 paired prompts (on + off), ~ + 80, T=0.85, id 1 masked
+before generation weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Audited fresh seeds [374700001, 374700478, 374703071, 374707125, 374712000]
+on incremental vs generate: 5/5 identical poems; max TV over 400 raw probability vectors 1.6889e-15
+off incremental vs generate: 5/5 identical poems; max TV over 400 raw probability vectors 7.1244e-16
+generated 100 pairs, elapsed 14.41 s
+generated 1000 pairs, elapsed 56.02 s
+generated 2000 pairs, elapsed 103.27 s
+generated 3000 pairs, elapsed 162.52 s
+generated 4000 pairs, elapsed 248.94 s
+generated 5000 pairs, elapsed 346.61 s
+generated 6000 pairs, elapsed 448.39 s
+generated 7000 pairs, elapsed 546.53 s
+generated 8000 pairs, elapsed 656.46 s
+generated 9000 pairs, elapsed 770.51 s
+generated 10000 pairs, elapsed 860.08 s
+generated 11000 pairs, elapsed 936.27 s
+generated 12000 pairs, elapsed 1095.25 s
+fresh gz sha256 {'on': 'a59b488ed5249a5f1a06a44a80a8d88812e84b0ad790facd9f6b26715f80f463', 'off': '3d4f1d8dde7baed89b378418569151692fe8ab527b75e54dd44203755caa692a'}
+after generation weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Fresh analysis before: {'weights': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'prereg': '7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3'}
+Code sha256 {"analyze.py": "e0d35daf826020a0f14638a2d06349e9dc21bfe50ba8346ce5dfb29d36580c50", "anchor.py": "ef69ce064259b8e6f62fa74b44f70016cf9a4df1312c48283aa909a9d38fa6e8", "generate.py": "99355da9b3b6c93d080affe6ae62b5ded6bf533b54d081df2be3ab386ba3c773", "parsercheck.py": "d4fd14d556f507a118a2fb2cac66c8e118acb45a3378613c91683ba94f43ffdc", "registers.py": "8d9c4fc1ad3f02a33d425c416b36f9814c16fccaf2c96c50d8794997fd556a88", "replay.py": "dd478a6e15efe219a0a0a808ff90556bf0babc585a05d335ef61f3b8b2947ecd", "sensitivity.py": "47b5cd98298dac4bb9c167c5bf388bdd7695ff450b81e4b834ed6e33e20892cf", "signs.py": "580a3b238044c4dfcc4c28ad74211324faedeac456c826d7af51b7eadcda4f75", "verify.py": "67fd474039f0414b615ca884072625cc444d1b76ed8e7e30e8ff7f95b3334123"}
+Conditions: 51 images; 4 person characters. Starts use unfinished final clauses; drift, order, L1 and reset require complete clauses. No weight updates.
+Place bins of 10, later reweighted to first; sensitivity drops initial stanzas and uses exact position. Signs: ~ vs 。; site selection inside then between, original absolute place bins.
+on saved fresh batch vs stock sampler: 5/5 exact, offsets [0, 1251, 5320, 9499, 11999]
+off saved fresh batch vs stock sampler: 5/5 exact, offsets [0, 1251, 5320, 9499, 11999]
+
+NEW: 12000 pairs; paired percentile 95% bootstrap over poems B=2000 seed=374712501
+NEW on | stanzas, clauses, complete, >=4, resets: 55172 207029 198643 19204 30287
+order counts inside I:P, across I:P: 9961 5136 1826 5152
+>=2 closed poems: 9452
+first 0.20175 [0.19767, 0.20543]
+later 0.09544 [0.09292, 0.09792]
+raw 2.11398 [2.05511, 2.17387]
+null 1.10771 [1.09135, 1.12395]
+adjusted 1.90842 [1.86378, 1.95353]
+open_size 0.09390 [0.09041, 0.09728]
+P1 0.14963 [0.14678, 0.15231]
+P2 0.19369 [0.19096, 0.19661]
+P3 0.21094 [0.20811, 0.21390]
+P4 0.23303 [0.23002, 0.23604]
+rise1 0.04406 [0.04054, 0.04771]
+rise2 0.01725 [0.01367, 0.02087]
+rise3 0.02209 [0.01839, 0.02556]
+drift 1.55733 [1.52465, 1.59216]
+drift_size 0.08340 [0.07952, 0.08730]
+I1 0.14366 [0.14007, 0.14731]
+I2 0.09473 [0.09171, 0.09772]
+I3 0.07324 [0.07028, 0.07645]
+I4 0.06060 [0.05823, 0.06295]
+inside 0.65980 [0.65373, 0.66591]
+across 0.26168 [0.25167, 0.27142]
+order_size 0.15980 [0.15373, 0.16591]
+image_first 0.09776 [0.09499, 0.10062]
+image_final 0.07799 [0.07520, 0.08074]
+image_change -0.01977 [-0.02379, -0.01607]
+image_reset 0.70601 [0.67651, 0.73392]
+person_first 0.18214 [0.17932, 0.18491]
+person_final 0.22065 [0.21788, 0.22356]
+person_change 0.03850 [0.03465, 0.04237]
+person_reset 0.71912 [0.69942, 0.73797]
+Non-initial stanzas only, exact positions with both clause types; recompute common support in every draw
+exactN 42666.00000 [42138.85000, 43184.12500]
+exactF 0.18401 [0.17950, 0.18829]
+exactL 0.10201 [0.09681, 0.10733]
+exactRR 1.80389 [1.71175, 1.90258]
+L1 n>=2 stanzas=21603 poems=7417 both=2727 expected=2817.91310 mixed poems=4009 mixed stanzas=12736 weight=2801.33571 concordant=606.60833 discordant=697.52143
+L1 0.96774 [0.95015, 0.98646]
+L1_exposed 0.39536 [0.38157, 0.40883]
+L1_other 0.42781 [0.41521, 0.44000]
+L1_rr 0.92414 [0.88508, 0.96780]
+L1_or 0.86966 [0.80521, 0.94287]
+L1_diff -0.03245 [-0.05000, -0.01368]
+laterL1 n>=2 stanzas=14621 poems=5332 both=1772 expected=1817.64048 mixed poems=2655 mixed stanzas=7927 weight=1768.90714 concordant=386.38095 discordant=432.02143
+laterL1 0.97489 [0.95207, 0.99715]
+laterL1_exposed 0.39674 [0.37880, 0.41316]
+laterL1_other 0.42254 [0.40652, 0.43685]
+laterL1_rr 0.93894 [0.88719, 0.99288]
+laterL1_or 0.89436 [0.80927, 0.98756]
+laterL1_diff -0.02580 [-0.04902, -0.00289]
+NEW off | stanzas, clauses, complete, >=4, resets: 60244 199927 191106 19982 37194
+order counts inside I:P, across I:P: 12518 5772 1804 6939
+>=2 closed poems: 11328
+first 0.20083 [0.19748, 0.20399]
+later 0.08257 [0.08082, 0.08440]
+raw 2.43220 [2.36958, 2.49463]
+null 1.05498 [1.04867, 1.06126]
+adjusted 2.30546 [2.24983, 2.36383]
+open_size 0.11204 [0.10857, 0.11540]
+P1 0.15200 [0.14937, 0.15463]
+P2 0.19287 [0.19015, 0.19549]
+P3 0.21199 [0.20943, 0.21456]
+P4 0.23847 [0.23584, 0.24104]
+rise1 0.04088 [0.03750, 0.04440]
+rise2 0.01911 [0.01589, 0.02244]
+rise3 0.02648 [0.02314, 0.02990]
+drift 1.56887 [1.53785, 1.60190]
+drift_size 0.08647 [0.08272, 0.09004]
+I1 0.13701 [0.13403, 0.14017]
+I2 0.08573 [0.08322, 0.08819]
+I3 0.06491 [0.06292, 0.06701]
+I4 0.04975 [0.04788, 0.05162]
+inside 0.68442 [0.67895, 0.68988]
+across 0.20634 [0.19836, 0.21407]
+order_size 0.18442 [0.17895, 0.18988]
+image_first 0.08840 [0.08645, 0.09033]
+image_final 0.06973 [0.06806, 0.07140]
+image_change -0.01867 [-0.02124, -0.01616]
+image_reset 0.71501 [0.69716, 0.73378]
+person_first 0.18972 [0.18740, 0.19190]
+person_final 0.22204 [0.21996, 0.22399]
+person_change 0.03232 [0.02945, 0.03523]
+person_reset 0.75398 [0.73932, 0.76844]
+Non-initial stanzas only, exact positions with both clause types; recompute common support in every draw
+exactN 47978.00000 [47349.92500, 48346.00000]
+exactF 0.18458 [0.18105, 0.18804]
+exactL 0.08898 [0.08235, 0.09888]
+exactRR 2.07435 [1.86525, 2.24651]
+L1 n>=2 stanzas=25423 poems=8756 both=4142 expected=4227.20952 mixed poems=5242 mixed stanzas=16307 weight=3612.78333 concordant=848.90952 discordant=934.11905
+L1 0.97984 [0.96646, 0.99377]
+L1_exposed 0.49565 [0.48424, 0.50810]
+L1_other 0.51923 [0.50827, 0.53004]
+L1_rr 0.95458 [0.92538, 0.98551]
+L1_or 0.90878 [0.85262, 0.97041]
+L1_diff -0.02359 [-0.03933, -0.00744]
+laterL1 n>=2 stanzas=17435 poems=6612 both=2823 expected=2848.33810 mixed poems=3632 mixed stanzas=10204 weight=2315.20238 concordant=557.23571 discordant=582.57381
+laterL1 0.99110 [0.97561, 1.00736]
+laterL1_exposed 0.51611 [0.50112, 0.53162]
+laterL1_other 0.52705 [0.51351, 0.54058]
+laterL1_rr 0.97923 [0.94399, 1.01727]
+laterL1_or 0.95651 [0.88510, 1.03693]
+laterL1_diff -0.01094 [-0.02977, 0.00888]
+open_kept 1.19316 [1.15061, 1.23617]
+drift_kept 1.03683 [0.98137, 1.09476]
+order_kept 1.15405 [1.10653, 1.20324]
+NEW bars 1/2/3/4 = [True, True, True, True] | 4/4
+order: first% later% raw null adjusted drift inside% across% opening_ret drift_ret order_ret L1
+NEW point 20.2 9.5 2.11 1.11 1.91 1.56 66.0 26.2 1.19 1.04 1.15 0.97
+NEW endpoints 19.8 20.5 9.3 9.8 2.06 2.17 1.09 1.12 1.86 1.95 1.52 1.59 65.4 66.6 25.2 27.1 1.15 1.24 0.98 1.09 1.11 1.20 0.95 0.99
+site seed 374712551: inside=11533, between=10768
+~ and 。 identical descriptor columns; all-tilde input swap leaves output and copied IDs intact. PASS
+Stock next draw conditional on word; percentages with paired 95% intervals
+remove_image % 6.5740 [6.4467, 6.7044]
+intact_image % 18.4573 [18.3558, 18.5558]
+remove_person % 44.8518 [44.5052, 45.2216]
+intact_person % 28.3153 [28.1679, 28.4505]
+base_image % 8.4729 [8.3061, 8.6363]
+insert_image % 19.0482 [18.9275, 19.1616]
+base_person % 45.4987 [45.1279, 45.8845]
+insert_person % 28.6583 [28.4959, 28.8129]
+global_image % 7.3590 [7.2304, 7.4883]
+global_person % 44.4085 [44.1399, 44.6798]
+secondPeriod_image % 8.0033 [7.8614, 8.1411]
+secondPeriod_person % 45.8995 [45.6170, 46.1829]
+current_image % 6.8041 [6.6904, 6.9185]
+current_person % 44.8833 [44.6262, 45.1520]
+insert_gain pp 10.5753 [10.4865, 10.6632]
+global_drop pp 11.0984 [11.0311, 11.1710]
+insert minus period pp 11.0449 [10.9729, 11.1173]
+current-only drop pp 11.6532 [11.5861, 11.7192]
+current minus global pp -0.5549 [-0.6031, -0.5018]
+current fraction of global drop 1.04999 [1.04513, 1.05443]
+Image % inside base → insert, between intact → global: 8.5% 19.0% 18.5% 7.4%
+
+NEW reader table: percentile 95% CI over 2000 paired whole-poem resamples, no pooling with anchors
+first %: 20.18 [19.77, 20.54]
+later %: 9.54 [9.29, 9.79]
+P1 %: 14.96 [14.68, 15.23]
+P2 %: 19.37 [19.10, 19.66]
+P3 %: 21.09 [20.81, 21.39]
+P4 %: 23.30 [23.00, 23.60]
+inside %: 65.98 [65.37, 66.59]
+across %: 26.17 [25.17, 27.14]
+image_first %: 9.78 [9.50, 10.06]
+image_final %: 7.80 [7.52, 8.07]
+person_first %: 18.21 [17.93, 18.49]
+person_final %: 22.06 [21.79, 22.36]
+exactF %: 18.40 [17.95, 18.83]
+exactL %: 10.20 [9.68, 10.73]
+L1_exposed %: 39.54 [38.16, 40.88]
+L1_other %: 42.78 [41.52, 44.00]
+rise1 pp: 4.41 [4.05, 4.77]
+rise2 pp: 1.72 [1.37, 2.09]
+rise3 pp: 2.21 [1.84, 2.56]
+L1_diff pp: -3.25 [-5.00, -1.37]
+image_change pp: -1.98 [-2.38, -1.61]
+person_change pp: 3.85 [3.47, 4.24]
+raw: 2.114 [2.055, 2.174]
+null: 1.108 [1.091, 1.124]
+adjusted: 1.908 [1.864, 1.954]
+drift: 1.557 [1.525, 1.592]
+image_reset: 0.706 [0.677, 0.734]
+person_reset: 0.719 [0.699, 0.738]
+exactRR: 1.804 [1.712, 1.903]
+L1: 0.968 [0.950, 0.986]
+L1_rr: 0.924 [0.885, 0.968]
+L1_or: 0.870 [0.805, 0.943]
+laterL1_rr: 0.939 [0.887, 0.993]
+open kept: 1.193 [1.151, 1.236]
+drift kept: 1.037 [0.981, 1.095]
+order kept: 1.154 [1.107, 1.203]
+OFF raw: 2.432 [2.370, 2.495]
+OFF adjusted: 2.305 [2.250, 2.364]
+OFF drift: 1.569 [1.538, 1.602]
+OFF L1: 0.980 [0.966, 0.994]
+OFF L1_rr: 0.955 [0.925, 0.986]
+OFF exactRR: 2.074 [1.865, 2.247]
+base image %: 8.47 [8.31, 8.64]
+insert image %: 19.05 [18.93, 19.16]
+secondPeriod image %: 8.00 [7.86, 8.14]
+intact image %: 18.46 [18.36, 18.56]
+current image %: 6.80 [6.69, 6.92]
+global image %: 7.36 [7.23, 7.49]
+insert_gain pp: 10.58 [10.49, 10.66]
+global_drop pp: 11.10 [11.03, 11.17]
+current drop as % of global: 105.00 [104.51, 105.44]
+L1 identity | X=1107.52857, Y=1198.44167, E=2817.91310. lift - 1 = (RR - 1) Y/E. Compression Y/E=0.42529 (42.53%); residue 2.3e-15 PASS
+
+CALIBRATION | SIMULATED JOINT COUNTS, NOT POEMS
+seed 374712599 | 1000 reallocations per theta | eligible poems 7417 | variable margins 2703 | E0=2817.91310 V0=651.21484
+Directions: theta = injected conditional odds ratio. Score threshold 1.645 one-sided. Equivalence = 95% log cluster-delta CI within [0.90,1.10]; high = lower bound >1.10.
+theta=1.0 score detections=45/1000, mean z=-0.0709 | fixed margins PASS
+D47 lift ratio-of-expectations=1.00000 simulated-mean=0.99936 equivalence=1000/1000 high=0/1000 above-one=23/1000
+Overlap RR ratio-of-expectations=1.00000 simulated-mean=0.99865 equivalence=988/1000 high=0/1000 above-one=23/1000
+theta=1.5 score detections=1000/1000, mean z=10.2946 | fixed margins PASS
+D47 lift ratio-of-expectations=1.09308 simulated-mean=1.09323 equivalence=110/1000 high=0/1000 above-one=1000/1000
+Overlap RR ratio-of-expectations=1.25247 simulated-mean=1.25322 equivalence=0/1000 high=1000/1000 above-one=1000/1000
+theta=2.0 score detections=1000/1000, mean z=17.2549 | fixed margins PASS
+D47 lift ratio-of-expectations=1.15659 simulated-mean=1.15626 equivalence=0/1000 high=1000/1000 above-one=1000/1000
+Overlap RR ratio-of-expectations=1.45958 simulated-mean=1.45870 equivalence=0/1000 high=1000/1000 above-one=1000/1000
+Calibration gates PASS: central mean and variance agree with closed form in every layout. Fixed-margins power is not power for a causal claim.
+New controls: matched-position lower bound >1: True; RR within [0.90,1.10]: False.
+D47 lift within [0.90,1.10]: True; both image changes lower bound >7 pp: True.
+Ritual poem (stock seed 20261225) sha256 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+POST weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged PASS
+POST PREREG.md sha256 7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3 unchanged PASS
+Deviations: none to design, samples or decision rules. Hand-expectation corrections, extra stock spot check and arithmetic identity: RUNLOG.md.
+Fresh analysis elapsed 502.79 s
+D47-repl verdict REPLICATED; anchor PASS; new bars 4/4.

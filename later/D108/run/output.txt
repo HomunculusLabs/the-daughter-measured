@@ -1,0 +1,267 @@
+D108 | 2026-12-27 | Daughter EIM-1 | role = investigator, no investigator votes
+gpt-6.3-astra, openai-codex, high requested via isolated agent-cli one-shots. Opus not available.
+PREREG.md 7d119f6b8dab1f4b185f6478af9ab93c6f0176f9b06b0eada89eac210a77492c manifest.json cdc3d5de3f21af793afdfe538afe186a28d16901ee658231078aec812260d232 locked 2026-12-27T11:28:33-05:00
+inputs checked: 22 key SHA256 7d116209f960218dccdbcf108f57e35fad0e74900e4848754d4aaf4efbe42300 texts SHA256 ba81d84669ee6dc56a0da16bb5289b2c11fd1cf0bab773d2c53dc4c6398aa5b5
+model start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 end generation 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 torch 2.16.0+cpu CPU threads=1
+Anchor: D24 seed 240001 old pair 5 2/2 text + side equality; cache control {'equal_cached_prior': 6, 'off_copy': 0.0, 'stock_copy': 0.7227388452723831}
+120 fresh seeds 810812001–810812120, bare ~ + 80, T=0.85; ON stock vs OFF copy logits -inf; display newline → ⏎.
+Ritual stock seed 20261227 held separately: poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+Unique fresh poems 240/240; exact twin matches 0; no exclusions.
+8 planned sessions, 4 matched book doublets, 2 simultaneous max. 4 cells × 240 poems = 960 planned grades. 2 × 120 = 240 planned direct votes.
+PASS key RNG replay, every text once per cell, 0 twin exposures in singleton books. Two S books: each 120 seeds (60 ON / 60 OFF). Two P books: each 60 seeds (30 OFF A / 30 OFF B). 8 strata × 15 seeds.
+U base; C adds identical 4 scored Chinese examples + allowance up to 3 odd lines; 4 or more caps grade at 1; about half broken or stuck = 0. Calibration bytes sha256 508b5465e45e862f292d71dfb892439ef7bee4e21e76cf1944ccb13f9aca101e
+OPEN: G[S,U], G[P,U], G[S,C], G[P,C] = Opus minus Astra at fixed display, changes and interactions. No use of prior cells as substitute.
+
+D24 historical, not new cells. Verified reread ledger SHA256 71a2195895ada5aa85894ae24de730b0f963d15daf1a1d517f20fa317a088a34
+Opus paired grade 2 99/240 (41.25%) OFF 59/120 (49.17%) ON 40/120 (33.33%) direct OFF 75/120 (62.50%)
+Astra singleton grades then direct choice grade 2 12/240 (5.00%) OFF 6/120 (5.00%) ON 6/120 (5.00%) direct OFF 76/120 (63.33%)
+Historical crossed grade-2 difference = 87/240 = +36.25 pp; both readers picked same poem 91/120. NOT a fixed-display engine contrast.
+
+Design sensitivity, NOT votes. Wilson z=1.96; independent seed choices only.
+Combined cutoff 71/120; also require both component books >30/60; two calibration arms must each pass.
+p=0.500 one-arm Wilson pass 0.02739; with book constraint 0.02635; BOTH arms pass if independent 0.00069 (actual arms share seeds)
+p=0.625 one-arm Wilson pass 0.80251; with book constraint 0.79258; BOTH arms pass if independent 0.62819 (actual arms share seeds)
+Sensitivity reference only: approximate two-sided normal power, equal base .05, independent Bernoulli rates; no reader effects. Effective n=120 for twins perfectly correlated, 240 independent, not actual CIs.
+n=120, delta 36.25 pp SE 4.91 pp approx power 1.00000
+n=240, delta 36.25 pp SE 3.48 pp approx power 1.00000
+n=120, delta 10.00 pp SE 3.82 pp approx power 0.74493
+n=240, delta 10.00 pp SE 2.70 pp approx power 0.95936
+Whole-book randomization: 4 coins; 16 swaps; minimum inclusive two-sided p=0.125. No well-powered session test of small shifts.
+
+Mask diagnostic (not a reader): choose OFF as more distinct adjacent pairs, all 80 positions, all signs included.
+OFF more 109/120 (90.83%), tied 5/120, ON more 6/120. Random tie break expected 92.92%.
+
+Sealed 2026-12-27T11:34:25-05:00 a200fd326601d35377c3faab297e3b852e67cf0f070762e54e08c3ae3a134ab1 | attempts 8 returned 8
+Dispatch script 0be8b99d1993a35df6cde99df025794ed5b1c427404254ca598efa7b1d65fbbf | analysis 9300e02a1e85f4983e3262f6af0269c06d106edb66238c00823bc2977d7d1258
+r426bdb1192 P0 U 2026-12-27T11:28:40-05:00 2026-12-27T11:29:43-05:00 0 end timestamp then exit status
+r426bdb1192 P0 U unique parsed 120/120 grades | 2s 1/120 (0.83%) | early/late 2s 1/0 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+  OFF chosen 45/60 (75.00%) chose A 35/60 (58.33%) against higher grade 0
+r6474da3a68 P0 C 2026-12-27T11:28:40-05:00 2026-12-27T11:29:44-05:00 0 end timestamp then exit status
+r6474da3a68 P0 C unique parsed 120/120 grades | 2s 9/120 (7.50%) | early/late 2s 8/1 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+  OFF chosen 49/60 (81.67%) chose A 37/60 (61.67%) against higher grade 0
+r06b1b085c4 S1 C 2026-12-27T11:29:44-05:00 2026-12-27T11:31:14-05:00 0 end timestamp then exit status
+r06b1b085c4 S1 C unique parsed 120/120 grades | 2s 5/120 (4.17%) | early/late 2s 2/3 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+r8f003c689d S1 U 2026-12-27T11:29:44-05:00 2026-12-27T11:31:01-05:00 0 end timestamp then exit status
+r8f003c689d S1 U unique parsed 120/120 grades | 2s 0/120 (0.00%) | early/late 2s 0/0 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+r49b2ab2550 S0 C 2026-12-27T11:31:14-05:00 2026-12-27T11:32:33-05:00 0 end timestamp then exit status
+r49b2ab2550 S0 C unique parsed 120/120 grades | 2s 4/120 (3.33%) | early/late 2s 1/3 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+r78e21548f9 S0 U 2026-12-27T11:31:14-05:00 2026-12-27T11:32:38-05:00 0 end timestamp then exit status
+r78e21548f9 S0 U unique parsed 120/120 grades | 2s 1/120 (0.83%) | early/late 2s 0/1 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+r7eff972f4e P1 C 2026-12-27T11:32:38-05:00 2026-12-27T11:34:12-05:00 0 end timestamp then exit status
+r7eff972f4e P1 C unique parsed 120/120 grades | 2s 14/120 (11.67%) | early/late 2s 8/6 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+  OFF chosen 43/60 (71.67%) chose A 33/60 (55.00%) against higher grade 0
+r07812abd87 P1 U 2026-12-27T11:32:38-05:00 2026-12-27T11:33:49-05:00 0 end timestamp then exit status
+r07812abd87 P1 U unique parsed 120/120 grades | 2s 1/120 (0.83%) | early/late 2s 0/1 | exact cues 120/120; format 120/120; row flags 0, orderOK=True; missing/ambiguous []
+  OFF chosen 42/60 (70.00%) chose A 36/60 (60.00%) against higher grade 0
+Distinct session identifiers logged: 8
+Parsed 960 / 960 grades, 240 / 240 choices. Exact cues 960 of 960
+Fresh ledger SHA256 b02d3dba999931aeea850809b8936eb23e2b0b98b25e798eb8037f1fd4507b56
+
+Cell SU Astra: 0 broken, 1 almost, 2 reads well. All grade 2 1/240 (0.42%)
+OFF [76, 43, 1] grade 2 1/120 (0.83%)
+ON [93, 27, 0] grade 2 0/120 (0.00%)
+OFF higher/equal/lower 29 79 12 among 120
+
+Cell PU Astra: 0 broken, 1 almost, 2 reads well. All grade 2 2/240 (0.83%)
+OFF [33, 85, 2] grade 2 2/120 (1.67%)
+ON [73, 47, 0] grade 2 0/120 (0.00%)
+OFF higher/equal/lower 48 64 8 among 120
+OFF direct 87/120 (72.50%)
+
+Cell SC Astra: 0 broken, 1 almost, 2 reads well. All grade 2 9/240 (3.75%)
+OFF [39, 76, 5] grade 2 5/120 (4.17%)
+ON [69, 47, 4] grade 2 4/120 (3.33%)
+OFF higher/equal/lower 42 65 13 among 120
+
+Cell PC Astra: 0 broken, 1 almost, 2 reads well. All grade 2 23/240 (9.58%)
+OFF [22, 82, 16] grade 2 16/120 (13.33%)
+ON [63, 50, 7] grade 2 7/120 (5.83%)
+OFF higher/equal/lower 61 46 13 among 120
+OFF direct 92/120 (76.67%)
+
+Seed bootstrap conditional on sessions: 20000 draws within 8 strata, RNG 10827, 95% percentile intervals. Rates %; deltas pp. H=P-S. No independent-poem pseudoreplication.
+SU                       +0.42 [+0.00, +1.25]
+PU                       +0.83 [+0.00, +2.08]
+SC                       +3.75 [+1.25, +6.67]
+PC                       +9.58 [+5.83, +13.33]
+H[U]                     +0.42 [+0.00, +1.25]
+H[C]                     +5.83 [+2.92, +9.17]
+H change                 +5.42 [+2.50, +8.75]
+absolute attenuation     -5.42 [-8.75, -2.50]
+calibration S            +3.33 [+1.25, +5.83]
+calibration P            +8.75 [+5.42, +12.50]
+calibration mean         +6.04 [+3.54, +8.75]
+SU OFF-ON                +0.83 [+0.00, +2.50]
+PU OFF-ON                +1.67 [+0.00, +4.17]
+SC OFF-ON                +0.83 [-3.33, +5.00]
+PC OFF-ON                +7.50 [+0.83, +14.17]
+pick U                   +72.50 [+65.00, +80.00]
+pick C                   +76.67 [+69.17, +83.33]
+pick change              +4.17 [+0.00, +8.33]
+
+Whole-session sensitivity: all paired-book minus single-book combinations. Full book 120 vs 120; exact overlap 60 vs 60. Descriptive, not independent replicates.
+P0 vs S0 full H[U]=+0.00, H[C]=+4.17, change=+4.17 pp
+P0 vs S0 overlap H[U]=+0.00, H[C]=+5.00, change=+5.00 pp
+P0 vs S1 full H[U]=+0.83, H[C]=+3.33, change=+2.50 pp
+P0 vs S1 overlap H[U]=+1.67, H[C]=+3.33, change=+1.67 pp
+P1 vs S0 full H[U]=+0.00, H[C]=+8.33, change=+8.33 pp
+P1 vs S0 overlap H[U]=+0.00, H[C]=+8.33, change=+8.33 pp
+P1 vs S1 full H[U]=+0.83, H[C]=+7.50, change=+6.67 pp
+P1 vs S1 overlap H[U]=+0.00, H[C]=+6.67, change=+6.67 pp
+full U range [+0.00, +0.83] pp
+full C range [+3.33, +8.33] pp
+full change range [+2.50, +8.33] pp
+overlap U range [+0.00, +1.67] pp
+overlap C range [+3.33, +8.33] pp
+overlap change range [+1.67, +8.33] pp
+S0 paired calibration lift +3/120 = +2.50 pp
+S1 paired calibration lift +5/120 = +4.17 pp
+P0 paired calibration lift +8/120 = +6.67 pp
+P1 paired calibration lift +13/120 = +10.83 pp
+Inclusive two-sided swap distribution under sharp no-calibration null, 16 whole-session assignments
+calibration mean numerators [-29, -23, -19, -13, -13, -7, -3, -3, 3, 3, 7, 13, 13, 19, 23, 29] over 480; p=2/16 = 0.1250
+H change numerators [-29, -23, -19, -13, -13, -7, -3, -3, 3, 3, 7, 13, 13, 19, 23, 29] over 240; p=10/16 = 0.6250
+Raw presentation lift: UNRESOLVED ; closure at ±10 pp: NO LARGE OBSERVED RAW GAP TO CLOSE
+Calibration directional rise (all books): True
+
+Direct preference (Wilson 95% on seeds; session majorities also required):
+U OFF 87/120 (72.50%) [63.91%, 79.70%]; sessions 45/60, 42/60
+  OFF at A 49/60 (81.67%)
+  OFF at B 38/60 (63.33%)
+C OFF 92/120 (76.67%) [68.34%, 83.33%]; sessions 49/60, 43/60
+  OFF at A 51/60 (85.00%)
+  OFF at B 41/60 (68.33%)
+Same choice U/C 113/120 (94.17%) U rows C columns OFF then ON [[86, 1], [6, 27]]
+Registered preference: SURVIVES
+
+Descriptive only (NOTES.md; outside registered verdicts). Matched item threshold changes:
+SU -> PU: both top 1, lost 0, gained 1, neither 238; discordant 1/240 (0.42%)
+SC -> PC: both top 8, lost 1, gained 15, neither 216; discordant 16/240 (6.67%)
+SU -> SC: both top 1, lost 0, gained 8, neither 231; discordant 8/240 (3.33%)
+PU -> PC: both top 2, lost 0, gained 21, neither 217; discordant 21/240 (8.75%)
+U paired grades tied 64/120 (53.33%) OFF picks among ties 39/64 (60.94%) winners with grade 2 2/120 (1.67%)
+C paired grades tied 46/120 (38.33%) OFF picks among ties 31/46 (67.39%) winners with grade 2 21/120 (17.50%)
+Direct choice agreement: 94.17%, margins-only expectation 62.00%, kappa 0.8465; same order and sides across calibration.
+Final model SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged PASS
+
+Per-seed mask diagnostics, # distinct adjacent pairs OFF minus ON (positive calls OFF correctly):
+810812001 0
+810812002 4
+810812003 17
+810812004 16
+810812005 13
+810812006 -2
+810812007 -1
+810812008 12
+810812009 20
+810812010 16
+810812011 6
+810812012 24
+810812013 3
+810812014 12
+810812015 17
+810812016 20
+810812017 5
+810812018 16
+810812019 4
+810812020 15
+810812021 9
+810812022 9
+810812023 10
+810812024 0
+810812025 3
+810812026 12
+810812027 3
+810812028 16
+810812029 8
+810812030 -1
+810812031 4
+810812032 14
+810812033 3
+810812034 6
+810812035 13
+810812036 26
+810812037 6
+810812038 1
+810812039 27
+810812040 13
+810812041 21
+810812042 7
+810812043 12
+810812044 3
+810812045 11
+810812046 7
+810812047 3
+810812048 0
+810812049 6
+810812050 7
+810812051 25
+810812052 34
+810812053 10
+810812054 18
+810812055 5
+810812056 8
+810812057 4
+810812058 9
+810812059 2
+810812060 16
+810812061 33
+810812062 27
+810812063 11
+810812064 1
+810812065 1
+810812066 17
+810812067 11
+810812068 8
+810812069 9
+810812070 10
+810812071 4
+810812072 10
+810812073 8
+810812074 21
+810812075 8
+810812076 0
+810812077 21
+810812078 10
+810812079 1
+810812080 10
+810812081 27
+810812082 9
+810812083 21
+810812084 6
+810812085 13
+810812086 20
+810812087 9
+810812088 11
+810812089 -2
+810812090 6
+810812091 3
+810812092 1
+810812093 3
+810812094 5
+810812095 25
+810812096 11
+810812097 15
+810812098 17
+810812099 3
+810812100 21
+810812101 0
+810812102 58
+810812103 20
+810812104 10
+810812105 16
+810812106 11
+810812107 11
+810812108 14
+810812109 20
+810812110 8
+810812111 2
+810812112 20
+810812113 -6
+810812114 4
+810812115 27
+810812116 28
+810812117 -4
+810812118 1
+810812119 10
+810812120 21

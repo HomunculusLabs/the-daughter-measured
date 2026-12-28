@@ -1,0 +1,508 @@
+D115-v start 2026-12-27T11:50:31.914854-05:00
+1eed62a4910feb0f67071c3e7826ec8daf278a188c9200a164b104ab8b25ca03 runs/20261227-burn-D115/PREREG.md
+ae18481700aa0a3279a69d45c1c8072cf663fe5190ede72bc72bb01b31fc52e3 runs/20261227-burn-D115/analyze.py
+448275a1e251cc1c36b10bb9464ab8a3b0a59f4cb9b15d14459a9c0cf81d34c8 runs/20261227-burn-D115/brief.md
+4c855d017b89869eadd2351142dcae3d14305a783b4580110e1435ca6c8c2aca runs/20261227-burn-D115/check.py
+ecf7360d38df2fed4e767395b03839b5078d9686159065a07b69f17fe39e67d5 runs/20261227-burn-D115/followups.json
+09bae10b0ae73239f5df1f8ed81144c0e5e31e824f63908a229ad97874503c6b runs/20261227-burn-D115/index_line.txt
+b21041ae3982d71fd13c2442ad65990a0b41cd49eb553077989a55fb145c3603 runs/20261227-burn-D115/output.txt
+cddeb0e2a9f857b06ee7af13a03f9ab03534883579d15213c203c6c9d159fbe7 runs/20261227-burn-D115/pages-g0-h0.jsonl.gz
+f2cfddc8a630fb52bbdfa8ca2aec96ab69cc11698095b277eb12f9e589971283 runs/20261227-burn-D115/pages-g0-h1.jsonl.gz
+f3a5d92aa804e527d640ebab0312b36e7614d29c5fa40cac4a1785c0c900536a runs/20261227-burn-D115/pages-g1-h0.jsonl.gz
+e7a862b6155a4f82e7bf88677a8f7a4b5e89121c3be3e05f90aaa7780a103f07 runs/20261227-burn-D115/pages-g1-h1.jsonl.gz
+b0433ef3c627c7402fd2c68b753e89fa58abeffa19e2d0ed6ffb8e3ce48a1b5d runs/20261227-burn-D115/panel.pt
+a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732 runs/20261227-burn-D115/poem.txt
+e00e529a11e02e77f710d39339a137271631c5094be6560de86f8669153510f9 runs/20261227-burn-D115/receipts.py
+389fc432081f92ba95716c5319f858d18fc263747605e35d417fd89407caade3 runs/20261227-burn-D115/report.py
+7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 ~/Projects/daughter-eim1/weights/daughter-eim1/config.json
+f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb ~/Projects/daughter-eim1/daughter.py
+32a0fd0a97f80d50021ee4d622b653dc9fcc429344f01b95a962aa34b843f59f runs/20261225-burn-D39-repl/output.txt
+a01c2c90c470453e05b016c62a0e224aece99c1c4c01646cb9d1b6d751384eb7 runs/20261227-burn-D115-v/PREREG.md
+7a474c5b747f3c423925db42c5759c130e2f7423aa4146057be09a49aa0a006a runs/20261227-burn-D115-v/verify.py
+source mtime PREREG.md 2026-12-27T11:34:17.677805-05:00
+source mtime analyze.py 2026-12-27T11:36:45.921651-05:00
+source mtime output.txt 2026-12-27T11:39:16.449450-05:00
+source mtime report.py 2026-12-27T11:38:58.533546-05:00
+source mtime brief.md 2026-12-27T11:42:54.207642-05:00
+dimensions 1024 80 384 columns 38 ['mass', 'Cnum', 'Cnorm', 'wD0', 'hD0', 'mD0', 'close0', 'wonH0', 'wC0', 'hC0', 'mC0', 'wS0', 'hS0', 'mS0', 'none0', 'tie0', 'wD1', 'hD1', 'mD1', 'close1', 'wonH1', 'wC1', 'hC1', 'mC1', 'wS1', 'hS1', 'mS1', 'none1', 'tie1', 'CD', 'DC', 'SD', 'DS', 'gain', 'loss', 'phiD', 'phiC', 'phiS']
+stock 2.16.0+cpu torch.float64 cpu 1 threads nice 15
+pages-g0-h0.jsonl.gz a3ce801a81af26ec6c9f8b74ff222da6cc0a30c8d487a0d6203c3f1b5b345cef seeds 115390001 115391024 T 0.85 page validation, panel ids & generate exact 4 sample indices (0, 1, 512, 1023)
+G 0 h 0 rescored 512 elapsed 15.1
+G 0 h 0 rescored 1024 elapsed 31.2
+G 0 h 0 draws reproduced from stock forward 81920 rows checked 1024 fields in each 38 tables 5
+pages-g0-h1.jsonl.gz 93e27d94b8a282b2263e3a79818efbc926df8b6eb0cbbaf1a6e326c0783dd4f2 seeds 115390001 115391024 T 0.50 page validation, panel ids & generate exact 4 sample indices (0, 1, 512, 1023)
+G 0 h 1 rescored 512 elapsed 47.4
+G 0 h 1 rescored 1024 elapsed 63.2
+G 0 h 1 draws reproduced from stock forward 81920 rows checked 1024 fields in each 38 tables 5
+MATCH G0 pool joint minimum overlap % 6.8382 positive strata 15110 all columns checked
+MATCH G0 pool rep minimum overlap % 60.3462 positive strata 15329 all columns checked
+MATCH G0 pool new minimum overlap % 15.1838 positive strata 30421 all columns checked
+MATCH G0 halfA joint minimum overlap % 6.3663 positive strata 12688 all columns checked
+MATCH G0 halfB joint minimum overlap % 6.2205 positive strata 12851 all columns checked
+pending Kish support check: independent bin sums 0 3321a9bf20819956481a74d34432b02c12292507511fc0bb4cc3f06992364c61
+pages-g1-h0.jsonl.gz f7ae45196648fdc6464943de22d5f28605506fd0c94a08d31a9fb1f6e91e1055 seeds 115390001 115391024 T 0.85 page validation, panel ids & generate exact 4 sample indices (0, 1, 512, 1023)
+G 1 h 0 rescored 512 elapsed 80.8
+G 1 h 0 rescored 1024 elapsed 95.5
+G 1 h 0 draws reproduced from stock forward 81920 rows checked 1024 fields in each 38 tables 5
+pages-g1-h1.jsonl.gz f68506c24bb198668b969897b3b706d8229452addc6fe814846134f06955c6ee seeds 115390001 115391024 T 0.50 page validation, panel ids & generate exact 4 sample indices (0, 1, 512, 1023)
+G 1 h 1 rescored 512 elapsed 110.6
+G 1 h 1 rescored 1024 elapsed 124.9
+G 1 h 1 draws reproduced from stock forward 81920 rows checked 1024 fields in each 38 tables 5
+MATCH G1 pool joint minimum overlap % 5.9671 positive strata 13655 all columns checked
+MATCH G1 pool rep minimum overlap % 63.3937 positive strata 13735 all columns checked
+MATCH G1 pool new minimum overlap % 11.9905 positive strata 30560 all columns checked
+MATCH G1 halfA joint minimum overlap % 5.6070 positive strata 11756 all columns checked
+MATCH G1 halfB joint minimum overlap % 5.4592 positive strata 11368 all columns checked
+pending Kish support check: independent bin sums 1 225527ac93dbd6b180c861bd229daa5cfba55c8477a2dad3cd84324671184971
+independent re-scoring: paths 4096 draws 327680 candidate entries per reader 125829120 seed-table scalars 778240 matched-table scalars excluding Kish sensitivity 1216
+ties by reader [0, 0] step one expected D share q,r {(0, 0): 0.30421041009816896, (1, 0): 0.15627279901156738, (0, 1): 0.30525423235734206, (1, 1): 0.15639337573521755}
+max error q mass 2.220446e-15
+max error raw mass 1.665335e-15
+max error first-step invariance 0
+max error census rescue split 2.620126e-14
+max error first numerator 0
+max error intact copy formula 1.554312e-14
+max error permutation sum 1.110223e-16
+max error status split 1.110223e-15
+max error seed table emit 1.332268e-15
+max error seed table warm 8.881784e-16
+max error seed table cold 1.332268e-15
+max error seed table first 3.330669e-16
+max error seed table repeat 1.332268e-15
+max error matched tables 1.132427e-14
+poem exact 20261227 "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+stock reload and pre/post input hashes unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 original prereg 1eed62a4910feb0f67071c3e7826ec8daf278a188c9200a164b104ab8b25ca03
+FULL STOCK REPLAY PASS 125.3 s; rederived.pt b52ab3978dba81c2d1c7b79cf62f156fb7c6a5bf3ae686587dc83b510636334f
+BEGIN KISH boundary.py e0477c774bec30b2311f99d22792a42724f8aa9d6d56496901d3d4ffd3abe212
+G 0 original and independent q moments agree; boundary strata 4 different inclusions 2 away from boundary 0
+step 2 target '有' h 1 repeat 1 prefixes 5 unique 1 Kish 5.0 source included False independent included True
+step 2 target '君' h 1 repeat 1 prefixes 5 unique 1 Kish 5.0 source included True independent included True
+step 2 target '每' h 1 repeat 1 prefixes 5 unique 1 Kish 4.999999999999999 source included False independent included False
+step 2 target '玉' h 1 repeat 1 prefixes 5 unique 1 Kish 4.999999999999998 source included True independent included False
+Kish independent fp64 support 1818 overlap % 5.369136237 cold repeat-first R-on minus R-off: D pp +30.4805889 C nat -1.1145143
+Kish strict excluding boundary support 1816 overlap % 5.368733691 cold repeat-first R-on minus R-off: D pp +30.4832736 C nat -1.1145662
+Kish inclusive including exact equality support 1820 overlap % 5.369267991 cold repeat-first R-on minus R-off: D pp +30.4773652 C nat -1.1144765
+Kish study arithmetic mask, independent cells support 1818 overlap % 5.368957220 cold repeat-first R-on minus R-off: D pp +30.4797840 C nat -1.1145172
+matched max error 3.552713678800501e-15
+G 1 original and independent q moments agree; boundary strata 4 different inclusions 2 away from boundary 0
+step 2 target '有' h 1 repeat 1 prefixes 5 unique 1 Kish 5.0 source included False independent included True
+step 2 target '君' h 1 repeat 1 prefixes 5 unique 1 Kish 5.0 source included True independent included True
+step 2 target '每' h 1 repeat 1 prefixes 5 unique 1 Kish 4.999999999999999 source included False independent included False
+step 2 target '玉' h 1 repeat 1 prefixes 5 unique 1 Kish 4.999999999999998 source included True independent included False
+Kish independent fp64 support 1330 overlap % 4.300564627 cold repeat-first R-on minus R-off: D pp +37.3422342 C nat -1.5259444
+Kish strict excluding boundary support 1328 overlap % 4.300162080 cold repeat-first R-on minus R-off: D pp +37.3462253 C nat -1.5260478
+Kish inclusive including exact equality support 1332 overlap % 4.300708354 cold repeat-first R-on minus R-off: D pp +37.3376191 C nat -1.5258791
+Kish study arithmetic mask, independent cells support 1330 overlap % 4.300397582 cold repeat-first R-on minus R-off: D pp +37.3411325 C nat -1.5259596
+matched max error 1.7763568394002505e-15
+Kish checked on independent cells 304 scalars; ess.pt 2c090a73b67392172ad6273a391e653076b7eeb688af9d3c43a658dae849ec96
+BEGIN INFERENCE D115-v 32b9983a1efebe818f8438f388dfc6e0675d516277e0477ecc6ea5e02661a11d
+Own rescore, paired seeds 1024 T=0.85 and 0.50, 80 draws each; seed 11527, 3000 resamples; marginal 95% intervals with linear interpolation.
+source:96 wD=48.2894 wC=34.1010 wS=15.7085 none=1.9011 tie=0.0000 hD=1.0354 hC=0.7758 hS=0.5164 mD=-0.1947 mC=-0.5921 mS=-1.0656 hDC=0.2596 hDS=0.5191 hCS=0.2594 wDC=14.1884 wDS=32.5809 wCS=18.3925 close=3.0677 wonH=0.8646 lostH=0.1709 winCost=1.7904 elseCost=0.3304
+source:97 wD=50.5116 wC=33.2752 wS=15.8133 none=0.3998 tie=0.0000 hD=1.2527 hC=0.9775 hS=0.6569 mD=-0.1303 mC=-0.5771 mS=-1.1024 hDC=0.2752 hDS=0.5958 hCS=0.3207 wDC=17.2364 wDS=34.6983 wCS=17.4619 close=3.0250 wonH=0.9648 lostH=0.2879 winCost=1.9100 elseCost=0.5818
+source:98 wD=50.5116 [49.9331, 51.1182] hD=1.2527 [1.2422, 1.2634] hC=0.9775 [0.9654, 0.9895] hS=0.6569 [0.6462, 0.6669]
+source:99 wD=48.1482 wC=34.3079 wS=15.5859 none=1.9580 tie=0.0000 hD=1.0300 hC=0.7770 hS=0.5099 mD=-0.1955 mC=-0.5831 mS=-1.0683 hDC=0.2530 hDS=0.5200 hCS=0.2671 wDC=13.8403 wDS=32.5623 wCS=18.7219 close=3.0371 wonH=0.8603 lostH=0.1697 winCost=1.7868 elseCost=0.3272
+source:100 wD=62.6647 wC=21.5322 wS=14.2049 none=1.5981 tie=0.0000 hD=0.8847 hC=0.5026 hS=0.3525 mD=0.0485 mC=-0.6308 mS=-0.8863 hDC=0.3821 hDS=0.5321 hCS=0.1500 wDC=41.1325 wDS=48.4598 wCS=7.3273 close=5.1207 wonH=0.7884 lostH=0.0963 winCost=1.2581 elseCost=0.2578
+source:101 wD=69.1314 wC=17.2901 wS=13.1031 none=0.4754 tie=0.0000 hD=1.0370 hC=0.5264 hS=0.3679 mD=0.2318 mC=-0.6896 mS=-0.9127 hDC=0.5106 hDS=0.6691 hCS=0.1585 wDC=51.8413 wDS=56.0283 wCS=4.1870 close=5.2783 wonH=0.8743 lostH=0.1627 winCost=1.2647 elseCost=0.5272
+source:102 wD=69.1314 [68.3229, 69.9131] hD=1.0370 [1.0168, 1.0584] hC=0.5264 [0.5153, 0.5379] hS=0.3679 [0.3550, 0.3812]
+source:103 wD=69.2346 wC=17.1497 wS=13.1494 none=0.4663 tie=0.0000 hD=1.0351 hC=0.5228 hS=0.3689 mD=0.2328 mC=-0.6917 mS=-0.9087 hDC=0.5122 hDS=0.6661 hCS=0.1539 wDC=52.0850 wDS=56.0852 wCS=4.0002 close=5.3296 wonH=0.8739 lostH=0.1612 winCost=1.2623 elseCost=0.5238
+source:105 wD=+21.0864 [+20.1452, +22.0118] wC=-17.1582 [-17.8113, -16.5478] wS=-2.4365 [-3.1861, -1.6808] hD=+0.0051 [-0.0167, +0.0286] hC=-0.2542 [-0.2679, -0.2400] hS=-0.1410 [-0.1570, -0.1238] mD=+0.4284 [+0.4101, +0.4466] mC=-0.1086 [-0.1268, -0.0916] mS=+0.1596 [+0.1390, +0.1791] close=+2.2925 [+1.9165, +2.6612] wonH=+0.0136 [-0.0050, +0.0335] lostH=-0.0085 [-0.0159, -0.0005] winCost=-0.5245 [-0.5536, -0.4942] elseCost=+0.1966 [+0.1748, +0.2189]
+source:106 wD=-0.1412 [-0.4169, +0.1188] hD=-0.0055 [-0.0125, +0.0013] hC=+0.0012 [-0.0053, +0.0078] hS=-0.0064 [-0.0126, -0.0003]
+source:107 wD=+0.1032 [-0.0733, +0.2820] hD=-0.0019 [-0.0054, +0.0015] hC=-0.0035 [-0.0070, -0.0002] hS=+0.0010 [-0.0025, +0.0046]
+source:109 choiceW=+2.2222 [+2.0487, +2.3991] choiceC=+6.4667 [+6.2884, +6.6488] Hcold=+18.6198 [+17.6703, +19.5498] Hwarm=+14.3753 [+13.6009, +15.1289] total=+20.8420 [+19.9647, +21.7023] tempInteraction=+4.2444 [+3.9995, +4.4785]
+source:110 choiceW=-0.8258 [-0.9598, -0.6980] choiceC=-4.2421 [-4.3778, -4.0991] Hcold=-15.9851 [-16.6288, -15.3259] Hwarm=-12.5688 [-13.0992, -12.0440] total=-16.8109 [-17.4001, -16.2145] tempInteraction=-3.4163 [-3.6022, -3.2228]
+source:111 choiceW=+0.1048 [+0.0008, +0.2089] choiceC=-1.1018 [-1.2057, -0.9958] Hcold=-2.7102 [-3.4209, -1.9867] Hwarm=-1.5036 [-2.1512, -0.8654] total=-2.6054 [-3.3042, -1.9020] tempInteraction=-1.2066 [-1.3441, -1.0650]
+source:112 choiceW=+0.2173 [+0.2138, +0.2206] choiceC=+0.1524 [+0.1463, +0.1587] Hcold=-0.2157 [-0.2367, -0.1933] Hwarm=-0.1508 [-0.1663, -0.1338] total=+0.0016 [-0.0187, +0.0238] tempInteraction=-0.0649 [-0.0712, -0.0581]
+source:113 choiceW=+0.2017 [+0.1970, +0.2065] choiceC=+0.0238 [+0.0197, +0.0281] Hcold=-0.4512 [-0.4664, -0.4349] Hwarm=-0.2732 [-0.2830, -0.2626] total=-0.2494 [-0.2617, -0.2361] tempInteraction=-0.1780 [-0.1838, -0.1717]
+source:114 choiceW=+0.1405 [+0.1363, +0.1445] choiceC=+0.0153 [+0.0116, +0.0191] Hcold=-0.2890 [-0.3036, -0.2724] Hwarm=-0.1638 [-0.1752, -0.1517] total=-0.1485 [-0.1620, -0.1334] tempInteraction=-0.1252 [-0.1303, -0.1196]
+source:115 choiceW=+0.0643 [+0.0590, +0.0698] choiceC=+0.1833 [+0.1784, +0.1883] Hcold=+0.3622 [+0.3439, +0.3808] Hwarm=+0.2432 [+0.2295, +0.2565] total=+0.4265 [+0.4102, +0.4425] tempInteraction=+0.1190 [+0.1122, +0.1260]
+source:116 choiceW=+0.0150 [+0.0111, +0.0190] choiceC=-0.0587 [-0.0630, -0.0546] Hcold=-0.1125 [-0.1301, -0.0952] Hwarm=-0.0387 [-0.0526, -0.0253] total=-0.0975 [-0.1141, -0.0817] tempInteraction=-0.0738 [-0.0792, -0.0685]
+source:117 choiceW=-0.0368 [-0.0406, -0.0330] choiceC=-0.0264 [-0.0314, -0.0216] Hcold=+0.1897 [+0.1692, +0.2096] Hwarm=+0.1793 [+0.1633, +0.1948] total=+0.1529 [+0.1338, +0.1715] tempInteraction=+0.0104 [+0.0045, +0.0164]
+source:118 wD=+18.6198 [+17.6703, +19.5498] wC=-15.9851 [-16.6288, -15.3259] wS=-2.7102 [-3.4209, -1.9867] none=+0.0756 [-0.0192, +0.1809] tie=+0.0000 [+0.0000, +0.0000] hD=-0.2157 [-0.2367, -0.1933] hC=-0.4512 [-0.4664, -0.4349] hS=-0.2890 [-0.3036, -0.2724] mD=+0.3622 [+0.3439, +0.3808] mC=-0.1125 [-0.1301, -0.0952] mS=+0.1897 [+0.1692, +0.2096] hDC=+0.2355 [+0.2178, +0.2537] hDS=+0.0733 [+0.0554, +0.0920] hCS=-0.1622 [-0.1753, -0.1496] wDC=+34.6049 [+33.1444, +36.0452] wDS=+21.3300 [+19.7509, +22.8521] wCS=-13.2749 [-14.2572, -12.2887] close=+2.2533 [+1.8815, +2.6241] wonH=-0.0905 [-0.1090, -0.0708] lostH=-0.1252 [-0.1321, -0.1172] winCost=-0.6454 [-0.6756, -0.6134] elseCost=-0.0546 [-0.0747, -0.0337]
+source:119 wD=33.4431 wC=53.6171 wS=11.3670 none=1.5727 tie=0.0000 hD=1.0696 hC=1.6571 hS=0.6278 mD=-1.0224 mC=0.1622 mS=-1.7160 hDC=-0.5876 hDS=0.4417 hCS=1.0293 wDC=-20.1741 wDS=22.0761 wCS=42.2501 close=1.7607 wonH=0.7635 lostH=0.3061 winCost=2.2830 elseCost=0.4599
+source:120 wD=30.8898 wC=57.6649 wS=11.2300 none=0.2153 tie=0.0000 hD=1.2848 hC=2.1097 hS=0.8414 mD=-1.2023 mC=0.3854 mS=-1.8764 hDC=-0.8249 hDS=0.4434 hCS=1.2683 wDC=-26.7751 wDS=19.6597 wCS=46.4349 close=1.5277 wonH=0.8155 lostH=0.4692 winCost=2.6401 elseCost=0.6790
+source:121 wD=30.8898 [30.5062, 31.2998] hD=1.2848 [1.2747, 1.2956] hC=2.1097 [2.0959, 2.1225] hS=0.8414 [0.8280, 0.8535]
+source:122 wD=33.3765 wC=53.7012 wS=11.3123 none=1.6101 tie=0.0000 hD=1.0660 hC=1.6541 hS=0.6197 mD=-1.0184 mC=0.1668 mS=-1.7166 hDC=-0.5881 hDS=0.4464 hCS=1.0344 wDC=-20.3247 wDS=22.0642 wCS=42.3889 close=1.7444 wonH=0.7598 lostH=0.3062 winCost=2.2764 elseCost=0.4597
+source:123 wD=34.1659 wC=56.0676 wS=8.8821 none=0.8845 tie=0.0000 hD=1.2273 hC=1.7796 hS=0.6461 mD=-0.9152 mC=0.1768 mS=-1.7738 hDC=-0.5523 hDS=0.5812 hCS=1.1335 wDC=-21.9017 wDS=25.2838 wCS=47.1855 close=1.5485 wonH=0.8388 lostH=0.3885 winCost=2.4552 elseCost=0.5901
+source:124 wD=33.2246 wC=58.7142 wS=8.0445 none=0.0168 tie=0.0000 hD=1.4363 hC=2.0484 hS=0.7585 mD=-0.9290 mC=0.2672 mS=-1.8952 hDC=-0.6121 hDS=0.6779 hCS=1.2900 wDC=-25.4896 wDS=25.1801 wCS=50.6697 close=1.3715 wonH=0.9037 lostH=0.5327 winCost=2.7199 elseCost=0.7977
+source:125 wD=33.2246 [32.4634, 33.9870] hD=1.4363 [1.4172, 1.4562] hC=2.0484 [2.0268, 2.0688] hS=0.7585 [0.7385, 0.7788]
+source:126 wD=33.2422 wC=58.6877 wS=8.0554 none=0.0146 tie=0.0000 hD=1.4349 hC=2.0466 hS=0.7605 mD=-0.9299 mC=0.2657 mS=-1.8914 hDC=-0.6117 hDS=0.6744 hCS=1.2861 wDC=-25.4456 wDS=25.1868 wCS=50.6323 close=1.3647 wonH=0.9033 lostH=0.5316 winCost=2.7172 elseCost=0.7964
+source:128 wD=-0.1343 [-1.0182, +0.7570] wC=+4.9866 [+4.0417, +5.9109] wS=-3.2568 [-3.7964, -2.7136] hD=+0.3689 [+0.3469, +0.3908] hC=+0.3925 [+0.3673, +0.4164] hS=+0.1409 [+0.1175, +0.1648] mD=+0.0885 [+0.0566, +0.1224] mC=+0.0989 [+0.0602, +0.1359] mS=-0.1748 [-0.1984, -0.1495] close=-0.3796 [-0.5298, -0.2148] wonH=+0.1435 [+0.1185, +0.1682] lostH=+0.2254 [+0.2103, +0.2409] winCost=+0.4408 [+0.4005, +0.4824] elseCost=+0.3367 [+0.3178, +0.3559]
+source:129 wD=-0.0666 [-0.3416, +0.1910] hD=-0.0035 [-0.0111, +0.0039] hC=-0.0030 [-0.0116, +0.0058] hS=-0.0082 [-0.0148, -0.0017]
+source:130 wD=+0.0176 [-0.1271, +0.1632] hD=-0.0014 [-0.0052, +0.0025] hC=-0.0018 [-0.0059, +0.0021] hS=+0.0021 [-0.0022, +0.0062]
+source:132 choiceW=-2.5533 [-2.6705, -2.4329] choiceC=-0.9413 [-1.1164, -0.7663] Hcold=+2.3348 [+1.5073, +3.1447] Hwarm=+0.7228 [+0.0244, +1.3950] total=-0.2185 [-1.0254, +0.5696] tempInteraction=+1.6120 [+1.4130, +1.8064]
+source:133 choiceW=+4.0478 [+3.9295, +4.1697] choiceC=+2.6466 [+2.4635, +2.8365] Hcold=+1.0493 [+0.2088, +1.9058] Hwarm=+2.4504 [+1.7375, +3.1872] total=+5.0970 [+4.2740, +5.9339] tempInteraction=-1.4012 [-1.6012, -1.1964]
+source:134 choiceW=-0.1370 [-0.2236, -0.0537] choiceC=-0.8376 [-0.9261, -0.7464] Hcold=-3.1856 [-3.6449, -2.6935] Hwarm=-2.4849 [-2.8893, -2.0632] total=-3.3225 [-3.7833, -2.8461] tempInteraction=-0.7007 [-0.8117, -0.5862]
+source:135 choiceW=+0.2152 [+0.2119, +0.2187] choiceC=+0.2090 [+0.2037, +0.2146] Hcold=+0.1516 [+0.1307, +0.1722] Hwarm=+0.1578 [+0.1418, +0.1738] total=+0.3668 [+0.3469, +0.3872] tempInteraction=-0.0062 [-0.0124, +0.0002]
+source:136 choiceW=+0.4526 [+0.4461, +0.4588] choiceC=+0.2688 [+0.2623, +0.2755] Hcold=-0.0613 [-0.0839, -0.0381] Hwarm=+0.1225 [+0.1029, +0.1426] total=+0.3913 [+0.3688, +0.4132] tempInteraction=-0.1837 [-0.1923, -0.1751]
+source:137 choiceW=+0.2135 [+0.2089, +0.2180] choiceC=+0.1123 [+0.1074, +0.1177] Hcold=-0.0829 [-0.1041, -0.0597] Hwarm=+0.0183 [+0.0011, +0.0369] total=+0.1306 [+0.1103, +0.1532] tempInteraction=-0.1012 [-0.1074, -0.0945]
+source:138 choiceW=-0.1799 [-0.1865, -0.1730] choiceC=-0.0137 [-0.0208, -0.0063] Hcold=+0.2733 [+0.2419, +0.3056] Hwarm=+0.1072 [+0.0821, +0.1327] total=+0.0934 [+0.0644, +0.1241] tempInteraction=+0.1662 [+0.1569, +0.1751]
+source:139 choiceW=+0.2232 [+0.2174, +0.2289] choiceC=+0.0904 [+0.0830, +0.0977] Hcold=-0.1182 [-0.1543, -0.0828] Hwarm=+0.0146 [-0.0159, +0.0445] total=+0.1050 [+0.0693, +0.1394] tempInteraction=-0.1328 [-0.1415, -0.1239]
+source:140 choiceW=-0.1605 [-0.1644, -0.1566] choiceC=-0.1214 [-0.1265, -0.1162] Hcold=-0.0187 [-0.0404, +0.0041] Hwarm=-0.0578 [-0.0778, -0.0368] total=-0.1792 [-0.2008, -0.1564] tempInteraction=+0.0391 [+0.0333, +0.0449]
+source:141 wD=+2.3348 [+1.5073, +3.1447] wC=+1.0493 [+0.2088, +1.9058] wS=-3.1856 [-3.6449, -2.6935] none=-0.1985 [-0.2250, -0.1748] tie=+0.0000 [+0.0000, +0.0000] hD=+0.1516 [+0.1307, +0.1722] hC=-0.0613 [-0.0839, -0.0381] hS=-0.0829 [-0.1041, -0.0597] mD=+0.2733 [+0.2419, +0.3056] mC=-0.1182 [-0.1543, -0.0828] mS=-0.0187 [-0.0404, +0.0041] hDC=+0.2129 [+0.1740, +0.2519] hDS=+0.2345 [+0.2108, +0.2570] hCS=+0.0216 [-0.0141, +0.0558] wDC=+1.2856 [-0.3306, +2.8559] wDS=+5.5204 [+4.4589, +6.5474] wCS=+4.2348 [+3.1394, +5.3210] close=-0.1561 [-0.2880, -0.0127] wonH=+0.0882 [+0.0637, +0.1118] lostH=+0.0634 [+0.0496, +0.0777] winCost=+0.0798 [+0.0398, +0.1205] elseCost=+0.1187 [+0.1018, +0.1352]
+source:142 wD=46.4010 wC=36.5650 wS=15.1389 none=1.8952 tie=0.0000 hD=1.0889 hC=0.8350 hS=0.5606 mD=-0.2247 mC=-0.6032 mS=-1.0990 hDC=0.2539 hDS=0.5282 hCS=0.2743 wDC=9.8360 wDS=31.2621 wCS=21.4261 close=2.8860 wonH=0.9026 lostH=0.1863 winCost=1.9452 elseCost=0.3475
+source:143 wD=47.5161 wC=36.7601 wS=15.4656 none=0.2582 tie=0.0000 hD=1.3292 hC=1.0854 hS=0.7371 mD=-0.1908 mC=-0.5762 mS=-1.1409 hDC=0.2438 hDS=0.5920 hCS=0.3483 wDC=10.7560 wDS=32.0505 wCS=21.2945 close=2.7884 wonH=1.0129 lostH=0.3163 winCost=2.1317 elseCost=0.6026
+source:144 wD=47.5161 [47.0861, 47.9561] hD=1.3292 [1.3226, 1.3357] hC=1.0854 [1.0765, 1.0938] hS=0.7371 [0.7298, 0.7443]
+source:145 wD=43.5608 wC=39.5679 wS=15.1111 none=1.7603 tie=0.0000 hD=1.0912 hC=0.9136 hS=0.6123 mD=-0.3233 mC=-0.5364 mS=-1.1057 hDC=0.1777 hDS=0.4789 hCS=0.3013 wDC=3.9929 wDS=28.4497 wCS=24.4568 close=2.9517 wonH=0.8818 lostH=0.2094 winCost=2.0244 elseCost=0.3710
+source:146 wD=58.9315 wC=25.6107 wS=13.3759 none=2.0818 tie=0.0000 hD=1.0864 hC=0.6100 hS=0.4301 mD=0.0868 mC=-0.7691 mS=-1.0493 hDC=0.4765 hDS=0.6564 hCS=0.1799 wDC=33.3208 wDS=45.5556 wCS=12.2348 close=3.2699 wonH=0.9707 lostH=0.1157 winCost=1.6471 elseCost=0.2818
+source:147 wD=65.2512 wC=22.4236 wS=11.7516 none=0.5736 tie=0.0000 hD=1.3354 hC=0.7203 hS=0.4734 mD=0.2904 mC=-0.8396 mS=-1.1595 hDC=0.6151 hDS=0.8620 hCS=0.2469 wDC=42.8275 wDS=53.4995 wCS=10.6720 close=3.2469 wonH=1.1259 lostH=0.2094 winCost=1.7255 elseCost=0.6027
+source:148 wD=65.2512 [64.8302, 65.6717] hD=1.3354 [1.3286, 1.3423] hC=0.7203 [0.7136, 0.7270] hS=0.4734 [0.4652, 0.4813]
+source:149 wD=59.9536 wC=27.0312 wS=12.8589 none=0.1562 tie=0.0000 hD=1.3098 hC=0.8660 hS=0.5786 mD=0.0955 mC=-0.7200 mS=-1.1078 hDC=0.4438 hDS=0.7312 hCS=0.2874 wDC=32.9224 wDS=47.0947 wCS=14.1724 close=3.3313 wonH=1.0671 lostH=0.2427 winCost=1.7798 elseCost=0.6061
+source:151 wD=+16.3928 [+15.8215, +16.9434] wC=-12.5366 [-12.9785, -12.1031] wS=-2.2522 [-2.5574, -1.9092] hD=+0.2186 [+0.2075, +0.2297] hC=-0.0476 [-0.0559, -0.0396] hS=-0.0337 [-0.0435, -0.0237] mD=+0.4188 [+0.4037, +0.4331] mC=-0.1836 [-0.1955, -0.1714] mS=-0.0021 [-0.0119, +0.0076] close=+0.3796 [+0.2026, +0.5518] wonH=+0.1852 [+0.1744, +0.1964] lostH=+0.0333 [+0.0274, +0.0391] winCost=-0.2446 [-0.2609, -0.2275] elseCost=+0.2351 [+0.2251, +0.2450]
+source:153 choiceW=+1.1151 [+0.9781, +1.2587] choiceC=+6.3196 [+6.2029, +6.4370] Hcold=+17.7351 [+17.1638, +18.2712] Hwarm=+12.5306 [+12.1148, +12.9224] total=+18.8502 [+18.3659, +19.3134] tempInteraction=+5.2045 [+5.0213, +5.3735]
+source:154 choiceW=+0.1951 [+0.0892, +0.3008] choiceC=-3.1871 [-3.2641, -3.1090] Hcold=-14.3365 [-14.7501, -13.9071] Hwarm=-10.9542 [-11.2789, -10.6276] total=-14.1413 [-14.4939, -13.7775] tempInteraction=-3.3823 [-3.5103, -3.2499]
+source:155 choiceW=+0.3267 [+0.2426, +0.4083] choiceC=-1.6243 [-1.6973, -1.5543] Hcold=-3.7140 [-4.0089, -3.4139] Hwarm=-1.7629 [-1.9854, -1.5400] total=-3.3872 [-3.6512, -3.1245] tempInteraction=-1.9511 [-2.0526, -1.8523]
+source:156 choiceW=+0.2403 [+0.2379, +0.2427] choiceC=+0.2490 [+0.2470, +0.2509] Hcold=+0.0062 [-0.0025, +0.0153] Hwarm=-0.0024 [-0.0088, +0.0042] total=+0.2465 [+0.2391, +0.2543] tempInteraction=+0.0087 [+0.0057, +0.0115]
+source:157 choiceW=+0.2504 [+0.2468, +0.2539] choiceC=+0.1103 [+0.1078, +0.1129] Hcold=-0.3651 [-0.3751, -0.3542] Hwarm=-0.2250 [-0.2312, -0.2183] total=-0.1147 [-0.1225, -0.1062] tempInteraction=-0.1401 [-0.1439, -0.1358]
+source:158 choiceW=+0.1765 [+0.1731, +0.1796] choiceC=+0.0433 [+0.0406, +0.0460] Hcold=-0.2637 [-0.2735, -0.2539] Hwarm=-0.1306 [-0.1374, -0.1240] total=-0.0873 [-0.0959, -0.0789] tempInteraction=-0.1331 [-0.1370, -0.1293]
+source:159 choiceW=+0.0339 [+0.0291, +0.0387] choiceC=+0.2036 [+0.2001, +0.2070] Hcold=+0.4812 [+0.4657, +0.4965] Hwarm=+0.3114 [+0.3006, +0.3216] total=+0.5150 [+0.5022, +0.5272] tempInteraction=+0.1698 [+0.1641, +0.1751]
+source:160 choiceW=+0.0270 [+0.0234, +0.0304] choiceC=-0.0706 [-0.0731, -0.0681] Hcold=-0.2634 [-0.2740, -0.2524] Hwarm=-0.1659 [-0.1734, -0.1584] total=-0.2365 [-0.2451, -0.2275] tempInteraction=-0.0975 [-0.1013, -0.0934]
+source:161 choiceW=-0.0418 [-0.0448, -0.0391] choiceC=-0.1102 [-0.1127, -0.1076] Hcold=-0.0186 [-0.0279, -0.0094] Hwarm=+0.0498 [+0.0429, +0.0568] total=-0.0605 [-0.0683, -0.0524] tempInteraction=-0.0684 [-0.0719, -0.0648]
+source:162 wD=+17.7351 [+17.1638, +18.2712] wC=-14.3365 [-14.7501, -13.9071] wS=-3.7140 [-4.0089, -3.4139] none=+0.3154 [+0.2819, +0.3484] tie=+0.0000 [+0.0000, +0.0000] hD=+0.0062 [-0.0025, +0.0153] hC=-0.3651 [-0.3751, -0.3542] hS=-0.2637 [-0.2735, -0.2539] mD=+0.4812 [+0.4657, +0.4965] mC=-0.2634 [-0.2740, -0.2524] mS=-0.0186 [-0.0279, -0.0094] hDC=+0.3713 [+0.3587, +0.3832] hDS=+0.2699 [+0.2588, +0.2805] hCS=-0.1014 [-0.1103, -0.0924] wDC=+32.0716 [+31.1117, +32.9763] wDS=+21.4491 [+20.6397, +22.2129] wCS=-10.6225 [-11.0881, -10.1346] close=+0.4585 [+0.3170, +0.5984] wonH=+0.1130 [+0.1036, +0.1225] lostH=-0.1068 [-0.1122, -0.1015] winCost=-0.4061 [-0.4221, -0.3894] elseCost=+0.0002 [-0.0080, +0.0085]
+source:163 wD=33.8875 wC=53.2619 wS=11.2016 none=1.6490 tie=0.0000 hD=1.0711 hC=1.6550 hS=0.6536 mD=-1.0214 mC=0.1468 mS=-1.6923 hDC=-0.5839 hDS=0.4176 hCS=1.0015 wDC=-19.3744 wDS=22.6859 wCS=42.0604 close=1.7724 wonH=0.7780 lostH=0.2931 winCost=2.2959 elseCost=0.4434
+source:164 wD=31.1448 wC=57.5489 wS=11.1727 none=0.1336 tie=0.0000 hD=1.3065 hC=2.1559 hS=0.8981 mD=-1.2271 mC=0.3883 mS=-1.8605 hDC=-0.8494 hDS=0.4084 hCS=1.2578 wDC=-26.4041 wDS=19.9722 wCS=46.3763 close=1.5021 wonH=0.8379 lostH=0.4686 winCost=2.6903 elseCost=0.6806
+source:165 wD=31.1448 [30.9367, 31.3680] hD=1.3065 [1.2997, 1.3133] hC=2.1559 [2.1487, 2.1627] hS=0.8981 [0.8903, 0.9053]
+source:166 wD=35.3723 wC=51.5320 wS=11.4160 none=1.6797 tie=0.0000 hD=1.1266 hC=1.5920 hS=0.6756 mD=-0.9276 mC=0.0529 mS=-1.6474 hDC=-0.4654 hDS=0.4510 hCS=0.9164 wDC=-16.1597 wDS=23.9563 wCS=40.1160 close=1.8909 wonH=0.8149 lostH=0.3116 winCost=2.3038 elseCost=0.4822
+source:167 wD=36.4724 wC=52.8299 wS=9.5047 none=1.1930 tie=0.0000 hD=1.2031 hC=1.6645 hS=0.6478 mD=-0.8447 mC=0.0760 mS=-1.6631 hDC=-0.4614 hDS=0.5553 hCS=1.0166 wDC=-16.3574 wDS=26.9678 wCS=43.3252 close=1.5295 wonH=0.8569 lostH=0.3462 winCost=2.3494 elseCost=0.5450
+source:168 wD=35.8237 wC=55.7244 wS=8.4300 none=0.0220 tie=0.0000 hD=1.4603 hC=2.0251 hS=0.7897 mD=-0.8896 mC=0.2112 mS=-1.8244 hDC=-0.5649 hDS=0.6706 hCS=1.2355 wDC=-19.9007 wDS=27.3937 wCS=47.2944 close=1.3598 wonH=0.9449 lostH=0.5154 winCost=2.6376 elseCost=0.8031
+source:169 wD=35.8237 [35.5624, 36.0925] hD=1.4603 [1.4526, 1.4681] hC=2.0251 [2.0189, 2.0311] hS=0.7897 [0.7811, 0.7985]
+source:170 wD=36.9727 wC=53.4998 wS=9.5056 none=0.0220 tie=0.0000 hD=1.4728 hC=1.9702 hS=0.8425 mD=-0.8548 mC=0.1172 mS=-1.7456 hDC=-0.4975 hDS=0.6302 hCS=1.1277 wDC=-16.5271 wDS=27.4670 wCS=43.9941 close=1.3733 wonH=0.9670 lostH=0.5058 winCost=2.6155 elseCost=0.8024
+source:172 wD=+1.6003 [+1.1792, +2.0020] wC=+1.9678 [+1.5612, +2.3841] wS=-1.9104 [-2.1985, -1.6064] hD=+0.3462 [+0.3344, +0.3580] hC=+0.3783 [+0.3672, +0.3896] hS=+0.1670 [+0.1565, +0.1781] mD=+0.0728 [+0.0546, +0.0898] mC=+0.0643 [+0.0471, +0.0810] mS=-0.0982 [-0.1091, -0.0872] close=-0.5176 [-0.6360, -0.3930] wonH=+0.1521 [+0.1399, +0.1639] lostH=+0.1941 [+0.1881, +0.2003] winCost=+0.3116 [+0.2943, +0.3286] elseCost=+0.3202 [+0.3113, +0.3291]
+source:174 choiceW=-2.7427 [-2.8294, -2.6508] choiceC=-0.6488 [-0.7446, -0.5538] Hcold=+4.6788 [+4.3675, +4.9825] Hwarm=+2.5850 [+2.3652, +2.8000] total=+1.9362 [+1.6511, +2.2242] tempInteraction=+2.0939 [+1.9679, +2.2181]
+source:175 choiceW=+4.2870 [+4.1969, +4.3757] choiceC=+2.8945 [+2.8033, +2.9861] Hcold=-1.8246 [-2.1223, -1.5186] Hwarm=-0.4321 [-0.6573, -0.2061] total=+2.4624 [+2.1788, +2.7386] tempInteraction=-1.3925 [-1.5091, -1.2741]
+source:176 choiceW=-0.0289 [-0.1007, +0.0398] choiceC=-1.0747 [-1.1346, -1.0133] Hcold=-2.7427 [-2.9906, -2.4749] Hwarm=-1.6969 [-1.8915, -1.4929] total=-2.7716 [-3.0028, -2.5271] tempInteraction=-1.0458 [-1.1260, -0.9621]
+source:177 choiceW=+0.2354 [+0.2329, +0.2379] choiceC=+0.2572 [+0.2551, +0.2593] Hcold=+0.1537 [+0.1441, +0.1631] Hwarm=+0.1320 [+0.1249, +0.1391] total=+0.3891 [+0.3807, +0.3976] tempInteraction=+0.0218 [+0.0187, +0.0248]
+source:178 choiceW=+0.5008 [+0.4968, +0.5047] choiceC=+0.3607 [+0.3574, +0.3639] Hcold=-0.1307 [-0.1390, -0.1221] Hwarm=+0.0095 [+0.0041, +0.0149] total=+0.3701 [+0.3631, +0.3771] tempInteraction=-0.1402 [-0.1448, -0.1353]
+source:179 choiceW=+0.2445 [+0.2411, +0.2478] choiceC=+0.1418 [+0.1390, +0.1448] Hcold=-0.1084 [-0.1186, -0.0977] Hwarm=-0.0057 [-0.0130, +0.0016] total=+0.1361 [+0.1270, +0.1453] tempInteraction=-0.1027 [-0.1065, -0.0986]
+source:180 choiceW=-0.2058 [-0.2112, -0.2003] choiceC=-0.0449 [-0.0494, -0.0405] Hcold=+0.3375 [+0.3212, +0.3531] Hwarm=+0.1766 [+0.1661, +0.1869] total=+0.1317 [+0.1179, +0.1447] tempInteraction=+0.1609 [+0.1540, +0.1671]
+source:181 choiceW=+0.2415 [+0.2371, +0.2454] choiceC=+0.1352 [+0.1317, +0.1386] Hcold=-0.1771 [-0.1909, -0.1635] Hwarm=-0.0708 [-0.0810, -0.0608] total=+0.0644 [+0.0518, +0.0765] tempInteraction=-0.1063 [-0.1112, -0.1011]
+source:182 choiceW=-0.1682 [-0.1709, -0.1653] choiceC=-0.1613 [-0.1636, -0.1589] Hcold=+0.0361 [+0.0266, +0.0460] Hwarm=+0.0293 [+0.0220, +0.0368] total=-0.1320 [-0.1406, -0.1231] tempInteraction=+0.0069 [+0.0036, +0.0102]
+source:183 wD=+4.6788 [+4.3675, +4.9825] wC=-1.8246 [-2.1223, -1.5186] wS=-2.7427 [-2.9906, -2.4749] none=-0.1116 [-0.1218, -0.1015] tie=+0.0000 [+0.0000, +0.0000] hD=+0.1537 [+0.1441, +0.1631] hC=-0.1307 [-0.1390, -0.1221] hS=-0.1084 [-0.1186, -0.0977] mD=+0.3375 [+0.3212, +0.3531] mC=-0.1771 [-0.1909, -0.1635] mS=+0.0361 [+0.0266, +0.0460] hDC=+0.2845 [+0.2679, +0.3007] hDS=+0.2622 [+0.2477, +0.2755] hCS=-0.0223 [-0.0354, -0.0094] wDC=+6.5034 [+5.9402, +7.0576] wDS=+7.4215 [+6.9254, +7.8994] wCS=+0.9182 [+0.4459, +1.3701] close=-0.1423 [-0.2265, -0.0610] wonH=+0.1070 [+0.0973, +0.1165] lostH=+0.0468 [+0.0419, +0.0514] winCost=-0.0527 [-0.0686, -0.0370] elseCost=+0.1225 [+0.1157, +0.1292]
+source:186 H00=+4.6788 [+4.3675, +4.9825] H01=+17.7351 [+17.1638, +18.2712] H10=+2.3348 [+1.5073, +3.1447] H11=+18.6198 [+17.6703, +19.5498]
+source:187 A=+0.8847 [-0.0211, +1.8028] B=+16.2849 [+15.2549, +17.3394] A0=-2.3440 [-3.1263, -1.5428] B0=+13.0562 [+12.6018, +13.4884] I=+3.2287 [+2.1708, +4.2650] symmetricWriter=-0.7297 [-1.3876, -0.0486] symmetricReader=+14.6706 [+14.0523, +15.2967]
+source:188 H00=-1.8246 [-2.1223, -1.5186] H01=-14.3365 [-14.7501, -13.9071] H10=+1.0493 [+0.2088, +1.9058] H11=-15.9851 [-16.6288, -15.3259]
+source:189 A=-1.6486 [-2.2958, -1.0071] B=-17.0344 [-18.0811, -15.9958] A0=+2.8738 [+2.0773, +3.7038] B0=-12.5119 [-12.9659, -12.0340] I=-4.5224 [-5.5376, -3.4570] symmetricWriter=+0.6126 [+0.0945, +1.1241] symmetricReader=-14.7732 [-15.3924, -14.1376]
+source:190 H00=-2.7427 [-2.9906, -2.4749] H01=-3.7140 [-4.0089, -3.4139] H10=-3.1856 [-3.6449, -2.6935] H11=-2.7102 [-3.4209, -1.9867]
+source:191 A=+1.0038 [+0.2855, +1.7286] B=+0.4754 [-0.2542, +1.2242] A0=-0.4429 [-0.8928, +0.0192] B0=-0.9713 [-1.1692, -0.7826] I=+1.4467 [+0.7080, +2.2125] symmetricWriter=+0.2805 [-0.1788, +0.7568] symmetricReader=-0.2480 [-0.6319, +0.1490]
+source:192 H00=+0.1537 [+0.1441, +0.1631] H01=+0.0062 [-0.0025, +0.0153] H10=+0.1516 [+0.1307, +0.1722] H11=-0.2157 [-0.2367, -0.1933]
+source:193 A=-0.2219 [-0.2424, -0.2002] B=-0.3673 [-0.3863, -0.3479] A0=-0.0022 [-0.0218, +0.0174] B0=-0.1475 [-0.1544, -0.1406] I=-0.2197 [-0.2380, -0.2011] symmetricWriter=-0.1120 [-0.1295, -0.0934] symmetricReader=-0.2574 [-0.2682, -0.2463]
+source:194 H00=-0.1307 [-0.1390, -0.1221] H01=-0.3651 [-0.3751, -0.3542] H10=-0.0613 [-0.0839, -0.0381] H11=-0.4512 [-0.4664, -0.4349]
+source:195 A=-0.0861 [-0.1002, -0.0706] B=-0.3899 [-0.4164, -0.3624] A0=+0.0694 [+0.0471, +0.0918] B0=-0.2343 [-0.2445, -0.2241] I=-0.1556 [-0.1809, -0.1291] symmetricWriter=-0.0083 [-0.0226, +0.0056] symmetricReader=-0.3121 [-0.3273, -0.2964]
+source:196 H00=-0.1084 [-0.1186, -0.0977] H01=-0.2637 [-0.2735, -0.2539] H10=-0.0829 [-0.1041, -0.0597] H11=-0.2890 [-0.3036, -0.2724]
+source:197 A=-0.0253 [-0.0400, -0.0095] B=-0.2060 [-0.2201, -0.1920] A0=+0.0255 [+0.0042, +0.0481] B0=-0.1553 [-0.1593, -0.1511] I=-0.0508 [-0.0651, -0.0369] symmetricWriter=+0.0001 [-0.0165, +0.0182] symmetricReader=-0.1807 [-0.1885, -0.1732]
+source:198 H00=+0.3375 [+0.3212, +0.3531] H01=+0.4812 [+0.4657, +0.4965] H10=+0.2733 [+0.2419, +0.3056] H11=+0.3622 [+0.3439, +0.3808]
+source:199 A=-0.1190 [-0.1367, -0.1008] B=+0.0889 [+0.0613, +0.1161] A0=-0.0642 [-0.0943, -0.0329] B0=+0.1437 [+0.1327, +0.1548] I=-0.0548 [-0.0821, -0.0286] symmetricWriter=-0.0916 [-0.1122, -0.0706] symmetricReader=+0.1163 [+0.1004, +0.1319]
+source:200 H00=-0.1771 [-0.1909, -0.1635] H01=-0.2634 [-0.2740, -0.2524] H10=-0.1182 [-0.1543, -0.0828] H11=-0.1125 [-0.1301, -0.0952]
+source:201 A=+0.1509 [+0.1341, +0.1674] B=+0.0057 [-0.0245, +0.0365] A0=+0.0589 [+0.0250, +0.0916] B0=-0.0864 [-0.0976, -0.0752] I=+0.0920 [+0.0623, +0.1217] symmetricWriter=+0.1049 [+0.0829, +0.1269] symmetricReader=-0.0403 [-0.0583, -0.0228]
+source:202 H00=+0.0361 [+0.0266, +0.0460] H01=-0.0186 [-0.0279, -0.0094] H10=-0.0187 [-0.0404, +0.0041] H11=+0.1897 [+0.1692, +0.2096]
+source:203 A=+0.2083 [+0.1877, +0.2279] B=+0.2084 [+0.1785, +0.2384] A0=-0.0549 [-0.0772, -0.0319] B0=-0.0547 [-0.0626, -0.0466] I=+0.2632 [+0.2346, +0.2929] symmetricWriter=+0.0767 [+0.0620, +0.0920] symmetricReader=+0.0769 [+0.0604, +0.0931]
+source:204 H00=+0.2845 [+0.2679, +0.3007] H01=+0.3713 [+0.3587, +0.3832] H10=+0.2129 [+0.1740, +0.2519] H11=+0.2355 [+0.2178, +0.2537]
+source:205 A=-0.1358 [-0.1521, -0.1192] B=+0.0226 [-0.0107, +0.0558] A0=-0.0716 [-0.1082, -0.0348] B0=+0.0868 [+0.0752, +0.0991] I=-0.0642 [-0.0970, -0.0320] symmetricWriter=-0.1037 [-0.1275, -0.0800] symmetricReader=+0.0547 [+0.0356, +0.0738]
+source:206 H00=+0.2622 [+0.2477, +0.2755] H01=+0.2699 [+0.2588, +0.2805] H10=+0.2345 [+0.2108, +0.2570] H11=+0.0733 [+0.0554, +0.0920]
+source:207 A=-0.1966 [-0.2148, -0.1780] B=-0.1612 [-0.1841, -0.1367] A0=-0.0277 [-0.0511, -0.0054] B0=+0.0078 [+0.0006, +0.0152] I=-0.1690 [-0.1921, -0.1446] symmetricWriter=-0.1122 [-0.1294, -0.0949] symmetricReader=-0.0767 [-0.0895, -0.0631]
+source:208 H00=-0.0223 [-0.0354, -0.0094] H01=-0.1014 [-0.1103, -0.0924] H10=+0.0216 [-0.0141, +0.0558] H11=-0.1622 [-0.1753, -0.1496]
+source:209 A=-0.0608 [-0.0738, -0.0488] B=-0.1838 [-0.2173, -0.1508] A0=+0.0440 [+0.0100, +0.0769] B0=-0.0790 [-0.0894, -0.0683] I=-0.1048 [-0.1361, -0.0729] symmetricWriter=-0.0084 [-0.0286, +0.0108] symmetricReader=-0.1314 [-0.1502, -0.1124]
+source:210 H00=+6.5034 [+5.9402, +7.0576] H01=+32.0716 [+31.1117, +32.9763] H10=+1.2856 [-0.3306, +2.8559] H11=+34.6049 [+33.1444, +36.0452]
+source:211 A=+2.5333 [+1.1494, +3.9453] B=+33.3193 [+31.3960, +35.3023] A0=-5.2178 [-6.7679, -3.6733] B0=+25.5682 [+24.6591, +26.4406] I=+7.7511 [+5.7288, +9.6683] symmetricWriter=-1.3423 [-2.4592, -0.2293] symmetricReader=+29.4437 [+28.2681, +30.6364]
+source:212 H00=+7.4215 [+6.9254, +7.8994] H01=+21.4491 [+20.6397, +22.2129] H10=+5.5204 [+4.4589, +6.5474] H11=+21.3300 [+19.7509, +22.8521]
+source:213 A=-0.1191 [-1.5981, +1.3748] B=+15.8096 [+14.3185, +17.2419] A0=-1.9011 [-2.8915, -0.9025] B0=+14.0275 [+13.5241, +14.5290] I=+1.7820 [+0.2618, +3.2162] symmetricWriter=-1.0101 [-2.0349, +0.0225] symmetricReader=+14.9185 [+14.0714, +15.7226]
+source:214 H00=+0.9182 [+0.4459, +1.3701] H01=-10.6225 [-11.0881, -10.1346] H10=+4.2348 [+3.1394, +5.3210] H11=-13.2749 [-14.2572, -12.2887]
+source:215 A=-2.6524 [-3.6297, -1.6363] B=-17.5097 [-19.0017, -16.0122] A0=+3.3167 [+2.2644, +4.3767] B0=-11.5406 [-12.0787, -10.9556] I=-5.9691 [-7.4197, -4.4779] symmetricWriter=+0.3321 [-0.4076, +1.0439] symmetricReader=-14.5252 [-15.3706, -13.6774]
+source:220 MDE=1.7500
+source:221 seed SD pp=15.6105 SE pp=0.4878 bootstrap SE pp=0.4783
+source:222 seed SD pp=14.9773 SE pp=0.4680 bootstrap SE pp=0.4621
+source:223 seed SD pp=17.4648 SE pp=0.5458 bootstrap SE pp=0.5341
+source:224 seed SD pp=17.3211 SE pp=0.5413 bootstrap SE pp=0.5312
+source:227 repeat=74.8796 [74.5624, 75.2024] first=25.1204 [24.7976, 25.4376]
+source:228 wD=49.4764 wC=31.4142 wS=18.5910 none=0.5185 tie=0.0000 hD=0.9639 hC=0.7848 hS=0.5158 mD=-0.1304 mC=-0.5341 mS=-0.8646 hDC=0.1791 hDS=0.4481 hCS=0.2690 wDC=18.0622 wDS=30.8854 wCS=12.8232 close=3.2758 wonH=0.7396 lostH=0.2243 winCost=1.4949 elseCost=0.4439
+source:229 wD=37.0477 wC=23.5228 wS=13.9209 hD=0.7218 hC=0.5877 hS=0.3862 mD=-0.0977 mC=-0.3999 mS=-0.6474
+source:230 wD=23.4556 wC=63.5749 wS=12.7004 none=0.2692 tie=0.0000 hD=1.0367 hC=2.2989 hS=0.7975 mD=-1.5540 mC=0.7226 mS=-1.8848 hDC=-1.2621 hDS=0.2393 hCS=1.5014 wDC=-40.1193 wDS=10.7551 wCS=50.8745 close=1.2560 wonH=0.5635 lostH=0.4733 winCost=2.4023 elseCost=0.6183
+source:231 wD=17.5634 wC=47.6046 wS=9.5100 hD=0.7763 hC=1.7214 hS=0.5971 mD=-1.1636 mC=0.5411 mS=-1.4113
+source:232 dwD=+26.0208 dwC=-32.1607 dwS=+5.8906 dhD=-0.0728 dhC=-1.5140 dhS=-0.2816 Cnum=-1.6312 Cnorm=+0.1172 phiD=-1.9545 phiC=+23.9872 phiS=+3.9881 CD=+25.6708 DC=+0.7489 SD=+1.5799 DS=+0.6231 gain=+27.4640 loss=+1.4431 other=+0.1421
+source:233 wD=53.5976 wC=38.8227 wS=7.5335 none=0.0462 tie=0.0000 hD=2.1136 hC=1.5520 hS=1.0773 mD=-0.1300 mC=-0.7051 mS=-1.8113 hDC=0.5616 hDS=1.0364 hCS=0.4748 wDC=14.7749 wDS=46.0641 wCS=31.2892 close=2.2773 wonH=1.6360 lostH=0.4777 winCost=3.0523 elseCost=1.0294
+source:234 wD=13.4639 wC=9.7524 wS=1.8924 hD=0.5310 hC=0.3899 hS=0.2706 mD=-0.0327 mC=-0.1771 mS=-0.4550
+source:235 wD=53.0499 wC=40.0483 wS=6.8472 none=0.0546 tie=0.0000 hD=2.0241 hC=1.5458 hS=0.9723 mD=-0.1539 mC=-0.6200 mS=-1.8514 hDC=0.4783 hDS=1.0518 hCS=0.5735 wDC=13.0016 wDS=46.2028 wCS=33.2012 close=2.3374 wonH=1.5669 lostH=0.4572 winCost=2.9536 elseCost=0.9739
+source:236 wD=13.3263 wC=10.0603 wS=1.7200 hD=0.5085 hC=0.3883 hS=0.2442 mD=-0.0386 mC=-0.1557 mS=-0.4651
+source:237 dwD=+0.5477 dwC=-1.2256 dwS=+0.6863 dhD=+0.0895 dhC=+0.0062 dhS=+0.1050 Cnum=+0.0000 Cnorm=+0.0062 phiD=+2.0627 phiC=-0.4023 phiS=-1.1128 CD=+1.4960 DC=+0.4452 SD=+0.4261 DS=+0.9309 gain=+1.9271 loss=+1.3794 other=+0.0016
+source:238 repeat=86.4326 [86.1751, 86.6830] first=13.5674 [13.3170, 13.8249]
+source:239 wD=72.6845 wC=12.5573 wS=14.2170 none=0.5411 tie=0.0000 hD=0.9128 hC=0.3360 hS=0.2903 mD=0.3284 mC=-0.7590 mS=-0.7609 hDC=0.5768 hDS=0.6226 hCS=0.0457 wDC=60.1272 wDS=58.4675 wCS=-1.6597 close=5.7317 wonH=0.7996 lostH=0.1132 winCost=1.1001 elseCost=0.4145
+source:240 wD=62.8231 wC=10.8536 wS=12.2881 hD=0.7890 hC=0.2904 hS=0.2509 mD=0.2838 mC=-0.6560 mS=-0.6576
+source:241 wD=31.1388 wC=60.3488 wS=8.5034 none=0.0090 tie=0.0000 hD=1.3856 hC=2.0999 hS=0.7550 mD=-1.0121 mC=0.3395 mS=-1.8926 hDC=-0.7143 hDS=0.6306 hCS=1.3449 wDC=-29.2100 wDS=22.6354 wCS=51.8454 close=1.1966 wonH=0.8407 lostH=0.5449 winCost=2.6997 elseCost=0.7914
+source:242 wD=26.9141 wC=52.1610 wS=7.3497 hD=1.1976 hC=1.8150 hS=0.6526 mD=-0.8748 mC=0.2934 mS=-1.6358
+source:243 dwD=+41.5457 dwC=-47.7915 dwS=+5.7136 dhD=-0.4728 dhC=-1.7639 dhS=-0.4648 Cnum=-1.9926 Cnorm=+0.2286 phiD=-8.9794 phiC=+40.7906 phiS=+9.7345 CD=+41.8366 DC=+0.5796 SD=+0.9090 DS=+0.5964 gain=+42.7503 loss=+1.2046 other=-0.0239
+source:244 wD=46.4958 wC=47.4406 wS=6.0068 none=0.0568 tie=0.0000 hD=1.8281 hC=1.7391 hS=0.8623 mD=-0.3832 mC=-0.2471 mS=-1.8799 hDC=0.0889 hDS=0.9657 hCS=0.8768 wDC=-0.9448 wDS=40.4891 wCS=41.4339 close=2.3900 wonH=1.3498 lostH=0.4783 winCost=2.9031 elseCost=0.8939
+source:245 wD=6.3083 wC=6.4365 wS=0.8150 hD=0.2480 hC=0.2360 hS=0.1170 mD=-0.0520 mC=-0.0335 mS=-0.2551
+source:246 wD=46.5125 wC=48.3007 wS=5.1209 none=0.0660 tie=0.0000 hD=1.7595 hC=1.7200 hS=0.7802 mD=-0.3992 mC=-0.1935 mS=-1.9116 hDC=0.0395 hDS=0.9793 hCS=0.9399 wDC=-1.7882 wDS=41.3916 wCS=43.1798 close=2.4860 wonH=1.3051 lostH=0.4544 winCost=2.8060 elseCost=0.8495
+source:247 wD=6.3105 wC=6.5531 wS=0.6948 hD=0.2387 hC=0.2334 hS=0.1059 mD=-0.0542 mC=-0.0263 mS=-0.2594
+source:248 dwD=-0.0167 dwC=-0.8600 dwS=+0.8859 dhD=+0.0686 dhC=+0.0191 dhS=+0.0821 Cnum=+0.0000 Cnorm=+0.0191 phiD=+1.2720 phiC=-0.4809 phiS=-0.8078 CD=+1.7965 DC=+1.0483 SD=+0.1373 DS=+0.9020 gain=+1.9380 loss=+1.9547 other=-0.0002
+source:249 mix=+1.2747 [+1.1800, +1.3719] within-repeat=+18.7188 [+17.7992, +19.6354] within-first=-1.3738 [-1.5094, -1.2368]
+source:250 mix=-2.4430 [-2.5537, -2.3316] within-repeat=-15.2092 [-15.8220, -14.5842] within-first=+1.6670 [+1.5291, +1.8002]
+source:251 mix=+1.1130 [+1.0438, +1.1824] within-repeat=-3.5279 [-4.2379, -2.8298] within-first=-0.2953 [-0.3591, -0.2315]
+source:252 mix=-0.1193 [-0.1238, -0.1146] within-repeat=-0.0412 [-0.0585, -0.0224] within-first=-0.0552 [-0.0592, -0.0511]
+source:253 mix=-0.1254 [-0.1304, -0.1202] within-repeat=-0.3620 [-0.3750, -0.3481] within-first=+0.0362 [+0.0325, +0.0399]
+source:254 mix=-0.0655 [-0.0678, -0.0630] within-repeat=-0.1819 [-0.1946, -0.1674] within-first=-0.0416 [-0.0448, -0.0385]
+source:255 mix=+0.0411 [+0.0383, +0.0439] within-repeat=+0.3701 [+0.3524, +0.3878] within-first=-0.0490 [-0.0546, -0.0433]
+source:256 mix=-0.0197 [-0.0226, -0.0168] within-repeat=-0.1814 [-0.1977, -0.1657] within-first=+0.0886 [+0.0812, +0.0958]
+source:257 mix=+0.1193 [+0.1142, +0.1246] within-repeat=+0.0837 [+0.0650, +0.1018] within-first=-0.0133 [-0.0167, -0.0097]
+source:258 mix=-2.5976 [-2.7116, -2.4833] within-repeat=+6.1970 [+5.4515, +6.9529] within-first=-1.2646 [-1.4012, -1.1244]
+source:259 mix=+2.0550 [+1.9553, +2.1540] within-repeat=-2.6020 [-3.3716, -1.7877] within-first=+1.5963 [+1.4533, +1.7372]
+source:260 mix=+0.5335 [+0.4875, +0.5814] within-repeat=-3.3851 [-3.8232, -2.9089] within-first=-0.3339 [-0.3928, -0.2740]
+source:261 mix=-0.0786 [-0.0820, -0.0752] within-repeat=+0.2814 [+0.2627, +0.3003] within-first=-0.0512 [-0.0552, -0.0471]
+source:262 mix=+0.0654 [+0.0624, +0.0684] within-repeat=-0.1604 [-0.1823, -0.1382] within-first=+0.0337 [+0.0300, +0.0374]
+source:263 mix=-0.0116 [-0.0133, -0.0098] within-repeat=-0.0342 [-0.0541, -0.0123] within-first=-0.0372 [-0.0403, -0.0342]
+source:264 mix=-0.1163 [-0.1213, -0.1112] within-repeat=+0.4371 [+0.4075, +0.4671] within-first=-0.0475 [-0.0532, -0.0416]
+source:265 mix=+0.1083 [+0.1036, +0.1131] within-repeat=-0.3090 [-0.3408, -0.2772] within-first=+0.0825 [+0.0750, +0.0898]
+source:266 mix=-0.0008 [-0.0028, +0.0012] within-repeat=-0.0063 [-0.0279, +0.0163] within-first=-0.0116 [-0.0149, -0.0083]
+source:268 dwD=+19.6219 [+19.1423, +20.1223] dwC=-24.3897 [-24.9911, -23.7969] dwS=+4.5833 [+4.1809, +5.0557] dhD=-0.0321 [-0.0424, -0.0227] dhC=-1.1321 [-1.1457, -1.1179] dhS=-0.1845 [-0.1916, -0.1771] Cnum=-1.2214 [-1.2356, -1.2062] Cnorm=+0.0893 [+0.0835, +0.0949] phiD=-0.9454 [-1.2324, -0.6707] phiC=+17.8605 [+17.3758, +18.3640] phiS=+2.7068 [+2.5378, +2.8829] CD=+19.5980 [+19.1498, +20.0793] DC=+0.6726 [+0.6288, +0.7208] SD=+1.2901 [+1.1672, +1.4147] DS=+0.7004 [+0.6477, +0.7524] gain=+21.0490 [+20.5778, +21.5427] loss=+1.4271 [+1.3538, +1.5010] other=+0.1068 [+0.0837, +0.1309]
+source:269 dwD=+35.9068 [+34.9700, +36.8201] dwC=-41.4241 [-42.3280, -40.5387] dwS=+5.0586 [+4.4629, +5.6761] dhD=-0.3993 [-0.4170, -0.3820] dhC=-1.5220 [-1.5462, -1.4977] dhS=-0.3906 [-0.4035, -0.3775] Cnum=-1.7222 [-1.7476, -1.6962] Cnorm=+0.2002 [+0.1891, +0.2103] phiD=-7.5885 [-8.1440, -7.0378] phiC=+35.1912 [+34.4343, +35.9523] phiS=+8.3042 [+7.9464, +8.6864] CD=+36.4042 [+35.5452, +37.2440] DC=+0.6432 [+0.4820, +0.8288] SD=+0.8043 [+0.6469, +0.9735] DS=+0.6379 [+0.5201, +0.7635] gain=+37.2131 [+36.3424, +38.0522] loss=+1.3064 [+1.0927, +1.5426] other=-0.0207 [-0.0338, -0.0105]
+source:270 dwD=+16.2849 [+15.2549, +17.3394] dwC=-17.0344 [-18.0811, -15.9958] dwS=+0.4754 [-0.2542, +1.2242] dhD=-0.3673 [-0.3863, -0.3479] dhC=-0.3899 [-0.4164, -0.3624] dhS=-0.2060 [-0.2201, -0.1920] Cnum=-0.5008 [-0.5292, -0.4720] Cnorm=+0.1109 [+0.0995, +0.1219] phiD=-6.6432 [-7.2482, -6.0511] phiC=+17.3307 [+16.4771, +18.1753] phiS=+5.5974 [+5.1896, +6.0054] CD=+16.8062 [+15.8400, +17.7638] DC=-0.0294 [-0.1969, +0.1660] SD=-0.4858 [-0.6712, -0.2989] DS=-0.0625 [-0.1896, +0.0711] gain=+16.1641 [+15.1848, +17.1333] loss=-0.1208 [-0.3458, +0.1233] other=-0.1275 [-0.1554, -0.1017]
+source:271 dwD=+16.4248 [+15.4029, +17.4812] dwC=-17.2256 [-18.2647, -16.1954] dwS=+0.5276 [-0.2117, +1.2804] dhD=-0.3541 [-0.3734, -0.3346] dhC=-0.3909 [-0.4174, -0.3634] dhS=-0.1908 [-0.2052, -0.1767] Cnum=-0.5008 [-0.5292, -0.4720] Cnorm=+0.1099 [+0.0987, +0.1208] phiD=-6.2976 [-6.9166, -5.7058] phiC=+17.2949 [+16.4399, +18.1393] phiS=+5.4274 [+5.0184, +5.8344] CD=+16.9383 [+15.9727, +17.8932] DC=-0.0598 [-0.2274, +0.1337] SD=-0.3974 [-0.5834, -0.2136] DS=+0.0489 [-0.0762, +0.1818] gain=+16.3853 [+15.3993, +17.3589] loss=-0.0395 [-0.2650, +0.2057] other=-0.1271 [-0.1549, -0.1013]
+source:272 dwD=-0.1398 [-0.1878, -0.0898] dwC=+0.1912 [+0.1531, +0.2313] dwS=-0.0522 [-0.0856, -0.0215] dhD=-0.0132 [-0.0141, -0.0123] dhC=+0.0010 [+0.0007, +0.0014] dhS=-0.0152 [-0.0160, -0.0144] Cnum=+0.0000 [+0.0000, +0.0000] Cnorm=+0.0010 [+0.0007, +0.0014] phiD=-0.3456 [-0.3887, -0.3035] phiC=+0.0358 [+0.0179, +0.0538] phiS=+0.1699 [+0.1450, +0.1954] CD=-0.1321 [-0.1644, -0.0992] DC=+0.0304 [+0.0110, +0.0501] SD=-0.0884 [-0.1058, -0.0726] DS=-0.1115 [-0.1370, -0.0869] gain=-0.2212 [-0.2588, -0.1842] loss=-0.0813 [-0.1126, -0.0495] other=-0.0004 [-0.0005, -0.0004]
+source:273 repeat=72.9584 [72.6834, 73.2345] first=27.0416 [26.7655, 27.3166]
+source:274 wD=44.0682 wC=37.3240 wS=18.2716 none=0.3361 tie=0.0000 hD=1.0017 hC=0.9520 hS=0.5878 mD=-0.2630 mC=-0.4542 mS=-0.9107 hDC=0.0497 hDS=0.4140 hCS=0.3642 wDC=6.7442 wDS=25.7966 wCS=19.0524 close=2.9438 wonH=0.7403 lostH=0.2614 winCost=1.6800 elseCost=0.4674
+source:275 wD=32.1515 wC=27.2310 wS=13.3307 hD=0.7309 hC=0.6946 hS=0.4288 mD=-0.1919 mC=-0.3314 mS=-0.6644
+source:276 wD=21.8243 wC=65.3951 wS=12.6181 none=0.1624 tie=0.0000 hD=1.0015 hC=2.4218 hS=0.8460 mD=-1.6778 mC=0.8390 mS=-1.8826 hDC=-1.4203 hDS=0.1555 hCS=1.5758 wDC=-43.5708 wDS=9.2062 wCS=52.7770 close=1.2285 wonH=0.5250 lostH=0.4765 winCost=2.4054 elseCost=0.6096
+source:277 wD=15.9227 wC=47.7112 wS=9.2060 hD=0.7307 hC=1.7669 hS=0.6172 mD=-1.2241 mC=0.6121 mS=-1.3735
+source:278 dwD=+22.2439 dwC=-28.0711 dwS=+5.6535 dhD=+0.0003 dhC=-1.4698 dhS=-0.2582 Cnum=-1.5956 Cnorm=+0.1258 phiD=-0.6427 phiC=+20.4468 phiS=+2.4398 CD=+22.2852 DC=+0.5590 SD=+0.9145 DS=+0.4837 gain=+23.3254 loss=+1.0815 other=+0.0869
+source:279 wD=56.8184 wC=35.2386 wS=7.8949 none=0.0481 tie=0.0000 hD=2.2125 hC=1.4451 hS=1.1399 mD=0.0040 mC=-0.9054 mS=-1.7619 hDC=0.7674 hDS=1.0725 hCS=0.3051 wDC=21.5798 wDS=48.9235 wCS=27.3437 close=2.3690 wonH=1.7482 lostH=0.4642 winCost=3.0769 elseCost=1.0751
+source:280 wD=15.3646 wC=9.5291 wS=2.1349 hD=0.5983 hC=0.3908 hS=0.3083 mD=0.0011 mC=-0.2448 mS=-0.4764
+source:281 wD=56.2916 wC=36.3799 wS=7.2728 none=0.0558 tie=0.0000 hD=2.1294 hC=1.4384 hS=1.0386 mD=-0.0112 mC=-0.8278 mS=-1.8008 hDC=0.6910 hDS=1.0909 hCS=0.3998 wDC=19.9117 wDS=49.0188 wCS=29.1071 close=2.2404 wonH=1.6821 lostH=0.4473 winCost=2.9883 elseCost=1.0233
+source:282 wD=15.2222 wC=9.8377 wS=1.9667 hD=0.5758 hC=0.3890 hS=0.2808 mD=-0.0030 mC=-0.2238 mS=-0.4870
+source:283 dwD=+0.5268 dwC=-1.1413 dwS=+0.6221 dhD=+0.0831 dhC=+0.0067 dhS=+0.1014 Cnum=+0.0000 Cnorm=+0.0067 phiD=+1.9217 phiC=-0.2835 phiS=-1.1114 CD=+1.3473 DC=+0.3424 SD=+0.4022 DS=+0.8810 gain=+1.7537 loss=+1.2269 other=+0.0006
+source:284 repeat=82.2271 [82.0472, 82.4099] first=17.7729 [17.5901, 17.9528]
+source:285 wD=67.3062 wC=19.1390 wS=12.8696 none=0.6852 tie=0.0000 hD=1.1707 hC=0.5633 hS=0.3480 mD=0.3566 mC=-0.8513 mS=-1.0366 hDC=0.6075 hDS=0.8227 hCS=0.2153 wDC=48.1672 wDS=54.4365 wCS=6.2693 close=3.4865 wonH=1.0099 lostH=0.1609 winCost=1.5004 elseCost=0.4921
+source:286 wD=55.3439 wC=15.7374 wS=10.5823 hD=0.9627 hC=0.4632 hS=0.2861 mD=0.2932 mC=-0.7000 mS=-0.8524
+source:287 wD=31.4076 wC=59.5285 wS=9.0519 none=0.0120 tie=0.0000 hD=1.3357 hC=2.1553 hS=0.7566 mD=-1.0832 mC=0.4174 mS=-1.8321 hDC=-0.8196 hDS=0.5791 hCS=1.3987 wDC=-28.1209 wDS=22.3557 wCS=50.4766 close=1.1820 wonH=0.7972 lostH=0.5386 winCost=2.5381 elseCost=0.7852
+source:288 wD=25.8256 wC=48.9485 wS=7.4431 hD=1.0983 hC=1.7723 hS=0.6221 mD=-0.8907 mC=0.3432 mS=-1.5064
+source:289 dwD=+35.8986 dwC=-40.3895 dwS=+3.8178 dhD=-0.1650 dhC=-1.5921 dhS=-0.4086 Cnum=-1.8311 Cnorm=+0.2390 phiD=-3.2706 phiC=+33.4222 phiS=+5.7469 CD=+35.9127 DC=+0.1992 SD=+0.3446 DS=+0.1540 gain=+36.2637 loss=+0.3651 other=-0.0056
+source:290 wD=55.7435 wC=37.6201 wS=6.5790 none=0.0574 tie=0.0000 hD=2.0971 hC=1.4468 hS=1.0535 mD=-0.0161 mC=-0.7857 mS=-1.7279 hDC=0.6503 hDS=1.0436 hCS=0.3932 wDC=18.1235 wDS=49.1645 wCS=31.0411 close=2.1385 wonH=1.6629 lostH=0.4342 winCost=2.9832 elseCost=0.9811
+source:291 wD=9.9073 wC=6.6862 wS=1.1693 hD=0.3727 hC=0.2571 hS=0.1872 mD=-0.0029 mC=-0.1396 mS=-0.3071
+source:292 wD=56.2546 wC=38.1244 wS=5.5526 none=0.0684 tie=0.0000 hD=2.0363 hC=1.4227 hS=0.9426 mD=0.0060 mC=-0.7428 mS=-1.7887 hDC=0.6136 hDS=1.0937 hCS=0.4801 wDC=18.1302 wDS=50.7020 wCS=32.5718 close=2.1824 wonH=1.6283 lostH=0.4081 winCost=2.8945 elseCost=0.9328
+source:293 wD=9.9981 wC=6.7758 wS=0.9869 hD=0.3619 hC=0.2529 hS=0.1675 mD=0.0011 mC=-0.1320 mS=-0.3179
+source:294 dwD=-0.5111 dwC=-0.5043 dwS=+1.0264 dhD=+0.0608 dhC=+0.0241 dhS=+0.1109 Cnum=+0.0000 Cnorm=+0.0241 phiD=+0.9648 phiC=-0.3840 phiS=-1.0919 CD=+1.0698 DC=+0.7012 SD=+0.1853 DS=+1.0624 gain=+1.2581 loss=+1.7691 other=-0.0026
+source:295 mix=-0.0550 [-0.1004, -0.0067] within-repeat=+18.0309 [+17.4815, +18.5573] within-first=-0.2408 [-0.3622, -0.1212]
+source:296 mix=-0.7598 [-0.8070, -0.7118] within-repeat=-14.1103 [-14.5086, -13.7083] within-first=+0.5336 [+0.4176, +0.6503]
+source:297 mix=+0.7724 [+0.7365, +0.8089] within-repeat=-4.1916 [-4.4826, -3.8933] within-first=-0.2949 [-0.3584, -0.2315]
+source:298 mix=-0.0990 [-0.1026, -0.0957] within-repeat=+0.1311 [+0.1239, +0.1383] within-first=-0.0258 [-0.0292, -0.0224]
+source:299 mix=-0.0638 [-0.0662, -0.0613] within-repeat=-0.3017 [-0.3102, -0.2927] within-first=+0.0004 [-0.0029, +0.0035]
+source:300 mix=-0.0583 [-0.0604, -0.0563] within-repeat=-0.1861 [-0.1944, -0.1775] within-first=-0.0194 [-0.0222, -0.0165]
+source:301 mix=+0.0049 [+0.0034, +0.0064] within-repeat=+0.4808 [+0.4659, +0.4949] within-first=-0.0045 [-0.0091, +0.0002]
+source:302 mix=+0.0179 [+0.0161, +0.0196] within-repeat=-0.3081 [-0.3176, -0.2982] within-first=+0.0268 [+0.0207, +0.0329]
+source:303 mix=+0.0715 [+0.0687, +0.0742] within-repeat=-0.0977 [-0.1067, -0.0886] within-first=+0.0076 [+0.0044, +0.0109]
+source:304 mix=-2.7488 [-2.8452, -2.6536] within-repeat=+7.4359 [+7.1099, +7.7597] within-first=-0.0083 [-0.1258, +0.1139]
+source:305 mix=+2.3366 [+2.2567, +2.4195] within-repeat=-4.5521 [-4.8432, -4.2591] within-first=+0.3909 [+0.2699, +0.5102]
+source:306 mix=+0.4099 [+0.3820, +0.4372] within-repeat=-2.7672 [-3.0165, -2.4960] within-first=-0.3854 [-0.4466, -0.3244]
+source:307 mix=-0.0847 [-0.0878, -0.0817] within-repeat=+0.2594 [+0.2500, +0.2683] within-first=-0.0209 [-0.0242, -0.0175]
+source:308 mix=+0.0795 [+0.0768, +0.0823] within-repeat=-0.2067 [-0.2150, -0.1978] within-first=-0.0035 [-0.0068, -0.0003]
+source:309 mix=-0.0175 [-0.0186, -0.0164] within-repeat=-0.0694 [-0.0789, -0.0592] within-first=-0.0215 [-0.0242, -0.0188]
+source:310 mix=-0.1277 [-0.1323, -0.1232] within-repeat=+0.4614 [+0.4444, +0.4779] within-first=+0.0039 [-0.0009, +0.0087]
+source:311 mix=+0.1310 [+0.1265, +0.1357] within-repeat=-0.3271 [-0.3400, -0.3137] within-first=+0.0190 [+0.0129, +0.0251]
+source:312 mix=-0.0058 [-0.0069, -0.0048] within-repeat=+0.0392 [+0.0298, +0.0490] within-first=+0.0027 [-0.0004, +0.0060]
+source:314 dwD=+16.3713 [+16.0383, +16.7214] dwC=-20.7888 [-21.1705, -20.4192] dwS=+4.2929 [+4.1416, +4.4475] dhD=+0.0226 [+0.0196, +0.0256] dhC=-1.0705 [-1.0783, -1.0628] dhS=-0.1610 [-0.1641, -0.1580] Cnum=-1.1641 [-1.1735, -1.1549] Cnorm=+0.0936 [+0.0909, +0.0965] phiD=+0.0508 [-0.0543, +0.1565] phiC=+14.8410 [+14.5073, +15.1981] phiS=+1.4795 [+1.4149, +1.5478] CD=+16.6232 [+16.2895, +16.9674] DC=+0.5004 [+0.4709, +0.5322] SD=+0.7760 [+0.7281, +0.8245] DS=+0.5912 [+0.5561, +0.6279] gain=+17.4921 [+17.1588, +17.8396] loss=+1.1208 [+1.0738, +1.1702] other=+0.0636 [+0.0531, +0.0736]
+source:315 dwD=+29.4275 [+29.1006, +29.7545] dwC=-33.3008 [-33.6314, -32.9590] dwS=+3.3217 [+3.1822, +3.4531] dhD=-0.1249 [-0.1313, -0.1186] dhC=-1.3048 [-1.3116, -1.2979] dhS=-0.3163 [-0.3195, -0.3132] Cnum=-1.5056 [-1.5154, -1.4959] Cnorm=+0.2008 [+0.1967, +0.2050] phiD=-2.5178 [-2.7008, -2.3464] phiC=+27.4139 [+27.0707, +27.7690] phiS=+4.5315 [+4.4424, +4.6213] CD=+29.7201 [+29.3950, +30.0447] DC=+0.2884 [+0.2674, +0.3120] SD=+0.3163 [+0.2837, +0.3498] DS=+0.3154 [+0.2914, +0.3400] gain=+30.0421 [+29.7235, +30.3653] loss=+0.6146 [+0.5810, +0.6482] other=-0.0051 [-0.0088, -0.0017]
+source:316 dwD=+13.0562 [+12.6018, +13.4884] dwC=-12.5119 [-12.9659, -12.0340] dwS=-0.9713 [-1.1692, -0.7826] dhD=-0.1475 [-0.1544, -0.1406] dhC=-0.2343 [-0.2445, -0.2241] dhS=-0.1553 [-0.1593, -0.1511] Cnum=-0.3415 [-0.3544, -0.3282] Cnorm=+0.1072 [+0.1025, +0.1119] phiD=-2.5686 [-2.7649, -2.3650] phiC=+12.5728 [+12.0902, +13.0155] phiS=+3.0520 [+2.9354, +3.1642] CD=+13.0969 [+12.6497, +13.5200] DC=-0.2120 [-0.2495, -0.1733] SD=-0.4597 [-0.5191, -0.4002] DS=-0.2758 [-0.3191, -0.2341] gain=+12.5501 [+12.1024, +12.9788] loss=-0.5062 [-0.5621, -0.4514] other=-0.0687 [-0.0795, -0.0577]
+source:317 dwD=+13.2895 [+12.8317, +13.7175] dwC=-12.7309 [-13.1905, -12.2506] dwS=-0.9855 [-1.1797, -0.8016] dhD=-0.1359 [-0.1429, -0.1289] dhC=-0.2368 [-0.2471, -0.2265] dhS=-0.1476 [-0.1516, -0.1436] Cnum=-0.3415 [-0.3544, -0.3282] Cnorm=+0.1047 [+0.1002, +0.1092] phiD=-2.2204 [-2.4166, -2.0217] phiC=+12.5644 [+12.0805, +13.0076] phiS=+2.9455 [+2.8327, +3.0516] CD=+13.2711 [+12.8218, +13.6867] DC=-0.2440 [-0.2767, -0.2102] SD=-0.3838 [-0.4375, -0.3278] DS=-0.2263 [-0.2582, -0.1949] gain=+12.8007 [+12.3501, +13.2226] loss=-0.4888 [-0.5360, -0.4428] other=-0.0681 [-0.0789, -0.0570]
+source:318 dwD=-0.2333 [-0.2821, -0.1835] dwC=+0.2190 [+0.1804, +0.2571] dwS=+0.0142 [-0.0192, +0.0474] dhD=-0.0117 [-0.0124, -0.0110] dhC=+0.0025 [+0.0022, +0.0027] dhS=-0.0077 [-0.0083, -0.0071] Cnum=+0.0000 [+0.0000, +0.0000] Cnorm=+0.0025 [+0.0022, +0.0027] phiD=-0.3482 [-0.3896, -0.3076] phiC=+0.0084 [-0.0084, +0.0256] phiS=+0.1065 [+0.0784, +0.1356] CD=-0.1742 [-0.2055, -0.1415] DC=+0.0320 [+0.0146, +0.0493] SD=-0.0758 [-0.0950, -0.0568] DS=-0.0494 [-0.0769, -0.0228] gain=-0.2506 [-0.2874, -0.2139] loss=-0.0174 [-0.0492, +0.0143] other=-0.0006 [-0.0007, -0.0006]
+source:322 common=5.9671
+source:323 wD=48.1105 wC=45.2948 wS=6.5809 none=0.0139 tie=0.0000 hD=1.8273 hC=1.8207 hS=0.8421 mD=-0.3159 mC=-0.1801 mS=-1.7617 hDC=0.0066 hDS=0.9852 hCS=0.9786 wDC=2.8156 wDS=41.5296 wCS=38.7139 close=2.5446 wonH=1.3096 lostH=0.5177 winCost=2.7220 elseCost=0.9977
+source:324 wD=47.3698 wC=46.8719 wS=5.7400 none=0.0182 tie=0.0000 hD=1.7483 hC=1.8054 hS=0.7306 mD=-0.3401 mC=-0.1050 mS=-1.8179 hDC=-0.0571 hDS=1.0176 hCS=1.0748 wDC=0.4979 wDS=41.6298 wCS=41.1319 close=2.5579 wonH=1.2420 lostH=0.5063 winCost=2.6219 elseCost=0.9620
+source:325 dwD=+0.7406 dwC=-1.5771 dwS=+0.8408 dhD=+0.0790 dhC=+0.0153 dhS=+0.1114 Cnum=+0.0000 Cnorm=+0.0153 phiD=+2.2113 phiC=-0.6875 phiS=-0.7832 CD=+2.0442 DC=+0.7070 SD=+0.1451 DS=+0.7424 gain=+2.1910 loss=+1.4503 other=+0.0008
+source:326 wD=66.3318 wC=26.0216 wS=7.2037 none=0.4429 tie=0.0000 hD=1.3741 hC=0.7430 hS=0.2851 mD=0.4161 mC=-0.7446 mS=-1.3632 hDC=0.6311 hDS=1.0891 hCS=0.4579 wDC=40.3102 wDS=59.1281 wCS=18.8179 close=2.7978 wonH=1.1686 lostH=0.2055 winCost=1.7618 elseCost=0.6103
+source:327 wD=43.5255 wC=50.8989 wS=5.4260 none=0.1496 tie=0.0000 hD=1.5847 hC=1.7487 hS=0.5348 mD=-0.4176 mC=0.0030 mS=-1.8784 hDC=-0.1640 hDS=1.0500 hCS=1.2139 wDC=-7.3734 wDS=38.0995 wCS=45.4729 close=2.1932 wonH=1.0981 lostH=0.4867 winCost=2.5228 elseCost=0.8618
+source:328 dwD=+22.8062 dwC=-24.8773 dwS=+1.7777 dhD=-0.2106 dhC=-1.0057 dhS=-0.2497 Cnum=-1.0500 Cnorm=+0.0443 phiD=-5.0407 phiC=+25.0492 phiS=+2.7977 CD=+24.3533 DC=+1.8907 SD=+1.6574 DS=+1.3290 gain=+26.1129 loss=+3.3066 other=+0.0153
+source:329 dwD=+22.0656 dwC=-23.3001 dwS=+0.9368 dhD=-0.2896 dhC=-1.0210 dhS=-0.3611 Cnum=-1.0500 Cnorm=+0.0290 phiD=-7.2520 phiC=+25.7367 phiS=+3.5809 CD=+22.3091 DC=+1.1838 SD=+1.5123 DS=+0.5866 gain=+23.9219 loss=+1.8563 other=+0.0145
+source:330 wD=44.9968 wC=47.7885 wS=7.1884 none=0.0263 tie=0.0000 hD=1.7249 hC=1.7380 hS=0.8137 mD=-0.3499 mC=-0.1704 mS=-1.6837 hDC=-0.0130 hDS=0.9112 hCS=0.9243 wDC=-2.7917 wDS=37.8084 wCS=40.6001 close=2.6473 wonH=1.1947 lostH=0.5302 winCost=2.6551 elseCost=0.9639
+source:331 wD=46.1270 wC=48.0468 wS=5.7904 none=0.0358 tie=0.0000 hD=1.6682 hC=1.6988 hS=0.6786 mD=-0.3257 mC=-0.1298 mS=-1.7609 hDC=-0.0306 hDS=0.9896 hCS=1.0202 wDC=-1.9198 wDS=40.3366 wCS=42.2565 close=2.2266 wonH=1.1681 lostH=0.5001 winCost=2.5324 elseCost=0.9282
+source:332 dwD=-1.1302 dwC=-0.2583 dwS=+1.3980 dhD=+0.0567 dhC=+0.0392 dhS=+0.1351 Cnum=+0.0000 Cnorm=+0.0392 phiD=+0.8628 phiC=-0.8505 phiS=-1.1425 CD=+2.0887 DC=+2.0395 SD=+0.1048 DS=+1.2843 gain=+2.1960 loss=+3.3261 other=+0.0001
+source:333 wD=76.0536 wC=16.3552 wS=7.2411 none=0.3500 tie=0.0000 hD=1.1446 hC=0.4185 hS=0.1660 mD=0.5423 mC=-0.8174 mS=-1.1316 hDC=0.7260 hDS=0.9785 hCS=0.2525 wDC=59.6984 wDS=68.8125 wCS=9.1141 close=3.0245 wonH=1.0229 lostH=0.1217 winCost=1.3450 elseCost=0.5080
+source:334 wD=46.8931 wC=47.3143 wS=5.7394 none=0.0532 tie=0.0000 hD=1.7149 hC=1.6470 hS=0.5747 mD=-0.2180 mC=-0.2117 mS=-1.8080 hDC=0.0680 hDS=1.1402 hCS=1.0723 wDC=-0.4211 wDS=41.1538 wCS=41.5749 close=2.3444 wonH=1.1624 lostH=0.5525 winCost=2.4789 elseCost=1.0404
+source:335 dwD=+29.1605 dwC=-30.9590 dwS=+1.5017 dhD=-0.5704 dhC=-1.2284 dhS=-0.4087 Cnum=-1.3338 Cnorm=+0.1053 phiD=-12.5310 phiC=+35.3797 phiS=+6.3118 CD=+30.1114 DC=+1.3022 SD=+1.7962 DS=+1.3533 gain=+31.9354 loss=+2.7749 other=-0.0917
+source:336 dwD=+30.2906 dwC=-30.7007 dwS=+0.1037 dhD=-0.6271 dhC=-1.2676 dhS=-0.5438 Cnum=-1.3338 Cnorm=+0.0661 phiD=-13.3938 phiC=+36.2301 phiS=+7.4543 CD=+28.0227 DC=-0.7373 SD=+1.6914 DS=+0.0689 gain=+29.7394 loss=-0.5512 other=-0.0918
+source:337 wD=-3.1136 wC=+2.4937 wS=+0.6075 none=+0.0124 tie=+0.0000 hD=-0.1024 hC=-0.0827 hS=-0.0284 mD=-0.0340 mC=+0.0097 mS=+0.0780 hDC=-0.0197 hDS=-0.0740 hCS=-0.0543 wDC=-5.6073 wDS=-3.7212 wCS=+1.8862
+source:338 wD=-1.2428 wC=+1.1749 wS=+0.0504 none=+0.0176 tie=+0.0000 hD=-0.0801 hC=-0.1066 hS=-0.0520 mD=+0.0144 mC=-0.0247 mS=+0.0570 hDC=+0.0265 hDS=-0.0280 hCS=-0.0546 wDC=-2.4177 wDS=-1.2932 wCS=+1.1245
+source:339 dwD=-1.8708 dwC=+1.3188 dwS=+0.5572 dhD=-0.0223 dhC=+0.0239 dhS=+0.0236 Cnum=+0.0000 Cnorm=+0.0239 phiD=-1.3485 phiC=-0.1629 phiS=-0.3594 CD=+0.0446 DC=+1.3326 SD=-0.0403 DS=+0.5419 gain=+0.0050 loss=+1.8758 other=-0.0007
+source:340 wD=+9.7218 wC=-9.6664 wS=+0.0374 none=-0.0929 tie=+0.0000 hD=-0.2296 hC=-0.3245 hS=-0.1191 mD=+0.1263 mC=-0.0728 mS=+0.2316 hDC=+0.0949 hDS=-0.1105 hCS=-0.2054 wDC=+19.3882 wDS=+9.6844 wCS=-9.7038
+source:341 wD=+3.3676 wC=-3.5846 wS=+0.3133 none=-0.0964 tie=+0.0000 hD=+0.1302 hC=-0.1017 hS=+0.0400 mD=+0.1997 mC=-0.2147 mS=+0.0704 hDC=+0.2319 hDS=+0.0902 hCS=-0.1417 wDC=+6.9522 wDS=+3.0543 wCS=-3.8979
+source:342 dwD=+6.3542 dwC=-6.0818 dwS=-0.2759 dhD=-0.3598 dhC=-0.2227 dhS=-0.1591 Cnum=-0.2838 Cnorm=+0.0610 phiD=-7.4903 phiC=+10.3304 phiS=+3.5141 CD=+5.7581 DC=-0.5886 SD=+0.1388 DS=+0.0243 gain=+5.8225 loss=-0.5317 other=-0.1070
+source:343 common=4.3004
+source:344 wD=36.9217 wC=57.2817 wS=5.7956 none=0.0010 tie=0.0000 hD=1.5334 hC=2.1827 hS=0.6496 mD=-0.7514 mC=0.4392 mS=-1.8914 hDC=-0.6493 hDS=0.8838 hCS=1.5331 wDC=-20.3601 wDS=31.1261 wCS=51.4861 close=2.6370 wonH=0.9289 lostH=0.6046 winCost=2.5158 elseCost=0.9584
+source:345 wD=35.4727 wC=59.0625 wS=5.4629 none=0.0019 tie=0.0000 hD=1.4586 hC=2.1618 hS=0.5593 mD=-0.7965 mC=0.5024 mS=-1.9357 hDC=-0.7032 hDS=0.8993 hCS=1.6025 wDC=-23.5899 wDS=30.0097 wCS=53.5996 close=2.6237 wonH=0.8550 lostH=0.6036 winCost=2.4102 elseCost=0.9355
+source:346 dwD=+1.4490 dwC=-1.7808 dwS=+0.3327 dhD=+0.0748 dhC=+0.0210 dhS=+0.0903 Cnum=+0.0000 Cnorm=+0.0210 phiD=+2.6106 phiC=-0.9319 phiS=-0.2296 CD=+2.4072 DC=+0.8381 SD=+0.0706 DS=+0.1908 gain=+2.4779 loss=+1.0289 other=+0.0001
+source:347 wD=59.5073 wC=32.6547 wS=7.4859 none=0.3520 tie=0.0000 hD=1.2484 hC=0.8948 hS=0.2425 mD=0.1949 mC=-0.4828 mS=-1.3518 hDC=0.3536 hDS=1.0058 hCS=0.6523 wDC=26.8526 wDS=52.0214 wCS=25.1688 close=3.0168 wonH=0.9855 lostH=0.2629 winCost=1.6561 elseCost=0.6492
+source:348 wD=32.8588 wC=61.6682 wS=5.4683 none=0.0046 tie=0.0000 hD=1.3766 hC=2.1053 hS=0.4038 mD=-0.8291 mC=0.5390 mS=-2.0146 hDC=-0.7286 hDS=0.9728 hCS=1.7014 wDC=-28.8094 wDS=27.3905 wCS=56.1999 close=2.2107 wonH=0.7760 lostH=0.6006 winCost=2.3617 elseCost=0.8946
+source:349 dwD=+26.6485 dwC=-29.0135 dwS=+2.0176 dhD=-0.1283 dhC=-1.2105 dhS=-0.1613 Cnum=-1.2639 Cnorm=+0.0534 phiD=-4.4306 phiC=+29.8389 phiS=+1.2402 CD=+28.1300 DC=+1.8856 SD=+1.0813 DS=+0.6541 gain=+29.2140 loss=+2.5655 other=-0.0232
+source:350 dwD=+25.1995 dwC=-27.2328 dwS=+1.6849 dhD=-0.2031 dhC=-1.2314 dhS=-0.2516 Cnum=-1.2639 Cnorm=+0.0324 phiD=-7.0412 phiC=+30.7708 phiS=+1.4698 CD=+25.7228 DC=+1.0475 SD=+1.0107 DS=+0.4633 gain=+26.7361 loss=+1.5366 other=-0.0233
+source:351 wD=33.0560 wC=60.7164 wS=6.2265 none=0.0011 tie=0.0000 hD=1.4367 hC=2.0961 hS=0.6194 mD=-0.7754 mC=0.4371 mS=-1.8180 hDC=-0.6594 hDS=0.8173 hCS=1.4767 wDC=-27.6604 wDS=26.8294 wCS=54.4899 close=2.6046 wonH=0.8081 lostH=0.6286 winCost=2.4447 elseCost=0.9390
+source:352 wD=33.4485 wC=60.7862 wS=5.7623 none=0.0030 tie=0.0000 hD=1.3839 hC=2.0473 hS=0.5071 mD=-0.7733 mC=0.4616 mS=-1.8758 hDC=-0.6635 hDS=0.8768 hCS=1.5402 wDC=-27.3377 wDS=27.6862 wCS=55.0238 close=2.1421 wonH=0.7748 lostH=0.6091 winCost=2.3163 elseCost=0.9152
+source:353 dwD=-0.3925 dwC=-0.0698 dwS=+0.4642 dhD=+0.0529 dhC=+0.0488 dhS=+0.1123 Cnum=+0.0000 Cnorm=+0.0488 phiD=+1.0411 phiC=-1.1336 phiS=-0.3001 CD=+2.4739 DC=+2.5422 SD=+0.0190 DS=+0.3434 gain=+2.4931 loss=+2.8856 other=+0.0002
+source:354 wD=72.1010 wC=20.0819 wS=7.5233 none=0.2938 tie=0.0000 hD=1.1057 hC=0.5114 hS=0.1374 mD=0.4375 mC=-0.7005 mS=-1.1612 hDC=0.5944 hDS=0.9683 hCS=0.3740 wDC=52.0192 wDS=64.5777 wCS=12.5585 close=2.6936 wonH=0.9438 lostH=0.1619 winCost=1.3091 elseCost=0.5802
+source:355 wD=35.1524 wC=58.8463 wS=5.9935 none=0.0077 tie=0.0000 hD=1.4945 hC=1.9886 hS=0.4274 mD=-0.6138 mC=0.3175 mS=-1.9180 hDC=-0.4941 hDS=1.0671 hCS=1.5611 wDC=-23.6939 wDS=29.1589 wCS=52.8528 close=2.4840 wonH=0.8125 lostH=0.6820 winCost=2.3113 elseCost=1.0518
+source:356 dwD=+36.9486 dwC=-38.7644 dwS=+1.5298 dhD=-0.3888 dhC=-1.4772 dhS=-0.2901 Cnum=-1.6022 Cnorm=+0.1250 phiD=-8.4930 phiC=+42.0933 phiS=+3.3483 CD=+37.0567 DC=+0.8905 SD=+1.3268 DS=+0.4851 gain=+38.3895 loss=+1.4409 other=-0.0592
+source:357 dwD=+37.3411 dwC=-38.6947 dwS=+1.0656 dhD=-0.4416 dhC=-1.5260 dhS=-0.4024 Cnum=-1.6022 Cnorm=+0.0762 phiD=-9.5342 phiC=+43.2269 phiS=+3.6484 CD=+34.5828 DC=-1.6517 SD=+1.3078 DS=+0.1417 gain=+35.8964 loss=-1.4447 other=-0.0594
+source:358 wD=-3.8657 wC=+3.4347 wS=+0.4309 none=+0.0001 tie=+0.0000 hD=-0.0967 hC=-0.0867 hS=-0.0302 mD=-0.0241 mC=-0.0021 mS=+0.0734 hDC=-0.0101 hDS=-0.0665 hCS=-0.0564 wDC=-7.3004 wDS=-4.2966 wCS=+3.0037
+source:359 wD=-2.0241 wC=+1.7236 wS=+0.2994 none=+0.0011 tie=+0.0000 hD=-0.0748 hC=-0.1144 hS=-0.0522 mD=+0.0232 mC=-0.0408 mS=+0.0599 hDC=+0.0397 hDS=-0.0225 hCS=-0.0622 wDC=-3.7478 wDS=-2.3236 wCS=+1.4242
+source:360 dwD=-1.8416 dwC=+1.7110 dwS=+0.1315 dhD=-0.0220 dhC=+0.0278 dhS=+0.0220 Cnum=+0.0000 Cnorm=+0.0278 phiD=-1.5694 phiC=-0.2016 phiS=-0.0705 CD=+0.0667 DC=+1.7041 SD=-0.0517 DS=+0.1526 gain=+0.0151 loss=+1.8567 other=+0.0001
+source:361 wD=+12.5937 wC=-12.5728 wS=+0.0374 none=-0.0583 tie=+0.0000 hD=-0.1426 hC=-0.3834 hS=-0.1051 mD=+0.2425 mC=-0.2178 mS=+0.1907 hDC=+0.2408 hDS=-0.0375 hCS=-0.2783 wDC=+25.1665 wDS=+12.5563 wCS=-12.6102
+source:362 wD=+2.2936 wC=-2.8219 wS=+0.5252 none=+0.0031 tie=+0.0000 hD=+0.1179 hC=-0.1167 hS=+0.0236 mD=+0.2153 mC=-0.2215 mS=+0.0966 hDC=+0.2346 hDS=+0.0943 hCS=-0.1403 wDC=+5.1155 wDS=+1.7684 wCS=-3.3471
+source:363 dwD=+10.3001 dwC=-9.7509 dwS=-0.4878 dhD=-0.2605 dhC=-0.2667 dhS=-0.1288 Cnum=-0.3383 Cnorm=+0.0716 phiD=-4.0624 phiC=+12.2544 phiS=+2.1081 CD=+8.9267 DC=-0.9951 SD=+0.2454 DS=-0.1690 gain=+9.1755 loss=-1.1246 other=-0.0361
+source:364 common=63.3937
+source:365 wD=47.4905 wC=34.4915 wS=17.5482 none=0.4698 tie=0.0000 hD=0.9344 hC=0.8409 hS=0.4887 mD=-0.1793 mC=-0.4316 mS=-0.8945 hDC=0.0935 hDS=0.4457 hCS=0.3521 wDC=12.9990 wDS=29.9424 wCS=16.9433 close=3.3658 wonH=0.7035 lostH=0.2309 winCost=1.4814 elseCost=0.4397
+source:366 wD=19.8174 wC=69.4562 wS=10.6838 none=0.0426 tie=0.0000 hD=0.9911 hC=2.4922 hS=0.7528 mD=-1.7178 mC=0.9772 mS=-2.0145 hDC=-1.5011 hDS=0.2383 hCS=1.7394 wDC=-49.6389 wDS=9.1336 wCS=58.7725 close=1.1673 wonH=0.4938 lostH=0.4973 winCost=2.4918 elseCost=0.6202
+source:367 dwD=+27.6732 dwC=-34.9647 dwS=+6.8644 dhD=-0.0567 dhC=-1.6514 dhS=-0.2641 Cnum=-1.7744 Cnorm=+0.1230 phiD=-1.9763 phiC=+26.2848 phiS=+3.3646 CD=+27.8463 DC=+0.6333 SD=+0.8337 DS=+0.3719 gain=+28.7093 loss=+1.0361 other=-0.0016
+source:368 wD=67.2930 wC=14.2278 wS=17.8120 none=0.6672 tie=0.0000 hD=0.7470 hC=0.3542 hS=0.3127 mD=0.1350 mC=-0.6301 mS=-0.6009 hDC=0.3928 hDS=0.4343 hCS=0.0415 wDC=53.0652 wDS=49.4810 wCS=-3.5842 close=6.7706 wonH=0.6171 lostH=0.1299 winCost=0.9171 elseCost=0.3972
+source:369 wD=20.3845 wC=68.8963 wS=10.7104 none=0.0087 tie=0.0000 hD=1.0670 hC=2.3418 hS=0.7618 mD=-1.5091 mC=0.7858 mS=-1.8662 hDC=-1.2748 hDS=0.3052 hCS=1.5800 wDC=-48.5118 wDS=9.6741 wCS=58.1859 close=1.0579 wonH=0.4901 lostH=0.5769 winCost=2.4041 elseCost=0.7247
+source:370 dwD=+46.9085 dwC=-54.6685 dwS=+7.1016 dhD=-0.3200 dhC=-1.9876 dhS=-0.4491 Cnum=-2.2637 Cnorm=+0.2761 phiD=-6.5092 phiC=+42.5183 phiS=+10.8993 CD=+46.8785 DC=+0.4341 SD=+0.9158 DS=+0.4285 gain=+47.7992 loss=+0.8907 other=-0.0232
+source:371 wD=+19.8025 wC=-20.2637 wS=+0.2638 none=+0.1974 tie=+0.0000 hD=-0.1874 hC=-0.4866 hS=-0.1760 mD=+0.3143 mC=-0.1984 mS=+0.2935 hDC=+0.2993 hDS=-0.0113 hCS=-0.3106 wDC=+40.0662 wDS=+19.5386 wCS=-20.5276
+source:372 wD=+0.5672 wC=-0.5599 wS=+0.0267 none=-0.0339 tie=+0.0000 hD=+0.0759 hC=-0.1504 hS=+0.0090 mD=+0.2088 mC=-0.1914 mS=+0.1483 hDC=+0.2263 hDS=+0.0669 hCS=-0.1594 wDC=+1.1271 wDS=+0.5405 wCS=-0.5866
+source:373 dwD=+19.2353 dwC=-19.7038 dwS=+0.2372 dhD=-0.2633 dhC=-0.3362 dhS=-0.1850 Cnum=-0.4893 Cnorm=+0.1531 phiD=-4.5329 phiC=+16.2335 phiS=+7.5347 CD=+19.0322 DC=-0.1992 SD=+0.0821 DS=+0.0566 gain=+19.0899 loss=-0.1454 other=-0.0216
+source:374 common=11.9905
+source:375 wD=44.3784 wC=49.9549 wS=5.6312 none=0.0355 tie=0.0000 hD=1.7316 hC=1.9020 hS=0.8094 mD=-0.5684 mC=0.0018 mS=-1.9675 hDC=-0.1704 hDS=0.9222 hCS=1.0925 wDC=-5.5764 wDS=38.7472 wCS=44.3236 close=2.3165 wonH=1.2510 lostH=0.4806 winCost=2.8189 elseCost=0.8641
+source:376 wD=43.4585 wC=51.4038 wS=5.0967 none=0.0409 tie=0.0000 hD=1.6536 hC=1.8954 hS=0.7361 mD=-0.6080 mC=0.0704 mS=-1.9959 hDC=-0.2418 hDS=0.9175 hCS=1.1593 wDC=-7.9453 wDS=38.3618 wCS=46.3071 close=2.3946 wonH=1.1897 lostH=0.4639 winCost=2.7377 elseCost=0.8204
+source:377 dwD=+0.9199 dwC=-1.4490 dwS=+0.5345 dhD=+0.0780 dhC=+0.0065 dhS=+0.0733 Cnum=+0.0000 Cnorm=+0.0065 phiD=+1.9786 phiC=-0.4578 phiS=-0.6009 CD=+1.7327 DC=+0.4282 SD=+0.1779 DS=+0.5640 gain=+1.9140 loss=+0.9941 other=+0.0015
+source:378 wD=43.1828 wC=50.6953 wS=6.0584 none=0.0636 tie=0.0000 hD=1.6905 hC=1.8120 hS=0.7928 mD=-0.5300 mC=-0.0384 mS=-1.8891 hDC=-0.1215 hDS=0.8978 hCS=1.0193 wDC=-7.5126 wDS=37.1244 wCS=44.6370 close=2.3120 wonH=1.1933 lostH=0.4973 winCost=2.7633 elseCost=0.8752
+source:379 wD=43.4054 wC=51.3864 wS=5.1344 none=0.0738 tie=0.0000 hD=1.6256 hC=1.7910 hS=0.7059 mD=-0.5403 mC=0.0099 mS=-1.9295 hDC=-0.1654 hDS=0.9197 hCS=1.0851 wDC=-7.9810 wDS=38.2710 wCS=46.2520 close=2.1797 wonH=1.1569 lostH=0.4687 winCost=2.6653 elseCost=0.8282
+source:380 dwD=-0.2226 dwC=-0.6911 dwS=+0.9240 dhD=+0.0649 dhC=+0.0210 dhS=+0.0869 Cnum=+0.0000 Cnorm=+0.0210 phiD=+1.1571 phiC=-0.5280 phiS=-0.8518 CD=+1.7035 DC=+1.1356 SD=+0.1496 DS=+0.9399 gain=+1.8577 loss=+2.0804 other=-0.0003
+source:381 wD=-1.1957 wC=+0.7405 wS=+0.4271 none=+0.0281 tie=+0.0000 hD=-0.0411 hC=-0.0899 hS=-0.0167 mD=+0.0384 mC=-0.0402 mS=+0.0784 hDC=+0.0489 hDS=-0.0244 hCS=-0.0732 wDC=-1.9361 wDS=-1.6228 wCS=+0.3133
+source:382 wD=-0.0531 wC=-0.0175 wS=+0.0376 none=+0.0330 tie=+0.0000 hD=-0.0280 hC=-0.1044 hS=-0.0302 mD=+0.0677 mC=-0.0605 mS=+0.0664 hDC=+0.0764 hDS=+0.0022 hCS=-0.0742 wDC=-0.0357 wDS=-0.0908 wCS=-0.0551
+source:383 dwD=-1.1425 dwC=+0.7579 dwS=+0.3895 dhD=-0.0131 dhC=+0.0145 dhS=+0.0136 Cnum=+0.0000 Cnorm=+0.0145 phiD=-0.8214 phiC=-0.0702 phiS=-0.2509 CD=-0.0292 DC=+0.7073 SD=-0.0284 DS=+0.3758 gain=-0.0563 loss=+1.0862 other=-0.0018
+source:384 common=5.6070
+source:385 dwD=+0.9376 dwC=-1.7250 dwS=+0.7914 dhD=+0.0796 dhC=+0.0150 dhS=+0.1090 Cnum=+0.0000 Cnorm=+0.0150 phiD=+2.4120 phiC=-0.7755 phiS=-0.6989 CD=+2.2161 DC=+0.7273 SD=+0.1234 DS=+0.6753 gain=+2.3412 loss=+1.4036 other=+0.0008
+source:386 dwD=+22.6872 dwC=-25.2932 dwS=+2.2143 dhD=-0.2048 dhC=-1.0454 dhS=-0.2179 Cnum=-1.0903 Cnorm=+0.0449 phiD=-5.4761 phiC=+26.1085 phiS=+2.0547 CD=+24.6537 DC=+2.0179 SD=+1.2847 DS=+1.2431 gain=+26.0136 loss=+3.3265 other=+0.0098
+source:387 dwD=+21.7495 dwC=-23.5682 dwS=+1.4229 dhD=-0.2844 dhC=-1.0604 dhS=-0.3269 Cnum=-1.0903 Cnorm=+0.0299 phiD=-7.8882 phiC=+26.8840 phiS=+2.7536 CD=+22.4376 DC=+1.2906 SD=+1.1613 DS=+0.5678 gain=+23.6724 loss=+1.9229 other=+0.0091
+source:388 dwD=-0.7663 dwC=-0.5305 dwS=+1.3048 dhD=+0.0572 dhC=+0.0380 dhS=+0.1311 Cnum=+0.0000 Cnorm=+0.0380 phiD=+1.0746 phiC=-0.8200 phiS=-1.0209 CD=+2.4521 DC=+2.0941 SD=+0.0717 DS=+1.1963 gain=+2.5259 loss=+3.2923 other=+0.0002
+source:389 dwD=+31.3607 dwC=-33.2581 dwS=+1.5490 dhD=-0.5258 dhC=-1.2761 dhS=-0.3691 Cnum=-1.3854 Cnorm=+0.1093 phiD=-11.5364 phiC=+37.3865 phiS=+5.5107 CD=+32.1876 DC=+1.1885 SD=+1.7190 DS=+1.2253 gain=+33.9340 loss=+2.5733 other=-0.1322
+source:390 dwD=+32.1270 dwC=-32.7277 dwS=+0.2442 dhD=-0.5830 dhC=-1.3141 dhS=-0.5002 Cnum=-1.3854 Cnorm=+0.0713 phiD=-12.6110 phiC=+38.2065 phiS=+6.5315 CD=+29.7355 DC=-0.9056 SD=+1.6473 DS=+0.0290 gain=+31.4081 loss=-0.7190 other=-0.1324
+source:391 common=5.4592
+source:392 dwD=+0.6658 dwC=-1.4864 dwS=+0.8245 dhD=+0.0731 dhC=+0.0176 dhS=+0.1112 Cnum=+0.0000 Cnorm=+0.0176 phiD=+2.0740 phiC=-0.6787 phiS=-0.7294 CD=+2.0320 DC=+0.7821 SD=+0.1215 DS=+0.7062 gain=+2.1549 loss=+1.4890 other=+0.0006
+source:393 dwD=+24.2489 dwC=-26.3241 dwS=+1.8055 dhD=-0.1823 dhC=-1.0454 dhS=-0.2324 Cnum=-1.0918 Cnorm=+0.0464 phiD=-4.3407 phiC=+25.9495 phiS=+2.6401 CD=+25.6889 DC=+1.7450 SD=+1.5196 DS=+1.1910 gain=+27.2772 loss=+3.0283 other=-0.0236
+source:394 dwD=+23.5830 dwC=-24.8377 dwS=+0.9810 dhD=-0.2554 dhC=-1.0630 dhS=-0.3436 Cnum=-1.0918 Cnorm=+0.0288 phiD=-6.4147 phiC=+26.6283 phiS=+3.3695 CD=+23.6569 DC=+0.9629 SD=+1.3980 DS=+0.4848 gain=+25.1223 loss=+1.5393 other=-0.0243
+source:395 dwD=-1.3790 dwC=+0.0423 dwS=+1.3452 dhD=+0.0529 dhC=+0.0442 dhS=+0.1353 Cnum=+0.0000 Cnorm=+0.0442 phiD=+0.7048 phiC=-1.0041 phiS=-1.0797 CD=+1.9430 DC=+2.2374 SD=+0.1001 DS=+1.1846 gain=+2.0449 loss=+3.4238 other=-0.0002
+source:396 dwD=+30.0502 dwC=-32.2105 dwS=+1.8516 dhD=-0.5452 dhC=-1.2829 dhS=-0.3850 Cnum=-1.3900 Cnorm=+0.1070 phiD=-11.9757 phiC=+36.3956 phiS=+5.6302 CD=+31.0368 DC=+1.1632 SD=+1.4710 DS=+1.2330 gain=+32.5269 loss=+2.4767 other=-0.0614
+source:397 dwD=+31.4291 dwC=-32.2528 dwS=+0.5064 dhD=-0.5980 dhC=-1.3271 dhS=-0.5203 Cnum=-1.3900 Cnorm=+0.0628 phiD=-12.6805 phiC=+37.3998 phiS=+6.7099 CD=+29.0938 DC=-1.0742 SD=+1.3708 DS=+0.0484 gain=+30.4821 loss=-0.9471 other=-0.0613
+source:398 common=6.8382
+source:399 wD=54.3595 wC=39.1806 wS=6.4453 none=0.0146 tie=0.0000 hD=1.9918 hC=1.6513 hS=0.9334 mD=-0.0516 mC=-0.4969 mS=-1.6922 hDC=0.3405 hDS=1.0584 hCS=0.7179 wDC=15.1790 wDS=47.9143 wCS=32.7353 close=2.3847 wonH=1.5222 lostH=0.4696 winCost=2.8002 elseCost=1.0289
+source:400 wD=53.6842 wC=40.6935 wS=5.6029 none=0.0194 tie=0.0000 hD=1.9167 hC=1.6314 hS=0.8096 mD=-0.0516 mC=-0.4303 mS=-1.7579 hDC=0.2853 hDS=1.1072 hCS=0.8218 wDC=12.9907 wDS=48.0813 wCS=35.0907 close=2.2437 wonH=1.4541 lostH=0.4626 winCost=2.7087 elseCost=0.9988
+source:401 dwD=+0.6754 dwC=-1.5130 dwS=+0.8424 dhD=+0.0751 dhC=+0.0199 dhS=+0.1239 Cnum=+0.0000 Cnorm=+0.0199 phiD=+1.9665 phiC=-0.4833 phiS=-0.8079 CD=+1.8028 DC=+0.5003 SD=+0.0976 DS=+0.7253 gain=+1.9021 loss=+1.2267 other=+0.0005
+source:402 wD=68.9803 wC=24.7080 wS=6.0396 none=0.2721 tie=0.0000 hD=1.6294 hC=0.7990 hS=0.4005 mD=0.5607 mC=-0.9386 mS=-1.4892 hDC=0.8304 hDS=1.2289 hCS=0.3984 wDC=44.2722 wDS=62.9406 wCS=18.6684 close=2.2690 wonH=1.4118 lostH=0.2176 winCost=2.0467 elseCost=0.7016
+source:403 wD=50.3546 wC=44.4057 wS=5.1100 none=0.1297 tie=0.0000 hD=1.7662 hC=1.5948 hS=0.6384 mD=-0.1336 mC=-0.3168 mS=-1.8217 hDC=0.1714 hDS=1.1277 hCS=0.9564 wDC=5.9490 wDS=45.2447 wCS=39.2957 close=1.9749 wonH=1.3271 lostH=0.4391 winCost=2.6354 elseCost=0.8845
+source:404 dwD=+18.6256 dwC=-19.6977 dwS=+0.9296 dhD=-0.1368 dhC=-0.7958 dhS=-0.2379 Cnum=-0.8408 Cnorm=+0.0450 phiD=-2.4771 phiC=+19.0525 phiS=+2.0502 CD=+19.9931 DC=+1.5287 SD=+1.5102 DS=+1.3669 gain=+21.5871 loss=+2.9615 other=+0.0179
+source:405 dwD=+17.9503 dwC=-18.1847 dwS=+0.0872 dhD=-0.2118 dhC=-0.8158 dhS=-0.3617 Cnum=-0.8408 Cnorm=+0.0251 phiD=-4.4436 phiC=+19.5358 phiS=+2.8580 CD=+18.1902 DC=+1.0284 SD=+1.4126 DS=+0.6416 gain=+19.6851 loss=+1.7348 other=+0.0174
+source:406 wD=51.8885 wC=41.1632 wS=6.9225 none=0.0259 tie=0.0000 hD=1.8865 hC=1.5406 hS=0.9142 mD=-0.0654 mC=-0.5093 mS=-1.5799 hDC=0.3459 hDS=0.9723 hCS=0.6264 wDC=10.7254 wDS=44.9661 wCS=34.2407 close=2.2903 wonH=1.4021 lostH=0.4845 winCost=2.7021 elseCost=1.0070
+source:407 wD=53.6259 wC=40.9647 wS=5.3723 none=0.0372 tie=0.0000 hD=1.8533 hC=1.4926 hS=0.7535 mD=0.0082 mC=-0.4982 mS=-1.6972 hDC=0.3608 hDS=1.0999 hCS=0.7391 wDC=12.6612 wDS=48.2536 wCS=35.5924 close=2.0643 wonH=1.3993 lostH=0.4540 winCost=2.6094 elseCost=0.9790
+source:408 dwD=-1.7374 dwC=+0.1985 dwS=+1.5502 dhD=+0.0332 dhC=+0.0480 dhS=+0.1607 Cnum=+0.0000 Cnorm=+0.0480 phiD=+0.2076 phiC=-0.7600 phiS=-1.1850 CD=+0.9501 DC=+1.4479 SD=+0.0656 DS=+1.3040 gain=+1.0172 loss=+2.7546 other=-0.0012
+source:409 wD=78.6128 wC=15.9062 wS=5.2790 none=0.2020 tie=0.0000 hD=1.5708 hC=0.5424 hS=0.2578 mD=0.7981 mC=-1.1204 mS=-1.4784 hDC=1.0283 hDS=1.3130 hCS=0.2847 wDC=62.7065 wDS=73.3338 wCS=10.6272 close=1.6224 wonH=1.4331 lostH=0.1376 winCost=1.8230 elseCost=0.6435
+source:410 wD=53.0232 wC=41.7465 wS=5.1642 none=0.0661 tie=0.0000 hD=1.8523 hC=1.4635 hS=0.6554 mD=0.0577 mC=-0.5193 mS=-1.7594 hDC=0.3888 hDS=1.1969 hCS=0.8081 wDC=11.2767 wDS=47.8589 wCS=36.5822 close=2.0015 wonH=1.3770 lostH=0.4753 winCost=2.5970 elseCost=1.0117
+source:411 dwD=+25.5896 dwC=-25.8402 dwS=+0.1147 dhD=-0.2815 dhC=-0.9211 dhS=-0.3976 Cnum=-1.0224 Cnorm=+0.1014 phiD=-3.5654 phiC=+25.4418 phiS=+3.7132 CD=+25.7750 DC=+0.8012 SD=+1.4738 DS=+0.8118 gain=+27.2793 loss=+1.6897 other=-0.0462
+source:412 dwD=+27.3270 dwC=-26.0387 dwS=-1.4354 dhD=-0.3147 dhC=-0.9691 dhS=-0.5583 Cnum=-1.0224 Cnorm=+0.0533 phiD=-3.7731 phiC=+26.2018 phiS=+4.8982 CD=+24.8249 DC=-0.6467 SD=+1.4082 DS=-0.4922 gain=+26.2621 loss=-1.0649 other=-0.0450
+source:413 wD=-2.4710 wC=+1.9826 wS=+0.4772 none=+0.0112 tie=+0.0000 hD=-0.1053 hC=-0.1107 hS=-0.0193 mD=-0.0138 mC=-0.0124 mS=+0.1123 hDC=+0.0054 hDS=-0.0860 hCS=-0.0915 wDC=-4.4536 wDS=-2.9482 wCS=+1.5054
+source:414 wD=-0.0583 wC=+0.2711 wS=-0.2306 none=+0.0177 tie=+0.0000 hD=-0.0634 hC=-0.1389 hS=-0.0561 mD=+0.0598 mC=-0.0680 mS=+0.0608 hDC=+0.0755 hDS=-0.0073 hCS=-0.0828 wDC=-0.3294 wDS=+0.1723 wCS=+0.5017
+source:415 dwD=-2.4127 dwC=+1.7115 dwS=+0.7078 dhD=-0.0419 dhC=+0.0281 dhS=+0.0368 Cnum=+0.0000 Cnorm=+0.0281 phiD=-1.7589 phiC=-0.2767 phiS=-0.3771 CD=-0.8527 DC=+0.9476 SD=-0.0321 DS=+0.5786 gain=-0.8849 loss=+1.5278 other=-0.0017
+source:416 wD=+9.6325 wC=-8.8018 wS=-0.7606 none=-0.0701 tie=+0.0000 hD=-0.0587 hC=-0.2565 hS=-0.1428 mD=+0.2374 mC=-0.1818 mS=+0.0109 hDC=+0.1979 hDS=+0.0841 hCS=-0.1137 wDC=+18.4343 wDS=+10.3931 wCS=-8.0411
+source:417 wD=+2.6685 wC=-2.6592 wS=+0.0543 none=-0.0636 tie=+0.0000 hD=+0.0861 hC=-0.1313 hS=+0.0169 mD=+0.1914 mC=-0.2025 mS=+0.0623 hDC=+0.2174 hDS=+0.0692 hCS=-0.1482 wDC=+5.3277 wDS=+2.6143 wCS=-2.7134
+source:418 dwD=+6.9640 dwC=-6.1426 dwS=-0.8149 dhD=-0.1448 dhC=-0.1252 dhS=-0.1597 Cnum=-0.1816 Cnorm=+0.0563 phiD=-1.0884 phiC=+6.3893 phiS=+1.6631 CD=+5.7820 DC=-0.7275 SD=-0.0364 DS=-0.5551 gain=+5.6922 loss=-1.2718 other=-0.0641
+source:419 common=5.3690
+source:420 wD=48.1054 wC=46.4164 wS=5.4762 none=0.0019 tie=0.0000 hD=1.8106 hC=1.8690 hS=0.7983 mD=-0.2851 mC=-0.1157 mS=-1.7794 hDC=-0.0584 hDS=1.0123 hCS=1.0707 wDC=1.6890 wDS=42.6292 wCS=40.9402 close=2.4268 wonH=1.3029 lostH=0.5077 winCost=2.7084 elseCost=0.9783
+source:421 wD=46.9771 wC=48.0400 wS=4.9786 none=0.0043 tie=0.0000 hD=1.7379 hC=1.8446 hS=0.6876 mD=-0.2989 mC=-0.0569 mS=-1.8366 hDC=-0.1067 hDS=1.0503 hCS=1.1570 wDC=-1.0629 wDS=41.9986 wCS=43.0615 close=2.2562 wonH=1.2295 lostH=0.5084 winCost=2.6172 elseCost=0.9588
+source:422 dwD=+1.1283 dwC=-1.6236 dwS=+0.4977 dhD=+0.0727 dhC=+0.0244 dhS=+0.1107 Cnum=+0.0000 Cnorm=+0.0244 phiD=+2.1323 phiC=-0.6223 phiS=-0.3816 CD=+1.9776 DC=+0.5637 SD=+0.0591 DS=+0.3448 gain=+2.0369 loss=+0.9086 other=+0.0002
+source:423 wD=64.9502 wC=29.0766 wS=5.7565 none=0.2168 tie=0.0000 hD=1.5134 hC=0.8955 hS=0.3460 mD=0.4173 mC=-0.7332 mS=-1.4751 hDC=0.6179 hDS=1.1674 hCS=0.5495 wDC=35.8737 wDS=59.1938 wCS=23.3201 close=2.3944 wonH=1.2663 lostH=0.2471 winCost=1.9496 elseCost=0.7051
+source:424 wD=44.0114 wC=51.2926 wS=4.6802 none=0.0158 tie=0.0000 hD=1.6276 hC=1.8080 hS=0.5441 mD=-0.3682 mC=0.0201 mS=-1.9049 hDC=-0.1804 hDS=1.0835 hCS=1.2639 wDC=-7.2812 wDS=39.3312 wCS=46.6123 close=1.8815 wonH=1.1324 lostH=0.4952 winCost=2.5730 elseCost=0.8844
+source:425 dwD=+20.9388 dwC=-22.2160 dwS=+1.0762 dhD=-0.1141 dhC=-0.9125 dhS=-0.1981 Cnum=-0.9645 Cnorm=+0.0519 phiD=-2.2484 phiC=+21.8392 phiS=+1.3480 CD=+22.3948 DC=+1.5329 SD=+0.9722 DS=+0.8750 gain=+23.3755 loss=+2.4367 other=-0.0203
+source:426 dwD=+19.8105 dwC=-20.5924 dwS=+0.5786 dhD=-0.1868 dhC=-0.9369 dhS=-0.3088 Cnum=-0.9645 Cnorm=+0.0276 phiD=-4.3806 phiC=+22.4615 phiS=+1.7297 CD=+20.4173 DC=+0.9692 SD=+0.9131 DS=+0.5301 gain=+21.3386 loss=+1.5281 other=-0.0206
+source:427 wD=45.8561 wC=48.4465 wS=5.6951 none=0.0024 tie=0.0000 hD=1.7200 hC=1.7510 hS=0.7823 mD=-0.2729 mC=-0.1495 mS=-1.6692 hDC=-0.0310 hDS=0.9376 hCS=0.9686 wDC=-2.5904 wDS=40.1610 wCS=42.7514 close=2.2824 wonH=1.2000 lostH=0.5200 winCost=2.6170 elseCost=0.9603
+source:428 wD=47.0055 wC=48.2004 wS=4.7867 none=0.0073 tie=0.0000 hD=1.6906 hC=1.6948 hS=0.6335 mD=-0.2112 mC=-0.1515 mS=-1.7768 hDC=-0.0042 hDS=1.0571 hCS=1.0613 wDC=-1.1949 wDS=42.2188 wCS=43.4138 close=1.9979 wonH=1.1897 lostH=0.5009 winCost=2.5310 elseCost=0.9451
+source:429 dwD=-1.1494 dwC=+0.2460 dwS=+0.9084 dhD=+0.0294 dhC=+0.0562 dhS=+0.1488 Cnum=+0.0000 Cnorm=+0.0562 phiD=+0.2990 phiC=-0.8987 phiS=-0.5497 CD=+1.0707 DC=+1.6069 SD=+0.0136 DS=+0.6271 gain=+1.0846 loss=+2.2340 other=+0.0002
+source:430 wD=75.9241 wC=18.7329 wS=5.1913 none=0.1518 tie=0.0000 hD=1.4618 hC=0.6098 hS=0.2165 mD=0.6772 mC=-0.9520 mS=-1.4387 hDC=0.8520 hDS=1.2453 hCS=0.3933 wDC=57.1912 wDS=70.7328 wCS=13.5416 close=1.6986 wonH=1.3030 lostH=0.1587 winCost=1.7162 elseCost=0.6592
+source:431 wD=46.5937 wC=48.6703 wS=4.7234 none=0.0126 tie=0.0000 hD=1.7189 hC=1.6681 hS=0.5558 mD=-0.1550 mC=-0.1975 mS=-1.8311 hDC=0.0507 hDS=1.1631 hCS=1.1124 wDC=-2.0765 wDS=41.8703 wCS=43.9468 close=1.9934 wonH=1.1797 lostH=0.5392 winCost=2.5319 elseCost=1.0095
+source:432 dwD=+29.3303 dwC=-29.9374 dwS=+0.4678 dhD=-0.2571 dhC=-1.0583 dhS=-0.3393 Cnum=-1.1731 Cnorm=+0.1148 phiD=-3.1633 phiC=+29.6645 phiS=+2.8291 CD=+29.8008 DC=+0.8045 SD=+0.8597 DS=+0.4772 gain=+30.6639 loss=+1.3336 other=-0.0485
+source:433 dwD=+30.4798 dwC=-30.1834 dwS=-0.4406 dhD=-0.2865 dhC=-1.1145 dhS=-0.4881 Cnum=-1.1731 Cnorm=+0.0586 phiD=-3.4623 phiC=+30.5632 phiS=+3.3788 CD=+28.7301 DC=-0.8024 SD=+0.8462 DS=-0.1499 gain=+29.5794 loss=-0.9004 other=-0.0487
+source:434 wD=-2.2494 wC=+2.0301 wS=+0.2189 none=+0.0004 tie=+0.0000 hD=-0.0906 hC=-0.1180 hS=-0.0160 mD=+0.0121 mC=-0.0339 mS=+0.1102 hDC=+0.0274 hDS=-0.0746 hCS=-0.1021 wDC=-4.2794 wDS=-2.4682 wCS=+1.8112
+source:435 wD=+0.0284 wC=+0.1604 wS=-0.1919 none=+0.0031 tie=+0.0000 hD=-0.0473 hC=-0.1499 hS=-0.0541 mD=+0.0877 mC=-0.0946 mS=+0.0598 hDC=+0.1025 hDS=+0.0068 hCS=-0.0958 wDC=-0.1320 wDS=+0.2203 wCS=+0.3523
+source:436 dwD=-2.2777 dwC=+1.8697 dwS=+0.4107 dhD=-0.0433 dhC=+0.0318 dhS=+0.0381 Cnum=+0.0000 Cnorm=+0.0318 phiD=-1.8333 phiC=-0.2764 phiS=-0.1681 CD=-0.9069 DC=+1.0432 SD=-0.0455 DS=+0.2822 gain=-0.9523 loss=+1.3254 other=-0.0000
+source:437 wD=+10.9739 wC=-10.3437 wS=-0.5652 none=-0.0650 tie=+0.0000 hD=-0.0516 hC=-0.2857 hS=-0.1295 mD=+0.2600 mC=-0.2188 mS=+0.0364 hDC=+0.2340 hDS=+0.0778 hCS=-0.1562 wDC=+21.3175 wDS=+11.5390 wCS=-9.7785
+source:438 wD=+2.5823 wC=-2.6223 wS=+0.0432 none=-0.0032 tie=+0.0000 hD=+0.0913 hC=-0.1399 hS=+0.0117 mD=+0.2131 mC=-0.2175 mS=+0.0738 hDC=+0.2312 hDS=+0.0796 hCS=-0.1516 wDC=+5.2046 wDS=+2.5392 wCS=-2.6655
+source:439 dwD=+8.3915 dwC=-7.7214 dwS=-0.6084 dhD=-0.1430 dhC=-0.1458 dhS=-0.1412 Cnum=-0.2086 Cnorm=+0.0628 phiD=-0.9149 phiC=+7.8253 phiS=+1.4811 CD=+7.4059 DC=-0.7284 SD=-0.1124 DS=-0.3978 gain=+7.2884 loss=-1.1031 other=-0.0281
+source:440 common=60.3462
+source:441 wD=41.9902 wC=40.1148 wS=17.6071 none=0.2880 tie=0.0000 hD=0.9533 hC=1.0126 hS=0.5720 mD=-0.3384 mC=-0.3396 mS=-0.9124 hDC=-0.0593 hDS=0.3813 hCS=0.4406 wDC=1.8754 wDS=24.3831 wCS=22.5077 close=3.0263 wonH=0.6779 lostH=0.2754 winCost=1.6144 elseCost=0.4748
+source:442 wD=18.8634 wC=69.3924 wS=11.7229 none=0.0213 tie=0.0000 hD=0.9603 hC=2.5687 hS=0.8260 mD=-1.8224 mC=1.0293 mS=-1.9583 hDC=-1.6084 hDS=0.1343 hCS=1.7427 wDC=-50.5290 wDS=7.1405 wCS=57.6696 close=1.1533 wonH=0.4547 lostH=0.5056 winCost=2.4103 elseCost=0.6232
+source:443 dwD=+23.1268 dwC=-29.2776 dwS=+5.8842 dhD=-0.0070 dhC=-1.5561 dhS=-0.2541 Cnum=-1.6884 Cnorm=+0.1323 phiD=-1.0321 phiC=+22.1100 phiS=+2.0488 CD=+23.4477 DC=+0.4873 SD=+0.4409 DS=+0.2788 gain=+23.9029 loss=+0.7762 other=+0.0043
+source:444 wD=60.1854 wC=21.9281 wS=16.9899 none=0.8967 tie=0.0000 hD=0.9637 hC=0.5973 hS=0.4264 mD=0.0810 mC=-0.6892 mS=-0.7955 hDC=0.3665 hDS=0.5373 hCS=0.1709 wDC=38.2573 wDS=43.1955 wCS=4.9382 close=4.3053 wonH=0.7845 lostH=0.1793 winCost=1.3034 elseCost=0.4502
+source:445 wD=20.5535 wC=67.5978 wS=11.8381 none=0.0106 tie=0.0000 hD=1.0447 hC=2.3215 hS=0.8285 mD=-1.5233 mC=0.7429 mS=-1.7371 hDC=-1.2768 hDS=0.2162 hCS=1.4930 wDC=-47.0443 wDS=8.7154 wCS=55.7597 close=0.9465 wonH=0.4802 lostH=0.5645 winCost=2.3364 elseCost=0.7105
+source:446 dwD=+39.6319 dwC=-45.6697 dwS=+5.1518 dhD=-0.0810 dhC=-1.7242 dhS=-0.4021 Cnum=-2.0010 Cnorm=+0.2768 phiD=-1.8166 phiC=+34.6243 phiS=+6.8241 CD=+39.6056 DC=+0.1976 SD=+0.3807 DS=+0.1493 gain=+39.9914 loss=+0.3595 other=-0.0076
+source:447 wD=+18.1952 wC=-18.1867 wS=-0.6172 none=+0.6087 tie=+0.0000 hD=+0.0104 hC=-0.4153 hS=-0.1456 mD=+0.4193 mC=-0.3496 mS=+0.1169 hDC=+0.4258 hDS=+0.1560 hCS=-0.2698 wDC=+36.3819 wDS=+18.8124 wCS=-17.5695
+source:448 wD=+1.6901 wC=-1.7947 wS=+0.1153 none=-0.0107 tie=+0.0000 hD=+0.0844 hC=-0.2472 hS=+0.0024 mD=+0.2990 mC=-0.2864 mS=+0.2212 hDC=+0.3316 hDS=+0.0819 hCS=-0.2497 wDC=+3.4848 wDS=+1.5748 wCS=-1.9099
+source:449 dwD=+16.5051 dwC=-16.3920 dwS=-0.7325 dhD=-0.0740 dhC=-0.1681 dhS=-0.1480 Cnum=-0.3126 Cnorm=+0.1445 phiD=-0.7845 phiC=+12.5143 phiS=+4.7753 CD=+16.1579 DC=-0.2898 SD=-0.0602 DS=-0.1295 gain=+16.0885 loss=-0.4166 other=-0.0119
+source:450 common=15.1838
+source:451 wD=52.5219 wC=40.7904 wS=6.6515 none=0.0362 tie=0.0000 hD=1.9968 hC=1.6338 hS=0.9937 mD=-0.2104 mC=-0.5141 mS=-1.8237 hDC=0.3630 hDS=1.0031 hCS=0.6400 wDC=11.7315 wDS=45.8704 wCS=34.1389 close=2.2540 wonH=1.5466 lostH=0.4502 winCost=2.9447 elseCost=0.9482
+source:452 wD=51.9268 wC=42.0738 wS=5.9574 none=0.0419 tie=0.0000 hD=1.9179 hC=1.6242 hS=0.9007 mD=-0.2262 mC=-0.4454 mS=-1.8628 hDC=0.2938 hDS=1.0172 hCS=0.7234 wDC=9.8530 wDS=45.9694 wCS=36.1164 close=2.1691 wonH=1.4862 lostH=0.4318 winCost=2.8620 elseCost=0.8982
+source:453 dwD=+0.5951 dwC=-1.2834 dwS=+0.6940 dhD=+0.0788 dhC=+0.0096 dhS=+0.0930 Cnum=+0.0000 Cnorm=+0.0096 phiD=+1.8154 phiC=-0.2954 phiS=-0.9249 CD=+1.4440 DC=+0.2908 SD=+0.2150 DS=+0.7741 gain=+1.6620 loss=+1.0670 other=+0.0009
+source:454 wD=51.8520 wC=41.1615 wS=6.9206 none=0.0659 tie=0.0000 hD=1.9460 hC=1.5313 hS=0.9782 mD=-0.1749 mC=-0.5581 mS=-1.7314 hDC=0.4148 hDS=0.9679 hCS=0.5531 wDC=10.6906 wDS=44.9314 wCS=34.2409 close=2.1435 wonH=1.4856 lostH=0.4605 winCost=2.8650 elseCost=0.9564
+source:455 wD=52.6143 wC=41.5211 wS=5.7861 none=0.0785 tie=0.0000 hD=1.8902 hC=1.5051 hS=0.8637 mD=-0.1473 mC=-0.5213 mS=-1.8006 hDC=0.3851 hDS=1.0265 hCS=0.6414 wDC=11.0932 wDS=46.8282 wCS=35.7350 close=2.0150 wonH=1.4609 lostH=0.4293 winCost=2.7766 elseCost=0.9060
+source:456 dwD=-0.7623 dwC=-0.3596 dwS=+1.1345 dhD=+0.0558 dhC=+0.0262 dhS=+0.1145 Cnum=+0.0000 Cnorm=+0.0262 phiD=+0.8514 phiC=-0.4382 phiS=-1.1754 CD=+0.9850 DC=+0.7805 SD=+0.2026 DS=+1.1662 gain=+1.1908 loss=+1.9531 other=-0.0031
+source:457 wD=-0.6699 wC=+0.3710 wS=+0.2691 none=+0.0297 tie=+0.0000 hD=-0.0508 hC=-0.1025 hS=-0.0155 mD=+0.0355 mC=-0.0440 mS=+0.0923 hDC=+0.0517 hDS=-0.0352 hCS=-0.0870 wDC=-1.0409 wDS=-0.9390 wCS=+0.1019
+source:458 wD=+0.6875 wC=-0.5528 wS=-0.1714 none=+0.0367 tie=+0.0000 hD=-0.0277 hC=-0.1191 hS=-0.0370 mD=+0.0789 mC=-0.0759 mS=+0.0622 hDC=+0.0913 hDS=+0.0093 hCS=-0.0820 wDC=+1.2402 wDS=+0.8588 wCS=-0.3814
+source:459 dwD=-1.3573 dwC=+0.9238 dwS=+0.4405 dhD=-0.0230 dhC=+0.0166 dhS=+0.0215 Cnum=+0.0000 Cnorm=+0.0166 phiD=-0.9640 phiC=-0.1428 phiS=-0.2506 CD=-0.4590 DC=+0.4897 SD=-0.0125 DS=+0.3922 gain=-0.4712 loss=+0.8861 other=-0.0040
+source:460 common=6.3663
+source:461 dwD=+0.9603 dwC=-1.6767 dwS=+0.7211 dhD=+0.0759 dhC=+0.0203 dhS=+0.1193 Cnum=+0.0000 Cnorm=+0.0203 phiD=+2.0369 phiC=-0.4443 phiS=-0.6323 CD=+1.9252 DC=+0.4794 SD=+0.0726 DS=+0.5587 gain=+1.9992 loss=+1.0390 other=+0.0005
+source:462 dwD=+18.9145 dwC=-20.1563 dwS=+1.0717 dhD=-0.1445 dhC=-0.8263 dhS=-0.2267 Cnum=-0.8715 Cnorm=+0.0452 phiD=-2.8926 phiC=+19.9851 phiS=+1.8220 CD=+20.4732 DC=+1.5573 SD=+1.3363 DS=+1.3461 gain=+21.8830 loss=+2.9685 other=+0.0084
+source:463 dwD=+17.9543 dwC=-18.4796 dwS=+0.3506 dhD=-0.2204 dhC=-0.8466 dhS=-0.3460 Cnum=-0.8715 Cnorm=+0.0249 phiD=-4.9295 phiC=+20.4294 phiS=+2.4543 CD=+18.5480 DC=+1.0779 SD=+1.2637 DS=+0.7874 gain=+19.8838 loss=+1.9295 other=+0.0079
+source:464 dwD=-1.3874 dwC=-0.0314 dwS=+1.4293 dhD=+0.0301 dhC=+0.0483 dhS=+0.1586 Cnum=+0.0000 Cnorm=+0.0483 phiD=+0.4148 phiC=-0.8201 phiS=-0.9820 CD=+1.1623 DC=+1.4673 SD=+0.0280 DS=+1.1093 gain=+1.1916 loss=+2.5790 other=-0.0011
+source:465 dwD=+26.5020 dwC=-26.9607 dwS=+0.3060 dhD=-0.2823 dhC=-0.9559 dhS=-0.3811 Cnum=-1.0570 Cnorm=+0.1012 phiD=-3.6756 phiC=+26.7259 phiS=+3.4517 CD=+26.8799 DC=+0.8016 SD=+1.2779 DS=+0.7912 gain=+28.1888 loss=+1.6867 other=-0.0629
+source:466 dwD=+27.8894 dwC=-26.9293 dwS=-1.1234 dhD=-0.3124 dhC=-1.0041 dhS=-0.5397 Cnum=-1.0570 Cnorm=+0.0529 phiD=-4.0904 phiC=+27.5460 phiS=+4.4337 CD=+25.7175 DC=-0.6657 SD=+1.2499 DS=-0.3180 gain=+26.9971 loss=-0.8923 other=-0.0618
+source:467 common=6.2205
+source:468 dwD=+0.5760 dwC=-1.4000 dwS=+0.8284 dhD=+0.0701 dhC=+0.0204 dhS=+0.1207 Cnum=+0.0000 Cnorm=+0.0204 phiD=+1.9425 phiC=-0.5957 phiS=-0.7708 CD=+1.7547 DC=+0.5724 SD=+0.0889 DS=+0.6956 gain=+1.8449 loss=+1.2690 other=+0.0004
+source:469 dwD=+19.3606 dwC=-20.7640 dwS=+1.2270 dhD=-0.1203 dhC=-0.8277 dhS=-0.2238 Cnum=-0.8738 Cnorm=+0.0461 phiD=-2.1937 phiC=+19.6735 phiS=+1.8807 CD=+20.9379 DC=+1.5441 SD=+1.2987 DS=+1.3282 gain=+22.2983 loss=+2.9377 other=-0.0037
+source:470 dwD=+18.7846 dwC=-19.3641 dwS=+0.3986 dhD=-0.1905 dhC=-0.8481 dhS=-0.3446 Cnum=-0.8738 Cnorm=+0.0257 phiD=-4.1362 phiC=+20.2692 phiS=+2.6516 CD=+19.1831 DC=+0.9716 SD=+1.2098 DS=+0.6326 gain=+20.4533 loss=+1.6687 other=-0.0041
+source:471 dwD=-1.9158 dwC=+0.4926 dwS=+1.4336 dhD=+0.0308 dhC=+0.0493 dhS=+0.1557 Cnum=+0.0000 Cnorm=+0.0493 phiD=-0.0528 phiC=-0.7907 phiS=-1.0723 CD=+0.8115 DC=+1.5880 SD=+0.0536 DS=+1.1919 gain=+0.8664 loss=+2.7822 other=-0.0010
+source:472 dwD=+26.5719 dwC=-27.0629 dwS=+0.3539 dhD=-0.2631 dhC=-0.9584 dhS=-0.3828 Cnum=-1.0610 Cnorm=+0.1025 phiD=-3.5231 phiC=+26.5468 phiS=+3.5482 CD=+26.9318 DC=+0.8002 SD=+1.2757 DS=+0.7943 gain=+28.2342 loss=+1.6624 other=-0.0411
+source:473 dwD=+28.4877 dwC=-27.5555 dwS=-1.0798 dhD=-0.2939 dhC=-1.0077 dhS=-0.5385 Cnum=-1.0610 Cnorm=+0.0532 phiD=-3.4703 phiC=+27.3375 phiS=+4.6205 CD=+26.1203 DC=-0.7877 SD=+1.2220 DS=-0.3976 gain=+27.3679 loss=-1.1198 other=-0.0401
+source:476 H11=+18.6198 [+17.6703, +19.5498] emissions=+0.0051 [-0.0167, +0.0286]
+source:477 A=+0.8847 [-0.0211, +1.8028] B=+16.2849 [+15.2549, +17.3394]
+source:478 B on C=-0.3899 [-0.4164, -0.3624] phiC - B/2=+9.1883 [+8.6298, +9.7328]
+source:479 temperature=+4.2444 [+3.9995, +4.4785]
+All printed 4-place statistics in the results section, including endpoints, checked from labeled fields: 6509 in 361 rows.
+Gates P1..P4 [True, False, True, True] A negligible, B material: PARTIALLY SUPPORTED 3/4
+Guard values: +/-0.06, >12 pp, >3 pp, <-0.10 nat; phiC-B/2 >0, mass >=0.01, Kish >=5; D close threshold 0.10. Temperature order interaction >0.
+brief.md:2 1
+brief.md:4 115
+brief.md:8 3/4
+brief.md:12 1024 80 0.85 0.50 0.50 95 3000
+brief.md:18 50.5116 69.1314 +18.6198 +17.6703 +19.5498
+brief.md:19 30.8898 33.2246 +2.3348 +1.5073 +3.1447
+brief.md:20 47.5161 65.2512 +17.7351 +17.1638 +18.2712
+brief.md:21 31.1448 35.8237 +4.6788 +4.3675 +4.9825
+brief.md:23 3 +16.2849 +15.2549 +17.3394 +0.8847 -0.0211 +1.8028 3 +13.0562 +3.2287 +2.1708 +4.2650
+brief.md:25 48.1482 69.2346 1.0300 1.0351 +0.0051 -0.0167 +0.0286 0.06 1.7868 1.2623 +0.2173 -0.2157 +0.0016
+brief.md:29 50.5116 69.1314 33.2752 17.2901 15.8133 13.1031
+brief.md:30 1.2527 1.0370 0.9775 0.5264 0.6569 0.3679
+brief.md:31 -0.1303 0.2318 -0.5771 -0.6896 -1.1024 -0.9127
+brief.md:33 0.2752 0.5106 0.5958 0.6691 0.10 +2.2533 +0.0062 -0.0025 +0.0153
+brief.md:35 74.8796 86.4326 49.4764 72.6845 53.5976 46.4958 +1.2747 +18.7188 -1.3738
+brief.md:37 5.9671
+brief.md:41 +9.7218 -3.1136
+brief.md:42 +3.3676 -1.2428
+brief.md:43 +29.1605 -1.1302
+brief.md:44 -1.2284 +0.0392
+brief.md:46 5 63.3937 +19.8025 +0.5672 +18.1952
+brief.md:48 +16.4248 -0.1398 19.5980 36.4042 0.6726 0.6432 -0.5008 +0.1109 -0.3899 -0.4164 -0.3624
+brief.md:50 +17.3307 -6.6432 +5.5974 +9.1883 +8.6298 +9.7328 +0.0226 -0.0107 +0.0558
+brief.md:52 +2.2222 +18.6198 +14.3753 +6.4667 +20.8420 +4.2444 +3.9995 +4.4785
+brief.md numeric mentions, including identifiers: 133 all mapped and greppable
+index_line.txt:1 115 3/4 +18.6198 +16.2849 +0.8847 +0.0051 -0.0167 +0.0286 +4.2444
+index_line.txt numeric mentions, including identifiers: 9 all mapped and greppable
+followups.json:4 115
+followups.json:8 115 -0.3899 -0.5008
+followups.json numeric mentions, including identifiers: 4 all mapped and greppable
+Original files and weights unchanged. Matched support and signs [True, True, True] Kish sensitivity PASS. Numeric audit PASS.
+BEGIN CORRECTION D115-v 31e616a1aff652efa6ee92d8a2a474b67afbb0c90a6018a1b8a11a55aaa6092f
+writer 0 old support 1818 old overlap 5.3690% Kish inclusive including exact equality support 1820 overlap % 5.369267991 cold repeat-first R-on minus R-off: D pp +30.4773652 C nat -1.1144765
+writer 1 old support 1330 old overlap 4.3004% Kish inclusive including exact equality support 1332 overlap % 4.300708354 cold repeat-first R-on minus R-off: D pp +37.3376191 C nat -1.5258791
+All non-Kish fields identical. Derivative panel.pt 4ca0f115d98b20fb86412c07ed97587fd5b3441d5deefea6e95babd40e3c0324 ess5.tsv 565d17dbbbd712b80d89c676c7410bf74b9d346bae1fc4e1298a4860afa8c6bd
+unchanged sidecar followups.json ecf7360d38df2fed4e767395b03839b5078d9686159065a07b69f17fe39e67d5
+unchanged sidecar pages-g0-h0.jsonl.gz cddeb0e2a9f857b06ee7af13a03f9ab03534883579d15213c203c6c9d159fbe7
+unchanged sidecar pages-g0-h1.jsonl.gz f2cfddc8a630fb52bbdfa8ca2aec96ab69cc11698095b277eb12f9e589971283
+unchanged sidecar pages-g1-h0.jsonl.gz f3a5d92aa804e527d640ebab0312b36e7614d29c5fa40cac4a1785c0c900536a
+unchanged sidecar pages-g1-h1.jsonl.gz e7a862b6155a4f82e7bf88677a8f7a4b5e89121c3be3e05f90aaa7780a103f07
+unchanged sidecar poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+Corrected filing brief.md 7a959b61b8835767935d47ef824f1304abdcc4d87701e8dace257ef1a98b1016 greppable mentions 139
+Corrected filing corrected_index_line.txt 0493ffd82dc8912c6e7f886e172bed85e35acdd25da8cc694bb1b236cbebda21 greppable mentions 10
+Study/source immutability and derivative validation PASS. Filing verdict FIX; science PARTIALLY SUPPORTED 3/4.

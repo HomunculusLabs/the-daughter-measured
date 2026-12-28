@@ -1,0 +1,32 @@
+START preparation 2026-12-27T11:27:16-05:00
+model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+PREREG.md sha256 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS
+prepare.py sha256 9c806f1bc4c6c1d2dd01b41ef4cf2e04674efd37fcdbbafaa0002656c44791c9
+D109 dpy torch 2.16.0+cpu cpu threads 1 interop 1 nice 15 torch.float64 vocab 384
+疼 tags 10,11,31,45,79,87 ON >0.30 equals >row minimum. PERSON 你妳我他她吾汝君自人誰兒女童姊姐娘妹 18
+CALIBRATION ONLY D26-repl 300 archived sites (not first-only), T=1 with ＊, all occurrences edited at input
+HURT PERSON +0.46 TV 6.19 pp
+tag45 PERSON -2.07 TV 4.12 pp
+D26-repl anchor PASS, maximum site error pp 1.759e-13
+Traceback (most recent call last):
+  File "runs/20261227-burn-D109/prepare.py", line 129, in <module>
+    try: meta=prepare(record)
+              ^^^^^^^^^^^^^^^
+  File "runs/20261227-burn-D109/prepare.py", line 121, in prepare
+    count,digest=generate(m,log)
+                 ^^^^^^^^^^^^^^^
+  File "runs/20261227-burn-D109/prepare.py", line 93, in generate
+    draw=importlib.util.module_from_spec(spec); spec.loader.exec_module(draw)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "runs/20261225-burn-D26-repl/sample.py", line 9, in <module>
+    assert HERE == Path.cwd()
+           ^^^^^^^^^^^^^^^^^^
+AssertionError
+
+preparation exception 2026-12-27T11:27:18-05:00
+model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+PREREG.md sha256 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS

@@ -1,0 +1,3 @@
+2026-12-27 EST. First verifier launch stopped before scoring: a bitwise equality assertion on the transposed linear projection vs stock failed. Retain the exact equality check with the stock multiplication orientation and log the discrepancy of the alternate orientation separately. No change to the independent intervention algorithm, sample, estimates, tolerances for result comparisons or decisions.
+
+2026-12-27 EST. First audit reached the numerical checks, then stopped on a missing receipt-map entry for the EIM-1 frontmatter tag. Included that entry. An integer-vs-float difference at the simulated power cutoff prompted explicit enumeration of the differing assignments. This is a diagnostic of the original inclusive threshold, not a changed criterion.

@@ -1,0 +1,160 @@
+D36-repl 20261225-burn-D36-repl / phase 1: Opus runs/20261224-wave4-D36 / Astra exact replay of main, not extra.py
+time start 2026-12-25T22:05:16-0500 PREREG.md sha256 before cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+model.safetensors before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+original main sha256 dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500 reference full stdout sha256 732972979defbbde3d358bc851be940bc465254b1ab3dc32ea9588dad124172a
+time end replay 2026-12-25T22:39:15-0500 elapsed s 2039.4
+main exact excluding elapsed seconds: True lines 418 normalized sha256 ce8925054d7471a02f666731b1353c7a0d3390cff6e78ce0a762bdb19f714c8e
+byte-identical displacement.tsv True 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+byte-identical fake-pairs.json True 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+D19=49, Han=376, judged=368, low=29 (唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸), high=4 (個酒杯滴), doubtful=11, in line=324
+replayed read/place 妹 8/49 place 139
+replayed read/place 姊 19/58 place 128
+replayed read/place 白 68/163 place 57
+replayed read/place 髮 17/47 place 144
+replayed read/place 貓 0/18 place 259
+replayed read/place 幸 0/9 place 377
+replayed read/place 酒 30/20 place 242
+Selected lines from replay.txt: exploratory refit and simulations, NOT the failed initial model
+L6 order of sheet.tsv = order of config.json: 384 of 384
+L7 counts from the `bias` tensor = sheet.tsv minus 1: 384 of 384 rows; sum 57,330, `~` 1,689, ＊ 1,864
+L15   floor: 2,673 more characters (D19's number); source at least 60,003; share missing at least 0.0445
+L17   characters with a gap: 279 of 376; places where the count rises: 151 of 381 steps
+L254 368 characters (the eight commonest, 我你愛來的也年一, left out)
+L255 in line: variance 0.0575 x S + (0.0522 x S)^2, so a count of 14 scatters with variance / mean 0.0956; share too rare 0.123, too common 0.014
+L256 too rare here = more of it in the source: 29 characters at 0.9 or more; expected false among them 0.28
+L287 too common here = more of it in the training text: 4 characters at 0.9 or more; expected false 0.06
+L293 D19's 49: 25 called (妳白她妹姊髮頭老兮絲貓久識寸女燈戲幸夕漢情姐換草繡), 6 more between 0.5 and 0.9; called but not in D19's list: 唱青很小
+L294 in line: 324 characters; of the 219 in the tail, 127 lie within 1 of the source count the model finds
+L295 surplus words the counts show, on the training text's own scale: too rare here 987 [861, 1,353] characters, too common here 41 [34, 69] (median, 90% interval)
+L298   noise variance doubled: too rare 19 (妳白她姊頭妹髮老絲兮寸燈戲夕貓情漢姐幸), too common 2 (酒滴); 唱 too rare with probability 0.671
+L299   noise variance times four: too rare 11 (白姊頭妹髮老絲兮貓漢幸), too common 0 (none); 唱 too rare with probability 0.354
+L306 400 fake pairs: the source has 0 to 8% random passages of its own and up to 5,000 characters of theme passages, the training text 0 to 8% of its own (none in half of the pairs)
+L307 scatter of a count of 14 follows the share the two texts do not have in common: Spearman +0.957
+L315 as tidy as her list (0.0956, within a factor of 1.2): 99 pairs, 48 of them with a source that contains the whole training text
+L320 only the 51 where both texts have passages of their own (R4 rules the others out):
+L321   in one text only: 4,847 [3,570, 6,452] characters, 8.5% [6.2, 11.3] of the training text's length
+L322   only in the source (the missing passages): 3,478 [383, 5,980] characters, or 102 [11, 176] passages of her usual length
+L323   length of the source: 59,278 [54,169, 62,966] characters
+L326 calls in the 101 pairs without a theme (random passages only): too rare 2.06 per pair (most 55), too common 0.37 (most 6); her list has 29 and 4
+L327   the 22 of them as tidy as hers: too rare 0.73 (most 14), too common 0.18 (most 2)
+L328   could chance have dropped every 貓? The commonest character of the source that is absent from the training text stands there 2 times at most in these 101 pairs; 貓 about 18
+L334 in the 186 fake pairs where it does: characters called too common per pair 0.005, most in one pair 1; her list has 4 (個酒杯滴)
+L335 fit of 'both have passages of their own' over 'the source contains everything', log likelihood: her list 79.9; 48 fake supersets as tidy as hers 10.0, most 16.1
+L342   in the 51 fake pairs as tidy as hers where both have their own: too common 0.14 per pair, most 2
+L348 93 rows; mean probability of 'too rare here' against 20,000 shuffles within eighths; pass below 0.00052
+L349   row  7  girls and women, children                      members  9  mean 0.67  p 0.00005  PASS   姊19/58* 妹8/49* 姐4/10* 妳234/346* 她90/132* 女33/46* 兒543/573 娘42/43 童12/12
+L350   row 88  living beings (people and a cat)               members 14  mean 0.44  p 0.00015  PASS   姊19/58* 貓0/18* 妹8/49* 姐4/10* 她90/132* 女33/46* 兒543/573 君201/208 子15/16
+L370   after peeling 1 row(s) none passes; strongest left: row 30 clothes p 0.0007; row 8 youth p 0.0038; row 39 light p 0.0071; row 21 long and slow, late p 0.0270
+L375 false alarms: any row passes in 7 of 101 pairs without a theme (6.9%)
+L377     2,000 theme characters: true row first in 48, in the top three in 50, passes in 49 of 50
+L400 training counts plus a few characters moved by hand? Without all 44 odd ones (probability 0.5 or more) the count still rises at 119 of 331 steps (it should never rise)
+L408 P1 women: holds (row 7 p 0.00005)
+L409 P2 white hair: holds (白 1.000, 髮 1.000, 老 1.000)
+L415 by the letter of the rule: SUPPORTED
+original high-count test >=4, all simulated nested 0/186 maximum 1
+original high-count test >=4, all simulated both 2/214 maximum 6
+weights sha256 after replay 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md after replay cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+PHASE 1 ANCHOR PASS 23 of 23
+
+D36-repl phase 2 / independent method, fresh seeds, no inherited parameter estimates
+start 2026-12-25T22:42:15-0500 PREREG.md cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+analysis sha256 61b18341b7e9d7a2e06cc8133aafb8a2620b97276405f68c7bec2a3b1bdd24dc simulation sha256 3392d5d6095aad1ad9f71d28ee6856ae9eb19915bd0cfd467455523eb02bb6f3
+torch 2.16.0+cpu threads 1 device cpu nice 15
+2026-12-25 22:39 EST: attempt1.txt late rounding failed; double ratio then float32 log output mismatches 12800 of 49152
+D17 convention: subtract 1 from pseudocounts; min scaled to 1; stored-bias roundtrip mismatches 0 of 49152
+read T=57,330 ~=1,689 ＊=1,864 Han=40,791 signs=376 zero=貓幸
+descriptor positives 1245 row 7: 兒妳她姊妹女娘童姐
+all ordered signs after ~ and ＊: rises 151/381; smallest nested addition 2,673; length including unchanged specials 60,003 (+4.6625% of T)
+nested witness nonincreasing, conditional per-sign minima 妹 63, 姊 63, 白 156, 髮 50, 貓 22, 幸 10, 酒 30
+A Han: longest nonincreasing 183/376 (ties allowed), minimum moves 193; increasing steps 147/375
+descending among unequal 66262/69464 = 0.953904 (95.39%), reversals=3202; seed=703601 N=999 null max=0.560852 p=0.0010
+B independent leave-one-out reference m: geometric mean of bracketing medians; span is per side, primary span=5
+T/m span 3 妹 8/46.99 姊 19/59.99 妳 234/344.99 她 90/129.48 姐 4/11.00 女 33/36.08 白 68/160.39 髮 17/46.48 老 17/38.54 頭 22/49.84 絲 23/38.54 青 135/188.15 貓 0/17.97 幸 0/9.00 酒 30/19.97 滴 14/9.00 個 63/45.99 杯 22/17.00 唱 573/772.57 梨 72/72.89
+T/m span 5 妹 8/47.99 姊 19/57.39 妳 234/355.54 她 90/131.42 姐 4/11.00 女 33/38.88 白 68/160.39 髮 17/44.43 老 17/38.54 頭 22/50.38 絲 23/38.54 青 135/187.55 貓 0/17.97 幸 0/9.00 酒 30/19.97 滴 14/9.49 個 63/45.99 杯 22/16.49 唱 573/830.46 梨 72/72.89
+T/m span 9 妹 8/46.96 姊 19/57.32 妳 234/408.66 她 90/132.82 姐 4/10.49 女 33/43.47 白 68/161.20 髮 17/41.13 老 17/42.95 頭 22/50.38 絲 23/43.47 青 135/200.62 貓 0/18.49 幸 0/8.94 酒 30/20.49 滴 14/9.49 個 63/44.90 杯 22/16.49 唱 573/861.71 梨 72/69.09
+descriptive cutoff=0.5 ratio<=0.80 n=43 total positive shortfall=972.41 signs=唱妳青白她姊久頭妹髮老識絲很成盡小兮寸叫燈戲穿夕貓四照完塵情經宵漢草換喊姐盞火面繡幸債
+descriptive cutoff=1 ratio<=0.80 n=37 total positive shortfall=955.09 signs=唱妳青白她姊久頭妹髮老識絲很成盡小兮寸叫燈戲穿夕貓四照完情漢草換喊姐盞幸債
+descriptive cutoff=1.5 ratio<=0.80 n=24 total positive shortfall=886.79 signs=唱妳青白她姊久頭妹髮老識絲很兮寸燈戲夕貓情漢姐幸
+row scan all: eligible=368, rows=93, shuffles=49,999 seed=703602 Bonferroni=0.00052083 pass=[88, 7]
+all row 88 n=14 mean=0.287797 ge=0 p=0.00002 兒誰君人她姊妹女娘吾貓子童姐
+all row 7 n=9 mean=0.347163 ge=3 p=0.00008 兒妳她姊妹女娘童姐
+all row 6 n=10 mean=0.262347 ge=88 p=0.00178 兒誰君人姊妹女娘童姐
+all row 9 n=9 mean=0.274694 ge=150 p=0.00302 兒人姊同妹娘家親姐
+row scan peel: eligible=359, rows=91, shuffles=49,999 seed=703603 Bonferroni=0.00052083 pass=[]
+peel row 20 n=6 mean=0.143097 ge=739 p=0.01480 月晚影夜夕宵
+peel row 47 n=20 mean=0.127733 ge=764 p=0.01530 輕多好真長暖遠老新小深美冷清寒華直慢重幸
+peel row 88 n=6 mean=0.207756 ge=1328 p=0.02658 誰君人吾貓子
+peel row 30 n=7 mean=0.188025 ge=1358 p=0.02718 青衣絲穿戴袖繡
+B 7 low signs max T/m=0.441149 bar<=0.70; 4 high signs min T/m=1.333946 bar>=1.20; row 7 passes=True
+A True B True
+Observed H=1.212678 Q=0.027423; high-side extremes (sign, T, median prev15, standardized)
+個 63 49 2.000000
+酒 30 21 1.963961
+滴 14 9 1.666667
+杯 22 17 1.212678
+盈 96 87 0.964901
+思 47 42 0.771517
+故 50 45 0.745356
+話 11 9 0.666667
+N nested random; D nested thematic; R two random sides; F two random sides plus training spikes; U disjoint indices
+Phase 2 C/D starts 2026-12-25T22:42:23-0500
+2026-12-25 22:42 EST: attempt2.txt halted at N 16% (incorrect total <65536 assertion); check per symbol and exact two length identities instead.
+fresh seed=703604 raw temperature=1 starter=~ count=1536 draws=80 star occurrences=5404
+cache vs stock forward: 5120 full distributions, max |dp|=1.887e-15 PASS
+fresh uncompressed corpus sha256 052a1eb263e386fa456597bd3804a6c7433456d12aa315a8317af3de93662a67
+D19 bank sha256 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+poems=1536 pieces=5934 volume=124320 maxpiece=81 theme_pieces=716
+bank fresh K per cell 400 H,Q=[2.5%, median, 97.5%]; pH upper incl ties, +1; pct volume is T-only+S-only relative to 57,330
+fresh N 4% seed=703610 actual=4.026% nHan=375 H=[0.000000, 0.000000, 0.250000] pH=0.002494 Q=[0.004568, 0.006933, 0.009053]
+fresh R 4% seed=703611 actual=4.055% nHan=375 H=[0.223607, 0.301511, 0.554700] pH=0.002494 Q=[0.004818, 0.007093, 0.009645]
+fresh N 6.2% seed=703612 actual=6.222% nHan=375 H=[0.000000, 0.229416, 0.288675] pH=0.002494 Q=[0.007940, 0.010991, 0.013804]
+fresh R 6.2% seed=703613 actual=6.250% nHan=375 H=[0.277098, 0.458831, 0.667150] pH=0.002494 Q=[0.008775, 0.011608, 0.015055]
+fresh N 8.5% seed=703614 actual=8.519% nHan=375 H=[0.223607, 0.267261, 0.378321] pH=0.002494 Q=[0.011373, 0.014501, 0.018223]
+reorder control seed=703699: shared by construction=54904, T=57350 S=57351, source pieces with exact match 2638/2742 -> 0/2742; same S histogram 384/384, T untouched, fixed tie keys imply same order H Q
+fresh R 8.5% seed=703615 actual=8.556% nHan=375 H=[0.333333, 0.554700, 0.816885] pH=0.002494 Q=[0.012049, 0.015692, 0.020221]
+fresh N 11.3% seed=703616 actual=11.320% nHan=376 H=[0.258199, 0.359211, 0.500000] pH=0.002494 Q=[0.014907, 0.018928, 0.023547]
+fresh R 11.3% seed=703617 actual=11.352% nHan=375 H=[0.471405, 0.670820, 0.949022] pH=0.002494 Q=[0.015787, 0.020377, 0.026921]
+fresh N 16% seed=703618 actual=16.023% nHan=376 H=[0.365148, 0.516398, 0.639625] pH=0.002494 Q=[0.018864, 0.025628, 0.032187]
+fresh R 16% seed=703619 actual=16.053% nHan=375 H=[0.603023, 0.833054, 1.146836] pH=0.009975 Q=[0.021992, 0.028840, 0.037383]
+fresh N 25% seed=703620 actual=25.020% nHan=376 H=[0.534522, 0.707107, 0.898189] pH=0.002494 Q=[0.029056, 0.037342, 0.048557]
+fresh R 25% seed=703621 actual=25.055% nHan=375 H=[0.834058, 1.109400, 1.455214] pH=0.249377 Q=[0.034504, 0.045123, 0.057752]
+fresh D 8.5% seed=703622 actual=8.519% nHan=375 H=[0.204124, 0.267261, 0.408248] pH=0.002494 Q=[0.011992, 0.015415, 0.019322]
+fresh D targeted characters (length of selected passages) [2437.000000, 2454.000000, 2503.025000]
+fresh F 8.5% seed=703623 actual=8.613% nHan=375 H=[0.680174, 1.069045, 1.500189] pH=0.403990 Q=[0.013036, 0.016725, 0.020802]
+fresh F planted [(47, 16), (20, 10), (16, 6), (9, 5)] extra tokens 37 recovered planted sites among top four H {2: 26, 3: 180, 4: 194}
+fresh U 200% seed=703624 actual=200.051% nHan=375 H=[3.061862, 3.880570, 4.819825] pH=1.000000 Q=[0.258708, 0.340718, 0.445192]
+fresh control threshold H=0.371391 (strict >); split-half first cut=0.384900 heldout false N=6/200 D=4/200
+fresh H over cut: N=11/400 (2.75%) D=18/400 (4.50%) R=376/400 (94.00%) F=400/400 (100.00%)
+fresh nested p max=0.002494; C=True R_power_bar=True
+fresh Q R nearest=16% inside central bands=[16] U above=True D_gate=False
+poems=5000 pieces=19100 volume=404702 maxpiece=81 theme_pieces=2401
+bank D19 K per cell 400 H,Q=[2.5%, median, 97.5%]; pH upper incl ties, +1; pct volume is T-only+S-only relative to 57,330
+D19 N 4% seed=703630 actual=4.021% nHan=374 H=[0.000000, 0.000000, 0.242722] pH=0.002494 Q=[0.004530, 0.006779, 0.009276]
+D19 R 4% seed=703631 actual=4.055% nHan=374 H=[0.213201, 0.301511, 0.493367] pH=0.002494 Q=[0.004823, 0.007060, 0.009396]
+D19 N 6.2% seed=703632 actual=6.222% nHan=375 H=[0.000000, 0.223607, 0.301511] pH=0.002494 Q=[0.008068, 0.010673, 0.014005]
+D19 R 6.2% seed=703633 actual=6.257% nHan=374 H=[0.267261, 0.447214, 0.670820] pH=0.002494 Q=[0.008244, 0.011417, 0.015314]
+D19 N 8.5% seed=703634 actual=8.523% nHan=375 H=[0.204124, 0.258199, 0.377964] pH=0.002494 Q=[0.011149, 0.014358, 0.018044]
+reorder control seed=703699: shared by construction=54896, T=57337 S=57333, source pieces with exact match 2599/2717 -> 0/2717; same S histogram 384/384, T untouched, fixed tie keys imply same order H Q
+D19 R 8.5% seed=703635 actual=8.557% nHan=374 H=[0.333333, 0.534522, 0.800669] pH=0.002494 Q=[0.011906, 0.015465, 0.019736]
+D19 N 11.3% seed=703636 actual=11.322% nHan=374 H=[0.250000, 0.333333, 0.500177] pH=0.002494 Q=[0.014909, 0.018785, 0.023948]
+D19 R 11.3% seed=703637 actual=11.351% nHan=374 H=[0.471090, 0.662131, 0.970143] pH=0.002494 Q=[0.015473, 0.020564, 0.026464]
+D19 N 16% seed=703638 actual=16.023% nHan=375 H=[0.353553, 0.485071, 0.654654] pH=0.002494 Q=[0.019855, 0.025477, 0.032510]
+D19 R 16% seed=703639 actual=16.051% nHan=374 H=[0.557086, 0.827023, 1.154701] pH=0.017456 Q=[0.022413, 0.029242, 0.037203]
+D19 N 25% seed=703640 actual=25.022% nHan=375 H=[0.554700, 0.707107, 0.872872] pH=0.002494 Q=[0.029574, 0.037961, 0.047707]
+D19 R 25% seed=703641 actual=25.056% nHan=374 H=[0.801784, 1.092153, 1.500189] pH=0.251870 Q=[0.034972, 0.045799, 0.060123]
+D19 D 8.5% seed=703642 actual=8.517% nHan=374 H=[0.213084, 0.258199, 0.417263] pH=0.002494 Q=[0.012158, 0.015414, 0.019316]
+D19 D targeted characters (length of selected passages) [2437.000000, 2456.000000, 2504.025000]
+D19 F 8.5% seed=703643 actual=8.622% nHan=374 H=[0.670490, 1.113717, 1.581139] pH=0.428928 Q=[0.012799, 0.016624, 0.021613]
+D19 F planted [(47, 16), (20, 10), (16, 6), (9, 5)] extra tokens 37 recovered planted sites among top four H {1: 1, 2: 15, 3: 166, 4: 218}
+D19 U 200% seed=703644 actual=200.056% nHan=374 H=[3.138412, 4.106771, 5.487157] pH=1.000000 Q=[0.277085, 0.352422, 0.441068]
+D19 control threshold H=0.353553 (strict >); split-half first cut=0.353553 heldout false N=8/200 D=12/200
+D19 H over cut: N=18/400 (4.50%) D=19/400 (4.75%) R=381/400 (95.25%) F=400/400 (100.00%)
+D19 nested p max=0.002494; C=True R_power_bar=True
+D19 Q R nearest=16% inside central bands=[16] U above=True D_gate=False
+worlds rows 12000 sha256 95113a75068668a6be42ea3d32987d900122566db46841edb46cb13bf43c1947
+ritual stock seed=20261225 temp=0.85 80 draws, poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config after 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PREREG.md after cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d unchanged
+elapsed seconds 105.12 end 2026-12-25T22:44:00-0500
+D36-repl A=True B=True C=True general_R_power=True D=False VERDICT PARTIALLY

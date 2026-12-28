@@ -1,0 +1,144 @@
+D136 20261227 | D87-v corrected brief; preregistered archived worker vs Python
+sha256 START weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 START config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+sha256 START daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+sha256 START common.py 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+sha256 START archived_page b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+sha256 START D13_page b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982
+sha256 START D87-v_brief 0155c76ae2fd348159c01bf307dee053c1808a56c757f0963d4969ca586e47d2
+sha256 START Chromium 1584249ba76f88cbaae165f562b6b6c7ade86e9c306f5ba779166af9f75edb20
+sha256 START D87/anchors.json 71ff5e352ad5a3cbe87a07b71af5e2ecbf70d7a832ea7f91a7a61df4c4075114
+sha256 START D87/np_env.py f5c52849b07517960ba66f6ed1138e2446869eb1c86c5c4fd989669d22bc3d21
+sha256 START D87/numpy_port.py b71d5d1ff8d89131c43a964bf45b421be2412cd9ceda9a2c595a75be5e38c709
+sha256 START D87/tables.py 1518f3e185674c635a4bddfeeddace605bd368dbbd98f54d3f4debd7c93a6634
+sha256 START PREREG.md 853561cb8844bae6cd0a5ee2c07acb0ce74c691e67d10bfe10489b16c40245a9
+sha256 START analyze.py fb08ab58e67150a19ab0d87f24d7de91de9227684299387575d8229c4e8cae76
+sha256 START archived.py d305a25381892393e8c84d7824907fdd806442d0b000f2bdcc193ad454302277
+sha256 START isolate.py 12d6796be4f6cc6c06b3286577866894426c1995906dbae2089edf1cb207d014
+sha256 START browser.sh d87c36594362c7b120b6ac9b24729a684a69dbdb3b70a43ee1483519680b48f1
+sha256 START controller.js 1d6a877e76b8916ae62cd4994b02657546ed72c832a1ddc7d6aa46d018d46f24
+sha256 START access.js 717fe0ba76d72f1802ce9a6f171ff3d438029f6ef447093455b849ceecdebde3
+Python 3.12.14 torch 2.16.0+cpu NumPy 2.5.5 stock torch.float64 cpu threads 1 nice 15
+exact archive 3436677 sha256 b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982 D13_same=True
+archived worker bytes 6355 sha256 4227405d6e21f3aaa8f99003f6d5ad4eca8a7233937f2b0d31dd586c64cfa72f meta sha256 3214bdf0d0076661cce7c33f9fd1ee2ec94539a6346231761a671e33048313b9
+embedded payload in RAM only bytes 2555904 sha256 c5eec640fe2d67322d0d941c1519bc04d019a273829678097e3fc5f20a696142
+page vs NumPy32 vs stock64: bytes(page vs file) + values(all) PASS tables 31 scalars 638976 vocab_ids 384 config {'vocab': 384, 'width': 128, 'period': 128, 'heads': 2, 'layers': 2, 'dropout': 0.03, 'batch': 8}
+16 lowest bias (ties by id) [258, 376, 348, 383, 308, 363, 190, 335, 347, 353, 358, 359, 381, 382, 138, 326] '貓幸姐債漢繡兮換喊盞火面紙吻妹草' distinct drawn 16
+stress ids [('貓', 258), ('幸', 376), ('＊', 1)]
+inputs.json sha256 3ba988e2b527656a90c7dc94b2c4a4ab87b9ee7c7b8472cbfde2a14483aa29cc anchors 6 novel streams 8 total sequences 14
+D87 fixture anchor1 length=1 checked=6 endpointPerr=0 copyErr=0 copy=0.00372165623732
+D87 fixture anchor2 length=128 checked=7 endpointPerr=0 copyErr=0 copy=0.209225654374
+D87 fixture anchor3 length=128 checked=7 endpointPerr=0 copyErr=5.55111512e-17 copy=0.49303943404
+D87 fixture anchor4 length=128 checked=5 endpointPerr=0 copyErr=0 copy=0.382797622576
+D87 fixture anchor5 length=128 checked=5 endpointPerr=0 copyErr=2.77555756e-17 copy=0.154419524762
+D87 fixture anchor6 length=128 checked=6 endpointPerr=0 copyErr=1.11022302e-16 copy=0.802347083877
+D87 fixture endpoints 6 of 6 checked entries 36 tol=1e-12
+isolation bubblewrap 0.13.1 sandbox net=net:[4026533713] devices=lo routes=0 host_net_different=True cpu_affinity_size=1 private_tmpfs=True pipe_only=True
+browser Chrome/155.0.8059.84 v8 15.5.35.25
+worker original sha256 4227405d6e21f3aaa8f99003f6d5ad4eca8a7233937f2b0d31dd586c64cfa72f
+native generation original seed=7 '。~荷雨。 歲月。 愛我嗎？我也愛你。千年昨？~你的名字。早相候。聞月影。~你的' slide seed=136 '想得你有這麼想這'
+worker public sha256 bf89bb9862f8713e555b9f33485b2ebba66402c7a13bb327f3d1ab726d6a0244
+native generation public seed=7 '。~荷雨。 歲月。 愛我嗎？我也愛你。千年昨？~你的名字。早相候。聞月影。~你的' slide seed=136 '想得你有這麼想這'
+worker tap sha256 b7428bf9922e7fe87b648ec048b797a85fea14ae1eaf2ae15b8389c698e97841
+native generation tap seed=7 '。~荷雨。 歲月。 愛我嗎？我也愛你。千年昨？~你的名字。早相候。聞月影。~你的' slide seed=136 '想得你有這麼想這'
+worker reverse sha256 989f17472f31b1bdcf2e96a3510832e11ad0dcd98dd5cba4c392df1cb481eb53
+worker stale sha256 d1e456df0f17a5e02b66b7e0139dee458d33ec6d36ebf2860e0aa94678ee7169
+worker lastOnly sha256 a95d6ebd695c64589aad70fe881e2fa43d79539cc234f8310748efac2c43eb4b
+JS DedicatedWorkerGlobalScope; no UI, no external resources. Native vs access vs tap continuations equal=True
+
+RAW first prefix=1. exp(double(log)), no mask, no temperature, no renormalization. TV=half L1.
+bars mass=1e-5 maxPerr=1e-5 maxTV=2e-5 top margin=2e-5; finite nonnegative; test/reference
+rows 2193 entries 842112 prefix observations (includes shared prefixes), distinct input ids 202
+public f32 logs sha256 407987e6dfb515c71481cf400c96b348615317b4f09ccc2129a460c6b9802770 tap and public identical True
+internal f64 logs sha256 073e4bcceb0adbd675c948c568e4826f7b28507ffaf9232a5c19605381f5e6d7 stock f64 logs sha256 2a71088860e8b5fd9e691cb356c83cd79e5e712afdcff6b472a1b716e33f660b
+public vs rounded inner unequal logs 0 public vs rounded stock unequal logs 0
+JS pre-scatter copy mass vs stock maxAbs=1.33226763e-15
+logs np64 vs stock unequal 375348 maxLogErr=7.10542736e-15
+logs np32 vs stock unequal 842112 maxLogErr=5.63720898e-06
+logs public vs stock unequal 842112 maxLogErr=8.87240525e-07
+logs inner vs stock unequal 477293 maxLogErr=8.8817842e-15
+logs reverse vs stock unequal 545654 maxLogErr=1.24344979e-14
+logs stockCast vs stock unequal 842112 maxLogErr=8.87240525e-07
+RAW public/stock PASS rows=2193 entries=842112 meanTV=2.95259428e-08 maxTV=5.87037369e-08 worst=anchor2@36 maxPerr=2.13329354e-08 at=poem136001@100/id3 maxMassErr=4.88596513e-08 bad=0 topChanges=0 clear=0
+RAW np32/stock PASS rows=2193 entries=842112 meanTV=1.39025983e-07 maxTV=5.96499142e-07 worst=poem136001@117 maxPerr=5.83720054e-07 at=poem136001@117/id13 maxMassErr=2.59488996e-07 bad=0 topChanges=0 clear=0
+RAW np64/stock PASS rows=2193 entries=842112 meanTV=2.43298272e-16 maxTV=1.3516847e-15 worst=poem136001@5 maxPerr=1.44328993e-15 at=poem136001@5/id17 maxMassErr=8.8817842e-16 bad=0 topChanges=0 clear=0
+RAW public/np32 PASS rows=2193 entries=842112 meanTV=1.34660341e-07 maxTV=5.82654506e-07 worst=poem136001@117 maxPerr=5.73117989e-07 at=poem136001@117/id13 maxMassErr=2.59488996e-07 bad=0 topChanges=0 clear=0
+RAW public/np64 PASS rows=2193 entries=842112 meanTV=2.95259428e-08 maxTV=5.8703737e-08 worst=anchor2@36 maxPerr=2.13329354e-08 at=poem136001@100/id3 maxMassErr=4.88596513e-08 bad=0 topChanges=0 clear=0
+RAW[anchors] public/stock PASS rows=641 entries=246144 meanTV=2.8275712e-08 maxTV=5.87037369e-08 worst=anchor2@36 maxPerr=2.01539255e-08 at=anchor5@49/id2 maxMassErr=4.75100574e-08 bad=0 topChanges=0 clear=0
+RAW[streams] public/stock PASS rows=1552 entries=595968 meanTV=3.00423075e-08 maxTV=5.3969375e-08 worst=rare@131 maxPerr=2.13329354e-08 at=poem136001@100/id3 maxMassErr=4.88596513e-08 bad=0 topChanges=0 clear=0
+RAW[repeated_or_rare] public/stock PASS rows=776 entries=297984 meanTV=3.24921904e-08 maxTV=5.3969375e-08 worst=rare@131 maxPerr=2.12676189e-08 at=unknown@46/id1 maxMassErr=4.63367034e-08 bad=0 topChanges=0 clear=0
+RAW[t128] public/stock PASS rows=8 entries=3072 meanTV=2.99300083e-08 maxTV=4.50001626e-08 worst=poem136001@128 maxPerr=1.26161959e-08 at=duplicate@128/id376 maxMassErr=4.04556867e-08 bad=0 topChanges=0 clear=0
+RAW[t129] public/stock PASS rows=8 entries=3072 meanTV=3.47537881e-08 maxTV=4.99408346e-08 worst=rare@129 maxPerr=1.87488363e-08 at=poem136001@129/id11 maxMassErr=2.35736187e-08 bad=0 topChanges=0 clear=0
+RAW[t192] public/stock PASS rows=8 entries=3072 meanTV=2.6765127e-08 maxTV=4.19263838e-08 worst=rare@192 maxPerr=1.34429209e-08 at=twin我@192/id3 maxMassErr=2.10743285e-08 bad=0 topChanges=0 clear=0
+RAW[t193] public/stock PASS rows=8 entries=3072 meanTV=2.54710877e-08 maxTV=4.24235775e-08 worst=rare@193 maxPerr=9.62217711e-09 at=poem136001@193/id2 maxMassErr=2.67512029e-08 bad=0 topChanges=0 clear=0
+unknown id=1 unmasked after ~ public= 0.130631969383 stock= 0.13063196995 raw public winners id1= 278
+case anchor1 n=1 public maxTV vs stock=4.50680142e-08 np64=4.50680142e-08 np32=8.26460887e-08 endpointTV=4.50680142e-08 endpointCopyError=1.30104261e-18
+case anchor2 n=128 public maxTV vs stock=5.87037369e-08 np64=5.8703737e-08 np32=5.35095456e-07 endpointTV=3.39489466e-08 endpointCopyError=8.32667268e-17
+case anchor3 n=128 public maxTV vs stock=4.72175882e-08 np64=4.72175881e-08 np32=4.28150532e-07 endpointTV=2.47244392e-08 endpointCopyError=5.55111512e-16
+case anchor4 n=128 public maxTV vs stock=5.74718159e-08 np64=5.74718159e-08 np32=1.84289819e-07 endpointTV=4.07579393e-08 endpointCopyError=1.11022302e-16
+case anchor5 n=128 public maxTV vs stock=4.32753718e-08 np64=4.32753718e-08 np32=2.89295512e-07 endpointTV=3.31334266e-08 endpointCopyError=2.49800181e-16
+case anchor6 n=128 public maxTV vs stock=4.1444465e-08 np64=4.1444465e-08 np32=3.57163262e-07 endpointTV=1.50466113e-08 endpointCopyError=6.66133815e-16
+case constant n=194 public maxTV vs stock=4.29573288e-08 np64=4.29573287e-08 np32=2.26179269e-07 endpointTV=2.68319195e-08 endpointCopyError=1.22124533e-15
+case duplicate n=194 public maxTV vs stock=5.22177856e-08 np64=5.22177856e-08 np32=2.59916832e-07 endpointTV=2.5801537e-08 endpointCopyError=4.99600361e-16
+case unknown n=194 public maxTV vs stock=4.43775866e-08 np64=4.43775866e-08 np32=2.12496172e-07 endpointTV=2.92663869e-08 endpointCopyError=2.77555756e-16
+case rare n=194 public maxTV vs stock=5.3969375e-08 np64=5.3969375e-08 np32=4.01498232e-07 endpointTV=4.82654469e-08 endpointCopyError=0
+case twin我 n=194 public maxTV vs stock=4.72175882e-08 np64=4.72175881e-08 np32=4.28778467e-07 endpointTV=3.46730395e-08 endpointCopyError=3.33066907e-16
+case twin你 n=194 public maxTV vs stock=5.26701155e-08 np64=5.26701155e-08 np32=3.46061545e-07 endpointTV=3.46730395e-08 endpointCopyError=3.33066907e-16
+case poem136001 n=194 public maxTV vs stock=5.14524172e-08 np64=5.14524172e-08 np32=5.82654506e-07 endpointTV=3.38360422e-08 endpointCopyError=5.55111512e-17
+case poem136002 n=194 public maxTV vs stock=5.09395933e-08 np64=5.09395933e-08 np32=5.36809905e-07 endpointTV=4.72363683e-08 endpointCopyError=2.77555756e-16
+
+PRECISION
+inner/stock PASS rows=2193 entries=842112 meanTV=3.7968834e-16 maxTV=1.39701398e-15 worst=anchor5@109 maxPerr=1.77635684e-15 at=poem136002@59/id46 maxMassErr=2.44249065e-15 bad=0 topChanges=0 clear=0
+public/inner PASS rows=2193 entries=842112 meanTV=2.95259428e-08 maxTV=5.87037369e-08 worst=anchor2@36 maxPerr=2.13329356e-08 at=poem136001@100/id3 maxMassErr=4.88596513e-08 bad=0 topChanges=0 clear=0
+public/stockCast PASS rows=2193 entries=842112 meanTV=0 maxTV=0 worst=anchor1@1 maxPerr=0 at=anchor1@1/id0 maxMassErr=4.88596513e-08 bad=0 topChanges=0 clear=0
+reverse/inner PASS rows=2193 entries=842112 meanTV=4.16474031e-16 maxTV=1.83766191e-15 worst=twin我@5 maxPerr=1.99840144e-15 at=twin我@3/id3 maxMassErr=2.66453526e-15 bad=0 topChanges=0 clear=0
+np32/np64 PASS rows=2193 entries=842112 meanTV=1.39025983e-07 maxTV=5.96499142e-07 worst=poem136001@117 maxPerr=5.83720054e-07 at=poem136001@117/id13 maxMassErr=2.59488996e-07 bad=0 topChanges=0 clear=0
+reverse/inner unequal logs 524953 unequal f32 logs 0
+control: last copy only vs public maxTV=0.414227294 at=twin我@64 rows_over_1e-3=2017 maxMassErr=0.828454576
+control: last copy only renormalized both maxTV=0.715565665
+
+SLIDE active memory lengths total:visible 128:128 129:65 192:128 193:65
+matching visible id lists (browser and stock generate and expected) 32 of 32
+live/fresh active slots: cells {'k': 1976320, 'next': 988160, 'v': 1581056} unequal {'k': 0, 'next': 0, 'v': 0} first delayed half nonzero 0 public log differences 0 internal log differences 0
+stock generate endpoint vs stitched stock maxTV 3.42442186e-16
+twins differing only in discarded prefix t=128 public TV=0.163260873 unequalLogs=384
+twins differing only in discarded prefix t=129 public TV=0 unequalLogs=0
+twins differing only in discarded prefix t=192 public TV=0 unequalLogs=0
+twins differing only in discarded prefix t=193 public TV=0 unequalLogs=0
+STALE control t 129 constant=0.00197022847 duplicate=0.0114626966 unknown=0.00196670348 rare=0.00593888708 twin我=0.00756426784 twin你=0.0149940288 poem136001=0.0043220869 poem136002=0.00479164733
+STALE control t 193 constant=0.00197022847 duplicate=0.00495336212 unknown=0.00180972159 rare=0.0203589744 twin我=0.0169338932 twin你=0.0170640431 poem136001=0.0159856945 poem136002=0.0104660959
+STALE restoring retained .k after each replay: maxTV=0.0203589744 at=rare@193 above_bar=16/16 (second slide cumulative)
+
+SAMPLING distributions before draws: sample() weights/sum vs stock generate() multinomial argument; D87 rows transformed in double. Mask id 1; T [0.1, 0.85, 1.0, 1.6]
+bars mass=1e-12, mask=0, other bars as RAW; same-log TV=1e-11
+DRAW JS/stock PASS rows=128 entries=49152 meanTV=2.55112834e-08 maxTV=1.7702223e-07 worst=poem136002@129/T0.1 maxPerr=1.76901749e-07 at=poem136002@129/T0.1/id12 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW JS/np64 PASS rows=128 entries=49152 meanTV=2.55112833e-08 maxTV=1.7702223e-07 worst=poem136002@129/T0.1 maxPerr=1.7690175e-07 at=poem136002@129/T0.1/id12 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW JS/np32 PASS rows=128 entries=49152 meanTV=1.44458088e-07 maxTV=1.67176107e-06 worst=rare@128/T0.1 maxPerr=1.67176047e-06 at=rare@128/T0.1/id358 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW JS/stockOnJS PASS rows=128 entries=49152 meanTV=2.59593017e-16 maxTV=8.80582228e-16 worst=twin我@129/T1.6 maxPerr=1.22124533e-15 at=duplicate@129/T0.85/id2 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW[before] JS/stock PASS rows=64 entries=24576 meanTV=2.41490662e-08 maxTV=6.56560126e-08 worst=rare@128/T0.1 maxPerr=6.56463522e-08 at=rare@128/T0.1/id358 maxMassErr=1.66533454e-15 bad=0 topChanges=0 clear=0
+DRAW[after] JS/stock PASS rows=64 entries=24576 meanTV=2.68735005e-08 maxTV=1.7702223e-07 worst=poem136002@129/T0.1 maxPerr=1.76901749e-07 at=poem136002@129/T0.1/id12 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW[t128] JS/stock PASS rows=32 entries=12288 meanTV=2.54172002e-08 maxTV=6.56560126e-08 worst=rare@128/T0.1 maxPerr=6.56463522e-08 at=rare@128/T0.1/id358 maxMassErr=1.33226763e-15 bad=0 topChanges=0 clear=0
+DRAW[t129] JS/stock PASS rows=32 entries=12288 meanTV=3.25389851e-08 maxTV=1.7702223e-07 worst=poem136002@129/T0.1 maxPerr=1.76901749e-07 at=poem136002@129/T0.1/id12 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW[t192] JS/stock PASS rows=32 entries=12288 meanTV=2.28809322e-08 maxTV=4.66280282e-08 worst=unknown@192/T1.0 maxPerr=4.32179573e-08 at=rare@192/T0.1/id13 maxMassErr=1.66533454e-15 bad=0 topChanges=0 clear=0
+DRAW[t193] JS/stock PASS rows=32 entries=12288 meanTV=2.12080159e-08 maxTV=4.44609317e-08 worst=duplicate@193/T0.85 maxPerr=1.25020507e-08 at=rare@193/T0.1/id348 maxMassErr=1.77635684e-15 bad=0 topChanges=0 clear=0
+DRAW[T0.1] JS/stock PASS rows=32 entries=12288 meanTV=1.11953824e-08 maxTV=1.7702223e-07 worst=poem136002@129/T0.1 maxPerr=1.76901749e-07 at=poem136002@129/T0.1/id12 maxMassErr=4.4408921e-16 bad=0 topChanges=0 clear=0
+DRAW[T0.85] JS/stock PASS rows=32 entries=12288 meanTV=2.61396166e-08 maxTV=5.82583656e-08 worst=rare@129/T0.85 maxPerr=1.85887445e-08 at=poem136001@129/T0.85/id2 maxMassErr=1.99840144e-15 bad=0 topChanges=0 clear=0
+DRAW[T1.0] JS/stock PASS rows=32 entries=12288 meanTV=2.94237182e-08 maxTV=5.28394164e-08 worst=rare@129/T1.0 maxPerr=1.36009566e-08 at=poem136001@129/T1.0/id2 maxMassErr=1.55431223e-15 bad=0 topChanges=0 clear=0
+DRAW[T1.6] JS/stock PASS rows=32 entries=12288 meanTV=3.52864161e-08 maxTV=3.97877878e-08 worst=unknown@192/T1.6 maxPerr=4.4492286e-09 at=poem136001@193/T1.6/id9 maxMassErr=1.66533454e-15 bad=0 topChanges=0 clear=0
+id 1 max sampled probability (all tested masked laws) 0.0 unknown selected 0
+JS probe fractions [0.0, 2.3283064365386963e-10, 0.03125, 0.25, 0.5, 0.75, 0.96875, 0.9999999997671694] choices 1024 JS/CDF mismatches 0 public/tap mismatches 0 JS/stock common-CDF mismatches 0
+control noMask T0.85 maxTV=0.61468059 at=unknown@128/T0.85 over_1e-3=26/32
+control noTemp T0.85 maxTV=0.177551332 at=unknown@193/T0.85 over_1e-3=32/32
+largest raw->draw shift at default T0.85 TV=0.467531414 case=unknown@128 raw_unknown=0.463873573 sampled_unknown=0
+boundary.tsv rows 128 sha256 86d1fa17f8d67752ce8371486a3d8c979bf060ba4938d885ba7f10dbb0a25c42 JS draw rows f64 sha256 c2cf7d86dd6dee3e6f49d663c04f330b7ccf1635044d49f5b744a2836b229d39
+
+SAMPLER PATH sanity checks (illustrative, not gates)
+Sources Index seed=7 default 0.85 length=40 match True expected '。~荷雨。 歲月。 愛我嗎？我也愛你。千年昨？~你的名字。早相候。聞月影。~你的' observed '。~荷雨。 歲月。 愛我嗎？我也愛你。千年昨？~你的名字。早相候。聞月影。~你的'
+browser seed=136 on poem136001[:128] random fractions and chosen ids [[0.3704157362226397, 65], [0.7333012386225164, 25], [0.5019322517327964, 4], [0.40873596840538085, 40], [0.9582971003837883, 75], [0.7431713538244367, 67], [0.233007010538131, 65], [0.9003728900570422, 75]]
+8 draws at T=0.85, same numerical seed=136 browser '想得你有這麼想這' stock '多有名字有你？我' stock with browser fractions and inverse CDF '想得你有這麼想這'
+common-random replay matches 8 of 8 native text equal False
+poem.txt stock seed=20261227 n=80 T=0.85 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+sha256 END weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 page b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982 PREREG.md 853561cb8844bae6cd0a5ee2c07acb0ce74c691e67d10bfe10489b16c40245a9
+all hashed sources unchanged True count 19
+GATES {'RAW': True, 'PRECISION': True, 'SLIDE': True, 'SAMPLING': True} passed 4 of 4 power {'duplicate': True, 'stale': True, 'mask_and_temperature': True}
+D136 VERDICT SUPPORTED controls PASS elapsed_sec 25.358

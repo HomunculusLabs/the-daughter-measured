@@ -1,0 +1,7 @@
+# Implementation log (append-only; PREREG.md frozen)
+
+2026-12-25 22:06 EST, after sampler replay and before counts: a shell -e helper was blocked, so used a dpy hand-case test. Corrected two mistaken hand expectations only: the third stanza starts with an unfinished clause so it does not supply a second reset observation, and the nonempty clause in the repeated-delimiter example starts at index 9, not 7. Parser and protocol unchanged. The optional NumPy bridge is absent (torch warning); computations use CPU torch and the standard library, no NumPy needed.
+
+2026-12-25 22:12 EST, after old counts and while new generation runs: include a bookkeeping identity for the two registered L1 measures (not another test). Writing E=sum(mk/n), X=sum[a(n−m)/n] and Y=sum[(k−a)m/n], all on n≥2, we have X−Y=sum(a)−E, so lift−1=(RR−1) Y/E. Check numerically. Add stock spot replays of the saved fresh text to cover the generation batch size as well as the smaller preflight batch. No change to the sample, tests or decision rules.
+
+2026-12-25 22:31 EST: for provenance, a follow-up-title search while waiting for the preregistered generation returned a snippet of cut1's unverified proposed question including its risk ratios. This happened after registration, anchor completion, and implementation. No data, code or numbers from that attempt were used in this run or its report. The already-proposed matched-prefix follow-up is not a new card.

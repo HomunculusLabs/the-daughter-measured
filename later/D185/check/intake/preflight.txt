@@ -1,0 +1,42 @@
+D185 | EIM-1 | 2026-12-27 | PREREG.md sha256 0ec48ca06373184cb610e6309508c23343580a2071a5d1a0ee996bc075ac9e7f
+D185.md sha256 68d2cbc9baeb8d281d49e75573148e647326a1b6aa99860f5b6c89d6592d6804
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+exclusion input ../20261227-burn-D112/panel.json 197b2bb2195c20403cc8cba2d39e60e8fcd9ffc4fd88a0e492d76e0e1f4ddcaa
+exclusion input ../20261227-burn-D112/dual.json 8d9f0c6534877965fe8f612f47cf46fb55dec9f9e8c050fb143537d15d2c05c9
+exclusion input ../20261225-burn-D35-reread/paired.tsv e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+D112 primary plus dual unique source seeds 576 D112 + D35 banned Han strings 1678
+CPU threads=1 nice 15
+source D53 seeds 53000001 .. 53290000 poems 290000 sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+D53 attrition {'B': 1008, 'E': 147, 'duplicate': 6, 'extra_er': 36, 'old_seeds': 576, 'total': 290000, 'two': 1506, 'unequal': 309}
+source D81 seeds 81000001 .. 81103000 poems 103000 sha256 82f11801392189df8234e12f3403ed725879b77c7bf082457da6c22ac8a9e833
+D81 attrition {'B': 398, 'E': 63, 'duplicate': 7, 'extra_er': 16, 'total': 103000, 'two': 640, 'unequal': 156}
+TOTAL 393000 saved stock poems; pointer on, bare ~, T=0.85, 80 draws; exact stock spot replays 6/6
+Exclusions: old seeds 576 then dual form 2146 minus extra 兒 52 unequal suffix 465 old wording 0 duplicate wording 13 = 1616 unique; E 210 B 1406
+Glyph frequency before filtering {'玉': 46066, '月': 486025, '花': 241765}
+Thinning: reused poem 29 clause cap 191 left 1396 no partner 92 kept for reading 1304 admissible unordered edges 11424
+Matching within ordered glyph pair × suffix (E both X兒, B both bare) × total Han length; mean stock log probability after ~ with marks; caliper 0.15 nat/character
+Rows and structural capacities ONLY; no reader roles. Form each 3–7 Han, combined 8–12.
+E 玉月 unique 11 pre-thin upper 1 panel 2 ceiling 1 tighter 0.075 1 ordered lengths 0
+E 玉花 unique 7 pre-thin upper 1 panel 0 ceiling 0 tighter 0.075 0 ordered lengths 0
+E 月玉 unique 9 pre-thin upper 1 panel 2 ceiling 1 tighter 0.075 0 ordered lengths 0
+E 月花 unique 85 pre-thin upper 35 panel 45 ceiling 21 tighter 0.075 13 ordered lengths 13
+E 花玉 unique 18 pre-thin upper 3 panel 5 ceiling 2 tighter 0.075 2 ordered lengths 0
+E 花月 unique 80 pre-thin upper 34 panel 44 ceiling 21 tighter 0.075 16 ordered lengths 12
+E all unique 210 pre-thin upper 75 panel 98 ceiling 46 tighter 0.075 32 ordered lengths 25
+B 玉月 unique 55 pre-thin upper 20 panel 42 ceiling 19 tighter 0.075 15 ordered lengths 10
+B 玉花 unique 120 pre-thin upper 55 panel 101 ceiling 49 tighter 0.075 42 ordered lengths 38
+B 月玉 unique 57 pre-thin upper 23 panel 49 ceiling 22 tighter 0.075 17 ordered lengths 11
+B 月花 unique 582 pre-thin upper 285 panel 521 ceiling 258 tighter 0.075 249 ordered lengths 240
+B 花玉 unique 87 pre-thin upper 37 panel 63 ceiling 31 tighter 0.075 26 ordered lengths 21
+B 花月 unique 505 pre-thin upper 248 panel 430 ceiling 214 tighter 0.075 205 ordered lengths 197
+B all unique 1406 pre-thin upper 668 panel 1206 ceiling 593 tighter 0.075 554 ordered lengths 517
+EB all unique 1616 pre-thin upper 743 panel 1304 ceiling 639 tighter 0.075 586 ordered lengths 542
+Target 30 pairs; both E best possible 46 both B best possible 593 pooled best possible 639
+Necessary at threshold even granting every E pair: B pairs >= 0 distinct bare name readings >= 0
+Fresh positive controls 35 {'玉': 5, '月': 6, '花': 6, '舟': 6, '鈴': 6, '燈': 6} negatives 30
+Panel including controls 1369 unique seeds 1369 unique unpunctuated texts 1369 D112 seeds overlap 0, D112/D35 wordings overlap 0, max clause reuse 3
+Max abs LP error checked vs individual stock calls 1.7763568394002505e-15
+Separate ritual poem seed 20261227
+Frozen 3 isolated task packets, distinct permutations 18511 18512 18513; menu 18514; pages/reader 23 items/reader 1369
+panel.json SHA256 228d0c7494ffd20572bdd8b5f70884c0ec616ef4393db2962f27e89cff4304d2 frozen.sha256 SHA256 4047eb667c652896df5aa58ae4f44aa34cdacf68723944a1c41c369c2cdfc1d1
+weights after scoring 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

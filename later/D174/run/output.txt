@@ -1,0 +1,400 @@
+2026-12-27T13:03:54-05:00 D174 EIM-1, D104 controlled extension, D96/D146 split caveat; matched Han y slots only. No natural generation win claim.
+before model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+before config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+before PREREG.md sha256 a8363b1ce7b0f272513f605195242daf5c9414edbe7a4f17ba194649a0347bed
+before analyze.py sha256 aa920852051617cf6fc13c7e407a58d167aab6d9cf068c6874a8878821b6ed3c
+torch 2.16.0+cpu threads 1 nice 15 cpu torch.float64
+Pointer: stock=shifted (0:64) + own (64:128) with scale sqrt(128) and position.2; off drops shifted only. Frozen queries and routing for L0H0 swaps.
+Allocation clarification before execution: both relative edge labels balanced in groups of 8; PREREG.md. See dated section.
+D17 counts: round(exp(bias)*57714/384)-1, sum 57330 positive Han 374 duplicate full 128-row groups except ＊ ~。⏎？！ ，␣ 裏裡
+exact Han edges 1 裏裡 positive non-twins 372 one-sided nearest edges 281 all positive Han median cosine -0.037967
+Main nonoverlap blocks 36 near pairs 72 far pairs 72 distinct cues 144 min blocks 20, cap 36. Distant = cosine <= median, count ratio <=1.10 at replaced endpoint.
+main cosine min/mean/max close incl companion 0.459002 0.853224 0.998382 far -0.070210 -0.049145 -0.038065 count ratio mean/max 1.028431 1.083333 exact count swaps 18 of 36
+Han twin 裏裡 258 47 matched distant 裏曾 258 49 companion 先曾 10 49
+exact cosine min/mean/max close incl companion 0.926971 0.963486 1.000000 far -0.062680 -0.061640 -0.060600 count ratio mean/max 1.042553 1.042553 exact count swaps 0 of 1
+Template n 64 seeds 2717400000 to 2717400063 stock 0.85, discard prompt, 79-token background; target age 11 75 orientation {(True, True): 16, (True, False): 16, (False, False): 16, (False, True): 16}
+Template n 256 seeds 2717400000 to 2717400255 stock 0.85, discard prompt, 79-token background; target age 11 75 orientation {(True, True): 64, (True, False): 64, (False, False): 64, (False, True): 64}
+Background main unique y 63 mean masked cue repeats outside task slots 0.213108 follower census fallbacks 0
+Background exact unique y 86 mean masked cue repeats outside task slots 0.367188 follower census fallbacks 0
+Background sign unique y 36 mean masked cue repeats outside task slots 14.350000 follower census fallbacks 0
+Background punct unique y 36 mean masked cue repeats outside task slots 17.156250 follower census fallbacks 0
+Scored forced endings 88064 stock as well as cut model oracle checked 1280 endings; 4 queries x 2 histories per role-page.
+Each panel: K key-only, R query remainder, T=K+R, wins strict >0 and <0, ties lose. fixedWin freezes each query history across both key settings. both requires win on both native histories. All off except stock rows and context-free bare control.
+Patches: transfer=(T-Tpatch)/2, phi=two-order average (W individual, D projected card, V joint). resid/span sensitivity split by projection in vocabulary space. winAfter is strict after swapping specified value component. Rates fractions unless %; margins nats.
+95% percentile intervals; torch 4096 draws. seeds 1740300 page, 1740301 pair, 1740302 quartet block. Product draws for Xpage. 2.802*SE resolution, marginal not joint. Pairs overlap within signs: pair resampling is sensitivity only.
+trials.jsonl.gz: each prefix_plus_ABCD = original 79 ids plus four alternative query ids. cols=P,Q,X,Z follower indices. Swap P-1 with Q-1 for history 1. Each d is raw P-Q by page,history,query (ABCD); opposite exchanges own keys only. trade 1 reverses pair roles. Same-cue sham is other trade last two queries.
+=== near pairs 72 templates 64 pair-pages 4608 histories 9216 blocks 36 decision CI blockXpage ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+near stockT 0.712389 [0.595493, 0.854859] 0.000785 [-0.013543, 0.015573] 0.711605 [0.595314, 0.852322] 0.000785 0.188852
+near stockWin 0.432292 [0.373888, 0.495863] 0.080404 [0.067057, 0.096965] 0.351888 [0.298937, 0.407362] 0.080404 0.077085
+near stockBoth 0.231771 [0.174262, 0.296224] 0.007378 [0.001736, 0.016276] 0.224392 [0.170085, 0.285509] 0.007378 0.082780
+near M0 0.087943 [0.066911, 0.110423] -0.002473 [-0.008191, 0.002489] 0.090416 [0.069241, 0.113556] -0.002473 0.031990
+near M1 0.090030 [0.068489, 0.113609] 0.001630 [-0.003195, 0.006723] 0.088400 [0.067644, 0.111381] 0.001630 0.031131
+near T 0.088986 [0.067863, 0.111621] -0.000422 [-0.004452, 0.003136] 0.089408 [0.068366, 0.112059] -0.000422 0.031392
+near K 0.088975 [0.067859, 0.111607] -0.000421 [-0.004450, 0.003130] 0.089396 [0.068362, 0.112047] -0.000421 0.031391
+near R 0.000011 [-0.000002, 0.000026] -0.000000 [-0.000009, 0.000009] 0.000012 [-0.000005, 0.000028] -0.000000 0.000023
+near win 0.158746 [0.120334, 0.202677] 0.052192 [0.038411, 0.069187] 0.106554 [0.076931, 0.139391] 0.052192 0.045078
+near fixedWin 0.159071 [0.120463, 0.202840] 0.051812 [0.038249, 0.068556] 0.107259 [0.077440, 0.140442] 0.051812 0.045215
+near both 0.038628 [0.021267, 0.060113] 0.005208 [0.001085, 0.011502] 0.033420 [0.018012, 0.052653] 0.005208 0.024854
+near transferV 0.055147 [0.042274, 0.069612] -0.000340 [-0.002973, 0.002166] 0.055487 [0.042591, 0.070028] -0.000340 0.019853
+near transferW 0.037448 [0.028633, 0.047123] 0.000031 [-0.002059, 0.001927] 0.037416 [0.028477, 0.047429] 0.000031 0.013464
+near transferD 0.017538 [0.010907, 0.024811] -0.000401 [-0.001686, 0.000764] 0.017940 [0.011184, 0.025377] -0.000401 0.010215
+near phiW 0.037528 [0.028682, 0.047230] 0.000046 [-0.002044, 0.001940] 0.037482 [0.028544, 0.047502] 0.000046 0.013492
+near phiD 0.017619 [0.010981, 0.024933] -0.000386 [-0.001668, 0.000788] 0.018005 [0.011208, 0.025447] -0.000386 0.010265
+near phiresid 0.029570 [0.021877, 0.037762] -0.000017 [-0.001974, 0.001794] 0.029587 [0.021653, 0.038068] -0.000017 0.011714
+near phispan 0.025577 [0.016606, 0.035321] -0.000323 [-0.002042, 0.001257] 0.025900 [0.016856, 0.035692] -0.000323 0.013639
+near winAfterV 0.035048 [0.025065, 0.045858] 0.051215 [0.038778, 0.065172] -0.016168 [-0.028863, -0.004449] 0.051215 0.017412
+near winAfterW 0.066515 [0.047350, 0.087891] 0.047092 [0.034831, 0.060221] 0.019423 [0.003364, 0.036960] 0.047092 0.023689
+near winAfterD 0.112088 [0.085069, 0.141995] 0.053168 [0.040148, 0.067491] 0.058919 [0.038954, 0.080797] 0.053168 0.029958
+near bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+near bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+near K uncertainty page [0.085463, 0.092454] pair [0.071733, 0.107840] pairXpage [0.071546, 0.108401] block [0.068110, 0.111190] blockXpage [0.067859, 0.111607]
+near K.gap uncertainty page [0.084564, 0.094548] pair [0.072411, 0.107837] pairXpage [0.071867, 0.108933] block [0.068689, 0.111127] blockXpage [0.068362, 0.112047]
+near win.gap uncertainty page [0.090752, 0.121853] pair [0.084785, 0.130208] pairXpage [0.080078, 0.136136] block [0.080770, 0.133748] blockXpage [0.076931, 0.139391]
+near fixedWin.gap uncertainty page [0.091492, 0.122613] pair [0.085395, 0.130731] pairXpage [0.080750, 0.137058] block [0.081346, 0.134637] blockXpage [0.077440, 0.140442]
+near phiW.gap uncertainty page [0.034770, 0.040221] pair [0.030132, 0.045540] pairXpage [0.029553, 0.046188] block [0.028862, 0.046756] blockXpage [0.028544, 0.047502]
+near phiD.gap uncertainty page [0.016744, 0.019352] pair [0.011984, 0.024817] pairXpage [0.011857, 0.024971] block [0.011314, 0.025080] blockXpage [0.011208, 0.025447]
+near stockWin real/own-sham/page-sham counts 3984 741 741 of 9216 rates 43.229% 8.040% 8.040% gap vs own +35.189 pp [+29.894, +40.736]
+near win real/own-sham/page-sham counts 1463 481 481 of 9216 rates 15.875% 5.219% 5.219% gap vs own +10.655 pp [+7.693, +13.939]
+near fixedWin real/own-sham/page-sham counts 2932 955 955 of 18432 rates 15.907% 5.181% 5.181% gap vs own +10.726 pp [+7.744, +14.044]
+near both real/own-sham/page-sham counts 178 24 24 of 4608 rates 3.863% 0.521% 0.521% gap vs own +3.342 pp [+1.801, +5.265]
+near stock score True stock win True key True strict True K vs 0.05 nat above verdict SUPPORTED
+=== far pairs 72 templates 64 pair-pages 4608 histories 9216 blocks 36 decision CI blockXpage ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+far stockT 2.883579 [2.569869, 3.230941] -0.022003 [-0.152936, 0.108021] 2.905582 [2.564509, 3.277790] -0.022003 0.514023
+far stockWin 0.916775 [0.880425, 0.948201] 0.404839 [0.371202, 0.439345] 0.511936 [0.483222, 0.540582] 0.404839 0.040626
+far stockBoth 0.855903 [0.797743, 0.908203] 0.340712 [0.296604, 0.387370] 0.515191 [0.478950, 0.550130] 0.340712 0.051596
+far M0 0.341073 [0.265921, 0.423787] -0.004022 [-0.025212, 0.017827] 0.345095 [0.267170, 0.428079] -0.004022 0.116308
+far M1 0.340064 [0.265035, 0.421706] -0.004539 [-0.024729, 0.017068] 0.344603 [0.266453, 0.425393] -0.004539 0.115502
+far T 0.340568 [0.266077, 0.422930] -0.004280 [-0.024267, 0.016297] 0.344849 [0.267088, 0.426454] -0.004280 0.115590
+far K 0.340546 [0.266049, 0.422889] -0.004297 [-0.024282, 0.016265] 0.344843 [0.267118, 0.426445] -0.004297 0.115579
+far R 0.000022 [-0.000017, 0.000066] 0.000016 [-0.000012, 0.000048] 0.000006 [-0.000042, 0.000052] 0.000016 0.000068
+far win 0.454970 [0.372762, 0.543077] 0.197157 [0.159763, 0.238417] 0.257812 [0.204142, 0.312174] 0.197157 0.078535
+far fixedWin 0.455458 [0.373176, 0.543688] 0.197374 [0.159993, 0.238620] 0.258084 [0.204339, 0.312222] 0.197374 0.078597
+far both 0.274089 [0.192925, 0.365804] 0.095920 [0.062934, 0.134684] 0.178168 [0.125298, 0.236545] 0.095920 0.081001
+far transferV 0.218636 [0.161126, 0.279714] -0.002670 [-0.016829, 0.011664] 0.221306 [0.162330, 0.283814] -0.002670 0.087541
+far transferW 0.022477 [0.009278, 0.035797] -0.001071 [-0.004544, 0.002193] 0.023548 [0.010029, 0.036906] -0.001071 0.019401
+far transferD 0.195739 [0.144420, 0.250334] -0.001637 [-0.015510, 0.012347] 0.197376 [0.144087, 0.254046] -0.001637 0.078659
+far phiW 0.022687 [0.009353, 0.036110] -0.001052 [-0.004551, 0.002228] 0.023739 [0.010164, 0.037251] -0.001052 0.019504
+far phiD 0.195949 [0.144749, 0.250554] -0.001618 [-0.015415, 0.012392] 0.197567 [0.144248, 0.254366] -0.001618 0.078678
+far phiresid 0.011891 [0.001242, 0.022014] -0.000765 [-0.003617, 0.001850] 0.012655 [0.002202, 0.022799] -0.000765 0.015086
+far phispan 0.206746 [0.152006, 0.266353] -0.001906 [-0.016067, 0.012676] 0.208651 [0.151229, 0.269492] -0.001906 0.085095
+far winAfterV 0.070638 [0.040907, 0.109768] 0.142253 [0.114800, 0.173937] -0.071615 [-0.112807, -0.030707] 0.142253 0.058982
+far winAfterW 0.420790 [0.341946, 0.505927] 0.202799 [0.164931, 0.244453] 0.217990 [0.166775, 0.270250] 0.202799 0.075149
+far winAfterD 0.096354 [0.065036, 0.135376] 0.140951 [0.113824, 0.171441] -0.044596 [-0.085897, -0.003689] 0.140951 0.059316
+far bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+far bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+far K uncertainty page [0.327188, 0.353847] pair [0.281530, 0.397825] pairXpage [0.278705, 0.400550] block [0.265388, 0.420543] blockXpage [0.266049, 0.422889]
+far K.gap uncertainty page [0.325292, 0.363657] pair [0.286500, 0.402077] pairXpage [0.281732, 0.408433] block [0.270703, 0.423735] blockXpage [0.267118, 0.426445]
+far win.gap uncertainty page [0.235677, 0.278971] pair [0.217312, 0.296400] pairXpage [0.210938, 0.304213] block [0.209825, 0.306478] blockXpage [0.204142, 0.312174]
+far fixedWin.gap uncertainty page [0.236057, 0.279243] pair [0.217746, 0.296638] pairXpage [0.211365, 0.304315] block [0.210042, 0.306729] blockXpage [0.204339, 0.312222]
+far phiW.gap uncertainty page [0.020768, 0.026722] pair [0.009738, 0.037604] pairXpage [0.009519, 0.038202] block [0.010407, 0.037119] blockXpage [0.010164, 0.037251]
+far phiD.gap uncertainty page [0.184032, 0.210709] pair [0.159453, 0.235213] pairXpage [0.156856, 0.237530] block [0.146951, 0.250356] blockXpage [0.144248, 0.254366]
+far stockWin real/own-sham/page-sham counts 8449 3731 3731 of 9216 rates 91.678% 40.484% 40.484% gap vs own +51.194 pp [+48.322, +54.058]
+far win real/own-sham/page-sham counts 4193 1817 1817 of 9216 rates 45.497% 19.716% 19.716% gap vs own +25.781 pp [+20.414, +31.217]
+far fixedWin real/own-sham/page-sham counts 8395 3638 3638 of 18432 rates 45.546% 19.737% 19.737% gap vs own +25.808 pp [+20.434, +31.222]
+far both real/own-sham/page-sham counts 1263 442 442 of 4608 rates 27.409% 9.592% 9.592% gap vs own +17.817 pp [+12.530, +23.655]
+far stock score True stock win True key True strict True K vs 0.05 nat above verdict SUPPORTED
+=== far-minus-near pairs 72 templates 64 pair-pages 4608 histories 9216 blocks 36 decision CI blockXpage ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+far-minus-near stockT 2.171190 [1.861574, 2.504795] -0.022788 [-0.152938, 0.105677] 2.193978 [1.857796, 2.558934] -0.022788 0.499249
+far-minus-near stockWin 0.484484 [0.427734, 0.539456] 0.324436 [0.286350, 0.363675] 0.160048 [0.107218, 0.210354] 0.324436 0.073316
+far-minus-near K 0.251571 [0.179776, 0.328176] -0.003876 [-0.023383, 0.016542] 0.255447 [0.180867, 0.332613] -0.003876 0.109706
+far-minus-near win 0.296224 [0.219618, 0.374566] 0.144965 [0.110243, 0.183987] 0.151259 [0.102403, 0.201606] 0.144965 0.071631
+far-minus-near fixedWin 0.296387 [0.219747, 0.374546] 0.145562 [0.110731, 0.184733] 0.150825 [0.102363, 0.201009] 0.145562 0.071434
+far-minus-near transferV 0.163489 [0.108821, 0.220933] -0.002330 [-0.016442, 0.011749] 0.165819 [0.109479, 0.224807] -0.002330 0.082865
+far-minus-near phiW -0.014841 [-0.029070, -0.000051] -0.001098 [-0.004368, 0.001932] -0.013743 [-0.028140, 0.001002] -0.001098 0.020821
+far-minus-near phiD 0.178330 [0.128397, 0.232332] -0.001232 [-0.015269, 0.012838] 0.179562 [0.128535, 0.234301] -0.001232 0.076756
+far-minus-near T 0.251582 [0.179799, 0.328205] -0.003859 [-0.023373, 0.016567] 0.255441 [0.180879, 0.332627] -0.003859 0.109712
+far-minus-near both 0.235460 [0.159722, 0.321289] 0.090712 [0.058594, 0.128608] 0.144748 [0.096137, 0.198920] 0.090712 0.074263
+far-minus-near phiresid -0.017680 [-0.029696, -0.005458] -0.000747 [-0.003408, 0.001782] -0.016932 [-0.029378, -0.004657] -0.000747 0.017808
+far-minus-near phispan 0.181169 [0.127720, 0.239533] -0.001583 [-0.016042, 0.012653] 0.182752 [0.127261, 0.242813] -0.001583 0.083040
+far-minus-near K uncertainty page [0.241534, 0.261862] pair [0.192543, 0.307510] pairXpage [0.192384, 0.308844] block [0.180225, 0.326576] blockXpage [0.179776, 0.328176]
+far-minus-near K.gap uncertainty page [0.238976, 0.271334] pair [0.197558, 0.311363] pairXpage [0.194782, 0.316766] block [0.184571, 0.330677] blockXpage [0.180867, 0.332613]
+far-minus-near win.gap uncertainty page [0.135742, 0.166775] pair [0.109850, 0.191691] pairXpage [0.105726, 0.196750] block [0.105618, 0.195163] blockXpage [0.102403, 0.201606]
+far-minus-near fixedWin.gap uncertainty page [0.135525, 0.166267] pair [0.109667, 0.190972] pairXpage [0.104791, 0.195835] block [0.105435, 0.194553] blockXpage [0.102363, 0.201009]
+far-minus-near phiW.gap uncertainty page [-0.015894, -0.011550] pair [-0.030057, 0.002743] pairXpage [-0.029911, 0.003071] block [-0.027747, 0.001422] blockXpage [-0.028140, 0.001002]
+far-minus-near phiD.gap uncertainty page [0.166762, 0.192052] pair [0.142889, 0.215810] pairXpage [0.140867, 0.219290] block [0.130704, 0.231328] blockXpage [0.128535, 0.234301]
+far-minus-near sham-adjusted K lower>0 True D transfer phi lower>0 True
+Secondary positive lower bounds: paired K gap far-near True near individual W phi gap True paired descriptor D phi gap far-near True
+Identical 0:96 tag rows among nearest pairs 37 of 72 遍片 新清 呀啊 只就 個刻 草木 吧嘛 賣買 先曾 十四 什怎 輪分 走行 出入 雙兩 身手 千三 酒杯 嗎呢 第此 越最 七百 夕宵 那這 於從 喊呼 姐姊 窗門 者啦 亮螢 桃葉 敢會 與和 邊中 睡醒 每萬 面頭
+Tag-only subgroup (descriptive means): K 0.078368 K.sham -0.001129 K.gap 0.079497 win 0.148438 win.sham 0.047931 win.gap 0.100507 phiW.gap 0.039959 phiD.gap 0.008543
+near K positive pair means 70 of 72 range -0.001235 0.347524
+near K.gap positive pair means 70 of 72 range -0.001001 0.337753
+near win.gap positive pair means 67 of 72 range -0.031250 0.406250
+near fixedWin.gap positive pair means 67 of 72 range -0.031250 0.406250
+near phiW.gap positive pair means 68 of 72 range -0.011215 0.165031
+near phiD.gap positive pair means 58 of 72 range -0.013134 0.128388
+far K positive pair means 68 of 72 range -0.155075 0.985211
+far K.gap positive pair means 67 of 72 range -0.161922 0.990464
+far win.gap positive pair means 65 of 72 range -0.125000 0.593750
+far fixedWin.gap positive pair means 65 of 72 range -0.125000 0.597656
+far phiW.gap positive pair means 47 of 72 range -0.114271 0.216756
+far phiD.gap positive pair means 64 of 72 range -0.178113 0.585560
+pair exact 裏裡 cos 1.000000 stockT 0.095907 stockWin.gap 0.035156 K -0.007377 K.sham -0.001925 K.gap -0.005452 win 0.027344 win.sham 0.021484 win.gap 0.005859 fixedWin.gap 0.005859 phiW.gap -0.002028 phiD.gap -0.000269
+pair exact 先曾 cos 0.926971 stockT 0.500128 stockWin.gap 0.273438 K 0.046877 K.sham -0.000777 K.gap 0.047654 win 0.085938 win.sham 0.017578 win.gap 0.068359 fixedWin.gap 0.068359 phiW.gap 0.023305 phiD.gap 0.001023
+pair exactFar 裏曾 cos -0.062680 stockT 1.673993 stockWin.gap 0.546875 K 0.195141 K.sham -0.001203 K.gap 0.196345 win 0.269531 win.sham 0.097656 win.gap 0.171875 fixedWin.gap 0.171875 phiW.gap -0.050258 phiD.gap 0.113041
+pair exactFar 先裡 cos -0.060600 stockT 1.309079 stockWin.gap 0.361328 K 0.074199 K.sham -0.000423 K.gap 0.074622 win 0.162109 win.sham 0.130859 win.gap 0.031250 fixedWin.gap 0.029297 phiW.gap -0.034674 phiD.gap 0.043773
+pair sign ~。 cos 1.000000 stockT 0.955530 stockWin.gap 0.226562 K 0.009513 K.sham 0.010990 K.gap -0.001476 win 0.031250 win.sham 0.093750 win.gap -0.062500 fixedWin.gap -0.062500 phiW.gap -0.095667 phiD.gap 0.000000
+pair sign ⏎？ cos 1.000000 stockT 1.025711 stockWin.gap 0.468750 K -0.013891 K.sham 0.001603 K.gap -0.015494 win 0.046875 win.sham 0.046875 win.gap 0.000000 fixedWin.gap 0.000000 phiW.gap -0.059480 phiD.gap 0.000000
+pair sign ~⏎ cos 1.000000 stockT 0.312735 stockWin.gap 0.289062 K 0.141993 K.sham 0.000339 K.gap 0.141654 win 0.250000 win.sham 0.039062 win.gap 0.210938 fixedWin.gap 0.199219 phiW.gap 0.117928 phiD.gap 0.000000
+pair sign 。！ cos 1.000000 stockT 0.150292 stockWin.gap 0.070312 K 0.024251 K.sham -0.000242 K.gap 0.024493 win 0.070312 win.sham 0.039062 win.gap 0.031250 fixedWin.gap 0.035156 phiW.gap 0.014639 phiD.gap 0.000000
+pair sign ~？ cos 1.000000 stockT 0.995802 stockWin.gap 0.382812 K 0.059999 K.sham 0.011473 K.gap 0.048525 win 0.140625 win.sham 0.062500 win.gap 0.078125 fixedWin.gap 0.078125 phiW.gap -0.060413 phiD.gap 0.000000
+pair sign ⏎！ cos 1.000000 stockT 0.775386 stockWin.gap 0.398438 K 0.040868 K.sham 0.017002 K.gap 0.023867 win 0.070312 win.sham 0.101562 win.gap -0.031250 fixedWin.gap -0.031250 phiW.gap -0.018621 phiD.gap 0.000000
+pair sign ~！ cos 1.000000 stockT 0.692021 stockWin.gap 0.335938 K 0.062506 K.sham -0.001321 K.gap 0.063827 win 0.062500 win.sham 0.054688 win.gap 0.007812 fixedWin.gap 0.011719 phiW.gap -0.018445 phiD.gap 0.000000
+pair sign 。？ cos 1.000000 stockT 0.065290 stockWin.gap 0.046875 K 0.006962 K.sham -0.002436 K.gap 0.009397 win 0.023438 win.sham 0.031250 win.gap -0.007812 fixedWin.gap -0.003906 phiW.gap 0.003398 phiD.gap 0.000000
+pair sign 。⏎ cos 1.000000 stockT 0.905665 stockWin.gap 0.406250 K -0.005836 K.sham -0.000041 K.gap -0.005795 win 0.046875 win.sham 0.046875 win.gap 0.000000 fixedWin.gap 0.000000 phiW.gap -0.043915 phiD.gap 0.000000
+pair sign ？！ cos 1.000000 stockT 0.130003 stockWin.gap -0.015625 K 0.013756 K.sham 0.000880 K.gap 0.012876 win 0.007812 win.sham 0.000000 win.gap 0.007812 fixedWin.gap 0.015625 phiW.gap 0.003076 phiD.gap 0.000000
+pair punct ，␣ cos 1.000000 stockT 0.352898 stockWin.gap 0.195312 K -0.062620 K.sham 0.000485 K.gap -0.063105 win 0.007812 win.sham 0.062500 win.gap -0.054688 fixedWin.gap -0.054688 phiW.gap -0.072217 phiD.gap 0.000000
+pair punct ~。 cos 1.000000 stockT 0.991039 stockWin.gap 0.382812 K 0.007231 K.sham -0.005243 K.gap 0.012474 win 0.062500 win.sham 0.085938 win.gap -0.023438 fixedWin.gap -0.027344 phiW.gap -0.081538 phiD.gap 0.000000
+=== twin-裏裡 pairs 1 templates 256 pair-pages 256 histories 512 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+twin-裏裡 stockT 0.095907 [0.093589, 0.098166] -0.004282 [-0.015933, 0.007277] 0.100189 [0.088147, 0.112017] 0.001927 0.016956
+twin-裏裡 stockWin 0.072266 [0.050781, 0.094971] 0.037109 [0.019531, 0.056641] 0.035156 [0.005859, 0.064453] 0.054688 0.043309
+twin-裏裡 stockBoth 0.007812 [0.000000, 0.019531] 0.011719 [0.000000, 0.027344] -0.003906 [-0.023438, 0.011719] 0.003906 0.024722
+twin-裏裡 M0 -0.005110 [-0.008565, -0.001485] -0.001065 [-0.005766, 0.003721] -0.004046 [-0.007874, -0.000139] -0.000867 0.005544
+twin-裏裡 M1 -0.009651 [-0.013303, -0.005944] -0.002777 [-0.007245, 0.001893] -0.006875 [-0.010987, -0.002955] -0.000678 0.005710
+twin-裏裡 T -0.007381 [-0.008351, -0.006347] -0.001921 [-0.004243, 0.000391] -0.005460 [-0.007989, -0.002851] -0.000773 0.003640
+twin-裏裡 K -0.007377 [-0.008349, -0.006343] -0.001925 [-0.004248, 0.000380] -0.005452 [-0.007982, -0.002840] -0.000777 0.003641
+twin-裏裡 R -0.000004 [-0.000008, 0.000001] 0.000005 [-0.000001, 0.000011] -0.000008 [-0.000016, -0.000001] 0.000004 0.000011
+twin-裏裡 win 0.027344 [0.013672, 0.042969] 0.021484 [0.009766, 0.035156] 0.005859 [-0.011719, 0.023438] 0.017578 0.025186
+twin-裏裡 fixedWin 0.026367 [0.013672, 0.041016] 0.020508 [0.009766, 0.033203] 0.005859 [-0.010742, 0.022461] 0.017578 0.024288
+twin-裏裡 both 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+twin-裏裡 transferV -0.003361 [-0.004135, -0.002507] -0.001063 [-0.002877, 0.000753] -0.002297 [-0.004325, -0.000368] -0.000601 0.002811
+twin-裏裡 transferW -0.003361 [-0.004135, -0.002507] -0.001330 [-0.002759, 0.000088] -0.002031 [-0.003687, -0.000394] -0.000601 0.002351
+twin-裏裡 transferD 0.000000 [0.000000, 0.000000] 0.000272 [-0.000591, 0.001148] -0.000272 [-0.001148, 0.000591] 0.000000 0.001254
+twin-裏裡 phiW -0.003361 [-0.004135, -0.002507] -0.001333 [-0.002754, 0.000072] -0.002028 [-0.003684, -0.000399] -0.000601 0.002344
+twin-裏裡 phiD 0.000000 [0.000000, 0.000000] 0.000269 [-0.000595, 0.001141] -0.000269 [-0.001141, 0.000595] 0.000000 0.001251
+twin-裏裡 phiresid -0.003361 [-0.004135, -0.002507] -0.001354 [-0.002350, -0.000367] -0.002007 [-0.003256, -0.000727] -0.000601 0.001814
+twin-裏裡 phispan -0.000000 [-0.000000, 0.000000] 0.000291 [-0.001127, 0.001692] -0.000291 [-0.001692, 0.001127] -0.000000 0.001990
+twin-裏裡 winAfterV 0.025391 [0.012451, 0.039062] 0.025391 [0.013672, 0.039062] 0.000000 [-0.017578, 0.017578] 0.035156 0.024038
+twin-裏裡 winAfterW 0.025391 [0.012451, 0.039062] 0.021484 [0.009766, 0.035156] 0.003906 [-0.015625, 0.021484] 0.035156 0.027203
+twin-裏裡 winAfterD 0.027344 [0.013672, 0.042969] 0.025391 [0.013672, 0.039062] 0.001953 [-0.015625, 0.019531] 0.017578 0.026028
+twin-裏裡 bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+twin-裏裡 bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+twin-裏裡 K uncertainty page [-0.008349, -0.006343]
+twin-裏裡 K.gap uncertainty page [-0.007982, -0.002840]
+twin-裏裡 win.gap uncertainty page [-0.011719, 0.023438]
+twin-裏裡 fixedWin.gap uncertainty page [-0.010742, 0.022461]
+twin-裏裡 phiW.gap uncertainty page [-0.003684, -0.000399]
+twin-裏裡 phiD.gap uncertainty page [-0.001141, 0.000595]
+twin-裏裡 stockWin real/own-sham/page-sham counts 37 19 28 of 512 rates 7.227% 3.711% 5.469% gap vs own +3.516 pp [+0.586, +6.445]
+twin-裏裡 win real/own-sham/page-sham counts 14 11 9 of 512 rates 2.734% 2.148% 1.758% gap vs own +0.586 pp [-1.172, +2.344]
+twin-裏裡 fixedWin real/own-sham/page-sham counts 27 21 18 of 1024 rates 2.637% 2.051% 1.758% gap vs own +0.586 pp [-1.074, +2.246]
+twin-裏裡 both real/own-sham/page-sham counts 0 0 0 of 256 rates 0.000% 0.000% 0.000% gap vs own +0.000 pp [+0.000, +0.000]
+twin-裏裡 stock score True stock win True key False strict False K vs 0.05 nat below verdict REFUTED direction
+=== twinFar-裏曾 pairs 1 templates 256 pair-pages 256 histories 512 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+twinFar-裏曾 stockT 1.673993 [1.645351, 1.702333] -0.008796 [-0.162972, 0.151171] 1.682789 [1.519807, 1.843022] -0.001227 0.230003
+twinFar-裏曾 stockWin 0.875000 [0.841797, 0.906250] 0.328125 [0.281250, 0.378906] 0.546875 [0.490967, 0.600830] 0.378906 0.078203
+twinFar-裏曾 stockBoth 0.785156 [0.734375, 0.835938] 0.203125 [0.156250, 0.253906] 0.582031 [0.515625, 0.644531] 0.296875 0.088903
+twinFar-裏曾 M0 0.192923 [0.175647, 0.210843] -0.002198 [-0.022735, 0.019018] 0.195122 [0.173668, 0.216959] -0.000800 0.031025
+twinFar-裏曾 M1 0.197446 [0.181030, 0.213130] -0.000194 [-0.022042, 0.022061] 0.197640 [0.176653, 0.219104] 0.000016 0.030472
+twinFar-裏曾 T 0.195185 [0.183982, 0.206560] -0.001196 [-0.018349, 0.015537] 0.196381 [0.176165, 0.217304] -0.000392 0.029226
+twinFar-裏曾 K 0.195141 [0.183938, 0.206506] -0.001203 [-0.018352, 0.015525] 0.196345 [0.176160, 0.217286] -0.000423 0.029217
+twinFar-裏曾 R 0.000043 [0.000010, 0.000075] 0.000007 [-0.000028, 0.000041] 0.000036 [-0.000009, 0.000082] 0.000031 0.000065
+twinFar-裏曾 win 0.269531 [0.234375, 0.304688] 0.097656 [0.074219, 0.123047] 0.171875 [0.134766, 0.208984] 0.130859 0.053181
+twinFar-裏曾 fixedWin 0.268555 [0.233398, 0.303711] 0.096680 [0.072266, 0.122070] 0.171875 [0.135742, 0.208984] 0.132812 0.052797
+twinFar-裏曾 both 0.046875 [0.023438, 0.074219] 0.007812 [0.000000, 0.019531] 0.039062 [0.015625, 0.066406] 0.027344 0.033731
+twinFar-裏曾 transferV 0.059893 [0.050754, 0.068892] -0.002889 [-0.012097, 0.006089] 0.062782 [0.050626, 0.075797] -0.000052 0.018112
+twinFar-裏曾 transferW -0.050202 [-0.054583, -0.045998] -0.000206 [-0.006445, 0.005914] -0.049995 [-0.057733, -0.042344] 0.001364 0.011021
+twinFar-裏曾 transferD 0.110789 [0.102535, 0.119071] -0.002514 [-0.014750, 0.009197] 0.113303 [0.098668, 0.128465] -0.001652 0.021417
+twinFar-裏曾 phiW -0.050549 [-0.054930, -0.046342] -0.000291 [-0.006563, 0.005849] -0.050258 [-0.057978, -0.042630] 0.001482 0.011016
+twinFar-裏曾 phiD 0.110442 [0.102155, 0.118689] -0.002599 [-0.014871, 0.009158] 0.113041 [0.098252, 0.128245] -0.001534 0.021447
+twinFar-裏曾 phiresid -0.030072 [-0.033684, -0.026599] -0.001106 [-0.003844, 0.001781] -0.028966 [-0.033591, -0.024579] 0.000707 0.006470
+twinFar-裏曾 phispan 0.089965 [0.081817, 0.098180] -0.001784 [-0.010818, 0.006998] 0.091749 [0.079823, 0.104436] -0.000759 0.017663
+twinFar-裏曾 winAfterV 0.042969 [0.025391, 0.060547] 0.042969 [0.025391, 0.060547] 0.000000 [-0.021484, 0.021484] 0.042969 0.030896
+twinFar-裏曾 winAfterW 0.472656 [0.427734, 0.515625] 0.134766 [0.107422, 0.164062] 0.337891 [0.289062, 0.384766] 0.179688 0.069372
+twinFar-裏曾 winAfterD 0.042969 [0.025391, 0.060547] 0.072266 [0.050781, 0.093750] -0.029297 [-0.056641, -0.001953] 0.056641 0.039409
+twinFar-裏曾 bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+twinFar-裏曾 bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+twinFar-裏曾 K uncertainty page [0.183938, 0.206506]
+twinFar-裏曾 K.gap uncertainty page [0.176160, 0.217286]
+twinFar-裏曾 win.gap uncertainty page [0.134766, 0.208984]
+twinFar-裏曾 fixedWin.gap uncertainty page [0.135742, 0.208984]
+twinFar-裏曾 phiW.gap uncertainty page [-0.057978, -0.042630]
+twinFar-裏曾 phiD.gap uncertainty page [0.098252, 0.128245]
+twinFar-裏曾 stockWin real/own-sham/page-sham counts 448 168 194 of 512 rates 87.500% 32.812% 37.891% gap vs own +54.688 pp [+49.097, +60.083]
+twinFar-裏曾 win real/own-sham/page-sham counts 138 50 67 of 512 rates 26.953% 9.766% 13.086% gap vs own +17.188 pp [+13.477, +20.898]
+twinFar-裏曾 fixedWin real/own-sham/page-sham counts 275 99 136 of 1024 rates 26.855% 9.668% 13.281% gap vs own +17.188 pp [+13.574, +20.898]
+twinFar-裏曾 both real/own-sham/page-sham counts 12 2 7 of 256 rates 4.688% 0.781% 2.734% gap vs own +3.906 pp [+1.562, +6.641]
+twinFar-裏曾 stock score True stock win True key True strict True K vs 0.05 nat above verdict SUPPORTED
+=== twinDiff-0 pairs 1 templates 256 pair-pages 256 histories 512 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+twinDiff-0 stockT 1.578086 [1.549829, 1.606404] -0.004514 [-0.149488, 0.145638] 1.582600 [1.431134, 1.731806] -0.003155 0.215260
+twinDiff-0 stockWin 0.802734 [0.765625, 0.837891] 0.291016 [0.244141, 0.341797] 0.511719 [0.453125, 0.566406] 0.324219 0.082622
+twinDiff-0 K 0.202519 [0.191194, 0.213956] 0.000722 [-0.015063, 0.016179] 0.201797 [0.182516, 0.221546] 0.000354 0.027664
+twinDiff-0 win 0.242188 [0.205078, 0.277344] 0.076172 [0.050781, 0.103516] 0.166016 [0.126953, 0.207031] 0.113281 0.058389
+twinDiff-0 fixedWin 0.242188 [0.205078, 0.277344] 0.076172 [0.050781, 0.102539] 0.166016 [0.126953, 0.207031] 0.115234 0.057961
+twinDiff-0 transferV 0.063254 [0.054171, 0.072220] -0.001826 [-0.010516, 0.006624] 0.065080 [0.052972, 0.077672] 0.000549 0.017643
+twinDiff-0 phiW -0.047188 [-0.051456, -0.043076] 0.001042 [-0.006256, 0.007938] -0.048230 [-0.056781, -0.039771] 0.002083 0.012128
+twinDiff-0 phiD 0.110442 [0.102155, 0.118689] -0.002868 [-0.014663, 0.008718] 0.113310 [0.098878, 0.128181] -0.001534 0.020961
+twinDiff-0 T 0.202565 [0.191240, 0.214007] 0.000724 [-0.015081, 0.016169] 0.201841 [0.182541, 0.221595] 0.000381 0.027674
+twinDiff-0 both 0.046875 [0.023438, 0.074219] 0.007812 [0.000000, 0.019531] 0.039062 [0.015625, 0.066406] 0.027344 0.033731
+twinDiff-0 phiresid -0.026711 [-0.030253, -0.023333] 0.000249 [-0.002518, 0.003119] -0.026959 [-0.031640, -0.022611] 0.001308 0.006402
+twinDiff-0 phispan 0.089965 [0.081817, 0.098180] -0.002074 [-0.010635, 0.006403] 0.092039 [0.080572, 0.104048] -0.000759 0.017082
+twinDiff-0 K uncertainty page [0.191194, 0.213956]
+twinDiff-0 K.gap uncertainty page [0.182516, 0.221546]
+twinDiff-0 win.gap uncertainty page [0.126953, 0.207031]
+twinDiff-0 fixedWin.gap uncertainty page [0.126953, 0.207031]
+twinDiff-0 phiW.gap uncertainty page [-0.056781, -0.039771]
+twinDiff-0 phiD.gap uncertainty page [0.098878, 0.128181]
+twinDiff-0 sham-adjusted K lower>0 True D transfer phi lower>0 True
+five excluding focal pairs with ~ stockT 0.508725 stockT.gap 0.510982 stockWin.gap 0.229167 K 0.011018 K.gap 0.008224 win.gap 0.000000 fixedWin.gap 0.002604
+five excluding focal pairs with 。 stockT 0.655276 stockT.gap 0.655992 stockWin.gap 0.309896 K 0.050872 K.gap 0.045876 win.gap 0.045573 fixedWin.gap 0.045573
+five excluding focal pairs with ⏎ stockT 0.498156 stockT.gap 0.499241 stockWin.gap 0.174479 K 0.029498 K.gap 0.026274 win.gap 0.009115 fixedWin.gap 0.012370
+five excluding focal pairs with ？ stockT 0.631938 stockT.gap 0.633898 stockWin.gap 0.287760 K 0.045549 K.gap 0.041095 win.gap 0.026042 fixedWin.gap 0.025391
+five excluding focal pairs with ！ stockT 0.710122 stockT.gap 0.714106 stockWin.gap 0.303385 K 0.033123 K.gap 0.029468 win.gap 0.036458 fixedWin.gap 0.035156
+=== five pairs 10 templates 64 pair-pages 640 histories 1280 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+five stockT 0.600844 [0.580331, 0.623196] -0.002000 [-0.058203, 0.053126] 0.602844 [0.542175, 0.668271] -0.002000 0.090530
+five stockWin 0.439844 [0.394531, 0.484375] 0.178906 [0.146875, 0.213281] 0.260937 [0.224219, 0.299219] 0.178906 0.053496
+five stockBoth 0.270313 [0.212500, 0.328125] 0.100000 [0.070312, 0.132812] 0.170313 [0.128125, 0.215625] 0.100000 0.063396
+five M0 0.039051 [0.030566, 0.048056] 0.009088 [0.000419, 0.017867] 0.029963 [0.020382, 0.038936] 0.009088 0.013547
+five M1 0.028928 [0.019581, 0.037821] -0.001543 [-0.010970, 0.007233] 0.030471 [0.021659, 0.038804] -0.001543 0.012193
+five T 0.033990 [0.028850, 0.039312] 0.003772 [-0.001616, 0.009815] 0.030217 [0.021277, 0.038658] 0.003772 0.012359
+five K 0.034012 [0.028895, 0.039343] 0.003825 [-0.001586, 0.009851] 0.030187 [0.021214, 0.038605] 0.003825 0.012384
+five R -0.000023 [-0.000129, 0.000066] -0.000052 [-0.000140, 0.000009] 0.000030 [-0.000048, 0.000122] -0.000052 0.000121
+five win 0.075000 [0.053906, 0.098437] 0.051562 [0.035156, 0.070312] 0.023438 [-0.002344, 0.048438] 0.051562 0.036474
+five fixedWin 0.075000 [0.054053, 0.098047] 0.050781 [0.034766, 0.069141] 0.024219 [-0.000244, 0.048828] 0.050781 0.035196
+five both 0.009375 [0.003125, 0.017188] 0.000000 [0.000000, 0.000000] 0.009375 [0.003125, 0.017188] 0.000000 0.010111
+five transferV -0.010799 [-0.015356, -0.006511] 0.004951 [-0.003780, 0.014453] -0.015750 [-0.027798, -0.004884] 0.004951 0.016814
+five transferW -0.010799 [-0.015356, -0.006511] 0.004951 [-0.003780, 0.014453] -0.015750 [-0.027798, -0.004884] 0.004951 0.016814
+five transferD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+five phiW -0.010799 [-0.015356, -0.006511] 0.004951 [-0.003780, 0.014453] -0.015750 [-0.027798, -0.004884] 0.004951 0.016814
+five phiD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+five phiresid -0.010799 [-0.015356, -0.006511] 0.004951 [-0.003780, 0.014453] -0.015750 [-0.027798, -0.004884] 0.004951 0.016814
+five phispan -0.000000 [-0.000000, -0.000000] -0.000000 [-0.000000, 0.000000] -0.000000 [-0.000000, -0.000000] -0.000000 0.000000
+five winAfterV 0.088281 [0.065625, 0.112500] 0.066406 [0.049219, 0.085156] 0.021875 [0.002344, 0.042969] 0.066406 0.028753
+five winAfterW 0.088281 [0.065625, 0.112500] 0.066406 [0.049219, 0.085156] 0.021875 [0.002344, 0.042969] 0.066406 0.028753
+five winAfterD 0.075000 [0.053906, 0.098437] 0.051562 [0.035156, 0.070312] 0.023438 [-0.002344, 0.048438] 0.051562 0.036474
+five bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+five bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+five K uncertainty page [0.028895, 0.039343] pair [0.010411, 0.064080] pairXpage [0.009813, 0.063886]
+five K.gap uncertainty page [0.021214, 0.038605] pair [0.006936, 0.060325] pairXpage [0.003882, 0.061400]
+five win.gap uncertainty page [-0.002344, 0.048438] pair [-0.014063, 0.073438] pairXpage [-0.025000, 0.079688]
+five fixedWin.gap uncertainty page [-0.000244, 0.048828] pair [-0.012109, 0.071875] pairXpage [-0.023047, 0.077734]
+five phiW.gap uncertainty page [-0.027798, -0.004884] pair [-0.046939, 0.021436] pairXpage [-0.052607, 0.022177]
+five phiD.gap uncertainty page [0.000000, 0.000000] pair [0.000000, 0.000000] pairXpage [0.000000, 0.000000]
+five stockWin real/own-sham/page-sham counts 563 229 229 of 1280 rates 43.984% 17.891% 17.891% gap vs own +26.094 pp [+22.422, +29.922]
+five win real/own-sham/page-sham counts 96 66 66 of 1280 rates 7.500% 5.156% 5.156% gap vs own +2.344 pp [-0.234, +4.844]
+five fixedWin real/own-sham/page-sham counts 192 130 130 of 2560 rates 7.500% 5.078% 5.078% gap vs own +2.422 pp [-0.024, +4.883]
+five both real/own-sham/page-sham counts 6 0 0 of 640 rates 0.938% 0.000% 0.000% gap vs own +0.938 pp [+0.312, +1.719]
+five stock score True stock win True key True strict False K vs 0.05 nat below verdict PARTIALLY SUPPORTED
+=== commaSpace pairs 1 templates 64 pair-pages 64 histories 128 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+commaSpace stockT 0.352898 [0.333250, 0.374168] 0.011863 [-0.104452, 0.134712] 0.341035 [0.220637, 0.457316] -0.004059 0.168587
+commaSpace stockWin 0.304688 [0.218750, 0.398438] 0.109375 [0.062500, 0.164062] 0.195312 [0.085938, 0.309570] 0.125000 0.158939
+commaSpace stockBoth 0.156250 [0.078125, 0.250000] 0.000000 [0.000000, 0.000000] 0.156250 [0.078125, 0.250000] 0.000000 0.127168
+commaSpace M0 -0.066367 [-0.082941, -0.050572] -0.002547 [-0.017967, 0.013219] -0.063820 [-0.075955, -0.052517] -0.011898 0.016895
+commaSpace M1 -0.058835 [-0.075941, -0.042209] 0.003318 [-0.014493, 0.020901] -0.062153 [-0.074169, -0.050455] 0.001388 0.017038
+commaSpace T -0.062601 [-0.070644, -0.055263] 0.000386 [-0.007259, 0.008075] -0.062987 [-0.073707, -0.052986] -0.005255 0.014772
+commaSpace K -0.062620 [-0.070647, -0.055270] 0.000485 [-0.007195, 0.008191] -0.063105 [-0.073826, -0.053087] -0.005243 0.014796
+commaSpace R 0.000019 [-0.000046, 0.000090] -0.000099 [-0.000212, 0.000005] 0.000118 [-0.000003, 0.000256] -0.000011 0.000186
+commaSpace win 0.007812 [0.000000, 0.023438] 0.062500 [0.023438, 0.109375] -0.054688 [-0.093750, -0.023438] 0.085938 0.054881
+commaSpace fixedWin 0.007812 [0.000000, 0.023438] 0.062500 [0.023438, 0.109375] -0.054688 [-0.093750, -0.023438] 0.085938 0.054881
+commaSpace both 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+commaSpace transferV -0.073487 [-0.080877, -0.066507] -0.001270 [-0.017848, 0.015224] -0.072217 [-0.089655, -0.055643] -0.007993 0.024092
+commaSpace transferW -0.073487 [-0.080877, -0.066507] -0.001270 [-0.017848, 0.015224] -0.072217 [-0.089655, -0.055643] -0.007993 0.024092
+commaSpace transferD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+commaSpace phiW -0.073487 [-0.080877, -0.066507] -0.001270 [-0.017848, 0.015224] -0.072217 [-0.089655, -0.055643] -0.007993 0.024092
+commaSpace phiD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+commaSpace phiresid -0.073487 [-0.080877, -0.066507] -0.001270 [-0.017848, 0.015224] -0.072217 [-0.089655, -0.055643] -0.007993 0.024092
+commaSpace phispan -0.000000 [-0.000000, 0.000000] 0.000000 [-0.000000, 0.000000] -0.000000 [-0.000000, 0.000000] -0.000000 0.000000
+commaSpace winAfterV 0.140625 [0.078125, 0.210938] 0.085938 [0.039062, 0.132812] 0.054688 [-0.015625, 0.132812] 0.117188 0.106537
+commaSpace winAfterW 0.140625 [0.078125, 0.210938] 0.085938 [0.039062, 0.132812] 0.054688 [-0.015625, 0.132812] 0.117188 0.106537
+commaSpace winAfterD 0.007812 [0.000000, 0.023438] 0.062500 [0.023438, 0.109375] -0.054688 [-0.093750, -0.023438] 0.085938 0.054881
+commaSpace bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+commaSpace bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+commaSpace K uncertainty page [-0.070647, -0.055270]
+commaSpace K.gap uncertainty page [-0.073826, -0.053087]
+commaSpace win.gap uncertainty page [-0.093750, -0.023438]
+commaSpace fixedWin.gap uncertainty page [-0.093750, -0.023438]
+commaSpace phiW.gap uncertainty page [-0.089655, -0.055643]
+commaSpace phiD.gap uncertainty page [0.000000, 0.000000]
+commaSpace stockWin real/own-sham/page-sham counts 39 14 16 of 128 rates 30.469% 10.938% 12.500% gap vs own +19.531 pp [+8.594, +30.957]
+commaSpace win real/own-sham/page-sham counts 1 8 11 of 128 rates 0.781% 6.250% 8.594% gap vs own -5.469 pp [-9.375, -2.344]
+commaSpace fixedWin real/own-sham/page-sham counts 2 16 22 of 256 rates 0.781% 6.250% 8.594% gap vs own -5.469 pp [-9.375, -2.344]
+commaSpace both real/own-sham/page-sham counts 0 0 0 of 64 rates 0.000% 0.000% 0.000% gap vs own +0.000 pp [+0.000, +0.000]
+commaSpace stock score True stock win True key False strict False K vs 0.05 nat below verdict REFUTED direction
+=== allSigns pairs 11 templates 64 pair-pages 704 histories 1408 blocks - decision CI page ===
+metric   real [lo, hi]   own-cue-sham [lo, hi]   gap [lo, hi]   same-page-sham   approximate 80% resolution(gap)
+allSigns stockT 0.578303 [0.558299, 0.600092] -0.000740 [-0.048086, 0.045821] 0.579043 [0.527435, 0.635183] -0.002187 0.077710
+allSigns stockWin 0.427557 [0.381392, 0.473011] 0.172585 [0.144442, 0.203125] 0.254972 [0.218750, 0.291637] 0.174006 0.051975
+allSigns stockBoth 0.259943 [0.203125, 0.315341] 0.090909 [0.063920, 0.120739] 0.169034 [0.127841, 0.214489] 0.090909 0.061465
+allSigns M0 0.029468 [0.022180, 0.037214] 0.008030 [0.000620, 0.015538] 0.021438 [0.012509, 0.029809] 0.007180 0.012463
+allSigns M1 0.020949 [0.012795, 0.028635] -0.001101 [-0.008976, 0.006347] 0.022051 [0.014054, 0.029657] -0.001277 0.011232
+allSigns T 0.025209 [0.020367, 0.030152] 0.003465 [-0.001322, 0.008932] 0.021744 [0.013536, 0.029487] 0.002952 0.011373
+allSigns K 0.025227 [0.020393, 0.030168] 0.003521 [-0.001255, 0.008970] 0.021706 [0.013474, 0.029475] 0.003000 0.011393
+allSigns R -0.000019 [-0.000118, 0.000065] -0.000057 [-0.000134, -0.000001] 0.000038 [-0.000035, 0.000127] -0.000049 0.000116
+allSigns win 0.068892 [0.049716, 0.090909] 0.052557 [0.036222, 0.071023] 0.016335 [-0.007102, 0.039773] 0.054688 0.034047
+allSigns fixedWin 0.068892 [0.049716, 0.089844] 0.051847 [0.035511, 0.069957] 0.017045 [-0.006037, 0.040128] 0.053977 0.032879
+allSigns both 0.008523 [0.002841, 0.015625] 0.000000 [0.000000, 0.000000] 0.008523 [0.002841, 0.015625] 0.000000 0.009192
+allSigns transferV -0.016498 [-0.020971, -0.012176] 0.004385 [-0.003138, 0.012675] -0.020883 [-0.031957, -0.010942] 0.003774 0.015108
+allSigns transferW -0.016498 [-0.020971, -0.012176] 0.004385 [-0.003138, 0.012675] -0.020883 [-0.031957, -0.010942] 0.003774 0.015108
+allSigns transferD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+allSigns phiW -0.016498 [-0.020971, -0.012176] 0.004385 [-0.003138, 0.012675] -0.020883 [-0.031957, -0.010942] 0.003774 0.015108
+allSigns phiD 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+allSigns phiresid -0.016498 [-0.020971, -0.012176] 0.004385 [-0.003138, 0.012675] -0.020883 [-0.031957, -0.010942] 0.003774 0.015108
+allSigns phispan -0.000000 [-0.000000, -0.000000] -0.000000 [-0.000000, 0.000000] -0.000000 [-0.000000, -0.000000] -0.000000 0.000000
+allSigns winAfterV 0.093040 [0.068892, 0.119318] 0.068182 [0.050426, 0.086648] 0.024858 [0.004261, 0.046875] 0.071023 0.030432
+allSigns winAfterW 0.093040 [0.068892, 0.119318] 0.068182 [0.050426, 0.086648] 0.024858 [0.004261, 0.046875] 0.071023 0.030432
+allSigns winAfterD 0.068892 [0.049716, 0.090909] 0.052557 [0.036222, 0.071023] 0.016335 [-0.007102, 0.039773] 0.054688 0.034047
+allSigns bare 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+allSigns bareWin 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 [0.000000, 0.000000] 0.000000 0.000000
+allSigns K uncertainty page [0.020393, 0.030168] pair [-0.001825, 0.057687] pairXpage [-0.002586, 0.057778]
+allSigns K.gap uncertainty page [0.013474, 0.029475] pair [-0.005179, 0.054772] pairXpage [-0.006570, 0.055272]
+allSigns win.gap uncertainty page [-0.007102, 0.039773] pair [-0.019886, 0.064631] pairXpage [-0.028409, 0.070313]
+allSigns fixedWin.gap uncertainty page [-0.006037, 0.040128] pair [-0.017756, 0.062500] pairXpage [-0.026634, 0.068892]
+allSigns phiW.gap uncertainty page [-0.031957, -0.010942] pair [-0.049829, 0.015142] pairXpage [-0.052886, 0.016792]
+allSigns phiD.gap uncertainty page [0.000000, 0.000000] pair [0.000000, 0.000000] pairXpage [0.000000, 0.000000]
+allSigns stockWin real/own-sham/page-sham counts 602 243 245 of 1408 rates 42.756% 17.259% 17.401% gap vs own +25.497 pp [+21.875, +29.164]
+allSigns win real/own-sham/page-sham counts 97 74 77 of 1408 rates 6.889% 5.256% 5.469% gap vs own +1.634 pp [-0.710, +3.977]
+allSigns fixedWin real/own-sham/page-sham counts 194 146 152 of 2816 rates 6.889% 5.185% 5.398% gap vs own +1.705 pp [-0.604, +4.013]
+allSigns both real/own-sham/page-sham counts 6 0 0 of 704 rates 0.852% 0.000% 0.000% gap vs own +0.852 pp [+0.284, +1.562]
+allSigns stock score True stock win True key True strict False K vs 0.05 nat below verdict PARTIALLY SUPPORTED
+Caveat: leave-outs omit focal pairs containing one sign; it can remain as decoy. Fixed signs and spelling pair support no inferences to unseen cue inventory.
+Checks: max absolute errors (1e-9 tolerance)
+K_identity 2.22044604925e-16
+bare_equals_distance 0
+bare_margin 0
+bare_strict 0
+equal_cards_projection 5.16253706451e-15
+four_independent_queries 1.44328993201e-15
+hybrid_vs_direct_v 0
+identity_rebuild 0
+identity_value 0
+key_crossover 1.7763568394e-15
+no_future_leakage 0
+off_joint_logratio 3.99680288865e-15
+orthogonality 5.03063510776e-15
+projected_input 2.77555756156e-17
+released_input 0
+same_sham_after_trade_far 2.98372437868e-16
+same_sham_after_trade_far-minus-near 2.22044604925e-16
+same_sham_after_trade_near 2.77555756156e-17
+shapley_sum 2.22044604925e-16
+stock_joint_logratio 7.9936057773e-15
+sum_then_O_vs_patch 1.55431223448e-15
+twin_D_zero 0
+twin_W_is_all 0
+twin_resid_is_all 1.21153087562e-14
+twin_span_zero 1.12132525487e-14
+Separate poem seed 20261227
+artifact poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+artifact blocks.tsv 897f22d83089d94399e9efffbc31b2de43f399c70d606b796ce9abff9cdbd79b
+artifact templates.jsonl c3bb4963068768b1279dedcc90a11a7cb23fa088658f3b701006290f8eed39e9
+artifact trials.jsonl.gz 809da80446073b6c3b8ee60461ca6c871f32ec5cf9b47db0f411979206054e63
+artifact intervals.tsv cdc340e1b83c26bf3bbaa011d1c37bf417099adb91f0099913447588ac0ebd5f
+artifact pair_means.tsv f064ef81fbfcec0ec09fdb7b3ced2846780b9a00f085207b8fb97707423cbe36
+after model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+after config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+after PREREG.md sha256 a8363b1ce7b0f272513f605195242daf5c9414edbe7a4f17ba194649a0347bed
+after analyze.py sha256 aa920852051617cf6fc13c7e407a58d167aab6d9cf068c6874a8878821b6ed3c
+PASS technical gates and unchanged hashes 2026-12-27T13:05:55-05:00 elapsed 120.63s
+Post-run display and scalar checks (receipts.py), no new model results. Pair-role rows 160, pair-pages 11008, forced endings 88064, values checked 5760, max mean error 8.882e-16.
+Illustration, first panel first pair first template: 遍盈 and 片盈 at y slots 27 and 66; gap = earlier minus later for this page. After swap 片盈 and 遍盈. K 0.026897.
+Illustration h0: off d(遍) -0.787440 d(片) -0.904327.
+Illustration h1: off d(遍) -0.401099 d(片) -0.411496.
+First nearest pair 遍片 cosine 0.998382; mean K 0.068468; strict 14.062% vs 4.688% sham (display only).
+Checks passed; receipts.py sha256 52a317a7526a6b49669a50e1b8145b5a3ffe6ab1b0a61c21adb794bb9ce1b5b7

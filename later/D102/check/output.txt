@@ -1,0 +1,134 @@
+PRE 2026-12-27T11:26:46.725548-05:00
+PRE model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE PREREG.md sha256 6fca8c11d4941251f513c7ef4b7e31274155cbb05d55257cec5e8b852234af5f
+PRE replay.py sha256 ccb31d65c45856439ff157ba339fe08bd667c01dfb1dc191a756e5dabed4198c
+D102 source PREREG.md 2d1661e618572e78c7ae5fd3f99bd882fb9b2bfae47645b0f8f97bcc38322b38
+D102 source analyze.py 96bfd18b4fb415625056303cd1fcb7902f20ac5c678a9c9550e38b02ba735c26
+D102 source brief.md bf5aa8016bd6033047afc9bed58ceae6c1eb0bcaddde4db4557de8f059618fb2
+D102 source calls-or-targets.tsv 0e41e5f96b696d1af34bfa74714eef21dacc3828a94ed3154308bc6a8fa3f64b
+D102 source design.py 2b6bebe79304125324ec17140488db89f01c8296983a7ca33848fa99b98c8066
+D102 source followups.json 6d5bfc7bc8f05860c23186ce2acced2980d2e88738eecab23e0074a2cd246563
+D102 source grid-events.tsv.gz 40c7bf434f8d4cf1fbbc3a9a2be33f97f19d7d593abe1477708c53ce38ddd9ca
+D102 source index_line.txt b17acf7ddfea815d38f3e55587d7ecd35645796eb83213353339a6ff86fa8a16
+D102 source natural-events.tsv.gz 3f10d0456b143a77e793fb5a80c57bbd687b21c5bf9766180d1262d6ee0536d6
+D102 source output.txt de5172a3e57cd7d1665d8dada8b32eb47157c72dbc755325251fb71a0bd057d3
+D102 source poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+D102 source poems.jsonl 72c18ade7e5c38f2b8a3f13c22cbf3fdc389ef950099c8b6540da0146af93ec8
+D102 source read.tsv f3c91cc0bc3ec1d24bff1e589873f5e32613bc29bea8031361f1070157c08343
+D102 source receipts.py 38271bf0241bc5cf8c44786d4301c84a9eddb54d222a6b836244b4932541a6cf
+D102 chronology and both sets of pins agree with disk
+D102-v stock 2.16.0+cpu cpu torch.float64 threads 1 nice 15 id(見) 36
+D02-repl B L1 n97 {'layer': '1', 'neuron': '97', 'target': '相', 'id': '64', 'threshold_ge': '0.7338712418575384', 'hits': '25', 'fires': '27', 'support': '28', 'P': '0.9259259259259259', 'R': '0.8928571428571429', 'FPR': '0.00010431879824744419', 'passes': '0'}
+D02-repl C L1 n97 {'layer': '1', 'neuron': '97', 'target': '相', 'id': '64', 'threshold_ge': '0.714310359104622', 'hits': '42', 'fires': '45', 'support': '46', 'P': '0.9333333333333333', 'R': '0.9130434782608695', 'FPR': '7.821869948375658e-05', 'passes': '1'}
+C replay 480 poems; current 相 if L1 n97 >= 0.714310359104622 hits/calls/targets [42, 45, 46] boundary midpoint 0.714310359104622 PASS
+Nearest log frequencies [('相', 610), ('暖', 614), ('青', 644), ('願', 647)]
+Nearest log frequencies [('聽', 6589), ('字', 5569), ('月', 8048), ('名', 5283)]
+Nearest log frequencies [('夢', 2705), ('得', 2788), ('說', 2841), ('歌', 2485)]
+Stock.generate exact selected seeds [1271020000, 1271020005, 1271023200, 1271026399] ritual poem.txt 20261227 verified; all temp 0.85
+Teacher-forced stock RNG replay 6400 / 6400 poems 1271020000 .. 1271026399 ~ then 80 draws. Tokens 512000 mismatches 0
+READ per poem and per call/target ledgers verified 6400 687 max discrepancy 0 min margin 5.404314437740254e-05
+READ hits calls targets FP FN shift [513, 590, 610, 77, 97, 1] contributing poems [400, 469, 466, 73, 88, 1]
+false alarms Counter({'不': 41, '我': 29, '初': 4, '聽': 2, '看': 1})
+prevalence 0.119%
+natural PASS event keys, fields and NA pattern 38823 rows; 31 error checks; max 3.9968028886505635e-13
+natural recomputed donor edits {'clip': 9145, 'mute': 119163} total 128308 direct stock interventions {'clip': 515, 'mute': 530, 'mute_donor': 78, 'n64': 20, 'clip_donor': 5}
+natural max absolute error by field vs source TSV / stock reference {'original unedited': 3.219646771412954e-15, 'original raw': 2.9976021664879227e-15, 'direct_hook_clip': 1.2212453270876722e-15, 'residual norm': 2.7755575615628914e-17, 'direct_hook_mute': 1.27675647831893e-15, 'direct_hook_mute_donor': 1.887379141862766e-15, 'direct_hook_n64': 1.0547118733938987e-15, 'poem': 0.0, 'pos': 0.0, 'cue_index': 0.0, 'act': 8.881784197001252e-16, 'high': 0.0, 'excess': 8.881784197001252e-16, 'stock': 2.7755575615628914e-15, 'raw': 2.220446049250313e-15, 'clip': 2.7755575615628914e-15, 'clip_pp': 1.3322676295501878e-13, 'clip_raw_pp': 8.604228440844963e-14, 'clip_logodds': 7.105427357601002e-15, 'clip_n': 0.0, 'clip_donor_pp': 7.20464269840515e-14, 'clip_beat': 0.0, 'mute': 1.7763568394002505e-15, 'mute_pp': 3.4416913763379853e-13, 'mute_raw_pp': 2.886579864025407e-13, 'mute_logodds': 3.863576125695545e-14, 'mute_n': 0.0, 'mute_donor_pp': 2.573496971081113e-13, 'mute_beat': 0.0, 'n64_pp': 3.9968028886505635e-13, 'direct_hook_clip_donor': 3.885780586188048e-16}
+OUTPUT natural 相 clip 見 rank=2/384 signed_net_over_positive=0.164580 total_positive_pp=0.415209 top mean pp '知':+0.145718 '見':+0.068335 '思':+0.034561 '識':+0.030248 '得':+0.026902
+natural 相 clip top loss 知 0.146 見 0.068 pp
+OUTPUT natural 相 mute 見 rank=2/384 signed_net_over_positive=0.158633 total_positive_pp=2.636836 top mean pp '知':+0.935873 '見':+0.418290 '思':+0.268465 '識':+0.213335 '期':+0.172069
+natural 相 mute top loss 知 0.936 見 0.418 pp
+natural all vocabulary rankings/positive shares checked 24
+grid PASS event keys, fields and NA pattern 15168 rows; 35 error checks; max 2.220446049250313e-13
+grid recomputed donor edits {'clip': 21130, 'mute': 38776} total 59906 direct stock interventions {'clip': 1013, 'mute': 1016, 'mute_donor': 25, 'n64': 5, 'low': 12, 'high': 12, 'clip_donor': 14}
+grid max absolute error by field vs source TSV / stock reference {'original unedited': 3.1086244689504383e-15, 'original raw': 2.3869795029440866e-15, 'direct_hook_clip': 9.992007221626409e-16, 'residual norm': 2.7755575615628914e-17, 'direct_hook_mute': 8.326672684688674e-16, 'direct_hook_mute_donor': 9.992007221626409e-16, 'poem': 0.0, 'pos': 0.0, 'cue_index': 0.0, 'act': 0.0, 'high': 0.0, 'excess': 0.0, 'stock': 1.9984014443252818e-15, 'raw': 1.4988010832439613e-15, 'clip': 1.9984014443252818e-15, 'clip_pp': 4.9960036108132044e-14, 'clip_raw_pp': 3.469446951953614e-14, 'clip_logodds': 5.773159728050814e-15, 'clip_n': 0.0, 'clip_donor_pp': 1.3877787807814457e-14, 'clip_beat': 0.0, 'mute': 1.4432899320127035e-15, 'mute_pp': 1.7208456881689926e-13, 'mute_raw_pp': 1.5543122344752192e-13, 'mute_logodds': 2.842170943040401e-14, 'mute_n': 0.0, 'mute_donor_pp': 1.6353585152728556e-13, 'mute_beat': 0.0, 'n64_pp': 2.220446049250313e-13, 'equal_pp': 1.6653345369377348e-13, 'equal_logodds': 4.618527782440651e-14, 'direct_hook_n64': 8.881784197001252e-16, 'direct_hook_low': 6.661338147750939e-16, 'direct_hook_high': 7.771561172376096e-16, 'direct_hook_clip_donor': 7.771561172376096e-16}
+OUTPUT grid 相 clip 見 rank=2/384 signed_net_over_positive=0.172742 total_positive_pp=0.313226 top mean pp '知':+0.108432 '見':+0.054107 '得':+0.025557 '思':+0.023211 '識':+0.022918
+grid 相 clip top loss 知 0.108 見 0.054 pp
+OUTPUT grid 相 mute 見 rank=2/384 signed_net_over_positive=0.176434 total_positive_pp=2.473225 top mean pp '知':+0.850079 '見':+0.436362 '思':+0.237251 '識':+0.192829 '得':+0.154006
+grid 相 mute top loss 知 0.850 見 0.436 pp
+grid all vocabulary rankings/positive shares checked 24
+POST 2026-12-27T11:28:00.388866-05:00
+POST model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+POST PREREG.md sha256 6fca8c11d4941251f513c7ef4b7e31274155cbb05d55257cec5e8b852234af5f
+POST replay.py sha256 ccb31d65c45856439ff157ba339fe08bd667c01dfb1dc191a756e5dabed4198c
+D102-v COMPLETE replay PASS, D102 files and weights unchanged
+D102-v analysis 2026-12-27T11:29:17.387800-05:00 sha256 c71a620bb0155b42eb92c7ae6b3a12d88ace8746db3396cba3951459153914d1
+2026-12-27 verifier bookkeeping: initial token ledger omitted the 1 in frontmatter daughter-eim1 and asserted at brief line 2. Added that identifier to the expected tokens, no estimate or rule changed.
+Bootstrap 5000 whole-poem replicates, 95% unless noted, seeds 10227 natural and 10228 grid.
+READ 90% bars n97 cutoff 0.714310359104622 prevalence 0.119% shift 1
+Precision 513/590 86.95 [83.96, 89.83] Recall 513/610 84.10 [80.79, 87.19] false alarms 77 {'不': 41, '我': 29, '聽': 2, '初': 4, '看': 1}
+Point transfer NO, 95% upper bounds each below 90%: REFUTED; fresh support across 466 poems
+natural 相 high=513/610 poems 466 P(見)% 8.661 8.593 8.243 loss pp clip 0.068 [0.063, 0.074] mute 0.418 [0.405, 0.432]
+  clip matched 513/513 self 0.081 [0.076, 0.087] other 0.040 [0.032, 0.047] gap 0.042 [0.033, 0.050] win 0.617020 [0.604912, 0.628895]
+  mute matched 280/610 self 0.379 [0.358, 0.400] other 0.321 [0.255, 0.389] gap 0.058 [-0.009, 0.122] win 0.569110 [0.513901, 0.622644]
+natural 相 clip/full % 16.34 [15.32, 17.31] nats clip 0.010256 [0.009384, 0.011129] mute 0.067362 [0.064960, 0.069730]
+natural 聽 high=2/6589 poems 3331 P(見)% 40.704 40.704 39.582 loss pp clip 0.000 [0.000, 0.000] mute 1.122 [1.098, 1.146]
+natural 夢 high=0/2705 poems 1377 P(見)% 3.517 3.517 3.507 loss pp clip 0.000 [0.000, 0.000] mute 0.011 [0.008, 0.014]
+natural 暖 high=0/614 poems 437 P(見)% 0.018 0.018 0.018 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 青 high=0/644 poems 241 P(見)% 0.007 0.007 0.007 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 願 high=0/647 poems 403 P(見)% 0.626 0.626 0.626 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 字 high=0/5569 poems 2962 P(見)% 0.022 0.022 0.022 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 月 high=0/8048 poems 3594 P(見)% 0.029 0.029 0.029 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 名 high=0/5283 poems 2884 P(見)% 0.002 0.002 0.002 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 得 high=0/2788 poems 1626 P(見)% 4.943 4.943 4.781 loss pp clip 0.000 [0.000, 0.000] mute 0.162 [0.143, 0.181]
+natural 說 high=0/2841 poems 1755 P(見)% 0.160 0.160 0.160 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+natural 歌 high=0/2485 poems 1602 P(見)% 0.025 0.025 0.025 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 相 high=1009/1264 poems 1264 P(見)% 10.476 10.421 10.039 loss pp clip 0.054 [0.051, 0.057] mute 0.436 [0.428, 0.445]
+  clip matched 1009/1009 self 0.068 [0.065, 0.071] other 0.025 [0.020, 0.029] gap 0.043 [0.038, 0.048] win 0.588371 [0.580478, 0.595986]
+  mute matched 775/1264 self 0.430 [0.418, 0.442] other 0.466 [0.424, 0.508] gap -0.036 [-0.079, 0.006] win 0.367891 [0.336724, 0.396558]
+grid 相 clip/full % 12.40 [11.84, 12.97] nats clip 0.006689 [0.006305, 0.007070] mute 0.059194 [0.057694, 0.060747]
+grid 相 equal-dose 0.10 pp 0.051 [0.050, 0.052] Δlog odds 0.007056 [0.006850, 0.007266]
+grid 聽 high=0/1264 poems 1264 P(見)% 28.350 28.350 27.424 loss pp clip 0.000 [0.000, 0.000] mute 0.926 [0.884, 0.969]
+grid 聽 equal-dose 0.10 pp 0.352 [0.342, 0.362] Δlog odds 0.022956 [0.022464, 0.023446]
+grid 夢 high=0/1264 poems 1264 P(見)% 3.972 3.972 3.964 loss pp clip 0.000 [0.000, 0.000] mute 0.008 [0.005, 0.011]
+grid 夢 equal-dose 0.10 pp 0.155 [0.148, 0.164] Δlog odds 0.039115 [0.038758, 0.039488]
+grid 暖 high=0/1264 poems 1264 P(見)% 0.026 0.026 0.026 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 青 high=0/1264 poems 1264 P(見)% 0.026 0.026 0.026 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 願 high=0/1264 poems 1264 P(見)% 0.544 0.544 0.544 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 字 high=0/1264 poems 1264 P(見)% 0.076 0.076 0.076 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 月 high=0/1264 poems 1264 P(見)% 0.053 0.053 0.053 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 名 high=0/1264 poems 1264 P(見)% 0.009 0.009 0.009 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 得 high=4/1264 poems 1264 P(見)% 7.103 7.103 6.697 loss pp clip 0.000 [0.000, 0.001] mute 0.406 [0.380, 0.434]
+grid 說 high=0/1264 poems 1264 P(見)% 0.157 0.157 0.157 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+grid 歌 high=0/1264 poems 1264 P(見)% 0.043 0.043 0.043 loss pp clip 0.000 [0.000, 0.000] mute 0.000 [0.000, 0.000]
+controls 相 暖青願 clip 0.000000 [0.000000, 0.000000] mute 0.000074 [0.000030, 0.000129]
+paired clip loss difference 相 minus 暖青願 0.054107 [0.051190, 0.057186]
+paired clip loss difference 相 minus 聽 0.054107 [0.051190, 0.057186]
+paired clip loss difference 相 minus 夢 0.054107 [0.051190, 0.057186]
+controls 聽 字月名 clip 0.000000 [0.000000, 0.000000] mute 0.000089 [0.000053, 0.000135]
+controls 夢 得說歌 clip 0.000096 [0.000010, 0.000223] mute 0.135486 [0.126735, 0.144715]
+positive control natural 聽 L1 n64 mute 5.310377 [5.219985, 5.404317] pp > 1
+Positive vote SUPPORTED; preferential tail vote SUPPORTED; material >0.10 pp REFUTED. Matched clip coverage 1009 of 1009 passes 90% and 100. Full-mute donor difference unresolved.
+97.5% clip 聽 natural 0.000034 [0.000000, 0.000105] grid 0.000000 [0.000000, 0.000000] shared positive False
+97.5% clip 夢 natural 0.000000 [0.000000, 0.000000] grid 0.000000 [0.000000, 0.000000] shared positive False
+97.5% mute 聽 natural 1.121510 [1.094667, 1.149113] grid 0.925649 [0.878058, 0.975331] shared positive True
+97.5% mute 夢 natural 0.010686 [0.007561, 0.014048] grid 0.007634 [0.004454, 0.011597] shared positive True
+All registered claims rederived; no equivalence inference from zero-dose cells.
+D102 output checks (including secondary intervals) {'intervals': 497, 'summary lines': 223}
+brief.md:2 1
+brief.md:4 102
+brief.md:8 1 97
+brief.md:10 90 02 97 0.714310359104622 42 45 46
+brief.md:12 513 590 86.95 83.96 89.83 77 41 29
+brief.md:13 513 610 84.10 80.79 87.19 0.119 1
+brief.md:15 0.10 97
+brief.md:17 8.661 8.593 8.243 0.068 0.063 0.074 0.418 0.405 0.432 16.34 15.32 17.31
+brief.md:19 1264
+brief.md:23 1009 1264 10.476 0.054 0.051 0.057 0.436 0.428 0.445
+brief.md:24 0 1264 28.350 0 0.926 0.884 0.969
+brief.md:25 0 1264 3.972 0 0.008 0.005 0.011
+brief.md:27 0 0.000074 0 0.000089 0.000096 0.135486 0.406
+brief.md:29 1009 1 97 0.068 0.025 0.043 0.038 0.048 775 1264 -0.036 -0.079 0.006
+brief.md:31 6400 0.85 80 95 5000
+brief.md:35 2 6589 0 2705 1.122 0.011 97.5
+brief.md:37 0.10 0.051 0.352 0.155
+brief.md:39 0.146 0.068
+brief.md:43 97
+brief.md tokens present and supported by source and replay 103/103
+index_line.txt:1 102 6400 86.95 84.10 1264 1 97 0.054 0 0.436 0.926 0.008
+index_line.txt tokens present and supported by source and replay 12/12
+followups.json:1 97 102 1 97 0.146 0.068 0.714310359104622
+followups.json tokens present and supported by source and replay 7/7
+Format and artifact checks PASS. Precision/recall and writing statements supported at printed precision.
+FINAL PREREG.md sha256 6fca8c11d4941251f513c7ef4b7e31274155cbb05d55257cec5e8b852234af5f
+FINAL model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D102-v calculation and numerical trace PASS

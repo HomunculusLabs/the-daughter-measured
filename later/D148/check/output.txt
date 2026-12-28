@@ -1,0 +1,147 @@
+Verifier D148-v | 2026-12-27 | worker 20261227-burn-D148 | upstream D97 and D52
+pin PREREG.md ae4bae97ee83eb3d855ed0ec60d818dbc891a9f050ee479ddf47fb440638f2ee
+pin replay.py 57d1bc3cd8f8dd690e3c7a9c41e43970cffaf62a7b0e24f00cf9517d28b00a94
+pin ../20261227-burn-D148/brief.md 6ba128cf8eb820f1c4ec86fc9c73323bc645d40de0662eb8cf7cc78d652dceb8
+pin ../20261227-burn-D148/index_line.txt 31627c407b640ea4fdf1990a0f548b7d195aee6258c76babe08198c5ce5dc508
+pin ../20261227-burn-D148/followups.json 1c89005ad1e8da4f8e2d8cca253e11ff82c8d925c09db6fabfd595374a8f8878
+pin ../20261227-burn-D148/output.txt 1a8bdb127cb124b632e9192bc12b5f8044d495816ddfb7e02b295951c982fb43
+PASS verifier registration
+PASS stock start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS digest in original ../20261225-wave7-D52/corpus.txt.gz b2d019d4a7f7885e3d899ede17cba27590b50c0a568517bcbad269a2d2a76edb
+PASS digest in original ../20261225-burn-D97-v/fresh.txt 629d28caac6d734b1d7b760fa928057529b84a884d12d0e226a840e9fbfe4140
+PASS digest in original ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS digest in original ../20261227-burn-D148/PREREG.md 7a4ca4dd663f5469d75ef42b08172a9899d051fcbf2d018f237126c3f7be68b8
+PASS digest in original ../20261227-burn-D148/analyze.py 8492199a97ec025b03e115f2402fac41f55516e1ebf374e7d02925b2f3043f54
+PASS digest in original ../20261227-burn-D148/selection.tsv db27f7cc3437e3d7ebadfc12d805d19f1eeb554fdfd8b3e77895d5bb3ec4a1fe
+PASS digest in original ../20261227-burn-D148/SENSITIVITY.md 61e991a5e7688f5826f3105a9770ea67d168d89035be595a7762c3704bfc8ec4
+PASS digest in original ../20261227-burn-D148/sensitivity.py c387f656b6daa8267449f5c43deb871861c5b0e0ac3fd8f32ec2453e9af161f1
+PASS digest in original ../20261227-burn-D148/presentation.py a968ea4f89186612e4c2f0d2de637f34751dbff88e1b995a384356b6c11773e7
+PASS digest in original ../20261227-burn-D148/edges.tsv fb50f5780b177c2172b31cf2f16b3efbd1a7e0c70950d6e045e12b36262c4e03
+PASS digest in original ../20261227-burn-D148/blocks.tsv 5687d6444cf9e7ddc9fa824a50e19fd23d8875761d5364e6768f51bdf84348cf
+PASS digest in original ../20261227-burn-D148/fresh.txt e2898a435218b7c8a3d600a01b20edea74825ed6e73b5134b2558a5432a93415
+PASS worker prereg
+Worker file mtimes (ns) in order, not independent proof of knowledge:
+PREREG.md 1798392809048653998
+analyze.py 1798393052075512142
+selection.tsv 1798393061036527353
+SENSITIVITY.md 1798393123087541868
+sensitivity.py 1798393204712270402
+fresh.txt 1798393284288850618
+blocks.tsv 1798393284496849467
+edges.tsv 1798393284586848969
+poem.txt 1798393284804611568
+presentation.py 1798393393994788214
+output.txt 1798393406052135342
+index_line.txt 1798393474489825406
+followups.json 1798393474504618994
+brief.md 1798393474514151526
+check_receipts.py 1798393496273482460
+PASS mtime order
+PASS cpu and dtype 1 15 torch.float64
+PASS census 貓 count 0
+PASS projection
+PASS stock text format ../20261225-wave7-D52/corpus.txt.gz 4000 T=0.85 5200001 5204000
+stock.generate ../20261225-wave7-D52/corpus.txt.gz 5/5 [0, 57, 1752, 2633, 3999]
+Lexicon 181 eligible 72 available 825
+Rechosen case 告訴 只要 panel 34 allowed rotations 20 selected 23 rotated frequency 40 sensitivity 念君
+PASS selection.tsv complete match 104
+PASS extra alternative 11 10
+Ritual matches stock seed 20261227 '~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你'
+PASS stock text format ../20261225-burn-D97-v/fresh.txt 1024 T=0.85 9700001 9701024
+stock.generate ../20261225-burn-D97-v/fresh.txt 3/3 [0, 219, 1023]
+PASS D97 告 R / 訴 W 1.5658370 2.9708992
+PASS stock text format ../20261227-burn-D148/fresh.txt 12288 T=0.85 148270001 148282288
+stock.generate ../20261227-burn-D148/fresh.txt 9/9 [0, 127, 128, 2901, 6302, 7444, 8101, 11519, 12287]
+Distinct stock texts 12286 exact prior/discovery overlap 0
+elapsed 6.8s starting full verification
+elapsed 8.5s block 1 of 96 max cumulative block error 6.821210263296962e-13
+elapsed 24.0s block 13 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 39.7s block 25 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 56.7s block 37 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 74.3s block 49 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 89.7s block 61 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 104.8s block 73 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 120.4s block 85 of 96 max cumulative block error 1.3642420526593924e-12
+elapsed 134.7s block 96 of 96 max cumulative block error 1.3642420526593924e-12
+PASS independently reconstructed worker block fields 9984 x 23 {'rn': 0.0, 'rk': 4.973799150320701e-14, 're': 6.394884621840902e-14, 'rp': 1.4210854715202004e-14, 'rq': 1.0658141036401503e-14, 'wn': 0.0, 'wp': 1.7053025658242404e-13, 'wq': 5.551115123125783e-17, 'wd': 1.3642420526593924e-12, 'an': 0.0, 'ap': 4.973799150320701e-14, 'aq': 4.163336342344337e-17, 'fn': 0.0, 'p00': 1.7763568394002505e-14, 'p10': 5.773159728050814e-14, 'p01': 2.1316282072803006e-14, 'p11': 3.552713678800501e-14, 'l00': 9.094947017729282e-13, 'l10': 1.1368683772161603e-12, 'l01': 1.1368683772161603e-12, 'l11': 1.1368683772161603e-12, 'zero': 4.973799150320701e-14, 'observed': 0.0}
+replayed from seeds via dense teacher-forced draws: 12288 poems 983040 draws; no mismatches
+Full-forward / identity checks (counts, maxima) {'all stock probabilities': 104, 'direct R': 24, 'direct W logp': 17614, 'interaction dot check': 269248, 'direct four logit cells': 40, 'direct zero interaction': 10} {'all stock probabilities': 1.887379141862766e-15, 'direct R': 4.163336342344337e-16, 'direct W logp': 8.881784197001252e-15, 'interaction dot check': 6.189493362285248e-15, 'direct four logit cells': 7.549516567451064e-15, 'direct zero interaction': 1.2434497875801753e-14}
+replay.tsv ba4627dfdbe765ceb146351cf0d3502c2040f980624e54465152533a5e5bcc99
+PASS all tensors and projections vs reload
+PASS stock end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+elapsed 134.8s REPLAY COMPLETE
+
+Audit (computed from this verifier’s replay.tsv) 6d3b80c309b07e15d4d06659e9168754a71b17dff9d7f42c39e563006d4ffe44
+PASS dpy CPU slot
+PASS replay intact
+PASS edges table corresponds literally to output
+PASS paired percentile bootstrap and chain bounds draws 2000 blocks 96 min bootstrap natural opportunities 47
+PASS all edge estimates, bounds and valid counts rows 104 columns 37 max difference 4.9933882147190634e-08
+PASS dense sensitivity 告訴 21 metrics
+PASS dense sensitivity 念君 21 metrics
+告訴 rs 0.9125893572 [0.9096225557, 0.9154005500]
+告訴 ws 0.7988772015 [0.7579416473, 0.8280399472]
+告訴 J 0.7988772015 [0.7579416473, 0.8280399472]
+告訴 I 1.2229123897 [1.1450950932, 1.3052159645]
+告訴 I zero 1.2942484462 [1.2241323250, 1.3682747973]
+Endpoint calipers: [('梨花', '都是'), ('月亮', '一句'), ('如何', '唱妳'), ('忘記', '都知')]
+maximum unsigned matched count factor 1.1879699248120301 1.1880
+PASS aggregate interval rows and widths 69 max discrepancy at printed precision 4.969530614760964e-07
+Supplement 11 J 0.26830727806977106 0.026121469275867212 [3, 0]
+Supplement 11 lI 0.45045530918993715 0.13094854829875624 [11, 9]
+Supplement 17 J 0.34569530520377445 0.03930246083433237 [5, 0]
+Supplement 17 lI 0.519700970715211 0.12585633651501524 [17, 13]
+word observed 39616 min opportunities 89 majority R,W,J,positive I 13 13 7 34 of 34
+J majority edges 名字 聽見 知道 記得 時候 人間 喜歡
+word J 0.2775788284 [0.2754974926, 0.2796369419]
+word lI 0.5426544483 [0.5400982692, 0.5452507608]
+syntax observed 38400 min opportunities 330 majority R,W,J,positive I 1 3 0 27 of 34
+J majority edges
+syntax J 0.0276180716 [0.0271818975, 0.0280450278]
+syntax lI 0.1526995943 [0.1519524416, 0.1534668814]
+cross observed 122 min opportunities 92 majority R,W,J,positive I 0 0 0 18 of 34
+J majority edges
+cross J 0.0000040230 [0.0000021016, 0.0000064072]
+cross lI 0.0104713118 [0.0089866537, 0.0119293619]
+words - syntax J 0.2499607568 [0.2477509438, 0.2521293434]
+words - cross J 0.2775748054 [0.2754933265, 0.2796323361]
+words I 0.5426544483 [0.5400982692, 0.5452507608]
+words - syntax I 0.3899548540 [0.3872732399, 0.3926431009]
+Power diagnostic only, fixed list. Bootstrap majority counts Counter({7: 1998, 8: 2}) control maximum J 0.31486169215296334 crossed maximum 0.00013678348856947515
+Matched wins J 28 I 29
+majority types ['名字', '聽見', '知道', '記得', '時候', '人間', '喜歡'] observed 26155 39616 0.6602130452342488
+PASS support floors before votes case 74 minimum primary 89
+PASS registered calls (True, False, True) PARTIALLY SUPPORTED 2/3
+PASS other-side count and matches
+brief.md 2 => worker output.txt 1 | 1
+brief.md 3 => worker output.txt 1 | 148
+brief.md 4 => worker output.txt 1 | 2026 12 27
+brief.md 5 => worker output.txt 1 | 20261227 148
+brief.md 7 => worker output.txt 1 | 148
+brief.md 11 => worker output.txt 349,380,324 | 91.26% 79.89% 7/34 2/3
+brief.md 15 => worker output.txt 1,8 | 97 0
+brief.md 17 => worker output.txt 376,350,349,389 | 2,297 53.71% 3.25% 1.4160 1.5516 91.26% 90.96 91.54
+brief.md 18 => worker output.txt 376,350,349,390 | 979,187 51.45% 0.44% 84 2.1047 2.6346 79.89% 75.79 82.80
+brief.md 24 => worker output.txt 9,58,348,59 | 4000 12,288 80 0.85 95% 2,000 96
+brief.md 26 => worker output.txt 377,381,398,268 | 27.76% 2.76% 25.00 24.78 25.21 0.000004
+brief.md 27 => worker output.txt 227,384,380,407 | 13/34 0/34 12 26,155/39,616 66.02%
+brief.md 28 => worker output.txt 16,300,19,402,406,404,333 | 1.1880 4 34 2 10.35 0.60% 26.83% 2.61% 11
+brief.md 32 => worker output.txt 376 | 74
+brief.md 36 => worker output.txt 350 | 0.0237%
+brief.md 37 => worker output.txt 350 | 0.3716%
+brief.md 38 => worker output.txt 350 | 4.4869%
+brief.md 39 => worker output.txt 350 | 58.7164%
+brief.md 41 => worker output.txt 351,392 | +2.8218 +4.8443 +8.8890 +1.2229 1.1451 1.3052 +1.2942
+brief.md 43 => worker output.txt 379,383,399,226,242,403 | +0.5427 +0.1527 0.3900 0.3873 0.3926 34/34 27/34 0.5269
+brief.md 45 => worker output.txt 57,61,9 | 97 6/6 3/3
+brief.md 49 => worker output.txt 367,369 | 97.17% 3.07% +1.4694
+PASS brief.md ordered numeric values and focused receipts tokens 84
+index_line.txt 1 => worker output.txt 1,324,349,380,384,351,379,383 | 148 2/3 91.26% 79.89% 7/34 0/34 +1.2229 +0.5427 +0.1527
+PASS index_line.txt ordered numeric values and focused receipts tokens 9
+followups.json 4 => worker output.txt 1,226,242 | 148 34 27
+followups.json 8 => worker output.txt 1,367 | 148 97.17% 3.07%
+PASS followups.json ordered numeric values and focused receipts tokens 6
+PASS required structure
+PASS worker gates gates 26
+PASS weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+AUDIT COMPLETE

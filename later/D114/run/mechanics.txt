@@ -1,0 +1,161 @@
+D114 / EIM-1 / D38-reread / D42 / 2026-12-27. preregistered SHA256 524ac0235c4aab0ae1ceff6e164f2f5ad42e953555270f057c91929b68af5a09
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+dpy CPU torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64
+seed range 114272001 114275072 N 3072 P and S pools 1536 each; arms ['stock', 'off', 'gate', 'random'] texts 12288 prompt ~ steps 80 temperature 0.85 id 1 masked; pair length 2, occurrence 3+, reset ~, overlap yes
+registered thresholds stock loop -0.040 sham -0.010 refrain -0.020 anaphora -0.010 stuck -0.030 mark +0.080 equivalent ±0.100; CI 95%, 5000 bootstraps, 80% power MDE 2.80 SE
+unit PASS bigram cases 11 uniform grid 1000 wrap PASS
+reference PASS full forward 4 arms × 8 × 80 draws max absolute sampler error 1.7763568394002505e-15 trigger rows 51
+generate() replay stock 8/8 PASS
+generate() replay off 8/8 PASS
+completed seeds 32 elapsed_s 4.0
+completed seeds 256 elapsed_s 11.93
+completed seeds 512 elapsed_s 21.2
+completed seeds 768 elapsed_s 31.18
+completed seeds 1024 elapsed_s 41.03
+completed seeds 1280 elapsed_s 50.18
+completed seeds 1536 elapsed_s 59.24
+completed seeds 1792 elapsed_s 69.36
+completed seeds 2048 elapsed_s 80.23
+completed seeds 2304 elapsed_s 92.11
+completed seeds 2560 elapsed_s 103.94
+completed seeds 2816 elapsed_s 115.85
+completed seeds 3072 elapsed_s 127.79
+all rows 983040 max mass mismatch / normalization error / sign deletion [8.881784197001252e-16, 1.2212453270876722e-15, 0.0]
+poems.jsonl SHA256 8273bcf0393cee3540569de379019860c0bb7c745b407d6261dcd9547c2617c2
+ritual seed 20261227 outside study; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+generation PASS
+
+Input locks PASS; deck manifest SHA256 6c9c0a1665d2d88ffc19b1735dcdf7e17f8a0a7f0f51f3539f0cf47116427c1e
+
+MECHANICAL | all seeds; joint paired seed bootstrap, indicators except where noted
+Independent streaming triggers/completions and amounts agree for all 12288 records. Fixtures and all first divergence checks PASS
+arm counts stock {'loop': 504, 'refrain': 549, 'clean': 467, 'third': 1713, 'completion_n': 8567, 'trigger_n': 15864, 'never': 280, 'pairs': 11075, 'hits': 1317, 'any_ana': 959, 'no_closed': 280, 'missing': 757, 'eligible_n': 5006, 'looplines_kept': 504, 'reflines_kept': 549}
+stock loop 504/3072 refrain 549/3072 anaphora 1317/11075  stock loop line kept in 504/504 stock refrain retained in 549/549
+arm counts off {'loop': 13, 'refrain': 276, 'clean': 273, 'third': 382, 'completion_n': 587, 'trigger_n': 2466, 'never': 21, 'pairs': 12335, 'hits': 776, 'any_ana': 660, 'no_closed': 21, 'missing': 294, 'eligible_n': 6821, 'looplines_kept': 8, 'reflines_kept': 69}
+off loop 13/3072 refrain 276/3072 anaphora 776/12335  stock loop line kept in 8/504 stock refrain retained in 69/549
+arm counts gate {'loop': 264, 'refrain': 545, 'clean': 506, 'third': 1055, 'completion_n': 2111, 'trigger_n': 11720, 'never': 265, 'pairs': 11198, 'hits': 1325, 'any_ana': 959, 'no_closed': 265, 'missing': 735, 'eligible_n': 5102, 'looplines_kept': 191, 'reflines_kept': 434}
+gate loop 264/3072 refrain 545/3072 anaphora 1325/11198  stock loop line kept in 191/504 stock refrain retained in 434/549
+arm counts random {'loop': 397, 'refrain': 538, 'clean': 476, 'third': 1378, 'completion_n': 3807, 'trigger_n': 12380, 'never': 275, 'pairs': 11211, 'hits': 1325, 'any_ana': 958, 'no_closed': 275, 'missing': 727, 'eligible_n': 5078, 'looplines_kept': 287, 'reflines_kept': 442}
+random loop 397/3072 refrain 538/3072 anaphora 1325/11211  stock loop line kept in 287/504 stock refrain retained in 442/549
+mechanical loop stock +0.16406 [+0.15072, +0.17708] | off +0.00423 [+0.00195, +0.00684] | gate +0.08594 [+0.07650, +0.09570] | random +0.12923 [+0.11751, +0.14095]
+  mechanical loop gate - stock -0.07812 [-0.08952, -0.06641]
+  mechanical loop gate - random -0.04329 [-0.05208, -0.03483]
+  mechanical loop gate - off +0.08171 [+0.07194, +0.09180]
+  mechanical loop random - stock -0.03483 [-0.04492, -0.02474]
+  mechanical loop off - stock -0.15983 [-0.17285, -0.14648]
+  mechanical loop random - off +0.12500 [+0.11361, +0.13672]
+mechanical refrain stock +0.17871 [+0.16536, +0.19303] | off +0.08984 [+0.07975, +0.10026] | gate +0.17741 [+0.16374, +0.19108] | random +0.17513 [+0.16146, +0.18880]
+  mechanical refrain gate - stock -0.00130 [-0.00977, +0.00716]
+  mechanical refrain gate - random +0.00228 [-0.00488, +0.00944]
+  mechanical refrain gate - off +0.08757 [+0.07194, +0.10352]
+  mechanical refrain random - stock -0.00358 [-0.01204, +0.00456]
+  mechanical refrain off - stock -0.08887 [-0.10482, -0.07324]
+  mechanical refrain random - off +0.08529 [+0.07030, +0.10091]
+mechanical anaphora stock +0.11892 [+0.11223, +0.12544] | off +0.06291 [+0.05841, +0.06752] | gate +0.11832 [+0.11182, +0.12476] | random +0.11819 [+0.11174, +0.12459]
+  mechanical anaphora gate - stock -0.00059 [-0.00389, +0.00263]
+  mechanical anaphora gate - random +0.00014 [-0.00221, +0.00247]
+  mechanical anaphora gate - off +0.05541 [+0.04787, +0.06288]
+  mechanical anaphora random - stock -0.00073 [-0.00379, +0.00228]
+  mechanical anaphora off - stock -0.05601 [-0.06354, -0.04866]
+  mechanical anaphora random - off +0.05528 [+0.04790, +0.06255]
+mechanical clean stock +0.15202 [+0.13932, +0.16536] | off +0.08887 [+0.07910, +0.09928] | gate +0.16471 [+0.15169, +0.17773] | random +0.15495 [+0.14225, +0.16764]
+  mechanical clean gate - stock +0.01270 [+0.00423, +0.02148]
+  mechanical clean gate - random +0.00977 [+0.00260, +0.01693]
+  mechanical clean gate - off +0.07585 [+0.06087, +0.09147]
+  mechanical clean random - stock +0.00293 [-0.00488, +0.01107]
+  mechanical clean off - stock -0.06315 [-0.07846, -0.04817]
+  mechanical clean random - off +0.06608 [+0.05143, +0.08106]
+mechanical third stock +0.55762 [+0.53971, +0.57454] | off +0.12435 [+0.11263, +0.13607] | gate +0.34342 [+0.32681, +0.36003] | random +0.44857 [+0.43066, +0.46615]
+  mechanical third gate - stock -0.21419 [-0.22852, -0.19954]
+  mechanical third gate - random -0.10514 [-0.11654, -0.09375]
+  mechanical third gate - off +0.21908 [+0.20020, +0.23730]
+  mechanical third random - stock -0.10905 [-0.12077, -0.09733]
+  mechanical third off - stock -0.43327 [-0.45248, -0.41341]
+  mechanical third random - off +0.32422 [+0.30469, +0.34342]
+mechanical never stock +0.09115 [+0.08105, +0.10124] | off +0.00684 [+0.00391, +0.00977] | gate +0.08626 [+0.07649, +0.09635] | random +0.08952 [+0.07943, +0.09928]
+  mechanical never gate - stock -0.00488 [-0.01237, +0.00293]
+  mechanical never gate - random -0.00326 [-0.00944, +0.00261]
+  mechanical never gate - off +0.07943 [+0.06966, +0.08952]
+  mechanical never random - stock -0.00163 [-0.00846, +0.00553]
+  mechanical never off - stock -0.08431 [-0.09440, -0.07389]
+  mechanical never random - off +0.08268 [+0.07259, +0.09245]
+mechanical completion_n stock +2.78874 [+2.57875, +3.00358] | off +0.19108 [+0.16895, +0.21517] | gate +0.68717 [+0.64258, +0.73341] | random +1.23926 [+1.16471, +1.31315]
+  mechanical completion_n gate - stock -2.10156 [-2.31220, -1.90202]
+  mechanical completion_n gate - random -0.55208 [-0.60612, -0.49805]
+  mechanical completion_n gate - off +0.49609 [+0.45051, +0.54232]
+  mechanical completion_n random - stock -1.54948 [-1.75750, -1.35969]
+  mechanical completion_n off - stock -2.59766 [-2.81055, -2.38996]
+  mechanical completion_n random - off +1.04818 [+0.97493, +1.11947]
+mechanical trigger_n stock +5.16406 [+4.88963, +5.43556] | off +0.80273 [+0.73958, +0.86882] | gate +3.81510 [+3.65199, +3.98047] | random +4.02995 [+3.84538, +4.20867]
+  mechanical trigger_n gate - stock -1.34896 [-1.56707, -1.14322]
+  mechanical trigger_n gate - random -0.21484 [-0.29980, -0.12988]
+  mechanical trigger_n gate - off +3.01237 [+2.85090, +3.17319]
+  mechanical trigger_n random - stock -1.13411 [-1.35938, -0.92611]
+  mechanical trigger_n off - stock -4.36133 [-4.62794, -4.09180]
+  mechanical trigger_n random - off +3.22721 [+3.05111, +3.39942]
+mechanical any_ana stock +0.31217 [+0.29557, +0.32845] | off +0.21484 [+0.20052, +0.22949] | gate +0.31217 [+0.29622, +0.32910] | random +0.31185 [+0.29590, +0.32845]
+  mechanical any_ana gate - stock +0.00000 [-0.00879, +0.00879]
+  mechanical any_ana gate - random +0.00033 [-0.00618, +0.00651]
+  mechanical any_ana gate - off +0.09733 [+0.07715, +0.11751]
+  mechanical any_ana random - stock -0.00033 [-0.00879, +0.00781]
+  mechanical any_ana off - stock -0.09733 [-0.11784, -0.07812]
+  mechanical any_ana random - off +0.09701 [+0.07715, +0.11784]
+mechanical pairs stock +3.60514 [+3.51692, +3.69661] | off +4.01530 [+3.95671, +4.07552] | gate +3.64518 [+3.55566, +3.73568] | random +3.64941 [+3.56054, +3.74056]
+  mechanical pairs gate - stock +0.04004 [+0.00879, +0.07227]
+  mechanical pairs gate - random -0.00423 [-0.02604, +0.01790]
+  mechanical pairs gate - off -0.37012 [-0.45540, -0.28124]
+  mechanical pairs random - stock +0.04427 [+0.01335, +0.07650]
+  mechanical pairs off - stock +0.41016 [+0.32259, +0.49578]
+  mechanical pairs random - off -0.36589 [-0.45150, -0.27604]
+conditional on stock has looplines same sequence retained: stock +1.00000 [+1.00000, +1.00000] | off +0.01587 [+0.00595, +0.02763] | gate +0.37897 [+0.33712, +0.42127] | random +0.56944 [+0.52505, +0.61145]
+conditional on stock has reflines same sequence retained: stock +1.00000 [+1.00000, +1.00000] | off +0.12568 [+0.09872, +0.15357] | gate +0.79053 [+0.75752, +0.82420] | random +0.80510 [+0.77164, +0.83758]
+first split stock off 3072/3072 = 1.00000, same 0/3072; mean position if split 13.001
+first split stock gate 1385/3072 = 0.45085, same 1687/3072; mean position if split 43.814
+first split stock random 1263/3072 = 0.41113, same 1809/3072; mean position if split 43.821
+first split gate random 1032/3072 = 0.33594, same 2040/3072; mean position if split 50.419
+illustration (post hoc first stock loop lost, same refrain retained) 114272150
+stock ~你的。我的生。我的名字。~我的名字。 我的聲音。 我的名字。~昨日有你。 我的時候。~月字的你時候。我的名字。我來了。 我的名字。 我的名字。 你也這樣美我。 
+off ~你的。我的生。我的名字。~我也來。我來我不知道。你是月影。你也歌。我的名字。一生給我說了。~你的聞我。⏎你來了。~我愛你。我說。~我願知道你的名字。這一年的年。
+gate ~你的。我的生。我的名字。~我的名字。 我的聲音。 我知你的名字。 我知道。~一時給我說了。 你的時候。 你來了。~我的名字，說我的名字，說字。 你也這樣美我。 
+random ~你的。我的生。我的名字。~我的名字。 我的聲音。 我知你的名字。 我知道。~一時給我說了。 你的時候。 你來了。~我的名字，說我的名字，說字。 你也這樣美我。 
+
+DELETION | raw pre-mask pre-temperature; shares per draw unless otherwise specified
+stock triggers 15864/245760 = 0.064551, observed completions 8567/15864 = 0.540028, raw copy mass 0.255866, renormalized copy 0.255866, deleted 0.000000, gate budget 0.023753, random overlap fraction 0.858884
+off triggers 2466/245760 = 0.010034, observed completions 587/2466 = 0.238037, raw copy mass 0.197318, renormalized copy 0.000000, deleted 0.197318, gate budget 0.001734, random overlap fraction 0.679293
+gate triggers 11720/245760 = 0.047689, observed completions 2111/11720 = 0.180119, raw copy mass 0.245913, renormalized copy 0.236478, deleted 0.012398, gate budget 0.012398, random overlap fraction 0.764684
+random triggers 12380/245760 = 0.050374, observed completions 3807/12380 = 0.307512, raw copy mass 0.247533, renormalized copy 0.237469, deleted 0.013607, gate budget 0.013607, random overlap fraction 0.765160
+Deleted mass gate - random on own paths -0.00121 [-0.00163, -0.00080]
+Fixed stock at-risk prefixes: same trigger, same mass; conditional probability of completing third+ pair, after sampler
+fixed stock +0.53660 [+0.52073, +0.55260] | off +0.20914 [+0.20072, +0.21748] | gate +0.16611 [+0.15888, +0.17324] | random +0.28318 [+0.27454, +0.29147]
+  fixed gate - stock -0.37048 [-0.39050, -0.35121]
+  fixed gate - random -0.11707 [-0.12243, -0.11188]
+  fixed gate - off -0.04302 [-0.04528, -0.04072]
+  fixed random - stock -0.25341 [-0.27404, -0.23339]
+  fixed off - stock -0.32746 [-0.34883, -0.30690]
+  fixed random - off +0.07405 [+0.06945, +0.07895]
+
+S pool ONLY | uniform 10–30 trimmed between consecutive ~; yield denominators include all assigned seeds
+stock no nonempty closed 138/1536 no eligible 377/1536 eligible 1159/1536 eligible stanzas 2539
+off no nonempty closed 11/1536 no eligible 149/1536 eligible 1387/1536 eligible stanzas 3415
+gate no nonempty closed 129/1536 no eligible 372/1536 eligible 1164/1536 eligible stanzas 2578
+random no nonempty closed 138/1536 no eligible 372/1536 eligible 1164/1536 eligible stanzas 2568
+S no_closed stock +0.08984 [+0.07552, +0.10417] | off +0.00716 [+0.00326, +0.01172] | gate +0.08398 [+0.07031, +0.09766] | random +0.08984 [+0.07552, +0.10482]
+  S no_closed gate - stock -0.00586 [-0.01628, +0.00456]
+  S no_closed gate - random -0.00586 [-0.01432, +0.00260]
+  S no_closed gate - off +0.07682 [+0.06315, +0.09049]
+  S no_closed random - stock +0.00000 [-0.00977, +0.00977]
+  S no_closed off - stock -0.08268 [-0.09701, -0.06836]
+  S no_closed random - off +0.08268 [+0.06836, +0.09701]
+S missing stock +0.24544 [+0.22396, +0.26693] | off +0.09701 [+0.08268, +0.11133] | gate +0.24219 [+0.22070, +0.26367] | random +0.24219 [+0.22070, +0.26367]
+  S missing gate - stock -0.00326 [-0.01562, +0.00911]
+  S missing gate - random +0.00000 [-0.00846, +0.00846]
+  S missing gate - off +0.14518 [+0.12240, +0.16797]
+  S missing random - stock -0.00326 [-0.01432, +0.00846]
+  S missing off - stock -0.14844 [-0.17188, -0.12500]
+  S missing random - off +0.14518 [+0.12174, +0.16797]
+S joint coverage 1040/1536 = 0.67708, joint exclusions 496/1536; by # eligible arms [67, 261, 51, 117, 1040]
+A stock leg True random leg True A/B/C {'A': True, 'B': True, 'C': True}
+structural.tsv SHA256 2495fb98482d9dca62d9c66da9513cc697a253d446562effa6bd30c0e2329121
+analyze.py SHA256 3cf7109b3c0d5128f3ee4ae05701e029aaf74baa895570ec7e64ca4f46f82302
+weights final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+End integrity PASS

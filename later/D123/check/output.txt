@@ -1,0 +1,245 @@
+daughter-eim1 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+daughter-eim1 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+20261225-burn-D75-v bare.json 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+20261225-wave7-D53 poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+20261227-burn-D123-v PREREG.md 6036c479afbda858501f55e2135a114a564fb23b57344e9b84fb1db802fc72ba
+20261227-burn-D123-v analyze.py 4e96b9ea6dfa52b69aa9c04153c8b822caa498472366956d00028b2ec40ca2fa
+20261227-burn-D123-v adjudicate.py e256e6b86601e316833a9ac54a88a6a03040fbaee18ac186513e0fb677f99a9f
+20261227-burn-D123-v SUPPLEMENT.md 8692e93c0a299944e0f334fbe392bb28f4152fa395bf4fbea6a251bde7090567
+20261227-burn-D123 PREREG.md 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e
+20261227-burn-D123 SUPPLEMENT.md 553f9c17a3d83e31bf7912e8bd4b35e88267ebd5bd178cabcfc1925b441c18a9
+20261227-burn-D123 analyze.py 936820fef0779e55bc1cd888b9429d5a5f1ae96f83b9c2cb39906368d21f7227
+20261227-burn-D123 brief.md 0dd285f9d2f0a813a41de27afdd7eca9e40dd1c3a7038ad1439d3dc5df0a0535
+20261227-burn-D123 check_receipts.py aafb3c5424a118ffc32733f2af78c87d993592756edc6850f70589e30c62c1b3
+20261227-burn-D123 followups.json 987c9ddb7d8ac34d978c9795f71c3a96626e142ade0a2633d1889ee6e3f32a5d
+20261227-burn-D123 index_line.txt 988f66ddbb3f5673078123a41a9d43f7ee68a710dc293a3b6493e904e854cf32
+20261227-burn-D123 output.txt 569f526a39e657ea04573bc6660cf848e4c041b53f6c814252ed83f538bde782
+20261227-burn-D123 pairs.jsonl.gz a5cacaed227b10b8d7954085ee7153c8a42005d36518eeb08dfb2c6524af60e4
+20261227-burn-D123 poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+20261227-burn-D123 supplement.py 15fc4270fc4acf20f33b4748e0f5a0a21081d72785082be7c9b127c97ec4868d
+mtime_ns PREREG.md 1798390197571367088
+mtime_ns analyze.py 1798390418530361740
+mtime_ns pairs.jsonl.gz 1798390488159847780
+mtime_ns SUPPLEMENT.md 1798390540631622482
+mtime_ns supplement.py 1798390592228551252
+mtime_ns output.txt 1798390613084700040
+mtime_ns brief.md 1798390685252438486
+model CPU threads 1 nice 15 dtype torch.float64
+lexical reference: 376 Han, token order for rows and output columns N T [6, 0]
+D123-v read-only replay, registration fixed; source hashes and chronology PASS
+stock replay temperature 0.85 prompt ~ draws 80 archive rows 290000 seeds [53000002, 53000078, 53002048, 53004802, 53077515, 53237752] all exact
+stock replay temperature 0.85 prompt ~ draws 80 archive rows 2048 seeds [7500012, 7500252, 7501024] all exact
+poem.txt exact stock 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+eligibility 2-4 poems 245461 selected 640 origin_T 539 origin_N 101
+eligibility 5-7 poems 108149 selected 640 origin_T 479 origin_N 161
+eligibility 8-9 poems 11228 selected 640 origin_T 429 origin_N 211
+eligibility 10-11 poems 2910 selected 640 origin_T 469 origin_N 171
+eligibility 12-20 poems 1862 selected 640 origin_T 469 origin_N 171
+eligibility comma poems 14837 selected 640 origin_T 521 origin_N 119
+eligibility multistop poems 136462 selected 640 origin_T 609 origin_N 31
+reserve 2048; disjoint pairs 512 Han ribbon length 24. Q keeps all; M keeps first 8 then k from end. History 8..40. Grid (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16)
+eligibility reconstructed
+D75 k=3 stock n 1024 G=-0.31051 PASS
+D75 k=3 off n 1024 G=-0.69063 PASS
+D75 k=5 stock n 1024 G=-0.20361 PASS
+D75 k=5 off n 1024 G=-0.55520 PASS
+D75 k=8 stock n 1024 G=-0.02100 PASS
+D75 k=8 off n 1024 G=-0.33299 PASS
+D75 k=16 stock n 1024 G=+0.16311 PASS
+D75 k=16 off n 1024 G=-0.08587 PASS
+replayed natural_2-4 640 G-0.43453
+replayed natural_12-20 640 G+0.02772
+replayed moveX 640 G-0.43886
+replayed Q3 512 G-0.42139
+replayed M3 512 G-0.42994
+replayed Q12 512 G+0.01280
+replayed M12 512 G+0.01247
+replayed Q16 512 G+0.07232
+paired contexts checked via stock (pointer subtracted) 230 max residuals {'decomposition': 9.43689570931383e-15, 'stock': 1.0547118733938987e-15, 'projected': 3.747002708109903e-15, 'stock cut': 7.771561172376096e-16}
+pairs.jsonl.gz all metadata and numeric fields PASS; panels 34 rows 18560 numeric cells 798208 max abs 5.0002e-11
+supplement cross-check vs our arithmetic: G,R 2304 5.000e-11 MLP tie and transplant 201 4.994e-11
+Receipt and interval checks; D123 output line numbers start at 1
+followups.json valid; unscored question(s): ['Does a question start the same stanza clock?']
+brief 6 D123 output lines [303]  : 4/4
+brief 10 D123 output lines [2]  : 95 2000
+brief 14 D123 output lines [26, 27, 28, 29, 30, 31]  : 0.85 640
+brief 18 D123 output lines [27, 36]  : 2 4 -0.43453 -0.44886 -0.42123 3
+brief 19 D123 output lines [28, 53]  : 5 7 -0.32803 -0.34147 -0.31565 14
+brief 20 D123 output lines [29, 62]  : 8 9 -0.14616 -0.15611 -0.13591 74
+brief 21 D123 output lines [30, 70]  : 10 11 -0.05985 -0.06883 -0.05093 189
+brief 22 D123 output lines [31, 78]  : 12 20 +0.02772 +0.02025 +0.03510 391
+brief 24 D123 output lines [27, 31, 88, 89, 101, 116]  : 1862 245461 +0.02107 +0.04596 +0.04263 +0.01134
+brief 26 D123 output lines [150, 153] ; D123 PREREG.md:12 and analyze.py:122 for moveX k=3 : 3 -0.43886 640 391
+brief 30 D123 output lines [34, 35] ; D123 PREREG.md:13 and analyze.py:125-145 for 24, 8 : 512 24 8
+brief 32 D123 output lines [35, 161, 191, 203, 204, 217]  : -0.42139 3 +0.07232 16 +0.49371 +0.48209 +0.50559 512 424 2000
+brief 33 D123 output lines [21, 24, 185, 191, 201, 221, 251, 252, 254]  : -0.42994 +0.07232 +0.50225 +0.49255 +0.51207 12 11 -0.31051 +0.16311
+brief 41 D123 output lines [161, 191, 36, 78]  : -0.42139 +0.07232 -0.43453 +0.02772
+brief 42 D123 output lines [161, 191, 36, 78]  : +0.26605 +0.17317 +0.22006 +0.16800
+brief 43 D123 output lines [161, 191, 36, 78]  : -0.71496 -0.08728 -0.68986 -0.12884
+brief 44 D123 output lines [161, 191, 36, 78]  : -0.01618 +0.01646 -0.02831 +0.01507
+brief 46 D123 output lines [161, 191, 207, 208]  : -0.68745 -0.10085 +0.29356 +0.15959 +0.01133 +0.00289 +0.59082 -0.12975 +0.03265 +0.49881
+brief 48 D123 output lines [164, 194]  : +0.17750 -0.49287
+brief 50 D123 output lines [166, 196, 210, 170, 200]  : -0.34527 +0.05301 +0.39828 +0.49506 +0.39318 +0.39387 +0.49301 +0.27791 +0.16010 +0.25312 +0.13622
+brief 54 D123 output lines [13]  : 376
+brief 58 D123 output lines [161]  : +0.75386 +1.17525
+brief 59 D123 output lines [191]  : +0.32794 +0.25562
+brief 60 D123 output lines [205]  : -0.42592 -0.91963
+brief 62 D123 output lines [205, 131, 192]  : -0.96478 -0.47107 -0.80820 -0.34595 0.29155 0.33344
+brief 64 D123 output lines [315, 316, 319]  : 0.10527 0.25356 0.04791 0.04671 -1.08676 -0.16616
+brief 66 D123 output lines [331, 332]  : 2304 5.000e-11 201 4.994e-11
+brief all literal numeric occurrences incl identifier components 155 non-ID occurrences with contextual receipt 129 missing 0
+index 1 D123 output lines [303, 36, 78, 161, 191]  : 4/4 -0.43453 +0.02772 -0.42139 +0.07232 +0.26605 +0.17317
+index all literal numeric occurrences incl identifier components 12 non-ID occurrences with contextual receipt 7 missing 0
+natural_2-4 n=640 G=-0.43453 [-0.44886,-0.42123] positive=3 frac=0.00469
+natural_2-4 G -0.43453 [-0.44886,-0.42123] width 0.02763 alternate -0.43453 [-0.44882,-0.42041] SE 0.007201
+natural_2-4 G11 G01 G10 G00 B H I X-1 near far -0.43453 +0.22006 -0.68986 -0.02831 -0.65458 +0.25534 +0.00697 -0.43868 -0.43618 +0.14105
+natural_2-4 M11_00 M11_10 M11_01 M11_11 past11 current11 paste_live paste_freeze -0.36043 -0.45677 -0.33491 -0.43453 -0.44454 -0.32488 +0.23760 +0.22026
+natural_2-4 RN11 RT11 RgN RgT PN_atT PT_atT PN_atN PT_atN +0.69596 +1.13048 +0.71845 +1.15298 +0.04791 +0.10527 +0.08029 +0.24968
+post hoc natural_2-4 n=640 X=T out=T link=-1.08676 [-1.10756,-1.06563] P_live=0.10527 P_cut=0.25356
+post hoc natural_2-4 n=640 X=T out=N link=-0.09907 [-0.11745,-0.08112] P_live=0.04791 P_cut=0.04671
+post hoc natural_2-4 n=640 X=N out=T link=-0.31959 [-0.33476,-0.30505] P_live=0.24968 P_cut=0.30898
+post hoc natural_2-4 n=640 X=N out=N link=+0.01352 [+0.00027,+0.02637] P_live=0.08029 P_cut=0.07356
+natural_5-7 n=640 G=-0.32803 [-0.34147,-0.31565] positive=14 frac=0.02187
+natural_8-9 n=640 G=-0.14616 [-0.15611,-0.13591] positive=74 frac=0.11563
+natural_10-11 n=640 G=-0.05985 [-0.06883,-0.05093] positive=189 frac=0.29531
+natural_12-20 n=640 G=+0.02772 [+0.02025,+0.03510] positive=391 frac=0.61094
+natural_12-20 G +0.02772 [+0.02025,+0.03510] width 0.01485 alternate +0.02772 [+0.01945,+0.03537] SE 0.003850
+natural_12-20 G11 G01 G10 G00 B H I X-1 near far +0.02772 +0.16800 -0.12884 +0.01507 -0.14028 +0.15657 +0.00364 +0.02751 -0.48220 +0.06689
+natural_12-20 M11_00 M11_10 M11_01 M11_11 past11 current11 paste_live paste_freeze +0.02185 +0.00281 +0.04701 +0.02772 +0.01216 +0.06254 +0.15727 +0.13603
+natural_12-20 RN11 RT11 RgN RgT PN_atT PT_atT PN_atN PT_atN +0.35000 +0.32228 +0.32722 +0.29950 +0.07134 +0.25117 +0.08966 +0.30418
+natural_12-20 originT n 469 G +0.02107 RN +0.33887 RT +0.31780
+natural_12-20 originN n 171 G +0.04596 RN +0.38053 RT +0.33457
+natural_12-20 prior n 400 G +0.01236 RN +0.30848 RT +0.29611
+natural_12-20 no_prior n 240 G +0.05332 RN +0.41921 RT +0.36589
+natural_12-20 k 12 n 231 G -0.00505 sd +0.09391
+natural_12-20 k 13 n 88 G +0.02466 sd +0.09708
+natural_12-20 k 14 n 113 G +0.03368 sd +0.09703
+natural_12-20 k 15 n 36 G +0.04809 sd +0.10179
+natural_12-20 k 16 n 56 G +0.04831 sd +0.07291
+natural_12-20 k 17 n 27 G +0.06322 sd +0.10569
+natural_12-20 k 18 n 37 G +0.07064 sd +0.08727
+natural_12-20 k 19 n 25 G +0.07967 sd +0.10492
+natural_12-20 k 20 n 27 G +0.08085 sd +0.07266
+post hoc natural_12-20 n=640 X=T out=T link=-0.16616 [-0.17340,-0.15902] P_live=0.25117 P_cut=0.28501
+post hoc natural_12-20 n=640 X=T out=N link=+0.00334 [-0.00020,+0.00701] P_live=0.07134 P_cut=0.06871
+post hoc natural_12-20 n=640 X=N out=T link=-0.02253 [-0.02416,-0.02087] P_live=0.30418 P_cut=0.30924
+post hoc natural_12-20 n=640 X=N out=N link=+0.00670 [+0.00537,+0.00804] P_live=0.08966 P_cut=0.08854
+natural_comma n=640 G=+0.04263 [+0.03542,+0.04987] positive=429 frac=0.67031
+natural_multistop n=640 G=+0.01134 [+0.00555,+0.01719] positive=353 frac=0.55156
+moveX n=640 G=-0.43886 [-0.44872,-0.42778] positive=0 frac=0.00000
+truncate n=640 G=-0.42537 [-0.43914,-0.41055] positive=3 frac=0.00469
+Q2 n=512 G=-0.42919 [-0.44168,-0.41641] positive=0 frac=0.00000
+M2 n=512 G=-0.44161 [-0.45394,-0.42885] positive=1 frac=0.00195
+Q3 n=512 G=-0.42139 [-0.43335,-0.40951] positive=1 frac=0.00195
+Q3 G -0.42139 [-0.43335,-0.40951] width 0.02384 alternate -0.42139 [-0.43343,-0.40912] SE 0.006093
+Q3 G11 G01 G10 G00 B H I X-1 near far -0.42139 +0.26605 -0.71496 -0.01618 -0.68745 +0.29356 +0.01133 -0.42662 -0.42139 +0.17750
+Q3 M11_00 M11_10 M11_01 M11_11 past11 current11 paste_live paste_freeze -0.34527 -0.45148 -0.31231 -0.42139 -0.43625 -0.29747 +0.27791 +0.25312
+Q3 RN11 RT11 RgN RgT PN_atT PT_atT PN_atN PT_atN +0.75386 +1.17525 +0.78677 +1.20817 +0.04976 +0.09833 +0.08526 +0.24969
+post hoc Q3 n=512 X=T out=T link=-1.09189 [-1.11524,-1.06930] P_live=0.09833 P_cut=0.24867
+post hoc Q3 n=512 X=T out=N link=-0.02960 [-0.05272,-0.00675] P_live=0.04976 P_cut=0.04543
+post hoc Q3 n=512 X=N out=T link=-0.29414 [-0.31175,-0.27747] P_live=0.24969 P_cut=0.30850
+post hoc Q3 n=512 X=N out=N link=+0.08070 [+0.06366,+0.09805] P_live=0.08526 P_cut=0.07381
+M3 n=512 G=-0.42994 [-0.44185,-0.41846] positive=1 frac=0.00195
+M3 G -0.42994 [-0.44185,-0.41846] width 0.02339 alternate -0.42994 [-0.44184,-0.41786] SE 0.006026
+M3 G11 G01 G10 G00 B H I X-1 near far -0.42994 +0.24401 -0.70214 -0.01734 -0.67395 +0.27221 +0.01085 -0.43510 -0.42994 +0.15968
+M3 M11_00 M11_10 M11_01 M11_11 past11 current11 paste_live paste_freeze -0.35359 -0.45627 -0.32391 -0.42994 -0.44353 -0.31035 +0.25808 +0.23669
+M3 RN11 RT11 RgN RgT PN_atT PT_atT PN_atN PT_atN +0.70118 +1.13111 +0.73790 +1.16783 +0.05103 +0.10020 +0.08422 +0.24627
+Q4 n=512 G=-0.37040 [-0.38226,-0.35835] positive=2 frac=0.00391
+M4 n=512 G=-0.37867 [-0.39111,-0.36627] positive=4 frac=0.00781
+Q5 n=512 G=-0.31219 [-0.32418,-0.30009] positive=8 frac=0.01562
+M5 n=512 G=-0.31686 [-0.32878,-0.30440] positive=4 frac=0.00781
+Q6 n=512 G=-0.24296 [-0.25449,-0.23112] positive=17 frac=0.03320
+M6 n=512 G=-0.24928 [-0.26091,-0.23778] positive=13 frac=0.02539
+Q7 n=512 G=-0.17768 [-0.18931,-0.16618] positive=44 frac=0.08594
+M7 n=512 G=-0.18445 [-0.19588,-0.17287] positive=40 frac=0.07812
+Q8 n=512 G=-0.12765 [-0.13792,-0.11661] positive=73 frac=0.14258
+M8 n=512 G=-0.12749 [-0.13793,-0.11670] positive=82 frac=0.16016
+Q9 n=512 G=-0.08156 [-0.09134,-0.07189] positive=116 frac=0.22656
+M9 n=512 G=-0.08379 [-0.09378,-0.07398] positive=123 frac=0.24023
+Q10 n=512 G=-0.03584 [-0.04482,-0.02658] positive=183 frac=0.35742
+M10 n=512 G=-0.04011 [-0.04948,-0.03071] positive=191 frac=0.37305
+Q11 n=512 G=-0.00798 [-0.01663,+0.00106] positive=242 frac=0.47266
+Q11 G -0.00798 [-0.01663,+0.00106] width 0.01769 alternate -0.00798 [-0.01659,+0.00093] SE 0.004539
+M11 n=512 G=-0.01196 [-0.02095,-0.00298] positive=221 frac=0.43164
+M11 G -0.01196 [-0.02095,-0.00298] width 0.01797 alternate -0.01196 [-0.02089,-0.00279] SE 0.004642
+Q12 n=512 G=+0.01280 [+0.00446,+0.02144] positive=279 frac=0.54492
+Q12 G +0.01280 [+0.00446,+0.02144] width 0.01699 alternate +0.01280 [+0.00426,+0.02139] SE 0.004380
+M12 n=512 G=+0.01247 [+0.00372,+0.02105] positive=273 frac=0.53320
+M12 G +0.01247 [+0.00372,+0.02105] width 0.01733 alternate +0.01247 [+0.00436,+0.02089] SE 0.004406
+Q14 n=512 G=+0.04850 [+0.04157,+0.05559] positive=364 frac=0.71094
+M14 n=512 G=+0.04839 [+0.04148,+0.05553] positive=363 frac=0.70898
+Q16 n=512 G=+0.07232 [+0.06587,+0.07853] positive=425 frac=0.83008
+Q16 G +0.07232 [+0.06587,+0.07853] width 0.01266 alternate +0.07232 [+0.06603,+0.07900] SE 0.003338
+Q16 G11 G01 G10 G00 B H I X-1 near far +0.07232 +0.17317 -0.08728 +0.01646 -0.10085 +0.15959 +0.00289 +0.07219 -0.49287 +0.07232
+Q16 M11_00 M11_10 M11_01 M11_11 past11 current11 paste_live paste_freeze +0.05301 +0.04358 +0.08087 +0.07232 +0.05676 +0.09640 +0.16010 +0.13622
+Q16 RN11 RT11 RgN RgT PN_atT PT_atT PN_atN PT_atN +0.32794 +0.25562 +0.31570 +0.24339 +0.06778 +0.29155 +0.08406 +0.33344
+post hoc Q16 n=512 X=T out=T link=-0.12510 [-0.13042,-0.11967] P_live=0.29155 P_cut=0.31770
+post hoc Q16 n=512 X=T out=N link=-0.00212 [-0.00481,+0.00039] P_live=0.06778 P_cut=0.06583
+post hoc Q16 n=512 X=N out=T link=-0.01821 [-0.01952,-0.01699] P_live=0.33344 P_cut=0.33746
+post hoc Q16 n=512 X=N out=N link=+0.00392 [+0.00294,+0.00486] P_live=0.08406 P_cut=0.08328
+Q first positive tested mean 12
+M first positive tested mean 12
+paired Q short_negative_long_positive 424 of 512 fraction=0.82812 rose 512
+CHANGE Q shared providers 512 rise=+0.49371 [+0.48209,+0.50559]
+rise Q RN11=-0.42592 [-0.44394,-0.40769]
+rise Q RT11=-0.91963 [-0.93422,-0.90504]
+rise Q RgN=-0.47107 [-0.48633,-0.45574]
+rise Q RgT=-0.96478 [-0.97777,-0.95235]
+rise Q B=+0.58660 [+0.58007,+0.59336]
+rise Q H=-0.13397 [-0.14403,-0.12402]
+rise Q I=-0.00844 [-0.01207,-0.00514]
+rise Q G00=+0.03265 [+0.02823,+0.03718]
+rise Q G01=-0.09289 [-0.10263,-0.08323]
+rise Q G10=+0.62768 [+0.62023,+0.63533]
+rise Q Bavg=+0.59082 [+0.58448,+0.59748]
+rise Q Havg=-0.12975 [-0.13898,-0.12045]
+rise Q M11_00=+0.39828 [+0.38837,+0.40876]
+rise Q M11_10=+0.49506 [+0.48460,+0.50603]
+rise Q M11_01=+0.39318 [+0.38207,+0.40492]
+rise Q M11_11=+0.49371 [+0.48209,+0.50559]
+rise Q past11=+0.49301 [+0.48195,+0.50428]
+rise Q current11=+0.39387 [+0.38195,+0.40615]
+rise Q paste_none_live=-0.11781 [-0.12753,-0.10787]
+rise Q paste_none_freeze=-0.11690 [-0.12548,-0.10790]
+rise Q X-1 control +0.49881 [+0.48717,+0.51066]
+paired M short_negative_long_positive 424 of 512 fraction=0.82812 rose 512
+CHANGE M shared providers 512 rise=+0.50225 [+0.49255,+0.51207]
+rise M RN11=-0.37324 [-0.38820,-0.35726]
+rise M RT11=-0.87549 [-0.88928,-0.86187]
+rise M RgN=-0.42220 [-0.43479,-0.40907]
+rise M RgT=-0.92445 [-0.93658,-0.91309]
+rise M X-1 control +0.50729 [+0.49755,+0.51716]
+paired moveX short_negative_long_positive 391 of 640 fraction=0.61094 rose 640
+CHANGE moveX shared providers 640 rise=+0.46658 [+0.45645,+0.47651]
+rise moveX RN11=-0.31562 [-0.33102,-0.30059]
+rise moveX RT11=-0.78220 [-0.79484,-0.76957]
+rise moveX RgN=-0.37947 [-0.39276,-0.36595]
+rise moveX RgT=-0.84605 [-0.85763,-0.83475]
+paired truncate short_negative_long_positive 388 of 640 fraction=0.60625 rose 640
+CHANGE truncate shared providers 640 rise=+0.45309 [+0.44189,+0.46376]
+rise truncate RN11=-0.31310 [-0.32704,-0.29961]
+rise truncate RT11=-0.76619 [-0.77757,-0.75485]
+rise truncate RgN=-0.37593 [-0.38676,-0.36531]
+rise truncate RgT=-0.82902 [-0.83923,-0.81831]
+CHANGE natural shared providers 2 rise=+0.46225 [+0.44663,+0.47826]
+rise natural RN11=-0.34595 [-0.36885,-0.32302]
+rise natural RT11=-0.80820 [-0.82520,-0.79160]
+rise natural RgN=-0.39123 [-0.41043,-0.37186]
+rise natural RgT=-0.85348 [-0.86846,-0.83824]
+rise natural X-1 control +0.46619 [+0.45049,+0.48230]
+test Q rise +0.49371 [+0.48209,+0.50559] width 0.02350 alternate +0.49371 [+0.48177,+0.50539] SE 0.005915
+test Q B3 -0.68745 [-0.69451,-0.68044] width 0.01407 alternate -0.68745 [-0.69417,-0.68061] SE 0.003554
+test Q H3 +0.29356 [+0.28276,+0.30411] width 0.02136 alternate +0.29356 [+0.28302,+0.30475] SE 0.005541
+test Q H16 +0.15959 [+0.15397,+0.16502] width 0.01105 alternate +0.15959 [+0.15395,+0.16504] SE 0.002921
+test Q B half margin +0.33974 [+0.33389,+0.34574] width 0.01185 alternate +0.33974 [+0.33343,+0.34578] SE 0.003045
+test Q vs X-1 margin +0.59170 [+0.58519,+0.59859] width 0.01340 alternate +0.59170 [+0.58535,+0.59843] SE 0.003409
+test Q T-majority margin +0.67277 [+0.65770,+0.68783] width 0.03013 alternate +0.67277 [+0.65815,+0.68834] SE 0.007760
+test Q geometric margin +0.71793 [+0.70558,+0.73066] width 0.02508 alternate +0.71793 [+0.70550,+0.73096] SE 0.006470
+registered D123 A natural True B balanced True C brake True D tilde majority True => SUPPORTED 4/4
+alternate D123 A natural True B balanced True C brake True D tilde majority True => SUPPORTED 4/4
+Q orientation shuffles 2000 seed 123998 absolute rise 95th +0.04381 at least observed rise 0 meet both endpoint magnitudes 0
+Q orientation shuffles 2000 seed 812391 absolute rise 95th +0.04380 at least observed rise 0 meet both endpoint magnitudes 0
+Contextual summary comparisons incl panel values and contrasts 1134 PASS; percentile intervals pointwise 95%, 2000 draws, same bootstrap seed and separate check for scoring
+adjudicate.py sha256 e256e6b86601e316833a9ac54a88a6a03040fbaee18ac186513e0fb677f99a9f
+Post hoc, same 512 donors k=16 stripped +0.15793 [+0.15016,+0.16582] Q16 +0.07232 [+0.06603,+0.07900] paired stripped minus Q16 +0.08562 [+0.08042,+0.09077]
+D123-v END hashes unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 original registration 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e

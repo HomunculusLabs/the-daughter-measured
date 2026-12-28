@@ -1,0 +1,868 @@
+D190 | 2026-12-27 | Does a question start the same stanza clock? | daughter-eim1 | D123 controlled Q anchor | D53 archive
+PQ = earlier and current mark. X=T (~) or N (newline ⏎). k intervening Han. Scores are raw vocabulary only, no copying, masking or temperature. D53 original generation at 0.85; bare ~ + 80.
+RN and RT: for each output change in log P(output)/P(Han) from X=T to N. G=RN−RT in nats. B=G−Gcut. LtN = log P(T)/P(Han) with X=N. ptN=P(T) with X=N. aX=attention weight. ctrl=remove X−1, cut=remove X.
+K: stop predecessor half for single L0H0 read. Kall: every causal read. U: stop query over all slots in final L0H0. KU=both final only. Ucut: U then cut. mass: only final weight to X from 。。. In B edits use Ucut for U/KU.
+Pointwise 95% paired whole-source bootstrap, 2000 draws. <40 sparse. E: mean absolute error in G across paired sources and grid, NOT error in means. 0.020 floor. No natural votes.
+START model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+START common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+START poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+START PREREG.md sha256 a321eb4d0c66f4bc22ce0e3e9a6985f9c5ca3c2e133afb114d2d12d6ceb2ce7d
+START analyze.py sha256 97907be80384f08ca49f518cf71744d79f765e472df3144bff644b73cb4ebe47
+PASS pinned inputs START
+PASS Han 376 vocabulary 384; 2 layers; 2 heads; key half 64
+PASS cpu threads 1 dtype torch.float64 torch 2.16.0+cpu nice 15
+
+== Archive checks (0.0s) ==
+PASS D53 290000 pages x 81, known alphabet
+PASS D53 archived stock replay seed 53000001
+PASS D53 archived stock replay seed 53002049
+PASS D53 archived stock replay seed 53004097
+PASS D53 archived stock replay seed 53290000
+
+== D123 anchor and unpadded intervention checks (1.9s) ==
+PASS adjacent disjoint pairs n 512 history seeds 53000001 through 53001023 donor seed = history seed + 1
+PASS D123 controlled Q k 3 G -0.42139 cut +0.26605 tolerance 0.00001
+PASS D123 controlled Q k 16 G +0.07232 cut +0.17317 tolerance 0.00001
+PASS adjacent disjoint pairs n 384 history seeds 53002049 through 53002815 donor seed = history seed + 1
+PASS nontrivial cut on stock-checked cases, max |G−cut| +0.70091
+
+== Natural eligibility, D53 index >=4096 (4.1s) ==
+natural background short eligible 247730 selected 192 observed PQ {'。。': 181, '。？': 7, '？。': 1, '？？': 3} original T 170 k {2: 80, 3: 53, 4: 59}
+natural cell short 。。 eligible 243719 T 208163 N 35556 draw 192 T 170 N 22
+natural cell short 。？ eligible 15930 T 9819 N 6111 draw 192 T 115 N 77
+natural cell short 。！ eligible 3187 T 2559 N 628 draw 192 T 156 N 36
+natural cell short ？。 eligible 18094 T 9774 N 8320 draw 192 T 109 N 83
+natural cell short ？？ eligible 2703 T 1095 N 1608 draw 192 T 75 N 117
+natural cell short ？！ eligible 109 T 65 N 44 draw 109 T 65 N 44
+natural cell short ！。 eligible 1554 T 891 N 663 draw 192 T 105 N 87
+natural cell short ！？ eligible 67 T 24 N 43 draw 67 T 24 N 43
+natural cell short ！！ eligible 239 T 133 N 106 draw 192 T 109 N 83
+natural background long eligible 1999 selected 192 observed PQ {'。。': 178, '。？': 6, '？？': 1, '？。': 7} original T 131 k {12: 79, 13: 32, 14: 27, 15: 13, 16: 9, 17: 9, 18: 9, 19: 6, 20: 8}
+natural cell long 。。 eligible 1851 T 1342 N 509 draw 192 T 139 N 53
+natural cell long 。？ eligible 78 T 56 N 22 draw 78 T 56 N 22
+natural cell long 。！ eligible 6 T 5 N 1 draw 6 T 5 N 1
+natural cell long ？。 eligible 54 T 28 N 26 draw 54 T 28 N 26
+natural cell long ？？ eligible 10 T 5 N 5 draw 10 T 5 N 5
+natural cell long ？！ eligible 0 T 0 N 0 draw 0 T 0 N 0
+natural cell long ！。 eligible 5 T 2 N 3 draw 5 T 2 N 3
+natural cell long ！？ eligible 0 T 0 N 0 draw 0 T 0 N 0
+natural cell long ！！ eligible 0 T 0 N 0 draw 0 T 0 N 0
+PASS nontrivial cut on stock-checked cases, max |G−cut| +0.61456
+L0H0 content nats: PQ, predecessor contribution, local T/N, totals T/N (add position for actual logit); donor K shift at fixed Q
+content 。。 prev +2.84185 local +2.46975 +1.55393 total +5.31160 +4.39578 K shift +0.00000
+content 。？ prev +2.47487 local +2.18102 +1.35843 total +4.65590 +3.83330 K shift +0.00000
+content 。！ prev +2.50689 local +2.17219 +1.32962 total +4.67907 +3.83651 K shift +0.00000
+content ？。 prev +2.56778 local +2.46975 +1.55393 total +5.03753 +4.12171 K shift +0.27408
+content ？？ prev +2.23887 local +2.18102 +1.35843 total +4.41989 +3.59730 K shift +0.23600
+content ？！ prev +2.25787 local +2.17219 +1.32962 total +4.43006 +3.58749 K shift +0.24902
+content ！。 prev +2.36832 local +2.46975 +1.55393 total +4.83806 +3.92224 K shift +0.47354
+content ！？ prev +2.09954 local +2.18102 +1.35843 total +4.28056 +3.45797 K shift +0.37533
+content ！！ prev +2.12623 local +2.17219 +1.32962 total +4.29842 +3.45586 K shift +0.38065
+position.0 by k (lag k+1) 3:-3.46574 6:-4.86478 8:-5.49306 10:-5.99474 11:-6.21227 12:-6.41237 13:-6.59764 14:-6.77013 16:-7.08303
+scores.jsonl.gz layout [panel,seed,j,e,k,originPQ,originX,PQ,vectors]; zero-based X=j,Q=e. Edits ('live', 'cut', 'ctrl', 'K', 'U', 'KU', 'Ucut', 'mass', 'Kall') fields ('G', 'RN', 'RT', 'aT', 'aN', 'LtT', 'LnT', 'LtN', 'LnN', 'ptT', 'pnT', 'ptN', 'pnN')
+
+== controlled grid k 3 (8.9s) ==
+
+== controlled grid k 6 (16.9s) ==
+
+== controlled grid k 8 (24.1s) ==
+
+== controlled grid k 10 (31.1s) ==
+
+== controlled grid k 11 (38.1s) ==
+
+== controlled grid k 12 (45.0s) ==
+
+== controlled grid k 13 (52.5s) ==
+
+== controlled grid k 14 (59.7s) ==
+
+== controlled grid k 16 (67.3s) ==
+
+== Controlled readout 384 source pairs; gap k=3 and k=16 (75.0s) ==
+GRID k 3 6 8 10 11 12 13 14 16 | + = first tested positive mean, descriptive; no interpolation
+curve 。。 live -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 cut +0.27171 +0.26353 +0.23364 +0.22487 +0.21214 +0.20607 +0.19503 +0.18098 +0.17932 first+ 3
+curve 。。 ctrl -0.40361 -0.22634 -0.11820 -0.02286 +0.00358 +0.02883 +0.04386 +0.05072 +0.08153 first+ 11
+curve 。。 K -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 U -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 KU -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 Ucut +0.27171 +0.26353 +0.23364 +0.22487 +0.21214 +0.20607 +0.19503 +0.18098 +0.17932 first+ 3
+curve 。。 mass -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 Kall -0.39816 -0.22349 -0.11667 -0.02205 +0.00411 +0.02922 +0.04414 +0.05091 +0.08164 first+ 11
+curve 。。 B -0.66988 -0.48702 -0.35031 -0.24692 -0.20803 -0.17685 -0.15089 -0.13007 -0.09768 crosses at endpoints 332
+curve 。？ live -0.22544 -0.03853 +0.03272 +0.08906 +0.09925 +0.11043 +0.11434 +0.11218 +0.12761 first+ 8
+curve 。？ cut +0.31051 +0.27857 +0.23925 +0.22625 +0.21230 +0.20503 +0.19397 +0.18005 +0.17786 first+ 3
+curve 。？ ctrl -0.23139 -0.04050 +0.03186 +0.08868 +0.09901 +0.11026 +0.11423 +0.11211 +0.12757 first+ 8
+curve 。？ K -0.22544 -0.03853 +0.03272 +0.08906 +0.09925 +0.11043 +0.11434 +0.11218 +0.12761 first+ 8
+curve 。？ U -0.29148 -0.16010 -0.07678 +0.00118 +0.02224 +0.04247 +0.05495 +0.05975 +0.08669 first+ 10
+curve 。？ KU -0.29148 -0.16010 -0.07678 +0.00118 +0.02224 +0.04247 +0.05495 +0.05975 +0.08669 first+ 10
+curve 。？ Ucut +0.30743 +0.27644 +0.23655 +0.22361 +0.20992 +0.20259 +0.19169 +0.17777 +0.17574 first+ 3
+curve 。？ mass -0.30164 -0.18324 -0.09883 -0.01668 +0.00640 +0.02884 +0.04302 +0.04946 +0.07908 first+ 11
+curve 。？ Kall -0.22544 -0.03853 +0.03272 +0.08906 +0.09925 +0.11043 +0.11434 +0.11218 +0.12761 first+ 8
+curve 。？ B -0.53595 -0.31710 -0.20653 -0.13719 -0.11305 -0.09460 -0.07963 -0.06787 -0.05025 crosses at endpoints 354
+curve 。！ live -0.29440 -0.05241 +0.02349 +0.07831 +0.08834 +0.09838 +0.10140 +0.09775 +0.11316 first+ 8
+curve 。！ cut +0.28422 +0.25534 +0.21593 +0.20391 +0.19136 +0.18402 +0.17307 +0.15874 +0.15814 first+ 3
+curve 。！ ctrl -0.29986 -0.05404 +0.02282 +0.07801 +0.08816 +0.09826 +0.10131 +0.09769 +0.11313 first+ 8
+curve 。！ K -0.29440 -0.05241 +0.02349 +0.07831 +0.08834 +0.09838 +0.10140 +0.09775 +0.11316 first+ 8
+curve 。！ U -0.36861 -0.17248 -0.07771 -0.00052 +0.02003 +0.03865 +0.04936 +0.05223 +0.07741 first+ 11
+curve 。！ KU -0.36861 -0.17248 -0.07771 -0.00052 +0.02003 +0.03865 +0.04936 +0.05223 +0.07741 first+ 11
+curve 。！ Ucut +0.28259 +0.25196 +0.21200 +0.20002 +0.18775 +0.18040 +0.16961 +0.15549 +0.15489 first+ 3
+curve 。！ mass -0.40145 -0.23694 -0.13647 -0.04817 -0.02198 +0.00195 +0.01738 +0.02420 +0.05626 first+ 12
+curve 。！ Kall -0.29440 -0.05241 +0.02349 +0.07831 +0.08834 +0.09838 +0.10140 +0.09775 +0.11316 first+ 8
+curve 。！ B -0.57862 -0.30775 -0.19244 -0.12559 -0.10302 -0.08563 -0.07168 -0.06100 -0.04498 crosses at endpoints 367
+curve ？。 live -0.36580 -0.15796 -0.05653 +0.02590 +0.04645 +0.06565 +0.07598 +0.07806 +0.10105 first+ 10
+curve ？。 cut +0.27850 +0.26809 +0.23564 +0.22542 +0.21279 +0.20590 +0.19481 +0.17995 +0.17695 first+ 3
+curve ？。 ctrl -0.37524 -0.16202 -0.05854 +0.02488 +0.04581 +0.06517 +0.07565 +0.07783 +0.10092 first+ 10
+curve ？。 K -0.39092 -0.21849 -0.11404 -0.02104 +0.00514 +0.02933 +0.04416 +0.05008 +0.07942 first+ 11
+curve ？。 U -0.36580 -0.15796 -0.05653 +0.02590 +0.04645 +0.06565 +0.07598 +0.07806 +0.10105 first+ 10
+curve ？。 KU -0.39092 -0.21849 -0.11404 -0.02104 +0.00514 +0.02933 +0.04416 +0.05008 +0.07942 first+ 11
+curve ？。 Ucut +0.27850 +0.26809 +0.23564 +0.22542 +0.21279 +0.20590 +0.19481 +0.17995 +0.17695 first+ 3
+curve ？。 mass -0.39150 -0.21909 -0.11443 -0.02127 +0.00499 +0.02921 +0.04407 +0.05001 +0.07938 first+ 11
+curve ？。 Kall -0.38773 -0.21527 -0.11141 -0.01850 +0.00744 +0.03156 +0.04628 +0.05205 +0.08133 first+ 11
+curve ？。 B -0.64430 -0.42605 -0.29217 -0.19952 -0.16634 -0.14026 -0.11883 -0.10190 -0.07590 crosses at endpoints 358
+curve ？？ live -0.18731 +0.00834 +0.06754 +0.11351 +0.12021 +0.12760 +0.12901 +0.12405 +0.13509 first+ 6
+curve ？？ cut +0.31393 +0.28016 +0.23915 +0.22537 +0.21181 +0.20391 +0.19298 +0.17844 +0.17521 first+ 3
+curve ？？ ctrl -0.19648 +0.00578 +0.06651 +0.11308 +0.11995 +0.12742 +0.12889 +0.12397 +0.13505 first+ 6
+curve ？？ K -0.21975 -0.03602 +0.03328 +0.08851 +0.09903 +0.10948 +0.11350 +0.11069 +0.12501 first+ 8
+curve ？？ U -0.26433 -0.10460 -0.02597 +0.04215 +0.05875 +0.07412 +0.08270 +0.08350 +0.10380 first+ 10
+curve ？？ KU -0.28637 -0.15703 -0.07571 +0.00102 +0.02234 +0.04182 +0.05435 +0.05848 +0.08428 first+ 10
+curve ？？ Ucut +0.31079 +0.27796 +0.23651 +0.22280 +0.20953 +0.20157 +0.19081 +0.17629 +0.17322 first+ 3
+curve ？？ mass -0.29724 -0.18071 -0.09813 -0.01711 +0.00631 +0.02801 +0.04224 +0.04804 +0.07652 first+ 11
+curve ？？ Kall -0.21617 -0.03271 +0.03599 +0.09114 +0.10142 +0.11181 +0.11574 +0.11278 +0.12705 first+ 8
+curve ？？ B -0.50124 -0.27182 -0.17162 -0.11186 -0.09159 -0.07631 -0.06397 -0.05439 -0.04012 crosses at endpoints 349
+curve ？！ live -0.24430 -0.00151 +0.05944 +0.10308 +0.10943 +0.11570 +0.11610 +0.10976 +0.12089 first+ 8
+curve ？！ cut +0.28897 +0.25765 +0.21658 +0.20391 +0.19163 +0.18375 +0.17290 +0.15796 +0.15632 first+ 3
+curve ？！ ctrl -0.25234 -0.00352 +0.05866 +0.10275 +0.10923 +0.11556 +0.11601 +0.10970 +0.12086 first+ 8
+curve ？！ K -0.28939 -0.04952 +0.02463 +0.07857 +0.08880 +0.09829 +0.10133 +0.09704 +0.11138 first+ 8
+curve ？！ U -0.33268 -0.11269 -0.02708 +0.03863 +0.05439 +0.06811 +0.07494 +0.07399 +0.09298 first+ 10
+curve ？！ KU -0.36413 -0.16928 -0.07629 -0.00003 +0.02067 +0.03873 +0.04948 +0.05170 +0.07582 first+ 11
+curve ？！ Ucut +0.28725 +0.25419 +0.21275 +0.20010 +0.18812 +0.18025 +0.16958 +0.15485 +0.15324 first+ 3
+curve ？！ mass -0.39823 -0.23439 -0.13539 -0.04790 -0.02150 +0.00188 +0.01733 +0.02352 +0.05451 first+ 12
+curve ？！ Kall -0.28656 -0.04655 +0.02715 +0.08104 +0.09106 +0.10046 +0.10342 +0.09898 +0.11326 first+ 8
+curve ？！ B -0.53327 -0.25916 -0.15715 -0.10082 -0.08220 -0.06805 -0.05680 -0.04821 -0.03543 crosses at endpoints 356
+curve ！。 live -0.35609 -0.12797 -0.03131 +0.04370 +0.05980 +0.07507 +0.08189 +0.08283 +0.10228 first+ 10
+curve ！。 cut +0.26143 +0.25171 +0.22060 +0.21254 +0.19972 +0.19242 +0.18095 +0.16754 +0.16508 first+ 3
+curve ！。 ctrl -0.37191 -0.13402 -0.03413 +0.04234 +0.05895 +0.07445 +0.08148 +0.08254 +0.10212 first+ 10
+curve ！。 K -0.40533 -0.23298 -0.12737 -0.03292 -0.00717 +0.01657 +0.03086 +0.03811 +0.06785 first+ 12
+curve ！。 U -0.35609 -0.12797 -0.03131 +0.04370 +0.05980 +0.07507 +0.08189 +0.08283 +0.10228 first+ 10
+curve ！。 KU -0.40533 -0.23298 -0.12737 -0.03292 -0.00717 +0.01657 +0.03086 +0.03811 +0.06785 first+ 12
+curve ！。 Ucut +0.26143 +0.25171 +0.22060 +0.21254 +0.19972 +0.19242 +0.18095 +0.16754 +0.16508 first+ 3
+curve ！。 mass -0.40717 -0.23490 -0.12859 -0.03365 -0.00767 +0.01618 +0.03057 +0.03791 +0.06773 first+ 12
+curve ！。 Kall -0.40112 -0.22947 -0.12461 -0.03029 -0.00485 +0.01896 +0.03302 +0.04019 +0.06994 first+ 12
+curve ！。 B -0.61752 -0.37968 -0.25190 -0.16884 -0.13992 -0.11736 -0.09905 -0.08471 -0.06280 crosses at endpoints 361
+curve ！？ live -0.18524 +0.01489 +0.06906 +0.11159 +0.11603 +0.12145 +0.12110 +0.11636 +0.12636 first+ 6
+curve ！？ cut +0.29170 +0.26064 +0.22164 +0.21011 +0.19654 +0.18833 +0.17706 +0.16392 +0.16134 first+ 3
+curve ！？ ctrl -0.19915 +0.01137 +0.06770 +0.11105 +0.11570 +0.12124 +0.12095 +0.11627 +0.12632 first+ 6
+curve ！？ K -0.23951 -0.05420 +0.01674 +0.07380 +0.08413 +0.09425 +0.09788 +0.09637 +0.11131 first+ 8
+curve ！？ U -0.26231 -0.08344 -0.00834 +0.05398 +0.06692 +0.07900 +0.08449 +0.08440 +0.10180 first+ 10
+curve ！？ KU -0.30515 -0.17457 -0.09176 -0.01337 +0.00765 +0.02680 +0.03890 +0.04428 +0.07068 first+ 11
+curve ！？ Ucut +0.28826 +0.25837 +0.21898 +0.20752 +0.19423 +0.18599 +0.17490 +0.16175 +0.15934 first+ 3
+curve ！？ mass -0.31727 -0.19941 -0.11485 -0.03187 -0.00864 +0.01278 +0.02668 +0.03376 +0.06289 first+ 12
+curve ！？ Kall -0.23518 -0.05075 +0.01966 +0.07663 +0.08666 +0.09683 +0.10028 +0.09869 +0.11360 first+ 8
+curve ！？ B -0.47693 -0.24575 -0.15258 -0.09852 -0.08051 -0.06688 -0.05596 -0.04756 -0.03498 crosses at endpoints 344
+curve ！！ live -0.23024 +0.00819 +0.06345 +0.10362 +0.10793 +0.11245 +0.11131 +0.10522 +0.11532 first+ 6
+curve ！！ cut +0.26923 +0.24199 +0.20344 +0.19283 +0.18054 +0.17242 +0.16130 +0.14762 +0.14642 first+ 3
+curve ！！ ctrl -0.24255 +0.00541 +0.06245 +0.10323 +0.10770 +0.11230 +0.11121 +0.10516 +0.11530 first+ 6
+curve ！！ K -0.30024 -0.06287 +0.01266 +0.06807 +0.07808 +0.08730 +0.09000 +0.08691 +0.10163 first+ 8
+curve ！！ U -0.31418 -0.08511 -0.00633 +0.05254 +0.06453 +0.07508 +0.07903 +0.07715 +0.09339 first+ 10
+curve ！！ KU -0.37271 -0.18134 -0.08756 -0.01023 +0.01011 +0.02792 +0.03825 +0.04159 +0.06610 first+ 11
+curve ！！ Ucut +0.26691 +0.23831 +0.19949 +0.18890 +0.17692 +0.16885 +0.15789 +0.14440 +0.14324 first+ 3
+curve ！！ mass -0.40699 -0.24666 -0.14675 -0.05810 -0.03204 -0.00891 +0.00619 +0.01352 +0.04490 first+ 13
+curve ！！ Kall -0.29630 -0.05966 +0.01531 +0.07062 +0.08037 +0.08964 +0.09217 +0.08901 +0.10369 first+ 8
+curve ！！ B -0.49947 -0.23380 -0.13999 -0.08921 -0.07261 -0.05997 -0.04999 -0.04240 -0.03110 crosses at endpoints 352
+ENDPOINT short3 backgrounds 384 all crossed; intervals resample sources within this panel
+short3 。。 G -0.39816 [-0.41351, -0.38304] positive 2 Gcut +0.27171 [+0.25974, +0.28463] B -0.66988 [-0.67788, -0.66192] ctrl -0.40361
+short3 。。 live RN=+0.77499 RT=+1.17315 aT=+0.78293 aN=+0.59807 ptT=+0.10105 pnT=+0.05009 ptN=+0.25337 pnN=+0.08724
+short3 。。 cut RN=+0.64041 RT=+0.36869 aT=+0.00000 aN=+0.00000 ptT=+0.24906 pnT=+0.04731 ptN=+0.30616 pnN=+0.07666
+short3 。。 intact−cut RN=+0.13458 RT=+0.80446 LtT=-1.06861 LnT=-0.05782 LtN=-0.26415 LnN=+0.07676
+short3 。。 G edits K=-0.39816 U=-0.39816 KU=-0.39816 Ucut=+0.27171 mass=-0.39816 Kall=-0.39816 B edits K=-0.66988 U=-0.66988 KU=-0.66988 mass=-0.66988
+short3 。。 attention T/N K=+0.78293/+0.59807 U=+0.78293/+0.59807 KU=+0.78293/+0.59807 mass=+0.78293/+0.59807
+short3 。？ G -0.22544 [-0.23924, -0.21094] positive 23 Gcut +0.31051 [+0.29886, +0.32291] B -0.53595 [-0.54335, -0.52836] ctrl -0.23139
+short3 。？ live RN=+0.76039 RT=+0.98583 aT=+0.65117 aN=+0.45836 ptT=+0.11287 pnT=+0.08777 ptN=+0.23058 pnN=+0.14780
+short3 。？ cut RN=+0.65055 RT=+0.34004 aT=+0.00000 aN=+0.00000 ptT=+0.23210 pnT=+0.08165 ptN=+0.27210 pnN=+0.13051
+short3 。？ intact−cut RN=+0.10984 RT=+0.64580 LtT=-0.85403 LnT=-0.01232 LtN=-0.20824 LnN=+0.09753
+short3 。？ G edits K=-0.22544 U=-0.29148 KU=-0.29148 Ucut=+0.30743 mass=-0.30164 Kall=-0.22544 B edits K=-0.53595 U=-0.59891 KU=-0.59891 mass=-0.61215
+short3 。？ attention T/N K=+0.65117/+0.45836 U=+0.77024/+0.58013 KU=+0.77024/+0.58013 mass=+0.78293/+0.59807
+short3 。！ G -0.29440 [-0.30893, -0.27989] positive 8 Gcut +0.28422 [+0.27076, +0.29775] B -0.57862 [-0.58767, -0.56920] ctrl -0.29986
+short3 。！ live RN=+0.71825 RT=+1.01265 aT=+0.61922 aN=+0.41913 ptT=+0.05623 pnT=+0.03835 ptN=+0.13631 pnN=+0.07122
+short3 。！ cut RN=+0.69369 RT=+0.40947 aT=+0.00000 aN=+0.00000 ptT=+0.15032 pnT=+0.04662 ptN=+0.19615 pnN=+0.08141
+short3 。！ intact−cut RN=+0.02456 RT=+0.60318 LtT=-1.10840 LnT=-0.26953 LtN=-0.50522 LnN=-0.24497
+short3 。！ G edits K=-0.29440 U=-0.36861 KU=-0.36861 Ucut=+0.28259 mass=-0.40145 Kall=-0.29440 B edits K=-0.57862 U=-0.65120 KU=-0.65120 mass=-0.68568
+short3 。！ attention T/N K=+0.61922/+0.41913 U=+0.74376/+0.54462 KU=+0.74376/+0.54462 mass=+0.78293/+0.59807
+short3 ？。 G -0.36580 [-0.38078, -0.35039] positive 3 Gcut +0.27850 [+0.26683, +0.29124] B -0.64430 [-0.65269, -0.63564] ctrl -0.37524
+short3 ？。 live RN=+0.78580 RT=+1.15161 aT=+0.73262 aN=+0.53098 ptT=+0.11156 pnT=+0.05147 ptN=+0.26744 pnN=+0.08906
+short3 ？。 cut RN=+0.64881 RT=+0.37031 aT=+0.00000 aN=+0.00000 ptT=+0.25592 pnT=+0.04882 ptN=+0.31325 pnN=+0.07918
+short3 ？。 intact−cut RN=+0.13699 RT=+0.78130 LtT=-1.00371 LnT=-0.06427 LtN=-0.22242 LnN=+0.07272
+short3 ？。 G edits K=-0.39092 U=-0.36580 KU=-0.39092 Ucut=+0.27850 mass=-0.39150 Kall=-0.38773 B edits K=-0.66942 U=-0.64430 KU=-0.66942 mass=-0.67000
+short3 ？。 attention T/N K=+0.78154/+0.59602 U=+0.73262/+0.53098 KU=+0.78154/+0.59602 mass=+0.78293/+0.59807
+short3 ？？ G -0.18731 [-0.20072, -0.17315] positive 32 Gcut +0.31393 [+0.30268, +0.32620] B -0.50124 [-0.50888, -0.49365] ctrl -0.19648
+short3 ？？ live RN=+0.75549 RT=+0.94281 aT=+0.59565 aN=+0.40040 ptT=+0.12443 pnT=+0.09005 ptN=+0.24082 pnN=+0.14950
+short3 ？？ cut RN=+0.65444 RT=+0.34051 aT=+0.00000 aN=+0.00000 ptT=+0.23665 pnT=+0.08378 ptN=+0.27636 pnN=+0.13368
+short3 ？？ intact−cut RN=+0.10106 RT=+0.60230 LtT=-0.77440 LnT=-0.01073 LtN=-0.17210 LnN=+0.09033
+short3 ？？ G edits K=-0.21975 U=-0.26433 KU=-0.28637 Ucut=+0.31079 mass=-0.29724 Kall=-0.21617 B edits K=-0.53367 U=-0.57512 KU=-0.59716 mass=-0.61116
+short3 ？？ attention T/N K=+0.64967/+0.45665 U=+0.71813/+0.51255 KU=+0.76889/+0.57820 mass=+0.78293/+0.59807
+short3 ？！ G -0.24430 [-0.25894, -0.22931] positive 23 Gcut +0.28897 [+0.27567, +0.30242] B -0.53327 [-0.54232, -0.52348] ctrl -0.25234
+short3 ？！ live RN=+0.75517 RT=+0.99948 aT=+0.55948 aN=+0.36031 ptT=+0.06424 pnT=+0.04006 ptN=+0.14907 pnN=+0.07544
+short3 ？！ cut RN=+0.70048 RT=+0.41151 aT=+0.00000 aN=+0.00000 ptT=+0.15392 pnT=+0.04779 ptN=+0.20023 pnN=+0.08349
+short3 ？！ intact−cut RN=+0.05469 RT=+0.58796 LtT=-1.00342 LnT=-0.25153 LtN=-0.41546 LnN=-0.19685
+short3 ？！ G edits K=-0.28939 U=-0.33268 KU=-0.36413 Ucut=+0.28725 mass=-0.39823 Kall=-0.28656 B edits K=-0.57835 U=-0.61993 KU=-0.65137 mass=-0.68720
+short3 ？！ attention T/N K=+0.61810/+0.41792 U=+0.68832/+0.47671 KU=+0.74250/+0.54292 mass=+0.78293/+0.59807
+short3 ！。 G -0.35609 [-0.37151, -0.34056] positive 5 Gcut +0.26143 [+0.24942, +0.27408] B -0.61752 [-0.62619, -0.60870] ctrl -0.37191
+short3 ！。 live RN=+0.73983 RT=+1.09592 aT=+0.68914 aN=+0.47808 ptT=+0.11775 pnT=+0.05200 ptN=+0.26865 pnN=+0.08694
+short3 ！。 cut RN=+0.61419 RT=+0.35276 aT=+0.00000 aN=+0.00000 ptT=+0.25346 pnT=+0.04928 ptN=+0.30770 pnN=+0.07816
+short3 ！。 intact−cut RN=+0.12564 RT=+0.74316 LtT=-0.93253 LnT=-0.05685 LtN=-0.18937 LnN=+0.06879
+short3 ！。 G edits K=-0.40533 U=-0.35609 KU=-0.40533 Ucut=+0.26143 mass=-0.40717 Kall=-0.40112 B edits K=-0.66676 U=-0.61752 KU=-0.66676 mass=-0.66860
+short3 ！。 attention T/N K=+0.77845/+0.59152 U=+0.68914/+0.47808 KU=+0.77845/+0.59152 mass=+0.78293/+0.59807
+short3 ！？ G -0.18524 [-0.19922, -0.17068] positive 35 Gcut +0.29170 [+0.28032, +0.30438] B -0.47693 [-0.48438, -0.46957] ctrl -0.19915
+short3 ！？ live RN=+0.70038 RT=+0.88562 aT=+0.55917 aN=+0.36491 ptT=+0.12819 pnT=+0.08972 ptN=+0.23864 pnN=+0.14389
+short3 ！？ cut RN=+0.61530 RT=+0.32360 aT=+0.00000 aN=+0.00000 ptT=+0.23199 pnT=+0.08346 ptN=+0.26971 pnN=+0.13010
+short3 ！？ intact−cut RN=+0.08508 RT=+0.56202 LtT=-0.71433 LnT=-0.00333 LtN=-0.15232 LnN=+0.08175
+short3 ！？ G edits K=-0.23951 U=-0.26231 KU=-0.30515 Ucut=+0.28826 mass=-0.31727 Kall=-0.23518 B edits K=-0.53121 U=-0.55057 KU=-0.59341 mass=-0.60897
+short3 ！？ attention T/N K=+0.64656/+0.45313 U=+0.67359/+0.45996 KU=+0.76590/+0.57397 mass=+0.78293/+0.59807
+short3 ！！ G -0.23024 [-0.24483, -0.21556] positive 25 Gcut +0.26923 [+0.25597, +0.28267] B -0.49947 [-0.50838, -0.49018] ctrl -0.24255
+short3 ！！ live RN=+0.71579 RT=+0.94603 aT=+0.52463 aN=+0.32841 ptT=+0.06729 pnT=+0.04076 ptN=+0.14873 pnN=+0.07441
+short3 ！！ cut RN=+0.65650 RT=+0.38727 aT=+0.00000 aN=+0.00000 ptT=+0.15008 pnT=+0.04753 ptN=+0.19295 pnN=+0.08076
+short3 ！！ intact−cut RN=+0.05929 RT=+0.55876 LtT=-0.92163 LnT=-0.22268 LtN=-0.36287 LnN=-0.16339
+short3 ！！ G edits K=-0.30024 U=-0.31418 KU=-0.37271 Ucut=+0.26691 mass=-0.40699 Kall=-0.29630 B edits K=-0.56947 U=-0.58109 KU=-0.63963 mass=-0.67622
+short3 ！！ attention T/N K=+0.61522/+0.41484 U=+0.64194/+0.42511 KU=+0.73971/+0.53918 mass=+0.78293/+0.59807
+ENDPOINT long16 backgrounds 384 all crossed; intervals resample sources within this panel
+long16 。。 G +0.08164 [+0.07419, +0.08925] positive 334 Gcut +0.17932 [+0.17260, +0.18633] B -0.09768 [-0.10178, -0.09384] ctrl +0.08153
+long16 。。 live RN=+0.34090 RT=+0.25926 aT=+0.10952 aN=+0.04739 ptT=+0.29133 pnT=+0.07066 ptN=+0.33313 pnN=+0.08848
+long16 。。 cut RN=+0.33475 RT=+0.15543 aT=+0.00000 aN=+0.00000 ptT=+0.31651 pnT=+0.06876 ptN=+0.33674 pnN=+0.08770
+long16 。。 intact−cut RN=+0.00615 RT=+0.10383 LtT=-0.11993 LnT=-0.00185 LtN=-0.01610 LnN=+0.00430
+long16 。。 G edits K=+0.08164 U=+0.08164 KU=+0.08164 Ucut=+0.17932 mass=+0.08164 Kall=+0.08164 B edits K=-0.09768 U=-0.09768 KU=-0.09768 mass=-0.09768
+long16 。。 attention T/N K=+0.10952/+0.04739 U=+0.10952/+0.04739 KU=+0.10952/+0.04739 mass=+0.10952/+0.04739
+long16 。？ G +0.12761 [+0.12142, +0.13398] positive 377 Gcut +0.17786 [+0.17176, +0.18415] B -0.05025 [-0.05209, -0.04849] ctrl +0.12757
+long16 。？ live RN=+0.31494 RT=+0.18733 aT=+0.05729 aN=+0.02611 ptT=+0.26037 pnT=+0.11378 ptN=+0.28179 pnN=+0.14004
+long16 。？ cut RN=+0.31470 RT=+0.13684 aT=+0.00000 aN=+0.00000 ptT=+0.27231 pnT=+0.11206 ptN=+0.28388 pnN=+0.13924
+long16 。？ intact−cut RN=+0.00024 RT=+0.05049 LtT=-0.06037 LnT=+0.00337 LtN=-0.00988 LnN=+0.00361
+long16 。？ G edits K=+0.12761 U=+0.08669 KU=+0.08669 Ucut=+0.17574 mass=+0.07908 Kall=+0.12761 B edits K=-0.05025 U=-0.08905 KU=-0.08905 mass=-0.09878
+long16 。？ attention T/N K=+0.05729/+0.02611 U=+0.10116/+0.04349 KU=+0.10116/+0.04349 mass=+0.10952/+0.04739
+long16 。！ G +0.11316 [+0.10692, +0.11933] positive 375 Gcut +0.15814 [+0.15188, +0.16441] B -0.04498 [-0.04657, -0.04347] ctrl +0.11313
+long16 。！ live RN=+0.31334 RT=+0.20018 aT=+0.04926 aN=+0.02190 ptT=+0.17590 pnT=+0.06808 ptN=+0.19826 pnN=+0.08649
+long16 。！ cut RN=+0.30190 RT=+0.14376 aT=+0.00000 aN=+0.00000 ptT=+0.18642 pnT=+0.06854 ptN=+0.20093 pnN=+0.08675
+long16 。！ intact−cut RN=+0.01144 RT=+0.05642 LtT=-0.07569 LnT=-0.01956 LtN=-0.01927 LnN=-0.00812
+long16 。！ G edits K=+0.11316 U=+0.07741 KU=+0.07741 Ucut=+0.15489 mass=+0.05626 Kall=+0.11316 B edits K=-0.04498 U=-0.07748 KU=-0.07748 mass=-0.10188
+long16 。！ attention T/N K=+0.04926/+0.02190 U=+0.08705/+0.03705 KU=+0.08705/+0.03705 mass=+0.10952/+0.04739
+long16 ？。 G +0.10105 [+0.09406, +0.10832] positive 361 Gcut +0.17695 [+0.17033, +0.18392] B -0.07590 [-0.07916, -0.07284] ctrl +0.10092
+long16 ？。 live RN=+0.33441 RT=+0.23336 aT=+0.08579 aN=+0.03649 ptT=+0.29845 pnT=+0.07070 ptN=+0.33514 pnN=+0.08849
+long16 ？。 cut RN=+0.32956 RT=+0.15261 aT=+0.00000 aN=+0.00000 ptT=+0.31815 pnT=+0.06918 ptN=+0.33790 pnN=+0.08788
+long16 ？。 intact−cut RN=+0.00486 RT=+0.08076 LtT=-0.09302 LnT=-0.00150 LtN=-0.01227 LnN=+0.00336
+long16 ？。 G edits K=+0.07942 U=+0.10105 KU=+0.07942 Ucut=+0.17695 mass=+0.07938 Kall=+0.08133 B edits K=-0.09753 U=-0.07590 KU=-0.09753 mass=-0.09757
+long16 ？。 attention T/N K=+0.10948/+0.04737 U=+0.08579/+0.03649 KU=+0.10948/+0.04737 mass=+0.10952/+0.04739
+long16 ？？ G +0.13509 [+0.12904, +0.14137] positive 381 Gcut +0.17521 [+0.16924, +0.18160] B -0.04012 [-0.04162, -0.03870] ctrl +0.13505
+long16 ？？ live RN=+0.31108 RT=+0.17600 aT=+0.04585 aN=+0.02074 ptT=+0.26352 pnT=+0.11391 ptN=+0.28290 pnN=+0.14003
+long16 ？？ cut RN=+0.31092 RT=+0.13571 aT=+0.00000 aN=+0.00000 ptT=+0.27308 pnT=+0.11251 ptN=+0.28456 pnN=+0.13939
+long16 ？？ intact−cut RN=+0.00017 RT=+0.04029 LtT=-0.04810 LnT=+0.00275 LtN=-0.00781 LnN=+0.00292
+long16 ？？ G edits K=+0.12501 U=+0.10380 KU=+0.08428 Ucut=+0.17322 mass=+0.07652 Kall=+0.12705 B edits K=-0.05020 U=-0.06943 KU=-0.08894 mass=-0.09869
+long16 ？？ attention T/N K=+0.05727/+0.02610 U=+0.07906/+0.03346 KU=+0.10113/+0.04348 mass=+0.10952/+0.04739
+long16 ？！ G +0.12089 [+0.11469, +0.12710] positive 379 Gcut +0.15632 [+0.15021, +0.16268] B -0.03543 [-0.03670, -0.03423] ctrl +0.12086
+long16 ？！ live RN=+0.30857 RT=+0.18768 aT=+0.03886 aN=+0.01716 ptT=+0.17876 pnT=+0.06846 ptN=+0.19948 pnN=+0.08669
+long16 ？！ cut RN=+0.29951 RT=+0.14319 aT=+0.00000 aN=+0.00000 ptT=+0.18711 pnT=+0.06881 ptN=+0.20156 pnN=+0.08689
+long16 ？！ intact−cut RN=+0.00906 RT=+0.04449 LtT=-0.05952 LnT=-0.01536 LtN=-0.01503 LnN=-0.00631
+long16 ？！ G edits K=+0.11138 U=+0.09298 KU=+0.07582 Ucut=+0.15324 mass=+0.05451 Kall=+0.11326 B edits K=-0.04494 U=-0.06025 KU=-0.07742 mass=-0.10181
+long16 ？！ attention T/N K=+0.04925/+0.02190 U=+0.06777/+0.02845 KU=+0.08702/+0.03703 mass=+0.10952/+0.04739
+long16 ！。 G +0.10228 [+0.09543, +0.10937] positive 366 Gcut +0.16508 [+0.15866, +0.17209] B -0.06280 [-0.06553, -0.06024] ctrl +0.10212
+long16 ！。 live RN=+0.31430 RT=+0.21202 aT=+0.07148 aN=+0.03009 ptT=+0.29995 pnT=+0.07016 ptN=+0.33298 pnN=+0.08684
+long16 ！。 cut RN=+0.31026 RT=+0.14518 aT=+0.00000 aN=+0.00000 ptT=+0.31622 pnT=+0.06891 ptN=+0.33522 pnN=+0.08634
+long16 ！。 intact−cut RN=+0.00404 RT=+0.06684 LtT=-0.07682 LnT=-0.00119 LtN=-0.00998 LnN=+0.00285
+long16 ！。 G edits K=+0.06785 U=+0.10228 KU=+0.06785 Ucut=+0.16508 mass=+0.06773 Kall=+0.06994 B edits K=-0.09722 U=-0.06280 KU=-0.09722 mass=-0.09735
+long16 ！。 attention T/N K=+0.10939/+0.04732 U=+0.07148/+0.03009 KU=+0.10939/+0.04732 mass=+0.10952/+0.04739
+long16 ！？ G +0.12636 [+0.12043, +0.13260] positive 379 Gcut +0.16134 [+0.15544, +0.16764] B -0.03498 [-0.03629, -0.03373] ctrl +0.12632
+long16 ！？ live RN=+0.28920 RT=+0.16284 aT=+0.04013 aN=+0.01809 ptT=+0.26221 pnT=+0.11268 ptN=+0.28021 pnN=+0.13668
+long16 ！？ cut RN=+0.28903 RT=+0.12769 aT=+0.00000 aN=+0.00000 ptT=+0.27050 pnT=+0.11148 ptN=+0.28164 pnN=+0.13614
+long16 ！？ intact−cut RN=+0.00017 RT=+0.03515 LtT=-0.04195 LnT=+0.00235 LtN=-0.00680 LnN=+0.00252
+long16 ！？ G edits K=+0.11131 U=+0.10180 KU=+0.07068 Ucut=+0.15934 mass=+0.06289 Kall=+0.11360 B edits K=-0.05003 U=-0.05754 KU=-0.08866 mass=-0.09845
+long16 ！？ attention T/N K=+0.05723/+0.02609 U=+0.06578/+0.02757 KU=+0.10105/+0.04344 mass=+0.10952/+0.04739
+long16 ！！ G +0.11532 [+0.10930, +0.12157] positive 377 Gcut +0.14642 [+0.14034, +0.15263] B -0.03110 [-0.03220, -0.03004] ctrl +0.11530
+long16 ！！ live RN=+0.28923 RT=+0.17391 aT=+0.03423 aN=+0.01507 ptT=+0.17827 pnT=+0.06807 ptN=+0.19743 pnN=+0.08504
+long16 ！！ cut RN=+0.28143 RT=+0.13501 aT=+0.00000 aN=+0.00000 ptT=+0.18552 pnT=+0.06836 ptN=+0.19924 pnN=+0.08520
+long16 ！！ intact−cut RN=+0.00780 RT=+0.03890 LtT=-0.05194 LnT=-0.01310 LtN=-0.01304 LnN=-0.00530
+long16 ！！ G edits K=+0.10163 U=+0.09339 KU=+0.06610 Ucut=+0.14324 mass=+0.04490 Kall=+0.10369 B edits K=-0.04479 U=-0.04985 KU=-0.07713 mass=-0.10152
+long16 ！！ attention T/N K=+0.04922/+0.02188 U=+0.05626/+0.02343 KU=+0.08696/+0.03701 mass=+0.10952/+0.04739
+ERROR grid 。。 to 。。 live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。。 to 。。 K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。。 to 。。 Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。。 to 。。 U E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。。 to 。。 KU E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。。 to 。。 mass E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。？ to 。。 live E +0.10805 [+0.10464, +0.11158] mean-curve +0.10799 B_MAE +0.10172 RN_MAE +0.04463 RT_MAE +0.14135
+ERROR grid 。？ to 。。 K E +0.10805 [+0.10464, +0.11158] mean-curve +0.10799 B_MAE +0.10172 RN_MAE +0.04463 RT_MAE +0.14135
+ERROR grid 。？ to 。。 Kall E +0.10805 [+0.10464, +0.11158] mean-curve +0.10799 B_MAE NA RN_MAE +0.04463 RT_MAE +0.14135
+ERROR grid 。？ to 。。 U E +0.03969 [+0.03773, +0.04165] mean-curve +0.03214 B_MAE +0.03264 RN_MAE +0.03753 RT_MAE +0.05861
+ERROR grid 。？ to 。。 KU E +0.03969 [+0.03773, +0.04165] mean-curve +0.03214 B_MAE +0.03264 RN_MAE +0.03753 RT_MAE +0.05861
+ERROR grid 。？ to 。。 mass E +0.03054 [+0.02939, +0.03182] mean-curve +0.01864 B_MAE +0.02075 RN_MAE +0.03624 RT_MAE +0.04450
+CLOSURE grid 。？ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=+0.00000 U=+0.63267 KU=+0.63267 mass=+0.71737
+ERROR grid 。？ to 。？ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。？ to 。？ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。？ to 。？ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。？ to 。？ U E +0.07585 [+0.07382, +0.07797] mean-curve +0.07585 B_MAE +0.07341 RN_MAE +0.02045 RT_MAE +0.08411
+ERROR grid 。？ to 。？ KU E +0.07585 [+0.07382, +0.07797] mean-curve +0.07585 B_MAE +0.07341 RN_MAE +0.02045 RT_MAE +0.08411
+ERROR grid 。？ to 。？ mass E +0.09058 [+0.08841, +0.09283] mean-curve +0.09058 B_MAE +0.09058 RN_MAE +0.02183 RT_MAE +0.09999
+ERROR grid 。！ to 。。 live E +0.09017 [+0.08695, +0.09339] mean-curve +0.08937 B_MAE +0.10561 RN_MAE +0.04890 RT_MAE +0.11621
+ERROR grid 。！ to 。。 K E +0.09017 [+0.08695, +0.09339] mean-curve +0.08937 B_MAE +0.10561 RN_MAE +0.04890 RT_MAE +0.11621
+ERROR grid 。！ to 。。 Kall E +0.09017 [+0.08695, +0.09339] mean-curve +0.08937 B_MAE NA RN_MAE +0.04890 RT_MAE +0.11621
+ERROR grid 。！ to 。。 U E +0.03532 [+0.03339, +0.03722] mean-curve +0.01969 B_MAE +0.04613 RN_MAE +0.05583 RT_MAE +0.06707
+ERROR grid 。！ to 。。 KU E +0.03532 [+0.03339, +0.03722] mean-curve +0.01969 B_MAE +0.04613 RN_MAE +0.05583 RT_MAE +0.06707
+ERROR grid 。！ to 。。 mass E +0.03089 [+0.02939, +0.03243] mean-curve +0.02165 B_MAE +0.02251 RN_MAE +0.05999 RT_MAE +0.06513
+CLOSURE grid 。！ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=-0.00000 U=+0.60833 KU=+0.60833 mass=+0.65741
+ERROR grid 。！ to 。！ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。！ to 。！ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。！ to 。！ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR grid 。！ to 。！ U E +0.07065 [+0.06861, +0.07276] mean-curve +0.07063 B_MAE +0.06732 RN_MAE +0.02638 RT_MAE +0.08016
+ERROR grid 。！ to 。！ KU E +0.07065 [+0.06861, +0.07276] mean-curve +0.07063 B_MAE +0.06732 RN_MAE +0.02638 RT_MAE +0.08016
+ERROR grid 。！ to 。！ mass E +0.11103 [+0.10846, +0.11379] mean-curve +0.11103 B_MAE +0.11103 RN_MAE +0.04128 RT_MAE +0.12927
+ERROR grid ？。 to 。。 live E +0.04047 [+0.03957, +0.04145] mean-curve +0.04035 B_MAE +0.03916 RN_MAE +0.01553 RT_MAE +0.04379
+ERROR grid ？。 to 。。 K E +0.00763 [+0.00730, +0.00799] mean-curve +0.00223 B_MAE +0.00136 RN_MAE +0.01218 RT_MAE +0.00620
+ERROR grid ？。 to 。。 Kall E +0.00821 [+0.00786, +0.00856] mean-curve +0.00408 B_MAE NA RN_MAE +0.01238 RT_MAE +0.00571
+ERROR grid ？。 to 。。 U E +0.04047 [+0.03957, +0.04145] mean-curve +0.04035 B_MAE +0.03916 RN_MAE +0.01553 RT_MAE +0.04379
+ERROR grid ？。 to 。。 KU E +0.00763 [+0.00730, +0.00799] mean-curve +0.00223 B_MAE +0.00136 RN_MAE +0.01218 RT_MAE +0.00620
+ERROR grid ？。 to 。。 mass E +0.00758 [+0.00725, +0.00794] mean-curve +0.00202 B_MAE +0.00134 RN_MAE +0.01218 RT_MAE +0.00624
+CLOSURE grid ？。 to 。。 E>=0.020 True fraction error closed K=+0.81147 Kall=+0.79724 U=+0.00000 KU=+0.81147 mass=+0.81265
+ERROR grid ？？ to 。。 live E +0.13208 [+0.12824, +0.13599] mean-curve +0.13204 B_MAE +0.12608 RN_MAE +0.05070 RT_MAE +0.16791
+ERROR grid ？？ to 。。 K E +0.10833 [+0.10479, +0.11192] mean-curve +0.10823 B_MAE +0.10227 RN_MAE +0.04777 RT_MAE +0.14146
+ERROR grid ？？ to 。。 Kall E +0.11089 [+0.10739, +0.11450] mean-curve +0.11082 B_MAE NA RN_MAE +0.04626 RT_MAE +0.14148
+ERROR grid ？？ to 。。 U E +0.06761 [+0.06480, +0.07040] mean-curve +0.06672 B_MAE +0.06322 RN_MAE +0.04411 RT_MAE +0.09598
+ERROR grid ？？ to 。。 KU E +0.04105 [+0.03907, +0.04311] mean-curve +0.03261 B_MAE +0.03335 RN_MAE +0.04047 RT_MAE +0.05824
+ERROR grid ？？ to 。。 mass E +0.03227 [+0.03114, +0.03354] mean-curve +0.02005 B_MAE +0.02123 RN_MAE +0.03929 RT_MAE +0.04411
+CLOSURE grid ？？ to 。。 E>=0.020 True fraction error closed K=+0.17976 Kall=+0.16043 U=+0.48808 KU=+0.68918 mass=+0.75564
+ERROR grid ？？ to 。？ live E +0.02468 [+0.02404, +0.02536] mean-curve +0.02405 B_MAE +0.02436 RN_MAE +0.01281 RT_MAE +0.02674
+ERROR grid ？？ to 。？ K E +0.00690 [+0.00658, +0.00723] mean-curve +0.00171 B_MAE +0.00098 RN_MAE +0.01066 RT_MAE +0.00515
+ERROR grid ？？ to 。？ Kall E +0.00726 [+0.00695, +0.00757] mean-curve +0.00295 B_MAE NA RN_MAE +0.01049 RT_MAE +0.00469
+ERROR grid ？？ to 。？ U E +0.04165 [+0.04010, +0.04319] mean-curve +0.04128 B_MAE +0.03908 RN_MAE +0.01713 RT_MAE +0.04638
+ERROR grid ？？ to 。？ KU E +0.07540 [+0.07333, +0.07752] mean-curve +0.07538 B_MAE +0.07270 RN_MAE +0.02358 RT_MAE +0.08475
+ERROR grid ？？ to 。？ mass E +0.09042 [+0.08823, +0.09272] mean-curve +0.09041 B_MAE +0.09010 RN_MAE +0.02493 RT_MAE +0.10085
+CLOSURE grid ？？ to 。？ E>=0.020 True fraction error closed K=+0.72059 Kall=+0.70597 U=-0.68739 KU=-2.05509 mass=-2.66356
+ERROR grid ？！ to 。。 live E +0.11594 [+0.11252, +0.11952] mean-curve +0.11544 B_MAE +0.13078 RN_MAE +0.04923 RT_MAE +0.14003
+ERROR grid ？！ to 。。 K E +0.09111 [+0.08798, +0.09440] mean-curve +0.09016 B_MAE +0.10585 RN_MAE +0.04828 RT_MAE +0.11399
+ERROR grid ？！ to 。。 Kall E +0.09330 [+0.09018, +0.09660] mean-curve +0.09251 B_MAE NA RN_MAE +0.04761 RT_MAE +0.11396
+ERROR grid ？！ to 。。 U E +0.05731 [+0.05448, +0.06002] mean-curve +0.05344 B_MAE +0.07405 RN_MAE +0.05086 RT_MAE +0.08132
+ERROR grid ？！ to 。。 KU E +0.03640 [+0.03436, +0.03831] mean-curve +0.02096 B_MAE +0.04647 RN_MAE +0.05422 RT_MAE +0.06472
+ERROR grid ？！ to 。。 mass E +0.03152 [+0.03005, +0.03292] mean-curve +0.02109 B_MAE +0.02272 RN_MAE +0.05844 RT_MAE +0.06409
+CLOSURE grid ？！ to 。。 E>=0.020 True fraction error closed K=+0.21418 Kall=+0.19528 U=+0.50567 KU=+0.68605 mass=+0.72812
+ERROR grid ？！ to 。！ live E +0.02651 [+0.02589, +0.02722] mean-curve +0.02606 B_MAE +0.02551 RN_MAE +0.01617 RT_MAE +0.02696
+ERROR grid ？！ to 。！ K E +0.00637 [+0.00610, +0.00667] mean-curve +0.00138 B_MAE +0.00084 RN_MAE +0.01234 RT_MAE +0.00678
+ERROR grid ？！ to 。！ Kall E +0.00679 [+0.00651, +0.00708] mean-curve +0.00314 B_MAE NA RN_MAE +0.01265 RT_MAE +0.00639
+ERROR grid ？！ to 。！ U E +0.03643 [+0.03483, +0.03805] mean-curve +0.03594 B_MAE +0.03375 RN_MAE +0.01867 RT_MAE +0.04336
+ERROR grid ？！ to 。！ KU E +0.06976 [+0.06764, +0.07196] mean-curve +0.06971 B_MAE +0.06703 RN_MAE +0.02813 RT_MAE +0.08181
+ERROR grid ？！ to 。！ mass E +0.11047 [+0.10787, +0.11328] mean-curve +0.11047 B_MAE +0.11101 RN_MAE +0.04219 RT_MAE +0.13095
+CLOSURE grid ？！ to 。！ E>=0.020 True fraction error closed K=+0.75957 Kall=+0.74374 U=-0.37405 KU=-1.63104 mass=-3.16640
+ERROR grid ！。 to 。。 live E +0.05387 [+0.05255, +0.05521] mean-curve +0.05339 B_MAE +0.06621 RN_MAE +0.03331 RT_MAE +0.08298
+ERROR grid ！。 to 。。 K E +0.01375 [+0.01302, +0.01450] mean-curve +0.01134 B_MAE +0.00269 RN_MAE +0.02458 RT_MAE +0.01182
+ERROR grid ！。 to 。。 Kall E +0.01216 [+0.01152, +0.01284] mean-curve +0.00865 B_MAE NA RN_MAE +0.02145 RT_MAE +0.01042
+ERROR grid ！。 to 。。 U E +0.05387 [+0.05255, +0.05521] mean-curve +0.05339 B_MAE +0.06621 RN_MAE +0.03331 RT_MAE +0.08298
+ERROR grid ！。 to 。。 KU E +0.01375 [+0.01302, +0.01450] mean-curve +0.01134 B_MAE +0.00269 RN_MAE +0.02458 RT_MAE +0.01182
+ERROR grid ！。 to 。。 mass E +0.01424 [+0.01350, +0.01500] mean-curve +0.01214 B_MAE +0.00240 RN_MAE +0.02452 RT_MAE +0.01116
+CLOSURE grid ！。 to 。。 E>=0.020 True fraction error closed K=+0.74465 Kall=+0.77427 U=+0.00000 KU=+0.74465 mass=+0.73558
+ERROR grid ！？ to 。。 live E +0.12935 [+0.12566, +0.13323] mean-curve +0.12911 B_MAE +0.13977 RN_MAE +0.06985 RT_MAE +0.19347
+ERROR grid ！？ to 。。 K E +0.09310 [+0.08992, +0.09637] mean-curve +0.09235 B_MAE +0.10302 RN_MAE +0.06530 RT_MAE +0.15292
+ERROR grid ！？ to 。。 Kall E +0.09576 [+0.09256, +0.09908] mean-curve +0.09520 B_MAE NA RN_MAE +0.06216 RT_MAE +0.15192
+ERROR grid ！？ to 。。 U E +0.07538 [+0.07259, +0.07813] mean-curve +0.07409 B_MAE +0.08721 RN_MAE +0.06451 RT_MAE +0.13395
+ERROR grid ！？ to 。。 KU E +0.03583 [+0.03443, +0.03723] mean-curve +0.02270 B_MAE +0.03445 RN_MAE +0.05754 RT_MAE +0.06986
+ERROR grid ！？ to 。。 mass E +0.03177 [+0.03076, +0.03288] mean-curve +0.02213 B_MAE +0.02181 RN_MAE +0.05622 RT_MAE +0.05414
+CLOSURE grid ！？ to 。。 E>=0.020 True fraction error closed K=+0.28029 Kall=+0.25969 U=+0.41723 KU=+0.72299 mass=+0.75436
+ERROR grid ！？ to 。？ live E +0.02451 [+0.02381, +0.02525] mean-curve +0.02139 B_MAE +0.03806 RN_MAE +0.03259 RT_MAE +0.05213
+ERROR grid ！？ to 。？ K E +0.01649 [+0.01570, +0.01732] mean-curve +0.01565 B_MAE +0.00187 RN_MAE +0.02829 RT_MAE +0.01227
+ERROR grid ！？ to 。？ Kall E +0.01422 [+0.01347, +0.01498] mean-curve +0.01280 B_MAE NA RN_MAE +0.02481 RT_MAE +0.01125
+ERROR grid ！？ to 。？ U E +0.03458 [+0.03321, +0.03601] mean-curve +0.03390 B_MAE +0.01710 RN_MAE +0.02864 RT_MAE +0.01694
+ERROR grid ！？ to 。？ KU E +0.09091 [+0.08857, +0.09327] mean-curve +0.09091 B_MAE +0.07158 RN_MAE +0.03050 RT_MAE +0.07299
+ERROR grid ！？ to 。？ mass E +0.10639 [+0.10391, +0.10898] mean-curve +0.10639 B_MAE +0.08946 RN_MAE +0.03109 RT_MAE +0.08942
+CLOSURE grid ！？ to 。？ E>=0.020 True fraction error closed K=+0.32720 Kall=+0.41993 U=-0.41073 KU=-2.70911 mass=-3.34095
+ERROR grid ！！ to 。。 live E +0.11744 [+0.11381, +0.12112] mean-curve +0.11640 B_MAE +0.14435 RN_MAE +0.06363 RT_MAE +0.16610
+ERROR grid ！！ to 。。 K E +0.08146 [+0.07836, +0.08457] mean-curve +0.07910 B_MAE +0.10741 RN_MAE +0.06159 RT_MAE +0.12669
+ERROR grid ！！ to 。。 Kall E +0.08369 [+0.08059, +0.08685] mean-curve +0.08169 B_MAE NA RN_MAE +0.05969 RT_MAE +0.12557
+ERROR grid ！！ to 。。 U E +0.06870 [+0.06581, +0.07153] mean-curve +0.06516 B_MAE +0.09730 RN_MAE +0.06358 RT_MAE +0.11417
+ERROR grid ！！ to 。。 KU E +0.03481 [+0.03316, +0.03643] mean-curve +0.01629 B_MAE +0.04804 RN_MAE +0.06537 RT_MAE +0.07274
+ERROR grid ！！ to 。。 mass E +0.03877 [+0.03700, +0.04050] mean-curve +0.03161 B_MAE +0.02317 RN_MAE +0.06684 RT_MAE +0.06455
+CLOSURE grid ！！ to 。。 E>=0.020 True fraction error closed K=+0.30642 Kall=+0.28744 U=+0.41503 KU=+0.70364 mass=+0.66984
+ERROR grid ！！ to 。！ live E +0.02894 [+0.02811, +0.02982] mean-curve +0.02703 B_MAE +0.03913 RN_MAE +0.03004 RT_MAE +0.05180
+ERROR grid ！！ to 。！ K E +0.01230 [+0.01170, +0.01294] mean-curve +0.01028 B_MAE +0.00213 RN_MAE +0.02444 RT_MAE +0.01287
+ERROR grid ！！ to 。！ Kall E +0.01068 [+0.01016, +0.01126] mean-curve +0.00769 B_MAE NA RN_MAE +0.02164 RT_MAE +0.01175
+ERROR grid ！！ to 。！ U E +0.02571 [+0.02445, +0.02713] mean-curve +0.02421 B_MAE +0.01383 RN_MAE +0.02697 RT_MAE +0.01920
+ERROR grid ！！ to 。！ KU E +0.08024 [+0.07800, +0.08255] mean-curve +0.08021 B_MAE +0.06482 RN_MAE +0.03305 RT_MAE +0.07197
+ERROR grid ！！ to 。！ mass E +0.12099 [+0.11821, +0.12389] mean-curve +0.12099 B_MAE +0.10889 RN_MAE +0.04130 RT_MAE +0.12149
+CLOSURE grid ！！ to 。！ E>=0.020 True fraction error closed K=+0.57509 Kall=+0.63095 U=+0.11152 KU=-1.77230 mass=-3.18018
+RISE 。。 G +0.47980 [+0.46655, +0.49469] B +0.57220 [+0.56481, +0.57964] cut -0.09239 [-0.10382, -0.08067] ctrl +0.48513 [+0.47179, +0.50012] B−half +0.33230 [+0.32596, +0.33908] ctrl−cut +0.57753 [+0.57002, +0.58509]
+RISE 。。 edits K=+0.47980 U=+0.47980 KU=+0.47980 Ucut=-0.09239 mass=+0.47980 Kall=+0.47980 RN -0.43409 [-0.45737, -0.41115] RT -0.91389 [-0.93210, -0.89656]
+A 。。 all required margins positive True
+RISE 。？ G +0.35305 [+0.33962, +0.36725] B +0.48570 [+0.47873, +0.49252] cut -0.13265 [-0.14422, -0.12139] ctrl +0.35896 [+0.34529, +0.37311] B−half +0.30918 [+0.30285, +0.31580] ctrl−cut +0.49162 [+0.48441, +0.49850]
+RISE 。？ edits K=+0.35305 U=+0.37817 KU=+0.37817 Ucut=-0.13169 mass=+0.38072 Kall=+0.35305 RN -0.44545 [-0.46760, -0.42444] RT -0.79851 [-0.81605, -0.78212]
+RISE 。！ G +0.40755 [+0.39401, +0.42172] B +0.53364 [+0.52510, +0.54194] cut -0.12608 [-0.13812, -0.11321] ctrl +0.41299 [+0.39950, +0.42704] B−half +0.32986 [+0.32177, +0.33781] ctrl−cut +0.53907 [+0.53027, +0.54745]
+RISE 。！ edits K=+0.40755 U=+0.44602 KU=+0.44602 Ucut=-0.12770 mass=+0.45772 Kall=+0.40755 RN -0.40491 [-0.43185, -0.38041] RT -0.81247 [-0.83348, -0.79201]
+RISE ？。 G +0.46685 [+0.45344, +0.48150] B +0.56840 [+0.56091, +0.57587] cut -0.10155 [-0.11246, -0.09024] ctrl +0.47616 [+0.46247, +0.49091] B−half +0.33498 [+0.32867, +0.34154] ctrl−cut +0.57771 [+0.56993, +0.58526]
+RISE ？。 edits K=+0.47034 U=+0.46685 KU=+0.47034 Ucut=-0.10155 mass=+0.47088 Kall=+0.46906 RN -0.45139 [-0.47401, -0.42916] RT -0.91824 [-0.93582, -0.90153]
+A ？。 all required margins positive True
+RISE ？？ G +0.32240 [+0.30894, +0.33591] B +0.46112 [+0.45413, +0.46787] cut -0.13872 [-0.14966, -0.12826] ctrl +0.33153 [+0.31798, +0.34505] B−half +0.29992 [+0.29362, +0.30632] ctrl−cut +0.47025 [+0.46317, +0.47721]
+RISE ？？ edits K=+0.34476 U=+0.36813 KU=+0.37065 Ucut=-0.13757 mass=+0.37376 Kall=+0.34322 RN -0.44441 [-0.46574, -0.42476] RT -0.76681 [-0.78431, -0.75006]
+RISE ？！ G +0.36520 [+0.35130, +0.37916] B +0.49784 [+0.48906, +0.50625] cut -0.13265 [-0.14430, -0.12043] ctrl +0.37320 [+0.35898, +0.38707] B−half +0.31525 [+0.30726, +0.32282] ctrl−cut +0.50585 [+0.49683, +0.51437]
+RISE ？！ edits K=+0.40076 U=+0.42566 KU=+0.43995 Ucut=-0.13401 mass=+0.45273 Kall=+0.39982 RN -0.44660 [-0.47186, -0.42344] RT -0.81180 [-0.83170, -0.79228]
+RISE ！。 G +0.45837 [+0.44449, +0.47325] B +0.55472 [+0.54711, +0.56226] cut -0.09636 [-0.10741, -0.08476] ctrl +0.47403 [+0.46014, +0.48882] B−half +0.32554 [+0.31910, +0.33225] ctrl−cut +0.57039 [+0.56230, +0.57816]
+RISE ！。 edits K=+0.47318 U=+0.45837 KU=+0.47318 Ucut=-0.09636 mass=+0.47490 Kall=+0.47106 RN -0.42553 [-0.44797, -0.40362] RT -0.88389 [-0.90127, -0.86738]
+RISE ！？ G +0.31159 [+0.29794, +0.32529] B +0.44195 [+0.43515, +0.44871] cut -0.13036 [-0.14167, -0.11922] ctrl +0.32547 [+0.31173, +0.33930] B−half +0.28616 [+0.27988, +0.29259] ctrl−cut +0.45583 [+0.44873, +0.46280]
+RISE ！？ edits K=+0.35083 U=+0.36410 KU=+0.37583 Ucut=-0.12892 mass=+0.38016 Kall=+0.34878 RN -0.41118 [-0.43223, -0.39170] RT -0.72278 [-0.74011, -0.70626]
+RISE ！！ G +0.34556 [+0.33133, +0.35945] B +0.46837 [+0.45986, +0.47655] cut -0.12281 [-0.13436, -0.11055] ctrl +0.35785 [+0.34344, +0.37182] B−half +0.29559 [+0.28762, +0.30303] ctrl−cut +0.48066 [+0.47184, +0.48908]
+RISE ！！ edits K=+0.40187 U=+0.40756 KU=+0.43881 Ucut=-0.12368 mass=+0.45189 Kall=+0.39998 RN -0.42656 [-0.45073, -0.40419] RT -0.77211 [-0.79179, -0.75334]
+Crossed rise effects: per background, absolute change in rise, averaged over the other mark
+FACTOR ？ G change Q +0.13940 [+0.13505, +0.14367] change P +0.03143 [+0.02980, +0.03308] Q−P +0.10797 [+0.10423, +0.11162]
+FACTOR ？ B change Q +0.10254 [+0.09922, +0.10588] change P +0.02618 [+0.02492, +0.02745] Q−P +0.07636 [+0.07341, +0.07930]
+FACTOR ？ cut change Q +0.03897 [+0.03631, +0.04177] change P +0.01089 [+0.01002, +0.01178] Q−P +0.02808 [+0.02542, +0.03080]
+FACTOR ！ G change Q +0.09641 [+0.09220, +0.10070] change P +0.04649 [+0.04389, +0.04907] Q−P +0.04993 [+0.04592, +0.05357]
+FACTOR ！ B change Q +0.07586 [+0.07164, +0.08008] change P +0.04683 [+0.04470, +0.04890] Q−P +0.02903 [+0.02539, +0.03270]
+FACTOR ！ cut change Q +0.03759 [+0.03458, +0.04060] change P +0.01315 [+0.01213, +0.01423] Q−P +0.02443 [+0.02147, +0.02739]
+B ？。 → 。。 E floor 0.020 intact +0.04047 [+0.03957, +0.04145] K +0.00763 [+0.00730, +0.00799] half−K +0.01261 [+0.01205, +0.01315] sham−K +0.03284 [+0.03188, +0.03384]
+D ？？ → 。。 E floor 0.020 intact +0.13208 [+0.12824, +0.13599] U +0.06761 [+0.06480, +0.07040] half−U -0.00157 [-0.00308, -0.00005] K−U +0.04072 [+0.03917, +0.04231]
+
+== Natural same-page crossed backgrounds short 2–4 (75.1s) ==
+ENDPOINT natshort backgrounds 192 all crossed; intervals resample sources within this panel
+natshort 。。 G -0.45103 [-0.47608, -0.42625] positive 0 Gcut +0.21463 [+0.19497, +0.23495] B -0.66566 [-0.67884, -0.65182] ctrl -0.45527
+natshort 。。 live RN=+0.66269 RT=+1.11372 aT=+0.78796 aN=+0.61286 ptT=+0.09292 pnT=+0.04389 ptN=+0.22511 pnN=+0.07334
+natshort 。。 cut RN=+0.57152 RT=+0.35690 aT=+0.00000 aN=+0.00000 ptT=+0.23155 pnT=+0.04294 ptN=+0.28548 pnN=+0.06788
+natshort 。。 intact−cut RN=+0.09117 RT=+0.75683 LtT=-1.10489 LnT=-0.08111 LtN=-0.34807 LnN=+0.01006
+natshort 。。 G edits K=-0.45103 U=-0.45103 KU=-0.45103 Ucut=+0.21463 mass=-0.45103 Kall=-0.45103 B edits K=-0.66566 U=-0.66566 KU=-0.66566 mass=-0.66566
+natshort 。。 attention T/N K=+0.78796/+0.61286 U=+0.78796/+0.61286 KU=+0.78796/+0.61286 mass=+0.78796/+0.61286
+natshort 。？ G -0.27878 [-0.30180, -0.25575] positive 10 Gcut +0.25818 [+0.23879, +0.27753] B -0.53696 [-0.55025, -0.52381] ctrl -0.28387
+natshort 。？ live RN=+0.67970 RT=+0.95848 aT=+0.66950 aN=+0.48839 ptT=+0.10196 pnT=+0.07700 ptN=+0.20731 pnN=+0.12768
+natshort 。？ cut RN=+0.59087 RT=+0.33269 aT=+0.00000 aN=+0.00000 ptT=+0.21441 pnT=+0.07348 ptN=+0.25412 pnN=+0.11545
+natshort 。？ intact−cut RN=+0.08884 RT=+0.62580 LtT=-0.90481 LnT=-0.02988 LtN=-0.27901 LnN=+0.05895
+natshort 。？ G edits K=-0.27878 U=-0.33677 KU=-0.33677 Ucut=+0.25424 mass=-0.34456 Kall=-0.27878 B edits K=-0.53696 U=-0.59101 KU=-0.59101 mass=-0.60274
+natshort 。？ attention T/N K=+0.66950/+0.48839 U=+0.77853/+0.59977 KU=+0.77853/+0.59977 mass=+0.78796/+0.61286
+natshort 。！ G -0.34755 [-0.37264, -0.32312] positive 3 Gcut +0.23124 [+0.21195, +0.25099] B -0.57879 [-0.59529, -0.56188] ctrl -0.35232
+natshort 。！ live RN=+0.59639 RT=+0.94394 aT=+0.64429 aN=+0.45560 ptT=+0.05344 pnT=+0.03485 ptN=+0.12252 pnN=+0.06039
+natshort 。！ cut RN=+0.61898 RT=+0.38774 aT=+0.00000 aN=+0.00000 ptT=+0.14167 pnT=+0.04223 ptN=+0.18332 pnN=+0.07167
+natshort 。！ intact−cut RN=-0.02259 RT=+0.55620 LtT=-1.13200 LnT=-0.25237 LtN=-0.57580 LnN=-0.27496
+natshort 。！ G edits K=-0.34755 U=-0.41060 KU=-0.41060 Ucut=+0.22862 mass=-0.43315 Kall=-0.34755 B edits K=-0.57879 U=-0.63922 KU=-0.63922 mass=-0.66439
+natshort 。！ attention T/N K=+0.64429/+0.45560 U=+0.75866/+0.57323 KU=+0.75866/+0.57323 mass=+0.78796/+0.61286
+natshort ？。 G -0.42023 [-0.44562, -0.39563] positive 2 Gcut +0.22316 [+0.20366, +0.24215] B -0.64339 [-0.65766, -0.62838] ctrl -0.42763
+natshort ？。 live RN=+0.68370 RT=+1.10393 aT=+0.74035 aN=+0.54930 ptT=+0.10168 pnT=+0.04492 ptN=+0.23770 pnN=+0.07532
+natshort ？。 cut RN=+0.58486 RT=+0.36170 aT=+0.00000 aN=+0.00000 ptT=+0.23655 pnT=+0.04416 ptN=+0.29144 pnN=+0.07008
+natshort ？。 intact−cut RN=+0.09884 RT=+0.74223 LtT=-1.04408 LnT=-0.08830 LtN=-0.30185 LnN=+0.01054
+natshort ？。 G edits K=-0.44201 U=-0.42023 KU=-0.44201 Ucut=+0.22316 mass=-0.44234 Kall=-0.43977 B edits K=-0.66517 U=-0.64339 KU=-0.66517 mass=-0.66551
+natshort ？。 attention T/N K=+0.78684/+0.61116 U=+0.74035/+0.54930 KU=+0.78684/+0.61116 mass=+0.78796/+0.61286
+natshort ？？ G -0.24164 [-0.26518, -0.21921] positive 13 Gcut +0.26498 [+0.24588, +0.28364] B -0.50661 [-0.52052, -0.49292] ctrl -0.24979
+natshort ？？ live RN=+0.69167 RT=+0.93331 aT=+0.61760 aN=+0.43225 ptT=+0.11131 pnT=+0.07867 ptN=+0.21698 pnN=+0.13024
+natshort ？？ cut RN=+0.60199 RT=+0.33701 aT=+0.00000 aN=+0.00000 ptT=+0.21776 pnT=+0.07524 ptN=+0.25790 pnN=+0.11857
+natshort ？？ intact−cut RN=+0.08968 RT=+0.59629 LtT=-0.83280 LnT=-0.03213 LtN=-0.23650 LnN=+0.05755
+natshort ？？ G edits K=-0.26943 U=-0.30975 KU=-0.32831 Ucut=+0.26102 mass=-0.33655 Kall=-0.26705 B edits K=-0.53440 U=-0.57077 KU=-0.58933 mass=-0.60152
+natshort ？？ attention T/N K=+0.66817/+0.48676 U=+0.72967/+0.53581 KU=+0.77743/+0.59814 mass=+0.78796/+0.61286
+natshort ？！ G -0.30358 [-0.32927, -0.27885] positive 8 Gcut +0.23843 [+0.21945, +0.25805] B -0.54201 [-0.55911, -0.52454] ctrl -0.31087
+natshort ？！ live RN=+0.64460 RT=+0.94819 aT=+0.58851 aN=+0.39776 ptT=+0.06016 pnT=+0.03608 ptN=+0.13350 pnN=+0.06415
+natshort ？！ cut RN=+0.63289 RT=+0.39446 aT=+0.00000 aN=+0.00000 ptT=+0.14428 pnT=+0.04319 ptN=+0.18697 pnN=+0.07366
+natshort ？！ intact−cut RN=+0.01171 RT=+0.55373 LtT=-1.04083 LnT=-0.24270 LtN=-0.48710 LnN=-0.23098
+natshort ？！ G edits K=-0.34029 U=-0.37996 KU=-0.40427 Ucut=+0.23584 mass=-0.42772 Kall=-0.33830 B edits K=-0.57872 U=-0.61580 KU=-0.64011 mass=-0.66615
+natshort ？！ attention T/N K=+0.64326/+0.45438 U=+0.70739/+0.50876 KU=+0.75762/+0.57173 mass=+0.78796/+0.61286
+natshort ！。 G -0.41713 [-0.44259, -0.39178] positive 2 Gcut +0.20136 [+0.18174, +0.22080] B -0.61848 [-0.63351, -0.60258] ctrl -0.42963
+natshort ！。 live RN=+0.63809 RT=+1.05522 aT=+0.69966 aN=+0.49911 ptT=+0.10685 pnT=+0.04512 ptN=+0.23874 pnN=+0.07303
+natshort ！。 cut RN=+0.54352 RT=+0.34217 aT=+0.00000 aN=+0.00000 ptT=+0.23420 pnT=+0.04442 ptN=+0.28576 pnN=+0.06846
+natshort ！。 intact−cut RN=+0.09457 RT=+0.71305 LtT=-0.97925 LnT=-0.08468 LtN=-0.26620 LnN=+0.00989
+natshort ！。 G edits K=-0.45984 U=-0.41713 KU=-0.45984 Ucut=+0.20136 mass=-0.46089 Kall=-0.45687 B edits K=-0.66120 U=-0.61848 KU=-0.66120 mass=-0.66225
+natshort ！。 attention T/N K=+0.78435/+0.60740 U=+0.69966/+0.49911 KU=+0.78435/+0.60740 mass=+0.78796/+0.61286
+natshort ！？ G -0.24632 [-0.26940, -0.22355] positive 14 Gcut +0.23833 [+0.21909, +0.25725] B -0.48466 [-0.49897, -0.47059] ctrl -0.25875
+natshort ！？ live RN=+0.63358 RT=+0.87990 aT=+0.58337 aN=+0.39731 ptT=+0.11427 pnT=+0.07796 ptN=+0.21488 pnN=+0.12408
+natshort ！？ cut RN=+0.55532 RT=+0.31699 aT=+0.00000 aN=+0.00000 ptT=+0.21352 pnT=+0.07467 ptN=+0.25120 pnN=+0.11418
+natshort ！？ intact−cut RN=+0.07826 RT=+0.56291 LtT=-0.77709 LnT=-0.02870 LtN=-0.21417 LnN=+0.04956
+natshort ！？ G edits K=-0.29244 U=-0.31457 KU=-0.35008 Ucut=+0.23446 mass=-0.35911 Kall=-0.28962 B edits K=-0.53077 U=-0.54903 KU=-0.58454 mass=-0.59745
+natshort ！？ attention T/N K=+0.66541/+0.48338 U=+0.68822/+0.48572 KU=+0.77500/+0.59453 mass=+0.78796/+0.61286
+natshort ！！ G -0.29600 [-0.32154, -0.27117] positive 8 Gcut +0.21543 [+0.19659, +0.23428] B -0.51142 [-0.52851, -0.49391] ctrl -0.30725
+natshort ！！ live RN=+0.60320 RT=+0.89920 aT=+0.55568 aN=+0.36569 ptT=+0.06262 pnT=+0.03641 ptN=+0.13300 pnN=+0.06260
+natshort ！！ cut RN=+0.58015 RT=+0.36472 aT=+0.00000 aN=+0.00000 ptT=+0.14095 pnT=+0.04288 ptN=+0.17979 pnN=+0.07045
+natshort ！！ intact−cut RN=+0.02305 RT=+0.53448 LtT=-0.96745 LnT=-0.22145 LtN=-0.43297 LnN=-0.19840
+natshort ！！ G edits K=-0.35331 U=-0.36977 KU=-0.41508 Ucut=+0.21276 mass=-0.43849 Kall=-0.35048 B edits K=-0.56874 U=-0.58252 KU=-0.62783 mass=-0.65392
+natshort ！！ attention T/N K=+0.64062/+0.45126 U=+0.66456/+0.45908 KU=+0.75530/+0.56841 mass=+0.78796/+0.61286
+ERROR natshort 。。 to 。。 live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。。 to 。。 K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。。 to 。。 Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。。 to 。。 U E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。。 to 。。 KU E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。。 to 。。 mass E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。？ to 。。 live E +0.17225 [+0.16555, +0.17894] mean-curve +0.17225 B_MAE +0.12869 RN_MAE +0.05377 RT_MAE +0.15546
+ERROR natshort 。？ to 。。 K E +0.17225 [+0.16555, +0.17894] mean-curve +0.17225 B_MAE +0.12869 RN_MAE +0.05377 RT_MAE +0.15546
+ERROR natshort 。？ to 。。 Kall E +0.17225 [+0.16555, +0.17894] mean-curve +0.17225 B_MAE NA RN_MAE +0.05377 RT_MAE +0.15546
+ERROR natshort 。？ to 。。 U E +0.11457 [+0.10895, +0.12030] mean-curve +0.11426 B_MAE +0.07519 RN_MAE +0.04885 RT_MAE +0.09576
+ERROR natshort 。？ to 。。 KU E +0.11457 [+0.10895, +0.12030] mean-curve +0.11426 B_MAE +0.07519 RN_MAE +0.04885 RT_MAE +0.09576
+ERROR natshort 。？ to 。。 mass E +0.10686 [+0.10095, +0.11293] mean-curve +0.10647 B_MAE +0.06475 RN_MAE +0.05033 RT_MAE +0.08775
+CLOSURE natshort 。？ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=-0.00000 U=+0.33486 KU=+0.33486 mass=+0.37960
+ERROR natshort 。？ to 。？ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。？ to 。？ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。？ to 。？ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。？ to 。？ U E +0.05851 [+0.05331, +0.06387] mean-curve +0.05799 B_MAE +0.05496 RN_MAE +0.02792 RT_MAE +0.06481
+ERROR natshort 。？ to 。？ KU E +0.05851 [+0.05331, +0.06387] mean-curve +0.05799 B_MAE +0.05496 RN_MAE +0.02792 RT_MAE +0.06481
+ERROR natshort 。？ to 。？ mass E +0.06604 [+0.06018, +0.07185] mean-curve +0.06578 B_MAE +0.06604 RN_MAE +0.02910 RT_MAE +0.07371
+ERROR natshort 。！ to 。。 live E +0.10403 [+0.09649, +0.11129] mean-curve +0.10348 B_MAE +0.09004 RN_MAE +0.10128 RT_MAE +0.17617
+ERROR natshort 。！ to 。。 K E +0.10403 [+0.09649, +0.11129] mean-curve +0.10348 B_MAE +0.09004 RN_MAE +0.10128 RT_MAE +0.17617
+ERROR natshort 。！ to 。。 Kall E +0.10403 [+0.09649, +0.11129] mean-curve +0.10348 B_MAE NA RN_MAE +0.10128 RT_MAE +0.17617
+ERROR natshort 。！ to 。。 U E +0.05606 [+0.05016, +0.06222] mean-curve +0.04043 B_MAE +0.05203 RN_MAE +0.16389 RT_MAE +0.19996
+ERROR natshort 。！ to 。。 KU E +0.05606 [+0.05016, +0.06222] mean-curve +0.04043 B_MAE +0.05203 RN_MAE +0.16389 RT_MAE +0.19996
+ERROR natshort 。！ to 。。 mass E +0.04940 [+0.04362, +0.05575] mean-curve +0.01788 B_MAE +0.04511 RN_MAE +0.18500 RT_MAE +0.20731
+CLOSURE natshort 。！ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=-0.00000 U=+0.46118 KU=+0.46118 mass=+0.52518
+ERROR natshort 。！ to 。！ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。！ to 。！ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。！ to 。！ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natshort 。！ to 。！ U E +0.06424 [+0.05814, +0.07056] mean-curve +0.06305 B_MAE +0.06219 RN_MAE +0.08023 RT_MAE +0.06802
+ERROR natshort 。！ to 。！ KU E +0.06424 [+0.05814, +0.07056] mean-curve +0.06305 B_MAE +0.06219 RN_MAE +0.08023 RT_MAE +0.06802
+ERROR natshort 。！ to 。！ mass E +0.08649 [+0.07801, +0.09509] mean-curve +0.08560 B_MAE +0.08649 RN_MAE +0.10191 RT_MAE +0.08643
+ERROR natshort ？。 to 。。 live E +0.03196 [+0.02886, +0.03494] mean-curve +0.03080 B_MAE +0.02382 RN_MAE +0.03337 RT_MAE +0.03070
+ERROR natshort ？。 to 。。 K E +0.01512 [+0.01379, +0.01651] mean-curve +0.00902 B_MAE +0.00353 RN_MAE +0.02863 RT_MAE +0.01505
+ERROR natshort ？。 to 。。 Kall E +0.01595 [+0.01458, +0.01741] mean-curve +0.01126 B_MAE NA RN_MAE +0.02938 RT_MAE +0.01447
+ERROR natshort ？。 to 。。 U E +0.03196 [+0.02886, +0.03494] mean-curve +0.03080 B_MAE +0.02382 RN_MAE +0.03337 RT_MAE +0.03070
+ERROR natshort ？。 to 。。 KU E +0.01512 [+0.01379, +0.01651] mean-curve +0.00902 B_MAE +0.00353 RN_MAE +0.02863 RT_MAE +0.01505
+ERROR natshort ？。 to 。。 mass E +0.01498 [+0.01364, +0.01637] mean-curve +0.00869 B_MAE +0.00364 RN_MAE +0.02850 RT_MAE +0.01502
+CLOSURE natshort ？。 to 。。 E>=0.020 True fraction error closed K=+0.52702 Kall=+0.50100 U=+0.00000 KU=+0.52702 mass=+0.53139
+ERROR natshort ？？ to 。。 live E +0.20939 [+0.20073, +0.21805] mean-curve +0.20939 B_MAE +0.15904 RN_MAE +0.07031 RT_MAE +0.18104
+ERROR natshort ？？ to 。。 K E +0.18160 [+0.17399, +0.18900] mean-curve +0.18160 B_MAE +0.13125 RN_MAE +0.06690 RT_MAE +0.14819
+ERROR natshort ？？ to 。。 Kall E +0.18398 [+0.17651, +0.19131] mean-curve +0.18398 B_MAE NA RN_MAE +0.06752 RT_MAE +0.14800
+ERROR natshort ？？ to 。。 U E +0.14128 [+0.13495, +0.14723] mean-curve +0.14128 B_MAE +0.09489 RN_MAE +0.06349 RT_MAE +0.10428
+ERROR natshort ？？ to 。。 KU E +0.12307 [+0.11650, +0.12942] mean-curve +0.12272 B_MAE +0.07696 RN_MAE +0.05967 RT_MAE +0.08761
+ERROR natshort ？？ to 。。 mass E +0.11497 [+0.10798, +0.12190] mean-curve +0.11448 B_MAE +0.06620 RN_MAE +0.06036 RT_MAE +0.07981
+CLOSURE natshort ？？ to 。。 E>=0.020 True fraction error closed K=+0.13272 Kall=+0.12136 U=+0.32527 KU=+0.41228 mass=+0.45096
+ERROR natshort ？？ to 。？ live E +0.03746 [+0.03477, +0.04011] mean-curve +0.03714 B_MAE +0.03036 RN_MAE +0.03088 RT_MAE +0.03325
+ERROR natshort ？？ to 。？ K E +0.01457 [+0.01325, +0.01596] mean-curve +0.00935 B_MAE +0.00385 RN_MAE +0.02665 RT_MAE +0.01402
+ERROR natshort ？？ to 。？ Kall E +0.01563 [+0.01425, +0.01707] mean-curve +0.01173 B_MAE NA RN_MAE +0.02684 RT_MAE +0.01333
+ERROR natshort ？？ to 。？ U E +0.03335 [+0.03012, +0.03660] mean-curve +0.03097 B_MAE +0.03560 RN_MAE +0.02905 RT_MAE +0.05408
+ERROR natshort ？？ to 。？ KU E +0.05222 [+0.04704, +0.05746] mean-curve +0.04953 B_MAE +0.05388 RN_MAE +0.03310 RT_MAE +0.07184
+ERROR natshort ？？ to 。？ mass E +0.06050 [+0.05453, +0.06638] mean-curve +0.05777 B_MAE +0.06534 RN_MAE +0.03444 RT_MAE +0.08032
+CLOSURE natshort ？？ to 。？ E>=0.020 True fraction error closed K=+0.61111 Kall=+0.58261 U=+0.10967 KU=-0.39413 mass=-0.61515
+ERROR natshort ？！ to 。。 live E +0.14749 [+0.13801, +0.15657] mean-curve +0.14745 B_MAE +0.12424 RN_MAE +0.08006 RT_MAE +0.17092
+ERROR natshort ？！ to 。。 K E +0.11137 [+0.10317, +0.11911] mean-curve +0.11074 B_MAE +0.09031 RN_MAE +0.09332 RT_MAE +0.16382
+ERROR natshort ？！ to 。。 Kall E +0.11345 [+0.10522, +0.12101] mean-curve +0.11273 B_MAE NA RN_MAE +0.09283 RT_MAE +0.16311
+ERROR natshort ？！ to 。。 U E +0.07709 [+0.07052, +0.08335] mean-curve +0.07107 B_MAE +0.06363 RN_MAE +0.11618 RT_MAE +0.16373
+ERROR natshort ？！ to 。。 KU E +0.06119 [+0.05513, +0.06746] mean-curve +0.04676 B_MAE +0.05223 RN_MAE +0.15046 RT_MAE +0.18797
+ERROR natshort ？！ to 。。 mass E +0.05443 [+0.04842, +0.06066] mean-curve +0.02331 B_MAE +0.04581 RN_MAE +0.17190 RT_MAE +0.19695
+CLOSURE natshort ？！ to 。。 E>=0.020 True fraction error closed K=+0.24492 Kall=+0.23079 U=+0.47730 KU=+0.58514 mass=+0.63092
+ERROR natshort ？！ to 。！ live E +0.04421 [+0.04107, +0.04725] mean-curve +0.04397 B_MAE +0.03690 RN_MAE +0.05489 RT_MAE +0.04003
+ERROR natshort ？！ to 。！ K E +0.01252 [+0.01143, +0.01367] mean-curve +0.00726 B_MAE +0.00335 RN_MAE +0.02985 RT_MAE +0.01824
+ERROR natshort ？！ to 。！ Kall E +0.01327 [+0.01212, +0.01448] mean-curve +0.00925 B_MAE NA RN_MAE +0.03119 RT_MAE +0.01850
+ERROR natshort ？！ to 。！ U E +0.03527 [+0.03167, +0.03912] mean-curve +0.03241 B_MAE +0.04015 RN_MAE +0.03076 RT_MAE +0.03872
+ERROR natshort ？！ to 。！ KU E +0.05934 [+0.05322, +0.06560] mean-curve +0.05672 B_MAE +0.06323 RN_MAE +0.06431 RT_MAE +0.06184
+ERROR natshort ？！ to 。！ mass E +0.08295 [+0.07450, +0.09179] mean-curve +0.08017 B_MAE +0.08844 RN_MAE +0.08662 RT_MAE +0.08051
+CLOSURE natshort ？！ to 。！ E>=0.020 True fraction error closed K=+0.71684 Kall=+0.69975 U=+0.20213 KU=-0.34237 mass=-0.87648
+ERROR natshort ！。 to 。。 live E +0.03917 [+0.03458, +0.04397] mean-curve +0.03390 B_MAE +0.04806 RN_MAE +0.03800 RT_MAE +0.06313
+ERROR natshort ！。 to 。。 K E +0.01708 [+0.01500, +0.01932] mean-curve +0.00882 B_MAE +0.00816 RN_MAE +0.03315 RT_MAE +0.01824
+ERROR natshort ！。 to 。。 Kall E +0.01497 [+0.01306, +0.01711] mean-curve +0.00584 B_MAE NA RN_MAE +0.02999 RT_MAE +0.01711
+ERROR natshort ！。 to 。。 U E +0.03917 [+0.03458, +0.04397] mean-curve +0.03390 B_MAE +0.04806 RN_MAE +0.03800 RT_MAE +0.06313
+ERROR natshort ！。 to 。。 KU E +0.01708 [+0.01500, +0.01932] mean-curve +0.00882 B_MAE +0.00816 RN_MAE +0.03315 RT_MAE +0.01824
+ERROR natshort ！。 to 。。 mass E +0.01769 [+0.01554, +0.02003] mean-curve +0.00986 B_MAE +0.00802 RN_MAE +0.03362 RT_MAE +0.01806
+CLOSURE natshort ！。 to 。。 E>=0.020 True fraction error closed K=+0.56405 Kall=+0.61780 U=+0.00000 KU=+0.56405 mass=+0.54846
+ERROR natshort ！？ to 。。 live E +0.20471 [+0.19558, +0.21401] mean-curve +0.20471 B_MAE +0.18100 RN_MAE +0.06504 RT_MAE +0.23382
+ERROR natshort ！？ to 。。 K E +0.15859 [+0.15097, +0.16614] mean-curve +0.15859 B_MAE +0.13489 RN_MAE +0.05835 RT_MAE +0.17908
+ERROR natshort ！？ to 。。 Kall E +0.16141 [+0.15400, +0.16896] mean-curve +0.16141 B_MAE NA RN_MAE +0.05748 RT_MAE +0.17768
+ERROR natshort ！？ to 。。 U E +0.13646 [+0.12974, +0.14310] mean-curve +0.13646 B_MAE +0.11663 RN_MAE +0.05675 RT_MAE +0.15433
+ERROR natshort ！？ to 。。 KU E +0.10157 [+0.09479, +0.10841] mean-curve +0.10095 B_MAE +0.08279 RN_MAE +0.05434 RT_MAE +0.11837
+ERROR natshort ！？ to 。。 mass E +0.09409 [+0.08740, +0.10127] mean-curve +0.09192 B_MAE +0.07122 RN_MAE +0.05466 RT_MAE +0.10954
+CLOSURE natshort ！？ to 。。 E>=0.020 True fraction error closed K=+0.22527 Kall=+0.21153 U=+0.33338 KU=+0.50382 mass=+0.54036
+ERROR natshort ！？ to 。？ live E +0.03471 [+0.03098, +0.03840] mean-curve +0.03246 B_MAE +0.05233 RN_MAE +0.04947 RT_MAE +0.07858
+ERROR natshort ！？ to 。？ K E +0.01852 [+0.01653, +0.02068] mean-curve +0.01366 B_MAE +0.00824 RN_MAE +0.04128 RT_MAE +0.02527
+ERROR natshort ！？ to 。？ Kall E +0.01638 [+0.01457, +0.01837] mean-curve +0.01084 B_MAE NA RN_MAE +0.03802 RT_MAE +0.02402
+ERROR natshort ！？ to 。？ U E +0.03732 [+0.03444, +0.04021] mean-curve +0.03579 B_MAE +0.02018 RN_MAE +0.03891 RT_MAE +0.02154
+ERROR natshort ！？ to 。？ KU E +0.07270 [+0.06675, +0.07870] mean-curve +0.07130 B_MAE +0.05145 RN_MAE +0.04729 RT_MAE +0.05364
+ERROR natshort ！？ to 。？ mass E +0.08165 [+0.07468, +0.08836] mean-curve +0.08033 B_MAE +0.06289 RN_MAE +0.04801 RT_MAE +0.06119
+CLOSURE natshort ！？ to 。？ E>=0.020 True fraction error closed K=+0.46641 Kall=+0.52816 U=-0.07519 KU=-1.09421 mass=-1.35222
+ERROR natshort ！！ to 。。 live E +0.15533 [+0.14567, +0.16489] mean-curve +0.15503 B_MAE +0.15423 RN_MAE +0.09359 RT_MAE +0.21554
+ERROR natshort ！！ to 。。 K E +0.09983 [+0.09222, +0.10731] mean-curve +0.09772 B_MAE +0.09937 RN_MAE +0.12101 RT_MAE +0.19878
+ERROR natshort ！！ to 。。 Kall E +0.10223 [+0.09462, +0.10972] mean-curve +0.10055 B_MAE NA RN_MAE +0.11870 RT_MAE +0.19664
+ERROR natshort ！！ to 。。 U E +0.08548 [+0.07863, +0.09252] mean-curve +0.08126 B_MAE +0.08933 RN_MAE +0.12460 RT_MAE +0.18956
+ERROR natshort ！！ to 。。 KU E +0.05621 [+0.05030, +0.06250] mean-curve +0.03595 B_MAE +0.06002 RN_MAE +0.18538 RT_MAE +0.21854
+ERROR natshort ！！ to 。。 mass E +0.05421 [+0.04828, +0.06086] mean-curve +0.01254 B_MAE +0.04904 RN_MAE +0.20997 RT_MAE +0.22695
+CLOSURE natshort ！！ to 。。 E>=0.020 True fraction error closed K=+0.35730 Kall=+0.34182 U=+0.44968 KU=+0.63810 mass=+0.65099
+ERROR natshort ！！ to 。！ live E +0.05242 [+0.04800, +0.05679] mean-curve +0.05155 B_MAE +0.06737 RN_MAE +0.04500 RT_MAE +0.06152
+ERROR natshort ！！ to 。！ K E +0.01489 [+0.01316, +0.01677] mean-curve +0.00576 B_MAE +0.01102 RN_MAE +0.03867 RT_MAE +0.02697
+ERROR natshort ！！ to 。！ Kall E +0.01322 [+0.01154, +0.01501] mean-curve +0.00293 B_MAE NA RN_MAE +0.03471 RT_MAE +0.02465
+ERROR natshort ！！ to 。！ U E +0.02689 [+0.02442, +0.02967] mean-curve +0.02222 B_MAE +0.02092 RN_MAE +0.04405 RT_MAE +0.03111
+ERROR natshort ！！ to 。！ KU E +0.06974 [+0.06306, +0.07660] mean-curve +0.06753 B_MAE +0.05426 RN_MAE +0.10424 RT_MAE +0.07604
+ERROR natshort ！！ to 。！ mass E +0.09329 [+0.08433, +0.10239] mean-curve +0.09094 B_MAE +0.07867 RN_MAE +0.12909 RT_MAE +0.09424
+CLOSURE natshort ！！ to 。！ E>=0.020 True fraction error closed K=+0.71601 Kall=+0.74786 U=+0.48708 KU=-0.33039 mass=-0.77983
+
+== Natural same-page crossed backgrounds long 12–20 (77.4s) ==
+ENDPOINT natlong backgrounds 192 all crossed; intervals resample sources within this panel
+natlong 。。 G +0.02697 [+0.01196, +0.04185] positive 116 Gcut +0.18552 [+0.17258, +0.19873] B -0.15855 [-0.16827, -0.14855] ctrl +0.02665
+natlong 。。 live RN=+0.38240 RT=+0.35543 aT=+0.17009 aN=+0.07731 ptT=+0.24062 pnT=+0.07389 ptN=+0.29743 pnN=+0.09489
+natlong 。。 cut RN=+0.37664 RT=+0.19112 aT=+0.00000 aN=+0.00000 ptT=+0.27873 pnT=+0.07113 ptN=+0.30390 pnN=+0.09368
+natlong 。。 intact−cut RN=+0.00577 RT=+0.16432 LtT=-0.19462 LnT=-0.00107 LtN=-0.03031 LnN=+0.00470
+natlong 。。 G edits K=+0.02697 U=+0.02697 KU=+0.02697 Ucut=+0.18552 mass=+0.02697 Kall=+0.02697 B edits K=-0.15855 U=-0.15855 KU=-0.15855 mass=-0.15855
+natlong 。。 attention T/N K=+0.17009/+0.07731 U=+0.17009/+0.07731 KU=+0.17009/+0.07731 mass=+0.17009/+0.07731
+natlong 。？ G +0.09745 [+0.08492, +0.10973] positive 175 Gcut +0.17860 [+0.16665, +0.19106] B -0.08115 [-0.08616, -0.07617] ctrl +0.09733
+natlong 。？ live RN=+0.35028 RT=+0.25282 aT=+0.09075 aN=+0.04243 ptT=+0.22018 pnT=+0.11877 ptN=+0.25027 pnN=+0.14912
+natlong 。？ cut RN=+0.34966 RT=+0.17106 aT=+0.00000 aN=+0.00000 ptT=+0.23821 pnT=+0.11636 ptN=+0.25371 pnN=+0.14791
+natlong 。？ intact−cut RN=+0.00061 RT=+0.08176 LtT=-0.09920 LnT=+0.00401 LtN=-0.01744 LnN=+0.00462
+natlong 。？ G edits K=+0.09745 U=+0.03264 KU=+0.03264 Ucut=+0.17608 mass=+0.02207 Kall=+0.09745 B edits K=-0.08115 U=-0.14345 KU=-0.14345 mass=-0.15654
+natlong 。？ attention T/N K=+0.09075/+0.04243 U=+0.15918/+0.07174 KU=+0.15918/+0.07174 mass=+0.17009/+0.07731
+natlong 。！ G +0.08563 [+0.07400, +0.09680] positive 174 Gcut +0.16016 [+0.14903, +0.17099] B -0.07453 [-0.07877, -0.07007] ctrl +0.08553
+natlong 。！ live RN=+0.36458 RT=+0.27895 aT=+0.08125 aN=+0.03698 ptT=+0.13730 pnT=+0.06722 ptN=+0.16602 pnN=+0.08923
+natlong 。！ cut RN=+0.34442 RT=+0.18427 aT=+0.00000 aN=+0.00000 ptT=+0.15292 pnT=+0.06842 ptN=+0.17058 pnN=+0.08998
+natlong 。！ intact−cut RN=+0.02016 RT=+0.09468 LtT=-0.13156 LnT=-0.03840 LtN=-0.03688 LnN=-0.01824
+natlong 。！ G edits K=+0.08563 U=+0.03027 KU=+0.03027 Ucut=+0.15717 mass=+0.00049 Kall=+0.08563 B edits K=-0.07453 U=-0.12691 KU=-0.12691 mass=-0.15967
+natlong 。！ attention T/N K=+0.08125/+0.03698 U=+0.13985/+0.06212 KU=+0.13985/+0.06212 mass=+0.17009/+0.07731
+natlong ？。 G +0.06112 [+0.04702, +0.07511] positive 145 Gcut +0.18638 [+0.17371, +0.19922] B -0.12526 [-0.13310, -0.11734] ctrl +0.06074
+natlong ？。 live RN=+0.37976 RT=+0.31864 aT=+0.13565 aN=+0.06006 ptT=+0.25059 pnT=+0.07417 ptN=+0.30080 pnN=+0.09544
+natlong ？。 cut RN=+0.37538 RT=+0.18900 aT=+0.00000 aN=+0.00000 ptT=+0.28107 pnT=+0.07188 ptN=+0.30579 pnN=+0.09449
+natlong ？。 intact−cut RN=+0.00438 RT=+0.12965 LtT=-0.15287 LnT=-0.00069 LtN=-0.02322 LnN=+0.00369
+natlong ？。 G edits K=+0.02797 U=+0.06112 KU=+0.02797 Ucut=+0.18638 mass=+0.02787 Kall=+0.03004 B edits K=-0.15842 U=-0.12526 KU=-0.15842 mass=-0.15852
+natlong ？。 attention T/N K=+0.16999/+0.07726 U=+0.13565/+0.06006 KU=+0.16999/+0.07726 mass=+0.17009/+0.07731
+natlong ？？ G +0.11388 [+0.10192, +0.12604] positive 184 Gcut +0.17927 [+0.16752, +0.19114] B -0.06539 [-0.06947, -0.06132] ctrl +0.11374
+natlong ？？ live RN=+0.35034 RT=+0.23646 aT=+0.07328 aN=+0.03385 ptT=+0.22489 pnT=+0.11930 ptN=+0.25215 pnN=+0.14996
+natlong ？？ cut RN=+0.34998 RT=+0.17072 aT=+0.00000 aN=+0.00000 ptT=+0.23953 pnT=+0.11730 ptN=+0.25490 pnN=+0.14898
+natlong ？？ intact−cut RN=+0.00036 RT=+0.06574 LtT=-0.07958 LnT=+0.00339 LtN=-0.01384 LnN=+0.00374
+natlong ？？ G edits K=+0.09819 U=+0.06296 KU=+0.03360 Ucut=+0.17687 mass=+0.02283 Kall=+0.10029 B edits K=-0.08108 U=-0.11390 KU=-0.14326 mass=-0.15644
+natlong ？？ attention T/N K=+0.09071/+0.04241 U=+0.12656/+0.05565 KU=+0.15909/+0.07169 mass=+0.17009/+0.07731
+natlong ？！ G +0.10200 [+0.09103, +0.11307] positive 183 Gcut +0.16118 [+0.15040, +0.17193] B -0.05918 [-0.06259, -0.05562] ctrl +0.10190
+natlong ？！ live RN=+0.36203 RT=+0.26003 aT=+0.06465 aN=+0.02909 ptT=+0.14153 pnT=+0.06813 ptN=+0.16818 pnN=+0.09021
+natlong ？！ cut RN=+0.34586 RT=+0.18468 aT=+0.00000 aN=+0.00000 ptT=+0.15411 pnT=+0.06906 ptN=+0.17177 pnN=+0.09080
+natlong ？！ intact−cut RN=+0.01618 RT=+0.07536 LtT=-0.10421 LnT=-0.03046 LtN=-0.02886 LnN=-0.01429
+natlong ？！ G edits K=+0.08666 U=+0.05800 KU=+0.03137 Ucut=+0.15821 mass=+0.00144 Kall=+0.08860 B edits K=-0.07452 U=-0.10022 KU=-0.12685 mass=-0.15973
+natlong ？！ attention T/N K=+0.08122/+0.03697 U=+0.11061/+0.04806 KU=+0.13978/+0.06209 mass=+0.17009/+0.07731
+natlong ！。 G +0.06388 [+0.05034, +0.07729] positive 151 Gcut +0.16829 [+0.15621, +0.18103] B -0.10441 [-0.11101, -0.09769] ctrl +0.06339
+natlong ！。 live RN=+0.35197 RT=+0.28809 aT=+0.11424 aN=+0.04977 ptT=+0.25278 pnT=+0.07314 ptN=+0.29801 pnN=+0.09265
+natlong ！。 cut RN=+0.34818 RT=+0.17989 aT=+0.00000 aN=+0.00000 ptT=+0.27812 pnT=+0.07126 ptN=+0.30206 pnN=+0.09189
+natlong ！。 intact−cut RN=+0.00380 RT=+0.10820 LtT=-0.12721 LnT=-0.00074 LtN=-0.01900 LnN=+0.00306
+natlong ！。 G edits K=+0.01070 U=+0.06388 KU=+0.01070 Ucut=+0.16829 mass=+0.01038 Kall=+0.01319 B edits K=-0.15758 U=-0.10441 KU=-0.15758 mass=-0.15790
+natlong ！。 attention T/N K=+0.16977/+0.07714 U=+0.11424/+0.04977 KU=+0.16977/+0.07714 mass=+0.17009/+0.07731
+natlong ！？ G +0.10272 [+0.09136, +0.11438] positive 181 Gcut +0.15985 [+0.14874, +0.17153] B -0.05713 [-0.06070, -0.05357] ctrl +0.10254
+natlong ！？ live RN=+0.32200 RT=+0.21928 aT=+0.06440 aN=+0.02957 ptT=+0.22340 pnT=+0.11728 ptN=+0.24891 pnN=+0.14495
+natlong ！？ cut RN=+0.32158 RT=+0.16173 aT=+0.00000 aN=+0.00000 ptT=+0.23608 pnT=+0.11558 ptN=+0.25127 pnN=+0.14413
+natlong ！？ intact−cut RN=+0.00042 RT=+0.05754 LtT=-0.06959 LnT=+0.00277 LtN=-0.01205 LnN=+0.00318
+natlong ！？ G edits K=+0.07923 U=+0.06212 KU=+0.01488 Ucut=+0.15742 mass=+0.00402 Kall=+0.08183 B edits K=-0.08062 U=-0.09530 KU=-0.14253 mass=-0.15583
+natlong ！？ attention T/N K=+0.09061/+0.04236 U=+0.10639/+0.04607 KU=+0.15889/+0.07159 mass=+0.17009/+0.07731
+natlong ！！ G +0.09400 [+0.08333, +0.10476] positive 180 Gcut +0.14600 [+0.13570, +0.15654] B -0.05200 [-0.05498, -0.04889] ctrl +0.09388
+natlong ！！ live RN=+0.33425 RT=+0.24025 aT=+0.05715 aN=+0.02559 ptT=+0.14077 pnT=+0.06732 ptN=+0.16541 pnN=+0.08742
+natlong ！！ cut RN=+0.32020 RT=+0.17420 aT=+0.00000 aN=+0.00000 ptT=+0.15169 pnT=+0.06811 ptN=+0.16850 pnN=+0.08790
+natlong ！！ intact−cut RN=+0.01405 RT=+0.06605 LtT=-0.09106 LnT=-0.02611 LtN=-0.02500 LnN=-0.01206
+natlong ！！ G edits K=+0.07193 U=+0.05964 KU=+0.01701 Ucut=+0.14308 mass=-0.01292 Kall=+0.07433 B edits K=-0.07407 U=-0.08344 KU=-0.12607 mass=-0.15891
+natlong ！！ attention T/N K=+0.08114/+0.03693 U=+0.09269/+0.03974 KU=+0.13963/+0.06201 mass=+0.17009/+0.07731
+ERROR natlong 。。 to 。。 live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。。 to 。。 K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。。 to 。。 Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。。 to 。。 U E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。。 to 。。 KU E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。。 to 。。 mass E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。？ to 。。 live E +0.07058 [+0.06509, +0.07591] mean-curve +0.07048 B_MAE +0.07740 RN_MAE +0.03693 RT_MAE +0.10261
+ERROR natlong 。？ to 。。 K E +0.07058 [+0.06509, +0.07591] mean-curve +0.07048 B_MAE +0.07740 RN_MAE +0.03693 RT_MAE +0.10261
+ERROR natlong 。？ to 。。 Kall E +0.07058 [+0.06509, +0.07591] mean-curve +0.07048 B_MAE NA RN_MAE +0.03693 RT_MAE +0.10261
+ERROR natlong 。？ to 。。 U E +0.01761 [+0.01544, +0.01978] mean-curve +0.00566 B_MAE +0.01693 RN_MAE +0.03277 RT_MAE +0.03664
+ERROR natlong 。？ to 。。 KU E +0.01761 [+0.01544, +0.01978] mean-curve +0.00566 B_MAE +0.01693 RN_MAE +0.03277 RT_MAE +0.03664
+ERROR natlong 。？ to 。。 mass E +0.01539 [+0.01370, +0.01708] mean-curve +0.00491 B_MAE +0.00850 RN_MAE +0.03188 RT_MAE +0.02687
+CLOSURE natlong 。？ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=-0.00000 U=+0.75050 KU=+0.75050 mass=+0.78191
+ERROR natlong 。？ to 。？ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。？ to 。？ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。？ to 。？ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。？ to 。？ U E +0.06482 [+0.06096, +0.06857] mean-curve +0.06482 B_MAE +0.06230 RN_MAE +0.01263 RT_MAE +0.06790
+ERROR natlong 。？ to 。？ KU E +0.06482 [+0.06096, +0.06857] mean-curve +0.06482 B_MAE +0.06230 RN_MAE +0.01263 RT_MAE +0.06790
+ERROR natlong 。？ to 。？ mass E +0.07539 [+0.07091, +0.07978] mean-curve +0.07539 B_MAE +0.07539 RN_MAE +0.01263 RT_MAE +0.08017
+ERROR natlong 。！ to 。。 live E +0.06023 [+0.05469, +0.06589] mean-curve +0.05866 B_MAE +0.08402 RN_MAE +0.03635 RT_MAE +0.07868
+ERROR natlong 。！ to 。。 K E +0.06023 [+0.05469, +0.06589] mean-curve +0.05866 B_MAE +0.08402 RN_MAE +0.03635 RT_MAE +0.07868
+ERROR natlong 。！ to 。。 Kall E +0.06023 [+0.05469, +0.06589] mean-curve +0.05866 B_MAE NA RN_MAE +0.03635 RT_MAE +0.07868
+ERROR natlong 。！ to 。。 U E +0.02195 [+0.01942, +0.02448] mean-curve +0.00329 B_MAE +0.03267 RN_MAE +0.03668 RT_MAE +0.04032
+ERROR natlong 。！ to 。。 KU E +0.02195 [+0.01942, +0.02448] mean-curve +0.00329 B_MAE +0.03267 RN_MAE +0.03668 RT_MAE +0.04032
+ERROR natlong 。！ to 。。 mass E +0.02842 [+0.02557, +0.03119] mean-curve +0.02648 B_MAE +0.01103 RN_MAE +0.03687 RT_MAE +0.04489
+CLOSURE natlong 。！ to 。。 E>=0.020 True fraction error closed K=+0.00000 Kall=-0.00000 U=+0.63559 KU=+0.63559 mass=+0.52807
+ERROR natlong 。！ to 。！ live E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。！ to 。！ K E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE +0.00000 RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。！ to 。！ Kall E +0.00000 [+0.00000, +0.00000] mean-curve +0.00000 B_MAE NA RN_MAE +0.00000 RT_MAE +0.00000
+ERROR natlong 。！ to 。！ U E +0.05536 [+0.05172, +0.05897] mean-curve +0.05536 B_MAE +0.05238 RN_MAE +0.01626 RT_MAE +0.06775
+ERROR natlong 。！ to 。！ KU E +0.05536 [+0.05172, +0.05897] mean-curve +0.05536 B_MAE +0.05238 RN_MAE +0.01626 RT_MAE +0.06775
+ERROR natlong 。！ to 。！ mass E +0.08514 [+0.07976, +0.09024] mean-curve +0.08514 B_MAE +0.08514 RN_MAE +0.02805 RT_MAE +0.11198
+ERROR natlong ？。 to 。。 live E +0.03417 [+0.03179, +0.03679] mean-curve +0.03415 B_MAE +0.03328 RN_MAE +0.01312 RT_MAE +0.03679
+ERROR natlong ？。 to 。。 K E +0.00793 [+0.00712, +0.00885] mean-curve +0.00099 B_MAE +0.00052 RN_MAE +0.01130 RT_MAE +0.00509
+ERROR natlong ？。 to 。。 Kall E +0.00813 [+0.00735, +0.00899] mean-curve +0.00307 B_MAE NA RN_MAE +0.01085 RT_MAE +0.00458
+ERROR natlong ？。 to 。。 U E +0.03417 [+0.03179, +0.03679] mean-curve +0.03415 B_MAE +0.03328 RN_MAE +0.01312 RT_MAE +0.03679
+ERROR natlong ？。 to 。。 KU E +0.00793 [+0.00712, +0.00885] mean-curve +0.00099 B_MAE +0.00052 RN_MAE +0.01130 RT_MAE +0.00509
+ERROR natlong ？。 to 。。 mass E +0.00792 [+0.00710, +0.00884] mean-curve +0.00089 B_MAE +0.00052 RN_MAE +0.01130 RT_MAE +0.00510
+CLOSURE natlong ？。 to 。。 E>=0.020 True fraction error closed K=+0.76796 Kall=+0.76216 U=+0.00000 KU=+0.76796 mass=+0.76831
+ERROR natlong ？？ to 。。 live E +0.08692 [+0.08035, +0.09352] mean-curve +0.08691 B_MAE +0.09316 RN_MAE +0.03902 RT_MAE +0.11897
+ERROR natlong ？？ to 。。 K E +0.07131 [+0.06558, +0.07718] mean-curve +0.07122 B_MAE +0.07747 RN_MAE +0.03802 RT_MAE +0.10258
+ERROR natlong ？？ to 。。 Kall E +0.07335 [+0.06757, +0.07914] mean-curve +0.07331 B_MAE NA RN_MAE +0.03653 RT_MAE +0.10223
+ERROR natlong ？？ to 。。 U E +0.03766 [+0.03389, +0.04154] mean-curve +0.03599 B_MAE +0.04464 RN_MAE +0.03591 RT_MAE +0.06703
+ERROR natlong ？？ to 。。 KU E +0.01991 [+0.01766, +0.02222] mean-curve +0.00663 B_MAE +0.01714 RN_MAE +0.03302 RT_MAE +0.03608
+ERROR natlong ？？ to 。。 mass E +0.01748 [+0.01559, +0.01927] mean-curve +0.00415 B_MAE +0.00861 RN_MAE +0.03262 RT_MAE +0.02639
+CLOSURE natlong ？？ to 。。 E>=0.020 True fraction error closed K=+0.17962 Kall=+0.15612 U=+0.56673 KU=+0.77090 mass=+0.79889
+ERROR natlong ？？ to 。？ live E +0.01728 [+0.01592, +0.01879] mean-curve +0.01643 B_MAE +0.01577 RN_MAE +0.01077 RT_MAE +0.01647
+ERROR natlong ？？ to 。？ K E +0.00724 [+0.00652, +0.00803] mean-curve +0.00074 B_MAE +0.00025 RN_MAE +0.01025 RT_MAE +0.00461
+ERROR natlong ？？ to 。？ Kall E +0.00736 [+0.00667, +0.00807] mean-curve +0.00283 B_MAE NA RN_MAE +0.01007 RT_MAE +0.00421
+ERROR natlong ？？ to 。？ U E +0.03452 [+0.03196, +0.03691] mean-curve +0.03449 B_MAE +0.03280 RN_MAE +0.01345 RT_MAE +0.03615
+ERROR natlong ？？ to 。？ KU E +0.06385 [+0.05996, +0.06754] mean-curve +0.06385 B_MAE +0.06211 RN_MAE +0.01690 RT_MAE +0.06836
+ERROR natlong ？？ to 。？ mass E +0.07463 [+0.07007, +0.07895] mean-curve +0.07463 B_MAE +0.07529 RN_MAE +0.01727 RT_MAE +0.08072
+CLOSURE natlong ？？ to 。？ E>=0.020 False fraction error closed K=+0.58121 Kall=+0.57430 U=-0.99733 KU=-2.69438 mass=-3.31799
+ERROR natlong ？！ to 。。 live E +0.07597 [+0.06944, +0.08280] mean-curve +0.07503 B_MAE +0.09937 RN_MAE +0.03628 RT_MAE +0.09612
+ERROR natlong ？！ to 。。 K E +0.06187 [+0.05617, +0.06773] mean-curve +0.05969 B_MAE +0.08403 RN_MAE +0.03493 RT_MAE +0.07736
+ERROR natlong ？！ to 。。 Kall E +0.06336 [+0.05760, +0.06927] mean-curve +0.06163 B_MAE NA RN_MAE +0.03498 RT_MAE +0.07675
+ERROR natlong ？！ to 。。 U E +0.03732 [+0.03335, +0.04133] mean-curve +0.03103 B_MAE +0.05833 RN_MAE +0.03561 RT_MAE +0.05086
+ERROR natlong ？！ to 。。 KU E +0.02433 [+0.02162, +0.02712] mean-curve +0.00439 B_MAE +0.03272 RN_MAE +0.03622 RT_MAE +0.03813
+ERROR natlong ？！ to 。。 mass E +0.02816 [+0.02520, +0.03117] mean-curve +0.02553 B_MAE +0.01117 RN_MAE +0.03761 RT_MAE +0.04521
+CLOSURE natlong ？！ to 。。 E>=0.020 True fraction error closed K=+0.18562 Kall=+0.16600 U=+0.50876 KU=+0.67978 mass=+0.62932
+ERROR natlong ？！ to 。！ live E +0.01699 [+0.01568, +0.01845] mean-curve +0.01637 B_MAE +0.01535 RN_MAE +0.01191 RT_MAE +0.01907
+ERROR natlong ？！ to 。！ K E +0.00668 [+0.00601, +0.00743] mean-curve +0.00103 B_MAE +0.00023 RN_MAE +0.01126 RT_MAE +0.00546
+ERROR natlong ？！ to 。！ Kall E +0.00689 [+0.00624, +0.00760] mean-curve +0.00297 B_MAE NA RN_MAE +0.01157 RT_MAE +0.00511
+ERROR natlong ？！ to 。！ U E +0.02778 [+0.02544, +0.03009] mean-curve +0.02763 B_MAE +0.02572 RN_MAE +0.01591 RT_MAE +0.03443
+ERROR natlong ？！ to 。！ KU E +0.05426 [+0.05063, +0.05786] mean-curve +0.05426 B_MAE +0.05232 RN_MAE +0.02162 RT_MAE +0.06908
+ERROR natlong ？！ to 。！ mass E +0.08419 [+0.07882, +0.08932] mean-curve +0.08419 B_MAE +0.08521 RN_MAE +0.03259 RT_MAE +0.11343
+CLOSURE natlong ？！ to 。！ E>=0.020 False fraction error closed K=+0.60715 Kall=+0.59440 U=-0.63457 KU=-2.19322 mass=-3.95399
+ERROR natlong ！。 to 。。 live E +0.03797 [+0.03483, +0.04123] mean-curve +0.03691 B_MAE +0.05414 RN_MAE +0.03199 RT_MAE +0.06734
+ERROR natlong ！。 to 。。 K E +0.01700 [+0.01499, +0.01910] mean-curve +0.01627 B_MAE +0.00116 RN_MAE +0.02734 RT_MAE +0.01100
+ERROR natlong ！。 to 。。 Kall E +0.01488 [+0.01300, +0.01688] mean-curve +0.01378 B_MAE NA RN_MAE +0.02370 RT_MAE +0.00961
+ERROR natlong ！。 to 。。 U E +0.03797 [+0.03483, +0.04123] mean-curve +0.03691 B_MAE +0.05414 RN_MAE +0.03199 RT_MAE +0.06734
+ERROR natlong ！。 to 。。 KU E +0.01700 [+0.01499, +0.01910] mean-curve +0.01627 B_MAE +0.00116 RN_MAE +0.02734 RT_MAE +0.01100
+ERROR natlong ！。 to 。。 mass E +0.01726 [+0.01527, +0.01936] mean-curve +0.01659 B_MAE +0.00097 RN_MAE +0.02732 RT_MAE +0.01073
+CLOSURE natlong ！。 to 。。 E>=0.020 True fraction error closed K=+0.55227 Kall=+0.60816 U=+0.00000 KU=+0.55227 mass=+0.54553
+ERROR natlong ！？ to 。。 live E +0.07609 [+0.06958, +0.08274] mean-curve +0.07575 B_MAE +0.10142 RN_MAE +0.06211 RT_MAE +0.13615
+ERROR natlong ！？ to 。。 K E +0.05342 [+0.04837, +0.05872] mean-curve +0.05226 B_MAE +0.07793 RN_MAE +0.06074 RT_MAE +0.11163
+ERROR natlong ！？ to 。。 Kall E +0.05562 [+0.05043, +0.06097] mean-curve +0.05486 B_MAE NA RN_MAE +0.05770 RT_MAE +0.11072
+ERROR natlong ！？ to 。。 U E +0.03859 [+0.03470, +0.04273] mean-curve +0.03515 B_MAE +0.06325 RN_MAE +0.06208 RT_MAE +0.09615
+ERROR natlong ！？ to 。。 KU E +0.02305 [+0.02071, +0.02526] mean-curve +0.01209 B_MAE +0.01772 RN_MAE +0.05698 RT_MAE +0.04506
+ERROR natlong ！？ to 。。 mass E +0.02647 [+0.02380, +0.02892] mean-curve +0.02295 B_MAE +0.00868 RN_MAE +0.05501 RT_MAE +0.03394
+CLOSURE natlong ！？ to 。。 E>=0.020 True fraction error closed K=+0.29803 Kall=+0.26901 U=+0.49284 KU=+0.69710 mass=+0.65214
+ERROR natlong ！？ to 。？ live E +0.01370 [+0.01240, +0.01509] mean-curve +0.00527 B_MAE +0.02402 RN_MAE +0.02903 RT_MAE +0.03355
+ERROR natlong ！？ to 。？ K E +0.01848 [+0.01652, +0.02048] mean-curve +0.01822 B_MAE +0.00059 RN_MAE +0.02800 RT_MAE +0.01054
+ERROR natlong ！？ to 。？ Kall E +0.01610 [+0.01425, +0.01803] mean-curve +0.01562 B_MAE NA RN_MAE +0.02477 RT_MAE +0.00969
+ERROR natlong ！？ to 。？ U E +0.03537 [+0.03281, +0.03792] mean-curve +0.03533 B_MAE +0.01439 RN_MAE +0.02996 RT_MAE +0.01308
+ERROR natlong ！？ to 。？ KU E +0.08257 [+0.07788, +0.08703] mean-curve +0.08257 B_MAE +0.06138 RN_MAE +0.02828 RT_MAE +0.05877
+ERROR natlong ！？ to 。？ mass E +0.09343 [+0.08820, +0.09855] mean-curve +0.09343 B_MAE +0.07468 RN_MAE +0.02717 RT_MAE +0.07139
+CLOSURE natlong ！？ to 。？ E>=0.020 False fraction error closed K=-0.34935 Kall=-0.17561 U=-1.58235 KU=-5.02882 mass=-5.82205
+ERROR natlong ！！ to 。。 live E +0.06926 [+0.06271, +0.07583] mean-curve +0.06702 B_MAE +0.10655 RN_MAE +0.05490 RT_MAE +0.11546
+ERROR natlong ！！ to 。。 K E +0.05025 [+0.04495, +0.05545] mean-curve +0.04496 B_MAE +0.08448 RN_MAE +0.05083 RT_MAE +0.08808
+ERROR natlong ！！ to 。。 Kall E +0.05188 [+0.04661, +0.05717] mean-curve +0.04736 B_MAE NA RN_MAE +0.04942 RT_MAE +0.08719
+ERROR natlong ！！ to 。。 U E +0.04012 [+0.03562, +0.04449] mean-curve +0.03266 B_MAE +0.07511 RN_MAE +0.05227 RT_MAE +0.07770
+ERROR natlong ！！ to 。。 KU E +0.02749 [+0.02462, +0.03044] mean-curve +0.00997 B_MAE +0.03342 RN_MAE +0.04759 RT_MAE +0.04382
+ERROR natlong ！！ to 。。 mass E +0.04090 [+0.03714, +0.04460] mean-curve +0.03989 B_MAE +0.01115 RN_MAE +0.04333 RT_MAE +0.04122
+CLOSURE natlong ！！ to 。。 E>=0.020 True fraction error closed K=+0.27449 Kall=+0.25088 U=+0.42064 KU=+0.60314 mass=+0.40952
+ERROR natlong ！！ to 。！ live E +0.01385 [+0.01257, +0.01511] mean-curve +0.00837 B_MAE +0.02252 RN_MAE +0.03138 RT_MAE +0.03870
+ERROR natlong ！！ to 。！ K E +0.01429 [+0.01267, +0.01598] mean-curve +0.01370 B_MAE +0.00052 RN_MAE +0.02559 RT_MAE +0.01179
+ERROR natlong ！！ to 。！ Kall E +0.01222 [+0.01069, +0.01383] mean-curve +0.01130 B_MAE NA RN_MAE +0.02238 RT_MAE +0.01062
+ERROR natlong ！！ to 。！ U E +0.02611 [+0.02384, +0.02848] mean-curve +0.02600 B_MAE +0.00976 RN_MAE +0.02724 RT_MAE +0.01388
+ERROR natlong ！！ to 。！ KU E +0.06862 [+0.06442, +0.07277] mean-curve +0.06862 B_MAE +0.05154 RN_MAE +0.02250 RT_MAE +0.05711
+ERROR natlong ！！ to 。！ mass E +0.09855 [+0.09274, +0.10417] mean-curve +0.09855 B_MAE +0.08439 RN_MAE +0.02389 RT_MAE +0.10131
+CLOSURE natlong ！！ to 。！ E>=0.020 False fraction error closed K=-0.03165 Kall=+0.11757 U=-0.88586 KU=-3.95588 mass=-6.11681
+
+== Natural original P,Q with X swap + exact matches on k,end,origin X; alternate views not independent (79.9s) ==
+OBS short 。。 n 192 G -0.45605 [-0.48095, -0.42920] B -0.66295 [-0.67605, -0.64962] cut +0.20690 K -0.45605 Kall -0.45605 U -0.45605 KU -0.45605 RN RT live +0.68912 +1.14516 cut +0.57533 +0.36844
+ORIGIN short 。。 T n 170 G -0.46493
+ORIGIN short 。。 N n 22 G -0.38744
+OBS short 。？ n 192 G -0.25424 [-0.27368, -0.23481] B -0.48296 [-0.49539, -0.47041] cut +0.22873 K -0.25424 Kall -0.25424 U -0.31612 KU -0.31612 RN RT live +0.59447 +0.84871 cut +0.49804 +0.26931
+ORIGIN short 。？ T n 115 G -0.27475
+ORIGIN short 。？ N n 77 G -0.22360
+MATCH short 。？ n 192 descriptive G -0.24834 vs 。。 -0.46177 difference +0.21343 B -0.48604 vs -0.65058 T 130
+OBS short 。！ n 192 G -0.35004 [-0.37352, -0.32708] B -0.56001 [-0.57382, -0.54526] cut +0.20997 K -0.35004 Kall -0.35004 U -0.39024 KU -0.39024 RN RT live +0.64126 +0.99130 cut +0.56397 +0.35400
+ORIGIN short 。！ T n 156 G -0.37121
+ORIGIN short 。！ N n 36 G -0.25832
+MATCH short 。！ n 192 descriptive G -0.35789 vs 。。 -0.49669 difference +0.13880 B -0.56192 vs -0.67229 T 168
+OBS short ？。 n 192 G -0.34796 [-0.36960, -0.32681] B -0.57834 [-0.59253, -0.56343] cut +0.23038 K -0.37334 Kall -0.37098 U -0.34796 KU -0.37334 RN RT live +0.67723 +1.02519 cut +0.54450 +0.31412
+ORIGIN short ？。 T n 109 G -0.38245
+ORIGIN short ？。 N n 83 G -0.30266
+MATCH short ？。 n 192 descriptive G -0.37429 vs 。。 -0.46035 difference +0.08606 B -0.59198 vs -0.65870 T 102
+OBS short ？？ n 192 G -0.21751 [-0.23307, -0.20015] B -0.44439 [-0.45632, -0.43266] cut +0.22688 K -0.24514 Kall -0.24241 U -0.27280 KU -0.29456 RN RT live +0.61696 +0.83447 cut +0.51124 +0.28436
+ORIGIN short ？？ T n 75 G -0.24761
+ORIGIN short ？？ N n 117 G -0.19822
+MATCH short ？？ n 192 descriptive G -0.20038 vs 。。 -0.42552 difference +0.22514 B -0.44174 vs -0.64846 T 68
+OBS short ？！ n 109 G -0.24732 [-0.26925, -0.22471] B -0.49984 [-0.51655, -0.48386] cut +0.25252 K -0.27351 Kall -0.27115 U -0.29517 KU -0.31362 RN RT live +0.75086 +0.99817 cut +0.62291 +0.37039
+ORIGIN short ？！ T n 65 G -0.26122
+ORIGIN short ？！ N n 44 G -0.22677
+MATCH short ？！ n 109 descriptive G -0.24732 vs 。。 -0.47390 difference +0.22658 B -0.49984 vs -0.67930 T 65
+OBS short ！。 n 192 G -0.33230 [-0.35480, -0.31059] B -0.53118 [-0.54830, -0.51581] cut +0.19888 K -0.38868 Kall -0.38548 U -0.33230 KU -0.38868 RN RT live +0.63843 +0.97073 cut +0.48711 +0.28823
+ORIGIN short ！。 T n 105 G -0.36512
+ORIGIN short ！。 N n 87 G -0.29270
+MATCH short ！。 n 192 descriptive G -0.32738 vs 。。 -0.45024 difference +0.12286 B -0.52873 vs -0.65686 T 112
+OBS short ！？ n 67 G -0.19179 [-0.21989, -0.16320] B -0.40553 [-0.42543, -0.38671] cut +0.21374 K -0.24071 Kall -0.23701 U -0.24420 KU -0.29248 RN RT live +0.57109 +0.76289 cut +0.44962 +0.23588
+ORIGIN short ！？ T n 24 G -0.19427
+ORIGIN short ！？ N n 43 G -0.19041
+MATCH short ！？ n 67 descriptive G -0.19179 vs 。。 -0.42645 difference +0.23466 B -0.40553 vs -0.64509 T 24
+OBS short ！！ n 192 G -0.20514 [-0.22428, -0.18451] B -0.45693 [-0.47066, -0.44259] cut +0.25179 K -0.25355 Kall -0.25066 U -0.25189 KU -0.29551 RN RT live +0.75417 +0.95931 cut +0.59467 +0.34288
+ORIGIN short ！！ T n 109 G -0.24296
+ORIGIN short ！！ N n 83 G -0.15547
+MATCH short ！！ n 192 descriptive G -0.21079 vs 。。 -0.43298 difference +0.22219 B -0.45600 vs -0.66114 T 106
+OBS long 。。 n 192 G +0.02074 [+0.00826, +0.03497] B -0.14556 [-0.15471, -0.13704] cut +0.16630 K +0.02074 Kall +0.02074 U +0.02074 KU +0.02074 RN RT live +0.34606 +0.32532 cut +0.34616 +0.17986
+ORIGIN long 。。 T n 139 G +0.00643
+ORIGIN long 。。 N n 53 G +0.05828
+OBS long 。？ n 78 G +0.10643 [+0.08907, +0.12473] B -0.07154 [-0.07884, -0.06532] cut +0.17797 K +0.10643 Kall +0.10643 U +0.05240 KU +0.05240 RN RT live +0.35145 +0.24502 cut +0.34349 +0.16552
+ORIGIN long 。？ T n 56 G +0.10922
+ORIGIN long 。？ N n 22 G +0.09933
+MATCH long 。？ n 63 descriptive G +0.10546 vs 。。 +0.02437 difference +0.08108 B -0.07604 vs -0.16474 T 48
+OBS long 。！ n 6 G +0.09471[sparse] B -0.06635[sparse] cut +0.16105 K +0.09471 Kall +0.09471 U +0.04931 KU +0.04931 RN RT live +0.40015 +0.30544 cut +0.38319 +0.22214
+ORIGIN long 。！ T n 5 G +0.10554
+ORIGIN long 。！ N n 1 G +0.04054
+MATCH long 。！ n 6 descriptive only G +0.09471 vs 。。 +0.05648 difference +0.03822 B -0.06635 vs -0.10745 T 5
+OBS long ？。 n 54 G +0.05633 [+0.03402, +0.07770] B -0.12332 [-0.13651, -0.10934] cut +0.17965 K +0.02359 Kall +0.02583 U +0.05633 KU +0.02359 RN RT live +0.37150 +0.31517 cut +0.37015 +0.19049
+ORIGIN long ？。 T n 28 G +0.04977
+ORIGIN long ？。 N n 26 G +0.06339
+MATCH long ？。 n 43 descriptive G +0.05184 vs 。。 -0.01132 difference +0.06317 B -0.12770 vs -0.15244 T 26
+OBS long ？？ n 10 G +0.13199[sparse] B -0.05993[sparse] cut +0.19192 K +0.11786 Kall +0.12022 U +0.09178 KU +0.06664 RN RT live +0.39090 +0.25891 cut +0.39010 +0.19819
+ORIGIN long ？？ T n 5 G +0.10140
+ORIGIN long ？？ N n 5 G +0.16259
+MATCH long ？？ n 9 descriptive only G +0.13825 vs 。。 +0.02644 difference +0.11181 B -0.06177 vs -0.18358 T 4
+OBS long ？！ n 0 sparse; not estimated
+MATCH long ？！ n 0 sparse; not estimated
+OBS long ！。 n 5 G +0.03136[sparse] B -0.09988[sparse] cut +0.13124 K -0.02230 Kall -0.02020 U +0.03136 KU -0.02230 RN RT live +0.27133 +0.23997 cut +0.26410 +0.13286
+ORIGIN long ！。 T n 2 G +0.05670
+ORIGIN long ！。 N n 3 G +0.01447
+MATCH long ！。 n 4 descriptive only G +0.03593 vs 。。 -0.01674 difference +0.05267 B -0.11470 vs -0.16013 T 2
+OBS long ！？ n 0 sparse; not estimated
+MATCH long ！？ n 0 sparse; not estimated
+OBS long ！！ n 0 sparse; not estimated
+MATCH long ！！ n 0 sparse; not estimated
+
+== Checks and decision (86.0s) ==
+max error G=RN-RT 8.8818e-16
+max error K vs Kall final layer0 1.1102e-16
+max error attention vs stock edits 6.6613e-16
+max error content + position 8.8818e-16
+max error layer0 attention 6.6613e-16
+max error layer1 attention 6.6613e-16
+max error live final pre 1.1102e-16
+max error log vs stock edits 5.3291e-15
+max error prob vs stock edits 5.5511e-16
+max error self donor K 0.0000e+00
+max error self donor KU 0.0000e+00
+max error self donor Kall 4.4409e-15
+max error self donor U 0.0000e+00
+max error self donor mass 3.5527e-15
+max error sham K 0.0000e+00
+max error sham U 0.0000e+00
+max error single-row vs batched 2.6645e-15
+max error stock minus copy 4.7184e-16
+check counts {'live': 72, 'cut': 72, 'ctrl': 72, 'K': 72, 'U': 72, 'KU': 72, 'Ucut': 72, 'mass': 72, 'Kall': 72, 'paired rows': 38792}
+PASS stock, surgery, reference and sham checks
+stock ritual only seed 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+END model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+END common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+END poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+END PREREG.md sha256 a321eb4d0c66f4bc22ce0e3e9a6985f9c5ca3c2e133afb114d2d12d6ceb2ce7d
+END analyze.py sha256 97907be80384f08ca49f518cf71744d79f765e472df3144bff644b73cb4ebe47
+PASS pinned inputs END
+PASS all hashes unchanged
+D190 A=True B=True C=True D=False (None unresolved) PARTIALLY SUPPORTED 3/4
+
+== D190 COMPLETE (86.1s) ==
+
+== Display check 2026-12-27 post-result, no new votes ==
+Archive rows 38792 {'grid': 31104, 'natshort': 1728, 'natlong': 1728, 'obs': 4232} site pairs matched across observed groups 1453 max rounded identity error 1.000e-10
+Controlled: 384 sources, 24 Han in ribbon, 8..40 prior tokens, 9 gaps, 9 pairs of marks, 18 prefixes per gap and source; rescue bar 50%.
+error closed ？。 to 。。 K=81.15% Kall=79.72% U=0.00% KU=81.15% mass=81.26%
+error closed 。？ to 。。 K=0.00% Kall=0.00% U=63.27% KU=63.27% mass=71.74%
+error closed ？？ to 。。 K=17.98% Kall=16.04% U=48.81% KU=68.92% mass=75.56%
+error closed ？？ to 。？ K=72.06% Kall=70.60% U=-68.74% KU=-205.51% mass=-266.36%
+error closed ！。 to 。。 K=74.47% Kall=77.43% U=0.00% KU=74.47% mass=73.56%
+error closed ！！ to 。。 K=30.64% Kall=28.74% U=41.50% KU=70.36% mass=66.98%
+。。 k 6 -0.22349 [-0.23767, -0.21012]
+。。 k 8 -0.11667 [-0.12976, -0.10410]
+。。 k 10 -0.02205 [-0.03337, -0.01091]
+。。 k 11 +0.00411 [-0.00667, +0.01463]
+。。 k 12 +0.02922 [+0.01937, +0.03908]
+。？ k 6 -0.03853 [-0.04947, -0.02713]
+。？ k 8 +0.03272 [+0.02273, +0.04328]
+。？ k 10 +0.08906 [+0.08039, +0.09799]
+。？ k 11 +0.09925 [+0.09079, +0.10801]
+。？ k 12 +0.11043 [+0.10263, +0.11850]
+？。 k 6 -0.15796 [-0.17177, -0.14445]
+？。 k 8 -0.05653 [-0.06903, -0.04414]
+？。 k 10 +0.02590 [+0.01521, +0.03642]
+？。 k 11 +0.04645 [+0.03608, +0.05656]
+？。 k 12 +0.06565 [+0.05595, +0.07510]
+？？ k 6 +0.00834 [-0.00234, +0.01954]
+？？ k 8 +0.06754 [+0.05775, +0.07761]
+？？ k 10 +0.11351 [+0.10526, +0.12217]
+？？ k 11 +0.12021 [+0.11180, +0.12864]
+？？ k 12 +0.12760 [+0.11966, +0.13563]
+All plotted mean arrays match output, checked grid curves 81 PASS
+All saved natural selections and exact matched pairs checked PASS
+Script sha256 e7ff86bf0930a77be90f0333b109d25fd0e053e09530dbabb08b5c3b679ebb13

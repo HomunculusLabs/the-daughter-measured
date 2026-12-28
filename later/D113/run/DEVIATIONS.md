@@ -1,0 +1,3 @@
+# D113 implementation log
+
+2026-12-27 EST, before results: First dpy invocation (script bf20c8316d45ad977d314dcc9406a09de3200ac56293d11cae1d06a9a792a298) failed importing the optional analysis dependency numpy, before opening output.txt, loading the stock model, measuring components, or generating anything. Use installed torch instead, including for the seeded bootstrap and hypothetical power simulations (no RNG library was specified); save compressed per-poem sums as a gzipped TSV rather than NumPy arrays. No installation. No change to preregistered panel, seeds, predictions, estimands, thresholds or sample size. PREREG.md kept frozen.

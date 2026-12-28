@@ -1,0 +1,112 @@
+D26-repl | original runs/20261224-wave4-D26 | replication runs/20261225-burn-D26-repl
+analysis-start 2026-12-25T22:16:11-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+phase 1 anchor analyze.py SHA256 71016fde38730f6fbbca8e535e0a505032c5b20ffddc3e843cb769daa86822a5 probe.py SHA256 3ec7180f62eb2b18762f5f689f1c9322d1439a0df108432405892155fbfac1f3
+T1 T2 S1 — PRON 我你妳 BODY 頭心手身眼髮 PERSON 你妳我他她吾汝君自人誰兒女童姊姐娘妹
+anchor 疼 wrote 471 in 320 poems; with next 469 final 2
+  CHERISH / ACHE / UNCLEAR 414 / 32 / 23 cherish 88.3% ache 6.8% unclear 4.9%
+  PREV PRON 188/471 39.9% BODY 1/471 0.2% other 59.9% ratio 188.00
+  NEXT 你 328/469 69.9% PERSON 412/469 87.8% 我 74/469 15.8%
+  before 我:156(33.1%) 也:142(30.1%) 你:31(6.6%) 。:18(3.8%) 的:14(3.0%) 還:12(2.5%) 又:9(1.9%) ~:6(1.3%) 說:5(1.1%) 愛:4(0.8%)
+  predecessor counts 我:156 你:31 妳:1 頭:0 心:1 手:0 身:0 眼:0 髮:0
+  after 你:328(69.9%) 我:74(15.8%) 。:26(5.5%) 了:5(1.1%) 妳:4(0.9%) 君:4(0.9%) ⏎:2(0.4%) ，:2(0.4%) 花:2(0.4%) 嗎:2(0.4%)
+  triples 我疼我:5 我疼你:139 我疼妳:2 你疼我:22 你疼你:4 你疼妳:0 妳疼我:1 妳疼你:0 妳疼妳:0
+anchor 愛 wrote 43840 in 15620 poems; with next 43266 final 574
+  CHERISH / ACHE / UNCLEAR 33644 / 6201 / 3421 cherish 77.8% ache 14.3% unclear 7.9%
+  PREV PRON 9873/43840 22.5% BODY 33/43840 0.1% other 77.4% ratio 299.18
+  NEXT 你 29648/43266 68.5% PERSON 33403/43266 77.2% 我 2894/43266 6.7%
+  before 。:9696(22.1%) 也:8906(20.3%) 我:8866(20.2%) ~:3986(9.1%) 還:1303(3.0%) ␣:1134(2.6%) 的:1101(2.5%) ⏎:1036(2.4%) 你:978(2.2%) ，:830(1.9%)
+  predecessor counts 我:8866 你:978 妳:29 頭:1 心:17 手:10 身:1 眼:0 髮:4
+  after 你:29648(68.5%) 。:5882(13.6%) 我:2894(6.7%) 的:561(1.3%) 妳:517(1.2%) 如:430(1.0%) 了:386(0.9%) ，:243(0.6%) 著:242(0.6%) 一:204(0.5%)
+  triples 我愛我:151 我愛你:7671 我愛妳:108 你愛我:539 你愛你:244 你愛妳:4 妳愛我:18 妳愛你:5 妳愛妳:3
+P(你|疼)/P(你|愛) 1.021
+base-rate controls: generated predecessor distribution PRON 14.395% BODY 0.359%
+proxy control 給 N 4289 CHERISH 96.0% ACHE 1.3% PERSON 95.8%
+proxy control 叫 N 459 CHERISH 76.5% ACHE 4.4% PERSON 75.2%
+proxy control 喚 N 1237 CHERISH 86.3% ACHE 7.3% PERSON 85.7%
+proxy control 等 N 2468 CHERISH 56.2% ACHE 13.7% PERSON 55.3%
+proxy control 教 N 477 CHERISH 87.4% ACHE 2.5% PERSON 86.6%
+proxy control 問 N 7303 CHERISH 47.9% ACHE 18.5% PERSON 46.4%
+paired whole-poem bootstrap 2000 draws; 95% intervals:
+  CHERISH % 88.273 [84.950, 91.285]
+  ACHE % 6.823 [4.528, 9.327]
+  PRON before % 39.915 [33.115, 45.983]
+  BODY before % 0.212 [0.000, 0.679]
+  你 after 疼 % 69.936 [65.042, 74.622]
+  你 after 愛 % 68.525 [67.987, 69.054]
+  你 difference pp 1.411 [-3.450, 6.102]
+  你 ratio 1.021 [0.950, 1.089]
+  PERSON after 疼 % 87.846 [84.645, 90.946]
+  我 ratio 2.359 [1.819, 2.950]
+  ACHE minus 愛 pp -7.509 [-9.818, -5.042]
+你 difference pp +1.41 90% CI [-2.63, +5.40] margin (-10,+10)
+anchor before JS bits rank 5 of 269 疼=0.186441 (0.186) 愛-self=0.078145 leaders 願:0.15700 想:0.16286 聽:0.16556 喜:0.17434 疼:0.18644 等:0.18950 唱:0.19092 問:0.19522 讓:0.19912 真:0.20521 穿:0.20561 知:0.21661 回:0.21884 是:0.23133
+anchor after JS bits rank 1 of 269 疼=0.078020 (0.078) 愛-self=0.048591 leaders 疼:0.07802 著:0.09108 等:0.13637 念:0.13853 待:0.15703 叫:0.17668 喚:0.18286 尋:0.18392 給:0.18744 歡:0.19401 是:0.21745 教:0.21949 唱:0.26035 想:0.27253
+anchor excluding 愛: T1 9 疼叫喚給是教讓與女 T2 213 T3 3 疼等唱 all T 1 疼 immediate-PERSON analogue 1 疼
+T1 (2/3) T2 (3x) T3 (5%) equivalence [True, True, True, True]
+anchor-first 疼 wrote 320 in 320 poems; with next 319 final 1
+  CHERISH / ACHE / UNCLEAR 280 / 21 / 18 cherish 87.8% ache 6.6% unclear 5.6%
+  PREV PRON 115/320 35.9% BODY 0/320 0.0% other 64.1% ratio 230.00
+  NEXT 你 218/319 68.3% PERSON 279/319 87.5% 我 54/319 16.9%
+anchor-first 愛 wrote 15620 in 15620 poems; with next 15554 final 66
+  CHERISH / ACHE / UNCLEAR 12020 / 2191 / 1343 cherish 77.3% ache 14.1% unclear 8.6%
+  PREV PRON 3222/15620 20.6% BODY 15/15620 0.1% other 79.3% ratio 214.80
+  NEXT 你 10643/15554 68.4% PERSON 11918/15554 76.6% 我 998/15554 6.4%
+anchor-first before JS bits rank 4 of 334 疼=0.223605 (0.224) 愛-self=0.106724 leaders 喜:0.19451 願:0.20381 想:0.21021 疼:0.22361 聽:0.22486 等:0.23399 賣:0.23936 醉:0.23980 真:0.24200 尋:0.24667 可:0.24847 讓:0.25079 唱:0.25990 欲:0.26053
+anchor-first after JS bits rank 1 of 334 疼=0.100414 (0.100) 愛-self=0.065867 leaders 疼:0.10041 著:0.11039 訴:0.12733 等:0.15893 待:0.16537 念:0.17047 尋:0.18869 給:0.20288 喚:0.21129 叫:0.22086 歡:0.22432 是:0.23654 教:0.25716 唱:0.26740
+anchor-first excluding 愛: T1 11 疼訴尋給喚叫是教讓與女 T2 248 T3 4 疼等尋唱 all T 2 疼尋 immediate-PERSON analogue 1 疼
+descriptor ON 疼 10,11,31,45,79,87
+descriptor ON 愛 9,11,94
+descriptor ON 親 9,10,11,51,79
+anchor writes observed (471, 43840) target (471, 43840) PASS
+anchor followers observed (469, 43266) target (469, 43266) PASS
+anchor sense observed (414, 32, 23) target (414, 32, 23) PASS
+anchor pct observed ('88.3%', '6.8%', '4.9%') target ('88.3%', '6.8%', '4.9%') PASS
+anchor prev observed ('39.9%', '0.2%', 1, 1) target ('39.9%', '0.2%', 1, 1) PASS
+anchor you observed ('69.9%', '68.5%', '1.021') target ('69.9%', '68.5%', '1.021') PASS
+anchor person observed ('87.8%', '77.2%') target ('87.8%', '77.2%') PASS
+anchor rank observed (1, 5, 269) target (1, 5, 269) PASS
+anchor tags observed [10, 11, 31, 45, 79, 87] target [10, 11, 31, 45, 79, 87] PASS
+S4/S9 300 distinct poem sites, seed 20261224 T=1 raw, pointer included, unknown unmasked
+  S4 我疼 PERSON 88.89% 你 80.81% CLOSE 4.97%
+  S4 你疼 PERSON 75.41% 你 15.20% CLOSE 12.35%
+  S4 妳疼 PERSON 77.26% 你 11.71% CLOSE 9.89%
+  S4 頭疼 PERSON 78.48% 你 54.40% CLOSE 7.86%
+  S4 心疼 PERSON 65.04% 你 45.87% CLOSE 17.18%
+  S4 手疼 PERSON 78.04% 你 55.92% CLOSE 8.11%
+  S4 身疼 PERSON 64.28% 你 45.85% CLOSE 18.79%
+  S4 眼疼 PERSON 76.18% 你 56.87% CLOSE 7.35%
+  S4 髮疼 PERSON 73.46% 你 54.07% CLOSE 8.86%
+  S4 我愛 PERSON 82.80% 你 76.92% CLOSE 10.83%
+  S4 你愛 PERSON 69.58% 你 22.03% CLOSE 17.93%
+  S4 妳愛 PERSON 74.63% 你 17.68% CLOSE 15.26%
+  S4 頭愛 PERSON 67.62% 你 53.68% CLOSE 15.71%
+  S4 心愛 PERSON 48.45% 你 38.67% CLOSE 30.12%
+  S4 手愛 PERSON 60.92% 你 49.22% CLOSE 22.51%
+  S4 身愛 PERSON 45.90% 你 36.70% CLOSE 36.63%
+  S4 眼愛 PERSON 65.75% 你 55.44% CLOSE 17.64%
+  S4 髮愛 PERSON 59.40% 你 48.49% CLOSE 22.90%
+S4 body (no 心) / pronoun PERSON ratios; 95% paired bootstrap
+  疼 0.92 (0.9201) [0.9081, 0.9318]
+  愛 0.79 (0.7918) [0.7763, 0.8073]
+  疼/愛 1.16 (1.1620) [1.1528, 1.1719]
+S4 switch False bars 0.50 0.75 1
+gate rebuild vs stock 疼 max abs probability 6.661338148e-16 PASS
+S9 input-only. PERSON next, 你 next, delta PERSON pp (paired 95% CI, 90% CI), mean TV in pp (95% CI)
+ stock 80.3% 61.2%
+  LOVE 10,11 68.6% 50.2% delta -11.7 95% -11.71 [-12.46, -11.00] 90% -11.71 [-12.31, -11.13] TV +13.56 [+12.87, +14.31]
+  HURT 31,45,87 80.6% 62.5% delta +0.4 95% +0.36 [-0.03, +0.72] 90% +0.36 [+0.03, +0.66] TV +5.79 [+5.42, +6.20]
+  OWN input.word 57.5% 42.0% delta -22.8 95% -22.79 [-24.16, -21.60] 90% -22.79 [-23.86, -21.80] TV +24.08 [+22.91, +25.43]
+  ALL 10,11,31,45,79,87 53.3% 39.5% delta -26.9 95% -26.94 [-28.38, -25.55] 90% -26.94 [-28.12, -25.77] TV +28.70 [+27.26, +30.22]
+  tag10 10 76.5% 57.2% delta -3.8 95% -3.76 [-4.10, -3.42] 90% -3.76 [-4.03, -3.48] TV +5.66 [+5.33, +6.01]
+  tag11 11 76.0% 57.0% delta -4.3 95% -4.30 [-4.66, -3.97] 90% -4.30 [-4.60, -4.02] TV +5.59 [+5.23, +5.99]
+  tag31 31 80.8% 61.7% delta +0.5 95% +0.54 [+0.36, +0.73] 90% +0.54 [+0.39, +0.70] TV +3.33 [+3.09, +3.60]
+  tag45 45 78.4% 59.5% delta -1.8 95% -1.84 [-2.19, -1.51] 90% -1.84 [-2.15, -1.57] TV +3.97 [+3.63, +4.35]
+  tag79 79 73.1% 55.5% delta -7.2 95% -7.19 [-7.67, -6.75] 90% -7.19 [-7.59, -6.81] TV +8.25 [+7.79, +8.75]
+  tag87 87 81.1% 62.9% delta +0.8 95% +0.79 [+0.62, +0.96] 90% +0.79 [+0.65, +0.93] TV +2.98 [+2.80, +3.19]
+S9 LOVE - HURT delta pp, 95% -12.07 [-12.83, -11.27] (-12.1)
+S9 criteria True margin HURT (-2,+2) pp; cost LOVE and OWN >5 pp
+anchor S4 observed ('0.92', '0.79') target ('0.92', '0.79') PASS
+anchor S9 observed ('80.3%', '-11.7', '+0.4', '-22.8') target ('80.3%', '-11.7', '+0.4', '-22.8') PASS
+PHASE 1 ANCHOR PASS: exact corpus and all registered point estimates
+analysis-end 2026-12-25T22:17:32-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+END anchor analysis

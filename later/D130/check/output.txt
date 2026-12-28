@@ -1,0 +1,66 @@
+D130-v | audit | 2026-12-27 | primary source ../20261227-burn-D130 | verifier prereg df254099e787d5e3807c49d9bf75047d7437e964c71004b3c6f2db34e17951ba
+weights start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+upstream sha256 PREREG.md 4cc4f974ba2bdb311601499517718f0257b0f541f8a585fa03dcd1a94676bbec
+upstream sha256 analyze.py e06f5012163649354a81ef877ec36ac82036927f161b76120c92ff1733f7eb7b
+upstream sha256 sites.tsv.gz 90bac9b0efa0e7fa63e75c989ad72ef635042059df7c0968fe51385386aa5eb7
+upstream sha256 directions.tsv 0486ed7845d6692f3a30f18b7ad9b75e2699e552483e8d63ea0770d75b47bd1a
+upstream sha256 pages.txt 30a7688e17e20c0fcce15a407a1d2b11b4fd3da90d7bfa4e70094230d5441cfb
+upstream sha256 poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+upstream sha256 output.txt 6f2ecefac82526bba52ac3f616d47ce0d7c5940d84bc876a113cf67913360c1b
+upstream sha256 brief.md a9726b36c481540f424ac89ce3abf3c403473edebb4b5b0394857258cc5936de
+upstream sha256 index_line.txt 8f518130444da6858cd27945b28798590a9a9aeaa22b946587983f581be01343
+upstream sha256 followups.json 7a72962c3e2ca12a1cbd804edbf89d196259653b53f8ae799c8ef91eb3bd706c
+upstream sha256 readout.py 365dcf626b5f6a209d83af50a308fb935945c9c34efef7e012fabb5eadfece2f
+upstream sha256 RUN.md 3a892472ea814069810f952aa993da14cb81cb516995a211bbc5edea78547fda
+upstream sha256 receipts.py 880f86a25b6e7aace660fd708c168a1b26fad8002e89060b578e11760601dfcd
+registration exact prefix 3589de8ca1a5aadcead925dd05e81aa7aacb8928fe0de4b9316b8b2c97f1e8f9 only extension execution note; initial script differs only in wide local rename; initial pages digest and group counts match
+D82 prior comparator seeds 82026001..82030000; D130 seeds 1302712001..1302713536; disjoint
+brief.md numeral/id occurrences 96 missing [] in order: 1 D130 2/4 L1H0 1536 80 1069 2944 0.85 99% 2000 1376 30.345% 39.761% +9.416 +9.127 +9.698 1568 25.604% 34.615% +9.011 +8.743 +9.234 2944 27.820% 37.020% +9.200 +9.001 +9.385 D82 +14.157 +9.213 +4.944 +9.108 77.440% 79.775% 63.839% 74.893% +11.054 +10.834 +11.278 +10.146 +0.779092 +0.020448 +0.890 +3.481 +4.830 +9.200 L0H0 +1.236 -0.592 -0.110 +0.053 -0.706 L0H1 +3.096 +3.749 +3.974 +0.064 +3.099 L1H0 -1.109 +3.968 +5.783 +0.224 +1.470 L1H1 -1.070 -0.895 -0.560 +0.034 -0.350 L1H0 +5.772 +5.794 +5.783 +5.688 +5.870 64/64 59/64 +1.798 +7.862 L0H0 2/64 L0H1 H0 L0H0 +15.073 8.193 +12.764 L1H0 +3.435 L1H0 3/3 8.88178e-16 6.21725e-15
+index_line.txt numeral/id occurrences 11 missing [] in order: D130 2/4 2944 27.820% 37.020% +11.054 L1H0 +5.783 +0.224 L0H0 -0.110
+followups.json numeral/id occurrences 6 missing [] in order: L1H0 D130 L1H0 +5.783 L0H0 L1H0
+frontmatter, sections, index length and followup schema OK
+torch 2.16.0+cpu torch.float64 CPU threads 1
+stock teacher-forced replay (pointer on): 0 draw mismatches out of 122880 on 1536 poems of 80 draws at T=0.85
+stock generator independent full string 3/3; ritual poem exact seed 20261227
+我 sites 1376 poems 683 stems 1334
+你 sites 1568 poems 832 stems 1529
+both sites 2944 poems 1069 stems 2859
+own computation maximum errors {'uncopied stock endpoint': 2.55351295663786e-15, 'full VKU vs donor logits': 4.440892098500626e-15, 'allcut logit null': 0.0, 'N=OGS': 3.3306690738754696e-16}
+sites.tsv.gz shapes (2944, 394) source/prefix IDs exact, numeric cells 1150208 correct blank cells 9728 worst absolute discrepancy 5.001332681331405e-12
+directions.tsv all 256 same-length random direction outputs match, max error 4.9661663670264033e-14
+own result digest 30a85b81186d3b274bffc93462ae77e8693184faf585f8b71a39ff211db4a271
+exact original gates rerun: 528 direct_edits 8.88178e-16 all_VKU_endpoint 6.21725e-15
+weights end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+MODEL AUDIT PASS
+=== INFERENCE ===
+Whole-poem draw: B 2000 seed 13027, repeated sites travel together, includes poems with no sites. Intervals 99%, direct vs displayed rounding recorded below.
+my-source 你的 → 我的 P(名) 30.345% 39.761% N +9.416 +9.127 +9.698 S +10.633 +10.346 +10.927
+your-source 你的 → 我的 P(名) 25.604% 34.615% N +9.011 +8.743 +9.234 S +11.424 +11.140 +11.699
+pooled 你的 → 我的 P(名) 27.820% 37.020% N +9.200 +9.001 +9.385 S +11.054 +10.834 +11.278
+first 你的 → 我的 P(名) 25.853% 35.529% N +9.676 +9.334 +10.010 S +12.288 +11.900 +12.661
+no_prior_名 你的 → 我的 P(名) 25.806% 34.914% N +9.108 +8.832 +9.368 S +11.674 +11.372 +11.971
+unmatched = equal-source pronoun + histories +14.157 +9.213 +4.944 no prior 名 +9.108
+pooled O 77.440% 79.775% S 63.839% 74.893% wider S +10.146 log ratios 歌聲心月 +0.471504 +0.779092 +0.432157 +0.020448 P(月) shift +0.455
+Shapley pp O G S total +0.890 +3.481 +4.830 +9.200
+poem sign flips seed 13029, null vs +0.04, (pooled, plus source-normal checks) [(0, 0), (2000, 2000)] of 2000 scale only. Actual half widths NOGS 0.0019208413927222709 0.0016459072362539021 0.0016571104238188687 0.002224781320964306
+L0H0 V:O N S, K:S, V2:S +1.236 -0.592 -0.110 +0.053 -0.706
+L0H1 V:O N S, K:S, V2:S +3.096 +3.749 +3.974 +0.064 +3.099
+L1H0 V:O N S, K:S, V2:S -1.109 +3.968 +5.783 +0.224 +1.470
+L1H1 V:O N S, K:S, V2:S -1.070 -0.895 -0.560 +0.034 -0.350
+L1H0 V S inserted 我 gain then 你 loss +5.772 +5.794 U +1.798 VKU +7.862
+Exploratory strict punctuation only 。？！ and comma, not whitespace or ~, L1H0 V insert 我, loss inserting 你, and mirrored pp
++1.049 +0.943 +1.161
++0.926 +0.813 +1.045
++0.988 +0.879 +1.103
+L0H0.V -0.110 -0.158 -0.064 beat 2/64 signed call 0 99% lower vs other head, earlier slot: -4.021 -0.645
+L0H0.K +0.053 +0.001 +0.106 beat 64/64 signed call 0 99% lower vs other head, earlier slot: -0.063 -1.328
+L1H0.V +5.783 +5.688 +5.870 beat 64/64 signed call 1 99% lower vs other head, earlier slot: +5.124 +4.228
+L1H0.K +0.224 +0.215 +0.233 beat 59/64 signed call 0 99% lower vs other head, earlier slot: +0.181 -1.141
+L0H0 opening-only False mean intact-cut S O, remaining text S +15.073 -8.193 +12.764
+L1H0 opening-only False mean intact-cut S O, remaining text S +11.726 +3.531 +3.435
+brief semantics, all decimals match with supplied unit conversion: 67 direct single-rounding alternatives: [('+11.278', '+11.279'), ('+1.470', '+1.469'), ('+7.862', '+7.861')]
+index 27.820 37.020 +11.054 +5.783 +0.224 -0.110 and followup decimal checked
+Raw checks 1763 {'endpoints': 170, 'bootstraps': 330, 'site shares': 20, 'Shapley': 12, 'precision': 4, 'intervention': 480, 'mirror/source/sensitivity': 648, 'patch log ratios': 48, 'direction/control': 44, 'C contrasts': 6, 'C ratio': 1} max abs discrepancy to 6 places 4.995367117112577e-07
+A B C D [True, True, False, False] PARTIALLY SUPPORTED 2/4; all reported decision calls reproduced.
+weights and verifier registration final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 df254099e787d5e3807c49d9bf75047d7437e964c71004b3c6f2db34e17951ba
+STATISTICAL AUDIT PASS

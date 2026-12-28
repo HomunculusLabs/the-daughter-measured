@@ -1,0 +1,41 @@
+D188-v start {'model.safetensors': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'config.json': '36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092', 'daughter.py': 'f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb', 'PREREG.md': '0493e3eefb163349ae816b42b5bfaddba47a409263ac7219b5c9732f9b8a50ec', 'SUPPLEMENT.md': '3f09725e2d2c6493178c574b0db5f56bb277279f75f4e8f962c45539a0114e70', 'analyze.py': '4127e12d70c0b352e79f67785c818ee5007db6d1d8dc1fa63ecd17d0865e8f3a', 'brief.md': '122c45fa1104aa6b4fd0d316aeadb6ef0f6b66e807aa4d130be0c59667ebace9', 'check_receipts.py': '09e42983e334025ea97847a24ca57abad4f27dfb29a0ba1b96f8739b99676e5e', 'cross.py': '34e987d808c9152cb6cecdd0948edc596dfe59ac61afc503e12b82b2b50ed0e1', 'followups.json': '76e771066eb14bb52ba39ca6724b253e2b840e03f82ff3f24c722149f4f15fbf', 'fresh.jsonl': 'cd01357f05eef37fd856fcef8d7f5a4752d0721619979b9f41f3adf96007018e', 'index_line.txt': 'e6a013a04d0fd605aa494e2a9baac0ccb6582a110954b9894baefcdc76cc78a8', 'output.txt': '647bbb5276708a660bedd5cfc2ddda8fa3a9cd7eccf20972fb976bd6d8881c4a', 'poem.txt': 'a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732', 'sites.tsv.gz': 'eb070c9de0d3df762683b9197ea422daf5e177422a9fb3c8061820417cb4689d', 'size.py': '6e442a59455be6126615db0cb4cbb65d2955b732f0e7683579f1840b13096f8f'}
+verifier PREREG 155d68d983a6041d307c44a6bf4d48254f1c74e8d9744aeea9190f6bf02617cb
+CPU threads 1 float64 target counts [1.0, 1.0, 1.0, 376.0] L0H0 and both L1 heads, 128 width, shifted first 64 coordinates
+ritual 20261227 verified '~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你'
+D188 stock 1024 pages, 80 draws from ~, temperature 0.85, ＊ banned; t=0–79; seed 1882712000 to 1882713023
+direct generate replay verified indices 10 222 483 739 963
+D42 on 2048 overlap 0 154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd
+seconds 8.4 complete causal histories 2048 anchor
+D119 A 28580 noLF n 22389 LF interaction pp -0.5283476 A/noLF I               -0.5283 [-0.5497, -0.5084] | +1.0149 [+0.9289, +1.1077] | -1.5432 [-1.6418, -1.4504]
+D119 A 28580 hasLF n 6191 LF interaction pp +2.2386659 A/hasLF I               +2.2387 [+2.0516, +2.4278] | -0.4889 [-0.6076, -0.3639] | +2.7275 [+2.4498, +2.9990]
+seconds 32.3 anchor complete
+D42 fresh-on 1024 overlap 0 437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6
+seconds 45.5 complete causal histories 1024 all seeds replayed
+seconds 61.0 fresh recomputed 14211 stops
+verified sites.tsv.gz metadata, targets and numeric values, rows 56844 columns of values 62 cells 3524328
+max error all slots vs forward 0 1.609823386e-15
+max error all labels vs forward 0 1.443289932e-15
+max error all slots vs forward 1 2.109423747e-15
+max error all labels vs forward 1 1.665334537e-15
+max error products by expansion 4.538036613e-15
+max error historical keys current-independent 0
+max error historical keys conditional 0
+max error self delayed current-independent 0
+max error self delayed conditional 0
+max error score split 1.021405183e-14
+max error label aggregate 1.554312234e-15
+max error per-label reroute mass 5.551115123e-16
+max error per-label reroute budget 5.551115123e-16
+max error other labels unchanged 2.220446049e-16
+max error reroute residual 1.443289932e-15
+max error edge sum 2.827599266e-16
+max error nested sum 5.551115123e-17
+max error outer sum 2.775557562e-17
+max error stock budget decomposition 6.174531372e-16
+max error unchanged floor 0
+max error budget crossing 3.330669074e-16
+max error aim crossing 5.551115123e-16
+max error independent LF shared readout 9.992007222e-16
+max error sites.tsv.gz vs new code 5.009326287e-13
+end source pins unchanged weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG 0493e3eefb163349ae816b42b5bfaddba47a409263ac7219b5c9732f9b8a50ec
+seconds 62.4 PASS independent model and artifact comparison

@@ -1,0 +1,1059 @@
+D144 Which 我 opens the line? 2026-12-27. Frozen D94 final-state codes vs actual ReLUs and frozen state codes. CPU only.
+PREREG.md sha256 5c38c69b53aef60dc419057db49ef20eeb3562bb4d7a3dafa47680b2beced1b7 analyze.py sha256 68026b3ef966c131dfee0fda9466533f515ca108426e5f84297e0460a88d44cc D94 source sha256 2da8ae1c9778c417517c3729d999c6bb1f6cae01e8d5d50205acbfd57c51a24a
+weights start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu nice 15 CPU threads 1 vocab 384 width 128 layers 2 atoms=256 max support=6
+Separator order ~ space newline 。 ids [0, 17, 6, 2]
+Coder PASS orthogonal fixed-support mixtures max error=0.00e+00, reversed dictionary max activity=0.00e+00, scalar pursuit=9/9
+D70 main-stock.jsonl.gz sha256 6d5a47100ab8ab8eb1dfcf82f754bfdfc36c7d53b42b79949b39ba864a65e700
+A seeds 70000001..70000640, poems=640, distinct=640, states=51200, characterTypes=369
+B seeds 70000641..70001280, poems=640, distinct=640, states=51200, characterTypes=372
+T seeds 70001281..70001920, poems=640, distinct=640, states=51200, characterTypes=372
+Corpus PASS stock regenerations=6/6 splitDuplicatePoems=0 poems=1920 positions=80 histories=1..80 states=153600 temperature=0.85 prompt=~
+Forward check vs stock max|ΔlogP|=0.000e+00 max|ΔReLU|=0.000e+00 prefix gap=1.776e-15 rolled-state error=8.393
+Tag anchors >0.3 row2=我吾自 row3=你妳君汝 row5=我你妳誰君她們汝吾自他 rows=0..95 PASS
+[5.9s] replaying fit A/B on old poems only
+[6.4s] fit seed=9401 preUpdate=1 trainFVE=0.828685 used=256/256
+[6.8s] fit seed=9401 preUpdate=2 trainFVE=0.875806 used=256/256
+[7.6s] fit seed=9401 preUpdate=4 trainFVE=0.901870 used=256/256
+[9.2s] fit seed=9401 preUpdate=8 trainFVE=0.918395 used=256/256
+[10.7s] fit seed=9401 preUpdate=12 trainFVE=0.925827 used=256/256
+[12.2s] fit seed=9401 preUpdate=16 trainFVE=0.930067 used=256/256
+fit seed=9401 after=16 trainFVE=0.930780 used=256/256
+[13.0s] fit seed=9402 preUpdate=1 trainFVE=0.830772 used=256/256
+[13.5s] fit seed=9402 preUpdate=2 trainFVE=0.880728 used=256/256
+[14.3s] fit seed=9402 preUpdate=4 trainFVE=0.905056 used=256/256
+[15.9s] fit seed=9402 preUpdate=8 trainFVE=0.920626 used=256/256
+[17.4s] fit seed=9402 preUpdate=12 trainFVE=0.927051 used=256/256
+[18.9s] fit seed=9402 preUpdate=16 trainFVE=0.930575 used=256/256
+fit seed=9402 after=16 trainFVE=0.931266 used=256/256
+old T check A FVE=0.92783
+old T check B FVE=0.92971
+old T check RandA FVE=0.82584
+old T check RandB FVE=0.82970
+ANCHOR old selected peaks NOT recall A71 B217 r=0.98497 top100 我=100 previous ~ space newline 。 = [100, 0, 0, 0]
+ANCHOR old selected peaks NOT recall A131 B54 r=0.92823 top100 我=100 previous ~ space newline 。 = [0, 92, 8, 0]
+D94 REPLAY PASS. Calibration = old T interior only, original prompts excluded.
+POWER known joint-only swaps at 我, no others; current-only and reversed never swap, separator-only swaps on all; exhaustive cutoff ties PASS.
+PANEL old A+B interior counts current, ~, whitespace; rank by squared log-count distance to midpoint: 我你吾妳一愛來月
+我 [7908, 926, 959] squaredDistance=0.70362 pronounTag=1
+你 [6338, 268, 315] squaredDistance=0.70362 pronounTag=1
+吾 [25, 5, 4] squaredDistance=73.09684 pronounTag=1
+妳 [136, 12, 4] squaredDistance=50.98266 pronounTag=1
+一 [2485, 219, 274] squaredDistance=2.24989 pronounTag=0
+愛 [2763, 200, 149] squaredDistance=3.40486 pronounTag=0
+來 [2947, 148, 104] squaredDistance=4.97730 pronounTag=0
+月 [1404, 258, 126] squaredDistance=5.19927 pronounTag=0
+Old calibration 我 50560 positives ~,white [473, 446]
+Old calibration 你 50560 positives ~,white [121, 170]
+LOCK A           Tilde  target=我 unit=71 >= 8.160502434 oldF1=0.98932 tp/calls=463/463 truth=473
+LOCK A           White  target=我 unit=131 >= 7.486625671 oldF1=0.91220 tp/calls=374/374 truth=446
+LOCK A sameUnit False
+LOCK A-you       Tilde  target=你 unit=220 >= 8.559055328 oldF1=0.43519 tp/calls=94/311 truth=121
+LOCK A-you       White  target=你 unit=220 >= 8.496829987 oldF1=0.40249 tp/calls=97/312 truth=170
+LOCK A-you sameUnit True
+LOCK B           Tilde  target=我 unit=217 >= 7.538526058 oldF1=0.99362 tp/calls=467/467 truth=473
+LOCK B           White  target=我 unit=54 >= 7.578557014 oldF1=0.93683 tp/calls=393/393 truth=446
+LOCK B sameUnit False
+LOCK B-you       Tilde  target=你 unit=235 >= 8.286259651 oldF1=0.26633 tp/calls=106/675 truth=121
+LOCK B-you       White  target=你 unit=235 >= 8.366910934 oldF1=0.28944 tp/calls=122/673 truth=170
+LOCK B-you sameUnit True
+LOCK ReLU        Tilde  target=我 unit=L1n104 >= 0.7689232826 oldF1=0.25349 tp/calls=272/1673 truth=473
+LOCK ReLU        White  target=我 unit=L1n104 >= 0.7256798744 oldF1=0.24255 tp/calls=301/2036 truth=446
+LOCK ReLU sameUnit True
+LOCK ReLU-sep    Tilde  target=我 unit=L1n0 >= 0.001537698787 oldJ=0.96118 tp/calls=461/467 truth=473
+LOCK ReLU-sep    White  target=我 unit=L0n81 >= 0.2913732827 oldJ=0.66444 tp/calls=368/444 truth=446
+LOCK ReLU-sep sameUnit False
+LOCK RandA       Tilde  target=我 unit=71 >= 8.354385376 oldF1=0.64470 tp/calls=225/225 truth=473
+LOCK RandA       White  target=我 unit=131 >= 3.717005014 oldF1=0.79463 tp/calls=296/299 truth=446
+LOCK RandA sameUnit False
+LOCK RandA-sep   Tilde  target=我 unit=71 >= 0.9236363173 oldJ=0.47992 tp/calls=227/227 truth=473
+LOCK RandA-sep   White  target=我 unit=131 >= 1.704954505 oldJ=0.69507 tp/calls=310/310 truth=446
+LOCK RandA-sep sameUnit False
+LOCK RandB       Tilde  target=我 unit=217 >= 6.620866776 oldF1=0.86293 tp/calls=362/366 truth=473
+LOCK RandB       White  target=我 unit=54 >= 7.655200958 oldF1=0.64242 tp/calls=212/214 truth=446
+LOCK RandB sameUnit False
+LOCK RandB-sep   Tilde  target=我 unit=217 >= 3.389864922 oldJ=0.76956 tp/calls=364/364 truth=473
+LOCK RandB-sep   White  target=我 unit=54 >= 2.363744259 oldJ=0.48655 tp/calls=217/217 truth=446
+LOCK RandB-sep sameUnit False
+FROZEN before generating any fresh poems: freeze.json sha256 296a732278e115fb5db861f6b350f734d09992d93bdcd81d7d6a019d5adb3dbe means and bases {'A': ['7c653cca1f4940cc1dc2a617c2ebed440b8737cce7cc6bb552d6fb67c51a7d5d', 'c05fb2af6b47a629e7d0b23bde699a18b1a223fdec18336810c50c86390133ee'], 'B': ['195b1a53d02e9e8f51e35e9abf52fbebddd43f98f6f5fa4eae04368e08a6431c', '9f819bbc22487a967f1ec0a93adb3f57ee18795ed327ee7dc097368663799577'], 'RandA': ['7c653cca1f4940cc1dc2a617c2ebed440b8737cce7cc6bb552d6fb67c51a7d5d', '7af62e734e3e19fcaab237b94ba6e242a3ac877556173710a6ca8b6973258df7'], 'RandB': ['195b1a53d02e9e8f51e35e9abf52fbebddd43f98f6f5fa4eae04368e08a6431c', 'bc3fa851a495ad2e5e5ee0965a8366b6b0fca3a7580cec288648ae35770f9a3c']}
+[22.7s] GENERATE fresh seeds=144270000..144272047 stock pointer on n=2048 prompt=~ length=80 temperature=0.85
+stock direct generate=4/4 distinct 2048 old/new identical poems 0 fresh id sha256 738b7c04526e805ffa4e7d9a399ab2bbf6ea6981703290b2b0734a7cf231558e
+[53.2s] stock replay draws and reading natural states
+STOCK all-draw replay mismatches=0/163840 natural interior positions=161792 t=2..80; prompt-following t=1 positions=2048 kept separate
+[68.1s] FORCE prefixes=640 arms=8x4, states=20480; unique prefixes=640 strata 。=320,Han=320
+[73.4s] forced pages read=160/640
+[78.2s] forced pages read=320/640
+[83.5s] forced pages read=480/640
+[88.9s] forced pages read=640/640
+Forced direct prefix/state, ReLU, stock readout gates 128 max gap 5.329070518200751e-15
+[89.3s] scoring locked choices; 2000 paired whole-poem resamples, percentile CI95=95%, forced stratified by prior 。/Han
+H NATURAL event calls over the entire interior. P=precision R=recall. First character always separate. Fractions 0..1. Counts raw.
+H A           Tilde→我 true=1514 called=1485 tp=1484 miss=30 fp=1 P=0.99933 [0.99790, 1.00000] R=0.98018 [0.97314, 0.98698] F1=0.98966 [0.98591, 0.99325] nonzero P=0.57502 R=0.98217 hits=1487/2586
+H A           White→我 true=1546 called=1334 tp=1332 miss=214 fp=2 P=0.99850 [0.99610, 1.00000] R=0.86158 [0.83798, 0.88375] F1=0.92500 [0.91139, 0.93771] nonzero P=0.68618 R=0.86417 hits=1336/1947
+H macroF1 A 0.95733 [0.95047, 0.96396]
+CELL A           我 prev=tilde   n=1514 T=1484/1514 (0.98018) W=0/1514 (0.00000) nonzero=1487,10 intendedR_CI=[0.97314, 0.98698]
+CELL A           我 prev=space   n=648 T=0/648 (0.00000) W=612/648 (0.94444) nonzero=10,612 intendedR_CI=[0.92217, 0.96423]
+CELL A           我 prev=newline n=898 T=1/898 (0.00111) W=720/898 (0.80178) nonzero=6,724 intendedR_CI=[0.76514, 0.83703]
+CELL A           我 prev=stop    n=5649 T=0/5649 (0.00000) W=0/5649 (0.00000) nonzero=82,17
+CELL A           我 prev=else    n=4215 T=0/4215 (0.00000) W=2/4215 (0.00047) nonzero=63,59
+PROMPT A           ~我 n=207 first raw=8.97396,0.00000 called T=207/207 W=0/207
+CELL A           你 prev=tilde   n=422 T=0/422 (0.00000) W=0/422 (0.00000) nonzero=16,2
+CELL A           你 prev=space   n=173 T=0/173 (0.00000) W=0/173 (0.00000) nonzero=5,7
+CELL A           你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,3
+CELL A           你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=27,4
+CELL A           你 prev=else    n=7431 T=0/7431 (0.00000) W=0/7431 (0.00000) nonzero=55,33
+PROMPT A           ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL A           吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=11,0
+CELL A           吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL A           吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=3,1
+CELL A           吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=1,0
+CELL A           吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+PROMPT A           ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL A           妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=3,3
+CELL A           妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,2
+CELL A           妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,1
+CELL A           妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=4,1
+CELL A           妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=2,0
+PROMPT A           ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL A           一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=8,0
+CELL A           一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,2
+CELL A           一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=0,3
+CELL A           一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=3,1
+CELL A           一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=3,7
+PROMPT A           ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL A           愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=3,0
+CELL A           愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=22,3
+CELL A           愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=2,0
+CELL A           愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=4,2
+CELL A           愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=24,34
+PROMPT A           ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL A           來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=3,0
+CELL A           來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,1
+CELL A           來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL A           來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=1,0
+CELL A           來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=4,1
+PROMPT A           ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL A           月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=4,0
+CELL A           月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=1,1
+CELL A           月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=1,0
+CELL A           月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=0,0
+CELL A           月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=2,1
+PROMPT A           ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H A-you       Tilde→你 true=422 called=1066 tp=352 miss=70 fp=714 P=0.33021 [0.30105, 0.36033] R=0.83412 [0.79807, 0.86736] F1=0.47312 [0.44097, 0.50487] nonzero P=0.22716 R=0.83649 hits=353/1554
+H A-you       White→你 true=512 called=1067 tp=314 miss=198 fp=753 P=0.29428 [0.26172, 0.32651] R=0.61328 [0.56503, 0.65926] F1=0.39772 [0.36067, 0.43233] nonzero P=0.20463 R=0.62109 hits=318/1554
+H macroF1 A-you 0.43542 [0.41693, 0.45197]
+CELL A-you       我 prev=tilde   n=1514 T=0/1514 (0.00000) W=0/1514 (0.00000) nonzero=4,4
+CELL A-you       我 prev=space   n=648 T=0/648 (0.00000) W=0/648 (0.00000) nonzero=0,0
+CELL A-you       我 prev=newline n=898 T=0/898 (0.00000) W=0/898 (0.00000) nonzero=5,5
+CELL A-you       我 prev=stop    n=5649 T=0/5649 (0.00000) W=0/5649 (0.00000) nonzero=15,15
+CELL A-you       我 prev=else    n=4215 T=0/4215 (0.00000) W=0/4215 (0.00000) nonzero=5,5
+PROMPT A-you       ~我 n=207 first raw=0.00000,0.00000 called T=0/207 W=0/207
+CELL A-you       你 prev=tilde   n=422 T=352/422 (0.83412) W=352/422 (0.83412) nonzero=353,353 intendedR_CI=[0.79807, 0.86736]
+CELL A-you       你 prev=space   n=173 T=105/173 (0.60694) W=105/173 (0.60694) nonzero=106,106 intendedR_CI=[0.52298, 0.69062]
+CELL A-you       你 prev=newline n=339 T=209/339 (0.61652) W=209/339 (0.61652) nonzero=212,212 intendedR_CI=[0.55948, 0.67342]
+CELL A-you       你 prev=stop    n=1986 T=371/1986 (0.18681) W=371/1986 (0.18681) nonzero=407,407
+CELL A-you       你 prev=else    n=7431 T=29/7431 (0.00390) W=30/7431 (0.00404) nonzero=141,141
+PROMPT A-you       ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL A-you       吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=0,0
+CELL A-you       吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL A-you       吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL A-you       吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL A-you       吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+PROMPT A-you       ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL A-you       妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=14,14
+CELL A-you       妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=1,1
+CELL A-you       妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=2,2
+CELL A-you       妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=1,1
+CELL A-you       妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=1,1
+PROMPT A-you       ~妳 n=4 first raw=6.92273,6.92273 called T=0/4 W=0/4
+CELL A-you       一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=0,0
+CELL A-you       一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,0
+CELL A-you       一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=1,1
+CELL A-you       一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=1,1
+CELL A-you       一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=80,80
+PROMPT A-you       ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL A-you       愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=0,0
+CELL A-you       愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,0
+CELL A-you       愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=1,1
+CELL A-you       愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=1,1
+CELL A-you       愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=4,4
+PROMPT A-you       ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL A-you       來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=0,0
+CELL A-you       來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL A-you       來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL A-you       來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=0,0
+CELL A-you       來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=0,0
+PROMPT A-you       ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL A-you       月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=0,0
+CELL A-you       月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=0,0
+CELL A-you       月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=0,0
+CELL A-you       月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=0,0
+CELL A-you       月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=0,0
+PROMPT A-you       ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H B           Tilde→我 true=1514 called=1498 tp=1497 miss=17 fp=1 P=0.99933 [0.99792, 1.00000] R=0.98877 [0.98337, 0.99403] F1=0.99402 [0.99120, 0.99672] nonzero P=0.70376 R=0.99009 hits=1499/2130
+H B           White→我 true=1546 called=1413 tp=1408 miss=138 fp=5 P=0.99646 [0.99300, 0.99928] R=0.91074 [0.88970, 0.93007] F1=0.95167 [0.94013, 0.96214] nonzero P=0.66090 R=0.91397 hits=1413/2138
+H macroF1 B 0.97285 [0.96702, 0.97843]
+CELL B           我 prev=tilde   n=1514 T=1497/1514 (0.98877) W=0/1514 (0.00000) nonzero=1499,12 intendedR_CI=[0.98337, 0.99403]
+CELL B           我 prev=space   n=648 T=0/648 (0.00000) W=623/648 (0.96142) nonzero=1,627 intendedR_CI=[0.94203, 0.97879]
+CELL B           我 prev=newline n=898 T=0/898 (0.00000) W=785/898 (0.87416) nonzero=3,786 intendedR_CI=[0.84088, 0.90345]
+CELL B           我 prev=stop    n=5649 T=1/5649 (0.00018) W=0/5649 (0.00000) nonzero=54,38
+CELL B           我 prev=else    n=4215 T=0/4215 (0.00000) W=5/4215 (0.00119) nonzero=68,75
+PROMPT B           ~我 n=207 first raw=9.25038,0.00000 called T=207/207 W=0/207
+CELL B           你 prev=tilde   n=422 T=0/422 (0.00000) W=0/422 (0.00000) nonzero=3,2
+CELL B           你 prev=space   n=173 T=0/173 (0.00000) W=0/173 (0.00000) nonzero=0,6
+CELL B           你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,0
+CELL B           你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=12,7
+CELL B           你 prev=else    n=7431 T=0/7431 (0.00000) W=0/7431 (0.00000) nonzero=41,24
+PROMPT B           ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL B           吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=8,0
+CELL B           吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL B           吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=1,4
+CELL B           吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL B           吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=1,0
+PROMPT B           ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL B           妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=1,5
+CELL B           妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,1
+CELL B           妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,1
+CELL B           妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=2,11
+CELL B           妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=0,4
+PROMPT B           ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL B           一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=1,1
+CELL B           一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,2
+CELL B           一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=2,3
+CELL B           一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,1
+CELL B           一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=0,0
+PROMPT B           ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL B           愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=1,0
+CELL B           愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,1
+CELL B           愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,3
+CELL B           愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=0,2
+CELL B           愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=23,37
+PROMPT B           ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL B           來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=0,0
+CELL B           來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL B           來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL B           來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=0,0
+CELL B           來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=1,5
+PROMPT B           ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL B           月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=2,0
+CELL B           月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=2,0
+CELL B           月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=0,0
+CELL B           月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=2,0
+CELL B           月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=1,0
+PROMPT B           ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H B-you       Tilde→你 true=422 called=2257 tp=374 miss=48 fp=1883 P=0.16571 [0.14973, 0.18237] R=0.88626 [0.85522, 0.91724] F1=0.27921 [0.25545, 0.30272] nonzero P=0.11309 R=0.90284 hits=381/3369
+H B-you       White→你 true=512 called=2248 tp=378 miss=134 fp=1870 P=0.16815 [0.14730, 0.18848] R=0.73828 [0.69565, 0.77822] F1=0.27391 [0.24485, 0.30157] nonzero P=0.11457 R=0.75391 hits=386/3369
+H macroF1 B-you 0.27656 [0.25864, 0.29325]
+CELL B-you       我 prev=tilde   n=1514 T=0/1514 (0.00000) W=0/1514 (0.00000) nonzero=2,2
+CELL B-you       我 prev=space   n=648 T=0/648 (0.00000) W=0/648 (0.00000) nonzero=0,0
+CELL B-you       我 prev=newline n=898 T=0/898 (0.00000) W=0/898 (0.00000) nonzero=1,1
+CELL B-you       我 prev=stop    n=5649 T=0/5649 (0.00000) W=0/5649 (0.00000) nonzero=25,25
+CELL B-you       我 prev=else    n=4215 T=0/4215 (0.00000) W=0/4215 (0.00000) nonzero=10,10
+PROMPT B-you       ~我 n=207 first raw=0.00000,0.00000 called T=0/207 W=0/207
+CELL B-you       你 prev=tilde   n=422 T=374/422 (0.88626) W=373/422 (0.88389) nonzero=381,381 intendedR_CI=[0.85522, 0.91724]
+CELL B-you       你 prev=space   n=173 T=117/173 (0.67630) W=117/173 (0.67630) nonzero=119,119 intendedR_CI=[0.59997, 0.74850]
+CELL B-you       你 prev=newline n=339 T=261/339 (0.76991) W=261/339 (0.76991) nonzero=267,267 intendedR_CI=[0.72011, 0.81818]
+CELL B-you       你 prev=stop    n=1986 T=1330/1986 (0.66969) W=1325/1986 (0.66717) nonzero=1380,1380
+CELL B-you       你 prev=else    n=7431 T=174/7431 (0.02342) W=172/7431 (0.02315) nonzero=813,813
+PROMPT B-you       ~你 n=74 first raw=7.94961,7.94961 called T=0/74 W=0/74
+CELL B-you       吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=0,0
+CELL B-you       吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL B-you       吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL B-you       吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL B-you       吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+PROMPT B-you       ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL B-you       妳 prev=tilde   n=24 T=1/24 (0.04167) W=0/24 (0.00000) nonzero=6,6
+CELL B-you       妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=2,2
+CELL B-you       妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=4,4
+CELL B-you       妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=3,3
+CELL B-you       妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=0,0
+PROMPT B-you       ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL B-you       一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=0,0
+CELL B-you       一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,0
+CELL B-you       一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=1,1
+CELL B-you       一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=4,4
+CELL B-you       一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=0,0
+PROMPT B-you       ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL B-you       愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=0,0
+CELL B-you       愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,0
+CELL B-you       愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,0
+CELL B-you       愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=4,4
+CELL B-you       愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=5,5
+PROMPT B-you       ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL B-you       來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=0,0
+CELL B-you       來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL B-you       來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL B-you       來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=2,2
+CELL B-you       來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=2,2
+PROMPT B-you       ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL B-you       月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=0,0
+CELL B-you       月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=0,0
+CELL B-you       月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=0,0
+CELL B-you       月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=0,0
+CELL B-you       月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=1,1
+PROMPT B-you       ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H ReLU        Tilde→我 true=1514 called=5235 tp=823 miss=691 fp=4412 P=0.15721 [0.14635, 0.16847] R=0.54359 [0.51327, 0.57415] F1=0.24389 [0.22879, 0.25934] nonzero P=0.04350 R=1.00000 hits=1514/34801
+H ReLU        White→我 true=1546 called=6491 tp=1009 miss=537 fp=5482 P=0.15545 [0.14215, 0.16911] R=0.65265 [0.61827, 0.68607] F1=0.25109 [0.23274, 0.26987] nonzero P=0.04442 R=1.00000 hits=1546/34801
+H macroF1 ReLU 0.24749 [0.23683, 0.25878]
+CELL ReLU        我 prev=tilde   n=1514 T=823/1514 (0.54359) W=975/1514 (0.64399) nonzero=1514,1514 intendedR_CI=[0.51327, 0.57415]
+CELL ReLU        我 prev=space   n=648 T=355/648 (0.54784) W=425/648 (0.65586) nonzero=648,648 intendedR_CI=[0.61017, 0.70227]
+CELL ReLU        我 prev=newline n=898 T=489/898 (0.54454) W=584/898 (0.65033) nonzero=898,898 intendedR_CI=[0.60321, 0.69618]
+CELL ReLU        我 prev=stop    n=5649 T=1646/5649 (0.29138) W=2174/5649 (0.38485) nonzero=5649,5649
+CELL ReLU        我 prev=else    n=4215 T=879/4215 (0.20854) W=1050/4215 (0.24911) nonzero=3256,3256
+PROMPT ReLU        ~我 n=207 first raw=1.01018,1.01018 called T=207/207 W=207/207
+CELL ReLU        你 prev=tilde   n=422 T=26/422 (0.06161) W=59/422 (0.13981) nonzero=422,422
+CELL ReLU        你 prev=space   n=173 T=1/173 (0.00578) W=5/173 (0.02890) nonzero=172,172
+CELL ReLU        你 prev=newline n=339 T=1/339 (0.00295) W=5/339 (0.01475) nonzero=339,339
+CELL ReLU        你 prev=stop    n=1986 T=23/1986 (0.01158) W=64/1986 (0.03223) nonzero=1982,1982
+CELL ReLU        你 prev=else    n=7431 T=83/7431 (0.01117) W=159/7431 (0.02140) nonzero=2462,2462
+PROMPT ReLU        ~你 n=74 first raw=0.69979,0.69979 called T=0/74 W=0/74
+CELL ReLU        吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=14,14
+CELL ReLU        吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL ReLU        吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=7,7
+CELL ReLU        吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=13,13
+CELL ReLU        吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=2,2
+PROMPT ReLU        ~吾 n=1 first raw=0.49066,0.49066 called T=0/1 W=0/1
+CELL ReLU        妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=24,24
+CELL ReLU        妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=8,8
+CELL ReLU        妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=10,10
+CELL ReLU        妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=35,35
+CELL ReLU        妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=36,36
+PROMPT ReLU        ~妳 n=4 first raw=0.65499,0.65499 called T=0/4 W=0/4
+CELL ReLU        一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=73,73
+CELL ReLU        一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=7,7
+CELL ReLU        一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=40,40
+CELL ReLU        一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=78,78
+CELL ReLU        一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=178,178
+PROMPT ReLU        ~一 n=76 first raw=0.16492,0.16492 called T=0/76 W=0/76
+CELL ReLU        愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=0,0
+CELL ReLU        愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,0
+CELL ReLU        愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,0
+CELL ReLU        愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=0,0
+CELL ReLU        愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=0,0
+PROMPT ReLU        ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL ReLU        來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=0,0
+CELL ReLU        來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL ReLU        來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL ReLU        來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=0,0
+CELL ReLU        來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=2,2
+PROMPT ReLU        ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL ReLU        月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=429,429
+CELL ReLU        月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=97,97
+CELL ReLU        月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=109,109
+CELL ReLU        月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=265,265
+CELL ReLU        月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=458,458
+PROMPT ReLU        ~月 n=160 first raw=0.41112,0.41112 called T=0/160 W=0/160
+H ReLU-sep    Tilde→我 true=1514 called=38503 tp=1480 miss=34 fp=37023 P=0.03844 [0.03623, 0.04052] R=0.97754 [0.97008, 0.98470] F1=0.07397 [0.06987, 0.07784] nonzero P=0.03834 R=0.98018 hits=1484/38704
+H ReLU-sep    White→我 true=1546 called=14256 tp=1277 miss=269 fp=12979 P=0.08958 [0.08178, 0.09758] R=0.82600 [0.79933, 0.85079] F1=0.16163 [0.14872, 0.17462] nonzero P=0.03229 R=1.00000 hits=1546/47882
+H macroF1 ReLU-sep 0.11780 [0.11123, 0.12456]
+CELL ReLU-sep    我 prev=tilde   n=1514 T=1480/1514 (0.97754) W=241/1514 (0.15918) nonzero=1484,1511 intendedR_CI=[0.97008, 0.98470]
+CELL ReLU-sep    我 prev=space   n=648 T=1/648 (0.00154) W=506/648 (0.78086) nonzero=1,648 intendedR_CI=[0.73740, 0.82515]
+CELL ReLU-sep    我 prev=newline n=898 T=17/898 (0.01893) W=771/898 (0.85857) nonzero=17,898 intendedR_CI=[0.82762, 0.88718]
+CELL ReLU-sep    我 prev=stop    n=5649 T=97/5649 (0.01717) W=1945/5649 (0.34431) nonzero=102,5627
+CELL ReLU-sep    我 prev=else    n=4215 T=90/4215 (0.02135) W=2996/4215 (0.71079) nonzero=91,4211
+PROMPT ReLU-sep    ~我 n=207 first raw=0.18759,0.33998 called T=207/207 W=207/207
+CELL ReLU-sep    你 prev=tilde   n=422 T=1/422 (0.00237) W=0/422 (0.00000) nonzero=1,54
+CELL ReLU-sep    你 prev=space   n=173 T=0/173 (0.00000) W=1/173 (0.00578) nonzero=0,99
+CELL ReLU-sep    你 prev=newline n=339 T=0/339 (0.00000) W=1/339 (0.00295) nonzero=0,207
+CELL ReLU-sep    你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=0,282
+CELL ReLU-sep    你 prev=else    n=7431 T=4/7431 (0.00054) W=646/7431 (0.08693) nonzero=5,5027
+PROMPT ReLU-sep    ~你 n=74 first raw=0.00000,0.00807 called T=0/74 W=0/74
+CELL ReLU-sep    吾 prev=tilde   n=14 T=14/14 (1.00000) W=0/14 (0.00000) nonzero=14,5
+CELL ReLU-sep    吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL ReLU-sep    吾 prev=newline n=7 T=7/7 (1.00000) W=0/7 (0.00000) nonzero=7,7
+CELL ReLU-sep    吾 prev=stop    n=13 T=12/13 (0.92308) W=0/13 (0.00000) nonzero=12,4
+CELL ReLU-sep    吾 prev=else    n=7 T=4/7 (0.57143) W=6/7 (0.85714) nonzero=4,7
+PROMPT ReLU-sep    ~吾 n=1 first raw=0.40431,0.01635 called T=1/1 W=0/1
+CELL ReLU-sep    妳 prev=tilde   n=24 T=8/24 (0.33333) W=0/24 (0.00000) nonzero=8,14
+CELL ReLU-sep    妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,8
+CELL ReLU-sep    妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,10
+CELL ReLU-sep    妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=0,19
+CELL ReLU-sep    妳 prev=else    n=150 T=0/150 (0.00000) W=27/150 (0.18000) nonzero=0,147
+PROMPT ReLU-sep    ~妳 n=4 first raw=0.02967,0.11921 called T=4/4 W=0/4
+CELL ReLU-sep    一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=0,0
+CELL ReLU-sep    一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,0
+CELL ReLU-sep    一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=0,0
+CELL ReLU-sep    一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,0
+CELL ReLU-sep    一 prev=else    n=2389 T=5/2389 (0.00209) W=9/2389 (0.00377) nonzero=5,347
+PROMPT ReLU-sep    ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL ReLU-sep    愛 prev=tilde   n=331 T=5/331 (0.01511) W=0/331 (0.00000) nonzero=5,0
+CELL ReLU-sep    愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,0
+CELL ReLU-sep    愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,0
+CELL ReLU-sep    愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=0,0
+CELL ReLU-sep    愛 prev=else    n=2782 T=5/2782 (0.00180) W=0/2782 (0.00000) nonzero=5,8
+PROMPT ReLU-sep    ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL ReLU-sep    來 prev=tilde   n=215 T=213/215 (0.99070) W=0/215 (0.00000) nonzero=213,0
+CELL ReLU-sep    來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL ReLU-sep    來 prev=newline n=101 T=10/101 (0.09901) W=0/101 (0.00000) nonzero=10,0
+CELL ReLU-sep    來 prev=stop    n=437 T=68/437 (0.15561) W=0/437 (0.00000) nonzero=69,0
+CELL ReLU-sep    來 prev=else    n=3912 T=393/3912 (0.10046) W=209/3912 (0.05343) nonzero=395,2215
+PROMPT ReLU-sep    ~來 n=63 first raw=0.30440,0.00000 called T=63/63 W=0/63
+CELL ReLU-sep    月 prev=tilde   n=464 T=464/464 (1.00000) W=0/464 (0.00000) nonzero=464,0
+CELL ReLU-sep    月 prev=space   n=107 T=82/107 (0.76636) W=0/107 (0.00000) nonzero=83,0
+CELL ReLU-sep    月 prev=newline n=122 T=121/122 (0.99180) W=0/122 (0.00000) nonzero=121,1
+CELL ReLU-sep    月 prev=stop    n=417 T=411/417 (0.98561) W=0/417 (0.00000) nonzero=411,1
+CELL ReLU-sep    月 prev=else    n=1211 T=797/1211 (0.65813) W=8/1211 (0.00661) nonzero=799,488
+PROMPT ReLU-sep    ~月 n=160 first raw=0.41039,0.00000 called T=160/160 W=0/160
+H RandA       Tilde→我 true=1514 called=713 tp=711 miss=803 fp=2 P=0.99719 [0.99280, 1.00000] R=0.46962 [0.44313, 0.49781] F1=0.63853 [0.61342, 0.66402] nonzero P=0.71698 R=0.47688 hits=722/1007
+H RandA       White→我 true=1546 called=1070 tp=1057 miss=489 fp=13 P=0.98785 [0.98017, 0.99428] R=0.68370 [0.65086, 0.71514] F1=0.80810 [0.78441, 0.82994] nonzero P=0.39913 R=0.71410 hits=1104/2766
+H macroF1 RandA 0.72332 [0.70470, 0.74090]
+CELL RandA       我 prev=tilde   n=1514 T=711/1514 (0.46962) W=0/1514 (0.00000) nonzero=722,4 intendedR_CI=[0.44313, 0.49781]
+CELL RandA       我 prev=space   n=648 T=0/648 (0.00000) W=602/648 (0.92901) nonzero=1,630 intendedR_CI=[0.90307, 0.95282]
+CELL RandA       我 prev=newline n=898 T=1/898 (0.00111) W=455/898 (0.50668) nonzero=7,474 intendedR_CI=[0.46048, 0.54900]
+CELL RandA       我 prev=stop    n=5649 T=1/5649 (0.00018) W=0/5649 (0.00000) nonzero=49,4
+CELL RandA       我 prev=else    n=4215 T=0/4215 (0.00000) W=5/4215 (0.00119) nonzero=11,44
+PROMPT RandA       ~我 n=207 first raw=0.00000,0.00000 called T=0/207 W=0/207
+CELL RandA       你 prev=tilde   n=422 T=0/422 (0.00000) W=0/422 (0.00000) nonzero=8,0
+CELL RandA       你 prev=space   n=173 T=0/173 (0.00000) W=0/173 (0.00000) nonzero=0,43
+CELL RandA       你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,1
+CELL RandA       你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=0,3
+CELL RandA       你 prev=else    n=7431 T=0/7431 (0.00000) W=0/7431 (0.00000) nonzero=1,62
+PROMPT RandA       ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL RandA       吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=0,0
+CELL RandA       吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL RandA       吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL RandA       吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL RandA       吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+PROMPT RandA       ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL RandA       妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=0,0
+CELL RandA       妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,8
+CELL RandA       妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,0
+CELL RandA       妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=0,0
+CELL RandA       妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=0,2
+PROMPT RandA       ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL RandA       一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=0,0
+CELL RandA       一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,47
+CELL RandA       一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=2,6
+CELL RandA       一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,1
+CELL RandA       一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=0,3
+PROMPT RandA       ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL RandA       愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=0,0
+CELL RandA       愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,70
+CELL RandA       愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,1
+CELL RandA       愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=0,0
+CELL RandA       愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=0,67
+PROMPT RandA       ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL RandA       來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=1,0
+CELL RandA       來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL RandA       來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL RandA       來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=0,0
+CELL RandA       來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=24,12
+PROMPT RandA       ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL RandA       月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=1,2
+CELL RandA       月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=0,40
+CELL RandA       月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=0,0
+CELL RandA       月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=0,0
+CELL RandA       月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=0,0
+PROMPT RandA       ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H RandA-sep   Tilde→我 true=1514 called=957 tp=718 miss=796 fp=239 P=0.75026 [0.72376, 0.77802] R=0.47424 [0.44816, 0.50231] F1=0.58114 [0.55688, 0.60566] nonzero P=0.71698 R=0.47688 hits=722/1007
+H RandA-sep   White→我 true=1546 called=1686 tp=1100 miss=446 fp=586 P=0.65243 [0.62454, 0.67906] R=0.71151 [0.67945, 0.74275] F1=0.68069 [0.65651, 0.70165] nonzero P=0.39913 R=0.71410 hits=1104/2766
+H macroF1 RandA-sep 0.63092 [0.61362, 0.64757]
+CELL RandA-sep   我 prev=tilde   n=1514 T=718/1514 (0.47424) W=0/1514 (0.00000) nonzero=722,4 intendedR_CI=[0.44816, 0.50231]
+CELL RandA-sep   我 prev=space   n=648 T=0/648 (0.00000) W=628/648 (0.96914) nonzero=1,630 intendedR_CI=[0.95365, 0.98314]
+CELL RandA-sep   我 prev=newline n=898 T=7/898 (0.00780) W=472/898 (0.52561) nonzero=7,474 intendedR_CI=[0.47795, 0.56895]
+CELL RandA-sep   我 prev=stop    n=5649 T=49/5649 (0.00867) W=2/5649 (0.00035) nonzero=49,4
+CELL RandA-sep   我 prev=else    n=4215 T=11/4215 (0.00261) W=26/4215 (0.00617) nonzero=11,44
+PROMPT RandA-sep   ~我 n=207 first raw=0.00000,0.00000 called T=0/207 W=0/207
+CELL RandA-sep   你 prev=tilde   n=422 T=8/422 (0.01896) W=0/422 (0.00000) nonzero=8,0
+CELL RandA-sep   你 prev=space   n=173 T=0/173 (0.00000) W=22/173 (0.12717) nonzero=0,43
+CELL RandA-sep   你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,1
+CELL RandA-sep   你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=0,3
+CELL RandA-sep   你 prev=else    n=7431 T=0/7431 (0.00000) W=1/7431 (0.00013) nonzero=1,62
+PROMPT RandA-sep   ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL RandA-sep   吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=0,0
+CELL RandA-sep   吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL RandA-sep   吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL RandA-sep   吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL RandA-sep   吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+PROMPT RandA-sep   ~吾 n=1 first raw=0.00000,0.00000 called T=0/1 W=0/1
+CELL RandA-sep   妳 prev=tilde   n=24 T=0/24 (0.00000) W=0/24 (0.00000) nonzero=0,0
+CELL RandA-sep   妳 prev=space   n=8 T=0/8 (0.00000) W=7/8 (0.87500) nonzero=0,8
+CELL RandA-sep   妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,0
+CELL RandA-sep   妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=0,0
+CELL RandA-sep   妳 prev=else    n=150 T=0/150 (0.00000) W=1/150 (0.00667) nonzero=0,2
+PROMPT RandA-sep   ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL RandA-sep   一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=0,0
+CELL RandA-sep   一 prev=space   n=94 T=0/94 (0.00000) W=11/94 (0.11702) nonzero=0,47
+CELL RandA-sep   一 prev=newline n=292 T=2/292 (0.00685) W=0/292 (0.00000) nonzero=2,6
+CELL RandA-sep   一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,1
+CELL RandA-sep   一 prev=else    n=2389 T=0/2389 (0.00000) W=2/2389 (0.00084) nonzero=0,3
+PROMPT RandA-sep   ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL RandA-sep   愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=0,0
+CELL RandA-sep   愛 prev=space   n=119 T=0/119 (0.00000) W=54/119 (0.45378) nonzero=0,70
+CELL RandA-sep   愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,1
+CELL RandA-sep   愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=0,0
+CELL RandA-sep   愛 prev=else    n=2782 T=0/2782 (0.00000) W=13/2782 (0.00467) nonzero=0,67
+PROMPT RandA-sep   ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL RandA-sep   來 prev=tilde   n=215 T=1/215 (0.00465) W=0/215 (0.00000) nonzero=1,0
+CELL RandA-sep   來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=0,0
+CELL RandA-sep   來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL RandA-sep   來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=0,0
+CELL RandA-sep   來 prev=else    n=3912 T=24/3912 (0.00613) W=2/3912 (0.00051) nonzero=24,12
+PROMPT RandA-sep   ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL RandA-sep   月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=1,2
+CELL RandA-sep   月 prev=space   n=107 T=0/107 (0.00000) W=8/107 (0.07477) nonzero=0,40
+CELL RandA-sep   月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=0,0
+CELL RandA-sep   月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=0,0
+CELL RandA-sep   月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=0,0
+PROMPT RandA-sep   ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H RandB       Tilde→我 true=1514 called=1116 tp=1107 miss=407 fp=9 P=0.99194 [0.98617, 0.99653] R=0.73118 [0.70549, 0.75513] F1=0.84183 [0.82376, 0.85823] nonzero P=0.32286 R=0.73316 hits=1110/3438
+H RandB       White→我 true=1546 called=712 tp=711 miss=835 fp=1 P=0.99860 [0.99548, 1.00000] R=0.45990 [0.42142, 0.50102] F1=0.62976 [0.59249, 0.66724] nonzero P=0.48182 R=0.47154 hits=729/1513
+H macroF1 RandB 0.73579 [0.71555, 0.75610]
+CELL RandB       我 prev=tilde   n=1514 T=1107/1514 (0.73118) W=0/1514 (0.00000) nonzero=1110,11 intendedR_CI=[0.70549, 0.75513]
+CELL RandB       我 prev=space   n=648 T=0/648 (0.00000) W=589/648 (0.90895) nonzero=3,597 intendedR_CI=[0.88154, 0.93408]
+CELL RandB       我 prev=newline n=898 T=0/898 (0.00000) W=122/898 (0.13586) nonzero=9,132 intendedR_CI=[0.10829, 0.16574]
+CELL RandB       我 prev=stop    n=5649 T=3/5649 (0.00053) W=0/5649 (0.00000) nonzero=123,32
+CELL RandB       我 prev=else    n=4215 T=4/4215 (0.00095) W=1/4215 (0.00024) nonzero=94,30
+PROMPT RandB       ~我 n=207 first raw=8.89500,0.00000 called T=207/207 W=0/207
+CELL RandB       你 prev=tilde   n=422 T=0/422 (0.00000) W=0/422 (0.00000) nonzero=48,1
+CELL RandB       你 prev=space   n=173 T=0/173 (0.00000) W=0/173 (0.00000) nonzero=0,13
+CELL RandB       你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,0
+CELL RandB       你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=6,1
+CELL RandB       你 prev=else    n=7431 T=0/7431 (0.00000) W=0/7431 (0.00000) nonzero=36,20
+PROMPT RandB       ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL RandB       吾 prev=tilde   n=14 T=0/14 (0.00000) W=0/14 (0.00000) nonzero=4,0
+CELL RandB       吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL RandB       吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL RandB       吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL RandB       吾 prev=else    n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=1,0
+PROMPT RandB       ~吾 n=1 first raw=4.11910,0.00000 called T=0/1 W=0/1
+CELL RandB       妳 prev=tilde   n=24 T=1/24 (0.04167) W=0/24 (0.00000) nonzero=4,0
+CELL RandB       妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,0
+CELL RandB       妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,0
+CELL RandB       妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=0,0
+CELL RandB       妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=0,0
+PROMPT RandB       ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL RandB       一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=30,0
+CELL RandB       一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,2
+CELL RandB       一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=0,2
+CELL RandB       一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,0
+CELL RandB       一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=0,2
+PROMPT RandB       ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL RandB       愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=118,0
+CELL RandB       愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,45
+CELL RandB       愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,0
+CELL RandB       愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=6,1
+CELL RandB       愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=84,2
+PROMPT RandB       ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL RandB       來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=13,0
+CELL RandB       來 prev=space   n=55 T=0/55 (0.00000) W=0/55 (0.00000) nonzero=1,5
+CELL RandB       來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL RandB       來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=1,0
+CELL RandB       來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=13,11
+PROMPT RandB       ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL RandB       月 prev=tilde   n=464 T=0/464 (0.00000) W=0/464 (0.00000) nonzero=200,4
+CELL RandB       月 prev=space   n=107 T=0/107 (0.00000) W=0/107 (0.00000) nonzero=6,7
+CELL RandB       月 prev=newline n=122 T=0/122 (0.00000) W=0/122 (0.00000) nonzero=25,3
+CELL RandB       月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=3,0
+CELL RandB       月 prev=else    n=1211 T=0/1211 (0.00000) W=0/1211 (0.00000) nonzero=16,18
+PROMPT RandB       ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H RandB-sep   Tilde→我 true=1514 called=1263 tp=1107 miss=407 fp=156 P=0.87648 [0.85681, 0.89568] R=0.73118 [0.70549, 0.75513] F1=0.79726 [0.77839, 0.81456] nonzero P=0.32286 R=0.73316 hits=1110/3438
+H RandB-sep   White→我 true=1546 called=848 tp=722 miss=824 fp=126 P=0.85142 [0.82614, 0.87557] R=0.46701 [0.42925, 0.50851] F1=0.60317 [0.56815, 0.63894] nonzero P=0.48182 R=0.47154 hits=729/1513
+H macroF1 RandB-sep 0.70022 [0.68019, 0.72039]
+CELL RandB-sep   我 prev=tilde   n=1514 T=1107/1514 (0.73118) W=0/1514 (0.00000) nonzero=1110,11 intendedR_CI=[0.70549, 0.75513]
+CELL RandB-sep   我 prev=space   n=648 T=0/648 (0.00000) W=596/648 (0.91975) nonzero=3,597 intendedR_CI=[0.89383, 0.94404]
+CELL RandB-sep   我 prev=newline n=898 T=0/898 (0.00000) W=126/898 (0.14031) nonzero=9,132 intendedR_CI=[0.11224, 0.16976]
+CELL RandB-sep   我 prev=stop    n=5649 T=6/5649 (0.00106) W=1/5649 (0.00018) nonzero=123,32
+CELL RandB-sep   我 prev=else    n=4215 T=41/4215 (0.00973) W=10/4215 (0.00237) nonzero=94,30
+PROMPT RandB-sep   ~我 n=207 first raw=8.89500,0.00000 called T=207/207 W=0/207
+CELL RandB-sep   你 prev=tilde   n=422 T=0/422 (0.00000) W=1/422 (0.00237) nonzero=48,1
+CELL RandB-sep   你 prev=space   n=173 T=0/173 (0.00000) W=5/173 (0.02890) nonzero=0,13
+CELL RandB-sep   你 prev=newline n=339 T=0/339 (0.00000) W=0/339 (0.00000) nonzero=0,0
+CELL RandB-sep   你 prev=stop    n=1986 T=0/1986 (0.00000) W=0/1986 (0.00000) nonzero=6,1
+CELL RandB-sep   你 prev=else    n=7431 T=0/7431 (0.00000) W=1/7431 (0.00013) nonzero=36,20
+PROMPT RandB-sep   ~你 n=74 first raw=0.00000,0.00000 called T=0/74 W=0/74
+CELL RandB-sep   吾 prev=tilde   n=14 T=4/14 (0.28571) W=0/14 (0.00000) nonzero=4,0
+CELL RandB-sep   吾 prev=space   n=0 T=0/0 (NA) W=0/0 (NA) nonzero=0,0
+CELL RandB-sep   吾 prev=newline n=7 T=0/7 (0.00000) W=0/7 (0.00000) nonzero=0,0
+CELL RandB-sep   吾 prev=stop    n=13 T=0/13 (0.00000) W=0/13 (0.00000) nonzero=0,0
+CELL RandB-sep   吾 prev=else    n=7 T=1/7 (0.14286) W=0/7 (0.00000) nonzero=1,0
+PROMPT RandB-sep   ~吾 n=1 first raw=4.11910,0.00000 called T=1/1 W=0/1
+CELL RandB-sep   妳 prev=tilde   n=24 T=3/24 (0.12500) W=0/24 (0.00000) nonzero=4,0
+CELL RandB-sep   妳 prev=space   n=8 T=0/8 (0.00000) W=0/8 (0.00000) nonzero=0,0
+CELL RandB-sep   妳 prev=newline n=10 T=0/10 (0.00000) W=0/10 (0.00000) nonzero=0,0
+CELL RandB-sep   妳 prev=stop    n=37 T=0/37 (0.00000) W=0/37 (0.00000) nonzero=0,0
+CELL RandB-sep   妳 prev=else    n=150 T=0/150 (0.00000) W=0/150 (0.00000) nonzero=0,0
+PROMPT RandB-sep   ~妳 n=4 first raw=0.00000,0.00000 called T=0/4 W=0/4
+CELL RandB-sep   一 prev=tilde   n=284 T=0/284 (0.00000) W=0/284 (0.00000) nonzero=30,0
+CELL RandB-sep   一 prev=space   n=94 T=0/94 (0.00000) W=0/94 (0.00000) nonzero=0,2
+CELL RandB-sep   一 prev=newline n=292 T=0/292 (0.00000) W=0/292 (0.00000) nonzero=0,2
+CELL RandB-sep   一 prev=stop    n=637 T=0/637 (0.00000) W=0/637 (0.00000) nonzero=0,0
+CELL RandB-sep   一 prev=else    n=2389 T=0/2389 (0.00000) W=0/2389 (0.00000) nonzero=0,2
+PROMPT RandB-sep   ~一 n=76 first raw=0.00000,0.00000 called T=0/76 W=0/76
+CELL RandB-sep   愛 prev=tilde   n=331 T=0/331 (0.00000) W=0/331 (0.00000) nonzero=118,0
+CELL RandB-sep   愛 prev=space   n=119 T=0/119 (0.00000) W=0/119 (0.00000) nonzero=0,45
+CELL RandB-sep   愛 prev=newline n=149 T=0/149 (0.00000) W=0/149 (0.00000) nonzero=0,0
+CELL RandB-sep   愛 prev=stop    n=965 T=0/965 (0.00000) W=0/965 (0.00000) nonzero=6,1
+CELL RandB-sep   愛 prev=else    n=2782 T=0/2782 (0.00000) W=0/2782 (0.00000) nonzero=84,2
+PROMPT RandB-sep   ~愛 n=39 first raw=0.00000,0.00000 called T=0/39 W=0/39
+CELL RandB-sep   來 prev=tilde   n=215 T=0/215 (0.00000) W=0/215 (0.00000) nonzero=13,0
+CELL RandB-sep   來 prev=space   n=55 T=0/55 (0.00000) W=1/55 (0.01818) nonzero=1,5
+CELL RandB-sep   來 prev=newline n=101 T=0/101 (0.00000) W=0/101 (0.00000) nonzero=0,0
+CELL RandB-sep   來 prev=stop    n=437 T=0/437 (0.00000) W=0/437 (0.00000) nonzero=1,0
+CELL RandB-sep   來 prev=else    n=3912 T=0/3912 (0.00000) W=0/3912 (0.00000) nonzero=13,11
+PROMPT RandB-sep   ~來 n=63 first raw=0.00000,0.00000 called T=0/63 W=0/63
+CELL RandB-sep   月 prev=tilde   n=464 T=3/464 (0.00647) W=0/464 (0.00000) nonzero=200,4
+CELL RandB-sep   月 prev=space   n=107 T=0/107 (0.00000) W=4/107 (0.03738) nonzero=6,7
+CELL RandB-sep   月 prev=newline n=122 T=0/122 (0.00000) W=1/122 (0.00820) nonzero=25,3
+CELL RandB-sep   月 prev=stop    n=417 T=0/417 (0.00000) W=0/417 (0.00000) nonzero=3,0
+CELL RandB-sep   月 prev=else    n=1211 T=0/1211 (0.00000) W=4/1211 (0.00330) nonzero=16,18
+PROMPT RandB-sep   ~月 n=160 first raw=0.00000,0.00000 called T=0/160 W=0/160
+H PASS both fits both labels P,R>=0.70 lower>0.50 at least 100 positives
+E/X FORCED. Raw and call order ~ space newline 。; Δ1..4 = T~−TS, T~−TN, WS−W~, WN−W~. D=average. Secondary Δstop=T~−T。,WS−W。,WN−W。. Strict swap requires both exclusive switches.
+PAIR A           我 swap=449/640 0.70156 [0.66563, 0.73598] S=0.89062 N=0.70156 neitherStop=1.00000 D=8.33365 [8.13213, 8.51818] ratioD=1.00000 halfGap=4.16682 [4.06607, 4.25909]
+RAW  A           我 T=8.99304,0.01164,0.01714,0.00593 W=0.02036,8.77625,6.64178,0.00416 callsT=0.92344,0.00000,0.00156,0.00000 callsW=0.00000,0.90938,0.70781,0.00000
+DIFF A           我 Δ1=8.98139 [8.77514, 9.16605] Δ2=8.97590 [8.76682, 9.16265] Δ3=8.75589 [8.52871, 8.95433] Δ4=6.62142 [6.29570, 6.94382] strictRawWins=0.92656,0.92656,0.91875,0.71875 Δstop=8.98710,8.77209,6.63763
+STRATUM A           我 after=。 swap=236/320 0.73750 D=8.74494 Δ1..4=9.50382,9.50944,9.06878,6.89774 neitherStop=1.00000
+STRATUM A           我 after=Han swap=213/320 0.66563 D=7.92235 Δ1..4=8.45897,8.44235,8.44299,6.34510 neitherStop=1.00000
+PAIR A           你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.02220 [0.01166, 0.03351] ratioD=0.00266 halfGap=-4.14462 [-4.23763, -4.04461]
+RAW  A           你 T=0.03097,0.01588,0.00384,0.00831 W=0.00952,0.05803,0.00759,0.00228 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           你 Δ1=0.01510 [-0.00246, 0.03224] Δ2=0.02714 [0.01491, 0.04029] Δ3=0.04851 [0.02838, 0.06932] Δ4=-0.00193 [-0.01220, 0.00802] strictRawWins=0.02969,0.02813,0.06250,0.00781 Δstop=0.02266,0.05575,0.00531
+STRATUM A           你 after=。 swap=0/320 0.00000 D=0.01479 Δ1..4=0.00603,0.02248,0.03269,-0.00204 neitherStop=1.00000
+STRATUM A           你 after=Han swap=0/320 0.00000 D=0.02962 Δ1..4=0.02417,0.03180,0.06433,-0.00182 neitherStop=1.00000
+PAIR A           吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=1.98460 [1.87332, 2.10302] ratioD=0.23814 halfGap=-2.18222 [-2.33419, -2.01801]
+RAW  A           吾 T=4.64173,1.12932,2.34615,0.27831 W=0.00000,1.91531,0.21512,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           吾 Δ1=3.51241 [3.29758, 3.71912] Δ2=2.29558 [2.07404, 2.51731] Δ3=1.91531 [1.72894, 2.10288] Δ4=0.21512 [0.14867, 0.28698] strictRawWins=0.76719,0.76250,0.36562,0.05625 Δstop=4.36342,1.91531,0.21512
+STRATUM A           吾 after=。 swap=0/320 0.00000 D=1.55364 Δ1..4=3.19710,2.05622,0.94096,0.02027 neitherStop=1.00000
+STRATUM A           吾 after=Han swap=0/320 0.00000 D=2.41557 Δ1..4=3.82772,2.53494,2.88965,0.40998 neitherStop=1.00000
+PAIR A           妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.16567 [0.13631, 0.19561] ratioD=0.01988 halfGap=-4.00115 [-4.09683, -3.89843]
+RAW  A           妳 T=0.17479,0.02958,0.00469,0.03419 W=0.06292,0.41503,0.05819,0.02416 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           妳 Δ1=0.14521 [0.10107, 0.18764] Δ2=0.17010 [0.13093, 0.21050] Δ3=0.35211 [0.29171, 0.41391] Δ4=-0.00473 [-0.03646, 0.02895] strictRawWins=0.10781,0.11094,0.24688,0.03594 Δstop=0.14061,0.39087,0.03402
+STRATUM A           妳 after=。 swap=0/320 0.00000 D=0.14956 Δ1..4=0.12878,0.17860,0.33010,-0.03924 neitherStop=1.00000
+STRATUM A           妳 after=Han swap=0/320 0.00000 D=0.18179 Δ1..4=0.16164,0.16161,0.37412,0.02977 neitherStop=1.00000
+PAIR A           一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.01936 [0.01109, 0.02903] ratioD=0.00232 halfGap=-4.14747 [-4.24266, -4.04611]
+RAW  A           一 T=0.03144,0.00856,0.00317,0.00753 W=0.00072,0.01480,0.01291,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           一 Δ1=0.02288 [0.00651, 0.03942] Δ2=0.02827 [0.01455, 0.04362] Δ3=0.01408 [0.00559, 0.02353] Δ4=0.01220 [0.00429, 0.02166] strictRawWins=0.03125,0.03125,0.01562,0.01406 Δstop=0.02391,0.01480,0.01291
+STRATUM A           一 after=。 swap=0/320 0.00000 D=0.01805 Δ1..4=0.01742,0.03210,0.01038,0.01230 neitherStop=1.00000
+STRATUM A           一 after=Han swap=0/320 0.00000 D=0.02067 Δ1..4=0.02835,0.02444,0.01778,0.01209 neitherStop=1.00000
+PAIR A           愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=-0.01748 [-0.02250, -0.01310] ratioD=-0.00210 halfGap=-4.18430 [-4.27593, -4.08477]
+RAW  A           愛 T=0.00000,0.07486,0.00000,0.03507 W=0.00000,0.00493,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           愛 Δ1=-0.07486 [-0.09419, -0.05811] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00493 [0.00110, 0.00971] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00781,0.00000 Δstop=-0.03507,0.00493,0.00000
+STRATUM A           愛 after=。 swap=0/320 0.00000 D=-0.03603 Δ1..4=-0.14971,0.00000,0.00558,0.00000 neitherStop=1.00000
+STRATUM A           愛 after=Han swap=0/320 0.00000 D=0.00107 Δ1..4=0.00000,0.00000,0.00429,0.00000 neitherStop=1.00000
+PAIR A           來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00267 [0.00034, 0.00588] ratioD=0.00032 halfGap=-4.16415 [-4.25643, -4.06372]
+RAW  A           來 T=0.00393,0.00000,0.00000,0.00000 W=0.00000,0.00283,0.00000,0.00129 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           來 Δ1=0.00393 [0.00000, 0.01007] Δ2=0.00393 [0.00000, 0.01007] Δ3=0.00283 [0.00000, 0.00728] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00313,0.00313,0.00313,0.00000 Δstop=0.00393,0.00154,-0.00129
+STRATUM A           來 after=。 swap=0/320 0.00000 D=0.00460 Δ1..4=0.00786,0.00786,0.00269,0.00000 neitherStop=1.00000
+STRATUM A           來 after=Han swap=0/320 0.00000 D=0.00074 Δ1..4=0.00000,0.00000,0.00297,0.00000 neitherStop=1.00000
+PAIR A           月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00041 [-0.00562, 0.00652] ratioD=0.00005 halfGap=-4.16641 [-4.25860, -4.06538]
+RAW  A           月 T=0.00957,0.00778,0.00179,0.00483 W=0.00474,0.00155,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A           月 Δ1=0.00178 [-0.00933, 0.01315] Δ2=0.00778 [-0.00067, 0.01818] Δ3=-0.00318 [-0.01031, 0.00262] Δ4=-0.00474 [-0.01118, 0.00000] strictRawWins=0.00937,0.00937,0.00156,0.00000 Δstop=0.00474,0.00155,0.00000
+STRATUM A           月 after=。 swap=0/320 0.00000 D=-0.00110 Δ1..4=-0.00750,0.00311,0.00000,0.00000 neitherStop=1.00000
+STRATUM A           月 after=Han swap=0/320 0.00000 D=0.00192 Δ1..4=0.01106,0.01245,-0.00636,-0.00947 neitherStop=1.00000
+PAIR A-you       我 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       我 T=0.00000,0.00096,0.00225,0.00000 W=0.00000,0.00096,0.00225,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       我 Δ1=-0.00096 [-0.00289, 0.00000] Δ2=-0.00225 [-0.00623, 0.00000] Δ3=0.00096 [0.00000, 0.00289] Δ4=0.00225 [0.00000, 0.00623] strictRawWins=0.00000,0.00000,0.00156,0.00313 Δstop=0.00000,0.00096,0.00225
+STRATUM A-you       我 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.00451,0.00000,0.00451 neitherStop=1.00000
+STRATUM A-you       我 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=-0.00193,0.00000,0.00193,0.00000 neitherStop=1.00000
+PAIR A-you       你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.75781 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       你 T=7.46952,4.04794,4.60058,2.36545 W=7.46952,4.04794,4.60058,2.36545 callsT=0.77812,0.39531,0.47031,0.24219 callsW=0.78281,0.40156,0.47031,0.24219
+DIFF A-you       你 Δ1=3.42158 [3.08926, 3.76494] Δ2=2.86894 [2.53719, 3.20109] Δ3=-3.42158 [-3.76494, -3.08926] Δ4=-2.86894 [-3.20109, -2.53719] strictRawWins=0.64219,0.63125,0.15313,0.17031 Δstop=5.10406,1.68249,2.23512
+STRATUM A-you       你 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=3.11268,2.58534,-3.11268,-2.58534 neitherStop=0.79688
+STRATUM A-you       你 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=3.73048,3.15255,-3.73048,-3.15255 neitherStop=0.71875
+PAIR A-you       吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       吾 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       吾 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=0.00000,0.00000,0.00000
+STRATUM A-you       吾 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM A-you       吾 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR A-you       妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.98281 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       妳 T=4.88895,1.23348,1.63223,0.48339 W=4.88895,1.23348,1.63223,0.48339 callsT=0.01719,0.00469,0.00469,0.01250 callsW=0.02813,0.00625,0.00625,0.01719
+DIFF A-you       妳 Δ1=3.65547 [3.34916, 3.94635] Δ2=3.25672 [2.95779, 3.54234] Δ3=-3.65547 [-3.94635, -3.34916] Δ4=-3.25672 [-3.54234, -2.95779] strictRawWins=0.56719,0.53281,0.05000,0.08906 Δstop=4.40556,0.75009,1.14884
+STRATUM A-you       妳 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=4.31262,3.89818,-4.31262,-3.89818 neitherStop=0.99375
+STRATUM A-you       妳 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=2.99831,2.61525,-2.99831,-2.61525 neitherStop=0.97188
+PAIR A-you       一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       一 T=0.00000,0.00000,0.00242,0.00164 W=0.00000,0.00000,0.00242,0.00164 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       一 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00242 [-0.00611, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00242 [0.00000, 0.00611] strictRawWins=0.00000,0.00000,0.00000,0.00313 Δstop=-0.00164,-0.00164,0.00079
+STRATUM A-you       一 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.00485,0.00000,0.00485 neitherStop=1.00000
+STRATUM A-you       一 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR A-you       愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       愛 T=0.00000,0.00356,0.00116,0.00366 W=0.00000,0.00356,0.00116,0.00366 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       愛 Δ1=-0.00356 [-0.00818, 0.00000] Δ2=-0.00116 [-0.00348, 0.00000] Δ3=0.00356 [0.00000, 0.00818] Δ4=0.00116 [0.00000, 0.00348] strictRawWins=0.00000,0.00000,0.00469,0.00156 Δstop=-0.00366,-0.00009,-0.00250
+STRATUM A-you       愛 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=-0.00713,-0.00232,0.00713,0.00232 neitherStop=1.00000
+STRATUM A-you       愛 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR A-you       來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       來 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       來 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=0.00000,0.00000,0.00000
+STRATUM A-you       來 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM A-you       來 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR A-you       月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  A-you       月 T=0.00000,0.00000,0.00144,0.00446 W=0.00000,0.00000,0.00144,0.00446 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF A-you       月 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00144 [-0.00575, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00144 [0.00000, 0.00575] strictRawWins=0.00000,0.00000,0.00000,0.00156 Δstop=-0.00446,-0.00446,-0.00302
+STRATUM A-you       月 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.00287,0.00000,0.00287 neitherStop=1.00000
+STRATUM A-you       月 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR B           我 swap=500/640 0.78125 [0.74844, 0.81098] S=0.86875 N=0.78281 neitherStop=1.00000 D=8.57253 [8.37665, 8.75624] ratioD=1.00000 halfGap=4.28627 [4.18833, 4.37812]
+RAW  B           我 T=9.16324,0.01720,0.00604,0.00070 W=0.02535,8.43996,7.59763,0.00293 callsT=0.93594,0.00000,0.00000,0.00000 callsW=0.00000,0.87813,0.78906,0.00000
+DIFF B           我 Δ1=9.14604 [8.96585, 9.31452] Δ2=9.15719 [8.97780, 9.32522] Δ3=8.41461 [8.16709, 8.63850] Δ4=7.57228 [7.25916, 7.85180] strictRawWins=0.94375,0.94375,0.89062,0.79219 Δstop=9.16254,8.43703,7.59470
+STRATUM B           我 after=。 swap=269/320 0.84062 D=9.08311 Δ1..4=9.65138,9.65543,8.94540,8.08022 neitherStop=1.00000
+STRATUM B           我 after=Han swap=231/320 0.72188 D=8.06195 Δ1..4=8.64069,8.65896,7.88382,7.06434 neitherStop=1.00000
+PAIR B           你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.01814 [0.01090, 0.02635] ratioD=0.00212 halfGap=-4.26813 [-4.35877, -4.16872]
+RAW  B           你 T=0.01759,0.00256,0.00000,0.00079 W=0.00000,0.03110,0.00881,0.00278 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           你 Δ1=0.01503 [0.00217, 0.02824] Δ2=0.01759 [0.00663, 0.02982] Δ3=0.03110 [0.01588, 0.04827] Δ4=0.00881 [0.00155, 0.01888] strictRawWins=0.01562,0.01562,0.02500,0.00625 Δstop=0.01680,0.02833,0.00604
+STRATUM B           你 after=。 swap=0/320 0.00000 D=0.00808 Δ1..4=0.00702,0.00702,0.01827,0.00000 neitherStop=1.00000
+STRATUM B           你 after=Han swap=0/320 0.00000 D=0.02819 Δ1..4=0.02305,0.02816,0.04394,0.01763 neitherStop=1.00000
+PAIR B           吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=2.60468 [2.46630, 2.73896] ratioD=0.30384 halfGap=-1.68158 [-1.84198, -1.52162]
+RAW  B           吾 T=3.23430,0.07008,1.67024,0.08413 W=0.00000,4.04667,1.64379,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           吾 Δ1=3.16422 [2.96842, 3.35677] Δ2=1.56405 [1.33619, 1.79087] Δ3=4.04667 [3.87346, 4.21636] Δ4=1.64379 [1.48327, 1.80219] strictRawWins=0.62344,0.52656,0.75469,0.35313 Δstop=3.15016,4.04667,1.64379
+STRATUM B           吾 after=。 swap=0/320 0.00000 D=2.27893 Δ1..4=3.67031,1.34052,3.44608,0.65882 neitherStop=1.00000
+STRATUM B           吾 after=Han swap=0/320 0.00000 D=2.93044 Δ1..4=2.65813,1.78759,4.64727,2.62876 neitherStop=1.00000
+PAIR B           妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=-0.00295 [-0.03896, 0.03563] ratioD=-0.00034 halfGap=-4.28921 [-4.38287, -4.18166]
+RAW  B           妳 T=0.10921,0.00271,0.02151,0.01374 W=0.44781,0.54249,0.14713,0.32640 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           妳 Δ1=0.10649 [0.07586, 0.14172] Δ2=0.08770 [0.05619, 0.12016] Δ3=0.09469 [0.01811, 0.18074] Δ4=-0.30067 [-0.36192, -0.23807] strictRawWins=0.07031,0.06875,0.25625,0.06719 Δstop=0.09546,0.21610,-0.17926
+STRATUM B           妳 after=。 swap=0/320 0.00000 D=-0.00284 Δ1..4=0.11712,0.09057,0.15730,-0.37634 neitherStop=1.00000
+STRATUM B           妳 after=Han swap=0/320 0.00000 D=-0.00306 Δ1..4=0.09587,0.08483,0.03208,-0.22501 neitherStop=1.00000
+PAIR B           一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.01068 [0.00586, 0.01589] ratioD=0.00125 halfGap=-4.27559 [-4.36629, -4.17711]
+RAW  B           一 T=0.00998,0.00000,0.00179,0.00864 W=0.00000,0.01398,0.01057,0.00331 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           一 Δ1=0.00998 [0.00330, 0.01817] Δ2=0.00819 [0.00057, 0.01692] Δ3=0.01398 [0.00479, 0.02541] Δ4=0.01057 [0.00335, 0.01857] strictRawWins=0.01094,0.01094,0.01250,0.01250 Δstop=0.00135,0.01066,0.00726
+STRATUM B           一 after=。 swap=0/320 0.00000 D=0.00850 Δ1..4=0.00754,0.00754,0.01033,0.00860 neitherStop=1.00000
+STRATUM B           一 after=Han swap=0/320 0.00000 D=0.01285 Δ1..4=0.01242,0.00884,0.01762,0.01254 neitherStop=1.00000
+PAIR B           愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00592 [0.00303, 0.00914] ratioD=0.00069 halfGap=-4.28034 [-4.37190, -4.18157]
+RAW  B           愛 T=0.00000,0.00000,0.00118,0.00440 W=0.00000,0.01753,0.00735,0.01489 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           愛 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00118 [-0.00354, 0.00000] Δ3=0.01753 [0.00778, 0.02902] Δ4=0.00735 [0.00221, 0.01367] strictRawWins=0.00000,0.00000,0.01875,0.01094 Δstop=-0.00440,0.00264,-0.00755
+STRATUM B           愛 after=。 swap=0/320 0.00000 D=0.01088 Δ1..4=0.00000,-0.00236,0.03118,0.01469 neitherStop=1.00000
+STRATUM B           愛 after=Han swap=0/320 0.00000 D=0.00097 Δ1..4=0.00000,0.00000,0.00388,0.00000 neitherStop=1.00000
+PAIR B           來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00216 [0.00000, 0.00534] ratioD=0.00025 halfGap=-4.28411 [-4.37646, -4.18616]
+RAW  B           來 T=0.00113,0.00000,0.00000,0.00000 W=0.00000,0.00251,0.00385,0.00153 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           來 Δ1=0.00113 [0.00000, 0.00340] Δ2=0.00113 [0.00000, 0.00340] Δ3=0.00251 [0.00000, 0.00752] Δ4=0.00385 [0.00000, 0.00980] strictRawWins=0.00156,0.00156,0.00156,0.00313 Δstop=0.00113,0.00098,0.00232
+STRATUM B           來 after=。 swap=0/320 0.00000 D=0.00326 Δ1..4=0.00227,0.00227,0.00502,0.00348 neitherStop=1.00000
+STRATUM B           來 after=Han swap=0/320 0.00000 D=0.00105 Δ1..4=0.00000,0.00000,0.00000,0.00421 neitherStop=1.00000
+PAIR B           月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00792 [0.00145, 0.01594] ratioD=0.00092 halfGap=-4.27835 [-4.36916, -4.17970]
+RAW  B           月 T=0.01711,0.00719,0.00315,0.00000 W=0.00155,0.00754,0.00335,0.00339 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B           月 Δ1=0.00992 [-0.00185, 0.02168] Δ2=0.01396 [0.00294, 0.02569] Δ3=0.00599 [-0.00168, 0.01638] Δ4=0.00180 [-0.00309, 0.00806] strictRawWins=0.01562,0.01719,0.00625,0.00313 Δstop=0.01711,0.00415,-0.00004
+STRATUM B           月 after=。 swap=0/320 0.00000 D=0.00572 Δ1..4=0.00603,0.01411,0.00275,0.00000 neitherStop=1.00000
+STRATUM B           月 after=Han swap=0/320 0.00000 D=0.01011 Δ1..4=0.01380,0.01380,0.00923,0.00361 neitherStop=1.00000
+PAIR B-you       我 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       我 T=0.00062,0.00000,0.00374,0.00151 W=0.00062,0.00000,0.00374,0.00151 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       我 Δ1=0.00062 [0.00000, 0.00186] Δ2=-0.00312 [-0.00818, 0.00062] Δ3=-0.00062 [-0.00186, 0.00000] Δ4=0.00312 [-0.00062, 0.00818] strictRawWins=0.00156,0.00156,0.00000,0.00469 Δstop=-0.00089,-0.00151,0.00223
+STRATUM B-you       我 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00124,-0.00122,-0.00124,0.00122 neitherStop=1.00000
+STRATUM B-you       我 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.00502,0.00000,0.00502 neitherStop=1.00000
+PAIR B-you       你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.24688 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       你 T=7.88828,5.73694,6.71147,7.35236 W=7.88828,5.73694,6.71147,7.35236 callsT=0.82812,0.59844,0.70469,0.75313 callsW=0.82188,0.59531,0.69219,0.75000
+DIFF B-you       你 Δ1=2.15135 [1.84460, 2.45370] Δ2=1.17681 [0.92198, 1.44292] Δ3=-2.15135 [-2.45370, -1.84460] Δ4=-1.17681 [-1.44292, -0.92198] strictRawWins=0.63594,0.50625,0.22969,0.36562 Δstop=0.53593,-1.61542,-0.64088
+STRATUM B-you       你 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=1.81074,1.16252,-1.81074,-1.16252 neitherStop=0.21875
+STRATUM B-you       你 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=2.49195,1.19110,-2.49195,-1.19110 neitherStop=0.27500
+PAIR B-you       吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       吾 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       吾 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=0.00000,0.00000,0.00000
+STRATUM B-you       吾 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM B-you       吾 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR B-you       妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.85938 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       妳 T=0.57167,1.97327,1.79061,3.10113 W=0.57167,1.97327,1.79061,3.10113 callsT=0.00156,0.00781,0.02187,0.14062 callsW=0.00000,0.00313,0.01562,0.10781
+DIFF B-you       妳 Δ1=-1.40159 [-1.61201, -1.19629] Δ2=-1.21894 [-1.42338, -1.01406] Δ3=1.40159 [1.19629, 1.61201] Δ4=1.21894 [1.01406, 1.42338] strictRawWins=0.04375,0.01406,0.22344,0.21719 Δstop=-2.52946,-1.12787,-1.31052
+STRATUM B-you       妳 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=-2.57635,-2.15641,2.57635,2.15641 neitherStop=0.73125
+STRATUM B-you       妳 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=-0.22684,-0.28148,0.22684,0.28148 neitherStop=0.98750
+PAIR B-you       一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       一 T=0.00000,0.00000,0.00938,0.00721 W=0.00000,0.00000,0.00938,0.00721 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       一 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00938 [-0.01753, -0.00259] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00938 [0.00259, 0.01753] strictRawWins=0.00000,0.00000,0.00000,0.00937 Δstop=-0.00721,-0.00721,0.00217
+STRATUM B-you       一 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.01328,0.00000,0.01328 neitherStop=1.00000
+STRATUM B-you       一 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,-0.00549,0.00000,0.00549 neitherStop=1.00000
+PAIR B-you       愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       愛 T=0.00079,0.00000,0.00199,0.01405 W=0.00079,0.00000,0.00199,0.01405 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       愛 Δ1=0.00079 [0.00000, 0.00236] Δ2=-0.00120 [-0.00495, 0.00158] Δ3=-0.00079 [-0.00236, 0.00000] Δ4=0.00120 [-0.00158, 0.00495] strictRawWins=0.00156,0.00156,0.00000,0.00313 Δstop=-0.01326,-0.01405,-0.01206
+STRATUM B-you       愛 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00158,-0.00240,-0.00158,0.00240 neitherStop=1.00000
+STRATUM B-you       愛 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR B-you       來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       來 T=0.00000,0.00000,0.00000,0.00104 W=0.00000,0.00000,0.00000,0.00104 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       來 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=-0.00104,-0.00104,-0.00104
+STRATUM B-you       來 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM B-you       來 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR B-you       月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  B-you       月 T=0.00000,0.00000,0.00000,0.00368 W=0.00000,0.00000,0.00000,0.00368 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF B-you       月 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=-0.00368,-0.00368,-0.00368
+STRATUM B-you       月 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM B-you       月 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR ReLU        我 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.61250 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        我 T=0.80102,0.72004,0.74880,0.66987 W=0.80102,0.72004,0.74880,0.66987 callsT=0.55937,0.42031,0.46719,0.30000 callsW=0.67344,0.50156,0.55000,0.38750
+DIFF ReLU        我 Δ1=0.08098 [0.07903, 0.08297] Δ2=0.05221 [0.05045, 0.05418] Δ3=-0.08098 [-0.08297, -0.07903] Δ4=-0.05221 [-0.05418, -0.05045] strictRawWins=1.00000,0.99062,0.00000,0.00937 Δstop=0.13115,0.05017,0.07894
+STRATUM ReLU        我 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.06922,0.04973,-0.06922,-0.04973 neitherStop=0.68437
+STRATUM ReLU        我 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.09273,0.05469,-0.09273,-0.05469 neitherStop=0.54063
+PAIR ReLU        你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.98125 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        你 T=0.54497,0.47481,0.47801,0.45469 W=0.54497,0.47481,0.47801,0.45469 callsT=0.06563,0.01094,0.01250,0.00625 callsW=0.13437,0.04063,0.04375,0.01875
+DIFF ReLU        你 Δ1=0.07015 [0.06854, 0.07185] Δ2=0.06696 [0.06531, 0.06871] Δ3=-0.07015 [-0.07185, -0.06854] Δ4=-0.06696 [-0.06871, -0.06531] strictRawWins=0.99844,0.99375,0.00000,0.00469 Δstop=0.09027,0.02012,0.02332
+STRATUM ReLU        你 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.05795,0.06461,-0.05795,-0.06461 neitherStop=1.00000
+STRATUM ReLU        你 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.08236,0.06931,-0.08236,-0.06931 neitherStop=0.96250
+PAIR ReLU        吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        吾 T=0.39938,0.32835,0.32187,0.24607 W=0.39938,0.32835,0.32187,0.24607 callsT=0.00625,0.00000,0.00000,0.00000 callsW=0.01094,0.00000,0.00625,0.00000
+DIFF ReLU        吾 Δ1=0.07103 [0.06899, 0.07316] Δ2=0.07750 [0.07558, 0.07940] Δ3=-0.07103 [-0.07316, -0.06899] Δ4=-0.07750 [-0.07940, -0.07558] strictRawWins=0.99687,0.99687,0.00000,0.00000 Δstop=0.15331,0.08228,0.07581
+STRATUM ReLU        吾 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.04882,0.06587,-0.04882,-0.06587 neitherStop=1.00000
+STRATUM ReLU        吾 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.09323,0.08914,-0.09323,-0.08914 neitherStop=1.00000
+PAIR ReLU        妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.99687 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        妳 T=0.51015,0.41825,0.40753,0.39322 W=0.51015,0.41825,0.40753,0.39322 callsT=0.03594,0.00156,0.00156,0.00000 callsW=0.06250,0.00156,0.00469,0.00313
+DIFF ReLU        妳 Δ1=0.09190 [0.09015, 0.09362] Δ2=0.10262 [0.10104, 0.10426] Δ3=-0.09190 [-0.09362, -0.09015] Δ4=-0.10262 [-0.10426, -0.10104] strictRawWins=1.00000,1.00000,0.00000,0.00000 Δstop=0.11693,0.02503,0.01431
+STRATUM ReLU        妳 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.07437,0.09641,-0.07437,-0.09641 neitherStop=1.00000
+STRATUM ReLU        妳 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.10944,0.10883,-0.10944,-0.10883 neitherStop=0.99375
+PAIR ReLU        一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        一 T=0.02241,0.00431,0.00465,0.00184 W=0.02241,0.00431,0.00465,0.00184 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU        一 Δ1=0.01810 [0.01528, 0.02113] Δ2=0.01775 [0.01505, 0.02072] Δ3=-0.01810 [-0.02113, -0.01528] Δ4=-0.01775 [-0.02072, -0.01505] strictRawWins=0.24219,0.24219,0.00000,0.00000 Δstop=0.02057,0.00247,0.00281
+STRATUM ReLU        一 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.01172,0.01155,-0.01172,-0.01155 neitherStop=1.00000
+STRATUM ReLU        一 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.02447,0.02396,-0.02447,-0.02396 neitherStop=1.00000
+PAIR ReLU        愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        愛 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU        愛 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=0.00000,0.00000,0.00000
+STRATUM ReLU        愛 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM ReLU        愛 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR ReLU        來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        來 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU        來 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.00000,0.00000 Δstop=0.00000,0.00000,0.00000
+STRATUM ReLU        來 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM ReLU        來 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+PAIR ReLU        月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00000 [0.00000, 0.00000] ratioD=NA halfGap=0.00000 [0.00000, 0.00000]
+RAW  ReLU        月 T=0.19164,0.14896,0.14568,0.10631 W=0.19164,0.14896,0.14568,0.10631 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU        月 Δ1=0.04269 [0.04118, 0.04413] Δ2=0.04596 [0.04438, 0.04755] Δ3=-0.04269 [-0.04413, -0.04118] Δ4=-0.04596 [-0.04755, -0.04438] strictRawWins=0.91094,0.91094,0.00000,0.00000 Δstop=0.08534,0.04265,0.03938
+STRATUM ReLU        月 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.04710,0.04998,-0.04710,-0.04998 neitherStop=1.00000
+STRATUM ReLU        月 after=Han swap=0/320 0.00000 D=0.00000 Δ1..4=0.03827,0.04194,-0.03827,-0.04194 neitherStop=1.00000
+PAIR ReLU-sep    我 swap=286/640 0.44688 [0.41094, 0.48125] S=0.45781 N=0.47656 neitherStop=0.78906 D=0.11838 [0.11545, 0.12127] ratioD=1.00000 halfGap=0.05919 [0.05773, 0.06064]
+RAW  ReLU-sep    我 T=0.11395,0.00002,0.00129,0.00068 W=0.26420,0.38093,0.39442,0.21905 callsT=0.91250,0.00156,0.03750,0.01562 callsW=0.35000,0.83906,0.86875,0.20469
+DIFF ReLU-sep    我 Δ1=0.11393 [0.10850, 0.11932] Δ2=0.11265 [0.10737, 0.11793] Δ3=0.11673 [0.11538, 0.11820] Δ4=0.13022 [0.12882, 0.13161] strictRawWins=0.91719,0.91719,1.00000,1.00000 Δstop=0.11327,0.16188,0.17537
+STRATUM ReLU-sep    我 after=。 swap=196/320 0.61250 D=0.12964 Δ1..4=0.13040,0.12963,0.12078,0.13774 neitherStop=0.93750
+STRATUM ReLU-sep    我 after=Han swap=90/320 0.28125 D=0.10712 Δ1..4=0.09745,0.09568,0.11267,0.12270 neitherStop=0.64062
+PAIR ReLU-sep    你 swap=1/640 0.00156 [0.00000, 0.00469] S=0.00156 N=0.00156 neitherStop=0.99844 D=0.01826 [0.01709, 0.01942] ratioD=0.15423 halfGap=-0.04093 [-0.04240, -0.03949]
+RAW  ReLU-sep    你 T=0.00073,0.00000,0.00000,0.00000 W=0.03257,0.06997,0.06674,0.00447 callsT=0.02187,0.00000,0.00000,0.00000 callsW=0.00625,0.01719,0.01406,0.00156
+DIFF ReLU-sep    你 Δ1=0.00073 [0.00025, 0.00135] Δ2=0.00073 [0.00025, 0.00135] Δ3=0.03740 [0.03501, 0.03978] Δ4=0.03417 [0.03197, 0.03635] strictRawWins=0.02344,0.02344,0.69688,0.72813 Δstop=0.00073,0.06550,0.06227
+STRATUM ReLU-sep    你 after=。 swap=0/320 0.00000 D=0.01230 Δ1..4=0.00005,0.00005,0.02336,0.02573 neitherStop=1.00000
+STRATUM ReLU-sep    你 after=Han swap=1/320 0.00313 D=0.02422 Δ1..4=0.00141,0.00141,0.05144,0.04262 neitherStop=0.99687
+PAIR ReLU-sep    吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00625 N=0.00000 neitherStop=0.03906 D=0.19238 [0.18977, 0.19508] ratioD=1.62511 halfGap=0.13319 [0.13079, 0.13562]
+RAW  ReLU-sep    吾 T=0.39830,0.04123,0.15810,0.14263 W=0.01113,0.09514,0.09940,0.00515 callsT=1.00000,0.53906,0.97656,0.96094 callsW=0.00156,0.02031,0.01875,0.00000
+DIFF ReLU-sep    吾 Δ1=0.35707 [0.35338, 0.36060] Δ2=0.24019 [0.23777, 0.24262] Δ3=0.08400 [0.07944, 0.08844] Δ4=0.08827 [0.08402, 0.09268] strictRawWins=1.00000,1.00000,0.85313,0.87031 Δstop=0.25567,0.08999,0.09426
+STRATUM ReLU-sep    吾 after=。 swap=0/320 0.00000 D=0.15387 Δ1..4=0.30028,0.19210,0.06065,0.06246 neitherStop=0.00000
+STRATUM ReLU-sep    吾 after=Han swap=0/320 0.00000 D=0.23089 Δ1..4=0.41386,0.28828,0.10736,0.11408 neitherStop=0.07812
+PAIR ReLU-sep    妳 swap=9/640 0.01406 [0.00625, 0.02344] S=0.01875 N=0.01406 neitherStop=0.99844 D=0.05024 [0.04868, 0.05183] ratioD=0.42440 halfGap=-0.00895 [-0.01036, -0.00749]
+RAW  ReLU-sep    妳 T=0.01155,0.00000,0.00000,0.00000 W=0.06597,0.15559,0.15422,0.01752 callsT=0.26719,0.00000,0.00000,0.00000 callsW=0.02187,0.07344,0.05469,0.00156
+DIFF ReLU-sep    妳 Δ1=0.01155 [0.00950, 0.01360] Δ2=0.01155 [0.00950, 0.01360] Δ3=0.08962 [0.08719, 0.09204] Δ4=0.08825 [0.08603, 0.09045] strictRawWins=0.27187,0.27187,0.97656,0.98438 Δstop=0.01155,0.13807,0.13670
+STRATUM ReLU-sep    妳 after=。 swap=0/320 0.00000 D=0.04984 Δ1..4=0.01091,0.01091,0.08620,0.09136 neitherStop=1.00000
+STRATUM ReLU-sep    妳 after=Han swap=9/320 0.02813 D=0.05064 Δ1..4=0.01218,0.01218,0.09304,0.08514 neitherStop=0.99687
+PAIR ReLU-sep    一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00002 [0.00000, 0.00006] ratioD=0.00018 halfGap=-0.05917 [-0.06061, -0.05770]
+RAW  ReLU-sep    一 T=0.00004,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00156,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU-sep    一 Δ1=0.00004 [0.00000, 0.00012] Δ2=0.00004 [0.00000, 0.00012] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00156,0.00156,0.00000,0.00000 Δstop=0.00004,0.00000,0.00000
+STRATUM ReLU-sep    一 after=。 swap=0/320 0.00000 D=0.00000 Δ1..4=0.00000,0.00000,0.00000,0.00000 neitherStop=1.00000
+STRATUM ReLU-sep    一 after=Han swap=0/320 0.00000 D=0.00004 Δ1..4=0.00008,0.00008,0.00000,0.00000 neitherStop=1.00000
+PAIR ReLU-sep    愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00009 [0.00001, 0.00024] ratioD=0.00076 halfGap=-0.05910 [-0.06052, -0.05763]
+RAW  ReLU-sep    愛 T=0.00018,0.00000,0.00000,0.00000 W=0.00000,0.00000,0.00000,0.00000 callsT=0.00781,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU-sep    愛 Δ1=0.00018 [0.00001, 0.00048] Δ2=0.00018 [0.00001, 0.00048] Δ3=0.00000 [0.00000, 0.00000] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00781,0.00781,0.00000,0.00000 Δstop=0.00018,0.00000,0.00000
+STRATUM ReLU-sep    愛 after=。 swap=0/320 0.00000 D=0.00006 Δ1..4=0.00013,0.00013,0.00000,0.00000 neitherStop=1.00000
+STRATUM ReLU-sep    愛 after=Han swap=0/320 0.00000 D=0.00012 Δ1..4=0.00023,0.00023,0.00000,0.00000 neitherStop=1.00000
+PAIR ReLU-sep    來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.95000 D=0.07395 [0.07092, 0.07693] ratioD=0.62471 halfGap=0.01476 [0.01261, 0.01687]
+RAW  ReLU-sep    來 T=0.14931,0.00007,0.00305,0.00197 W=0.00010,0.00026,0.00025,0.00000 callsT=0.94375,0.00156,0.07031,0.05000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU-sep    來 Δ1=0.14924 [0.14302, 0.15537] Δ2=0.14626 [0.14038, 0.15194] Δ3=0.00016 [0.00000, 0.00048] Δ4=0.00016 [0.00000, 0.00047] strictRawWins=0.94375,0.94375,0.00156,0.00156 Δstop=0.14735,0.00026,0.00025
+STRATUM ReLU-sep    來 after=。 swap=0/320 0.00000 D=0.07730 Δ1..4=0.15512,0.15408,0.00000,0.00000 neitherStop=0.96250
+STRATUM ReLU-sep    來 after=Han swap=0/320 0.00000 D=0.07061 Δ1..4=0.14337,0.13844,0.00032,0.00031 neitherStop=0.93750
+PAIR ReLU-sep    月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.03281 D=0.13586 [0.13406, 0.13764] ratioD=1.14764 halfGap=0.07667 [0.07456, 0.07879]
+RAW  ReLU-sep    月 T=0.39494,0.05888,0.18781,0.18395 W=0.00015,0.00025,0.00030,0.00006 callsT=0.99531,0.69531,0.96719,0.96719 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF ReLU-sep    月 Δ1=0.33606 [0.33093, 0.34081] Δ2=0.20713 [0.20472, 0.20967] Δ3=0.00010 [0.00000, 0.00029] Δ4=0.00015 [0.00000, 0.00043] strictRawWins=0.99531,0.99531,0.00156,0.01094 Δstop=0.21099,0.00019,0.00025
+STRATUM ReLU-sep    月 after=。 swap=0/320 0.00000 D=0.14332 Δ1..4=0.35156,0.22174,0.00000,0.00000 neitherStop=0.00937
+STRATUM ReLU-sep    月 after=Han swap=0/320 0.00000 D=0.12840 Δ1..4=0.32056,0.19253,0.00019,0.00030 neitherStop=0.05625
+PAIR RandA       我 swap=148/640 0.23125 [0.20152, 0.26406] S=0.38281 N=0.23125 neitherStop=1.00000 D=4.89478 [4.66982, 5.13020] ratioD=1.00000 halfGap=2.44739 [2.33491, 2.56510]
+RAW  RandA       我 T=3.87987,0.01777,0.10283,0.01652 W=0.00722,8.32599,3.62843,0.01576 callsT=0.40000,0.00000,0.00625,0.00000 callsW=0.00000,0.88281,0.39844,0.00000
+DIFF RandA       我 Δ1=3.86209 [3.52674, 4.22124] Δ2=3.77704 [3.43976, 4.14540] Δ3=8.31878 [8.10564, 8.51344] Δ4=3.62122 [3.30655, 3.93946] strictRawWins=0.40781,0.40781,0.93125,0.43438 Δstop=3.86335,8.31023,3.61267
+STRATUM RandA       我 after=。 swap=91/320 0.28437 D=5.60261 Δ1..4=4.61651,4.53666,8.78681,4.47046 neitherStop=1.00000
+STRATUM RandA       我 after=Han swap=57/320 0.17813 D=4.18696 Δ1..4=3.10768,3.01742,7.85075,2.77197 neitherStop=1.00000
+PAIR RandA       你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.14717 [0.12967, 0.16576] ratioD=0.03007 halfGap=-2.30022 [-2.41748, -2.18749]
+RAW  RandA       你 T=0.00894,0.00000,0.00000,0.00000 W=0.00000,0.56410,0.00671,0.01547 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA       你 Δ1=0.00894 [0.00000, 0.02097] Δ2=0.00894 [0.00000, 0.02097] Δ3=0.56410 [0.50205, 0.63178] Δ4=0.00671 [0.00115, 0.01435] strictRawWins=0.00469,0.00469,0.32188,0.00625 Δstop=0.00894,0.54863,-0.00876
+STRATUM RandA       你 after=。 swap=0/320 0.00000 D=0.15419 Δ1..4=0.01172,0.01172,0.59027,0.00306 neitherStop=1.00000
+STRATUM RandA       你 after=Han swap=0/320 0.00000 D=0.14016 Δ1..4=0.00616,0.00616,0.53793,0.01037 neitherStop=1.00000
+PAIR RandA       吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.13671 [0.11075, 0.16222] ratioD=0.02793 halfGap=-2.31068 [-2.42333, -2.20276]
+RAW  RandA       吾 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.54685,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.07344,0.00000,0.00000
+DIFF RandA       吾 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.54685 [0.44298, 0.64889] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.15000,0.00000 Δstop=0.00000,0.54685,0.00000
+STRATUM RandA       吾 after=。 swap=0/320 0.00000 D=0.05439 Δ1..4=0.00000,0.00000,0.21758,0.00000 neitherStop=1.00000
+STRATUM RandA       吾 after=Han swap=0/320 0.00000 D=0.21903 Δ1..4=0.00000,0.00000,0.87612,0.00000 neitherStop=1.00000
+PAIR RandA       妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.41714 [0.39545, 0.43991] ratioD=0.08522 halfGap=-2.03025 [-2.14262, -1.92044]
+RAW  RandA       妳 T=0.00374,0.00000,0.00000,0.00000 W=0.00000,1.64211,0.01898,0.06744 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00156,0.00000,0.00000
+DIFF RandA       妳 Δ1=0.00374 [0.00000, 0.01123] Δ2=0.00374 [0.00000, 0.01123] Δ3=1.64211 [1.55806, 1.72942] Δ4=0.01898 [0.00737, 0.03287] strictRawWins=0.00156,0.00156,0.68437,0.01406 Δstop=0.00374,1.57467,-0.04846
+STRATUM RandA       妳 after=。 swap=0/320 0.00000 D=0.49750 Δ1..4=0.00000,0.00000,1.97053,0.01945 neitherStop=1.00000
+STRATUM RandA       妳 after=Han swap=0/320 0.00000 D=0.33679 Δ1..4=0.00749,0.00749,1.31369,0.01850 neitherStop=1.00000
+PAIR RandA       一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.15044 [0.13537, 0.16620] ratioD=0.03073 halfGap=-2.29695 [-2.41129, -2.18859]
+RAW  RandA       一 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.59320,0.00855,0.00446 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA       一 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.59320 [0.53376, 0.65388] Δ4=0.00855 [0.00161, 0.01813] strictRawWins=0.00000,0.00000,0.38438,0.00625 Δstop=0.00000,0.58874,0.00409
+STRATUM RandA       一 after=。 swap=0/320 0.00000 D=0.19279 Δ1..4=0.00000,0.00000,0.76794,0.00323 neitherStop=1.00000
+STRATUM RandA       一 after=Han swap=0/320 0.00000 D=0.10808 Δ1..4=0.00000,0.00000,0.41845,0.01387 neitherStop=1.00000
+PAIR RandA       愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.21126 [0.19419, 0.22762] ratioD=0.04316 halfGap=-2.23614 [-2.35497, -2.12527]
+RAW  RandA       愛 T=0.00000,0.00000,0.00123,0.00549 W=0.00000,0.82165,0.02460,0.00831 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA       愛 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00123 [-0.00368, 0.00000] Δ3=0.82165 [0.75874, 0.88339] Δ4=0.02460 [0.01233, 0.03859] strictRawWins=0.00000,0.00000,0.46094,0.02187 Δstop=-0.00549,0.81335,0.01629
+STRATUM RandA       愛 after=。 swap=0/320 0.00000 D=0.32668 Δ1..4=0.00000,-0.00245,1.28315,0.02604 neitherStop=1.00000
+STRATUM RandA       愛 after=Han swap=0/320 0.00000 D=0.09583 Δ1..4=0.00000,0.00000,0.36015,0.02316 neitherStop=1.00000
+PAIR RandA       來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00303 [0.00039, 0.00707] ratioD=0.00062 halfGap=-2.44436 [-2.56162, -2.33083]
+RAW  RandA       來 T=0.00334,0.00000,0.00000,0.00000 W=0.00000,0.00545,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA       來 Δ1=0.00334 [0.00000, 0.01002] Δ2=0.00334 [0.00000, 0.01002] Δ3=0.00545 [0.00000, 0.01247] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00156,0.00156,0.00469,0.00000 Δstop=0.00334,0.00545,0.00000
+STRATUM RandA       來 after=。 swap=0/320 0.00000 D=0.00412 Δ1..4=0.00668,0.00668,0.00312,0.00000 neitherStop=1.00000
+STRATUM RandA       來 after=Han swap=0/320 0.00000 D=0.00194 Δ1..4=0.00000,0.00000,0.00778,0.00000 neitherStop=1.00000
+PAIR RandA       月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.18408 [0.16706, 0.20111] ratioD=0.03761 halfGap=-2.26332 [-2.37821, -2.15327]
+RAW  RandA       月 T=0.00000,0.00000,0.00000,0.00000 W=0.00453,0.72499,0.02038,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA       月 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.72046 [0.65615, 0.78478] Δ4=0.01584 [0.00287, 0.03090] strictRawWins=0.00000,0.00000,0.44375,0.01406 Δstop=0.00000,0.72499,0.02038
+STRATUM RandA       月 after=。 swap=0/320 0.00000 D=0.15633 Δ1..4=0.00000,0.00000,0.63265,-0.00733 neitherStop=1.00000
+STRATUM RandA       月 after=Han swap=0/320 0.00000 D=0.21182 Δ1..4=0.00000,0.00000,0.80827,0.03901 neitherStop=1.00000
+PAIR RandA-sep   我 swap=151/640 0.23594 [0.20625, 0.26875] S=0.39844 N=0.23906 neitherStop=0.98906 D=4.89478 [4.66982, 5.13020] ratioD=1.00000 halfGap=2.44739 [2.33491, 2.56510]
+RAW  RandA-sep   我 T=3.87987,0.01777,0.10283,0.01652 W=0.00722,8.32599,3.62843,0.01576 callsT=0.40781,0.00469,0.01562,0.00781 callsW=0.00000,0.92969,0.43281,0.00313
+DIFF RandA-sep   我 Δ1=3.86209 [3.52674, 4.22124] Δ2=3.77704 [3.43976, 4.14540] Δ3=8.31878 [8.10564, 8.51344] Δ4=3.62122 [3.30655, 3.93946] strictRawWins=0.40781,0.40781,0.93125,0.43438 Δstop=3.86335,8.31023,3.61267
+STRATUM RandA-sep   我 after=。 swap=94/320 0.29375 D=5.60261 Δ1..4=4.61651,4.53666,8.78681,4.47046 neitherStop=0.99375
+STRATUM RandA-sep   我 after=Han swap=57/320 0.17813 D=4.18696 Δ1..4=3.10768,3.01742,7.85075,2.77197 neitherStop=0.98438
+PAIR RandA-sep   你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00156 N=0.00000 neitherStop=1.00000 D=0.14717 [0.12967, 0.16576] ratioD=0.03007 halfGap=-2.30022 [-2.41748, -2.18749]
+RAW  RandA-sep   你 T=0.00894,0.00000,0.00000,0.00000 W=0.00000,0.56410,0.00671,0.01547 callsT=0.00469,0.00000,0.00000,0.00000 callsW=0.00000,0.15625,0.00000,0.00000
+DIFF RandA-sep   你 Δ1=0.00894 [0.00000, 0.02097] Δ2=0.00894 [0.00000, 0.02097] Δ3=0.56410 [0.50205, 0.63178] Δ4=0.00671 [0.00115, 0.01435] strictRawWins=0.00469,0.00469,0.32188,0.00625 Δstop=0.00894,0.54863,-0.00876
+STRATUM RandA-sep   你 after=。 swap=0/320 0.00000 D=0.15419 Δ1..4=0.01172,0.01172,0.59027,0.00306 neitherStop=1.00000
+STRATUM RandA-sep   你 after=Han swap=0/320 0.00000 D=0.14016 Δ1..4=0.00616,0.00616,0.53793,0.01037 neitherStop=1.00000
+PAIR RandA-sep   吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.13671 [0.11075, 0.16222] ratioD=0.02793 halfGap=-2.31068 [-2.42333, -2.20276]
+RAW  RandA-sep   吾 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.54685,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.14375,0.00000,0.00000
+DIFF RandA-sep   吾 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.54685 [0.44298, 0.64889] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00000,0.00000,0.15000,0.00000 Δstop=0.00000,0.54685,0.00000
+STRATUM RandA-sep   吾 after=。 swap=0/320 0.00000 D=0.05439 Δ1..4=0.00000,0.00000,0.21758,0.00000 neitherStop=1.00000
+STRATUM RandA-sep   吾 after=Han swap=0/320 0.00000 D=0.21903 Δ1..4=0.00000,0.00000,0.87612,0.00000 neitherStop=1.00000
+PAIR RandA-sep   妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00156 N=0.00000 neitherStop=0.98125 D=0.41714 [0.39545, 0.43991] ratioD=0.08522 halfGap=-2.03025 [-2.14262, -1.92044]
+RAW  RandA-sep   妳 T=0.00374,0.00000,0.00000,0.00000 W=0.00000,1.64211,0.01898,0.06744 callsT=0.00156,0.00000,0.00000,0.00000 callsW=0.00000,0.65469,0.00313,0.01875
+DIFF RandA-sep   妳 Δ1=0.00374 [0.00000, 0.01123] Δ2=0.00374 [0.00000, 0.01123] Δ3=1.64211 [1.55806, 1.72942] Δ4=0.01898 [0.00737, 0.03287] strictRawWins=0.00156,0.00156,0.68437,0.01406 Δstop=0.00374,1.57467,-0.04846
+STRATUM RandA-sep   妳 after=。 swap=0/320 0.00000 D=0.49750 Δ1..4=0.00000,0.00000,1.97053,0.01945 neitherStop=0.96250
+STRATUM RandA-sep   妳 after=Han swap=0/320 0.00000 D=0.33679 Δ1..4=0.00749,0.00749,1.31369,0.01850 neitherStop=1.00000
+PAIR RandA-sep   一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.99844 D=0.15044 [0.13537, 0.16620] ratioD=0.03073 halfGap=-2.29695 [-2.41129, -2.18859]
+RAW  RandA-sep   一 T=0.00000,0.00000,0.00000,0.00000 W=0.00000,0.59320,0.00855,0.00446 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.10781,0.00156,0.00156
+DIFF RandA-sep   一 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.59320 [0.53376, 0.65388] Δ4=0.00855 [0.00161, 0.01813] strictRawWins=0.00000,0.00000,0.38438,0.00625 Δstop=0.00000,0.58874,0.00409
+STRATUM RandA-sep   一 after=。 swap=0/320 0.00000 D=0.19279 Δ1..4=0.00000,0.00000,0.76794,0.00323 neitherStop=1.00000
+STRATUM RandA-sep   一 after=Han swap=0/320 0.00000 D=0.10808 Δ1..4=0.00000,0.00000,0.41845,0.01387 neitherStop=0.99687
+PAIR RandA-sep   愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=0.99531 D=0.21126 [0.19419, 0.22762] ratioD=0.04316 halfGap=-2.23614 [-2.35497, -2.12527]
+RAW  RandA-sep   愛 T=0.00000,0.00000,0.00123,0.00549 W=0.00000,0.82165,0.02460,0.00831 callsT=0.00000,0.00000,0.00000,0.00469 callsW=0.00000,0.26406,0.00000,0.00000
+DIFF RandA-sep   愛 Δ1=0.00000 [0.00000, 0.00000] Δ2=-0.00123 [-0.00368, 0.00000] Δ3=0.82165 [0.75874, 0.88339] Δ4=0.02460 [0.01233, 0.03859] strictRawWins=0.00000,0.00000,0.46094,0.02187 Δstop=-0.00549,0.81335,0.01629
+STRATUM RandA-sep   愛 after=。 swap=0/320 0.00000 D=0.32668 Δ1..4=0.00000,-0.00245,1.28315,0.02604 neitherStop=0.99375
+STRATUM RandA-sep   愛 after=Han swap=0/320 0.00000 D=0.09583 Δ1..4=0.00000,0.00000,0.36015,0.02316 neitherStop=0.99687
+PAIR RandA-sep   來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.00303 [0.00039, 0.00707] ratioD=0.00062 halfGap=-2.44436 [-2.56162, -2.33083]
+RAW  RandA-sep   來 T=0.00334,0.00000,0.00000,0.00000 W=0.00000,0.00545,0.00000,0.00000 callsT=0.00156,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandA-sep   來 Δ1=0.00334 [0.00000, 0.01002] Δ2=0.00334 [0.00000, 0.01002] Δ3=0.00545 [0.00000, 0.01247] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.00156,0.00156,0.00469,0.00000 Δstop=0.00334,0.00545,0.00000
+STRATUM RandA-sep   來 after=。 swap=0/320 0.00000 D=0.00412 Δ1..4=0.00668,0.00668,0.00312,0.00000 neitherStop=1.00000
+STRATUM RandA-sep   來 after=Han swap=0/320 0.00000 D=0.00194 Δ1..4=0.00000,0.00000,0.00778,0.00000 neitherStop=1.00000
+PAIR RandA-sep   月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.18408 [0.16706, 0.20111] ratioD=0.03761 halfGap=-2.26332 [-2.37821, -2.15327]
+RAW  RandA-sep   月 T=0.00000,0.00000,0.00000,0.00000 W=0.00453,0.72499,0.02038,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.17031,0.00469,0.00000
+DIFF RandA-sep   月 Δ1=0.00000 [0.00000, 0.00000] Δ2=0.00000 [0.00000, 0.00000] Δ3=0.72046 [0.65615, 0.78478] Δ4=0.01584 [0.00287, 0.03090] strictRawWins=0.00000,0.00000,0.44375,0.01406 Δstop=0.00000,0.72499,0.02038
+STRATUM RandA-sep   月 after=。 swap=0/320 0.00000 D=0.15633 Δ1..4=0.00000,0.00000,0.63265,-0.00733 neitherStop=1.00000
+STRATUM RandA-sep   月 after=Han swap=0/320 0.00000 D=0.21182 Δ1..4=0.00000,0.00000,0.80827,0.03901 neitherStop=1.00000
+PAIR RandB       我 swap=85/640 0.13281 [0.10625, 0.16094] S=0.63281 N=0.13437 neitherStop=0.99687 D=5.79255 [5.60155, 5.97622] ratioD=1.00000 halfGap=2.89627 [2.80078, 2.98811]
+RAW  RandB       我 T=6.86775,0.00741,0.06408,0.05953 W=0.02052,7.88843,1.65878,0.04126 callsT=0.73594,0.00000,0.00000,0.00156 callsW=0.00000,0.83750,0.17969,0.00156
+DIFF RandB       我 Δ1=6.86034 [6.54126, 7.15706] Δ2=6.80367 [6.49212, 7.10226] Δ3=7.86791 [7.62700, 8.10624] Δ4=1.63827 [1.37957, 1.90392] strictRawWins=0.75313,0.75313,0.87656,0.20469 Δstop=6.80822,7.84716,1.61752
+STRATUM RandB       我 after=。 swap=43/320 0.13437 D=6.15561 Δ1..4=7.22344,7.20866,8.58590,1.60444 neitherStop=0.99687
+STRATUM RandB       我 after=Han swap=42/320 0.13125 D=5.42948 Δ1..4=6.49724,6.39868,7.14992,1.67210 neitherStop=0.99687
+PAIR RandB       你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.23006 [0.19520, 0.26588] ratioD=0.03972 halfGap=-2.66621 [-2.77273, -2.55404]
+RAW  RandB       你 T=0.33267,0.00000,0.00179,0.00830 W=0.00000,0.25670,0.00000,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       你 Δ1=0.33267 [0.26930, 0.39898] Δ2=0.33088 [0.26701, 0.39607] Δ3=0.25670 [0.19857, 0.31516] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.14219,0.14219,0.11094,0.00000 Δstop=0.32437,0.25670,0.00000
+STRATUM RandB       你 after=。 swap=0/320 0.00000 D=0.26088 Δ1..4=0.36689,0.36331,0.31334,0.00000 neitherStop=1.00000
+STRATUM RandB       你 after=Han swap=0/320 0.00000 D=0.19924 Δ1..4=0.29845,0.29845,0.20007,0.00000 neitherStop=1.00000
+PAIR RandB       吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=1.90195 [1.79047, 2.02085] ratioD=0.32834 halfGap=-0.99432 [-1.10731, -0.87753]
+RAW  RandB       吾 T=3.90944,0.01155,0.36087,0.04614 W=0.00000,0.16134,0.00000,0.00000 callsT=0.17500,0.00000,0.01719,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       吾 Δ1=3.89789 [3.66007, 4.14181] Δ2=3.54857 [3.30438, 3.79836] Δ3=0.16134 [0.09012, 0.23474] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.63281,0.61719,0.03281,0.00000 Δstop=3.86330,0.16134,0.00000
+STRATUM RandB       吾 after=。 swap=0/320 0.00000 D=1.74852 Δ1..4=3.76457,3.19823,0.03127,0.00000 neitherStop=1.00000
+STRATUM RandB       吾 after=Han swap=0/320 0.00000 D=2.05538 Δ1..4=4.03122,3.89891,0.29141,0.00000 neitherStop=1.00000
+PAIR RandB       妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.26515 [0.21605, 0.31867] ratioD=0.04578 halfGap=-2.63112 [-2.73006, -2.51802]
+RAW  RandB       妳 T=0.43480,0.00000,0.00000,0.00408 W=0.00000,0.19101,0.00000,0.00000 callsT=0.00156,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       妳 Δ1=0.43480 [0.33987, 0.53437] Δ2=0.43480 [0.33987, 0.53437] Δ3=0.19101 [0.13482, 0.25462] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.11250,0.11250,0.05781,0.00000 Δstop=0.43073,0.19101,0.00000
+STRATUM RandB       妳 after=。 swap=0/320 0.00000 D=0.31107 Δ1..4=0.47296,0.47296,0.29836,0.00000 neitherStop=1.00000
+STRATUM RandB       妳 after=Han swap=0/320 0.00000 D=0.21924 Δ1..4=0.39665,0.39665,0.08365,0.00000 neitherStop=1.00000
+PAIR RandB       一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.09084 [0.07229, 0.11129] ratioD=0.01568 halfGap=-2.80544 [-2.90092, -2.70503]
+RAW  RandB       一 T=0.15127,0.00000,0.00000,0.00000 W=0.00471,0.06624,0.00398,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       一 Δ1=0.15127 [0.11852, 0.18623] Δ2=0.15127 [0.11852, 0.18623] Δ3=0.06153 [0.03856, 0.08646] Δ4=-0.00072 [-0.00828, 0.00752] strictRawWins=0.11406,0.11406,0.04688,0.00313 Δstop=0.15127,0.06624,0.00398
+STRATUM RandB       一 after=。 swap=0/320 0.00000 D=0.12262 Δ1..4=0.20628,0.20628,0.07792,0.00000 neitherStop=1.00000
+STRATUM RandB       一 after=Han swap=0/320 0.00000 D=0.05905 Δ1..4=0.09625,0.09625,0.04514,-0.00145 neitherStop=1.00000
+PAIR RandB       愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.30444 [0.27997, 0.33050] ratioD=0.05256 halfGap=-2.59184 [-2.68236, -2.49763]
+RAW  RandB       愛 T=0.46678,0.00000,0.00341,0.01014 W=0.00000,0.27762,0.00997,0.00383 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       愛 Δ1=0.46678 [0.41886, 0.51636] Δ2=0.46337 [0.41540, 0.51294] Δ3=0.27762 [0.23133, 0.32479] Δ4=0.00997 [0.00206, 0.01973] strictRawWins=0.29375,0.29219,0.16875,0.00781 Δstop=0.45665,0.27379,0.00614
+STRATUM RandB       愛 after=。 swap=0/320 0.00000 D=0.52767 Δ1..4=0.84738,0.84738,0.40760,0.00833 neitherStop=1.00000
+STRATUM RandB       愛 after=Han swap=0/320 0.00000 D=0.08120 Δ1..4=0.08619,0.07936,0.14764,0.01161 neitherStop=1.00000
+PAIR RandB       來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.07106 [0.05310, 0.09218] ratioD=0.01227 halfGap=-2.82521 [-2.91691, -2.72993]
+RAW  RandB       來 T=0.11457,0.00885,0.01699,0.01910 W=0.00254,0.07752,0.00851,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       來 Δ1=0.10572 [0.07388, 0.14232] Δ2=0.09758 [0.06562, 0.13481] Δ3=0.07498 [0.04893, 0.10450] Δ4=0.00597 [-0.00287, 0.01762] strictRawWins=0.06719,0.06719,0.04219,0.00469 Δstop=0.09547,0.07752,0.00851
+STRATUM RandB       來 after=。 swap=0/320 0.00000 D=0.06616 Δ1..4=0.10614,0.08941,0.05207,0.01702 neitherStop=1.00000
+STRATUM RandB       來 after=Han swap=0/320 0.00000 D=0.07596 Δ1..4=0.10530,0.10574,0.09789,-0.00508 neitherStop=1.00000
+PAIR RandB       月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.56936 [0.51360, 0.62110] ratioD=0.09829 halfGap=-2.32692 [-2.42487, -2.23165]
+RAW  RandB       月 T=1.17201,0.10975,0.34090,0.01938 W=0.03935,0.37253,0.09022,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB       月 Δ1=1.06227 [0.95626, 1.15571] Δ2=0.83111 [0.72933, 0.92818] Δ3=0.33319 [0.26231, 0.40754] Δ4=0.05087 [0.01274, 0.09052] strictRawWins=0.45312,0.42188,0.14688,0.04063 Δstop=1.15264,0.37253,0.09022
+STRATUM RandB       月 after=。 swap=0/320 0.00000 D=0.63643 Δ1..4=1.23194,1.01419,0.27343,0.02617 neitherStop=1.00000
+STRATUM RandB       月 after=Han swap=0/320 0.00000 D=0.50228 Δ1..4=0.89259,0.64802,0.39294,0.07558 neitherStop=1.00000
+PAIR RandB-sep   我 swap=86/640 0.13437 [0.10781, 0.16250] S=0.64062 N=0.13594 neitherStop=0.99062 D=5.79255 [5.60155, 5.97622] ratioD=1.00000 halfGap=2.89627 [2.80078, 2.98811]
+RAW  RandB-sep   我 T=6.86775,0.00741,0.06408,0.05953 W=0.02052,7.88843,1.65878,0.04126 callsT=0.73906,0.00000,0.00000,0.00625 callsW=0.00000,0.86562,0.19062,0.00313
+DIFF RandB-sep   我 Δ1=6.86034 [6.54126, 7.15706] Δ2=6.80367 [6.49212, 7.10226] Δ3=7.86791 [7.62700, 8.10624] Δ4=1.63827 [1.37957, 1.90392] strictRawWins=0.75313,0.75313,0.87656,0.20469 Δstop=6.80822,7.84716,1.61752
+STRATUM RandB-sep   我 after=。 swap=44/320 0.13750 D=6.15561 Δ1..4=7.22344,7.20866,8.58590,1.60444 neitherStop=0.99687
+STRATUM RandB-sep   我 after=Han swap=42/320 0.13125 D=5.42948 Δ1..4=6.49724,6.39868,7.14992,1.67210 neitherStop=0.98438
+PAIR RandB-sep   你 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.23006 [0.19520, 0.26588] ratioD=0.03972 halfGap=-2.66621 [-2.77273, -2.55404]
+RAW  RandB-sep   你 T=0.33267,0.00000,0.00179,0.00830 W=0.00000,0.25670,0.00000,0.00000 callsT=0.00156,0.00000,0.00000,0.00000 callsW=0.00000,0.04844,0.00000,0.00000
+DIFF RandB-sep   你 Δ1=0.33267 [0.26930, 0.39898] Δ2=0.33088 [0.26701, 0.39607] Δ3=0.25670 [0.19857, 0.31516] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.14219,0.14219,0.11094,0.00000 Δstop=0.32437,0.25670,0.00000
+STRATUM RandB-sep   你 after=。 swap=0/320 0.00000 D=0.26088 Δ1..4=0.36689,0.36331,0.31334,0.00000 neitherStop=1.00000
+STRATUM RandB-sep   你 after=Han swap=0/320 0.00000 D=0.19924 Δ1..4=0.29845,0.29845,0.20007,0.00000 neitherStop=1.00000
+PAIR RandB-sep   吾 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00937 N=0.00000 neitherStop=0.99375 D=1.90195 [1.79047, 2.02085] ratioD=0.32834 halfGap=-0.99432 [-1.10731, -0.87753]
+RAW  RandB-sep   吾 T=3.90944,0.01155,0.36087,0.04614 W=0.00000,0.16134,0.00000,0.00000 callsT=0.62813,0.00156,0.06094,0.00625 callsW=0.00000,0.03125,0.00000,0.00000
+DIFF RandB-sep   吾 Δ1=3.89789 [3.66007, 4.14181] Δ2=3.54857 [3.30438, 3.79836] Δ3=0.16134 [0.09012, 0.23474] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.63281,0.61719,0.03281,0.00000 Δstop=3.86330,0.16134,0.00000
+STRATUM RandB-sep   吾 after=。 swap=0/320 0.00000 D=1.74852 Δ1..4=3.76457,3.19823,0.03127,0.00000 neitherStop=1.00000
+STRATUM RandB-sep   吾 after=Han swap=0/320 0.00000 D=2.05538 Δ1..4=4.03122,3.89891,0.29141,0.00000 neitherStop=0.98750
+PAIR RandB-sep   妳 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00156 N=0.00000 neitherStop=1.00000 D=0.26515 [0.21605, 0.31867] ratioD=0.04578 halfGap=-2.63112 [-2.73006, -2.51802]
+RAW  RandB-sep   妳 T=0.43480,0.00000,0.00000,0.00408 W=0.00000,0.19101,0.00000,0.00000 callsT=0.07344,0.00000,0.00000,0.00000 callsW=0.00000,0.05156,0.00000,0.00000
+DIFF RandB-sep   妳 Δ1=0.43480 [0.33987, 0.53437] Δ2=0.43480 [0.33987, 0.53437] Δ3=0.19101 [0.13482, 0.25462] Δ4=0.00000 [0.00000, 0.00000] strictRawWins=0.11250,0.11250,0.05781,0.00000 Δstop=0.43073,0.19101,0.00000
+STRATUM RandB-sep   妳 after=。 swap=0/320 0.00000 D=0.31107 Δ1..4=0.47296,0.47296,0.29836,0.00000 neitherStop=1.00000
+STRATUM RandB-sep   妳 after=Han swap=0/320 0.00000 D=0.21924 Δ1..4=0.39665,0.39665,0.08365,0.00000 neitherStop=1.00000
+PAIR RandB-sep   一 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.09084 [0.07229, 0.11129] ratioD=0.01568 halfGap=-2.80544 [-2.90092, -2.70503]
+RAW  RandB-sep   一 T=0.15127,0.00000,0.00000,0.00000 W=0.00471,0.06624,0.00398,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00000,0.00000,0.00000
+DIFF RandB-sep   一 Δ1=0.15127 [0.11852, 0.18623] Δ2=0.15127 [0.11852, 0.18623] Δ3=0.06153 [0.03856, 0.08646] Δ4=-0.00072 [-0.00828, 0.00752] strictRawWins=0.11406,0.11406,0.04688,0.00313 Δstop=0.15127,0.06624,0.00398
+STRATUM RandB-sep   一 after=。 swap=0/320 0.00000 D=0.12262 Δ1..4=0.20628,0.20628,0.07792,0.00000 neitherStop=1.00000
+STRATUM RandB-sep   一 after=Han swap=0/320 0.00000 D=0.05905 Δ1..4=0.09625,0.09625,0.04514,-0.00145 neitherStop=1.00000
+PAIR RandB-sep   愛 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.30444 [0.27997, 0.33050] ratioD=0.05256 halfGap=-2.59184 [-2.68236, -2.49763]
+RAW  RandB-sep   愛 T=0.46678,0.00000,0.00341,0.01014 W=0.00000,0.27762,0.00997,0.00383 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00313,0.00000,0.00000
+DIFF RandB-sep   愛 Δ1=0.46678 [0.41886, 0.51636] Δ2=0.46337 [0.41540, 0.51294] Δ3=0.27762 [0.23133, 0.32479] Δ4=0.00997 [0.00206, 0.01973] strictRawWins=0.29375,0.29219,0.16875,0.00781 Δstop=0.45665,0.27379,0.00614
+STRATUM RandB-sep   愛 after=。 swap=0/320 0.00000 D=0.52767 Δ1..4=0.84738,0.84738,0.40760,0.00833 neitherStop=1.00000
+STRATUM RandB-sep   愛 after=Han swap=0/320 0.00000 D=0.08120 Δ1..4=0.08619,0.07936,0.14764,0.01161 neitherStop=1.00000
+PAIR RandB-sep   來 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.07106 [0.05310, 0.09218] ratioD=0.01227 halfGap=-2.82521 [-2.91691, -2.72993]
+RAW  RandB-sep   來 T=0.11457,0.00885,0.01699,0.01910 W=0.00254,0.07752,0.00851,0.00000 callsT=0.00000,0.00000,0.00000,0.00000 callsW=0.00000,0.00469,0.00000,0.00000
+DIFF RandB-sep   來 Δ1=0.10572 [0.07388, 0.14232] Δ2=0.09758 [0.06562, 0.13481] Δ3=0.07498 [0.04893, 0.10450] Δ4=0.00597 [-0.00287, 0.01762] strictRawWins=0.06719,0.06719,0.04219,0.00469 Δstop=0.09547,0.07752,0.00851
+STRATUM RandB-sep   來 after=。 swap=0/320 0.00000 D=0.06616 Δ1..4=0.10614,0.08941,0.05207,0.01702 neitherStop=1.00000
+STRATUM RandB-sep   來 after=Han swap=0/320 0.00000 D=0.07596 Δ1..4=0.10530,0.10574,0.09789,-0.00508 neitherStop=1.00000
+PAIR RandB-sep   月 swap=0/640 0.00000 [0.00000, 0.00000] S=0.00000 N=0.00000 neitherStop=1.00000 D=0.56936 [0.51360, 0.62110] ratioD=0.09829 halfGap=-2.32692 [-2.42487, -2.23165]
+RAW  RandB-sep   月 T=1.17201,0.10975,0.34090,0.01938 W=0.03935,0.37253,0.09022,0.00000 callsT=0.01406,0.00000,0.00000,0.00000 callsW=0.00000,0.09531,0.01719,0.00000
+DIFF RandB-sep   月 Δ1=1.06227 [0.95626, 1.15571] Δ2=0.83111 [0.72933, 0.92818] Δ3=0.33319 [0.26231, 0.40754] Δ4=0.05087 [0.01274, 0.09052] strictRawWins=0.45312,0.42188,0.14688,0.04063 Δstop=1.15264,0.37253,0.09022
+STRATUM RandB-sep   月 after=。 swap=0/320 0.00000 D=0.63643 Δ1..4=1.23194,1.01419,0.27343,0.02617 neitherStop=1.00000
+STRATUM RandB-sep   月 after=Han swap=0/320 0.00000 D=0.50228 Δ1..4=0.89259,0.64802,0.39294,0.07558 neitherStop=1.00000
+E PASS raw lower bounds positive and both fits strict swap >=0.70 lower>0.50. Secondary neither on 。 >=0.70 True
+X PASS narrow rule. Full transfer: none
+B A minus ReLU macroF1 0.70984 [0.69696, 0.72202] bar True
+B A minus ReLU swap 0.70156 [0.66563, 0.73598] bar True
+B A minus RandA macroF1 0.23402 [0.21873, 0.25010] bar True
+B A minus RandA swap 0.47031 [0.42969, 0.50941] bar True
+B A minus RandB macroF1 0.22154 [0.20265, 0.24108] bar True
+B A minus RandB swap 0.56875 [0.52813, 0.60938] bar True
+Stress A minus ReLU-sep macroF1 0.83953 [0.83047, 0.84845] bar True
+Stress A minus ReLU-sep swap 0.25469 [0.20781, 0.30000] bar True
+Stress A minus RandA-sep macroF1 0.32641 [0.31064, 0.34283] bar True
+Stress A minus RandA-sep swap 0.46562 [0.42500, 0.50469] bar True
+Stress A minus RandB-sep macroF1 0.25711 [0.23833, 0.27643] bar True
+Stress A minus RandB-sep swap 0.56719 [0.52656, 0.60781] bar True
+B B minus ReLU macroF1 0.72536 [0.71284, 0.73716] bar True
+B B minus ReLU swap 0.78125 [0.74844, 0.81098] bar True
+B B minus RandA macroF1 0.24953 [0.23300, 0.26660] bar True
+B B minus RandA swap 0.55000 [0.51094, 0.58750] bar True
+B B minus RandB macroF1 0.23706 [0.21774, 0.25617] bar True
+B B minus RandB swap 0.64844 [0.61246, 0.68281] bar True
+Stress B minus ReLU-sep macroF1 0.85505 [0.84615, 0.86346] bar True
+Stress B minus ReLU-sep swap 0.33437 [0.28750, 0.37969] bar True
+Stress B minus RandA-sep macroF1 0.34193 [0.32570, 0.35840] bar True
+Stress B minus RandA-sep swap 0.54531 [0.50781, 0.58281] bar True
+Stress B minus RandB-sep macroF1 0.27263 [0.25363, 0.29166] bar True
+Stress B minus RandB-sep swap 0.64687 [0.60938, 0.68125] bar True
+B PASS both fits exceed each joint comparator on both metrics by >=0.05 lower>0
+tsv natural.tsv.gz sha256 e8208e6584c571f8140834e1acef17eec44ef099add3a635389a7d751eca5aaa
+tsv forced.tsv.gz sha256 765169d45a24481785a86ac965d197e6cec55cee747ff08d089030d3a6263a5c
+tsv prefixes.tsv sha256 631c996af3dc687b939854aaf5ca9b74896187082af8a67e2913af5340fe1893
+Ritual only seed=20261227: ~月生來何歲？有一字何人？
+一字何共我？
+月。
+我來。
+我在聽見你了，來不來。
+我問你。
+我聽見你時愛。
+愛你。
+春來何人？
+有夢的一天。
+可給你。
+可給你。
+你
+Frozen fits and choices, PREREG and D94 source unchanged PASS
+weights end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[93.6s] VERDICT D144 SUPPORTED 4/4 E=True H=True X=True B=True; weights unchanged
+
+EXPLORATORY D144 — 2026-12-27 see ADDENDUM.md; arithmetic recount and overlap only, primary decisions unchanged.
+primary output sha256 c400e5dc617699b486dd80acb703371621d70c9597ab5846ef5e2ea3ec1f85e6
+addendum sha256 34be795f8e1709f96105aff39e64f1283e012f2ac399e21d5f4324409439840f overlap.py sha256 46baacdec3e97d304882474233e78867e7b7ab20f92d3bbd91086f45bee88b68
+RECOUNT PASS from tables: 2048 poems; 10 detector pairs, all natural TP/calls/truth, macro F1, 640 prefix hashes, 80 forced strict swap counts.
+Strict swaps for 我 on same prefixes: both=420/640 (0.65625) Aonly=29 Bonly=80 neither=111
+Natural true Tilde→我: both=1479/1514 (0.97688) Aonly=5 Bonly=18 neither=12
+Natural true White→我: both=1297/1546 (0.83894) Aonly=35 Bonly=111 neither=103
+Natural true space→我: both=599/648 (0.92438) Aonly=13 Bonly=24 neither=12
+Natural true newline→我: both=698/898 (0.77728) Aonly=22 Bonly=87 neither=91
+End appendix. No refit or new model access.

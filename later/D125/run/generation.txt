@@ -1,0 +1,18 @@
+writer.py sha256 eb0b35f486b0a93d7ba0acb323e594bb4f415db792b979cfbc7cb29a7e060eab
+PREREG.md sha256 d2afa8ed4c43b5f92fa69c23d9c7bd1d87a5e12996171b1a5a7c4e6d4af63e0b
+weights start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D125 on/off x keep L0H0 L1H0 both: position.0 only, position.1 and position.2 intact; dpy CPU torch=2.16.0+cpu float64 threads=1
+prompt ~ draws=80 temp=0.85 mask=1 seeds 271250000..271251023 n=1024 per arm generated steps=81920 arms=8
+D09 seeds 1..24 stock raw gate=0.261 induction t=20..79 834/1032=0.808 forward/slots max_abs=2.61e-15
+keep_on exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=8.88e-16 causal all heads live
+L0_on exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=1.36e-15 causal all heads live
+L1_on exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=1.67e-15 causal all heads live
+both_on exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=1.55e-15 causal all heads live
+keep_off exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=1.5e-15 causal all heads live
+L0_off exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=9.99e-16 causal all heads live
+L1_off exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=1.11e-15 causal all heads live
+both_off exact generate=2/2 max_abs prob,slots,normalization,H0+5 control=9.99e-16 causal all heads live
+reference, shifted key writer and causal gates PASS
+pages.jsonl.gz sha256 200a36697fde084f969c04ea311d4a0501957ee417dd3809765f0ab5bd9632d5
+weights end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D125 generation PASS

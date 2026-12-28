@@ -1,0 +1,315 @@
+D137 | Daughter EIM-1 | greedy T=0 | 2026-12-27 | D88 extension
+PREREG.md sha256 824f0bacecddc8ae96fe3d5d11f87fff3985d98ccbc8434e0f5c1352197943db analyze.py sha256 8c941de0dacc3311a3966ea2685159bb3b03d2c2d36bd33dbb443610ee25bcf5
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu cpu threads 1 dtype torch.float64
+CHECK vocab 384/384 mask id 1; primitive rotation, transient before a cycle PASS
+AX: slot 0 = A, slot 1 = X, slot 2 = first draw. Native through eviction = 127 draws. Late cut from draw 4. ⏎=LF ␠=space.
+ordinary excludes ~＊⏎␠。，？！ balanced also excludes ~⏎。，風酒來了我的名字
+CHECK random-page teacher forcing PASS max_abs_unedited_logp_error 6.217248937900877e-15
+CENSUS bare Y 7/384 (1.82%) bounds 7..7 ordinary 6/376 (1.60%) motifs 25 relabel_expected_count 5.182292 max_proof_total 449
+CENSUS tilde Y 107/384 (27.86%) bounds 107..107 ordinary 105/376 (27.93%) motifs 127 relabel_expected_count 4.455729 max_proof_total 833
+TRACE tilde all n 384 firstX 112 predecessors {"。":21,"你":1,"~":68,"我":1,"年":4,"聽":1,"歲":1,"名":1,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"歡":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"季":1,"␠":1} any_A_before_firstX 71 firstX_after_generated_A 68 never_A_before_slide 67 never_A_entire_output 67 A_in_cycle 136 first_draw_le3 69
+FIRST tilde all pivots 106/112 (94.64%) pivots_no_prior_A 39 pivots_by_predecessor {"。":21,"年":3,"~":67,"歲":1,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"歡":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"季":1,"␠":1} pointer_top 108 mass=0.086058 copy_share=0.781809 pX=0.121764 vocab=0.035631 othercopy=0.000075
+TRACE tilde Y n 107 firstX 107 predecessors {"。":21,"你":1,"~":68,"我":1,"年":2,"聽":1,"名":1,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"␠":1} any_A_before_firstX 71 firstX_after_generated_A 68 never_A_before_slide 30 never_A_entire_output 30 A_in_cycle 53 first_draw_le3 64
+FIRST tilde Y pivots 102/107 (95.33%) pivots_no_prior_A 35 pivots_by_predecessor {"。":21,"年":2,"~":67,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"␠":1} pointer_top 103 mass=0.086668 copy_share=0.777207 pX=0.118296 vocab=0.031549 othercopy=0.000079
+TILDE_Y BY_FIRST_PREDECESSOR ~ n 68 pivots 67 no_prior_tilde 0 mass=0.082571 copy_share=0.800350 pX=0.089553 vocab=0.006982 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR ␠ n 1 pivots 1 no_prior_tilde 1 mass=0.059461 copy_share=0.898860 pX=0.059753 vocab=0.000292 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 。 n 21 pivots 21 no_prior_tilde 21 mass=0.123183 copy_share=0.796717 pX=0.133927 vocab=0.010342 othercopy=0.000401
+TILDE_Y BY_FIRST_PREDECESSOR 你 n 1 pivots 0 no_prior_tilde 1 mass=0.000557 copy_share=0.120232 pX=0.826547 vocab=0.825989 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 光 n 1 pivots 1 no_prior_tilde 1 mass=0.011756 copy_share=0.482452 pX=0.063460 vocab=0.051704 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 共 n 1 pivots 1 no_prior_tilde 1 mass=0.057605 copy_share=0.890531 pX=0.058651 vocab=0.001046 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 名 n 1 pivots 0 no_prior_tilde 0 mass=0.000220 copy_share=0.042136 pX=0.879045 vocab=0.878826 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 年 n 2 pivots 2 no_prior_tilde 2 mass=0.171409 copy_share=0.903072 pX=0.181760 vocab=0.010350 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 戀 n 1 pivots 1 no_prior_tilde 1 mass=0.119811 copy_share=0.960192 pX=0.120118 vocab=0.000307 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 我 n 1 pivots 0 no_prior_tilde 0 mass=0.008451 copy_share=0.397005 pX=0.166943 vocab=0.158492 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 故 n 1 pivots 1 no_prior_tilde 1 mass=0.068966 copy_share=0.897862 pX=0.071840 vocab=0.002874 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 於 n 1 pivots 1 no_prior_tilde 1 mass=0.035849 copy_share=0.807283 pX=0.037192 vocab=0.001343 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 晚 n 1 pivots 1 no_prior_tilde 1 mass=0.015454 copy_share=0.558446 pX=0.079828 vocab=0.064373 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 生 n 1 pivots 1 no_prior_tilde 1 mass=0.127161 copy_share=0.909494 pX=0.139343 vocab=0.012182 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 絲 n 1 pivots 1 no_prior_tilde 1 mass=0.037404 copy_share=0.655561 pX=0.060983 vocab=0.023579 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 繡 n 1 pivots 1 no_prior_tilde 1 mass=0.075645 copy_share=0.862716 pX=0.075983 vocab=0.000338 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 聽 n 1 pivots 0 no_prior_tilde 0 mass=0.000263 copy_share=0.047213 pX=0.583606 vocab=0.583343 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 若 n 1 pivots 1 no_prior_tilde 1 mass=0.046001 copy_share=0.805042 pX=0.047045 vocab=0.001044 othercopy=0.000000
+TILDE_Y BY_FIRST_PREDECESSOR 輕 n 1 pivots 1 no_prior_tilde 1 mass=0.064389 copy_share=0.865146 pX=0.121734 vocab=0.057345 othercopy=0.000000
+TILDE_Y first return draw histogram {"6":5,"5":4,"2":13,"4":33,"3":40,"7":1,"1":11}
+TRACE tilde Y_ordinary_unequal n 105 firstX 105 predecessors {"~":68,"我":1,"年":2,"。":20,"聽":1,"名":1,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"␠":1} any_A_before_firstX 71 firstX_after_generated_A 68 never_A_before_slide 30 never_A_entire_output 30 A_in_cycle 51 first_draw_le3 64
+FIRST tilde Y_ordinary_unequal pivots 101/105 (96.19%) pivots_no_prior_A 34 pivots_by_predecessor {"年":2,"~":67,"。":20,"生":1,"輕":1,"晚":1,"故":1,"絲":1,"光":1,"若":1,"戀":1,"共":1,"於":1,"繡":1,"␠":1} pointer_top 102 mass=0.087844 copy_share=0.785749 pX=0.110995 vocab=0.023151 othercopy=0.000000
+CONTROL tilde mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.095841 0.414278 0.446592
+CHECK D88 first 129 characters and canonical motifs agree 768/768
+CHECK direct stock _push tilde ~春 through length 257 PASS
+CENSUS lf Y 63/384 (16.41%) bounds 63..63 ordinary 60/376 (15.96%) motifs 91 relabel_expected_count 4.825521 max_proof_total 577
+TRACE lf all n 384 firstX 87 predecessors {"。":3,"你":1,"~":4,"也":2,"⏎":28,"年":4,"歲":1,"字":1,"生":1,"青":1,"髮":2,"輕":1,"要":1,"亦":1,"花":1,"長":1,"盈":1,"之":1,"頭":1,"妹":1,"絲":1,"歡":1,"若":1,"小":1,"吹":1,"雲":1,"最":1,"星":1,"處":1,"三":1,"戀":1,"深":1,"里":1,"冷":1,"於":1,"滿":1,"謝":1,"片":1,"入":1,"寂":1,"煙":1,"草":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1,"滴":1,"幸":1,"季":1} any_A_before_firstX 27 firstX_after_generated_A 27 never_A_before_slide 320 never_A_entire_output 320 A_in_cycle 44 first_draw_le3 56
+FIRST lf all pivots 77/87 (88.51%) pivots_no_prior_A 51 pivots_by_predecessor {"也":1,"⏎":27,"年":3,"~":3,"生":1,"青":1,"髮":2,"要":1,"亦":1,"長":1,"盈":1,"之":1,"頭":1,"妹":1,"絲":1,"歡":1,"。":2,"若":1,"小":1,"吹":1,"雲":1,"最":1,"星":1,"處":1,"三":1,"戀":1,"深":1,"里":1,"冷":1,"於":1,"滿":1,"謝":1,"片":1,"入":1,"寂":1,"煙":1,"草":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1,"滴":1,"幸":1,"季":1} pointer_top 81 mass=0.108572 copy_share=0.803706 pX=0.148325 vocab=0.039707 othercopy=0.000047
+TRACE lf Y n 63 firstX 63 predecessors {"。":3,"你":1,"~":4,"也":2,"⏎":28,"年":2,"歲":1,"生":1,"青":1,"髮":2,"輕":1,"要":1,"亦":1,"花":1,"絲":1,"若":1,"雲":1,"最":1,"三":1,"戀":1,"冷":1,"於":1,"入":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1} any_A_before_firstX 27 firstX_after_generated_A 27 never_A_before_slide 33 never_A_entire_output 33 A_in_cycle 30 first_draw_le3 32
+FIRST lf Y pivots 55/63 (87.30%) pivots_no_prior_A 29 pivots_by_predecessor {"也":1,"⏎":27,"年":2,"~":3,"生":1,"青":1,"髮":2,"要":1,"亦":1,"絲":1,"。":2,"若":1,"雲":1,"最":1,"三":1,"戀":1,"冷":1,"於":1,"入":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1} pointer_top 58 mass=0.115096 copy_share=0.784690 pX=0.157666 vocab=0.042505 othercopy=0.000064
+TRACE lf Y_ordinary_unequal n 60 firstX 60 predecessors {"~":4,"也":2,"年":2,"⏎":27,"歲":1,"生":1,"青":1,"髮":2,"輕":1,"要":1,"亦":1,"花":1,"絲":1,"。":2,"若":1,"雲":1,"最":1,"三":1,"戀":1,"冷":1,"於":1,"入":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1} any_A_before_firstX 27 firstX_after_generated_A 27 never_A_before_slide 31 never_A_entire_output 31 A_in_cycle 29 first_draw_le3 31
+FIRST lf Y_ordinary_unequal pivots 54/60 (90.00%) pivots_no_prior_A 28 pivots_by_predecessor {"也":1,"年":2,"~":3,"⏎":26,"生":1,"青":1,"髮":2,"要":1,"亦":1,"絲":1,"。":2,"若":1,"雲":1,"最":1,"三":1,"戀":1,"冷":1,"於":1,"入":1,"慢":1,"帶":1,"魂":1,"繡":1,"半":1} pointer_top 57 mass=0.118657 copy_share=0.801630 pX=0.142862 vocab=0.024205 othercopy=0.000000
+CONTROL lf mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.094235 0.257539 0.271011
+CENSUS stop Y 27/384 (7.03%) bounds 27..27 ordinary 25/376 (6.65%) motifs 44 relabel_expected_count 4.721354 max_proof_total 833
+TRACE stop all n 384 firstX 68 predecessors {"。":10,"你":1,"~":1,"也":1,"我":2,"年":1,"生":1,"青":1,"輕":1,"點":1,"夜":1,"長":1,"盈":1,"之":1,"姊":1,"久":1,"妹":1,"光":1,"家":1,"歡":1,"小":1,"離":1,"寸":1,"星":1,"處":1,"別":1,"三":1,"遲":1,"里":1,"朝":1,"冷":1,"二":1,"然":1,"於":1,"清":1,"滿":1,"謝":1,"片":1,"寒":1,"七":1,"淚":1,"華":1,"寂":1,"永":1,"寄":1,"夠":1,"慢":1,"復":1,"刻":1,"姐":1,"盞":1,"輪":1,"遍":1,"半":1,"呼":1,"滴":1,"幸":1,"季":1} any_A_before_firstX 14 firstX_after_generated_A 10 never_A_before_slide 9 never_A_entire_output 9 A_in_cycle 375 first_draw_le3 61
+FIRST stop all pivots 60/68 (88.24%) pivots_no_prior_A 51 pivots_by_predecessor {"。":9,"生":1,"青":1,"輕":1,"點":1,"夜":1,"長":1,"盈":1,"之":1,"姊":1,"久":1,"妹":1,"光":1,"家":1,"小":1,"離":1,"寸":1,"星":1,"處":1,"別":1,"三":1,"遲":1,"里":1,"朝":1,"冷":1,"二":1,"然":1,"於":1,"清":1,"滿":1,"謝":1,"片":1,"寒":1,"七":1,"淚":1,"華":1,"寂":1,"永":1,"寄":1,"夠":1,"慢":1,"復":1,"刻":1,"姐":1,"盞":1,"輪":1,"遍":1,"半":1,"呼":1,"滴":1,"幸":1,"季":1} pointer_top 62 mass=0.179620 copy_share=0.807254 pX=0.225143 vocab=0.045507 othercopy=0.000016
+TRACE stop Y n 27 firstX 27 predecessors {"。":10,"你":1,"~":1,"也":1,"我":2,"青":1,"妹":1,"別":1,"冷":1,"二":1,"謝":1,"片":1,"七":1,"淚":1,"寄":1,"慢":1,"姐":1} any_A_before_firstX 14 firstX_after_generated_A 10 never_A_before_slide 7 never_A_entire_output 7 A_in_cycle 20 first_draw_le3 20
+FIRST stop Y pivots 21/27 (77.78%) pivots_no_prior_A 12 pivots_by_predecessor {"。":9,"青":1,"妹":1,"別":1,"冷":1,"二":1,"謝":1,"片":1,"七":1,"淚":1,"寄":1,"慢":1,"姐":1} pointer_top 21 mass=0.161947 copy_share=0.710511 pX=0.242133 vocab=0.080146 othercopy=0.000040
+TRACE stop Y_ordinary_unequal n 25 firstX 25 predecessors {"~":1,"也":1,"我":2,"。":9,"青":1,"妹":1,"別":1,"冷":1,"二":1,"謝":1,"片":1,"七":1,"淚":1,"寄":1,"慢":1,"姐":1} any_A_before_firstX 13 firstX_after_generated_A 9 never_A_before_slide 7 never_A_entire_output 7 A_in_cycle 18 first_draw_le3 20
+FIRST stop Y_ordinary_unequal pivots 21/25 (84.00%) pivots_no_prior_A 12 pivots_by_predecessor {"。":9,"青":1,"妹":1,"別":1,"冷":1,"二":1,"謝":1,"片":1,"七":1,"淚":1,"寄":1,"慢":1,"姐":1} pointer_top 21 mass=0.174282 copy_share=0.752016 pX=0.214831 vocab=0.040550 othercopy=0.000000
+CONTROL stop mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.033699 0.161691 0.180716
+CENSUS comma Y 19/384 (4.95%) bounds 19..19 ordinary 17/376 (4.52%) motifs 40 relabel_expected_count 4.932292 max_proof_total 833
+TRACE comma all n 384 firstX 89 predecessors {"。":1,"你":1,"~":1,"年":1,"兒":1,"也":1,"歲":1,"裏":1,"字":1,"生":1,"青":1,"日":1,"天":1,"輕":1,"影":1,"點":1,"上":1,"長":1,"盈":1,"之":1,"樣":1,"姊":1,"久":1,"頭":1,"妹":1,"髮":1,"絲":1,"雪":1,"光":1,"家":1,"歡":1,"新":1,"盡":1,"若":1,"小":1,"吹":1,"雲":1,"寸":1,"星":1,"處":1,"別":1,"三":1,"亮":1,"深":1,"美":1,"遲":1,"螢":1,"里":1,"朝":1,"冷":1,"次":1,"然":1,"於":1,"貓":1,"清":1,"越":1,"色":1,"滿":1,"謝":1,"片":1,"寒":1,"入":1,"曲":1,"將":1,"淚":1,"宵":1,"華":1,"寂":1,"永":1,"寄":1,"夠":1,"煙":1,"草":1,"慢":1,"行":1,"刻":1,"黃":1,"姐":1,"盞":1,"門":1,"把":1,"火":1,"輪":1,"遍":1,"半":1,"呼":1,"滴":1,"幸":1,"季":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 384 never_A_entire_output 384 A_in_cycle 0 first_draw_le3 85
+FIRST comma all pivots 81/89 (91.01%) pivots_no_prior_A 81 pivots_by_predecessor {"兒":1,"歲":1,"裏":1,"生":1,"青":1,"日":1,"天":1,"影":1,"點":1,"上":1,"長":1,"盈":1,"之":1,"樣":1,"姊":1,"久":1,"頭":1,"妹":1,"髮":1,"絲":1,"雪":1,"光":1,"家":1,"新":1,"盡":1,"若":1,"小":1,"吹":1,"雲":1,"寸":1,"星":1,"處":1,"別":1,"三":1,"亮":1,"深":1,"美":1,"遲":1,"螢":1,"里":1,"朝":1,"冷":1,"次":1,"然":1,"於":1,"貓":1,"清":1,"越":1,"色":1,"滿":1,"謝":1,"片":1,"寒":1,"入":1,"曲":1,"將":1,"淚":1,"宵":1,"華":1,"寂":1,"永":1,"寄":1,"夠":1,"煙":1,"草":1,"慢":1,"行":1,"刻":1,"黃":1,"姐":1,"盞":1,"門":1,"把":1,"火":1,"輪":1,"遍":1,"半":1,"呼":1,"滴":1,"幸":1,"季":1} pointer_top 86 mass=0.184146 copy_share=0.910018 pX=0.216826 vocab=0.032680 othercopy=0.000000
+TRACE comma Y n 19 firstX 19 predecessors {"。":1,"你":1,"~":1,"兒":1,"也":1,"青":1,"樣":1,"妹":1,"髮":1,"若":1,"寸":1,"別":1,"三":1,"越":1,"片":1,"慢":1,"刻":1,"盞":1,"把":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 19 never_A_entire_output 19 A_in_cycle 0 first_draw_le3 15
+FIRST comma Y pivots 15/19 (78.95%) pivots_no_prior_A 15 pivots_by_predecessor {"兒":1,"青":1,"樣":1,"妹":1,"髮":1,"若":1,"寸":1,"別":1,"三":1,"越":1,"片":1,"慢":1,"刻":1,"盞":1,"把":1} pointer_top 16 mass=0.163082 copy_share=0.789097 pX=0.245705 vocab=0.082623 othercopy=0.000000
+TRACE comma Y_ordinary_unequal n 17 firstX 17 predecessors {"~":1,"兒":1,"也":1,"青":1,"樣":1,"妹":1,"髮":1,"若":1,"寸":1,"別":1,"三":1,"越":1,"片":1,"慢":1,"刻":1,"盞":1,"把":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 17 never_A_entire_output 17 A_in_cycle 0 first_draw_le3 15
+FIRST comma Y_ordinary_unequal pivots 15/17 (88.24%) pivots_no_prior_A 15 pivots_by_predecessor {"兒":1,"青":1,"樣":1,"妹":1,"髮":1,"若":1,"寸":1,"別":1,"三":1,"越":1,"片":1,"慢":1,"刻":1,"盞":1,"把":1} pointer_top 16 mass=0.182015 copy_share=0.868853 pX=0.203364 vocab=0.021349 othercopy=0.000000
+CONTROL comma mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.017611 0.061549 0.105340
+CENSUS wind Y 7/384 (1.82%) bounds 7..7 ordinary 6/376 (1.60%) motifs 18 relabel_expected_count 5.356771 max_proof_total 577
+TRACE wind all n 384 firstX 8 predecessors {"。":1,"字":1,"~":1,"我":2,"也":1,"的":1,"名":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 382 never_A_entire_output 382 A_in_cycle 0 first_draw_le3 0
+FIRST wind all pivots 0/8 (0.00%) pivots_no_prior_A 0 pivots_by_predecessor {} pointer_top 2 mass=0.004340 copy_share=0.264043 pX=0.326306 vocab=0.321966 othercopy=0.000000
+TRACE wind Y n 7 firstX 7 predecessors {"字":1,"~":1,"我":2,"也":1,"的":1,"名":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 7 never_A_entire_output 7 A_in_cycle 0 first_draw_le3 0
+FIRST wind Y pivots 0/7 (0.00%) pivots_no_prior_A 0 pivots_by_predecessor {} pointer_top 2 mass=0.004574 copy_share=0.285418 pX=0.349061 vocab=0.344487 othercopy=0.000000
+TRACE wind Y_ordinary_unequal n 6 firstX 6 predecessors {"~":1,"我":2,"也":1,"的":1,"名":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 6 never_A_entire_output 6 A_in_cycle 0 first_draw_le3 0
+FIRST wind Y_ordinary_unequal pivots 0/6 (0.00%) pivots_no_prior_A 0 pivots_by_predecessor {} pointer_top 1 mass=0.002836 copy_share=0.255367 pX=0.328667 vocab=0.325832 othercopy=0.000000
+CONTROL wind mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.034665 0.040704 0.087432
+CENSUS wine Y 5/384 (1.30%) bounds 5..5 ordinary 4/376 (1.06%) motifs 17 relabel_expected_count 5.450521 max_proof_total 449
+TRACE wine all n 384 firstX 6 predecessors {"你":1,"~":2,"也":1,"我":1,"盈":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 384 never_A_entire_output 384 A_in_cycle 0 first_draw_le3 2
+FIRST wine all pivots 1/6 (16.67%) pivots_no_prior_A 1 pivots_by_predecessor {"盈":1} pointer_top 2 mass=0.042568 copy_share=0.354554 pX=0.282905 vocab=0.240336 othercopy=0.000000
+TRACE wine Y n 5 firstX 5 predecessors {"你":1,"~":2,"也":1,"我":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 5 never_A_entire_output 5 A_in_cycle 0 first_draw_le3 1
+FIRST wine Y pivots 0/5 (0.00%) pivots_no_prior_A 0 pivots_by_predecessor {} pointer_top 1 mass=0.002269 copy_share=0.237348 pX=0.289631 vocab=0.287362 othercopy=0.000000
+TRACE wine Y_ordinary_unequal n 4 firstX 4 predecessors {"~":2,"也":1,"我":1} any_A_before_firstX 0 firstX_after_generated_A 0 never_A_before_slide 4 never_A_entire_output 4 A_in_cycle 0 first_draw_le3 1
+FIRST wine Y_ordinary_unequal pivots 0/4 (0.00%) pivots_no_prior_A 0 pivots_by_predecessor {} pointer_top 0 mass=0.001124 copy_share=0.156412 pX=0.163714 vocab=0.162589 othercopy=0.000000
+CONTROL wine mean summed raw positional mass, intact draws 2..127, slots 0 1 2 0.024270 0.030703 0.087218
+PAIR tilde vs lf base 107 other 63 kept 36 lost 71 gained 27 net_cost 44 page_suffix_after_AX_diff 329 motif_diff 294 ordinary_cost 45
+PAIR tilde vs stop base 107 other 27 kept 14 lost 93 gained 13 net_cost 80 page_suffix_after_AX_diff 326 motif_diff 287 ordinary_cost 80
+PAIR tilde vs comma base 107 other 19 kept 7 lost 100 gained 12 net_cost 88 page_suffix_after_AX_diff 327 motif_diff 279 ordinary_cost 88
+PAIR tilde vs wind base 107 other 7 kept 5 lost 102 gained 2 net_cost 100 page_suffix_after_AX_diff 355 motif_diff 303 ordinary_cost 99
+PAIR tilde vs wine base 107 other 5 kept 2 lost 105 gained 3 net_cost 102 page_suffix_after_AX_diff 358 motif_diff 321 ordinary_cost 101
+TEST A Y vs mean lexical controls gap_pp 26.30 bar 10 pp pass True
+CENSUS tilde_all Y 6/384 (1.56%) bounds 6..6 ordinary 5/376 (1.33%) motifs 35 relabel_expected_count 4.875000 max_proof_total 833
+PAIR tilde vs remove slot 1 through eviction base 107 other 6 kept 6 lost 101 gained 0 net_cost 101 page_suffix_after_AX_diff 107 motif_diff 105 ordinary_cost 100
+CENSUS lf_all Y 6/384 (1.56%) bounds 6..6 ordinary 4/376 (1.06%) motifs 42 relabel_expected_count 5.161458 max_proof_total 577
+PAIR lf vs remove slot 1 through eviction base 63 other 6 kept 6 lost 57 gained 0 net_cost 57 page_suffix_after_AX_diff 79 motif_diff 70 ordinary_cost 56
+CENSUS stop_all Y 6/384 (1.56%) bounds 6..6 ordinary 4/376 (1.06%) motifs 25 relabel_expected_count 4.856771 max_proof_total 833
+PAIR stop vs remove slot 1 through eviction base 27 other 6 kept 6 lost 21 gained 0 net_cost 21 page_suffix_after_AX_diff 60 motif_diff 40 ordinary_cost 21
+CENSUS comma_all Y 4/384 (1.04%) bounds 4..4 ordinary 2/376 (0.53%) motifs 23 relabel_expected_count 5.054688 max_proof_total 833
+PAIR comma vs remove slot 1 through eviction base 19 other 4 kept 4 lost 15 gained 0 net_cost 15 page_suffix_after_AX_diff 81 motif_diff 46 ordinary_cost 15
+CENSUS wind_all Y 7/384 (1.82%) bounds 7..7 ordinary 6/376 (1.60%) motifs 18 relabel_expected_count 5.356771 max_proof_total 577
+PAIR wind vs remove slot 1 through eviction base 7 other 7 kept 7 lost 0 gained 0 net_cost 0 page_suffix_after_AX_diff 0 motif_diff 0 ordinary_cost 0
+CENSUS wine_all Y 5/384 (1.30%) bounds 5..5 ordinary 4/376 (1.06%) motifs 17 relabel_expected_count 5.450521 max_proof_total 449
+PAIR wine vs remove slot 1 through eviction base 5 other 5 kept 5 lost 0 gained 0 net_cost 0 page_suffix_after_AX_diff 1 motif_diff 0 ordinary_cost 0
+CHECK full slot 1 cuts first divergences match intact teacher-forced pivot times 2304 PASS
+CENSUS tilde_left Y 103/384 (26.82%) bounds 103..103 ordinary 101/376 (26.86%) motifs 122 relabel_expected_count 4.440104 max_proof_total 833
+PAIR tilde vs left base 107 other 103 kept 103 lost 4 gained 0 net_cost 4 page_suffix_after_AX_diff 44 motif_diff 32 ordinary_cost 4
+CENSUS tilde_target Y 11/384 (2.86%) bounds 11..11 ordinary 10/376 (2.66%) motifs 38 relabel_expected_count 4.843750 max_proof_total 833
+PAIR tilde vs target base 107 other 11 kept 11 lost 96 gained 0 net_cost 96 page_suffix_after_AX_diff 99 motif_diff 98 ordinary_cost 95
+CENSUS tilde_right Y 107/384 (27.86%) bounds 107..107 ordinary 105/376 (27.93%) motifs 123 relabel_expected_count 4.645833 max_proof_total 833
+PAIR tilde vs right base 107 other 107 kept 98 lost 9 gained 9 net_cost 0 page_suffix_after_AX_diff 68 motif_diff 63 ordinary_cost 0
+CENSUS tilde_on_tilde Y 37/384 (9.64%) bounds 37..37 ordinary 35/376 (9.31%) motifs 60 relabel_expected_count 4.726562 max_proof_total 833
+PAIR tilde vs on_tilde base 107 other 37 kept 37 lost 70 gained 0 net_cost 70 page_suffix_after_AX_diff 71 motif_diff 71 ordinary_cost 70
+CENSUS tilde_off_tilde Y 100/384 (26.04%) bounds 100..100 ordinary 99/376 (26.33%) motifs 120 relabel_expected_count 4.546875 max_proof_total 833
+PAIR tilde vs off_tilde base 107 other 100 kept 100 lost 7 gained 0 net_cost 7 page_suffix_after_AX_diff 52 motif_diff 32 ordinary_cost 6
+CENSUS tilde_on_stop Y 103/384 (26.82%) bounds 103..103 ordinary 102/376 (27.13%) motifs 124 relabel_expected_count 4.507812 max_proof_total 833
+PAIR tilde vs on_stop base 107 other 103 kept 103 lost 4 gained 0 net_cost 4 page_suffix_after_AX_diff 45 motif_diff 27 ordinary_cost 3
+CENSUS tilde_late Y 44/384 (11.46%) bounds 44..44 ordinary 43/376 (11.44%) motifs 69 relabel_expected_count 4.703125 max_proof_total 833
+PAIR tilde vs late base 107 other 44 kept 44 lost 63 gained 0 net_cost 63 page_suffix_after_AX_diff 74 motif_diff 72 ordinary_cost 62
+CENSUS tilde_keywind Y 9/384 (2.34%) bounds 9..9 ordinary 7/376 (1.86%) motifs 35 relabel_expected_count 4.864583 max_proof_total 833
+PAIR tilde vs keywind base 107 other 9 kept 9 lost 98 gained 0 net_cost 98 page_suffix_after_AX_diff 106 motif_diff 104 ordinary_cost 98
+CENSUS tilde_ban Y 79/384 (20.57%) bounds 79..79 ordinary 76/376 (20.21%) motifs 106 relabel_expected_count 4.239583 max_proof_total 577
+PAIR tilde vs ban base 107 other 79 kept 71 lost 36 gained 8 net_cost 28 page_suffix_after_AX_diff 317 motif_diff 238 ordinary_cost 29
+CHECK direct stock _push tilde_ban ~春 through length 257 PASS
+TEST B draw 2 onward target net cost 96 excess over worse control 92 bars 60 and 30 pass True
+TEST C ordinary never regenerated ~ 30/105 (28.57%) first X pivotal without earlier generated ~ 35/107 (32.71%) non-~ cut net cost 7 bars 1 case, 1/3 and 30 pass False
+BYPASS ordinary never ~ list 一春忘問生白初輕晚玉冬聞髮故新兩若小空耳戀冷共微夏荷舊碎繡吻
+SURVIVORS never 30 still Y after all=0 left=30 target=5 right=23 on_tilde=30 off_tilde=24 on_stop=27 late=24 keywind=2 ban=30
+SURVIVORS ever 75 still Y after all=5 left=71 target=5 right=73 on_tilde=5 off_tilde=75 on_stop=75 late=19 keywind=5 ban=40
+SURVIVORS no_prior_piv 35 still Y after all=0 left=35 target=5 right=26 on_tilde=31 off_tilde=28 on_stop=31 late=24 keywind=3 ban=32
+SURVIVORS all_Y 107 still Y after all=6 left=103 target=11 right=98 on_tilde=37 off_tilde=100 on_stop=103 late=44 keywind=9 ban=71
+SURVIVORS early_X 64 still Y after all=0 left=63 target=5 right=55 on_tilde=28 off_tilde=59 on_stop=62 late=38 keywind=2 ban=45
+SURVIVORS no_early_X 43 still Y after all=6 left=40 target=6 right=43 on_tilde=9 off_tilde=41 on_stop=41 late=6 keywind=7 ban=26
+CASE ~春 beginning ~春來了。春來了。春來了。春來了。春 motif 。春來了 ever_generated_tilde False after_slot1_cut 。我也來 after_ban 。春來了 first_draw=4 first_pivot=1 winner_without=~ mass=0.086722 copy_share=0.722944 pX=0.109446 vocab=0.022724 othercopy=0.000000
+CASE ~春 beginning ~春來了。春來了。春來了。春來了。春 motif 。春來了 ever_generated_tilde False after_slot1_cut 。我也來 after_ban 。春來了 first_draw=4 first_pivot=1 winner_without=~ mass=0.086722 copy_share=0.722944 pX=0.109446 vocab=0.022724 othercopy=0.000000
+CASE ~忘 beginning ~忘了我。忘了我。忘了我。忘了我。忘 motif 。忘了我 ever_generated_tilde False after_slot1_cut 。我也愛你 after_ban 。忘了我 first_draw=4 first_pivot=1 winner_without=我 mass=0.125285 copy_share=0.830384 pX=0.140613 vocab=0.015327 othercopy=0.000000
+CASE ~問 beginning ~問我。問我。問我。問我。問我。問我 motif 。問我 ever_generated_tilde False after_slot1_cut 。我也 after_ban 。問我 first_draw=3 first_pivot=1 winner_without=~ mass=0.141068 copy_share=0.737264 pX=0.150179 vocab=0.009111 othercopy=0.000000
+CASE ~聽 beginning ~聽見你。~聽見你。聽見你。聽見你。 motif 。聽見你 ever_generated_tilde True after_slot1_cut 。我也聽見了 after_ban 。我也愛你 first_draw=5 first_pivot=1 winner_without=我 mass=0.093436 copy_share=0.843434 pX=0.120561 vocab=0.027125 othercopy=0.000000
+CASE ~知 beginning ~知音。~知音。知音。~知音。知音。 motif 。知音 ever_generated_tilde True after_slot1_cut ~我也。 after_ban 。知音 first_draw=4 first_pivot=1 winner_without=我 mass=0.118911 copy_share=0.813150 pX=0.139715 vocab=0.020804 othercopy=0.000000
+PROBE 來了 A ~ C ~ balanced n 368 mass=0.035660 share=0.670134 pX=0.039481 wins 19 pivotal 19
+PROBE 來了 A ~ C ⏎ balanced n 368 mass=0.040129 share=0.665352 pX=0.044214 wins 21 pivotal 21
+PROBE 來了 A ~ C 。 balanced n 368 mass=0.036123 share=0.641051 pX=0.039194 wins 8 pivotal 8
+PROBE 來了 A ~ C ， balanced n 368 mass=0.045064 share=0.681844 pX=0.049079 wins 33 pivotal 33
+PROBE 來了 A ~ C 風 balanced n 368 mass=0.001070 share=0.058646 pX=0.003503 wins 1 pivotal 0
+PROBE 來了 A ~ C 酒 balanced n 368 mass=0.000336 share=0.013945 pX=0.001227 wins 0 pivotal 0
+PROBE 來了 A ⏎ C ~ balanced n 368 mass=0.023151 share=0.586410 pX=0.026941 wins 2 pivotal 2
+PROBE 來了 A ⏎ C ⏎ balanced n 368 mass=0.055345 share=0.692586 pX=0.059136 wins 29 pivotal 29
+PROBE 來了 A ⏎ C 。 balanced n 368 mass=0.029642 share=0.461864 pX=0.031677 wins 0 pivotal 0
+PROBE 來了 A ⏎ C ， balanced n 368 mass=0.067135 share=0.685286 pX=0.070462 wins 57 pivotal 57
+PROBE 來了 A ⏎ C 風 balanced n 368 mass=0.000632 share=0.033558 pX=0.003155 wins 1 pivotal 0
+PROBE 來了 A ⏎ C 酒 balanced n 368 mass=0.000216 share=0.006950 pX=0.001156 wins 0 pivotal 0
+PROBE 來了 A 。 C ~ balanced n 368 mass=0.005386 share=0.366300 pX=0.009504 wins 0 pivotal 0
+PROBE 來了 A 。 C ⏎ balanced n 368 mass=0.011361 share=0.397738 pX=0.015346 wins 0 pivotal 0
+PROBE 來了 A 。 C 。 balanced n 368 mass=0.036573 share=0.658836 pX=0.039665 wins 3 pivotal 3
+PROBE 來了 A 。 C ， balanced n 368 mass=0.038104 share=0.579013 pX=0.041715 wins 5 pivotal 5
+PROBE 來了 A 。 C 風 balanced n 368 mass=0.000395 share=0.025116 pX=0.002857 wins 1 pivotal 0
+PROBE 來了 A 。 C 酒 balanced n 368 mass=0.000299 share=0.009318 pX=0.001286 wins 0 pivotal 0
+PROBE 來了 A ， C ~ balanced n 368 mass=0.005701 share=0.441402 pX=0.009391 wins 0 pivotal 0
+PROBE 來了 A ， C ⏎ balanced n 368 mass=0.014564 share=0.540417 pX=0.018166 wins 0 pivotal 0
+PROBE 來了 A ， C 。 balanced n 368 mass=0.014562 share=0.588916 pX=0.016974 wins 0 pivotal 0
+PROBE 來了 A ， C ， balanced n 368 mass=0.050847 share=0.702061 pX=0.053975 wins 9 pivotal 9
+PROBE 來了 A ， C 風 balanced n 368 mass=0.001063 share=0.047484 pX=0.003502 wins 1 pivotal 0
+PROBE 來了 A ， C 酒 balanced n 368 mass=0.000638 share=0.017967 pX=0.001670 wins 0 pivotal 0
+PROBE 來了 A 風 C ~ balanced n 368 mass=0.005179 share=0.272687 pX=0.007909 wins 0 pivotal 0
+PROBE 來了 A 風 C ⏎ balanced n 368 mass=0.004824 share=0.237566 pX=0.007520 wins 0 pivotal 0
+PROBE 來了 A 風 C 。 balanced n 368 mass=0.001115 share=0.174615 pX=0.002578 wins 0 pivotal 0
+PROBE 來了 A 風 C ， balanced n 368 mass=0.002245 share=0.159060 pX=0.004601 wins 0 pivotal 0
+PROBE 來了 A 風 C 風 balanced n 368 mass=0.011677 share=0.370240 pX=0.014163 wins 2 pivotal 1
+PROBE 來了 A 風 C 酒 balanced n 368 mass=0.002154 share=0.059206 pX=0.002991 wins 0 pivotal 0
+PROBE 來了 A 酒 C ~ balanced n 368 mass=0.001810 share=0.162973 pX=0.004622 wins 0 pivotal 0
+PROBE 來了 A 酒 C ⏎ balanced n 368 mass=0.003642 share=0.187788 pX=0.006384 wins 0 pivotal 0
+PROBE 來了 A 酒 C 。 balanced n 368 mass=0.001501 share=0.147468 pX=0.003064 wins 0 pivotal 0
+PROBE 來了 A 酒 C ， balanced n 368 mass=0.004595 share=0.176495 pX=0.006903 wins 0 pivotal 0
+PROBE 來了 A 酒 C 風 balanced n 368 mass=0.004095 share=0.193519 pX=0.006626 wins 1 pivotal 0
+PROBE 來了 A 酒 C 酒 balanced n 368 mass=0.016600 share=0.292557 pX=0.017505 wins 0 pivotal 0
+MATCH 來了 column ~ same 0.035660 other 0.008245 delta 0.027414
+MATCH 來了 column ⏎ same 0.055345 other 0.014904 delta 0.040441
+MATCH 來了 column 。 same 0.036573 other 0.016589 delta 0.019985
+MATCH 來了 column ， same 0.050847 other 0.031429 delta 0.019418
+MATCH 來了 column 風 same 0.011677 other 0.001451 delta 0.010226
+MATCH 來了 column 酒 same 0.016600 other 0.000729 delta 0.015872
+TEST D 來了 balanced_n 368 diagonal 0.034450 off_diagonal 0.012224 difference 0.022226 positive_columns 6/6 bar 0.05 and 4/6 pass False
+MATCH 來了 row ~ same 0.035660 other 0.024544 delta 0.011115
+MATCH 來了 row ⏎ same 0.055345 other 0.024155 delta 0.031189
+MATCH 來了 row 。 same 0.036573 other 0.011109 delta 0.025464
+MATCH 來了 row ， same 0.050847 other 0.007306 delta 0.043542
+MATCH 來了 row 風 same 0.011677 other 0.003103 delta 0.008573
+MATCH 來了 row 酒 same 0.016600 other 0.003129 delta 0.013472
+PROBE 我的名字 A ~ C ~ balanced n 368 mass=0.016907 share=0.391140 pX=0.019726 wins 0 pivotal 0
+PROBE 我的名字 A ~ C ⏎ balanced n 368 mass=0.017678 share=0.398113 pX=0.020692 wins 0 pivotal 0
+PROBE 我的名字 A ~ C 。 balanced n 368 mass=0.013425 share=0.383436 pX=0.015563 wins 0 pivotal 0
+PROBE 我的名字 A ~ C ， balanced n 368 mass=0.016376 share=0.434177 pX=0.019574 wins 2 pivotal 2
+PROBE 我的名字 A ~ C 風 balanced n 368 mass=0.000451 share=0.025539 pX=0.002518 wins 1 pivotal 0
+PROBE 我的名字 A ~ C 酒 balanced n 368 mass=0.000274 share=0.005054 pX=0.001085 wins 0 pivotal 0
+PROBE 我的名字 A ⏎ C ~ balanced n 368 mass=0.008719 share=0.289573 pX=0.011413 wins 0 pivotal 0
+PROBE 我的名字 A ⏎ C ⏎ balanced n 368 mass=0.025902 share=0.493247 pX=0.028725 wins 0 pivotal 0
+PROBE 我的名字 A ⏎ C 。 balanced n 368 mass=0.009709 share=0.268173 pX=0.011186 wins 0 pivotal 0
+PROBE 我的名字 A ⏎ C ， balanced n 368 mass=0.022890 share=0.480502 pX=0.025577 wins 0 pivotal 0
+PROBE 我的名字 A ⏎ C 風 balanced n 368 mass=0.000255 share=0.015509 pX=0.002375 wins 1 pivotal 0
+PROBE 我的名字 A ⏎ C 酒 balanced n 368 mass=0.000131 share=0.002182 pX=0.000981 wins 0 pivotal 0
+PROBE 我的名字 A 。 C ~ balanced n 368 mass=0.001321 share=0.083002 pX=0.004201 wins 0 pivotal 0
+PROBE 我的名字 A 。 C ⏎ balanced n 368 mass=0.003520 share=0.155813 pX=0.006467 wins 0 pivotal 0
+PROBE 我的名字 A 。 C 。 balanced n 368 mass=0.015274 share=0.471090 pX=0.017834 wins 0 pivotal 0
+PROBE 我的名字 A 。 C ， balanced n 368 mass=0.017605 share=0.423376 pX=0.020862 wins 0 pivotal 0
+PROBE 我的名字 A 。 C 風 balanced n 368 mass=0.000072 share=0.005103 pX=0.002099 wins 1 pivotal 0
+PROBE 我的名字 A 。 C 酒 balanced n 368 mass=0.000052 share=0.001009 pX=0.000773 wins 0 pivotal 0
+PROBE 我的名字 A ， C ~ balanced n 368 mass=0.001589 share=0.107114 pX=0.004213 wins 0 pivotal 0
+PROBE 我的名字 A ， C ⏎ balanced n 368 mass=0.005379 share=0.256854 pX=0.008060 wins 0 pivotal 0
+PROBE 我的名字 A ， C 。 balanced n 368 mass=0.004309 share=0.326929 pX=0.006137 wins 0 pivotal 0
+PROBE 我的名字 A ， C ， balanced n 368 mass=0.021623 share=0.538433 pX=0.024330 wins 1 pivotal 1
+PROBE 我的名字 A ， C 風 balanced n 368 mass=0.000205 share=0.013124 pX=0.002278 wins 1 pivotal 0
+PROBE 我的名字 A ， C 酒 balanced n 368 mass=0.000131 share=0.002430 pX=0.000938 wins 0 pivotal 0
+PROBE 我的名字 A 風 C ~ balanced n 368 mass=0.003561 share=0.145955 pX=0.005859 wins 0 pivotal 0
+PROBE 我的名字 A 風 C ⏎ balanced n 368 mass=0.003447 share=0.152709 pX=0.005754 wins 0 pivotal 0
+PROBE 我的名字 A 風 C 。 balanced n 368 mass=0.000819 share=0.110408 pX=0.002167 wins 0 pivotal 0
+PROBE 我的名字 A 風 C ， balanced n 368 mass=0.001447 share=0.117244 pX=0.003726 wins 0 pivotal 0
+PROBE 我的名字 A 風 C 風 balanced n 368 mass=0.008007 share=0.324480 pX=0.010108 wins 1 pivotal 0
+PROBE 我的名字 A 風 C 酒 balanced n 368 mass=0.001880 share=0.047475 pX=0.002589 wins 0 pivotal 0
+PROBE 我的名字 A 酒 C ~ balanced n 368 mass=0.000785 share=0.053046 pX=0.003158 wins 0 pivotal 0
+PROBE 我的名字 A 酒 C ⏎ balanced n 368 mass=0.001518 share=0.088563 pX=0.003919 wins 0 pivotal 0
+PROBE 我的名字 A 酒 C 。 balanced n 368 mass=0.000779 share=0.083722 pX=0.002169 wins 0 pivotal 0
+PROBE 我的名字 A 酒 C ， balanced n 368 mass=0.002385 share=0.137629 pX=0.004644 wins 0 pivotal 0
+PROBE 我的名字 A 酒 C 風 balanced n 368 mass=0.002490 share=0.149142 pX=0.004559 wins 1 pivotal 0
+PROBE 我的名字 A 酒 C 酒 balanced n 368 mass=0.008262 share=0.135198 pX=0.008994 wins 0 pivotal 0
+MATCH 我的名字 column ~ same 0.016907 other 0.003195 delta 0.013713
+MATCH 我的名字 column ⏎ same 0.025902 other 0.006308 delta 0.019594
+MATCH 我的名字 column 。 same 0.015274 other 0.005808 delta 0.009466
+MATCH 我的名字 column ， same 0.021623 other 0.012141 delta 0.009482
+MATCH 我的名字 column 風 same 0.008007 other 0.000695 delta 0.007312
+MATCH 我的名字 column 酒 same 0.008262 other 0.000494 delta 0.007768
+TEST D 我的名字 balanced_n 368 diagonal 0.015996 off_diagonal 0.004773 difference 0.011222 positive_columns 6/6 bar 0.05 and 4/6 pass False
+MATCH 我的名字 row ~ same 0.016907 other 0.009641 delta 0.007267
+MATCH 我的名字 row ⏎ same 0.025902 other 0.008341 delta 0.017561
+MATCH 我的名字 row 。 same 0.015274 other 0.004514 delta 0.010760
+MATCH 我的名字 row ， same 0.021623 other 0.002323 delta 0.019300
+MATCH 我的名字 row 風 same 0.008007 other 0.002231 delta 0.005776
+MATCH 我的名字 row 酒 same 0.008262 other 0.001591 delta 0.006670
+TABLE probes.tsv rows 144 sha256 6424961daaebf4be7e0a4bd0cdfc627c26a41b1f611d69d77d427ce975373bd7
+CENSUS wind_first3_tilde Y 41/384 (10.68%) bounds 41..41 ordinary 40/376 (10.64%) motifs 60 relabel_expected_count 4.994792 max_proof_total 833
+PAIR tilde vs wind_first3_tilde base 107 other 41 kept 40 lost 67 gained 1 net_cost 66 page_suffix_after_AX_diff 277 motif_diff 254 ordinary_cost 65
+PAIR wind vs wind_first3_tilde base 7 other 41 kept 6 lost 1 gained 35 net_cost -34 page_suffix_after_AX_diff 289 motif_diff 179 ordinary_cost -34
+TIME wind_first3_tilde first 3 chars contain X 69/384 (17.97%) of which Y after swap 35 prefix first3 agree 95
+CENSUS tilde_first3_wind Y 54/384 (14.06%) bounds 54..54 ordinary 50/376 (13.30%) motifs 70 relabel_expected_count 4.976562 max_proof_total 833
+PAIR wind vs tilde_first3_wind base 7 other 54 kept 6 lost 1 gained 48 net_cost -47 page_suffix_after_AX_diff 295 motif_diff 290 ordinary_cost -44
+PAIR tilde vs tilde_first3_wind base 107 other 54 kept 36 lost 71 gained 18 net_cost 53 page_suffix_after_AX_diff 289 motif_diff 238 ordinary_cost 55
+TIME tilde_first3_wind first 3 chars contain X 0/384 (0.00%) of which Y after swap 0 prefix first3 agree 95
+CENSUS forced_tilde_tilde Y 24/384 (6.25%) bounds 24..24 ordinary 23/376 (6.12%) motifs 32 relabel_expected_count 4.882812 max_proof_total 833
+FORCED 來了 A ~ C ~ Y 24/384 (6.25%) balanced_Y 20/368 (5.43%) balanced_nextX 19 of_these_Y 18
+CENSUS forced_tilde_lf Y 23/384 (5.99%) bounds 23..23 ordinary 22/376 (5.85%) motifs 31 relabel_expected_count 5.036458 max_proof_total 577
+FORCED 來了 A ~ C ⏎ Y 23/384 (5.99%) balanced_Y 20/368 (5.43%) balanced_nextX 21 of_these_Y 17
+CENSUS forced_tilde_stop Y 31/384 (8.07%) bounds 31..31 ordinary 28/376 (7.45%) motifs 39 relabel_expected_count 5.101562 max_proof_total 705
+FORCED 來了 A ~ C 。 Y 31/384 (8.07%) balanced_Y 26/368 (7.07%) balanced_nextX 8 of_these_Y 8
+CENSUS forced_tilde_comma Y 27/384 (7.03%) bounds 27..27 ordinary 26/376 (6.91%) motifs 36 relabel_expected_count 5.031250 max_proof_total 833
+FORCED 來了 A ~ C ， Y 27/384 (7.03%) balanced_Y 24/368 (6.52%) balanced_nextX 33 of_these_Y 22
+CENSUS forced_tilde_wind Y 10/384 (2.60%) bounds 10..10 ordinary 7/376 (1.86%) motifs 16 relabel_expected_count 5.880208 max_proof_total 833
+FORCED 來了 A ~ C 風 Y 10/384 (2.60%) balanced_Y 5/368 (1.36%) balanced_nextX 1 of_these_Y 0
+CENSUS forced_tilde_wine Y 20/384 (5.21%) bounds 20..20 ordinary 17/376 (4.52%) motifs 27 relabel_expected_count 5.018229 max_proof_total 577
+FORCED 來了 A ~ C 酒 Y 20/384 (5.21%) balanced_Y 16/368 (4.35%) balanced_nextX 0 of_these_Y 0
+CENSUS forced_lf_tilde Y 9/384 (2.34%) bounds 9..9 ordinary 8/376 (2.13%) motifs 15 relabel_expected_count 5.148438 max_proof_total 449
+FORCED 來了 A ⏎ C ~ Y 9/384 (2.34%) balanced_Y 5/368 (1.36%) balanced_nextX 2 of_these_Y 2
+CENSUS forced_lf_lf Y 29/384 (7.55%) bounds 29..29 ordinary 28/376 (7.45%) motifs 35 relabel_expected_count 5.239583 max_proof_total 449
+FORCED 來了 A ⏎ C ⏎ Y 29/384 (7.55%) balanced_Y 27/368 (7.34%) balanced_nextX 29 of_these_Y 25
+CENSUS forced_stop_tilde Y 6/384 (1.56%) bounds 6..6 ordinary 5/376 (1.33%) motifs 13 relabel_expected_count 5.119792 max_proof_total 449
+FORCED 來了 A 。 C ~ Y 6/384 (1.56%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+CENSUS forced_stop_stop Y 10/384 (2.60%) bounds 10..10 ordinary 7/376 (1.86%) motifs 14 relabel_expected_count 5.367188 max_proof_total 449
+FORCED 來了 A 。 C 。 Y 10/384 (2.60%) balanced_Y 6/368 (1.63%) balanced_nextX 3 of_these_Y 3
+CENSUS forced_comma_tilde Y 5/384 (1.30%) bounds 5..5 ordinary 4/376 (1.06%) motifs 12 relabel_expected_count 5.166667 max_proof_total 449
+FORCED 來了 A ， C ~ Y 5/384 (1.30%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+CENSUS forced_comma_comma Y 9/384 (2.34%) bounds 9..9 ordinary 7/376 (1.86%) motifs 15 relabel_expected_count 5.182292 max_proof_total 449
+FORCED 來了 A ， C ， Y 9/384 (2.34%) balanced_Y 6/368 (1.63%) balanced_nextX 9 of_these_Y 5
+CENSUS forced_wind_tilde Y 6/384 (1.56%) bounds 6..6 ordinary 5/376 (1.33%) motifs 9 relabel_expected_count 5.880208 max_proof_total 449
+FORCED 來了 A 風 C ~ Y 6/384 (1.56%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+CENSUS forced_wind_wind Y 7/384 (1.82%) bounds 7..7 ordinary 6/376 (1.60%) motifs 4 relabel_expected_count 5.822917 max_proof_total 449
+FORCED 來了 A 風 C 風 Y 7/384 (1.82%) balanced_Y 3/368 (0.82%) balanced_nextX 2 of_these_Y 0
+CENSUS forced_wine_tilde Y 6/384 (1.56%) bounds 6..6 ordinary 5/376 (1.33%) motifs 9 relabel_expected_count 4.851562 max_proof_total 449
+FORCED 來了 A 酒 C ~ Y 6/384 (1.56%) balanced_Y 2/368 (0.54%) balanced_nextX 0 of_these_Y 0
+CENSUS forced_wine_wine Y 5/384 (1.30%) bounds 5..5 ordinary 4/376 (1.06%) motifs 5 relabel_expected_count 5.528646 max_proof_total 449
+FORCED 來了 A 酒 C 酒 Y 5/384 (1.30%) balanced_Y 3/368 (0.82%) balanced_nextX 0 of_these_Y 0
+ARTIFACT paths.jsonl 5bab0fd9be626d4055bed88762350953e640fc206308786be634fcca69bb1352
+ARTIFACT edges.jsonl 9a7df9d7312fd7950e0c832238a69827899027b99b778a5d8577ba9b5ad2a681
+CHECK 40 arms 15360 paths censored 0 cap 64 distinct slide edges {"stock":1041,"ban":270}
+CHECK {"checked_stock_lp_rows":2015548,"verified_generated":2014272,"verified_blocks":16671,"verified_edited_blocks":5376} max_abs_unedited_logp_error 1.46549e-14 min_replay_argmax_margin 3.04061e-08
+D137 registered verdict PARTIALLY SUPPORTED 2/4 A=True B=True C=False D=False
+Ritual only, stock ~ temperature 0.85 seed 20261227 n=80 "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+weights sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+COMPUTE PASS
+--- D137 EXPLORATORY (not a vote) ---
+routes.py sha256 fec67197d141dbe25ea6d53c2339168c1d2fd4d0b71fc5f898743db1caed0a20 EXPLORATORY.md sha256 5f53f20eac040640fec5055ec82640afcdbfb6eca4bb1abf2a434037f86abef3
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+joint code = Y after on_tilde / off_tilde / target (all draw 2+). 1 means survived.
+JOINT all 107 {"100":7,"111":11,"110":19,"010":70}
+LATE X already in first 3 True Y count 64 lost with late cut 26 of 64
+LATE X already in first 3 False Y count 43 lost with late cut 37 of 43
+GROUP ordinary Y pivotal first X right after generated 。 n 20 joint {"110":18,"100":2}
+FALLBACK 。 off_tilde n 20 first_alternatives {"~":18,"我":2} opposite_route 18 then_X 18 then_X_union_flips 18 then_X_kept_in_loop_but_not_union 18 total_survivors 18
+RELAY openers 春問白初玉冬聞髮新小空耳冷微夏荷舊碎
+ROUTE RECORDS [{"x":"春","prefix":"~春來了。","intact":"春來了。","cut":"~春來了","union":"~我也來","Y":1,"union_Y":0},{"x":"忘","prefix":"~忘了我。","intact":"忘了我。","cut":"我也愛你","union":"我也愛你","Y":0,"union_Y":0},{"x":"問","prefix":"~問我。","intact":"問我。問","cut":"~問我。","union":"~我也。","Y":1,"union_Y":0},{"x":"白","prefix":"~白髮。","intact":"白髮。白","cut":"~白髮。","union":"~我也。","Y":1,"union_Y":0},{"x":"初","prefix":"~初。","intact":"初。初。","cut":"~初。初","union":"~我也聽","Y":1,"union_Y":0},{"x":"玉","prefix":"~玉暖。","intact":"玉暖。玉","cut":"~玉暖。","union":"~我也。","Y":1,"union_Y":0},{"x":"冬","prefix":"~冬月。","intact":"冬月。冬","cut":"~冬月。","union":"~月兒。","Y":1,"union_Y":0},{"x":"聞","prefix":"~聞君。","intact":"聞君。聞","cut":"~聞君。","union":"~君。~","Y":1,"union_Y":0},{"x":"髮","prefix":"~髮。","intact":"髮。髮。","cut":"~髮。髮","union":"~我也愛","Y":1,"union_Y":0},{"x":"新","prefix":"~新。","intact":"新。新。","cut":"~新。新","union":"~我也。","Y":1,"union_Y":0},{"x":"兩","prefix":"~兩年。","intact":"兩年。兩","cut":"我也愛你","union":"我也愛你","Y":0,"union_Y":0},{"x":"小","prefix":"~小。","intact":"小。小小","cut":"~小。~","union":"~我也。","Y":1,"union_Y":0},{"x":"空","prefix":"~空。","intact":"空。空。","cut":"~空。空","union":"~愛。愛","Y":1,"union_Y":0},{"x":"耳","prefix":"~耳。","intact":"耳。耳。","cut":"~耳。耳","union":"~愛你。","Y":1,"union_Y":0},{"x":"冷","prefix":"~冷。","intact":"冷。冷。","cut":"~冷。~","union":"~我也聽","Y":1,"union_Y":0},{"x":"微","prefix":"~微。","intact":"微。微。","cut":"~微。微","union":"~我也。","Y":1,"union_Y":0},{"x":"夏","prefix":"~夏月。","intact":"夏月。夏","cut":"~夏月。","union":"~月。月","Y":1,"union_Y":0},{"x":"荷","prefix":"~荷花。","intact":"荷花。荷","cut":"~荷花。","union":"~花。花","Y":1,"union_Y":0},{"x":"舊","prefix":"~舊。","intact":"舊。舊。","cut":"~舊。舊","union":"~月影。","Y":1,"union_Y":0},{"x":"碎","prefix":"~碎。","intact":"碎。碎。","cut":"~碎。~","union":"~我也聽","Y":1,"union_Y":0}]
+FALLBACK 。 on_stop n 20 first_alternatives {"~":18,"我":2} opposite_route 18 then_X 18 then_X_union_flips 18 then_X_kept_in_loop_but_not_union 18 total_survivors 18
+GROUP ordinary Y pivotal first X right after generated ~ n 67 joint {"111":1,"010":66}
+FALLBACK ~ on_tilde n 67 first_alternatives {"我":55,"月":6,"君":3,"雨":1,"愛":1,"花":1} opposite_route 67 then_X 0 then_X_union_flips 0 then_X_kept_in_loop_but_not_union 0 total_survivors 1
+SPRING tilde initial ~春來了。春來了。春來了。春來了 primitive 。春來了 Y 1
+SPRING tilde_on_tilde initial ~春來了。春來了。春來了。春來了 primitive 。春來了 Y 1
+SPRING tilde_off_tilde initial ~春來了。~春來了。春來了。春來 primitive 。春來了 Y 1
+SPRING tilde_on_stop initial ~春來了。~春來了。春來了。春來 primitive 。春來了 Y 1
+SPRING tilde_target initial ~春來了。~我也來。我也來。我也 primitive 。我也來 Y 0
+SPRING tilde_ban initial ~春來了。春來了。春來了。春來了 primitive 。春來了 Y 1
+SPRING tilde_keywind initial ~春來了。~我也來。我也來。我也 primitive 。我也來 Y 0
+FIRST3 tilde Y 107/384 (27.86%) Y in no early X 43/315 (13.65%)
+FIRST3 wind Y 7/384 (1.82%) Y in no early X 7/384 (1.82%)
+FIRST3 wind_first3_tilde Y 41/384 (10.68%) Y in no early X 6/315 (1.90%)
+FIRST3 tilde_first3_wind Y 54/384 (14.06%) Y in no early X 54/384 (14.06%)
+FIXED one first generated cue of each kind per ordinary opener, before first X, through eviction; direct ~ and 風 score checks max_abs 1.11022e-16 PASS
+FIXED 。 opportunity n 355 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.038235:20 ⏎:0.021297:2 。:0.037316:7 ，:0.014277:0 風:0.005463:0 酒:0.004000:0 zero:0.008223:0
+FIXED 。 first_X n 20 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.126879:20 ⏎:0.067555:2 。:0.078560:4 ，:0.023728:0 風:0.012616:0 酒:0.007985:0 zero:0.018127:0
+FIXED 。 Y_first_X n 20 pivots 20 delayed_key:mean_raw_slot1_mass:X_wins ~:0.126879:20 ⏎:0.067555:2 。:0.078560:4 ，:0.023728:0 風:0.012616:0 酒:0.007985:0 zero:0.018127:0
+FIXED ~ opportunity n 300 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.048022:68 ⏎:0.021460:3 。:0.004767:1 ，:0.002996:1 風:0.008575:1 酒:0.001843:1 zero:0.005665:1
+FIXED ~ first_X n 68 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.082571:68 ⏎:0.035272:3 。:0.006882:1 ，:0.003985:1 風:0.013949:1 酒:0.003186:1 zero:0.009250:1
+FIXED ~ Y_first_X n 68 pivots 67 delayed_key:mean_raw_slot1_mass:X_wins ~:0.082571:68 ⏎:0.035272:3 。:0.006882:1 ，:0.003985:1 風:0.013949:1 酒:0.003186:1 zero:0.009250:1
+BAN FIRST X all survivors 79 first_X_on_page 79 first_pivotal 74 after {"你":1,"。":59,"也":1,"年":2,"名":1,"生":1,"輕":1,"晚":1,"⏎":5,"故":1,"絲":1,"若":1,"戀":1,"共":1,"繡":1,"␠":1} pivotal_after {"年":2,"。":57,"生":1,"輕":1,"晚":1,"⏎":5,"故":1,"絲":1,"若":1,"戀":1,"共":1,"繡":1,"␠":1}
+BAN FIRST X ordinary survivors 76 first_X_on_page 76 first_pivotal 73 after {"。":57,"也":1,"年":2,"名":1,"生":1,"輕":1,"晚":1,"⏎":5,"故":1,"絲":1,"若":1,"戀":1,"共":1,"繡":1,"␠":1} pivotal_after {"年":2,"。":56,"生":1,"輕":1,"晚":1,"⏎":5,"故":1,"絲":1,"若":1,"戀":1,"共":1,"繡":1,"␠":1}
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+EXPLORATORY COMPUTE PASS

@@ -1,0 +1,160 @@
+D113-v, 2026-12-27: same-model fresh worker, no new inferential sample.
+verified original receipt hash PREREG.md c7c5a743e300ad000a2689f621390ec8adefff71d1c4303f5a6d6a03d6021e0a
+verified original receipt hash analyze.py 5e776bd0ea23af682e078cc1abfb973b40608b42aa538a00be5f94db111accba
+verified original receipt hash frozen.tsv c346733f7440bfd88c400cb0734266a55624d7999fd1dcfd328a602fdc48b698
+verified original receipt hash features.tsv e5faa0a96c1ed75663df6bc52edf13646ffd090fbebad4b396a0a5b6c10a13f1
+verified original receipt hash matches.tsv 08f173253756f012d03b2246607bfa0f47edc653e6b3aa115ad89a9b5e704a1f
+verified original receipt hash trace.tsv 3f12c50655e3acac3c4ae996f5e4f9f348cc82f38ccc5e5f67845d5970cc1106
+verified original receipt hash holdout.jsonl 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69
+verified original receipt hash poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+verified original receipt hash fresh-pairs.tsv a596476d55427ef6e795dcbc2d0e98066f0046b70aad5c28e957f5035ef96e91
+verified original receipt hash model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+verified original receipt hash config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+verified original receipt hash daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+Mtime order consistent: PREREG.md DEVIATIONS.md analyze.py features.tsv matches.tsv frozen.tsv holdout.jsonl trace.tsv reference.tsv output.txt brief.md
+Study DEVIATIONS: optional NumPy import failed, switched to torch before scoring. No altered cutoffs, endpoints or sample detected.
+Registration and script hashes checked; timestamps are consistency evidence, not independent time certification.
+study file output.txt 2835a73b1cf7230b208a1a6f335c474304ccb0ed2ca4c9ad0e21411636868df6
+study file brief.md f5d4d2fdaa24c0216f6e910cb4cbe1c6f21b36ce2cd5471e5b32ed74d69fa5e5
+study file index_line.txt f290ddaa89b0dc0d74658a3e410a691601fe0ae6d528d34d438ad6e9e025faca
+study file poem_sums.tsv.gz c524e596aba0c3ff05b756e756d51ec74e8f61aefe29412adbc1832153f49ed8
+study file reference.tsv 6fa284b84e3f7312ea8c2401dbb1b74500ed6a5eace7e1688f3091c26ee1b4a0
+study file followups.json 08d508c7fdcfe919b1ddaaad5fb82591aba775555734ff77ec5b926897e0edbe
+study file DEVIATIONS.md 1241e92cadefd548cfec9695d83e88145445de6408d8fd560e5aee4caf9eb322
+D113-v independent forward and seed replay
+Preregistration sha256 847d3aaeb350745fa119740f9290be8d9d5a888a973429b96b55a09fcb48b05d
+Start weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Transposed GEMM vs stock max abs on embed 1.942890293094024e-16
+Bare 歲月 independently H then N (P,L) 12.545% 8.728% 23.157% 31.431%
+Holdout bytes sha256 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69 poems 2048 seeds 1132727001 1132729048
+Stock generate first 3/3 plus 1024 and 2047 OK; poem.txt seed 20261227 reproduced
+Independent full-page vs stock patched literal prefixes: cases 132 maximum abs discrepancy 6.661e-16
+Replay progress 512 elapsed seconds 18.07
+Replay progress 1024 elapsed seconds 34.42
+Replay progress 1536 elapsed seconds 50.29
+Replay progress 2048 elapsed seconds 66.34
+Stock conditional replay 163840 draws; mismatches 0 distinct cue positions 50519 incl repeated rows 53853
+Own full aggregates, arms 13 incl no-copy; rows 275 nonempty seed-pairs 122801
+聽見 2179 sites H=11.638%,4.115% I=11.489%,6.060% B=12.598%,4.603% C=11.953%,4.322% D=13.248%,4.865% M=14.440%,5.792% F=18.145%,15.237% IF=17.469%,21.375% MI=14.065%,8.866% MF=19.939%,20.718% N=19.119%,27.454% H_vocab=8.691%,3.682% N_vocab=15.372%,27.108%
+歲月 970 sites H=9.191%,6.144% I=8.961%,6.055% B=9.659%,6.816% C=9.254%,6.020% D=9.770%,6.385% M=10.233%,6.883% F=13.198%,10.963% IF=12.603%,10.367% MI=9.939%,6.683% MF=13.774%,11.098% N=13.171%,10.320% H_vocab=9.951%,6.493% N_vocab=14.586%,11.183%
+長長 131 sites H=3.779%,3.394% I=3.764%,3.486% B=4.271%,3.812% C=3.854%,3.464% D=3.822%,3.477% M=4.296%,3.956% F=4.441%,5.143% IF=4.358%,5.220% MI=4.227%,3.965% MF=4.499%,5.511% N=4.376%,5.561% H_vocab=0.174%,0.396% N_vocab=0.171%,0.552%
+End weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Independent aggregate archive sha256 559a6a45c35dab7f7df3b1ca9c93872ac583aac73d19698bfc1e4d5ebae3a45b
+Gate stock generate 3/3
+Gate 8 prefixes x 2 cuts x 11 masks vs slow replay; max absolute errors intact=8.88e-16 divisors=5.55e-17 native_stock_last=8.88e-16 release=8.88e-16 vocab=4.44e-16
+Gate stock forward across 163840 prediction sites max abs probability error 2.78e-15
+Study code gate-only rerun, all saved texts reproduced; no saved aggregates used.
+D37-repl (S7) order and full selection n>=200 p>=0.10 intact; all 48 targets distinct, 44 cues; repeats 8
+Nonself candidates 36 primary matched 24 unique alternatives 60 distribution [(1, 8), (2, 5), (3, 2), (4, 9)]
+Frequency factor 1.50 and component factors 1.25; order constrained-first as registered
+primary sets 24 within calipers 60/60 max factors 1.4702 1.2179 1.2422 1.2429 1.2420
+caliper sets 46 within calipers 159/159 max factors 1.4702 1.2179 1.2365 1.2486 1.2341
+nearest sets 48 within calipers 153/192 max factors 2.7702 1.3303 1.2674 1.2814 1.5547
+Reconstructed features.tsv 376 matches.tsv 411 frozen.tsv 275 including IDs, flags, old values and order
+poem_sums.tsv.gz all seed and row keys, visits, H/N x P/L totals 122801 max sum error 7.105e-15
+Bootstrap 113113 paired 2000 whole-poem replicates, marginal percentile 95% intervals
+Bootstrap full reversal count central 95% margin=0.00 [11.00, 14.00]
+Bootstrap full reversal count central 95% margin=0.10 [7.00, 11.00]
+Bootstrap full reversal count central 95% margin=0.25 [3.00, 4.00]
+FLIP bare margin=0.00 20/48 41.67% eligible 20/48 P→L 20 L→P 0 給我 愛你 回來 千年 梨花 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+FLIP bare margin=0.10 19/48 39.58% eligible 19/42 P→L 19 L→P 0 給我 愛你 回來 千年 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+FLIP bare margin=0.25 16/48 33.33% eligible 16/35 P→L 16 L→P 0 給我 回來 月兒 記得 風聲 聽見 歲歲 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+FLIP full margin=0.00 13/48 27.08% eligible 13/48 P→L 13 L→P 0 回來 梨花 風聲 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 長長 兩兩
+FLIP full margin=0.10 9/48 18.75% eligible 9/43 P→L 9 L→P 0 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 長長
+FLIP full margin=0.25 3/48 6.25% eligible 3/29 P→L 3 L→P 0 聽見 那麼 花開
+FLIP vocab_no_copy margin=0.00 12/48 25.00% eligible 12/48 P→L 12 L→P 0 回來 梨花 風聲 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 兩兩
+FLIP vocab_no_copy margin=0.10 7/48 14.58% eligible 7/41 P→L 7 L→P 0 梨花 風聲 聽見 夢裏 那麼 花開 枝上
+FLIP vocab_no_copy margin=0.25 3/48 6.25% eligible 3/32 P→L 3 L→P 0 聽見 那麼 花開
+FLIP mean_site_log_odds margin=0.00 13/48 27.08% eligible 13/48 P→L 13 L→P 0 回來 梨花 風聲 聽見 歲歲 夢裏 名字 與君 那麼 花開 枝上 盈盈 人間
+FLIP mean_site_log_odds margin=0.10 6/48 12.50% eligible 6/38 P→L 6 L→P 0 梨花 聽見 名字 那麼 花開 枝上
+FLIP mean_site_log_odds margin=0.25 3/48 6.25% eligible 3/32 P→L 3 L→P 0 聽見 那麼 花開
+trace.tsv all 275 rows 21017 numeric cells confirmed including CIs and site flips; max discrepancy 4.94e-15
+maximum error in mean probabilities 6.661e-16
+maximum error in gaps 4.94e-15
+D37-repl original intact bare column independently max difference 4.996e-16
+P longer throughout original panel, strict
+聽見 gain P L 1.3279 2.4078 full H,N intervals [+1.0803, +1.1649] [-0.5153, -0.4227]
+Gap 聽見 H=+1.1212 I=+0.6992 B=+1.0943 C=+1.1003 D=+1.0939 M=+1.0098 F=+0.2096 IF=-0.2503 MI=+0.5202 MF=-0.0481 N=-0.4706 H_vocab=+0.9124 N_vocab=-0.7165
+歲月 gain P L 1.3707 1.9450 full H,N intervals [+0.4052, +0.4678] [+0.2395, +0.3125]
+Gap 歲月 H=+0.4357 I=+0.4235 B=+0.3797 C=+0.4650 D=+0.4622 M=+0.4332 F=+0.2110 IF=+0.2206 MI=+0.4323 MF=+0.2466 N=+0.2762 H_vocab=+0.4646 N_vocab=+0.3047
+長長 gain P L 1.1883 1.7778 full H,N intervals [-0.1296, +0.3666] [-0.5197, +0.0201]
+Gap 長長 H=+0.1117 I=+0.0796 B=+0.1184 C=+0.1108 D=+0.0981 M=+0.0861 F=-0.1541 IF=-0.1897 MI=+0.0667 MF=-0.2135 N=-0.2521 H_vocab=-0.8224 N_vocab=-1.1757
+Clear same-direction overlap 6/19 風聲 聽見 夢裏 名字 那麼 枝上 ; full only 梨花 花開 長長
+Clear full opposite sign intervals 8/9 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 uncertain 長長
+Non-confirmatory scope: flips on the selected transitions; not a claim for every individual site or every alternative.
+I recovers native 1/9 with margin 0/9 restores held 8/9 梨花
+F recovers native 4/9 with margin 4/9 restores held 5/9 梨花 夢裏 花開 長長
+IF recovers native 8/9 with margin 6/9 restores held 1/9 梨花 聽見 夢裏 名字 那麼 花開 枝上 長長
+B recovers native 1/9 with margin 0/9 restores held 8/9 夢裏
+C recovers native 0/9 with margin 0/9 restores held 9/9 
+D recovers native 0/9 with margin 0/9 restores held 9/9 
+M recovers native 1/9 with margin 0/9 restores held 8/9 夢裏
+MI recovers native 3/9 with margin 1/9 restores held 6/9 梨花 夢裏 花開
+MF recovers native 6/9 with margin 4/9 restores held 3/9 梨花 聽見 夢裏 那麼 花開 長長
+Predictions A >=5, B >=3 with overlap, C by sign F>I: (True, True, True) votes 3/3 SUPPORTED
+REF bare margin=0.00 primary all original 10/24 41.67% control paired 17.01% pooled 11/60 diff=+24.65pp p=0.020351 exact 4121/202500
+REF bare margin=0.10 primary all original 9/24 37.50% control paired 12.85% pooled 8/60 diff=+24.65pp p=0.007280 exact 91/12500
+Registered 0.025 cutoff and minimum 20 sets, positive paired excess: True
+Mean conditional probability original vs paired alternatives bare 28.8752% 0.3204%
+bare power simulation RNG 113114, smoothed baseline 0.1452 sets 24
+SIMULATED bare absolute excess +0.00 rejections 40/4000 1.00% exact-integer check 40 boundary disagreements 0
+EXACT SIMULATED bare absolute excess +0.00 rejections 40/4000 1.00%
+SIMULATED bare absolute excess +0.20 rejections 1495/4000 37.38% exact-integer check 1495 boundary disagreements 0
+EXACT SIMULATED bare absolute excess +0.20 rejections 1495/4000 37.38%
+SIMULATED bare absolute excess +0.35 rejections 3241/4000 81.03% exact-integer check 3241 boundary disagreements 0
+EXACT SIMULATED bare absolute excess +0.35 rejections 3241/4000 81.03%
+REF bare margin=0.10 primary eligible original 9/20 45.00% control paired 17.50% pooled 8/47 diff=+27.50pp p=0.012438 exact 403/32400
+REF bare margin=0.25 primary all original 8/24 33.33% control paired 8.33% pooled 4/60 diff=+25.00pp p=0.003639 exact 307/84375
+REF bare margin=0.25 primary eligible original 8/16 50.00% control paired 14.58% pooled 4/33 diff=+35.42pp p=0.011296 exact 61/5400
+REF full margin=0.00 primary all original 7/24 29.17% control paired 6.94% pooled 6/60 diff=+22.22pp p=0.024850 exact 497/20000
+REF full margin=0.10 primary all original 6/24 25.00% control paired 2.08% pooled 2/60 diff=+22.92pp p=0.011611 exact 209/18000
+Registered 0.025 cutoff and minimum 20 sets, positive paired excess: True
+Mean conditional probability original vs paired alternatives full 22.1368% 0.3609%
+full power simulation RNG 113114, smoothed baseline 0.0484 sets 24
+SIMULATED full absolute excess +0.00 rejections 27/4000 0.68% exact-integer check 27 boundary disagreements 0
+EXACT SIMULATED full absolute excess +0.00 rejections 27/4000 0.68%
+SIMULATED full absolute excess +0.20 rejections 2196/4000 54.90% exact-integer check 2202 boundary disagreements 6
+EXACT SIMULATED full absolute excess +0.20 rejections 2202/4000 55.05%
+Boundary full +0.20 zero-based panel 467 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+Boundary full +0.20 zero-based panel 798 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+Boundary full +0.20 zero-based panel 1182 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+Boundary full +0.20 zero-based panel 1539 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=5
+Boundary full +0.20 zero-based panel 2534 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+Boundary full +0.20 zero-based panel 3552 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+SIMULATED full absolute excess +0.35 rejections 3711/4000 92.77% exact-integer check 3712 boundary disagreements 1
+EXACT SIMULATED full absolute excess +0.35 rejections 3712/4000 92.80%
+Boundary full +0.35 zero-based panel 748 explicit assignments=15/600 exact=1/40 fp=0.0250000000000000049 focal_hits=4
+REF full margin=0.10 primary eligible original 6/22 27.27% control paired 3.03% pooled 2/47 diff=+24.24pp p=0.027344 exact 7/256
+REF full margin=0.25 primary all original 2/24 8.33% control paired 2.08% pooled 2/60 diff=+6.25pp p=0.320000 exact 8/25
+REF full margin=0.25 primary eligible original 2/11 18.18% control paired 6.06% pooled 2/25 diff=+12.12pp p=0.367188 exact 47/128
+All reference.tsv rows and exact matching confirmed 30
+brief.md L2 -> study output lines 1 : 1
+brief.md L4 -> study output lines 1 : 113
+brief.md L12 -> study output lines 6,8,20,27,30,233,237 : 48 37 2048 44 50519 0.10
+brief.md L14 -> study output lines 234,238 : 0.25
+brief.md L16 -> study output lines 232,233,234 : 20/48 19/48 19/42 16/48
+brief.md L17 -> study output lines 236,237,238 : 13/48 9/48 9/43 3/48
+brief.md L19 -> study output lines 31,238,242,246,260,261 : 6/19 2000 95% 8/9
+brief.md L21 -> study output lines 105,106 : 11.638% 4.115% 19.119% 27.454% +0.6992 +0.2096 -0.2503 -0.4706
+brief.md L22 -> study output lines 264,265,266,271,272 : 4/9 1/9 8/9 4/9 0/9 6/9 6/9 3/9
+brief.md L23 -> study output lines 227,228,229 : 12.545% 8.728% 23.157% 31.431% 970 9.191% 6.144% 13.171% 10.320%
+brief.md L27 -> study output lines 11,14,15 : 36 24 60 1.50 1.25
+brief.md L31 -> study output lines 320 : 9/24 37.50% 12.85% 0.007280
+brief.md L32 -> study output lines 342 : 6/24 25.00% 2.08% 0.011611
+brief.md L34 -> study output lines 316,326,328,333,348,350,355 : 0.025 9/20 17.50% 0.012438 6/22 3.03% 0.027344 0.25 0.003639 0.320000 +0.20 37.38% 54.90%
+brief.md L36 -> study output lines 21,22,28,362,363 : 3/3 5 3 3/3 163840 2.78e-15 11 8.88e-16
+brief.md L40 -> study output lines 301 : 1.3279 2.4078
+brief.md L42 -> study output lines 345 : 22.1368% 0.3609%
+brief.md numeric occurrences matched 84/84
+index_line.txt L1 -> study output lines 1,233,237,260,342,355,363 : 113 3/3 19/48 9/48 0.10 6/19 25.00% 2.08% 0.011611 0.25 0.320000
+index_line.txt numeric occurrences matched 11/11
+followups.json L4 -> study output lines 1 : 113 113
+followups.json numeric occurrences matched 2/2
+All semantic receipt groups checked, including followup identifier 97/97
+Verifier file hash replay.py af3a480eb8770399115d4591dd4b100feeab59e1103aef5a2c2807d638edc12e
+Verifier file hash gates.py e077c9f2e17ad4faa9d5f92749683ddb07ac0815d525d37b22416f944150d191
+Verifier file hash match.py dedcfeb4d307c690d8b11ae75ee5854a2e72847d94c0b8236ea5f23efb4dfa08
+Verifier file hash audit.py 2273e7df8330f6db169256f68a5311bd03a6f018eab1d08f4715d89b1ab90d72
+Verifier file hash PREREG.md 847d3aaeb350745fa119740f9290be8d9d5a888a973429b96b55a09fcb48b05d
+Last weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D113-v numerical and artifact checks completed.

@@ -1,0 +1,85 @@
+D178 | Daughter EIM-1 | design validation and independent D108 archive analysis
+PREREG.md 41e757d46a4a3af63e1f3b47d98938a9b789eb95771eea4f97a808113df972ec analyze.py 860068a151cb1b535be5f5f411c8be447c3586446e06edefaa3dbb00459c9fdd
+D178.md at preparation b8d5026aa6fd131e4c51ce49cd365ae8f551e788ae1175b6fe13bd396263fa45 manifest.json b70ee5e4963baf327e9c4be8bc4063b9daaf109426e708a8a83f278ff4e32eb9 input hashes verified 22
+weights SHA256 start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+generation 2026-12-27T13:07:40-05:00 locked 2026-12-27T13:08:15-05:00 torch 2.16.0+cpu
+CPU threads=1; D108 anchor seed 810812001 matched 2/2; cached upstream equal 6 probe copy ON/OFF 0.7227388452723831 0.0
+Fresh ~ + 80 draws, temperature 0.85, all seeds 917802001 to 917802120 n= 120 targets 240 distinct 240 exact overlaps D108 0
+Date poem 20261227 held out, sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+A=individual rows G=sibling grades C=sibling grades + forced choice U=unrelated grades
+ slot rca8ac64af202 G0 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+ slot rc6631a6ac240 C0 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+ slot r364d7a940b09 U1 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second 30/30
+ slot r19002d06bfc1 A1 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second NA
+ slot r20c53d26a807 C1 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+ slot r38fed3d67686 G1 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+ slot r6a83902c8c8b U0 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second 30/30
+ slot r281aae73eb8c A0 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second NA
+PASS: 8 slots; 2 per condition, each 120 poems + 120 cues; paired OFF first/second 30/30; exact G/C order; U/A same pools; repetitions in session 0
+All targets occur once per condition: 240 per condition; 960 planned marks/cues; 120 planned choices; 60 dyads
+Manipulation G shared initial Han (delete non-Han) mean 10.017 median 7.0; >=1 118/120 (98.33%) >=4 91/120 (75.83%)
+Manipulation U shared initial Han (delete non-Han) mean 0.000 median 0.0; >=1 0/120 (0.00%) >=4 0/120 (0.00%)
+Planning only: two-sided normal 5% test, 80% power, discordance 40%, per arm. Session SD 5 pp assumes 2 independent sessions in each condition, no covariance.
+ independent units 120, approximate detectable shift 16.17 pp; plus session SD 21.40 pp
+ independent units 60, approximate detectable shift 22.87 pp; plus session SD 26.82 pp
+
+D178 new panel intake
+Fresh ballots 0/8
+BLOCKED — D178 requests isolated reading but does not grant new agents. No sessions launched. 0 fresh grades. No simulated or investigator ballots.
+V=G-A NA; Q=C-G NA; U-A NA; G-U NA; C-A NA. No fresh seed intervals or session effects estimable.
+Prospective G/C swaps: 4 assignments; minimum two-sided p=0.50. Minimum is not an observed p-value.
+
+ARCHIVE ONLY — D108. Here U in the original ledger meant basic, not unrelated. S becomes A; P becomes C.
+D108 original and -v ledger SHA256 b02d3dba999931aeea850809b8936eb23e2b0b98b25e798eb8037f1fd4507b56 | archived ballot grades rebuilt and matched 960/960; cues valid. Choice identity discarded.
+D108 basic A both grade0=169/240 (70.42%) grade1=70/240 (29.17%) grade2=1/240 (0.42%)
+D108 basic A OFF grade0=76/120 (63.33%) grade1=43/120 (35.83%) grade2=1/120 (0.83%)
+D108 basic A ON grade0=93/120 (77.50%) grade1=27/120 (22.50%) grade2=0/120 (0.00%)
+  session A0 grade0=87/120 (72.50%) grade1=32/120 (26.67%) grade2=1/120 (0.83%)
+  session A1 grade0=82/120 (68.33%) grade1=38/120 (31.67%) grade2=0/120 (0.00%)
+D108 basic C both grade0=106/240 (44.17%) grade1=132/240 (55.00%) grade2=2/240 (0.83%)
+D108 basic C OFF grade0=33/120 (27.50%) grade1=85/120 (70.83%) grade2=2/120 (1.67%)
+D108 basic C ON grade0=73/120 (60.83%) grade1=47/120 (39.17%) grade2=0/120 (0.00%)
+  session C0 grade0=55/120 (45.83%) grade1=64/120 (53.33%) grade2=1/120 (0.83%)
+  session C1 grade0=51/120 (42.50%) grade1=68/120 (56.67%) grade2=1/120 (0.83%)
+D108 calibrated A both grade0=108/240 (45.00%) grade1=123/240 (51.25%) grade2=9/240 (3.75%)
+D108 calibrated A OFF grade0=39/120 (32.50%) grade1=76/120 (63.33%) grade2=5/120 (4.17%)
+D108 calibrated A ON grade0=69/120 (57.50%) grade1=47/120 (39.17%) grade2=4/120 (3.33%)
+D108 calibrated C both grade0=85/240 (35.42%) grade1=132/240 (55.00%) grade2=23/240 (9.58%)
+D108 calibrated C OFF grade0=22/120 (18.33%) grade1=82/120 (68.33%) grade2=16/120 (13.33%)
+D108 calibrated C ON grade0=63/120 (52.50%) grade1=50/120 (41.67%) grade2=7/120 (5.83%)
+
+D108 basic: grade-0 combined C-A; pp, 95% seed interval from 20,000 within-stratum draws. Fixed sessions. Session ranges are not CIs.
+both A 169/240 (70.42%) C 106/240 (44.17%) C-A -26.25 [-31.67, -20.83] pp
+  0 to nonzero 63 (0 to 1: 63 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 177 net fewer 63
+  matched sessions CA 00:-31.67(n=60) 01:-23.33(n=60) 10:-26.67(n=60) 11:-23.33(n=60) range [-31.67, -23.33]
+  unknown grades-only G=0% to 100%: sharp marginal V bounds [-70.42, +29.58] Q bounds [-55.83, +44.17] pp; V+Q fixed at -26.25
+  G identical to A gives (V,Q)=(0.00, -26.25); G identical to C gives (-26.25, 0.00). Same observed grades in either case.
+OFF A 76/120 (63.33%) C 33/120 (27.50%) C-A -35.83 [-44.17, -27.50] pp
+  0 to nonzero 43 (0 to 1: 43 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 77 net fewer 43
+  matched sessions CA 00:-43.33(n=30) 01:-30.00(n=30) 10:-43.33(n=30) 11:-26.67(n=30) range [-43.33, -26.67]
+  unknown grades-only G=0% to 100%: sharp marginal V bounds [-63.33, +36.67] Q bounds [-72.50, +27.50] pp; V+Q fixed at -35.83
+  G identical to A gives (V,Q)=(0.00, -35.83); G identical to C gives (-35.83, 0.00). Same observed grades in either case.
+ON A 93/120 (77.50%) C 73/120 (60.83%) C-A -16.67 [-23.33, -10.83] pp
+  0 to nonzero 20 (0 to 1: 20 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 100 net fewer 20
+  matched sessions CA 00:-20.00(n=30) 01:-16.67(n=30) 10:-10.00(n=30) 11:-20.00(n=30) range [-20.00, -10.00]
+  unknown grades-only G=0% to 100%: sharp marginal V bounds [-77.50, +22.50] Q bounds [-39.17, +60.83] pp; V+Q fixed at -16.67
+  G identical to A gives (V,Q)=(0.00, -16.67); G identical to C gives (-16.67, 0.00). Same observed grades in either case.
+Both sides 0 alone 64/120 (53.33%) both then above 0 8/64 (12.50%) of double-zero seeds; 8/120 (6.67%) of all seeds. Not a causal classification.
+
+D108 basic side test: combined grade-0 shift for first minus second. Exact inclusive two-sided conditional randomization; no spillovers assumed.
+ book all both per side 120 first -28.33 second -24.17 first-second -4.17 pp
+ book all OFF per side 60 first -38.33 second -33.33 first-second -5.00 pp
+ book all ON per side 60 first -18.33 second -15.00 first-second -3.33 pp
+ book 0 both per side 60 first -33.33 second -21.67 first-second -11.67 pp
+ book 0 OFF per side 30 first -43.33 second -30.00 first-second -13.33 pp
+ book 0 ON per side 30 first -23.33 second -13.33 first-second -10.00 pp
+ book 1 both per side 60 first -23.33 second -26.67 first-second +3.33 pp
+ book 1 OFF per side 30 first -33.33 second -36.67 first-second +3.33 pp
+ book 1 ON per side 30 first -13.33 second -16.67 first-second +3.33 pp
+Exact sum statistic -5/120 = -4.17 pp; p=0.544964 (315508469793569630639134985546240/578953136014989894775911260160000); side only, not announcement.
+D108 shared Han prefix median 8.0 nonrandom, descriptive
+short seeds 54 both -22.22 OFF -33.33 ON -11.11 pp
+long seeds 66 both -29.55 OFF -37.88 ON -21.21 pp
+historical.tsv af2eac660ba3a31e16d7be503637b142c7f62284c0f80735bd2d8e3b0845240c
+
+weights SHA256 end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 unchanged. PREREG SHA256 unchanged 41e757d46a4a3af63e1f3b47d98938a9b789eb95771eea4f97a808113df972ec

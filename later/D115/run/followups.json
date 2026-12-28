@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Does copying have to nominate its own winners?",
+    "goal": "D115 held next-character weights fixed to the intact copy-on model even for vocabulary-only scoring. On fresh paired warm and cold histories cross the writer and scorer with a third switch: derive the masked cold candidate weights from intact copy-on versus intact vocabulary-only, freezing each set across all raw deletion reads. Split the change in the scorer's history effect into repeat mass versus reweighting within repeats on the same prefixes; include warm next-draw weights and the realized no-copy diagonal. Does the census-to-dictionary flip survive when the pointer has no vote in choosing the target?"
+  },
+  {
+    "title": "Does the census rescue require hitting the right repeat?",
+    "goal": "D115: with fixed full-model cold weights, copying while scoring changes the history contrast in census hurt by -0.3899 nat, including -0.5008 from the target term. On fresh paired histories, keep each raw reader's total copy mass unchanged and redistribute its slots uniformly, by position alone, or by the intact conditional copy map in every deletion. Compare D/C/S costs, margins and C-to-D flips with native targeting for repeated characters at matched step, id and occurrence count. Check unchanged census normalization term and zero first-occurrence target term. Can a bag of page counts rescue the census, or is alignment to a particular earlier follower necessary?"
+  }
+]

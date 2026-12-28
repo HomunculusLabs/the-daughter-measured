@@ -1,0 +1,162 @@
+daughter-eim1 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+daughter-eim1 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+20261227-burn-D156 PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+20261227-burn-D156 output.txt 935529359eb93871909798aaee2f0bf019ee365b07cf84f77c60d29a1953586b
+Verifier PREREG.md 1e111e23201580d93b22b441b1b9577226dcb0fe132201fb55644af5f2ab6c67
+D 57331 57481 0.04173
+P 57330 57330 0.00000
+U 57330 57330 0.00000
+D:V 8.77% [6.93, 10.27] (median 8.771149)
+D:Q 14.71% [11.44, 17.74] (median 14.710448)
+D:J 11.55% [9.35, 15.59] (median 11.554160)
+P:V 11.47% [9.44, 13.95] (median 11.466074)
+P:Q 12.27% [9.76, 14.98] (median 12.273679)
+P:J 11.42% [9.13, 14.24] (median 11.424211)
+generation (P-D): +0.13 pp [-0.45, +0.55]
+statistic (Q-V): +3.37 pp [+2.87, +3.79]
+dominance |gen|-|stat|: -3.24 pp [-3.64, -2.52]
+interaction: -5.13 pp [-6.20, -4.27]
+P:Q minus D:V: +3.50 pp [+2.59, +4.10]
+P-D at V: +2.69 pp [+2.23, +3.29]
+P-D at Q: -2.44 pp [-3.41, -1.82]
+Q-V on D: +5.94 pp [+5.47, +6.47]
+Q-V on P: +0.81 pp [-0.10, +1.43]
+Archived raw median difference +3.83 pp, minus matched diagonal = +0.33 pp
+1000 bootstrap draws; larger lever statistic.
+natural D->D V 510/560 91.1% bias +0.06 MdAE 0.76 width 4.31 interior 92.5% edge 87.5% pass
+natural D->D Q 504/560 90.0% bias +0.01 MdAE 0.93 width 4.85 interior 92.5% edge 83.8% pass
+natural D->D J 508/560 90.7% bias +0.05 MdAE 0.84 width 4.10 interior 93.2% edge 84.4% pass
+natural P->D V 302/560 53.9% bias +2.20 MdAE 2.23 width 4.89 interior 55.8% edge 49.4% FAIL
+natural P->D Q 377/560 67.3% bias -1.28 MdAE 1.33 width 4.24 interior 67.2% edge 67.5% FAIL
+natural P->D J 491/560 87.7% bias +0.56 MdAE 1.02 width 4.89 interior 90.5% edge 80.6% pass
+low D->D V 128/280 45.7% bias +2.50 MdAE 2.74 width 4.65 interior 40.0% edge 60.0% FAIL
+low D->D Q 107/280 38.2% bias +3.03 MdAE 3.03 width 4.11 interior 31.0% edge 56.2% FAIL
+low D->D J 107/280 38.2% bias +2.89 MdAE 2.89 width 4.08 interior 28.5% edge 62.5% FAIL
+low P->D V 88/280 31.4% bias +4.15 MdAE 4.15 width 4.07 interior 25.0% edge 47.5% FAIL
+low P->D Q 122/280 43.6% bias +2.26 MdAE 2.35 width 3.37 interior 32.5% edge 71.2% FAIL
+low P->D J 90/280 32.1% bias +3.32 MdAE 3.32 width 3.53 interior 24.5% edge 51.2% FAIL
+high D->D V 85/280 30.4% bias -3.96 MdAE 3.96 width 2.25 interior 20.0% edge 56.2% FAIL
+high D->D Q 94/280 33.6% bias -3.43 MdAE 3.43 width 2.36 interior 24.0% edge 57.5% FAIL
+high D->D J 87/280 31.1% bias -3.73 MdAE 3.73 width 2.31 interior 20.5% edge 57.5% FAIL
+high P->D V 101/280 36.1% bias -2.44 MdAE 2.75 width 2.94 interior 32.5% edge 45.0% FAIL
+high P->D Q 65/280 23.2% bias -4.18 MdAE 4.18 width 1.96 interior 11.0% edge 53.8% FAIL
+high P->D J 95/280 33.9% bias -3.28 MdAE 3.28 width 2.47 interior 23.5% edge 60.0% FAIL
+natural D->P V 326/560 58.2% bias -1.94 MdAE 1.94 width 4.11 interior 49.5% edge 80.0% FAIL
+natural D->P Q 442/560 78.9% bias +1.19 MdAE 1.28 width 4.25 interior 76.5% edge 85.0% FAIL
+natural D->P J 529/560 94.5% bias -0.18 MdAE 0.73 width 4.46 interior 96.0% edge 90.6% pass
+natural P->P V 521/560 93.0% bias +0.05 MdAE 0.67 width 4.25 interior 94.8% edge 88.8% pass
+natural P->P Q 519/560 92.7% bias +0.05 MdAE 0.65 width 4.33 interior 95.2% edge 86.2% pass
+natural P->P J 524/560 93.6% bias +0.02 MdAE 0.65 width 4.04 interior 95.0% edge 90.0% pass
+low D->P V 137/280 48.9% bias +2.63 MdAE 2.64 width 4.65 interior 39.0% edge 73.8% FAIL
+low D->P Q 98/280 35.0% bias +3.08 MdAE 3.08 width 4.11 interior 25.0% edge 60.0% FAIL
+low D->P J 113/280 40.4% bias +3.15 MdAE 3.15 width 4.14 interior 29.0% edge 68.8% FAIL
+low P->P V 99/280 35.4% bias +3.77 MdAE 3.77 width 3.87 interior 27.5% edge 55.0% FAIL
+low P->P Q 105/280 37.5% bias +2.61 MdAE 2.61 width 3.37 interior 24.5% edge 70.0% FAIL
+low P->P J 91/280 32.5% bias +3.65 MdAE 3.65 width 3.53 interior 21.5% edge 60.0% FAIL
+high D->P V 68/280 24.3% bias -3.51 MdAE 3.83 width 2.25 interior 12.0% edge 55.0% FAIL
+high D->P Q 103/280 36.8% bias -2.93 MdAE 2.93 width 2.41 interior 27.5% edge 60.0% FAIL
+high D->P J 92/280 32.9% bias -2.97 MdAE 3.39 width 2.28 interior 22.0% edge 60.0% FAIL
+high P->P V 104/280 37.1% bias -2.31 MdAE 2.82 width 2.59 interior 28.5% edge 58.8% FAIL
+high P->P Q 66/280 23.6% bias -3.83 MdAE 3.83 width 2.00 interior 13.0% edge 50.0% FAIL
+high P->P J 97/280 34.6% bias -2.85 MdAE 3.19 width 2.32 interior 25.5% edge 57.5% FAIL
+natural D->U V 525/560 93.8% bias -0.13 MdAE 0.80 width 4.27 interior 95.2% edge 90.0% pass
+natural D->U Q 504/560 90.0% bias -0.67 MdAE 0.91 width 4.67 interior 92.8% edge 83.1% pass
+natural D->U J 521/560 93.0% bias -0.41 MdAE 0.78 width 4.41 interior 95.5% edge 86.9% pass
+natural P->U V 321/560 57.3% bias +2.07 MdAE 2.07 width 4.89 interior 60.0% edge 50.6% FAIL
+natural P->U Q 266/560 47.5% bias -2.06 MdAE 2.06 width 3.60 interior 42.5% edge 60.0% FAIL
+natural P->U J 519/560 92.7% bias +0.17 MdAE 0.91 width 4.90 interior 96.0% edge 84.4% pass
+All prediction rows 16800 max abs endpoint error 3.552713678800501e-15 cells 42 failures Counter({('low', 'V'): 4, ('low', 'Q'): 4, ('low', 'J'): 4, ('high', 'V'): 4, ('high', 'Q'): 4, ('high', 'J'): 4, ('natural', 'V'): 3, ('natural', 'Q'): 3, ('natural', 'J'): 0})
+D P-D +0.46 Q-V -1.64 abs diff -0.84 interaction -3.71 diagonal -1.25
+P P-D +0.28 Q-V +1.56 abs diff -1.11 interaction -3.79 diagonal +1.98
+U P-D +0.58 Q-V -2.19 abs diff -1.42 interaction -3.66 diagonal -1.84
+Verifier-only negative control: 99 permutations of G on unmodified test draws per family. Fixed joint ranges; not additional worlds.
+D->D: max shuffled cover 0.3536, min shuffled MdAE 3.5265, paired observed coverage 0.9071
+P->D: max shuffled cover 0.3750, min shuffled MdAE 3.4524, paired observed coverage 0.8768
+D->P: max shuffled cover 0.4018, min shuffled MdAE 3.5444, paired observed coverage 0.9446
+P->P: max shuffled cover 0.3554, min shuffled MdAE 3.4620, paired observed coverage 0.9357
+D->U: max shuffled cover 0.3571, min shuffled MdAE 3.4820, paired observed coverage 0.9304
+P->U: max shuffled cover 0.3786, min shuffled MdAE 3.4175, paired observed coverage 0.9268
+D all [4,6) 96/80 p=0.02469 out
+D far-bin confusion: [16,18) accepted by [4,6): 0/80
+D all [6,8) 96/80 p=0.02469 out
+D all [8,10) 96/80 p=0.01235 out
+D all [10,12) 96/80 p=0.03704 out
+D all [12,14) 96/80 p=0.01235 out
+D all [14,16) 96/80 p=0.04938 out
+D all [16,18) 96/80 p=0.02469 out
+D far-bin confusion: [4,6) accepted by [16,18): 0/80
+D r<0.50 [4,6) 60/46 p=0.04255 out
+D r<0.50 [6,8) 46/34 p=0.05714 IN
+D r<0.50 [8,10) 53/39 p=0.02500 out
+D r<0.50 [10,12) 28/28 p=0.03448 out
+D r<0.50 [12,14) 31/20 p=0.04762 out
+D r<0.50 [14,16) 25/24 p=0.08000 IN
+D r<0.50 [16,18) 27/23 p=0.04167 out
+D r>=0.50 [4,6) 36/34 p=0.02857 out
+D r>=0.50 [6,8) 50/46 p=0.02128 out
+D r>=0.50 [8,10) 43/41 p=0.02381 out
+D r>=0.50 [10,12) 68/52 p=0.05660 IN
+D r>=0.50 [12,14) 65/60 p=0.01639 out
+D r>=0.50 [14,16) 71/56 p=0.05263 IN
+D r>=0.50 [16,18) 69/57 p=0.03448 out
+P all [4,6) 96/80 p=0.01235 out
+P far-bin confusion: [16,18) accepted by [4,6): 0/80
+P all [6,8) 96/80 p=0.01235 out
+P all [8,10) 96/80 p=0.09877 IN
+P all [10,12) 96/80 p=0.27160 IN
+P all [12,14) 96/80 p=0.25926 IN
+P all [14,16) 96/80 p=0.09877 IN
+P all [16,18) 96/80 p=0.02469 out
+P far-bin confusion: [4,6) accepted by [16,18): 0/80
+P r<0.50 [4,6) 87/71 p=0.01389 out
+P r<0.50 [6,8) 64/51 p=0.01923 out
+P r<0.50 [8,10) 64/49 p=0.12000 IN
+P r<0.50 [10,12) 51/48 p=0.57143 IN
+P r<0.50 [12,14) 68/40 p=0.46341 IN
+P r<0.50 [14,16) 56/43 p=0.18182 IN
+P r<0.50 [16,18) 55/36 p=0.13514 IN
+P r>=0.50 [4,6) 9/9 sparse
+P r>=0.50 [6,8) 32/29 p=0.03333 out
+P r>=0.50 [8,10) 32/31 p=0.06250 IN
+P r>=0.50 [10,12) 45/32 p=0.42424 IN
+P r>=0.50 [12,14) 28/40 p=0.14634 IN
+P r>=0.50 [14,16) 40/37 p=0.10526 IN
+P r>=0.50 [16,18) 41/44 p=0.02222 out
+U all [4,6) 40/40 p=0.02439 out
+U far-bin confusion: [16,18) accepted by [4,6): 0/40
+U all [6,8) 40/40 p=0.02439 out
+U all [8,10) 40/40 p=0.02439 out
+U all [10,12) 40/40 p=0.02439 out
+U all [12,14) 40/40 p=0.02439 out
+U all [14,16) 40/40 p=0.02439 out
+U all [16,18) 40/40 p=0.02439 out
+U far-bin confusion: [4,6) accepted by [16,18): 0/40
+Forward common DPU [] far controls pass True
+D/P common all []
+D/P common r<0.50 [14]
+D/P common r>=0.50 [10, 14]
+D all 280 medians low / natural / high
+  R 0.00506 0.62769 0.67254 paired median high-low +0.65615; decreased 0/280
+  V 0.18008 0.12042 0.04118 paired median high-low -0.11737; decreased 277/280
+  Q 0.04368 0.02065 0.00806 paired median high-low -0.03050; decreased 276/280
+P all 280 medians low / natural / high
+  R 0.02507 0.43039 0.62909 paired median high-low +0.59636; decreased 0/280
+  V 0.30707 0.08842 0.03282 paired median high-low -0.21439; decreased 268/280
+  Q 0.04545 0.02319 0.00880 paired median high-low -0.03023; decreased 277/280
+D nearby V -> Q median 0.01696 [0.01408, 0.02001] at least observed 0/60
+D nearby Q -> V median 0.16586 [0.14046, 0.20532] at least observed 60/60
+P nearby V -> Q median 0.02568 [0.02189, 0.03032] at least observed 18/60
+P nearby Q -> V median 0.10617 [0.08708, 0.14100] at least observed 53/60
+U nearby V -> Q median 0.01565 [0.01297, 0.01806] at least observed 0/60
+U nearby Q -> V median 0.18237 [0.14876, 0.20737] at least observed 60/60
+D [4,6) 0/200 [6,8) 0/200 [8,10) 0/200 [10,12) 8/200 [12,14) 1/200 [14,16) 20/200 [16,18) 10/200 any bin 36/200
+P [4,6) 0/200 [6,8) 0/200 [8,10) 137/200 [10,12) 200/200 [12,14) 200/200 [14,16) 188/200 [16,18) 12/200 any bin 200/200
+U [4,6) 0/200 [6,8) 0/200 [8,10) 0/200 [10,12) 0/200 [12,14) 0/200 [14,16) 1/200 [16,18) 0/200 any bin 1/200
+Any common G bin accepted across D,P: 28/200; D,P,U: 0/200
+Gate results: STATISTIC; cancellation SUPPORTED; inverse only ['J'] natural transfer False stress methods none. REFUTED.
+daughter-eim1 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+daughter-eim1 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+20261227-burn-D156 PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+20261227-burn-D156 output.txt 935529359eb93871909798aaee2f0bf019ee365b07cf84f77c60d29a1953586b
+Verifier PREREG.md 1e111e23201580d93b22b441b1b9577226dcb0fe132201fb55644af5f2ab6c67
+COMPLETE inference.txt wall seconds 2.49

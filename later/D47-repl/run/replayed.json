@@ -1,0 +1,31 @@
+{
+  "reg": {
+    "sources": {
+      "20261224-wave6-D47/poems-fresh-on.jsonl.gz": "f2a98b47a67e70d4d0c144b542129c03ebcf1a2219a93033d587642eab060295",
+      "20261224-wave5-D42/poems-on.jsonl.gz": "154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd",
+      "20261224-wave5-D42/poems-fresh-on.jsonl.gz": "437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6",
+      "20261224-wave6-D47/poems-fresh-off.jsonl.gz": "e7ef67d56ced1d4f226d6b0899ffecefa93da4edd7a4d312b21aa211501907bd",
+      "20261224-wave5-D42/poems-off.jsonl.gz": "c6ac38138b0667e350eae5f03831cd2dc6fe124a118670f2e336d38dc2b6b0d5",
+      "20261224-wave5-D42/poems-fresh-off.jsonl.gz": "a09af8d676ef535cbcbed312809d3cdf51f739f301da4942c37d62ddadf27b8f"
+    },
+    "code": "dd478a6e15efe219a0a0a808ff90556bf0babc585a05d335ef61f3b8b2947ecd",
+    "weights": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90",
+    "prereg": "7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3"
+  },
+  "lines": [
+    "D47-repl | runs/20261224-wave6-D47 | D42 REUSED runs/20261224-wave5-D42",
+    "before replay weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG 7515214e0bd818a8df6c8cc9a90192ebe1c4aa25e7bd36dbf9345f3ae165dbd3",
+    "cpu torch 2.16.0+cpu nice 15 threads 1 dtype torch.float64 ~ + 80; temperature 0.85; id 1 masked",
+    "Vector exponential race RNG vs stock multinomial (outcome + stream, 3x80): True | replay mode: bulk race",
+    "on D47 stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "on D42A stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "on D42B stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "D47 exact causal replay on seeds 4700001..4710000 draw mismatches 0/800000 poem mismatches 0/10000",
+    "off D47 stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "off D42A stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "off D42B stock generate archive spot 5/5 seed offsets 0 2071 5574 8211 9999",
+    "D47 exact causal replay off seeds 4700001..4710000 draw mismatches 0/800000 poem mismatches 0/10000",
+    "after replay weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 seconds 124.982"
+  ],
+  "bulk": true
+}

@@ -1,0 +1,45 @@
+D143-v replay start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 torch 2.16.0+cpu
+Ritual 20261227 exactly reproduced from stock.
+replay 0 ~S ok; max probability error 1.1657342e-15 elapsed 5.3
+replay 0 ~初S ok; max probability error 1.1657342e-15 elapsed 10.1
+replay 0 ~S天 ok; max probability error 1.5543122e-15 elapsed 14.6
+replay 0 ~S的 ok; max probability error 1.5543122e-15 elapsed 19.3
+replay 0 ~S。 ok; max probability error 1.5543122e-15 elapsed 23.8
+replay 0 ~S天。 ok; max probability error 1.5543122e-15 elapsed 28.7
+replay 0 ~S又來了。 ok; max probability error 1.5543122e-15 elapsed 33.7
+replay 0 ~又是S天。 ok; max probability error 1.5543122e-15 elapsed 37.6
+replay 32 ~S ok; max probability error 1.6653345e-15 elapsed 41.6
+replay 32 ~初S ok; max probability error 1.6653345e-15 elapsed 46.0
+replay 32 ~S天 ok; max probability error 1.6653345e-15 elapsed 50.3
+replay 32 ~S的 ok; max probability error 1.6653345e-15 elapsed 54.9
+replay 32 ~S。 ok; max probability error 1.6653345e-15 elapsed 59.1
+replay 32 ~S天。 ok; max probability error 1.6653345e-15 elapsed 63.3
+replay 32 ~S又來了。 ok; max probability error 1.6653345e-15 elapsed 67.4
+replay 32 ~又是S天。 ok; max probability error 1.6653345e-15 elapsed 71.8
+replay 64 ~S ok; max probability error 1.6653345e-15 elapsed 74.0
+replay 64 ~初S ok; max probability error 1.6653345e-15 elapsed 76.4
+replay 64 ~S天 ok; max probability error 1.6653345e-15 elapsed 78.6
+replay 64 ~S的 ok; max probability error 1.6653345e-15 elapsed 80.7
+replay 64 ~S。 ok; max probability error 1.6653345e-15 elapsed 83.6
+replay 64 ~S天。 ok; max probability error 1.6653345e-15 elapsed 86.0
+replay 64 ~S又來了。 ok; max probability error 1.7763568e-15 elapsed 88.5
+replay 64 ~又是S天。 ok; max probability error 1.7763568e-15 elapsed 90.7
+replay 96 ~S ok; max probability error 1.7763568e-15 elapsed 93.1
+replay 96 ~初S ok; max probability error 1.7763568e-15 elapsed 95.4
+replay 96 ~S天 ok; max probability error 1.7763568e-15 elapsed 97.6
+replay 96 ~S的 ok; max probability error 1.7763568e-15 elapsed 100.1
+replay 96 ~S。 ok; max probability error 1.8873791e-15 elapsed 102.2
+replay 96 ~S天。 ok; max probability error 2.0816682e-15 elapsed 104.5
+replay 96 ~S又來了。 ok; max probability error 2.0816682e-15 elapsed 107.0
+replay 96 ~又是S天。 ok; max probability error 2.8310687e-15 elapsed 109.3
+free ON 花 stock recalculated % 41–80 / step 41 16.8573210 vs 16.5746197 (+0.2827013) 0.5891308 vs 0.4817120 (+0.1074188)
+free ON 聲 stock recalculated % 41–80 / step 41 14.3610588 vs 15.4032486 (-1.0421897) 0.5238982 vs 0.4996673 (+0.0242310)
+free OFF 花 stock recalculated % 41–80 / step 41 26.7734390 vs 26.6546541 (+0.1187848) 0.6648904 vs 0.6048037 (+0.0600867)
+free OFF 聲 stock recalculated % 41–80 / step 41 21.1737750 vs 21.9925901 (-0.8188151) 0.5467549 vs 0.6299172 (-0.0831623)
+shared ON 花 stock recalculated % 41–80 / step 41 16.6772342 vs 16.6302680 (+0.0469663) 0.6020742 vs 0.5940186 (+0.0080557)
+shared ON 聲 stock recalculated % 41–80 / step 41 15.0584057 vs 15.1651745 (-0.1067688) 0.5606649 vs 0.5675253 (-0.0068605)
+shared OFF 花 stock recalculated % 41–80 / step 41 26.3953936 vs 25.8464726 (+0.5489211) 0.8569279 vs 0.8421542 (+0.0147737)
+shared OFF 聲 stock recalculated % 41–80 / step 41 20.9976589 vs 21.4551958 (-0.4575369) 0.7603948 vs 0.7674933 (-0.0070985)
+Recomputed hazards and risks from full forward; independently seeded multinomial paths verified: {'free': 40960, 'shared': 20480} total 61440 generated draws 4096000 (shared: 41–80 only; first 40 donor checked separately).
+Teacher-forced sequences after local dedup 22927 target probabilities verified 8192000 max abs discrepancy 2.831068713e-15
+Replay OK, weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 replay-risk.pt sha256 4c127fe57be851b4a374f08558f0e74609596088bc7b5c857184f1aff4ded5d0

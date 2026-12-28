@@ -1,0 +1,256 @@
+D184-v (2026-12-27) original D184 verification. Code, data and provenance checks; same-model fresh session, same seeds, not a new experiment.
+Source D184 output.txt SHA256 8b72e30709fea9839d6fa87d938cb0d64bf899c4e53f2238b5171a0c71b08e14
+embedded generation.txt identical; unsupplemented results hash 64b497dae4b5989255ebbabfd399c590e6fffb30e2e0dd1286ce8a8e09fb4ca7
+original exploratory prefix hash matches pre-supplement output: fb2ea6a23fa4186fab098076959e82aef954d64c063b8ea0f33255eae5d6f8e5
+source manifest OK PREREG.md f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+source manifest OK generate.py 558983c80f27d7f3e22ac82e2d9e6bb6d6003985acadf4c8b065d1424494df87
+source manifest OK cal.jsonl f4d84c499693a27f91543de94471677cdb59e2dbaa82a0c47d6fb013f7f14c0e
+source manifest OK calibration.json 07480693e30b818f1690d4c6186be05c43f481b79d7a98c1618a4424dda4803d
+source manifest OK eval.jsonl c72ce2dbfccc74a567cfca7480d5340b1e519900723fc98fa224e465265f6304
+source manifest OK evaluation.json 2e6b63c02aadd1b66ac360833e69c111a2efc2debe57d87f52b98d459725eda3
+source manifest OK extra.jsonl 69f92e9f601437fd96bd41801a80037774fb50c7edac6a2b1f5e1a1a1b493ec9
+source manifest OK analyze.py e09c179f308dbc0544d5a12aa86630b917c88c365be5c3ab847247a26c96220e
+source manifest OK pages.tsv c4ee37c442eac07994898286e4508c2bd107475398125e15dd48319c26aeee40
+source manifest OK free.tsv 4d85c49e8c0e6861fcd26340603cf2d372bb6c6c3522d46afed22a034844bf24
+source manifest OK EXPLORATORY.md 7e2b2eb58fa2344c3e245fcd5e8e666f8fcc6941c8c228a61333891dbf0563e4
+source manifest OK supplement.py 3f42b543a96146d50f64bb8cd34284d92ca9783d6bf88c52e3b4b7c6170eaa36
+source manifest OK pooled.tsv 6d0c64c1d968ae10d369ef06aa7d9a4f26ec4b439d784d24fa8773b030f53f09
+source manifest OK model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+source read brief.md ba6024d9cb1810954014a14c95a252c33d1dc25501819557b0bdf4114d5ba7cc
+source read index_line.txt c7a6faaa530635c3a17ee327b631a6a353613f8f324a18985266103de5056fef
+source read generation.txt 1821fe538a395292a57640e86d6d97973848b1daa3ae1e37f28bb58a15ff6d50
+source read poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+source read receipts.py bc68e13db1d7b8f0b3ad06f4f8a2f46db62fb561284417cfc303b2589d4cb1ca
+source read sizing.py c9eac888a532bfc7e1d7984b4bfab0ccc1072b7be47a094f5e0df0a51bf1ee25
+source read followups.json 339a0f978a89444f778141366d6a847b013ffff3cc7b14662ebbce0504358280
+verifier PREREG.md 664f38c5df474dfa5222409a00383991d367e6820a7c9c6e97c5e4b33dc64f89
+verifier independent.py 7e063d4f331142c610dd9a705d13ae2aaaa91837019f8561b90d08543c7f4267
+verifier replay.py e8bd9d35d4827d2e4c7420962f94327ce0296bb0b045e5ee4b9420ae854af7cf
+verifier fixed.py a3f3fed1bb01d7b067aaca39bf3ceef52213fffc3d77672f2c91dae15dc9f22e
+verifier tables.py 73c16860ffdeb4a0db5bb310d5c40a4fd9dd17b7bd863977a672cadb0ee615e9
+verifier evidence.py 9dbb8e374c6845153e8fb198805f98c07a3ca3516712d8fe1d7e504eb8b18d1d
+source mtime sizing.py 2026-12-27T13:19:13.378310-05:00
+source mtime PREREG.md 2026-12-27T13:20:37.186680-05:00
+source mtime generate.py 2026-12-27T13:22:31.513860-05:00
+source mtime cal.jsonl 2026-12-27T13:23:16.791300-05:00
+source mtime calibration.json 2026-12-27T13:23:16.810225-05:00
+source mtime eval.jsonl 2026-12-27T13:29:00.110337-05:00
+source mtime evaluation.json 2026-12-27T13:29:00.163399-05:00
+source mtime extra.jsonl 2026-12-27T13:29:21.499103-05:00
+source mtime generation.txt 2026-12-27T13:29:21.623101-05:00
+source mtime pages.tsv 2026-12-27T13:30:18.574483-05:00
+source mtime free.tsv 2026-12-27T13:30:29.764362-05:00
+source mtime EXPLORATORY.md 2026-12-27T13:31:15.452352-05:00
+source mtime supplement.py 2026-12-27T13:33:16.686142-05:00
+source mtime pooled.tsv 2026-12-27T13:33:25.816497-05:00
+source mtime output.txt 2026-12-27T13:33:25.818497-05:00
+source mtime brief.md 2026-12-27T13:34:57.014709-05:00
+Order and pins consistent, not an external timestamp. D184-v PREREG precedes independent replays.
+
+-- replay.txt 2b367a5e67d8e51c76841ef7210e58652f366ea9e8f7d9fd1d72b22830d5827a --
+D184-v REPLAY initial weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+threads 1 nice 15 torch 2.16.0+cpu torch.float64 device cpu vocab 384 temp 0.85 mask 1; draws 80
+stock generate exact 8/8 first eval seeds; ritual seed 20261227 reproduced
+calibration F,starts,B exact within tolerance 2953 unique lines; eligible lexical starts 70314 max B deviation 4.440892098500626e-16
+eligible other strings 166 factor 2 / 0.15 close count 0 [] minimum F=12 starts=40
+panel [('月兒', [580, 2790, 0.4353793200185314]), ('月影', [431, 2790, 0.2552443467496068]), ('我也', [343, 19647, 0.27340158262815206]), ('一年', [277, 3595, 0.25276688735976127])]
+exact categorical draws calibration 4096 texts 327680 draws; elapsed 16.08
+evaluation F,starts,B exact within tolerance 7215 unique lines; eligible lexical starts 281066 max B deviation 4.551914400963142e-15
+panel [('月兒', [2114, 10520, 0.4399373704530036]), ('月影', [1606, 10520, 0.2535020550461549]), ('我也', [1445, 79894, 0.2739859358341538]), ('一年', [1012, 13129, 0.2536213494943731])]
+exact categorical draws evaluation 16384 texts 1310720 draws; elapsed 80.43
+exact categorical draws G 16384 texts 1310720 draws; elapsed 136.8
+exact categorical draws T 1210 texts 96800 draws; elapsed 141.24
+exact categorical draws R 1210 texts 96800 draws; elapsed 145.51
+月兒 T opportunities, target budget, sham-on-own-prefix overlap, removed 2926 220.436579 96.572934 220.436579
+月影 T opportunities, target budget, sham-on-own-prefix overlap, removed 1196 78.642842 37.494835 78.642842
+我也 T opportunities, target budget, sham-on-own-prefix overlap, removed 847 154.167909 94.113484 154.167909
+一年 T opportunities, target budget, sham-on-own-prefix overlap, removed 1214 199.589015 141.290769 199.589015
+月兒 R opportunities, target budget, sham-on-own-prefix overlap, removed 2469 217.756917 104.649616 217.756917
+月影 R opportunities, target budget, sham-on-own-prefix overlap, removed 1150 92.057129 46.939801 92.057129
+我也 R opportunities, target budget, sham-on-own-prefix overlap, removed 796 161.549360 106.539582 161.549360
+一年 R opportunities, target budget, sham-on-own-prefix overlap, removed 1134 229.090257 172.959838 229.090257
+extra.jsonl counter check: max |difference| 3.1086244689504383e-15 max absolute arc mass mismatch 3.3306690738754696e-16 no sign removal. T overlap counter is counterfactual sham on T pages.
+ALL REPLAY PASS {'calibration': 4096, 'evaluation': 16384, 'G': 16384, 'T': 1210, 'R': 1210} total texts 39284 draws 3142720 mismatches 0
+Replay final weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+
+-- fixed.txt 9e7360b067769623db2d180a62cb14e81fdaa485941f2661ed0fb2f66066593b --
+FIXED initial weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+independent local line list ['月影', '我也', '我來'] exploratory ['月影', '我也', '一年', '歲月', '知音', '來了', '我來', '愛你', '我的', '你來', '來年', '枝兒', '輕輕', '還在', '花兒', '明年', '年年', '我聽', '一生', '我在', '我說', '我問', '玉兒', '我唱', '我呀']
+generated page keys 16906 source table row count 16906
+pages.tsv PASS numeric outcomes checked 710052 max error 4.371503159461554e-15 stock reconstruction 3.3306690738754696e-16 copy 5.551115123125783e-17 arc mass 4.440892098500626e-16 GcopyY zero on all 13389 non-baseline fixed pages
+fixed G 月兒 seeds 541 pages 2313 real X/XY/closed 316 195 181
+S chain and full 13.38% 83.92% 93.68% 10.52% expected 243.2332
+G chain and full 13.38% 61.69% 93.71% 7.73% expected 178.8531
+V chain and full 2.47% 72.50% 68.22% 1.22% expected 28.2422
+Data complete 0.88% loss 88.63%
+Vata complete 1.45% loss 81.27%
+Rentry complete 4.89% loss 36.76%
+Vatb complete 9.16% loss -18.50%
+Vatc complete 5.61% loss 27.40%
+Datc complete 4.87% loss 36.95%
+copy fraction, line starts, two prior lines, sham overlap 87.83% 98.29% 69.28% 49.62%
+fixed G 月影 seeds 211 pages 1182 real X/XY/closed 154 26 26
+G chain and full 12.67% 15.06% 97.93% 1.87% expected 22.0775
+Data complete 0.23% loss 87.67%
+fixed G 我也 seeds 188 pages 858 real X/XY/closed 361 71 30
+G chain and full 41.07% 21.24% 39.16% 3.42% expected 29.3072
+Data complete 1.32% loss 61.25%
+fixed G 一年 seeds 270 pages 1176 real X/XY/closed 437 73 60
+G chain and full 37.78% 21.44% 80.82% 6.55% expected 76.9979
+Data complete 0.56% loss 91.40%
+fixed S 月兒 seeds 518 pages 1911 real X/XY/closed 236 220 204
+S chain and full 12.54% 90.64% 93.44% 10.62% expected 202.9660
+G chain and full 12.54% 69.19% 93.57% 8.12% expected 155.1504
+V chain and full 2.43% 75.62% 67.42% 1.24% expected 23.6693
+Data complete 0.96% loss 88.22%
+Vata complete 1.57% loss 80.71%
+Rentry complete 5.13% loss 36.77%
+Vatb complete 9.00% loss -10.86%
+Vatc complete 5.84% loss 28.09%
+Datc complete 5.06% loss 37.72%
+copy fraction, line starts, two prior lines, sham overlap 86.91% 98.83% 78.11% 47.90%
+fixed S 月影 seeds 205 pages 970 real X/XY/closed 128 53 53
+G chain and full 11.56% 16.71% 98.25% 1.90% expected 18.4125
+Data complete 0.25% loss 86.71%
+fixed S 我也 seeds 227 pages 732 real X/XY/closed 308 200 90
+G chain and full 41.13% 21.84% 39.85% 3.58% expected 26.1964
+Data complete 1.36% loss 62.03%
+fixed S 一年 seeds 281 pages 824 real X/XY/closed 258 194 145
+G chain and full 32.24% 25.37% 83.80% 6.85% expected 56.4839
+Data complete 0.69% loss 89.90%
+registered coverage 435 of 2313 controls 3381 ESS 70.33 bins 10 50% min False
+Vb Gabc Data and loss 0.420329 0.028651 0.003548 0.87615
+Vb Gabc Data and loss 0.411669 0.031914 0.008043 0.74799
+exploratory coverage 61 of 541 controls 49 ESS 23.02 bins 32 50% min False
+Vb Gabc Data and loss 0.874835 0.167871 0.018080 0.89230
+Vb Gabc Data and loss 0.870373 0.085676 0.008417 0.90176
+pooled.tsv PASS feasible 108 max absolute error 1.3642420526593924e-12 best (3.0194737704769725, ('愛你', '月影', '知音')) 88.69% moon 86.77% range 69.40% 93.96%
+ALL FIXED PASS weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+
+-- tables.txt 6109b59b65898f18c83e40e8f33fcdfcf36a98ec64af1c049b0d0e729f878607 --
+TABLES initial weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+D114 disjoint seeds 3072 tripled stock / gate 45 41 D184 projected G positives 218.67
+checked free.tsv rows 68273 including primary arm records 65536 extra.jsonl pairs 1210 all first differences legal
+月兒 G risk seeds 541 full S G T R [197, 175, 17, 118] exposed S G T R [183, 175, 17, 118] T,R,TR changed texts [221, 183, 213] support True
+月影 G risk seeds 211 full S G T R [51, 26, 4, 17] exposed S G T R [47, 26, 4, 17] T,R,TR changed texts [80, 78, 78] support True
+我也 G risk seeds 188 full S G T R [89, 30, 8, 18] exposed S G T R [68, 30, 8, 18] T,R,TR changed texts [107, 96, 85] support True
+一年 G risk seeds 270 full S G T R [139, 60, 5, 26] exposed S G T R [103, 60, 5, 26] T,R,TR changed texts [163, 137, 111] support True
+triple stanzas (not poems) {'S': 204, 'G': 181, 'T': 17, 'R': 121}
+free fields ['trip', 'other', 'contains', 'moonreturn', 'refrain', 'otherreturn', 'anyreturn', 'other_n', 'contains_n', 'moon_n', 'otherret_n']
+S all [197, 4364, 8406, 379, 2828, 316, 6654, 6710, 15339, 3657, 329] exposed [183, 285, 370, 166, 85, 38, 314, 626, 983, 1654, 40]
+G all [175, 4409, 8530, 393, 2816, 323, 6710, 6874, 15710, 3625, 337] exposed [175, 319, 391, 184, 81, 41, 328, 751, 1109, 1720, 42]
+T all [17, 4359, 8512, 388, 2826, 317, 6709, 6646, 15494, 3328, 331] exposed [17, 269, 373, 179, 91, 35, 327, 523, 893, 1423, 36]
+R all [118, 4388, 8523, 394, 2820, 322, 6708, 6776, 15605, 3521, 337] exposed [118, 298, 384, 185, 85, 40, 326, 653, 1004, 1616, 42]
+exact matches other T G loss gain seeds-losing 509 130 8 96
+exact matches other R G loss gain seeds-losing 509 84 27 61
+exact matches contains T G loss gain seeds-losing 847 172 60 111
+exact matches contains R G loss gain seeds-losing 847 125 63 75
+exact matches moonreturn T G loss gain seeds-losing 184 19 14 19
+exact matches moonreturn R G loss gain seeds-losing 184 13 14 13
+exact matches refrain T G loss gain seeds-losing 86 12 25 12
+exact matches refrain R G loss gain seeds-losing 86 14 20 14
+exact matches otherreturn T G loss gain seeds-losing 42 12 6 12
+exact matches otherreturn R G loss gain seeds-losing 42 5 5 5
+exact matches anyreturn T G loss gain seeds-losing 504 68 74 53
+exact matches anyreturn R G loss gain seeds-losing 504 57 60 47
+paired seed bootstrap 95% percentile 4000 stream 184550184 evaluation N 16384 expected G 178.8531
+月兒 S->G retained 146/197 incidence ratio 88.83% loss 11.17%
+lost=51 new=29 discordant=80 p=0.018316098 gross WilsonU/10000=39.15298
+月兒 G->T retained 16/175 incidence ratio 9.71% loss 90.29%
+lost=159 new=1 discordant=160 p=2.2032134e-46 gross WilsonU/10000=110.47796
+月兒 G->R retained 107/175 incidence ratio 67.43% loss 32.57%
+lost=68 new=11 discordant=79 p=3.544561e-11 gross WilsonU/10000=50.62386
+月兒 R->T retained 17/118 incidence ratio 14.41% loss 85.59%
+lost=101 new=0 discordant=101 p=7.8886091e-31 gross WilsonU/10000=72.55134
+月影 S->G retained 21/51 incidence ratio 50.98% loss 49.02%
+lost=30 new=5 discordant=35 p=2.2361521e-05 gross WilsonU/10000=24.68760
+月影 G->T retained 4/26 incidence ratio 15.38% loss 84.62%
+lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+月影 G->R retained 15/26 incidence ratio 65.38% loss 34.62%
+lost=11 new=2 discordant=13 p=0.022460938 gross WilsonU/10000=10.96717
+月影 R->T retained 4/17 incidence ratio 23.53% loss 76.47%
+lost=13 new=0 discordant=13 p=0.00024414062 gross WilsonU/10000=12.46950
+我也 S->G retained 25/89 incidence ratio 33.71% loss 66.29%
+lost=64 new=5 discordant=69 p=4.119231e-14 gross WilsonU/10000=47.93847
+我也 G->T retained 8/30 incidence ratio 26.67% loss 73.33%
+lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+我也 G->R retained 15/30 incidence ratio 60.00% loss 40.00%
+lost=15 new=3 discordant=18 p=0.0075378418 gross WilsonU/10000=13.95183
+我也 R->T retained 7/18 incidence ratio 44.44% loss 55.56%
+lost=11 new=1 discordant=12 p=0.0063476562 gross WilsonU/10000=10.96717
+一年 S->G retained 38/139 incidence ratio 43.17% loss 56.83%
+lost=101 new=22 discordant=123 p=2.7383052e-13 gross WilsonU/10000=72.55134
+一年 G->T retained 5/60 incidence ratio 8.33% loss 91.67%
+lost=55 new=0 discordant=55 p=5.5511151e-17 gross WilsonU/10000=41.86671
+一年 G->R retained 21/60 incidence ratio 43.33% loss 56.67%
+lost=39 new=5 discordant=44 p=1.4051625e-07 gross WilsonU/10000=30.94060
+一年 R->T retained 5/26 incidence ratio 19.23% loss 80.77%
+lost=21 new=0 discordant=21 p=9.5367432e-07 gross WilsonU/10000=18.31125
+survival G/S 0.88832 [0.80612, 0.97790]
+bar 0.6 lower > 0.5 True
+A open T loss 0.88634 [0.88079, 0.89172]
+bar 0.5 lower > 0.35 True
+A open V loss 0.81269 [0.80512, 0.82002]
+bar 0.5 lower > 0.35 True
+end V loss 0.27398 [0.26843, 0.27936]
+bar 0.2 lower > 0.1 True
+B free T loss 0.90286 [0.85635, 0.94479]
+bar 0.5 lower > 0.35 True
+free R loss 0.32571 [0.24277, 0.40742]
+C specificity 0.57714 [0.49689, 0.66071]
+bar 0.05 lower > 0 True
+A B C survival and material endings PASS; vocabulary sufficient False superiority OPEN; close 0 required 2
+other T-G per 10000 -30.51758 [-39.06250, -21.97266]
+lost=50 new=0 discordant=50 p=1.7763568e-15 gross WilsonU/10000=38.47290
+other G 4409 T 4359 preservation False
+moonreturn T-G per 10000 -3.05176 [-9.76562, 3.66211]
+lost=19 new=14 discordant=33 p=0.48685024 gross WilsonU/10000=16.87035
+moonreturn G 393 T 388 preservation False
+refrain T-G per 10000 6.10352 [0.00000, 12.81738]
+lost=9 new=19 discordant=28 p=0.087158553 gross WilsonU/10000=9.43942
+refrain G 2816 T 2826 preservation True
+planned approximate 80% MDE per 10000 with .002 discordance 9.78 realized paired MDE scale 17.13964 observed R-T 61.64551 specificity exact two-sided p 7.8886091e-31
+ALL TABLES PASS weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+
+-- Numeric ledger: references b = brief.md, i = index_line.txt, u = followups.json. Number@line in D184/output.txt:independent source (r=replay, f=fixed, t=tables, p=protocol/config). --
+EIM-1 / daughter-eim1; D184 follows D114. Two controls: 0.50 opening point loss / lower bound above 0.35; 10 per 10000 gross and net; 2 fold, B within 0.15; 50% overlap.
+b2 1@1:p1
+b4 D184@1:p1
+b12 D114@1:t2
+b14 16384@4:t26 80@3:r2 0.85@3:r2
+b16 541@217:f5
+b18 197@416:t4 183@416:t4
+b19 175@418:t4 175@418:t4
+b20 17@420:t4 17@420:t4
+b21 118@422:t4 118@422:t4
+b25 88.83%@540:t27 0.88832@423:t59 0.80612@423:t59 0.97790@423:t59 146/197@540:t27 90.29%@541:t29 0.90286@424:t67 0.85635@424:t67 0.94479@424:t67 32.57%@542:t31 0.57714@424:t70 0.49689@424:t70 0.66071@424:t70 101@429:t34 49.62%@557:f15 220.436579@413:r14 217.756917@414:r18
+b29 2313@217:f5
+b33 13.38%@546:f6 83.92%@546:f6 93.68%@546:f6 10.52%@546:f6
+b34 13.38%@547:f7 61.69%@547:f7 93.71%@547:f7 7.73%@547:f7
+b35 2.47%@548:f8 72.50%@548:f8 68.22%@548:f8 1.22%@548:f8
+b37 7.73%@547:f7 0.88%@549:f9 1.45%@550:f10 4.89%@551:f11 88.63%@549:f9 81.27%@550:f10 0.50@39:p1 0.35@39:p1 88.22%@562:f29
+b39 9.16%@552:f12 5.61%@555:f13 27.40%@555:f13
+b41 87.83%@557:f15 98.29%@557:f15 69.28%@557:f15 2313@218:f5 316@218:f5 195@218:f5 181@218:f5 175@537:t4 1911@240:f25
+b45 10@39:p1 10000@39:p1
+b49 4409@417:t75 4359@419:t75 50@430:t74 0@430:t74
+b50 393@417:t78 388@419:t78 19@434:t77 14@434:t77
+b51 2816@417:t81 2826@419:t81 9@436:t80 19@436:t80
+b53 751@417:t11 523@419:t12 130@450:t14 8@450:t14 -3.05176@434:t76 10000@434:t76 16.87035@434:t77 12@456:t20
+b59 4096@4:r7 166@42:r5 2@42:r5 0.15@42:r5 26@469:t5 4@471:t5 30@488:t6 8@490:t6 60@507:t7 5@509:t7 15.06%@572:f17 61.69%@571:f7 435@402:f45 2313@402:f45 50%@401:f45
+b61 88.69%@578:f51 86.77%@577:f51 108@575:f51 69.40%@579:f51 93.96%@579:f51
+b63 95%@38:t26 4000@38:t26 8/8@14:r3 65536@535:t3
+brief.md numeric occurrences incl identifiers and fractions 112/112 distinct 100
+i1 D184@1:t2 61.69%@547:f7 16384@4:t26 197@416:t4 175@418:t4 17@420:t4 118@422:t4 50@430:t74
+index_line.txt numeric occurrences incl identifiers and fractions 8/8 distinct 8
+u1 D184@1:t2 D184@1:t2 D114@1:t2 D184@1:t2
+followups.json numeric occurrences incl identifiers and fractions 4/4 distinct 2
+Source units: generate.py 49-79 pair gate / law / arc / RNG, 149-175 mass accounting and sampling, 180-204 F and B ranking, 206-239 sequence and replay gates.
+analyze.py 74-175 parser and fixed data, 177-222 estimands / matches, 224-299 free outcomes, 19-46 bootstrap/sign/Wilson, 301-323 decisions. supplement.py 16-66 independent count / display conversion, 69-105 mixture.
+Caveat: extra.jsonl stats[...,2] is the sham overlap on the indicated trajectory, counterfactual on T. The T path does not apply that sham. The brief uses only actual T and R totals and fixed G overlap.
+stress.py 2f8b56f8cedc50c6e899c285d8ab9f2037a8e37bc02688ddb8acc2cb4f9e044b
+Supplementary verification stress checks only, not D184 decision rules.
+other gross losses 50 one-sided 95% exact binomial upper per 10000 38.61169 <10? False
+moonreturn gross losses 19 one-sided 95% exact binomial upper per 10000 17.01153 <10? False
+refrain gross losses 9 one-sided 95% exact binomial upper per 10000 9.58374 <10? True
+At assumed discordance 0.002 and normal MDE 9.78280 per 10000: exact two-sided paired sign power (minimum 10 discordant; NOT composite C power) 0.76579 target approximate 80%
+ALL EVIDENCE PASS. End weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

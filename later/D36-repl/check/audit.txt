@@ -1,0 +1,71 @@
+2026-12-25 D36-repl-v / same-model verification; inspecting 20261225-burn-D36-repl, original runs/20261224-wave4-D36
+Verifier plan, weights, worker plan, config at start:
+PREREG.md 7ce5762668d10b85f43dfdbe3dc3e678659e1cf8d2bd2d046efd27ccc5c352cd
+model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+on receipt analyze.py dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500
+on receipt output.txt 732972979defbbde3d358bc851be940bc465254b1ab3dc32ea9588dad124172a
+on receipt analyze.py 61b18341b7e9d7a2e06cc8133aafb8a2620b97276405f68c7bec2a3b1bdd24dc
+on receipt simulate.py 3392d5d6095aad1ad9f71d28ee6856ae9eb19915bd0cfd467455523eb02bb6f3
+on receipt PREREG.md cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+on receipt worlds.tsv 95113a75068668a6be42ea3d32987d900122566db46841edb46cb13bf43c1947
+on receipt poem.txt 764597052c6666fd332b34cc67ecab4347890185707684f72aeebff41273254e
+on receipt config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+on receipt model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+worker brief d031aaa126cad13097f393a58712f1c49a088960765c245d0b9838aab86089f2 index 7940bf50321b6a58219680926eadf91a782a4dbbfff5da3de87197f1c5f2257b
+Worker chronology by mtime: plan < anchor.py < anchor.ok < attempt1 < attempt2 < addendum last edit < final log < brief.
+Attempt 1 failed roundtrip; attempt 2 failed max(nt,ns)<65536; identical overlapping log lines except time and script hash: 112
+Phase 1 main lines matching except runtime 418 weights sha256 unchanged at the end; runtime 2037 s
+identical displacement.tsv 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+identical fake-pairs.json 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+All excerpted L-lines compared to original.
+late rounding mismatches 12800 of 49152
+D17 ratio float32 mismatches 0 of 49152
+T 57,330 ~ 1,689 ＊ 1,864 Han 376 zeros 貓幸
+Nested exempt ~ and ＊: 382 ordered, addition 2,673 total 60,003 rises 151
+Literal EVERY sign including ~ and ＊: 384 ordered, addition 16,578 total 73,908 first 3 training [1689, 1864, 8729] first 3 witness [1689, 1864, 8729] fully sorted? False
+A: LNIS 183/376 moves 193 descending unequal 66262/69464 95.39%
+Old displacement calls: {'not judged': 8, '': 324, 'too rare': 29, 'perhaps too rare': 11, 'too common': 4}
+Independent span 3 妹 8/46.99 姊 19/59.99 妳 234/344.99 她 90/129.48 姐 4/11.00 女 33/36.08 白 68/160.39 髮 17/46.48 老 17/38.54 頭 22/49.84 絲 23/38.54 青 135/188.15 貓 0/17.97 幸 0/9.00 酒 30/19.97 滴 14/9.00 個 63/45.99 杯 22/17.00 唱 573/772.57 梨 72/72.89
+Independent span 9 妹 8/46.96 姊 19/57.32 妳 234/408.66 她 90/132.82 姐 4/10.49 女 33/43.47 白 68/161.20 髮 17/41.13 老 17/42.95 頭 22/50.38 絲 23/43.47 青 135/200.62 貓 0/18.49 幸 0/8.94 酒 30/20.49 滴 14/9.49 個 63/44.90 杯 22/16.49 唱 573/861.71 梨 72/69.09
+Independent span 5 妹 8/47.99 姊 19/57.39 妳 234/355.54 她 90/131.42 姐 4/11.00 女 33/38.88 白 68/160.39 髮 17/44.43 老 17/38.54 頭 22/50.38 絲 23/38.54 青 135/187.55 貓 0/17.97 幸 0/9.00 酒 30/19.97 滴 14/9.49 個 63/45.99 杯 22/16.49 唱 573/830.46 梨 72/72.89
+B cutoff=0.5 ratio<=0.80 n=43 total positive shortfall=972.41
+B cutoff=1 ratio<=0.80 n=37 total positive shortfall=955.09
+B cutoff=1.5 ratio<=0.80 n=24 total positive shortfall=886.79
+B ratios: 7 low max 0.441149 4 high min 1.333946
+Row 7 兒妳她姊妹女娘童姐
+C/D Observed H=1.212678 Q=0.027423 terms 381 of 762 leaders 個酒滴杯
+個 63 49 2.000000
+酒 30 21 1.963961
+滴 14 9 1.666667
+杯 22 17 1.212678
+torch 2.16.0+cpu threads 1 nice 15 device cpu
+D36 R2 numerical rerun: scatter 0.09560964083175805 surplus 987 [861, 1,353] median, 90% interval
+D36 judged=368, low=29 (唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸), high=4 (個酒杯滴)
+old vs independent 妹 8/49 妹 8/47.99
+old vs independent 姊 19/58 姊 19/57.39
+old vs independent 白 68/163 白 68/160.39
+old vs independent 髮 17/47 髮 17/44.43
+old vs independent 貓 0/18 貓 0/17.97
+old vs independent 幸 0/9 幸 0/9.00
+old vs independent 酒 30/20 酒 30/19.97
+Old nested >=4 0/186 selected 48 max high selected 0
+Old both >=4 2/214 selected 51 max high selected 2
+Old selected union differences 8.5% [6.2, 11.3] median, central 95%
+Old selected source-only 3,478 [383, 5,980] median, central 95%
+A N=999 null max=0.560852 p=0.0010
+all row 7 mean=0.347163 ge=3 p=0.00008 兒妳她姊妹女娘童姐
+all row 88 mean=0.287797 ge=0 p=0.00002 兒誰君人她姊妹女娘吾貓子童姐
+B all rows 93 shuffles 49,999; all TSV rows match; pass [7, 88]
+peel row 88 mean=0.207756 ge=1328 p=0.02658 誰君人吾貓子
+B peel rows 91 shuffles 49,999; all TSV rows match; pass []
+fresh 052a1eb263e386fa456597bd3804a6c7433456d12aa315a8317af3de93662a67
+Independent fresh stock CDF check seed=703604 temperature=1 ＊ allowed 1536 x 80 = 122880 mismatches 0 min CDF margin 2.211841820809468e-10
+Worker sampling source checks 4 trajectories per batch x 80 positions; stock distributions 5120 ; ritual stock seed=20261225 also matches
+Verifier plan, weights, worker plan, config at close:
+PREREG.md 7ce5762668d10b85f43dfdbe3dc3e678659e1cf8d2bd2d046efd27ccc5c352cd
+model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PASS anchor comparisons, original R2 rerun, independent A B H Q and fresh draws

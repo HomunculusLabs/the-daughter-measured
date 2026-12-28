@@ -1,0 +1,50 @@
+2026-12-27T11:27:24-05:00 D104-v verifier registration dbbff40faccd50dbc170ba931f39fa4edef29353da6c073a7883d094dfd6b105 replay.py 5c8ac9aeb6f17697f9ec33c70ec458c798fe55b5ad97a631ad27e30171bc9685
+before weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D104 original registration and dated exception:
+pre-exception digest matching prefix variants: ['540afb607497d5e531c2030bf14dfc648fc71240c9130ba709eec8dc10b174a3'] NumPy importable: False
+source PREREG.md 2026-12-27T11:17:57.491333-05:00 47f0cdc870c20f0be551f452d2fe30073f173d8c2f73e20e64848b8b8d93d350
+source analyze.py 2026-12-27T11:18:12.682744-05:00 ef9fd6ca3c6550128c5892e7aed0109eb63c67c9e8cbe30ce7138d6567fcd492
+source screen.jsonl 2026-12-27T11:18:35.956887-05:00 191a3b275a215040f5a3834c3a18b065307ea19c2618abc4253c0e239a714ec1
+source trials.tsv 2026-12-27T11:19:44.947259-05:00 482aa3d6ccb8bd13abcfeed11a4421c4b7189dd2fe442dac3bf2eec14ba524eb
+source poem.txt 2026-12-27T11:19:45.317052-05:00 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+source display.py 2026-12-27T11:21:21.962735-05:00 154f4384b6a403c455b6180f026b08b27db2bb06e2f1746a286f6f64f4e2504a
+source output.txt 2026-12-27T11:21:30.971294-05:00 bf3f97ead9f3690c826b7d21d24734b04d09e5fd6040d2a05e568d648049ac38
+source brief.md 2026-12-27T11:22:34.856860-05:00 07dd3c031ebad55165fa8f21aff0db36ec4d91660fdfe32c2dd97fbb0d39d447
+source index_line.txt 2026-12-27T11:22:34.864459-05:00 1fce7cd23aa609dea3f000b20444498c4bf016be283fe94326e2162a427e1893
+source followups.json 2026-12-27T11:22:34.866075-05:00 99cfc2c669981db15e2e2119b796457956ce69d27db822fe22b228e343ad780d
+source check_receipts.py 2026-12-27T11:23:05.522313-05:00 a2715655003600b8b280b8faffae291270f9ddb0f872bfa327fc423a7f152486
+source verify.txt 2026-12-27T11:23:16.957283-05:00 d73451911418bb0df61b35c58864c88474bff253de519bfbe3d1a6caabaa36e0
+receipted literals brief.md 69 1 D104 1861 0.85 1024 11 6 79 2.20692 0.00356 85.21% 19.87% 0.29394 0.00157 41.26% 13.77% 0.00000 0.00000 0.00% 0.00% 64 0.29895 0.28893 0.29237 0.27435 0.31104 95% 4096 95.02% 845/2048 282/2048 219/1024 53/1024 36 2 0.53260 0.40244 -0.29383 0.29389 0.28066 0.30777 0.00005 0.00156 231 0.28339 0.39890 0.00422 24 L0H0 0.19420 66.08% L1H0 0.08036 27.35% L0H1 0.01158 3.94% L1H1 0.00774 2.63% L0H0 0.64743 0.67383 0.19441 0.19379 16384 128 D09 0.35862
+receipted literals index_line.txt 9 D104 1024 41.26% 13.77% 85.21% 0.29394 -0.29383 L0H0 66.08%
+receipted literals followups.json 5 D104 L0H0 L1H0 D104 L0H0
+follow-up Does the follower's own predecessor trace ever change the copied character in stock writing?
+follow-up Does the own-slot trace recognize a character or just its dictionary class?
+prior, not reproduced in this card: D09-repl without shifted half: 0.35862 [0.35293, 0.36425]
+prior, not reproduced in this card: D09-repl-v hitNoShift: 0.35862 [0.35293, 0.36425]
+2.16.0+cpu cpu torch.float64 threads 1 nice 15
+rederived screen 1861 seeds 2710400000 .. 2710401860 Counter({'eligible': 1024, 'no_target': 814, 'no_decoys': 23}) selected and aligned 1024
+allocation, pass shuffles all matched; 4-way block balance Counter({(False, True): 256, (True, True): 256, (False, False): 256, (True, False): 256}) unique y 96 [('你', 256), ('來', 102), ('我', 95), ('年', 77), ('的', 68), ('了', 61), ('一', 42), ('兒', 31)]
+slots older than query min/max 11 77 ages ABCD 46.08594 47.16113 47.33496 47.13379 mean mismatch 7.95166 minimum separation 6
+first seed 2710400000 ABCDy 是像老妳我 P Q 36 2
+stock seeded causal draws identical 145158 at temperature 0.85; first 8 also stock generate exact; poem seed 20261227 exact
+max absolute error K+R 2.22044604925e-16
+max absolute error Shapley sum 9.29811783124e-16
+max absolute error bare-key recency only 2.22044604925e-16
+max absolute error earlier plus later 8.04911692853e-16
+max absolute error empty patch keys 1.55431223448e-15
+max absolute error empty patch transfer 3.88578058619e-16
+max absolute error full patch keys 1.55431223448e-15
+max absolute error full patch transfer 9.43689570931e-16
+max absolute error full per-slot scores 1.06581410364e-14
+max absolute error future independence 0
+max absolute error stock log ratios on first batch 1.7763568394e-15
+max absolute error trial column off 3.21964677141e-15
+max absolute error trial column real 8.46545056277e-16
+max absolute error trial column sham 7.49400541622e-16
+max absolute error trial column static 2.22044604925e-16
+max absolute error trial column stock 8.77076189454e-15
+max absolute error trial column swapped 1.7763568394e-15
+max absolute error zero-shift log ratios vs hand scores 3.5527136788e-15
+full independent rederivation 1024 pages 16384 forced endings; stock log oracle subset 128 all off oracle; trial fields 176 numeric cells 180224 worst 8.770761894538737e-15 natural.stock.h0.dB
+replayed.tsv sha256 a5c8b42a441fa3229ec11411d5c8d459bb290f2ba2e253e3ea0f84ee0259f928
+after weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 all pins stable; independent trial replay PASS 2026-12-27T11:28:43-05:00 seconds 78.58

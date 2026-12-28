@@ -1,0 +1,140 @@
+D106-v | 2026-12-27 | original manuscript and artifacts
+SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+SHA256 9faa1696c12de5b6a0a0739e75cff9f44fe847988038003986d4cce15aa1e1a7 PREREG.md
+SHA256 dbeb0e784693ed9f6a24be59c5004fc06d13f763820e9d9267c2fab909783424 analyze.py
+SHA256 76c31a1cf29f388f7310e02f1867a1f91e680781f4c26302735a73234065ea0b replay.py
+SHA256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5 tools/common.py
+SHA256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb ~/Projects/daughter-eim1/daughter.py
+SHA256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 ~/Projects/daughter-eim1/weights/daughter-eim1/config.json
+SHA256 ed443d8c7503b69c79e4b95bc74fac949f64e50318f8ad92628880f9d1f536cf runs/20261225-burn-D101/analyze.py
+SHA256 8e0e510a1c2a0da16884824abd27fc50377befc0a8de372bb07f719613e37fe1 runs/20261225-burn-D101/output.txt
+SHA256 de32d3685ff939cbdb2865e0c046d223d9a6bb2e76cfeee59e16ebed86758d03 runs/20261225-burn-D101-v/output.txt
+SHA256 d567bba26ccdd58323cf63988ef07a971ca7b4e165ce6abb0962c553cb2dba62 runs/20261225-burn-D101-v/brief.md
+SHA256 0763ec39d81ba18b2de24f60a3fa5c3c9f0c79638633fd74366e3b6c4a1b548a runs/20261227-burn-D106/PREREG.md
+SHA256 8eb95d95e35da81307f726aa54137ac37673cae61e5305ca5b82e37156db3daf runs/20261227-burn-D106/analyze.py
+SHA256 d5fa07e3cdd2334a84519a34f9e77638b1d11a01c8eaae18f99d1f8a5feba5c2 runs/20261227-burn-D106/brief.md
+SHA256 1fa469e20fca0e29658c319312b5a66f3e18627ddced60b4596c2b79fc52479a runs/20261227-burn-D106/check_receipts.py
+SHA256 be339e69fd3db54ba73979fbbd62545e86ba8c0979823bebc1584f127bb5ce35 runs/20261227-burn-D106/followups.json
+SHA256 c96fb63ee22260b13a575a2898aa3f1a666c293610082a8a681f8e5228b78ae3 runs/20261227-burn-D106/index_line.txt
+SHA256 8993fe98f89489d3552ccdf626c26042cadd2147d3c84144a69dc00a12ee7deb runs/20261227-burn-D106/leads.jsonl
+SHA256 7fa423ff88ead3e45b14511b73596b4c8f9bede4791fe09da84de2dafb0853cd runs/20261227-burn-D106/output.txt
+SHA256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee runs/20261227-burn-D106/poem.txt
+Exact separate source replay: matches analyze.py
+Exact separate source replay: matches PREREG.md
+Exact separate source replay: matches output.txt
+Exact separate source replay: matches leads.jsonl
+Exact separate source replay: matches poem.txt
+Registration predates analysis script, leads, output and brief by mtime; digests match. Replay confirms reported spot-check maximum:
+GATE reference checks=288 max_abs_probability_error=7.216e-16; stock unseen-pair log odds checks=212 max_abs_error=4.18e-15; 1 suitable prompt per length/family, not a global bound
+D106 SUPPORTED 4/4 A-slot=True B-majority=True C-local=True D-nouns=True
+brief.md L2 1@1
+brief.md L4 106@1
+brief.md L8 4/4@227
+brief.md L10 160@20 0.85@16 0.057548@91 0.001325@91 0.015444@92
+brief.md L12 58@4 59@5
+brief.md L16 +3.153625@80 +0.295111@80 +2.858514@80
+brief.md L17 +0.556035@80 -0.062093@80 +0.618128@80
+brief.md L19 +2.240386@84 95%@19 +2.193275@84 +2.286581@84 0.783759@80 141@20 +2.247258@121
+brief.md L21 +2.812758@26 +2.318495@64 +2.240386@80 +1.630167@137 +0.993621@137 -0.383402@137
+brief.md L23 7/7@120 +0.204587@97 59@5 93/93@131 13/13@133 17@131 +1.390997@131 +2.278248@86
+brief.md L25 59@5 58@4 +1.477073@117 +1.962999@118 +2.457935@108 +3.277594@107
+brief.md L31 +1.609922@151 33/36@151
+brief.md L32 +1.592112@155 35/36@155
+brief.md L33 +1.342881@156 34/36@156
+brief.md L34 +1.403523@154 35/36@154
+brief.md L35 +2.075815@145 34/36@145
+brief.md L37 58@4 59@5 +0.014056@177 +0.051051@180 +0.603443@177
+brief.md L39 101@1 0.676364@18 0.714052@95 288@221 7.216e-16@221
+brief.md L47 59@5
+Mapped numeric occurrences brief.md 64
+index_line.txt L1 106@1 4/4@227 160@20 59@5 58@4 +2.858514@80 +0.618128@80 +2.240386@80 +2.812758@26 33/36@151 35/36@155
+Mapped numeric occurrences index_line.txt 11
+followups.json L1 106@1 58@4 +0.014056@177 +0.603443@177 58@4 59@5 59@5
+Mapped numeric occurrences followups.json 7
+Numeric occurrences linked to D106/output.txt lines: 82 missing=0
+Stock CPU threads=1 float64 T=0.85; constant bias; ＊ masked. Active tag check:
+row 58 一千多每幾十兩萬少百三二次四七半雙 off -0.0706515684723854
+row 59 年月聲時歲日人天點夜個朵寸句里次片分刻盞輪遍滴 off -0.07983271777629852
+match: 個 63 [59] 沒 71 [71]
+match: 朵 37 [32, 59] 新 33 [47, 93]
+match: 盞 7 [39, 59] 喊 7 [25, 27]
+match: 滴 14 [36, 59] 蝶 14 [32, 91]
+match: 輪 10 [59] 訴 11 [25]
+match: 片 18 [59] 然 19 [63]
+match: 句 27 [28, 59, 90] 走 27 [53, 54, 80]
+match: 杯 22 [44, 46, 91] 醉 21 [44, 79, 80]
+match: 雙 9 [51, 58] 終 8 [18, 86]
+Synthetic checks (not observations): additive interaction=0, planted=1; row + column gap=0, planted=1, planted swaps 36/36
+D101-v, 8 leads, copy on, all 9: before=0.1157856 after=0.0391458 control=0.0024742 removed=0.676364
+160/160 unique stock leads replayed, seeds 106270001..106270160, 8/12/16/20 draws, no tested counters or foils: 141 ; poem 20261227 exact match
+Bootstraps: 3000 paired within lengths, seed 10627, central 95%
+Layer count 0 G11 G01 G10 G00 +3.503893 -0.124920 +0.460867 -0.355188 J K I I/J +3.628813 +0.816055 +2.812758 +0.775118
+M/(rest) I +2.958663
+Layer count 1 G11 G01 G10 G00 +3.090255 +0.154013 +0.479511 -0.138237 J K I I/J +2.936243 +0.617748 +2.318495 +0.789613
+M/(rest) I +2.395969
+Full uncopied vs stock-minus-copy, prompts 640 max probability error 3.3306690738754696e-16 unseen odds checks 4404 max log error 5.329070518200751e-15
+Layer count 2 G11 G01 G10 G00 +3.153625 +0.295111 +0.556035 -0.062093 J K I I/J +2.858514 +0.618128 +2.240386 +0.783759
+M/(rest) I +2.278248
+95% G11 +3.153625 [+3.087008, +3.219056]
+95% J +2.858514 [+2.793585, +2.922054]
+95% K +0.618128 [+0.596061, +0.641111]
+95% I +2.240386 [+2.193275, +2.286581]
+95% I-J/2 +0.811129 [+0.792300, +0.829596]
+95% I_full-I_bare -0.572372 [-0.619483, -0.526177]
+95% J_full-J_bare -0.770299 [-0.835228, -0.706759]
+Clean leads I +2.247258
+Full 11 log odds M/U, mass M, mass nine (N C) +3.547101 +0.393476 +0.057548 +0.001325 +0.060947 +0.001498
+Full 01 log odds M/U, mass M, mass nine (N C) +0.688587 +0.393476 +0.015444 +0.001325 +0.018498 +0.001498
+Full 10 log odds M/U, mass M, mass nine (N C) +1.027259 +0.471224 +0.003364 +0.000772 +0.007028 +0.000946
+Full 00 log odds M/U, mass M, mass nine (N C) +0.409131 +0.471224 +0.002836 +0.000772 +0.005972 +0.000946
+Fresh nine excess removed: +0.714052
+一 G J +4.126938 +1.842604
+兩 G J +3.316402 +2.335214
+三 G J +1.930814 +3.307373
+四 G J +3.240347 +3.948864
+個 沒 G J K I dlogP(target foil) +5.144216 +3.907317 +1.155325 +2.751993 +2.995498 -0.911819
+朵 新 G J K I dlogP(target foil) +3.413407 +2.198828 +0.252875 +1.945953 +2.711484 +0.512656
+盞 喊 G J K I dlogP(target foil) +2.123532 +2.821466 +0.875514 +1.945953 +2.252294 -0.569172
+滴 蝶 G J K I dlogP(target foil) +1.618467 +1.968399 +0.022446 +1.945953 +1.926542 -0.041857
+輪 訴 G J K I dlogP(target foil) +0.540592 +1.716553 -1.035439 +2.751993 +1.766733 +0.050180
+片 然 G J K I dlogP(target foil) +3.710328 +3.068179 +0.316187 +2.751993 +2.628695 -0.439484
+句 走 G J K I dlogP(target foil) +5.524832 +4.328853 +2.739990 +1.588864 +2.630095 -1.698758
+Untagged 杯 max |I| 3.9968028886505635e-15 display signed roundoff as positive zero
+杯 醉 G J K I dlogP(target foil) +2.467012 +1.477073 +1.477073 +0.000000 +0.681733 -0.795340
+Untagged 雙 max |I| 3.9968028886505635e-15 display signed roundoff as positive zero
+雙 終 G J K I dlogP(target foil) +3.117679 +1.962999 +1.962999 +0.000000 +0.628984 -1.334015
+J positive 7/7
+Unedited 這那 advantage +3.277594
+Unedited 每幾 advantage +3.695318
+Unedited 二七十百千萬 advantage +3.146536
+C transplant benefit +2.457935
+Active unrelated output interaction +0.204587 -0.102654 +0.145306 +0.347689 +0.568355 +0.491707 +0.365329 -0.383626
+Accounting J +2.088903 +0.051468 +0.960074 -0.031379 +0.346876 -0.557429 layer writes +1.327040 max identity error 2.220446049250313e-15
+Accounting I +1.630167 +0.045054 +0.730738 -0.030826 +0.248655 -0.383402 layer writes +0.993621 max identity error 2.220446049250313e-15
+All row values matched. Similar-size rows: [17, 46, 47, 48, 53, 54, 67, 78, 80, 81, 83, 84, 92]
+Comparison raw 93/93 strongest row 17 +0.733374
+Comparison equal length 93/93 strongest row 17 +1.390997
+Comparison raw 13/13 strongest row 17 +0.733374
+Comparison equal length 13/13 strongest row 17 +1.390997
+Verifier-only history sensitivity: I beats strongest eligible length-matched direction in 3000 of 3000 resamples
+Noun 11 gap +1.609922 [+1.589531, +1.630398] 33/36 marked +1.374310
+Verifier-only history sensitivity 11 bootstrap min swaps won 33.0
+Noun 01 gap +1.595866 [+1.578541, +1.613265] 35/36 marked +1.341287
+Noun 10 gap +1.366528 [+1.348936, +1.384469] 35/36 marked +1.208024
+Noun 00 gap +1.403523 [+1.387895, +1.418923] 35/36 marked +1.244475
+Verifier-only history sensitivity 00 bootstrap min swaps won 34.0
+Noun no starter gap +1.592112 [+1.562546, +1.623160] 35/36 marked +1.349588
+Verifier-only history sensitivity no starter bootstrap min swaps won 34.0
+Noun control gap +1.342881 [+1.328801, +1.357089] 34/36 marked +1.083458
+Noun bare gap +2.075815 [+2.075815, +2.075815] 34/36 marked +1.500485
+Verifier-only history sensitivity bare bootstrap min swaps won 34.0
+58 +0.014056 [+0.006617, +0.022011] joint margin by key -0.066288 -0.027928 +0.031173 +0.014534 +0.603443 -0.044994 -0.165128 -0.042518 -0.049289
+58 given 59 off -0.036995 [-0.044939, -0.028869] joint margin by key -0.115637 -0.237557 -0.028469 -0.059851 +0.333907 -0.060370 -0.311407 -0.184344 -0.002180
+59 +0.243393 [+0.233985, +0.253387] joint margin by key +0.751710 +0.280871 +0.247096 +0.299437 +1.248068 -0.094925 +0.331287 +0.221078 +1.096461
+two-input I +0.051051 [+0.047023, +0.054865] joint margin by key +0.049349 +0.209629 +0.059642 +0.074385 +0.269536 +0.015376 +0.146278 +0.141826 -0.047109
+N - none +0.017810 [-0.005720, +0.041258] joint margin by key +0.001504 -0.383746 -0.118614 -0.081163 +0.978145 +0.034326 -0.105579 -0.221017 +0.216723
+N - C +0.267041 [+0.255199, +0.278892] joint margin by key +0.480970 +0.204135 +0.412874 +0.426796 +1.795424 +0.278627 +0.353302 +0.416817 +0.437790
+Matched 11/00 noun matrices and all 36 joint swap rows. 月 and 人 carry row 59.
+Independent verdict D106 4/4 A True B True C True D True
+All pinned inputs unchanged. End weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 source registration 0763ec39d81ba18b2de24f60a3fa5c3c9f0c79638633fd74366e3b6c4a1b548a
+All verification assertions passed.

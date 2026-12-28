@@ -1,0 +1,581 @@
+D184 EIM-1 2026-12-27 EST. D114 exploratory prior: 41 G 45 S / 3072. PREREG.md SHA256 f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 generate.py SHA256 558983c80f27d7f3e22ac82e2d9e6bb6d6003985acadf4c8b065d1424494df87
+dpy CPU 2.16.0+cpu torch.float64 threads 1 nice 15 steps 80 temperature 0.85 ~ prompt, 1 masked; tripled = 3+; 2 earlier exact closed XY; room for 3; overlap yes
+calibration S 4096 184270001 184274096 evaluation matched S G T R 16384 184280001 184296384
+PASS fixtures line closure, whitespace, reset, overlaps, eligibility and arc
+PASS full teacher forward ['S']  paths 8 draws 640 pair-active 0 extra-active 0 max sampler error 1.6653345369377348e-15
+cal seeds 128 elapsed_s 1.26
+cal seeds 2048 elapsed_s 18.29
+cal seeds 4096 elapsed_s 36.45
+cal.jsonl f4d84c499693a27f91543de94471677cdb59e2dbaa82a0c47d6fb013f7f14c0e stock lexical starts 70314
+locked calibration: F>=12 starts>=40, rank top 3 by distance, panel [('月兒', [580, 2790, 0.43537932001853125]), ('月影', [431, 2790, 0.2552443467496069]), ('我也', [343, 19647, 0.27340158262815195]), ('一年', [277, 3595, 0.25276688735976127])]
+calibration.json SHA256 07480693e30b818f1690d4c6186be05c43f481b79d7a98c1618a4424dda4803d
+PASS full teacher forward ['S', 'G']  paths 16 draws 1280 pair-active 25 extra-active 0 max sampler error 1.9984014443252818e-15
+PASS stock generate() exact 8/8 evaluation seeds
+eval seeds 64 elapsed_s 38.71
+eval seeds 2048 elapsed_s 77.88
+eval seeds 4096 elapsed_s 118.4
+eval seeds 6144 elapsed_s 156.7
+eval seeds 8192 elapsed_s 195.39
+eval seeds 10240 elapsed_s 233.97
+eval seeds 12288 elapsed_s 285.89
+eval seeds 14336 elapsed_s 337.56
+eval seeds 16384 elapsed_s 379.77
+eval.jsonl c72ce2dbfccc74a567cfca7480d5340b1e519900723fc98fa224e465265f6304 stock lexical starts 281066
+evaluation.json SHA256 2e6b63c02aadd1b66ac360833e69c111a2efc2debe57d87f52b98d459725eda3
+PASS full teacher forward ['T', 'R'] 月兒 paths 16 draws 1280 pair-active 53 extra-active 107 max sampler error 1.2212453270876722e-15
+T,R extra reruns 月兒 541 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 月影 paths 16 draws 1280 pair-active 55 extra-active 119 max sampler error 2.275957200481571e-15
+T,R extra reruns 月影 211 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 我也 paths 16 draws 1280 pair-active 84 extra-active 97 max sampler error 3.7192471324942744e-15
+T,R extra reruns 我也 188 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 一年 paths 16 draws 1280 pair-active 79 extra-active 63 max sampler error 1.5543122344752192e-15
+T,R extra reruns 一年 270 paired; unexposed are G by construction, first splits checked
+extra.jsonl SHA256 69f92e9f601437fd96bd41801a80037774fb50c7edac6a2b1f5e1a1a1b493ec9 max error budget/sign/above allowed [4.440892098500626e-16, 0.0, 0.0]
+ritual seed 20261227 outside study; weights after generation 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GENERATION PASS elapsed_s 401.28
+D184 analyze.py SHA256 e09c179f308dbc0544d5a12aa86630b917c88c365be5c3ab847247a26c96220e EXPLORATORY.md SHA256 fb2ea6a23fa4186fab098076959e82aef954d64c063b8ea0f33255eae5d6f8e5
+CPU threads 1 nice 15 paired two-sided pointwise 95% percentile intervals 4000 seed 184550184
+Thresholds: 200 G opportunity seeds, 80 S and 80 G positives, 40 expected G; survival >=0.60 lower>0.50; opening drops >=0.50 lower>0.35; alternative retain >=0.80 lower>0.65; endings >=0.20 lower>0.10; specificity >=0.05 lower>0 p<0.05 discordant>=10; collateral 10 per 10000 >=40 positives. 2 close supported controls for superiority, >=40 risk seeds, >=15 triples. Approximate 80% power sizing 9.78 per 10000 at 0.002 discordance.
+
+MATCH calibration stock F=poems with closed XY; starts=boundary X with space for Y; B=mean vocabulary-only Y at those starts
+eligible other strings 166 caliper pass 0 [] factor 2, absolute 0.15
+0 月兒 cal_F=580/4096 starts=2790 B=0.435379 delta_B=+0.000000 F_ratio=1.00000 distance2=0.00000 close=True eval_F=2114/16384 eval_starts=10520 eval_B=0.439937
+1 月影 cal_F=431/4096 starts=2790 B=0.255244 delta_B=-0.180135 F_ratio=0.74310 distance2=1.62566 close=False eval_F=1606/16384 eval_starts=10520 eval_B=0.253502
+2 我也 cal_F=343/4096 starts=19647 B=0.273402 delta_B=-0.161978 F_ratio=0.59138 distance2=1.74041 close=False eval_F=1445/16384 eval_starts=79894 eval_B=0.273986
+3 一年 cal_F=277/4096 starts=3595 B=0.252767 delta_B=-0.182612 F_ratio=0.47759 distance2=2.61881 close=False eval_F=1012/16384 eval_starts=13129 eval_B=0.253621
+4 歲月 cal_F=183/4096 starts=732 B=0.494749 delta_B=+0.059370 F_ratio=0.31552 distance2=2.92625 close=False eval_F=770/16384 eval_starts=3172 eval_B=0.488604
+5 知音 cal_F=200/4096 starts=773 B=0.572976 delta_B=+0.137597 F_ratio=0.34483 distance2=3.20092 close=False eval_F=908/16384 eval_starts=3273 eval_B=0.576558
+6 你的 cal_F=210/4096 starts=6417 B=0.264655 delta_B=-0.170725 F_ratio=0.36207 distance2=3.44359 close=False eval_F=826/16384 eval_starts=26505 eval_B=0.262710
+7 來了 cal_F=245/4096 starts=1989 B=0.206925 delta_B=-0.228454 F_ratio=0.42241 distance2=3.86534 close=False eval_F=941/16384 eval_starts=7293 eval_B=0.201939
+8 我來 cal_F=415/4096 starts=19647 B=0.080399 delta_B=-0.354980 F_ratio=0.71552 distance2=5.83371 close=False eval_F=1787/16384 eval_starts=79894 eval_B=0.079722
+9 愛你 cal_F=1381/4096 starts=3356 B=0.770140 delta_B=+0.334760 F_ratio=2.38103 distance2=6.54712 close=False eval_F=5611/16384 eval_starts=13923 eval_B=0.767560
+10 我的 cal_F=241/4096 starts=19647 B=0.095238 delta_B=-0.340141 F_ratio=0.41552 distance2=6.74739 close=False eval_F=901/16384 eval_starts=79894 eval_B=0.095130
+11 你來 cal_F=226/4096 starts=6417 B=0.101380 delta_B=-0.333999 F_ratio=0.38966 distance2=6.80688 close=False eval_F=813/16384 eval_starts=26505 eval_B=0.101273
+12 來年 cal_F=116/4096 starts=1989 B=0.241347 delta_B=-0.194032 F_ratio=0.20000 distance2=7.06461 close=False eval_F=502/16384 eval_starts=7293 eval_B=0.246901
+13 枝兒 cal_F=91/4096 starts=426 B=0.352858 delta_B=-0.082522 F_ratio=0.15690 distance2=7.44286 close=False eval_F=302/16384 eval_starts=1388 eval_B=0.333015
+14 輕輕 cal_F=82/4096 starts=371 B=0.517535 delta_B=+0.082156 F_ratio=0.14138 distance2=8.26568 close=False eval_F=295/16384 eval_starts=1359 eval_B=0.524631
+15 還在 cal_F=104/4096 starts=1062 B=0.197876 delta_B=-0.237503 F_ratio=0.17931 distance2=8.65479 close=False eval_F=385/16384 eval_starts=4058 eval_B=0.195866
+16 花兒 cal_F=98/4096 starts=821 B=0.197445 delta_B=-0.237934 F_ratio=0.16897 distance2=9.09637 close=False eval_F=411/16384 eval_starts=3591 eval_B=0.198039
+17 明年 cal_F=121/4096 starts=652 B=0.736777 delta_B=+0.301398 F_ratio=0.20862 distance2=9.14969 close=False eval_F=497/16384 eval_starts=2805 eval_B=0.730595
+18 年年 cal_F=180/4096 starts=837 B=0.822346 delta_B=+0.386967 F_ratio=0.31034 distance2=9.50480 close=False eval_F=738/16384 eval_starts=3316 eval_B=0.817346
+19 風聲 cal_F=86/4096 starts=696 B=0.200638 delta_B=-0.234741 F_ratio=0.14828 distance2=10.03160 close=False eval_F=320/16384 eval_starts=2491 eval_B=0.208049
+20 如初 cal_F=74/4096 starts=484 B=0.197700 delta_B=-0.237679 F_ratio=0.12759 distance2=11.33434 close=False eval_F=241/16384 eval_starts=1993 eval_B=0.191207
+21 歲歲 cal_F=61/4096 starts=732 B=0.295444 delta_B=-0.139935 F_ratio=0.10517 distance2=11.42742 close=False eval_F=301/16384 eval_starts=3172 eval_B=0.298019
+22 我聽 cal_F=116/4096 starts=19647 B=0.062924 delta_B=-0.372455 F_ratio=0.20000 distance2=11.55680 close=False eval_F=421/16384 eval_starts=79894 eval_B=0.062749
+23 一生 cal_F=94/4096 starts=3595 B=0.108566 delta_B=-0.326813 F_ratio=0.16207 distance2=11.63929 close=False eval_F=361/16384 eval_starts=13129 eval_B=0.107134
+24 春來 cal_F=55/4096 starts=618 B=0.379764 delta_B=-0.055616 F_ratio=0.09483 distance2=11.68761 close=False eval_F=185/16384 eval_starts=2407 eval_B=0.382436
+25 我在 cal_F=127/4096 starts=19647 B=0.017751 delta_B=-0.417629 F_ratio=0.21897 distance2=12.55318 close=False eval_F=500/16384 eval_starts=79894 eval_B=0.017462
+26 衣兒 cal_F=63/4096 starts=448 B=0.174806 delta_B=-0.260574 F_ratio=0.10862 distance2=13.27455 close=False eval_F=202/16384 eval_starts=1812 eval_B=0.172239
+27 你說 cal_F=83/4096 starts=6417 B=0.080146 delta_B=-0.355233 F_ratio=0.14310 distance2=13.47576 close=False eval_F=357/16384 eval_starts=26505 eval_B=0.080643
+28 夢裏 cal_F=46/4096 starts=459 B=0.506185 delta_B=+0.070806 F_ratio=0.07931 distance2=13.59169 close=False eval_F=146/16384 eval_starts=1737 eval_B=0.500850
+29 聽見 cal_F=44/4096 starts=1081 B=0.405956 delta_B=-0.029423 F_ratio=0.07586 distance2=13.88043 close=False eval_F=186/16384 eval_starts=4409 eval_B=0.409459
+30 愛我 cal_F=84/4096 starts=3356 B=0.056810 delta_B=-0.378569 F_ratio=0.14483 distance2=14.14022 close=False eval_F=365/16384 eval_starts=13923 eval_B=0.057453
+31 一點 cal_F=80/4096 starts=3595 B=0.067475 delta_B=-0.367904 F_ratio=0.13793 distance2=14.18376 close=False eval_F=292/16384 eval_starts=13129 eval_B=0.068257
+32 再來 cal_F=42/4096 starts=167 B=0.419320 delta_B=-0.016060 F_ratio=0.07241 distance2=14.35731 close=False eval_F=126/16384 eval_starts=669 eval_B=0.403357
+33 千年 cal_F=108/4096 starts=311 B=0.874501 delta_B=+0.439122 F_ratio=0.18621 distance2=14.45087 close=False eval_F=397/16384 eval_starts=1305 eval_B=0.868334
+34 我說 cal_F=92/4096 starts=19647 B=0.022504 delta_B=-0.412875 F_ratio=0.15862 distance2=14.63244 close=False eval_F=394/16384 eval_starts=79894 eval_B=0.022182
+35 你也 cal_F=62/4096 starts=6417 B=0.126751 delta_B=-0.308628 F_ratio=0.10690 distance2=14.63861 close=False eval_F=244/16384 eval_starts=26505 eval_B=0.126959
+36 答兒 cal_F=46/4096 starts=327 B=0.261488 delta_B=-0.173892 F_ratio=0.07931 distance2=14.71280 close=False eval_F=175/16384 eval_starts=1238 eval_B=0.252444
+37 我愛 cal_F=68/4096 starts=19647 B=0.093245 delta_B=-0.342135 F_ratio=0.11724 distance2=14.76572 close=False eval_F=344/16384 eval_starts=79894 eval_B=0.094487
+38 也愛 cal_F=44/4096 starts=1093 B=0.272695 delta_B=-0.162684 F_ratio=0.07586 distance2=15.01823 close=False eval_F=205/16384 eval_starts=4376 eval_B=0.275415
+39 唱我 cal_F=39/4096 starts=487 B=0.436959 delta_B=+0.001580 F_ratio=0.06724 distance2=15.16729 close=False eval_F=144/16384 eval_starts=1903 eval_B=0.433567
+40 昨日 cal_F=49/4096 starts=329 B=0.674633 delta_B=+0.239254 F_ratio=0.08448 distance2=15.25476 close=False eval_F=210/16384 eval_starts=1348 eval_B=0.671137
+41 冬月 cal_F=44/4096 starts=161 B=0.641289 delta_B=+0.205909 F_ratio=0.07586 distance2=15.72634 close=False eval_F=173/16384 eval_starts=710 eval_B=0.630011
+42 你聽 cal_F=68/4096 starts=6417 B=0.060913 delta_B=-0.374466 F_ratio=0.11724 distance2=15.79543 close=False eval_F=312/16384 eval_starts=26505 eval_B=0.060228
+43 一樣 cal_F=64/4096 starts=3595 B=0.071070 delta_B=-0.364309 F_ratio=0.11034 distance2=16.01055 close=False eval_F=243/16384 eval_starts=13129 eval_B=0.070695
+44 問我 cal_F=40/4096 starts=548 B=0.268382 delta_B=-0.166997 F_ratio=0.06897 distance2=16.12349 close=False eval_F=147/16384 eval_starts=2002 eval_B=0.273924
+45 今年 cal_F=40/4096 starts=560 B=0.257753 delta_B=-0.177627 F_ratio=0.06897 distance2=16.28629 close=False eval_F=145/16384 eval_starts=2220 eval_B=0.254659
+46 名字 cal_F=95/4096 starts=169 B=0.899776 delta_B=+0.464396 F_ratio=0.16379 distance2=16.39744 close=False eval_F=305/16384 eval_starts=609 eval_B=0.908456
+47 君來 cal_F=38/4096 starts=524 B=0.278870 delta_B=-0.156509 F_ratio=0.06552 distance2=16.54915 close=False eval_F=125/16384 eval_starts=1891 eval_B=0.280402
+48 忘了 cal_F=37/4096 starts=302 B=0.582798 delta_B=+0.147418 F_ratio=0.06379 distance2=16.73039 close=False eval_F=162/16384 eval_starts=1378 eval_B=0.550572
+49 等你 cal_F=34/4096 starts=122 B=0.461044 delta_B=+0.025665 F_ratio=0.05862 distance2=16.77739 close=False eval_F=119/16384 eval_starts=539 eval_B=0.463161
+50 聽你 cal_F=45/4096 starts=1081 B=0.167853 delta_B=-0.267526 F_ratio=0.07759 distance2=16.78266 close=False eval_F=143/16384 eval_starts=4409 eval_B=0.166503
+51 是你 cal_F=34/4096 starts=438 B=0.376608 delta_B=-0.058771 F_ratio=0.05862 distance2=16.90163 close=False eval_F=126/16384 eval_starts=1651 eval_B=0.381765
+52 每年 cal_F=34/4096 starts=560 B=0.360661 delta_B=-0.074718 F_ratio=0.05862 distance2=16.99624 close=False eval_F=140/16384 eval_starts=2196 eval_B=0.361339
+53 我問 cal_F=69/4096 starts=19647 B=0.016605 delta_B=-0.418775 F_ratio=0.11897 distance2=17.22772 close=False eval_F=225/16384 eval_starts=79894 eval_B=0.016585
+54 歸來 cal_F=69/4096 starts=124 B=0.855869 delta_B=+0.420490 F_ratio=0.11897 distance2=17.29169 close=False eval_F=266/16384 eval_starts=557 eval_B=0.856637
+55 也來 cal_F=53/4096 starts=1093 B=0.076300 delta_B=-0.359079 F_ratio=0.09138 distance2=17.64680 close=False eval_F=206/16384 eval_starts=4376 eval_B=0.076046
+56 梨花 cal_F=49/4096 starts=277 B=0.769001 delta_B=+0.333622 F_ratio=0.08448 distance2=17.65748 close=False eval_F=185/16384 eval_starts=1027 eval_B=0.772694
+57 聲音 cal_F=48/4096 starts=831 B=0.108573 delta_B=-0.326807 F_ratio=0.08276 distance2=17.67043 close=False eval_F=230/16384 eval_starts=3558 eval_B=0.109041
+58 明月 cal_F=45/4096 starts=652 B=0.117548 delta_B=-0.317831 F_ratio=0.07759 distance2=18.09138 close=False eval_F=189/16384 eval_starts=2805 eval_B=0.122154
+59 給你 cal_F=31/4096 starts=119 B=0.526023 delta_B=+0.090644 F_ratio=0.05345 distance2=18.22182 close=False eval_F=109/16384 eval_starts=484 eval_B=0.562347
+60 玉兒 cal_F=37/4096 starts=337 B=0.196280 delta_B=-0.239099 F_ratio=0.06379 distance2=18.30534 close=False eval_F=161/16384 eval_starts=1489 eval_B=0.190888
+61 聲聲 cal_F=45/4096 starts=831 B=0.108007 delta_B=-0.327372 F_ratio=0.07759 distance2=18.36498 close=False eval_F=205/16384 eval_starts=3558 eval_B=0.106667
+62 我唱 cal_F=58/4096 starts=19647 B=0.025089 delta_B=-0.410290 F_ratio=0.10000 distance2=18.51690 close=False eval_F=309/16384 eval_starts=79894 eval_B=0.025699
+63 知道 cal_F=39/4096 starts=773 B=0.152700 delta_B=-0.282679 F_ratio=0.06724 distance2=18.71862 close=False eval_F=144/16384 eval_starts=3273 eval_B=0.155192
+64 枝上 cal_F=29/4096 starts=426 B=0.338175 delta_B=-0.097204 F_ratio=0.05000 distance2=19.09900 close=False eval_F=100/16384 eval_starts=1388 eval_B=0.337780
+65 葉落 cal_F=28/4096 starts=190 B=0.381203 delta_B=-0.054177 F_ratio=0.04828 distance2=19.24968 close=False eval_F=85/16384 eval_starts=592 eval_B=0.372827
+66 花落 cal_F=39/4096 starts=821 B=0.128356 delta_B=-0.307023 F_ratio=0.06724 distance2=19.35665 close=False eval_F=171/16384 eval_starts=3591 eval_B=0.129480
+67 娘啊 cal_F=28/4096 starts=96 B=0.511861 delta_B=+0.076482 F_ratio=0.04828 distance2=19.37920 close=False eval_F=72/16384 eval_starts=260 eval_B=0.511504
+68 我呀 cal_F=57/4096 starts=19647 B=0.005621 delta_B=-0.429758 F_ratio=0.09828 distance2=19.41107 close=False eval_F=302/16384 eval_starts=79894 eval_B=0.005818
+69 一聲 cal_F=52/4096 starts=3595 B=0.028342 delta_B=-0.407038 F_ratio=0.08966 distance2=19.47025 close=False eval_F=175/16384 eval_starts=13129 eval_B=0.029390
+70 一月 cal_F=51/4096 starts=3595 B=0.032750 delta_B=-0.402630 F_ratio=0.08793 distance2=19.50736 close=False eval_F=196/16384 eval_starts=13129 eval_B=0.031217
+71 今日 cal_F=33/4096 starts=560 B=0.181397 delta_B=-0.253983 F_ratio=0.05690 distance2=19.96947 close=False eval_F=97/16384 eval_starts=2220 eval_B=0.179272
+72 誰來 cal_F=29/4096 starts=463 B=0.238144 delta_B=-0.197235 F_ratio=0.05000 distance2=20.40802 close=False eval_F=126/16384 eval_starts=2061 eval_B=0.237513
+73 還愛 cal_F=37/4096 starts=1062 B=0.108593 delta_B=-0.326786 F_ratio=0.06379 distance2=20.51071 close=False eval_F=126/16384 eval_starts=4058 eval_B=0.109004
+74 風吹 cal_F=29/4096 starts=696 B=0.193706 delta_B=-0.241674 F_ratio=0.05000 distance2=21.27489 close=False eval_F=100/16384 eval_starts=2491 eval_B=0.189496
+75 風起 cal_F=34/4096 starts=696 B=0.102981 delta_B=-0.332398 F_ratio=0.05862 distance2=21.65872 close=False eval_F=66/16384 eval_starts=2491 eval_B=0.100632
+76 盈盈 cal_F=45/4096 starts=145 B=0.008426 delta_B=-0.426953 F_ratio=0.07759 distance2=21.70349 close=False eval_F=204/16384 eval_starts=589 eval_B=0.009244
+77 雨聲 cal_F=30/4096 starts=344 B=0.150444 delta_B=-0.284935 F_ratio=0.05172 distance2=21.86704 close=False eval_F=93/16384 eval_starts=1280 eval_B=0.147851
+78 多年 cal_F=23/4096 starts=163 B=0.358294 delta_B=-0.077085 F_ratio=0.03966 distance2=21.94566 close=False eval_F=85/16384 eval_starts=676 eval_B=0.347229
+79 早晚 cal_F=23/4096 starts=238 B=0.296153 delta_B=-0.139226 F_ratio=0.03966 distance2=22.54307 close=False eval_F=62/16384 eval_starts=949 eval_B=0.283296
+80 去年 cal_F=38/4096 starts=287 B=0.836752 delta_B=+0.401372 F_ratio=0.06552 distance2=22.62047 close=False eval_F=152/16384 eval_starts=1102 eval_B=0.843804
+81 回來 cal_F=42/4096 starts=134 B=0.871949 delta_B=+0.436569 F_ratio=0.07241 distance2=22.81665 close=False eval_F=169/16384 eval_starts=498 eval_B=0.864573
+82 蝶衣 cal_F=23/4096 starts=51 B=0.598544 delta_B=+0.163165 F_ratio=0.03966 distance2=22.86480 close=False eval_F=72/16384 eval_starts=177 eval_B=0.597311
+83 唱你 cal_F=26/4096 starts=487 B=0.178654 delta_B=-0.256726 F_ratio=0.04483 distance2=22.99489 close=False eval_F=113/16384 eval_starts=1903 eval_B=0.184880
+84 花開 cal_F=24/4096 starts=821 B=0.215011 delta_B=-0.220369 F_ratio=0.04138 distance2=23.27186 close=False eval_F=103/16384 eval_starts=3591 eval_B=0.213234
+85 雨音 cal_F=29/4096 starts=344 B=0.110255 delta_B=-0.325125 F_ratio=0.05000 distance2=23.37711 close=False eval_F=69/16384 eval_starts=1280 eval_B=0.108300
+86 歌聲 cal_F=29/4096 starts=519 B=0.107784 delta_B=-0.327595 F_ratio=0.05000 distance2=23.44878 close=False eval_F=113/16384 eval_starts=2232 eval_B=0.106793
+87 給我 cal_F=20/4096 starts=119 B=0.396176 delta_B=-0.039203 F_ratio=0.03448 distance2=23.66829 close=False eval_F=68/16384 eval_starts=484 eval_B=0.358887
+88 一歲 cal_F=33/4096 starts=3595 B=0.042282 delta_B=-0.393097 F_ratio=0.05690 distance2=23.97029 close=False eval_F=161/16384 eval_starts=13129 eval_B=0.042047
+89 一個 cal_F=31/4096 starts=3595 B=0.060928 delta_B=-0.374451 F_ratio=0.05345 distance2=24.08836 close=False eval_F=91/16384 eval_starts=13129 eval_B=0.061053
+90 樂兒 cal_F=22/4096 starts=134 B=0.225023 delta_B=-0.210356 F_ratio=0.03793 distance2=24.24956 close=False eval_F=66/16384 eval_starts=465 eval_B=0.239135
+91 相知 cal_F=22/4096 starts=150 B=0.223698 delta_B=-0.211682 F_ratio=0.03793 distance2=24.27443 close=False eval_F=86/16384 eval_starts=591 eval_B=0.235694
+92 歌兒 cal_F=32/4096 starts=519 B=0.039947 delta_B=-0.395433 F_ratio=0.05517 distance2=24.42128 close=False eval_F=87/16384 eval_starts=2232 eval_B=0.040758
+93 花來 cal_F=26/4096 starts=821 B=0.103308 delta_B=-0.332071 F_ratio=0.04483 distance2=24.96658 close=False eval_F=119/16384 eval_starts=3591 eval_B=0.102258
+94 聲兒 cal_F=30/4096 starts=831 B=0.032358 delta_B=-0.403022 F_ratio=0.05172 distance2=25.47764 close=False eval_F=104/16384 eval_starts=3558 eval_B=0.033939
+95 原來 cal_F=23/4096 starts=88 B=0.752239 delta_B=+0.316860 F_ratio=0.03966 distance2=26.14379 close=False eval_F=92/16384 eval_starts=273 eval_B=0.747040
+96 日月 cal_F=17/4096 starts=126 B=0.333718 delta_B=-0.101661 F_ratio=0.02931 distance2=26.39234 close=False eval_F=72/16384 eval_starts=532 eval_B=0.330258
+97 你呀 cal_F=30/4096 starts=6417 B=0.005380 delta_B=-0.430000 F_ratio=0.05172 distance2=26.47645 close=False eval_F=146/16384 eval_starts=26505 eval_B=0.005435
+98 是我 cal_F=17/4096 starts=438 B=0.298167 delta_B=-0.137212 F_ratio=0.02931 distance2=26.76977 close=False eval_F=62/16384 eval_starts=1651 eval_B=0.295794
+99 青衣 cal_F=18/4096 starts=275 B=0.240450 delta_B=-0.194929 F_ratio=0.03103 distance2=26.78871 close=False eval_F=84/16384 eval_starts=834 eval_B=0.249382
+100 我們 cal_F=28/4096 starts=19647 B=0.019531 delta_B=-0.415849 F_ratio=0.04828 distance2=26.80501 close=False eval_F=99/16384 eval_starts=79894 eval_B=0.019350
+101 不知 cal_F=18/4096 starts=349 B=0.230834 delta_B=-0.204545 F_ratio=0.03103 distance2=26.95943 close=False eval_F=54/16384 eval_starts=1244 eval_B=0.231169
+102 十年 cal_F=17/4096 starts=194 B=0.588807 delta_B=+0.153428 F_ratio=0.02931 distance2=26.97924 close=False eval_F=107/16384 eval_starts=808 eval_B=0.591345
+103 來時 cal_F=26/4096 starts=1989 B=0.039879 delta_B=-0.395500 F_ratio=0.04483 distance2=27.01766 close=False eval_F=71/16384 eval_starts=7293 eval_B=0.038954
+104 如夢 cal_F=23/4096 starts=484 B=0.085147 delta_B=-0.350232 F_ratio=0.03966 distance2=27.13324 close=False eval_F=84/16384 eval_starts=1993 eval_B=0.084670
+105 一天 cal_F=27/4096 starts=3595 B=0.021906 delta_B=-0.413474 F_ratio=0.04655 distance2=27.17906 close=False eval_F=66/16384 eval_starts=13129 eval_B=0.022007
+106 想你 cal_F=17/4096 starts=153 B=0.218987 delta_B=-0.216393 F_ratio=0.02931 distance2=28.01415 close=False eval_F=55/16384 eval_starts=605 eval_B=0.221108
+107 青青 cal_F=26/4096 starts=275 B=0.010001 delta_B=-0.425378 F_ratio=0.04483 distance2=28.10771 close=False eval_F=102/16384 eval_starts=834 eval_B=0.009318
+108 知你 cal_F=24/4096 starts=773 B=0.038025 delta_B=-0.397354 F_ratio=0.04138 distance2=28.13088 close=False eval_F=83/16384 eval_starts=3273 eval_B=0.038910
+109 問你 cal_F=20/4096 starts=548 B=0.103643 delta_B=-0.331736 F_ratio=0.03448 distance2=28.49103 close=False eval_F=107/16384 eval_starts=2002 eval_B=0.101389
+110 月亮 cal_F=24/4096 starts=2790 B=0.023768 delta_B=-0.411611 F_ratio=0.04138 distance2=28.64348 close=False eval_F=77/16384 eval_starts=10520 eval_B=0.024802
+111 愛妳 cal_F=24/4096 starts=3356 B=0.010643 delta_B=-0.424737 F_ratio=0.04138 distance2=29.13137 close=False eval_F=104/16384 eval_starts=13923 eval_B=0.010575
+112 月來 cal_F=23/4096 starts=2790 B=0.018308 delta_B=-0.417072 F_ratio=0.03966 distance2=29.41262 close=False eval_F=89/16384 eval_starts=10520 eval_B=0.017861
+113 風來 cal_F=19/4096 starts=696 B=0.096411 delta_B=-0.338969 F_ratio=0.03276 distance2=29.43110 close=False eval_F=68/16384 eval_starts=2491 eval_B=0.096542
+114 有你 cal_F=15/4096 starts=204 B=0.216564 delta_B=-0.218816 F_ratio=0.02586 distance2=29.93274 close=False eval_F=49/16384 eval_starts=813 eval_B=0.207931
+115 夢你 cal_F=18/4096 starts=459 B=0.102096 delta_B=-0.333284 F_ratio=0.03103 distance2=30.03674 close=False eval_F=81/16384 eval_starts=1737 eval_B=0.101930
+116 歌裏 cal_F=16/4096 starts=519 B=0.156043 delta_B=-0.279336 F_ratio=0.02759 distance2=30.29941 close=False eval_F=65/16384 eval_starts=2232 eval_B=0.149112
+117 青絲 cal_F=14/4096 starts=275 B=0.246434 delta_B=-0.188945 F_ratio=0.02414 distance2=30.45102 close=False eval_F=44/16384 eval_starts=834 eval_B=0.257587
+118 記得 cal_F=29/4096 starts=142 B=0.952705 delta_B=+0.517326 F_ratio=0.05000 distance2=30.57357 close=False eval_F=139/16384 eval_starts=547 eval_B=0.952825
+119 月月 cal_F=21/4096 starts=2790 B=0.015737 delta_B=-0.419642 F_ratio=0.03621 distance2=30.74768 close=False eval_F=71/16384 eval_starts=10520 eval_B=0.015594
+120 我還 cal_F=20/4096 starts=19647 B=0.031525 delta_B=-0.403854 F_ratio=0.03448 distance2=30.84879 close=False eval_F=38/16384 eval_starts=79894 eval_B=0.031740
+121 你唱 cal_F=20/4096 starts=6417 B=0.028484 delta_B=-0.406895 F_ratio=0.03448 distance2=30.95837 close=False eval_F=102/16384 eval_starts=26505 eval_B=0.029103
+122 我等 cal_F=21/4096 starts=19647 B=0.008944 delta_B=-0.426435 F_ratio=0.03621 distance2=31.00311 close=False eval_F=59/16384 eval_starts=79894 eval_B=0.008831
+123 思君 cal_F=12/4096 starts=49 B=0.439154 delta_B=+0.003775 F_ratio=0.02069 distance2=31.30406 close=False eval_F=35/16384 eval_starts=255 eval_B=0.471653
+124 親愛 cal_F=13/4096 starts=97 B=0.609542 delta_B=+0.174163 F_ratio=0.02241 distance2=31.37271 close=False eval_F=52/16384 eval_starts=371 eval_B=0.627496
+125 一枝 cal_F=20/4096 starts=3595 B=0.015778 delta_B=-0.419601 F_ratio=0.03448 distance2=31.42510 close=False eval_F=75/16384 eval_starts=13129 eval_B=0.015957
+126 真的 cal_F=23/4096 starts=100 B=0.904377 delta_B=+0.468997 F_ratio=0.03966 distance2=31.45751 close=False eval_F=92/16384 eval_starts=444 eval_B=0.897960
+127 你在 cal_F=20/4096 starts=6417 B=0.010826 delta_B=-0.424553 F_ratio=0.03448 distance2=31.61090 close=False eval_F=112/16384 eval_starts=26505 eval_B=0.010788
+128 知君 cal_F=18/4096 starts=773 B=0.041348 delta_B=-0.394031 F_ratio=0.03103 distance2=32.00040 close=False eval_F=62/16384 eval_starts=3273 eval_B=0.038808
+129 舟遠 cal_F=12/4096 starts=89 B=0.299243 delta_B=-0.136137 F_ratio=0.02069 distance2=32.12712 close=False eval_F=29/16384 eval_starts=364 eval_B=0.280988
+130 人間 cal_F=13/4096 starts=116 B=0.656768 delta_B=+0.221388 F_ratio=0.02241 distance2=32.20293 close=False eval_F=63/16384 eval_starts=517 eval_B=0.647712
+131 年兒 cal_F=19/4096 starts=837 B=0.010033 delta_B=-0.425346 F_ratio=0.03276 distance2=32.36531 close=False eval_F=64/16384 eval_starts=3316 eval_B=0.008601
+132 還來 cal_F=18/4096 starts=1062 B=0.030091 delta_B=-0.405288 F_ratio=0.03103 distance2=32.40031 close=False eval_F=70/16384 eval_starts=4058 eval_B=0.030726
+133 你問 cal_F=18/4096 starts=6417 B=0.027632 delta_B=-0.407747 F_ratio=0.03103 distance2=32.48916 close=False eval_F=80/16384 eval_starts=26505 eval_B=0.027858
+134 也是 cal_F=13/4096 starts=1093 B=0.190126 delta_B=-0.245253 F_ratio=0.02241 distance2=32.69787 close=False eval_F=44/16384 eval_starts=4376 eval_B=0.187491
+135 又來 cal_F=14/4096 starts=213 B=0.135355 delta_B=-0.300024 F_ratio=0.02414 distance2=32.86498 close=False eval_F=39/16384 eval_starts=852 eval_B=0.129806
+136 一日 cal_F=18/4096 starts=3595 B=0.012186 delta_B=-0.423194 F_ratio=0.03103 distance2=33.05962 close=False eval_F=51/16384 eval_starts=13129 eval_B=0.012331
+137 唱了 cal_F=16/4096 starts=487 B=0.048205 delta_B=-0.387174 F_ratio=0.02759 distance2=33.49385 close=False eval_F=60/16384 eval_starts=1903 eval_B=0.048042
+138 如今 cal_F=14/4096 starts=484 B=0.104785 delta_B=-0.330595 F_ratio=0.02414 distance2=33.72180 close=False eval_F=54/16384 eval_starts=1993 eval_B=0.105548
+139 衣上 cal_F=12/4096 starts=448 B=0.197281 delta_B=-0.238098 F_ratio=0.02069 distance2=33.82302 close=False eval_F=43/16384 eval_starts=1812 eval_B=0.195563
+140 年月 cal_F=16/4096 starts=837 B=0.028689 delta_B=-0.406690 F_ratio=0.02759 distance2=34.18242 close=False eval_F=61/16384 eval_starts=3316 eval_B=0.029889
+141 也在 cal_F=16/4096 starts=1093 B=0.026339 delta_B=-0.409040 F_ratio=0.02759 distance2=34.26764 close=False eval_F=75/16384 eval_starts=4376 eval_B=0.025761
+142 知我 cal_F=15/4096 starts=773 B=0.043508 delta_B=-0.391871 F_ratio=0.02586 distance2=34.62975 close=False eval_F=69/16384 eval_starts=3273 eval_B=0.042226
+143 明日 cal_F=14/4096 starts=652 B=0.072243 delta_B=-0.363136 F_ratio=0.02414 distance2=34.72513 close=False eval_F=78/16384 eval_starts=2805 eval_B=0.073825
+144 我夢 cal_F=16/4096 starts=19647 B=0.007752 delta_B=-0.427627 F_ratio=0.02759 distance2=34.95878 close=False eval_F=50/16384 eval_starts=79894 eval_B=0.008037
+145 愛君 cal_F=16/4096 starts=3356 B=0.006657 delta_B=-0.428722 F_ratio=0.02759 distance2=35.00047 close=False eval_F=38/16384 eval_starts=13923 eval_B=0.006477
+146 如此 cal_F=14/4096 starts=484 B=0.056092 delta_B=-0.379287 F_ratio=0.02414 distance2=35.25807 close=False eval_F=39/16384 eval_starts=1993 eval_B=0.057443
+147 你愛 cal_F=15/4096 starts=6417 B=0.019407 delta_B=-0.415972 F_ratio=0.02586 distance2=35.49507 close=False eval_F=46/16384 eval_starts=26505 eval_B=0.019362
+148 如昨 cal_F=13/4096 starts=484 B=0.071859 delta_B=-0.363520 F_ratio=0.02241 distance2=35.89777 close=False eval_F=57/16384 eval_starts=1993 eval_B=0.071605
+149 還要 cal_F=13/4096 starts=1062 B=0.070281 delta_B=-0.365098 F_ratio=0.02241 distance2=35.94889 close=False eval_F=54/16384 eval_starts=4058 eval_B=0.070226
+150 我兒 cal_F=15/4096 starts=19647 B=0.000599 delta_B=-0.434780 F_ratio=0.02586 distance2=36.20623 close=False eval_F=33/16384 eval_starts=79894 eval_B=0.000627
+151 今夜 cal_F=12/4096 starts=560 B=0.102326 delta_B=-0.333053 F_ratio=0.02069 distance2=36.23341 close=False eval_F=39/16384 eval_starts=2220 eval_B=0.102513
+152 都在 cal_F=12/4096 starts=239 B=0.092177 delta_B=-0.343202 F_ratio=0.02069 distance2=36.53844 close=False eval_F=38/16384 eval_starts=945 eval_B=0.090311
+153 也歌 cal_F=14/4096 starts=1093 B=0.016981 delta_B=-0.418398 F_ratio=0.02414 distance2=36.64465 close=False eval_F=55/16384 eval_starts=4376 eval_B=0.016152
+154 來來 cal_F=14/4096 starts=1989 B=0.008717 delta_B=-0.426663 F_ratio=0.02414 distance2=36.95505 close=False eval_F=23/16384 eval_starts=7293 eval_B=0.008879
+155 我願 cal_F=14/4096 starts=19647 B=0.006148 delta_B=-0.429232 F_ratio=0.02414 distance2=37.05278 close=False eval_F=48/16384 eval_starts=79894 eval_B=0.006089
+156 答你 cal_F=12/4096 starts=327 B=0.068960 delta_B=-0.366420 F_ratio=0.02069 distance2=37.27069 close=False eval_F=38/16384 eval_starts=1238 eval_B=0.071993
+157 輕衣 cal_F=12/4096 starts=371 B=0.066209 delta_B=-0.369170 F_ratio=0.02069 distance2=37.36061 close=False eval_F=46/16384 eval_starts=1359 eval_B=0.062790
+158 我是 cal_F=13/4096 starts=19647 B=0.015556 delta_B=-0.419823 F_ratio=0.02241 distance2=37.85798 close=False eval_F=63/16384 eval_starts=79894 eval_B=0.015523
+159 一次 cal_F=13/4096 starts=3595 B=0.010621 delta_B=-0.424759 F_ratio=0.02241 distance2=38.04325 close=False eval_F=38/16384 eval_starts=13129 eval_B=0.010646
+160 我知 cal_F=12/4096 starts=19647 B=0.029446 delta_B=-0.405933 F_ratio=0.02069 distance2=38.62707 close=False eval_F=67/16384 eval_starts=79894 eval_B=0.029033
+161 還你 cal_F=12/4096 starts=1062 B=0.018858 delta_B=-0.416521 F_ratio=0.02069 distance2=39.01409 close=False eval_F=43/16384 eval_starts=4058 eval_B=0.019327
+162 來呀 cal_F=12/4096 starts=1989 B=0.011015 delta_B=-0.424365 F_ratio=0.02069 distance2=39.30722 close=False eval_F=59/16384 eval_starts=7293 eval_B=0.011060
+163 來月 cal_F=12/4096 starts=1989 B=0.007849 delta_B=-0.427531 F_ratio=0.02069 distance2=39.42709 close=False eval_F=30/16384 eval_starts=7293 eval_B=0.008162
+164 一字 cal_F=12/4096 starts=3595 B=0.007826 delta_B=-0.427553 F_ratio=0.02069 distance2=39.42794 close=False eval_F=50/16384 eval_starts=13129 eval_B=0.007925
+165 愛了 cal_F=12/4096 starts=3356 B=0.003902 delta_B=-0.431477 F_ratio=0.02069 distance2=39.57775 close=False eval_F=59/16384 eval_starts=13923 eval_B=0.003944
+166 女兒 cal_F=12/4096 starts=57 B=0.978848 delta_B=+0.543468 F_ratio=0.02069 distance2=44.43045 close=False eval_F=37/16384 eval_starts=161 eval_B=0.979577
+
+Independent parser agreement on all panel S,G texts; complete G exposure sets match extra.jsonl. Forced G Y copy zero at every third opportunity. PASS
+pages.tsv 16906 c4ee37c442eac07994898286e4508c2bd107475398125e15dd48319c26aeee40 max reconstruction or arc error 5.551115123125783e-16
+Panel distinct G risk seeds [('月兒', 541), ('月影', 211), ('我也', 188), ('一年', 270)] S [('月兒', 518), ('月影', 205), ('我也', 227), ('一年', 281)]
+local controls ['月影', '我也', '我來'] exploratory candidates ['月影', '我也', '一年', '歲月', '知音', '來了', '我來', '愛你', '我的', '你來', '來年', '枝兒', '輕輕', '還在', '花兒', '明年', '年年', '我聽', '一生', '我在', '我說', '我問', '玉兒', '我唱', '我呀']
+S=stock G=pair gate V=no copy D=remove target-event copies under G at each step (X,Y,any separator). R randomized opening only. a,b,c = start,complete,terminate. Data=D at a=T; Vatc=V at c etc. Switched hazards keep other steps at G.
+
+FIXED 月兒 pages from G seeds 541 openings 2313
+Observed boundary -> X -> XY -> closed 2313 316 195 181
+G exposure per separator {"'。'": 1662, "'？'": 51, "'\\n'": 317, "'，'": 148, "' '": 121, "'！'": 14}
+S plain means X/Y/close 0.133757 0.847343 0.918598 chain X 0.13376 [0.12543, 0.14246] Y|X 0.83922 [0.81168, 0.86530] end|XY 0.93681 [0.93357, 0.93994] hazard 0.10516 [0.09902, 0.11185] sum=243.2332
+G plain means X/Y/close 0.133757 0.629655 0.919091 chain X 0.13376 [0.12543, 0.14246] Y|X 0.61689 [0.58528, 0.64820] end|XY 0.93712 [0.93378, 0.94031] hazard 0.07733 [0.07206, 0.08286] sum=178.8531
+V plain means X/Y/close 0.024690 0.717922 0.671961 chain X 0.02469 [0.02364, 0.02578] Y|X 0.72498 [0.70432, 0.74626] end|XY 0.68215 [0.67597, 0.68841] hazard 0.01221 [0.01161, 0.01286] sum=28.2422
+D plain means X/Y/close 0.014655 0.629655 0.587643 chain X 0.01466 [0.01380, 0.01560] Y|X 0.63913 [0.61010, 0.66799] end|XY 0.60281 [0.59564, 0.60973] hazard 0.00565 [0.00526, 0.00607] sum=13.0599
+Data switch mean hazard 0.00879 [0.00819, 0.00946] loss relative G 0.88634 [0.88079, 0.89172]
+Vata switch mean hazard 0.01448 [0.01368, 0.01534] loss relative G 0.81269 [0.80512, 0.82002]
+Rentry switch mean hazard 0.04890 [0.04572, 0.05225] loss relative G 0.36756 [0.34841, 0.38665]
+Sata switch mean hazard 0.07733 [0.07206, 0.08286] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.07733 [0.07206, 0.08286] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.09163 [0.08552, 0.09816] loss relative G -0.18499 [-0.21838, -0.15473]
+Satb switch mean hazard 0.10521 [0.09908, 0.11188] loss relative G -0.36057 [-0.39588, -0.32543]
+Datc switch mean hazard 0.04875 [0.04560, 0.05204] loss relative G 0.36955 [0.36130, 0.37796]
+Vatc switch mean hazard 0.05614 [0.05242, 0.06005] loss relative G 0.27398 [0.26843, 0.27936]
+Satc switch mean hazard 0.07729 [0.07203, 0.08282] loss relative G 0.00051 [0.00004, 0.00123]
+Vabc switch mean hazard 0.01221 [0.01161, 0.01286] loss relative G 0.84209 [0.83496, 0.84908]
+Sabc switch mean hazard 0.10516 [0.09902, 0.11185] loss relative G -0.35996 [-0.39532, -0.32504]
+same-page R start 0.08577 [0.08114, 0.09051] R minus T hazard / G 0.51878 [0.49917, 0.53877]
+raw before mask/temperature: mean masses vocabX=0.013141 copyX=0.094863 openingX=0.093237 pairX=0.065723 overlap=0.047069 vocabY=0.201984 ScopyY=0.572547 GcopyY=0.000000
+raw copy X fraction of raw X 0.87833 [0.87059, 0.88568] share from earlier X openings 0.98286 [0.97244, 0.98968] share from two current-stanza XY starts 0.69282 [0.66026, 0.72532] sham overlap/deleted 0.49618 [0.47390, 0.51772]
+
+FIXED 月兒 pages from S seeds 518 openings 1911
+Observed boundary -> X -> XY -> closed 1911 236 220 204
+G exposure per separator S sensitivity
+S plain means X/Y/close 0.125405 0.890719 0.916397 chain X 0.12540 [0.11813, 0.13339] Y|X 0.90639 [0.89254, 0.91951] end|XY 0.93440 [0.93044, 0.93822] hazard 0.10621 [0.09960, 0.11347] sum=202.9660
+G plain means X/Y/close 0.125405 0.676381 0.917740 chain X 0.12540 [0.11813, 0.13339] Y|X 0.69186 [0.67030, 0.71417] end|XY 0.93574 [0.93191, 0.93943] hazard 0.08119 [0.07560, 0.08739] sum=155.1504
+V plain means X/Y/close 0.024294 0.738865 0.664726 chain X 0.02429 [0.02321, 0.02546] Y|X 0.75621 [0.73902, 0.77335] end|XY 0.67419 [0.66862, 0.67980] hazard 0.01239 [0.01172, 0.01313] sum=23.6693
+D plain means X/Y/close 0.014639 0.676381 0.579822 chain X 0.01464 [0.01381, 0.01558] Y|X 0.69642 [0.67554, 0.71830] end|XY 0.59804 [0.59082, 0.60487] hazard 0.00610 [0.00567, 0.00659] sum=11.6512
+Data switch mean hazard 0.00956 [0.00890, 0.01032] loss relative G 0.88221 [0.87634, 0.88764]
+Vata switch mean hazard 0.01566 [0.01478, 0.01663] loss relative G 0.80710 [0.79946, 0.81438]
+Rentry switch mean hazard 0.05133 [0.04799, 0.05501] loss relative G 0.36773 [0.34635, 0.38942]
+Sata switch mean hazard 0.08119 [0.07560, 0.08739] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.08119 [0.07560, 0.08739] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.09001 [0.08392, 0.09675] loss relative G -0.10862 [-0.12320, -0.09336]
+Satb switch mean hazard 0.10634 [0.09974, 0.11359] loss relative G -0.30982 [-0.33853, -0.27978]
+Datc switch mean hazard 0.05056 [0.04726, 0.05426] loss relative G 0.37724 [0.36918, 0.38554]
+Vatc switch mean hazard 0.05838 [0.05444, 0.06272] loss relative G 0.28093 [0.27589, 0.28602]
+Satc switch mean hazard 0.08109 [0.07553, 0.08730] loss relative G 0.00117 [0.00028, 0.00229]
+Vabc switch mean hazard 0.01239 [0.01172, 0.01313] loss relative G 0.84744 [0.84099, 0.85358]
+Sabc switch mean hazard 0.10621 [0.09960, 0.11347] loss relative G -0.30819 [-0.33708, -0.27847]
+same-page R start 0.08164 [0.07731, 0.08614] R minus T hazard / G 0.51448 [0.49224, 0.53674]
+raw before mask/temperature: mean masses vocabX=0.013314 copyX=0.088427 openingX=0.087390 pairX=0.069073 overlap=0.042360 vocabY=0.209259 ScopyY=0.608549 GcopyY=0.000000
+raw copy X fraction of raw X 0.86914 [0.86182, 0.87573] share from earlier X openings 0.98828 [0.98561, 0.99090] share from two current-stanza XY starts 0.78113 [0.75886, 0.80432] sham overlap/deleted 0.47904 [0.45690, 0.50122]
+
+FIXED 月影 pages from G seeds 211 openings 1182
+Observed boundary -> X -> XY -> closed 1182 154 26 26
+G exposure per separator {"'。'": 789, "'\\n'": 176, "' '": 83, "'，'": 109, "'？'": 18, "'！'": 7}
+S plain means X/Y/close 0.126687 0.396541 0.971812 chain X 0.12669 [0.11321, 0.14139] Y|X 0.36954 [0.32942, 0.41366] end|XY 0.98118 [0.97851, 0.98355] hazard 0.04593 [0.04154, 0.05110] sum=54.2947
+G plain means X/Y/close 0.126687 0.173102 0.971812 chain X 0.12669 [0.11321, 0.14139] Y|X 0.15055 [0.13633, 0.16401] end|XY 0.97930 [0.97564, 0.98261] hazard 0.01868 [0.01709, 0.02042] sum=22.0775
+V plain means X/Y/close 0.022517 0.235463 0.753736 chain X 0.02252 [0.02122, 0.02382] Y|X 0.25207 [0.23178, 0.27335] end|XY 0.77093 [0.76014, 0.78187] hazard 0.00438 [0.00389, 0.00490] sum=5.1720
+D plain means X/Y/close 0.013726 0.173102 0.665304 chain X 0.01373 [0.01261, 0.01492] Y|X 0.17118 [0.15714, 0.18508] end|XY 0.69902 [0.68443, 0.71327] hazard 0.00164 [0.00146, 0.00185] sum=1.9414
+Data switch mean hazard 0.00230 [0.00206, 0.00257] loss relative G 0.87674 [0.86266, 0.88930]
+Vata switch mean hazard 0.00375 [0.00341, 0.00410] loss relative G 0.79928 [0.78042, 0.81724]
+Rentry switch mean hazard 0.01148 [0.01049, 0.01251] loss relative G 0.38563 [0.35693, 0.41588]
+Sata switch mean hazard 0.01868 [0.01709, 0.02042] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.01868 [0.01709, 0.02042] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.02789 [0.02524, 0.03076] loss relative G -0.49307 [-0.58414, -0.41363]
+Satb switch mean hazard 0.04593 [0.04154, 0.05110] loss relative G -1.45928 [-1.64945, -1.28668]
+Datc switch mean hazard 0.01289 [0.01183, 0.01408] loss relative G 0.30980 [0.29223, 0.32704]
+Vatc switch mean hazard 0.01462 [0.01341, 0.01596] loss relative G 0.21714 [0.20781, 0.22632]
+Satc switch mean hazard 0.01868 [0.01709, 0.02042] loss relative G 0.00000 [0.00000, 0.00000]
+Vabc switch mean hazard 0.00438 [0.00389, 0.00490] loss relative G 0.76573 [0.73555, 0.79235]
+Sabc switch mean hazard 0.04593 [0.04154, 0.05110] loss relative G -1.45928 [-1.64945, -1.28668]
+same-page R start 0.07342 [0.06716, 0.08018] R minus T hazard / G 0.49111 [0.46087, 0.52005]
+raw before mask/temperature: mean masses vocabX=0.012372 copyX=0.089929 openingX=0.088518 pairX=0.051641 overlap=0.049312 vocabY=0.100576 ScopyY=0.248541 GcopyY=0.000000
+raw copy X fraction of raw X 0.87906 [0.86588, 0.89038] share from earlier X openings 0.98431 [0.97683, 0.99024] share from two current-stanza XY starts 0.57424 [0.51916, 0.63706] sham overlap/deleted 0.54834 [0.51418, 0.58024]
+
+FIXED 月影 pages from S seeds 205 openings 970
+Observed boundary -> X -> XY -> closed 970 128 53 53
+G exposure per separator S sensitivity
+S plain means X/Y/close 0.115615 0.444975 0.974435 chain X 0.11561 [0.10344, 0.12859] Y|X 0.43743 [0.39196, 0.48716] end|XY 0.98265 [0.98040, 0.98466] hazard 0.04970 [0.04464, 0.05581] sum=48.2054
+G plain means X/Y/close 0.115615 0.185272 0.974435 chain X 0.11561 [0.10344, 0.12859] Y|X 0.16710 [0.15235, 0.18244] end|XY 0.98253 [0.98037, 0.98458] hazard 0.01898 [0.01733, 0.02091] sum=18.4125
+V plain means X/Y/close 0.022590 0.249733 0.757608 chain X 0.02259 [0.02127, 0.02394] Y|X 0.26844 [0.24560, 0.29073] end|XY 0.77529 [0.76610, 0.78453] hazard 0.00470 [0.00419, 0.00524] sum=4.5604
+D plain means X/Y/close 0.013817 0.185272 0.674832 chain X 0.01382 [0.01265, 0.01511] Y|X 0.18602 [0.17149, 0.20057] end|XY 0.70722 [0.69275, 0.72119] hazard 0.00182 [0.00161, 0.00206] sum=1.7632
+Data switch mean hazard 0.00252 [0.00225, 0.00284] loss relative G 0.86708 [0.85185, 0.88065]
+Vata switch mean hazard 0.00407 [0.00373, 0.00446] loss relative G 0.78532 [0.76472, 0.80452]
+Rentry switch mean hazard 0.01154 [0.01053, 0.01268] loss relative G 0.39212 [0.35495, 0.42966]
+Sata switch mean hazard 0.01898 [0.01733, 0.02091] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.01898 [0.01733, 0.02091] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.02777 [0.02509, 0.03086] loss relative G -0.46278 [-0.53125, -0.39757]
+Satb switch mean hazard 0.04970 [0.04464, 0.05581] loss relative G -1.61808 [-1.80120, -1.45389]
+Datc switch mean hazard 0.01332 [0.01214, 0.01465] loss relative G 0.29852 [0.28268, 0.31400]
+Vatc switch mean hazard 0.01491 [0.01360, 0.01642] loss relative G 0.21450 [0.20561, 0.22280]
+Satc switch mean hazard 0.01898 [0.01733, 0.02091] loss relative G 0.00000 [0.00000, 0.00000]
+Vabc switch mean hazard 0.00470 [0.00419, 0.00524] loss relative G 0.75232 [0.72177, 0.78016]
+Sabc switch mean hazard 0.04970 [0.04464, 0.05581] loss relative G -1.61808 [-1.80120, -1.45389]
+same-page R start 0.06838 [0.06172, 0.07572] R minus T hazard / G 0.47496 [0.43694, 0.51167]
+raw before mask/temperature: mean masses vocabX=0.012612 copyX=0.081283 openingX=0.079923 pairX=0.053485 overlap=0.043209 vocabY=0.109823 ScopyY=0.275144 GcopyY=0.000000
+raw copy X fraction of raw X 0.86568 [0.85096, 0.87824] share from earlier X openings 0.98327 [0.97587, 0.98922] share from two current-stanza XY starts 0.65801 [0.59925, 0.72488] sham overlap/deleted 0.53159 [0.49521, 0.56877]
+
+FIXED 我也 pages from G seeds 188 openings 858
+Observed boundary -> X -> XY -> closed 858 361 71 30
+G exposure per separator {"'。'": 683, "'，'": 46, "'\\n'": 78, "'！'": 1, "'？'": 22, "' '": 28}
+S plain means X/Y/close 0.410706 0.506029 0.385488 chain X 0.41071 [0.37794, 0.44641] Y|X 0.50330 [0.48361, 0.52373] end|XY 0.41459 [0.38940, 0.44136] hazard 0.08570 [0.07739, 0.09539] sum=73.5306
+G plain means X/Y/close 0.410706 0.218603 0.389802 chain X 0.41071 [0.37794, 0.44641] Y|X 0.21236 [0.20463, 0.22019] end|XY 0.39164 [0.36595, 0.41875] hazard 0.03416 [0.03109, 0.03765] sum=29.3072
+V plain means X/Y/close 0.252574 0.311173 0.095161 chain X 0.25257 [0.24052, 0.26557] Y|X 0.31081 [0.30416, 0.31768] end|XY 0.08797 [0.08041, 0.09642] hazard 0.00691 [0.00630, 0.00753] sum=5.9249
+D plain means X/Y/close 0.161160 0.218603 0.074298 chain X 0.16116 [0.15012, 0.17287] Y|X 0.21729 [0.20956, 0.22512] end|XY 0.07345 [0.06585, 0.08213] hazard 0.00257 [0.00228, 0.00290] sum=2.2068
+Data switch mean hazard 0.01324 [0.01212, 0.01446] loss relative G 0.61246 [0.59237, 0.63066]
+Vata switch mean hazard 0.02069 [0.01887, 0.02255] loss relative G 0.39417 [0.34807, 0.43599]
+Rentry switch mean hazard 0.02407 [0.02199, 0.02631] loss relative G 0.29545 [0.26717, 0.32289]
+Sata switch mean hazard 0.03416 [0.03109, 0.03765] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.03416 [0.03109, 0.03765] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.04892 [0.04443, 0.05407] loss relative G -0.43213 [-0.47499, -0.38950]
+Satb switch mean hazard 0.08690 [0.07849, 0.09676] loss relative G -1.54421 [-1.65654, -1.43634]
+Datc switch mean hazard 0.00651 [0.00582, 0.00732] loss relative G 0.80940 [0.79732, 0.82104]
+Vatc switch mean hazard 0.00833 [0.00751, 0.00927] loss relative G 0.75618 [0.74368, 0.76853]
+Satc switch mean hazard 0.03372 [0.03065, 0.03722] loss relative G 0.01289 [0.00557, 0.02192]
+Vabc switch mean hazard 0.00691 [0.00630, 0.00753] loss relative G 0.79783 [0.78002, 0.81356]
+Sabc switch mean hazard 0.08570 [0.07739, 0.09539] loss relative G -1.50896 [-1.61880, -1.40193]
+same-page R start 0.29653 [0.27642, 0.31813] R minus T hazard / G 0.31702 [0.29427, 0.34055]
+raw before mask/temperature: mean masses vocabX=0.097083 copyX=0.229293 openingX=0.222446 pairX=0.097780 overlap=0.159331 vocabY=0.107754 ScopyY=0.294230 GcopyY=0.000000
+raw copy X fraction of raw X 0.70254 [0.67748, 0.72540] share from earlier X openings 0.97014 [0.96095, 0.97861] share from two current-stanza XY starts 0.42644 [0.39833, 0.45849] sham overlap/deleted 0.69488 [0.66287, 0.72421]
+
+FIXED 我也 pages from S seeds 227 openings 732
+Observed boundary -> X -> XY -> closed 732 308 200 90
+G exposure per separator S sensitivity
+S plain means X/Y/close 0.411316 0.609409 0.382014 chain X 0.41132 [0.37908, 0.44511] Y|X 0.62451 [0.59813, 0.64963] end|XY 0.37789 [0.34352, 0.41849] hazard 0.09707 [0.08795, 0.10757] sum=71.0534
+G plain means X/Y/close 0.411316 0.224107 0.397140 chain X 0.41132 [0.37908, 0.44511] Y|X 0.21835 [0.20958, 0.22664] end|XY 0.39847 [0.37076, 0.43027] hazard 0.03579 [0.03270, 0.03923] sum=26.1964
+V plain means X/Y/close 0.249800 0.311108 0.101041 chain X 0.24980 [0.23761, 0.26274] Y|X 0.31065 [0.30449, 0.31663] end|XY 0.09265 [0.08450, 0.10182] hazard 0.00719 [0.00662, 0.00782] sum=5.2627
+D plain means X/Y/close 0.160282 0.224107 0.078145 chain X 0.16028 [0.15102, 0.16949] Y|X 0.22166 [0.21318, 0.23019] end|XY 0.07625 [0.06809, 0.08571] hazard 0.00271 [0.00239, 0.00306] sum=1.9831
+Data switch mean hazard 0.01359 [0.01251, 0.01480] loss relative G 0.62029 [0.59967, 0.63898]
+Vata switch mean hazard 0.02101 [0.01930, 0.02290] loss relative G 0.41293 [0.36674, 0.45322]
+Rentry switch mean hazard 0.02501 [0.02311, 0.02709] loss relative G 0.30119 [0.27438, 0.32769]
+Sata switch mean hazard 0.03579 [0.03270, 0.03923] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.03579 [0.03270, 0.03923] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.04971 [0.04545, 0.05444] loss relative G -0.38914 [-0.42863, -0.35284]
+Satb switch mean hazard 0.10306 [0.09332, 0.11377] loss relative G -1.87972 [-2.01290, -1.75303]
+Datc switch mean hazard 0.00699 [0.00625, 0.00781] loss relative G 0.80471 [0.79253, 0.81618]
+Vatc switch mean hazard 0.00909 [0.00821, 0.01007] loss relative G 0.74587 [0.73311, 0.75761]
+Satc switch mean hazard 0.03417 [0.03113, 0.03760] loss relative G 0.04529 [0.02828, 0.06294]
+Vabc switch mean hazard 0.00719 [0.00662, 0.00782] loss relative G 0.79911 [0.78224, 0.81442]
+Sabc switch mean hazard 0.09707 [0.08795, 0.10757] loss relative G -1.71233 [-1.82185, -1.60486]
+same-page R start 0.29824 [0.27908, 0.31813] R minus T hazard / G 0.31910 [0.30018, 0.33857]
+raw before mask/temperature: mean masses vocabX=0.096916 copyX=0.231913 openingX=0.226636 pairX=0.111720 overlap=0.161712 vocabY=0.101553 ScopyY=0.385787 GcopyY=0.000000
+raw copy X fraction of raw X 0.70527 [0.67763, 0.73111] share from earlier X openings 0.97724 [0.97103, 0.98256] share from two current-stanza XY starts 0.48173 [0.44332, 0.52704] sham overlap/deleted 0.69729 [0.66803, 0.72394]
+
+FIXED 一年 pages from G seeds 270 openings 1176
+Observed boundary -> X -> XY -> closed 1176 437 73 60
+G exposure per separator {"'。'": 842, "'\\n'": 198, "'，'": 87, "' '": 29, "'？'": 18, "'！'": 2}
+S plain means X/Y/close 0.377791 0.620547 0.765319 chain X 0.37779 [0.34078, 0.41675] Y|X 0.56811 [0.53346, 0.60584] end|XY 0.77244 [0.75115, 0.79453] hazard 0.16579 [0.15294, 0.18024] sum=194.9643
+G plain means X/Y/close 0.377791 0.234731 0.798645 chain X 0.37779 [0.34078, 0.41675] Y|X 0.21444 [0.20498, 0.22486] end|XY 0.80817 [0.79049, 0.82609] hazard 0.06547 [0.05905, 0.07234] sum=76.9979
+V plain means X/Y/close 0.048032 0.304712 0.395914 chain X 0.04803 [0.04543, 0.05071] Y|X 0.29681 [0.28969, 0.30430] end|XY 0.38850 [0.37453, 0.40379] hazard 0.00554 [0.00523, 0.00586] sum=6.5133
+D plain means X/Y/close 0.030728 0.234731 0.170142 chain X 0.03073 [0.02860, 0.03290] Y|X 0.22835 [0.21871, 0.23842] end|XY 0.17648 [0.16276, 0.19144] hazard 0.00124 [0.00111, 0.00138] sum=1.4563
+Data switch mean hazard 0.00563 [0.00522, 0.00606] loss relative G 0.91400 [0.90628, 0.92119]
+Vata switch mean hazard 0.00869 [0.00818, 0.00923] loss relative G 0.86730 [0.85441, 0.87889]
+Rentry switch mean hazard 0.02635 [0.02435, 0.02846] loss relative G 0.59761 [0.56954, 0.62551]
+Sata switch mean hazard 0.06547 [0.05905, 0.07234] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.06547 [0.05905, 0.07234] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.08815 [0.07951, 0.09752] loss relative G -0.34632 [-0.39697, -0.30189]
+Satb switch mean hazard 0.17440 [0.16085, 0.18957] loss relative G -1.66359 [-1.81263, -1.52345]
+Datc switch mean hazard 0.01375 [0.01216, 0.01560] loss relative G 0.79003 [0.77361, 0.80504]
+Vatc switch mean hazard 0.03458 [0.03070, 0.03898] loss relative G 0.47183 [0.45150, 0.49250]
+Satc switch mean hazard 0.06202 [0.05602, 0.06863] loss relative G 0.05276 [0.02477, 0.08544]
+Vabc switch mean hazard 0.00554 [0.00523, 0.00586] loss relative G 0.91541 [0.90854, 0.92128]
+Sabc switch mean hazard 0.16579 [0.15294, 0.18024] loss relative G -1.53207 [-1.69528, -1.38483]
+same-page R start 0.15220 [0.14055, 0.16383] R minus T hazard / G 0.31639 [0.29096, 0.34224]
+raw before mask/temperature: mean masses vocabX=0.017834 copyX=0.286133 openingX=0.278754 pairX=0.131791 overlap=0.235885 vocabY=0.075382 ScopyY=0.436733 GcopyY=0.000000
+raw copy X fraction of raw X 0.94133 [0.93233, 0.94887] share from earlier X openings 0.97421 [0.96804, 0.98008] share from two current-stanza XY starts 0.46059 [0.42391, 0.50204] sham overlap/deleted 0.82439 [0.80179, 0.84556]
+
+FIXED 一年 pages from S seeds 281 openings 824
+Observed boundary -> X -> XY -> closed 824 258 194 145
+G exposure per separator S sensitivity
+S plain means X/Y/close 0.322407 0.773748 0.774371 chain X 0.32241 [0.28656, 0.36325] Y|X 0.75640 [0.69271, 0.80752] end|XY 0.76689 [0.73668, 0.79580] hazard 0.18702 [0.16957, 0.20738] sum=154.1056
+G plain means X/Y/close 0.322407 0.272726 0.819899 chain X 0.32241 [0.28656, 0.36325] Y|X 0.25373 [0.23879, 0.26797] end|XY 0.83797 [0.82387, 0.85258] hazard 0.06855 [0.06170, 0.07648] sum=56.4839
+V plain means X/Y/close 0.048637 0.320033 0.393371 chain X 0.04864 [0.04600, 0.05142] Y|X 0.31052 [0.30074, 0.32018] end|XY 0.38875 [0.37622, 0.40235] hazard 0.00587 [0.00549, 0.00630] sum=4.8379
+D plain means X/Y/close 0.031341 0.272726 0.194948 chain X 0.03134 [0.02927, 0.03347] Y|X 0.26786 [0.25644, 0.27918] end|XY 0.20067 [0.18723, 0.21450] hazard 0.00168 [0.00149, 0.00190] sum=1.3882
+Data switch mean hazard 0.00692 [0.00635, 0.00754] loss relative G 0.89900 [0.88942, 0.90784]
+Vata switch mean hazard 0.01054 [0.00980, 0.01133] loss relative G 0.84629 [0.83127, 0.85960]
+Rentry switch mean hazard 0.02926 [0.02667, 0.03212] loss relative G 0.57311 [0.54487, 0.60169]
+Sata switch mean hazard 0.06855 [0.06170, 0.07648] loss relative G 0.00000 [0.00000, 0.00000]
+Datb switch mean hazard 0.06855 [0.06170, 0.07648] loss relative G 0.00000 [0.00000, 0.00000]
+Vatb switch mean hazard 0.08262 [0.07415, 0.09228] loss relative G -0.20530 [-0.24370, -0.17040]
+Satb switch mean hazard 0.20405 [0.18359, 0.22709] loss relative G -1.97669 [-2.10419, -1.84258]
+Datc switch mean hazard 0.01634 [0.01439, 0.01880] loss relative G 0.76163 [0.74669, 0.77618]
+Vatc switch mean hazard 0.03479 [0.03088, 0.03922] loss relative G 0.49248 [0.47265, 0.51079]
+Satc switch mean hazard 0.06306 [0.05691, 0.06984] loss relative G 0.08005 [0.04557, 0.11768]
+Vabc switch mean hazard 0.00587 [0.00549, 0.00630] loss relative G 0.91435 [0.90760, 0.92062]
+Sabc switch mean hazard 0.18702 [0.16957, 0.20738] loss relative G -1.72831 [-1.88131, -1.57587]
+same-page R start 0.13875 [0.12728, 0.15147] R minus T hazard / G 0.32589 [0.30003, 0.35182]
+raw before mask/temperature: mean masses vocabX=0.020041 copyX=0.234387 openingX=0.227520 pairX=0.146142 overlap=0.186087 vocabY=0.075323 ScopyY=0.575354 GcopyY=0.000000
+raw copy X fraction of raw X 0.92123 [0.90841, 0.93275] share from earlier X openings 0.97070 [0.96449, 0.97674] share from two current-stanza XY starts 0.62351 [0.55531, 0.68711] sham overlap/deleted 0.79393 [0.76589, 0.82260]
+
+REGISTERED local G match F within factor 2; ≥10 opportunity seeds, .05 P_V bins, ≥50% coverage for interpretation
+coverage 435 / 2313 controls 3381 controls by line {'月影': 1140, '我也': 858, '我來': 1383}
+coverage fraction=0.18807 effective control size=70.33 shared bins=10
+moon Vb=0.420329 Gabc=0.028651 Data=0.003548 T relative loss=0.87615
+matched Vb=0.411669 Gabc=0.031914 Data=0.008043 T relative loss=0.74799
+EXPLORATORY ONLY (EXPLORATORY.md): first natural G episode; coarsened baseline stock local frequency x baseline Vb x opportunity Vb; 50% coverage and effective size 40 required
+coverage 61 / 541 controls 49 controls by line {'愛你': 7, '輕輕': 2, '枝兒': 8, '年年': 27, '明年': 1, '花兒': 2, '知音': 1, '玉兒': 1}
+coverage fraction=0.11275 effective control size=23.02 shared bins=32
+moon baseF=0.026230 baseB=0.725983 Vb=0.874835 Gabc=0.167871 Data=0.018080 T relative loss=0.89230
+matched baseF=0.025964 baseB=0.727611 Vb=0.870373 Gabc=0.085676 Data=0.008417 T relative loss=0.90176
+
+FREE 月兒 G risk seeds 541 / 16384 different texts vs G (TR means T vs R) {'T': 221, 'R': 183, 'TR': 213}
+T own triggers 2926 own budget/overlap/removed 2926.000000 220.436579 96.572934 220.436579 overlap/deleted 0.43810
+R own triggers 2469 own budget/overlap/removed 2469.000000 217.756917 104.649616 217.756917 overlap/deleted 0.48058
+S full counts {'trip': 197, 'other': 4364, 'contains': 8406, 'moonreturn': 379, 'refrain': 2828, 'otherreturn': 316, 'anyreturn': 6654, 'other_n': 6710, 'contains_n': 15339, 'moon_n': 3657, 'otherret_n': 329} G-exposed counts {'trip': 183, 'other': 285, 'contains': 370, 'moonreturn': 166, 'refrain': 85, 'otherreturn': 38, 'anyreturn': 314, 'other_n': 626, 'contains_n': 983, 'moon_n': 1654, 'otherret_n': 40}
+S tripled 197/16384 1.202% G-exposed 183/541 33.826%
+G full counts {'trip': 175, 'other': 4409, 'contains': 8530, 'moonreturn': 393, 'refrain': 2816, 'otherreturn': 323, 'anyreturn': 6710, 'other_n': 6874, 'contains_n': 15710, 'moon_n': 3625, 'otherret_n': 337} G-exposed counts {'trip': 175, 'other': 319, 'contains': 391, 'moonreturn': 184, 'refrain': 81, 'otherreturn': 41, 'anyreturn': 328, 'other_n': 751, 'contains_n': 1109, 'moon_n': 1720, 'otherret_n': 42}
+G tripled 175/16384 1.068% G-exposed 175/541 32.348%
+T full counts {'trip': 17, 'other': 4359, 'contains': 8512, 'moonreturn': 388, 'refrain': 2826, 'otherreturn': 317, 'anyreturn': 6709, 'other_n': 6646, 'contains_n': 15494, 'moon_n': 3328, 'otherret_n': 331} G-exposed counts {'trip': 17, 'other': 269, 'contains': 373, 'moonreturn': 179, 'refrain': 91, 'otherreturn': 35, 'anyreturn': 327, 'other_n': 523, 'contains_n': 893, 'moon_n': 1423, 'otherret_n': 36}
+T tripled 17/16384 0.104% G-exposed 17/541 3.142%
+R full counts {'trip': 118, 'other': 4388, 'contains': 8523, 'moonreturn': 394, 'refrain': 2820, 'otherreturn': 322, 'anyreturn': 6708, 'other_n': 6776, 'contains_n': 15605, 'moon_n': 3521, 'otherret_n': 337} G-exposed counts {'trip': 118, 'other': 298, 'contains': 384, 'moonreturn': 185, 'refrain': 85, 'otherreturn': 40, 'anyreturn': 326, 'other_n': 653, 'contains_n': 1004, 'moon_n': 1616, 'otherret_n': 42}
+R tripled 118/16384 0.720% G-exposed 118/541 21.811%
+G/S incidence ratio 0.88832 [0.80612, 0.97790]
+T loss vs G 0.90286 [0.85635, 0.94479] R loss vs G 0.32571 [0.24277, 0.40742] specificity (R-T)/G 0.57714 [0.49689, 0.66071]
+trip G-S per 10000 -13.42773 [-24.41406, -2.44141] lost=51 new=29 discordant=80 p=0.018316098 gross WilsonU/10000=39.15298
+trip T-G per 10000 -96.43555 [-111.69434, -81.78711] lost=159 new=1 discordant=160 p=2.2032134e-46 gross WilsonU/10000=110.47796
+trip R-G per 10000 -34.79004 [-45.77637, -24.41406] lost=68 new=11 discordant=79 p=3.544561e-11 gross WilsonU/10000=50.62386
+R-T approximate 80% MDE per 10000 17.13964
+trip T-R per 10000 -61.64551 [-73.85254, -50.04883] lost=101 new=0 discordant=101 p=7.8886091e-31 gross WilsonU/10000=72.55134
+other T-G per 10000 -30.51758 [-39.06250, -21.97266] lost=50 new=0 discordant=50 p=1.7763568e-15 gross WilsonU/10000=38.47290
+other R-G per 10000 -12.81738 [-18.92090, -7.32422] lost=23 new=2 discordant=25 p=1.9431114e-05 gross WilsonU/10000=19.74217
+contains T-G per 10000 -10.98633 [-17.08984, -4.88281] lost=24 new=6 discordant=30 p=0.0014309064 gross WilsonU/10000=20.45427
+contains R-G per 10000 -4.27246 [-9.76562, 0.61035] lost=13 new=6 discordant=19 p=0.16706848 gross WilsonU/10000=12.46950
+moonreturn T-G per 10000 -3.05176 [-9.76562, 3.66211] lost=19 new=14 discordant=33 p=0.48685024 gross WilsonU/10000=16.87035
+moonreturn R-G per 10000 0.61035 [-5.49316, 6.72913] lost=13 new=14 discordant=27 p=1 gross WilsonU/10000=12.46950
+refrain T-G per 10000 6.10352 [0.00000, 12.81738] lost=9 new=19 discordant=28 p=0.087158553 gross WilsonU/10000=9.43942
+refrain R-G per 10000 2.44141 [-3.66211, 8.54492] lost=11 new=15 discordant=26 p=0.55719709 gross WilsonU/10000=10.96717
+otherreturn T-G per 10000 -3.66211 [-8.54492, 1.22070] lost=12 new=6 discordant=18 p=0.23788452 gross WilsonU/10000=11.72113
+otherreturn R-G per 10000 -0.61035 [-4.27246, 3.05176] lost=5 new=4 discordant=9 p=1 gross WilsonU/10000=6.26797
+anyreturn T-G per 10000 -0.61035 [-7.93457, 7.32422] lost=21 new=20 discordant=41 p=1 gross WilsonU/10000=18.31125
+anyreturn R-G per 10000 -1.22070 [-8.54492, 6.10352] lost=19 new=17 discordant=36 p=0.8679394 gross WilsonU/10000=16.87035
+other_n T-G per 10000 -139.16016 [-181.88477, -103.14941] 
+other_n R-G per 10000 -59.81445 [-83.61816, -37.21619] 
+contains_n T-G per 10000 -131.83594 [-175.17090, -93.99414] 
+contains_n R-G per 10000 -64.08691 [-91.55273, -37.84180] 
+moon_n T-G per 10000 -181.27441 [-222.18323, -142.82227] 
+moon_n R-G per 10000 -63.47656 [-95.82520, -32.34863] 
+otherret_n T-G per 10000 -3.66211 [-8.54492, 1.22070] 
+otherret_n R-G per 10000 0.00000 [-3.66211, 3.66211] 
+G-exposed specific strings (one per seed,distinct text) other T Gstrings=509 lost=130 new=8 anyloss=96
+G-exposed specific strings (one per seed,distinct text) other R Gstrings=509 lost=84 new=27 anyloss=61
+G-exposed specific strings (one per seed,distinct text) contains T Gstrings=847 lost=172 new=60 anyloss=111
+G-exposed specific strings (one per seed,distinct text) contains R Gstrings=847 lost=125 new=63 anyloss=75
+G-exposed specific strings (one per seed,distinct text) moonreturn T Gstrings=184 lost=19 new=14 anyloss=19
+G-exposed specific strings (one per seed,distinct text) moonreturn R Gstrings=184 lost=13 new=14 anyloss=13
+G-exposed specific strings (one per seed,distinct text) refrain T Gstrings=86 lost=12 new=25 anyloss=12
+G-exposed specific strings (one per seed,distinct text) refrain R Gstrings=86 lost=14 new=20 anyloss=14
+G-exposed specific strings (one per seed,distinct text) otherreturn T Gstrings=42 lost=12 new=6 anyloss=12
+G-exposed specific strings (one per seed,distinct text) otherreturn R Gstrings=42 lost=5 new=5 anyloss=5
+G-exposed specific strings (one per seed,distinct text) anyreturn T Gstrings=504 lost=68 new=74 anyloss=53
+G-exposed specific strings (one per seed,distinct text) anyreturn R Gstrings=504 lost=57 new=60 anyloss=47
+
+FREE 月影 G risk seeds 211 / 16384 different texts vs G (TR means T vs R) {'T': 80, 'R': 78, 'TR': 78}
+T own triggers 1196 own budget/overlap/removed 1196.000000 78.642842 37.494835 78.642842 overlap/deleted 0.47677
+R own triggers 1150 own budget/overlap/removed 1150.000000 92.057129 46.939801 92.057129 overlap/deleted 0.50990
+S full counts {'trip': 51} G-exposed counts {'trip': 47}
+S tripled 51/16384 0.311% G-exposed 47/211 22.275%
+G full counts {'trip': 26} G-exposed counts {'trip': 26}
+G tripled 26/16384 0.159% G-exposed 26/211 12.322%
+T full counts {'trip': 4} G-exposed counts {'trip': 4}
+T tripled 4/16384 0.024% G-exposed 4/211 1.896%
+R full counts {'trip': 17} G-exposed counts {'trip': 17}
+R tripled 17/16384 0.104% G-exposed 17/211 8.057%
+G/S incidence ratio 0.50980 [0.35711, 0.69094]
+T loss vs G 0.84615 [0.69231, 0.96774] R loss vs G 0.34615 [0.10526, 0.57143] specificity (R-T)/G 0.50000 [0.28571, 0.74214]
+trip G-S per 10000 -15.25879 [-22.58301, -8.54492] lost=30 new=5 discordant=35 p=2.2361521e-05 gross WilsonU/10000=24.68760
+trip T-G per 10000 -13.42773 [-19.53125, -7.93457] lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+trip R-G per 10000 -5.49316 [-10.37598, -1.22070] lost=11 new=2 discordant=13 p=0.022460938 gross WilsonU/10000=10.96717
+R-T approximate 80% MDE per 10000 6.17864
+trip T-R per 10000 -7.93457 [-12.81738, -3.66211] lost=13 new=0 discordant=13 p=0.00024414062 gross WilsonU/10000=12.46950
+
+FREE 我也 G risk seeds 188 / 16384 different texts vs G (TR means T vs R) {'T': 107, 'R': 96, 'TR': 85}
+T own triggers 847 own budget/overlap/removed 847.000000 154.167909 94.113484 154.167909 overlap/deleted 0.61046
+R own triggers 796 own budget/overlap/removed 796.000000 161.549360 106.539582 161.549360 overlap/deleted 0.65949
+S full counts {'trip': 89} G-exposed counts {'trip': 68}
+S tripled 89/16384 0.543% G-exposed 68/188 36.170%
+G full counts {'trip': 30} G-exposed counts {'trip': 30}
+G tripled 30/16384 0.183% G-exposed 30/188 15.957%
+T full counts {'trip': 8} G-exposed counts {'trip': 8}
+T tripled 8/16384 0.049% G-exposed 8/188 4.255%
+R full counts {'trip': 18} G-exposed counts {'trip': 18}
+R tripled 18/16384 0.110% G-exposed 18/188 9.574%
+G/S incidence ratio 0.33708 [0.23255, 0.44872]
+T loss vs G 0.73333 [0.56244, 0.88889] R loss vs G 0.40000 [0.15995, 0.61111] specificity (R-T)/G 0.33333 [0.13514, 0.57899]
+trip G-S per 10000 -36.01074 [-45.77637, -26.24512] lost=64 new=5 discordant=69 p=4.119231e-14 gross WilsonU/10000=47.93847
+trip T-G per 10000 -13.42773 [-18.92090, -7.93457] lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+trip R-G per 10000 -7.32422 [-12.81738, -2.44141] lost=15 new=3 discordant=18 p=0.0075378418 gross WilsonU/10000=13.95183
+R-T approximate 80% MDE per 10000 5.82435
+trip T-R per 10000 -6.10352 [-10.37598, -2.44141] lost=11 new=1 discordant=12 p=0.0063476562 gross WilsonU/10000=10.96717
+
+FREE 一年 G risk seeds 270 / 16384 different texts vs G (TR means T vs R) {'T': 163, 'R': 137, 'TR': 111}
+T own triggers 1214 own budget/overlap/removed 1214.000000 199.589015 141.290769 199.589015 overlap/deleted 0.70791
+R own triggers 1134 own budget/overlap/removed 1134.000000 229.090257 172.959838 229.090257 overlap/deleted 0.75499
+S full counts {'trip': 139} G-exposed counts {'trip': 103}
+S tripled 139/16384 0.848% G-exposed 103/270 38.148%
+G full counts {'trip': 60} G-exposed counts {'trip': 60}
+G tripled 60/16384 0.366% G-exposed 60/270 22.222%
+T full counts {'trip': 5} G-exposed counts {'trip': 5}
+T tripled 5/16384 0.031% G-exposed 5/270 1.852%
+R full counts {'trip': 26} G-exposed counts {'trip': 26}
+R tripled 26/16384 0.159% G-exposed 26/270 9.630%
+G/S incidence ratio 0.43165 [0.33328, 0.53788]
+T loss vs G 0.91667 [0.83929, 0.98113] R loss vs G 0.56667 [0.41377, 0.70692] specificity (R-T)/G 0.35000 [0.22034, 0.50000]
+trip G-S per 10000 -48.21777 [-62.25586, -35.40039] lost=101 new=22 discordant=123 p=2.7383052e-13 gross WilsonU/10000=72.55134
+trip T-G per 10000 -33.56934 [-42.72461, -24.41406] lost=55 new=0 discordant=55 p=5.5511151e-17 gross WilsonU/10000=41.86671
+trip R-G per 10000 -20.75195 [-28.68652, -12.81738] lost=39 new=5 discordant=44 p=1.4051625e-07 gross WilsonU/10000=30.94060
+R-T approximate 80% MDE per 10000 7.78637
+trip T-R per 10000 -12.81738 [-18.31055, -7.32422] lost=21 new=0 discordant=21 p=9.5367432e-07 gross WilsonU/10000=18.31125
+free.tsv SHA256 4d85c49e8c0e6861fcd26340603cf2d372bb6c6c3522d46afed22a034844bf24 all moon seeds, controls for exposed or positive rows; all texts in eval.jsonl + extra.jsonl
+
+DECISIONS D184. Individual margins; support before interpretation.
+control-style support 月兒 True close calibration control False
+control-style support 月影 True close calibration control False
+control-style support 我也 True close calibration control False
+control-style support 一年 True close calibration control False
+survival True A True B True vocabulary sufficient False ending V loss material True
+VERDICT SUPPORTED pointer-driven re-entry
+C specificity PASS D other MISS moonreturn MISS refrain PASS
+Stronger than matched lines OPEN: supported close controls 0 required 2
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END PASS integrity, elapsed analysis s 58.86
+
+SUPPLEMENT D184 | post-results checks not decision rules. Main output SHA256 64b497dae4b5989255ebbabfd399c590e6fffb30e2e0dd1286ce8a8e09fb4ca7
+supplement.py SHA256 3f42b543a96146d50f64bb8cd34284d92ca9783d6bf88c52e3b4b7c6170eaa36 expanded EXPLORATORY.md SHA256 7e2b2eb58fa2344c3e245fcd5e8e666f8fcc6941c8c228a61333891dbf0563e4
+Free text check PASS 65536 moon arm records, same totals for all registered trip/return/other line counters
+S tripled poems 197 triple stanzas 204
+G tripled poems 175 triple stanzas 181
+T tripled poems 17 triple stanzas 17
+R tripled poems 118 triple stanzas 121
+S to G exact paired tripled poems retained 146/197 74.11% ratio of incidences 88.83% relative loss 11.17% net loss 22
+G to T exact paired tripled poems retained 16/175 9.14% ratio of incidences 9.71% relative loss 90.29% net loss 158
+G to R exact paired tripled poems retained 107/175 61.14% ratio of incidences 67.43% relative loss 32.57% net loss 57
+R to T exact paired tripled poems retained 17/118 14.41% ratio of incidences 14.41% relative loss 85.59% net loss 101
+specificity as pct of G 57.71%
+Readable probabilities on G opportunities 2313
+S chain X / Y / end / line 13.38% 83.92% 93.68% 10.52% plain steps 13.38% 84.73% 91.86%
+G chain X / Y / end / line 13.38% 61.69% 93.71% 7.73% plain steps 13.38% 62.97% 91.91%
+V chain X / Y / end / line 2.47% 72.50% 68.22% 1.22% plain steps 2.47% 71.79% 67.20%
+Data whole line 0.88% relative loss from G 88.63%
+Vata whole line 1.45% relative loss from G 81.27%
+Rentry whole line 4.89% relative loss from G 36.76%
+Vatb whole line 9.16% relative loss from G -18.50%
+Satb whole line 10.52% relative loss from G -36.06%
+Datc whole line 4.87% relative loss from G 36.95%
+Vatc whole line 5.61% relative loss from G 27.40%
+X-only cut start 1.47% R opening 8.58% cut sign copies close 58.76%
+raw copy part of X 87.83% earlier X starts fraction 98.29% earlier pair fraction 69.28% same-page R overlap 49.62%
+Readable probabilities on S opportunities 1911
+S chain X / Y / end / line 12.54% 90.64% 93.44% 10.62% plain steps 12.54% 89.07% 91.64%
+G chain X / Y / end / line 12.54% 69.19% 93.57% 8.12% plain steps 12.54% 67.64% 91.77%
+V chain X / Y / end / line 2.43% 75.62% 67.42% 1.24% plain steps 2.43% 73.89% 66.47%
+Data whole line 0.96% relative loss from G 88.22%
+Vata whole line 1.57% relative loss from G 80.71%
+Rentry whole line 5.13% relative loss from G 36.77%
+Vatb whole line 9.00% relative loss from G -10.86%
+Satb whole line 10.63% relative loss from G -30.98%
+Datc whole line 5.06% relative loss from G 37.72%
+Vatc whole line 5.84% relative loss from G 28.09%
+X-only cut start 1.46% R opening 8.16% cut sign copies close 57.98%
+raw copy part of X 86.91% earlier X starts fraction 98.83% earlier pair fraction 78.11% same-page R overlap 47.90%
+Nearest panel G 月兒 P(X) 13.38% P(Y|X) 61.69% end 93.71% entry T loss 88.63%
+Nearest panel G 月影 P(X) 12.67% P(Y|X) 15.06% end 97.93% entry T loss 87.67%
+Nearest panel G 我也 P(X) 41.07% P(Y|X) 21.24% end 39.16% entry T loss 61.25%
+Nearest panel G 一年 P(X) 37.78% P(Y|X) 21.44% end 80.82% entry T loss 91.40%
+Post hoc, first G opportunity only; calibration F and B weighted means matched exactly; eligible 25 feasible triples 108
+Minimum weighted distance 3.019474 愛你=0.211398 月影=0.564239 知音=0.224363
+moon cal_F=580.000000 cal_B=0.435379 eval_F=2114.000000 eval_B=0.439937 G=0.153658 T=0.020322 entry loss 86.77%
+mixture cal_F=580.000000 cal_B=0.435379 eval_F=2296.042535 eval_B=0.434655 G=0.043545 T=0.004924 entry loss 88.69%
+All feasible three-line mixtures range, relative entry loss 69.40% 93.96%
+pooled.tsv SHA256 6d0c64c1d968ae10d369ef06aa7d9a4f26ec4b439d784d24fa8773b030f53f09
+weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 supplement PASS

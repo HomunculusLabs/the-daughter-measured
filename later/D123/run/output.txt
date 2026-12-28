@@ -1,0 +1,339 @@
+D123 | The sign reversal before copying | 2026-12-27. Input order T=~, N=⏎. Differences N minus T.
+G=F(N)-F(T); F=z_N-z_T; RY=diff(z_Y-logsumexp Han), Rg uses mean Han logit; G=RN-RT. Natural logs. Pointwise 95% percentile intervals; 2000 whole-source resamples.
+Gbh: b=1 L0H0 X link live, h=1 L1H1 live. 0=cut link / remove write; B=G11-G01 H=G11-G10 I=G11-G01-G10+G00. B_T and B_N sum to B. ctrlB cuts slot X-1 instead.
+Mbh_ab: a=1 MLP0 signal live, b (after underscore)=1 MLP1 live; 0 means twin mean at that site. pr=product projection, not intervention. past/current tie those MLP0 rows only.
+START model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+START bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+START PREREG.md sha256 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e
+START analyze.py sha256 936820fef0779e55bc1cd888b9429d5a5f1ae96f83b9c2cb39906368d21f7227
+GATE pinned inputs START PASS
+device cpu dtype torch.float64 threads 1 nice 15 torch 2.16.0+cpu
+GATE CPU double 1 thread and Han lexical reference n=376 PASS
+
+== INPUTS | stock archive replay elapsed=0.0s ==
+GATE D53 290000 and D75-v 2048 stock shape, alphabet PASS
+GATE D75-v stock generate replay 4/4 seeds 7500001,7500683,7501366,7502048 PASS
+GATE D53 stock generate replay 4/4 seeds 53000001,53096667,53193334,53290000 PASS
+
+== D75 anchor + stock / edited checks elapsed=2.3s ==
+GATE D75 k=3 n=1024 G=-0.31051 H-off=-0.69063 PASS
+GATE D75 k=5 n=1024 G=-0.20361 H-off=-0.55520 PASS
+GATE D75 k=8 n=1024 G=-0.02100 H-off=-0.33299 PASS
+GATE D75 k=16 n=1024 G=+0.16311 H-off=-0.08587 PASS
+
+== NATURAL D53 stock 0.85 seed base 53000001 | exclude first 2048 elapsed=6.2s ==
+eligibility 2-4 poems 245461 selected 640 origin_T 539 origin_N 101 prior_。X 232 selected_k {2: 247, 3: 210, 4: 183}
+eligibility 5-7 poems 108149 selected 640 origin_T 479 origin_N 161 prior_。X 420 selected_k {5: 399, 6: 169, 7: 72}
+eligibility 8-9 poems 11228 selected 640 origin_T 429 origin_N 211 prior_。X 454 selected_k {8: 446, 9: 194}
+eligibility 10-11 poems 2910 selected 640 origin_T 469 origin_N 171 prior_。X 412 selected_k {10: 453, 11: 187}
+eligibility 12-20 poems 1862 selected 640 origin_T 469 origin_N 171 prior_。X 400 selected_k {12: 231, 13: 88, 14: 113, 15: 36, 16: 56, 17: 27, 18: 37, 19: 25, 20: 27}
+eligibility comma poems 14837 selected 640 origin_T 521 origin_N 119 prior_。X 396 selected_k {12: 174, 13: 119, 14: 113, 15: 77, 16: 59, 17: 40, 18: 19, 19: 24, 20: 15}
+eligibility multistop poems 136462 selected 640 origin_T 609 origin_N 31 prior_。X 370 selected_k {12: 181, 13: 151, 14: 128, 15: 92, 16: 53, 17: 21, 18: 10, 19: 4}
+GATE Q all words and endpoint fixed, M cue fixed, matched suffix; 512 disjoint page pairs PASS
+sweep history length 8..40; donor is seed+1. sources 53000001 to 53001023 (history seed); k (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16)
+natural_2-4 n=640 G=-0.43453 [-0.44886,-0.42123] positive=3 frac=0.00469 RN11=+0.69596 RT11=+1.13048 RgN=+0.71845 RgT=+1.15298 G01=+0.22006 G10=-0.68986 G00=-0.02831 B=-0.65458 H=+0.25534 I=+0.00697
+natural_2-4 PN_atT=+0.04791 PT_atT=+0.10527 PN_atN=+0.08029 PT_atN=+0.24968 F1_atT=-0.72224 F1_atN=-1.15677 Bweight_T=+0.77533 Bweight_N=+0.59491
+natural_2-4 effects B=-0.65458 [-0.66180,-0.64744] H=+0.25534 [+0.24435,+0.26550] I=+0.00697 [+0.00398,+0.00997] ctrlB=+0.00416 [+0.00381,+0.00462] B_T=-0.98769 [-1.00531,-0.96979] B_N=+0.33311 [+0.32042,+0.34527] RN11=+0.69596 [+0.67513,+0.71576] RT11=+1.13048 [+1.11693,+1.14436]
+natural_2-4 factor Bavg=-0.65807 Havg=+0.25185 Gnear1=-0.43618 Gfar1=+0.14105 Gctrl1=-0.43868 RN01=+0.58337 RT01=+0.36331 RN10=+0.17104 RT10=+0.86090 RN00=+0.06208 RT00=+0.09040
+natural_2-4 projection pr_L0H0=-0.47772 pr_L0H1=-0.00799 pr_M0=-0.13107 pr_L1H0=-0.05336 pr_L1H1=+0.23233 pr_M1=+0.02190 pr_norm=-0.01860
+natural_2-4 BH=11 M11_00=-0.36043 M11_10=-0.45677 M11_01=-0.33491 M11_11=-0.43453 mint11=-0.00328
+natural_2-4 BH=01 M01_00=+0.17781 M01_10=+0.19387 M01_01=+0.20018 M01_11=+0.22006 mint01=+0.00382
+natural_2-4 BH=10 M10_00=-0.58264 M10_10=-0.69702 M10_01=-0.56901 M10_11=-0.68986 mint10=-0.00647
+natural_2-4 BH=00 M00_00=-0.03335 M00_10=-0.03310 M00_01=-0.03062 M00_11=-0.02831 mint00=+0.00206
+natural_2-4 past11=-0.44454 current11=-0.32488 m0int=-0.00002 paste_none_live=+0.23760 paste_none_freeze=+0.22026 paste_past_live=+0.22311 paste_past_freeze=+0.20782
+natural_2-4 originT n 539 G -0.45046 RN +0.67473 RT +1.12519
+natural_2-4 originN n 101 G -0.34949 RN +0.80925 RT +1.15873
+natural_2-4 no_prior n 408 G -0.43422 RN +0.72283 RT +1.15705
+natural_2-4 prior n 232 G -0.43506 RN +0.64869 RT +1.08375
+natural_2-4 k 2 n 247 G -0.44873 sd +0.17517
+natural_2-4 k 3 n 210 G -0.45162 sd +0.19053
+natural_2-4 k 4 n 183 G -0.39574 sd +0.17677
+natural_5-7 n=640 G=-0.32803 [-0.34147,-0.31565] positive=14 frac=0.02187 RN11=+0.53036 RT11=+0.85839 RgN=+0.53988 RgT=+0.86791 G01=+0.20060 G10=-0.53289 G00=+0.00938 B=-0.52864 H=+0.20485 I=+0.01363
+natural_5-7 PN_atT=+0.06153 PT_atT=+0.14943 PN_atN=+0.08685 PT_atN=+0.27737 F1_atT=-0.88704 F1_atN=-1.21507 Bweight_T=+0.55427 Bweight_N=+0.34089
+natural_5-7 originT n 479 G -0.35175 RN +0.51421 RT +0.86595
+natural_5-7 originN n 161 G -0.25748 RN +0.57840 RT +0.83588
+natural_5-7 no_prior n 220 G -0.32140 RN +0.60491 RT +0.92631
+natural_5-7 prior n 420 G -0.33150 RN +0.49131 RT +0.82281
+natural_5-7 k 5 n 399 G -0.37000 sd +0.16925
+natural_5-7 k 6 n 169 G -0.27935 sd +0.14697
+natural_5-7 k 7 n 72 G -0.20969 sd +0.14170
+natural_8-9 n=640 G=-0.14616 [-0.15611,-0.13591] positive=74 frac=0.11563 RN11=+0.46629 RT11=+0.61245 RgN=+0.45409 RgT=+0.60024 G01=+0.20129 G10=-0.33754 G00=+0.02164 B=-0.34745 H=+0.19139 I=+0.01173
+natural_8-9 PN_atT=+0.07417 PT_atT=+0.19385 PN_atN=+0.09912 PT_atN=+0.29157 F1_atT=-0.99205 F1_atN=-1.13821 Bweight_T=+0.36426 Bweight_N=+0.18990
+natural_8-9 originT n 429 G -0.16065 RN +0.45807 RT +0.61871
+natural_8-9 originN n 211 G -0.11670 RN +0.48302 RT +0.59971
+natural_8-9 no_prior n 186 G -0.12052 RN +0.57379 RT +0.69431
+natural_8-9 prior n 454 G -0.15666 RN +0.42225 RT +0.57891
+natural_8-9 k 8 n 446 G -0.16155 sd +0.13184
+natural_8-9 k 9 n 194 G -0.11078 sd +0.11908
+natural_10-11 n=640 G=-0.05985 [-0.06883,-0.05093] positive=189 frac=0.29531 RN11=+0.42568 RT11=+0.48553 RgN=+0.40442 RgT=+0.46428 G01=+0.19289 G10=-0.23882 G00=+0.02122 B=-0.25274 H=+0.17897 I=+0.00730
+natural_10-11 PN_atT=+0.07197 PT_atT=+0.22390 PN_atN=+0.09427 PT_atN=+0.30305 F1_atT=-1.16025 F1_atN=-1.22010 Bweight_T=+0.26602 Bweight_N=+0.12863
+natural_10-11 originT n 469 G -0.07023 RN +0.42403 RT +0.49427
+natural_10-11 originN n 171 G -0.03139 RN +0.43019 RT +0.46158
+natural_10-11 no_prior n 228 G -0.02293 RN +0.53727 RT +0.56020
+natural_10-11 prior n 412 G -0.08029 RN +0.36392 RT +0.44421
+natural_10-11 k 10 n 453 G -0.06889 sd +0.11880
+natural_10-11 k 11 n 187 G -0.03796 sd +0.10137
+natural_12-20 n=640 G=+0.02772 [+0.02025,+0.03510] positive=391 frac=0.61094 RN11=+0.35000 RT11=+0.32228 RgN=+0.32722 RgT=+0.29950 G01=+0.16800 G10=-0.12884 G00=+0.01507 B=-0.14028 H=+0.15657 I=+0.00364
+natural_12-20 PN_atT=+0.07134 PT_atT=+0.25117 PN_atN=+0.08966 PT_atN=+0.30418 F1_atT=-1.29691 F1_atN=-1.26919 Bweight_T=+0.15433 Bweight_N=+0.06947
+natural_12-20 effects B=-0.14028 [-0.14551,-0.13520] H=+0.15657 [+0.15026,+0.16309] I=+0.00364 [+0.00309,+0.00420] ctrlB=+0.00021 [+0.00020,+0.00023] B_T=-0.16951 [-0.17587,-0.16331] B_N=+0.02923 [+0.02777,+0.03065] RN11=+0.35000 [+0.33763,+0.36308] RT11=+0.32228 [+0.31218,+0.33267]
+natural_12-20 factor Bavg=-0.14209 Havg=+0.15475 Gnear1=-0.48220 Gfar1=+0.06689 Gctrl1=+0.02751 RN01=+0.34664 RT01=+0.17865 RN10=+0.06039 RT10=+0.18923 RN00=+0.06515 RT00=+0.05008
+natural_12-20 projection pr_L0H0=-0.10331 pr_L0H1=-0.00192 pr_M0=-0.04491 pr_L1H0=-0.00371 pr_L1H1=+0.13466 pr_M1=+0.01856 pr_norm=+0.02835
+natural_12-20 BH=11 M11_00=+0.02185 M11_10=+0.00281 M11_01=+0.04701 M11_11=+0.02772 mint11=-0.00024
+natural_12-20 BH=01 M01_00=+0.12760 M01_10=+0.14112 M01_01=+0.15114 M01_11=+0.16800 mint01=+0.00334
+natural_12-20 BH=10 M10_00=-0.10392 M10_10=-0.13409 M10_01=-0.09574 M10_11=-0.12884 mint10=-0.00294
+natural_12-20 BH=00 M00_00=+0.00611 M00_10=+0.00766 M00_01=+0.01243 M00_11=+0.01507 mint00=+0.00109
+natural_12-20 past11=+0.01216 current11=+0.06254 m0int=+0.00003 paste_none_live=+0.15727 paste_none_freeze=+0.13603 paste_past_live=+0.14308 paste_past_freeze=+0.12429
+natural_12-20 originT n 469 G +0.02107 RN +0.33887 RT +0.31780
+natural_12-20 originN n 171 G +0.04596 RN +0.38053 RT +0.33457
+natural_12-20 no_prior n 240 G +0.05332 RN +0.41921 RT +0.36589
+natural_12-20 prior n 400 G +0.01236 RN +0.30848 RT +0.29611
+natural_12-20 k 12 n 231 G -0.00505 sd +0.09391
+natural_12-20 k 13 n 88 G +0.02466 sd +0.09708
+natural_12-20 k 14 n 113 G +0.03368 sd +0.09703
+natural_12-20 k 15 n 36 G +0.04809 sd +0.10179
+natural_12-20 k 16 n 56 G +0.04831 sd +0.07291
+natural_12-20 k 17 n 27 G +0.06322 sd +0.10569
+natural_12-20 k 18 n 37 G +0.07064 sd +0.08727
+natural_12-20 k 19 n 25 G +0.07967 sd +0.10492
+natural_12-20 k 20 n 27 G +0.08085 sd +0.07266
+natural_comma n=640 G=+0.04263 [+0.03542,+0.04987] positive=429 frac=0.67031 RN11=+0.38155 RT11=+0.33892 RgN=+0.34926 RgT=+0.30663 G01=+0.16260 G10=-0.11781 G00=+0.00595 B=-0.11997 H=+0.16044 I=+0.00379
+natural_comma PN_atT=+0.05766 PT_atT=+0.27309 PN_atN=+0.07450 PT_atN=+0.32826 F1_atT=-1.56484 F1_atN=-1.52222 Bweight_T=+0.13403 Bweight_N=+0.05935
+natural_comma originT n 521 G +0.03790 RN +0.37245 RT +0.33455
+natural_comma originN n 119 G +0.06330 RN +0.42137 RT +0.35807
+natural_comma no_prior n 244 G +0.06262 RN +0.44278 RT +0.38016
+natural_comma prior n 396 G +0.03031 RN +0.34382 RT +0.31352
+natural_comma k 12 n 174 G +0.00979 sd +0.09837
+natural_comma k 13 n 119 G +0.04633 sd +0.10084
+natural_comma k 14 n 113 G +0.03827 sd +0.09019
+natural_comma k 15 n 77 G +0.05925 sd +0.08385
+natural_comma k 16 n 59 G +0.06471 sd +0.07094
+natural_comma k 17 n 40 G +0.07804 sd +0.06829
+natural_comma k 18 n 19 G +0.06713 sd +0.07849
+natural_comma k 19 n 24 G +0.08445 sd +0.07975
+natural_comma k 20 n 15 G +0.06230 sd +0.08327
+natural_multistop n=640 G=+0.01134 [+0.00555,+0.01719] positive=353 frac=0.55156 RN11=+0.32701 RT11=+0.31567 RgN=+0.28850 RgT=+0.27716 G01=+0.10342 G10=-0.09418 G00=+0.00243 B=-0.09208 H=+0.10552 I=+0.00454
+natural_multistop PN_atT=+0.03166 PT_atT=+0.23739 PN_atN=+0.04044 PT_atN=+0.28737 F1_atT=-1.97237 F1_atN=-1.96103 Bweight_T=+0.10555 Bweight_N=+0.04576
+natural_multistop originT n 609 G +0.01111 RN +0.32776 RT +0.31666
+natural_multistop originN n 31 G +0.01594 RN +0.31231 RT +0.29636
+natural_multistop no_prior n 270 G +0.01003 RN +0.32833 RT +0.31830
+natural_multistop prior n 370 G +0.01229 RN +0.32605 RT +0.31376
+natural_multistop k 12 n 181 G -0.00253 sd +0.08395
+natural_multistop k 13 n 151 G +0.01814 sd +0.07687
+natural_multistop k 14 n 128 G +0.02237 sd +0.07408
+natural_multistop k 15 n 92 G +0.01533 sd +0.06503
+natural_multistop k 16 n 53 G -0.00558 sd +0.05968
+natural_multistop k 17 n 21 G +0.01809 sd +0.07620
+natural_multistop k 18 n 10 G +0.05598 sd +0.07432
+natural_multistop k 19 n 4 G +0.01460 sd +0.04714
+CHANGE natural shared providers 2 rise=+0.46225 [+0.44663,+0.47826]
+natural R changes RN11=-0.34595 [-0.36885,-0.32302] RT11=-0.80820 [-0.82520,-0.79160] RgN=-0.39123 [-0.41043,-0.37186] RgT=-0.85348 [-0.86846,-0.83824]
+natural T-majority margin +0.57708 [+0.55894,+0.59579] geometric margin +0.62235 [+0.60713,+0.63797] T signed share +1.74842
+natural factor rises G01=-0.05206 [-0.06448,-0.03876] G10=+0.56102 [+0.55112,+0.57061] G00=+0.04338 [+0.03910,+0.04780] B=+0.51431 [+0.50482,+0.52313] H=-0.09877 [-0.11074,-0.08691] I=-0.00333 [-0.00621,-0.00061] B_T=+0.81819 [+0.79807,+0.83723] B_N=-0.30388 [-0.31678,-0.29045] Bavg=+0.51597 [+0.50673,+0.52465] Havg=-0.09711 [-0.10856,-0.08533]
+natural B half margin +0.28318 [+0.27524,+0.29119] vs X-1 margin +0.51825 [+0.50875,+0.52706] B signed share +1.11262 ctrl rise +0.46619 [+0.45049,+0.48230]
+natural position clamp rises near -0.04602 [-0.06244,-0.02931] far -0.07416 [-0.08687,-0.06085]
+natural joint MLP rises M11_00=+0.38229 [+0.36807,+0.39657] M11_10=+0.45958 [+0.44514,+0.47434] M11_01=+0.38192 [+0.36655,+0.39769] M11_11=+0.46225 [+0.44663,+0.47826] mint11=+0.00304 [+0.00263,+0.00345] past11=+0.45670 [+0.44144,+0.47212] current11=+0.38742 [+0.37171,+0.40327]
+natural H pastes paste_none_live=-0.08032 [-0.09159,-0.06913] paste_none_freeze=-0.08424 [-0.09437,-0.07421] paste_past_live=-0.08003 [-0.09056,-0.06960] paste_past_freeze=-0.08354 [-0.09308,-0.07397]
+natural MLPs=00 B rise +0.43250 [+0.42450,+0.44006] H rise -0.09643 [-0.10664,-0.08609]
+natural MLPs=10 B rise +0.51233 [+0.50371,+0.52046] H rise -0.10336 [-0.11431,-0.09237]
+natural MLPs=01 B rise +0.43096 [+0.42233,+0.43917] H rise -0.09135 [-0.10246,-0.07998]
+natural MLPs=11 B rise +0.51431 [+0.50482,+0.52313] H rise -0.09877 [-0.11074,-0.08691]
+natural projected rise pr_L0H0=+0.37440 pr_L0H1=+0.00607 pr_M0=+0.08616 pr_L1H0=+0.04966 pr_L1H1=-0.09766 pr_M1=-0.00333 pr_norm=+0.04696
+truncate n=640 G=-0.42537 [-0.43914,-0.41055] positive=3 frac=0.00469 RN11=+0.66310 RT11=+1.08847 RgN=+0.70315 RgT=+1.12852 G01=+0.20482 G10=-0.68115 G00=-0.03070 B=-0.63019 H=+0.25578 I=+0.02026
+truncate PN_atT=+0.05109 PT_atT=+0.09655 PN_atN=+0.08416 PT_atN=+0.23395 F1_atT=-0.65595 F1_atN=-1.08132 Bweight_T=+0.76805 Bweight_N=+0.57624
+CHANGE truncate shared providers 640 rise=+0.45309 [+0.44189,+0.46376]
+paired truncate short_negative_long_positive 388 of 640 fraction=0.60625 rose 640
+truncate R changes RN11=-0.31310 [-0.32704,-0.29961] RT11=-0.76619 [-0.77757,-0.75485] RgN=-0.37593 [-0.38676,-0.36531] RgT=-0.82902 [-0.83923,-0.81831]
+truncate T-majority margin +0.53964 [+0.52827,+0.55092] geometric margin +0.60248 [+0.59363,+0.61190] T signed share +1.69103
+truncate factor rises G01=-0.03682 [-0.04404,-0.02956] G10=+0.55230 [+0.54441,+0.56011] G00=+0.04577 [+0.04196,+0.04961] B=+0.48991 [+0.48209,+0.49727] H=-0.09921 [-0.10613,-0.09252] I=-0.01662 [-0.01984,-0.01361] B_T=+0.72608 [+0.70918,+0.74200] B_N=-0.23616 [-0.24649,-0.22490] Bavg=+0.49823 [+0.49091,+0.50531] Havg=-0.09090 [-0.09659,-0.08522]
+moveX n=640 G=-0.43886 [-0.44872,-0.42778] positive=0 frac=0.00000 RN11=+0.66562 RT11=+1.10448 RgN=+0.70669 RgT=+1.14555 G01=+0.21061 G10=-0.68700 G00=-0.01998 B=-0.64947 H=+0.24814 I=+0.01755
+moveX PN_atT=+0.04976 PT_atT=+0.08998 PN_atN=+0.08239 PT_atN=+0.22466 F1_atT=-0.59545 F1_atN=-1.03431 Bweight_T=+0.79410 Bweight_N=+0.61265
+CHANGE moveX shared providers 640 rise=+0.46658 [+0.45645,+0.47651]
+paired moveX short_negative_long_positive 391 of 640 fraction=0.61094 rose 640
+moveX R changes RN11=-0.31562 [-0.33102,-0.30059] RT11=-0.78220 [-0.79484,-0.76957] RgN=-0.37947 [-0.39276,-0.36595] RgT=-0.84605 [-0.85763,-0.83475]
+moveX T-majority margin +0.54891 [+0.53603,+0.56221] geometric margin +0.61276 [+0.60153,+0.62389] T signed share +1.67645
+moveX factor rises G01=-0.04261 [-0.05053,-0.03478] G10=+0.55816 [+0.55121,+0.56503] G00=+0.03505 [+0.03138,+0.03887] B=+0.50919 [+0.50244,+0.51533] H=-0.09158 [-0.09989,-0.08332] I=-0.01392 [-0.01683,-0.01111] B_T=+0.80247 [+0.78774,+0.81641] B_N=-0.29328 [-0.30318,-0.28278] Bavg=+0.51615 [+0.50959,+0.52231] Havg=-0.08462 [-0.09247,-0.07685]
+
+== SWEEPS | Q fixed query, M fixed marker elapsed=24.7s ==
+Q2 n=512 G=-0.42919 [-0.44168,-0.41641] positive=0 frac=0.00000 RN11=+0.82944 RT11=+1.25863 RgN=+0.85778 RgT=+1.28697 G01=+0.27437 G10=-0.74846 G00=-0.03863 B=-0.70356 H=+0.31926 I=+0.00626
+Q2 PN_atT=+0.04429 PT_atT=+0.08223 PN_atN=+0.08263 PT_atN=+0.22812 F1_atT=-0.56897 F1_atN=-0.99816 Bweight_T=+0.86077 Bweight_N=+0.71648
+Q3 n=512 G=-0.42139 [-0.43335,-0.40951] positive=1 frac=0.00195 RN11=+0.75386 RT11=+1.17525 RgN=+0.78677 RgT=+1.20817 G01=+0.26605 G10=-0.71496 G00=-0.01618 B=-0.68745 H=+0.29356 I=+0.01133
+Q3 PN_atT=+0.04976 PT_atT=+0.09833 PN_atN=+0.08526 PT_atN=+0.24969 F1_atT=-0.64809 F1_atN=-1.06949 Bweight_T=+0.78424 Bweight_N=+0.59926
+Q3 effects B=-0.68745 [-0.69451,-0.68044] H=+0.29356 [+0.28276,+0.30411] I=+0.01133 [+0.00795,+0.01498] ctrlB=+0.00523 [+0.00495,+0.00554] B_T=-1.06229 [-1.07846,-1.04524] B_N=+0.37484 [+0.36247,+0.38630] RN11=+0.75386 [+0.73436,+0.77337] RT11=+1.17525 [+1.16025,+1.19033]
+Q3 factor Bavg=-0.69311 Havg=+0.28790 Gnear1=-0.42139 Gfar1=+0.17750 Gctrl1=-0.42662 RN01=+0.64356 RT01=+0.37750 RN10=+0.15096 RT10=+0.86592 RN00=+0.07234 RT00=+0.08852
+Q3 projection pr_L0H0=-0.49873 pr_L0H1=-0.00466 pr_M0=-0.14492 pr_L1H0=-0.05079 pr_L1H1=+0.26494 pr_M1=+0.02683 pr_norm=-0.01407
+Q3 BH=11 M11_00=-0.34527 M11_10=-0.45148 M11_01=-0.31231 M11_11=-0.42139 mint11=-0.00287
+Q3 BH=01 M01_00=+0.20753 M01_10=+0.22652 M01_01=+0.24186 M01_11=+0.26605 mint01=+0.00520
+Q3 BH=10 M10_00=-0.59811 M10_10=-0.72342 M10_01=-0.58298 M10_11=-0.71496 mint10=-0.00667
+Q3 BH=00 M00_00=-0.02678 M00_10=-0.02533 M00_01=-0.02036 M00_11=-0.01618 mint00=+0.00272
+Q3 past11=-0.43625 current11=-0.29747 m0int=+0.00002 paste_none_live=+0.27791 paste_none_freeze=+0.25312 paste_past_live=+0.26126 paste_past_freeze=+0.23901
+Q4 n=512 G=-0.37040 [-0.38226,-0.35835] positive=2 frac=0.00391 RN11=+0.70630 RT11=+1.07670 RgN=+0.72967 RgT=+1.10007 G01=+0.27202 G10=-0.65205 G00=+0.00594 B=-0.64242 H=+0.28165 I=+0.01557
+Q4 PN_atT=+0.05412 PT_atT=+0.11941 PN_atN=+0.08734 PT_atN=+0.27000 F1_atT=-0.75748 F1_atN=-1.12788 Bweight_T=+0.69359 Bweight_N=+0.48330
+Q5 n=512 G=-0.31219 [-0.32418,-0.30009] positive=8 frac=0.01562 RN11=+0.64412 RT11=+0.95631 RgN=+0.66177 RgT=+0.97396 G01=+0.26594 G10=-0.57246 G00=+0.02197 B=-0.57813 H=+0.26027 I=+0.01631
+Q5 PN_atT=+0.05818 PT_atT=+0.14556 PN_atN=+0.08806 PT_atN=+0.28918 F1_atT=-0.88201 F1_atN=-1.19420 Bweight_T=+0.59980 Bweight_N=+0.38278
+Q6 n=512 G=-0.24296 [-0.25449,-0.23112] positive=17 frac=0.03320 RN11=+0.59756 RT11=+0.84052 RgN=+0.60691 RgT=+0.84987 G01=+0.26231 G10=-0.49063 G00=+0.02947 B=-0.50527 H=+0.24767 I=+0.01483
+Q6 PN_atT=+0.06110 PT_atT=+0.16885 PN_atN=+0.08870 PT_atN=+0.30130 F1_atT=-0.98858 F1_atN=-1.23154 Bweight_T=+0.51184 Bweight_N=+0.30232
+Q7 n=512 G=-0.17768 [-0.18931,-0.16618] positive=44 frac=0.08594 RN11=+0.55380 RT11=+0.73148 RgN=+0.55636 RgT=+0.73403 G01=+0.25511 G10=-0.40962 G00=+0.03479 B=-0.43278 H=+0.23194 I=+0.01162
+Q7 PN_atT=+0.06327 PT_atT=+0.19256 PN_atN=+0.08871 PT_atN=+0.31245 F1_atT=-1.09218 F1_atN=-1.26986 Bweight_T=+0.43383 Bweight_N=+0.24007
+Q8 n=512 G=-0.12765 [-0.13792,-0.11661] positive=73 frac=0.14258 RN11=+0.50977 RT11=+0.63741 RgN=+0.50840 RgT=+0.63605 G01=+0.23687 G10=-0.34120 G00=+0.03294 B=-0.36452 H=+0.21355 I=+0.00961
+Q8 PN_atT=+0.06382 PT_atT=+0.21032 PN_atN=+0.08707 PT_atN=+0.31639 F1_atT=-1.17599 F1_atN=-1.30364 Bweight_T=+0.36699 Bweight_N=+0.19247
+Q9 n=512 G=-0.08156 [-0.09134,-0.07189] positive=116 frac=0.22656 RN11=+0.47272 RT11=+0.55428 RgN=+0.46624 RgT=+0.54779 G01=+0.22483 G10=-0.28204 G00=+0.03209 B=-0.30639 H=+0.20048 I=+0.00774
+Q9 PN_atT=+0.06534 PT_atT=+0.22903 PN_atN=+0.08709 PT_atN=+0.32244 F1_atT=-1.23806 F1_atN=-1.31962 Bweight_T=+0.31076 Bweight_N=+0.15598
+Q10 n=512 G=-0.03584 [-0.04482,-0.02658] positive=183 frac=0.35742 RN11=+0.45375 RT11=+0.48959 RgN=+0.44396 RgT=+0.47980 G01=+0.22143 G10=-0.23410 G00=+0.03063 B=-0.25726 H=+0.19826 I=+0.00747
+Q10 PN_atT=+0.06602 PT_atT=+0.24359 PN_atN=+0.08709 PT_atN=+0.32652 F1_atT=-1.29751 F1_atN=-1.33335 Bweight_T=+0.26395 Bweight_N=+0.12782
+Q11 n=512 G=-0.00798 [-0.01663,+0.00106] positive=242 frac=0.47266 RN11=+0.42766 RT11=+0.43564 RgN=+0.41250 RgT=+0.42048 G01=+0.20932 G10=-0.19519 G00=+0.02796 B=-0.21731 H=+0.18720 I=+0.00584
+Q11 PN_atT=+0.06648 PT_atT=+0.25519 PN_atN=+0.08670 PT_atN=+0.32866 F1_atT=-1.33762 F1_atN=-1.34560 Bweight_T=+0.22529 Bweight_N=+0.10598
+Q12 n=512 G=+0.01280 [+0.00446,+0.02144] positive=279 frac=0.54492 RN11=+0.39613 RT11=+0.38334 RgN=+0.38501 RgT=+0.37221 G01=+0.19651 G10=-0.16493 G00=+0.02379 B=-0.18371 H=+0.17773 I=+0.00501
+Q12 PN_atT=+0.06684 PT_atT=+0.26451 PN_atN=+0.08571 PT_atN=+0.32928 F1_atT=-1.37243 F1_atN=-1.35963 Bweight_T=+0.19324 Bweight_N=+0.08877
+Q14 n=512 G=+0.04850 [+0.04157,+0.05559] positive=364 frac=0.71094 RN11=+0.36252 RT11=+0.31402 RgN=+0.34669 RgT=+0.29819 G01=+0.18303 G10=-0.11839 G00=+0.01995 B=-0.13453 H=+0.16690 I=+0.00382
+Q14 PN_atT=+0.06717 PT_atT=+0.27912 PN_atN=+0.08487 PT_atN=+0.33133 F1_atT=-1.42561 F1_atN=-1.37711 Bweight_T=+0.14457 Bweight_N=+0.06409
+Q16 n=512 G=+0.07232 [+0.06587,+0.07853] positive=425 frac=0.83008 RN11=+0.32794 RT11=+0.25562 RgN=+0.31570 RgT=+0.24339 G01=+0.17317 G10=-0.08728 G00=+0.01646 B=-0.10085 H=+0.15959 I=+0.00289
+Q16 PN_atT=+0.06778 PT_atT=+0.29155 PN_atN=+0.08406 PT_atN=+0.33344 F1_atT=-1.46208 F1_atN=-1.38977 Bweight_T=+0.11061 Bweight_N=+0.04785
+Q16 effects B=-0.10085 [-0.10426,-0.09732] H=+0.15959 [+0.15397,+0.16502] I=+0.00289 [+0.00254,+0.00325] ctrlB=+0.00013 [+0.00012,+0.00014] B_T=-0.12298 [-0.12719,-0.11870] B_N=+0.02213 [+0.02119,+0.02308] RN11=+0.32794 [+0.31789,+0.33792] RT11=+0.25562 [+0.24782,+0.26331]
+Q16 factor Bavg=-0.10230 Havg=+0.15815 Gnear1=-0.49287 Gfar1=+0.07232 Gctrl1=+0.07219 RN01=+0.32190 RT01=+0.14874 RN10=+0.05501 RT10=+0.14229 RN00=+0.05656 RT00=+0.04009
+Q16 projection pr_L0H0=-0.07839 pr_L0H1=-0.00144 pr_M0=-0.03260 pr_L1H0=+0.00006 pr_L1H1=+0.13813 pr_M1=+0.02195 pr_norm=+0.02461
+Q16 BH=11 M11_00=+0.05301 M11_10=+0.04358 M11_01=+0.08087 M11_11=+0.07232 mint11=+0.00088
+Q16 BH=01 M01_00=+0.13089 M01_10=+0.14386 M01_01=+0.15678 M01_11=+0.17317 mint01=+0.00342
+Q16 BH=10 M10_00=-0.07233 M10_10=-0.09296 M10_01=-0.06468 M10_11=-0.08728 mint10=-0.00197
+Q16 BH=00 M00_00=+0.00852 M00_10=+0.00988 M00_01=+0.01419 M00_11=+0.01646 mint00=+0.00091
+Q16 past11=+0.05676 current11=+0.09640 m0int=+0.00003 paste_none_live=+0.16010 paste_none_freeze=+0.13622 paste_past_live=+0.14602 paste_past_freeze=+0.12477
+Q first positive tested mean 12 min H point estimate +0.15959
+Q endpoint sign bars True
+CHANGE Q shared providers 512 rise=+0.49371 [+0.48209,+0.50559]
+paired Q short_negative_long_positive 424 of 512 fraction=0.82812 rose 512
+Q R changes RN11=-0.42592 [-0.44394,-0.40769] RT11=-0.91963 [-0.93422,-0.90504] RgN=-0.47107 [-0.48633,-0.45574] RgT=-0.96478 [-0.97777,-0.95235]
+Q T-majority margin +0.67277 [+0.65770,+0.68783] geometric margin +0.71793 [+0.70558,+0.73066] T signed share +1.86269
+Q factor rises G01=-0.09289 [-0.10263,-0.08323] G10=+0.62768 [+0.62023,+0.63533] G00=+0.03265 [+0.02823,+0.03718] B=+0.58660 [+0.58007,+0.59336] H=-0.13397 [-0.14403,-0.12402] I=-0.00844 [-0.01207,-0.00514] B_T=+0.93931 [+0.92401,+0.95398] B_N=-0.35271 [-0.36351,-0.34114] Bavg=+0.59082 [+0.58448,+0.59748] Havg=-0.12975 [-0.13898,-0.12045]
+Q B half margin +0.33974 [+0.33389,+0.34574] vs X-1 margin +0.59170 [+0.58519,+0.59859] B signed share +1.18814 ctrl rise +0.49881 [+0.48717,+0.51066]
+Q position clamp rises near -0.07148 [-0.08194,-0.06123] far -0.10518 [-0.11526,-0.09517]
+Q joint MLP rises M11_00=+0.39828 [+0.38837,+0.40876] M11_10=+0.49506 [+0.48460,+0.50603] M11_01=+0.39318 [+0.38207,+0.40492] M11_11=+0.49371 [+0.48209,+0.50559] mint11=+0.00376 [+0.00332,+0.00420] past11=+0.49301 [+0.48195,+0.50428] current11=+0.39387 [+0.38195,+0.40615]
+Q H pastes paste_none_live=-0.11781 [-0.12753,-0.10787] paste_none_freeze=-0.11690 [-0.12548,-0.10790] paste_past_live=-0.11524 [-0.12423,-0.10622] paste_past_freeze=-0.11425 [-0.12229,-0.10594]
+Q MLPs=00 B rise +0.47491 [+0.46952,+0.48016] H rise -0.12750 [-0.13575,-0.11909]
+Q MLPs=10 B rise +0.57772 [+0.57177,+0.58379] H rise -0.13541 [-0.14436,-0.12601]
+Q MLPs=01 B rise +0.47826 [+0.47209,+0.48440] H rise -0.12512 [-0.13423,-0.11597]
+Q MLPs=11 B rise +0.58660 [+0.58007,+0.59336] H rise -0.13397 [-0.14403,-0.12402]
+Q projected rise pr_L0H0=+0.42034 pr_L0H1=+0.00322 pr_M0=+0.11232 pr_L1H0=+0.05085 pr_L1H1=-0.12681 pr_M1=-0.00488 pr_norm=+0.03868
+Q orientation control: 2000 random sign flips per paired dataset. absolute rise 95th +0.04381 at least observed rise 0 meet both endpoint magnitudes 0
+Q marginal intervals B3 -0.68745 [-0.69451,-0.68044] H3 +0.29356 [+0.28276,+0.30411] H16 +0.15959 [+0.15397,+0.16502]
+M2 n=512 G=-0.44161 [-0.45394,-0.42885] positive=1 frac=0.00195 RN11=+0.77480 RT11=+1.21641 RgN=+0.80649 RgT=+1.24810 G01=+0.24959 G10=-0.73795 G00=-0.03966 B=-0.69120 H=+0.29634 I=+0.00709
+M2 PN_atT=+0.04575 PT_atT=+0.08439 PN_atN=+0.08199 PT_atN=+0.22620 F1_atT=-0.56407 F1_atN=-1.00568 Bweight_T=+0.85390 Bweight_N=+0.70473
+M3 n=512 G=-0.42994 [-0.44185,-0.41846] positive=1 frac=0.00195 RN11=+0.70118 RT11=+1.13111 RgN=+0.73790 RgT=+1.16783 G01=+0.24401 G10=-0.70214 G00=-0.01734 B=-0.67395 H=+0.27221 I=+0.01085
+M3 PN_atT=+0.05103 PT_atT=+0.10020 PN_atN=+0.08422 PT_atN=+0.24627 F1_atT=-0.64427 F1_atN=-1.07420 Bweight_T=+0.77494 Bweight_N=+0.58589
+M3 effects B=-0.67395 [-0.68080,-0.66713] H=+0.27221 [+0.26197,+0.28248] I=+0.01085 [+0.00753,+0.01420] ctrlB=+0.00517 [+0.00490,+0.00544] B_T=-1.02356 [-1.04014,-1.00568] B_N=+0.34961 [+0.33700,+0.36110] RN11=+0.70118 [+0.68097,+0.72076] RT11=+1.13111 [+1.11651,+1.14576]
+M3 factor Bavg=-0.67938 Havg=+0.26678 Gnear1=-0.42994 Gfar1=+0.15968 Gctrl1=-0.43510 RN01=+0.59284 RT01=+0.34883 RN10=+0.15443 RT10=+0.85657 RN00=+0.07468 RT00=+0.09202
+M3 projection pr_L0H0=-0.49158 pr_L0H1=-0.00555 pr_M0=-0.13897 pr_L1H0=-0.04937 pr_L1H1=+0.24712 pr_M1=+0.02378 pr_norm=-0.01537
+M3 BH=11 M11_00=-0.35359 M11_10=-0.45627 M11_01=-0.32391 M11_11=-0.42994 mint11=-0.00334
+M3 BH=01 M01_00=+0.19162 M01_10=+0.20952 M01_01=+0.22133 M01_11=+0.24401 mint01=+0.00480
+M3 BH=10 M10_00=-0.58955 M10_10=-0.71034 M10_01=-0.57458 M10_11=-0.70214 mint10=-0.00678
+M3 BH=00 M00_00=-0.02677 M00_10=-0.02572 M00_01=-0.02087 M00_11=-0.01734 mint00=+0.00248
+M3 past11=-0.44353 current11=-0.31035 m0int=+0.00003 paste_none_live=+0.25808 paste_none_freeze=+0.23669 paste_past_live=+0.24215 paste_past_freeze=+0.22315
+M4 n=512 G=-0.37867 [-0.39111,-0.36627] positive=4 frac=0.00781 RN11=+0.65508 RT11=+1.03374 RgN=+0.68184 RgT=+1.06051 G01=+0.25119 G10=-0.64066 G00=+0.00329 B=-0.62986 H=+0.26199 I=+0.01409
+M4 PN_atT=+0.05539 PT_atT=+0.12130 PN_atN=+0.08619 PT_atN=+0.26627 F1_atT=-0.75371 F1_atN=-1.13237 Bweight_T=+0.68314 Bweight_N=+0.47073
+M5 n=512 G=-0.31686 [-0.32878,-0.30440] positive=4 frac=0.00781 RN11=+0.60298 RT11=+0.91985 RgN=+0.62288 RgT=+0.93974 G01=+0.24867 G10=-0.56257 G00=+0.01798 B=-0.56554 H=+0.24571 I=+0.01501
+M5 PN_atT=+0.05909 PT_atT=+0.14643 PN_atN=+0.08698 PT_atN=+0.28457 F1_atT=-0.87735 F1_atN=-1.19422 Bweight_T=+0.58957 Bweight_N=+0.37239
+M6 n=512 G=-0.24928 [-0.26091,-0.23778] positive=13 frac=0.02539 RN11=+0.55660 RT11=+0.80588 RgN=+0.56886 RgT=+0.81814 G01=+0.24528 G10=-0.48295 G00=+0.02585 B=-0.49456 H=+0.23367 I=+0.01424
+M6 PN_atT=+0.06170 PT_atT=+0.16974 PN_atN=+0.08712 PT_atN=+0.29676 F1_atT=-0.98692 F1_atN=-1.23620 Bweight_T=+0.50288 Bweight_N=+0.29447
+M7 n=512 G=-0.18445 [-0.19588,-0.17287] positive=40 frac=0.07812 RN11=+0.51790 RT11=+0.70235 RgN=+0.52312 RgT=+0.70757 G01=+0.23902 G10=-0.40406 G00=+0.03068 B=-0.42347 H=+0.21961 I=+0.01127
+M7 PN_atT=+0.06354 PT_atT=+0.19227 PN_atN=+0.08707 PT_atN=+0.30712 F1_atT=-1.09041 F1_atN=-1.27486 Bweight_T=+0.42632 Bweight_N=+0.23426
+M8 n=512 G=-0.12749 [-0.13793,-0.11670] positive=82 frac=0.16016 RN11=+0.48806 RT11=+0.61556 RgN=+0.48808 RgT=+0.61557 G01=+0.22992 G10=-0.33794 G00=+0.02906 B=-0.35742 H=+0.21045 I=+0.00959
+M8 PN_atT=+0.06439 PT_atT=+0.21085 PN_atN=+0.08663 PT_atN=+0.31314 F1_atT=-1.17101 F1_atN=-1.29850 Bweight_T=+0.36103 Bweight_N=+0.18831
+M9 n=512 G=-0.08379 [-0.09378,-0.07398] positive=123 frac=0.24023 RN11=+0.45246 RT11=+0.53625 RgN=+0.44788 RgT=+0.53167 G01=+0.21759 G10=-0.28019 G00=+0.02910 B=-0.30138 H=+0.19640 I=+0.00791
+M9 PN_atT=+0.06568 PT_atT=+0.22881 PN_atN=+0.08645 PT_atN=+0.31898 F1_atT=-1.23468 F1_atN=-1.31847 Bweight_T=+0.30627 Bweight_N=+0.15310
+M10 n=512 G=-0.04011 [-0.04948,-0.03071] positive=191 frac=0.37305 RN11=+0.43446 RT11=+0.47457 RgN=+0.42696 RgT=+0.46707 G01=+0.21350 G10=-0.23317 G00=+0.02803 B=-0.25361 H=+0.19306 I=+0.00758
+M10 PN_atT=+0.06600 PT_atT=+0.24272 PN_atN=+0.08611 PT_atN=+0.32288 F1_atT=-1.29478 F1_atN=-1.33489 Bweight_T=+0.26065 Bweight_N=+0.12585
+M11 n=512 G=-0.01196 [-0.02095,-0.00298] positive=221 frac=0.43164 RN11=+0.41192 RT11=+0.42387 RgN=+0.39876 RgT=+0.41071 G01=+0.20297 G10=-0.19488 G00=+0.02597 B=-0.21493 H=+0.18293 I=+0.00593
+M11 PN_atT=+0.06654 PT_atT=+0.25430 PN_atN=+0.08591 PT_atN=+0.32572 F1_atT=-1.33384 F1_atN=-1.34580 Bweight_T=+0.22293 Bweight_N=+0.10465
+M12 n=512 G=+0.01247 [+0.00372,+0.02105] positive=273 frac=0.53320 RN11=+0.38865 RT11=+0.37618 RgN=+0.37837 RgT=+0.36590 G01=+0.19466 G10=-0.16502 G00=+0.02226 B=-0.18219 H=+0.17749 I=+0.00510
+M12 PN_atT=+0.06701 PT_atT=+0.26409 PN_atN=+0.08554 PT_atN=+0.32751 F1_atT=-1.36790 F1_atN=-1.35543 Bweight_T=+0.19165 Bweight_N=+0.08792
+M14 n=512 G=+0.04839 [+0.04148,+0.05553] positive=363 frac=0.70898 RN11=+0.35997 RT11=+0.31158 RgN=+0.34467 RgT=+0.29628 G01=+0.18233 G10=-0.11865 G00=+0.01913 B=-0.13394 H=+0.16704 I=+0.00384
+M14 PN_atT=+0.06725 PT_atT=+0.27898 PN_atN=+0.08472 PT_atN=+0.33070 F1_atT=-1.42232 F1_atN=-1.37393 Bweight_T=+0.14399 Bweight_N=+0.06380
+M16 is byte-identical to Q16; reuse Q16 (not an additional sample)
+M first positive tested mean 12 min H point estimate +0.15959
+M endpoint sign bars True
+CHANGE M shared providers 512 rise=+0.50225 [+0.49255,+0.51207]
+paired M short_negative_long_positive 424 of 512 fraction=0.82812 rose 512
+M R changes RN11=-0.37324 [-0.38820,-0.35726] RT11=-0.87549 [-0.88928,-0.86187] RgN=-0.42220 [-0.43479,-0.40907] RgT=-0.92445 [-0.93658,-0.91309]
+M T-majority margin +0.62437 [+0.61034,+0.63844] geometric margin +0.67332 [+0.66239,+0.68479] T signed share +1.74313
+M factor rises G01=-0.07085 [-0.07885,-0.06282] G10=+0.61486 [+0.60754,+0.62262] G00=+0.03381 [+0.02942,+0.03822] B=+0.57310 [+0.56673,+0.57992] H=-0.11261 [-0.12050,-0.10448] I=-0.00796 [-0.01128,-0.00472] B_T=+0.90058 [+0.88438,+0.91637] B_N=-0.32748 [-0.33840,-0.31561] Bavg=+0.57708 [+0.57086,+0.58367] Havg=-0.10863 [-0.11555,-0.10136]
+M B half margin +0.32197 [+0.31657,+0.32736] vs X-1 margin +0.57814 [+0.57171,+0.58506] B signed share +1.14106 ctrl rise +0.50729 [+0.49755,+0.51716]
+M position clamp rises near -0.06294 [-0.07134,-0.05467] far -0.08737 [-0.09550,-0.07944]
+M joint MLP rises M11_00=+0.40660 [+0.39807,+0.41524] M11_10=+0.49985 [+0.49086,+0.50896] M11_01=+0.40479 [+0.39525,+0.41445] M11_11=+0.50225 [+0.49255,+0.51207] mint11=+0.00422 [+0.00379,+0.00469] past11=+0.50028 [+0.49097,+0.50954] current11=+0.40675 [+0.39690,+0.41696]
+M H pastes paste_none_live=-0.09798 [-0.10570,-0.08997] paste_none_freeze=-0.10047 [-0.10746,-0.09340] paste_past_live=-0.09614 [-0.10318,-0.08878] paste_past_freeze=-0.09838 [-0.10487,-0.09193]
+M MLPs=00 B rise +0.46733 [+0.46216,+0.47274] H rise -0.11063 [-0.11727,-0.10396]
+M MLPs=10 B rise +0.56551 [+0.55957,+0.57179] H rise -0.11753 [-0.12486,-0.11010]
+M MLPs=01 B rise +0.46933 [+0.46349,+0.47552] H rise -0.10511 [-0.11227,-0.09780]
+M MLPs=11 B rise +0.57310 [+0.56673,+0.57992] H rise -0.11261 [-0.12050,-0.10448]
+M projected rise pr_L0H0=+0.41319 pr_L0H1=+0.00411 pr_M0=+0.10637 pr_L1H0=+0.04943 pr_L1H1=-0.10899 pr_M1=-0.00183 pr_norm=+0.03998
+
+== GATES & VERDICT elapsed=55.2s ==
+max abs error 2x2 1.665e-16
+max abs error B arms 2.220e-16
+max abs error F 7.550e-15
+max abs error attention 6.661e-16
+max abs error geometric 8.882e-15
+max abs error product 2.248e-15
+max abs error reference 8.438e-15
+max abs error stock floor 16 H1 7.216e-16
+max abs error stock floor 3 H1 7.772e-16
+max abs error stock floor ctrl H1 5.551e-16
+max abs error stock floor off H0 3.886e-16
+max abs error stock floor off H1 6.661e-16
+max abs error stock floor on H0 2.776e-16
+max abs error stock floor on H1 7.216e-16
+max abs error stock sign 16 H1 5.107e-15
+max abs error stock sign 3 H1 2.776e-15
+max abs error stock sign ctrl H1 2.442e-15
+max abs error stock sign off H0 2.220e-15
+max abs error stock sign off H1 5.218e-15
+max abs error stock sign on H0 1.776e-15
+max abs error stock sign on H1 5.107e-15
+max abs error tie open 0.000e+00
+max abs probability error 7.772e-16 max abs all errors 8.882e-15
+GATE predefined stock / intervention / projection / factorization tolerances PASS
+stock ritual seed 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+END model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END poems.jsonl.gz sha256 fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+END bare.json sha256 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+END PREREG.md sha256 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e
+END analyze.py sha256 936820fef0779e55bc1cd888b9429d5a5f1ae96f83b9c2cb39906368d21f7227
+GATE pinned inputs END PASS
+GATE all source, prereg, code, weight hashes unchanged PASS
+D123 A natural True B balanced True C brake True D tilde majority True => SUPPORTED 4/4 (None = unresolved)
+
+== D123 COMPLETE elapsed=55.3s ==
+
+== D123 unscored supplement | effect of L0H0 X link, intact minus cut, within each input arm ==
+supplement start model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+supplement start poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+supplement start pairs.jsonl.gz a5cacaed227b10b8d7954085ee7153c8a42005d36518eeb08dfb2c6524af60e4
+supplement start PREREG.md 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e
+supplement start SUPPLEMENT.md 553f9c17a3d83e31bf7912e8bd4b35e88267ebd5bd178cabcfc1925b441c18a9
+supplement start supplement.py 15fc4270fc4acf20f33b4748e0f5a0a21081d72785082be7c9b127c97ec4868d
+Vocabulary-only from stock minus copy. Columns: change in log P(out)/P(Han), 95% whole-pair percentile interval (2000); P intact, cut. T=~ N=⏎.
+natural_2-4 n=640 X=T out=T link=-1.08676 [-1.10756,-1.06563] P_live=0.10527 P_cut=0.25356
+natural_2-4 n=640 X=T out=N link=-0.09907 [-0.11745,-0.08112] P_live=0.04791 P_cut=0.04671
+natural_2-4 n=640 X=N out=T link=-0.31959 [-0.33476,-0.30505] P_live=0.24968 P_cut=0.30898
+natural_2-4 n=640 X=N out=N link=+0.01352 [+0.00027,+0.02637] P_live=0.08029 P_cut=0.07356
+natural_12-20 n=640 X=T out=T link=-0.16616 [-0.17340,-0.15902] P_live=0.25117 P_cut=0.28501
+natural_12-20 n=640 X=T out=N link=+0.00334 [-0.00020,+0.00701] P_live=0.07134 P_cut=0.06871
+natural_12-20 n=640 X=N out=T link=-0.02253 [-0.02416,-0.02087] P_live=0.30418 P_cut=0.30924
+natural_12-20 n=640 X=N out=N link=+0.00670 [+0.00537,+0.00804] P_live=0.08966 P_cut=0.08854
+Q3 n=512 X=T out=T link=-1.09189 [-1.11524,-1.06930] P_live=0.09833 P_cut=0.24867
+Q3 n=512 X=T out=N link=-0.02960 [-0.05272,-0.00675] P_live=0.04976 P_cut=0.04543
+Q3 n=512 X=N out=T link=-0.29414 [-0.31175,-0.27747] P_live=0.24969 P_cut=0.30850
+Q3 n=512 X=N out=N link=+0.08070 [+0.06366,+0.09805] P_live=0.08526 P_cut=0.07381
+Q16 n=512 X=T out=T link=-0.12510 [-0.13042,-0.11967] P_live=0.29155 P_cut=0.31770
+Q16 n=512 X=T out=N link=-0.00212 [-0.00481,+0.00039] P_live=0.06778 P_cut=0.06583
+Q16 n=512 X=N out=T link=-0.01821 [-0.01952,-0.01699] P_live=0.33344 P_cut=0.33746
+Q16 n=512 X=N out=N link=+0.00392 [+0.00294,+0.00486] P_live=0.08406 P_cut=0.08328
+Check stored G and R vs full stock path, paired pages 2304 worst absolute error 5.000e-11 (includes storage rounding)
+Check MLP ties and H transplants vs full rows, paired pages 201 worst absolute error 4.994e-11 (includes storage rounding)
+supplement end model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+supplement end poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+supplement end pairs.jsonl.gz a5cacaed227b10b8d7954085ee7153c8a42005d36518eeb08dfb2c6524af60e4
+supplement end PREREG.md 49581a2b2a63c26f377e8e0b7f839f1db4869c3c69e4027290f8db4ace61e38e
+supplement end SUPPLEMENT.md 553f9c17a3d83e31bf7912e8bd4b35e88267ebd5bd178cabcfc1925b441c18a9
+supplement end supplement.py 15fc4270fc4acf20f33b4748e0f5a0a21081d72785082be7c9b127c97ec4868d
+D123 SUPPLEMENT COMPLETE | numerical checks PASS | no verdict changes

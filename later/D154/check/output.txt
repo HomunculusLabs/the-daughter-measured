@@ -1,0 +1,196 @@
+D154-v | independent stock-forward replay | old cut1 then fresh | units bits; copy removed, T=1, unmasked. 2026-12-27
+before daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+before 20261227-burn-D154/PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+before 20261227-burn-D154-v/PREREG.md 6ced9e2c318b74b4aa1f817bfad7f3aea1546828aca88c68148f0d1b7d03c7f3
+before 20261227-burn-D154/analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+before 20261227-burn-D154/output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+before 20261225-burn-D26-repl.cut1/donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+before 20261225-burn-D26-repl.cut1/fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+torch 2.16.0+cpu torch.float64 cpu threads 1 nice 15
+anchor stock.generate 8/8, batch replay T=0.85, ~ plus 15; final test position 16; 626260001 626260724 724 seeds; eligible 512/512 JSONL exact; unique 512 strict 484
+descriptor row 79 >0.30 excluding 愛: 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 shared tags 10 and 11 for 疼愛 only among cards
+PERSON 18 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE 16 '~。，？！\n 了嗎呢啊呀嘛吧啦麼' K 350
+norm matched 0.3728291911065029 max residual 5.551115123125783e-17
+anchor finished intact arms 48 elapsed for block 11.0s
+anchor finished 疼 arms 96 elapsed for block 11.7s
+anchor identity errors restore self partition 3.191891195797325e-16 0.0 2.220446049250313e-16
+source-only implementation check: vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 51 arms x 8 prefixes, max abs 8.881784197001252e-16
+fresh stock.generate 8/8, batch replay T=0.85, ~ plus 15; final test position 16; 154270001 154270724 724 seeds; eligible 512/512 JSONL exact; unique 512 strict 481
+descriptor row 79 >0.30 excluding 愛: 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 shared tags 10 and 11 for 疼愛 only among cards
+PERSON 18 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE 16 '~。，？！\n 了嗎呢啊呀嘛吧啦麼' K 350
+norm matched 0.3728291911065029 max residual 5.551115123125783e-17
+fresh finished intact arms 48 elapsed for block 11.3s
+fresh finished 疼 arms 96 elapsed for block 12.5s
+fresh finished 愛 arms 144 elapsed for block 12.4s
+fresh finished 給 arms 192 elapsed for block 13.3s
+fresh finished 喚 arms 240 elapsed for block 12.9s
+fresh finished 叫 arms 288 elapsed for block 13.0s
+fresh finished 教 arms 336 elapsed for block 13.5s
+fresh finished 讓 arms 384 elapsed for block 13.2s
+fresh identity errors restore self partition 3.0531133177191805e-16 0.0 1.1102230246251565e-16
+source-only implementation check: vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 69 arms x 8 prefixes, max abs 7.771561172376096e-16
+ritual poem seed 20261227, 80 new tokens, exact source match 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+after daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+after 20261227-burn-D154/PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+after 20261227-burn-D154-v/PREREG.md 6ced9e2c318b74b4aa1f817bfad7f3aea1546828aca88c68148f0d1b7d03c7f3
+after 20261227-burn-D154/analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+after 20261227-burn-D154/output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+after 20261225-burn-D26-repl.cut1/donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+after 20261225-burn-D26-repl.cut1/fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+Measurement replay finished
+SOURCE PINS / ARTIFACTS
+PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+anchor-prefixes.jsonl 1e7c093f57e36fd1e5446a195494a901fb2959fde73f24b70cb3138fb7b6c75b
+brief.md d0c79619892bda0b2ececf6f2060b1b591dd4ba0d08b191f0fe1f514fd79cd77
+content.tsv 7ccc61bd0866d58a4db9a70f9985c781866b6f898846a1fd8cae338a5c5fd470
+cross.tsv 731b49279dc01c9c0000b65888b7d2931f99ba2c994b3b901d331c2283893363
+followups.json 683b72a90ece06f4551b751778dcaf3bdae708850dae0e87a8b03f795765be53
+fresh-prefixes.jsonl 53333ba6857dd62fc16eb2d2a1eb791bec5f5885c413a1d47c0945d2c7415c79
+index_line.txt 6e185948675f1e0ec501bf786458e6c3a618bf0703a534db3fcbd38095825251
+output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+paired-effects.tsv e767797148b466622c3768b0e41f5205234eb4442f02b986bcefae1b35189343
+poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+receipts.py 92bed25d120e519a78ad7f9de94b5361cf8b5e53acf6c26fb6b1e778201099f2
+sensitivity.tsv 0f1c158ef7d8925c0c6c54a6656a9acb705adbbb306d3d66bf3f47335eab77fa
+mtime order PREREG < analysis < anchor < fresh < brief; anchor gate before phase 2
+brief.md line 2 numbers: 1
+brief.md line 4 numbers: 154
+brief.md line 10 numbers: 512/512 20261225 26 1 564/564
+brief.md line 12 numbers: 512 15 16 47 79 1
+brief.md line 16 numbers: 1/47 13/47 5/5
+brief.md line 17 numbers: 1/47 9/47 5/5
+brief.md line 19 numbers: 2000/2000 481 1/47 +0.001152 95% -0.001889 +0.004204
+brief.md line 21 numbers: 18 46 0.082617 0.022774 +0.059843 +0.057459 +0.062365
+brief.md line 23 numbers: +0.005346
+brief.md line 24 numbers: +0.019834
+brief.md line 25 numbers: +0.034663
+brief.md line 27 numbers: 42.08% 57.92% 16 350
+brief.md line 29 numbers: 24/25 21/25 3/25 +0.040483 49.00% -0.001651 -0.003364 +0.000064
+brief.md line 31 numbers: +0.039026 +0.020817 +0.019351 +0.022309 45.65%
+brief.md line 33 numbers: 7.771561172376096e-16
+brief.md line 37 numbers: 0.101833 0.128518 0.056185 0.092799 0.106674 0.122143 0.077733
+brief.md line 39 numbers: 13.06% 3.46% 8.43% 8.25% 8.77% 3.60%
+brief.md numeric tokens 67 missing 0
+index_line.txt line 1 numbers: 154 512 5/5 5/5 13/47 9/47 1/47 42.08% 49.00%
+index_line.txt numeric tokens 9 missing 0
+followups items 1 shape ok
+followups.json line 1 numbers: 154
+followups.json numeric tokens 1 missing 0
+Source output line crosswalk: design 5-14,28-42; anchor 21-34; ranks/strict/unknown 56-77,115-135; paired estimates and tests 137-204; crossed grid and retention 205-235,298-299; character examples 259-260,286-297; author numeric gate 41 and hashes 1-4,268-279.
+20261225-burn-D26-repl.cut1/donors.tsv all rows 564/564 exact integer/special cells 1128 float cells 2256 max error 2.220446049250313e-16
+anchor: both ranks 564/564 rows; N intact 1 vs 愛, N donors [13, 1, 1, 1, 1, 1] 愛 winner 等
+cross.tsv all rows 2304/2304 exact integer/special cells 6912 float cells 25344 max error 2.220446049250313e-16
+sensitivity.tsv all rows 576/576 exact integer/special cells 0 float cells 1152 max error 1.1102230246251565e-16
+targets 愛給喚叫教讓
+P1 full intact [1, 3, 6, 10, 6, 8] donor [1, 1, 6, 9, 6, 12] vs 愛 1/47 ordinary first 1/5
+full intact 疼 vs 愛 0.054254 rank 1/47
+full intact 等 vs 愛 0.123287 rank 2/47
+full 疼 疼 vs 愛 0.054254 rank 1/47
+full 疼 等 vs 愛 0.055407 rank 2/47
+full 疼 0 vs 愛 0.119584 rank unranked
+P1 N intact [1, 8, 4, 9, 5, 5] donor [13, 1, 1, 1, 1, 1] vs 愛 13/47 ordinary first 5/5
+N intact 疼 vs 愛 0.101833 rank 1/47
+N intact 等 vs 愛 0.128518 rank 3/47
+N 疼 疼 vs 愛 0.101833 rank 13/47
+N 疼 等 vs 愛 0.056185 rank 1/47
+N 疼 0 vs 愛 0.092799 rank unranked
+P1 K intact [1, 8, 5, 11, 5, 8] donor [9, 1, 1, 1, 1, 1] vs 愛 9/47 ordinary first 5/5
+K intact 疼 vs 愛 0.106674 rank 1/47
+K intact 等 vs 愛 0.173354 rank 8/47
+K 疼 疼 vs 愛 0.106674 rank 9/47
+K 疼 等 vs 愛 0.077733 rank 1/47
+K 疼 0 vs 愛 0.122143 rank unranked
+K_noStar 疼 donor ranks [9, 1, 1, 1, 1, 1]
+K_noStar: changes to ranks of all donors, not just 疼: 47/282 native 疼 ranks: unchanged on all 6 targets
+N_noSigns 疼 donor ranks [7, 1, 1, 1, 1, 1]
+strict 481 N 疼 donor ranks [13, 1, 1, 1, 1, 1] intact vs 愛 1
+strict 481 K 疼 donor ranks [9, 1, 1, 1, 1, 1] intact vs 愛 1
+content.tsv all rows 2100/2100 exact integer/special cells 0 float cells 18900 max error 4.163336342344337e-17
+K 的 愛 13.06% 疼 3.46% 等 8.43% ordinary mean 4.43%
+K 著 愛 8.77% 疼 8.25% 等 9.28% ordinary mean 3.60%
+K leading absolute terms for 愛: JS_native  的+0.022266 如+0.015131 多+0.009631 春+0.006232 愛+0.003950 也+0.003319
+K leading absolute terms for 愛: JS_等 vs native 的-0.016806 如-0.006117 春-0.005214 月+0.004118 多-0.003100 好+0.002963
+K leading absolute terms for 愛: JS_others vs native 著+0.009574 多-0.005824 時+0.005571 如-0.005043 裏+0.004380 月+0.002867
+P1, paired prefix bootstrap: 2000 draws 1541227, 95% pointwise
+registered pattern 2000/2000 exact first row including rank 13 1996/2000
+independent sort: exact row 1996/2000 other ranks at resamples (zero-based) [(651, 14), (1221, 12), (1651, 12), (1761, 12)]
+P1 cut: intact first, donor rank >=5 vs 愛, first for every ordinary target. Minimum observed rank: 12
+N 疼 vs 愛 rank distribution {12: 3, 13: 1996, 14: 1} all 5 ordinary wins 2000
+K 疼 vs 愛 rank distribution {8: 403, 9: 1596, 10: 1} all 5 ordinary wins 2000
+best other paired minus 疼 full 愛 等 +0.001152 [-0.001889, +0.004204]
+best other paired minus 疼 full 給 給 +0.006168 [+0.003546, +0.008857]
+best other paired minus 疼 full 喚 待 -0.030279 [-0.033360, -0.027242]
+best other paired minus 疼 full 叫 待 -0.036897 [-0.039651, -0.034364]
+best other paired minus 疼 full 教 叫 -0.018364 [-0.021170, -0.015631]
+best other paired minus 疼 full 讓 讓 -0.047977 [-0.051796, -0.044367]
+best other paired minus 疼 N 愛 等 -0.045648 [-0.047450, -0.043936]
+best other paired minus 疼 N 給 叫 +0.008771 [+0.007313, +0.010277]
+best other paired minus 疼 N 喚 待 +0.002648 [+0.001537, +0.003717]
+best other paired minus 疼 N 叫 待 +0.008348 [+0.007001, +0.009685]
+best other paired minus 疼 N 教 叫 +0.017089 [+0.015637, +0.018471]
+best other paired minus 疼 N 讓 唱 +0.011417 [+0.009971, +0.012838]
+best other paired minus 疼 K 愛 等 -0.028942 [-0.030463, -0.027464]
+best other paired minus 疼 K 給 叫 +0.025327 [+0.024032, +0.026684]
+best other paired minus 疼 K 喚 唱 +0.008044 [+0.006794, +0.009327]
+best other paired minus 疼 K 叫 唱 +0.018836 [+0.017384, +0.020325]
+best other paired minus 疼 K 教 唱 +0.009268 [+0.007903, +0.010679]
+best other paired minus 疼 K 讓 唱 +0.003933 [+0.002504, +0.005281]
+N beat mean 24/25 beat zero 21/25 top decile 12/25 first 3/25 愛:喚 愛:叫 愛:讓
+K/N rank of 疼 on matching home cards for ordinary targets N [5, 10, 4, 14, 2]
+K beat mean 24/25 beat zero 19/25 top decile 12/25 first 7/25 愛:給 愛:喚 愛:叫 愛:教 愛:讓 給:叫 喚:叫
+K/N rank of 疼 on matching home cards for ordinary targets K [7, 5, 4, 17, 3]
+P1 REPLICATED
+norm-matched rivals 46
+paired-effects.tsv all rows 512/512 exact integer/special cells 512 float cells 24576 max error 7.008282842946301e-16
+A_love N +0.022774 [+0.020580, +0.025077]
+A_love K +0.047087 [+0.044937, +0.049174]
+A_on N +0.082617 [+0.080786, +0.084522]
+A_on K +0.090702 [+0.088833, +0.092540]
+A_off N +0.040483 [+0.039573, +0.041456]
+A_off K +0.041410 [+0.040460, +0.042426]
+A_interaction N +0.042134 [+0.040664, +0.043650]
+A_interaction K +0.049292 [+0.047848, +0.050705]
+2off-on N -0.001651 [-0.003364, +0.000064]
+2off-on K -0.007882 [-0.009458, -0.006305]
+D_on N +0.059843 [+0.057459, +0.062365]
+D_on mass +0.005346 [+0.003655, +0.007192]
+D_on inClose +0.019834 [+0.019008, +0.020673]
+D_on inContent +0.034663 [+0.033070, +0.036175]
+D_on K +0.043615 [+0.041651, +0.045648]
+D_other N +0.039026 [+0.037507, +0.040620]
+D_other K +0.026586 [+0.025527, +0.027604]
+D_interaction N +0.020817 [+0.019351, +0.022309]
+D_interaction K +0.017030 [+0.015682, +0.018379]
+D_on shares: closure including class mass 42.08% within remainder 57.92%
+closure majority margin -0.009483 [-0.012485, -0.006250] lost top decile 0/5 needed 3/5
+P2 REFUTED
+paired prefix precision closure majority SE bits 0.0015896 mean/SE -5.966
+paired prefix precision retention threshold N SE bits 0.0008765 mean/SE -1.884
+paired prefix precision specificity interaction N SE bits 0.0007662 mean/SE 27.170
+P3 N UNRESOLVED off/on 49.00% half margin -0.001651 [-0.003364, +0.000064]
+P3 K CARD-CONCENTRATED off/on 45.65% half margin -0.007882 [-0.009458, -0.006305]
+exclude ordinary donors N +0.024349 +0.087327 +0.044432 +0.042896 +0.001536 +0.062978 +0.042213 +0.020765
+exclude ordinary donors K +0.050467 +0.095951 +0.045788 +0.050163 -0.004374 +0.045484 +0.028374 +0.017110
+strict N +0.022221 +0.082204 +0.040204 +0.042000 -0.001797 +0.059983 +0.038901 +0.021083
+strict K +0.046553 +0.090267 +0.041162 +0.049105 -0.007942 +0.043714 +0.026549 +0.017165
+Control checks: leave-target-donors-out, strict, fixed cut1 rival and zero exact to printed precision.
+verified daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+verified 20261227-burn-D154/PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+verified 20261227-burn-D154-v/PREREG.md 6ced9e2c318b74b4aa1f817bfad7f3aea1546828aca88c68148f0d1b7d03c7f3
+verified 20261227-burn-D154/analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+verified 20261227-burn-D154/output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+verified 20261225-burn-D26-repl.cut1/donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+verified 20261225-burn-D26-repl.cut1/fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+D154-v all numerical assertions passed, no deviations from audit PREREG.
+brief.md: format OK, numeric tokens 87 missing 0
+corrected_index_line.txt: format OK, numeric tokens 9 missing 0
+followups.json: format OK, numeric tokens 1 missing 0
+VERDICT.json: format OK, numeric tokens 10 missing 0
+unchanged verified artifact anchor-prefixes.jsonl 1e7c093f57e36fd1e5446a195494a901fb2959fde73f24b70cb3138fb7b6c75b
+unchanged verified artifact fresh-prefixes.jsonl 53333ba6857dd62fc16eb2d2a1eb791bec5f5885c413a1d47c0945d2c7415c79
+unchanged verified artifact poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+unchanged verified artifact cross.tsv 731b49279dc01c9c0000b65888b7d2931f99ba2c994b3b901d331c2283893363
+unchanged verified artifact content.tsv 7ccc61bd0866d58a4db9a70f9985c781866b6f898846a1fd8cae338a5c5fd470
+unchanged verified artifact sensitivity.tsv 0f1c158ef7d8925c0c6c54a6656a9acb705adbbb306d3d66bf3f47335eab77fa
+unchanged verified artifact paired-effects.tsv e767797148b466622c3768b0e41f5205234eb4442f02b986bcefae1b35189343

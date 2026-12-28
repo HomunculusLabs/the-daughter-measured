@@ -1,0 +1,74 @@
+Verifier D135-v 2026-12-27 12:24:44 -0500 PREREG.md 2af1ccbfd985382892672dc8d24dd7edccff9157cae8c5decfa2cc4fd17018f1
+Hash both ends model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Hash both ends PREREG.md d8896e931de42340d63c530ab80371f9f900ae5c568aa9790525085d548664f3
+Hash both ends confirm-stock.txt 298ec4d56a43a87b02d381439ed5df08806a5f0eaae49d0f26de9d836a668ea7
+Hash both ends pages.jsonl.gz d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c
+Hash in worker log analyze.py 8c44aad30f3cbbf96ce66857c91ae4855d4cc5924b230bc08a2c4b3972d1ae08
+Hash in worker log poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+Hash in worker log fixed.tsv.gz ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+Hash in worker log natural.tsv.gz c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+Worker mtime ns: prereg, analysis, fixed, natural, output, brief [1798391627678166172, 1798391852719740026, 1798391894015069740, 1798391901226004228, 1798391901628000575, 1798392000258005596]
+Input/target fingerprints:
+PREREG.md d8896e931de42340d63c530ab80371f9f900ae5c568aa9790525085d548664f3
+analyze.py 8c44aad30f3cbbf96ce66857c91ae4855d4cc5924b230bc08a2c4b3972d1ae08
+brief.md b80d1f97238422cbb186d8241de7254840a6e97efdf3d0b1dadc1ad1264a4b43
+checks.py 28fc16b5d89a542777f9b237a87e9636275b8ca8293067db6882e5ea9b554689
+fixed.tsv.gz ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+followups.json daff84efc60f1785a7f528168d269bb4b0291875534c165e434bb272b0da4ae6
+index_line.txt ff56c4b4d653cb64400b9de138b13eab951ad434b09b8e81e87df50e0e2dad0b
+natural.tsv.gz c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+output.txt 0a433c46217295d6fe339bd0ff66735e5864f100e544fb24a4832d0c8f529463
+poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+torch 2.16.0+cpu device cpu threads 1 nice 15
+D73 bare ~ stock 80 draws temperature 0.85 730259000 to 730260535 poems 1536 generate replay 4/4; all seeded teacher-forced draw mismatches 0 of 122880
+D77 bare ~ stock 80 draws temperature 0.85 7700000 to 7702047 poems 2048 generate replay 4/4; all seeded teacher-forced draw mismatches 0 of 163840
+poem.txt exact stock 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+fixed filtering: sources 1515 no_triple 9 short 12
+Unedited distinct candidate selection {'third': 17630, 'NS': 7367, 'same': 5191, 'NH': 2712, 'N1': 1537, 'self': 823}
+receipt fixed.tsv.gz rows 18112 sha256 ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+fixed matched trial identities, prefixes, A/X/Y, zero duplicates Counter({'F+': 6060, 'F-': 6060, 'XX': 1515, 'YY': 1515, 'Q+': 1481, 'Q-': 1481})
+fixed fresh stock/off/key-exchange C/key-exchange D rerun rows each 18112 width/half 128 64 query checks 2962 same-ID rows 3030
+D135 ledger reconstruction fixed max abs 7.771561172376096e-15
+fixed computed table digest eec92d561da9b9b2a2ae8e76baaba2d5aecec21ed8dfcd8f9a9a2b5c4d34fd40
+receipt natural.tsv.gz rows 11616 sha256 c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+natural matched trial identities, prefixes, A/X/Y, zero duplicates Counter({'NS': 7367, 'NH': 2712, 'N1': 1537})
+natural fresh stock/off/key-exchange C/key-exchange D rerun rows each 11616 width/half 128 64 query checks 0 same-ID rows 0
+D135 ledger reconstruction natural max abs 1.509903313490213e-14
+natural computed table digest 841d1692c0ec202b3e3f040f12930da98126bc3094b1a0985ec91c6748e69493
+max_abs cache_logodds 1.50990331e-14
+verifier max_abs fixed_C_n 1.7763568394e-15
+verifier max_abs fixed_C_o 1.33226762955e-15
+verifier max_abs fixed_D_n 3.5527136788e-15
+verifier max_abs fixed_D_o 3.5527136788e-15
+verifier max_abs fixed_P_n 0
+verifier max_abs fixed_P_o 0
+verifier max_abs fixed_bias_diff 0
+verifier max_abs fixed_logCopyOdds 9.15933995316e-16
+verifier max_abs fixed_logPv_n 1.7763568394e-15
+verifier max_abs fixed_logPv_o 1.7763568394e-15
+verifier max_abs fixed_swapC_logOdds 8.06299471634e-15
+verifier max_abs fixed_swapD_logOdds 8.881784197e-15
+verifier max_abs merged_probability 5.55111512313e-16
+verifier max_abs natural_C_n 1.7763568394e-15
+verifier max_abs natural_C_o 1.33226762955e-15
+verifier max_abs natural_D_n 3.5527136788e-15
+verifier max_abs natural_D_o 3.5527136788e-15
+verifier max_abs natural_P_n 0
+verifier max_abs natural_P_o 0
+verifier max_abs natural_bias_diff 0
+verifier max_abs natural_logCopyOdds 1.11022302463e-15
+verifier max_abs natural_logPv_n 2.6645352591e-15
+verifier max_abs natural_logPv_o 2.6645352591e-15
+verifier max_abs natural_swapC_logOdds 1.59872115546e-14
+verifier max_abs natural_swapD_logOdds 1.53210777398e-14
+verifier max_abs off_vs_logits 5.3290705182e-15
+verifier max_abs same_V 0
+verifier max_abs same_bare 0
+verifier max_abs same_id_paid 2.22044604925e-16
+verifier max_abs stock_cached_vs_bilinear 1.50712775593e-14
+verifier max_abs suffix_history_through_k 0
+verifier max_abs swap_C_vs_algebra 1.50990331349e-14
+verifier max_abs swap_D_vs_algebra 1.58761892521e-14
+verifier max_abs untouched_state 0
+Unchanged worker files; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Recomputation PASS; elapsed 144.99 s

@@ -1,0 +1,272 @@
+D103 daughter-eim1 | phase: endpoints and geometry | 2026-12-27T11:16:59.139081-05:00
+START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+analyze.py sha256 d65ce1f94f1ae02a4da41edb5eda29a43a29b296a9515eba2ab9f6233c824d7f
+torch 2.16.0+cpu device cpu dtype torch.float64 threads 1 interop 1 nice 15
+SAMPLER START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SAMPLER START PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+torch 2.16.0+cpu device cpu dtype torch.float64 threads 1 interop 1 nice 15
+D103 stock generation 2026-12-27T11:12:59.336235-05:00
+sample.py sha256 26f86f2c29db2b5ef8d3253af8dd904211ccff675e213f459e15fbcf815942d1
+daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+fresh seeds 1032719001..1032719480 480 poems. prompt ~ + 80 draws, temp 0.85; stock per-seed RNG
+generated 40 elapsed 4.9
+generated 80 elapsed 9.9
+generated 120 elapsed 14.7
+generated 160 elapsed 19.6
+generated 200 elapsed 24.5
+generated 240 elapsed 29.6
+generated 280 elapsed 34.6
+generated 320 elapsed 39.6
+generated 360 elapsed 44.5
+generated 400 elapsed 49.4
+generated 440 elapsed 54.3
+generated 480 elapsed 59.2
+fresh.jsonl sha256 3e225c1bdb3eb638a18821ab23fa9c6a61247637260e23a6ce53128d786898e6
+outside measurements: poem.txt seed 20261227 sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+SAMPLER END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SAMPLER END PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+sampling PASS
+Exploratory common group = top 10 by natural count [('。', 6703), ('我', 2992), ('你', 2423), ('~', 2213), ('的', 1397), ('來', 1099), ('也', 1057), ('愛', 1034), ('一', 924), ('\n', 908)]
+analyzed blocks 1 elapsed 1.6s
+analyzed blocks 8 elapsed 8.6s
+analyzed blocks 16 elapsed 16.4s
+analyzed blocks 24 elapsed 24.1s
+analyzed blocks 32 elapsed 31.7s
+analyzed blocks 40 elapsed 39.5s
+analyzed blocks 48 elapsed 47.3s
+
+SUMMARIES | 95% paired percentile intervals, 10000 whole-block bootstrap resamples seed 1032720001
+Masks: seed 1032720000 32 draws/block per family. Per-column selection counts checked. Random may include stops; strict trims both arms.
+48 blocks x 10 poems x 81 positions = 38880 natural rows, 810 rows/cloud. 9 shifts per block = 432 rotated clouds, 349920 branch endpoints.
+prompt included; incidental token agreements 22148 of 349920
+stops 6703 of 38880, 17.2402%; strict kept 6675 (99.5823%), random overlap 26.0224%
+All ratios are ratios of paired means after averaging rotations within block. Signed shares may exceed 100%.
+PR percentage denominator = each block natural PR. Q=1/PR measured per cloud. Delta Q = natural minus mismatch.
+
+== pre RMS ==
+natural PR                                    14.202751 [14.008998, 14.402227]
+mismatched PR                                 14.464248 [14.270415, 14.665212]
+natural minus mismatch % of natural           -1.85859 [-2.40531, -1.41108]
+positive G % natural                          1.858591 [1.411083, 2.405306]
+M - N raw PR                                  0.261497 [0.199758, 0.333958]
+blocks with M > N 44 of 48
+Q groups include diagonals unless labelled off. DO includes both orders.
+Q       N 0.070573425 M 0.069301963 delta 0.001271462 [0.000964013, 0.001646525]; %net 100.0000 [100.0000, 100.0000]
+DD      N 0.014181452 M 0.014924504 delta -0.000743052 [-0.000868173, -0.000620977]; %net -58.4408 [-79.5546, -43.9917]
+DO      N 0.017561701 M 0.019667016 delta -0.002105315 [-0.002243062, -0.001972741]; %net -165.5822 [-223.0433, -127.8473]
+OO      N 0.038830272 M 0.034710443 delta 0.004119829 [0.003779306, 0.004591674]; %net 324.0230 [273.8428, 400.3067]
+diagD   N 0.000220422 M 0.000242641 delta -0.000022219 [-0.000024950, -0.000019668]; %net -1.7475 [-2.3229, -1.3624]
+diagO   N 0.001082284 M 0.001069615 delta 0.000012669 [0.000010086, 0.000015380]; %net 0.9964 [0.6947, 1.4190]
+DDoff   N 0.013961030 M 0.014681863 delta -0.000720833 [-0.000843921, -0.000600569]; %net -56.6932 [-77.2422, -42.6100]
+OOoff   N 0.037747988 M 0.033640828 delta 0.004107160 [0.003767816, 0.004579990]; %net 323.0265 [273.1652, 398.9631]
+energy = mean centered squared length; eD = stop share. wDD = DD/eD². Cosines exclude self and do not use energy weights.
+energy    N 3.21784355 M 3.05604242 N-M 0.16180113 [0.15383605, 0.17094171]
+eD        N 0.17196028 M 0.18045240 N-M -0.00849211 [-0.00941887, -0.00762286]
+wDD       N 0.47890478 M 0.45773012 N-M 0.02117466 [0.01812933, 0.02437124]
+rawcos    N 0.76658552 M 0.75604602 N-M 0.01053950 [0.00850333, 0.01259340]
+rawcos2   N 0.59770099 M 0.58304558 N-M 0.01465541 [0.01166714, 0.01766589]
+ctrcos    N 0.68372107 M 0.66876273 N-M 0.01495833 [0.01264150, 0.01731335]
+ctrcos2   N 0.48497863 M 0.46702602 N-M 0.01795261 [0.01498460, 0.02097429]
+normD     N 2.08274685 M 2.08306872 N-M -0.00032187 [-0.00441488, 0.00347085]
+normO     N 1.84672499 M 1.78252861 N-M 0.06419639 [0.06152217, 0.06739796]
+ddEnergy contribution to DD change            -0.001391727 [-0.001531186, -0.001255125]
+ddAngle contribution to DD change             0.000648675 [0.000555007, 0.000745095]
+mean |paired length differences|              0.1950003798 [0.1906876799, 0.2003441300]
+Repairs: changing M toward N. PR recomputed with its own mean each time.
+all PR direct N directions 13.9378000 N lengths 15.1735291 both 14.2027508
+all  direction first     % of natural 3.70476465 [3.40191213, 4.00471591]; %G 199.33185 [154.12109, 254.08225]
+all  direction last      % of natural 6.84126540 [6.27468091, 7.61157002]; %G 368.08873 [311.01705, 453.82747]
+all  length first        % of natural -4.98267400 [-5.34003008, -4.65503172]; %G -268.08873 [-353.82747, -211.01705]
+all  length last         % of natural -1.84617325 [-2.24096676, -1.27766482]; %G -99.33185 [-154.08225, -54.12109]
+all  symmetric direction % of natural 5.27301502 [4.91947366, 5.68081435]; %G 283.71029 [234.08129, 352.79489]
+all  symmetric length    % of natural -3.41442363 [-3.64083047, -3.17362850]; %G -183.71029 [-252.79489, -134.08129]
+all  both                % of natural 1.85859140 [1.41108261, 2.40530641]; %G 100.00000 [100.00000, 100.00000]
+dot PR direct N directions 14.4498726 N lengths 14.3835291 both 14.5093000
+dot  direction first     % of natural 0.09363725 [-0.12093015, 0.32253551]; %G 5.03808 [-6.98239, 17.68056]
+dot  direction last      % of natural -0.89341749 [-1.12354543, -0.65275317]; %G -48.06960 [-69.60021, -32.12511]
+dot  length first        % of natural 0.57511669 [0.38313447, 0.75799584]; %G 30.94369 [19.50926, 45.07759]
+dot  length last         % of natural -0.41193804 [-0.59188013, -0.24820763]; %G -22.16399 [-35.24251, -12.70841]
+dot  symmetric direction % of natural -0.39989012 [-0.61951743, -0.17062890]; %G -21.51576 [-37.15099, -8.68430]
+dot  symmetric length    % of natural 0.08158932 [-0.09929957, 0.25028378]; %G 4.38985 [-5.49207, 13.89829]
+dot  both                % of natural -0.31830080 [-0.57907400, -0.05956520]; %G -17.12592 [-34.20688, -2.99662]
+dot absolute-PR recovery %                    -17.228595 [-34.635565, -3.002616]
+
+== post RMS ==
+natural PR                                    16.328757 [16.111143, 16.547544]
+mismatched PR                                 17.284508 [17.052653, 17.519581]
+natural minus mismatch % of natural           -5.86022 [-6.33638, -5.45654]
+positive G % natural                          5.860217 [5.456537, 6.336377]
+M - N raw PR                                  0.955750 [0.890159, 1.030857]
+blocks with M > N 48 of 48
+Q groups include diagonals unless labelled off. DO includes both orders.
+Q       N 0.061374837 M 0.057993665 delta 0.003381172 [0.003153714, 0.003652025]; %net 100.0000 [100.0000, 100.0000]
+DD      N 0.010003792 M 0.009585392 delta 0.000418401 [0.000361078, 0.000476504]; %net 12.3744 [10.4811, 14.3538]
+DO      N 0.013338825 M 0.014132293 delta -0.000793469 [-0.000874986, -0.000712303]; %net -23.4673 [-26.3867, -20.6690]
+OO      N 0.038032220 M 0.034275980 delta 0.003756240 [0.003503115, 0.004050013]; %net 111.0928 [108.2313, 114.0278]
+diagD   N 0.000146539 M 0.000145481 delta 0.000001058 [0.000000316, 0.000001793]; %net 0.0313 [0.0091, 0.0546]
+diagO   N 0.001111562 M 0.001111351 delta 0.000000211 [-0.000000716, 0.000001145]; %net 0.0063 [-0.0220, 0.0333]
+DDoff   N 0.009857254 M 0.009439910 delta 0.000417343 [0.000360404, 0.000475161]; %net 12.3432 [10.4681, 14.3095]
+OOoff   N 0.036920658 M 0.033164629 delta 0.003756028 [0.003503391, 0.004050075]; %net 111.0866 [108.2329, 114.0143]
+energy = mean centered squared length; eD = stop share. wDD = DD/eD². Cosines exclude self and do not use energy weights.
+energy    N 114.43450950 M 114.75523516 N-M -0.32072567 [-0.37262540, -0.26332211]
+eD        N 0.14284535 M 0.14233021 N-M 0.00051514 [0.00015265, 0.00087656]
+wDD       N 0.48991126 M 0.47236993 N-M 0.01754133 [0.01469392, 0.02045090]
+rawcos    N 0.76658552 M 0.75604602 N-M 0.01053950 [0.00850333, 0.01259340]
+rawcos2   N 0.59770099 M 0.58304558 N-M 0.01465541 [0.01166714, 0.01766589]
+ctrcos    N 0.68640292 M 0.67234844 N-M 0.01405448 [0.01178863, 0.01637024]
+ctrcos2   N 0.48857057 M 0.47171382 N-M 0.01685675 [0.01392724, 0.01983554]
+normD     N 11.31353879 M 11.31353895 N-M -0.00000016 [-0.00000076, 0.00000040]
+normO     N 11.31348626 M 11.31346709 N-M 0.00001918 [0.00001837, 0.00002020]
+ddEnergy contribution to DD change            0.000071915 [0.000022382, 0.000121173]
+ddAngle contribution to DD change             0.000346486 [0.000290924, 0.000402216]
+mean |paired length differences|              0.0000487405 [0.0000477247, 0.0000500120]
+Repairs: changing M toward N. PR recomputed with its own mean each time.
+all PR direct N directions 16.3287443 N lengths 17.2845494 both 16.3287575
+all  direction first     % of natural 5.86029753 [5.45663604, 6.33642405]; %G 100.00137 [100.00073, 100.00183]
+all  direction last      % of natural 5.86047241 [5.45679292, 6.33664059]; %G 100.00435 [100.00403, 100.00470]
+all  length first        % of natural -0.00025511 [-0.00026616, -0.00024435]; %G -0.00435 [-0.00470, -0.00403]
+all  length last         % of natural -0.00008024 [-0.00010262, -0.00004552]; %G -0.00137 [-0.00183, -0.00073]
+all  symmetric direction % of natural 5.86038497 [5.45671448, 6.33653232]; %G 100.00286 [100.00242, 100.00324]
+all  symmetric length    % of natural -0.00016767 [-0.00018066, -0.00015098]; %G -0.00286 [-0.00324, -0.00242]
+all  both                % of natural 5.86021729 [5.45653717, 6.33637749]; %G 100.00000 [100.00000, 100.00000]
+dot PR direct N directions 17.3847939 N lengths 17.2845061 both 17.3847955
+dot  direction first     % of natural -0.62169673 [-0.78732546, -0.44744904]; %G -10.60877 [-13.82304, -7.49005]
+dot  direction last      % of natural -0.62171645 [-0.78734507, -0.44746839]; %G -10.60910 [-13.82339, -7.49038]
+dot  length first        % of natural 0.00001007 [0.00000608, 0.00001398]; %G 0.00017 [0.00010, 0.00024]
+dot  length last         % of natural -0.00000965 [-0.00001352, -0.00000595]; %G -0.00016 [-0.00023, -0.00010]
+dot  symmetric direction % of natural -0.62170659 [-0.78733527, -0.44745871]; %G -10.60893 [-13.82322, -7.49022]
+dot  symmetric length    % of natural 0.00000021 [-0.00000362, 0.00000391]; %G 0.00000 [-0.00006, 0.00007]
+dot  both                % of natural -0.62170638 [-0.78733671, -0.44746077]; %G -10.60893 [-13.82318, -7.49020]
+dot absolute-PR recovery %                    -10.493100 [-13.740435, -7.372831]
+Unit length exactly before re-centering, identical pre/post directions:
+unit N 16.32884388 unit M 17.28463386 unit dot repair 17.38492303
+unit G % natural                              5.860430 [5.456756, 6.336590]
+unit dot recovery %                           -10.608631 [-13.822758, -7.490082]
+
+POST CONTROL PATCHES | PR and % gap removed | strictly disjoint pair is trimmed
+dotBoth    PR 17.384796 [17.158079, 17.615501]; %G -10.60893 [-13.82318, -7.49020]; raw-PR recovery % -10.49310 [-13.74043, -7.37283]
+random     PR 17.280892 [17.049985, 17.515453]; %G 0.39143 [-0.91587, 1.59751]; raw-PR recovery % 0.37835 [-0.92423, 1.57162]
+trimD      PR 17.384858 [17.157837, 17.615404]; %G -10.61266 [-13.80064, -7.53711]; raw-PR recovery % -10.49965 [-13.70104, -7.40643]
+trimO      PR 17.228949 [16.995013, 17.467330]; %G 5.90170 [4.59990, 7.13425]; raw-PR recovery % 5.81315 [4.50356, 7.05288]
+randomContrast pp of gap                      -11.00036 [-13.56883, -8.35515]
+randomContrast raw PR                         -0.103904 [-0.127537, -0.078609]
+randomContrast better blocks 5 of 48
+strictContrast pp of gap                      -16.51436 [-19.99985, -13.00806]
+strictContrast raw PR                         -0.155910 [-0.186874, -0.122501]
+strictContrast better blocks 3 of 48
+random across 32 aligned mask draws: min-max %G -2.22399 to 2.54395 (range, not CI)
+trimD across 32 aligned mask draws: min-max %G -10.75750 to -10.38168 (range, not CI)
+trimO across 32 aligned mask draws: min-max %G 4.09804 to 8.03010 (range, not CI)
+
+AMPLIFICATION | points of the within-stage percentage gap (M-N)/N
+post G minus pre G                            4.001626 [3.741777, 4.255993]
+post minus pre direction term                 0.587370 [0.438865, 0.736486]
+post minus pre length term                    3.414256 [3.173477, 3.640655]
+
+EXPLORATORY pre one endpoint per ordered pair; positive Q delta = less concentration with mismatch. Shares sum to 100%, may be signed.
+id token n   Q(N-M)    %net    delta per row ×1e6   dcos  dcentered_cos2   single-type repair % (common only)
+  0 "~"    2213 0.000697790  54.8809    15.13508 0.110273 0.213831 88.7111 48
+  4 "你"    2423 0.000400368  31.4888     7.93135 -0.050689 -0.034444 36.3277 48
+ 46 "字"     423 0.000375010  29.4944    42.55433    
+ 13 "了"     686 0.000354283  27.8642    24.78948    
+213 "別"      78 0.000284842  22.4027   175.28764    
+ 11 "年"     849 0.000173865  13.6744     9.82984    
+ 26 "在"     313 0.000141493  11.1284    21.69858    
+ 25 "得"     184 0.000134843  10.6053    35.17634    
+  9 "的"    1397 0.000114010   8.9668     3.91731 0.075258 0.127091 3.3102 48
+  6 "\n"    908 -0.000030063  -2.3645    -1.58926 0.108459 0.218750 11.7628 46
+  5 "愛"    1034 -0.000058782  -4.6232    -2.72877 0.054814 0.087337 -3.3886 48
+ 10 "也"    1057 -0.000060287  -4.7415    -2.73771 0.107834 0.169718 6.9662 48
+  8 "，"     765 -0.000070381  -5.5354    -4.41604    
+ 12 "一"     924 -0.000081100  -6.3785    -4.21299 0.013405 0.029615 2.6687 48
+  7 "來"    1099 -0.000183314 -14.4175    -8.00642 0.018822 0.028136 4.5468 48
+  3 "我"    2992 -0.000429643 -33.7913    -6.89267 0.080543 0.131971 -9.5561 48
+  2 "。"    6703 -0.001795710 -141.2319   -12.85903 0.010540 0.017953 -17.1259 48
+
+EXPLORATORY post one endpoint per ordered pair; positive Q delta = less concentration with mismatch. Shares sum to 100%, may be signed.
+id token n   Q(N-M)    %net    delta per row ×1e6   dcos  dcentered_cos2   single-type repair % (common only)
+  0 "~"    2213 0.000486995  14.4031    10.56293 0.110273 0.211051 18.1969 48
+ 13 "了"     686 0.000255376   7.5529    17.86887    
+  9 "的"    1397 0.000215788   6.3821     7.41435 0.075258 0.127178 1.5907 48
+ 46 "字"     423 0.000198357   5.8665    22.50864    
+  3 "我"    2992 0.000149893   4.4332     2.40470 0.080543 0.134093 7.1668 48
+213 "別"      78 0.000114624   3.3901    70.53806    
+ 10 "也"    1057 0.000102946   3.0447     4.67494 0.107834 0.171464 4.0358 48
+ 26 "在"     313 0.000102801   3.0404    15.76500    
+  4 "你"    2423 0.000091983   2.7205     1.82220 -0.050689 -0.032408 5.0434 48
+  7 "來"    1099 0.000086253   2.5510     3.76721 0.018822 0.027226 0.3476 48
+  5 "愛"    1034 0.000070478   2.0844     3.27169 0.054814 0.087772 -0.2121 48
+  6 "\n"    908 0.000064216   1.8992     3.39468 0.108459 0.216616 3.3349 46
+  2 "。"    6703 0.000021666   0.6408     0.15515 0.010540 0.016857 -10.6089 48
+ 12 "一"     924 0.000000923   0.0273     0.04794 0.013405 0.028007 -0.2819 48
+ 42 "誰"     122 -0.000008641  -0.2556    -3.39961    
+ 54 "日"     111 -0.000009077  -0.2685    -3.92518    
+ 48 "君"     143 -0.000012013  -0.3553    -4.03248    
+ 11 "年"     849 -0.000020909  -0.6184    -1.18214    
+ 19 "花"     301 -0.000021122  -0.6247    -3.36836    
+
+PREREGISTERED TESTS | 95% lower bounds >0 unless noted
+prerequisite post G True pre G positive True amplification positive True
+A shared direction False B DD >50% net Q False C >50% PR recovery and both controls False
+DD upper <50% True recovery upper <50% True
+separate pre length offset True
+
+NUMERIC GATES | max absolute discrepancies, tolerance 1e-8
+stock natural 0.0000e+00
+token sum vs total Q 2.7756e-17
+D endpoint vs DD+DO/2 6.9389e-18
+PR vs unpartitioned 2.4869e-14
+explicit ordered Gram 4.1633e-17
+PR vs singular values 2.8422e-14
+identity patch 3.5527e-15
+incidental equal donor token 2.2204e-15
+stock literal branch 1.7764e-15
+norm matching 3.5527e-15
+all-row closure 2.1316e-14
+dot repair vs single token 0.0000e+00
+DD symmetric identity 3.4694e-18
+RMS preserves uncentered direction 3.3307e-16
+RMS unit cloud invariant 1.7764e-14
+rebuilt dot, full, empty patch 2.4869e-14
+rebuilt controls 3.1974e-14
+direction + length repair 1.7764e-15
+mask averages 7.1054e-15
+all endpoint deltas 2.6888e-17
+stock natural pages 480 literal hybrids 450, positions 0 1 8 40 80 all 9 shifts; donor derangements and aligned ids checked
+wrong-reader control: substituting target natural states for hybrid final states; min over blocks of peak error 4.099642 >1e-6
+blocks.tsv sha256 03bb05b02c6df70aa90febca082f2a075e6eb174e69db04c2b32df1fe258a501
+tokens.tsv sha256 7093f109ce2d30d60a52fae9c95e37c1098123dc52508c43f74e0245a745b78f
+all gates PASS | elapsed 47.4s
+END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+D103 REFUTED 0/3
+
+EXPLORATORY EXTENSION | patch accounting | 2026-12-27 | see POSTHOC.md. No change to registered verdict.
+2026-12-27T11:19:36.017507-05:00 primary output.txt sha256 4230668cd7ca72b4f557e56a8a8d0edd2742378d7651e15501fb07d052b34544
+POSTHOC.md sha256 956dbd274fa99a63a281a8a847328408d910e54bf5db7cf7fe39e3d0c4fa498e
+explain.py sha256 cd44a6ece7fa16cea3e9f7fe4fae465d1cbcbf35796a4201de3e13962c91f5d3
+EXPLORATORY START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+EXPLORATORY START PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+torch 2.16.0+cpu device cpu dtype torch.float64 threads 1 interop 1 nice 15
+Direct centered Gram calculation. M = mismatched, P = natural stop patch on M. Post-RMS, 95% whole-block intervals.
+Mixed component DO = weight (twice product of group energy shares) × cos2 (energy-weighted squared cosine); split product change symmetrically.
+PR        M 17.284507687 P 17.384795512 P-M 0.100287826 [0.072020991, 0.127394860]
+Q         M 0.057993665 P 0.057646665 P-M -0.000347000 [-0.000438314, -0.000250004]
+DD        M 0.009585392 P 0.009842641 P-M 0.000257250 [0.000215132, 0.000301150]
+DO        M 0.014132293 P 0.013605424 P-M -0.000526870 [-0.000574651, -0.000477559]
+OO        M 0.034275980 P 0.034198600 P-M -0.000077380 [-0.000099123, -0.000055091]
+eD        M 0.142330214 P 0.141928317 P-M -0.000401896 [-0.000587925, -0.000213990]
+weight    M 0.243971125 P 0.243386166 P-M -0.000584959 [-0.000852469, -0.000316276]
+cos2      M 0.057893284 P 0.055877652 P-M -0.002015631 [-0.002238581, -0.001784742]
+weightPart of P-M DO                          -0.000033942 [-0.000049282, -0.000018586]
+cosinePart of P-M DO                          -0.000492928 [-0.000548434, -0.000434858]
+max error group identity 1.0408e-16
+max error mixed factor identity 3.1442e-18
+max error M direct vs ledger 2.4869e-14
+max error P direct vs ledger 2.8422e-14
+patch_terms.tsv sha256 8e1c8a6adb7a3ad4d49911bbfca45b7fca411061aa73dd71ebc51eac4aff3337
+EXPLORATORY END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+EXPLORATORY END PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+EXPLORATORY check PASS; registered result unchanged.

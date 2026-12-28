@@ -1,0 +1,337 @@
+D143-v independent verification | 2026-12-27 | same-engine, verifying D143, not a new cohort
+own PREREG sha256 22f2b8a58e969000b8115ce5d2f6a867bde8e49c1be046c41e1df55066f1113d replay.py 5adc8494b36a1681cc880fe14cd50e87cdc1b502aea08b3d660d9c434838da51 analyze.py fd7fa970c01cc03119a56bc794c3b6c90fd645feb3428c27d6a053e989212a18
+D143-v replay start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 threads 1 nice 15 torch 2.16.0+cpu
+Ritual 20261227 exactly reproduced from stock.
+replay 0 ~S ok; max probability error 1.1657342e-15 elapsed 5.3
+replay 0 ~初S ok; max probability error 1.1657342e-15 elapsed 10.1
+replay 0 ~S天 ok; max probability error 1.5543122e-15 elapsed 14.6
+replay 0 ~S的 ok; max probability error 1.5543122e-15 elapsed 19.3
+replay 0 ~S。 ok; max probability error 1.5543122e-15 elapsed 23.8
+replay 0 ~S天。 ok; max probability error 1.5543122e-15 elapsed 28.7
+replay 0 ~S又來了。 ok; max probability error 1.5543122e-15 elapsed 33.7
+replay 0 ~又是S天。 ok; max probability error 1.5543122e-15 elapsed 37.6
+replay 32 ~S ok; max probability error 1.6653345e-15 elapsed 41.6
+replay 32 ~初S ok; max probability error 1.6653345e-15 elapsed 46.0
+replay 32 ~S天 ok; max probability error 1.6653345e-15 elapsed 50.3
+replay 32 ~S的 ok; max probability error 1.6653345e-15 elapsed 54.9
+replay 32 ~S。 ok; max probability error 1.6653345e-15 elapsed 59.1
+replay 32 ~S天。 ok; max probability error 1.6653345e-15 elapsed 63.3
+replay 32 ~S又來了。 ok; max probability error 1.6653345e-15 elapsed 67.4
+replay 32 ~又是S天。 ok; max probability error 1.6653345e-15 elapsed 71.8
+replay 64 ~S ok; max probability error 1.6653345e-15 elapsed 74.0
+replay 64 ~初S ok; max probability error 1.6653345e-15 elapsed 76.4
+replay 64 ~S天 ok; max probability error 1.6653345e-15 elapsed 78.6
+replay 64 ~S的 ok; max probability error 1.6653345e-15 elapsed 80.7
+replay 64 ~S。 ok; max probability error 1.6653345e-15 elapsed 83.6
+replay 64 ~S天。 ok; max probability error 1.6653345e-15 elapsed 86.0
+replay 64 ~S又來了。 ok; max probability error 1.7763568e-15 elapsed 88.5
+replay 64 ~又是S天。 ok; max probability error 1.7763568e-15 elapsed 90.7
+replay 96 ~S ok; max probability error 1.7763568e-15 elapsed 93.1
+replay 96 ~初S ok; max probability error 1.7763568e-15 elapsed 95.4
+replay 96 ~S天 ok; max probability error 1.7763568e-15 elapsed 97.6
+replay 96 ~S的 ok; max probability error 1.7763568e-15 elapsed 100.1
+replay 96 ~S。 ok; max probability error 1.8873791e-15 elapsed 102.2
+replay 96 ~S天。 ok; max probability error 2.0816682e-15 elapsed 104.5
+replay 96 ~S又來了。 ok; max probability error 2.0816682e-15 elapsed 107.0
+replay 96 ~又是S天。 ok; max probability error 2.8310687e-15 elapsed 109.3
+free ON 花 stock recalculated % 41–80 / step 41 16.8573210 vs 16.5746197 (+0.2827013) 0.5891308 vs 0.4817120 (+0.1074188)
+free ON 聲 stock recalculated % 41–80 / step 41 14.3610588 vs 15.4032486 (-1.0421897) 0.5238982 vs 0.4996673 (+0.0242310)
+free OFF 花 stock recalculated % 41–80 / step 41 26.7734390 vs 26.6546541 (+0.1187848) 0.6648904 vs 0.6048037 (+0.0600867)
+free OFF 聲 stock recalculated % 41–80 / step 41 21.1737750 vs 21.9925901 (-0.8188151) 0.5467549 vs 0.6299172 (-0.0831623)
+shared ON 花 stock recalculated % 41–80 / step 41 16.6772342 vs 16.6302680 (+0.0469663) 0.6020742 vs 0.5940186 (+0.0080557)
+shared ON 聲 stock recalculated % 41–80 / step 41 15.0584057 vs 15.1651745 (-0.1067688) 0.5606649 vs 0.5675253 (-0.0068605)
+shared OFF 花 stock recalculated % 41–80 / step 41 26.3953936 vs 25.8464726 (+0.5489211) 0.8569279 vs 0.8421542 (+0.0147737)
+shared OFF 聲 stock recalculated % 41–80 / step 41 20.9976589 vs 21.4551958 (-0.4575369) 0.7603948 vs 0.7674933 (-0.0070985)
+Recomputed hazards and risks from full forward; independently seeded multinomial paths verified: {'free': 40960, 'shared': 20480} total 61440 generated draws 4096000 (shared: 41–80 only; first 40 donor checked separately).
+Teacher-forced sequences after local dedup 22927 target probabilities verified 8192000 max abs discrepancy 2.831068713e-15
+Replay OK, weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 replay-risk.pt sha256 4c127fe57be851b4a374f08558f0e74609596088bc7b5c857184f1aff4ded5d0
+
+Original prereg prefix through None at registration. matches sampling manifest, pinned digest in pre-sample generator and registered log before/after: dcc8b2c39f14c8f029d2ab2664f1ee348dca1f5a9cda8e800af5472701edfa6c
+Amended registration cbf370258bb2cb1feb1dff085648d715624e1e66efaaa0687efdbb18401d192e preserves that prefix. Output through DONE (incl. newline) matches post-verdict pin: 835551f79e25c052889bd0b356f8bba5d5bc0ace9a822cbe14f519cff3ed3233
+Working tree chronology and checksums consistent; not an independent timestamp authority. Worker sources/manifest/config/poem hashes verified.
+Worker receipt PREREG.md cbf370258bb2cb1feb1dff085648d715624e1e66efaaa0687efdbb18401d192e
+Worker receipt README.md 55c02df2e3dd511bfbe277ae2763064de34b0a27dc0fe4f9823b67b72c53d7c2
+Worker receipt analyze.py 9ba28cb4e905c6ee6a5612ea82cb396029d40a49491c0e07fd57238945659d79
+Worker receipt blocks.tsv.gz 016e256799952c3ba25de0855b70f154f1762ff6adc9ee80178970e0285b0759
+Worker receipt brief.md 46c8835eb49edc7e0e8a1f540cf18d90cf90be2318237291ef94b3a4db622ef5
+Worker receipt check.py 0368ce8e9a05f0cdac41e46d5d628726708792a9af67d4251c33fe745a6c21eb
+Worker receipt design.py 05caa4d9b0872ecbc43c46de6b9fdbce1454e7642616fe05da7a4cbcbb410703
+Worker receipt extra.py 4ee99c2874218307c3512aef9d01feba58af945bb40be85dda20fc3ed5d08295
+Worker receipt followups.json df98f47e9cc7164db3e83d3aea6e9419ab5a89ea88f9f12d492658eb793a82e6
+Worker receipt index_line.txt 76c784e69e0ff0a63c3e3410fd7dc8b06eb7ae48f5f01b2604a4d54806b1fb51
+Worker receipt output.txt d085c74e96718d40beb3181efdc872751e0d6d51d6e3c8bdc9e895b2c3344f3a
+Worker receipt paths-000.pt afd460e44ad10d388c26dd9f01f78589d50d17f21365ce0f97d78b2db4959c01
+Worker receipt paths-032.pt 640a0d05ae1572c55114e245b6546458c86bad4f5c08f0a2eadf12d6c166a019
+Worker receipt paths-064.pt a734cb3a432c7319e070a68860d80e276d43ae91d3732cc3bf945acdd407dfb2
+Worker receipt paths-096.pt 5c9d05c10ec6cd10dae558d4cc9747dce3b40c40cd1b9684fa8eac7764a784b3
+Worker receipt poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+Worker receipt progress.log a9707022c775338f97c0c9125f0869b59c17de236ff8374a5e922faa064a98ab
+Worker receipt sample.py 936aec2eb56c2797ef47ef6d1494a344653724a8481f7f060ef4b0951bd710b9
+Worker receipt sampling.json ca99229b85b283b607903083301d874a577ac6fe1c3c1195932942a4b5f2d45a
+Worker replay audit accounted for: 1920/1920 paths, max error 2.0817e-15. Free full 80, shared 41–80 with donor identification.
+Design: EIM-1 D143 following D93. 8 equal frames ~S ~初S ~S天 ~S的 ~S。 ~S天。 ~S又來了。 ~又是S天。 ; season order 春夏秋冬 ; targets 花聲
+Seeds 143270001 + 1000*f + j, j starting at 0; paired across cues, masks, pointer. Frames and blocks balanced. Temperature 0.85. B=season ban; F=花 delayed, N=聲 delayed. 1–40 / 41–80 including signs, excluding prompt. B, F, N each 4096 free paths per pointer; shared first 64 seeds/frame, ON donor j mod 4.
+Uncertainty: paired 95% percentile intervals, 4000 draws seed 14327091 within each frame; shared also preserves donor strata. Ratios of means. Paired nominal diagnostics, fixed frames only.
+Frame set and fresh paired seeds vs D93 confirmed. Previous BAN first-花 planning SD 0.11367967346938776 inflated 0.17, approximate planned MDE pp 1.4885625
+Recount D19 BASE: 花 2989 5000 59.8 per 100 poems
+Recount D19 BASE: 聲 3189 5000 63.8 per 100 poems
+Log-survival on all archived vs reverse recurrence on stock replay and release-step probabilities: max error 2.4424906541753444e-15
+blocks.tsv.gz complete and ordered: 12288 rows, 86 columns; all 6 identifying fields and 983040 scalar values checked; max abs discrepancy 1.84575e-15.
+
+Model replay and numerical receipt reconciliation (worker output line numbers).
+worker 45 matched statistic(s): DELAY first 41–80                     16.857 vs 16.575  Δ +0.283 [-0.393, +0.933]  RR 1.0171 [0.9765, 1.0571]
+worker 47 matched statistic(s):   first in 41–60                      9.306 vs 9.242  Δ +0.064 [-0.446, +0.578]  RR 1.0070 [0.9529, 1.0641]
+worker 48 matched statistic(s):   first in 61–80                      7.551 vs 7.333  Δ +0.218 [-0.183, +0.632]  RR 1.0298 [0.9758, 1.0873]
+worker 49 matched statistic(s): DELAY first 41–80 draws               17.285 vs 16.048  Δ +1.237 [-0.618, +3.190]  RR 1.0771 [0.9624, 1.2065]
+worker 51 matched statistic(s): DELAY first via step sums             16.832 vs 16.667  Δ +0.165 [-0.579, +0.918]  RR 1.0099 [0.9653, 1.0555]
+worker 55 matched statistic(s): DELAY at 41                           0.58913 vs 0.48171  Δ +0.10742 [+0.01781, +0.22064]  RR 1.2230 [1.0431, 1.4038]
+worker 46 matched statistic(s):   DELAY first 41–80 (% by cue): 春 16.857  夏 16.775  秋 16.478  冬 16.471
+worker 56 matched statistic(s):   DELAY at 41 (% by cue): 春 0.58913  夏 0.55011  秋 0.39520  冬 0.49983
+worker 50 matched statistic(s):   actual D_draw: 春 177/1024 other 493/3072; counts 春夏秋冬 177 168 164 161
+worker 37 matched statistic(s): B first by 40                         26.966 vs 22.774  Δ +4.192 [+3.594, +4.794]  RR 1.1841 [1.1558, 1.2125]
+worker 41 matched statistic(s): B first 41–80                         11.992 vs 12.418  Δ -0.426 [-0.916, +0.063]  RR 0.9657 [0.9273, 1.0051]
+worker 44 matched statistic(s): B 41–80 given eligible                16.420 vs 16.080  Δ +0.340 [-0.309, +0.992]  RR 1.0212 [0.9811, 1.0622]
+worker 61 matched statistic(s):   all cues delay − B first 41–80 pp: +4.334 [+4.042, +4.657]
+worker 64 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.484 [+0.302, +0.691]
+worker 65 matched statistic(s): N other ban: first via step sums      11.947 vs 12.651  Δ -0.704 [-1.437, +0.060]  RR 0.9443 [0.8885, 1.0049]
+worker 68 matched statistic(s):   other ban − B first Δ via step sums: -0.221 [-0.614, +0.159]
+worker 70 matched statistic(s):   total                               31.945 vs 29.561  Δ +2.385 [+0.267, +4.545]  RR 1.0807 [1.0088, 1.1562]
+worker 71 matched statistic(s):   first                               12.189 vs 12.672  Δ -0.484 [-1.239, +0.318]  RR 0.9618 [0.9043, 1.0255]
+worker 72 matched statistic(s):   repeat                              19.757 vs 16.889  Δ +2.868 [+0.748, +5.012]  RR 1.1698 [1.0432, 1.3068]
+worker 73 matched statistic(s):     repeat, established by 40         16.080 vs 13.285  Δ +2.794 [+0.658, +4.810]  RR 1.2103 [1.0481, 1.3842]
+worker 74 matched statistic(s):     repeat, established after 40      3.677 vs 3.603  Δ +0.074 [-0.720, +0.956]  RR 1.0205 [0.8034, 1.2823]
+worker 75 matched statistic(s):   actual total                        33.789 vs 31.250  Δ +2.539 [-1.172, +6.413]  RR 1.0813 [0.9643, 1.2131]
+worker 454 matched statistic(s): free ON 花: window +0.283 [-0.393, +0.933] pp, step 41 +0.10742 [+0.01781, +0.22064] pp
+worker 90 matched statistic(s): DELAY first 41–80                     14.361 vs 15.403  Δ -1.042 [-1.576, -0.504]  RR 0.9323 [0.8988, 0.9667]
+worker 92 matched statistic(s):   first in 41–60                      7.821 vs 8.340  Δ -0.520 [-0.893, -0.152]  RR 0.9377 [0.8948, 0.9815]
+worker 93 matched statistic(s):   first in 61–80                      6.540 vs 7.063  Δ -0.523 [-0.841, -0.200]  RR 0.9260 [0.8826, 0.9713]
+worker 94 matched statistic(s): DELAY first 41–80 draws               15.137 vs 15.951  Δ -0.814 [-2.638, +0.977]  RR 0.9490 [0.8374, 1.0637]
+worker 96 matched statistic(s): DELAY first via step sums             14.374 vs 15.363  Δ -0.990 [-1.590, -0.364]  RR 0.9356 [0.8977, 0.9761]
+worker 100 matched statistic(s): DELAY at 41                           0.52390 vs 0.49967  Δ +0.02423 [-0.05354, +0.11852]  RR 1.0485 [0.8900, 1.2371]
+worker 91 matched statistic(s):   DELAY first 41–80 (% by cue): 春 14.361  夏 15.524  秋 15.867  冬 14.818
+worker 101 matched statistic(s):   DELAY at 41 (% by cue): 春 0.52390  夏 0.49895  秋 0.54535  冬 0.45470
+worker 95 matched statistic(s):   actual D_draw: 春 155/1024 other 490/3072; counts 春夏秋冬 155 170 168 152
+worker 82 matched statistic(s): B first by 40                         17.714 vs 20.368  Δ -2.654 [-3.176, -2.145]  RR 0.8697 [0.8449, 0.8943]
+worker 86 matched statistic(s): B first 41–80                         11.395 vs 11.762  Δ -0.366 [-0.765, +0.043]  RR 0.9689 [0.9355, 1.0037]
+worker 89 matched statistic(s): B 41–80 given eligible                13.849 vs 14.770  Δ -0.922 [-1.434, -0.400]  RR 0.9376 [0.9043, 0.9724]
+worker 106 matched statistic(s):   all cues delay − B first 41–80 pp: +3.472 [+3.277, +3.682]
+worker 109 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.609 [+0.514, +0.709]
+worker 110 matched statistic(s): F other ban: first via step sums      11.866 vs 11.950  Δ -0.084 [-0.679, +0.495]  RR 0.9929 [0.9442, 1.0425]
+worker 113 matched statistic(s):   other ban − B first Δ via step sums: +0.025 [-0.400, +0.449]
+worker 115 matched statistic(s):   total                               23.023 vs 26.256  Δ -3.233 [-4.820, -1.764]  RR 0.8769 [0.8219, 0.9311]
+worker 116 matched statistic(s):   first                               11.621 vs 11.731  Δ -0.110 [-0.674, +0.462]  RR 0.9907 [0.9431, 1.0406]
+worker 117 matched statistic(s):   repeat                              11.402 vs 14.525  Δ -3.123 [-4.727, -1.678]  RR 0.7850 [0.6897, 0.8813]
+worker 118 matched statistic(s):     repeat, established by 40         7.283 vs 9.938  Δ -2.655 [-4.098, -1.314]  RR 0.7329 [0.6101, 0.8617]
+worker 119 matched statistic(s):     repeat, established after 40      4.118 vs 4.587  Δ -0.468 [-1.299, +0.392]  RR 0.8979 [0.7361, 1.0966]
+worker 120 matched statistic(s):   actual total                        24.512 vs 28.646  Δ -4.134 [-7.617, -0.749]  RR 0.8557 [0.7427, 0.9720]
+worker 455 matched statistic(s): free ON 聲: window -1.042 [-1.576, -0.504] pp, step 41 +0.02423 [-0.05354, +0.11852] pp
+worker 456 matched statistic(s): free ON specificity: window +1.325 [+0.511, +2.107] pp, step 41 +0.08319 [-0.04367, +0.22141] pp
+worker 125 matched statistic(s):   window: +1.325 [+0.511, +2.107]
+worker 141 matched statistic(s): DELAY first 41–80                     26.773 vs 26.655  Δ +0.119 [-0.526, +0.736]  RR 1.0045 [0.9804, 1.0279]
+worker 143 matched statistic(s):   first in 41–60                      14.946 vs 14.744  Δ +0.202 [-0.356, +0.755]  RR 1.0137 [0.9762, 1.0523]
+worker 144 matched statistic(s):   first in 61–80                      11.828 vs 11.911  Δ -0.083 [-0.486, +0.319]  RR 0.9930 [0.9600, 1.0272]
+worker 145 matched statistic(s): DELAY first 41–80 draws               27.637 vs 27.832  Δ -0.195 [-1.921, +1.562]  RR 0.9930 [0.9319, 1.0578]
+worker 147 matched statistic(s): DELAY first via step sums             26.841 vs 26.541  Δ +0.301 [-0.531, +1.120]  RR 1.0113 [0.9801, 1.0427]
+worker 151 matched statistic(s): DELAY at 41                           0.66489 vs 0.60480  Δ +0.06009 [-0.00949, +0.13344]  RR 1.0993 [0.9853, 1.2235]
+worker 142 matched statistic(s):   DELAY first 41–80 (% by cue): 春 26.773  夏 26.348  秋 26.666  冬 26.950
+worker 152 matched statistic(s):   DELAY at 41 (% by cue): 春 0.66489  夏 0.56763  秋 0.61107  冬 0.63572
+worker 146 matched statistic(s):   actual D_draw: 春 283/1024 other 855/3072; counts 春夏秋冬 283 283 285 287
+worker 133 matched statistic(s): B first by 40                         33.251 vs 28.902  Δ +4.350 [+3.782, +4.967]  RR 1.1505 [1.1303, 1.1734]
+worker 137 matched statistic(s): B first 41–80                         17.832 vs 18.821  Δ -0.989 [-1.470, -0.522]  RR 0.9475 [0.9223, 0.9718]
+worker 140 matched statistic(s): B 41–80 given eligible                26.715 vs 26.471  Δ +0.244 [-0.444, +0.912]  RR 1.0092 [0.9835, 1.0348]
+worker 157 matched statistic(s):   all cues delay − B first 41–80 pp: +8.111 [+7.783, +8.448]
+worker 160 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.155 [+0.010, +0.306]
+worker 161 matched statistic(s): N other ban: first via step sums      17.585 vs 18.633  Δ -1.048 [-2.010, -0.089]  RR 0.9437 [0.8928, 0.9952]
+worker 164 matched statistic(s):   other ban − B first Δ via step sums: -0.022 [-0.392, +0.340]
+worker 166 matched statistic(s):   total                               34.462 vs 32.968  Δ +1.494 [+0.501, +2.489]  RR 1.0453 [1.0150, 1.0762]
+worker 167 matched statistic(s):   first                               17.785 vs 18.811  Δ -1.026 [-2.003, -0.085]  RR 0.9455 [0.8940, 0.9954]
+worker 168 matched statistic(s):   repeat                              16.677 vs 14.158  Δ +2.520 [+1.469, +3.563]  RR 1.1780 [1.1005, 1.2572]
+worker 169 matched statistic(s):     repeat, established by 40         13.562 vs 10.758  Δ +2.804 [+1.771, +3.822]  RR 1.2606 [1.1610, 1.3672]
+worker 170 matched statistic(s):     repeat, established after 40      3.115 vs 3.399  Δ -0.284 [-0.725, +0.123]  RR 0.9165 [0.8008, 1.0391]
+worker 171 matched statistic(s):   actual total                        36.133 vs 34.408  Δ +1.725 [-0.521, +4.069]  RR 1.0501 [0.9846, 1.1215]
+worker 457 matched statistic(s): free OFF 花: window +0.119 [-0.526, +0.736] pp, step 41 +0.06009 [-0.00949, +0.13344] pp
+worker 186 matched statistic(s): DELAY first 41–80                     21.174 vs 21.993  Δ -0.819 [-1.300, -0.361]  RR 0.9628 [0.9411, 0.9835]
+worker 188 matched statistic(s):   first in 41–60                      11.337 vs 12.057  Δ -0.720 [-1.071, -0.353]  RR 0.9403 [0.9120, 0.9701]
+worker 189 matched statistic(s):   first in 61–80                      9.837 vs 9.936  Δ -0.099 [-0.395, +0.202]  RR 0.9900 [0.9606, 1.0205]
+worker 190 matched statistic(s): DELAY first 41–80 draws               22.070 vs 23.698  Δ -1.628 [-3.255, +0.000]  RR 0.9313 [0.8639, 1.0000]
+worker 192 matched statistic(s): DELAY first via step sums             21.032 vs 21.814  Δ -0.782 [-1.330, -0.224]  RR 0.9642 [0.9394, 0.9896]
+worker 196 matched statistic(s): DELAY at 41                           0.54675 vs 0.62992  Δ -0.08316 [-0.17744, +0.00099]  RR 0.8680 [0.7454, 1.0015]
+worker 187 matched statistic(s):   DELAY first 41–80 (% by cue): 春 21.174  夏 22.132  秋 22.116  冬 21.729
+worker 197 matched statistic(s):   DELAY at 41 (% by cue): 春 0.54675  夏 0.68402  秋 0.63978  冬 0.56595
+worker 191 matched statistic(s):   actual D_draw: 春 226/1024 other 728/3072; counts 春夏秋冬 226 244 238 246
+worker 178 matched statistic(s): B first by 40                         21.337 vs 23.963  Δ -2.626 [-3.122, -2.132]  RR 0.8904 [0.8706, 0.9104]
+worker 182 matched statistic(s): B first 41–80                         16.433 vs 16.434  Δ -0.001 [-0.360, +0.362]  RR 0.9999 [0.9781, 1.0222]
+worker 185 matched statistic(s): B 41–80 given eligible                20.890 vs 21.613  Δ -0.723 [-1.199, -0.257]  RR 0.9665 [0.9448, 0.9880]
+worker 202 matched statistic(s):   all cues delay − B first 41–80 pp: +5.354 [+5.146, +5.580]
+worker 205 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.360 [+0.282, +0.439]
+worker 206 matched statistic(s): F other ban: first via step sums      17.003 vs 16.817  Δ +0.186 [-0.446, +0.853]  RR 1.0111 [0.9737, 1.0520]
+worker 209 matched statistic(s):   other ban − B first Δ via step sums: -0.025 [-0.466, +0.414]
+worker 211 matched statistic(s):   total                               27.148 vs 28.363  Δ -1.215 [-1.936, -0.502]  RR 0.9572 [0.9328, 0.9822]
+worker 212 matched statistic(s):   first                               16.948 vs 16.737  Δ +0.211 [-0.408, +0.849]  RR 1.0126 [0.9761, 1.0518]
+worker 213 matched statistic(s):   repeat                              10.200 vs 11.626  Δ -1.426 [-2.150, -0.698]  RR 0.8773 [0.8171, 0.9384]
+worker 214 matched statistic(s):     repeat, established by 40         5.902 vs 7.328  Δ -1.426 [-2.083, -0.759]  RR 0.8054 [0.7223, 0.8939]
+worker 215 matched statistic(s):     repeat, established after 40      4.298 vs 4.298  Δ +0.000 [-0.482, +0.480]  RR 1.0000 [0.8922, 1.1151]
+worker 216 matched statistic(s):   actual total                        28.809 vs 31.641  Δ -2.832 [-5.143, -0.456]  RR 0.9105 [0.8391, 0.9850]
+worker 458 matched statistic(s): free OFF 聲: window -0.819 [-1.300, -0.361] pp, step 41 -0.08316 [-0.17744, +0.00099] pp
+worker 459 matched statistic(s): free OFF specificity: window +0.938 [+0.117, +1.737] pp, step 41 +0.14325 [+0.04031, +0.25395] pp
+worker 236 matched statistic(s): DELAY first 41–80                     16.677 vs 16.630  Δ +0.047 [-0.451, +0.540]  RR 1.0028 [0.9734, 1.0333]
+worker 238 matched statistic(s):   first in 41–60                      9.327 vs 9.196  Δ +0.131 [+0.020, +0.250]  RR 1.0143 [1.0022, 1.0273]
+worker 239 matched statistic(s):   first in 61–80                      7.351 vs 7.435  Δ -0.084 [-0.559, +0.405]  RR 0.9887 [0.9281, 1.0566]
+worker 240 matched statistic(s): DELAY first 41–80 draws               16.992 vs 16.667  Δ +0.326 [-0.977, +1.562]  RR 1.0195 [0.9447, 1.0988]
+worker 242 matched statistic(s): DELAY first via step sums             16.985 vs 16.897  Δ +0.088 [-0.449, +0.616]  RR 1.0052 [0.9736, 1.0373]
+worker 246 matched statistic(s): DELAY at 41                           0.60207 vs 0.59402  Δ +0.00806 [+0.00541, +0.01121]  RR 1.0136 [1.0089, 1.0210]
+worker 237 matched statistic(s):   DELAY first 41–80 (% by cue): 春 16.677  夏 16.483  秋 16.749  冬 16.658
+worker 247 matched statistic(s):   DELAY at 41 (% by cue): 春 0.60207  夏 0.59078  秋 0.59554  冬 0.59574
+worker 241 matched statistic(s):   actual D_draw: 春 87/512 other 256/1536; counts 春夏秋冬 87 86 86 84
+worker 228 matched statistic(s): B first by 40                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+worker 232 matched statistic(s): B first 41–80 (step sums)             12.558 vs 12.566  Δ -0.007 [-0.452, +0.336]  RR 0.9994 [0.9648, 1.0271]
+worker 235 matched statistic(s): B 41–80 given eligible                16.615 vs 16.624  Δ -0.010 [-0.605, +0.447]  RR 0.9994 [0.9648, 1.0271]
+worker 252 matched statistic(s):   all cues delay − B first 41–80 pp: +4.078 [+3.188, +5.094]
+worker 255 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.020 [-0.825, +0.920]
+worker 256 matched statistic(s): N other ban: first via step sums      12.290 vs 12.275  Δ +0.014 [-0.408, +0.339]  RR 1.0012 [0.9672, 1.0276]
+worker 259 matched statistic(s):   other ban − B first Δ via step sums: +0.022 [-0.121, +0.163]
+worker 261 matched statistic(s):   total                               31.593 vs 30.780  Δ +0.813 [+0.002, +1.692]  RR 1.0264 [1.0001, 1.0547]
+worker 262 matched statistic(s):   first                               12.558 vs 12.566  Δ -0.007 [-0.452, +0.336]  RR 0.9994 [0.9648, 1.0271]
+worker 263 matched statistic(s):   repeat                              19.035 vs 18.215  Δ +0.820 [+0.166, +1.606]  RR 1.0450 [1.0091, 1.0899]
+worker 264 matched statistic(s):     repeat, established by 40         15.594 vs 14.811  Δ +0.783 [+0.169, +1.552]  RR 1.0529 [1.0118, 1.1075]
+worker 265 matched statistic(s):     repeat, established after 40      3.441 vs 3.404  Δ +0.037 [-0.182, +0.243]  RR 1.0109 [0.9467, 1.0788]
+worker 266 matched statistic(s):   actual total                        34.375 vs 33.594  Δ +0.781 [-0.977, +2.669]  RR 1.0233 [0.9711, 1.0812]
+worker 460 matched statistic(s): shared ON 花: window +0.047 [-0.451, +0.540] pp, step 41 +0.00806 [+0.00541, +0.01121] pp
+worker 278 matched statistic(s): DELAY first 41–80                     15.058 vs 15.165  Δ -0.107 [-0.304, +0.100]  RR 0.9930 [0.9799, 1.0067]
+worker 280 matched statistic(s):   first in 41–60                      8.282 vs 8.347  Δ -0.065 [-0.227, +0.111]  RR 0.9922 [0.9727, 1.0130]
+worker 281 matched statistic(s):   first in 61–80                      6.776 vs 6.818  Δ -0.042 [-0.164, +0.086]  RR 0.9938 [0.9759, 1.0127]
+worker 282 matched statistic(s): DELAY first 41–80 draws               16.992 vs 16.602  Δ +0.391 [-0.586, +1.432]  RR 1.0235 [0.9643, 1.0884]
+worker 284 matched statistic(s): DELAY first via step sums             14.872 vs 14.929  Δ -0.057 [-0.342, +0.286]  RR 0.9962 [0.9770, 1.0187]
+worker 288 matched statistic(s): DELAY at 41                           0.56066 vs 0.56753  Δ -0.00686 [-0.00835, -0.00547]  RR 0.9879 [0.9835, 0.9912]
+worker 279 matched statistic(s):   DELAY first 41–80 (% by cue): 春 15.058  夏 15.126  秋 15.216  冬 15.153
+worker 289 matched statistic(s):   DELAY at 41 (% by cue): 春 0.56066  夏 0.56738  秋 0.56884  冬 0.56635
+worker 283 matched statistic(s):   actual D_draw: 春 87/512 other 255/1536; counts 春夏秋冬 87 84 86 85
+worker 270 matched statistic(s): B first by 40                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+worker 274 matched statistic(s): B first 41–80 (step sums)             11.454 vs 11.521  Δ -0.067 [-0.258, +0.129]  RR 0.9942 [0.9780, 1.0115]
+worker 277 matched statistic(s): B 41–80 given eligible                14.269 vs 14.352  Δ -0.083 [-0.317, +0.163]  RR 0.9942 [0.9780, 1.0115]
+worker 294 matched statistic(s):   all cues delay − B first 41–80 pp: +3.634 [+2.802, +4.477]
+worker 297 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.807 [+0.134, +1.493]
+worker 298 matched statistic(s): F other ban: first via step sums      11.706 vs 11.804  Δ -0.098 [-0.266, +0.082]  RR 0.9917 [0.9774, 1.0070]
+worker 301 matched statistic(s):   other ban − B first Δ via step sums: -0.031 [-0.157, +0.106]
+worker 303 matched statistic(s):   total                               26.344 vs 26.346  Δ -0.001 [-0.510, +0.524]  RR 1.0000 [0.9805, 1.0197]
+worker 304 matched statistic(s):   first                               11.454 vs 11.521  Δ -0.067 [-0.258, +0.129]  RR 0.9942 [0.9780, 1.0115]
+worker 305 matched statistic(s):   repeat                              14.890 vs 14.824  Δ +0.066 [-0.415, +0.565]  RR 1.0044 [0.9713, 1.0373]
+worker 306 matched statistic(s):     repeat, established by 40         10.421 vs 10.389  Δ +0.032 [-0.392, +0.471]  RR 1.0031 [0.9596, 1.0433]
+worker 307 matched statistic(s):     repeat, established after 40      4.469 vs 4.436  Δ +0.034 [-0.202, +0.282]  RR 1.0076 [0.9531, 1.0669]
+worker 308 matched statistic(s):   actual total                        30.664 vs 31.185  Δ -0.521 [-2.214, +1.107]  RR 0.9833 [0.9292, 1.0376]
+worker 461 matched statistic(s): shared ON 聲: window -0.107 [-0.304, +0.100] pp, step 41 -0.00686 [-0.00835, -0.00547] pp
+worker 462 matched statistic(s): shared ON specificity: window +0.154 [-0.396, +0.663] pp, step 41 +0.01492 [+0.01179, +0.01849] pp
+worker 326 matched statistic(s): DELAY first 41–80                     26.395 vs 25.846  Δ +0.549 [+0.141, +0.997]  RR 1.0212 [1.0054, 1.0387]
+worker 328 matched statistic(s):   first in 41–60                      14.405 vs 14.139  Δ +0.265 [+0.180, +0.352]  RR 1.0188 [1.0126, 1.0252]
+worker 329 matched statistic(s):   first in 61–80                      11.991 vs 11.707  Δ +0.284 [-0.115, +0.721]  RR 1.0242 [0.9903, 1.0620]
+worker 330 matched statistic(s): DELAY first 41–80 draws               27.148 vs 26.953  Δ +0.195 [-0.846, +1.237]  RR 1.0072 [0.9677, 1.0481]
+worker 332 matched statistic(s): DELAY first via step sums             26.556 vs 26.236  Δ +0.319 [-0.208, +0.789]  RR 1.0122 [0.9921, 1.0300]
+worker 336 matched statistic(s): DELAY at 41                           0.85693 vs 0.84215  Δ +0.01477 [+0.01163, +0.01831]  RR 1.0175 [1.0124, 1.0233]
+worker 327 matched statistic(s):   DELAY first 41–80 (% by cue): 春 26.395  夏 25.693  秋 25.735  冬 26.112
+worker 337 matched statistic(s):   DELAY at 41 (% by cue): 春 0.85693  夏 0.83600  秋 0.84377  冬 0.84670
+worker 331 matched statistic(s):   actual D_draw: 春 139/512 other 414/1536; counts 春夏秋冬 139 136 136 142
+worker 318 matched statistic(s): B first by 40                         24.414 vs 24.414  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+worker 322 matched statistic(s): B first 41–80 (step sums)             19.927 vs 19.751  Δ +0.176 [-0.269, +0.554]  RR 1.0089 [0.9863, 1.0283]
+worker 325 matched statistic(s): B 41–80 given eligible                26.364 vs 26.131  Δ +0.233 [-0.356, +0.736]  RR 1.0089 [0.9863, 1.0283]
+worker 342 matched statistic(s):   all cues delay − B first 41–80 pp: +6.188 [+4.861, +7.563]
+worker 345 matched statistic(s):   all cues delay − eligible B in 41–80 pp: -0.205 [-1.393, +0.979]
+worker 346 matched statistic(s): N other ban: first via step sums      19.742 vs 19.548  Δ +0.195 [-0.255, +0.577]  RR 1.0100 [0.9876, 1.0302]
+worker 349 matched statistic(s):   other ban − B first Δ via step sums: +0.019 [-0.168, +0.190]
+worker 351 matched statistic(s):   total                               32.264 vs 31.921  Δ +0.344 [-0.178, +0.811]  RR 1.0108 [0.9944, 1.0259]
+worker 352 matched statistic(s):   first                               19.927 vs 19.751  Δ +0.176 [-0.269, +0.554]  RR 1.0089 [0.9863, 1.0283]
+worker 353 matched statistic(s):   repeat                              12.337 vs 12.169  Δ +0.168 [-0.073, +0.422]  RR 1.0138 [0.9940, 1.0353]
+worker 354 matched statistic(s):     repeat, established by 40         9.004 vs 8.865  Δ +0.139 [-0.066, +0.367]  RR 1.0157 [0.9927, 1.0426]
+worker 355 matched statistic(s):     repeat, established after 40      3.334 vs 3.305  Δ +0.029 [-0.091, +0.151]  RR 1.0087 [0.9711, 1.0475]
+worker 356 matched statistic(s):   actual total                        35.352 vs 35.286  Δ +0.065 [-1.042, +1.107]  RR 1.0018 [0.9711, 1.0316]
+worker 463 matched statistic(s): shared OFF 花: window +0.549 [+0.141, +0.997] pp, step 41 +0.01477 [+0.01163, +0.01831] pp
+worker 368 matched statistic(s): DELAY first 41–80                     20.998 vs 21.455  Δ -0.458 [-0.676, -0.265]  RR 0.9787 [0.9687, 0.9876]
+worker 370 matched statistic(s):   first in 41–60                      11.286 vs 11.568  Δ -0.282 [-0.471, -0.140]  RR 0.9756 [0.9597, 0.9878]
+worker 371 matched statistic(s):   first in 61–80                      9.712 vs 9.888  Δ -0.176 [-0.330, -0.027]  RR 0.9822 [0.9671, 0.9973]
+worker 372 matched statistic(s): DELAY first 41–80 draws               22.266 vs 22.721  Δ -0.456 [-1.562, +0.586]  RR 0.9799 [0.9304, 1.0261]
+worker 374 matched statistic(s): DELAY first via step sums             20.799 vs 21.327  Δ -0.528 [-0.790, -0.297]  RR 0.9752 [0.9633, 0.9858]
+worker 378 matched statistic(s): DELAY at 41                           0.76039 vs 0.76749  Δ -0.00710 [-0.00849, -0.00585]  RR 0.9908 [0.9886, 0.9925]
+worker 369 matched statistic(s):   DELAY first 41–80 (% by cue): 春 20.998  夏 21.417  秋 21.393  冬 21.556
+worker 379 matched statistic(s):   DELAY at 41 (% by cue): 春 0.76039  夏 0.76654  秋 0.76855  冬 0.76739
+worker 373 matched statistic(s):   actual D_draw: 春 114/512 other 349/1536; counts 春夏秋冬 114 115 117 117
+worker 360 matched statistic(s): B first by 40                         19.727 vs 19.727  Δ +0.000 [+0.000, +0.000]  RR 1.0000 [1.0000, 1.0000]
+worker 364 matched statistic(s): B first 41–80 (step sums)             16.539 vs 16.946  Δ -0.407 [-0.638, -0.202]  RR 0.9760 [0.9631, 0.9877]
+worker 367 matched statistic(s): B 41–80 given eligible                20.603 vs 21.110  Δ -0.507 [-0.790, -0.255]  RR 0.9760 [0.9631, 0.9877]
+worker 384 matched statistic(s):   all cues delay − B first 41–80 pp: +4.497 [+3.505, +5.538]
+worker 387 matched statistic(s):   all cues delay − eligible B in 41–80 pp: +0.358 [-0.407, +1.160]
+worker 388 matched statistic(s): F other ban: first via step sums      16.421 vs 16.957  Δ -0.535 [-0.798, -0.307]  RR 0.9684 [0.9533, 0.9816]
+worker 391 matched statistic(s):   other ban − B first Δ via step sums: -0.129 [-0.349, +0.047]
+worker 393 matched statistic(s):   total                               27.074 vs 27.633  Δ -0.559 [-0.927, -0.215]  RR 0.9798 [0.9668, 0.9922]
+worker 394 matched statistic(s):   first                               16.539 vs 16.946  Δ -0.407 [-0.638, -0.202]  RR 0.9760 [0.9631, 0.9877]
+worker 395 matched statistic(s):   repeat                              10.535 vs 10.687  Δ -0.153 [-0.445, +0.139]  RR 0.9857 [0.9585, 1.0130]
+worker 396 matched statistic(s):     repeat, established by 40         6.446 vs 6.436  Δ +0.009 [-0.224, +0.261]  RR 1.0015 [0.9655, 1.0412]
+worker 397 matched statistic(s):     repeat, established after 40      4.089 vs 4.251  Δ -0.162 [-0.333, -0.010]  RR 0.9619 [0.9202, 0.9978]
+worker 398 matched statistic(s):   actual total                        29.297 vs 29.557  Δ -0.260 [-1.628, +1.107]  RR 0.9912 [0.9450, 1.0393]
+worker 464 matched statistic(s): shared OFF 聲: window -0.458 [-0.676, -0.265] pp, step 41 -0.00710 [-0.00849, -0.00585] pp
+worker 465 matched statistic(s): shared OFF specificity: window +1.006 [+0.529, +1.553] pp, step 41 +0.02187 [+0.01825, +0.02588] pp
+worker 406 matched statistic(s):   free 花 window ON−OFF: +0.164 [-0.743, +1.064]
+worker 407 matched statistic(s):   free 花 release ON−OFF: +0.04733 [-0.07417, +0.18200]
+worker 416 matched statistic(s):   shared 花 window ON−OFF: -0.502 [-0.959, -0.107]
+worker 417 matched statistic(s):   shared 花 release ON−OFF: -0.00672 [-0.00816, -0.00547]
+worker 466 matched statistic(s): D143 REFUTED at +1.50 pp; primary Δ +0.283 [-0.393, +0.933] pp (includes zero); flower specificity supported=False.
+worker 29 matched statistic(s): Primary ON Δ estimated SE 0.3461 pp, 80% MDE vs 0 0.9696 pp (stratified normal approximation).
+worker 30 matched statistic(s): 2000 paired cue shuffles seed 14327092, descriptive null [-0.6628, +0.6578] pp; ≥+1.50 pp: 0/2000; null +1.50 pp above upper: 99.15% OK
+worker 31 matched statistic(s): Positive control B first-step spring advantage (pp) +2.89950 PASS
+Independent stratified normal interval pp -0.3956 to +0.9610.
+Paired raw vs integrated contrast check (integrated minus actual pp): -0.954 [-2.838, +0.807]
+worker 444 matched statistic(s): ~S ON 18.1791 17.2864 15.4036 17.8464 Δ +1.3336 OFF 27.8776 26.8329 28.4636 27.0944 Δ +0.4139
+worker 445 matched statistic(s): ~初S ON 16.0306 16.6983 15.0152 15.5658 Δ +0.2709 OFF 27.1563 26.6828 27.2565 27.4909 Δ +0.0129
+worker 446 matched statistic(s): ~S天 ON 17.1835 15.4643 17.9536 16.9367 Δ +0.3986 OFF 27.7005 27.5237 25.7449 28.4874 Δ +0.4485
+worker 447 matched statistic(s): ~S的 ON 16.1037 17.8934 16.4330 17.1727 Δ -1.0626 OFF 26.0069 24.3784 24.9687 26.1014 Δ +0.8573
+worker 448 matched statistic(s): ~S。 ON 17.0715 14.0878 16.1101 14.6549 Δ +2.1206 OFF 23.3782 22.8517 24.0321 23.8455 Δ -0.1983
+worker 449 matched statistic(s): ~S天。 ON 16.2991 16.8510 17.7397 15.9618 Δ -0.5518 OFF 28.0786 27.9028 27.8389 28.3613 Δ +0.0442
+worker 450 matched statistic(s): ~S又來了。 ON 17.3119 18.0188 17.1776 17.9811 Δ -0.4140 OFF 28.1571 29.4497 29.5921 29.2433 Δ -1.2713
+worker 451 matched statistic(s): ~又是S天。 ON 16.6792 17.9011 15.9879 15.6498 Δ +0.1663 OFF 25.8324 25.1603 25.4343 24.9740 Δ +0.6429
+Verifier-only stress: leave-one-frame-out primary point range pp 0.020145816091493574 0.4748903415176255 (registered inference is for fixed frames).
+Normal approximation power to reject zero at +1.50 pp (not the power to pass a magnitude rule at its own boundary) 0.9912073781125214
+worker 475 matched statistic(s): B: 303/512 pages; spring log contrast +0.03808 [+0.03622, +0.04009] nats, geometric ratio 1.03882 [1.03688, 1.04090]; positive 303/303 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+worker 476 matched statistic(s):   same B pages 花 ON Δ +0.00859 [+0.00568, +0.01192] pp
+worker 477 matched statistic(s):   same B pages 聲 ON Δ -0.00690 [-0.00867, -0.00533] pp
+ON/OFF log ratios: max error over noncopyable pairs 3.552713678800501e-15
+worker 478 matched statistic(s): F: 404/512 pages; spring log contrast +0.03888 [+0.03724, +0.04057] nats, geometric ratio 1.03965 [1.03794, 1.04140]; positive 404/404 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+worker 479 matched statistic(s):   same F pages 花 ON Δ +0.00955 [+0.00620, +0.01355] pp
+worker 480 matched statistic(s):   same F pages 聲 ON Δ -0.00681 [-0.00832, -0.00543] pp
+ON/OFF log ratios: max error over noncopyable pairs 3.9968028886505635e-15
+worker 481 matched statistic(s): N: 381/512 pages; spring log contrast +0.03765 [+0.03599, +0.03935] nats, geometric ratio 1.03837 [1.03665, 1.04013]; positive 381/381 (100.00%); max ON vs OFF log ratio error 4.441e-15.
+worker 482 matched statistic(s):   same N pages 花 ON Δ +0.00789 [+0.00552, +0.01055] pp
+worker 483 matched statistic(s):   same N pages 聲 ON Δ -0.00768 [-0.00964, -0.00592] pp
+ON/OFF log ratios: max error over noncopyable pairs 3.635980405647388e-15
+worker 485 matched statistic(s): ON first   Δ +0.20240 [+0.03879, +0.42173] pp, max absolute single-block influence 0.07676 pp
+worker 486 matched statistic(s): ON second  Δ +0.01244 [-0.04616, +0.06710] pp, max absolute single-block influence 0.01341 pp
+worker 487 matched statistic(s): ON free    Δ +0.10742 [+0.01781, +0.22064] pp, max absolute single-block influence 0.03828 pp
+worker 488 matched statistic(s): ON shared  Δ +0.00806 [+0.00541, +0.01121] pp, max absolute single-block influence 0.00090 pp
+worker 489 matched statistic(s): OFF first   Δ +0.06620 [-0.01991, +0.15671] pp, max absolute single-block influence 0.02055 pp
+worker 490 matched statistic(s): OFF second  Δ +0.05398 [-0.04776, +0.16600] pp, max absolute single-block influence 0.03421 pp
+worker 491 matched statistic(s): OFF free    Δ +0.06009 [-0.00949, +0.13344] pp, max absolute single-block influence 0.01751 pp
+worker 492 matched statistic(s): OFF shared  Δ +0.01477 [+0.01163, +0.01831] pp, max absolute single-block influence 0.00079 pp
+Statistical ledger: independently matched 222 worker result lines including all numerical claims and direct contrasts used by brief, index and follow-up.
+
+Numeric source map by document line -> eligible worker output lines
+2026-12-27 verifier implementation note: first run of this ledger stopped on the frontmatter eim1 (KeyError: 2); mapped to EIM-1 design line. No change to statistics.
+2026-12-27 verifier implementation note: second pass read the hyphen of step-41 in followups.json as a negative sign. Parse hyphenated words separately from signed results.
+brief.md 2 -> [19] 1 missing []
+brief.md 4 -> [1] 143 missing []
+brief.md 6 -> [466] +1.50 missing []
+brief.md 10 -> [19, 20] 8 40 41 missing []
+brief.md 12 -> [20, 45, 46, 141, 454, 466] 41 80 16.857 16.575 16.775 16.478 16.471 +0.283 +0.933 26.773 26.655 missing []
+brief.md 14 -> [20] 40 41 41 80 missing []
+brief.md 16 -> [454] +0.10742 +0.01781 +0.22064 +0.283 -0.393 +0.933 missing []
+brief.md 17 -> [457] +0.06009 -0.00949 +0.13344 +0.119 -0.526 +0.736 missing []
+brief.md 18 -> [460] +0.00806 +0.00541 +0.01121 +0.047 -0.451 +0.540 missing []
+brief.md 19 -> [463] +0.01477 +0.01163 +0.01831 +0.549 +0.141 +0.997 missing []
+brief.md 21 -> [17, 20, 55, 246, 485, 486] 40 0.60207 0.59402 0.58913 0.48171 +0.20240 +0.01244 missing []
+brief.md 23 -> [20, 37, 41, 44, 69, 70, 73, 169] 40 26.966 22.774 11.992 12.418 16.420 16.080 +2.385 100 40 +2.794 +2.804 missing []
+brief.md 25 -> [22, 23, 61, 64, 68, 90, 106, 109, 125] 63.8 59.8 100 +4.334 +3.472 +0.484 +0.609 -1.042 +1.325 +0.511 +2.107 -0.221 -0.614 +0.159 missing []
+brief.md 27 -> [12, 13, 15, 20, 26, 49, 50] 0.85 1024 512 95 4000 177 1024 493 3072 +1.237 -0.618 +3.190 1920 1920 missing []
+brief.md 33 -> [474, 475] 303 303 41 1.03882 1.03688 1.04090 missing []
+brief.md 98/98 numeric references verified
+index_line.txt 1 -> [1, 20, 45, 246, 466] 143 +1.50 41 41 80 16.857 16.575 +0.283 -0.393 +0.933 0.60207 0.59402 missing []
+index_line.txt 12/12 numeric references verified
+followups.json 1 -> [1, 474, 475] 143 303 303 41 1.03882 missing []
+followups.json 5/5 numeric references verified
+Weights unchanged after verifier 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D143-v numerical checks complete: REFUTED at +1.50 pp.

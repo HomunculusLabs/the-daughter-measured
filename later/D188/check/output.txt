@@ -1,0 +1,231 @@
+D188-v start {'model.safetensors': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'config.json': '36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092', 'daughter.py': 'f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb', 'PREREG.md': '0493e3eefb163349ae816b42b5bfaddba47a409263ac7219b5c9732f9b8a50ec', 'SUPPLEMENT.md': '3f09725e2d2c6493178c574b0db5f56bb277279f75f4e8f962c45539a0114e70', 'analyze.py': '4127e12d70c0b352e79f67785c818ee5007db6d1d8dc1fa63ecd17d0865e8f3a', 'brief.md': '122c45fa1104aa6b4fd0d316aeadb6ef0f6b66e807aa4d130be0c59667ebace9', 'check_receipts.py': '09e42983e334025ea97847a24ca57abad4f27dfb29a0ba1b96f8739b99676e5e', 'cross.py': '34e987d808c9152cb6cecdd0948edc596dfe59ac61afc503e12b82b2b50ed0e1', 'followups.json': '76e771066eb14bb52ba39ca6724b253e2b840e03f82ff3f24c722149f4f15fbf', 'fresh.jsonl': 'cd01357f05eef37fd856fcef8d7f5a4752d0721619979b9f41f3adf96007018e', 'index_line.txt': 'e6a013a04d0fd605aa494e2a9baac0ccb6582a110954b9894baefcdc76cc78a8', 'output.txt': '647bbb5276708a660bedd5cfc2ddda8fa3a9cd7eccf20972fb976bd6d8881c4a', 'poem.txt': 'a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732', 'sites.tsv.gz': 'eb070c9de0d3df762683b9197ea422daf5e177422a9fb3c8061820417cb4689d', 'size.py': '6e442a59455be6126615db0cb4cbb65d2955b732f0e7683579f1840b13096f8f'}
+verifier PREREG 155d68d983a6041d307c44a6bf4d48254f1c74e8d9744aeea9190f6bf02617cb
+CPU threads 1 float64 target counts [1.0, 1.0, 1.0, 376.0] L0H0 and both L1 heads, 128 width, shifted first 64 coordinates
+ritual 20261227 verified '~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你'
+D188 stock 1024 pages, 80 draws from ~, temperature 0.85, ＊ banned; t=0–79; seed 1882712000 to 1882713023
+direct generate replay verified indices 10 222 483 739 963
+D42 on 2048 overlap 0 154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd
+seconds 8.4 complete causal histories 2048 anchor
+D119 A 28580 noLF n 22389 LF interaction pp -0.5283476 A/noLF I               -0.5283 [-0.5497, -0.5084] | +1.0149 [+0.9289, +1.1077] | -1.5432 [-1.6418, -1.4504]
+D119 A 28580 hasLF n 6191 LF interaction pp +2.2386659 A/hasLF I               +2.2387 [+2.0516, +2.4278] | -0.4889 [-0.6076, -0.3639] | +2.7275 [+2.4498, +2.9990]
+seconds 32.3 anchor complete
+D42 fresh-on 1024 overlap 0 437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6
+seconds 45.5 complete causal histories 1024 all seeds replayed
+seconds 61.0 fresh recomputed 14211 stops
+verified sites.tsv.gz metadata, targets and numeric values, rows 56844 columns of values 62 cells 3524328
+max error all slots vs forward 0 1.609823386e-15
+max error all labels vs forward 0 1.443289932e-15
+max error all slots vs forward 1 2.109423747e-15
+max error all labels vs forward 1 1.665334537e-15
+max error products by expansion 4.538036613e-15
+max error historical keys current-independent 0
+max error historical keys conditional 0
+max error self delayed current-independent 0
+max error self delayed conditional 0
+max error score split 1.021405183e-14
+max error label aggregate 1.554312234e-15
+max error per-label reroute mass 5.551115123e-16
+max error per-label reroute budget 5.551115123e-16
+max error other labels unchanged 2.220446049e-16
+max error reroute residual 1.443289932e-15
+max error edge sum 2.827599266e-16
+max error nested sum 5.551115123e-17
+max error outer sum 2.775557562e-17
+max error stock budget decomposition 6.174531372e-16
+max error unchanged floor 0
+max error budget crossing 3.330669074e-16
+max error aim crossing 5.551115123e-16
+max error independent LF shared readout 9.992007222e-16
+max error sites.tsv.gz vs new code 5.009326287e-13
+end source pins unchanged weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG 0493e3eefb163349ae816b42b5bfaddba47a409263ac7219b5c9732f9b8a50ec
+seconds 62.4 PASS independent model and artifact comparison
+
+D188 main output prefix validated e1be1fcac3e535e1153d10381595f478b7f933b6396717e54a0bb29a37d0754c
+original reported max main error 1.798561e-14
+preregistration and supplement order consistent with recorded mtimes, hash pins intact
+projected 95% half-width 0.266 pp, 80% MDE 0.38 pp
+all stops=14211 contributing poems=1023, mean t=40.71, mean earlier LF=0.629
+all LF site signs: I>0 36.444% redirected<0 75.737% I>0 to redirected<0 12.849% I<0 to redirected>0 0.668%
+all LF mean per eligible stop over its matching slots, n=2816 scorePtr +0.3138 [+0.2913, +0.3345] | scoreX +0.2032 [+0.1826, +0.2219] | scoreXdelay +0.2221 [+0.2021, +0.2405] | scoreXdirect -0.0190 [-0.0216, -0.0165] | scoreUp +0.1106 [+0.1025, +0.1182]
+matched line 64 all Y00 total          +9.3035 [+8.3899, +10.2120] | +18.8749 [+18.4815, +19.2659] | +16.2112 [+15.5530, +16.8543] | +63.3926 [+62.3529, +64.4653]
+matched line 71 all Y00 floor          +4.7489 [+4.5912, +4.8931] | +21.5841 [+21.2040, +21.9720] | +14.6563 [+14.3520, +14.9686] | +66.8067 [+66.2551, +67.3455]
+matched line 72 all Y00 aim            +9.8323 [+8.5907, +11.0582] | +15.7814 [+15.0973, +16.4688] | +18.5540 [+17.4354, +19.6514] | +66.0663 [+64.6651, +67.5588]
+matched line 74 all Y10 total          +11.3128 [+10.4375, +12.1604] | +21.5910 [+21.1550, +22.0315] | +15.6705 [+15.0052, +16.3605] | +57.0467 [+56.0136, +58.1479]
+matched line 84 all Y01 total          +9.5985 [+8.6258, +10.5347] | +23.7258 [+23.1444, +24.3004] | +15.5883 [+14.9299, +16.2572] | +59.6390 [+58.5458, +60.7779]
+matched line 94 all Y11 total          +11.6228 [+10.6596, +12.5670] | +27.1246 [+26.4157, +27.8003] | +15.6457 [+14.8966, +16.4017] | +52.7927 [+51.6100, +54.0218]
+matched line 114 all I total          +0.0149 [-0.0649, +0.0966] | +0.6827 [+0.5752, +0.7849] | +0.5981 [+0.5322, +0.6665] | -0.5004 [-0.5899, -0.4067]
+matched line 116 all I copied         +0.6466 [+0.5588, +0.7360] | +0.9804 [+0.8882, +1.0687] | +1.1214 [+1.0554, +1.1893] | +3.0874 [+2.9849, +3.1990]
+matched line 117 all I redirected     -0.6317 [-0.6605, -0.6018] | -0.2977 [-0.3452, -0.2481] | -0.5233 [-0.5489, -0.4988] | -3.5878 [-3.6973, -3.4793]
+matched line 118 all I uniform        -0.5584 [-0.5856, -0.5315] | +0.2248 [+0.1745, +0.2747] | -0.1764 [-0.2008, -0.1521] | +0.1614 [+0.1119, +0.2113]
+matched line 119 all I copiedAfterDot +0.6090 [+0.5230, +0.6934] | +0.9511 [+0.8602, +1.0393] | +0.6948 [+0.6455, +0.7464] | +1.4239 [+1.3541, +1.5049]
+matched line 122 all I aim            -0.0585 [-0.1080, -0.0090] | -1.7835 [-1.8958, -1.6764] | +0.5027 [+0.4331, +0.5696] | +1.7254 [+1.6221, +1.8274]
+matched line 123 all I copy budget +5.6621 [+5.4794, +5.8399]
+matched line 124 all R total          -0.3230 [-0.3463, -0.2988] | +0.8335 [+0.7846, +0.8837] | +0.2744 [+0.2482, +0.3015] | +0.1920 [+0.1545, +0.2291]
+matched line 134 all D total          +0.3379 [+0.2524, +0.4230] | -0.1508 [-0.2325, -0.0727] | +0.3238 [+0.2693, +0.3768] | -0.6924 [-0.7884, -0.5964]
+matched line 144 all X total          +0.0842 [+0.0165, +0.1531] | -0.7719 [-0.8366, -0.7084] | +0.3898 [+0.3414, +0.4362] | +0.3143 [+0.2437, +0.3857]
+matched line 147 all U total          +0.2537 [+0.2260, +0.2812] | +0.6211 [+0.5768, +0.6673] | -0.0660 [-0.0801, -0.0506] | -1.0066 [-1.0627, -0.9478]
+matched line 150 all R+Xalone total          -0.2307 [-0.2918, -0.1646] | +0.0548 [-0.0230, +0.1260] | +0.6619 [+0.6003, +0.7259] | +0.5089 [+0.4445, +0.5738]
+matched line 153 all R+Ualone total          -0.0612 [-0.0931, -0.0290] | +1.4479 [+1.3668, +1.5294] | +0.2062 [+0.1724, +0.2406] | -0.8120 [-0.8796, -0.7409]
+matched line 156 all Xdelay total          +0.1549 [+0.0848, +0.2257] | -0.7014 [-0.7672, -0.6406] | +0.3107 [+0.2657, +0.3542] | +0.1450 [+0.0758, +0.2131]
+matched line 159 all Xdirect total          -0.0707 [-0.0793, -0.0619] | -0.0705 [-0.0813, -0.0605] | +0.0791 [+0.0706, +0.0882] | +0.1693 [+0.1594, +0.1795]
+matched line 162 all Uv total          +0.0905 [+0.0743, +0.1065] | +0.4331 [+0.4069, +0.4608] | -0.0788 [-0.0888, -0.0684] | -0.4544 [-0.4843, -0.4243]
+matched line 165 all Up total          +0.1632 [+0.1250, +0.2004] | +0.1880 [+0.1481, +0.2255] | +0.0128 [+0.0003, +0.0255] | -0.5523 [-0.5873, -0.5154]
+matched line 177 all I fixed_budget_total +0.0541 [+0.0244, +0.0844] | +0.8044 [+0.7444, +0.8606] | +0.1408 [+0.1120, +0.1696] | -0.4689 [-0.5204, -0.4157]
+matched line 178 all I budget_terms_total -0.0392 [-0.1132, +0.0363] | -0.1216 [-0.1934, -0.0513] | +0.4573 [+0.4073, +0.5099] | -0.0315 [-0.1062, +0.0463]
+matched line 194 all vocabulary score interaction (ordinary: equal-weight entries) +0.0614 [+0.0586, +0.0640] | +0.0524 [+0.0500, +0.0549] | +0.0223 [+0.0207, +0.0240] | -0.0009 [-0.0009, -0.0008]
+noLF stops=11395 contributing poems=996, mean t=38.04, mean earlier LF=0.000
+noLF LF site signs: I>0 27.652% redirected<0 72.348% I>0 to redirected<0 0.000% I<0 to redirected>0 0.000%
+matched line 201 noLF Y00 total          +2.5996 [+2.5468, +2.6530] | +19.4982 [+19.0770, +19.9213] | +17.9175 [+17.2123, +18.6217] | +69.1475 [+68.2182, +70.0099]
+matched line 208 noLF Y00 floor          +3.8971 [+3.7967, +4.0054] | +20.7692 [+20.3585, +21.2100] | +15.4408 [+15.1105, +15.7739] | +68.8046 [+68.2426, +69.3161]
+matched line 209 noLF Y00 aim            +0.0000 [+0.0000, +0.0000] | +16.6913 [+15.9346, +17.4706] | +20.9620 [+19.7047, +22.2354] | +74.4247 [+73.1241, +75.7239]
+matched line 211 noLF Y10 total          +4.9579 [+4.8476, +5.0688] | +22.3561 [+21.8925, +22.8433] | +17.3652 [+16.6169, +18.1246] | +62.3463 [+61.3456, +63.3432]
+matched line 221 noLF Y01 total          +2.4745 [+2.4295, +2.5212] | +24.5834 [+23.9550, +25.2212] | +17.3747 [+16.6441, +18.1031] | +65.6342 [+64.6235, +66.5855]
+matched line 231 noLF Y11 total          +4.2995 [+4.2145, +4.3853] | +28.4156 [+27.6533, +29.1814] | +17.5149 [+16.6811, +18.3675] | +58.5129 [+57.3264, +59.6453]
+matched line 251 noLF I total          -0.5333 [-0.5641, -0.5031] | +0.9743 [+0.8530, +1.0866] | +0.6926 [+0.6182, +0.7748] | -0.3202 [-0.4143, -0.2187]
+matched line 253 noLF I copied         +0.0000 [+0.0000, +0.0000] | +1.0980 [+0.9933, +1.1999] | +1.2407 [+1.1654, +1.3180] | +3.3484 [+3.2358, +3.4629]
+matched line 254 noLF I redirected     -0.5333 [-0.5641, -0.5031] | -0.1237 [-0.1794, -0.0700] | -0.5481 [-0.5767, -0.5189] | -3.6686 [-3.7901, -3.5468]
+matched line 255 noLF I uniform        -0.5333 [-0.5641, -0.5031] | +0.4071 [+0.3485, +0.4632] | -0.2023 [-0.2293, -0.1747] | -0.0297 [-0.0817, +0.0257]
+matched line 256 noLF I copiedAfterDot +0.0000 [+0.0000, +0.0000] | +1.0656 [+0.9634, +1.1621] | +0.7920 [+0.7349, +0.8513] | +1.6237 [+1.5453, +1.7130]
+matched line 259 noLF I aim            +0.0000 [+0.0000, +0.0000] | -1.8950 [-2.0214, -1.7715] | +0.5449 [+0.4647, +0.6239] | +1.7725 [+1.6524, +1.8961]
+matched line 260 noLF I copy budget +5.4620 [+5.2681, +5.6619]
+matched line 261 noLF R total          -0.2986 [-0.3158, -0.2817] | +0.9017 [+0.8443, +0.9601] | +0.2868 [+0.2562, +0.3189] | +0.1023 [+0.0605, +0.1443]
+matched line 271 noLF D total          -0.2347 [-0.2534, -0.2165] | +0.0726 [-0.0229, +0.1597] | +0.4058 [+0.3450, +0.4684] | -0.4225 [-0.5249, -0.3241]
+matched line 281 noLF X total          -0.3231 [-0.3428, -0.3036] | -0.6276 [-0.6964, -0.5618] | +0.4533 [+0.3993, +0.5063] | +0.5161 [+0.4452, +0.5871]
+matched line 284 noLF U total          +0.0884 [+0.0805, +0.0960] | +0.7001 [+0.6479, +0.7517] | -0.0475 [-0.0644, -0.0297] | -0.9386 [-1.0006, -0.8727]
+matched line 287 noLF R+Xalone total          -0.6146 [-0.6465, -0.5827] | +0.2665 [+0.1804, +0.3470] | +0.7374 [+0.6674, +0.8106] | +0.6239 [+0.5570, +0.6936]
+matched line 290 noLF R+Ualone total          -0.2031 [-0.2193, -0.1878] | +1.5943 [+1.4970, +1.6884] | +0.2366 [+0.1983, +0.2768] | -0.8307 [-0.9051, -0.7507]
+matched line 293 noLF Xdelay total          -0.3056 [-0.3251, -0.2861] | -0.5247 [-0.5916, -0.4598] | +0.3696 [+0.3190, +0.4171] | +0.3550 [+0.2866, +0.4238]
+matched line 296 noLF Xdirect total          -0.0176 [-0.0193, -0.0159] | -0.1029 [-0.1135, -0.0932] | +0.0838 [+0.0735, +0.0941] | +0.1611 [+0.1503, +0.1722]
+matched line 299 noLF Uv total          +0.1910 [+0.1789, +0.2028] | +0.3940 [+0.3640, +0.4252] | -0.0884 [-0.0996, -0.0769] | -0.4950 [-0.5292, -0.4597]
+matched line 302 noLF Up total          -0.1026 [-0.1099, -0.0956] | +0.3062 [+0.2645, +0.3450] | +0.0409 [+0.0270, +0.0557] | -0.4436 [-0.4795, -0.4051]
+matched line 314 noLF I fixed_budget_total +0.0550 [+0.0446, +0.0648] | +0.9205 [+0.8523, +0.9835] | +0.1365 [+0.1043, +0.1689] | -0.5688 [-0.6250, -0.5091]
+matched line 315 noLF I budget_terms_total -0.5883 [-0.6152, -0.5609] | +0.0538 [-0.0255, +0.1329] | +0.5561 [+0.4982, +0.6163] | +0.2487 [+0.1710, +0.3236]
+matched line 331 noLF vocabulary score interaction (ordinary: equal-weight entries) +0.0555 [+0.0526, +0.0583] | +0.0472 [+0.0445, +0.0500] | +0.0190 [+0.0174, +0.0207] | -0.0008 [-0.0009, -0.0007]
+matched line 639 explore noLF R+XbudgetOnly -0.6146 [-0.6465, -0.5827] | +1.1325 [+1.0270, +1.2355] | +0.4708 [+0.4167, +0.5308] | -0.1124 [-0.1722, -0.0503]
+matched line 640 explore noLF R+XaimOnly -0.2986 [-0.3158, -0.2817] | +0.1836 [+0.1370, +0.2287] | +0.5068 [+0.4639, +0.5500] | +0.7170 [+0.6666, +0.7661]
+hasLF stops=2816 contributing poems=353, mean t=51.55, mean earlier LF=3.173
+hasLF LF site signs: I>0 72.017% redirected<0 89.453% I>0 to redirected<0 64.844% I<0 to redirected>0 3.374%
+hasLF LF mean per eligible stop over its matching slots, n=2816 scorePtr +0.3138 [+0.2913, +0.3345] | scoreX +0.2032 [+0.1826, +0.2219] | scoreXdelay +0.2221 [+0.2021, +0.2405] | scoreXdirect -0.0190 [-0.0216, -0.0165] | scoreUp +0.1106 [+0.1025, +0.1182]
+matched line 338 hasLF Y00 total          +36.4308 [+33.4162, +39.2775] | +16.3528 [+15.5434, +17.2152] | +9.3067 [+8.4741, +10.2323] | +40.1051 [+37.8984, +42.4756]
+matched line 345 hasLF Y00 floor          +8.1957 [+7.7465, +8.6076] | +24.8812 [+24.2245, +25.5327] | +11.4816 [+11.0424, +11.9904] | +58.7223 [+57.8251, +59.7139]
+matched line 346 hasLF Y00 aim            +49.6190 [+46.0511, +53.0369] | +12.0995 [+10.8950, +13.3456] | +8.8101 [+7.6091, +10.1996] | +32.2439 [+29.5152, +35.0997]
+matched line 348 hasLF Y10 total          +37.0282 [+34.2358, +39.6384] | +18.4948 [+17.6645, +19.3607] | +8.8128 [+8.0093, +9.7379] | +35.6017 [+33.6486, +37.6410]
+matched line 358 hasLF Y01 total          +38.4261 [+35.3831, +41.2506] | +20.2553 [+19.1636, +21.4159] | +8.3598 [+7.5522, +9.3013] | +35.3794 [+33.2689, +37.6466]
+matched line 368 hasLF Y11 total          +41.2565 [+38.3218, +44.0882] | +21.9005 [+20.6792, +23.2401] | +8.0817 [+7.2114, +9.0897] | +29.6461 [+27.6849, +31.7269]
+matched line 388 hasLF I total          +2.2330 [+1.9569, +2.5005] | -0.4969 [-0.6888, -0.2884] | +0.2159 [+0.1233, +0.3246] | -1.2299 [-1.4189, -1.0247]
+matched line 389 hasLF I vocabulary     -1.0299 [-1.0895, -0.9677] | -1.0016 [-1.0976, -0.8965] | -0.4230 [-0.4657, -0.3779] | -3.2609 [-3.4702, -3.0457]
+matched line 390 hasLF I copied         +3.2628 [+2.9549, +3.5649] | +0.5047 [+0.3281, +0.6874] | +0.6389 [+0.5494, +0.7441] | +2.0310 [+1.8469, +2.2264]
+matched line 391 hasLF I redirected     -1.0299 [-1.0895, -0.9677] | -1.0016 [-1.0976, -0.8965] | -0.4230 [-0.4657, -0.3779] | -3.2609 [-3.4702, -3.0457]
+matched line 392 hasLF I uniform        -0.6598 [-0.7142, -0.6029] | -0.5127 [-0.5993, -0.4263] | -0.0715 [-0.1164, -0.0272] | +0.9350 [+0.8198, +1.0504]
+matched line 393 hasLF I copiedAfterDot +3.0733 [+2.7606, +3.3790] | +0.4880 [+0.3187, +0.6668] | +0.3015 [+0.2457, +0.3620] | +0.6157 [+0.5238, +0.7120]
+matched line 396 hasLF I aim            -0.2955 [-0.5361, -0.0439] | -1.3327 [-1.5132, -1.1456] | +0.3320 [+0.2241, +0.4532] | +1.5348 [+1.3191, +1.7519]
+matched line 397 hasLF I copy budget +6.4717 [+6.1022, +6.8388]
+matched line 398 hasLF R total          -0.4221 [-0.5156, -0.3232] | +0.5576 [+0.4669, +0.6439] | +0.2242 [+0.1841, +0.2674] | +0.5546 [+0.4634, +0.6427]
+matched line 399 hasLF R vocabulary     -0.4728 [-0.5088, -0.4374] | +0.6839 [+0.5895, +0.7738] | +0.0177 [-0.0032, +0.0405] | -0.4208 [-0.5077, -0.3390]
+matched line 400 hasLF R copied         +0.0507 [-0.0543, +0.1652] | -0.1263 [-0.1952, -0.0651] | +0.2065 [+0.1717, +0.2434] | +0.9754 [+0.8900, +1.0673]
+matched line 408 hasLF D total          +2.6551 [+2.3396, +2.9596] | -1.0545 [-1.2416, -0.8489] | -0.0083 [-0.0845, +0.0733] | -1.7845 [-1.9632, -1.5878]
+matched line 409 hasLF D vocabulary     -0.5570 [-0.6009, -0.5066] | -1.6855 [-1.8209, -1.5396] | -0.4407 [-0.4719, -0.4081] | -2.8401 [-2.9995, -2.6726]
+matched line 410 hasLF D copied         +3.2121 [+2.8625, +3.5433] | +0.6310 [+0.4309, +0.8426] | +0.4323 [+0.3586, +0.5158] | +1.0556 [+0.9174, +1.2026]
+matched line 418 hasLF X total          +1.7324 [+1.4629, +1.9898] | -1.3559 [-1.4996, -1.2050] | +0.1325 [+0.0611, +0.2101] | -0.5023 [-0.6468, -0.3372]
+matched line 419 hasLF X vocabulary     -0.5848 [-0.6264, -0.5388] | -1.6905 [-1.8164, -1.5630] | -0.3294 [-0.3508, -0.3080] | -1.9008 [-2.0147, -1.7731]
+matched line 420 hasLF X copied         +2.3172 [+2.0195, +2.6002] | +0.3346 [+0.1819, +0.4893] | +0.4619 [+0.3881, +0.5457] | +1.3985 [+1.2535, +1.5556]
+matched line 421 hasLF U total          +0.9227 [+0.8244, +1.0262] | +0.3014 [+0.2170, +0.3921] | -0.1409 [-0.1659, -0.1148] | -1.2822 [-1.3940, -1.1725]
+matched line 422 hasLF U vocabulary     +0.0277 [+0.0147, +0.0413] | +0.0050 [-0.0442, +0.0581] | -0.1113 [-0.1298, -0.0923] | -0.9393 [-1.0196, -0.8593]
+matched line 423 hasLF U copied         +0.8950 [+0.7928, +1.0005] | +0.2964 [+0.2333, +0.3658] | -0.0296 [-0.0406, -0.0190] | -0.3429 [-0.3807, -0.3056]
+matched line 424 hasLF R+Xalone total          +1.3229 [+1.0997, +1.5432] | -0.8018 [-0.9489, -0.6551] | +0.3564 [+0.2645, +0.4607] | +0.0434 [-0.1072, +0.2064]
+matched line 427 hasLF R+Ualone total          +0.5132 [+0.3836, +0.6479] | +0.8556 [+0.7218, +0.9882] | +0.0830 [+0.0320, +0.1370] | -0.7364 [-0.8957, -0.5815]
+matched line 430 hasLF Xdelay total          +2.0179 [+1.7532, +2.2797] | -1.4163 [-1.5593, -1.2628] | +0.0723 [+0.0057, +0.1464] | -0.7049 [-0.8432, -0.5433]
+matched line 433 hasLF Xdirect total          -0.2855 [-0.3189, -0.2525] | +0.0604 [+0.0408, +0.0797] | +0.0602 [+0.0465, +0.0745] | +0.2026 [+0.1791, +0.2281]
+matched line 436 hasLF Uv total          -0.3162 [-0.3613, -0.2710] | +0.5915 [+0.5450, +0.6394] | -0.0396 [-0.0565, -0.0229] | -0.2901 [-0.3433, -0.2420]
+matched line 439 hasLF Up total          +1.2389 [+1.1111, +1.3688] | -0.2900 [-0.3713, -0.2064] | -0.1012 [-0.1206, -0.0810] | -0.9921 [-1.0735, -0.9101]
+matched line 451 hasLF I fixed_budget_total +0.0503 [-0.0906, +0.2001] | +0.3344 [+0.2133, +0.4690] | +0.1581 [+0.1050, +0.2146] | -0.0645 [-0.1848, +0.0591]
+matched line 452 hasLF I budget_terms_total +2.1827 [+1.9832, +2.3787] | -0.8314 [-0.9597, -0.7038] | +0.0577 [-0.0064, +0.1287] | -1.1653 [-1.3052, -1.0138]
+matched line 468 hasLF vocabulary score interaction (ordinary: equal-weight entries) +0.0850 [+0.0798, +0.0903] | +0.0735 [+0.0688, +0.0781] | +0.0355 [+0.0315, +0.0396] | -0.0010 [-0.0012, -0.0008]
+matched line 675 explore hasLF R+XbudgetOnly +1.3538 [+1.2055, +1.5045] | -0.1204 [-0.2623, +0.0151] | +0.1512 [+0.0866, +0.2226] | -0.5515 [-0.6614, -0.4336]
+matched line 676 explore hasLF R+XaimOnly -0.4767 [-0.5947, -0.3549] | -0.0295 [-0.1259, +0.0678] | +0.4109 [+0.3469, +0.4864] | +1.0927 [+0.9868, +1.2006]
+bothPairs stops=1745 contributing poems=254, mean t=56.03, mean earlier LF=3.050
+bothPairs LF site signs: I>0 76.103% redirected<0 91.977% I>0 to redirected<0 71.232% I<0 to redirected>0 3.152%
+bothPairs LF mean per eligible stop over its matching slots, n=1745 scorePtr +0.3569 [+0.3283, +0.3831] | scoreX +0.2385 [+0.2124, +0.2614] | scoreXdelay +0.2632 [+0.2379, +0.2855] | scoreXdirect -0.0247 [-0.0278, -0.0216] | scoreUp +0.1184 [+0.1078, +0.1283]
+matched line 475 bothPairs Y00 total          +34.7242 [+31.7000, +37.8855] | +17.6656 [+16.7577, +18.5846] | +9.0544 [+8.1432, +10.0662] | +39.8826 [+37.3290, +42.4122]
+matched line 482 bothPairs Y00 floor          +7.9285 [+7.4805, +8.3684] | +24.3229 [+23.4591, +25.1931] | +11.3964 [+10.9092, +11.9615] | +59.1781 [+58.0454, +60.2980]
+matched line 483 bothPairs Y00 aim            +46.9170 [+43.2516, +50.5884] | +15.1500 [+13.7160, +16.5574] | +8.3130 [+6.9674, +9.8135] | +31.2071 [+28.4950, +34.1257]
+matched line 485 bothPairs Y10 total          +35.6775 [+32.8826, +38.4824] | +19.7591 [+18.8789, +20.7033] | +8.3882 [+7.5141, +9.3529] | +34.8730 [+32.7571, +37.1271]
+matched line 495 bothPairs Y01 total          +37.0932 [+34.0896, +40.1554] | +22.5906 [+21.3471, +23.8667] | +7.9726 [+7.0528, +8.9761] | +33.9936 [+31.7700, +36.3563]
+matched line 505 bothPairs Y11 total          +40.7823 [+37.8451, +43.7396] | +23.9286 [+22.5082, +25.4070] | +7.4959 [+6.5481, +8.5466] | +27.5615 [+25.5566, +29.8126]
+matched line 525 bothPairs I total          +2.7358 [+2.3711, +3.0945] | -0.7554 [-1.0056, -0.4921] | +0.1895 [+0.0698, +0.3238] | -1.4225 [-1.6701, -1.1637]
+matched line 527 bothPairs I copied         +3.9530 [+3.5567, +4.3422] | +0.5472 [+0.3221, +0.7833] | +0.6838 [+0.5725, +0.8087] | +2.2439 [+2.0221, +2.4623]
+matched line 528 bothPairs I redirected     -1.2173 [-1.2885, -1.1390] | -1.3026 [-1.4274, -1.1767] | -0.4943 [-0.5497, -0.4335] | -3.6664 [-3.9324, -3.3854]
+matched line 529 bothPairs I uniform        -0.8412 [-0.9043, -0.7708] | -0.7016 [-0.8088, -0.5900] | -0.0807 [-0.1409, -0.0207] | +1.2590 [+1.1168, +1.3956]
+matched line 530 bothPairs I copiedAfterDot +3.8323 [+3.4348, +4.2274] | +0.5251 [+0.3092, +0.7546] | +0.3008 [+0.2335, +0.3736] | +0.6507 [+0.5469, +0.7655]
+matched line 533 bothPairs I aim            -0.1243 [-0.4660, +0.2209] | -1.8069 [-2.0314, -1.5789] | +0.3540 [+0.2121, +0.5097] | +1.7937 [+1.5164, +2.0777]
+matched line 534 bothPairs I copy budget +7.5778 [+7.1140, +8.0088]
+matched line 535 bothPairs R total          -0.3588 [-0.4936, -0.2098] | +0.5394 [+0.4196, +0.6620] | +0.2365 [+0.1817, +0.2964] | +0.6461 [+0.5209, +0.7633]
+matched line 545 bothPairs D total          +3.0946 [+2.6734, +3.5092] | -1.2948 [-1.5363, -1.0364] | -0.0470 [-0.1424, +0.0581] | -2.0686 [-2.3034, -1.8120]
+matched line 555 bothPairs X total          +2.0934 [+1.7147, +2.4687] | -1.6168 [-1.8136, -1.4189] | +0.1200 [+0.0287, +0.2250] | -0.6788 [-0.8630, -0.4551]
+matched line 558 bothPairs U total          +1.0012 [+0.8760, +1.1309] | +0.3220 [+0.2290, +0.4225] | -0.1670 [-0.2002, -0.1336] | -1.3899 [-1.5322, -1.2409]
+matched line 561 bothPairs R+Xalone total          +1.7445 [+1.4317, +2.0452] | -1.0796 [-1.2687, -0.8834] | +0.3573 [+0.2414, +0.4886] | -0.0394 [-0.2414, +0.1709]
+matched line 564 bothPairs R+Ualone total          +0.6522 [+0.4721, +0.8425] | +0.8592 [+0.7022, +1.0187] | +0.0703 [+0.0034, +0.1384] | -0.7505 [-0.9607, -0.5542]
+matched line 567 bothPairs Xdelay total          +2.4726 [+2.0940, +2.8370] | -1.7083 [-1.9012, -1.5116] | +0.0381 [-0.0471, +0.1347] | -0.9392 [-1.1128, -0.7286]
+matched line 570 bothPairs Xdirect total          -0.3792 [-0.4238, -0.3360] | +0.0915 [+0.0660, +0.1162] | +0.0819 [+0.0644, +0.1000] | +0.2604 [+0.2276, +0.2962]
+matched line 573 bothPairs Uv total          -0.3108 [-0.3586, -0.2640] | +0.5871 [+0.5292, +0.6461] | -0.0440 [-0.0646, -0.0237] | -0.2858 [-0.3433, -0.2285]
+matched line 576 bothPairs Up total          +1.3120 [+1.1638, +1.4594] | -0.2651 [-0.3539, -0.1745] | -0.1230 [-0.1460, -0.0992] | -1.1040 [-1.2097, -0.9964]
+matched line 588 bothPairs I fixed_budget_total +0.2051 [+0.0016, +0.4183] | +0.1567 [-0.0048, +0.3238] | +0.1574 [+0.0840, +0.2321] | -0.0106 [-0.1626, +0.1432]
+matched line 589 bothPairs I budget_terms_total +2.5307 [+2.2889, +2.7658] | -0.9121 [-1.0705, -0.7469] | +0.0322 [-0.0436, +0.1188] | -1.4119 [-1.5795, -1.2257]
+matched line 605 bothPairs vocabulary score interaction (ordinary: equal-weight entries) +0.0868 [+0.0798, +0.0935] | +0.0758 [+0.0696, +0.0819] | +0.0359 [+0.0307, +0.0411] | -0.0010 [-0.0013, -0.0008]
+paired 95% intervals, 2000 whole-poem resamples; 150 poem floor met
+H1 negative I before LF +0.5333 [+0.5031, +0.5641] half-width 0.0305 pp
+H1 positive I with LF +2.2330 [+1.9569, +2.5005] half-width 0.2718 pp
+independent H1 PASS
+H2 positive I with LF +2.2330 [+1.9569, +2.5005] half-width 0.2718 pp
+H2 negative I after redirect +1.0299 [+0.9677, +1.0895] half-width 0.0609 pp
+H2 paired loss +3.2628 [+2.9549, +3.5649] half-width 0.3050 pp
+independent H2 PASS
+H3 positive I with LF +2.2330 [+1.9569, +2.5005] half-width 0.2718 pp
+H3 R-D -3.0773 [-3.4395, -2.6983] half-width 0.3706 pp
+independent H3 MISS (opposite)
+H4 X +1.7324 [+1.4629, +1.9898] half-width 0.2635 pp
+H4 X-U +0.8097 [+0.5512, +1.0618] half-width 0.2553 pp
+independent H4 PASS
+D188 PARTIALLY SUPPORTED 3/4
+D188 source lines with signed estimates plus intervals 602 compared numeric fields 6576 disagreements 0
+matched citation brief.md 2 1
+matched citation brief.md 4 D188
+matched citation brief.md 12 3 4
+matched citation brief.md 16 L0H0
+matched citation brief.md 20 11395 2.5996 4.9579 2.4745 4.2995 -0.5333 -0.5641 -0.5031
+matched citation brief.md 21 2816 36.4308 37.0282 38.4261 41.2565 +2.2330 +1.9569 +2.5005
+matched citation brief.md 23 14211 +0.0149 -0.0649 +0.0966
+matched citation brief.md 29 2816
+matched citation brief.md 31 -1.0299 +3.2628 +2.2330 -0.6598
+matched citation brief.md 32 -1.0016 +0.5047 -0.4969 -0.5127
+matched citation brief.md 33 -0.4230 +0.6389 +0.2159 -0.0715
+matched citation brief.md 34 -3.2609 +2.0310 -1.2299 +0.9350
+matched citation brief.md 38 -1.0299 -1.0895 -0.9677 +3.2628 +2.9549 +3.5649 64.844 3.374 +3.0733 1745 +2.7358 -0.7554
+matched citation brief.md 46 -0.4728 +0.0507 -0.4221
+matched citation brief.md 47 -0.5570 +3.2121 +2.6551
+matched citation brief.md 48 -0.5848 +2.3172 +1.7324
+matched citation brief.md 49 +0.0277 +0.8950 +0.9227
+matched citation brief.md 51 -0.4221 -0.5156 -0.3232 +2.6551 +2.3396 +2.9596 -0.2986 -0.2347
+matched citation brief.md 53 +0.3138 +0.2032 +0.1106 +0.0850
+matched citation brief.md 55 +0.8097 +0.5512 +1.0618 +2.0179 -0.2855 +1.2389 -0.3162 +1.3229 +0.5132
+matched citation brief.md 59 +5.4620 +6.4717 49.6190 8.1957 +0.0550 +0.0503 -0.0906 +0.2001 -0.5883 +2.1827
+matched citation brief.md 61 -0.4221 +1.3538 +1.2055 +1.5045 -0.4767 -0.5947 -0.3549
+matched citation brief.md 63 D119 -0.5283 +2.2387 28580 1024 80 0.85 0 79 95 2000 1.798561e-14
+brief.md matched contextual number/identifier tokens 116
+matched citation index_line.txt 1 D188 3 4 L0H0 -0.5333 +2.2330 -1.0299 -0.4221 +1.7324 +0.9227 +0.0503
+index_line.txt matched contextual number/identifier tokens 11
+matched citation followups.json 4 D188 +2.0179
+followups.json matched contextual number/identifier tokens 2
+sensitivity only, leave one poem out noLF I -0.5346 to -0.5314 pp
+sensitivity only, leave one poem out noLF redirected -0.5346 to -0.5314 pp
+sensitivity only, leave one poem out noLF R-D -0.0656 to -0.0623 pp
+sensitivity only, leave one poem out noLF X-U -0.4122 to -0.4095 pp
+sensitivity only, leave one poem out hasLF I +2.2078 to +2.2526 pp
+sensitivity only, leave one poem out hasLF redirected -1.0338 to -1.0233 pp
+sensitivity only, leave one poem out hasLF R-D -3.1056 to -3.0435 pp
+sensitivity only, leave one poem out hasLF X-U +0.7793 to +0.8270 pp
+noLF copied LF exact maximum 0.0
+stock conditional LF aim vs fraction of visible labels, hasLF stops % 49.6190 6.3226
+verifier code hashes 2d849d0614a3b8960c4fd8a29ac8bedb283fa769fcf21da3771b1bdb1949a142 ab272267b3e0958afcfa1735c1a1ebd296136b967dcf1170c47dfcb390971c33
+unmodified worker files and model 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PASS: full report verification

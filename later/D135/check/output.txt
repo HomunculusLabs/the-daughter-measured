@@ -1,0 +1,262 @@
+Verifier D135-v 2026-12-27 12:24:44 -0500 PREREG.md 2af1ccbfd985382892672dc8d24dd7edccff9157cae8c5decfa2cc4fd17018f1
+Hash both ends model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Hash both ends PREREG.md d8896e931de42340d63c530ab80371f9f900ae5c568aa9790525085d548664f3
+Hash both ends confirm-stock.txt 298ec4d56a43a87b02d381439ed5df08806a5f0eaae49d0f26de9d836a668ea7
+Hash both ends pages.jsonl.gz d67f9ca3477ea9e719fdc9d0deb4d82d7556dbec20e192eedf181ad99125722c
+Hash in worker log analyze.py 8c44aad30f3cbbf96ce66857c91ae4855d4cc5924b230bc08a2c4b3972d1ae08
+Hash in worker log poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+Hash in worker log fixed.tsv.gz ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+Hash in worker log natural.tsv.gz c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+Worker mtime ns: prereg, analysis, fixed, natural, output, brief [1798391627678166172, 1798391852719740026, 1798391894015069740, 1798391901226004228, 1798391901628000575, 1798392000258005596]
+Input/target fingerprints:
+PREREG.md d8896e931de42340d63c530ab80371f9f900ae5c568aa9790525085d548664f3
+analyze.py 8c44aad30f3cbbf96ce66857c91ae4855d4cc5924b230bc08a2c4b3972d1ae08
+brief.md b80d1f97238422cbb186d8241de7254840a6e97efdf3d0b1dadc1ad1264a4b43
+checks.py 28fc16b5d89a542777f9b237a87e9636275b8ca8293067db6882e5ea9b554689
+fixed.tsv.gz ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+followups.json daff84efc60f1785a7f528168d269bb4b0291875534c165e434bb272b0da4ae6
+index_line.txt ff56c4b4d653cb64400b9de138b13eab951ad434b09b8e81e87df50e0e2dad0b
+natural.tsv.gz c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+output.txt 0a433c46217295d6fe339bd0ff66735e5864f100e544fb24a4832d0c8f529463
+poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+torch 2.16.0+cpu device cpu threads 1 nice 15
+D73 bare ~ stock 80 draws temperature 0.85 730259000 to 730260535 poems 1536 generate replay 4/4; all seeded teacher-forced draw mismatches 0 of 122880
+D77 bare ~ stock 80 draws temperature 0.85 7700000 to 7702047 poems 2048 generate replay 4/4; all seeded teacher-forced draw mismatches 0 of 163840
+poem.txt exact stock 20261227 ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+fixed filtering: sources 1515 no_triple 9 short 12
+Unedited distinct candidate selection {'third': 17630, 'NS': 7367, 'same': 5191, 'NH': 2712, 'N1': 1537, 'self': 823}
+receipt fixed.tsv.gz rows 18112 sha256 ce2468b3b200df24ef641a1c790123ad0e603d756459ff2a4cd6fd6fc7aa5445
+fixed matched trial identities, prefixes, A/X/Y, zero duplicates Counter({'F+': 6060, 'F-': 6060, 'XX': 1515, 'YY': 1515, 'Q+': 1481, 'Q-': 1481})
+fixed fresh stock/off/key-exchange C/key-exchange D rerun rows each 18112 width/half 128 64 query checks 2962 same-ID rows 3030
+D135 ledger reconstruction fixed max abs 7.771561172376096e-15
+fixed computed table digest eec92d561da9b9b2a2ae8e76baaba2d5aecec21ed8dfcd8f9a9a2b5c4d34fd40
+receipt natural.tsv.gz rows 11616 sha256 c1652f32bcc1e018293d3192f044269ab5fde13a74f361f0bf39be3570ef40b0
+natural matched trial identities, prefixes, A/X/Y, zero duplicates Counter({'NS': 7367, 'NH': 2712, 'N1': 1537})
+natural fresh stock/off/key-exchange C/key-exchange D rerun rows each 11616 width/half 128 64 query checks 0 same-ID rows 0
+D135 ledger reconstruction natural max abs 1.509903313490213e-14
+natural computed table digest 841d1692c0ec202b3e3f040f12930da98126bc3094b1a0985ec91c6748e69493
+max_abs cache_logodds 1.50990331e-14
+verifier max_abs fixed_C_n 1.7763568394e-15
+verifier max_abs fixed_C_o 1.33226762955e-15
+verifier max_abs fixed_D_n 3.5527136788e-15
+verifier max_abs fixed_D_o 3.5527136788e-15
+verifier max_abs fixed_P_n 0
+verifier max_abs fixed_P_o 0
+verifier max_abs fixed_bias_diff 0
+verifier max_abs fixed_logCopyOdds 9.15933995316e-16
+verifier max_abs fixed_logPv_n 1.7763568394e-15
+verifier max_abs fixed_logPv_o 1.7763568394e-15
+verifier max_abs fixed_swapC_logOdds 8.06299471634e-15
+verifier max_abs fixed_swapD_logOdds 8.881784197e-15
+verifier max_abs merged_probability 5.55111512313e-16
+verifier max_abs natural_C_n 1.7763568394e-15
+verifier max_abs natural_C_o 1.33226762955e-15
+verifier max_abs natural_D_n 3.5527136788e-15
+verifier max_abs natural_D_o 3.5527136788e-15
+verifier max_abs natural_P_n 0
+verifier max_abs natural_P_o 0
+verifier max_abs natural_bias_diff 0
+verifier max_abs natural_logCopyOdds 1.11022302463e-15
+verifier max_abs natural_logPv_n 2.6645352591e-15
+verifier max_abs natural_logPv_o 2.6645352591e-15
+verifier max_abs natural_swapC_logOdds 1.59872115546e-14
+verifier max_abs natural_swapD_logOdds 1.53210777398e-14
+verifier max_abs off_vs_logits 5.3290705182e-15
+verifier max_abs same_V 0
+verifier max_abs same_bare 0
+verifier max_abs same_id_paid 2.22044604925e-16
+verifier max_abs stock_cached_vs_bilinear 1.50712775593e-14
+verifier max_abs suffix_history_through_k 0
+verifier max_abs swap_C_vs_algebra 1.50990331349e-14
+verifier max_abs swap_D_vs_algebra 1.58761892521e-14
+verifier max_abs untouched_state 0
+Unchanged worker files; weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Recomputation PASS; elapsed 144.99 s
+
+Statistical verification D135-v; independent code digests eaba8b91b6b4186fca613c42bd58af8b9998b87020d029ef40c44d5ad74641eb d4214a0681f0aef4df2f7949ed93bb157491a18f6d76e59f2ab0e2e5e03e2869
+REPRODUCED 8: No change to stock parameters; paired 95% percentile bootstrap with 2000 draws, resampling contributing source poems
+REPRODUCED 9: fair coin rough 95% half-width n=400: 0.04900 n=1000: 0.03099
+REPRODUCED 20: PRIMARY fixed n 12120 source clusters 1515 unique cues 149 unordered triples 1123
+fixed ties C D V L raw |C|−|D| swapC swapD 0 0 0 0 0 0 0 0
+REPRODUCED 22: fixed AC 0.37037 [0.33415, 0.40285]
+REPRODUCED 23: fixed AD 0.00410 [-0.00041, 0.00892]
+REPRODUCED 24: fixed leadC 0.36626 [0.32983, 0.39918]
+REPRODUCED 25: fixed AL 0.37447 [0.33751, 0.40813]
+REPRODUCED 26: fixed AP 0.01245 [0.00751, 0.01731]
+REPRODUCED 27: fixed Araw 0.38692 [0.34974, 0.42110]
+REPRODUCED 37: fixed flipC 0.47797 [0.46146, 0.49448]
+REPRODUCED 38: fixed flipD 0.52203 [0.50552, 0.53854]
+REPRODUCED 39: fixed rawFlipC 0.32673 [0.31138, 0.34225]
+REPRODUCED 40: fixed rawFlipD 0.39992 [0.38861, 0.41205]
+REPRODUCED 41: fixed ASwapC -0.36626 [-0.39918, -0.32983]
+REPRODUCED 42: fixed ASwapD 0.36626 [0.32983, 0.39918]
+REPRODUCED 43: fixed rawASwapC -0.35381 [-0.38791, -0.31693]
+REPRODUCED 44: fixed rawASwapD 0.37872 [0.34216, 0.41150]
+REPRODUCED 51: fixed biasHit 0.68952 [0.66667, 0.71131]
+REPRODUCED 52: fixed biasC 0.57789 [0.55544, 0.59942]
+REPRODUCED 53: fixed biasD 0.50017 [0.49818, 0.50215]
+REPRODUCED 59: fixed posChanges 0.19703 [0.18903, 0.20570]
+REPRODUCED 60: fixed oppose 0.49191 [0.48597, 0.49794]
+REPRODUCED 28: fixed hitC 0.69761 [0.67681, 0.71708]
+REPRODUCED 29: fixed hitD 0.50157 [0.49835, 0.50487]
+REPRODUCED 30: fixed hitL 0.63028 [0.61675, 0.64307]
+REPRODUCED 31: fixed hitRaw 0.59398 [0.58350, 0.60421]
+REPRODUCED 32: fixed absC 0.63085 [0.60664, 0.65442]
+REPRODUCED 33: fixed absD 0.70833 [0.68763, 0.72764]
+REPRODUCED 34: fixed absL 0.97562 [0.95095, 0.99737]
+REPRODUCED 35: fixed absP 0.67404 [0.67404, 0.67404]
+REPRODUCED 36: fixed absV 2.21596 [2.13423, 2.30166]
+REPRODUCED 54: fixed olderV 0.49216 [0.48911, 0.49513]
+REPRODUCED 55: fixed olderC 0.48531 [0.47912, 0.49134]
+REPRODUCED 56: fixed olderD 0.40281 [0.38713, 0.41914]
+REPRODUCED 57: fixed olderL 0.42261 [0.41089, 0.43507]
+REPRODUCED 58: fixed olderRaw 0.22558 [0.21551, 0.23630]
+REPRODUCED 45: fixed favL 0.57232 [0.56524, 0.57883]
+REPRODUCED 46: fixed favSwapC 0.42877 [0.42224, 0.43583]
+REPRODUCED 47: fixed favSwapD 0.57123 [0.56417, 0.57776]
+REPRODUCED 48: fixed favRaw 0.56682 [0.56053, 0.57286]
+REPRODUCED 49: fixed favRawSwapC 0.43770 [0.43160, 0.44433]
+REPRODUCED 50: fixed favRawSwapD 0.57078 [0.56396, 0.57680]
+sensitivity fixed AC bootstrap SD 0.017684; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.049543
+sensitivity fixed leadC bootstrap SD 0.017839; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.049979
+sensitivity fixed flipC bootstrap SD 0.008491; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.023788
+REPRODUCED 61: fixed C vs D conflict 5962 C wins 2838 share 0.47601
+REPRODUCED 62: fixed hits C D L raw 8455 6079 7639 7199 reversals C D C_raw D_raw 5793 6327 3960 4847
+REPRODUCED 63: fixed V opposes census bias n 3755 AC=0.34518 AD=0.00743 hitC=0.69268 hitD=0.50173 hitL=0.62290 hitRaw=0.59414 absC=0.60117 absD=0.66798 flipC=0.48868 rawFlipC=0.32330 rawFlipD=0.39387 favL=0.56890
+REPRODUCED 64: fixed V agrees with census bias n 8349 AC=0.38224 AD=0.00218 hitC=0.69972 hitD=0.50102 hitL=0.63349 hitRaw=0.59360 absC=0.64496 absD=0.72627 flipC=0.47371 rawFlipC=0.32890 rawFlipD=0.40220 favL=0.57386
+REPRODUCED 65: fixed V favors old n 5965 AC=0.33841 AD=-0.19801 hitC=0.68583 hitD=0.40285 hitL=0.55373 hitRaw=0.31668 absC=0.61013 absD=0.70989 flipC=0.46270 rawFlipC=0.31635 rawFlipD=0.49103 favL=0.52691
+REPRODUCED 66: fixed V favors new n 6155 AC=0.40133 AD=0.19998 hitC=0.70902 hitD=0.59724 hitL=0.70447 hitRaw=0.86271 absC=0.65093 absD=0.70681 flipC=0.49277 rawFlipC=0.33680 rawFlipD=0.31162 favL=0.61632
+REPRODUCED 67: score permutation seed 1352701 shuffles 999 shuffled plus 0.20 nat oriented spike (pipeline diagnostic, not model data)
+REPRODUCED 68: C observed=0.37037 shuffle mean=0.00061 central95=[-0.03830, 0.03763] ge_observed=0/999 planted_above_sham_high=999/999
+REPRODUCED 69: D observed=0.00410 shuffle mean=0.00327 central95=[-0.00164, 0.00774] ge_observed=384/999 planted_above_sham_high=999/999
+REPRODUCED 70: fixed C guide bars mean>=0.10 beats_sham positive_low positive_lead_low hit_low>0.50 [True, True, True, True, True]
+REPRODUCED 71: fixed D guide bars mean>=0.10 beats_sham positive_low positive_lead_low hit_low>0.50 [False, False, False, False, False]
+REPRODUCED 72: fixed guide C decider D
+Fixed panels t=48, X/Y orders in every crossed distance pair, A X Y multiplicities 3/1/1; retained ~ and filtered filler length 44.
+REPRODUCED 75: far/near (40, 12) n 3030 AC=0.36680 AD=-0.00117 hitC=0.69472 hitD=0.49901 hitL=0.62508 hitRaw=0.59769 absC=0.63165 absD=0.72488 flipC=0.46601 rawFlipC=0.33795 rawFlipD=0.45347 favL=0.56986
+REPRODUCED 76:  mean P -0.54179 mean older L -0.31601 mean older raw -0.85779
+REPRODUCED 77: far/near (40, 4) n 3030 AC=0.37167 AD=0.01112 hitC=0.69934 hitD=0.50363 hitL=0.63069 hitRaw=0.56799 absC=0.63224 absD=0.75897 flipC=0.46403 rawFlipC=0.19868 rawFlipD=0.30858 favL=0.57344
+REPRODUCED 78:  mean P -1.03616 mean older L -0.37084 mean older raw -1.40701
+REPRODUCED 79: far/near (24, 12) n 3030 AC=0.36992 AD=0.00120 hitC=0.69472 hitD=0.49835 hitL=0.63102 hitRaw=0.62343 absC=0.62994 absD=0.65369 flipC=0.50891 rawFlipC=0.45941 rawFlipD=0.46634 favL=0.57243
+REPRODUCED 80:  mean P -0.31192 mean older L -0.10111 mean older raw -0.41302
+REPRODUCED 81: far/near (24, 4) n 3030 AC=0.37308 AD=0.00524 hitC=0.70165 hitD=0.50528 hitL=0.63432 hitRaw=0.58680 absC=0.62957 absD=0.69578 flipC=0.47294 rawFlipC=0.31089 rawFlipD=0.37129 favL=0.57354
+REPRODUCED 82:  mean P -0.80629 mean older L -0.15712 mean older raw -0.96342
+REPRODUCED 83: order-antisymmetric n 6060 AC=0.36996 AD=-0.00170 hitC=0.70330 hitD=0.46683 hitL=0.70413 hitRaw=0.70413 absC=0.61151 absD=0.02319 flipC=0.97574 rawFlipC=0.97574 rawFlipD=0.02426 favL=0.58127
+REPRODUCED 84: paired P maxabs 0.00000; V favorite changed identity across order 0.02657
+REPRODUCED 85: paired V stable across order n 5899 AC=0.37840 AD=-0.00177 hitC=0.70758 hitD=0.46618 hitL=0.70893 hitRaw=0.70893 absC=0.61378 absD=0.02297 flipC=0.97593 rawFlipC=0.97593 rawFlipD=0.02407 favL=0.58308
+REPRODUCED 88: XY/YX n 3030 mean_absV 2.21672 absC=0.63165 absD=0.72488 absL=0.98390 flipC=0.46601 flipD=0.53399 rawFlipC=0.33795 rawFlipD=0.45347
+REPRODUCED 89: XX/YY n 3030 mean_absV 0.00000 absC=0.16573 absD=0.72521 absL=0.76208 flipC=0.14422 flipD=0.85578 rawFlipC=0.09670 rawFlipD=0.52112
+REPRODUCED 90: shared copied-id mass conditional on these two slots: 1.00000 stock, C swap, D swap; max errors in gates below
+REPRODUCED 93: changed suffix rows 2962 clusters 1481 skipped same suffix rows 68
+REPRODUCED 94: query_delta absV 0.69424 [0.65891, 0.72836]
+REPRODUCED 95: query_delta absC 0.27605 [0.26315, 0.29053]
+REPRODUCED 96: query_delta absD 0.52828 [0.50059, 0.55654]
+REPRODUCED 97: query_delta AC 0.13489 [0.11739, 0.15426]
+REPRODUCED 98: query_delta AD -0.00227 [-0.00499, -0.00020]
+REPRODUCED 99: query_delta leadC 0.13716 [0.11971, 0.15600]
+REPRODUCED 100: query_delta hitC 0.63572 [0.61344, 0.65834]
+REPRODUCED 101: query_delta hitD 0.50068 [0.49730, 0.50405]
+REPRODUCED 102: query_delta hitL 0.56651 [0.55233, 0.58069]
+REPRODUCED 103: query_delta flipC 0.34132 [0.31903, 0.36327]
+REPRODUCED 104: query_delta V_reverse 0.09217 [0.07866, 0.10736]
+REPRODUCED 112: PRIMARY natural n 1537 source clusters 1144 unique cues 113 unordered triples 1115
+natural ties C D V L raw |C|−|D| swapC swapD 0 0 0 0 0 0 0 0
+REPRODUCED 114: natural AC 0.33964 [0.30655, 0.37445]
+REPRODUCED 115: natural AD 0.15305 [0.10756, 0.19711]
+REPRODUCED 116: natural leadC 0.18659 [0.13608, 0.23728]
+REPRODUCED 117: natural AL 0.49269 [0.42812, 0.55246]
+REPRODUCED 118: natural AP 0.03411 [0.00809, 0.06117]
+REPRODUCED 119: natural Araw 0.52680 [0.45077, 0.59532]
+REPRODUCED 129: natural flipC 0.51854 [0.49346, 0.54275]
+REPRODUCED 130: natural flipD 0.48146 [0.45725, 0.50654]
+REPRODUCED 131: natural rawFlipC 0.36370 [0.33993, 0.38789]
+REPRODUCED 132: natural rawFlipD 0.40599 [0.38034, 0.43082]
+REPRODUCED 133: natural ASwapC -0.18659 [-0.23728, -0.13608]
+REPRODUCED 134: natural ASwapD 0.18659 [0.13608, 0.23728]
+REPRODUCED 135: natural rawASwapC -0.15248 [-0.21352, -0.09192]
+REPRODUCED 136: natural rawASwapD 0.22070 [0.16521, 0.27328]
+REPRODUCED 143: natural biasHit 0.71470 [0.69210, 0.73755]
+REPRODUCED 144: natural biasC 0.58913 [0.56495, 0.61210]
+REPRODUCED 145: natural biasD 0.52668 [0.50198, 0.55253]
+REPRODUCED 151: natural posChanges 0.13663 [0.11890, 0.15454]
+REPRODUCED 152: natural oppose 0.47170 [0.44473, 0.49711]
+REPRODUCED 120: natural hitC 0.69291 [0.66928, 0.71680]
+REPRODUCED 121: natural hitD 0.55042 [0.52453, 0.57384]
+REPRODUCED 122: natural hitL 0.66298 [0.63909, 0.68682]
+REPRODUCED 123: natural hitRaw 0.63956 [0.61518, 0.66328]
+REPRODUCED 124: natural absC 0.57469 [0.54917, 0.60025]
+REPRODUCED 125: natural absD 0.62807 [0.59450, 0.66320]
+REPRODUCED 126: natural absL 0.95838 [0.91405, 1.00579]
+REPRODUCED 127: natural absP 0.43598 [0.42140, 0.45112]
+REPRODUCED 128: natural absV 2.35847 [2.26506, 2.45306]
+REPRODUCED 146: natural olderV 0.45673 [0.43182, 0.48132]
+REPRODUCED 147: natural olderC 0.46324 [0.43758, 0.48776]
+REPRODUCED 148: natural olderD 0.37671 [0.35126, 0.40245]
+REPRODUCED 149: natural olderL 0.39948 [0.37425, 0.42362]
+REPRODUCED 150: natural olderRaw 0.26285 [0.24081, 0.28490]
+REPRODUCED 137: natural favL 0.59082 [0.57940, 0.60125]
+REPRODUCED 138: natural favSwapC 0.46094 [0.45078, 0.47103]
+REPRODUCED 139: natural favSwapD 0.53906 [0.52897, 0.54922]
+REPRODUCED 140: natural favRaw 0.59045 [0.57745, 0.60214]
+REPRODUCED 141: natural favRawSwapC 0.47054 [0.45839, 0.48229]
+REPRODUCED 142: natural favRawSwapD 0.54423 [0.53348, 0.55482]
+sensitivity natural AC bootstrap SD 0.017425; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.048818
+sensitivity natural leadC bootstrap SD 0.026217; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.073450
+sensitivity natural flipC bootstrap SD 0.012777; approximate 80% detectable change from zero (flip: from 0.5) at two-sided 5% 0.035795
+REPRODUCED 153: natural C vs D conflict 725 C wins 389 share 0.53655
+REPRODUCED 154: natural hits C D L raw 1065 846 1019 983 reversals C D C_raw D_raw 797 740 559 624
+REPRODUCED 155: natural V opposes census bias n 438 AC=0.27228 AD=0.12045 hitC=0.68265 hitD=0.54110 hitL=0.63014 hitRaw=0.60274 absC=0.52646 absD=0.59927 flipC=0.52511 rawFlipC=0.33333 rawFlipD=0.41553 favL=0.57276
+REPRODUCED 156: natural V agrees with census bias n 1098 AC=0.36710 AD=0.16459 hitC=0.69763 hitD=0.55373 hitL=0.67577 hitRaw=0.65392 absC=0.59418 absD=0.63853 flipC=0.51639 rawFlipC=0.37614 rawFlipD=0.40164 favL=0.59782
+REPRODUCED 157: natural V favors old n 702 AC=0.27808 AD=-0.06447 hitC=0.67094 hitD=0.42023 hitL=0.56838 hitRaw=0.39316 absC=0.55047 absD=0.58988 flipC=0.54701 rawFlipC=0.39174 rawFlipD=0.44017 favL=0.53845
+REPRODUCED 158: natural V favors new n 835 AC=0.39139 AD=0.33592 hitC=0.71138 hitD=0.65988 hitL=0.74251 hitRaw=0.84671 absC=0.59506 absD=0.66018 flipC=0.49461 rawFlipC=0.34012 rawFlipD=0.37725 favL=0.63484
+REPRODUCED 159: lag stratum sizes [((0, 0), 29), ((1, 0), 288), ((1, 1), 134), ((2, 0), 129), ((2, 1), 288), ((2, 2), 82), ((3, 0), 82), ((3, 1), 154), ((3, 2), 190), ((3, 3), 161)]
+REPRODUCED 160: score permutation seed 1352702 shuffles 999 shuffled plus 0.20 nat oriented spike (pipeline diagnostic, not model data)
+REPRODUCED 161: C observed=0.33964 shuffle mean=0.00862 central95=[-0.02933, 0.04650] ge_observed=0/999 planted_above_sham_high=999/999
+REPRODUCED 162: D observed=0.15305 shuffle mean=0.01825 central95=[-0.02602, 0.06149] ge_observed=0/999 planted_above_sham_high=999/999
+REPRODUCED 163: natural C guide bars mean>=0.10 beats_sham positive_low positive_lead_low hit_low>0.50 [True, True, True, True, True]
+REPRODUCED 164: natural D guide bars mean>=0.10 beats_sham positive_low positive_lead_low hit_low>0.50 [True, True, True, False, True]
+REPRODUCED 165: natural guide C decider none
+REPRODUCED 168: all distinct Han incl extra tokens n 4249 AC=0.37386 AD=0.13685 hitC=0.70369 hitD=0.54530 hitL=0.66463 hitRaw=0.64862 absC=0.61200 absD=0.62175 flipC=0.53966 rawFlipC=0.38856 rawFlipD=0.38056 favL=0.59467
+REPRODUCED 169: extra tokens only Han n 2712 AC=0.39326 AD=0.12766 hitC=0.70981 hitD=0.54240 hitL=0.66556 hitRaw=0.65376 absC=0.63315 absD=0.61817 flipC=0.55162 rawFlipC=0.40265 rawFlipD=0.36615 favL=0.59686
+REPRODUCED 170: non-Han triple (at least one non-Han) n 7367 AC=0.45753 AD=0.18102 hitC=0.66839 hitD=0.52681 hitL=0.64477 hitRaw=0.63947 absC=0.79694 absD=0.56450 flipC=0.64762 rawFlipC=0.48066 rawFlipD=0.28397 favL=0.60085
+REPRODUCED 171: all distinct incl non-Han n 11616 AC=0.42693 AD=0.16486 hitC=0.68130 hitD=0.53357 hitL=0.65203 hitRaw=0.64282 absC=0.72929 absD=0.58544 flipC=0.60813 rawFlipC=0.44697 rawFlipD=0.31930 favL=0.59859
+REPRODUCED 172: singleton Han unordered triple absent from fixed challenges n 991 AC=0.35568 AD=0.15081 hitC=0.70434 hitD=0.55600 hitL=0.66297 hitRaw=0.64884 absC=0.59949 absD=0.64570 flipC=0.51060 rawFlipC=0.36731 rawFlipD=0.40363 favL=0.59263
+REPRODUCED 175: natural 7700001 t 45 old 32 new 38 A X Y 十 年 歲 ~去間花␠我␠你␠手以裏␠我␠你間在我身上␠給你。今天的江。~十年␠聲。⏎十歲給我給你。⏎十 winner D vocab_agrees False
+REPRODUCED 176:   old/new V=2.18766 C=0.08944 D=-0.23499 P=-0.27857 L=-0.14555 raw=-0.42411 rawSwapC=-0.60300 rawSwapD=0.04586
+REPRODUCED 177: natural 7700003 t 34 old 31 new 33 A X Y 花 兒 落 ~我愛你。我來了讓你唱。~我唱了？~我唱了。~誰來。~誰，聽花兒花落花 winner D vocab_agrees True
+REPRODUCED 178:   old/new V=-0.84514 C=0.77033 D=-1.06707 P=-0.49438 L=-0.29675 raw=-0.79112 rawSwapC=-2.33177 rawSwapD=1.34302
+REPRODUCED 179: natural 7700022 t 23 old 15 new 19 A X Y 也 聽 愛 ~是一樣的名字。還要你。~我也聽。我也愛你。我也 winner C vocab_agrees True
+REPRODUCED 180:   old/new V=-0.09555 C=-0.52258 D=0.13163 P=-0.31192 L=-0.39095 raw=-0.70287 rawSwapC=0.34228 rawSwapD=-0.96612
+REPRODUCED 181: natural 7700026 t 26 old 18 new 25 A X Y 我 愛 候 ~衣來。聲聲。~聲。~夜明宵，華！我愛你。~衣。我候我 winner C vocab_agrees False
+REPRODUCED 182:   old/new V=0.58600 C=-0.87942 D=0.10210 P=-0.93575 L=-0.77732 raw=-1.71307 rawSwapC=0.04577 rawSwapD=-1.91727
+REPRODUCED 220: D135 transferred: vocabulary guide C more frequent decider none
+D135 PARTIALLY SUPPORTED 1/2 for current
+NUMERIC CROSSWALK source line: literal tokens -> worker output line(s); precise estimands verified above
+brief.md 2 : 1 -> [1]
+brief.md 4 : D135 -> [1]
+brief.md 8 : 1 2 -> [221]
+brief.md 10 : 7700001 2.18766 0.08944 -0.23499 -0.14555 -> [175, 176]
+brief.md 12 : 64 -> [1]
+brief.md 16 : 0.37037 0.33415 0.40285 0.33964 0.30655 0.37445 -> [22, 114]
+brief.md 17 : 0.00410 -0.00041 0.00892 0.15305 0.10756 0.19711 -> [23, 115]
+brief.md 18 : 0.36626 0.32983 0.39918 0.18659 0.13608 0.23728 -> [24, 116]
+brief.md 19 : 0.37447 0.49269 -> [25, 117]
+brief.md 20 : -0.36626 -0.18659 -> [41, 133]
+brief.md 21 : 0.36626 0.18659 -> [42, 134]
+brief.md 23 : 0.59082 0.46094 0.53906 0.59045 0.47054 0.54423 -> [137, 138, 139, 140, 141, 142]
+brief.md 25 : 0.52203 0.50552 0.53854 797 1537 0.51854 0.49346 0.54275 2838 5962 389 725 0.36370 0.40599 -> [38, 61, 112, 129, 131, 132, 153, 154]
+brief.md 29 : 12120 1515 D73 48 40 24 12 4 -> [14, 15, 20]
+brief.md 30 : 2048 D77 1144 1537 80 0.85 4 4 95 2000 -> [8, 15, 107, 112]
+brief.md 31 : 0.10 0.50 0.69761 0.69291 0.50157 0.55042 999 -> [28, 29, 67, 68, 69, 70, 120, 121, 160, 161, 162]
+brief.md 32 : 40 12 0.63165 0.16573 0.72488 0.72521 1.00000 1.50990331e-14 -> [87, 88, 89, 90, 189]
+brief.md 36 : 0.61151 0.02319 -> [83]
+brief.md 38 : 438 0.68265 2962 0.63572 0.50068 -> [93, 100, 101, 155]
+worker literal token check brief.md found 94 missing 0
+index_line.txt 1 : D135 1 2 0.37037 0.00410 12120 0.33964 0.15305 1537 0.51854 0.49346 0.54275 -> [1, 20, 22, 23, 112, 114, 115, 129, 221]
+worker literal token check index_line.txt found 12 missing 0
+followups.json 4 : D135 0.15305 0.00410 -> [1, 23, 115]
+worker literal token check followups.json found 3 missing 0
+One follow-up: goal/title fields valid. D135 fixed AD and natural AD independently recovered; future resemblance test is a proposal, not a result.
+Worker output standalone lines matched exactly by statistical calculations 147
+Worker files and prereg stable. Final model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+All independent numerical and comparison checks PASS.

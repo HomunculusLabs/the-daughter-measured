@@ -1,0 +1,278 @@
+D187-v START {"runs/20261227-burn-D187-v/PREREG.md": "2759b402f21aa6c3b72729f344e764a4023baf30da6dd0f86566afc650fbb84b", "runs/20261227-burn-D187-v/recompute.py": "93bb1a299cc84d0447672f280ffa49d6be6ce730e4fe6378433dda095c80ad31", "~/Projects/daughter-eim1/daughter.py": "f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb", "~/Projects/daughter-eim1/weights/daughter-eim1/config.json": "36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092", "~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90", "PREREG.md": "1daf0984575b53600651205cd4886f2bb0d513a385f9c5b2e574d881a833c913", "SUPPLEMENT.md": "ef7776c4e82799d94767be950fc7868eb536978e8b2b277c538167fc5988968a", "analyze.py": "2a662a503f806539a016577c4a9c32e97daa6c0ead4bb14189cafe9f672d115c", "brief.md": "fd0ae6ea90a51bca9e4300cfc48f3e9b8783f6fc82f78bbfb83ab9f580414188", "calibration.jsonl": "e575697ec72cf63835500c6c7fdccfcf1288005812cd4beda74764fa48c9e4d5", "followups.json": "0acde0a7b859bb7f9092ebf8968cb9cc2a89e4e88ef43873db7c9328f71b6c4f", "index_line.txt": "a56eaea87e60c2a76348bf1feedd716a3c6253fea1d60ca500cf733b3e487da5", "main.jsonl": "138409a8933020975587c3f79f02fd1f2dccbf46d634841b2f35bc24ffec3ea0", "output.txt": "3b80e16a673e7a4c20d83293b09310c2c2b4f25d90ca39be31ccf5aa7481c1e4", "poem.txt": "a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732", "receipts.py": "d300d8e83b6795414fc22f75ca25ce2309911602162d6e013ee730feafcb3933", "sites.tsv": "2054654fb78796de1b02a5815d3c3ba45f9a506dbe16704cbaaa37b3dc5a7939", "size_control.py": "0e2d7fdab466cc0084e8a6cfe56287b19b930cf09ef253bdcf2e39432b2c279c"}
+Main log before supplement 4079f5eb68c3e85c15ba5d15fdb7d007171000f63ddf92f7febad52478b15afe matches supplement and appended log
+CPU thread count 1 torch.float64 vocab 384
+Replayed separate stock ritual 20261227 '~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你'
+D119 on 2048 154232d091c2854b7593f9ccd25a50697f6f8bb456199fb370aa526641117bdd
+D119 fresh-on 1024 437cbda1681e232f5fa0d821a31b2f8f32033a4dd01fe5c0ff0367357f6294e6
+D119 original: A/all q=1 oneBackSign            +1.7234 [+1.6536, +1.7852] | +4.7441 [+4.6273, +4.8604]
+D119 old q=1 live-self anchor 28580 LF=+1.7234 ~=+4.7441 pp [1.723401982843931, 4.7440875366154485]
+calibration new ~ pages 256 seeds 187260001 187260256 112 draws T=0.85 id 1 barred; exact teacher-forced draws 28672 literal stock replays 3/3 eligible 665 distinct contributing poems 82
+e=0.60003048 calibration sites 665
+word tokens 20448 types 350 seed 18731; distinct pairs 39 distance 0.87112714
+main new ~ pages 2048 seeds 187270001 187272048 112 draws T=0.85 id 1 barred; exact teacher-forced draws 229376 literal stock replays 3/3 eligible 6145 distinct contributing poems 647
+D119 / calibration overlap at first 80 tokens: 0 0
+sites.tsv exact selection including mark, stricter availability, order, seeds, and UV donors: 6145 records; 179 fields each
+all TSV numeric fields checked, including second-position NaN/zero padding: 1056940
+Recomputed matched mean pairs both modes 39 all match printed precision
+ON |N-T|=0.00601 matched pairs >= 36/39
+OFF |N-T|=0.03062 matched pairs >= 28/39
+Unscored size control: means, B pp, L nats
+ON raw W-P +6.73291 +0.12415
+ON equalLength W-P +6.69824 +0.12555
+ON raw D-mid -1.53026 -0.03348
+ON raw N-T +0.16271 +0.00579
+ON equalLength D-mid -1.66358 -0.03562
+ON equalLength N-T -0.85151 -0.01298
+ON parallelOnly D-mid +0.30780 +0.00575
+ON parallelOnly N-T +1.53410 +0.02880
+ON perpOnly D-mid -1.83913 -0.03924
+ON perpOnly N-T -1.37881 -0.02325
+ON parallelCredit D-mid +0.30833 +0.00576
+ON parallelCredit N-T +1.53781 +0.02892
+ON perpCredit D-mid -1.83859 -0.03924
+ON perpCredit N-T -1.37510 -0.02313
+OFF raw W-P +4.96517 +0.13670
+OFF equalLength W-P +4.89716 +0.13965
+OFF raw D-mid -1.29957 -0.11157
+OFF raw N-T +0.17696 -0.03022
+OFF equalLength D-mid -1.37297 -0.10510
+OFF equalLength N-T -0.50681 -0.04053
+OFF parallelOnly D-mid +0.20721 +0.00559
+OFF parallelOnly N-T +1.04124 +0.02864
+OFF perpOnly D-mid -1.50680 -0.11770
+OFF perpOnly N-T -0.87671 -0.06019
+OFF parallelCredit D-mid +0.20722 +0.00586
+OFF parallelCredit N-T +1.04745 +0.02931
+OFF perpCredit D-mid -1.50679 -0.11743
+OFF perpCredit N-T -0.87050 -0.05953
+Numerical check: TSV coefficients n 23494 max error 0
+Numerical check: TSV probabilities / 1 n 491600 max error 2.22044605e-15
+Numerical check: TSV probabilities / 2 n 470568 max error 2.10942375e-15
+Numerical check: TSV probabilities / a n 24580 max error 1.05471187e-15
+Numerical check: deleted regardless of strength n 24580 max error 0
+Numerical check: diagonal mark n 49160 max error 7.21644966e-16
+Numerical check: equal norm donor n 30725 max error 2.22044605e-16
+Numerical check: matched panel center n 4992 max error 1.66533454e-16
+Numerical check: matched panel distance n 39 max error 2.22044605e-16
+Numerical check: orthogonal donor n 276 max error 2.46764414e-16
+Numerical check: stock LF and tilde n 23494 max error 1.77635684e-15
+Numerical check: stock complete distribution n 4510848 max error 1.77635684e-15
+Numerical check: stock copy mass n 1315664 max error 2.88657986e-15
+states held: frozen attention except one tested coefficient, fixed pointer keys including self; ON joint, OFF vocabulary, unmasked T=1. L0H0 to L1H0. Matched cells: 986748
+D187-v recomputation PASS, inputs unchanged; weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+Audit: D187-v prereg 2759b402f21aa6c3b72729f344e764a4023baf30da6dd0f86566afc650fbb84b audit.py 40fd05782b95bed800074764db1066a27152c733ba827ce2430bde8cf46204fb
+Source structure OK; followups.json proposals 1
+brief.md:2 -> D187/output.txt:2 1
+brief.md:4 -> D187/output.txt:474 D187
+brief.md:10 -> D187/output.txt:474 1/3
+brief.md:14 -> D187/output.txt:23,13 6145 647 2048
+brief.md:16 -> D187/output.txt:2 L0H0 L1H0
+brief.md:18 -> D187/output.txt:13,24 112 0.85 99 3000
+brief.md:26 -> D187/output.txt:30,87 53.50482 31.23534
+brief.md:27 -> D187/output.txt:31,88 52.74143 30.50442
+brief.md:28 -> D187/output.txt:32,89 54.35304 31.89248
+brief.md:29 -> D187/output.txt:33,90 54.19034 31.71552
+brief.md:30 -> D187/output.txt:34,91 53.72798 31.34856
+brief.md:31 -> D187/output.txt:35,92 59.87841 35.69455
+brief.md:33 -> D187/output.txt:62,51 +4.31011 +2.06349 +6.37359 +7.40963
+brief.md:35 -> D187/output.txt:7,5 0.60003048 256
+brief.md:39 -> D187/output.txt:336,337 +6.15043 +5.88940 +6.39332 +6.73291
+brief.md:40 -> D187/output.txt:374,375 +4.34599 +4.18890 +4.48951 +4.96517
+brief.md:41 -> D187/output.txt:426,427 +6.37873 +6.09522 +6.64094 +6.97371
+brief.md:42 -> D187/output.txt:464,465 +4.49307 +4.33666 +4.64015 +5.13430
+Positive threshold +1.00 is written >1.00 pp in source log line 470 and PREREG. The initial literal-sign crosswalk stopped here; the value and inequality agree.
+brief.md:44 -> D187/output.txt:470,52,53,54 +1.00 +0.22316 -0.23581 -0.00514 -0.09440 +0.08093
+brief.md:52 -> D187/output.txt:305,306,307 +0.00579 +0.00399 +0.00769 -0.03637 -0.03058
+brief.md:53 -> D187/output.txt:343,344,345 -0.03022 -0.03124 -0.02924 -0.09646 -0.12668
+brief.md:54 -> D187/output.txt:395,396,397 +0.00601 +0.00420 +0.00794 -0.03791 -0.03191
+brief.md:55 -> D187/output.txt:433,434,435 -0.03062 -0.03174 -0.02954 -0.10032 -0.13093
+brief.md:57 -> D187/output.txt:470,318,356,299 0.05 1.005809 0.970233 5595 +0.00648 -0.03064
+brief.md:59 -> D187/output.txt:316,317,310 -0.00786 +0.01365 +0.11645
+brief.md:63 -> D187/output.txt:23,422,460,27,165,217,2 5602 +0.00573 +0.00223 -0.02769 -0.01235 0.45581 0.17094 L1H0 +3.48844 +2.21517
+brief.md:65 -> D187/output.txt:328,318,287,288,470 0.05158 0.01845 36/39 28/39 1/39
+brief.md:67 -> D187/output.txt:520,530,532,522,524 +6.69824 +1.53781 -1.37510 +0.16271 -0.85151
+brief.md:69 -> D187/output.txt:3,508 D119 +1.7234 +4.7441 L0H0 1.421085e-14
+brief.md numeric occurrences 99 identifiers/tag occurrences 7 missing 0
+index_line.txt:1 -> D187/output.txt:474,23,336,374,338,376,287,288 D187 1/3 6145 +6.15043 +4.34599 +0.00579 -0.03022 36/39 28/39
+index_line.txt numeric occurrences 8 identifiers/tag occurrences 1 missing 0
+followups.json:1 -> D187/output.txt:474,305,343,2 D187 +0.00579 -0.03022 L1H0 D187 L0H0 L1H0
+followups.json numeric occurrences 2 identifiers/tag occurrences 5 missing 0
+Numerical and identifier crosswalk complete: 122 occurrences. All in their source contexts, eim1 is a tag.
+D187 gate maximum 1.421085e-14 across 33 listed gates; 1e-9 bar
+Chronology (mtime; local)
+PREREG.md 2026-12-27T13:22:07.757243-05:00
+analyze.py 2026-12-27T13:26:28.070658-05:00
+calibration.jsonl 2026-12-27T13:27:05.396615-05:00
+main.jsonl 2026-12-27T13:28:09.213899-05:00
+sites.tsv 2026-12-27T13:28:41.840538-05:00
+SUPPLEMENT.md 2026-12-27T13:29:56.336413-05:00
+size_control.py 2026-12-27T13:30:35.902871-05:00
+output.txt 2026-12-27T13:30:48.551160-05:00
+brief.md 2026-12-27T13:32:18.729418-05:00
+D187 coverage main 6145 from 647 of 2048; shared 5602 from 643 ; strictly earlier 5595
+Shared a1 beta1 a2 beta2 0.59706 0.45581 0.59432 0.17094
+Paired 99% percentile bootstrap 3000 whole-poem resamples, 2048 per resample, seed=18732; 80% approximate detectable shift 3.42 SE, nominal two-sided 1%.
+Original calibration coefficient e=0.60003048, fixed throughout. ON/OFF probabilities raw; main readouts LF%, ~%, B%, L=ln(LF/~), Q%.
+ON first coefficient L -0.00285 [-0.00409, -0.00159] B -0.23581 [-0.30915, -0.16643]
+ON first pool L -0.00214 [-0.00375, -0.00072] B +0.22316 [+0.16250, +0.27811]
+ON first both L -0.00524 [-0.00721, -0.00334] B -0.00514 [-0.09440, +0.08093]
+ON first interaction L -0.00025 [-0.00050, -0.00000] B +0.00751 [-0.00364, +0.01883]
+ON first allZ L +0.13455 [+0.12787, +0.14134] B +7.40963 [+7.06479, +7.73153]
+ON pos 1 coefficient a levels B A=53.50482 D=52.74143 N=54.35304 T=54.19034 P=53.72798 Z=59.87841 U=60.41717 V=60.50461
+ON pos 1 coefficient e levels B A=53.26902 D=52.47370 N=54.13345 T=53.96899 P=53.49968 Z=59.87841 U=60.42771 V=60.51908
+ON swap B +3.48844
+ON pos 2 coefficient a levels B A=54.03501 D=51.37324 N=51.98074 T=51.92995 P=51.74544 Z=54.03110 U=54.22175 V=54.24018
+ON pos 2 coefficient e levels B A=54.03733 D=51.38135 N=51.98873 T=51.91902 P=51.75644 Z=54.03110 U=54.23552 V=54.26026
+CONTRASTS ON a L (nats), B (pp); individual changes in pp
+N-T L +0.00579 [+0.00399, +0.00769] B +0.16271 [+0.12741, +0.19546] LF +0.14170 ~ +0.02100
+D-N L -0.03637 [-0.03845, -0.03417] B -1.61161 [-1.67714, -1.54523] LF -1.10516 ~ -0.50645
+D-T L -0.03058 [-0.03415, -0.02684] B -1.44891 [-1.52781, -1.37065] LF -0.96346 ~ -0.48545
+A-P L +0.00214 [+0.00072, +0.00375] B -0.22316 [-0.27811, -0.16250] LF +0.00057 ~ -0.22373
+Z-A L +0.11431 [+0.10843, +0.11977] B +6.37359 [+6.08120, +6.64637] LF +4.31011 ~ +2.06349
+Z-P L +0.11645 [+0.11075, +0.12180] B +6.15043 [+5.88940, +6.39332] LF +4.31068 ~ +1.83975
+Z-D L +0.13707 [+0.13105, +0.14280] B +7.13698 [+6.83952, +7.41296] LF +4.96422 ~ +2.17277
+Z-N L +0.10070 [+0.09539, +0.10554] B +5.52537 [+5.28050, +5.74801] LF +3.85906 ~ +1.66632
+Z-T L +0.10649 [+0.10034, +0.11216] B +5.68808 [+5.44170, +5.91398] LF +4.00076 ~ +1.68732
+W-P L +0.12415 [+0.11786, +0.12993] B +6.73291 [+6.44957, +6.98894] LF +4.71443 ~ +2.01848
+U-V L -0.00052 [-0.00315, +0.00189] B -0.08744 [-0.17829, +0.00035] LF -0.04724 ~ -0.04021
+vocabulary L -0.00786 [-0.00887, -0.00673] B +0.16598 [+0.15224, +0.17881] LF +0.02243 ~ +0.14355
+query L +0.01365 [+0.01212, +0.01530] B -0.00327 [-0.03175, +0.02281] LF +0.11927 ~ -0.12255
+N-T geometric odds 1.005809 mean |L|=0.01845
+U-V geometric odds 0.999481 mean |L|=0.05158
+shared N-T L first +0.00553 [+0.00380, +0.00722] second +0.00118 [+0.00029, +0.00207]
+Z-P B +6.15043 [+5.88940, +6.39332] halfwidth 0.25196 SE 0.10272 MDE80 0.35130
+W-P B +6.73291 [+6.44957, +6.98894] halfwidth 0.26969 SE 0.11133 MDE80 0.38074
+N-T L +0.00579 [+0.00399, +0.00769] halfwidth 0.00185 SE 0.00072 MDE80 0.00247
+abs mean position L gap +0.00435 [+0.00314, +0.00549] halfwidth 0.00117 SE 0.00047 MDE80 0.00161
+stratum all 6145 N-T L +0.00579 Z-P B +6.15043
+stratum actualD 1877 N-T L +0.00551 Z-P B +8.44698
+stratum actualN 2865 N-T L +0.01196 Z-P B +4.27552
+stratum actualT 1403 N-T L -0.00643 Z-P B +6.90668
+stratum len1 543 N-T L +0.00854 Z-P B +11.82463
+stratum len2 1912 N-T L +0.00491 Z-P B +7.54972
+stratum len3-5 3318 N-T L +0.00613 Z-P B +4.84340
+stratum len6+ 372 N-T L +0.00328 Z-P B +2.33384
+stratum before 5595 N-T L +0.00648 Z-P B +6.23057
+stratum notBefore 550 N-T L -0.00119 Z-P B +5.33519
+stratum firstHalf 3172 N-T L +0.00664 Z-P B +6.08752
+stratum secondHalf 2973 N-T L +0.00489 Z-P B +6.21756
+identity direction test 0 small by ±0.05 band True zero excluded True
+CONTRASTS ON e L (nats), B (pp); individual changes in pp
+N-T L +0.00601 [+0.00420, +0.00794] B +0.16446 [+0.12854, +0.19821] LF +0.14628 ~ +0.01818
+D-N L -0.03791 [-0.04012, -0.03571] B -1.65975 [-1.72505, -1.59299] LF -1.12669 ~ -0.53306
+D-T L -0.03191 [-0.03563, -0.02812] B -1.49529 [-1.57429, -1.41789] LF -0.98041 ~ -0.51488
+A-P L +0.00239 [+0.00100, +0.00390] B -0.23067 [-0.28615, -0.16950] LF +0.00533 ~ -0.23599
+Z-A L +0.11716 [+0.11138, +0.12267] B +6.60940 [+6.29879, +6.89914] LF +4.41677 ~ +2.19263
+Z-P L +0.11955 [+0.11384, +0.12509] B +6.37873 [+6.09522, +6.64094] LF +4.42210 ~ +1.95663
+Z-D L +0.14112 [+0.13526, +0.14700] B +7.40472 [+7.08600, +7.70614] LF +5.09222 ~ +2.31250
+Z-N L +0.10320 [+0.09791, +0.10825] B +5.74496 [+5.47905, +5.98858] LF +3.96553 ~ +1.77943
+Z-T L +0.10921 [+0.10317, +0.11497] B +5.90942 [+5.64394, +6.14757] LF +4.11181 ~ +1.79761
+W-P L +0.12815 [+0.12208, +0.13403] B +6.97371 [+6.67053, +7.25588] LF +4.84186 ~ +2.13186
+U-V L -0.00025 [-0.00283, +0.00221] B -0.09137 [-0.18444, -0.00064] LF -0.04853 ~ -0.04284
+vocabulary L -0.00823 [-0.00935, -0.00702] B +0.17416 [+0.16015, +0.18833] LF +0.02398 ~ +0.15019
+query L +0.01424 [+0.01266, +0.01591] B -0.00970 [-0.03875, +0.01700] LF +0.12231 ~ -0.13201
+N-T geometric odds 1.006024 mean |L|=0.01905
+U-V geometric odds 0.999751 mean |L|=0.05319
+shared N-T L first +0.00573 [+0.00394, +0.00745] second +0.00223 [+0.00138, +0.00314]
+Z-P B +6.37873 [+6.09522, +6.64094] halfwidth 0.27286 SE 0.10795 MDE80 0.36920
+W-P B +6.97371 [+6.67053, +7.25588] halfwidth 0.29268 SE 0.11733 MDE80 0.40128
+N-T L +0.00601 [+0.00420, +0.00794] halfwidth 0.00187 SE 0.00074 MDE80 0.00253
+abs mean position L gap +0.00350 [+0.00222, +0.00468] halfwidth 0.00123 SE 0.00048 MDE80 0.00164
+stratum all 6145 N-T L +0.00601 Z-P B +6.37873
+stratum actualD 1877 N-T L +0.00546 Z-P B +8.57272
+stratum actualN 2865 N-T L +0.01275 Z-P B +4.38965
+stratum actualT 1403 N-T L -0.00704 Z-P B +7.50532
+stratum len1 543 N-T L +0.00888 Z-P B +12.39245
+stratum len2 1912 N-T L +0.00491 Z-P B +8.02456
+stratum len3-5 3318 N-T L +0.00643 Z-P B +4.89246
+stratum len6+ 372 N-T L +0.00364 Z-P B +2.39808
+stratum before 5595 N-T L +0.00661 Z-P B +6.46132
+stratum notBefore 550 N-T L -0.00009 Z-P B +5.53863
+stratum firstHalf 3172 N-T L +0.00693 Z-P B +6.33840
+stratum secondHalf 2973 N-T L +0.00502 Z-P B +6.42176
+identity direction test 0 small by ±0.05 band True zero excluded True
+equal-c match count 36 of 39; limit 1/39, position gap positive True
+OFF first coefficient L -0.00333 [-0.00471, -0.00200] B -0.15250 [-0.20331, -0.10303]
+OFF first pool L +0.00489 [+0.00183, +0.00766] B +0.11323 [+0.06184, +0.15924]
+OFF first both L +0.00068 [-0.00265, +0.00381] B -0.03385 [-0.09846, +0.03164]
+OFF first interaction L -0.00089 [-0.00146, -0.00033] B +0.00542 [-0.00305, +0.01411]
+OFF first allZ L +0.16008 [+0.15390, +0.16602] B +5.23257 [+5.02933, +5.41774]
+OFF pos 1 coefficient a levels B A=31.23534 D=30.50442 N=31.89248 T=31.71552 P=31.34856 Z=35.69455 U=36.29980 V=36.32767
+OFF pos 1 coefficient e levels B A=31.08283 D=30.32669 N=31.75298 T=31.58034 P=31.20148 Z=35.69455 U=36.32172 V=36.34986
+OFF swap B +2.21517
+OFF pos 2 coefficient a levels B A=31.87420 D=30.02979 N=30.53850 T=30.48779 P=30.34987 Z=31.88348 U=32.07480 V=32.06232
+OFF pos 2 coefficient e levels B A=31.88823 D=30.02128 N=30.53219 T=30.47255 P=30.34628 Z=31.88348 U=32.09124 V=32.09021
+CONTRASTS OFF a L (nats), B (pp); individual changes in pp
+N-T L -0.03022 [-0.03124, -0.02924] B +0.17696 [+0.14405, +0.20681] LF -0.12522 ~ +0.30218
+D-N L -0.09646 [-0.09896, -0.09386] B -1.38805 [-1.42902, -1.34440] LF -0.80511 ~ -0.58294
+D-T L -0.12668 [-0.12992, -0.12334] B -1.21109 [-1.26695, -1.15499] LF -0.93033 ~ -0.28077
+A-P L -0.00489 [-0.00766, -0.00183] B -0.11323 [-0.15924, -0.06184] LF +0.03430 ~ -0.14753
+Z-A L +0.13248 [+0.12742, +0.13718] B +4.45921 [+4.28762, +4.62310] LF +1.84931 ~ +2.60990
+Z-P L +0.12759 [+0.12434, +0.13080] B +4.34599 [+4.18890, +4.48951] LF +1.88361 ~ +2.46238
+Z-D L +0.20126 [+0.19626, +0.20602] B +5.19013 [+5.00727, +5.35472] LF +2.44002 ~ +2.75010
+Z-N L +0.10480 [+0.10195, +0.10756] B +3.80207 [+3.65983, +3.93263] LF +1.63491 ~ +2.16716
+Z-T L +0.07458 [+0.07250, +0.07662] B +3.97903 [+3.84163, +4.11456] LF +1.50970 ~ +2.46934
+W-P L +0.13670 [+0.13268, +0.14043] B +4.96517 [+4.80071, +5.12674] LF +2.15052 ~ +2.81465
+U-V L -0.00241 [-0.00593, +0.00106] B -0.02787 [-0.11823, +0.06145] LF -0.01771 ~ -0.01016
+vocabulary L -0.03022 [-0.03124, -0.02924] B +0.17696 [+0.14405, +0.20681] LF -0.12522 ~ +0.30218
+query L -0.00000 [-0.00000, +0.00000] B -0.00000 [-0.00000, +0.00000] LF +0.00000 ~ +0.00000
+N-T geometric odds 0.970233 mean |L|=0.03038
+U-V geometric odds 0.997593 mean |L|=0.07711
+shared N-T L first -0.02739 [-0.02840, -0.02645] second -0.01253 [-0.01333, -0.01174]
+Z-P B +4.34599 [+4.18890, +4.48951] halfwidth 0.15031 SE 0.05618 MDE80 0.19212
+W-P B +4.96517 [+4.80071, +5.12674] halfwidth 0.16302 SE 0.06098 MDE80 0.20857
+N-T L -0.03022 [-0.03124, -0.02924] halfwidth 0.00100 SE 0.00041 MDE80 0.00141
+abs mean position L gap +0.01486 [+0.01362, +0.01608] halfwidth 0.00123 SE 0.00047 MDE80 0.00160
+stratum all 6145 N-T L -0.03022 Z-P B +4.34599
+stratum actualD 1877 N-T L -0.03781 Z-P B +5.86392
+stratum actualN 2865 N-T L -0.02385 Z-P B +3.68710
+stratum actualT 1403 N-T L -0.03308 Z-P B +3.66071
+stratum len1 543 N-T L -0.05936 Z-P B +7.66138
+stratum len2 1912 N-T L -0.03512 Z-P B +5.35644
+stratum len3-5 3318 N-T L -0.02463 Z-P B +3.51164
+stratum len6+ 372 N-T L -0.01233 Z-P B +1.75492
+stratum before 5595 N-T L -0.03064 Z-P B +4.42263
+stratum notBefore 550 N-T L -0.02596 Z-P B +3.56636
+stratum firstHalf 3172 N-T L -0.02999 Z-P B +4.36386
+stratum secondHalf 2973 N-T L -0.03046 Z-P B +4.32691
+identity direction test 0 small by ±0.05 band True zero excluded True
+CONTRASTS OFF e L (nats), B (pp); individual changes in pp
+N-T L -0.03062 [-0.03174, -0.02954] B +0.17264 [+0.13882, +0.20423] LF -0.13041 ~ +0.30305
+D-N L -0.10032 [-0.10295, -0.09751] B -1.42629 [-1.46874, -1.38333] LF -0.82948 ~ -0.59681
+D-T L -0.13093 [-0.13438, -0.12727] B -1.25365 [-1.30955, -1.19667] LF -0.95989 ~ -0.29376
+A-P L -0.00400 [-0.00676, -0.00095] B -0.11865 [-0.16347, -0.06567] LF +0.04131 ~ -0.15996
+Z-A L +0.13580 [+0.13095, +0.14053] B +4.61172 [+4.43467, +4.78332] LF +1.90460 ~ +2.70711
+Z-P L +0.13180 [+0.12854, +0.13494] B +4.49307 [+4.33666, +4.64015] LF +1.94591 ~ +2.54716
+Z-D L +0.20827 [+0.20314, +0.21320] B +5.36786 [+5.18537, +5.53654] LF +2.52042 ~ +2.84744
+Z-N L +0.10795 [+0.10515, +0.11066] B +3.94157 [+3.79685, +4.07704] LF +1.69094 ~ +2.25063
+Z-T L +0.07734 [+0.07527, +0.07932] B +4.11421 [+3.96955, +4.26123] LF +1.56053 ~ +2.55368
+W-P L +0.14137 [+0.13729, +0.14520] B +5.13430 [+4.96814, +5.30222] LF +2.22660 ~ +2.90770
+U-V L -0.00225 [-0.00586, +0.00131] B -0.02814 [-0.12232, +0.06291] LF -0.01688 ~ -0.01126
+vocabulary L -0.03062 [-0.03174, -0.02954] B +0.17264 [+0.13882, +0.20423] LF -0.13041 ~ +0.30305
+query L -0.00000 [-0.00000, +0.00000] B +0.00000 [-0.00000, +0.00000] LF -0.00000 ~ -0.00000
+N-T geometric odds 0.969848 mean |L|=0.03066
+U-V geometric odds 0.997752 mean |L|=0.07972
+shared N-T L first -0.02769 [-0.02873, -0.02672] second -0.01235 [-0.01303, -0.01170]
+Z-P B +4.49307 [+4.33666, +4.64015] halfwidth 0.15174 SE 0.05938 MDE80 0.20307
+W-P B +5.13430 [+4.96814, +5.30222] halfwidth 0.16704 SE 0.06441 MDE80 0.22030
+N-T L -0.03062 [-0.03174, -0.02954] halfwidth 0.00110 SE 0.00043 MDE80 0.00147
+abs mean position L gap +0.01534 [+0.01417, +0.01659] halfwidth 0.00121 SE 0.00046 MDE80 0.00157
+stratum all 6145 N-T L -0.03062 Z-P B +4.49307
+stratum actualD 1877 N-T L -0.03769 Z-P B +6.02941
+stratum actualN 2865 N-T L -0.02357 Z-P B +3.76164
+stratum actualT 1403 N-T L -0.03556 Z-P B +3.93128
+stratum len1 543 N-T L -0.06078 Z-P B +7.96369
+stratum len2 1912 N-T L -0.03695 Z-P B +5.70583
+stratum len3-5 3318 N-T L -0.02409 Z-P B +3.52897
+stratum len6+ 372 N-T L -0.01219 Z-P B +1.79280
+stratum before 5595 N-T L -0.03105 Z-P B +4.57523
+stratum notBefore 550 N-T L -0.02619 Z-P B +3.65726
+stratum firstHalf 3172 N-T L -0.03050 Z-P B +4.52786
+stratum secondHalf 2973 N-T L -0.03074 Z-P B +4.45594
+identity direction test 0 small by ±0.05 band True zero excluded True
+equal-c match count 28 of 39; limit 1/39, position gap positive True
+D187 decision common, identity, special True False False
+D187 PARTIALLY SUPPORTED 1/3. Common lower bound >1.00 pp and W-P positive (each individual reduction positive). No pooled LF-vs-~ identity beyond ±0.05 nat. Selectivity fails. No scored deviations affecting result.
+Compared numerical summary cells: 2020 (excludes separate strata, matched directions, supplement, hashes, corpus, coverage and crosswalk checks).
+Inputs unchanged including D187 source directory, both preregs and original weights. All checks PASS.

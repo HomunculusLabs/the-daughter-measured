@@ -1,0 +1,29 @@
+GEN_PRE 2026-12-27T12:56:34-05:00
+GEN_PRE PREREG.md sha256 65ad7fb42df5d971a91ac2d1efa2cf79807036652d29832fc51bd77dcb76226f
+GEN_PRE model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GEN_PRE config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+GEN_PRE daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+GEN_PRE common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+GEN_PRE stream.py sha256 778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+GEN_PRE cuts-C.tsv sha256 ea3f5ab5f63ff7cf3d3cda2e0245fe88f2bf035ea05d36f913f8991f3ce0ee08
+GEN_PRE generate.py sha256 c232963dca079691003a8e12be6f9281a33792738d2a17c18d30071b0802fa3f
+model stock EIM-1 2.16.0+cpu torch.float64 cpu nice 15 threads 1
+D171 L1 n97 >= 0.714310359104622 target 相; seeds 1971710000..1971734575; 24576 stock poems, ~ + 80 draws at T=0.85 id 1 blocked, inputs 0..79, total=1966080
+GENERATION PASS all positions vs stock max abs logP 1.4210854715202004e-14 n97 9.43689570931383e-16 min |a-C| 0.00014304577599666413 generate byte matches [1971710000, 1971722288, 1971734575]
+all calls 2260 correct 1985 targets 2353 false alarms 275 by cue '不':139,'我':115,'看':6,'的':4,'時':3,'聽':3,'得':2,'初':2,'你':1
+stock rows for matching 166361 counts [('相', 2353, 1985), ('不', 5974, 139), ('我', 158034, 115)]
+poem.txt stock excluded seed 20261227
+ARCHIVE poem.txt sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+ARCHIVE poems.jsonl.gz sha256 e0753566d2eda2a88742ee6cf71526ef864bee0eb53c26589ee3163e02fd4729
+ARCHIVE eligibility.tsv.gz sha256 d95061ab0030e32ca4d9212fcf7301a8cc7ab309eec1d550c89b45beb6bac816
+GEN_POST 2026-12-27T13:02:16-05:00
+GEN_POST PREREG.md sha256 65ad7fb42df5d971a91ac2d1efa2cf79807036652d29832fc51bd77dcb76226f
+GEN_POST model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GEN_POST config.json sha256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+GEN_POST daughter.py sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+GEN_POST common.py sha256 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+GEN_POST stream.py sha256 778fb406e17491aed237bbcf0b5db92b26ea651d2e44bdb5f3277c643c8da834
+GEN_POST cuts-C.tsv sha256 ea3f5ab5f63ff7cf3d3cda2e0245fe88f2bf035ea05d36f913f8991f3ce0ee08
+GEN_POST generate.py sha256 c232963dca079691003a8e12be6f9281a33792738d2a17c18d30071b0802fa3f
+elapsed sampling 340.51s
+GEN_COMPLETE PASS

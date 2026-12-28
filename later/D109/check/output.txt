@@ -1,0 +1,169 @@
+D109-v | fresh-instance same-model verification; independent code, fixed sample
+2026-12-27T11:36:45-05:00 begin replay D109-v
+daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+20261227-burn-D109/PREREG.md 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+20261227-burn-D109-v/PREREG.md fbd17e925a1de7d9dda1ba55232ce7ed3e1858e3d09c5275805ad7f21eb52445 PASS
+daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS
+source output hash 67d03cd7c9e6025cd645323fa06b80f4e77012d0a3e3e0939c441a55848455be
+snapshot original files 21 source_sha256.json
+source pin matched output PREREG.md 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3
+source pin matched output ADDENDUM.md 39ba804af29d1692f9bcbe983d7a01022035f2f7ef35ae2dc042db0f409394db
+source pin matched output prepare.py 55a0e218b89fc6ed9b93b2cf320bc6c56972880837b027380af8e02ebc76b638
+source pin matched output d26_draw.py b9380445c1f9b56d1d4f95646368acc9534749132d817a8173296a2019eaad7c
+source pin matched output new.jsonl.gz 6e436e0303549624ab70389e9c558c7a240fabc589315a7ec21ce8b32df5b003
+source pin matched output poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+source pin matched output analyze.py 40a127fb18d71002998a3fb7a9c4977c3db2cba01a062d79f11dc5219f40d5e0
+source pin matched output prefixes.tsv dbb2dca020a519867b0d3987e5235a49b0ae7f7507db39664892ebd3d95fe9da
+source pin matched output subsets.tsv 3ca00a5ee1abdad422c874b1279665b8e49051919e129563fc97bde1b3e0f66c
+source pin matched output sites.tsv 3a84d163478d6ca2d5d40f0fc4217a4f0a7c0c2e30ffb8114571da4f334caa75
+source pin matched output characters.tsv 05b2986779fbc7df6c78237197952aa7da25a52a403ea3669972da5508045579
+time order by mtime sizing.py PREREG.md preparation-attempt1.txt ADDENDUM.md d26_draw.py new.jsonl.gz ready.json output.txt brief.md ; pinned calibration before draw; sampler byte-identical; ready and output header match
+D26-repl fresh calibration pins f927984137853491f48e1be635127b754b1e2a666cc8d58102ee2a9fe1b8ba12 35aecac33586a61777fb3f9b7316011a13b9c79de8958b9c3222db898778bf78
+torch 2.16.0+cpu cpu torch.float64 threads 1 interop 1 nice 15
+prompt ~ T=0.85 blocked id 1 steps 80 seeds 2109100001 2109114400 poems 14400 first 疼 244 at position 1 0 at 80 3 primary 241 distinct 241
+explicit stock generate matches 9 spread incl hits and excluded endings; poem.txt exact date seed 20261227
+stock replayed 4800 elapsed 19.37
+stock replayed 9600 elapsed 37.86
+stock replayed 14400 elapsed 56.84
+PASS fresh stock teacher-forced seeded draws 1152000 mismatches 0; compressed archive + prefixes.tsv agree
+2026-12-27T11:37:42-05:00 end replay D109-v
+daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+20261227-burn-D109/PREREG.md 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+20261227-burn-D109-v/PREREG.md fbd17e925a1de7d9dda1ba55232ce7ed3e1858e3d09c5275805ad7f21eb52445 PASS
+daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS
+source output hash 67d03cd7c9e6025cd645323fa06b80f4e77012d0a3e3e0939c441a55848455be
+2026-12-27T11:39:33-05:00 begin direct recomputation D109-v
+daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+20261227-burn-D109/PREREG.md 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+20261227-burn-D109-v/PREREG.md fbd17e925a1de7d9dda1ba55232ce7ed3e1858e3d09c5275805ad7f21eb52445 PASS
+daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS
+source output hash 67d03cd7c9e6025cd645323fa06b80f4e77012d0a3e3e0939c441a55848455be
+torch 2.16.0+cpu cpu torch.float64 threads 1 interop 1 nice 15
+active rows [10, 11, 31, 45, 79, 87] D26-repl proxy PERSON 你妳我他她吾汝君自人誰兒女童姊姐娘妹 length 18 T=1 unmasked ＊
+Known-answer internal, external, opposing boundary and mixed-flow controls PASS
+D26-repl archived calibration 300 HURT PERSON +0.46 TV 6.19 pp
+D26-repl archived calibration 300 tag45 PERSON -2.07 TV 4.12 pp
+D26-repl seeded site selection and paired effects PASS; worst pp 1.127986593019159e-13
+stock + raw joint logits all modes: 42 cuts including 8 hurt subsets; max reconstruction error 3.3306690738754696e-16 mass error 1.5543122344752192e-15
+SENSITIVITY ON 1..80 n 244 TV=5.832 P=2.178 C=1.513 B=2.141 D=0.761 cancel=1.379 P%=37.344
+SENSITIVITY ON 2..79 n 241 TV=5.859 P=2.197 C=1.519 B=2.144 D=0.748 cancel=1.396 P%=37.494
+largest complement loss all-site mean ON 。 1.2252 pp
+ranking ON TV 5.859 rank 20 of 20 other 19 range 6.563 21.071
+ranking ON absD 0.748 rank 1 of 20 other 19 range 2.332 19.814
+ranking ON P% 37.494 rank 1 of 20 other 19 range 3.521 27.089
+ranking ON B 2.144 rank 20 of 20 other 19 range 3.317 19.814
+ranking ON cancel 1.396 rank 1 of 20 other 19 range 0.000 0.985
+ranking ON canB% 65.112 rank 1 of 20 other 19 range 0.000 29.708
+SENSITIVITY OFF 1..80 n 244 TV=5.519 P=2.329 C=1.409 B=1.781 D=0.102 cancel=1.680 P%=42.196
+SENSITIVITY OFF 2..79 n 241 TV=5.556 P=2.347 C=1.416 B=1.793 D=0.109 cancel=1.684 P%=42.248
+largest complement loss all-site mean OFF 。 0.6630 pp
+ranking OFF TV 5.556 rank 20 of 20 other 19 range 6.052 19.804
+ranking OFF absD 0.109 rank 1 of 20 other 19 range 2.605 18.816
+ranking OFF P% 42.248 rank 1 of 20 other 19 range 2.483 28.604
+ranking OFF B 1.793 rank 20 of 20 other 19 range 3.150 18.816
+ranking OFF cancel 1.684 rank 1 of 20 other 19 range 0.000 0.545
+ranking OFF canB% 93.939 rank 1 of 20 other 19 range 0.000 17.293
+PASS sites.tsv 20496 rows all columns incl sensitivities; max error 2.1194157540094238e-13 subsets.tsv 84 rows + printed table and ranks; max error 4.121147867408581e-13 characters.tsv 768 rows; max error 7.105427357601002e-15
+paired resamples 5000 seed 1091227 n 241 pointwise 95% unless marked, controls can pass or fail at 50%
+prior sizing n expectation 249.12 registered minimum 120 binary near-half approximate pp halfwidth at actual n 6.313
+HURT ON TV 5.859 [5.430, 6.280]
+HURT ON P 2.197 [1.967, 2.436]
+HURT ON C 1.519 [1.355, 1.689]
+HURT ON B 2.144 [1.874, 2.430]
+HURT ON D +0.748 [+0.366, +1.125]
+HURT ON intoP 1.446 [1.202, 1.701]
+HURT ON outP 0.698 [0.495, 0.930]
+HURT ON Pmin 1.139 [0.948, 1.341]
+HURT ON absD 0.748 [0.366, 1.125]
+HURT ON cancel 1.396 [0.989, 1.861]
+HURT ON P% 37.494 [34.288, 40.841]
+HURT ON C% 25.924 [23.612, 28.400]
+HURT ON B% 36.582 [33.232, 39.932]
+HURT ON absD% 12.763 [6.199, 19.042]
+HURT ON cancel% 23.819 [17.198, 31.183]
+HURT ON Pmin% 19.439 [16.529, 22.581]
+HURT ON canB% 65.112 [48.174, 83.206]
+HURT ON P-B +0.053 [-0.307, +0.420]
+ON D 90% +0.748 [+0.423, +1.063] inside (-2,+2) pp
+ON within majority REFUTED cancellation majority INCONCLUSIVE
+ON unrounded mean TV 5.859470783275597 ratio-of-means 37.493758209367115
+audit only ON leave-one-poem-out share range 37.009 37.842 jackknife SE percentage points 1.677 distance from majority in SE 7.46
+ON 你/我 opposite 214 of 241 possible match 1.761 [1.541, 1.993] % of P 80.138 [77.300, 82.749] % of TV 30.047 [27.028, 33.149]
+factor ON 31 signed interaction +0.606 [+0.435, +0.784]
+factor ON 45 signed interaction -1.570 [-1.928, -1.229]
+factor ON 87 signed interaction +0.829 [+0.660, +1.004]
+factor ON 31,45 signed interaction +1.264 [+1.143, +1.386]
+factor ON 31,87 signed interaction -0.914 [-0.994, -0.837]
+factor ON 45,87 signed interaction +0.577 [+0.493, +0.664]
+factor ON 31,45,87 signed interaction -0.045 [-0.107, +0.018]
+ON mixed singleton signs 205 of 241 opposition 2.341 [1.981, 2.728]
+ON sum of individual D -0.135 [-0.488, +0.210] observed minus sum +0.883 [+0.733, +1.038]
+ON raw joint score addition D +0.310 [-0.027, +0.633] remaining after normalization +0.438 [+0.309, +0.571]
+HURT OFF TV 5.556 [5.160, 5.956]
+HURT OFF P 2.347 [2.122, 2.586]
+HURT OFF C 1.416 [1.258, 1.578]
+HURT OFF B 1.793 [1.567, 2.039]
+HURT OFF D +0.109 [-0.229, +0.434]
+HURT OFF intoP 0.951 [0.792, 1.114]
+HURT OFF outP 0.842 [0.618, 1.090]
+HURT OFF Pmin 1.319 [1.128, 1.521]
+HURT OFF absD 0.109 [0.006, 0.436]
+HURT OFF cancel 1.684 [1.236, 1.948]
+HURT OFF P% 42.248 [38.815, 45.536]
+HURT OFF C% 25.484 [23.238, 27.806]
+HURT OFF B% 32.268 [29.176, 35.459]
+HURT OFF absD% 1.956 [0.116, 7.883]
+HURT OFF cancel% 30.312 [22.718, 34.085]
+HURT OFF Pmin% 23.746 [20.721, 26.899]
+HURT OFF canB% 93.939 [74.512, 99.648]
+HURT OFF P-B +0.555 [+0.215, +0.879]
+OFF D 90% +0.109 [-0.178, +0.384] inside (-2,+2) pp
+OFF within majority REFUTED cancellation majority SUPPORTED
+OFF unrounded mean TV 5.556280075939896 ratio-of-means 42.2481987929563
+audit only OFF leave-one-poem-out share range 41.865 42.730 jackknife SE percentage points 1.699 distance from majority in SE 4.56
+OFF 你/我 opposite 217 of 241 possible match 1.884 [1.672, 2.102] % of P 80.257 [77.705, 82.396] % of TV 33.907 [30.731, 36.962]
+factor OFF 31 signed interaction +0.557 [+0.419, +0.697]
+factor OFF 45 signed interaction -1.697 [-2.031, -1.387]
+factor OFF 87 signed interaction +0.519 [+0.383, +0.660]
+factor OFF 31,45 signed interaction +1.159 [+1.050, +1.270]
+factor OFF 31,87 signed interaction -0.820 [-0.884, -0.757]
+factor OFF 45,87 signed interaction +0.450 [+0.375, +0.528]
+factor OFF 31,45,87 signed interaction -0.061 [-0.117, -0.007]
+OFF mixed singleton signs 213 of 241 opposition 2.076 [1.753, 2.420]
+OFF sum of individual D -0.620 [-0.943, -0.318] observed minus sum +0.728 [+0.592, +0.872]
+OFF raw joint score addition D -0.200 [-0.504, +0.087] remaining after normalization +0.309 [+0.195, +0.423]
+PAIRED OFF minus ON TV -0.303 [-0.471, -0.135]
+PAIRED OFF minus ON P +0.150 [+0.030, +0.260]
+PAIRED OFF minus ON C -0.103 [-0.150, -0.060]
+PAIRED OFF minus ON B -0.351 [-0.507, -0.197]
+PAIRED OFF minus ON D -0.639 [-0.790, -0.495]
+PAIRED OFF minus ON P% +4.754 [+3.003, +6.543]
+PAIRED OFF minus ON cancel +0.289 [-0.125, +0.384]
+PAIRED OFF minus ON canB% +28.827 [+5.259, +33.518]
+PAIRED OFF minus ON residual D -0.154 [-0.200, -0.110]
+D109 PRIMARY REFUTED. Paired bootstrap / raw-score / interaction / rank checks PASS.
+2026-12-27T11:39:51-05:00 end direct recomputation D109-v
+daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS
+20261227-burn-D109/PREREG.md 1ea86146947c08095f98204f338e05d11ae53fd7f856acd6328b183d1eabffe3 PASS
+20261227-burn-D109-v/PREREG.md fbd17e925a1de7d9dda1ba55232ce7ed3e1858e3d09c5275805ad7f21eb52445 PASS
+daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb PASS
+source output hash 67d03cd7c9e6025cd645323fa06b80f4e77012d0a3e3e0939c441a55848455be
+PASS unchanged D109 source snapshot 21 files
+brief.md:2 numerals 1 | original output lines 6
+brief.md:4 numerals 109 | original output lines 296
+brief.md:10 numerals 31, 45, 87, 14400, 244, 3, 241 | original output lines 7, 7, 7, 42, 42, 42, 42
+brief.md:12 numerals 5.859 | original output lines 167
+brief.md:16 numerals 2.197, 37.494 | original output lines 168, 177
+brief.md:17 numerals 1.519, 25.924 | original output lines 169, 178
+brief.md:18 numerals 2.144, 36.582 | original output lines 170, 179
+brief.md:20 numerals 95, 34.288, 40.841, 50, +0.053, -0.307, +0.420, 214, 241, 80.138, 30.047 | original output lines 165, 177, 177, 296, 184, 184, 184, 219, 219, 218, 218
+brief.md:22 numerals 1.446, 0.698, 2.144, 1.396, +0.748, 90, +0.423, +1.063, -2, +2, 65.112, 48.174, 83.206 | original output lines 172, 173, 170, 176, 171, 185, 185, 185, 185, 185, 183, 183, 183
+brief.md:24 numerals 31, 45, 87, +0.606, -1.570, +0.829, 205, 241, -0.135, +0.748, +0.883, +0.733, +1.038 | original output lines 192, 193, 194, 192, 193, 194, 200, 200, 214, 214, 215, 215, 215
+brief.md:26 numerals +1.264, 31, 45, -0.914, 31, 87, +0.577, 45, 87, -0.045, -0.107, +0.018, +0.310, +0.438, +0.309, +0.571 | original output lines 195, 195, 195, 196, 196, 196, 197, 197, 197, 198, 198, 198, 217, 217, 217, 217
+brief.md:28 numerals 5.556, 42.248, 38.815, 45.536, +0.109, -0.639, -0.790, -0.495, +0.728, 20, 19, 27.089 | original output lines 227, 237, 237, 237, 231, 291, 291, 291, 275, 143, 150, 146
+brief.md:30 numerals 0.85, 1, 5000, 95, 8, 26, 300 | original output lines 13, 43, 165, 165, 46, 8, 8
+brief.md:38 numerals 1.2252, 0.6630 | original output lines 225, 285
+index_line.txt:1 numerals 109, 241, 5.859, 37.494, 42.248, 2.144, 1.396, +0.748, -0.135 | original output lines 296, 42, 167, 177, 237, 170, 176, 171, 214
+followups.json:4 numerals 109, 31, 45, 87, 1.2252, 0.6630, +0.748, +0.109 | original output lines 296, 7, 7, 7, 225, 285, 171, 231
+Complete contextual numeric crosswalk PASS (including metadata and identifiers) {'brief.md': 90, 'index_line.txt': 9, 'followups.json': 8} total 107
+Source snapshot and before/after weights PASS 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

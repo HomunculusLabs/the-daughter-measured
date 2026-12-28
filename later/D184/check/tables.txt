@@ -1,0 +1,83 @@
+TABLES initial weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+D114 disjoint seeds 3072 tripled stock / gate 45 41 D184 projected G positives 218.67
+checked free.tsv rows 68273 including primary arm records 65536 extra.jsonl pairs 1210 all first differences legal
+月兒 G risk seeds 541 full S G T R [197, 175, 17, 118] exposed S G T R [183, 175, 17, 118] T,R,TR changed texts [221, 183, 213] support True
+月影 G risk seeds 211 full S G T R [51, 26, 4, 17] exposed S G T R [47, 26, 4, 17] T,R,TR changed texts [80, 78, 78] support True
+我也 G risk seeds 188 full S G T R [89, 30, 8, 18] exposed S G T R [68, 30, 8, 18] T,R,TR changed texts [107, 96, 85] support True
+一年 G risk seeds 270 full S G T R [139, 60, 5, 26] exposed S G T R [103, 60, 5, 26] T,R,TR changed texts [163, 137, 111] support True
+triple stanzas (not poems) {'S': 204, 'G': 181, 'T': 17, 'R': 121}
+free fields ['trip', 'other', 'contains', 'moonreturn', 'refrain', 'otherreturn', 'anyreturn', 'other_n', 'contains_n', 'moon_n', 'otherret_n']
+S all [197, 4364, 8406, 379, 2828, 316, 6654, 6710, 15339, 3657, 329] exposed [183, 285, 370, 166, 85, 38, 314, 626, 983, 1654, 40]
+G all [175, 4409, 8530, 393, 2816, 323, 6710, 6874, 15710, 3625, 337] exposed [175, 319, 391, 184, 81, 41, 328, 751, 1109, 1720, 42]
+T all [17, 4359, 8512, 388, 2826, 317, 6709, 6646, 15494, 3328, 331] exposed [17, 269, 373, 179, 91, 35, 327, 523, 893, 1423, 36]
+R all [118, 4388, 8523, 394, 2820, 322, 6708, 6776, 15605, 3521, 337] exposed [118, 298, 384, 185, 85, 40, 326, 653, 1004, 1616, 42]
+exact matches other T G loss gain seeds-losing 509 130 8 96
+exact matches other R G loss gain seeds-losing 509 84 27 61
+exact matches contains T G loss gain seeds-losing 847 172 60 111
+exact matches contains R G loss gain seeds-losing 847 125 63 75
+exact matches moonreturn T G loss gain seeds-losing 184 19 14 19
+exact matches moonreturn R G loss gain seeds-losing 184 13 14 13
+exact matches refrain T G loss gain seeds-losing 86 12 25 12
+exact matches refrain R G loss gain seeds-losing 86 14 20 14
+exact matches otherreturn T G loss gain seeds-losing 42 12 6 12
+exact matches otherreturn R G loss gain seeds-losing 42 5 5 5
+exact matches anyreturn T G loss gain seeds-losing 504 68 74 53
+exact matches anyreturn R G loss gain seeds-losing 504 57 60 47
+paired seed bootstrap 95% percentile 4000 stream 184550184 evaluation N 16384 expected G 178.8531
+月兒 S->G retained 146/197 incidence ratio 88.83% loss 11.17%
+lost=51 new=29 discordant=80 p=0.018316098 gross WilsonU/10000=39.15298
+月兒 G->T retained 16/175 incidence ratio 9.71% loss 90.29%
+lost=159 new=1 discordant=160 p=2.2032134e-46 gross WilsonU/10000=110.47796
+月兒 G->R retained 107/175 incidence ratio 67.43% loss 32.57%
+lost=68 new=11 discordant=79 p=3.544561e-11 gross WilsonU/10000=50.62386
+月兒 R->T retained 17/118 incidence ratio 14.41% loss 85.59%
+lost=101 new=0 discordant=101 p=7.8886091e-31 gross WilsonU/10000=72.55134
+月影 S->G retained 21/51 incidence ratio 50.98% loss 49.02%
+lost=30 new=5 discordant=35 p=2.2361521e-05 gross WilsonU/10000=24.68760
+月影 G->T retained 4/26 incidence ratio 15.38% loss 84.62%
+lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+月影 G->R retained 15/26 incidence ratio 65.38% loss 34.62%
+lost=11 new=2 discordant=13 p=0.022460938 gross WilsonU/10000=10.96717
+月影 R->T retained 4/17 incidence ratio 23.53% loss 76.47%
+lost=13 new=0 discordant=13 p=0.00024414062 gross WilsonU/10000=12.46950
+我也 S->G retained 25/89 incidence ratio 33.71% loss 66.29%
+lost=64 new=5 discordant=69 p=4.119231e-14 gross WilsonU/10000=47.93847
+我也 G->T retained 8/30 incidence ratio 26.67% loss 73.33%
+lost=22 new=0 discordant=22 p=4.7683716e-07 gross WilsonU/10000=19.02787
+我也 G->R retained 15/30 incidence ratio 60.00% loss 40.00%
+lost=15 new=3 discordant=18 p=0.0075378418 gross WilsonU/10000=13.95183
+我也 R->T retained 7/18 incidence ratio 44.44% loss 55.56%
+lost=11 new=1 discordant=12 p=0.0063476562 gross WilsonU/10000=10.96717
+一年 S->G retained 38/139 incidence ratio 43.17% loss 56.83%
+lost=101 new=22 discordant=123 p=2.7383052e-13 gross WilsonU/10000=72.55134
+一年 G->T retained 5/60 incidence ratio 8.33% loss 91.67%
+lost=55 new=0 discordant=55 p=5.5511151e-17 gross WilsonU/10000=41.86671
+一年 G->R retained 21/60 incidence ratio 43.33% loss 56.67%
+lost=39 new=5 discordant=44 p=1.4051625e-07 gross WilsonU/10000=30.94060
+一年 R->T retained 5/26 incidence ratio 19.23% loss 80.77%
+lost=21 new=0 discordant=21 p=9.5367432e-07 gross WilsonU/10000=18.31125
+survival G/S 0.88832 [0.80612, 0.97790]
+bar 0.6 lower > 0.5 True
+A open T loss 0.88634 [0.88079, 0.89172]
+bar 0.5 lower > 0.35 True
+A open V loss 0.81269 [0.80512, 0.82002]
+bar 0.5 lower > 0.35 True
+end V loss 0.27398 [0.26843, 0.27936]
+bar 0.2 lower > 0.1 True
+B free T loss 0.90286 [0.85635, 0.94479]
+bar 0.5 lower > 0.35 True
+free R loss 0.32571 [0.24277, 0.40742]
+C specificity 0.57714 [0.49689, 0.66071]
+bar 0.05 lower > 0 True
+A B C survival and material endings PASS; vocabulary sufficient False superiority OPEN; close 0 required 2
+other T-G per 10000 -30.51758 [-39.06250, -21.97266]
+lost=50 new=0 discordant=50 p=1.7763568e-15 gross WilsonU/10000=38.47290
+other G 4409 T 4359 preservation False
+moonreturn T-G per 10000 -3.05176 [-9.76562, 3.66211]
+lost=19 new=14 discordant=33 p=0.48685024 gross WilsonU/10000=16.87035
+moonreturn G 393 T 388 preservation False
+refrain T-G per 10000 6.10352 [0.00000, 12.81738]
+lost=9 new=19 discordant=28 p=0.087158553 gross WilsonU/10000=9.43942
+refrain G 2816 T 2826 preservation True
+planned approximate 80% MDE per 10000 with .002 discordance 9.78 realized paired MDE scale 17.13964 observed R-T 61.64551 specificity exact two-sided p 7.8886091e-31
+ALL TABLES PASS weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd

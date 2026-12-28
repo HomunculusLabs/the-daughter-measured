@@ -1,0 +1,170 @@
+D121-v same-model independent implementation check, not a fresh-sample replication
+D121 run 20261227-burn-D121; verification run 20261227-burn-D121-v
+worker output.txt dd6cb11295393a6d69dfe82f517fea0e7c2e1b7c24516d3bcb2b1b49cce9dba6
+hashes in source verified 21 and 3 component logs literal in output
+D121 prereg 041e93c87f2e58a7568a2cd598c79e393528783eb3f4651ff767345eb11a1fcf occurrences 8
+mtime PREREG.md 2026-12-27T11:49:23-05:00
+mtime engine.py 2026-12-27T11:50:55-05:00
+mtime writer.log 2026-12-27T11:56:43-05:00
+mtime rollouts.jsonl.gz 2026-12-27T11:56:43-05:00
+mtime local.log 2026-12-27T11:59:02-05:00
+mtime pages.log 2026-12-27T12:00:35-05:00
+mtime NOTES.md 2026-12-27T12:01:58-05:00
+mtime brief.md 2026-12-27T12:04:50-05:00
+brief.md 5e0c1cc9c31d2548eddbf5cc67aa1cb81b9cac13855cc7a9433ba9660d05187c numeric tokens 109 missing from original output []
+index_line.txt ac413ea1d501d72cd90842b3f4f68352c3e054a262d3aebd2ef80e14a7faca39 numeric tokens 14 missing from original output []
+followups.json 449e4871bacc3b26cb9f249c2626d2340ef3aa8906a4b2c2c1355067e924f3a8 numeric tokens 1 missing from original output []
+followups valid 1 Does a stanza break still damp 愛你 after the next opener is held fixed?
+weight 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 worker PREREG 041e93c87f2e58a7568a2cd598c79e393528783eb3f4651ff767345eb11a1fcf audit PREREG 16aabd9c3df52b8995df172260ed1c2b14c8e6e1617ee312421fbe32eed86077
+D121-v 2.16.0+cpu torch.float64 temperature 0.85 ~ + 80, CPU threads 1 nice 15
+0.1 s poem.txt stock seed 20261227 reproduced
+D74 none all total page entry completion: 1.46738 1.65851 0.19113 0.14806 0.02031 0.02276
+28.4 s D74 decomposition 6/6; stock/full-cut and forced-愛 checks max abs 2.3869795029440866e-15
+28.9 s B seeds checked 4 max score error 1.1102230246251565e-15 max law check error 2.3869795029440866e-15
+65.4 s B seeds checked 1024 max score error 5.329070518200751e-15 max law check error 2.3869795029440866e-15
+101.7 s B seeds checked 2048 max score error 5.329070518200751e-15 max law check error 2.3869795029440866e-15
+138.8 s B seeds checked 3072 max score error 5.329070518200751e-15 max law check error 2.3869795029440866e-15
+180.6 s B seeds checked 4096 max score error 6.217248937900877e-15 max law check error 2.3869795029440866e-15
+B independent path replay + all TSV fields 40960 trajectories, 15411 distinct length-80 histories, 20754 hybrid swaps, 3276800 next tokens; mismatches 0
+181.4 s generate() anchors on 3/3 seeds each, stock and knockout
+201.8 s A D53 stock replay 6531 poems, initial 4096 cases 2435 t=80 17 earlier 愛你 253 matched 2435 exact clocks and first-unused rule satisfied; last needed 53040057
+202.6 s A prefixes replayed 68 max law error 1.3322676295501878e-15
+221.3 s A prefixes replayed 1554 max law error 4.440892098500626e-15
+250.1 s A prefixes replayed 3060 max law error 4.440892098500626e-15
+281.6 s A prefixes replayed 4096 max law error 4.440892098500626e-15
+318.2 s A prefixes replayed 4870 max law error 4.440892098500626e-15
+318.2 s A prefix & conditional law, races, strata, stock restoration 4870 prefixes 38960 branches 1246720 tokens, mismatches 0; max law error 4.440892098500626e-15
+weight 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 worker PREREG 041e93c87f2e58a7568a2cd598c79e393528783eb3f4651ff767345eb11a1fcf audit PREREG 16aabd9c3df52b8995df172260ed1c2b14c8e6e1617ee312421fbe32eed86077
+318.2 s FULL REPLAY PASS
+
+Ablation L1H0 only. Site intervention restores stock history; free policies preserve modified keys. No model data written.
+Four contrasts; 98.75% normal intervals. Rounded z 2.498 unrounded 2.4977054744123737
+Planning check: D74 99% page [0.09208,0.20808] n=2048 implies SD 1.0189; SE at 4096 0.01592; quarter of 0.14806 0.037015
+
+A. local experiment, all cells checked from re-scored laws and paired branch text
+4870 site rows; 48 derived fields per site; worst error 6.106226635438361e-15
+First events 2435 in 4096 including final position 17 earlier non-period 愛你 at site 253
+Matched exact position and stanza age 2435 unmatched 0 unique source seeds 4870
+A arm first 愛你。 n 2435 32 draws, short=8, 2 repetitions
+p_cut < p_stock 2013 p_cut > p_stock 422
+count_literal_full                          0.035934 [0.019338, 0.052530] SE 0.006644
+p_stock 56.43% [55.39, 57.47]
+p_cut 45.12% [44.32, 45.91]
+any_f00 53.42% [51.87, 54.97]
+any_f10 54.70% [53.19, 56.21]
+any_f11 54.46% [52.94, 55.97]
+count_force~ 0.7643 [0.7278, 0.8007]
+count_force_g0 1.0204 [0.9800, 1.0609]
+count_f00 0.8734 [0.8395, 0.9073]
+count_f10 0.9036 [0.8695, 0.9376]
+count_f11 0.8990 [0.8648, 0.9331]
+count_closure_delta +0.0301 [+0.0240, +0.0362]
+short_closure_delta +0.0224 [+0.0189, +0.0259]
+count_full +0.0255 [+0.0192, +0.0318]
+count_nonclosure -0.0046 [-0.0069, -0.0023]
+count_closure_g1 +0.0278 [+0.0217, +0.0338]
+count_closure_delta per 100 +3.01 [+2.40, +3.62]
+i first-site closure F10-F00 > 0            0.030137 [0.024044, 0.036231] SE 0.002439
+DECISION i first-site closure F10-F00 > 0 SUPPORTED
+  paired n 2435 SD 0.120365 approx 80% detectable distance 0.008146 z relative to bar 12.3553
+  descriptive leave-one-seed-out: lower endpoint range 0.023759..0.024300, upper 0.035829..0.036437
+ii first-site total F11-F00 > 0             0.025526 [0.019211, 0.031841] SE 0.002528
+DECISION ii first-site total F11-F00 > 0 SUPPORTED
+  paired n 2435 SD 0.124742 approx 80% detectable distance 0.008442 z relative to bar 10.0976
+  descriptive leave-one-seed-out: lower endpoint range 0.018929..0.019477, upper 0.031452..0.032055
+followup premise: short-window change divided by full-window change (descriptive) 0.74280
+A arm control 。 n 2435 32 draws, short=8, 2 repetitions
+p_cut < p_stock 938 p_cut > p_stock 1497
+count_literal_full                          0.007187 [-0.003846, 0.018220] SE 0.004417
+p_stock 21.06% [20.43, 21.69]
+p_cut 21.74% [21.17, 22.32]
+any_f00 40.86% [39.27, 42.45]
+any_f10 40.80% [39.22, 42.38]
+any_f11 41.10% [39.52, 42.68]
+count_force~ 0.5366 [0.5057, 0.5674]
+count_force_g0 0.6464 [0.6119, 0.6808]
+count_f00 0.6210 [0.5899, 0.6521]
+count_f10 0.6198 [0.5887, 0.6508]
+count_f11 0.6258 [0.5947, 0.6570]
+count_closure_delta -0.0012 [-0.0031, +0.0006]
+short_closure_delta -0.0004 [-0.0013, +0.0004]
+count_full +0.0049 [+0.0017, +0.0080]
+count_nonclosure +0.0061 [+0.0035, +0.0086]
+count_closure_g1 -0.0012 [-0.0031, +0.0007]
+count_closure_delta per 100 -0.12 [-0.31, +0.06]
+A age/position matched, first-site minus other period:
+delta_p                                     -0.119894 [-0.126184, -0.113604] SE 0.002518
+count_closure_delta                         0.031352 [0.025022, 0.037682] SE 0.002534
+count_full                                  0.020667 [0.013674, 0.027660] SE 0.002799
+count_nonclosure                            -0.010685 [-0.014085, -0.007285] SE 0.001361
+count_g0_minus_~                            0.146376 [0.094155, 0.198596] SE 0.020905
+any_closure_delta                           0.013382 [0.010058, 0.016707] SE 0.001331
+short_closure_delta                         0.022809 [0.019254, 0.026364] SE 0.001423
+
+B. free experiment; counts from token text; expected effects from new forward pass
+strictly earlier mismatch when either had 愛你 3141/3481 90.23%
+C-only first divergences checked ~ vs non-~ at qualifying steps 2310
+none 1.4468 67.38% 53.81% 1.4871
+  raw, ever, break denominator, numerator: 5926 2760 4845 2607
+C 1.4873 67.38% 43.69% 1.5095
+  raw, ever, break denominator, numerator: 6092 2760 4994 2182
+R 1.4404 67.38% 53.92% 1.4881
+  raw, ever, break denominator, numerator: 5900 2760 4829 2604
+S 1.4775 67.38% 43.37% 1.5134
+  raw, ever, break denominator, numerator: 6052 2760 4950 2147
+E 1.6160 69.58% 53.29% 1.5993
+  raw, ever, break denominator, numerator: 6619 2850 5397 2876
+EC 1.6550 69.58% 42.11% 1.6152
+  raw, ever, break denominator, numerator: 6779 2850 5540 2333
+ER 1.6125 69.58% 53.72% 1.6018
+  raw, ever, break denominator, numerator: 6605 2850 5391 2896
+all 1.6501 69.58% 41.88% 1.6262
+  raw, ever, break denominator, numerator: 6759 2850 5544 2322
+Pre 1.5203 69.58% 54.07% 1.5319
+  raw, ever, break denominator, numerator: 6227 2850 5114 2765
+Post 1.5479 67.38% 42.25% 1.5655
+  raw, ever, break denominator, numerator: 6340 2760 5174 2186
+observed all - none +0.2034 [+0.1286, +0.2781]
+observed S alone +0.0308 [+0.0070, +0.0546]
+observed E alone +0.1692 [+0.0961, +0.2423]
+observed additional repeats +0.1814 [+0.1165, +0.2463]
+expected all - none +0.1832 [+0.1433, +0.2231]
+select 愛                                    0.019936 [0.015920, 0.023953] SE 0.001608
+complete 你                                  0.024136 [0.021745, 0.026528] SE 0.000958
+page                                        0.139151 [0.099544, 0.178759] SE 0.015856
+observed minus expected change              0.020145 [-0.032271, 0.072561] SE 0.020983
+page +0.1392 [+0.0995, +0.1788]
+page / expected 75.95% [70.39, 81.51]
+page S +0.0267 [+0.0184, +0.0349]
+S / page 19.17% [11.87, 26.47]
+page E +0.1125 [+0.0735, +0.1514]
+E / page 80.83% [73.53, 88.13]
+page C +0.0220 [+0.0156, +0.0285]
+C / page 15.83% [9.83, 21.82]
+page R +0.0046 [-0.0003, +0.0096]
+R / page 3.34% [-0.24, 6.92]
+page Pre +0.0528 [+0.0180, +0.0876]
+Pre / page 37.94% [21.82, 54.06]
+page Post +0.0864 [+0.0686, +0.1041]
+Post / page 62.06% [45.94, 78.18]
+Substantial bar 25% of new page 0.034788; majority bar 50% 0.069576
+C less quarter -0.0128 [-0.0238, -0.0017]
+Pre less half -0.0168 [-0.0361, +0.0025]
+iii C - 0.25 page < 0                       -0.012761 [-0.023793, -0.001729] SE 0.004416
+DECISION iii C - 0.25 page < 0 SUPPORTED
+  paired n 4096 SD 0.282648 approx 80% detectable distance 0.014749 z relative to bar -2.8895
+  descriptive leave-one-seed-out: lower endpoint range -0.024189..-0.023282, upper -0.002235..-0.001330
+iv Pre - 0.50 page > 0                      -0.016784 [-0.036077, 0.002509] SE 0.007723
+DECISION iv Pre - 0.50 page > 0 UNRESOLVED
+  paired n 4096 SD 0.494298 approx 80% detectable distance 0.025793 z relative to bar -2.1731
+  descriptive leave-one-seed-out: lower endpoint range -0.036864..-0.035144, upper 0.001457..0.003230
+Post hoc only, compared against the marked addendum:
+Post minus S (S also cut, Pre intact) +0.0520 [+0.0299, +0.0741]
+E minus Pre (S intact, Pre also cut) +0.0674 [+0.0456, +0.0892]
+D121 3/4 SUPPORTED 1/4 UNRESOLVED
+SUPPORTED 3 REFUTED 0 UNRESOLVED 1
+receipt comparisons passed 250
+Scope: matched within-seed draws; text not carried cut state after A. Distinct local and all-site interventions. No unique path or majority inferred. Rounding and signs checked. Power only for the stated decision boundaries; iv remains open.
+Sources pinned at completion: dd6cb11295393a6d69dfe82f517fea0e7c2e1b7c24516d3bcb2b1b49cce9dba6 041e93c87f2e58a7568a2cd598c79e393528783eb3f4651ff767345eb11a1fcf 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Verifier scripts fc6b79f3b0c9a4127a24e7a81be9bed9721849567727cdd6bcd7ee99fe22a1e5 bd4bf59792ee75d1b90ee117e1ee5d2a9f48a0e08f3a684fcf595e8f8838c146
+AUDIT CHECKS PASS

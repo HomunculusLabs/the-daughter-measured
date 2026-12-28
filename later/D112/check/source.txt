@@ -1,0 +1,19 @@
+D112-v 2026-12-27; same-engine verifier. Source replay. PREREG.md a0e9c0e4f42cb78f4041f555b7d45b092803fd0f241ba0fd2f32af5efc14dcc9
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+load(threads=1), CPU, stock Daughter.forward. D53 digest fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+D35 sheets -> D35-reread entries 1107 distinct 1105 unpunctuated 1102 sha e7c56bad18ab4c84a37a5884aaedefa2b31a7405756cb6cd085ec93f37c75098
+D35 analyze.py: D11 BOOK 104800..105759, D23 ON/D35 OFF 260000..269599 and R1-3 300000..338399 below D53.
+D112 ritual replay exact seed 20261227 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D53 stock pointer ON, bare ~ temperature 0.85, 80 draws: 290000 seeds 53000001..53290000 exact replay 12 [53000001, 53003706, 53007042, 53014022, 53044828, 53093846, 53100000, 53144834, 53166627, 53200000, 53260505, 53290000]
+panel sources and offsets 419 boundary differences 106 word-only overlap D35 0
+fresh diagnostic sources and offsets 157 boundary differences 51 word-only overlap D35 0
+distinct selected D53 poem bodies 576 primary / fresh diagnostic seed overlap 0
+shape count 570124 old removed 115 primary candidates 120111 dual 474
+rescored via forward + NLL: primary 29668 dual 474 all groups checked 32
+main proposals 玉 56 Counter({'address': 56, 'bare': 36, 'suffix': 20})
+main proposals 月 56 Counter({'address': 56, 'bare': 36, 'suffix': 20})
+main proposals 花 56 Counter({'address': 56, 'bare': 36, 'suffix': 20})
+matching panel fields, order, and scores 419 max |delta lp| 8.881784197001252e-16 max clause repeats 3
+matching panel fields, order, and scores 240 max |delta lp| 8.881784197001252e-16 max clause repeats 3
+dual cells validated 12 controls repeated 83
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PASS source replay

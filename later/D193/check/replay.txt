@@ -1,0 +1,71 @@
+D193-v model replay; verifier PREREG e8ab4c4ba104e9d7f0195609c1b6538b36c448dbf9424b27134d170c7becb9fd
+original weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 stock code f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+source POSTHOC.md 39a57da735e110fd75197410efbf4bad11c647dfed05417e07b3dbcb251d6a84
+source PREREG.md c62f7beb8f803952abee1d605798d89fcb44975cad0ab0b88334fbd4f8d8f142
+source analyze.py 5eaeaefb59a00ef4e9d9ce85a55c68bfbca6f871f6e2164f2bd936b859483947
+source brief.md 1cd48688df535198362b401c34667b4d122618d2f4e5042371f4f273f129103b
+source conditioning.py 6ad73ddd92101552173262547c8d901b1e4a7a436427a4c24ebfbd0802dff136
+source design.py e2e3dae5023980e74bdcd75d0e74f304368526e6396b820604553ac3e8731c56
+source followups.json a7ee94f0e0972a00718f0862563c0999a75635b4a7f8e050653270bb6c088055
+source index_line.txt 9ad9dd8e9e8bd6122130780476adf07b6fa16743b6435522eed4c18aecfa513f
+source output.txt 3d24cc8391da5e87ebac33dbefe6e373d778b5cfc701128196e5c6171c7e61f5
+source poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+source receipts.py 4a50771d1c17c91987395f103a93ecfab9a032cf4cdd6cbd4f49136582509ca1
+source trace.tsv 9e34ada2f68e19067c4c1a2c4e76b34869467b2b25e1774958e3850b03c63807
+stock loaded CPU 2.16.0+cpu threads 1 torch.float64
+prefix layouts verified 6144 unique; missing seeds to rescreen 1713 range 193270001 193277857
+B and absent-cue proposals verified 6144 unique X 224 cells 1106
+replayed through q 15 probes 14048
+replayed through q 20 probes 28552
+replayed through q 25 probes 37584
+replayed through q 30 probes 43200
+replayed through q 35 probes 46728
+replayed through q 40 probes 49152
+ALL stopped seeds matched stock draws, all policies and probes {'gates': 55520, 'draws_eligible': 127202, 'variants_per_kernel': 133346, 'probe_pages': 49152}
+model and derived columns 31 per row, comparisons 190464
+max abs AA 0.000e+00
+max abs AB 0.000e+00
+max abs BA 0.000e+00
+max abs BB 0.000e+00
+max abs D 0.000e+00
+max abs Dstar 5.551e-17
+max abs H 0.000e+00
+max abs H4 1.110e-16
+max abs Hrev 0.000e+00
+max abs Hsham 0.000e+00
+max abs absD 0.000e+00
+max abs absDstar 5.551e-17
+max abs copyA 2.220e-16
+max abs cyclic_mean_raw 5.551e-16
+max abs flip 0.000e+00
+max abs g2 0.000e+00
+max abs gate_vs_stock 1.887e-15
+max abs joint_mass 1.110e-15
+max abs mirror 0.000e+00
+max abs noP 1.110e-16
+max abs noPQ 1.665e-16
+max abs noQ 1.110e-16
+max abs old 0.000e+00
+max abs on 0.000e+00
+max abs positive_injection 1.197e-16
+max abs power_vs_sampler 1.443e-15
+max abs raw_match 0.000e+00
+max abs recent 0.000e+00
+max abs shuf 7.772e-16
+max abs shuf2 7.216e-16
+max abs shuf_tv 7.772e-16
+max abs slot 0.000e+00
+max abs swap 7.772e-16
+max abs swap_conservation 1.110e-15
+max abs swap_tv 8.327e-16
+max abs uniform 1.332e-15
+max abs voc 1.797e-15
+D193 gate receipt 1.887e-15, replicated to source precision? True
+excluded seeds rechecked 64
+excluded seeds rechecked 576
+excluded seeds rechecked 1088
+excluded seeds rechecked 1600
+replayed screened 7857 stopped 6144 rejected {'bridge': 614, 'timeout': 1099}
+stock ritual text exactly matched seed 20261227 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+weights after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 all source digests stable
+REPLAY PASS {'gates': 55520, 'draws_eligible': 127202, 'variants_per_kernel': 133346, 'probe_pages': 49152, 'draws_ineligible': 49950} elapsed_s 104.1

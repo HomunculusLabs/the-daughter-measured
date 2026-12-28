@@ -1,0 +1,193 @@
+D107-v independent verification
+
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 PREREG.md 2ac476543a0dee43eeeedb1eaf769ed01d5713d9e1f552ecf7725ebaa59dc773
+sha256 ../20261227-burn-D107/PREREG.md 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+sha256 ../20261227-burn-D107/output.txt 90b5b36533a1667a6d7f76f7167b8bfd939229fe9276bcd4946115c6f8a44eb2
+Model 2.16.0+cpu cpu torch.float64 threads 1 nice 15
+Pinyin counts (last bin = other) [21, 11, 17, 15, 25, 4, 32, 23, 17, 19, 11, 21, 20, 44, 31, 24, 29, 12, 8]
+D15-repl first links, endings, pool, crossovers 9569 143670 342 8760
+Independent parse: none / 1 / 2 / 3+ Han Counter({('test', 3): 22043, ('fit', 3): 8321, ('test', 2): 7731, ('test', 1): 2884, ('fit', 2): 2870, ('fit', 1): 1056, ('test', 'none'): 110, ('fit', 'none'): 41})
+fit 11191 test 29774 disjoint seed ranges 1071227001 1071239288 1071239289 1071272056
+Independent support keys end / inside / overlap / longer compatible / used 10703 22915 2806 2783 2367
+retention ends 6168/14887 41.43%
+retention interiors 6439/14887 43.25%
+retention interior slots 10952/48207 22.72%
+retention matched 8152/29774 27.38%
+disjoint pairs 4076 matching to identical text before target 83 by lag [(3, 1556), (4, 1225), (5, 759), (6, 263), (7, 97), (8, 69), (9, 55), (10, 21), (11, 16), (12, 4), (13, 7), (14, 1), (15, 2), (17, 1)]
+fit all seed/slot/donor rows checked 36223 page x donor-pair jobs 11191
+test all seed/slot/donor rows checked 59548 page x donor-pair jobs 29774
+matched all seed/slot/donor rows checked 32608 page x donor-pair jobs 32608
+Independent unedited forward vs stock max |p difference| 9.992007221626409e-16
+anchor TV nonzero 17520 of 17520 mean 0.017322172
+anchor sound final other ratio 1.002766 1.004915 0.997862
+anchor exact final other ratio 7.935681 6.188556 1.282315
+fit TV nonzero 36223 of 36223 mean 0.019888230
+fit all finite table measurements checked 108669 max absolute discrepancy 2.194425197110661e-15 per column [1.1102230246251565e-15, 9.992007221626409e-16, 2.194425197110661e-15, 0.0, 0.0]
+test TV nonzero 59548 of 59548 mean 0.017586459
+test all finite table measurements checked 297740 max absolute discrepancy 2.220446049250313e-15 per column [1.3322676295501878e-15, 1.1102230246251565e-15, 1.9654416982817224e-15, 2.220446049250313e-15, 8.881784197001252e-16]
+test sound final other ratio 1.0024295 1.0058075 0.9966416
+test exact final other ratio 7.5661166 6.3734662 1.1871274
+matched TV nonzero 32608 of 32608 mean 0.017464762
+matched all finite table measurements checked 114128 max absolute discrepancy 2.0539125955565396e-15 per column [1.3877787807814457e-15, 1.5543122344752192e-15, 2.0539125955565396e-15, 1.9984014443252818e-15, 7.216449660063518e-16]
+matched sound final other ratio 1.0044193 1.0037531 1.0006637
+matched exact final other ratio 9.5022216 6.8683039 1.3834888
+stock generate 0.85 80 exact prefixes 12 ritual 20261227 exact
+stock conditional replay: poems 45056 draws 591342 mismatches 0
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 PREREG.md 2ac476543a0dee43eeeedb1eaf769ed01d5713d9e1f552ecf7725ebaa59dc773
+sha256 ../20261227-burn-D107/PREREG.md 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+sha256 ../20261227-burn-D107/output.txt 90b5b36533a1667a6d7f76f7167b8bfd939229fe9276bcd4946115c6f8a44eb2
+PASS: independent replay, reconstruction, matching, and numerical cells
+
+read fit/test poems and blocks 11191 29774 4076
+139 verified fit internal lag 2 n=9542 lift: 1.0039641 [1.0028749, 1.0049931]
+140 verified fit internal lag 3 n=8617 lift: 1.0044134 [1.0030696, 1.0056674]
+141 verified fit internal lag 4 n=5888 lift: 1.0055237 [1.0044563, 1.0065698]
+142 verified fit internal lag 5 n=3420 lift: 1.0059087 [1.0047809, 1.0070550]
+143 verified fit internal lag 6 n=2069 lift: 1.0027445 [1.0014308, 1.0041194]
+144 verified fit internal lag 7 n=1417 lift: 1.0038399 [1.0027392, 1.0050161]
+145 verified fit internal lag 8 n=1073 lift: 1.0027088 [1.0014824, 1.0039659]
+146 verified fit internal lag 9 n=821 lift: 1.0032860 [1.0018954, 1.0046605]
+147 verified fit internal lag 10+ n=3376 lift: 1.0007375 [1.0002841, 1.0012652]
+148 verified fit short 2–3 lift: 1.0042093 [1.0032583, 1.0051089]
+149 verified fit far 5+ lift: 1.0030829 [1.0025156, 1.0037208]
+150 verified fit short/far: 1.0011229 [1.0000334, 1.0021755]
+152 verified fit last two internal earlier: 1.0044331 [1.0033419, 1.0054712]
+153 verified fit last two internal later: 1.0048990 [1.0039775, 1.0058955]
+154 verified fit last two internal ratio: 0.9995364 [0.9982744, 1.0008053]
+Sensitivity only (paired delta approximation) fit short/far logSE 0.0005277433089947593 ratio 95% 1.0000878548355343 1.0021589318924125 nominal p 0.033464531123950335
+Test lag counts [2..9,10+] final then previous: [[0, 6670, 6862, 6435, 3505, 1921, 1183, 813, 2385], [6675, 6879, 6432, 3504, 1916, 1178, 809, 572, 1809]]
+158 verified test sound final: 1.0024295 [1.0019046, 1.0029692]
+159 verified test sound penultimate: 1.0058075 [1.0053048, 1.0063013]
+160 verified test sound ratio: 0.9966416 [0.9959537, 0.9973461]
+161 verified test exact final: 7.5661166 [7.0528987, 8.1371992]
+162 verified test exact penultimate: 6.3734662 [6.0750168, 6.7100661]
+163 verified test exact ratio: 1.1871274 [1.0927639, 1.2857293]
+164 verified lag-only forecast final: 1.0043119 [1.0037084, 1.0049199]
+165 verified lag-only forecast penultimate: 1.0042805 [1.0037091, 1.0048670]
+166 verified lag-only forecast ratio: 1.0000312 [0.9997794, 1.0002776]
+168 verified test D log observed: -0.0033641 [-0.0040545, -0.0026574]
+169 verified test P log predicted: 0.0000312 [-0.0002206, 0.0002776]
+170 verified test residual ratio exp(D-P): 0.9966104 [0.9958592, 0.9973790]
+171 verified test residual log D-P: -0.0033953 [-0.0041494, -0.0026244]
+172 verified test fraction P/D: -0.00929 [-0.08379, 0.06771]
+Sensitivity only (paired delta approximation) D logSE 0.0003505463223550836 ratio 95% 0.9959570325978517 0.9973265593181608 nominal p 8.253671187555317e-22
+174 verified X-weighted forecast ratio: 1.0000544 [0.9997953, 1.0003134]
+175 verified X-weighted forecast residual ratio: 0.9965873 [0.9958287, 0.9973484]
+176 verified test 2-Han final: 1.0001232 [0.9986446, 1.0016626]
+177 verified test 2-Han penultimate: 1.0055082 [1.0043732, 1.0066011]
+178 verified test 2-Han ratio: 0.9946444 [0.9929865, 0.9963998]
+179 verified forecast 2-Han ratio: 1.0005061 [0.9992984, 1.0016853]
+180 verified test 2-Han residual ratio: 0.9941413 [0.9921123, 0.9962417]
+181 verified test 3+-Han final: 1.0032913 [1.0028284, 1.0037652]
+182 verified test 3+-Han penultimate: 1.0058942 [1.0053488, 1.0064849]
+183 verified test 3+-Han ratio: 0.9974124 [0.9967187, 0.9980841]
+184 verified forecast 3+-Han ratio: 0.9998734 [0.9994762, 1.0003011]
+185 verified test 3+-Han residual ratio: 0.9975387 [0.9967325, 0.9983174]
+186 verified test 2-Han vs longer ratio of end/penultimate ratios: 0.9972249 [0.9953770, 0.9990771]
+189 verified matched sound final: 1.0044193 [1.0034977, 1.0053572]
+190 verified matched sound internal: 1.0037531 [1.0028594, 1.0047014]
+191 verified matched sound ratio: 1.0006637 [0.9999992, 1.0013345]
+192 verified matched sound log ratio: 0.0006635 [-0.0000008, 0.0013336]
+193 verified matched lift relative change %: 0.06637 [-0.00008, 0.13345]
+194 verified difference mean (M-X) final minus internal: 0.000050119 [-0.000013510, 0.000113952]
+within-pair swaps 477/9999 plus-one two-sided p = 0.047800
+Exchange critical |log R| 0.0006589 central 95% 0.9993386081201462 1.0006572291794125
+location-shift detection -0.002 => 100.00% (not power against every alternative)
+location-shift detection +0.002 => 99.99% (not power against every alternative)
+200 verified matched exact final: 9.5022216 [7.9206552, 11.4521026]
+201 verified matched exact internal: 6.8683039 [5.8365552, 8.1475936]
+202 verified matched exact ratio: 1.3834888 [1.2201124, 1.5604202]
+203 verified matched lag 2–3 n=1556 final: 1.0038407 [1.0019876, 1.0057976]
+204 verified matched lag 2–3 n=1556 internal: 1.0031244 [1.0011459, 1.0051620]
+205 verified matched lag 2–3 n=1556 ratio: 1.0007141 [0.9994968, 1.0019496]
+206 verified matched lag 4 n=1225 final: 1.0064928 [1.0052846, 1.0077448]
+207 verified matched lag 4 n=1225 internal: 1.0059886 [1.0048686, 1.0071023]
+208 verified matched lag 4 n=1225 ratio: 1.0005012 [0.9995323, 1.0015864]
+209 verified matched lag 5+ n=1295 final: 1.0032052 [1.0018277, 1.0044986]
+210 verified matched lag 5+ n=1295 internal: 1.0024382 [1.0014420, 1.0033983]
+211 verified matched lag 5+ n=1295 ratio: 1.0007652 [0.9996411, 1.0018569]
+Sensitivity only (paired delta approximation) matched logSE 0.0003385515702356725 ratio 95% 0.9999999680178911 1.001327971147046 nominal p 0.0500068328546763
+D107 decision independent: controls pass, short/far passes, within deficit passes, prediction fails, matched bounded but sign unresolved. PARTIAL.
+within-pair swaps 1969/39999 plus-one two-sided p = 0.049250
+233 verified 40000 paired boot matched ratio 1.0006637 [0.9999969, 1.0013200]
+234 verified 2000 unpaired boot matched ratio (covariance discarded) 1.0006637 [0.9993662, 1.0019820]
+235 verified 40000 boot fit short/far 1.0011229 [1.0000748, 1.0021377]
+236 verified ordinary within ratio selected as end n=4076 1.0009598 [0.9989498, 1.0029929]
+237 verified ordinary within ratio not selected as end n=25698 0.9959737 [0.9952754, 0.9966877]
+239 verified lag only predicted ratio 1.0000312 [0.9997853, 1.0002762]
+240 verified lag only residual ratio 0.9966104 [0.9959026, 0.9973818]
+241 verified lag only P/D -0.0092860 [-0.0857206, 0.0630024]
+242 verified lag+previous token predicted ratio 0.9981408 [0.9976350, 0.9986607]
+243 verified lag+previous token residual ratio 0.9984980 [0.9976704, 0.9993542]
+244 verified lag+previous token P/D 0.5531720 [0.3895151, 0.7682326]
+245 verified lag+cue predicted ratio 0.9999189 [0.9996622, 1.0001792]
+246 verified lag+cue residual ratio 0.9967224 [0.9960010, 0.9975089]
+247 verified lag+cue P/D 0.0241141 [-0.0521039, 0.1059375]
+248 verified previous token minus cue forecast log contrast -0.0017798 [-0.0022512, -0.0013225]
+PASS: interval rows reproduced to target precision 75
+
+D107-v: original artifact checks 2026-12-27T11:43:09-05:00
+PASS structure: frontmatter, title, sections, one-line index, JSON followups 1
+Primary portion frozen before exploratory supplement 794229a51de3a960a3d249b6f9ae42271518087c13e62449c428822e36d03314
+../20261227-burn-D107/PREREG.md six pre/post checks 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors six pre/post checks 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+../20261225-burn-D15-repl/sampler.py six pre/post checks e0bc1fb1928bae892f683474da8a3bcc267a56f01ba3e1e88b131994f87238ad
+../20261225-burn-D15-repl/measures.py six pre/post checks 162b71892b12d759f14f276c4d9093b296167537de50eebc031331fce1f4056e
+../20261224-wave2-D15/pinyin.tsv six pre/post checks 5a6cb1ba354017c251602adb167e820b626a2e15c5e1c64c1408162f1c8e509a
+D107 saved artifact digest matched fit.tsv.gz e62bbead5fecac7637f9ab88942d8fcb0b20849d47dc6f83088600a67e3be039
+D107 saved artifact digest matched test.tsv.gz 93bd397382a51ec50459af3a506cf9b1966e29e850c7cae970dda99e609bbf44
+D107 saved artifact digest matched matched.tsv.gz 286961b12db110412d42eab45a930587e9c354c4610ee260998f0027b47992e5
+D107 saved artifact digest matched prefixes.txt.gz d86fe19ed4001f66ba1500d7266961ebbf12a427300546843cd0036b1ec35f97
+D107 saved artifact digest matched poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+D107 saved artifact digest matched EXPLORATORY.md 439f42bd202eb3d3c2f63e97d71c46adb316f4e374b61af93ef996555ffdf419
+source EXPLORATORY.md 439f42bd202eb3d3c2f63e97d71c46adb316f4e374b61af93ef996555ffdf419
+source PREREG.md 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+source analyze.py b005a5d3e10db7f074d5a34b0af3a1841b043013bab8437e7e481922a778aefd
+source brief.md 57bb387eb4c85e75c19714eb14b343783fede32aad6299a9b82d3b6767eb5db7
+source diagnostic.py 46dd76a9bcd74b2b8fe7538baa207b7ec428eb3b2d0fd81ef529c1e11c3c1651
+source fit.tsv.gz e62bbead5fecac7637f9ab88942d8fcb0b20849d47dc6f83088600a67e3be039
+source followups.json a4a19ab709ab802f17da6ce0b0823dafe64746842b14e3ca82edd5ab2b705387
+source fresh.py 00bbabeef9032d914860f3755edeb91cc9bca4b595f8718b02a007363e045e78
+source generate.log 1f7be57259cd60da1bcfc1c53a7d09830768349b4b3757522e7fccef77714bd6
+source index_line.txt ee03b6190a8e5bb859875e7b9745a6c8fb496b776da4c502a1f4acb5a7e16710
+source inference.py 1223338faab5f0cae5de9ce4221801e9cf504ad49ee6c97077fedbb707fbb104
+source matched.tsv.gz 286961b12db110412d42eab45a930587e9c354c4610ee260998f0027b47992e5
+source output.txt 90b5b36533a1667a6d7f76f7167b8bfd939229fe9276bcd4946115c6f8a44eb2
+source poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+source prefixes.txt.gz d86fe19ed4001f66ba1500d7266961ebbf12a427300546843cd0036b1ec35f97
+source receipts.py d4eaf187b92ffd5c7a7a4286eb6dd61d2eb9b5ed590a931e2fe978e6ea14e514
+source test.tsv.gz 93bd397382a51ec50459af3a506cf9b1966e29e850c7cae970dda99e609bbf44
+verifier PREREG.md 2ac476543a0dee43eeeedb1eaf769ed01d5713d9e1f552ecf7725ebaa59dc773
+verifier verify.py a26ad0c0c050fb6fdfe9c37b254448da2332c676b3e35218c3b780347901e79c
+verifier stats.py 9f285c14af5784a7cdadcc0ba2b306a78a0f658b2e655e8a371647b062214181
+verifier receipts.py 84af3a6d9ac62bbc963efc14ccabb934d9ddcd150c8429e5f8c37d43d3fb1f18
+verifier model.txt f1f7e587786e32faf12729aa5ccbdeed25fedc33bac648f3b93f591fda0e2014
+verifier stats.txt ef62ad689cf9ea1da0a7b0dbddf6c6bd7d42befd34bc13163929a00e5899c090
+mtime order consistent with prereg then observations then supplemental checks, not an independent timestamp authority: PREREG.md, fresh.py, generate.log, analyze.py, inference.py, fit.tsv.gz, test.tsv.gz, matched.tsv.gz, EXPLORATORY.md, diagnostic.py, output.txt, brief.md
+D15-repl: all sound and exact-word anchors match upstream output, D107 output and separate forward replay.
+brief.md:2 1@7
+brief.md:4 107@214
+brief.md:10 96@51, 114@51
+brief.md:12 15@51, 8760@58, 1.002766@56, 1.004915@56, 0.997862@56, 45056@34, 0.85@8, 80@8
+brief.md:16 29774@157, 1.0024295@158, 1.0058075@159, 0.9966416@160, 0.9959537@160, 0.9973461@160
+brief.md:17 11191@60, 2@148, 3@148, 5@149, 1.0011229@150, 1.0000334@150, 1.0021755@150, 1.0039641@139, 2@148, 1.0059087@142, 5@149, 1.0007375@147, 10@147, 0.9995364@154, 0.9982744@154, 1.0008053@154
+brief.md:18 1.0000312@166, 0.9997794@166, 1.0002776@166, -0.00929@172, -0.08379@172, 0.06771@172, 0.9966104@170, 0.9958592@170, 0.9973790@170
+brief.md:22 4@188
+brief.md:24 6168@65, 14887@65, 41.43%@65, 6439@66, 14887@65, 43.25%@66, 4076@68, 8152@68, 29774@72, 27.38%@72, 83@231
+brief.md:25 1.0044193@189, 1.0037531@190, 1.0006637@191, 0.9999992@191, 1.0013345@191, 0.047800@195, 0.002@212, 40000@233, 0.9999969@233, 1.0013200@233
+brief.md:26 9.5022216@200, 6.8683039@201, 1.3834888@202, 1.2201124@202, 1.5604202@202
+brief.md:28 95%@137, 2000@137
+brief.md:32 1.0009598@236, 0.9989498@236, 1.0029929@236, 0.9959737@237, 0.9952754@237, 0.9966877@237
+brief.md:34 0.5531720@244, 0.3895151@244, 0.7682326@244, 0.0241141@247
+numeric occurrences linked brief.md 82
+index_line.txt:1 107@214, 0.9966416@160, 1.0000312@166, 1.0006637@191, 0.9999992@191, 1.0013345@191, 4076@68, 27.38%@72, 1.3834888@202
+numeric occurrences linked index_line.txt 9
+followups.json:4 107@214, 0.5531720@244, 0.0241141@247, 20@238
+numeric occurrences linked followups.json 4
+Numeric occurrences linked in brief, index and followup including identifiers: 95 missing 0
+Frontmatter EIM-1 is a model identifier, checked against the task and the D107 load path, not inferred from the numeral in the CPU banner.
+Textual quantities: two separate donors per draw, two Han minimum, first complete within-stanza pair, one previous Han; see verify.py:parse, split, jobs_and_table and whole-word replay.
+Total verified finite score cells 520537 worst absolute error 2.220446049250313e-15
+PASS: no missing numbers, edits or material issues found. D107 PARTIAL follows its registered tests. Post hoc results do not contribute to the verdict.

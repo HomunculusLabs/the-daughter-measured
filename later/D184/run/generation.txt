@@ -1,0 +1,36 @@
+D184 EIM-1 2026-12-27 EST. D114 exploratory prior: 41 G 45 S / 3072. PREREG.md SHA256 f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 generate.py SHA256 558983c80f27d7f3e22ac82e2d9e6bb6d6003985acadf4c8b065d1424494df87
+dpy CPU 2.16.0+cpu torch.float64 threads 1 nice 15 steps 80 temperature 0.85 ~ prompt, 1 masked; tripled = 3+; 2 earlier exact closed XY; room for 3; overlap yes
+calibration S 4096 184270001 184274096 evaluation matched S G T R 16384 184280001 184296384
+PASS fixtures line closure, whitespace, reset, overlaps, eligibility and arc
+PASS full teacher forward ['S']  paths 8 draws 640 pair-active 0 extra-active 0 max sampler error 1.6653345369377348e-15
+cal seeds 128 elapsed_s 1.26
+cal seeds 2048 elapsed_s 18.29
+cal seeds 4096 elapsed_s 36.45
+cal.jsonl f4d84c499693a27f91543de94471677cdb59e2dbaa82a0c47d6fb013f7f14c0e stock lexical starts 70314
+locked calibration: F>=12 starts>=40, rank top 3 by distance, panel [('月兒', [580, 2790, 0.43537932001853125]), ('月影', [431, 2790, 0.2552443467496069]), ('我也', [343, 19647, 0.27340158262815195]), ('一年', [277, 3595, 0.25276688735976127])]
+calibration.json SHA256 07480693e30b818f1690d4c6186be05c43f481b79d7a98c1618a4424dda4803d
+PASS full teacher forward ['S', 'G']  paths 16 draws 1280 pair-active 25 extra-active 0 max sampler error 1.9984014443252818e-15
+PASS stock generate() exact 8/8 evaluation seeds
+eval seeds 64 elapsed_s 38.71
+eval seeds 2048 elapsed_s 77.88
+eval seeds 4096 elapsed_s 118.4
+eval seeds 6144 elapsed_s 156.7
+eval seeds 8192 elapsed_s 195.39
+eval seeds 10240 elapsed_s 233.97
+eval seeds 12288 elapsed_s 285.89
+eval seeds 14336 elapsed_s 337.56
+eval seeds 16384 elapsed_s 379.77
+eval.jsonl c72ce2dbfccc74a567cfca7480d5340b1e519900723fc98fa224e465265f6304 stock lexical starts 281066
+evaluation.json SHA256 2e6b63c02aadd1b66ac360833e69c111a2efc2debe57d87f52b98d459725eda3
+PASS full teacher forward ['T', 'R'] 月兒 paths 16 draws 1280 pair-active 53 extra-active 107 max sampler error 1.2212453270876722e-15
+T,R extra reruns 月兒 541 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 月影 paths 16 draws 1280 pair-active 55 extra-active 119 max sampler error 2.275957200481571e-15
+T,R extra reruns 月影 211 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 我也 paths 16 draws 1280 pair-active 84 extra-active 97 max sampler error 3.7192471324942744e-15
+T,R extra reruns 我也 188 paired; unexposed are G by construction, first splits checked
+PASS full teacher forward ['T', 'R'] 一年 paths 16 draws 1280 pair-active 79 extra-active 63 max sampler error 1.5543122344752192e-15
+T,R extra reruns 一年 270 paired; unexposed are G by construction, first splits checked
+extra.jsonl SHA256 69f92e9f601437fd96bd41801a80037774fb50c7edac6a2b1f5e1a1a1b493ec9 max error budget/sign/above allowed [4.440892098500626e-16, 0.0, 0.0]
+ritual seed 20261227 outside study; weights after generation 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+GENERATION PASS elapsed_s 401.28

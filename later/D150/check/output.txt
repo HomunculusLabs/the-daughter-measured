@@ -1,0 +1,91 @@
+D150-v same-model audit; own design generators, local judge and stock forward. No source-run imports.
+Verifier prereg SHA256 f4a3262eab4f2d66bff494dfe53e4b838f95f7cce74ab629f63d045b1918494b
+START SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Pre-addition digest OK fc16907f642789ffdde2b57a0dd715ce9cf1726ee9ae861166c04fe84d6427e1
+Pre-addition digest OK a0aebad9f9556b6f80ad2c6d6c7669d403886cbf6429a717b0a4e97ad64485d0
+Receipt sequence readings.md:2026-12-27T12:38:24.055157-05:00 PREREG.md:2026-12-27T12:39:47.577966-05:00 fluency.tsv:2026-12-27T12:40:11.710235-05:00 locked.json:2026-12-27T12:40:11.713190-05:00 SUPPLEMENT.md:2026-12-27T12:41:27.648620-05:00 lexical.tsv:2026-12-27T12:41:35.539751-05:00 analyze.py:2026-12-27T12:43:59.525269-05:00 scores.tsv:2026-12-27T12:44:17.187813-05:00 POSTHOC.md:2026-12-27T12:46:01.560249-05:00 output.txt:2026-12-27T12:48:42.739976-05:00 brief.md:2026-12-27T12:50:16.400405-05:00 checks.txt:2026-12-27T12:50:57.214970-05:00
+D150 PREREG 4160bb63f08764c5d3f27b7e600ed9aa558c49a5a158fea972755569d15dc905 lock c71ffcd5785c2da663b2ef51648e3ceaeea7b7bf0f6c350b8943b5fab2cb97b0 scores.tsv 4ad2d49edefee24a3ed10e6be6b4fe99fe8539fb8fa6a753637459091021475f
+D150 output.txt 845c02653cbf9cd18e6240e149451cab7d8b7f83628aeb908a7f844ee59ce5a1 brief.md b69d0c4420da8c474fb94562faaaf849c5f421c28bc6c03166e78ea79aea83d4
+Distinct initial characters, no D99 predicate reuse, all prescore contextual readings present.
+Judge and lexical data verified: 3588b3942c8fd62e1a6bd3bae8c7cadc0faf928c175b245224ed475862218387 6f7d4350e8861ef4139b2e3a6fad05430c19ae71f4b8378190edecac8aae2e6a
+Independent mask search: 3888 distinct static LM maxima and original best paths verified; max score rounding error 5.009326287108706e-13 fluency.tsv 1728 rows checked
+Predicates retained 19 of 28 A 9 H 10 {'A': ['搬家', '入學', '見面', '遠行', '還債', '寫完', '唱歌', '走人', '會面'], 'H': ['回家', '離開', '返回', '相親', '出門', '到家', '起飛', '完成', '寄出', '學琴']} wins after folding 妳→你 683/684 misses ['~你哪天走人']
+Adversarial nouns 8/8 pass: 名字 月亮 白雲 心情 手指 故事 音樂 花朵 => not an acceptability or slot certificate.
+Jieba POS rows checked 36 accepted exact verbs 10 搬家 遠行 還債 離開 返回 相親 出門 起飛 完成 寄出
+Re-scoring stock Daughter: 2.16.0+cpu torch.float64 cpu threads 1 nice 15
+D99 (誰−pronoun avg, third−second, 誰−third): +0.2654 +0.4161 +0.0574 person positive 8/8
+Primary 912 of 1344 new prefix scores including rejects, 1440 total with D99 and reset3. Archive largest difference 7.105427357601002e-15
+All dry checks: 0 unknowns, reset3 ties by identity; max normalization error 9.992007221626409e-16 batch vs singleton 7.105427357601002e-15 direct no-copy 7.327471962526033e-15 inverse pointer_cancel 1.776e-15
+Ritual poem replay identical at seed 20261227. All scores, text and no-copy controls verified.
+Blocks: all values verified including individual pronouns, pair swaps, log components and flips; 84 rows.
+Sign-only >=7/9 P(at 0.5)=8.98438% P(at 0.8)=73.81975%
+Sign-only >=8/10 P(at 0.5)=5.46875% P(at 0.8)=67.77995%
+Thresholds: 75% strictly positive; median >=0.10; exact flip <=0.025 (interaction two-sided <=0.05); X positive mean and strict majority within each person. Unit fixtures passed.
+GATES A D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0 medians QU=+0.0705 QT=+0.0840 PB=+0.2944 PW=+0.2960 I=-0.0215
+GATES A F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0 medians QU=+0.1090 QT=+0.0813 PB=+0.1020 PW=+0.0753 I=-0.0187
+GATES A Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0 medians QU=+0.0962 QT=+0.0795 PB=+0.1014 PW=+0.0916 I=-0.0100
+GATES H D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0 medians QU=+0.0708 QT=+0.0547 PB=+0.2441 PW=+0.2302 I=-0.0195
+GATES H F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0 medians QU=+0.1088 QT=+0.0916 PB=+0.1020 PW=+0.0853 I=-0.0132
+GATES H Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0 medians QU=+0.0946 QT=+0.0886 PB=+0.1092 PW=+0.0974 I=-0.0060
+Complete independent summary match 102 rows incl. medians, signs, flip fractions, extrema after deleting one, bars and excess.
+RESULT Q panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT C panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT N panels 6/6 frames 3/3 which DFY SUPPORTED
+RESULT X panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT specific panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT person panels 2/6 frames 1/3 which D FRAME-LIMITED
+Verifier stress test: deleting one predicate changes replicated frames for specific 0/19 []
+Verifier stress test: deleting one predicate changes replicated frames for person 0/19 []
+Verifier stress test: deleting one predicate changes replicated frames for N 0/19 []
+Verifier stress test: deleting one predicate changes replicated frames for Q 0/19 []
+Verifier stress test: deleting one predicate changes replicated frames for C 0/19 []
+Verifier-only sensitivity: full marginal bar pass % at observed absolute block sizes with iid sign probabilities 0.5/0.8; not prospective power or conjunction power.
+A D QU=0.000%/0.000% QT=0.000%/0.000% PB=2.344%/42.782% PW=2.344%/42.782% NU=2.344%/40.265% NT=2.344%/37.749%
+A F QU=1.562%/29.360% QT=0.000%/0.000% PB=1.367%/28.521% PW=0.000%/0.000% NU=2.344%/45.298% NT=2.344%/45.298%
+A Y QU=0.000%/0.000% QT=0.000%/0.000% PB=2.344%/45.298% PW=0.000%/0.000% NU=2.344%/42.782% NT=2.344%/42.782%
+H D QU=0.000%/0.000% QT=0.000%/0.000% PB=2.441%/44.963% PW=2.344%/44.292% NU=2.148%/42.950% NT=2.148%/44.963%
+H F QU=2.441%/46.976% QT=0.000%/0.000% PB=1.270%/28.857% PW=0.000%/0.000% NU=2.441%/46.976% NT=2.441%/46.976%
+H Y QU=0.000%/0.000% QT=0.000%/0.000% PB=2.441%/46.976% PW=0.000%/0.000% NU=2.441%/46.976% NT=2.441%/46.976%
+Largest leave-one-out mean X across all person/panel groups -0.029620156750941283
+Sample A V 9 prefixes 432 matched 108 Q N I +0.0877 +0.1622 -0.0176
+PAIRS A all 那>哪 in L 102/108 哪 beats abs(near shift) 90/108 哪 raises P(呢) 108/108 P(嗎) 108/108 both 108/108 qpos 104/108 xpos 6/108 cross 3/108 opp 0/108
+Sample H V 10 prefixes 480 matched 120 Q N I +0.0870 +0.1533 -0.0127
+PAIRS H all 那>哪 in L 118/120 哪 beats abs(near shift) 111/120 哪 raises P(呢) 120/120 P(嗎) 120/120 both 120/120 qpos 120/120 xpos 2/120 cross 0/120 opp 0/120
+Sample all V 19 prefixes 912 matched 228 Q N I +0.0873 +0.1575 -0.0150
+PERSON pairs all D B third lowers P(嗎) 33/38
+PERSON pairs all D W third lowers P(嗎) 32/38
+PAIRS all all 那>哪 in L 220/228 哪 beats abs(near shift) 201/228 哪 raises P(呢) 228/228 P(嗎) 228/228 both 228/228 qpos 224/228 xpos 8/228 cross 3/228 opp 0/228
+FRAME A D +0.1086 +0.0860 -0.0055 +0.1369 +0.3083 +0.2856 -0.0226
+FRAME H D +0.0773 +0.0630 -0.0022 +0.1257 +0.2471 +0.2328 -0.0143
+FRAME A F +0.0951 +0.0745 +0.0454 +0.1770 +0.1088 +0.0882 -0.0206
+FRAME H F +0.1096 +0.0934 +0.0321 +0.1728 +0.0963 +0.0801 -0.0162
+FRAME A Y +0.0858 +0.0763 -0.0012 +0.1725 +0.1111 +0.1016 -0.0096
+FRAME H Y +0.0931 +0.0856 -0.0051 +0.1614 +0.0986 +0.0911 -0.0075
+Sensitivity all-candidates Q N +0.0911 +0.1621
+Sensitivity exact-tag Q N +0.0874 +0.1451
+Homecoming example -0.2156 -0.1383 -0.1269 +0.3732 all P(嗎) B -> W 1.57308% 2.10124%
+Evidence crosswalk: occurrence @ source output.txt line. eim1 label included as 1.
+brief.md 2 1@1
+brief.md 4 D150@1
+brief.md 10 -0.2156@447 -0.1383@447 -0.1269@447 +0.3732@449
+brief.md 12 +0.2654@76 +0.4161@76 D99@76
+brief.md 16 912@426 9@51 10@51
+brief.md 22 +0.1086@395 +0.0860@395 -0.0055@395 +0.1369@395 +0.3083@395 +0.2856@395 -0.0226@395
+brief.md 23 +0.0773@412 +0.0630@412 -0.0022@412 +0.1257@412 +0.2471@412 +0.2328@412 -0.0143@412
+brief.md 24 +0.0951@397 +0.0745@397 +0.0454@397 +0.1770@397 +0.1088@397 +0.0882@397 -0.0206@397
+brief.md 25 +0.1096@414 +0.0934@414 +0.0321@414 +0.1728@414 +0.0963@414 +0.0801@414 -0.0162@414
+brief.md 26 +0.0858@399 +0.0763@399 -0.0012@399 +0.1725@399 +0.1111@399 +0.1016@399 -0.0096@399
+brief.md 27 +0.0931@416 +0.0856@416 -0.0051@416 +0.1614@416 +0.0986@416 +0.0911@416 -0.0075@416
+brief.md 29 0/3@380 224/228@426 +0.0873@427 120/120@409 8/228@426 +0.1575@427 6/6@378 0/6@376 3/228@426 0/120@409
+brief.md 30 1/3@381 6/6@384 -0.0150@427
+brief.md 32 75%@68 0.10@68 0.025@68 0.05@68
+brief.md 36 19@50 28@50 8/8@48 10@507 +0.0874@507 +0.1451@507 28@506 +0.0911@506 +0.1621@506
+brief.md 38 1.776e-15@511
+brief.md 42 228/228@563 1.57308%@440 2.10124%@439 220/228@563
+brief.md 44 33/38@553 32/38@554
+brief.md numeric occurrences checked 87
+index_line.txt 9 D150@1 0/3@380 1/3@381 120/120@409 +0.0870@410 +0.1533@410 0/120@409 +0.2471@412 +0.2328@412
+followups.json 4 D150@1 228/228@563 220/228@563 D150@1 valid proposals 2
+Checks matched every printed number including the index and the follow-up premises.
+END weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 source files unchanged by digest 25
+All verification assertions passed.

@@ -1,0 +1,3 @@
+# D109 implementation log — 2026-12-27 EST
+
+11:27:40, after passing the archival calibration and before generating a fresh prefix, the first prepare.py attempt is archived as preparation-attempt1.txt. The D26-repl sample module requires its own containing directory to be the working directory on import. The first attempt imported it from the other run and stopped on that assertion. Use an unmodified, SHA-pinned copy of the same sampler inside this run directory, still invoking just draw() from prepare.py. Rerun the gates before sampling. No change to predictions, sample, analysis or thresholds. No stock load failure.

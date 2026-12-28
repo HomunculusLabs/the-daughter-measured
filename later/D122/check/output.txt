@@ -1,0 +1,269 @@
+D122-v | 2026-12-27 | L1H1, D75, independent raw forward and shifted pointer paths
+START ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+START ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+START ../20261225-burn-D75-v/bare.json 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+START PREREG.md 1eae73d8ca5b9b5747e0122b9c5dfea3bf11a6526280c6738e1a6c1baac852da
+START analyze.py c73fbe79339a7f1c1ccefbc7fed075dfa93cfd7babbc4d42702235d8b2c49313
+START ../20261227-burn-D122/PREREG.md 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+START ../20261227-burn-D122/SUPPLEMENT.md 2f7c134c39f2b8163467076fbe4dd10c3879d8a818dcd46354cdc5478d9cc807
+START ../20261227-burn-D122/analyze.py 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+START ../20261227-burn-D122/brief.md aef0d3fc336a195b3fe890498e5b49a875f003b67e73ab8fb4544e63a98cb6ef
+START ../20261227-burn-D122/cells.tsv 78e564ebe79d7aea4e9dc35092d359e176ac8b975dd03ed8dfa114441ac5b9be
+START ../20261227-burn-D122/followups.json 3bb92fc5e13f31c021cdfd46af6938423e8febdd70abc38301dc5bd21a6ec188
+START ../20261227-burn-D122/index_line.txt 17cafe495faf8c3a9a66ba4c7fde4db71dbf42f0d23acf872f9b61201aab241b
+START ../20261227-burn-D122/lexicon.tsv ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+START ../20261227-burn-D122/output.txt 8b01b6ea79acb9d1e7cdb46149efc29ea15e0e74daafe893cb61827a488a8502
+START ../20261227-burn-D122/poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+START ../20261227-burn-D122/supplement.py 46ee813f99b23c6b6355adc93b38b16c005953f52ca3970c375227eb79a32b36
+START ../20261227-burn-D122/verify_receipts.py f30f4ffd5c00af700608d55076c5f305d32323195caafb0c8f642c5b6b6de0e4
+torch 2.16.0+cpu CPU threads 1 nice 15
+D75-v archive 2048 distinct pages, 7500001..7502048, sampled stock replays PASS
+stock poem 20261227 exact 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+D75 anchor X=N attention=0.39228 P(⏎)=0.42533
+D75 anchor X=T attention=0.17990 P(⏎)=0.04706
+D75 anchor 4/4 from stock
+lexicon.tsv 256/256 seeded frames recovered with disjoint groups of 4, fallback 1
+reproduced short k 2 cumulative cells 6 elapsed 5.24s
+reproduced short k 3 cumulative cells 30 elapsed 16.28s
+reproduced short k 4 cumulative cells 100 elapsed 48.99s
+reproduced long k 2 cumulative cells 106 elapsed 51.25s
+reproduced long k 3 cumulative cells 130 elapsed 60.10s
+reproduced long k 4 cumulative cells 200 elapsed 86.72s
+cells.tsv full RERUN 200 cells 57 columns 11400 means worst rounding error 4.999054000615066e-10 prefixes 51200 length 42 lags nearest 6 / 13
+source 2048 first 506 NT 81
+source 2048 T 221 NT 0
+source 2048 N 245 NT 0
+stats.pt sha256 0c0411dc120f6ac4ade0f36b056398f5a6b75a39d1bc20a2bfd2d7cb4b4441cc
+stock + zero-O API checks on 7564 prefixes; tolerance 1e-10
+max abs final K sham 0.000e+00
+max abs matchBoth identities 0.000e+00
+max abs matchK identities 0.000e+00
+max abs matchQ identities 0.000e+00
+max abs revBoth identities 0.000e+00
+max abs revK identities 0.000e+00
+max abs revQ identities 0.000e+00
+max abs same pre-cue 0.000e+00
+max abs split 1.388e-17
+max abs stock H 7.216e-16
+max abs stock copy 1.776e-15
+max abs stock logp 1.243e-14
+max abs stock share 4.441e-16
+max abs zero H 7.216e-16
+max abs zero copy 1.554e-15
+max abs zero logp 1.421e-14
+max abs zero share 3.331e-16
+END ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+END ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+END ../20261225-burn-D75-v/bare.json 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+END PREREG.md 1eae73d8ca5b9b5747e0122b9c5dfea3bf11a6526280c6738e1a6c1baac852da
+END analyze.py c73fbe79339a7f1c1ccefbc7fed075dfa93cfd7babbc4d42702235d8b2c49313
+END ../20261227-burn-D122/PREREG.md 671bbdd469591e6bda00fc33b8894501d825d31e9f3537ec2599c98fa33a7b14
+END ../20261227-burn-D122/SUPPLEMENT.md 2f7c134c39f2b8163467076fbe4dd10c3879d8a818dcd46354cdc5478d9cc807
+END ../20261227-burn-D122/analyze.py 287c82d59cd7283824f8b12585bc90ebe3dce83c00ea23180dfa09b86e0e593b
+END ../20261227-burn-D122/brief.md aef0d3fc336a195b3fe890498e5b49a875f003b67e73ab8fb4544e63a98cb6ef
+END ../20261227-burn-D122/cells.tsv 78e564ebe79d7aea4e9dc35092d359e176ac8b975dd03ed8dfa114441ac5b9be
+END ../20261227-burn-D122/followups.json 3bb92fc5e13f31c021cdfd46af6938423e8febdd70abc38301dc5bd21a6ec188
+END ../20261227-burn-D122/index_line.txt 17cafe495faf8c3a9a66ba4c7fde4db71dbf42f0d23acf872f9b61201aab241b
+END ../20261227-burn-D122/lexicon.tsv ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+END ../20261227-burn-D122/output.txt 8b01b6ea79acb9d1e7cdb46149efc29ea15e0e74daafe893cb61827a488a8502
+END ../20261227-burn-D122/poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+END ../20261227-burn-D122/supplement.py 46ee813f99b23c6b6355adc93b38b16c005953f52ca3970c375227eb79a32b36
+END ../20261227-burn-D122/verify_receipts.py f30f4ffd5c00af700608d55076c5f305d32323195caafb0c8f642c5b6b6de0e4
+Independent model, control setup, frame and whole-table checks PASS elapsed 93.29s
+
+D122-v statistical checks | audit.py eb23de5ce653e372a6861ab8f6534db35efe8b7e7205cd8751aac8da9d26eac6
+Evidence paths preserved; checks by worker output.txt line. Matched RNG 4000 paired draws; frame or page percentile intervals 95%.
+Isolated primary SHA256 matches supplement c33d7d41027c001478b395ab334c906dcacbe3b03edcf1b21de20a71a0fd7baf
+D122 worker primary checks 26 published maximum 5.329e-15 from lines 410–436; not the checker's maximum.
+followups.json schema and scope checked: 2 proposed questions; not additional results.
+29 H=0.46552 P=0.56822 HCov=0.28224 PCov=0.51299 Hpos=0.36790 Ppos=0.41388 Hflat=0.59553 Pflat=0.64877 PviaHflat=0.57339 mixT=0.16704 mixN=0.13641
+31 H=0.85862 P=0.85279
+33 H=0.59772 P=0.72073
+37 H=0.17000 P=0.27001
+41 H=0.56431 P=0.64935
+43 H=0.64803 P=0.70349
+57 P=0.17185
+65 P=0.43154
+69 P=0.51534
+71 P=0.61396
+73 H=0.53869 P=0.65822
+119 P=0.56822 minusQ=0.59532 minusK=0.48865 off=0.49172 gainQ=-0.02710 gainK=0.07957 int=-0.02403
+Scored gates
+396 N attention NT +0.46552 [+0.45516, +0.47591]
+396 N attention TN +0.85862 [+0.85291, +0.86434]
+397 N copy NT +0.56822 [+0.55844, +0.57782]
+398 N copy TN +0.85279 [+0.84799, +0.85772]
+399 N copy NNT +0.72073 [+0.71393, +0.72727]
+400 N copy TTN +0.70349 [+0.69749, +0.70937]
+401 repeat H -0.00019 [-0.01564, +0.01495]
+401 repeat P +0.08962 [+0.07901, +0.10058]
+401 repeat P-H +0.08981 [+0.07618, +0.10347]
+269 repeat P NT +0.12133 [+0.10538, +0.13723]
+270 repeat P TN +0.05792 [+0.05128, +0.06451]
+302 long repeat P +0.11279 [+0.10177, +0.12433]
+402 128 random directions p95=+0.01192 max=+0.02454 mean=-0.00304 at_least_observed=127/128
+403 gain Q -0.02710 [-0.02951, -0.02458]
+403 gain K +0.07957 [+0.07639, +0.08278]
+403 net Q -0.03516 [-0.05859, -0.01562]
+403 NT Q up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256
+404 128 random directions p95=+0.01203 max=+0.01663 mean=+0.00060 at_least_observed=117/128
+405 reversal Q toward older NT -0.02722 [-0.03030, -0.02407]
+405 reversal Q toward older TN +0.00848 [+0.00694, +0.01002]
+405 pooled Q -0.00937 [-0.01038, -0.00833]
+406 revK -0.01991 [-0.02076, -0.01907]
+407 revBoth -0.00826 [-0.00957, -0.00693]
+Independent gates [False, False, True, False, False] => D122 PARTIALLY SUPPORTED 1/5
+123 NT +1 nat P up=47/256 down=0/256 net=+0.18359 strictUp=38/256 strictDown=0/256
+124 NT +1 nat minusQ up=38/256 down=0/256 net=+0.14844 strictUp=30/256 strictDown=0/256
+121 NT donor Q up=1/256 down=27/256 net=-0.10156 strictUp=0/256 strictDown=5/256
+128 TN donor Q up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+Extra verifier checks (descriptive only, no new gates)
+NT H<.5 AND P>.5 120 of 256 also K-<.5 63 P-minus-off +0.07650 [+0.07251, +0.08040]
+TN H<.5 AND P>.5 0 of 256 also K-<.5 0 P-minus-off -0.01598 [-0.01828, -0.01369]
+TNTT H<.5 AND P>.5 50 of 256 also K-<.5 35 P-minus-off +0.02424 [+0.02060, +0.02798]
+TTTN H<.5 AND P>.5 50 of 256 also K-<.5 3 P-minus-off -0.00609 [-0.00897, -0.00313]
+NT: conditional P win but full raw N<T 146 orientation-averaged older P +0.35771 [+0.35084, +0.36420]
+NT K-only vs Q-only effects are not additive: interaction -0.02403 [-0.02565, -0.02245]
+452 H=0.46552 P=0.56822 minusK=0.48865 minusQ=0.59532 off=0.49172 gainK=0.07957 gainQ=-0.02710 kNet=0.34766 qNet=-0.03516
+453 NT gain K +0.07957 [+0.07639, +0.08278]
+453 NT K up=89/256 down=0/256 net=+0.34766 strictUp=42/256 strictDown=0/256
+455 NT +1 nat no-K up=136/256 down=0/256 net=+0.53125 strictUp=109/256 strictDown=0/256
+454 NT gain Q -0.02710 [-0.02951, -0.02458]
+454 NT Q up=0/256 down=9/256 net=-0.03516 strictUp=0/256 strictDown=1/256
+455 NT +1 nat no-Q up=38/256 down=0/256 net=+0.14844 strictUp=30/256 strictDown=0/256
+459 H=0.85862 P=0.85279 minusK=0.86325 minusQ=0.84514 off=0.86877 gainK=-0.01046 gainQ=0.00766 kNet=0.00000 qNet=0.00000
+460 TN gain K -0.01046 [-0.01203, -0.00899]
+460 TN K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+462 TN +1 nat no-K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+461 TN gain Q +0.00766 [+0.00571, +0.00966]
+461 TN Q up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+462 TN +1 nat no-Q up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+464 H=0.17000 P=0.27001 minusK=0.23623 minusQ=0.29657 off=0.23928 gainK=0.03378 gainQ=-0.02656 kNet=0.00000 qNet=-0.00391
+465 NTT gain K +0.03378 [+0.03080, +0.03676]
+465 NTT K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+467 NTT +1 nat no-K up=61/256 down=0/256 net=+0.23828 strictUp=48/256 strictDown=0/256
+466 NTT gain Q -0.02656 [-0.02933, -0.02379]
+466 NTT Q up=0/256 down=1/256 net=-0.00391 strictUp=0/256 strictDown=1/256
+467 NTT +1 nat no-Q up=166/256 down=0/256 net=+0.64844 strictUp=144/256 strictDown=0/256
+469 H=0.56431 P=0.64935 minusK=0.60960 minusQ=0.66927 off=0.61462 gainK=0.03975 gainQ=-0.01992 kNet=0.05078 qNet=0.00391
+470 TNT gain K +0.03975 [+0.03736, +0.04220]
+470 TNT K up=13/256 down=0/256 net=+0.05078 strictUp=1/256 strictDown=0/256
+472 TNT +1 nat no-K up=15/256 down=0/256 net=+0.05859 strictUp=6/256 strictDown=0/256
+471 TNT gain Q -0.01992 [-0.02233, -0.01752]
+471 TNT Q up=1/256 down=0/256 net=+0.00391 strictUp=0/256 strictDown=0/256
+472 TNT +1 nat no-Q up=3/256 down=0/256 net=+0.01172 strictUp=0/256 strictDown=0/256
+474 H=0.64803 P=0.70349 minusK=0.70977 minusQ=0.68208 off=0.71424 gainK=-0.00628 gainQ=0.02141 kNet=0.00000 qNet=0.00781
+475 TTN gain K -0.00628 [-0.00846, -0.00411]
+475 TTN K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+477 TTN +1 nat no-K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+476 TTN gain Q +0.02141 [+0.01854, +0.02435]
+476 TTN Q up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+477 TTN +1 nat no-Q up=2/256 down=0/256 net=+0.00781 strictUp=0/256 strictDown=0/256
+479 H=0.10054 P=0.17185 minusK=0.15164 minusQ=0.19447 off=0.15429 gainK=0.02022 gainQ=-0.02262 kNet=0.00000 qNet=0.00000
+480 NTTT gain K +0.02022 [+0.01821, +0.02231]
+480 NTTT K up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+482 NTTT +1 nat no-K up=3/256 down=0/256 net=+0.01172 strictUp=2/256 strictDown=0/256
+481 NTTT gain Q -0.02262 [-0.02468, -0.02058]
+481 NTTT Q up=0/256 down=0/256 net=+0.00000 strictUp=0/256 strictDown=0/256
+482 NTTT +1 nat no-Q up=18/256 down=0/256 net=+0.07031 strictUp=12/256 strictDown=0/256
+484 H=0.30250 P=0.43154 minusK=0.39815 minusQ=0.46021 off=0.40730 gainK=0.03339 gainQ=-0.02867 kNet=0.13672 qNet=-0.10156
+485 TNTT gain K +0.03339 [+0.03039, +0.03622]
+485 TNTT K up=35/256 down=0/256 net=+0.13672 strictUp=6/256 strictDown=0/256
+487 TNTT +1 nat no-K up=234/256 down=0/256 net=+0.91406 strictUp=214/256 strictDown=0/256
+486 TNTT gain Q -0.02867 [-0.03145, -0.02593]
+486 TNTT Q up=0/256 down=26/256 net=-0.10156 strictUp=0/256 strictDown=6/256
+487 TNTT +1 nat no-Q up=178/256 down=0/256 net=+0.69531 strictUp=151/256 strictDown=0/256
+489 H=0.44157 P=0.51534 minusK=0.49924 minusQ=0.51638 off=0.50340 gainK=0.01610 gainQ=-0.00104 kNet=0.11719 qNet=-0.01562
+490 TTNT gain K +0.01610 [+0.01391, +0.01830]
+490 TTNT K up=33/256 down=3/256 net=+0.11719 strictUp=0/256 strictDown=0/256
+492 TTNT +1 nat no-K up=127/256 down=0/256 net=+0.49609 strictUp=89/256 strictDown=0/256
+491 TTNT gain Q -0.00104 [-0.00341, +0.00141]
+491 TTNT Q up=10/256 down=14/256 net=-0.01562 strictUp=0/256 strictDown=1/256
+492 TTNT +1 nat no-Q up=93/256 down=0/256 net=+0.36328 strictUp=71/256 strictDown=0/256
+494 H=0.54381 P=0.61396 minusK=0.61516 minusQ=0.59452 off=0.62005 gainK=-0.00120 gainQ=0.01944 kNet=-0.00391 qNet=0.02344
+495 TTTN gain K -0.00120 [-0.00369, +0.00134]
+495 TTTN K up=3/256 down=4/256 net=-0.00391 strictUp=0/256 strictDown=0/256
+497 TTTN +1 nat no-K up=7/256 down=0/256 net=+0.02734 strictUp=3/256 strictDown=0/256
+496 TTTN gain Q +0.01944 [+0.01633, +0.02261]
+496 TTTN Q up=7/256 down=1/256 net=+0.02344 strictUp=2/256 strictDown=0/256
+497 TTTN +1 nat no-Q up=14/256 down=0/256 net=+0.05469 strictUp=10/256 strictDown=0/256
+457 N stop +0.06234 [+0.05247, +0.07221]
+457 N mark -0.04717 [-0.05218, -0.04216]
+457 N total +0.01517 [+0.00183, +0.02833]
+457 T stop -0.25995 [-0.27154, -0.24855]
+457 T mark -0.05353 [-0.05880, -0.04834]
+457 T total -0.31348 [-0.32768, -0.29967]
+456 permutation average stopN +0.01505 [+0.01265, +0.01745]
+456 permutation average markN -0.01140 [-0.01262, -0.01018]
+456 permutation average stopT +0.06295 [+0.06020, +0.06569]
+456 permutation average markT +0.01297 [+0.01172, +0.01425]
+499 H D -0.00019 [-0.01564, +0.01495]
+499 H C +0.00362 [-0.01145, +0.01895]
+499 H crossed +0.00172 [+0.00125, +0.00218]
+499 H neither -0.00171 [-0.01707, +0.01331]
+500 P D +0.08962 [+0.07901, +0.10058]
+500 P C +0.08405 [+0.07302, +0.09457]
+500 P crossed +0.08684 [+0.08110, +0.09261]
+500 P neither -0.00718 [-0.01888, +0.00515]
+501 minusQ D +0.09074 [+0.07960, +0.10210]
+501 minusQ C +0.08392 [+0.07187, +0.09505]
+501 minusQ crossed +0.08733 [+0.08155, +0.09323]
+501 minusQ neither -0.00583 [-0.01879, +0.00704]
+502 minusK D +0.08825 [+0.07845, +0.09800]
+502 minusK C +0.08317 [+0.07277, +0.09311]
+502 minusK crossed +0.08571 [+0.08002, +0.09147]
+502 minusK neither -0.00726 [-0.01844, +0.00431]
+503 off D +0.08902 [+0.07909, +0.09915]
+503 off C +0.08325 [+0.07243, +0.09364]
+503 off crossed +0.08614 [+0.08041, +0.09185]
+503 off neither -0.00595 [-0.01739, +0.00586]
+504 Generated pages firstMixedNT n 81 of 2048
+505 H=0.47331 P=0.50404
+506 firstMixedNT K +0.02504 [+0.01558, +0.03423]
+506 firstMixedNT K up=8/81 down=4/81 net=+0.04938 strictUp=3/81 strictDown=0/81
+507 firstMixedNT Q -0.01485 [-0.01962, -0.00984]
+507 firstMixedNT Q up=0/81 down=9/81 net=-0.11111 strictUp=0/81 strictDown=2/81
+508 Generated pages oldMinorityN n 245 of 2048
+509 H=0.36095 P=0.40989
+510 oldMinorityN K +0.00388 [-0.00018, +0.00789]
+510 oldMinorityN K up=8/245 down=2/245 net=+0.02449 strictUp=0/245 strictDown=0/245
+511 oldMinorityN Q -0.00862 [-0.01083, -0.00649]
+511 oldMinorityN Q up=4/245 down=7/245 net=-0.01224 strictUp=0/245 strictDown=0/245
+512 Generated pages oldMinorityT n 221 of 2048
+513 H=0.13915 P=0.09589
+514 oldMinorityT K +0.00136 [-0.00033, +0.00307]
+514 oldMinorityT K up=0/221 down=0/221 net=+0.00000 strictUp=0/221 strictDown=0/221
+515 oldMinorityT Q -0.00724 [-0.00914, -0.00535]
+515 oldMinorityT Q up=0/221 down=0/221 net=+0.00000 strictUp=0/221 strictDown=0/221
+372 first mixed event available 506
+Metadata identifier daughter-eim1 verified against the task and weight path, not a measurement.
+CITATION brief.md line 4 value@D122-output-line D122@1
+CITATION brief.md line 10 value@D122-output-line 1/5@443
+CITATION brief.md line 14 value@D122-output-line L1H1@1 0.5@408
+CITATION brief.md line 18 value@D122-output-line L1H1@1
+CITATION brief.md line 20 value@D122-output-line 0.46552@29 0.56822@29
+CITATION brief.md line 21 value@D122-output-line 0.85862@31 0.85279@31
+CITATION brief.md line 22 value@D122-output-line 0.59772@33 0.72073@33
+CITATION brief.md line 23 value@D122-output-line 0.17000@37 0.27001@37
+CITATION brief.md line 24 value@D122-output-line 0.56431@41 0.64935@41
+CITATION brief.md line 25 value@D122-output-line 0.64803@43 0.70349@43
+CITATION brief.md line 27 value@D122-output-line 0.17185@57 0.61396@71
+CITATION brief.md line 29 value@D122-output-line 0.28224@29 0.51299@29 0.36790@29 0.41388@29 0.59553@29 0.64877@29 0.57339@29 0.53869@73 0.65822@73 0.16704@29 0.13641@29
+CITATION brief.md line 33 value@D122-output-line L1H1@1
+CITATION brief.md line 35 value@D122-output-line 0.59532@119 0.56822@119 0.02710@119 0/256@120 9/256@120 +1@124 38/256@124
+CITATION brief.md line 36 value@D122-output-line L1H1@1 0.48865@119 0.56822@119 +0.07957@120 +0.07639@120 +0.08278@120 0.49172@119
+CITATION brief.md line 37 value@D122-output-line -0.02722@405 +0.00848@405 -0.00937@405 -0.01991@406
+CITATION brief.md line 39 value@D122-output-line 89/256@453 42/256@453 0.48@408 0.52@408 +0.01517@457 -0.31348@457 -0.25995@457
+CITATION brief.md line 41 value@D122-output-line 35/256@485 6/256@485 0.43154@484 +0.03378@465 7/256@496 1/256@496
+CITATION brief.md line 45 value@D122-output-line +0.08962@401 +0.07901@401 +0.10058@401 -0.00019@401 -0.01564@401 +0.01495@401 +0.12133@269 +0.05792@270 +0.11279@302
+CITATION brief.md line 47 value@D122-output-line +0.08684@500 +0.00172@499 -0.00718@500 L1H1@1 +0.08614@503
+CITATION brief.md line 51 value@D122-output-line 51200@20 42@20 6@21 13@24 95%@117 256@20
+CITATION brief.md line 53 value@D122-output-line 2048@372 506@372 81@377 +0.02504@506 -0.01485@507 245@508 +0.00388@510 -0.00018@510 +0.00789@510
+CITATION brief.md line 55 value@D122-output-line D75@11 4/4@11 5.329e-15@436
+brief.md numeral occurrences incl IDs 94 missing 0
+CITATION index_line.txt line 1 value@D122-output-line D122@1 1/5@443 0.46552@29 L1H1@1 0.56822@29 +0.07957@403 -0.02710@403 +0.08962@401
+index_line.txt numeral occurrences incl IDs 8 missing 0
+CITATION followups.json line 4 value@D122-output-line D122@1 L1H1@1 L1H1@1
+CITATION followups.json line 8 value@D122-output-line D122@1 L1H1@1
+followups.json numeral occurrences incl IDs 5 missing 0
+D122-v checks complete | SHA256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D122-v prereg 1eae73d8ca5b9b5747e0122b9c5dfea3bf11a6526280c6738e1a6c1baac852da

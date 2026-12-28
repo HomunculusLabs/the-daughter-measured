@@ -1,0 +1,3 @@
+# D191 execution notes
+
+2026-12-27 13:27 EST. Initial run (script 8f4f7e57b70c9b4e76ee13d6bcdea3a19712e4bafbbf5a40054b7f78608be6f6) stopped in first batch before any measurements were reported. Tensor shape error in Batch.__init__: flatten (page, base) before repeating twice for Y in row order TT TN NT NN. Also check common-Y directly with independent Y=N arrays. Initial output contained only hashes and setup (c11b03744688c5390d4a5dc5b5bf393637f436c0517f0de513b7e26479b6870b). Rerun from scratch. No protocol or scoring change. PyTorch's optional NumPy warning does not affect these torch-only calculations.

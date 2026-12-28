@@ -1,0 +1,18 @@
+# D125-v — filing check
+
+PASS. File the D125 brief and index unchanged. This is a fresh same-model verification with independent analysis code on the registered seeds, not another fresh cohort. All references below are to this directory's output.txt. The numeric ledger at the end maps the original brief, index and follow-up to the original output.
+
+## Replay and controls
+
+- replay.py imports the lane loader and stock Daughter only, not D125 code. It points each selected head at a separate zero score table while leaving the causal mask and other inputs intact. It subtracts all joint slot bids from the returned probability before normalizing the vocabulary-only counterfactual, checked against explicit copy-logit exclusion. The row-constant null, reference generate(), anchor, ritual, head normalization and future mask checks passed. The original paper trail includes matching generation, code and registration hashes, plus the pre-append digests. The timestamp order is consistent, not an independent timestamp authority.
+- Teacher forcing is sufficient for exact replay here: each random draw on the archived prefix must agree with the next stored character, starting from the same prompt. All 655360 draws matched, including the single-layer cells. The 8192 records have the specified seeds, lengths and vocabulary. Text maps losslessly to IDs. Overlapping regular-expression doubles agree with separately enumerated prefix completions. A step can offer both kinds of target but no emitted endpoint counts twice. When widths overlap, extension means a shared qualifying width at adjacent steps; it need not be the shortest at both. Endpoints/start is an accounting ratio for the observed window, not an uncensored lifetime of a unique motif.
+- Rebuilt all 340992 numeric entries in by_seed.tsv.gz, including the log-chain forced paths, with worst absolute discrepancy 1.234568003383174e-13. Matched phase/first-vs-later group weights and both deltas reproduce. Year counts and same-character exclusions reproduce; the proposed follow-up names in-vocabulary controls. The output separates post hoc findings from the original calls.
+
+## Decision and power
+
+- audit.py uses the same whole-seed randomization, independent accumulation and interpolation. All 322 paired intervals match. A and C pass. B misses on the high residual, not imprecision alone: 0.325091 [0.275325, 0.385355] survives against 0.20. All D contrasts go against prediction. These are pointwise intervals, not a simultaneous guarantee. No missing or weakened primary gates.
+- D77 supplied an advance precision estimate for the main free contrast, not a full power calculation for all comparisons. Actual A half-width 0.009455; every registered margin kept its sign across all 3000 resamples and under single-seed deletion. Whole-seed sign swaps did not reproduce the large free effects. The fixed contrast is capable of changing sign: the same extension comparison is -0.033803 on original pointer-on histories and +0.188918 on edited ones. The brief confines its claim accordingly. No claim of exact equivalence for the small single-layer effect, no strict necessity claim, and no use of the exploratory exclusions to recast B.
+
+## Reproduction
+
+Run replay.py then audit.py from this directory with the campaign dpy wrapper. Verifier implementation note, 2026-12-27: the initial receipt parser expected adjacent numeric columns and stopped at the interleaved Hboth label. It was corrected to ignore that label, then the receipt pass was run in full. No changed estimates, thresholds, inputs or methods; no design deviations. The D125 source directory and stock weight hashes matched before and after.

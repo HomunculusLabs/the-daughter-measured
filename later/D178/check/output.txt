@@ -1,0 +1,168 @@
+D178-v fresh-instance audit — same model, no new grades or readers
+Verifier preregistration 109691a37fdfdc487d4c70ec083f8d1ff7b70fc89c55858fcbaf3bb9018f2d3a
+20261227-burn-D108 preregistration 7d119f6b8dab1f4b185f6478af9ab93c6f0176f9b06b0eada89eac210a77492c precedes code and outcomes by local mtime; sealed inputs 22 manifest sha cdc3d5de3f21af793afdfe538afe186a28d16901ee658231078aec812260d232
+20261227-burn-D178 preregistration 41e757d46a4a3af63e1f3b47d98938a9b789eb95771eea4f97a808113df972ec precedes code and outcomes by local mtime; sealed inputs 22 manifest sha b70ee5e4963baf327e9c4be8bc4063b9daaf109426e708a8a83f278ff4e32eb9
+Explicit grant in D108 only; D178 card digest b8d5026aa6fd131e4c51ce49cd365ae8f551e788ae1175b6fe13bd396263fa45
+audited D178 brief.md a045f3b25dfe835003910904924b89f006c16b951dbb81d5c1a3d4ecdadad346
+audited D178 index_line.txt b50282b6a1f58f7d4186a880c78d528341d85006a3a50d38370d217c152478be
+audited D178 output.txt 293050af024cdd799e8a0d58bc7e82c884eceb71d1cee2845aba2a09260036d2
+audited D178 HANDOFF.md f3789ad5d25ede3d6abba7721022e8e0c2a1650c0a4528d2d1bf15755371e3fd
+audited D178 NOTES.md 203f2fcc91e424782eee326f099d2768e952a5cbb04c27eafbabdcfae242b224
+audited D178 prepare.py f50152881267f7aa9f0959f4e44cd2f3466d86f7557baf2a5c3cc33b96a745a4
+audited D178 analyze.py 860068a151cb1b535be5f5f411c8be447c3586446e06edefaa3dbb00459c9fdd
+audited D178 checks.py de9bd8db9d3d082edc6cbe2da913aad39309c7e504e25ade370fbdd5fbfd9c53
+audited D178 arithmetic.js 4b6b4d2d1748559240734bf405ca4edbe1fa715d54fd6ce2dfef0f990f111a59
+D178-v model replay sha start 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu cpu threads 1
+probe copy mass ON 0.7227388452723831 OFF pointer absent; matched 6 upstream caches, max abs 6.106226635438361e-16 recombined stock prob error 2.220446049250313e-16
+D108 anchor seeds 810812001 to 810812001 bare ~, 80 draws, temperature 0.85, exact ON stock + OFF direct logits 2/2
+D178 fresh seeds 917802001 to 917802120 bare ~, 80 draws, temperature 0.85, exact ON stock + OFF direct logits 240/240
+poem.txt excluded, exact 20261227 stock a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+D178-v model replay PASS sha end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+PANEL: read the actual poems and prompts in randomized slot order
+Fresh ballots 0/8
+BLOCKED — D178 requests isolated reading but does not grant new agents.
+slot rca8ac64af202 G0 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+slot rc6631a6ac240 C0 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+slot r364d7a940b09 U1 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second 30/30
+slot r19002d06bfc1 A1 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second NA
+slot r20c53d26a807 C1 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+slot r38fed3d67686 G1 poems 120 OFF 60 ON 60 unique seeds 60 OFF first/second 30/30
+slot r6a83902c8c8b U0 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second 30/30
+slot r281aae73eb8c A0 poems 120 OFF 60 ON 60 unique seeds 120 OFF first/second NA
+Nonce replay PASS; full G/C order equality; G/U same grades-only prompt; U/A same pools; 60 balanced dyads; 960 unique condition × poem exposures. Rubric, grade and cue burdens fixed.
+Manipulation G shared initial Han (delete non-Han) mean 10.017 median 7.0; >=1 118/120 (98.33%) >=4 91/120 (75.83%)
+Manipulation U shared initial Han (delete non-Han) mean 0.000 median 0.0; >=1 0/120 (0.00%) >=4 0/120 (0.00%)
+Planning only: two-sided normal 5% test, 80% power, discordance 40%, per arm.
+independent units 120, approximate detectable shift 16.17 pp; plus session SD 21.40 pp
+independent units 60, approximate detectable shift 22.87 pp; plus session SD 26.82 pp
+Prospective G/C swaps: 4 assignments; minimum two-sided p=0.50.
+Exact matched n per nonempty session intersection (pooled)
+GA {'00': 60, '01': 60, '10': 60, '11': 60}
+CG {'00': 120, '11': 120}
+UA {'00': 120, '11': 120}
+GU {'00': 60, '01': 60, '10': 60, '11': 60}
+CA {'00': 60, '01': 60, '10': 60, '11': 60}
+CAG {'000': 60, '010': 60, '101': 60, '111': 60}
+
+D108: archive reconstructed from ballot fields and text IDs, no conditioning on picks
+archived ballot grades rebuilt and matched 960/960; cues valid.
+D108 basic A both grade0=169/240 (70.42%) grade1=70/240 (29.17%) grade2=1/240 (0.42%)
+D108 basic A OFF grade0=76/120 (63.33%) grade1=43/120 (35.83%) grade2=1/120 (0.83%)
+D108 basic A ON grade0=93/120 (77.50%) grade1=27/120 (22.50%) grade2=0/120 (0.00%)
+D108 basic C both grade0=106/240 (44.17%) grade1=132/240 (55.00%) grade2=2/240 (0.83%)
+D108 basic C OFF grade0=33/120 (27.50%) grade1=85/120 (70.83%) grade2=2/120 (1.67%)
+D108 basic C ON grade0=73/120 (60.83%) grade1=47/120 (39.17%) grade2=0/120 (0.00%)
+D108 calibrated A both grade0=108/240 (45.00%) grade1=123/240 (51.25%) grade2=9/240 (3.75%)
+D108 calibrated A OFF grade0=39/120 (32.50%) grade1=76/120 (63.33%) grade2=5/120 (4.17%)
+D108 calibrated A ON grade0=69/120 (57.50%) grade1=47/120 (39.17%) grade2=4/120 (3.33%)
+D108 calibrated C both grade0=85/240 (35.42%) grade1=132/240 (55.00%) grade2=23/240 (9.58%)
+D108 calibrated C OFF grade0=22/120 (18.33%) grade1=82/120 (68.33%) grade2=16/120 (13.33%)
+D108 calibrated C ON grade0=63/120 (52.50%) grade1=50/120 (41.67%) grade2=7/120 (5.83%)
+D108 nonce replay PASS: all session/order/arm assignments, 8 × 15 strata
+historical.tsv af2eac660ba3a31e16d7be503637b142c7f62284c0f80735bd2d8e3b0845240c
+verified every field for 240 rows
+
+ARCHIVAL grade-0 change = paired with choice minus solo; simultaneous bootstrap within groups.
+95% seed interval from 20,000 within-stratum draws. Fixed sessions.
+both raw transition counts A row × C col in 0/1/2 order [[106, 63, 0], [0, 69, 1], [0, 0, 1]]
+both A 169/240 (70.42%) C 106/240 (44.17%) C-A -26.25 [-31.67, -20.83] pp
+0 to nonzero 63 (0 to 1: 63 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 177 net fewer 63
+sharp marginal V bounds [-70.42, +29.58] Q bounds [-55.83, +44.17] pp; V+Q fixed at -26.25
+matched sessions CA 00:-31.67(n=60) 01:-23.33(n=60) 10:-26.67(n=60) 11:-23.33(n=60) range [-31.67, -23.33]
+OFF raw transition counts A row × C col in 0/1/2 order [[33, 43, 0], [0, 42, 1], [0, 0, 1]]
+OFF A 76/120 (63.33%) C 33/120 (27.50%) C-A -35.83 [-44.17, -27.50] pp
+0 to nonzero 43 (0 to 1: 43 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 77 net fewer 43
+sharp marginal V bounds [-63.33, +36.67] Q bounds [-72.50, +27.50] pp; V+Q fixed at -35.83
+matched sessions CA 00:-43.33(n=30) 01:-30.00(n=30) 10:-43.33(n=30) 11:-26.67(n=30) range [-43.33, -26.67]
+ON raw transition counts A row × C col in 0/1/2 order [[73, 20, 0], [0, 27, 0], [0, 0, 0]]
+ON A 93/120 (77.50%) C 73/120 (60.83%) C-A -16.67 [-23.33, -10.83] pp
+0 to nonzero 20 (0 to 1: 20 0 to 2: 0 ) nonzero to 0 0 unchanged zero-status 100 net fewer 20
+sharp marginal V bounds [-77.50, +22.50] Q bounds [-39.17, +60.83] pp; V+Q fixed at -16.67
+matched sessions CA 00:-20.00(n=30) 01:-16.67(n=30) 10:-10.00(n=30) 11:-20.00(n=30) range [-20.00, -10.00]
+Both sides 0 alone 64/120 (53.33%) both then above 0 8/64 (12.50%)
+both left 0, source seeds [810812007, 810812015, 810812021, 810812024, 810812071, 810812073, 810812092, 810812098]
+D108 shared Han prefix median 8.0 nonrandom, descriptive
+short seeds 54 both -22.22 OFF -33.33 ON -11.11 pp
+long seeds 66 both -29.55 OFF -37.88 ON -21.21 pp
+book all both per side 120 first -28.33 second -24.17 first-second -4.17 pp
+book all OFF per side 60 first -38.33 second -33.33 first-second -5.00 pp
+book all ON per side 60 first -18.33 second -15.00 first-second -3.33 pp
+book 0 both per side 60 first -33.33 second -21.67 first-second -11.67 pp
+book 0 OFF per side 30 first -43.33 second -30.00 first-second -13.33 pp
+book 0 ON per side 30 first -23.33 second -13.33 first-second -10.00 pp
+book 1 both per side 60 first -23.33 second -26.67 first-second +3.33 pp
+book 1 OFF per side 30 first -33.33 second -36.67 first-second +3.33 pp
+book 1 ON per side 30 first -13.33 second -16.67 first-second +3.33 pp
+side conditional stratum ('0', '0') ON minus OFF -1/0/+1 counts 3 21 6
+side conditional stratum ('0', '1') ON minus OFF -1/0/+1 counts 3 16 11
+side conditional stratum ('1', '0') ON minus OFF -1/0/+1 counts 2 21 7
+side conditional stratum ('1', '1') ON minus OFF -1/0/+1 counts 4 15 11
+Exact sum statistic -5/120 = -4.17 pp; p=0.544964 (315508469793569630639134985546240/578953136014989894775911260160000)
+
+D178 numeric audit — source output line numbers; repeated tokens grouped by literal
+brief.md 56 tokens counting repetitions
+  1 → 1,2,3,4,5,6,7,8
+  D178 → 1,3,26,28
+  D108 → 1,6,7,32,33,34,35,36
+  0 → 1,2,3,4,5,6,7,8
+  2 → 2,3,4,5,6,7,8,10
+  960/960 → 33
+  95% → 51
+  76/120 → 35,45,57
+  33/120 → 40,57
+  -35.83 → 57,60,61
+  -44.17 → 57
+  -27.50 → 57
+  93/120 → 36,62
+  73/120 → 41,62
+  -16.67 → 62,64,65,66,78
+  -23.33 → 54,62,75,76
+  -10.83 → 62
+  169/240 → 34,52
+  106/240 → 39,52
+  -26.25 → 52,55,56
+  -31.67 → 52,54
+  -20.83 → 52
+  63 → 2,3,11,35,45,49,53,57
+  8/64 → 67
+  1/240 → 34
+  2/240 → 39,47
+  20,000 → 51
+  -4.17 → 70,79
+  0.544964 → 79
+  -11.67 → 73
+  +3.33 → 76,77,78
+  8 → 1,2,3,4,5,6,7,8
+  -22.22 → 81
+  -29.55 → 82
+  240 → 7,11,19,34,39,44,47,52
+  120 → 6,7,10,11,12,13,14,15
+  80 → 2,7,14,22,33,83,85
+  0.85 → 7
+  91/120 → 20
+  0/120 → 21,36,38,41,49
+  0/8 → 27
+  0.50 → 30
+index_line.txt 10 tokens counting repetitions
+  D178 → 1,3,26,28
+  0/8 → 27
+  D108 → 1,6,7,32,33,34,35,36
+  169/240 → 34,52
+  106/240 → 39,52
+  -26.25 → 52,55,56
+  -31.67 → 52,54
+  -20.83 → 52
+  8/64 → 67
+  240 → 7,11,19,34,39,44,47,52
+All numeric strings in the original brief and index found. Context verified by independent tables above.
+End weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+INDEPENDENT CHECKS PASS. D178 panel remains BLOCKED, not a null.
+
+D178 documented handoff: archival replay in a temporary child of the verifier run, no new ballots.
+Unmodified worker analyze.py regenerated byte-identical output.txt 293050af024cdd799e8a0d58bc7e82c884eceb71d1cee2845aba2a09260036d2
+Unmodified worker analyze.py regenerated byte-identical historical.tsv af2eac660ba3a31e16d7be503637b142c7f62284c0f80735bd2d8e3b0845240c
+Unmodified worker checks.py on local copy PASS
+Archival ballot negative controls rejected 24 truncations, order or choice-field mismatches. No empirical test of fresh grades.
+Handoff replay PASS. Source snapshot not changed; D178 fresh ballots 0/8.

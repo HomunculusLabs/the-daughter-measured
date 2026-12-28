@@ -1,0 +1,186 @@
+D151-v independent stock audit | 2026-12-27 12:50:42 -0500
+command dispatcher/dpy verify.py
+verifier PREREG 7d5074dfed2d1df1f121d2d63f4110b7317c49eef6fad9cf2da3ec9144dfb015 verify.py 9a0b019aa92b02cea5be2a08c8d2d9f82f7caff4dc36bd0b404876e0cbbdbc4d
+weights start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+source output.txt sha256 e726dcc2bc4ea7fc04eb727a3f41c3d8f931a34252fc7fb282a9a8348515d3fa
+source mtimes ordered: PREREG.md analyze.py fresh.jsonl matched.tsv poem.txt POSTHOC.md supplement.py index_line.txt brief.md
+primary log prefix matches post hoc record 5fe7695c054ec5b031e947d258644a9f2889c9ffb5bd77916d1dedef9715baab
+pinned model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+pinned PREREG.md 96f8593cf28f809f040b51b0dd93b375f3306d836263c60ade65d43e7788194d
+pinned analyze.py 978eba14ece7cc3ab380e6a6bf77b0c6d5a2790bcfa3677ee20b3f4ad45b3952
+pinned daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+pinned fresh.jsonl 9ba32bbce94e6f32071a46c795d85557abf3a0ce85a4633dcc83adb2b11220f8
+pinned matched.tsv 257ba6c5f83e0862b8b478d6288e864c2d4fab29ed2799775262cf969022e2be
+pinned poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+pinned supplement.py aff90890b63ba83d5fe7e83bbe63cfc282f5b0646fb3083e7cae6baf5f840391
+cut1 poems-B.jsonl 06e47292028c3701887237198818242137e1654808948e235f3b3279b9287e5c
+cut1 poems-C.jsonl 630eed01f8c998e30e0b90b48212fa0bc78d34b238298b08c156998522613018
+cut1 transfer-B-to-C.tsv ad7886d52011463a8b65f334bd94cd2dd336b7998c76ab55f0141da10f10bb3e
+cut1 transfer-B-to-crossC.tsv 00543924a814b4cefbeb67ed99554942881508b4725532549403ea12d5757896
+date/hash gates PASS; order is filesystem/log evidence, not external timestamping
+CPU cpu dtype torch.float64 torch 2.16.0+cpu threads 1 nice 15
+B poems 240 0..79; first and last regenerated
+all eligible labels winner 。 8 estimated 0.4750827135573783 frozen 0.47508271355737836
+B natural n8 TP/fires/n=3090/3288/3287 P=0.939781 R=0.940067 both >0.90
+all eligible labels winner 。 30 estimated 0.28882093295410194 frozen 0.28882093295410194
+B natural n30 TP/fires/n=3037/3289/3287 P=0.923381 R=0.923943 both >0.90
+C poems 960 0..79; first and last regenerated
+C natural n8 TP/fires/n=12577/13406/13194 P=0.938162 R=0.953236 both >0.90
+C natural n30 TP/fires/n=12183/13222/13194 P=0.921419 R=0.923374 both >0.90
+D02-repl.cut1 forced 8 hits=153/158 misses=5 R=0.968354
+D02-repl.cut1 forced 30 hits=132/158 misses=26 R=0.835443
+archived premise PASS 5.27s
+stock poem seed 20261227 exact
+fresh.jsonl stock draws 32 blocks 256 rows/block 8192 continuations, lengths 1 to 32, 262144 tokens, errors 0 max L0 error sampled 。 1.5543122344752192e-15 21.74s
+forced 'all' n=262144 n8 hits=244063/262144 misses=18081 R=0.931026 (93.103%) mean=0.674220 n30 hits=212114/262144 misses=50030 R=0.809151 (80.915%) mean=0.461156
+forced 'Han' n=184415 n8 hits=172152/184415 misses=12263 R=0.933503 (93.350%) mean=0.696642 n30 hits=167129/184415 misses=17286 R=0.906266 (90.627%) mean=0.528891
+forced 'boundary' n=77729 n8 hits=71911/77729 misses=5818 R=0.925150 (92.515%) mean=0.621025 n30 hits=44985/77729 misses=32744 R=0.578742 (57.874%) mean=0.300453
+forced '~' n=20140 n8 hits=15469/20140 misses=4671 R=0.768073 (76.807%) mean=0.519657 n30 hits=2546/20140 misses=17594 R=0.126415 (12.642%) mean=0.234803
+forced '\n' n=4007 n8 hits=3814/4007 misses=193 R=0.951834 (95.183%) mean=0.604017 n30 hits=186/4007 misses=3821 R=0.046419 (4.642%) mean=0.161087
+forced ' ' n=3054 n8 hits=3051/3054 misses=3 R=0.999018 (99.902%) mean=0.807492 n30 hits=29/3054 misses=3025 R=0.009496 (0.950%) mean=0.108834
+forced '。' n=42856 n8 hits=42355/42856 misses=501 R=0.988310 (98.831%) mean=0.659196 n30 hits=35157/42856 misses=7699 R=0.820352 (82.035%) mean=0.342502
+forced '，' n=5856 n8 hits=5564/5856 misses=292 R=0.950137 (95.014%) mean=0.613017 n30 hits=5373/5856 misses=483 R=0.917520 (91.752%) mean=0.381898
+forced '？' n=1635 n8 hits=1478/1635 misses=157 R=0.903976 (90.398%) mean=0.583332 n30 hits=1568/1635 misses=67 R=0.959021 (95.902%) mean=0.412164
+forced '！' n=181 n8 hits=180/181 misses=1 R=0.994475 (99.448%) mean=0.691995 n30 hits=126/181 misses=55 R=0.696133 (69.613%) mean=0.323564
+forced boundary 29.65%
+sampled 'all' n=44343 n8 hits=42302/44343 misses=2041 R=0.953972 (95.397%) mean=0.717224 n30 hits=40506/44343 misses=3837 R=0.913470 (91.347%) mean=0.541645
+sampled 'Han' n=44012 n8 hits=41986/44012 misses=2026 R=0.953967 (95.397%) mean=0.717654 n30 hits=40306/44012 misses=3706 R=0.915796 (91.580%) mean=0.543376
+sampled 'boundary' n=331 n8 hits=316/331 misses=15 R=0.954683 (95.468%) mean=0.660043 n30 hits=200/331 misses=131 R=0.604230 (60.423%) mean=0.311501
+sampled '~' n=59 n8 hits=48/59 misses=11 R=0.813559 (81.356%) mean=0.521789 n30 hits=9/59 misses=50 R=0.152542 (15.254%) mean=0.233659
+sampled '\n' n=10 n8 hits=9/10 misses=1 R=0.900000 (90.000%) mean=0.613001 n30 hits=2/10 misses=8 R=0.200000 (20.000%) mean=0.205783
+sampled ' ' n=23 n8 hits=23/23 misses=0 R=1.000000 (100.000%) mean=0.818335 n30 hits=1/23 misses=22 R=0.043478 (4.348%) mean=0.136560
+sampled '。' n=207 n8 hits=206/207 misses=1 R=0.995169 (99.517%) mean=0.687503 n30 hits=159/207 misses=48 R=0.768116 (76.812%) mean=0.343973
+sampled '，' n=21 n8 hits=20/21 misses=1 R=0.952381 (95.238%) mean=0.635780 n30 hits=21/21 misses=0 R=1.000000 (100.000%) mean=0.422197
+sampled '？' n=10 n8 hits=9/10 misses=1 R=0.900000 (90.000%) mean=0.632110 n30 hits=7/10 misses=3 R=0.700000 (70.000%) mean=0.375014
+sampled '！' n=1 n8 hits=1/1 misses=0 R=1.000000 (100.000%) mean=0.751453 n30 hits=1/1 misses=0 R=1.000000 (100.000%) mean=0.303527
+sampled boundary 0.75%
+post hoc n8 forced 93.10% standardized 93.36% sampled 95.40%
+post hoc n30 forced 80.92% standardized 90.42% sampled 91.35%
+t=4..32 Han eligible 169524 >=0.15 71350 <=0.05 60819 exact/relaxed/different/Han-boundary [689, 1265, 17748, 18798]
+stock mark vs L0 simultaneous insertion worst 1.2212453270876722e-15
+matched.tsv metadata exact 5512 rows, 689 pairs, 1378 sites, 1237 continuations 126776 numerics; worst prior/activations/outcomes 1.609823385706477e-15 0.0 1.2212453270876722e-15 33.00s
+exact pairs 689 blocks 32 min/max 10 28 first 544 leading 我 115
+pre P(。) H 31.09% L 2.98% difference +28.11 pp
+exact 689
+ n8 recall +0.074020 [+0.043217, +0.102491] response +0.090899 [+0.064183, +0.119143]
+ n30 recall -0.020319 [-0.039823, -0.001418] response -0.014072 [-0.036191, +0.007654]
+exclude leader 574
+ n8 recall +0.047038 [+0.024014, +0.070909] response +0.091812 [+0.069230, +0.117830]
+ n30 recall -0.024390 [-0.046513, -0.003273] response -0.015223 [-0.040974, +0.010351]
+later 145
+ n8 recall +0.062069 [-0.023393, +0.157151] response +0.037050 [-0.006510, +0.081802]
+ n30 recall -0.137931 [-0.206672, -0.069427] response -0.119258 [-0.155463, -0.082960]
+relaxed 1265
+ n8 recall +0.065613 [+0.043639, +0.087342] response +0.097552 [+0.077929, +0.117907]
+ n30 recall -0.012648 [-0.022853, -0.003106] response -0.050367 [-0.070454, -0.030328]
+paired high minus low; 32-block bootstrap 5000 draws; 95%, exchange 97.5%
+。 n8 H 94.34% L 86.94% difference +7.40 pp
+， n8 H 0.00% L 0.00% difference +0.00 pp
+？ n8 H 91.73% L 84.33% difference +7.40 pp
+！ n8 H 41.51% L 31.20% difference +10.30 pp
+first n=544 n8 H 96.14% L 88.42% difference +7.72 pp
+later n=145 n8 H 87.59% L 81.38% difference +6.21 pp
+placebo n8 +0.004354 [-0.023091, +0.030568] -0.026102 [-0.045768, -0.006372]
+。 n30 H 90.71% L 92.74% difference -2.03 pp
+， n30 H 1.16% L 1.16% difference +0.00 pp
+？ n30 H 99.56% L 99.71% difference -0.15 pp
+！ n30 H 78.96% L 80.55% difference -1.60 pp
+first n=544 n30 H 97.24% L 96.14% difference +1.10 pp
+later n=145 n30 H 66.21% L 80.00% difference -13.79 pp
+placebo n30 +0.000000 [-0.026206, +0.027273] -0.015389 [-0.043813, +0.015672]
+A1 -0.020319 [-0.039823, -0.001418] bar +0.050000 SE 0.009871 pass False
+A2 -0.094340 [-0.126275, -0.060974] bar +0.030000 SE 0.016903 pass False
+B1 -0.014072 [-0.036191, +0.007654] bar +0.030000 SE 0.011182 pass False
+B2 -0.104970 [-0.139941, -0.071085] bar +0.000000 SE 0.017745 pass False
+B3 -0.002792 [-0.008799, +0.003184] bar +0.000000 SE 0.003106 pass False
+raw newline H 4.31% L 4.40% difference -0.10 pp
+raw newline n8 intact−mute pooled +0.224 pp, H +0.229 L +0.220; geometric odds ratio 1.0664; exchange +0.0124 pp; mean abs per recipient 0.0367 pp
+    pooled mute pp +0.224136 [+0.198743, +0.251306] exchange +0.012399 [+0.006522, +0.018846]
+    shuffled exchange -0.008816 [-0.014843, -0.003226]
+raw newline n30 intact−mute pooled +0.015 pp, H +0.016 L +0.015; geometric odds ratio 1.0114; exchange -0.0020 pp; mean abs per recipient 0.0105 pp
+    pooled mute pp +0.015255 [+0.007440, +0.023882] exchange -0.001995 [-0.004250, -0.000072]
+    shuffled exchange +0.001930 [-0.000506, +0.004951]
+    C newline bar 0.25 pp SE 0.000933 pass False
+raw tilde H 18.46% L 15.70% difference +2.76 pp
+raw tilde n8 intact−mute pooled +1.029 pp, H +1.072 L +0.987; geometric odds ratio 1.0927; exchange +0.0614 pp; mean abs per recipient 0.1726 pp
+    pooled mute pp +1.029112 [+0.997279, +1.062294] exchange +0.061389 [+0.038070, +0.086334]
+    shuffled exchange -0.015097 [-0.032506, +0.002175]
+raw tilde n30 intact−mute pooled +0.112 pp, H +0.083 L +0.142; geometric odds ratio 1.0171; exchange -0.0012 pp; mean abs per recipient 0.0402 pp
+    pooled mute pp +0.112465 [+0.092181, +0.131477] exchange -0.001221 [-0.004521, +0.002164]
+    shuffled exchange -0.002652 [-0.007776, +0.002731]
+    C tilde bar 0.25 pp SE 0.001504 pass False
+writer newline H 4.77% L 4.86% difference -0.09 pp
+writer newline n8 intact−mute pooled +0.232 pp, H +0.239 L +0.224; geometric odds ratio 1.0706; exchange +0.0129 pp; mean abs per recipient 0.0379 pp
+    pooled mute pp +0.231591 [+0.203949, +0.261416] exchange +0.012928 [+0.006753, +0.019924]
+writer newline n30 intact−mute pooled +0.017 pp, H +0.017 L +0.017; geometric odds ratio 1.0161; exchange -0.0020 pp; mean abs per recipient 0.0129 pp
+    pooled mute pp +0.016685 [+0.006658, +0.027708] exchange -0.002026 [-0.004724, +0.000327]
+writer tilde H 24.06% L 20.08% difference +3.99 pp
+writer tilde n8 intact−mute pooled +1.413 pp, H +1.475 L +1.351; geometric odds ratio 1.1061; exchange +0.0816 pp; mean abs per recipient 0.2362 pp
+    pooled mute pp +1.412980 [+1.363588, +1.462649] exchange +0.081588 [+0.048588, +0.116493]
+writer tilde n30 intact−mute pooled +0.221 pp, H +0.182 L +0.259; geometric odds ratio 1.0236; exchange -0.0027 pp; mean abs per recipient 0.0587 pp
+    pooled mute pp +0.220879 [+0.196495, +0.244204] exchange -0.002662 [-0.007548, +0.002492]
+D151 gates [False, False, False] 0/3 REFUTED
+planning normal approximation, 400 independent pairs, two-sided 5%, 80% power 0.14 paired SD; not the achieved cluster precision
+post hoc 9999 random sign draws; diagnostic only
+pair n8 call gap observed=+0.074020 original pair placebo=+0.004354 absQ95=0.030479 absQ99=0.039187
+pair n8 act/cut gap observed=+0.090899 original pair placebo=-0.026102 absQ95=0.024432 absQ99=0.031501
+pair n8 newline exchange pp observed=+0.012399 original pair placebo=-0.008816 absQ95=0.005899 absQ99=0.007589
+pair n8 tilde exchange pp observed=+0.061389 original pair placebo=-0.015097 absQ95=0.017073 absQ99=0.022118
+pair n30 call gap observed=-0.020319 original pair placebo=+0.000000 absQ95=0.023222 absQ99=0.029028
+pair n30 act/cut gap observed=-0.014072 original pair placebo=-0.015389 absQ95=0.027983 absQ99=0.037259
+pair n30 newline exchange pp observed=-0.001995 original pair placebo=+0.001930 absQ95=0.002382 absQ99=0.002943
+pair n30 tilde exchange pp observed=-0.001221 original pair placebo=-0.002652 absQ95=0.004032 absQ99=0.005355
+block n8 call gap observed=+0.074020 original pair placebo=+0.004354 absQ95=0.039187 absQ99=0.050798
+block n8 act/cut gap observed=+0.090899 original pair placebo=-0.026102 absQ95=0.042295 absQ99=0.054883
+block n8 newline exchange pp observed=+0.012399 original pair placebo=-0.008816 absQ95=0.006884 absQ99=0.008778
+block n8 tilde exchange pp observed=+0.061389 original pair placebo=-0.015097 absQ95=0.029709 absQ99=0.038898
+block n30 call gap observed=-0.020319 original pair placebo=+0.000000 absQ95=0.020319 absQ99=0.026125
+block n30 act/cut gap observed=-0.014072 original pair placebo=-0.015389 absQ95=0.022574 absQ99=0.029028
+block n30 newline exchange pp observed=-0.001995 original pair placebo=+0.001930 absQ95=0.001918 absQ99=0.002368
+block n30 tilde exchange pp observed=-0.001221 original pair placebo=-0.002652 absQ95=0.003002 absQ99=0.003829
+diffHan 17748 pairs (HH HL LH LL)
+pre P(。) 0.465957 0.109076 0.252408 0.019214 gap +0.446743 history +0.151705 char +0.295038 interaction +0.123687
+n8 act/cut 1.487745 1.456487 1.452407 1.411449 gap +0.076297 history +0.040188 char +0.036108 interaction -0.009700
+n8 R 0.942867 0.932218 0.927654 0.900890 gap +0.041977 history +0.023270 char +0.018706 interaction -0.016114
+n30 act/cut 1.855273 1.763434 1.910525 1.776590 gap +0.078683 history -0.034204 char +0.112887 interaction -0.042096
+n30 R 0.873507 0.880775 0.910751 0.913004 gap -0.039497 history -0.034736 char -0.004761 interaction -0.005015
+stock crossed pages PASS 52.96s
+Han-boundary 18798 pairs (HH HL LH LL)
+pre P(。) 0.202309 0.008001 0.201339 0.005619 gap +0.196689 history +0.001676 char +0.195014 interaction -0.001411
+n8 act/cut 1.463641 1.321119 1.527699 1.329203 gap +0.134438 history -0.036071 char +0.170509 interaction -0.055973
+n8 R 0.933450 0.936429 0.962922 0.921960 gap +0.011491 history -0.007501 char +0.018991 interaction -0.043941
+n30 act/cut 1.835493 1.112616 1.946114 1.084817 gap +0.750676 history -0.041411 char +0.792086 interaction -0.138420
+n30 R 0.906267 0.664698 0.955900 0.654751 gap +0.251516 history -0.019843 char +0.271359 interaction -0.059581
+stock crossed pages PASS 79.24s
+numeric receipts for brief.md sha256 94666f007ac345ec9ceee41c8ab2ba6c827208e69d60259c8f5e9a8f3ab3f921
+brief.md:L2 <= source output [1]: 1
+brief.md:L4 <= source output [1]: 151 30
+brief.md:L6 <= source output [1, 246]: 0/3 8 30
+brief.md:L10 <= source output [1, 18, 19, 21, 23, 24, 25, 26, 253] and PREREG L7 for 0.90: 20261225 02 1 240 960 8 30 0.953236 0.923374 0.90 153/158 0.968354 132/158 0.835443
+brief.md:L12 <= source output [1, 38, 52, 54, 55, 56, 57, 256, 259]: 8192 1 32 29.65% 0.75% 30 90.627% 12.642% 4.642% 0.950% 82.035%
+brief.md:L14 <= source output [72, 73, 265]: 689 31.09% 0.15 2.98% 0.05
+brief.md:L18 <= source output [270, 273, 274, 275]: 8 94.34% 86.94% +7.40 +0.00 +7.40 +10.30
+brief.md:L19 <= source output [284, 287, 288, 289]: 30 90.71% 92.74% -2.03 +0.00 -0.15 -1.60
+brief.md:L21 <= source output [78, 79, 137, 139, 141]: 30 -0.020319 -0.039823 -0.001418 +0.050000 -0.014072 -0.036191 +0.007654 8 +0.090899 30 -0.002792 -0.008799 +0.003184
+brief.md:L23 <= source output [91, 100, 102, 111]: 18798 30 +0.271359 -0.019843 17748 30 -0.004761 -0.034736
+brief.md:L25 <= source output [266, 268]: 4.31% 4.40% 18.46% 15.70%
+brief.md:L29 <= source output [277]: 8 +0.224 1.0664 +0.0124
+brief.md:L30 <= source output [281]: 8 +1.029 1.0927 +0.0614
+brief.md:L31 <= source output [291]: 30 +0.015 1.0114 -0.0020
+brief.md:L32 <= source output [295]: 30 +0.112 1.0171 -0.0012
+brief.md:L34 <= source output [1, 37, 152, 163, 291, 293, 295, 297]: 30 0.25 -0.004250 -0.000072 -0.004521 +0.002164 0.85 -0.0020 -0.0027
+brief.md:L36 <= source output [1, 38, 50, 298]: 32 5000 95% 97.5% 8 9999 30
+brief.md:L38 <= source output [115]: 1e-9
+brief.md:L42 <= source output [263]: 30 80.92% 90.42% 91.35%
+brief.md:L44 <= source output [1, 268, 295]: 8 8 +2.76 30 0.0402
+brief.md:L48 <= source output [285, 286]: 30 145 -13.79 544 +1.10
+brief.md matched numeric tokens 123
+numeric receipts for index_line.txt sha256 7496d42b2caf666149e0756f45f788e1d538371b1dae965d314c08162c089161
+index_line.txt:L1 <= source output [1, 73, 246, 263, 270, 284, 291, 295]: 151 0/3 689 8 +7.40 30 -2.03 30 80.92% 90.42% 91.35% 30 -0.0020 -0.0012
+index_line.txt matched numeric tokens 14
+numeric receipts for followups.json sha256 eac2f7101838c0d93019cf6b28ab102273fb465c97a9593c90835d6c8b0db097
+followups.json:L1 <= source output [1, 285, 286]: 151 30 -13.79 145 +1.10 544 151 0 30 8
+followups.json matched numeric tokens 10
+source exact field / phrase tests 358 on 161 source lines
+weights end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 both preregs unchanged
+independent numerical checks PASS 79.25s

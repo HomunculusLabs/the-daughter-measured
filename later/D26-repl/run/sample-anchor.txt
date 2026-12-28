@@ -1,0 +1,26 @@
+sample-start 2026-12-25T22:05:03-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+dpy torch 2.16.0+cpu cpu threads 1 nice 15 precision torch.float64
+stock daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+sample.py sha256 b9380445c1f9b56d1d4f95646368acc9534749132d817a8173296a2019eaad7c
+anchor 20000 poems 26000001..26020000 prompt ~ T=0.85 steps 80 batch 160
+cache vs stock 8 poems x 80 all logits (log probabilities), max abs 7.105427358e-15
+stock generate first seeds match 8/8
+drew 160 elapsed s 4.69
+drew 1600 elapsed s 32.03
+drew 3200 elapsed s 70.14
+drew 4800 elapsed s 103.99
+drew 6400 elapsed s 148.32
+drew 8000 elapsed s 206.79
+drew 9600 elapsed s 254.43
+drew 11200 elapsed s 307.83
+drew 12800 elapsed s 346.48
+drew 14400 elapsed s 393.74
+drew 16000 elapsed s 438.02
+drew 17600 elapsed s 494.15
+drew 19200 elapsed s 573.26
+drew 20000 elapsed s 621.22
+comparison only after generation: D26 archive sha256 4bf375461793ae262a0c22bc71847e7ecb7c20eeaf3157ac65d8ede03961702f
+exact poem matches 20000/20000 D26 archived length 20000
+anchor.jsonl.gz sha256 a504bdea54448b572891b07c39c0c6b037583af2a2c8f7e2c2c84ffcaedfe76c
+sample-end 2026-12-25T22:15:27-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG sha256 629394c3ca9fd8049425a1d47691795b1fc7cf8072e7df114bf3ef24a5829634
+sample gate PASS anchor

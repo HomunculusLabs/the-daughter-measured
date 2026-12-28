@@ -1,0 +1,261 @@
+D191-v independent code; checksums before
+~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+../20261227-burn-D122/lexicon.tsv ca812bed74f03a36915636b733bc9c205f48732b386c9829697d707578ec7eb4
+../20261225-burn-D75-v/bare.json 65beb3fa5bed8000b6cb0a0b5ce54cf524fae7458129f012e011f9c4e81fd81e
+../20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+PREREG.md 924a7a081ee8e706d12b0e02cbc8e278d45c5139ddce49f5233eae3db7e48245
+analyze.py 6fabd14979a8a2555bd496ed9d230b7a6163adc750eca3e673020ad31e45a1d6
+../20261227-burn-D191/DIAGNOSTICS.md 7ccbfb547b615c71e102b35913ef9ef6359e33aec28f60e3fd439e7733fbf211
+../20261227-burn-D191/PREREG.md 4764ecbcfd66a6217472db9bc10fdfbd5b402300e91c0a1fe1e65438479602ae
+../20261227-burn-D191/RUNLOG.md 13dfddcefee5d530d1689172f726e8310947974af93a28756f49b3cd9c007ff4
+../20261227-burn-D191/analyze.py 559d8e251184af3df2f137732d697dab4b0e3b2afcd614990163da57987d6711
+../20261227-burn-D191/brief.md ffab6740b425a5eeeaa6a3306307aca247437b30d44c075f594e5f90b1bfab6a
+../20261227-burn-D191/diagnostics.py 2eabcb0032cccc7265eed8cb02acae361aeb5ba80480a2ffe12924c8b8415db3
+../20261227-burn-D191/followups.json 7f2ccbee9079b48fe9f45e926b53a5bac7ef0c3def8ae011187c069251a41719
+../20261227-burn-D191/index_line.txt b2d5e9f2d91df2a6ec61f2f131ea89c1a318773623a39363b83e62ae2c756a4c
+../20261227-burn-D191/long.tsv b955700a4fbaa9f0c30286f778e35a58736fb334d66b6ea8777688d0a814841d
+../20261227-burn-D191/matched.tsv 3ad916bd7206c651b322fb0027629bd6c1cb76499c0d477780bf0d423ea422ae
+../20261227-burn-D191/output.txt 075c1ba560239712457fc0933645945791b380996c65ce8a12aad47c08dc08fd
+../20261227-burn-D191/poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+../20261227-burn-D191/receipts.py 6f9e69cb6e094d1210b641ee34057b2c2c5674e12c5c40c62294419fe7e992f3
+../20261227-burn-D191/short.tsv 9053c0598c3c001647a4cf5c969478c17d41e556ad2c8db6e0a8e12dee498bec
+primary digest before diagnostics d1f8c05d4e42170e74c04372894cd50f9d8fb725fbf2166118334997d9339e56
+D191 L1H1 paired on/off residual differencing, CPU 2.16.0+cpu threads 1 nice 15
+D122 lexicon D75-v provenance and no-repeat designs checked; fixed sources 7501025..7502048. Stock endpoints replayed.
+D53 290000 seeds 53000001..53290000 temperature 0.85 ~ 80 draws; illustrations fully replayed; eligible {'TN': 1678, 'NN': 4512, 'TT': 6824, 'NT': 1256} layouts 920 available quartets 945 selected 256 pages 1024 distinct retained layouts 123
+short TSV 256 rows; all 196 numerical columns; 50176 numbers; max absolute error vs 11-place table 5.0004e-12 metadata/order/blank cells OK
+D191 short P1 cutoff -0.05 each frozen Q; 95% paired 4000 bootstraps of 256 units; RNG 191127
+D122 NT anchor_share 0.56822
+D122 NT anchor_gain 0.07957
+D122 NT restoreNT -0.25995
+short X/Y lags 13 6
+D pool -0.15616 [-0.16705, -0.14551] negative=0.98438 SE=0.00543
+D first -0.18997 [-0.20184, -0.17864] negative=0.98438 SE=0.00622
+D agree -0.15454 [-0.16532, -0.14392] negative=0.98438 SE=0.00537
+D conflict -0.15779 [-0.16887, -0.14703] negative=0.98438 SE=0.00548
+D conflict-agree -0.00325 [-0.00378, -0.00271] negative=0.74219 SE=0.00028
+D QXdiff -0.00219 [-0.00444, +0.00012] negative=0.62109 SE=0.00117
+D QYdiff +0.10701 [+0.10240, +0.11145] negative=0.00000 SE=0.00225
+frozen Q TT D -0.20694 [-0.21811, -0.19568] baseT -0.19963 [-0.21116, -0.18807] baseN -0.21426 [-0.22514, -0.20309] negative 256/256
+  shifted head vs zero: own -0.03260 [-0.04133, -0.02431] opposite write -0.23223 [-0.24386, -0.22082] oriented own-base N-T -0.19963 [-0.21116, -0.18807]
+  pair PT 0.75327 PN 0.71453 dP -0.03874 [-0.04127, -0.03629] lost=1/256 won=0/256 ties=0/256 sens=91/256
+frozen Q TN D -0.10319 [-0.11440, -0.09225] baseT -0.08762 [-0.09910, -0.07656] baseN -0.11875 [-0.12975, -0.10789] negative 227/256
+  shifted head vs zero: own -0.07079 [-0.07876, -0.06284] opposite write -0.15841 [-0.16856, -0.14837] oriented own-base N-T -0.08762 [-0.09910, -0.07656]
+  pair PT 0.85279 PN 0.84137 dP -0.01142 [-0.01293, -0.00995] lost=0/256 won=0/256 ties=0/256 sens=2/256
+frozen Q NT D -0.21239 [-0.22358, -0.20132] baseT -0.20346 [-0.21502, -0.19212] baseN -0.22132 [-0.23225, -0.21044] negative 256/256
+  shifted head vs zero: own -0.25995 [-0.27176, -0.24833] opposite write -0.03864 [-0.04898, -0.02892] oriented own-base N-T -0.22132 [-0.23225, -0.21044]
+  pair PT 0.48511 PN 0.43178 dP -0.05333 [-0.05594, -0.05074] lost=56/256 won=0/256 ties=0/256 sens=103/256
+frozen Q NN D -0.10213 [-0.11305, -0.09154] baseT -0.08439 [-0.09560, -0.07355] baseN -0.11987 [-0.13085, -0.10920] negative 221/256
+  shifted head vs zero: own -0.19823 [-0.20876, -0.18794] opposite write -0.07836 [-0.08757, -0.06928] oriented own-base N-T -0.11987 [-0.13085, -0.10920]
+  pair PT 0.63856 PN 0.61073 dP -0.02782 [-0.03040, -0.02531] lost=7/256 won=0/256 ties=0/256 sens=235/256
+Y=T ds1 +0.70614 [+0.68379, +0.72836] ds2 -0.71936 [-0.74389, -0.69522] dgap -1.42550 [-1.45105, -1.40023] dP2 -0.32149 [-0.32740, -0.31556]
+Y=T q1 +0.12659 [+0.10972, +0.14312] k1 +0.57955 [+0.56656, +0.59285] q2 +0.05762 [+0.04026, +0.07397] k2 -0.77698 [-0.79776, -0.75557] qgap -0.06897 [-0.07399, -0.06410] kgap -1.35653 [-1.38073, -1.33197]
+Y=T shift2 -0.74495 [-0.76444, -0.72492] write2 -0.20967 [-0.22073, -0.19856] base2 -0.53529 [-0.55006, -0.52019] current2 -0.03203 [-0.03478, -0.02920]
+Y=N ds1 +0.96582 [+0.94473, +0.98696] ds2 -0.36569 [-0.38720, -0.34393] dgap -1.33152 [-1.35560, -1.30746] dP2 -0.24206 [-0.24741, -0.23664]
+Y=N q1 +0.15696 [+0.14010, +0.17346] k1 +0.80886 [+0.79595, +0.82229] q2 +0.11933 [+0.10147, +0.13728] k2 -0.48502 [-0.50487, -0.46490] qgap -0.03763 [-0.04280, -0.03250] kgap -1.29388 [-1.31819, -1.26913]
+Y=N shift2 -0.38249 [-0.40090, -0.36341] write2 -0.10266 [-0.11372, -0.09192] base2 -0.27983 [-0.29269, -0.26688] current2 -0.10253 [-0.10574, -0.09933]
+norm eqW -0.08972 [-0.09880, -0.08063] abs_fraction 0.57452
+norm eqK -0.14129 [-0.15099, -0.13190] abs_fraction 0.90474
+norm radialW -0.06679 [-0.07430, -0.05980] abs_fraction 0.42771
+norm radialK -0.01488 [-0.02071, -0.00914] abs_fraction 0.09526
+random write 128 global length-matched directions min=-0.12041 p05=-0.07164 median=-0.00384 max=+0.14276 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.15748 p05=-0.08510 median=+0.01059 max=+0.18471 at_or_below_observed=1/128
+nonstop units 256 comparator -0.15616 [-0.16705, -0.14551]
+final final我=-0.14118 final你=-0.13538 final愛=-0.02698 final月=+0.05470 mean -0.06221 [-0.07464, -0.05027] mean_abs_character_means=0.08956 mean_abs_individual=0.12379 stop-minus-probe -0.09395 [-0.10817, -0.07944]
+final_eq final_eq我=-0.09619 final_eq你=-0.09981 final_eq愛=-0.01887 final_eq月=+0.04194 mean -0.04323 [-0.05214, -0.03461] mean_abs_character_means=0.06420 mean_abs_individual=0.08853 stop-minus-probe -0.11293 [-0.12490, -0.10067]
+exploratory short ratio 2.43233 [2.26522, 2.60670]
+middle middle我=-0.00948 middle你=-0.00662 middle愛=-0.00479 middle月=-0.00499 mean -0.00647 [-0.00723, -0.00575] mean_abs_character_means=0.00647 mean_abs_individual=0.00801 stop-minus-probe -0.14969 [-0.16059, -0.13904]
+all all我=-0.00824 all你=+0.00154 all愛=-0.00785 all月=+0.00184 mean -0.00318 [-0.00488, -0.00157] mean_abs_character_means=0.00487 mean_abs_individual=0.01286 stop-minus-probe -0.15298 [-0.16355, -0.14267]
+PANEL votes short PASS PASS PASS scored
+long TSV 256 rows; all 196 numerical columns; 50176 numbers; max absolute error vs 11-place table 5.0011e-12 metadata/order/blank cells OK
+D191 long P1 cutoff -0.05 each frozen Q; 95% paired 4000 bootstraps of 256 units; RNG 191127
+D pool -0.11158 [-0.12272, -0.10072] negative=0.91797 SE=0.00560
+D first -0.18119 [-0.19312, -0.17003] negative=0.98438 SE=0.00618
+D agree -0.11229 [-0.12335, -0.10148] negative=0.91797 SE=0.00557
+D conflict -0.11087 [-0.12210, -0.09995] negative=0.91797 SE=0.00563
+D conflict-agree +0.00142 [+0.00102, +0.00180] negative=0.28125 SE=0.00020
+D QXdiff +0.00077 [-0.00152, +0.00308] negative=0.55078 SE=0.00118
+D QYdiff +0.07665 [+0.07384, +0.07950] negative=0.00000 SE=0.00141
+frozen Q TT D -0.15100 [-0.16234, -0.14008] baseT -0.13653 [-0.14785, -0.12541] baseN -0.16546 [-0.17683, -0.15454] negative 246/256
+  shifted head vs zero: own -0.06384 [-0.07186, -0.05584] opposite write -0.20037 [-0.21150, -0.18954] oriented own-base N-T -0.13653 [-0.14785, -0.12541]
+  pair PT 0.64065 PN 0.60909 dP -0.03155 [-0.03416, -0.02899] lost=11/256 won=0/256 ties=0/256 sens=225/256
+frozen Q TN D -0.07292 [-0.08414, -0.06190] baseT -0.05482 [-0.06615, -0.04367] baseN -0.09103 [-0.10226, -0.07993] negative 207/256
+  shifted head vs zero: own -0.09034 [-0.09857, -0.08211] opposite write -0.14516 [-0.15521, -0.13526] oriented own-base N-T -0.05482 [-0.06615, -0.04367]
+  pair PT 0.79902 PN 0.79017 dP -0.00885 [-0.01065, -0.00709] lost=0/256 won=0/256 ties=0/256 sens=20/256
+frozen Q NT D -0.14881 [-0.15998, -0.13786] baseT -0.13254 [-0.14393, -0.12138] baseN -0.16507 [-0.17636, -0.15410] negative 246/256
+  shifted head vs zero: own -0.24233 [-0.25430, -0.23083] opposite write -0.07726 [-0.08703, -0.06773] oriented own-base N-T -0.16507 [-0.17636, -0.15410]
+  pair PT 0.37860 PN 0.34178 dP -0.03682 [-0.03935, -0.03440] lost=7/256 won=0/256 ties=0/256 sens=13/256
+frozen Q NN D -0.07357 [-0.08477, -0.06252] baseT -0.05386 [-0.06524, -0.04269] baseN -0.09328 [-0.10458, -0.08217] negative 209/256
+  shifted head vs zero: own -0.19158 [-0.20268, -0.18112] opposite write -0.09830 [-0.10778, -0.08875] oriented own-base N-T -0.09328 [-0.10458, -0.08217]
+  pair PT 0.56992 PN 0.54730 dP -0.02261 [-0.02533, -0.01990] lost=34/256 won=0/256 ties=0/256 sens=219/256
+Y=T ds1 +0.93024 [+0.90797, +0.95276] ds2 -0.33194 [-0.35492, -0.30917] dgap -1.26218 [-1.28847, -1.23627] dP2 -0.29887 [-0.30476, -0.29302]
+Y=T q1 +0.18702 [+0.16863, +0.20488] k1 +0.74322 [+0.73005, +0.75670] q2 +0.10742 [+0.08838, +0.12603] k2 -0.43936 [-0.45953, -0.41797] qgap -0.07960 [-0.08541, -0.07387] kgap -1.18258 [-1.20790, -1.15632]
+Y=T shift2 -0.42047 [-0.43955, -0.40042] write2 -0.14990 [-0.16106, -0.13897] base2 -0.27057 [-0.28596, -0.25520] current2 -0.01889 [-0.02178, -0.01579]
+Y=N ds1 +0.90682 [+0.88498, +0.92891] ds2 -0.30948 [-0.33087, -0.28762] dgap -1.21630 [-1.24123, -1.19107] dP2 -0.25172 [-0.25715, -0.24613]
+Y=N q1 +0.06794 [+0.05111, +0.08444] k1 +0.83888 [+0.82507, +0.85267] q2 +0.02953 [+0.01139, +0.04727] k2 -0.33901 [-0.35855, -0.31888] qgap -0.03841 [-0.04349, -0.03325] kgap -1.17789 [-1.20269, -1.15228]
+Y=N shift2 -0.24659 [-0.26498, -0.22755] write2 -0.07325 [-0.08443, -0.06223] base2 -0.17334 [-0.18707, -0.15941] current2 -0.09242 [-0.09587, -0.08898]
+norm eqW -0.04834 [-0.05727, -0.03948] abs_fraction 0.43326
+norm eqK -0.09824 [-0.10750, -0.08947] abs_fraction 0.88045
+norm radialW -0.06359 [-0.07080, -0.05679] abs_fraction 0.56989
+norm radialK -0.01334 [-0.01943, -0.00714] abs_fraction 0.11955
+random write 128 global length-matched directions min=-0.10905 p05=-0.08547 median=-0.00335 max=+0.13798 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.16695 p05=-0.08606 median=+0.00703 max=+0.19858 at_or_below_observed=2/128
+nonstop units 256 comparator -0.11158 [-0.12272, -0.10072]
+final final我=-0.11805 final你=-0.11811 final愛=+0.00776 final月=+0.05520 mean -0.04330 [-0.05545, -0.03190] mean_abs_character_means=0.07478 mean_abs_individual=0.11463 stop-minus-probe -0.06828 [-0.08158, -0.05430]
+final_eq final_eq我=-0.08113 final_eq你=-0.08802 final_eq愛=+0.00579 final_eq月=+0.04266 mean -0.03018 [-0.03890, -0.02187] mean_abs_character_means=0.05440 mean_abs_individual=0.08307 stop-minus-probe -0.08140 [-0.09320, -0.06935]
+exploratory long ratio 2.05107 [1.82056, 2.28583]
+middle middle我=-0.00495 middle你=-0.00199 middle愛=-0.00191 middle月=-0.00337 mean -0.00305 [-0.00397, -0.00217] mean_abs_character_means=0.00305 mean_abs_individual=0.00708 stop-minus-probe -0.10852 [-0.11952, -0.09777]
+all all我=-0.00680 all你=+0.00317 all愛=-0.00740 all月=+0.00254 mean -0.00212 [-0.00410, -0.00032] mean_abs_character_means=0.00498 mean_abs_individual=0.01413 stop-minus-probe -0.10945 [-0.11994, -0.09900]
+PANEL votes long PASS FAIL PASS descriptive
+matched TSV 1024 rows; all 196 numerical columns; 176128 numbers; max absolute error vs 11-place table 5.0018e-12 metadata/order/blank cells OK
+D191 matched P1 cutoff -0.05 each frozen Q; 95% paired 4000 bootstraps of 256 units; RNG 191127
+D pool -0.14863 [-0.15354, -0.14359] negative=0.99219 SE=0.00260
+D first -0.19323 [-0.19883, -0.18765] negative=0.99219 SE=0.00291
+D agree -0.14616 [-0.15100, -0.14121] negative=0.99219 SE=0.00255
+D conflict -0.15109 [-0.15610, -0.14600] negative=0.99121 SE=0.00266
+D conflict-agree -0.00493 [-0.00539, -0.00449] negative=0.81836 SE=0.00022
+D QXdiff +0.00329 [+0.00182, +0.00486] negative=0.53906 SE=0.00079
+D QYdiff +0.09946 [+0.09617, +0.10277] negative=0.00098 SE=0.00168
+frozen Q TT D -0.19754 [-0.20328, -0.19163] baseT -0.18278 [-0.18815, -0.17735] baseN -0.21231 [-0.21887, -0.20559] negative 1022/1024
+  shifted head vs zero: own -0.01827 [-0.02362, -0.01296] opposite write -0.20104 [-0.20788, -0.19422] oriented own-base N-T -0.18278 [-0.18815, -0.17735]
+  pair PT 0.75296 PN 0.71859 dP -0.03437 [-0.03541, -0.03333] lost=6/1024 won=0/1024 ties=0/1024 sens=371/1024
+frozen Q TN D -0.10301 [-0.10768, -0.09832] baseT -0.08218 [-0.08660, -0.07770] baseN -0.12384 [-0.12901, -0.11857] negative 960/1024
+  shifted head vs zero: own -0.05869 [-0.06297, -0.05456] opposite write -0.14086 [-0.14653, -0.13522] oriented own-base N-T -0.08218 [-0.08660, -0.07770]
+  pair PT 0.86665 PN 0.85740 dP -0.00925 [-0.00976, -0.00874] lost=0/1024 won=0/1024 ties=0/1024 sens=9/1024
+frozen Q NT D -0.19918 [-0.20497, -0.19337] baseT -0.18322 [-0.18850, -0.17760] baseN -0.21514 [-0.22168, -0.20855] negative 1020/1024
+  shifted head vs zero: own -0.22722 [-0.23530, -0.21917] opposite write -0.01208 [-0.01947, -0.00484] oriented own-base N-T -0.21514 [-0.22168, -0.20855]
+  pair PT 0.48562 PN 0.43446 dP -0.05116 [-0.05272, -0.04958] lost=182/1024 won=1/1024 ties=0/1024 sens=423/1024
+frozen Q NN D -0.09478 [-0.09938, -0.09010] baseT -0.07247 [-0.07703, -0.06780] baseN -0.11709 [-0.12202, -0.11202] negative 945/1024
+  shifted head vs zero: own -0.18246 [-0.18895, -0.17593] opposite write -0.06537 [-0.07114, -0.05987] oriented own-base N-T -0.11709 [-0.12202, -0.11202]
+  pair PT 0.66572 PN 0.64003 dP -0.02569 [-0.02679, -0.02458] lost=23/1024 won=0/1024 ties=0/1024 sens=783/1024
+original TT n 256 own Δs2 -0.17403 [-0.18421, -0.16397] own dP -0.03368 [-0.03578, -0.03164] S1=+3.00334 S2=+4.10179 gap=+1.09845 P2=+0.74231 PT=+0.74231 PN=+0.70863 restore=+0.00364 lost=4/256 won=0/256 sens=115/256
+original TN n 256 own Δs2 -0.07496 [-0.08367, -0.06651] own dP -0.00826 [-0.00928, -0.00728] S1=+4.84869 S2=+6.81317 gap=+1.96448 P2=+0.87053 PT=+0.87053 PN=+0.86227 restore=-0.06010 lost=0/256 won=0/256 sens=2/256
+original NT n 256 own Δs2 -0.22627 [-0.23919, -0.21344] own dP -0.05381 [-0.05696, -0.05074] S1=+3.60554 S2=+3.33130 gap=-0.27424 P2=+0.43411 PT=+0.48792 PN=+0.43411 restore=-0.23085 lost=55/256 won=0/256 sens=105/256
+first NT loss Seed 53065526 ~有今宵又來。⏎上。~歌。
+own=-0.06796 PT=0.51114 PN=0.49415 S1=2.76990 S2=2.74649 gap=-0.02341
+original NN n 256 own Δs2 -0.12826 [-0.13798, -0.11919] own dP -0.02805 [-0.03019, -0.02600] S1=+5.98894 S2=+6.57063 gap=+0.58169 P2=+0.63608 PT=+0.66414 PN=+0.63608 restore=-0.20644 lost=4/256 won=0/256 sens=201/256
+first NN loss Seed 53180257 ~我亦歌。⏎心夢。⏎名未記得。
+own=-0.12441 PT=0.51555 PN=0.48446 S1=6.45713 S2=6.39495 gap=-0.06218
+original balanced pooled own Δs2 -0.15088 [-0.15646, -0.14538]
+Y=T ds1 +0.65058 [+0.62842, +0.67238] ds2 -0.77658 [-0.79897, -0.75486] dgap -1.42717 [-1.44467, -1.41054] dP2 -0.31850 [-0.32257, -0.31454]
+Y=T q1 +0.12957 [+0.11551, +0.14318] k1 +0.52101 [+0.50968, +0.53223] q2 +0.08534 [+0.07153, +0.09886] k2 -0.86193 [-0.87847, -0.84600] qgap -0.04423 [-0.04691, -0.04157] kgap -1.38294 [-1.39967, -1.36691]
+Y=T shift2 -0.81458 [-0.82999, -0.79982] write2 -0.19836 [-0.20407, -0.19253] base2 -0.61622 [-0.62771, -0.60483] current2 -0.04735 [-0.04938, -0.04525]
+Y=N ds1 +1.01733 [+0.99972, +1.03417] ds2 -0.31604 [-0.33424, -0.29878] dgap -1.33337 [-1.34934, -1.31813] dP2 -0.22662 [-0.23035, -0.22290]
+Y=N q1 +0.18418 [+0.17026, +0.19774] k1 +0.83315 [+0.82401, +0.84250] q2 +0.18148 [+0.16617, +0.19643] k2 -0.49752 [-0.51039, -0.48560] qgap -0.00270 [-0.00662, +0.00119] kgap -1.33067 [-1.34669, -1.31560]
+Y=N shift2 -0.39777 [-0.40843, -0.38733] write2 -0.09890 [-0.10350, -0.09429] base2 -0.29887 [-0.30728, -0.29073] current2 -0.09975 [-0.10317, -0.09639]
+norm eqW -0.09601 [-0.10041, -0.09148] abs_fraction 0.64598
+norm eqK -0.13481 [-0.13929, -0.13025] abs_fraction 0.90703
+norm radialW -0.05279 [-0.05582, -0.04991] abs_fraction 0.35521
+norm radialK -0.01382 [-0.01609, -0.01160] abs_fraction 0.09297
+random write 128 global length-matched directions min=-0.10581 p05=-0.07549 median=+0.00170 max=+0.13419 at_or_below_observed=0/128
+random shifted_key 128 global length-matched directions min=-0.12946 p05=-0.08098 median=+0.00496 max=+0.16786 at_or_below_observed=0/128
+nonstop units 64 comparator -0.15246 [-0.16219, -0.14274]
+final final我=-0.15106 final你=-0.14291 final愛=-0.08213 final月=+0.04322 mean -0.08322 [-0.10067, -0.06533] mean_abs_character_means=0.10483 mean_abs_individual=0.13224 stop-minus-probe -0.06924 [-0.08485, -0.05390]
+final_eq final_eq我=-0.10500 final_eq你=-0.10481 final_eq愛=-0.05901 final_eq月=+0.03258 mean -0.05906 [-0.07164, -0.04635] mean_abs_character_means=0.07535 mean_abs_individual=0.09490 stop-minus-probe -0.09340 [-0.10485, -0.08204]
+exploratory matched ratio 2.02336 [1.88702, 2.18967]
+middle middle我=-0.03199 middle你=-0.01781 middle愛=-0.01291 middle月=-0.00788 mean -0.01765 [-0.02002, -0.01525] mean_abs_character_means=0.01765 mean_abs_individual=0.02083 stop-minus-probe -0.13481 [-0.14420, -0.12561]
+all all我=-0.01415 all你=+0.00588 all愛=-0.01242 all月=+0.01170 mean -0.00225 [-0.00511, +0.00068] mean_abs_character_means=0.01104 mean_abs_individual=0.02314 stop-minus-probe -0.15021 [-0.15932, -0.14111]
+PANEL votes matched PASS PASS PASS scored
+Model/control checks (max errors):
+Q_first 0
+Y invariant at fixed Q 4.4409e-15
+Y-only: base 0
+Y-only: delta K 0
+Y-only: write 0
+first stop sham: base 0
+first stop sham: write 0
+isolated raw Δs1 0
+off K 1.5543e-15
+original K2 1.3323e-15
+own score 2.6645e-15
+positions 0
+sham s1 8.2574e-16
+sham s2 1.2432e-15
+stock full logP 5.3291e-15
+stock pair 2.2204e-15
+stock raw from cache 8.8818e-15
+unchanged slot 1 0
+whole score decomposition 3.3862e-15
+whole shifted decomposition 1.9984e-15
+zero full logP 3.5527e-15
+zero pair 1.7764e-15
+zero raw from cache 7.1054e-15
+Δs2 from ΔK 3.1503e-15
+Δs2 vs Δgap 4.4409e-16
+Summary: {'context checked strings': 270, 'stock & zero crossed': 6144, 'tsv numbers': 276480, 'tsv rows': 1536, 'replayed D53 prefixes': 1024, 'replayed D53 draws': 14524}
+P1 P2 P3 short AND matched [True, True, True]
+D191 SUPPORTED 3/3; conflict-only rejected by both agreement histories, cutoff sign and size hold in scored panels. Ratio cutoff is a point rule.
+Stock poem seed 20261227 reproduced with 80 draws at temperature 0.85, sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+All input and D191 files unchanged, model end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+All independent numerical checks passed, elapsed 90.954
+
+D191-v claim ledger (number@line in original D191/output.txt)
+brief.md:2 1@1
+brief.md:4 D191@1
+brief.md:8 3/3@290
+brief.md:10 53180257@303 0.51555@304 0.48446@304 4/256@193
+brief.md:16 L1H1@21 0.00000@21
+brief.md:22 -0.20694@30 -0.19754@168 -0.17403@190
+brief.md:23 -0.10319@32 -0.10301@170 -0.07496@191
+brief.md:24 -0.21239@34 -0.19918@172 -0.22627@192
+brief.md:25 -0.10213@36 -0.09478@174 -0.12826@193
+brief.md:26 -0.15616@23 -0.14863@161 -0.15088@194
+brief.md:28 -0.16705@23 -0.14551@23 -0.15354@161 -0.14359@161 -0.05@10 945/1024@300 -0.18997@24 -0.19323@162
+brief.md:30 -0.14616@163 -0.15109@164 +0.09946@167 +0.09617@167 +0.10277@167
+brief.md:34 0.48792@192 0.43411@192 55/256@192 0/256@192 -1@176 105/256@192
+brief.md:40 +0.65058@199 -0.77658@199 -1.42717@199
+brief.md:41 +1.01733@206 -0.31604@206 -1.33337@206
+brief.md:43 -0.09890@208 -0.29887@208 -0.19836@201 -0.61622@201
+brief.md:47 256@12 D122@13,15 13@12 6@12 -0.25995@15,46 -0.22132@46
+brief.md:48 1024@150 D53@149 0.85@149 256@150 95%@160 4000@160
+brief.md:49 0.57452@68 0.64598@214 0.90474@69 0.90703@215 0/128@72,218,219 1/128@73 0/128@72,218,219 -0.11158@90 0.43326@135
+brief.md:50 -0.00647@78 -0.01765@224 2.43233@295 2.02336@299 64@287 2@295,299,10 1.88702@299 2.18967@299 -0.15106@222 -0.15246@221
+brief.md:51 2.0503e-16@258 6144@278 1.1546e-14@278
+brief.md numeric occurrences incl. identifiers: 87 all mapped to source output
+index_line.txt:1 D191@290 3/3@290 L1H1@21 -0.15616@23 -0.14863@161 1024@150 -0.09478@174 -0.19754@168
+index_line.txt numeric occurrences incl. identifiers: 8 all mapped to source output
+followups.json:4 D191@1 -0.61622@201 -0.19836@201 L1H1@21 L1H1@21
+followups.json:8 D191@1 +0.09946@167
+followups.json numeric occurrences incl. identifiers: 7 all mapped to source output
+Format, one-line index, selected illustration, followup structure and premises: PASS
+Additional source-code roundoff check: 41 API, sham and primary check maxima reproduced at printed precision; stock/zero prefixes 6144
+Original arithmetic order: pre_first_sham_displacement_s2 2.0503e-16 maximum over replayed gates 1.1546e-14
+Source and receipt checks passed; D191 files and model unchanged sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+Verifier descriptive supplement: unpatched X change, within identical pages. No new tests.
+D191 raw-score and gap contrasts rechecked, adding explicit share levels under exchanged queries. PT/PN here refer to X=T/N on the page, NOT isolated writes. P is conditional on the two places.
+panel Y Q | S1T S2T PT | S1N S2N PN | deltaS1 deltaS2 deltaGap deltaP
+short T TT +3.48779 +4.63109 +0.75327 +4.04072 +3.84887 +0.45347 +0.55293 -0.78222 -1.33515 -0.29981
+short T TN +5.41580 +6.29750 +0.70333 +6.19411 +5.87640 +0.42305 +0.77831 -0.42110 -1.19942 -0.28028
+short T NT +3.58777 +4.68348 +0.74460 +4.19394 +3.91173 +0.43178 +0.60617 -0.77175 -1.37791 -0.31282
+short T NN +5.54221 +6.32852 +0.68359 +6.38162 +5.96613 +0.39974 +0.83941 -0.36240 -1.20181 -0.28385
+short T native +3.48779 +4.63109 +0.75327 +4.19394 +3.91173 +0.43178 +0.70614 -0.71936 -1.42550 -0.32149
+short N TT +3.48779 +5.29113 +0.85372 +4.04072 +4.43321 +0.59452 +0.55293 -0.85793 -1.41085 -0.25920
+short N TN +5.41580 +7.20702 +0.85279 +6.19411 +6.68979 +0.61892 +0.77831 -0.51723 -1.29554 -0.23387
+short N NT +3.58777 +5.39393 +0.85424 +4.19394 +4.55046 +0.58611 +0.60617 -0.84346 -1.44963 -0.26814
+short N NN +5.54221 +7.29414 +0.84802 +6.38162 +6.84133 +0.61073 +0.83941 -0.45281 -1.29222 -0.23728
+short N native +5.41580 +7.20702 +0.85279 +6.38162 +6.84133 +0.61073 +0.96582 -0.36569 -1.33152 -0.24206
+long T TT +4.37952 +4.97107 +0.64065 +5.09396 +4.51770 +0.36289 +0.71444 -0.45338 -1.16782 -0.27776
+long T TN +5.44711 +5.91756 +0.61292 +6.26359 +5.64876 +0.35415 +0.81648 -0.26880 -1.08529 -0.25877
+long T NT +4.53775 +5.06447 +0.62590 +5.30976 +4.63913 +0.34178 +0.77201 -0.42534 -1.19735 -0.28412
+long T NN +5.49266 +5.88687 +0.59508 +6.35393 +5.65409 +0.33527 +0.86127 -0.23278 -1.09405 -0.25981
+long T native +4.37952 +4.97107 +0.64065 +5.30976 +4.63913 +0.34178 +0.93024 -0.33194 -1.26218 -0.29887
+long N TT +4.37952 +5.79449 +0.79981 +5.09396 +5.26443 +0.54150 +0.71444 -0.53006 -1.24450 -0.25831
+long N TN +5.44711 +6.85789 +0.79902 +6.26359 +6.49800 +0.55693 +0.81648 -0.35990 -1.17638 -0.24209
+long N NT +4.53775 +5.94292 +0.79830 +5.30976 +5.44419 +0.53272 +0.77201 -0.49873 -1.27074 -0.26558
+long N NN +5.49266 +6.86654 +0.79313 +6.35393 +6.54841 +0.54730 +0.86127 -0.31813 -1.17939 -0.24583
+long N native +5.44711 +6.85789 +0.79902 +6.35393 +6.54841 +0.54730 +0.90682 -0.30948 -1.21630 -0.25172
+matched T TT +3.02150 +4.17519 +0.75296 +3.51694 +3.30900 +0.44993 +0.49543 -0.86619 -1.36163 -0.30302
+matched T TN +4.83369 +5.89495 +0.73637 +5.63299 +5.45825 +0.45754 +0.79930 -0.43670 -1.23600 -0.27884
+matched T NT +3.12550 +4.25627 +0.74881 +3.67208 +3.39861 +0.43446 +0.54658 -0.85766 -1.40424 -0.31435
+matched T NN +4.98402 +5.97139 +0.72208 +5.85102 +5.62111 +0.44438 +0.86700 -0.35028 -1.21728 -0.27770
+matched T native +3.02150 +4.17519 +0.75296 +3.67208 +3.39861 +0.43446 +0.65058 -0.77658 -1.42717 -0.31850
+matched N TT +3.02150 +4.74094 +0.84083 +3.51694 +3.78839 +0.56484 +0.49543 -0.95256 -1.44799 -0.27599
+matched N TN +4.83369 +6.76448 +0.86665 +5.63299 +6.21898 +0.63739 +0.79930 -0.54550 -1.34480 -0.22926
+matched N NT +3.12550 +4.86713 +0.84372 +3.67208 +3.92869 +0.56135 +0.54658 -0.93844 -1.48502 -0.28237
+matched N NN +4.98402 +6.89798 +0.86470 +5.85102 +6.44844 +0.64003 +0.86700 -0.44954 -1.31654 -0.22467
+matched N native +4.83369 +6.76448 +0.86665 +5.85102 +6.44844 +0.64003 +1.01733 -0.31604 -1.33337 -0.22662
+All native and exchanged-query slot-score and gap contrasts align; native share contrasts and observed matched means checked.
+D191 inputs unchanged. Model sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

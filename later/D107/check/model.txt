@@ -1,0 +1,39 @@
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 PREREG.md 2ac476543a0dee43eeeedb1eaf769ed01d5713d9e1f552ecf7725ebaa59dc773
+sha256 ../20261227-burn-D107/PREREG.md 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+sha256 ../20261227-burn-D107/output.txt 90b5b36533a1667a6d7f76f7167b8bfd939229fe9276bcd4946115c6f8a44eb2
+Model 2.16.0+cpu cpu torch.float64 threads 1 nice 15
+Pinyin counts (last bin = other) [21, 11, 17, 15, 25, 4, 32, 23, 17, 19, 11, 21, 20, 44, 31, 24, 29, 12, 8]
+D15-repl first links, endings, pool, crossovers 9569 143670 342 8760
+Independent parse: none / 1 / 2 / 3+ Han Counter({('test', 3): 22043, ('fit', 3): 8321, ('test', 2): 7731, ('test', 1): 2884, ('fit', 2): 2870, ('fit', 1): 1056, ('test', 'none'): 110, ('fit', 'none'): 41})
+fit 11191 test 29774 disjoint seed ranges 1071227001 1071239288 1071239289 1071272056
+Independent support keys end / inside / overlap / longer compatible / used 10703 22915 2806 2783 2367
+retention ends 6168/14887 41.43%
+retention interiors 6439/14887 43.25%
+retention interior slots 10952/48207 22.72%
+retention matched 8152/29774 27.38%
+disjoint pairs 4076 matching to identical text before target 83 by lag [(3, 1556), (4, 1225), (5, 759), (6, 263), (7, 97), (8, 69), (9, 55), (10, 21), (11, 16), (12, 4), (13, 7), (14, 1), (15, 2), (17, 1)]
+fit all seed/slot/donor rows checked 36223 page x donor-pair jobs 11191
+test all seed/slot/donor rows checked 59548 page x donor-pair jobs 29774
+matched all seed/slot/donor rows checked 32608 page x donor-pair jobs 32608
+Independent unedited forward vs stock max |p difference| 9.992007221626409e-16
+anchor TV nonzero 17520 of 17520 mean 0.017322172
+anchor sound final other ratio 1.002766 1.004915 0.997862
+anchor exact final other ratio 7.935681 6.188556 1.282315
+fit TV nonzero 36223 of 36223 mean 0.019888230
+fit all finite table measurements checked 108669 max absolute discrepancy 2.194425197110661e-15 per column [1.1102230246251565e-15, 9.992007221626409e-16, 2.194425197110661e-15, 0.0, 0.0]
+test TV nonzero 59548 of 59548 mean 0.017586459
+test all finite table measurements checked 297740 max absolute discrepancy 2.220446049250313e-15 per column [1.3322676295501878e-15, 1.1102230246251565e-15, 1.9654416982817224e-15, 2.220446049250313e-15, 8.881784197001252e-16]
+test sound final other ratio 1.0024295 1.0058075 0.9966416
+test exact final other ratio 7.5661166 6.3734662 1.1871274
+matched TV nonzero 32608 of 32608 mean 0.017464762
+matched all finite table measurements checked 114128 max absolute discrepancy 2.0539125955565396e-15 per column [1.3877787807814457e-15, 1.5543122344752192e-15, 2.0539125955565396e-15, 1.9984014443252818e-15, 7.216449660063518e-16]
+matched sound final other ratio 1.0044193 1.0037531 1.0006637
+matched exact final other ratio 9.5022216 6.8683039 1.3834888
+stock generate 0.85 80 exact prefixes 12 ritual 20261227 exact
+stock conditional replay: poems 45056 draws 591342 mismatches 0
+sha256 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+sha256 PREREG.md 2ac476543a0dee43eeeedb1eaf769ed01d5713d9e1f552ecf7725ebaa59dc773
+sha256 ../20261227-burn-D107/PREREG.md 21515d7966005afab11d5653ca517e9d529570f353f22bedc2c66b1ff492118f
+sha256 ../20261227-burn-D107/output.txt 90b5b36533a1667a6d7f76f7167b8bfd939229fe9276bcd4946115c6f8a44eb2
+PASS: independent replay, reconstruction, matching, and numerical cells

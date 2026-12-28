@@ -1,0 +1,248 @@
+D160-v verification | fresh same-model checker | no new readings
+D160-v PREREG ee10e88ff991abf07490b4e25b58e0a6295858bfb29a8b21895ed0160c13e0f7
+stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+fork sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+../20261225-xmas-D68/stock-poems.jsonl.gz d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+../20261225-xmas-D68/fork-poems.jsonl.gz 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d
+../20261225-xmas-D68/sheet-key.tsv bd7a79eb63401424d8c76f2c0a44ac0ce7d8aaa568e1012fd335720077dc25e9
+../20261225-xmas-D68/design.json 4d96adc9dcd0be95b0153c7d9fcc19481e2f033451690a41df688bd1c5b40777
+../20261225-burn-D68-reread.cut1/key.json a2ca45c616faad4c8a49ed0f1c3d42f35a54a2c7454d3776cf9a9d9e764196eb
+../20261225-burn-D68-reread/key.json 8fcf393301559f80a7725c3122adc85ddd5e35dd42f14d45a43c2c683a0a8b83
+../20261227-burn-D117/key.json 483690922cd3d3d8de895ac67f7b44db2d1b0373a7ebaadf5bf6b38b79532f9e
+D160 Stage A prefix a75a466be98fbe72892a5a947972a8ad1c60388781880e6f57129e82fbffa006 frozen before Stage B by local receipts
+source PREREG.md 9469fa8f8cb5370928bd389e635c9c4d3793d5e833fc1e9ca892d2aa5c9acb2a
+source analyze.py b6776a8c07e69ba79e110f9c393ca9d6cf9e10c09d7cf56c08b29b125e9c2a97
+source estimates.py 8094cf1e50726960ed48dd3c24c78e5782bd051a629a1b3f452baff4865a7386
+source ledger.tsv 9de1a45338e66dcf44f57fa5580761db90677d4d5c175b85f42cd1c1fc8dff75
+source draw.json 1d2620fa35201dd18c962c9a7ed093e50e1bff20cf810690a2113083a6f1bac7
+source grade.lock fee3d6ccd4df26843f7591b2b39f44fbce5aa334629309a0f53a1c5b16fa121f
+source released.json deecb5a4ab5efcee0b2865a5ccf251eb65938340533cc3ac59cb76b706615803
+source guess.lock a0d21da0aa8ac67304d275c4606383bba8c36ee5fdbb59751b6dae81d35be495
+source brief.md 56e63e5349f80f06e13d3444cf2f59d9d719d531b067d1fe4f326dbd3c04d326
+source index_line.txt cd08368f6998164eba3184e260b550b8b00cf613369b538ce2d9209ca2f25c0f
+source output.txt 87b9cb741aeb7003e01447c8061631da04bb370e498aed5abd7badaa9fbee5f6
+source followups.json 6b88c5ed3850d66f8c4c46a47e268b868d353b55db904a298dbb9e11b9b94ad0
+sealed hashes match draw.json 2026-12-27T12:57:29.603054-05:00 23
+sealed hashes match grade.lock 2026-12-27T13:04:36.945210-05:00 21
+sealed hashes match released.json 2026-12-27T13:04:36.947153-05:00 14
+sealed hashes match guess.lock 2026-12-27T13:08:50.066498-05:00 23
+cut1 prep + response locks OK
+early first mismatch within 1..40: 7078 of 40000
+cut1 stock main n=240 blanks=674 erased signs=144 affected poems=94/240
+reads well union=66/240 full=71/240
+recount stock [('~', 20), ('⏎', 8), ('␣', 10), ('。', 96), ('，', 9), ('？', 1)]
+cut1 fork main n=240 blanks=677 erased signs=14 affected poems=14/240
+reads well union=60/240 full=46/240
+recount fork [('~', 1), ('␣', 2), ('。', 10), ('，', 1)]
+cut1 fork minus stock: union=-2.50 pp full=-10.42 pp change=-7.92 pp
+Previous D68, cut1, filed reread, D117 seeds [120, 720, 480, 336] union 1376 unused 5702
+independent H flags Counter({'00': 3370, '10': 2050, '11': 144, '01': 138})
+2332/5702=40.90%
+H0 n=3370 SU 376/3370 SP 376/3370 FU 2994/3370 FP 2994/3370; U 3370/6740 50.00%, P 3370/6740 50.00%, gain +0.00 pp
+H1 n=2332 SU 0/2332 SP 457/2332 FU 2332/2332 FP 2319/2332; U 2332/4664 50.00%, P 2776/4664 59.52%, gain +9.52 pp
+all n=5702 SU 376/5702 SP 833/5702 FU 5326/5702 FP 5313/5702; U 5702/11404 50.00%, P 6146/11404 53.89%, gain +3.89 pp
+n=400 h=200 p=0.20 paired_r=0.00 MDI_pp known_zeros=4.723 (power at 7.92=0.9969) affected_unrestricted=15.848 weighted_unrestricted=11.391 at7.92=0.4949
+n=400 h=200 p=0.20 paired_r=0.40 MDI_pp known_zeros=3.658 (power at 7.92=1.0000) affected_unrestricted=12.276 weighted_unrestricted=8.823 at7.92=0.7102
+n=400 h=200 p=0.50 paired_r=0.00 MDI_pp known_zeros=5.903 (power at 7.92=0.9638) affected_unrestricted=19.810 weighted_unrestricted=14.238 at7.92=0.3440
+Planning scale only, normal, two-sided alpha 0.05, 80% target. No observed-power argument.
+400 distinct seeds; prior overlap 0 1 view per seed per reader; each role all 4 views per seed
+sample stock/fork changed flags [('00', 200), ('01', 13), ('10', 184), ('11', 3)]
+stock coverage sample U blanks 1244 P blanks 952 signs restored 292 on 187/400 manuscripts [('~', 38), ('⏎', 13), ('␣', 8), ('。', 185), ('！', 1), ('，', 40), ('？', 7)]
+fork coverage sample U blanks 1244 P blanks 1226 signs restored 18 on 16/400 manuscripts [('~', 5), ('␣', 1), ('。', 9), ('，', 3)]
+grade 1: b1c9976879d073a IDs 400/400, exact witnesses 400/400, responses [('0', 173), ('1', 195), ('2', 32)]
+grade 2: bb1b65d9fdf02f2 IDs 400/400, exact witnesses 400/400, responses [('0', 124), ('1', 218), ('2', 58)]
+grade 3: b7cb682f3a714d5 IDs 400/400, exact witnesses 399/400, responses [('0', 145), ('1', 207), ('2', 48)]
+grade 4: b9f255d2a4c6050 IDs 400/400, exact witnesses 397/400, responses [('0', 138), ('1', 233), ('2', 29)]
+grade total 1600/1600 exact witnesses 1596/1600 errors 4
+witness mismatches [('grade', 3, 280, '昨夜的名'), ('grade', 4, 111, '一夜很久'), ('grade', 4, 148, '天時有天'), ('grade', 4, 149, '寄了嗎')]
+guess 1: b746303c38ab33b IDs 400/400, exact witnesses 399/400, responses [('F', 172), ('S', 228)]
+guess 2: b6b517163d5ec40 IDs 400/400, exact witnesses 400/400, responses [('F', 198), ('S', 202)]
+guess 3: b8047a67f3bc688 IDs 400/400, exact witnesses 399/400, responses [('F', 190), ('S', 210)]
+guess 4: b8b855758140f8f IDs 400/400, exact witnesses 399/400, responses [('F', 198), ('S', 202)]
+guess total 1600/1600 exact witnesses 1597/1600 errors 3
+witness mismatches [('guess', 1, 250, '一夜很久'), ('guess', 3, 237, '一夜很久'), ('guess', 4, 311, '一夜很久')]
+Distinct logged reader sessions 8 simultaneous peak 2 ordered start/end receipts and SHA locks OK
+10 presentation blocks of 40 per reader; each block 5 per arm × display × H cell. PASS
+Draw exactly replayed; condition mapping, block order and text contents checked.
+Ledger exact across all 1600 rows and 21 fields from 3200 responses.
+Additional prose checks (descriptive, not decision criteria)
+frame stock period revealed with no box left 302 stock period opposite fork 妹 67
+sample stock period revealed with no box left 22 stock period opposite fork 妹 8
+grade H 0
+SU: [85, 99, 16] 16/200 8.00%
+SP: [88, 98, 14] 14/200 7.00%
+FU: [74, 110, 16] 16/200 8.00%
+FP: [72, 111, 17] 17/200 8.50%
+grade H 1
+SU: [64, 110, 26] 26/200 13.00%
+SP: [73, 105, 22] 22/200 11.00%
+FU: [62, 109, 29] 29/200 14.50%
+FP: [62, 111, 27] 27/200 13.50%
+guess H 0
+SU: [108, 92] 108/200 54.00%
+SP: [108, 92] 108/200 54.00%
+FU: [108, 92] 92/200 46.00%
+FP: [103, 97] 97/200 48.50%
+guess H 1
+SU: [100, 100] 100/200 50.00%
+SP: [97, 103] 97/200 48.50%
+FU: [103, 97] 97/200 48.50%
+FP: [115, 85] 85/200 42.50%
+H1 stock identical union 1/13 preserve 1/13 diff +0.00 [-21.54, +21.54] SE=10.989
+H1 stock changed union 25/187 preserve 21/187 diff -2.14 [-5.75, +1.47] SE=1.843
+H1 fork identical union 26/184 preserve 25/184 diff -0.54 [-4.71, +3.62] SE=2.125
+H1 fork changed union 3/16 preserve 2/16 diff -6.25 [-18.43, +5.93] SE=6.214
+Recomputed top (SU SP FU FP order)
+H0     SU    +8.00 [+4.18, +11.82] SE=1.948
+H0     SP    +7.00 [+3.56, +10.44] SE=1.755
+H0     FU    +8.00 [+3.93, +12.07] SE=2.075
+H0     FP    +8.50 [+4.39, +12.61] SE=2.096
+H0     Ug    +0.00 [-4.64, +4.64] SE=2.369
+H0     Pg    +1.50 [-2.56, +5.56] SE=2.071
+H0     S     -1.00 [-3.79, +1.79] SE=1.421
+H0     F     +0.50 [-1.71, +2.71] SE=1.127
+H0     D     +1.50 [-1.76, +4.76] SE=1.661
+H1     SU    +13.00 [+7.91, +18.09] SE=2.599
+H1     SP    +11.00 [+6.12, +15.88] SE=2.491
+H1     FU    +14.50 [+9.63, +19.37] SE=2.484
+H1     FP    +13.50 [+8.41, +18.59] SE=2.596
+H1     Ug    +1.50 [-5.13, +8.13] SE=3.381
+H1     Pg    +2.50 [-3.80, +8.80] SE=3.214
+H1     S     -2.00 [-5.66, +1.66] SE=1.868
+H1     F     -1.00 [-5.19, +3.19] SE=2.138
+H1     D     +1.00 [-4.23, +6.23] SE=2.669
+H1     S0    -2.00 [-5.38, +1.38] SE=1.726
+H1     F0    -0.50 [-1.48, +0.48] SE=0.500
+H1     D0    +1.50 [-2.31, +5.31] SE=1.944
+frame  SU    +10.04 [+6.97, +13.12] SE=1.567
+frame  SP    +8.64 [+5.79, +11.49] SE=1.454
+frame  FU    +10.66 [+7.54, +13.78] SE=1.592
+frame  FP    +10.54 [+7.35, +13.74] SE=1.631
+frame  Ug    +0.61 [-3.24, +4.47] SE=1.968
+frame  Pg    +1.91 [-1.61, +5.43] SE=1.796
+frame  S     -1.41 [-3.63, +0.82] SE=1.136
+frame  F     -0.11 [-2.27, +2.04] SE=1.099
+frame  D     +1.30 [-1.58, +4.17] SE=1.468
+decision D UNRESOLVED excludes old magnitude in predicted direction
+frame  S0    -0.82 [-2.20, +0.57] SE=0.706
+frame  F0    -0.20 [-0.61, +0.20] SE=0.204
+frame  D0    +0.61 [-0.95, +2.17] SE=0.795
+decision D0 UNRESOLVED excludes old magnitude in predicted direction
+H0 sign symmetry |quartet totals| nonzero [(1, 7), (2, 1)] tail 144 / 256
+unrestricted H0 negative control +1.50 [-1.76, +4.76] SE=1.661 exact sign randomization p=0.562500
+witness clean only D0 quartets by H [49, 47] +0.65 [-1.01, +2.31] SE=0.846
+D0 frame [-1.02, +2.25] H1 [-2.50, +5.50]
+Post-hoc descriptive 10-pack sensitivity, t9 2.2622 D0 +0.61 [-0.94, +2.16] SE=0.685
+witness clean only D quartets by H [49, 47] +1.56 [-1.42, +4.53] SE=1.517
+D frame [-1.54, +4.11] H1 [-4.50, +6.00]
+Post-hoc descriptive 10-pack sensitivity, t9 2.2622 D +1.30 [-1.86, +4.45] SE=1.393
+checked grade 1 only Ug:+6.36 Pg:+6.36 D:+0.00 restricted_did:+1.74 | drop 1 Ug:-1.30 Pg:+0.42 D:+1.73 restricted_did:+0.35
+checked grade 2 only Ug:-5.64 Pg:+1.64 D:+7.27 restricted_did:+3.07 | drop 2 Ug:+2.70 Pg:+2.00 D:-0.70 restricted_did:-0.32
+checked grade 3 only Ug:+2.45 Pg:-8.45 D:-10.91 restricted_did:-4.01 | drop 3 Ug:+0.00 Pg:+5.36 D:+5.36 restricted_did:+2.07
+checked grade 4 only Ug:-0.73 Pg:+8.09 D:+8.82 restricted_did:+1.15 | drop 4 Ug:+1.06 Pg:-0.15 D:-1.21 restricted_did:+0.29
+Recomputed broken (SU SP FU FP order)
+H0     D     -2.50 [-7.40, +2.40] SE=2.500
+H1     D     -4.50 [-12.98, +3.98] SE=4.327
+H1     D0    -4.00 [-9.66, +1.66] SE=2.889
+frame  D     -3.32 [-7.84, +1.20] SE=2.305
+frame  D0    -1.64 [-3.95, +0.68] SE=1.182
+Recomputed score (SU SP FU FP order)
+H0     D     +0.0400 [-0.0166, +0.0966] SE=0.02889
+H1     D     +0.0550 [-0.0462, +0.1562] SE=0.05165
+H1     D0    +0.0550 [-0.0154, +0.1254] SE=0.03592
+frame  D     +0.0461 [-0.0071, +0.0994] SE=0.02716
+frame  D0    +0.0225 [-0.0063, +0.0513] SE=0.01469
+Recomputed guess (SU SP FU FP order)
+H0     SU    +54.00 [+46.29, +61.71] SE=3.936
+H0     SP    +54.00 [+46.95, +61.05] SE=3.597
+H0     FU    +46.00 [+39.23, +52.77] SE=3.452
+H0     FP    +48.50 [+42.02, +54.98] SE=3.305
+H0     Uacc  +50.00 [+44.90, +55.10] SE=2.600
+H0     Pacc  +51.25 [+46.39, +56.11] SE=2.481
+H0     A     +1.25 [-5.51, +8.01] SE=3.449
+H1     SU    +50.00 [+43.00, +57.00] SE=3.571
+H1     SP    +48.50 [+42.02, +54.98] SE=3.305
+H1     FU    +48.50 [+41.87, +55.13] SE=3.381
+H1     FP    +42.50 [+35.19, +49.81] SE=3.729
+H1     Uacc  +49.25 [+44.23, +54.27] SE=2.561
+H1     Pacc  +45.50 [+40.13, +50.87] SE=2.738
+H1     A     -3.75 [-10.93, +3.43] SE=3.664
+H1     A0    -1.00 [-5.94, +3.94] SE=2.521
+frame  SU    +52.36 [+46.98, +57.75] SE=2.747
+frame  SP    +51.75 [+46.81, +56.69] SE=2.519
+frame  FU    +47.02 [+42.19, +51.85] SE=2.465
+frame  FP    +46.05 [+41.19, +50.90] SE=2.478
+frame  Uacc  +49.69 [+46.05, +53.34] SE=1.860
+frame  Pacc  +48.90 [+45.28, +52.51] SE=1.845
+frame  A     -0.79 [-5.75, +4.16] SE=2.530
+frame  A0    -0.41 [-2.43, +1.61] SE=1.031
+witness clean only A quartets by H [50, 49] -0.83 [-5.82, +4.17] SE=2.548
+classifier accuracy change bootstrap frame [-5.69, +4.13] H1 [-11.00, +3.25]
+Post-hoc descriptive 10-pack sensitivity, t9 2.2622 A -0.79 [-7.71, +6.12] SE=3.057
+witness clean only A0 quartets by H [50, 49] -0.42 [-2.48, +1.65] SE=1.052
+Post-hoc descriptive 10-pack sensitivity, t9 2.2622 A0 -0.41 [-2.37, +1.55] SE=0.865
+checked guess 1 only Uacc:+45.09 Pacc:+50.64 A:+5.55 restricted_acc:-0.16 | drop 1 Uacc:+51.23 Pacc:+48.32 A:-2.91 restricted_acc:-0.49
+checked guess 2 only Uacc:+51.68 Pacc:+49.32 A:-2.36 restricted_acc:+0.26 | drop 2 Uacc:+49.03 Pacc:+48.76 A:-0.27 restricted_acc:-0.56
+checked guess 3 only Uacc:+49.77 Pacc:+48.14 A:-1.64 restricted_acc:+0.16 | drop 3 Uacc:+49.67 Pacc:+49.15 A:-0.51 restricted_acc:-0.54
+checked guess 4 only Uacc:+52.23 Pacc:+47.50 A:-4.73 restricted_acc:-1.64 | drop 4 Uacc:+48.85 Pacc:+49.36 A:+0.52 restricted_acc:-0.03
+Recomputed box (SU SP FU FP order)
+H0     SU    +12.50 [+8.24, +16.76] SE=2.172
+H0     SP    +12.50 [+8.24, +16.76] SE=2.172
+H0     FU    +87.50 [+83.24, +91.76] SE=2.172
+H0     FP    +87.50 [+83.24, +91.76] SE=2.172
+H0     Uacc  +50.00 [+50.00, +50.00] SE=0.000
+H0     Pacc  +50.00 [+50.00, +50.00] SE=0.000
+H0     A     +0.00 [+0.00, +0.00] SE=0.000
+H1     SU    +0.00 [+0.00, +0.00] SE=0.000
+H1     SP    +21.00 [+15.34, +26.66] SE=2.889
+H1     FU    +100.00 [+100.00, +100.00] SE=0.000
+H1     FP    +99.00 [+97.63, +100.37] SE=0.700
+H1     Uacc  +50.00 [+50.00, +50.00] SE=0.000
+H1     Pacc  +60.00 [+57.11, +62.89] SE=1.473
+H1     A     +10.00 [+7.11, +12.89] SE=1.473
+H1     A0    +10.00 [+7.11, +12.89] SE=1.473
+frame  SU    +7.39 [+4.87, +9.90] SE=1.284
+frame  SP    +15.98 [+12.56, +19.40] SE=1.745
+frame  FU    +92.61 [+90.10, +95.13] SE=1.284
+frame  FP    +92.20 [+89.62, +94.78] SE=1.315
+frame  Uacc  +50.00 [+50.00, +50.00] SE=0.000
+frame  Pacc  +54.09 [+52.91, +55.27] SE=0.602
+frame  A     +4.09 [+2.91, +5.27] SE=0.602
+frame  A0    +4.09 [+2.91, +5.27] SE=0.602
+Supplement: mechanical box rule, no stochastic reader; by assigned guess book only
+guess book 1 Uacc:+50.00 Pacc:+55.91 A:+5.91 restricted_acc:+5.40
+guess book 2 Uacc:+48.23 Pacc:+55.73 A:+7.50 restricted_acc:+6.10
+guess book 3 Uacc:+49.41 Pacc:+54.45 A:+5.04 restricted_acc:+3.18
+guess book 4 Uacc:+52.36 Pacc:+50.27 A:-2.09 restricted_acc:+2.03
+mechanical rule: quartet bootstrap A [+2.97, +5.32] A0 [+2.97, +5.32]
+Quartet normal 95% interval lines checked: 89 ; sign and bootstrap 20000, seed=16027; no decision flip.
+brief.md 91 numeric occurrences, 65 distinct; all in source output.txt: +0.61 +0.65 +1.00 +1.30 +1.50 +2.17 +2.25 +2.31 +4.16 +4.17 +4.76 +6.23 -0.79 -0.95 -1.01 -1.02 -1.58 -1.76 -4.23 -5.75 -7.92 0 0.20 0.562500 1 10.42 11.391 12 14 144 1596 1597 16 160 1600 17 187 2 2.50 200 21 22 2332 24 240 25 26 27 29 3 4 4.723 40 40.90 400 48.90 49.69 50.00 53.89 5702 59.52 68 80 94 95
+Exact fractions 14/200 14/240 1596/1600 1597/1600 16/200 17/200 2/16 21/187 22/200 2332/5702 25/187 26/200 27/200 29/200 3/16 94/240
+numbers by line: 1
+numbers by line: 160
+numbers by line: 68 16
+numbers by line: 144 94/240 14 14/240 2.50 10.42 -7.92
+numbers by line: 400 40 200 200 2332/5702 40.90%
+numbers by line: 40 24 2 1 0 2
+numbers by line: 26/200 22/200 29/200 27/200
+numbers by line: 16/200 14/200 16/200 17/200
+numbers by line: 95%
+numbers by line: +0.61 -0.95 +2.17 25/187 21/187 3/16 2/16
+numbers by line: +1.30 -1.58 +4.17 +1.00 -4.23 +6.23 +1.50 -1.76 +4.76 0.562500
+numbers by line: 4 80% 4.723 11.391 0.20 -1.02 +2.25
+numbers by line: 1600 1600 49.69% 48.90% -0.79 -5.75 +4.16 50.00% 53.89% 5702 59.52%
+numbers by line: 1596/1600 1597/1600 +0.65 -1.01 +2.31 12 12
+index_line.txt 13 numeric occurrences, 13 distinct; all in source output.txt: +0.61 +1.30 +2.17 +4.17 -0.79 -0.95 -1.58 -7.92 160 400 50.00 53.89 68
+Exact fractions
+numbers by line: 160 68 -7.92 400 +0.61 -0.95 +2.17 +1.30 -1.58 +4.17 -0.79 50.00% 53.89%
+Followups valid; 1 ['Does a masked first look change the grade of an intact poem?']
+Existing D68 and D24 references checked. Grading rubric explicitly ignores layout; no edit list or condition label on grader packets.
+CPU threads=1; 16 bias columns raised, no other differences. Old cues intersect actual edits: 12
+direct stock/fork replay matches 12 of 12 on seed pairs [68000002, 68000006, 68000009, 68039979, 68039987, 68039999]
+additional replay of actual study selection: [68021054, 68032945] 4 matches
+Ritual stock poem replay exact, 20261227, bare ~, 80, 0.85
+stock sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+fork sha256 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff
+All checks completed. Conditional on fixed panel, no material carryover; old point only, no two-study test.
+Exact role packets and commitments are local evidence, not external attestation of readers’ private reasoning.
+No changes to source run or weights. D160 direction UNRESOLVED, both intervals exclude the old -7.92 pp benchmark.

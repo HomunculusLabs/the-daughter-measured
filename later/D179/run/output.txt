@@ -1,0 +1,599 @@
+2026-12-27T13:07:29-05:00 character-only selection sealed BEFORE measurement load {"stock.jsonl": "244f54790adc53932201f53e5f12c2d845ef3e8aa17dcb4d0898ea0f89c7e4c7", "plan.jsonl": "ca52a843c49c720b22c0857a82380b73abbc14d9b1e6b1a4d258f6a6f9d1842c", "generation.json": "fba041ef7ba792d9c10d8b3563a8e8eaa7dfd1d1a6ba5dc918519e74494926e0", "analyze.py": "a53e2453c5cca14cf5fd38557eecbdf351425c9a5148862764a5b09ab8164064"}
+D179 plan fields: marks newest first, other internal descending, donors same order as marks; missing control = ineligible.
+Phase A stock text {"after": {"PREREG_sha256": "67a87fc11be4ec1e6c0d113d47d063fa84a585dd31b517150082565e8fc535af", "daughter_py_sha256": "f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb", "pages_py_sha256": "6b3619b44ca67e66e37ed0baf7ce82d5de230ea27d353085978434d77c95403d", "weights_sha256": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90"}, "before": {"PREREG_sha256": "67a87fc11be4ec1e6c0d113d47d063fa84a585dd31b517150082565e8fc535af", "daughter_py_sha256": "f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb", "pages_py_sha256": "6b3619b44ca67e66e37ed0baf7ce82d5de230ea27d353085978434d77c95403d", "weights_sha256": "7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90"}, "draws": 80, "end": "2026-12-27T13:04:33-05:00", "first": 917942001, "n": 2560, "nice": 15, "start": "2026-12-27T13:04:04-05:00", "temperature": 0.85, "text_sha256": "244f54790adc53932201f53e5f12c2d845ef3e8aa17dcb4d0898ea0f89c7e4c7", "threads": 1, "torch": "2.16.0+cpu"}
+2026-12-27T13:07:29-05:00 MEASUREMENT START {'weights_sha256': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'PREREG_sha256': '67a87fc11be4ec1e6c0d113d47d063fa84a585dd31b517150082565e8fc535af', 'pages_py_sha256': '6b3619b44ca67e66e37ed0baf7ce82d5de230ea27d353085978434d77c95403d', 'daughter_py_sha256': 'f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb'}
+D179 | EIM-1 cpu torch.float64 threads 1 nice 15 torch 2.16.0+cpu
+Fresh seeds 917942001 to 917944560 poems 2560 bare ~ draws 80 sampler ＊ masked T=0.85; raw unmasked T=1; mask-only T=1
+Stock draws replayed 204800 mismatches 0 literal generate matches 3 clipped prefixes 40 maps with histogram checks incl. identities 68706 disjoint transpositions tested 84076
+prefixes.tsv full factorial rows 6210 sha256 6a096f606424ff12397fbbfbbff832acff512b16695133f9746bb1b7bd0a1b19
+
+D179 following D110: q conditional on copy, g raw gate. pp = 100 times absolute probability difference.
+Each eligible prefix equal weight. Marginal 95% normal intervals, paired and clustered by poem; MDE local normal approximation.
+S stock, N newest, O all older, B both. I=B-O-N+S. Benefits relative to OFF vocabulary, not observed samples.
+J N+most recent older; P N+prompt; X N+other internal; M N+k non-pair marks; H N+k Han; Hsym exact mean lag.
+Displacement gates 0.05; primary >=1000 prefixes and >=400 poems; slices >=150 and >=75. Counts k=0,1,2,3,4+.
+Periods at t=1..79 35100 Y 6291 young depth 1..5 after latest 。~
+k : all Y, no new donor, new donor but incomplete, complete, D110 compatible, X, M, H, Hsym
+k 0 1691 38 0 1653 1652 0 0 0 0
+k 1 1414 7 12 1395 1407 222 1395 1383 804
+k 2 1156 0 11 1145 1156 220 220 1130 377
+k 3 820 0 4 816 820 187 57 793 129
+k 4 529 0 2 527 529 122 14 504 43
+k 5 312 0 2 310 312 69 2 290 9
+k 6 194 0 3 191 194 48 0 179 3
+k 7 100 0 1 99 100 26 0 93 0
+k 8 49 0 0 49 49 12 0 45 0
+k 9 20 0 0 20 20 3 0 17 0
+k 10 5 0 1 4 5 1 0 4 0
+k 11 1 0 0 1 1 0 0 1 0
+Full donor sets 6210 of 6291 no newest donor 45 newest but incomplete 36
+H matched old assignments 11777 mean signed lag error -0.96671 mean absolute single-map lag error 1.04042 max abs single-map lag 2 max abs span error 2 max abs averaged lag error 2.0 donor lag error 0 {-2: 259, -1: 11301, 2: 217}
+Hsym matched old assignments 2180 mean signed lag error 0.00000 mean absolute single-map lag error 2.95872 max abs single-map lag 3 max abs span error 3 max abs averaged lag error 0.0 donor lag error 0 {-3: 2090, -2: 90, 2: 90, 3: 2090}
+
+ ref-k0 prefixes 1652 poems 1531 slice-size True primary-size True
+ref-k0 k +0.00000 [+0.00000, +0.00000]
+ref-k0 Dnew +0.14595 [+0.14075, +0.15116]
+ref-k0 sample_S +1.46004 [+1.25842, +1.66167]
+ref-k0 sample_N -2.32750 [-2.47729, -2.17770]
+ref-k0 raw_N -1.22942 [-1.31938, -1.13947]
+
+ ref-multi prefixes 4593 poems 1671 slice-size True primary-size True
+ref-multi k +2.68931 [+2.61481, +2.76380]
+ref-multi Dnew +0.12642 [+0.12330, +0.12954]
+ref-multi sample_S +6.88591 [+6.40697, +7.36485]
+ref-multi sample_N +0.95035 [+0.60745, +1.29325]
+ref-multi raw_N +1.31281 [+1.07761, +1.54801]
+
+ incomplete-multi prefixes 36 poems 15 slice-size False primary-size False
+incomplete-multi k +2.75000 [+1.82268, +3.67732]
+incomplete-multi Dnew +0.16909 [+0.12044, +0.21773]
+incomplete-multi sample_S +7.67599 [+3.67912, +11.67285]
+incomplete-multi sample_N +0.04866 [-2.99501, +3.09233]
+incomplete-multi raw_N +1.05124 [-0.96269, +3.06516]
+
+ multiple prefixes 4557 poems 1669 slice-size True primary-size True
+multiple t +50.34036 [+49.79990, +50.88081]
+multiple depth +3.64297 [+3.61360, +3.67234]
+multiple k +2.68883 [+2.61414, +2.76352]
+multiple K +4.98354 [+4.89897, +5.06811]
+multiple g +0.32168 [+0.31710, +0.32626]
+multiple q_tilde +0.26630 [+0.25863, +0.27398]
+multiple q_new +0.13456 [+0.13155, +0.13758]
+multiple q_dn +0.00848 [+0.00813, +0.00883]
+multiple q_old +0.11994 [+0.11475, +0.12513]
+multiple q_do +0.00978 [+0.00935, +0.01021]
+multiple q_prompt +0.00612 [+0.00595, +0.00630]
+multiple q_other +0.00568 [+0.00449, +0.00686]
+multiple Dnew +0.12608 [+0.12297, +0.12919]
+multiple Dold +0.11016 [+0.10505, +0.11528]
+multiple pp_new +4.29424 [+4.17523, +4.41326]
+multiple pp_dn +0.24256 [+0.23222, +0.25290]
+multiple pp_old +4.28677 [+4.04754, +4.52600]
+multiple pp_do +0.31011 [+0.29440, +0.32581]
+multiple pp_prompt +0.17389 [+0.16943, +0.17834]
+multiple pp_other +0.20437 [+0.15378, +0.25497]
+multiple pp_displaced +3.59271 [+3.50330, +3.68213]
+multiple q_lower>0.05 newest True old True
+multiple raw OFF percent then benefits in pp
+multiple raw_OFF +11.51712 [+11.26885, +11.76540]
+multiple raw_S +5.36656 [+5.03659, +5.69653]
+multiple raw_N +1.31488 [+1.07879, +1.55096]
+multiple raw_O +1.38990 [+1.25373, +1.52606]
+multiple raw_B -2.66179 [-2.75523, -2.56835]
+multiple raw_newLoss +4.05169 [+3.93045, +4.17292]
+multiple raw_oldBefore +3.97666 [+3.74310, +4.21023]
+multiple raw_oldLoss +3.97666 [+3.74310, +4.21023]
+multiple raw_I +0.00000 [-0.00000, +0.00000]
+multiple mask OFF percent then benefits in pp
+multiple mask_OFF +11.91869 [+11.66723, +12.17015]
+multiple mask_S +5.38822 [+5.05149, +5.72494]
+multiple mask_N +1.22654 [+0.98617, +1.46691]
+multiple mask_O +1.31093 [+1.17183, +1.45004]
+multiple mask_B -2.85074 [-2.94721, -2.75428]
+multiple mask_newLoss +4.16168 [+4.03719, +4.28616]
+multiple mask_oldBefore +4.07728 [+3.83802, +4.31655]
+multiple mask_oldLoss +4.07728 [+3.83802, +4.31655]
+multiple mask_I +0.00000 [-0.00000, +0.00000]
+multiple sample OFF percent then benefits in pp
+multiple sample_OFF +15.73191 [+15.37290, +16.09093]
+multiple sample_S +6.87967 [+6.39965, +7.35970]
+multiple sample_N +0.95747 [+0.61371, +1.30124]
+multiple sample_O +1.18045 [+0.97006, +1.39084]
+multiple sample_B -4.64938 [-4.79935, -4.49942]
+multiple sample_newLoss +5.92220 [+5.74374, +6.10065]
+multiple sample_oldBefore +5.69922 [+5.36520, +6.03323]
+multiple sample_oldLoss +5.60686 [+5.27209, +5.94162]
+multiple sample_I +0.09236 [+0.08382, +0.10090]
+multiple sample N SE 0.175394 approximate 80% MDE 0.49138 pp sample B SE 0.076514 approximate 80% MDE 0.21436 pp
+multiple sample N positive 2194 of 4557
+multiple B positive total 129 of 4557 N-positive lost 2066/2194 94.166% retained 128 gained 1
+
+ none prefixes 1653 poems 1532 slice-size True primary-size True
+none t +22.82940 [+22.01855, +23.64025]
+none depth +3.71446 [+3.67034, +3.75858]
+none k +0.00000 [+0.00000, +0.00000]
+none K +2.14338 [+2.11793, +2.16882]
+none g +0.18862 [+0.18416, +0.19308]
+none q_tilde +0.18805 [+0.18203, +0.19406]
+none q_new +0.16360 [+0.15852, +0.16869]
+none q_dn +0.01765 [+0.01653, +0.01877]
+none q_old +0.00000 [+0.00000, +0.00000]
+none q_do +0.00000 [+0.00000, +0.00000]
+none q_prompt +0.01949 [+0.01863, +0.02035]
+none q_other +0.00495 [+0.00355, +0.00636]
+none Dnew +0.14595 [+0.14075, +0.15116]
+none Dold +0.00000 [+0.00000, +0.00000]
+none pp_new +2.88142 [+2.78712, +2.97571]
+none pp_dn +0.30391 [+0.28165, +0.32617]
+none pp_old +0.00000 [+0.00000, +0.00000]
+none pp_do +0.00000 [+0.00000, +0.00000]
+none pp_prompt +0.29990 [+0.28966, +0.31015]
+none pp_other +0.11158 [+0.07659, +0.14657]
+none pp_displaced +1.94578 [+1.86511, +2.02645]
+none q_lower>0.05 newest True old False
+none raw OFF percent then benefits in pp
+none raw_OFF +10.73806 [+10.39795, +11.07817]
+none raw_S +1.34713 [+1.22391, +1.47035]
+none raw_N -1.23038 [-1.32030, -1.14046]
+none raw_O +1.34713 [+1.22391, +1.47035]
+none raw_B -1.23038 [-1.32030, -1.14046]
+none raw_newLoss +2.57751 [+2.48065, +2.67436]
+none raw_oldBefore +0.00000 [+0.00000, +0.00000]
+none raw_oldLoss +0.00000 [+0.00000, +0.00000]
+none raw_I +0.00000 [-0.00000, +0.00000]
+none mask OFF percent then benefits in pp
+none mask_OFF +11.13023 [+10.78615, +11.47431]
+none mask_S +1.33730 [+1.20926, +1.46534]
+none mask_N -1.33332 [-1.42642, -1.24022]
+none mask_O +1.33730 [+1.20926, +1.46534]
+none mask_B -1.33332 [-1.42642, -1.24022]
+none mask_newLoss +2.67062 [+2.57007, +2.77117]
+none mask_oldBefore +0.00000 [+0.00000, +0.00000]
+none mask_oldLoss +0.00000 [+0.00000, +0.00000]
+none mask_I +0.00000 [-0.00000, +0.00000]
+none sample OFF percent then benefits in pp
+none sample_OFF +14.67454 [+14.18242, +15.16665]
+none sample_S +1.45919 [+1.25769, +1.66070]
+none sample_N -2.33025 [-2.48005, -2.18045]
+none sample_O +1.45919 [+1.25769, +1.66070]
+none sample_B -2.33025 [-2.48005, -2.18045]
+none sample_newLoss +3.78944 [+3.64372, +3.93516]
+none sample_oldBefore +0.00000 [+0.00000, +0.00000]
+none sample_oldLoss +0.00000 [+0.00000, +0.00000]
+none sample_I -0.00000 [-0.00000, +0.00000]
+none sample N SE 0.076428 approximate 80% MDE 0.21412 pp sample B SE 0.076428 approximate 80% MDE 0.21412 pp
+none sample N positive 120 of 1653
+none B positive total 120 of 1653 N-positive lost 0/120 0.000% retained 120 gained 0
+
+ k1 prefixes 1395 poems 1321 slice-size True primary-size True
+k1 t +37.65878 [+36.75753, +38.56004]
+k1 depth +3.70538 [+3.65780, +3.75295]
+k1 k +1.00000 [+1.00000, +1.00000]
+k1 K +3.23011 [+3.19426, +3.26596]
+k1 g +0.25711 [+0.25219, +0.26203]
+k1 q_tilde +0.21505 [+0.20768, +0.22242]
+k1 q_new +0.15093 [+0.14531, +0.15655]
+k1 q_dn +0.01087 [+0.01019, +0.01154]
+k1 q_old +0.05081 [+0.04889, +0.05274]
+k1 q_do +0.00638 [+0.00591, +0.00685]
+k1 q_prompt +0.00888 [+0.00853, +0.00924]
+k1 q_other +0.00442 [+0.00339, +0.00545]
+k1 Dnew +0.14006 [+0.13438, +0.14575]
+k1 Dold +0.04443 [+0.04249, +0.04637]
+k1 pp_new +3.84238 [+3.67727, +4.00749]
+k1 pp_dn +0.25306 [+0.23742, +0.26871]
+k1 pp_old +1.26847 [+1.21635, +1.32059]
+k1 pp_do +0.14774 [+0.13702, +0.15846]
+k1 pp_prompt +0.20663 [+0.19916, +0.21409]
+k1 pp_other +0.12202 [+0.09041, +0.15364]
+k1 pp_displaced +2.72198 [+2.62148, +2.82248]
+k1 q_lower>0.05 newest True old False
+k1 raw OFF percent then benefits in pp
+k1 raw_OFF +11.06693 [+10.67902, +11.45484]
+k1 raw_S +2.71752 [+2.50282, +2.93222]
+k1 raw_N -0.87180 [-0.98259, -0.76101]
+k1 raw_O +1.59679 [+1.41413, +1.77944]
+k1 raw_B -1.99253 [-2.10007, -1.88500]
+k1 raw_newLoss +3.58932 [+3.42294, +3.75569]
+k1 raw_oldBefore +1.12073 [+1.06806, +1.17341]
+k1 raw_oldLoss +1.12073 [+1.06806, +1.17341]
+k1 raw_I +0.00000 [-0.00000, +0.00000]
+k1 mask OFF percent then benefits in pp
+k1 mask_OFF +11.45353 [+11.06098, +11.84608]
+k1 mask_S +2.71561 [+2.49452, +2.93670]
+k1 mask_N -0.98387 [-1.09811, -0.86963]
+k1 mask_O +1.56013 [+1.37205, +1.74820]
+k1 mask_B -2.13935 [-2.25048, -2.02823]
+k1 mask_newLoss +3.69948 [+3.52790, +3.87105]
+k1 mask_oldBefore +1.15549 [+1.10113, +1.20984]
+k1 mask_oldLoss +1.15549 [+1.10113, +1.20984]
+k1 mask_I +0.00000 [-0.00000, +0.00000]
+k1 sample OFF percent then benefits in pp
+k1 sample_OFF +15.05368 [+14.49883, +15.60854]
+k1 sample_S +3.27823 [+2.94846, +3.60800]
+k1 sample_N -1.99580 [-2.17710, -1.81451]
+k1 sample_O +1.64988 [+1.36627, +1.93349]
+k1 sample_B -3.57044 [-3.74744, -3.39343]
+k1 sample_newLoss +5.27403 [+5.02353, +5.52453]
+k1 sample_oldBefore +1.62835 [+1.55100, +1.70570]
+k1 sample_oldLoss +1.57464 [+1.49942, +1.64985]
+k1 sample_I +0.05371 [+0.04902, +0.05841]
+k1 sample N SE 0.092500 approximate 80% MDE 0.25915 pp sample B SE 0.090312 approximate 80% MDE 0.25302 pp
+k1 sample N positive 290 of 1395
+k1 B positive total 40 of 1395 N-positive lost 250/290 86.207% retained 40 gained 0
+
+ k2 prefixes 1145 poems 1094 slice-size True primary-size True
+k2 t +48.41048 [+47.47441, +49.34655]
+k2 depth +3.66201 [+3.60909, +3.71493]
+k2 k +2.00000 [+2.00000, +2.00000]
+k2 K +4.28297 [+4.23894, +4.32700]
+k2 g +0.30183 [+0.29620, +0.30746]
+k2 q_tilde +0.24085 [+0.23245, +0.24925]
+k2 q_new +0.13583 [+0.13044, +0.14122]
+k2 q_dn +0.00894 [+0.00821, +0.00967]
+k2 q_old +0.09409 [+0.09028, +0.09789]
+k2 q_do +0.00903 [+0.00850, +0.00955]
+k2 q_prompt +0.00607 [+0.00585, +0.00630]
+k2 q_other +0.00486 [+0.00377, +0.00595]
+k2 Dnew +0.12689 [+0.12135, +0.13243]
+k2 Dold +0.08506 [+0.08121, +0.08891]
+k2 pp_new +4.15495 [+3.96427, +4.34564]
+k2 pp_dn +0.24921 [+0.22966, +0.26877]
+k2 pp_old +2.85734 [+2.72106, +2.99363]
+k2 pp_do +0.25312 [+0.23766, +0.26857]
+k2 pp_prompt +0.17173 [+0.16574, +0.17772]
+k2 pp_other +0.15814 [+0.12009, +0.19618]
+k2 pp_displaced +3.28000 [+3.16097, +3.39903]
+k2 q_lower>0.05 newest True old True
+k2 raw OFF percent then benefits in pp
+k2 raw_OFF +11.30475 [+10.89156, +11.71794]
+k2 raw_S +4.06217 [+3.77022, +4.35411]
+k2 raw_N +0.15643 [-0.00108, +0.31393]
+k2 raw_O +1.45794 [+1.25162, +1.66426]
+k2 raw_B -2.44780 [-2.57201, -2.32359]
+k2 raw_newLoss +3.90574 [+3.71240, +4.09908]
+k2 raw_oldBefore +2.60423 [+2.46777, +2.74068]
+k2 raw_oldLoss +2.60423 [+2.46777, +2.74068]
+k2 raw_I +0.00000 [-0.00000, +0.00000]
+k2 mask OFF percent then benefits in pp
+k2 mask_OFF +11.69145 [+11.27331, +12.10959]
+k2 mask_S +4.07072 [+3.77147, +4.36997]
+k2 mask_N +0.05578 [-0.10563, +0.21719]
+k2 mask_O +1.39517 [+1.18357, +1.60678]
+k2 mask_B -2.61977 [-2.74783, -2.49170]
+k2 mask_newLoss +4.01494 [+3.81608, +4.21380]
+k2 mask_oldBefore +2.67555 [+2.53558, +2.81552]
+k2 mask_oldLoss +2.67555 [+2.53558, +2.81552]
+k2 mask_I +0.00000 [-0.00000, +0.00000]
+k2 sample OFF percent then benefits in pp
+k2 sample_OFF +15.39671 [+14.79797, +15.99545]
+k2 sample_S +5.07554 [+4.63776, +5.51332]
+k2 sample_N -0.64842 [-0.89290, -0.40394]
+k2 sample_O +1.31604 [+0.99891, +1.63317]
+k2 sample_B -4.30590 [-4.51072, -4.10107]
+k2 sample_newLoss +5.72396 [+5.43429, +6.01363]
+k2 sample_oldBefore +3.75950 [+3.56082, +3.95819]
+k2 sample_oldLoss +3.65748 [+3.46317, +3.85179]
+k2 sample_I +0.10202 [+0.09296, +0.11109]
+k2 sample N SE 0.124738 approximate 80% MDE 0.34946 pp sample B SE 0.104503 approximate 80% MDE 0.29277 pp
+k2 sample N positive 480 of 1145
+k2 B positive total 28 of 1145 N-positive lost 452/480 94.167% retained 28 gained 0
+
+ k3 prefixes 816 poems 775 slice-size True primary-size False
+k3 t +55.58333 [+54.56251, +56.60416]
+k3 depth +3.66912 [+3.60645, +3.73179]
+k3 k +3.00000 [+3.00000, +3.00000]
+k3 K +5.35539 [+5.29767, +5.41312]
+k3 g +0.34244 [+0.33560, +0.34927]
+k3 q_tilde +0.27532 [+0.26533, +0.28532]
+k3 q_new +0.12684 [+0.12141, +0.13227]
+k3 q_dn +0.00691 [+0.00631, +0.00752]
+k3 q_old +0.13681 [+0.13122, +0.14239]
+k3 q_do +0.01070 [+0.01009, +0.01131]
+k3 q_prompt +0.00491 [+0.00471, +0.00510]
+k3 q_other +0.00677 [+0.00504, +0.00850]
+k3 Dnew +0.11993 [+0.11439, +0.12547]
+k3 Dold +0.12611 [+0.12044, +0.13177]
+k3 pp_new +4.42064 [+4.20462, +4.63666]
+k3 pp_dn +0.22670 [+0.20637, +0.24704]
+k3 pp_old +4.73584 [+4.51277, +4.95892]
+k3 pp_do +0.34507 [+0.32343, +0.36672]
+k3 pp_prompt +0.16073 [+0.15455, +0.16690]
+k3 pp_other +0.24342 [+0.17637, +0.31046]
+k3 pp_displaced +3.95188 [+3.77380, +4.12995]
+k3 q_lower>0.05 newest True old True
+k3 raw OFF percent then benefits in pp
+k3 raw_OFF +11.91404 [+11.36264, +12.46543]
+k3 raw_S +5.60875 [+5.20609, +6.01142]
+k3 raw_N +1.41481 [+1.15520, +1.67443]
+k3 raw_O +1.21798 [+0.95557, +1.48039]
+k3 raw_B -2.97596 [-3.16410, -2.78782]
+k3 raw_newLoss +4.19394 [+3.97618, +4.41170]
+k3 raw_oldBefore +4.39077 [+4.16660, +4.61495]
+k3 raw_oldLoss +4.39077 [+4.16660, +4.61495]
+k3 raw_I -0.00000 [-0.00000, +0.00000]
+k3 mask OFF percent then benefits in pp
+k3 mask_OFF +12.32114 [+11.76446, +12.87782]
+k3 mask_S +5.62738 [+5.21581, +6.03896]
+k3 mask_N +1.32468 [+1.05964, +1.58972]
+k3 mask_O +1.12360 [+0.85552, +1.39169]
+k3 mask_B -3.17910 [-3.37165, -2.98655]
+k3 mask_newLoss +4.30270 [+4.07936, +4.52604]
+k3 mask_oldBefore +4.50378 [+4.27400, +4.73356]
+k3 mask_oldLoss +4.50378 [+4.27400, +4.73356]
+k3 mask_I -0.00000 [-0.00000, +0.00000]
+k3 sample OFF percent then benefits in pp
+k3 sample_OFF +16.27507 [+15.49747, +17.05267]
+k3 sample_S +7.16390 [+6.56692, +7.76087]
+k3 sample_N +1.03637 [+0.64607, +1.42666]
+k3 sample_O +0.86306 [+0.46445, +1.26167]
+k3 sample_B -5.13555 [-5.42972, -4.84138]
+k3 sample_newLoss +6.12753 [+5.80537, +6.44968]
+k3 sample_oldBefore +6.30083 [+5.97714, +6.62453]
+k3 sample_oldLoss +6.17192 [+5.85181, +6.49202]
+k3 sample_I +0.12892 [+0.11569, +0.14214]
+k3 sample N SE 0.199133 approximate 80% MDE 0.55789 pp sample B SE 0.150090 approximate 80% MDE 0.42049 pp
+k3 sample N positive 483 of 816
+k3 B positive total 22 of 816 N-positive lost 461/483 95.445% retained 22 gained 0
+
+ k4+ prefixes 1201 poems 546 slice-size True primary-size True
+k4+ t +63.34804 [+62.56106, +64.13502]
+k4+ depth +3.53455 [+3.48148, +3.58763]
+k4+ k +5.09575 [+4.99798, +5.19353]
+k4+ K +7.43547 [+7.30984, +7.56110]
+k4+ g +0.40150 [+0.39361, +0.40939]
+k4+ q_tilde +0.34398 [+0.33076, +0.35719]
+k4+ q_new +0.11959 [+0.11548, +0.12371]
+k4+ q_dn +0.00633 [+0.00582, +0.00685]
+k4+ q_old +0.21342 [+0.20352, +0.22333]
+k4+ q_do +0.01382 [+0.01306, +0.01458]
+k4+ q_prompt +0.00380 [+0.00365, +0.00394]
+k4+ q_other +0.00716 [+0.00468, +0.00965]
+k4+ Dnew +0.11326 [+0.10901, +0.11750]
+k4+ Dold +0.19961 [+0.18969, +0.20952]
+k4+ pp_new +4.86601 [+4.66474, +5.06729]
+k4+ pp_dn +0.23478 [+0.21523, +0.25434]
+k4+ pp_old +8.85028 [+8.33339, +9.36718]
+k4+ pp_do +0.52928 [+0.49853, +0.56003]
+k4+ pp_prompt +0.14686 [+0.14112, +0.15259]
+k4+ pp_other +0.31758 [+0.19290, +0.44225]
+k4+ pp_displaced +4.65820 [+4.47911, +4.83729]
+k4+ q_lower>0.05 newest True old True
+k4+ raw OFF percent then benefits in pp
+k4+ raw_OFF +11.97283 [+11.51838, +12.42727]
+k4+ raw_S +9.52253 [+8.82832, +10.21674]
+k4+ raw_N +4.89130 [+4.34842, +5.43419]
+k4+ raw_O +1.20153 [+0.93008, +1.47297]
+k4+ raw_B -3.42970 [-3.62621, -3.23320]
+k4+ raw_newLoss +4.63123 [+4.42534, +4.83712]
+k4+ raw_oldBefore +8.32101 [+7.80947, +8.83254]
+k4+ raw_oldLoss +8.32101 [+7.80947, +8.83254]
+k4+ raw_I +0.00000 [+0.00000, +0.00000]
+k4+ mask OFF percent then benefits in pp
+k4+ mask_OFF +12.40220 [+11.94316, +12.86124]
+k4+ mask_S +9.58610 [+8.87813, +10.29406]
+k4+ mask_N +4.84348 [+4.29039, +5.39658]
+k4+ mask_O +1.06846 [+0.79179, +1.34512]
+k4+ mask_B -3.67415 [-3.87527, -3.47304]
+k4+ mask_newLoss +4.74261 [+4.53204, +4.95318]
+k4+ mask_oldBefore +8.51764 [+7.99421, +9.04107]
+k4+ mask_oldLoss +8.51764 [+7.99421, +9.04107]
+k4+ mask_I +0.00000 [+0.00000, +0.00000]
+k4+ sample OFF percent then benefits in pp
+k4+ sample_OFF +16.47024 [+15.82210, +17.11837]
+k4+ sample_S +12.58976 [+11.58785, +13.59166]
+k4+ sample_N +5.86521 [+5.07163, +6.65879]
+k4+ sample_O +0.72159 [+0.30717, +1.13600]
+k4+ sample_B -5.89977 [-6.20049, -5.59905]
+k4+ sample_newLoss +6.72455 [+6.43115, +7.01795]
+k4+ sample_oldBefore +11.86817 [+11.14664, +12.58971]
+k4+ sample_oldLoss +11.76498 [+11.03335, +12.49661]
+k4+ sample_I +0.10319 [+0.07738, +0.12901]
+k4+ sample N SE 0.404895 approximate 80% MDE 1.13435 pp sample B SE 0.153430 approximate 80% MDE 0.42985 pp
+k4+ sample N positive 941 of 1201
+k4+ B positive total 39 of 1201 N-positive lost 903/941 95.962% retained 38 gained 1
+
+ sham-P prefixes 4557 poems 1669 slice-size True primary-size True
+sham-P compare with J on top of N; positive contrast = extra loss for real older transfers
+sham-P k +2.68883 [+2.61414, +2.76352]
+sham-P Dnew +0.12608 [+0.12297, +0.12919]
+sham-P Dold +0.11016 [+0.10505, +0.11528]
+sham-P q_lower>0.05 newest True old True
+sham-P P incremental net q loss vs N +0.00105 [+0.00076, +0.00134]
+sham-P P positive total 2172 of 4557 N-positive lost 75/2194 3.418% retained 2119 gained 53
+sham-P J incremental net q loss vs N +0.05580 [+0.05407, +0.05754]
+sham-P J positive total 1132 of 4557 N-positive lost 1063/2194 48.450% retained 1131 gained 1
+sham-P B incremental net q loss vs N +0.11016 [+0.10505, +0.11528]
+sham-P B positive total 129 of 4557 N-positive lost 2066/2194 94.166% retained 128 gained 1
+sham-P raw N benefit +1.31488 [+1.07879, +1.55096] loss from N +0.00000 [+0.00000, +0.00000]
+sham-P raw P benefit +1.28684 [+1.05266, +1.52103] loss from N +0.02803 [+0.01948, +0.03658]
+sham-P raw J benefit -0.54649 [-0.72820, -0.36478] loss from N +1.86136 [+1.78798, +1.93474]
+sham-P raw B benefit -2.66179 [-2.75523, -2.56835] loss from N +3.97666 [+3.74310, +4.21023]
+sham-P raw P minus J +1.83333 [+1.76284, +1.90382]
+sham-P raw P minus B +3.94863 [+3.71709, +4.18017]
+sham-P mask N benefit +1.22654 [+0.98617, +1.46691] loss from N +0.00000 [+0.00000, +0.00000]
+sham-P mask P benefit +1.19705 [+0.95862, +1.43548] loss from N +0.02949 [+0.02071, +0.03827]
+sham-P mask J benefit -0.68379 [-0.86858, -0.49899] loss from N +1.91032 [+1.83509, +1.98556]
+sham-P mask B benefit -2.85074 [-2.94721, -2.75428] loss from N +4.07728 [+3.83802, +4.31655]
+sham-P mask P minus J +1.88083 [+1.80860, +1.95307]
+sham-P mask P minus B +4.04779 [+3.81062, +4.28496]
+sham-P sample N benefit +0.95747 [+0.61371, +1.30124] loss from N +0.00000 [+0.00000, +0.00000]
+sham-P sample P benefit +0.91867 [+0.57757, +1.25977] loss from N +0.03881 [+0.02670, +0.05091]
+sham-P sample J benefit -1.69190 [-1.95832, -1.42549] loss from N +2.64938 [+2.54312, +2.75563]
+sham-P sample B benefit -4.64938 [-4.79935, -4.49942] loss from N +5.60686 [+5.27209, +5.94162]
+sham-P sample P minus J +2.61057 [+2.50820, +2.71294]
+sham-P sample P minus B +5.56805 [+5.23598, +5.90013]
+sham-P EXTRA conditional share displaced by J vs P +0.05475 [+0.05313, +0.05637]
+sham-P specificity True registered
+
+ sham-X prefixes 910 poems 384 slice-size True primary-size False
+sham-X compare with J on top of N; positive contrast = extra loss for real older transfers
+sham-X k +2.92198 [+2.74584, +3.09811]
+sham-X Dnew +0.11212 [+0.10668, +0.11755]
+sham-X Dold +0.11250 [+0.10180, +0.12320]
+sham-X q_lower>0.05 newest True old True
+sham-X X incremental net q loss vs N +0.01624 [+0.01325, +0.01922]
+sham-X X positive total 491 of 910 N-positive lost 54/536 10.075% retained 482 gained 9
+sham-X J incremental net q loss vs N +0.05187 [+0.04872, +0.05502]
+sham-X J positive total 343 of 910 N-positive lost 193/536 36.007% retained 343 gained 0
+sham-X B incremental net q loss vs N +0.11250 [+0.10180, +0.12320]
+sham-X B positive total 104 of 910 N-positive lost 432/536 80.597% retained 104 gained 0
+sham-X raw N benefit +2.19303 [+1.58452, +2.80154] loss from N +0.00000 [+0.00000, +0.00000]
+sham-X raw X benefit +1.59728 [+1.03632, +2.15825] loss from N +0.59574 [+0.47390, +0.71758]
+sham-X raw J benefit +0.40493 [-0.09991, +0.90978] loss from N +1.78810 [+1.64688, +1.92932]
+sham-X raw B benefit -1.98352 [-2.24556, -1.72148] loss from N +4.17655 [+3.66151, +4.69158]
+sham-X raw X minus J +1.19235 [+1.04471, +1.34000]
+sham-X raw X minus B +3.58080 [+3.09309, +4.06851]
+sham-X mask N benefit +2.11637 [+1.49664, +2.73611] loss from N +0.00000 [+0.00000, +0.00000]
+sham-X mask X benefit +1.50466 [+0.93336, +2.07595] loss from N +0.61172 [+0.48688, +0.73656]
+sham-X mask J benefit +0.28083 [-0.23291, +0.79457] loss from N +1.83555 [+1.69082, +1.98027]
+sham-X mask B benefit -2.16758 [-2.43705, -1.89812] loss from N +4.28396 [+3.75624, +4.81168]
+sham-X mask X minus J +1.22383 [+1.07222, +1.37543]
+sham-X mask X minus B +3.67224 [+3.17227, +4.17221]
+sham-X sample N benefit +2.22141 [+1.32776, +3.11506] loss from N +0.00000 [+0.00000, +0.00000]
+sham-X sample X benefit +1.36854 [+0.53980, +2.19729] loss from N +0.85287 [+0.67746, +1.02828]
+sham-X sample J benefit -0.34136 [-1.08695, +0.40423] loss from N +2.56277 [+2.35742, +2.76813]
+sham-X sample B benefit -3.72413 [-4.13583, -3.31242] loss from N +5.94554 [+5.19517, +6.69591]
+sham-X sample X minus J +1.70990 [+1.49408, +1.92572]
+sham-X sample X minus B +5.09267 [+4.38008, +5.80526]
+sham-X EXTRA conditional share displaced by J vs X +0.03563 [+0.03173, +0.03954]
+sham-X specificity True registered
+
+ sham-M prefixes 1688 poems 1394 slice-size True primary-size True
+sham-M compare with B on top of N; positive contrast = extra loss for real older transfers
+sham-M k +1.22749 [+1.19535, +1.25963]
+sham-M Dnew +0.13541 [+0.13036, +0.14045]
+sham-M Dold +0.05235 [+0.04980, +0.05489]
+sham-M q_lower>0.05 newest True old False
+sham-M M incremental net q loss vs N +0.00593 [+0.00471, +0.00715]
+sham-M M positive total 406 of 1688 N-positive lost 73/457 15.974% retained 384 gained 22
+sham-M B incremental net q loss vs N +0.05235 [+0.04980, +0.05489]
+sham-M B positive total 78 of 1688 N-positive lost 379/457 82.932% retained 78 gained 0
+sham-M raw N benefit -0.50029 [-0.65457, -0.34600] loss from N +0.00000 [+0.00000, +0.00000]
+sham-M raw M benefit -0.68967 [-0.82103, -0.55830] loss from N +0.18938 [+0.14317, +0.23558]
+sham-M raw B benefit -1.94077 [-2.06298, -1.81856] loss from N +1.44048 [+1.34937, +1.53159]
+sham-M raw M minus B +1.25111 [+1.17447, +1.32774]
+sham-M mask N benefit -0.60834 [-0.76659, -0.45009] loss from N +0.00000 [+0.00000, +0.00000]
+sham-M mask M benefit -0.80397 [-0.93899, -0.66894] loss from N +0.19563 [+0.14812, +0.24314]
+sham-M mask B benefit -2.09158 [-2.21770, -1.96547] loss from N +1.48324 [+1.38967, +1.57681]
+sham-M mask M minus B +1.28762 [+1.20898, +1.36625]
+sham-M sample N benefit -1.48681 [-1.72771, -1.24590] loss from N +0.00000 [+0.00000, +0.00000]
+sham-M sample M benefit -1.75825 [-1.96875, -1.54774] loss from N +0.27144 [+0.20395, +0.33893]
+sham-M sample B benefit -3.52039 [-3.71934, -3.32144] loss from N +2.03358 [+1.90242, +2.16474]
+sham-M sample M minus B +1.76214 [+1.65196, +1.87232]
+sham-M EXTRA conditional share displaced by B vs M +0.04642 [+0.04422, +0.04861]
+sham-M specificity True registered
+
+ sham-H prefixes 4439 poems 1654 slice-size True primary-size True
+sham-H compare with B on top of N; positive contrast = extra loss for real older transfers
+sham-H k +2.65308 [+2.57829, +2.72786]
+sham-H Dnew +0.12629 [+0.12313, +0.12945]
+sham-H Dold +0.10856 [+0.10342, +0.11370]
+sham-H q_lower>0.05 newest True old True
+sham-H H incremental net q loss vs N +0.00000 [+0.00000, +0.00000]
+sham-H H positive total 2147 of 4439 N-positive lost 2/2111 0.095% retained 2109 gained 38
+sham-H B incremental net q loss vs N +0.10856 [+0.10342, +0.11370]
+sham-H B positive total 117 of 4439 N-positive lost 1995/2111 94.505% retained 116 gained 1
+sham-H raw N benefit +1.23672 [+1.00237, +1.47108] loss from N +0.00000 [+0.00000, +0.00000]
+sham-H raw H benefit +1.23672 [+1.00237, +1.47108] loss from N +0.00000 [+0.00000, +0.00000]
+sham-H raw B benefit -2.66023 [-2.75316, -2.56731] loss from N +3.89696 [+3.66311, +4.13080]
+sham-H raw H minus B +3.89696 [+3.66311, +4.13080]
+sham-H mask N benefit +1.14760 [+0.90888, +1.38632] loss from N +0.00000 [+0.00000, +0.00000]
+sham-H mask H benefit +1.14760 [+0.90888, +1.38632] loss from N +0.00000 [+0.00000, +0.00000]
+sham-H mask B benefit -2.84859 [-2.94463, -2.75256] loss from N +3.99619 [+3.75659, +4.23580]
+sham-H mask H minus B +3.99619 [+3.75659, +4.23580]
+sham-H sample N benefit +0.85265 [+0.50996, +1.19534] loss from N +0.00000 [+0.00000, +0.00000]
+sham-H sample H benefit +0.95802 [+0.61195, +1.30408] loss from N -0.10537 [-0.11531, -0.09543]
+sham-H sample B benefit -4.64301 [-4.79300, -4.49302] loss from N +5.49566 [+5.16014, +5.83118]
+sham-H sample H minus B +5.60103 [+5.26098, +5.94108]
+sham-H EXTRA conditional share displaced by B vs H +0.10856 [+0.10342, +0.11370]
+sham-H specificity True registered
+
+ sham-Hsym prefixes 1365 poems 920 slice-size True primary-size True
+sham-Hsym compare with B on top of N; positive contrast = extra loss for real older transfers
+sham-Hsym k +1.59707 [+1.54579, +1.64835]
+sham-Hsym Dnew +0.12797 [+0.12244, +0.13350]
+sham-Hsym Dold +0.06670 [+0.06251, +0.07090]
+sham-Hsym q_lower>0.05 newest True old True
+sham-Hsym Hsym incremental net q loss vs N +0.00000 [+0.00000, +0.00000]
+sham-Hsym Hsym positive total 436 of 1365 N-positive lost 0/433 0.000% retained 433 gained 3
+sham-Hsym B incremental net q loss vs N +0.06670 [+0.06251, +0.07090]
+sham-Hsym B positive total 41 of 1365 N-positive lost 392/433 90.531% retained 41 gained 0
+sham-Hsym raw N benefit -0.19131 [-0.35456, -0.02805] loss from N +0.00000 [+0.00000, +0.00000]
+sham-Hsym raw Hsym benefit -0.19131 [-0.35456, -0.02805] loss from N +0.00000 [+0.00000, +0.00000]
+sham-Hsym raw B benefit -2.15823 [-2.27604, -2.04043] loss from N +1.96693 [+1.82045, +2.11341]
+sham-Hsym raw Hsym minus B +1.96693 [+1.82045, +2.11341]
+sham-Hsym mask N benefit -0.29356 [-0.46050, -0.12663] loss from N +0.00000 [+0.00000, +0.00000]
+sham-Hsym mask Hsym benefit -0.29356 [-0.46050, -0.12663] loss from N +0.00000 [+0.00000, +0.00000]
+sham-Hsym mask B benefit -2.31595 [-2.43773, -2.19417] loss from N +2.02238 [+1.87191, +2.17286]
+sham-Hsym mask Hsym minus B +2.02238 [+1.87191, +2.17286]
+sham-Hsym sample N benefit -1.04142 [-1.28900, -0.79384] loss from N +0.00000 [+0.00000, +0.00000]
+sham-Hsym sample Hsym benefit -1.03344 [-1.28118, -0.78570] loss from N -0.00798 [-0.00933, -0.00664]
+sham-Hsym sample B benefit -3.79201 [-3.98320, -3.60082] loss from N +2.75059 [+2.54237, +2.95882]
+sham-Hsym sample Hsym minus B +2.75857 [+2.55011, +2.96704]
+sham-Hsym EXTRA conditional share displaced by B vs Hsym +0.06670 [+0.06251, +0.07090]
+sham-Hsym specificity True diagnostic only
+
+Registered decision D179
+specificity tests {'P': True, 'X': True, 'M': True, 'H': True, 'Hsym': True} Hsym not required
+size True stock True new sensitivity True old sensitivity True N positive True B negative True paired losses True k=0 negative+sensitivity+size True specificity True
+D179 verdict: SUPPORTED
+Separate poem seed 20261227 sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+max error B_displacement 2.220446e-16
+max error B_loss 8.326673e-17
+max error N_displacement 1.665335e-16
+max error N_loss 8.760354e-17
+max error OFF_full 3.885781e-16
+max error O_displacement 1.665335e-16
+max error O_loss 8.326673e-17
+max error additive_all_ids 1.110223e-16
+max error budget_account_B 1.179612e-16
+max error budget_account_N 1.249001e-16
+max error budget_account_O 1.179612e-16
+max error budget_account_S 1.665335e-16
+max error clip_OFF 6.661338e-16
+max error clip_copy 6.383782e-16
+max error clip_raw 6.661338e-16
+max error cluster_centering 3.441691e-15
+max error conditional_q 4.440892e-16
+max error g_per_map 2.220446e-16
+max error gate_logit 4.440892e-16
+max error mass_per_map 6.661338e-16
+max error nonmark_raw_H 2.775558e-17
+max error nonmark_raw_Hsym 2.775558e-17
+max error raw_vs_q_B 1.110223e-16
+max error raw_vs_q_H 1.249001e-16
+max error raw_vs_q_Hminus 1.249001e-16
+max error raw_vs_q_Hplus 1.249001e-16
+max error raw_vs_q_J 1.110223e-16
+max error raw_vs_q_M 1.110223e-16
+max error raw_vs_q_N 1.249001e-16
+max error raw_vs_q_O 1.110223e-16
+max error raw_vs_q_P 1.110223e-16
+max error raw_vs_q_S 1.110223e-16
+max error raw_vs_q_X 1.110223e-16
+max error recomposition 3.330669e-16
+max error same_vocab 5.551115e-17
+max error sampler_stock 5.551115e-16
+2026-12-27T13:07:54-05:00 END {'weights_sha256': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'PREREG_sha256': '67a87fc11be4ec1e6c0d113d47d063fa84a585dd31b517150082565e8fc535af', 'pages_py_sha256': '6b3619b44ca67e66e37ed0baf7ce82d5de230ea27d353085978434d77c95403d', 'daughter_py_sha256': 'f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb'}
+PASS numerical checks <1e-9; plans, code, text, weights and registration unchanged.
+
+POST HOC ONLY — D179 equal total weight per contributing poem, same rows. No new model call.
+Prior block sha256 7f20f4d0b39f9c30edd3076bbf4b29919627cfb310a6835ba51d08d70209f1ca weighting.py sha256 6723efead1fe95f9202e90a6018800572e5a32f07ea47ece2ea3ed66d96cb321 POSTHOC.md sha256 b88c00abb106ab2395d26e934cac0e9ea8a72e3ad7723151fa6841d17816243e
+Rows 4557 poems 1669 nominal 95% poem cluster intervals. Shift is per-poem minus per-prefix.
+posthoc Dnew per-prefix +0.12608 [+0.12297, +0.12919] per-poem +0.12092 [+0.11759, +0.12424] shift -0.00516 [-0.00713, -0.00320]
+posthoc Dold per-prefix +0.11016 [+0.10505, +0.11528] per-poem +0.08392 [+0.08069, +0.08715] shift -0.02624 [-0.02926, -0.02322]
+posthoc raw_N per-prefix +1.31488 [+1.07879, +1.55096] per-poem +0.36893 [+0.23014, +0.50773] shift -0.94594 [-1.09233, -0.79955]
+posthoc raw_B per-prefix -2.66179 [-2.75523, -2.56835] per-poem -2.47874 [-2.56721, -2.39027] shift +0.18305 [+0.12761, +0.23849]
+posthoc sample_S per-prefix +6.87967 [+6.39965, +7.35970] per-poem +5.04072 [+4.72260, +5.35884] shift -1.83896 [-2.12902, -1.54889]
+posthoc sample_N per-prefix +0.95747 [+0.61371, +1.30124] per-poem -0.34575 [-0.55377, -0.13773] shift -1.30322 [-1.51687, -1.08958]
+posthoc sample_O per-prefix +1.18045 [+0.97006, +1.39084] per-poem +0.97648 [+0.77786, +1.17510] shift -0.20398 [-0.33239, -0.07557]
+posthoc sample_B per-prefix -4.64938 [-4.79935, -4.49942] per-poem -4.32373 [-4.46874, -4.17871] shift +0.32566 [+0.23670, +0.41462]
+posthoc raw_N-B per-prefix +3.97666 [+3.74310, +4.21023] per-poem +2.84767 [+2.71490, +2.98045] shift -1.12899 [-1.26988, -0.98811]
+posthoc sample_N-B per-prefix +5.60686 [+5.27209, +5.94162] per-poem +3.97798 [+3.79022, +4.16573] shift -1.62888 [-1.83110, -1.42666]
+posthoc k 1 prefix share 30.612% reweighted share 42.797% sample N mean -1.99580 -> -2.20861
+posthoc k 2 prefix share 25.126% reweighted share 27.084% sample N mean -0.64842 -> -0.92672
+posthoc k 3 prefix share 17.907% reweighted share 15.242% sample N mean +1.03637 -> +0.86497
+posthoc k 4+ prefix share 26.355% reweighted share 14.877% sample N mean +5.86521 -> +4.83044
+posthoc sample N shift pp = composition -0.95670 plus within-slice -0.34652 total -1.30322
+End post hoc. Registered verdict unchanged.

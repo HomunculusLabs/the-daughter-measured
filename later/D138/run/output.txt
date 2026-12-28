@@ -1,0 +1,356 @@
+D138 | The false refrain after ~喚 | Daughter EIM-1 | D88 anchor | 2026-12-27
+PREREG.md sha256 70ce87a3a0d5b6b29e672012e84352bd973bb99fdcaaa038b459edf5ed04d840 analyze.py sha256 5c0600f75017ad9fe03361489a8cee27326dd0aef525d071d6736ed2f5d2816f
+Original registration sha256 7a2720ca1a05a68d98e8037cdf4071284da51fffd8cce7ccd137e4fb9d8512e1
+weights sha256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D88 openings.tsv sha256 4ce4c9a9011430b67a3ffa43ff91220023157631d836e19a84df9b60722c2df0
+stock torch.float64 cpu torch threads 1 vocab 384
+GATE synthetic phase error and unreachable parity PASS
+GATE D88 marked prompts 384 stock teacher forced through total 129, choices 48768 min masked log gap 0.00014914519331377107
+FIRST SLIDE apparent period <=16 382 of 384 noncandidates ~給,~寂
+ANCHOR ~喚 apparent ~喚我。喚你。 period 7 first page 喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你 r0 4
+FREE ~喚 match after 129: 197 first wrong total 327 generated 325 L 70 expected ~ actual 喚 suffix 喚你。~喚我。喚你。 skip_generated 436 true_start_generated 437 true 喚我。喚你。 period 6 entry_total 513 proof_total 705
+POST-MISS ~喚 generated ~ positions through proof 328,338,348,358,368,378,391,404,417,436 slice from miss to onset inclusive 喚我。~喚我。喚你。喚我。~喚我。喚你。喚我。~喚我。喚你。喚我。~喚我。喚你。喚我。~喚我。喚你。喚我。~喚我。喚你。喚我。喚你。~喚我。喚你。喚我。喚你。~喚我。喚你。喚我。喚你。~喚我。喚你。喚我。喚你。喚我。喚你。~喚
+POST-MISS ~喚 mark count 10 consecutive intervals 10,10,10,10,10,13,13,13,19
+ANCHOR ~知 apparent ~知音。知音。知音。 period 10 first page 知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音 r0 4
+FREE ~知 match after 129: 1 first wrong total 131 generated 129 L 66 expected ~ actual 知 suffix ~知音。知音。知音。 skip_generated 132 true_start_generated 133 true 知音。 period 3 entry_total 257 proof_total 449
+POST-MISS ~知 generated ~ positions through proof 132 slice from miss to onset inclusive 知音。~知
+POST-MISS ~知 mark count 1 consecutive intervals -
+TABLE free.tsv rows 896 sha256 927461bc73f6c6153b2c2382d6eb0bcdfc18de0d71364df32f0c1bb49540a3fb
+GATE stock grid distinct units 127 rotations 459 cells 29376 min abs eligible gap 0.0009005909263219425
+TABLE grid.tsv rows 29376 sha256 5fa9837f634115da64ab47a905e191dc3925d0b2e33eb78efb562cd0411bc6a7
+TABLE pairs.tsv rows 1088 sha256 d43db0f0b27d1b95ace581aa5c752e739d51d99556cffd7e7b76d81d2f7b1df7
+TABLE controls.tsv rows 380 sha256 8c1ec2d21d37aceb43ee93899583594d786d3b12a23a4c4e9dc50c19270f347a
+NEGATIVE CONTROL on-schedule: marked never-break prompts 380 distinct units 123 prompt-weighted on-schedule cells 75264 errors 0 min gap 0.002216294
+OFF-SCHEDULE by prompt: prompts with unseen rotations 210 prompts with unseen error 0 off cells 37504 misses 0 mark misses 0
+CONTROL all rotations all openers 380 unique units 123 units failing 0 openers affected 0 unique fails/cells 0/27712 ~ fails/cells 0/3840 minimum margin 0.002216294 bad units -
+CONTROL all rotations unit includes ~ openers 135 unique units 60 units failing 0 openers affected 0 unique fails/cells 0/16256 ~ fails/cells 0/3840 minimum margin 0.002216294 bad units -
+CONTROL all rotations unit period 7 openers 2 unique units 2 units failing 0 openers affected 0 unique fails/cells 0/896 ~ fails/cells 0/128 minimum margin 0.008342345 bad units -
+CONTROL all rotations unit period 10 openers 1 unique units 1 units failing 0 openers affected 0 unique fails/cells 0/640 ~ fails/cells 0/64 minimum margin 0.002216294 bad units -
+CONTROL weakest all-phase ~無聲。無聲。無聲。 r 1 L 119 want ~ wins ~ vs 無 gap +0.002216294
+CONTROL whole grid verified using causal prefixes: no prompt reweighting in unique counts
+EXP matched period ~無 ~無聲。無聲。無聲。 period 10 first r 7
+EXP matched mark ~無 L 66 win=~ Pmark=0.297754993 Popener=0.274360862 D=+0.023394131 Vjoint=+0.097964712 Cjoint=-0.074570581 g=0.556586113 v=+0.220932891 c=-0.133978516 best rival 無 gap +0.023394131
+EXP matched period ~待 ~待你。待你。 period 7 first r 4
+EXP matched mark ~待 L 70 win=~ Pmark=0.352061612 Popener=0.252130195 D=+0.099931417 Vjoint=+0.209209792 Cjoint=-0.109278376 g=0.431825654 v=+0.368214077 c=-0.253061333 best rival 待 gap +0.099931417
+EXP matched mark ~待 L 127 win=~ Pmark=0.362232130 Popener=0.298104871 D=+0.064127260 Vjoint=+0.176299201 Cjoint=-0.112171942 g=0.525950280 v=+0.371900233 c=-0.213274801 best rival 待 gap +0.064127260
+EXP matched period ~換 ~換了。換了。 period 7 first r 4
+EXP matched mark ~換 L 70 win=~ Pmark=0.325207880 Popener=0.316865535 D=+0.008342345 Vjoint=+0.033646142 Cjoint=-0.025303797 g=0.631383363 v=+0.091276786 c=-0.040076756 best rival 換 gap +0.008342345
+EXP matched mark ~換 L 127 win=~ Pmark=0.381123917 Popener=0.340064529 D=+0.041059388 Vjoint=+0.026072810 Cjoint=+0.014986578 g=0.719744750 v=+0.093032371 c=+0.020822073 best rival 換 gap +0.041059388
+
+MOTIF ~喚 ~喚我。喚你。 p 7 r indexes oldest token, L includes final cue, D=~ minus 喚
+next block +64 mod p = 1 gcd 1 observed starting r 4 block order if forced 4,5,6,0,1,2,3
+Symbols D positive + / negative - at every L=65..128, regardless of cue. Capital T=expected ~ wins; X=expected ~ loses; !=other miss; .=other correct
+r 0 page65 ~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚 Dsign -+--+---+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--
+r 0 tests  .....X......T......T......T......T......T......T......T......T.. bad_L 70 first_miss_after_matches (5, 0, 70, '~', '喚')
+r 1 page65 喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我 Dsign +--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+
+r 1 tests  ....T......T......T......T......T......T......T......T......T... bad_L - first_miss_after_matches (389, 0, 70, '~', '喚')
+r 2 page65 我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。 Dsign --++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+-
+r 2 tests  ...T......T......T......T......T......T......T......T......T.... bad_L - first_miss_after_matches (325, 0, 70, '~', '喚')
+r 3 page65 。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚 Dsign -++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--
+r 3 tests  ..T......T......T......T......T......T......T......T......T..... bad_L - first_miss_after_matches (261, 0, 70, '~', '喚')
+r 4 page65 喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你 Dsign ++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--+
+r 4 tests  .T......T......T......T......T......T......T......T......T...... bad_L - first_miss_after_matches (197, 0, 70, '~', '喚')
+r 5 page65 你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。 Dsign +--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++
+r 5 tests  T......T......T......T......T......T......T......T......T......T bad_L - first_miss_after_matches (133, 0, 70, '~', '喚')
+r 6 page65 。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~ Dsign --+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++--+--++-
+r 6 tests  ......T......T......T......T......T......T......T......T......T. bad_L - first_miss_after_matches (69, 0, 70, '~', '喚')
+MATCHES by starting r=0..p-1 5,389,325,261,197,133,69
+ORDER starting r as on path 4,5,6,0,1,2,3 matches 197,133,69,5,389,325,261
+GREEDY block errors 1 / 448 nonmark 0
+~ cue negative 1 of 64 L 70 r 0 negative phases 1 / 7
+COMPACT ~喚 all errors 1/448 matched ~ winners {'~': 63, '喚': 1} opener wins 1/64
+MARK D negative 1 positive 63 negative L 70 range -0.001116443..+0.022457277
+MARK v negative 0 positive 64 negative L - range +0.202730523..+0.204914823
+MARK c negative 64 positive 0 negative L 65..128 range -0.076795089..-0.021941047
+ROLLING intact p-step loops 63 of 64 safe L 65..69,71..128 unsafe L 70
+COMPACT rolling 63/64 L:D 65:+0.007781,66:+0.008547,69:+0.009288,70:-0.001116,71:+0.020499,77:+0.000901,120:+0.022192,127:+0.022457,128:+0.015641
+ROLLING D per L at matched ~ cue (oldest r = -L mod p)
+  ~喚 L=65 r=5 win=~ Pmark=0.377492730 Popener=0.369711703 D=+0.007781028 Vjoint=+0.056869965 Cjoint=-0.049088937 g=0.721521210 v=+0.204216504 c=-0.068035335
+  ~喚 L=66 r=4 win=~ Pmark=0.377729534 Popener=0.369182506 D=+0.008547028 Vjoint=+0.056821992 Cjoint=-0.048274964 g=0.721962045 v=+0.204367753 c=-0.066866347
+  ~喚 L=67 r=3 win=~ Pmark=0.380531624 Popener=0.367772303 D=+0.012759321 Vjoint=+0.056644502 Cjoint=-0.043885181 g=0.723292938 v=+0.204709275 c=-0.060674145
+  ~喚 L=68 r=2 win=~ Pmark=0.380843818 Popener=0.369719073 D=+0.011124745 Vjoint=+0.055777573 Cjoint=-0.044652828 g=0.726541543 v=+0.203970919 c=-0.061459428
+  ~喚 L=69 r=1 win=~ Pmark=0.378962307 Popener=0.369673879 D=+0.009288428 Vjoint=+0.055875514 Cjoint=-0.046587086 g=0.725208685 v=+0.203337991 c=-0.064239559
+  ~喚 L=70 r=0 win=喚 Pmark=0.375455527 Popener=0.376571970 D=-0.001116443 Vjoint=+0.054919849 Cjoint=-0.056036293 g=0.729685881 v=+0.203170479 c=-0.076795089
+  ~喚 L=71 r=6 win=~ Pmark=0.387948245 Popener=0.367448966 D=+0.020499279 Vjoint=+0.054855600 Cjoint=-0.034356321 g=0.732300480 v=+0.204914823 c=-0.046915606
+  ~喚 L=72 r=5 win=~ Pmark=0.383752644 Popener=0.374768698 D=+0.008983946 Vjoint=+0.053859268 Cjoint=-0.044875322 g=0.736027866 v=+0.204033915 c=-0.060969596
+  ~喚 L=73 r=4 win=~ Pmark=0.383944795 Popener=0.374219063 D=+0.009725732 Vjoint=+0.053839041 Cjoint=-0.044113309 g=0.736317251 v=+0.204181127 c=-0.059910737
+  ~喚 L=74 r=3 win=~ Pmark=0.386497404 Popener=0.372900722 D=+0.013596682 Vjoint=+0.053676194 Cjoint=-0.040079512 g=0.737494915 v=+0.204476779 c=-0.054345475
+  ~喚 L=75 r=2 win=~ Pmark=0.386756408 Popener=0.374613189 D=+0.012143219 Vjoint=+0.052926328 Cjoint=-0.040783109 g=0.740323682 v=+0.203816538 c=-0.055088214
+  ~喚 L=76 r=1 win=~ Pmark=0.385044136 Popener=0.374535008 D=+0.010509127 Vjoint=+0.053040234 Cjoint=-0.042531107 g=0.739056221 v=+0.203263070 c=-0.057547864
+  ~喚 L=77 r=0 win=~ Pmark=0.381730884 Popener=0.380830293 D=+0.000900591 Vjoint=+0.052197080 Cjoint=-0.051296489 g=0.742999079 v=+0.203100750 c=-0.069039775
+  ~喚 L=78 r=6 win=~ Pmark=0.393072956 Popener=0.372405116 D=+0.020667840 Vjoint=+0.052147224 Cjoint=-0.031479384 g=0.745208078 v=+0.204665925 c=-0.042242409
+  ~喚 L=79 r=5 win=~ Pmark=0.389192872 Popener=0.379113606 D=+0.010079266 Vjoint=+0.051263207 Cjoint=-0.041183940 g=0.748558910 v=+0.203877603 c=-0.055017634
+  ~喚 L=80 r=4 win=~ Pmark=0.389350845 Popener=0.378557625 D=+0.010793220 Vjoint=+0.051262210 Cjoint=-0.040468990 g=0.748739669 v=+0.204020306 c=-0.054049480
+  ~喚 L=81 r=3 win=~ Pmark=0.391697860 Popener=0.377318074 D=+0.014379786 Vjoint=+0.051112085 Cjoint=-0.036732299 g=0.749793913 v=+0.204279942 c=-0.048989860
+  ~喚 L=82 r=2 win=~ Pmark=0.391914872 Popener=0.378841444 D=+0.013073428 Vjoint=+0.050455169 Cjoint=-0.037381741 g=0.752286250 v=+0.203683359 c=-0.049690847
+  ~喚 L=83 r=1 win=~ Pmark=0.390343258 Popener=0.378743012 D=+0.011600246 Vjoint=+0.050578077 Cjoint=-0.038977831 g=0.751084001 v=+0.203193355 c=-0.051895435
+  ~喚 L=84 r=0 win=~ Pmark=0.387205493 Popener=0.384532651 D=+0.002672842 Vjoint=+0.049826254 Cjoint=-0.047153412 g=0.754594848 v=+0.203036708 c=-0.062488383
+  ~喚 L=85 r=6 win=~ Pmark=0.397590431 Popener=0.376706304 D=+0.020884127 Vjoint=+0.049787189 Cjoint=-0.028903063 g=0.756487576 v=+0.204454412 c=-0.038206923
+  ~喚 L=86 r=5 win=~ Pmark=0.393978095 Popener=0.382897946 D=+0.011080149 Vjoint=+0.048994955 Cjoint=-0.037914806 g=0.759524000 v=+0.203741557 c=-0.049919168
+  ~喚 L=87 r=4 win=~ Pmark=0.394109460 Popener=0.382344043 D=+0.011765417 Vjoint=+0.049007489 Cjoint=-0.037242072 g=0.759625339 v=+0.203879597 c=-0.049026896
+  ~喚 L=88 r=3 win=~ Pmark=0.396283587 Popener=0.381173230 D=+0.015110357 Vjoint=+0.048868455 Cjoint=-0.033758099 g=0.760578197 v=+0.204110298 c=-0.044384784
+  ~喚 L=89 r=2 win=~ Pmark=0.396466515 Popener=0.382541606 D=+0.013924910 Vjoint=+0.048286777 Cjoint=-0.034361868 g=0.762796033 v=+0.203566484 c=-0.045047256
+  ~喚 L=90 r=1 win=~ Pmark=0.395014101 Popener=0.382430823 D=+0.012583278 Vjoint=+0.048414281 Cjoint=-0.035831003 g=0.761656566 v=+0.203128237 c=-0.047043516
+  ~喚 L=91 r=0 win=~ Pmark=0.392035133 Popener=0.387790371 D=+0.004244762 Vjoint=+0.047737881 Cjoint=-0.043493119 g=0.764811744 v=+0.202977317 c=-0.056867745
+  ~喚 L=92 r=6 win=~ Pmark=0.401611524 Popener=0.380483325 D=+0.021128199 Vjoint=+0.047707095 Cjoint=-0.026578896 g=0.766452735 v=+0.204271691 c=-0.034677801
+  ~喚 L=93 r=5 win=~ Pmark=0.398229631 Popener=0.386232170 D=+0.011997461 Vjoint=+0.046991119 Cjoint=-0.034993658 g=0.769223166 v=+0.203621475 c=-0.045492205
+  ~喚 L=94 r=4 win=~ Pmark=0.398340190 Popener=0.385685268 D=+0.012654921 Vjoint=+0.047013265 Cjoint=-0.034358344 g=0.769265630 v=+0.203754929 c=-0.044663823
+  ~喚 L=95 r=3 win=~ Pmark=0.400366790 Popener=0.384574902 D=+0.015791888 Vjoint=+0.046884007 Cjoint=-0.031092118 g=0.770133539 v=+0.203961929 c=-0.040372373
+  ~喚 L=96 r=2 win=~ Pmark=0.400521519 Popener=0.385814460 D=+0.014707058 Vjoint=+0.046364214 Cjoint=-0.031657156 g=0.772124065 v=+0.203462528 c=-0.041000089
+  ~喚 L=97 r=1 win=~ Pmark=0.399171664 Popener=0.385696320 D=+0.013475343 Vjoint=+0.046493476 Cjoint=-0.033018133 g=0.771043924 v=+0.203067230 c=-0.042822635
+  ~喚 L=98 r=0 win=~ Pmark=0.396336471 Popener=0.390685732 D=+0.005650738 Vjoint=+0.045880272 Cjoint=-0.040229534 g=0.773901784 v=+0.202921867 c=-0.051982738
+  ~喚 L=99 r=6 win=~ Pmark=0.405220899 Popener=0.383833189 D=+0.021387710 Vjoint=+0.045855951 Cjoint=-0.024468242 g=0.775338941 v=+0.204111702 c=-0.031558123
+  ~喚 L=100 r=5 win=~ Pmark=0.402039733 Popener=0.389198322 D=+0.012841411 Vjoint=+0.045204241 Cjoint=-0.032362829 g=0.777881708 v=+0.203514265 c=-0.041603793
+  ~喚 L=101 r=4 win=~ Pmark=0.402133692 Popener=0.388661482 D=+0.013472210 Vjoint=+0.045233248 Cjoint=-0.031761038 g=0.777879994 v=+0.203643286 c=-0.040830254
+  ~喚 L=102 r=3 win=~ Pmark=0.404032711 Popener=0.387604863 D=+0.016427848 Vjoint=+0.045112635 Cjoint=-0.028684787 g=0.778675792 v=+0.203830550 c=-0.036837908
+  ~喚 L=103 r=2 win=~ Pmark=0.404164011 Popener=0.388735778 D=+0.015428233 Vjoint=+0.044644484 Cjoint=-0.029216251 g=0.780475523 v=+0.203369048 c=-0.037433911
+  ~喚 L=104 r=1 win=~ Pmark=0.402903220 Popener=0.388613725 D=+0.014289495 Vjoint=+0.044773665 Cjoint=-0.030484170 g=0.779450790 v=+0.203009862 c=-0.039109807
+  ~喚 L=105 r=0 win=~ Pmark=0.400198732 Popener=0.393281100 D=+0.006917632 Vjoint=+0.044214069 Cjoint=-0.037296437 g=0.782056954 v=+0.202869834 c=-0.047690181
+  ~喚 L=106 r=6 win=~ Pmark=0.408484342 Popener=0.386829609 D=+0.021654734 Vjoint=+0.044194876 Cjoint=-0.022540142 g=0.783326610 v=+0.203970020 c=-0.028774896
+  ~喚 L=107 r=5 win=~ Pmark=0.405479739 Popener=0.391859059 D=+0.013620680 Vjoint=+0.043597973 Cjoint=-0.029977294 g=0.785672591 v=+0.203417630 c=-0.038154944
+  ~喚 L=108 r=4 win=~ Pmark=0.405560257 Popener=0.391334071 D=+0.014226186 Vjoint=+0.043631881 Cjoint=-0.029405695 g=0.785637390 v=+0.203542404 c=-0.037429094
+  ~喚 L=109 r=3 win=~ Pmark=0.407347791 Popener=0.390325584 D=+0.017022207 Vjoint=+0.043518952 Cjoint=-0.026496744 g=0.786371279 v=+0.203713020 c=-0.033694954
+  ~喚 L=110 r=2 win=~ Pmark=0.407459447 Popener=0.391363777 D=+0.016095670 Vjoint=+0.043094429 Cjoint=-0.026998759 g=0.788008980 v=+0.203284220 c=-0.034261995
+  ~喚 L=111 r=1 win=~ Pmark=0.406276765 Popener=0.391240139 D=+0.015036626 Vjoint=+0.043222327 Cjoint=-0.028185701 g=0.787035733 v=+0.202955772 c=-0.035812480
+  ~喚 L=112 r=0 win=~ Pmark=0.403691452 Popener=0.395624751 D=+0.008066701 Vjoint=+0.042708705 Cjoint=-0.034642004 g=0.789426413 v=+0.202820808 c=-0.043882500
+  ~喚 L=113 r=6 win=~ Pmark=0.411453821 Popener=0.389529728 D=+0.021924093 Vjoint=+0.042693630 Cjoint=-0.020769536 g=0.790556654 v=+0.203843333 c=-0.026272041
+  ~喚 L=114 r=5 win=~ Pmark=0.408605854 Popener=0.394263051 D=+0.014342802 Vjoint=+0.042143958 Cjoint=-0.027801156 g=0.792731052 v=+0.203329820 c=-0.035070098
+  ~喚 L=115 r=4 win=~ Pmark=0.408675385 Popener=0.393750866 D=+0.014924520 Vjoint=+0.042181342 Cjoint=-0.027256822 g=0.792670300 v=+0.203450552 c=-0.034386077
+  ~喚 L=116 r=3 win=~ Pmark=0.410364653 Popener=0.392785660 D=+0.017578993 Vjoint=+0.042075286 Cjoint=-0.024496293 g=0.793350454 v=+0.203606959 c=-0.030877013
+  ~喚 L=117 r=2 win=~ Pmark=0.410459618 Popener=0.393744030 D=+0.016715589 Vjoint=+0.041688012 Cjoint=-0.024972423 g=0.794849181 v=+0.203206655 c=-0.031417813
+  ~喚 L=118 r=1 win=~ Pmark=0.409346020 Popener=0.393620389 D=+0.015725631 Vjoint=+0.041813847 Cjoint=-0.026088216 g=0.793923655 v=+0.202904644 c=-0.032859855
+  ~喚 L=119 r=0 win=~ Pmark=0.406869769 Popener=0.397754640 D=+0.009115129 Vjoint=+0.041340032 Cjoint=-0.032224904 g=0.796128012 v=+0.202774461 c=-0.040477038
+  ~喚 L=120 r=6 win=~ Pmark=0.414170998 Popener=0.391978610 D=+0.022192387 Vjoint=+0.041328296 Cjoint=-0.019135909 g=0.797140935 v=+0.203729107 c=-0.024005679
+  ~喚 L=121 r=5 win=~ Pmark=0.411463029 Popener=0.396448763 D=+0.015014267 Vjoint=+0.040819696 Cjoint=-0.025805429 g=0.799164565 v=+0.203249471 c=-0.032290507
+  ~喚 L=122 r=4 win=~ Pmark=0.411523504 Popener=0.395949794 D=+0.015573710 Vjoint=+0.040859509 Cjoint=-0.025285799 g=0.799084243 v=+0.203366373 c=-0.031643471
+  ~喚 L=123 r=3 win=~ Pmark=0.413125452 Popener=0.395023751 D=+0.018101701 Vjoint=+0.040759630 Cjoint=-0.022657930 g=0.799717339 v=+0.203510529 c=-0.028332423
+  ~喚 L=124 r=2 win=~ Pmark=0.413206174 Popener=0.395912699 D=+0.017293475 Vjoint=+0.040404465 Cjoint=-0.023110990 g=0.801095764 v=+0.203135268 c=-0.028849222
+  ~喚 L=125 r=1 win=~ Pmark=0.412152416 Popener=0.395794204 D=+0.016358212 Vjoint=+0.040526751 Cjoint=-0.024168539 g=0.800217559 v=+0.202854418 c=-0.030202461
+  ~喚 L=126 r=0 win=~ Pmark=0.409777976 Popener=0.399701184 D=+0.010076792 Vjoint=+0.040088684 Cjoint=-0.030011892 g=0.802256299 v=+0.202730523 c=-0.037409357
+  ~喚 L=127 r=6 win=~ Pmark=0.416669688 Popener=0.394212411 D=+0.022457277 Vjoint=+0.040079659 Cjoint=-0.017622382 g=0.803169587 v=+0.203625337 c=-0.021941047
+  ~喚 L=128 r=5 win=~ Pmark=0.414087703 Popener=0.398447054 D=+0.015640648 Vjoint=+0.039607080 Cjoint=-0.023966432 g=0.805059769 v=+0.203175507 c=-0.029769754
+FIRST MISS block arithmetic 3 x 64 + 5 = 197 L=65 + 5 = 70 window ~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。~喚我。喚你。 complete units 10 fixed suffix in seam test 63
+AT BREAK LENGTH all r ~喚 L 70 r 0 end ~喚我。喚你。 expected ~ winner 喚 alt 喚 D -0.001116443 gap -0.001116443
+AT BREAK LENGTH all r ~喚 L 70 r 1 end 喚我。喚你。~ expected 喚 winner 喚 alt 我 D -0.338511058 gap +0.263399161
+AT BREAK LENGTH all r ~喚 L 70 r 2 end 我。喚你。~喚 expected 我 winner 我 alt 你 D -0.001970713 gap +0.341291727
+AT BREAK LENGTH all r ~喚 L 70 r 3 end 。喚你。~喚我 expected 。 winner 。 alt ~ D +0.012761263 gap +0.852587172
+AT BREAK LENGTH all r ~喚 L 70 r 4 end 喚你。~喚我。 expected 喚 winner 喚 alt ~ D -0.337476830 gap +0.337476830
+AT BREAK LENGTH all r ~喚 L 70 r 5 end 你。~喚我。喚 expected 你 winner 你 alt 我 D -0.001443997 gap +0.361531045
+AT BREAK LENGTH all r ~喚 L 70 r 6 end 。~喚我。喚你 expected 。 winner 。 alt 的 D +0.004131576 gap +0.891796130
+CONTRAST ~喚 S last success before miss after 190 matches/forced steps, r 6 L 127 vs F after 197 r 0 L 70
+FIXED HISTORY ~喚 actual decisions generated 318 325 identical suffix and grid row 64/64 tested through 128
+~喚 S L 127 win=~ Pmark=0.416669688 Popener=0.394212411 D=+0.022457277 Vjoint=+0.040079659 Cjoint=-0.017622382 g=0.803169587 v=+0.203625337 c=-0.021941047 Vmark 0.040286268 Vopener 0.000206609 Cmark 0.376383420 Copener 0.394005802
+COMPACT ~喚 S L 127 ~ 0.416670 opener 0.394212 Vjoint +0.040080 Cjoint -0.017622 D +0.022457 g 0.803170 v +0.203625 c -0.021941
+  predecessor:count:joint copy ~→喚:18:0.226849745 。→~:18:0.376383420 。→喚:18:0.167156057
+~喚 F L 70 win=喚 Pmark=0.375455527 Popener=0.376571970 D=-0.001116443 Vjoint=+0.054919849 Cjoint=-0.056036293 g=0.729685881 v=+0.203170479 c=-0.076795089 Vmark 0.055207416 Vopener 0.000287567 Cmark 0.320248111 Copener 0.376284403
+COMPACT ~喚 F L 70 ~ 0.375456 opener 0.376572 Vjoint +0.054920 Cjoint -0.056036 D -0.001116 g 0.729686 v +0.203170 c -0.076795
+  predecessor:count:joint copy ~→喚:10:0.214428410 ∅→~:1:0.000738486 。→~:9:0.319509624 。→喚:10:0.161855993
+HYBRIDS S->F; source order g,v,c; eligible pair margin D (not full winner)
+  SSS +0.022457277
+  SSF -0.021599821
+  SFS +0.022367747
+  SFF -0.021689351
+  FSS +0.039032731
+  FSF -0.000993489
+  FFS +0.038909777
+  FFF -0.001116443
+CHANGE S->F dD=-0.023573721 vocab=-0.000106242 copy_route=-0.042041659 copy_budget=+0.018574181 joint_vocab=+0.014840190 joint_copy=-0.038413911
+ONLY c swap S->F -0.021599821 F->S +0.038909777
+COMPACT mix ~喚 vpart -0.000106 cpart -0.042042 gpart +0.018574 total -0.023574 c swaps -0.021600 +0.038910
+SAME r as miss, L:D 70:-0.001116443,77:+0.000900591,84:+0.002672842,91:+0.004244762,98:+0.005650738,105:+0.006917632,112:+0.008066701,119:+0.009115129,126:+0.010076792
+SEAM F L 70 shift 0 oldest ~喚我。喚你。 | ~喚我。 win=喚 Pmark=0.375455527 Popener=0.376571970 D=-0.001116443 Vjoint=+0.054919849 Cjoint=-0.056036293 g=0.729685881 v=+0.203170479 c=-0.076795089
+SEAM F L 70 shift 1 oldest 喚我。喚你。~ | ~喚我。 win=~ Pmark=0.390817557 Popener=0.361914982 D=+0.028902575 Vjoint=+0.055358302 Cjoint=-0.026455728 g=0.729168776 v=+0.204401477 c=-0.036282036
+SEAM F L 70 shift 2 oldest 我。喚你。~喚 | ~喚我。 win=~ Pmark=0.377057581 Popener=0.373231055 D=+0.003826525 Vjoint=+0.055600709 Cjoint=-0.051774184 g=0.726330362 v=+0.203167254 c=-0.071281866
+SEAM F L 70 shift 3 oldest 。喚你。~喚我 | ~喚我。 win=喚 Pmark=0.371565352 Popener=0.378955497 D=-0.007390144 Vjoint=+0.055245105 Cjoint=-0.062635250 g=0.727519843 v=+0.202749095 c=-0.086094215
+SEAM F L 70 shift 4 oldest 喚你。~喚我。 | ~喚我。 win=~ Pmark=0.395133656 Popener=0.361630470 D=+0.033503186 Vjoint=+0.054984333 Cjoint=-0.021481147 g=0.733462286 v=+0.206291005 c=-0.029287323
+SEAM F L 70 shift 5 oldest 你。~喚我。喚 | ~喚我。 win=喚 Pmark=0.366010824 Popener=0.380605081 D=-0.014594257 Vjoint=+0.055908033 Cjoint=-0.070502290 g=0.722672066 v=+0.201595390 c=-0.097557790
+SEAM F L 70 shift 6 oldest 。~喚我。喚你 | ~喚我。 win=喚 Pmark=0.368437842 Popener=0.377373011 D=-0.008935169 Vjoint=+0.056454926 Cjoint=-0.065390095 g=0.721817549 v=+0.202942081 c=-0.090590891
+SEAM nonidentity F L 70 ~ wins 3 of 6 opener wins 3 rescues/shifts winning ~ 1,2,4
+SEAM S L 127 shift 0 oldest 。~喚我。喚你 | 。~喚我 win=~ Pmark=0.416669688 Popener=0.394212411 D=+0.022457277 Vjoint=+0.040079659 Cjoint=-0.017622382 g=0.803169587 v=+0.203625337 c=-0.021941047
+SEAM S L 127 shift 1 oldest ~喚我。喚你。 | 。~喚我 win=~ Pmark=0.412387397 Popener=0.396499618 D=+0.015887778 Vjoint=+0.040404180 Cjoint=-0.024516402 g=0.801468272 v=+0.203514977 c=-0.030589361
+SEAM S L 127 shift 2 oldest 喚我。喚你。~ | 。~喚我 win=~ Pmark=0.425253079 Popener=0.384320216 D=+0.040932864 Vjoint=+0.040645998 Cjoint=+0.000286866 g=0.801848573 v=+0.205125939 c=+0.000357756
+SEAM S L 127 shift 3 oldest 我。喚你。~喚 | 。~喚我 win=~ Pmark=0.423246879 Popener=0.388106823 D=+0.035140056 Vjoint=+0.040292758 Cjoint=-0.005152702 g=0.803141595 v=+0.204678882 c=-0.006415684
+SEAM S L 127 shift 4 oldest 。喚你。~喚我 | 。~喚我 win=~ Pmark=0.422694761 Popener=0.389585081 D=+0.033109680 Vjoint=+0.039990063 Cjoint=-0.006880384 g=0.804435881 v=+0.204485688 c=-0.008553054
+SEAM S L 127 shift 5 oldest 喚你。~喚我。 | 。~喚我 win=~ Pmark=0.420096115 Popener=0.389766331 D=+0.030329785 Vjoint=+0.040620723 Cjoint=-0.010290938 g=0.802085153 v=+0.205243435 c=-0.012830232
+SEAM S L 127 shift 6 oldest 你。~喚我。喚 | 。~喚我 win=~ Pmark=0.412113443 Popener=0.397430463 D=+0.014682980 Vjoint=+0.040241520 Cjoint=-0.025558540 g=0.801647401 v=+0.202878714 c=-0.031882521
+SEAM nonidentity S L 127 ~ wins 6 of 6 opener wins 0 rescues/shifts winning ~ 1,2,3,4,5,6
+BOUNDARY truncate L 70 oldest ~喚我。 long=-0.001116443 drop_slot=-0.001856301 also_zero_prev=+0.005094714 actual_short=+0.009288428 slot0=0.000738486 slot1=0.007561351 pred_score=+2.452790209
+  short - long +0.010404871 vpart=+0.000045656 cpart=+0.009133487 gpart=+0.001225729
+EXP one predecessor score zeroed, original slot retained, L 70 pair ~喚 uncut -0.001116443 earliest +0.005834550 positions affected separately 10 flips 10 range +0.005834550..+0.043797404
+BOUNDARY truncate L 71 oldest 。~喚我 long=+0.020499279 drop_slot=+0.020499631 also_zero_prev=+0.015079037 actual_short=-0.001116443 slot0=0.000017167 slot1=0.005989721 pred_score=+2.511111769
+  short - long -0.021615722 vpart=-0.000469240 cpart=-0.021841699 gpart=+0.000695217
+EXP one predecessor score zeroed, original slot retained, L 71 pair 。~ uncut +0.020499279 earliest +0.015078777 positions affected separately 10 flips 9 range -0.047096055..+0.015078777
+EXP shared 70, short vocabulary, copy query/keys/left predecessor sources S=70 L=71: SSS:-0.001116443 SSL:+0.007139749 SLS:+0.006086086 SLL:+0.011460139 LSS:+0.007114162 LSL:+0.015444241 LLS:+0.014365572 LLL:+0.019797071
+EXP full L=71 +0.020499279 vs L=70 -0.001116443
+TESTS ~喚 A single True B rescue True C routing True v sign changes S:F False c sign changes S:F False
+TRUE CYCLE all-phase ~喚 喚我。喚你。 fails 0 of 384 min margin 0.287265610
+
+MOTIF ~知 ~知音。知音。知音。 p 10 r indexes oldest token, L includes final cue, D=~ minus 知
+next block +64 mod p = 4 gcd 2 observed starting r 4 block order if forced 4,8,2,6,0
+Symbols D positive + / negative - at every L=65..128, regardless of cue. Capital T=expected ~ wins; X=expected ~ loses; !=other miss; .=other correct
+r 0 page65 ~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知 Dsign --------+---------+---------+---------+---------+---------+-----
+r 0 tests  .....X.........X.........X.........X.........X.........X........ bad_L 70,80,90,100,110,120 first_miss_after_matches (5, 0, 70, '~', '知')
+r 1 page65 知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音 Dsign -------+---------+---------+---------+---------+---------+------
+r 1 tests  ....X.........X.........X.........X.........X.........X......... bad_L 69,79,89,99,109,119 first_miss_after_matches (4, 1, 69, '~', '知')
+r 2 page65 音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。 Dsign ------+---------+---------+---------+---------+---------+-------
+r 2 tests  ...X.........X.........X.........X.........X.........X.........X bad_L 68,78,88,98,108,118,128 first_miss_after_matches (3, 2, 68, '~', '知')
+r 3 page65 。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知 Dsign -----+---------+---------+---------+---------+---------+--------
+r 3 tests  ..X.........X.........X.........X.........X.........X.........X. bad_L 67,77,87,97,107,117,127 first_miss_after_matches (2, 3, 67, '~', '知')
+r 4 page65 知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音 Dsign ----+---------+---------+---------+---------+---------+---------
+r 4 tests  .X.........X.........X.........X.........X.........X.........X.. bad_L 66,76,86,96,106,116,126 first_miss_after_matches (1, 4, 66, '~', '知')
+r 5 page65 音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。 Dsign ---+---------+---------+---------+---------+---------+---------+
+r 5 tests  X.........X.........X.........X.........X.........X.........X... bad_L 65,75,85,95,105,115,125 first_miss_after_matches (0, 5, 65, '~', '知')
+r 6 page65 。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~ Dsign --+---------+---------+---------+---------+---------+---------+-
+r 6 tests  .........X.........X.........X.........X.........X.........X.... bad_L 74,84,94,104,114,124 first_miss_after_matches (9, 6, 74, '~', '知')
+r 7 page65 知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知 Dsign -+---------+---------+---------+---------+---------+---------+--
+r 7 tests  ........X.........X.........X.........X.........X.........X..... bad_L 73,83,93,103,113,123 first_miss_after_matches (8, 7, 73, '~', '知')
+r 8 page65 音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音 Dsign +---------+---------+---------+---------+---------+---------+---
+r 8 tests  .......X.........X.........X.........X.........X.........X...... bad_L 72,82,92,102,112,122 first_miss_after_matches (7, 8, 72, '~', '知')
+r 9 page65 。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。 Dsign ---------+---------+---------+---------+---------+---------+----
+r 9 tests  ......X.........X.........X.........X.........X.........X....... bad_L 71,81,91,101,111,121 first_miss_after_matches (6, 9, 71, '~', '知')
+MATCHES by starting r=0..p-1 5,4,3,2,1,0,9,8,7,6
+ORDER starting r as on path 4,8,2,6,0 matches 1,7,3,9,5
+GREEDY block errors 64 / 640 nonmark 0
+~ cue negative 64 of 64 L 65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128 r 0,1,2,3,4,5,6,7,8,9 negative phases 10 / 10
+COMPACT ~知 all errors 64/640 matched ~ winners {'知': 64} opener wins 64/64
+MARK D negative 64 positive 0 negative L 65..128 range -0.069564740..-0.028739327
+MARK v negative 0 positive 64 negative L - range +0.309272442..+0.314284461
+MARK c negative 64 positive 0 negative L 65..128 range -0.300146157..-0.242377055
+ROLLING intact p-step loops 0 of 64 safe L - unsafe L 65..128
+COMPACT rolling 0/64 L:D 65:-0.028739,66:-0.032142,69:-0.041345,70:-0.047882,71:-0.035302,77:-0.043339,120:-0.069565,127:-0.066192,128:-0.066861
+ROLLING D per L at matched ~ cue (oldest r = -L mod p)
+  ~知 L=65 r=5 win=知 Pmark=0.316264508 Popener=0.345003835 D=-0.028739327 Vjoint=+0.131560905 Cjoint=-0.160300232 g=0.575398827 v=+0.309845836 c=-0.278589779
+  ~知 L=66 r=4 win=知 Pmark=0.315351028 Popener=0.347492737 D=-0.032141709 Vjoint=+0.131101611 Cjoint=-0.163243320 g=0.578265965 v=+0.310863246 c=-0.282297991
+  ~知 L=67 r=3 win=知 Pmark=0.313653201 Popener=0.350060937 D=-0.036407735 Vjoint=+0.130353141 Cjoint=-0.166760877 g=0.579055296 v=+0.309668087 c=-0.287987827
+  ~知 L=68 r=2 win=知 Pmark=0.313020000 Popener=0.350644997 D=-0.037624997 Vjoint=+0.130149145 Cjoint=-0.167774142 g=0.579994959 v=+0.309875198 c=-0.289268277
+  ~知 L=69 r=1 win=知 Pmark=0.311884189 Popener=0.353229542 D=-0.041345353 Vjoint=+0.129715384 Cjoint=-0.171060737 g=0.582688662 v=+0.310835992 c=-0.293571418
+  ~知 L=70 r=0 win=知 Pmark=0.309857771 Popener=0.357739571 D=-0.047881800 Vjoint=+0.128021058 Cjoint=-0.175902858 g=0.586057339 v=+0.309272442 c=-0.300146157
+  ~知 L=71 r=9 win=知 Pmark=0.317823917 Popener=0.353126219 D=-0.035302302 Vjoint=+0.128502832 Cjoint=-0.163805134 g=0.588175876 v=+0.312033280 c=-0.278496859
+  ~知 L=72 r=8 win=知 Pmark=0.319021546 Popener=0.353426332 D=-0.034404786 Vjoint=+0.127219613 Cjoint=-0.161624399 g=0.591736081 v=+0.311611208 c=-0.273135954
+  ~知 L=73 r=7 win=知 Pmark=0.321448901 Popener=0.353290091 D=-0.031841190 Vjoint=+0.126364797 Cjoint=-0.158205987 g=0.595481365 v=+0.312383130 c=-0.265677478
+  ~知 L=74 r=6 win=知 Pmark=0.319293498 Popener=0.356501198 D=-0.037207700 Vjoint=+0.125108118 Cjoint=-0.162315818 g=0.597076843 v=+0.310501186 c=-0.271850801
+  ~知 L=75 r=5 win=知 Pmark=0.319627752 Popener=0.356223578 D=-0.036595826 Vjoint=+0.124877282 Cjoint=-0.161473108 g=0.598058271 v=+0.310685039 c=-0.269995611
+  ~知 L=76 r=4 win=知 Pmark=0.318759816 Popener=0.358388117 D=-0.039628301 Vjoint=+0.124465814 Cjoint=-0.164094115 g=0.600499385 v=+0.311553498 c=-0.273262753
+  ~知 L=77 r=3 win=知 Pmark=0.317295620 Popener=0.360634584 D=-0.043338964 Vjoint=+0.123854331 Cjoint=-0.167193294 g=0.601143809 v=+0.310523776 c=-0.278125287
+  ~知 L=78 r=2 win=知 Pmark=0.316714702 Popener=0.361116788 D=-0.044402085 Vjoint=+0.123683686 Cjoint=-0.168085772 g=0.601919461 v=+0.310700158 c=-0.279249605
+  ~知 L=79 r=1 win=知 Pmark=0.315646021 Popener=0.363382850 D=-0.047736829 Vjoint=+0.123294555 Cjoint=-0.171031384 g=0.604223798 v=+0.311525944 c=-0.283059661
+  ~知 L=80 r=0 win=知 Pmark=0.313870596 Popener=0.367333221 D=-0.053462625 Vjoint=+0.121867894 Cjoint=-0.175330519 g=0.607091581 v=+0.310168702 c=-0.288804069
+  ~知 L=81 r=9 win=知 Pmark=0.320868668 Popener=0.363143409 D=-0.042274741 Vjoint=+0.122271336 Cjoint=-0.164546077 g=0.608800256 v=+0.312554744 c=-0.270279250
+  ~知 L=82 r=8 win=知 Pmark=0.321939389 Popener=0.363320367 D=-0.041380978 Vjoint=+0.121182060 Cjoint=-0.162563038 g=0.611832952 v=+0.312190487 c=-0.265698402
+  ~知 L=83 r=7 win=知 Pmark=0.324071081 Popener=0.363134352 D=-0.039063271 Vjoint=+0.120433699 Cjoint=-0.159496970 g=0.615056248 v=+0.312860512 c=-0.259320949
+  ~知 L=84 r=6 win=知 Pmark=0.322204153 Popener=0.365966641 D=-0.043762488 Vjoint=+0.119381720 Cjoint=-0.163144207 g=0.616416630 v=+0.311227569 c=-0.264665487
+  ~知 L=85 r=5 win=知 Pmark=0.322490480 Popener=0.365683381 D=-0.043192901 Vjoint=+0.119185244 Cjoint=-0.162378145 g=0.617244125 v=+0.311387106 c=-0.263069567
+  ~知 L=86 r=4 win=知 Pmark=0.321666167 Popener=0.367597360 D=-0.045931192 Vjoint=+0.118814295 Cjoint=-0.164745488 g=0.619360403 v=+0.312143813 c=-0.265992929
+  ~知 L=87 r=3 win=知 Pmark=0.320381067 Popener=0.369594854 D=-0.049213787 Vjoint=+0.118302298 Cjoint=-0.167516085 g=0.619900036 v=+0.311239961 c=-0.270230804
+  ~知 L=88 r=2 win=知 Pmark=0.319843779 Popener=0.370001534 D=-0.050157755 Vjoint=+0.118157086 Cjoint=-0.168314841 g=0.620553648 v=+0.311393390 c=-0.271233344
+  ~知 L=89 r=1 win=知 Pmark=0.318835989 Popener=0.372018615 D=-0.053182626 Vjoint=+0.117805701 Cjoint=-0.170988327 g=0.622558798 v=+0.312116695 c=-0.274654101
+  ~知 L=90 r=0 win=知 Pmark=0.317256201 Popener=0.375531242 D=-0.058275040 Vjoint=+0.116580681 Cjoint=-0.174855721 g=0.625043898 v=+0.310918212 c=-0.279749505
+  ~知 L=91 r=9 win=知 Pmark=0.323494121 Popener=0.371695246 D=-0.048201125 Vjoint=+0.116925334 Cjoint=-0.165126459 g=0.626453978 v=+0.313014534 c=-0.263589130
+  ~知 L=92 r=8 win=知 Pmark=0.324463275 Popener=0.371783652 D=-0.047320377 Vjoint=+0.115984172 Cjoint=-0.163304549 g=0.629081771 v=+0.312694722 c=-0.259591927
+  ~知 L=93 r=7 win=知 Pmark=0.326362937 Popener=0.371564385 D=-0.045201448 Vjoint=+0.115320779 Cjoint=-0.160522227 g=0.631899478 v=+0.313286106 c=-0.254031269
+  ~知 L=94 r=6 win=知 Pmark=0.324719481 Popener=0.374097058 D=-0.049377576 Vjoint=+0.114422263 Cjoint=-0.163799839 g=0.633079818 v=+0.311845105 c=-0.258734893
+  ~知 L=95 r=5 win=知 Pmark=0.324968769 Popener=0.373813412 D=-0.048844643 Vjoint=+0.114252514 Cjoint=-0.163097158 g=0.633789500 v=+0.311985906 c=-0.257336478
+  ~知 L=96 r=4 win=知 Pmark=0.324185052 Popener=0.375528061 D=-0.051343009 Vjoint=+0.113915950 Cjoint=-0.165258959 g=0.635650572 v=+0.312655769 c=-0.259983969
+  ~知 L=97 r=3 win=知 Pmark=0.323041425 Popener=0.377326958 D=-0.054285533 Vjoint=+0.113478965 Cjoint=-0.167764498 g=0.636111367 v=+0.311850811 c=-0.263734477
+  ~知 L=98 r=2 win=知 Pmark=0.322541223 Popener=0.377675737 D=-0.055134514 Vjoint=+0.113353631 Cjoint=-0.168488145 g=0.636671327 v=+0.311986472 c=-0.264639128
+  ~知 L=99 r=1 win=知 Pmark=0.321588224 Popener=0.379492826 D=-0.057904601 Vjoint=+0.113034303 Cjoint=-0.170938904 g=0.638439963 v=+0.312629414 c=-0.267744681
+  ~知 L=100 r=0 win=知 Pmark=0.320165328 Popener=0.382653701 D=-0.062488372 Vjoint=+0.111966011 Cjoint=-0.174454384 g=0.640624083 v=+0.311556802 c=-0.272319428
+  ~知 L=101 r=9 win=知 Pmark=0.325790821 Popener=0.379117053 D=-0.053326232 Vjoint=+0.112265325 Cjoint=-0.165591557 g=0.641809106 v=+0.313423169 c=-0.258007491
+  ~知 L=102 r=8 win=知 Pmark=0.326676695 Popener=0.379140133 D=-0.052463438 Vjoint=+0.111440558 Cjoint=-0.163903996 g=0.644117371 v=+0.313138515 c=-0.254462935
+  ~知 L=103 r=7 win=知 Pmark=0.328380631 Popener=0.378907622 D=-0.050526990 Vjoint=+0.110842588 Cjoint=-0.161369578 g=0.646615321 v=+0.313659858 c=-0.249560400
+  ~知 L=104 r=6 win=知 Pmark=0.326923927 Popener=0.381188228 D=-0.054264301 Vjoint=+0.110066616 Cjoint=-0.164330918 g=0.647650136 v=+0.312378767 c=-0.253734090
+  ~知 L=105 r=5 win=知 Pmark=0.327143823 Popener=0.380907231 D=-0.053763408 Vjoint=+0.109918135 Cjoint=-0.163681543 g=0.648267264 v=+0.312504706 c=-0.252490835
+  ~知 L=106 r=4 win=知 Pmark=0.326397431 Popener=0.382459558 D=-0.056062127 Vjoint=+0.109610927 Cjoint=-0.165673054 g=0.649923008 v=+0.313105201 c=-0.254911815
+  ~知 L=107 r=3 win=知 Pmark=0.325368291 Popener=0.384096232 D=-0.058727941 Vjoint=+0.109232190 Cjoint=-0.167960131 g=0.650322648 v=+0.312379939 c=-0.258272001
+  ~知 L=108 r=2 win=知 Pmark=0.324900048 Popener=0.384399429 D=-0.059499381 Vjoint=+0.109122726 Cjoint=-0.168622107 g=0.650808906 v=+0.312501456 c=-0.259096189
+  ~知 L=109 r=1 win=知 Pmark=0.323996312 Popener=0.386052348 D=-0.062056036 Vjoint=+0.108830807 Cjoint=-0.170886843 g=0.652386302 v=+0.313079744 c=-0.261941188
+  ~知 L=110 r=0 win=知 Pmark=0.322702080 Popener=0.388924428 D=-0.066222348 Vjoint=+0.107887418 Cjoint=-0.174109766 g=0.654328122 v=+0.312109329 c=-0.266089383
+  ~知 L=111 r=9 win=知 Pmark=0.327817024 Popener=0.385651181 D=-0.057834157 Vjoint=+0.108148011 Cjoint=-0.165982168 g=0.655341708 v=+0.313783284 c=-0.253275759
+  ~知 L=112 r=8 win=知 Pmark=0.328629848 Popener=0.385628670 D=-0.056998822 Vjoint=+0.107415442 Cjoint=-0.164414264 g=0.657393467 v=+0.313524209 c=-0.250100240
+  ~知 L=113 r=7 win=知 Pmark=0.330171365 Popener=0.385390282 D=-0.055218918 Vjoint=+0.106871318 Cjoint=-0.162090236 g=0.659631646 v=+0.313987234 c=-0.245728410
+  ~知 L=114 r=6 win=知 Pmark=0.328878363 Popener=0.387450113 D=-0.058571750 Vjoint=+0.106197407 Cjoint=-0.164769157 g=0.660544347 v=+0.312846186 c=-0.249444504
+  ~知 L=115 r=5 win=知 Pmark=0.329074442 Popener=0.387173523 D=-0.058099081 Vjoint=+0.106066177 Cjoint=-0.164165258 g=0.661087178 v=+0.312960059 c=-0.248326186
+  ~知 L=116 r=4 win=知 Pmark=0.328353748 Popener=0.388600058 D=-0.060246310 Vjoint=+0.105780687 Cjoint=-0.166026998 g=0.662577928 v=+0.313496645 c=-0.250577315
+  ~知 L=117 r=3 win=知 Pmark=0.327427560 Popener=0.390092728 D=-0.062665168 Vjoint=+0.105451798 Cjoint=-0.168116967 g=0.662925520 v=+0.312844207 c=-0.253598574
+  ~知 L=118 r=2 win=知 Pmark=0.326987178 Popener=0.390359270 D=-0.063372092 Vjoint=+0.105355235 Cjoint=-0.168727327 g=0.663352555 v=+0.312954209 c=-0.254355433
+  ~知 L=119 r=1 win=知 Pmark=0.326121267 Popener=0.391881948 D=-0.065760680 Vjoint=+0.105084203 Cjoint=-0.170844883 g=0.664775119 v=+0.313473757 c=-0.256996507
+  ~知 L=120 r=0 win=知 Pmark=0.324941036 Popener=0.394505776 D=-0.069564740 Vjoint=+0.104245132 Cjoint=-0.173809872 g=0.666515436 v=+0.312593574 c=-0.260773963
+  ~知 L=121 r=9 win=知 Pmark=0.329616104 Popener=0.391473739 D=-0.061857635 Vjoint=+0.104469275 Cjoint=-0.166326910 g=0.667398598 v=+0.314097519 c=-0.249216751
+  ~知 L=122 r=8 win=知 Pmark=0.330370034 Popener=0.391413394 D=-0.061043360 Vjoint=+0.103813614 Cjoint=-0.164856974 g=0.669238234 v=+0.313862197 c=-0.246335260
+  ~知 L=123 r=7 win=知 Pmark=0.331784582 Popener=0.391163419 D=-0.059378837 Vjoint=+0.103318614 Cjoint=-0.162697451 g=0.671257643 v=+0.314284461 c=-0.242377055
+  ~知 L=124 r=6 win=知 Pmark=0.330625492 Popener=0.393039404 D=-0.062413911 Vjoint=+0.102726518 Cjoint=-0.165140430 g=0.672070651 v=+0.313258079 c=-0.245718853
+  ~知 L=125 r=5 win=知 Pmark=0.330793712 Popener=0.392776889 D=-0.061983177 Vjoint=+0.102606197 Cjoint=-0.164589374 g=0.672556009 v=+0.313354956 c=-0.244722182
+  ~知 L=126 r=4 win=知 Pmark=0.330096725 Popener=0.394098008 D=-0.064001284 Vjoint=+0.102339549 Cjoint=-0.166340833 g=0.673909444 v=+0.313837820 c=-0.246829651
+  ~知 L=127 r=3 win=知 Pmark=0.329266420 Popener=0.395458672 D=-0.066192252 Vjoint=+0.102054923 Cjoint=-0.168247175 g=0.674210935 v=+0.313254598 c=-0.249546790
+  ~知 L=128 r=2 win=知 Pmark=0.328842585 Popener=0.395703663 D=-0.066861078 Vjoint=+0.101965794 Cjoint=-0.168826872 g=0.674592729 v=+0.313348234 c=-0.250264885
+FIRST MISS block arithmetic 0 x 64 + 1 = 1 L=65 + 1 = 66 window 知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。 complete units 6 fixed suffix in seam test 56
+AT BREAK LENGTH all r ~知 L 66 r 0 end 。知音。~知音。知音 expected 。 winner 。 alt 音 D -0.002050851 gap +0.790584407
+AT BREAK LENGTH all r ~知 L 66 r 1 end 知音。~知音。知音。 expected 知 winner 知 alt ~ D -0.136283562 gap +0.136283562
+AT BREAK LENGTH all r ~知 L 66 r 2 end 音。~知音。知音。知 expected 音 winner 音 alt 。 D -0.028294349 gap +0.582664382
+AT BREAK LENGTH all r ~知 L 66 r 3 end 。~知音。知音。知音 expected 。 winner 。 alt 音 D -0.003562856 gap +0.777852977
+AT BREAK LENGTH all r ~知 L 66 r 4 end ~知音。知音。知音。 expected ~ winner 知 alt 知 D -0.032141709 gap -0.032141709
+AT BREAK LENGTH all r ~知 L 66 r 5 end 知音。知音。知音。~ expected 知 winner 知 alt 音 D -0.286415241 gap +0.207536420
+AT BREAK LENGTH all r ~知 L 66 r 6 end 音。知音。知音。~知 expected 音 winner 音 alt 。 D -0.021331582 gap +0.576826939
+AT BREAK LENGTH all r ~知 L 66 r 7 end 。知音。知音。~知音 expected 。 winner 。 alt 音 D +0.001792282 gap +0.820270833
+AT BREAK LENGTH all r ~知 L 66 r 8 end 知音。知音。~知音。 expected 知 winner 知 alt ~ D -0.288407318 gap +0.288407318
+AT BREAK LENGTH all r ~知 L 66 r 9 end 音。知音。~知音。知 expected 音 winner 音 alt 。 D -0.029922317 gap +0.550925428
+UNAVAILABLE: no successful rotation for ~知 S below is exploratory, not a periodic control
+EXP observed pre-slide L 120 suffix shared 66 intact unit D -0.069564740 actual D +0.023619816 text ~知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。~知音。知音。知音。
+CONTRAST ~知 S EXPLORATORY pre-slide actual (registered S unavailable) after None matches/forced steps, r None L 120 vs F after 1 r 4 L 66
+~知 S L 120 win=~ Pmark=0.379491605 Popener=0.355871789 D=+0.023619816 Vjoint=+0.102490490 Cjoint=-0.078870674 g=0.680399210 v=+0.320682843 c=-0.115918233 Vmark 0.104171081 Vopener 0.001680591 Cmark 0.275320523 Copener 0.354191198
+COMPACT ~知 S L 120 ~ 0.379492 opener 0.355872 Vjoint +0.102490 Cjoint -0.078871 D +0.023620 g 0.680399 v +0.320683 c -0.115918
+  predecessor:count:joint copy ~→知:15:0.109660444 ∅→~:1:0.000487739 。→~:14:0.274832784 。→知:20:0.244530753
+~知 F L 66 win=知 Pmark=0.315351028 Popener=0.347492737 D=-0.032141709 Vjoint=+0.131101611 Cjoint=-0.163243320 g=0.578265965 v=+0.310863246 c=-0.282297991 Vmark 0.133424922 Vopener 0.002323311 Cmark 0.181926107 Copener 0.345169427
+COMPACT ~知 F L 66 ~ 0.315351 opener 0.347493 Vjoint +0.131102 Cjoint -0.163243 D -0.032142 g 0.578266 v +0.310863 c -0.282298
+  predecessor:count:joint copy ~→知:6:0.082354133 ∅→知:1:0.000461238 。→~:6:0.181926107 。→知:13:0.262354056
+HYBRIDS S->F; source order g,v,c; eligible pair margin D (not full winner)
+  SSS +0.023619816
+  SSF -0.089584840
+  SFS +0.020481465
+  SFF -0.092723191
+  FSS +0.068211300
+  FSF -0.028000451
+  FFS +0.064070042
+  FFF -0.032141709
+CHANGE S->F dD=-0.055761525 vocab=-0.003639805 copy_route=-0.104708203 copy_budget=+0.052586483 joint_vocab=+0.028611121 joint_copy=-0.084372646
+ONLY c swap S->F -0.089584840 F->S +0.064070042
+COMPACT mix ~知 vpart -0.003640 cpart -0.104708 gpart +0.052586 total -0.055762 c swaps -0.089585 +0.064070
+SAME r as miss, L:D 66:-0.032141709,76:-0.039628301,86:-0.045931192,96:-0.051343009,106:-0.056062127,116:-0.060246310,126:-0.064001284
+SEAM F L 66 shift 0 oldest 知音。知音。~知音。 | 知音。知 win=知 Pmark=0.315351028 Popener=0.347492737 D=-0.032141709 Vjoint=+0.131101611 Cjoint=-0.163243320 g=0.578265965 v=+0.310863246 c=-0.282297991
+SEAM F L 66 shift 1 oldest 音。知音。~知音。知 | 知音。知 win=知 Pmark=0.315023293 Popener=0.348470239 D=-0.033446946 Vjoint=+0.131267561 Cjoint=-0.164714507 g=0.578201662 v=+0.311209289 c=-0.284873805
+SEAM F L 66 shift 2 oldest 。知音。~知音。知音 | 知音。知 win=知 Pmark=0.314805378 Popener=0.346426255 D=-0.031620877 Vjoint=+0.132409230 Cjoint=-0.164030107 g=0.574738500 v=+0.311359552 c=-0.285399546
+SEAM F L 66 shift 3 oldest 知音。~知音。知音。 | 知音。知 win=知 Pmark=0.312697845 Popener=0.349191038 D=-0.036493193 Vjoint=+0.131755342 Cjoint=-0.168248534 g=0.576740546 v=+0.311287416 c=-0.291723090
+SEAM F L 66 shift 4 oldest 音。~知音。知音。知 | 知音。知 win=知 Pmark=0.309019112 Popener=0.352517992 D=-0.043498880 Vjoint=+0.132454127 Cjoint=-0.175953008 g=0.575376795 v=+0.311933322 c=-0.305804838
+SEAM F L 66 shift 5 oldest 。~知音。知音。知音 | 知音。知 win=知 Pmark=0.308068890 Popener=0.349946186 D=-0.041877297 Vjoint=+0.134677080 Cjoint=-0.176554376 g=0.569411571 v=+0.312774498 c=-0.310064610
+SEAM F L 66 shift 6 oldest ~知音。知音。知音。 | 知音。知 win=知 Pmark=0.297609130 Popener=0.358632243 D=-0.061023113 Vjoint=+0.132362316 Cjoint=-0.193385430 g=0.570517819 v=+0.308190472 c=-0.338964749
+SEAM F L 66 shift 7 oldest 知音。知音。知音。~ | 知音。知 win=知 Pmark=0.320238178 Popener=0.343312105 D=-0.023073927 Vjoint=+0.131721651 Cjoint=-0.154795577 g=0.578125277 v=+0.312229303 c=-0.267754384
+SEAM F L 66 shift 8 oldest 音。知音。知音。~知 | 知音。知 win=知 Pmark=0.319863522 Popener=0.344048122 D=-0.024184600 Vjoint=+0.131822772 Cjoint=-0.156007373 g=0.577888281 v=+0.312293562 c=-0.269961129
+SEAM F L 66 shift 9 oldest 。知音。知音。~知音 | 知音。知 win=知 Pmark=0.320078514 Popener=0.341583204 D=-0.021504690 Vjoint=+0.132976112 Cjoint=-0.154480802 g=0.574291780 v=+0.312364445 c=-0.268993580
+SEAM nonidentity F L 66 ~ wins 0 of 9 opener wins 9 rescues/shifts winning ~ -
+TESTS ~知 A single False B rescue False C routing NA v sign changes S:F False c sign changes S:F False
+TRUE CYCLE all-phase ~知 知音。 fails 0 of 192 min margin 0.249589207
+TABLE slots.tsv rows 160 sha256 b506bacf1014b908b8b21000e86ba209faed411b712845a40d170f08f8aad5ba
+TABLE seams.tsv rows 24 sha256 d54549927e54cb48897a0b38a9a720bc2edd6ab4f25d789fdecea2d008acbafe
+GATE additive checks 1280 max abs error 1.735e-18
+GATE cache_slots checks 41 max abs error 1.318e-16
+GATE control_grid checks 5 max abs error 4.996e-16
+GATE copy_conditional checks 41 max abs error 4.198e-16
+GATE difference checks 4 max abs error 2.082e-17
+GATE direct_path checks 200 max abs error 7.772e-16
+GATE final_distribution checks 41 max abs error 2.220e-16
+GATE intact checks 3 max abs error 2.776e-16
+GATE mixture checks 1280 max abs error 1.110e-16
+GATE pair_detail checks 4 max abs error 2.776e-16
+GATE patch_long_scores checks 1 max abs error 8.882e-16
+GATE patch_stock checks 1 max abs error 1.110e-16
+GATE success checks 1 max abs error 2.776e-16
+GATE sum checks 58 max abs error 1.332e-15
+GATE top checks 1088 max abs error 0.000e+00
+GATE truncated checks 1088 max abs error 8.882e-16
+GATE truncated_copy checks 1088 max abs error 8.882e-16
+GATE vocab_conditional checks 41 max abs error 3.331e-16
+D138 VERDICT SUPPORTED 3/3 A,B,C (True, True, True)
+poem.txt stock ritual seed 20261227 not analyzed
+weights sha256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG.md sha256 after 70ce87a3a0d5b6b29e672012e84352bd973bb99fdcaaa038b459edf5ed04d840
+GATES PASS

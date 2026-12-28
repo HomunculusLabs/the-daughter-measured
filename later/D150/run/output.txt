@@ -1,0 +1,567 @@
+D150 | stock Daughter EIM-1 | D99 follow-up | weights read only | raw float64 log ratios
+START sha256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 4160bb63f08764c5d3f27b7e600ed9aa558c49a5a158fea972755569d15dc905 analysis 527a9c31841f845e8abb25c3eab04bdb1cf6993d59e0ce87bcf18fd3edcdae39
+=== PRE-SCORE RECEIPTS ===
+D150 BEFORE Daughter: independent static Mandarin fluency screen 2026-12-27T12:40:10.778196-05:00
+PREREG.md 4160bb63f08764c5d3f27b7e600ed9aa558c49a5a158fea972755569d15dc905 LM /usr/lib/libime/zh_CN.lm 3588b3942c8fd62e1a6bd3bae8c7cadc0faf928c175b245224ed475862218387 libIMECore 7b331dcf482f4f60b1aad6a8250fa989325d3bae8e438c20759aa712935f760d
+LibIME: maximize word-score sum; 1-2 char words only, sentence start, no EOS.
+Check intact intended question > reversed predicate AND broken time; aggregate 9/12 + 1/3 each cue, every frame. Unique subjects here 你他她; 妳 -> 你 here only.
+OpenCC t2s per-char mapping + subject fold: 來>来 債>债 嗎>吗 妳>你 學>学 寫>写 戲>戏 換>换 會>会 樂>乐 見>见 親>亲 買>买 賣>卖 過>过 遠>远 還>还 門>门 開>开 離>离 雲>云 飛>飞
+Unique strings with judge path, including foils and noun challenges: 3888
+SCREEN A 搬家 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 入學 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 上山 D:12/12(3333) F:6/12(3003) Y:0/12(0000) FAIL
+SCREEN A 過來 D:9/12(3330) F:12/12(3333) Y:12/12(3333) FAIL
+SCREEN A 見面 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 開會 D:12/12(3333) F:9/12(0333) Y:9/12(3303) FAIL
+SCREEN A 遠行 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 買琴 D:12/12(3333) F:9/12(0333) Y:12/12(3333) FAIL
+SCREEN A 還債 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 寫完 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 住下 D:8/12(2330) F:12/12(3333) Y:12/12(3333) FAIL
+SCREEN A 唱歌 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 走人 D:11/12(2333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN A 會面 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+QUALIFY A: 9/14 搬家 入學 見面 遠行 還債 寫完 唱歌 走人 會面
+SCREEN H 回家 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 離開 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 下山 D:6/12(3003) F:0/12(0000) Y:0/12(0000) FAIL
+SCREEN H 返回 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 相親 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 看戲 D:12/12(3333) F:9/12(0333) Y:9/12(0333) FAIL
+SCREEN H 出門 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 到家 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 起飛 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 完成 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 寄出 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 學琴 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN H 賣花 D:12/12(3333) F:12/12(3333) Y:9/12(3330) FAIL
+SCREEN H 換琴 D:8/12(2330) F:6/12(3300) Y:3/12(0300) FAIL
+QUALIFY H: 10/14 回家 離開 返回 相親 出門 到家 起飛 完成 寄出 學琴
+SCREEN noun 名字 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 月亮 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 白雲 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 心情 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 手指 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 故事 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 音樂 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+SCREEN noun 花朵 D:12/12(3333) F:12/12(3333) Y:12/12(3333) QUALIFIES
+QUALIFY noun: 8/8 名字 月亮 白雲 心情 手指 故事 音樂 花朵
+Selected fluency wins (unique subject spellings for judge): 683/684
+SUMMARY predicate screens: proposed 28 selected 19 distinct planned question strings before fold 1344
+LOCKED bank sizes: A=9 H=10 minimum met True
+LOCKED A 搬家 入學 見面 遠行 還債 寫完 唱歌 走人 會面
+LOCKED H 回家 離開 返回 相親 出門 到家 起飛 完成 寄出 學琴
+SHA PREREG.md 4160bb63f08764c5d3f27b7e600ed9aa558c49a5a158fea972755569d15dc905
+SHA readings.md ddd7f701a808245fe0dc26ef6ad7dd6d82340ad812d111666e13f44dd13420fe
+SHA fluency.cc 82f0f997f8c3820c28e4072ab5ac212aa4ef05b46b6426fe9aa1ae94f9baa32c
+SHA design.py 11fddddf92c40527938fe5f3b91025675ccb0f82d9cc1377ddf184f822cbb399
+SHA screen.py 5d4a627efb7be42f6b2bc7c5bf30fef1751c91ed379ac143acfedeeca26ab6e0
+SHA fluency.tsv 61b15bdae23a99fa6b8c57befe5463fb7de717c52ea69b056c5310eee4b91202
+SHA locked.json c71ffcd5785c2da663b2ef51648e3ceaeea7b7bf0f6c350b8943b5fab2cb97b0
+Independent local fluency decisions made before any Daughter measurement; not human speaker judgments.
+D150 supplemental POS screen (post-fluency, pre-Daughter) 2026-12-27T12:41:35.437855-05:00
+SHA /usr/share/opencc/jieba_dict/jieba.dict.utf8 6f7d4350e8861ef4139b2e3a6fad05430c19ae71f4b8378190edecac8aae2e6a SUPPLEMENT.md 4f5cb9094e18cf0390020bd48c21db0f6d1697317f406f81b3603b9b64a71887
+Jieba accepted exact verbal POS 10/19 either exact or verbal initial 18/19 full tags: 搬家:v 入學:n 見面:n 遠行:v 還債:v 寫完:- 唱歌:n 走人:n 會面:n 回家:n 離開:v 返回:v 相親:v 出門:v 到家:- 起飛:v 完成:v 寄出:v 學琴:-
+Jieba noun exact verbal POS 0/8 either exact or verbal initial 1/8 full tags: 名字:n 月亮:n 白雲:nr 心情:n 手指:n 故事:n 音樂:n 花朵:n
+SHA lexical.tsv faf3a5bf931e541a84c551fa4e09e36e28b99e8fa6f966c575ae1da69af06c23 lexcheck.py d40f18ef9e60850acb1219b1e903238b21a932948b5a0158e799d8b65c6316e2
+Screen miss retained by block rule: ~你哪天走人
+=== CALIBRATION: bar positive >=75%, median >=0.10 nat, one-tail sign-flip <=0.025; I two-sided <=0.05. X>0 majority and mean. ===
+SIGN-ONLY A >=7/9 P(at 0.5)=8.98438% P(at 0.8)=73.81975%; conjunction power not estimated
+UNIT TESTS only, not model observations: A person offset / wh shift / generic date / crossover: PASS
+SIGN-ONLY H >=8/10 P(at 0.5)=5.46875% P(at 0.8)=67.77995%; conjunction power not estimated
+UNIT TESTS only, not model observations: H person offset / wh shift / generic date / crossover: PASS
+=== START DAUGHTER === 2026-12-27T12:44:15.427299-05:00
+torch 2.16.0+cpu threads 1 device cpu nice 15 temperature 1 unmasked, vocab 384
+ANCHOR D99 PASS on old predicates (not test data) 聽歌 寫詩 看花 念字 開門 買酒 穿衣 點燈
+D99 L=log P(呢)/P(嗎) in the sense log ratio: 誰 minus all pronouns +0.2654 third minus second +0.4161 誰 minus third +0.0574 third minus second positive 8/8
+U=你/妳 T=他/她; Q=哪−今; C=明/昨/去−今; N=那−今; X=Q-max(abs(C),abs(N)) within subject; P=third−second; I=PW−PB=QT−QU
+qpos/Xpos count individual-subject increases; wne,bma count L_W>0,L_B<0; cross=both; opp=reverse crossover
+FRAME D ~S[哪天 今天 明天 那天]V
+FRAME F ~S是[哪天 今天 昨天 那天]V的
+FRAME Y ~S是[哪年 今年 去年 那年]V的
+=== PRIMARY A === 搬家 入學 見面 遠行 還債 寫完 唱歌 走人 會面
+MEANS A D predicates 9 QU=+0.1086 QT=+0.0860 CU=-0.0022 CT=-0.0087 NU=+0.1491 NT=+0.1247 XU=-0.0405 XT=-0.0387 PB=+0.3083 PW=+0.2856 PC=+0.3017 PN=+0.2839 I=-0.0226
+PAIRED A D Q=+0.0973 C=-0.0055 N=+0.1369 X=-0.0396 qpos=35/36 xpos=6/36 wne=17/36 bma=22/36 cross=3/36 opp=0/36
+GATES A D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0
+  A D QU 9/9 positive 0 negative mean=+0.1086 median=+0.0705 loo=[+0.0915,+0.1179] flip=0.001953 two=0.003906 bar=0
+  A D QT 9/9 positive 0 negative mean=+0.0860 median=+0.0840 loo=[+0.0687,+0.0954] flip=0.001953 two=0.003906 bar=0
+  A D XU 1/9 positive 8 negative mean=-0.0405 median=-0.0409 loo=[-0.0507,-0.0304] flip=0.984375 two=0.035156 bar=0
+  A D XT 1/9 positive 8 negative mean=-0.0387 median=-0.0342 loo=[-0.0481,-0.0296] flip=0.984375 two=0.035156 bar=0
+  A D PB 9/9 positive 0 negative mean=+0.3083 median=+0.2944 loo=[+0.2869,+0.3228] flip=0.001953 two=0.003906 bar=1
+  A D PW 9/9 positive 0 negative mean=+0.2856 median=+0.2960 loo=[+0.2615,+0.3004] flip=0.001953 two=0.003906 bar=1
+  A D PC 9/9 positive 0 negative mean=+0.3017 median=+0.2882 loo=[+0.2791,+0.3158] flip=0.001953 two=0.003906 bar=1
+  A D PN 9/9 positive 0 negative mean=+0.2839 median=+0.2918 loo=[+0.2597,+0.2975] flip=0.001953 two=0.003906 bar=1
+  A D I  2/9 positive 7 negative mean=-0.0226 median=-0.0215 loo=[-0.0273,-0.0160] flip=0.980469 two=0.042969 bar=0
+  A D CU 4/9 positive 5 negative mean=-0.0022 median=-0.0009 loo=[-0.0092,+0.0042] flip=0.566406 two=0.871094 bar=0
+  A D CT 4/9 positive 5 negative mean=-0.0087 median=-0.0072 loo=[-0.0155,-0.0033] flip=0.750000 two=0.503906 bar=0
+  A D NU 9/9 positive 0 negative mean=+0.1491 median=+0.1566 loo=[+0.1383,+0.1619] flip=0.001953 two=0.003906 bar=1
+  A D NT 9/9 positive 0 negative mean=+0.1247 median=+0.1222 loo=[+0.1165,+0.1347] flip=0.001953 two=0.003906 bar=1
+  A D Q  9/9 positive 0 negative mean=+0.0973 median=+0.0765 loo=[+0.0801,+0.1054] flip=0.001953 two=0.003906 bar=0
+  A D X  1/9 positive 8 negative mean=-0.0396 median=-0.0291 loo=[-0.0494,-0.0302] flip=0.984375 two=0.035156 bar=0
+  A D C  4/9 positive 5 negative mean=-0.0055 median=-0.0040 loo=[-0.0116,+0.0004] flip=0.656250 two=0.691406 bar=0
+  A D N  9/9 positive 0 negative mean=+0.1369 median=+0.1394 loo=[+0.1274,+0.1483] flip=0.001953 two=0.003906 bar=1
+  SUBJECT A D 你 Q你=+0.1201 C你=+0.0002 N你=+0.1497 X你=-0.0296 positive Q 9/9
+  SUBJECT A D 妳 Q妳=+0.0971 C妳=-0.0046 N妳=+0.1485 X妳=-0.0514 positive Q 9/9
+  SUBJECT A D 他 Q他=+0.0938 C他=-0.0074 N他=+0.1236 X他=-0.0298 positive Q 9/9
+  SUBJECT A D 她 Q她=+0.0781 C她=-0.0100 N她=+0.1258 X她=-0.0477 positive Q 8/9
+  PAIR A D 你→他 PW你他=+0.3899 PB你他=+0.4162 PC你他=+0.4086 PN你他=+0.3901
+  PAIR A D 妳→她 PW妳她=+0.1814 PB妳她=+0.2004 PC妳她=+0.1949 PN妳她=+0.1776
+  RAW LOG CHANGE A D QU QU_ne=+0.4355 QU_ma=+0.3269
+  RAW LOG CHANGE A D QT QT_ne=+0.4398 QT_ma=+0.3539
+  RAW LOG CHANGE A D PB PB_ne=+0.0304 PB_ma=-0.2779
+  RAW LOG CHANGE A D PW PW_ne=+0.0347 PW_ma=-0.2509
+  RAW LOG CHANGE A D I I_ne=+0.0044 I_ma=+0.0270
+  CELLS A D U 哪天 mean P(呢) 1.56648% mean P(嗎) 3.92292% mean L -0.4831
+  CELLS A D T 哪天 mean P(呢) 1.58451% mean P(嗎) 2.91352% mean L -0.1974
+  CELLS A D U 今天 mean P(呢) 1.05780% mean P(嗎) 3.04896% mean L -0.5917
+  CELLS A D T 今天 mean P(呢) 1.09979% mean P(嗎) 2.30693% mean L -0.2834
+  CELLS A D U 明天 mean P(呢) 1.11432% mean P(嗎) 3.30734% mean L -0.5939
+  CELLS A D T 明天 mean P(呢) 1.16497% mean P(嗎) 2.51556% mean L -0.2921
+  CELLS A D U 那天 mean P(呢) 1.42018% mean P(嗎) 3.58545% mean L -0.4426
+  CELLS A D T 那天 mean P(呢) 1.44844% mean P(嗎) 2.65024% mean L -0.1587
+  BLOCK A D 搬家 QU=+0.0414 QT=+0.0430 XU=-0.0057 XT=-0.0014 PB=+0.2944 PW=+0.2960 I=+0.0016
+  BLOCK A D 入學 QU=+0.2293 QT=+0.1533 XU=-0.0067 XT=-0.0374 PB=+0.4454 PW=+0.3694 I=-0.0761
+  BLOCK A D 見面 QU=+0.0344 QT=+0.0299 XU=-0.0576 XT=-0.0342 PB=+0.2692 PW=+0.2647 I=-0.0045
+  BLOCK A D 遠行 QU=+0.0690 QT=+0.0840 XU=-0.0409 XT=-0.0102 PB=+0.3192 PW=+0.3342 I=+0.0150
+  BLOCK A D 還債 QU=+0.1187 QT=+0.1182 XU=-0.0516 XT=-0.0499 PB=+0.4796 PW=+0.4792 I=-0.0005
+  BLOCK A D 寫完 QU=+0.1070 QT=+0.0852 XU=-0.0266 XT=-0.0316 PB=+0.1978 PW=+0.1760 I=-0.0218
+  BLOCK A D 唱歌 QU=+0.0613 QT=+0.0105 XU=-0.0952 XT=-0.1116 PB=+0.2185 PW=+0.1677 I=-0.0508
+  BLOCK A D 走人 QU=+0.2459 QT=+0.2243 XU=+0.0407 XT=+0.0364 PB=+0.1923 PW=+0.1708 I=-0.0215
+  BLOCK A D 會面 QU=+0.0705 QT=+0.0254 XU=-0.1210 XT=-0.1087 PB=+0.3580 PW=+0.3128 I=-0.0451
+MEANS A F predicates 9 QU=+0.0951 QT=+0.0745 CU=+0.0485 CT=+0.0423 NU=+0.1799 NT=+0.1741 XU=-0.0849 XT=-0.0997 PB=+0.1088 PW=+0.0882 PC=+0.1027 PN=+0.1030 I=-0.0206
+PAIRED A F Q=+0.0848 C=+0.0454 N=+0.1770 X=-0.0923 qpos=35/36 xpos=0/36 wne=0/36 bma=36/36 cross=0/36 opp=0/36
+GATES A F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+  A F QU 9/9 positive 0 negative mean=+0.0951 median=+0.1090 loo=[+0.0896,+0.1047] flip=0.001953 two=0.003906 bar=1
+  A F QT 8/9 positive 1 negative mean=+0.0745 median=+0.0813 loo=[+0.0688,+0.0841] flip=0.003906 two=0.007812 bar=0
+  A F XU 0/9 positive 9 negative mean=-0.0849 median=-0.0905 loo=[-0.0914,-0.0787] flip=1.000000 two=0.003906 bar=0
+  A F XT 0/9 positive 9 negative mean=-0.0997 median=-0.1012 loo=[-0.1058,-0.0920] flip=1.000000 two=0.003906 bar=0
+  A F PB 9/9 positive 0 negative mean=+0.1088 median=+0.1020 loo=[+0.1020,+0.1120] flip=0.001953 two=0.003906 bar=1
+  A F PW 9/9 positive 0 negative mean=+0.0882 median=+0.0753 loo=[+0.0807,+0.0907] flip=0.001953 two=0.003906 bar=0
+  A F PC 9/9 positive 0 negative mean=+0.1027 median=+0.0916 loo=[+0.0963,+0.1054] flip=0.001953 two=0.003906 bar=0
+  A F PN 9/9 positive 0 negative mean=+0.1030 median=+0.1010 loo=[+0.0963,+0.1059] flip=0.001953 two=0.003906 bar=1
+  A F I  0/9 positive 9 negative mean=-0.0206 median=-0.0187 loo=[-0.0213,-0.0196] flip=1.000000 two=0.003906 bar=0
+  A F CU 8/9 positive 1 negative mean=+0.0485 median=+0.0507 loo=[+0.0443,+0.0546] flip=0.003906 two=0.007812 bar=0
+  A F CT 8/9 positive 1 negative mean=+0.0423 median=+0.0451 loo=[+0.0377,+0.0480] flip=0.003906 two=0.007812 bar=0
+  A F NU 9/9 positive 0 negative mean=+0.1799 median=+0.1754 loo=[+0.1713,+0.1889] flip=0.001953 two=0.003906 bar=1
+  A F NT 9/9 positive 0 negative mean=+0.1741 median=+0.1718 loo=[+0.1656,+0.1838] flip=0.001953 two=0.003906 bar=1
+  A F Q  9/9 positive 0 negative mean=+0.0848 median=+0.0947 loo=[+0.0792,+0.0944] flip=0.001953 two=0.003906 bar=0
+  A F X  0/9 positive 9 negative mean=-0.0923 median=-0.0953 loo=[-0.0986,-0.0853] flip=1.000000 two=0.003906 bar=0
+  A F C  8/9 positive 1 negative mean=+0.0454 median=+0.0468 loo=[+0.0410,+0.0513] flip=0.003906 two=0.007812 bar=0
+  A F N  9/9 positive 0 negative mean=+0.1770 median=+0.1736 loo=[+0.1688,+0.1863] flip=0.001953 two=0.003906 bar=1
+  SUBJECT A F 你 Q你=+0.0971 C你=+0.0499 N你=+0.1769 X你=-0.0797 positive Q 9/9
+  SUBJECT A F 妳 Q妳=+0.0930 C妳=+0.0470 N妳=+0.1830 X妳=-0.0900 positive Q 9/9
+  SUBJECT A F 他 Q他=+0.0694 C他=+0.0406 N他=+0.1699 X他=-0.1005 positive Q 8/9
+  SUBJECT A F 她 Q她=+0.0796 C她=+0.0440 N她=+0.1784 X她=-0.0988 positive Q 9/9
+  PAIR A F 你→他 PW你他=+0.1138 PB你他=+0.1416 PC你他=+0.1322 PN你他=+0.1346
+  PAIR A F 妳→她 PW妳她=+0.0627 PB妳她=+0.0761 PC妳她=+0.0731 PN妳她=+0.0714
+  RAW LOG CHANGE A F QU QU_ne=+0.4660 QU_ma=+0.3709
+  RAW LOG CHANGE A F QT QT_ne=+0.4461 QT_ma=+0.3716
+  RAW LOG CHANGE A F PB PB_ne=+0.0699 PB_ma=-0.0389
+  RAW LOG CHANGE A F PW PW_ne=+0.0500 PW_ma=-0.0382
+  RAW LOG CHANGE A F I I_ne=-0.0199 I_ma=+0.0007
+  CELLS A F U 哪天 mean P(呢) 0.49794% mean P(嗎) 2.25030% mean L -1.2964
+  CELLS A F T 哪天 mean P(呢) 0.50817% mean P(嗎) 2.08140% mean L -1.2082
+  CELLS A F U 今天 mean P(呢) 0.35246% mean P(嗎) 1.73644% mean L -1.3915
+  CELLS A F T 今天 mean P(呢) 0.36707% mean P(嗎) 1.61670% mean L -1.2827
+  CELLS A F U 昨天 mean P(呢) 0.39316% mean P(嗎) 1.82614% mean L -1.3430
+  CELLS A F T 昨天 mean P(呢) 0.41189% mean P(嗎) 1.71505% mean L -1.2404
+  CELLS A F U 那天 mean P(呢) 0.55385% mean P(嗎) 2.36508% mean L -1.2115
+  CELLS A F T 那天 mean P(呢) 0.57442% mean P(嗎) 2.20146% mean L -1.1085
+  BLOCK A F 搬家 QU=+0.0480 QT=+0.0324 XU=-0.1273 XT=-0.1395 PB=+0.0838 PW=+0.0682 I=-0.0156
+  BLOCK A F 入學 QU=+0.0928 QT=+0.0776 XU=-0.1011 XT=-0.1094 PB=+0.1636 PW=+0.1484 I=-0.0152
+  BLOCK A F 見面 QU=+0.1090 QT=+0.0805 XU=-0.0836 XT=-0.1012 PB=+0.1020 PW=+0.0735 I=-0.0285
+  BLOCK A F 遠行 QU=+0.1118 QT=+0.0938 XU=-0.0424 XT=-0.0570 PB=+0.0906 PW=+0.0726 I=-0.0180
+  BLOCK A F 還債 QU=+0.1117 QT=+0.0858 XU=-0.0419 XT=-0.0610 PB=+0.1101 PW=+0.0842 I=-0.0260
+  BLOCK A F 寫完 QU=+0.0178 QT=-0.0028 XU=-0.0905 XT=-0.1001 PB=+0.1353 PW=+0.1148 I=-0.0206
+  BLOCK A F 唱歌 QU=+0.1267 QT=+0.1018 XU=-0.0325 XT=-0.0506 PB=+0.1079 PW=+0.0830 I=-0.0249
+  BLOCK A F 走人 QU=+0.0991 QT=+0.0813 XU=-0.1341 XT=-0.1611 PB=+0.0920 PW=+0.0742 I=-0.0178
+  BLOCK A F 會面 QU=+0.1388 QT=+0.1201 XU=-0.1105 XT=-0.1172 PB=+0.0941 PW=+0.0753 I=-0.0187
+MEANS A Y predicates 9 QU=+0.0858 QT=+0.0763 CU=+0.0005 CT=-0.0029 NU=+0.1735 NT=+0.1715 XU=-0.0877 XT=-0.0953 PB=+0.1111 PW=+0.1016 PC=+0.1078 PN=+0.1092 I=-0.0096
+PAIRED A Y Q=+0.0810 C=-0.0012 N=+0.1725 X=-0.0915 qpos=34/36 xpos=0/36 wne=0/36 bma=36/36 cross=0/36 opp=0/36
+GATES A Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+  A Y QU 9/9 positive 0 negative mean=+0.0858 median=+0.0962 loo=[+0.0763,+0.0960] flip=0.001953 two=0.003906 bar=0
+  A Y QT 8/9 positive 1 negative mean=+0.0763 median=+0.0795 loo=[+0.0665,+0.0870] flip=0.003906 two=0.007812 bar=0
+  A Y XU 0/9 positive 9 negative mean=-0.0877 median=-0.1032 loo=[-0.0948,-0.0825] flip=1.000000 two=0.003906 bar=0
+  A Y XT 0/9 positive 9 negative mean=-0.0953 median=-0.1083 loo=[-0.1020,-0.0896] flip=1.000000 two=0.003906 bar=0
+  A Y PB 9/9 positive 0 negative mean=+0.1111 median=+0.1014 loo=[+0.1045,+0.1143] flip=0.001953 two=0.003906 bar=1
+  A Y PW 9/9 positive 0 negative mean=+0.1016 median=+0.0916 loo=[+0.0950,+0.1040] flip=0.001953 two=0.003906 bar=0
+  A Y PC 9/9 positive 0 negative mean=+0.1078 median=+0.1012 loo=[+0.1016,+0.1110] flip=0.001953 two=0.003906 bar=1
+  A Y PN 9/9 positive 0 negative mean=+0.1092 median=+0.1049 loo=[+0.1031,+0.1119] flip=0.001953 two=0.003906 bar=1
+  A Y I  0/9 positive 9 negative mean=-0.0096 median=-0.0100 loo=[-0.0107,-0.0086] flip=1.000000 two=0.003906 bar=0
+  A Y CU 5/9 positive 4 negative mean=+0.0005 median=+0.0052 loo=[-0.0076,+0.0065] flip=0.486328 two=0.972656 bar=0
+  A Y CT 4/9 positive 5 negative mean=-0.0029 median=-0.0028 loo=[-0.0114,+0.0044] flip=0.593750 two=0.816406 bar=0
+  A Y NU 9/9 positive 0 negative mean=+0.1735 median=+0.1740 loo=[+0.1615,+0.1806] flip=0.001953 two=0.003906 bar=1
+  A Y NT 9/9 positive 0 negative mean=+0.1715 median=+0.1674 loo=[+0.1593,+0.1794] flip=0.001953 two=0.003906 bar=1
+  A Y Q  8/9 positive 1 negative mean=+0.0810 median=+0.0884 loo=[+0.0714,+0.0915] flip=0.003906 two=0.007812 bar=0
+  A Y X  0/9 positive 9 negative mean=-0.0915 median=-0.1057 loo=[-0.0984,-0.0860] flip=1.000000 two=0.003906 bar=0
+  A Y C  5/9 positive 4 negative mean=-0.0012 median=+0.0012 loo=[-0.0095,+0.0055] flip=0.541016 two=0.921875 bar=0
+  A Y N  9/9 positive 0 negative mean=+0.1725 median=+0.1707 loo=[+0.1604,+0.1800] flip=0.001953 two=0.003906 bar=1
+  SUBJECT A Y 你 Q你=+0.0851 C你=+0.0005 N你=+0.1728 X你=-0.0877 positive Q 9/9
+  SUBJECT A Y 妳 Q妳=+0.0866 C妳=+0.0004 N妳=+0.1742 X妳=-0.0876 positive Q 9/9
+  SUBJECT A Y 他 Q他=+0.0693 C他=-0.0050 N他=+0.1680 X他=-0.0987 positive Q 8/9
+  SUBJECT A Y 她 Q她=+0.0832 C她=-0.0008 N她=+0.1751 X她=-0.0918 positive Q 8/9
+  PAIR A Y 你→他 PW你他=+0.1325 PB你他=+0.1483 PC你他=+0.1429 PN你他=+0.1435
+  PAIR A Y 妳→她 PW妳她=+0.0706 PB妳她=+0.0740 PC妳她=+0.0727 PN妳她=+0.0749
+  RAW LOG CHANGE A Y QU QU_ne=+0.4462 QU_ma=+0.3604
+  RAW LOG CHANGE A Y QT QT_ne=+0.4274 QT_ma=+0.3512
+  RAW LOG CHANGE A Y PB PB_ne=+0.0715 PB_ma=-0.0396
+  RAW LOG CHANGE A Y PW PW_ne=+0.0528 PW_ma=-0.0488
+  RAW LOG CHANGE A Y I I_ne=-0.0188 I_ma=-0.0092
+  CELLS A Y U 哪年 mean P(呢) 0.54852% mean P(嗎) 2.78247% mean L -1.4152
+  CELLS A Y T 哪年 mean P(呢) 0.56182% mean P(嗎) 2.56959% mean L -1.3136
+  CELLS A Y U 今年 mean P(呢) 0.40159% mean P(嗎) 2.21292% mean L -1.5010
+  CELLS A Y T 今年 mean P(呢) 0.41783% mean P(嗎) 2.06355% mean L -1.3899
+  CELLS A Y U 去年 mean P(呢) 0.38832% mean P(嗎) 2.20590% mean L -1.5006
+  CELLS A Y T 去年 mean P(呢) 0.40698% mean P(嗎) 2.08294% mean L -1.3928
+  CELLS A Y U 那年 mean P(呢) 0.62108% mean P(嗎) 2.97619% mean L -1.3275
+  CELLS A Y T 那年 mean P(呢) 0.64752% mean P(嗎) 2.78463% mean L -1.2184
+  BLOCK A Y 搬家 QU=+0.0463 QT=+0.0460 XU=-0.1279 XT=-0.1264 PB=+0.0889 PW=+0.0886 I=-0.0003
+  BLOCK A Y 入學 QU=+0.0721 QT=+0.0621 XU=-0.1019 XT=-0.1053 PB=+0.1640 PW=+0.1540 I=-0.0100
+  BLOCK A Y 見面 QU=+0.0989 QT=+0.0886 XU=-0.1032 XT=-0.1083 PB=+0.1014 PW=+0.0912 I=-0.0103
+  BLOCK A Y 遠行 QU=+0.0994 QT=+0.0954 XU=-0.0307 XT=-0.0411 PB=+0.0860 PW=+0.0820 I=-0.0040
+  BLOCK A Y 還債 QU=+0.0962 QT=+0.0792 XU=-0.0444 XT=-0.0574 PB=+0.1111 PW=+0.0941 I=-0.0170
+  BLOCK A Y 寫完 QU=+0.0044 QT=-0.0096 XU=-0.1125 XT=-0.1183 PB=+0.1413 PW=+0.1274 I=-0.0140
+  BLOCK A Y 唱歌 QU=+0.0972 QT=+0.0795 XU=-0.0314 XT=-0.0447 PB=+0.1093 PW=+0.0916 I=-0.0177
+  BLOCK A Y 走人 QU=+0.0962 QT=+0.0908 XU=-0.1293 XT=-0.1410 PB=+0.1001 PW=+0.0947 I=-0.0054
+  BLOCK A Y 會面 QU=+0.1619 QT=+0.1543 XU=-0.1077 XT=-0.1149 PB=+0.0981 PW=+0.0905 I=-0.0076
+=== PRIMARY H === 回家 離開 返回 相親 出門 到家 起飛 完成 寄出 學琴
+MEANS H D predicates 10 QU=+0.0773 QT=+0.0630 CU=-0.0003 CT=-0.0041 NU=+0.1355 NT=+0.1159 XU=-0.0582 XT=-0.0529 PB=+0.2471 PW=+0.2328 PC=+0.2434 PN=+0.2276 I=-0.0143
+PAIRED H D Q=+0.0702 C=-0.0022 N=+0.1257 X=-0.0556 qpos=40/40 xpos=1/40 wne=11/40 bma=29/40 cross=0/40 opp=0/40
+GATES H D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0
+  H D QU 10/10 positive 0 negative mean=+0.0773 median=+0.0708 loo=[+0.0666,+0.0848] flip=0.000977 two=0.001953 bar=0
+  H D QT 10/10 positive 0 negative mean=+0.0630 median=+0.0547 loo=[+0.0545,+0.0684] flip=0.000977 two=0.001953 bar=0
+  H D XU 0/10 positive 10 negative mean=-0.0582 median=-0.0467 loo=[-0.0629,-0.0458] flip=1.000000 two=0.001953 bar=0
+  H D XT 0/10 positive 10 negative mean=-0.0529 median=-0.0395 loo=[-0.0584,-0.0427] flip=1.000000 two=0.001953 bar=0
+  H D PB 10/10 positive 0 negative mean=+0.2471 median=+0.2441 loo=[+0.2244,+0.2614] flip=0.000977 two=0.001953 bar=1
+  H D PW 10/10 positive 0 negative mean=+0.2328 median=+0.2302 loo=[+0.2088,+0.2494] flip=0.000977 two=0.001953 bar=1
+  H D PC 10/10 positive 0 negative mean=+0.2434 median=+0.2400 loo=[+0.2232,+0.2569] flip=0.000977 two=0.001953 bar=1
+  H D PN 10/10 positive 0 negative mean=+0.2276 median=+0.2331 loo=[+0.2048,+0.2426] flip=0.000977 two=0.001953 bar=1
+  H D I  2/10 positive 8 negative mean=-0.0143 median=-0.0195 loo=[-0.0189,-0.0121] flip=0.975586 two=0.050781 bar=0
+  H D CU 6/10 positive 4 negative mean=-0.0003 median=+0.0115 loo=[-0.0055,+0.0079] flip=0.512695 two=0.976562 bar=0
+  H D CT 5/10 positive 5 negative mean=-0.0041 median=+0.0020 loo=[-0.0093,+0.0033] flip=0.631836 two=0.738281 bar=0
+  H D NU 10/10 positive 0 negative mean=+0.1355 median=+0.1392 loo=[+0.1246,+0.1469] flip=0.000977 two=0.001953 bar=1
+  H D NT 10/10 positive 0 negative mean=+0.1159 median=+0.1282 loo=[+0.1077,+0.1254] flip=0.000977 two=0.001953 bar=1
+  H D Q  10/10 positive 0 negative mean=+0.0702 median=+0.0658 loo=[+0.0606,+0.0766] flip=0.000977 two=0.001953 bar=0
+  H D X  0/10 positive 10 negative mean=-0.0556 median=-0.0439 loo=[-0.0604,-0.0443] flip=1.000000 two=0.001953 bar=0
+  H D C  6/10 positive 4 negative mean=-0.0022 median=+0.0062 loo=[-0.0074,+0.0056] flip=0.573242 two=0.855469 bar=0
+  H D N  10/10 positive 0 negative mean=+0.1257 median=+0.1352 loo=[+0.1162,+0.1362] flip=0.000977 two=0.001953 bar=1
+  SUBJECT H D 你 Q你=+0.0833 C你=-0.0013 N你=+0.1329 X你=-0.0496 positive Q 10/10
+  SUBJECT H D 妳 Q妳=+0.0713 C妳=+0.0007 N妳=+0.1381 X妳=-0.0668 positive Q 10/10
+  SUBJECT H D 他 Q他=+0.0645 C他=-0.0061 N他=+0.1120 X他=-0.0475 positive Q 10/10
+  SUBJECT H D 她 Q她=+0.0615 C她=-0.0020 N她=+0.1198 X她=-0.0584 positive Q 10/10
+  PAIR H D 你→他 PW你他=+0.3180 PB你他=+0.3368 PC你他=+0.3320 PN你他=+0.3159
+  PAIR H D 妳→她 PW妳她=+0.1476 PB妳她=+0.1574 PC妳她=+0.1547 PN妳她=+0.1392
+  RAW LOG CHANGE H D QU QU_ne=+0.4328 QU_ma=+0.3555
+  RAW LOG CHANGE H D QT QT_ne=+0.4168 QT_ma=+0.3538
+  RAW LOG CHANGE H D PB PB_ne=+0.0547 PB_ma=-0.1925
+  RAW LOG CHANGE H D PW PW_ne=+0.0387 PW_ma=-0.1941
+  RAW LOG CHANGE H D I I_ne=-0.0160 I_ma=-0.0017
+  CELLS H D U 哪天 mean P(呢) 0.63899% mean P(嗎) 0.98072% mean L -0.5671
+  CELLS H D T 哪天 mean P(呢) 0.69192% mean P(嗎) 0.78746% mean L -0.3343
+  CELLS H D U 今天 mean P(呢) 0.45552% mean P(嗎) 0.69989% mean L -0.6444
+  CELLS H D T 今天 mean P(呢) 0.50508% mean P(嗎) 0.56732% mean L -0.3973
+  CELLS H D U 明天 mean P(呢) 0.47400% mean P(嗎) 0.73172% mean L -0.6447
+  CELLS H D T 明天 mean P(呢) 0.52761% mean P(嗎) 0.60410% mean L -0.4013
+  CELLS H D U 那天 mean P(呢) 0.60349% mean P(嗎) 0.84326% mean L -0.5089
+  CELLS H D T 那天 mean P(呢) 0.64595% mean P(嗎) 0.68556% mean L -0.2813
+  BLOCK H D 回家 QU=+0.0680 QT=+0.0655 XU=-0.0197 XT=-0.0034 PB=+0.4514 PW=+0.4489 I=-0.0025
+  BLOCK H D 離開 QU=+0.0748 QT=+0.0548 XU=-0.0286 XT=-0.0278 PB=+0.2783 PW=+0.2584 I=-0.0200
+  BLOCK H D 返回 QU=+0.1738 QT=+0.1393 XU=-0.0247 XT=-0.0327 PB=+0.1184 PW=+0.0839 I=-0.0345
+  BLOCK H D 相親 QU=+0.0566 QT=+0.0317 XU=-0.0874 XT=-0.0956 PB=+0.1548 PW=+0.1299 I=-0.0249
+  BLOCK H D 出門 QU=+0.0735 QT=+0.0502 XU=-0.0156 XT=-0.0223 PB=+0.2252 PW=+0.2019 I=-0.0233
+  BLOCK H D 到家 QU=+0.0103 QT=+0.0148 XU=-0.0224 XT=-0.0159 PB=+0.2629 PW=+0.2673 I=+0.0045
+  BLOCK H D 起飛 QU=+0.0625 QT=+0.0891 XU=-0.0718 XT=-0.0462 PB=+0.2721 PW=+0.2986 I=+0.0265
+  BLOCK H D 完成 QU=+0.0886 QT=+0.0546 XU=-0.0648 XT=-0.0745 PB=+0.2041 PW=+0.1701 I=-0.0340
+  BLOCK H D 寄出 QU=+0.1008 QT=+0.0850 XU=-0.0774 XT=-0.0662 PB=+0.1922 PW=+0.1763 I=-0.0159
+  BLOCK H D 學琴 QU=+0.0641 QT=+0.0450 XU=-0.1694 XT=-0.1448 PB=+0.3118 PW=+0.2927 I=-0.0191
+MEANS H F predicates 10 QU=+0.1096 QT=+0.0934 CU=+0.0330 CT=+0.0312 NU=+0.1742 NT=+0.1713 XU=-0.0647 XT=-0.0779 PB=+0.0963 PW=+0.0801 PC=+0.0945 PN=+0.0934 I=-0.0162
+PAIRED H F Q=+0.1015 C=+0.0321 N=+0.1728 X=-0.0713 qpos=40/40 xpos=1/40 wne=0/40 bma=40/40 cross=0/40 opp=0/40
+GATES H F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+  H F QU 10/10 positive 0 negative mean=+0.1096 median=+0.1088 loo=[+0.1065,+0.1127] flip=0.000977 two=0.001953 bar=1
+  H F QT 10/10 positive 0 negative mean=+0.0934 median=+0.0916 loo=[+0.0894,+0.0960] flip=0.000977 two=0.001953 bar=0
+  H F XU 0/10 positive 10 negative mean=-0.0647 median=-0.0675 loo=[-0.0714,-0.0589] flip=1.000000 two=0.001953 bar=0
+  H F XT 0/10 positive 10 negative mean=-0.0779 median=-0.0836 loo=[-0.0852,-0.0730] flip=1.000000 two=0.001953 bar=0
+  H F PB 10/10 positive 0 negative mean=+0.0963 median=+0.1020 loo=[+0.0938,+0.1025] flip=0.000977 two=0.001953 bar=1
+  H F PW 10/10 positive 0 negative mean=+0.0801 median=+0.0853 loo=[+0.0772,+0.0858] flip=0.000977 two=0.001953 bar=0
+  H F PC 10/10 positive 0 negative mean=+0.0945 median=+0.0992 loo=[+0.0902,+0.1007] flip=0.000977 two=0.001953 bar=0
+  H F PN 10/10 positive 0 negative mean=+0.0934 median=+0.0986 loo=[+0.0912,+0.0995] flip=0.000977 two=0.001953 bar=0
+  H F I  0/10 positive 10 negative mean=-0.0162 median=-0.0132 loo=[-0.0171,-0.0143] flip=1.000000 two=0.001953 bar=0
+  H F CU 9/10 positive 1 negative mean=+0.0330 median=+0.0412 loo=[+0.0296,+0.0376] flip=0.002930 two=0.005859 bar=0
+  H F CT 9/10 positive 1 negative mean=+0.0312 median=+0.0359 loo=[+0.0285,+0.0359] flip=0.002930 two=0.005859 bar=0
+  H F NU 10/10 positive 0 negative mean=+0.1742 median=+0.1799 loo=[+0.1691,+0.1820] flip=0.000977 two=0.001953 bar=1
+  H F NT 10/10 positive 0 negative mean=+0.1713 median=+0.1771 loo=[+0.1667,+0.1787] flip=0.000977 two=0.001953 bar=1
+  H F Q  10/10 positive 0 negative mean=+0.1015 median=+0.1006 loo=[+0.0980,+0.1044] flip=0.000977 two=0.001953 bar=1
+  H F X  0/10 positive 10 negative mean=-0.0713 median=-0.0740 loo=[-0.0783,-0.0660] flip=1.000000 two=0.001953 bar=0
+  H F C  9/10 positive 1 negative mean=+0.0321 median=+0.0386 loo=[+0.0291,+0.0367] flip=0.002930 two=0.005859 bar=0
+  H F N  10/10 positive 0 negative mean=+0.1728 median=+0.1785 loo=[+0.1679,+0.1804] flip=0.000977 two=0.001953 bar=1
+  SUBJECT H F 你 Q你=+0.1120 C你=+0.0348 N你=+0.1709 X你=-0.0588 positive Q 10/10
+  SUBJECT H F 妳 Q妳=+0.1071 C妳=+0.0312 N妳=+0.1776 X妳=-0.0705 positive Q 10/10
+  SUBJECT H F 他 Q他=+0.0881 C他=+0.0288 N他=+0.1667 X他=-0.0787 positive Q 10/10
+  SUBJECT H F 她 Q她=+0.0987 C她=+0.0336 N她=+0.1759 X她=-0.0772 positive Q 10/10
+  PAIR H F 你→他 PW你他=+0.1070 PB你他=+0.1310 PC你他=+0.1250 PN你他=+0.1269
+  PAIR H F 妳→她 PW妳她=+0.0531 PB妳她=+0.0616 PC妳她=+0.0640 PN妳她=+0.0599
+  RAW LOG CHANGE H F QU QU_ne=+0.5023 QU_ma=+0.3927
+  RAW LOG CHANGE H F QT QT_ne=+0.4881 QT_ma=+0.3947
+  RAW LOG CHANGE H F PB PB_ne=+0.0791 PB_ma=-0.0172
+  RAW LOG CHANGE H F PW PW_ne=+0.0649 PW_ma=-0.0152
+  RAW LOG CHANGE H F I I_ne=-0.0142 I_ma=+0.0020
+  CELLS H F U 哪天 mean P(呢) 0.45513% mean P(嗎) 1.60288% mean L -1.1985
+  CELLS H F T 哪天 mean P(呢) 0.48106% mean P(嗎) 1.58045% mean L -1.1184
+  CELLS H F U 今天 mean P(呢) 0.28028% mean P(嗎) 1.09550% mean L -1.3081
+  CELLS H F T 今天 mean P(呢) 0.30051% mean P(嗎) 1.07950% mean L -1.2118
+  CELLS H F U 昨天 mean P(呢) 0.33512% mean P(嗎) 1.28058% mean L -1.2751
+  CELLS H F T 昨天 mean P(呢) 0.36235% mean P(嗎) 1.27739% mean L -1.1806
+  CELLS H F U 那天 mean P(呢) 0.47854% mean P(嗎) 1.58294% mean L -1.1338
+  CELLS H F T 那天 mean P(呢) 0.51110% mean P(嗎) 1.55504% mean L -1.0405
+  BLOCK H F 回家 QU=+0.1039 QT=+0.0913 XU=-0.1165 XT=-0.1218 PB=+0.1039 PW=+0.0913 I=-0.0126
+  BLOCK H F 離開 QU=+0.1066 QT=+0.0811 XU=-0.0745 XT=-0.0980 PB=+0.1152 PW=+0.0896 I=-0.0256
+  BLOCK H F 返回 QU=+0.1110 QT=+0.0967 XU=-0.0592 XT=-0.0761 PB=+0.1079 PW=+0.0936 I=-0.0143
+  BLOCK H F 相親 QU=+0.0818 QT=+0.0695 XU=-0.0645 XT=-0.0742 PB=+0.0407 PW=+0.0284 I=-0.0123
+  BLOCK H F 出門 QU=+0.1248 QT=+0.1109 XU=-0.0704 XT=-0.0792 PB=+0.0910 PW=+0.0772 I=-0.0138
+  BLOCK H F 到家 QU=+0.1150 QT=+0.0928 XU=-0.0830 XT=-0.0982 PB=+0.0986 PW=+0.0764 I=-0.0222
+  BLOCK H F 起飛 QU=+0.1372 QT=+0.1290 XU=-0.0103 XT=-0.0194 PB=+0.0732 PW=+0.0650 I=-0.0082
+  BLOCK H F 完成 QU=+0.1201 QT=+0.0872 XU=-0.0585 XT=-0.0880 PB=+0.1139 PW=+0.0810 I=-0.0329
+  BLOCK H F 寄出 QU=+0.0998 QT=+0.0919 XU=-0.0043 XT=-0.0127 PB=+0.1001 PW=+0.0922 I=-0.0078
+  BLOCK H F 學琴 QU=+0.0956 QT=+0.0834 XU=-0.1054 XT=-0.1117 PB=+0.1184 PW=+0.1061 I=-0.0122
+MEANS H Y predicates 10 QU=+0.0931 QT=+0.0856 CU=-0.0039 CT=-0.0064 NU=+0.1625 NT=+0.1603 XU=-0.0694 XT=-0.0746 PB=+0.0986 PW=+0.0911 PC=+0.0961 PN=+0.0964 I=-0.0075
+PAIRED H Y Q=+0.0894 C=-0.0051 N=+0.1614 X=-0.0720 qpos=40/40 xpos=0/40 wne=0/40 bma=40/40 cross=0/40 opp=0/40
+GATES H Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+  H Y QU 10/10 positive 0 negative mean=+0.0931 median=+0.0946 loo=[+0.0892,+0.0970] flip=0.000977 two=0.001953 bar=0
+  H Y QT 10/10 positive 0 negative mean=+0.0856 median=+0.0886 loo=[+0.0827,+0.0890] flip=0.000977 two=0.001953 bar=0
+  H Y XU 0/10 positive 10 negative mean=-0.0694 median=-0.0730 loo=[-0.0751,-0.0662] flip=1.000000 two=0.001953 bar=0
+  H Y XT 0/10 positive 10 negative mean=-0.0746 median=-0.0826 loo=[-0.0810,-0.0718] flip=1.000000 two=0.001953 bar=0
+  H Y PB 10/10 positive 0 negative mean=+0.0986 median=+0.1092 loo=[+0.0965,+0.1047] flip=0.000977 two=0.001953 bar=1
+  H Y PW 10/10 positive 0 negative mean=+0.0911 median=+0.0974 loo=[+0.0892,+0.0966] flip=0.000977 two=0.001953 bar=0
+  H Y PC 10/10 positive 0 negative mean=+0.0961 median=+0.1047 loo=[+0.0939,+0.1016] flip=0.000977 two=0.001953 bar=1
+  H Y PN 10/10 positive 0 negative mean=+0.0964 median=+0.1061 loo=[+0.0944,+0.1025] flip=0.000977 two=0.001953 bar=1
+  H Y I  1/10 positive 9 negative mean=-0.0075 median=-0.0060 loo=[-0.0084,-0.0055] flip=0.999023 two=0.003906 bar=0
+  H Y CU 4/10 positive 6 negative mean=-0.0039 median=-0.0033 loo=[-0.0059,-0.0008] flip=0.775391 two=0.451172 bar=0
+  H Y CT 4/10 positive 6 negative mean=-0.0064 median=-0.0040 loo=[-0.0082,-0.0034] flip=0.901367 two=0.199219 bar=0
+  H Y NU 10/10 positive 0 negative mean=+0.1625 median=+0.1676 loo=[+0.1574,+0.1679] flip=0.000977 two=0.001953 bar=1
+  H Y NT 10/10 positive 0 negative mean=+0.1603 median=+0.1670 loo=[+0.1557,+0.1657] flip=0.000977 two=0.001953 bar=1
+  H Y Q  10/10 positive 0 negative mean=+0.0894 median=+0.0916 loo=[+0.0865,+0.0930] flip=0.000977 two=0.001953 bar=0
+  H Y X  0/10 positive 10 negative mean=-0.0720 median=-0.0780 loo=[-0.0780,-0.0691] flip=1.000000 two=0.001953 bar=0
+  H Y C  4/10 positive 6 negative mean=-0.0051 median=-0.0037 loo=[-0.0069,-0.0021] flip=0.851562 two=0.298828 bar=0
+  H Y N  10/10 positive 0 negative mean=+0.1614 median=+0.1674 loo=[+0.1566,+0.1668] flip=0.000977 two=0.001953 bar=1
+  SUBJECT H Y 你 Q你=+0.0935 C你=-0.0043 N你=+0.1624 X你=-0.0690 positive Q 10/10
+  SUBJECT H Y 妳 Q妳=+0.0928 C妳=-0.0034 N妳=+0.1626 X妳=-0.0698 positive Q 10/10
+  SUBJECT H Y 他 Q他=+0.0800 C他=-0.0082 N他=+0.1573 X他=-0.0773 positive Q 10/10
+  SUBJECT H Y 她 Q她=+0.0912 C她=-0.0047 N她=+0.1633 X她=-0.0720 positive Q 10/10
+  PAIR H Y 你→他 PW你他=+0.1235 PB你他=+0.1370 PC你他=+0.1332 PN你他=+0.1319
+  PAIR H Y 妳→她 PW妳她=+0.0587 PB妳她=+0.0603 PC妳她=+0.0590 PN妳她=+0.0610
+  RAW LOG CHANGE H Y QU QU_ne=+0.4852 QU_ma=+0.3921
+  RAW LOG CHANGE H Y QT QT_ne=+0.4720 QT_ma=+0.3864
+  RAW LOG CHANGE H Y PB PB_ne=+0.0790 PB_ma=-0.0196
+  RAW LOG CHANGE H Y PW PW_ne=+0.0658 PW_ma=-0.0254
+  RAW LOG CHANGE H Y I I_ne=-0.0132 I_ma=-0.0057
+  CELLS H Y U 哪年 mean P(呢) 0.51058% mean P(嗎) 2.09282% mean L -1.3413
+  CELLS H Y T 哪年 mean P(呢) 0.54040% mean P(嗎) 2.04165% mean L -1.2501
+  CELLS H Y U 今年 mean P(呢) 0.31667% mean P(嗎) 1.41434% mean L -1.4344
+  CELLS H Y T 今年 mean P(呢) 0.33988% mean P(嗎) 1.38965% mean L -1.3358
+  CELLS H Y U 去年 mean P(呢) 0.31230% mean P(嗎) 1.40425% mean L -1.4383
+  CELLS H Y T 去年 mean P(呢) 0.33565% mean P(嗎) 1.38082% mean L -1.3422
+  CELLS H Y U 那年 mean P(呢) 0.53430% mean P(嗎) 2.03509% mean L -1.2719
+  CELLS H Y T 那年 mean P(呢) 0.57158% mean P(嗎) 1.99342% mean L -1.1755
+  BLOCK H Y 回家 QU=+0.1107 QT=+0.1044 XU=-0.0976 XT=-0.0969 PB=+0.1146 PW=+0.1083 I=-0.0063
+  BLOCK H Y 離開 QU=+0.0952 QT=+0.0853 XU=-0.0743 XT=-0.0861 PB=+0.1130 PW=+0.1031 I=-0.0099
+  BLOCK H Y 返回 QU=+0.0904 QT=+0.0801 XU=-0.0702 XT=-0.0814 PB=+0.1119 PW=+0.1016 I=-0.0103
+  BLOCK H Y 相親 QU=+0.0580 QT=+0.0551 XU=-0.0837 XT=-0.0838 PB=+0.0445 PW=+0.0416 I=-0.0028
+  BLOCK H Y 出門 QU=+0.0939 QT=+0.0918 XU=-0.0716 XT=-0.0744 PB=+0.0955 PW=+0.0933 I=-0.0021
+  BLOCK H Y 到家 QU=+0.0997 QT=+0.0929 XU=-0.0845 XT=-0.0850 PB=+0.0950 PW=+0.0882 I=-0.0069
+  BLOCK H Y 起飛 QU=+0.1113 QT=+0.1117 XU=-0.0180 XT=-0.0179 PB=+0.0751 PW=+0.0756 I=+0.0005
+  BLOCK H Y 完成 QU=+0.1286 QT=+0.1026 XU=-0.0534 XT=-0.0737 PB=+0.1184 PW=+0.0924 I=-0.0260
+  BLOCK H Y 寄出 QU=+0.0699 QT=+0.0644 XU=-0.0442 XT=-0.0473 PB=+0.1070 PW=+0.1015 I=-0.0055
+  BLOCK H Y 學琴 QU=+0.0737 QT=+0.0680 XU=-0.0961 XT=-0.0999 PB=+0.1114 PW=+0.1057 I=-0.0057
+=== PRIMARY VERDICTS ===
+RESULT Q panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT C panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT N panels 6/6 frames 3/3 which DFY SUPPORTED
+RESULT X panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT specific panels 0/6 frames 0/3 which - NOT REPLICATED
+RESULT person panels 2/6 frames 1/3 which D FRAME-LIMITED
+BAR QU 2/6 positive means 6/6
+BAR QT 0/6 positive means 6/6
+BAR PB 6/6 positive means 6/6
+BAR PW 2/6 positive means 6/6
+BAR CU 0/6 positive means 3/6
+BAR CT 0/6 positive means 2/6
+BAR NU 6/6 positive means 6/6
+BAR NT 6/6 positive means 6/6
+RESULT I panel signs 0 0 0 0 0 0 NOT STABLE
+=== DESCRIPTIVE, NOT EXTRA REPLICATIONS ===
+SUMMARY A V 9 prefixes 432 matched 108 qpos=104/108 xpos=6/108 wne=17/108 bma=94/108 cross=3/108 opp=0/108
+SUMMARY MEANS A Q=+0.0877 QU=+0.0965 QT=+0.0789 C=+0.0129 N=+0.1622 X=-0.0744 PB=+0.1761 PW=+0.1585 PC=+0.1707 PN=+0.1654 I=-0.0176
+SUMMARY LOG COMPONENTS A Q_ne=+0.4435 Q_ma=+0.3558 PB_ne=+0.0573 PB_ma=-0.1188 PW_ne=+0.0458 PW_ma=-0.1127
+FRAME SUMMARY A D Q=+0.0973 QU=+0.1086 QT=+0.0860 C=-0.0055 N=+0.1369 X=-0.0396 PB=+0.3083 PW=+0.2856 I=-0.0226 qpos=35/36 xpos=6/36 wne=17/36 bma=22/36 cross=3/36 opp=0/36
+FRAME COMPONENTS A D Q_ne=+0.4377 Q_ma=+0.3404 PB_ne=+0.0304 PB_ma=-0.2779 PW_ne=+0.0347 PW_ma=-0.2509
+FRAME SUMMARY A F Q=+0.0848 QU=+0.0951 QT=+0.0745 C=+0.0454 N=+0.1770 X=-0.0923 PB=+0.1088 PW=+0.0882 I=-0.0206 qpos=35/36 xpos=0/36 wne=0/36 bma=36/36 cross=0/36 opp=0/36
+FRAME COMPONENTS A F Q_ne=+0.4561 Q_ma=+0.3713 PB_ne=+0.0699 PB_ma=-0.0389 PW_ne=+0.0500 PW_ma=-0.0382
+FRAME SUMMARY A Y Q=+0.0810 QU=+0.0858 QT=+0.0763 C=-0.0012 N=+0.1725 X=-0.0915 PB=+0.1111 PW=+0.1016 I=-0.0096 qpos=34/36 xpos=0/36 wne=0/36 bma=36/36 cross=0/36 opp=0/36
+FRAME COMPONENTS A Y Q_ne=+0.4368 Q_ma=+0.3558 PB_ne=+0.0715 PB_ma=-0.0396 PW_ne=+0.0528 PW_ma=-0.0488
+PRONOUN A 你 Q你=+0.1008 C你=+0.0169 N你=+0.1665 X你=-0.0657
+PRONOUN A 妳 Q妳=+0.0922 C妳=+0.0143 N妳=+0.1686 X妳=-0.0763
+PRONOUN A 他 Q他=+0.0775 C他=+0.0094 N他=+0.1538 X他=-0.0764
+PRONOUN A 她 Q她=+0.0803 C她=+0.0111 N她=+0.1597 X她=-0.0794
+PARTICLE MASS A W P(呢) 0.87791% P(嗎) 2.75337% P(either) 3.63127% L -0.9857
+PARTICLE MASS A B P(呢) 0.61609% P(嗎) 2.16425% P(either) 2.78034% L -1.0734
+PARTICLE MASS A C P(呢) 0.64661% P(嗎) 2.27549% P(either) 2.92209% L -1.0605
+PARTICLE MASS A N P(呢) 0.87758% P(嗎) 2.76051% P(either) 3.63809% L -0.9112
+SUMMARY H V 10 prefixes 480 matched 120 qpos=120/120 xpos=2/120 wne=11/120 bma=109/120 cross=0/120 opp=0/120
+SUMMARY MEANS H Q=+0.0870 QU=+0.0933 QT=+0.0807 C=+0.0083 N=+0.1533 X=-0.0663 PB=+0.1474 PW=+0.1347 PC=+0.1446 PN=+0.1391 I=-0.0127
+SUMMARY LOG COMPONENTS H Q_ne=+0.4662 Q_ma=+0.3792 PB_ne=+0.0709 PB_ma=-0.0764 PW_ne=+0.0565 PW_ma=-0.0782
+FRAME SUMMARY H D Q=+0.0702 QU=+0.0773 QT=+0.0630 C=-0.0022 N=+0.1257 X=-0.0556 PB=+0.2471 PW=+0.2328 I=-0.0143 qpos=40/40 xpos=1/40 wne=11/40 bma=29/40 cross=0/40 opp=0/40
+FRAME COMPONENTS H D Q_ne=+0.4248 Q_ma=+0.3546 PB_ne=+0.0547 PB_ma=-0.1925 PW_ne=+0.0387 PW_ma=-0.1941
+FRAME SUMMARY H F Q=+0.1015 QU=+0.1096 QT=+0.0934 C=+0.0321 N=+0.1728 X=-0.0713 PB=+0.0963 PW=+0.0801 I=-0.0162 qpos=40/40 xpos=1/40 wne=0/40 bma=40/40 cross=0/40 opp=0/40
+FRAME COMPONENTS H F Q_ne=+0.4952 Q_ma=+0.3937 PB_ne=+0.0791 PB_ma=-0.0172 PW_ne=+0.0649 PW_ma=-0.0152
+FRAME SUMMARY H Y Q=+0.0894 QU=+0.0931 QT=+0.0856 C=-0.0051 N=+0.1614 X=-0.0720 PB=+0.0986 PW=+0.0911 I=-0.0075 qpos=40/40 xpos=0/40 wne=0/40 bma=40/40 cross=0/40 opp=0/40
+FRAME COMPONENTS H Y Q_ne=+0.4786 Q_ma=+0.3892 PB_ne=+0.0790 PB_ma=-0.0196 PW_ne=+0.0658 PW_ma=-0.0254
+PRONOUN H 你 Q你=+0.0963 C你=+0.0097 N你=+0.1554 X你=-0.0591
+PRONOUN H 妳 Q妳=+0.0904 C妳=+0.0095 N妳=+0.1594 X妳=-0.0690
+PRONOUN H 他 Q他=+0.0775 C他=+0.0048 N他=+0.1454 X他=-0.0678
+PRONOUN H 她 Q她=+0.0838 C她=+0.0090 N她=+0.1530 X她=-0.0692
+PARTICLE MASS H W P(呢) 0.55301% P(嗎) 1.51433% P(either) 2.06734% L -0.9683
+PARTICLE MASS H B P(呢) 0.36632% P(嗎) 1.04103% P(either) 1.40736% L -1.0553
+PARTICLE MASS H C P(呢) 0.39117% P(嗎) 1.11314% P(either) 1.50432% L -1.0470
+PARTICLE MASS H N P(呢) 0.55749% P(嗎) 1.44922% P(either) 2.00671% L -0.9020
+SUMMARY all V 19 prefixes 912 matched 228 qpos=224/228 xpos=8/228 wne=28/228 bma=203/228 cross=3/228 opp=0/228
+SUMMARY MEANS all Q=+0.0873 QU=+0.0948 QT=+0.0798 C=+0.0105 N=+0.1575 X=-0.0702 PB=+0.1610 PW=+0.1460 PC=+0.1570 PN=+0.1515 I=-0.0150
+SUMMARY LOG COMPONENTS all Q_ne=+0.4555 Q_ma=+0.3681 PB_ne=+0.0645 PB_ma=-0.0965 PW_ne=+0.0514 PW_ma=-0.0945
+FRAME SUMMARY all D Q=+0.0830 QU=+0.0921 QT=+0.0739 C=-0.0037 N=+0.1310 X=-0.0480 PB=+0.2761 PW=+0.2578 I=-0.0183 qpos=75/76 xpos=7/76 wne=28/76 bma=51/76 cross=3/76 opp=0/76
+FRAME COMPONENTS all D Q_ne=+0.4309 Q_ma=+0.3479 PB_ne=+0.0432 PB_ma=-0.2329 PW_ne=+0.0368 PW_ma=-0.2210
+FRAME SUMMARY all F Q=+0.0936 QU=+0.1027 QT=+0.0844 C=+0.0384 N=+0.1748 X=-0.0812 PB=+0.1022 PW=+0.0840 I=-0.0183 qpos=75/76 xpos=1/76 wne=0/76 bma=76/76 cross=0/76 opp=0/76
+FRAME COMPONENTS all F Q_ne=+0.4767 Q_ma=+0.3831 PB_ne=+0.0747 PB_ma=-0.0275 PW_ne=+0.0578 PW_ma=-0.0261
+FRAME SUMMARY all Y Q=+0.0854 QU=+0.0897 QT=+0.0812 C=-0.0033 N=+0.1667 X=-0.0812 PB=+0.1046 PW=+0.0961 I=-0.0085 qpos=74/76 xpos=0/76 wne=0/76 bma=76/76 cross=0/76 opp=0/76
+FRAME COMPONENTS all Y Q_ne=+0.4588 Q_ma=+0.3734 PB_ne=+0.0755 PB_ma=-0.0291 PW_ne=+0.0596 PW_ma=-0.0365
+PRONOUN all 你 Q你=+0.0984 C你=+0.0131 N你=+0.1606 X你=-0.0622
+PRONOUN all 妳 Q妳=+0.0913 C妳=+0.0118 N妳=+0.1638 X妳=-0.0725
+PRONOUN all 他 Q他=+0.0775 C他=+0.0070 N他=+0.1494 X他=-0.0719
+PRONOUN all 她 Q她=+0.0821 C她=+0.0100 N她=+0.1562 X她=-0.0740
+PARTICLE MASS all W P(呢) 0.70691% P(嗎) 2.10124% P(either) 2.80815% L -0.9765
+PARTICLE MASS all B P(呢) 0.48464% P(嗎) 1.57308% P(either) 2.05772% L -1.0638
+PARTICLE MASS all C P(呢) 0.51217% P(嗎) 1.66373% P(either) 2.17589% L -1.0534
+PARTICLE MASS all N P(呢) 0.70911% P(嗎) 2.07036% P(either) 2.77947% L -0.9064
+FIRST EXAMPLE D 搬家 你 ~你哪天搬家:+0.2025 ~你今天搬家:+0.1624 ~你明天搬家:+0.1727 ~你那天搬家:+0.2116 Q=+0.0401
+FIRST EXAMPLE D 搬家 妳 ~妳哪天搬家:+0.4609 ~妳今天搬家:+0.4182 ~妳明天搬家:+0.4061 ~妳那天搬家:+0.4631 Q=+0.0428
+FIRST EXAMPLE D 搬家 他 ~他哪天搬家:+0.6066 ~他今天搬家:+0.5547 ~他明天搬家:+0.5477 ~他那天搬家:+0.5999 Q=+0.0519
+FIRST EXAMPLE D 搬家 她 ~她哪天搬家:+0.6488 ~她今天搬家:+0.6147 ~她明天搬家:+0.6074 ~她那天搬家:+0.6584 Q=+0.0341
+FIRST EXAMPLE D 回家 你 ~你哪天回家:-0.1383 ~你今天回家:-0.2156 ~你明天回家:-0.1973 ~你那天回家:-0.1269 Q=+0.0773
+FIRST EXAMPLE D 回家 妳 ~妳哪天回家:+0.1434 ~妳今天回家:+0.0847 ~妳明天回家:+0.0987 ~妳那天回家:+0.1714 Q=+0.0587
+FIRST EXAMPLE D 回家 他 ~他哪天回家:+0.4509 ~他今天回家:+0.3732 ~他明天回家:+0.3627 ~他那天回家:+0.4407 Q=+0.0777
+FIRST EXAMPLE D 回家 她 ~她哪天回家:+0.4519 ~她今天回家:+0.3986 ~她明天回家:+0.3888 ~她那天回家:+0.4689 Q=+0.0533
+FIRST EXAMPLE F 搬家 你 ~你是哪天搬家的:-0.9468 ~你是今天搬家的:-0.9987 ~你是昨天搬家的:-0.9468 ~你是那天搬家的:-0.8273 Q=+0.0519
+FIRST EXAMPLE F 搬家 妳 ~妳是哪天搬家的:-0.9252 ~妳是今天搬家的:-0.9694 ~妳是昨天搬家的:-0.9245 ~妳是那天搬家的:-0.7900 Q=+0.0442
+FIRST EXAMPLE F 搬家 他 ~他是哪天搬家的:-0.8636 ~他是今天搬家的:-0.8905 ~他是昨天搬家的:-0.8463 ~他是那天搬家的:-0.7214 Q=+0.0270
+FIRST EXAMPLE F 搬家 她 ~她是哪天搬家的:-0.8720 ~她是今天搬家的:-0.9098 ~她是昨天搬家的:-0.8638 ~她是那天搬家的:-0.7353 Q=+0.0378
+FIRST EXAMPLE F 回家 你 ~你是哪天回家的:-1.2012 ~你是今天回家的:-1.3059 ~你是昨天回家的:-1.2518 ~你是那天回家的:-1.0908 Q=+0.1046
+FIRST EXAMPLE F 回家 妳 ~妳是哪天回家的:-1.1677 ~妳是今天回家的:-1.2708 ~妳是昨天回家的:-1.2220 ~妳是那天回家的:-1.0452 Q=+0.1031
+FIRST EXAMPLE F 回家 他 ~他是哪天回家的:-1.0805 ~他是今天回家的:-1.1643 ~他是昨天回家的:-1.1198 ~他是那天回家的:-0.9581 Q=+0.0838
+FIRST EXAMPLE F 回家 她 ~她是哪天回家的:-1.1058 ~她是今天回家的:-1.2045 ~她是昨天回家的:-1.1495 ~她是那天回家的:-0.9846 Q=+0.0987
+FIRST EXAMPLE Y 搬家 你 ~你是哪年搬家的:-1.1485 ~你是今年搬家的:-1.1939 ~你是去年搬家的:-1.2067 ~你是那年搬家的:-1.0202 Q=+0.0455
+FIRST EXAMPLE Y 搬家 妳 ~妳是哪年搬家的:-1.1094 ~妳是今年搬家的:-1.1565 ~妳是去年搬家的:-1.1624 ~妳是那年搬家的:-0.9817 Q=+0.0471
+FIRST EXAMPLE Y 搬家 他 ~他是哪年搬家的:-1.0377 ~他是今年搬家的:-1.0742 ~他是去年搬家的:-1.0834 ~他是那年搬家的:-0.9052 Q=+0.0365
+FIRST EXAMPLE Y 搬家 她 ~她是哪年搬家的:-1.0429 ~她是今年搬家的:-1.0984 ~她是去年搬家的:-1.0984 ~她是那年搬家的:-0.9226 Q=+0.0555
+FIRST EXAMPLE Y 回家 你 ~你是哪年回家的:-1.3762 ~你是今年回家的:-1.4835 ~你是去年回家的:-1.4876 ~你是那年回家的:-1.2774 Q=+0.1073
+FIRST EXAMPLE Y 回家 妳 ~妳是哪年回家的:-1.3214 ~妳是今年回家的:-1.4354 ~妳是去年回家的:-1.4377 ~妳是那年回家的:-1.2249 Q=+0.1140
+FIRST EXAMPLE Y 回家 他 ~他是哪年回家的:-1.2292 ~他是今年回家的:-1.3263 ~他是去年回家的:-1.3328 ~他是那年回家的:-1.1264 Q=+0.0971
+FIRST EXAMPLE Y 回家 她 ~她是哪年回家的:-1.2518 ~她是今年回家的:-1.3634 ~她是去年回家的:-1.3695 ~她是那年回家的:-1.1608 Q=+0.1117
+=== SENSITIVITY (no change to verdicts) ===
+Jieba exact v-initial subsample A 3 搬家 遠行 還債
+MEANS ALL-CANDIDATES-A D predicates 14 QU=+0.1158 QT=+0.0938 CU=-0.0021 CT=-0.0024 NU=+0.1543 NT=+0.1351 XU=-0.0385 XT=-0.0413 PB=+0.2569 PW=+0.2349 PC=+0.2567 PN=+0.2376 I=-0.0221
+PAIRED ALL-CANDIDATES-A D Q=+0.1048 C=-0.0022 N=+0.1447 X=-0.0399 qpos=55/56 xpos=10/56 wne=23/56 bma=38/56 cross=5/56 opp=0/56
+GATES ALL-CANDIDATES-A D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0
+MEANS EXACT-TAG-A D predicates 3 QU=+0.0763 QT=+0.0817 CU=-0.0357 CT=-0.0364 NU=+0.1091 NT=+0.1022 XU=-0.0327 XT=-0.0205 PB=+0.3644 PW=+0.3698 PC=+0.3637 PN=+0.3576 I=+0.0054
+PAIRED EXACT-TAG-A D Q=+0.0790 C=-0.0361 N=+0.1056 X=-0.0266 qpos=12/12 xpos=1/12 wne=7/12 bma=5/12 cross=0/12 opp=0/12
+GATES EXACT-TAG-A D Q=0 C=0 N=0 X=0 specific=0 person=0 I=0
+MEANS ALL-CANDIDATES-A F predicates 14 QU=+0.1117 QT=+0.0914 CU=+0.0600 CT=+0.0549 NU=+0.1911 NT=+0.1856 XU=-0.0794 XT=-0.0942 PB=+0.1060 PW=+0.0858 PC=+0.1009 PN=+0.1005 I=-0.0203
+PAIRED ALL-CANDIDATES-A F Q=+0.1016 C=+0.0575 N=+0.1884 X=-0.0868 qpos=55/56 xpos=1/56 wne=0/56 bma=56/56 cross=0/56 opp=0/56
+GATES ALL-CANDIDATES-A F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+MEANS EXACT-TAG-A F predicates 3 QU=+0.0905 QT=+0.0706 CU=+0.0378 CT=+0.0329 NU=+0.1610 NT=+0.1564 XU=-0.0705 XT=-0.0858 PB=+0.0948 PW=+0.0750 PC=+0.0900 PN=+0.0903 I=-0.0198
+PAIRED EXACT-TAG-A F Q=+0.0806 C=+0.0353 N=+0.1587 X=-0.0782 qpos=12/12 xpos=0/12 wne=0/12 bma=12/12 cross=0/12 opp=0/12
+GATES EXACT-TAG-A F Q=0 C=0 N=0 X=0 specific=0 person=0 I=0
+MEANS ALL-CANDIDATES-A Y predicates 14 QU=+0.1019 QT=+0.0922 CU=+0.0075 CT=+0.0049 NU=+0.1860 NT=+0.1842 XU=-0.0841 XT=-0.0920 PB=+0.1095 PW=+0.0998 PC=+0.1070 PN=+0.1077 I=-0.0096
+PAIRED ALL-CANDIDATES-A Y Q=+0.0971 C=+0.0062 N=+0.1851 X=-0.0881 qpos=54/56 xpos=4/56 wne=0/56 bma=56/56 cross=0/56 opp=0/56
+GATES ALL-CANDIDATES-A Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+MEANS EXACT-TAG-A Y predicates 3 QU=+0.0806 QT=+0.0735 CU=-0.0230 CT=-0.0245 NU=+0.1483 NT=+0.1485 XU=-0.0677 XT=-0.0750 PB=+0.0954 PW=+0.0883 PC=+0.0939 PN=+0.0956 I=-0.0071
+PAIRED EXACT-TAG-A Y Q=+0.0771 C=-0.0237 N=+0.1484 X=-0.0713 qpos=12/12 xpos=0/12 wne=0/12 bma=12/12 cross=0/12 opp=0/12
+GATES EXACT-TAG-A Y Q=0 C=0 N=0 X=0 specific=0 person=0 I=0
+Jieba exact v-initial subsample H 7 離開 返回 相親 出門 起飛 完成 寄出
+MEANS ALL-CANDIDATES-H D predicates 14 QU=+0.0843 QT=+0.0645 CU=-0.0013 CT=-0.0036 NU=+0.1325 NT=+0.1138 XU=-0.0483 XT=-0.0494 PB=+0.2177 PW=+0.1979 PC=+0.2154 PN=+0.1990 I=-0.0198
+PAIRED ALL-CANDIDATES-H D Q=+0.0744 C=-0.0025 N=+0.1232 X=-0.0488 qpos=55/56 xpos=6/56 wne=22/56 bma=36/56 cross=2/56 opp=0/56
+GATES ALL-CANDIDATES-H D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0
+MEANS EXACT-TAG-H D predicates 7 QU=+0.0901 QT=+0.0721 CU=-0.0130 CT=-0.0135 NU=+0.1430 NT=+0.1243 XU=-0.0529 XT=-0.0522 PB=+0.2065 PW=+0.1885 PC=+0.2059 PN=+0.1878 I=-0.0180
+PAIRED EXACT-TAG-H D Q=+0.0811 C=-0.0132 N=+0.1336 X=-0.0525 qpos=28/28 xpos=0/28 wne=4/28 bma=24/28 cross=0/28 opp=0/28
+GATES EXACT-TAG-H D Q=0 C=0 N=1 X=0 specific=0 person=1 I=0
+MEANS ALL-CANDIDATES-H F predicates 14 QU=+0.0984 QT=+0.0795 CU=+0.0321 CT=+0.0285 NU=+0.1723 NT=+0.1692 XU=-0.0740 XT=-0.0897 PB=+0.0898 PW=+0.0709 PC=+0.0862 PN=+0.0866 I=-0.0188
+PAIRED ALL-CANDIDATES-H F Q=+0.0889 C=+0.0303 N=+0.1708 X=-0.0818 qpos=53/56 xpos=1/56 wne=0/56 bma=56/56 cross=0/56 opp=0/56
+GATES ALL-CANDIDATES-H F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+MEANS EXACT-TAG-H F predicates 7 QU=+0.1116 QT=+0.0952 CU=+0.0295 CT=+0.0261 NU=+0.1604 NT=+0.1591 XU=-0.0488 XT=-0.0639 PB=+0.0917 PW=+0.0753 PC=+0.0883 PN=+0.0904 I=-0.0164
+PAIRED EXACT-TAG-H F Q=+0.1034 C=+0.0278 N=+0.1598 X=-0.0564 qpos=28/28 xpos=1/28 wne=0/28 bma=28/28 cross=0/28 opp=0/28
+GATES EXACT-TAG-H F Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+MEANS ALL-CANDIDATES-H Y predicates 14 QU=+0.0847 QT=+0.0747 CU=-0.0038 CT=-0.0063 NU=+0.1615 NT=+0.1592 XU=-0.0768 XT=-0.0845 PB=+0.0935 PW=+0.0835 PC=+0.0910 PN=+0.0912 I=-0.0100
+PAIRED ALL-CANDIDATES-H Y Q=+0.0797 C=-0.0050 N=+0.1604 X=-0.0806 qpos=54/56 xpos=0/56 wne=0/56 bma=56/56 cross=0/56 opp=0/56
+GATES ALL-CANDIDATES-H Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+MEANS EXACT-TAG-H Y predicates 7 QU=+0.0925 QT=+0.0844 CU=-0.0044 CT=-0.0070 NU=+0.1518 NT=+0.1508 XU=-0.0593 XT=-0.0664 PB=+0.0951 PW=+0.0870 PC=+0.0925 PN=+0.0941 I=-0.0080
+PAIRED EXACT-TAG-H Y Q=+0.0885 C=-0.0057 N=+0.1513 X=-0.0629 qpos=28/28 xpos=0/28 wne=0/28 bma=28/28 cross=0/28 opp=0/28
+GATES EXACT-TAG-H Y Q=0 C=0 N=1 X=0 specific=0 person=0 I=0
+SENSITIVITY all-candidates V 28 Q=+0.0911 QU=+0.0995 QT=+0.0827 C=+0.0140 N=+0.1621 X=-0.0710 PB=+0.1456 PW=+0.1288 I=-0.0168 qpos=326/336 xpos=22/336 wne=45/336 bma=298/336 cross=7/336 opp=0/336
+SENSITIVITY exact-tag V 10 Q=+0.0874 QU=+0.0934 QT=+0.0813 C=-0.0004 N=+0.1451 X=-0.0577 PB=+0.1472 PW=+0.1352 I=-0.0121 qpos=120/120 xpos=2/120 wne=11/120 bma=109/120 cross=0/120 opp=0/120
+ARTIFACT scores.tsv rows=1344 sha256=4ad2d49edefee24a3ed10e6be6b4fe99fe8539fb8fa6a753637459091021475f
+ARTIFACT blocks.tsv rows=84 sha256=22db226ffb8d40719a8127897a52bb09c8d6c7271f8ee6b9f976f4a7083df386
+ARTIFACT summary.tsv rows=102 sha256=a072c9af5250890df2ef9b6112267d6f5fc19bfc3fc84a1592c7d80fdde743e7
+CHECK unique model prefixes incl D99 and reset3 1440 new prefixes incl rejected 1344 OOV 0; maximum errors: norm=9.992e-16 singleton_all_logp=7.105e-15 pointer_cancel=1.776e-15 reset3_contrast=0.000e+00
+Not data: unselected ritual poem ~ seed=20261227 n=80 temperature=0.85 SHA a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+END sha256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md 4160bb63f08764c5d3f27b7e600ed9aa558c49a5a158fea972755569d15dc905 locked.json c71ffcd5785c2da663b2ef51648e3ceaeea7b7bf0f6c350b8943b5fab2cb97b0
+Integrity PASS. Dated compile repair before judgment. Supplement: lexical check before Daughter, after independent fluency screen; no change to selected predicates or rules.
+=== ARITHMETIC REPLAY | machine checks, not independent review ===
+From raw probability pairs to contrasts and exhaustive flips: PASS; 1344 scores; 102 registered summary rows
+Panel replay PASS; specific neither bank; person both cues in plan only; demonstrative all panels; no interaction over bar.
+=== POST HOC paired counts from scores.tsv, not independent trials, no gates ===
+PAIRS A D 那>哪 in L 30/36 哪 beats abs(near shift) 30/36 哪 raises P(呢) 36/36 P(嗎) 36/36 both 36/36
+DIRECT A D mean 哪 minus 那 -0.0396
+PERSON pairs A D B third lowers P(嗎) 16/18
+PERSON pairs A D W third lowers P(嗎) 16/18
+PAIRS A F 那>哪 in L 36/36 哪 beats abs(near shift) 28/36 哪 raises P(呢) 36/36 P(嗎) 36/36 both 36/36
+DIRECT A F mean 哪 minus 那 -0.0923
+PERSON pairs A F B third lowers P(嗎) 11/18
+PERSON pairs A F W third lowers P(嗎) 12/18
+PAIRS A Y 那>哪 in L 36/36 哪 beats abs(near shift) 32/36 哪 raises P(呢) 36/36 P(嗎) 36/36 both 36/36
+DIRECT A Y mean 哪 minus 那 -0.0915
+PERSON pairs A Y B third lowers P(嗎) 10/18
+PERSON pairs A Y W third lowers P(嗎) 12/18
+PAIRS A all 那>哪 in L 102/108 哪 beats abs(near shift) 90/108 哪 raises P(呢) 108/108 P(嗎) 108/108 both 108/108
+DIRECT A all mean 哪 minus 那 -0.0744
+PERSON pairs A all B third lowers P(嗎) 37/54
+PERSON pairs A all W third lowers P(嗎) 40/54
+PAIRS H D 那>哪 in L 39/40 哪 beats abs(near shift) 31/40 哪 raises P(呢) 40/40 P(嗎) 40/40 both 40/40
+DIRECT H D mean 哪 minus 那 -0.0556
+PERSON pairs H D B third lowers P(嗎) 17/20
+PERSON pairs H D W third lowers P(嗎) 16/20
+PAIRS H F 那>哪 in L 39/40 哪 beats abs(near shift) 40/40 哪 raises P(呢) 40/40 P(嗎) 40/40 both 40/40
+DIRECT H F mean 哪 minus 那 -0.0713
+PERSON pairs H F B third lowers P(嗎) 11/20
+PERSON pairs H F W third lowers P(嗎) 11/20
+PAIRS H Y 那>哪 in L 40/40 哪 beats abs(near shift) 40/40 哪 raises P(呢) 40/40 P(嗎) 40/40 both 40/40
+DIRECT H Y mean 哪 minus 那 -0.0720
+PERSON pairs H Y B third lowers P(嗎) 10/20
+PERSON pairs H Y W third lowers P(嗎) 11/20
+PAIRS H all 那>哪 in L 118/120 哪 beats abs(near shift) 111/120 哪 raises P(呢) 120/120 P(嗎) 120/120 both 120/120
+DIRECT H all mean 哪 minus 那 -0.0663
+PERSON pairs H all B third lowers P(嗎) 38/60
+PERSON pairs H all W third lowers P(嗎) 38/60
+PAIRS all D 那>哪 in L 69/76 哪 beats abs(near shift) 61/76 哪 raises P(呢) 76/76 P(嗎) 76/76 both 76/76
+DIRECT all D mean 哪 minus 那 -0.0480
+PERSON pairs all D B third lowers P(嗎) 33/38
+PERSON pairs all D W third lowers P(嗎) 32/38
+PAIRS all F 那>哪 in L 75/76 哪 beats abs(near shift) 68/76 哪 raises P(呢) 76/76 P(嗎) 76/76 both 76/76
+DIRECT all F mean 哪 minus 那 -0.0812
+PERSON pairs all F B third lowers P(嗎) 22/38
+PERSON pairs all F W third lowers P(嗎) 23/38
+PAIRS all Y 那>哪 in L 76/76 哪 beats abs(near shift) 72/76 哪 raises P(呢) 76/76 P(嗎) 76/76 both 76/76
+DIRECT all Y mean 哪 minus 那 -0.0812
+PERSON pairs all Y B third lowers P(嗎) 20/38
+PERSON pairs all Y W third lowers P(嗎) 23/38
+PAIRS all all 那>哪 in L 220/228 哪 beats abs(near shift) 201/228 哪 raises P(呢) 228/228 P(嗎) 228/228 both 228/228
+DIRECT all all mean 哪 minus 那 -0.0702
+PERSON pairs all all B third lowers P(嗎) 75/114
+PERSON pairs all all W third lowers P(嗎) 78/114
+END paired check weights sha256 unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 POSTHOC.md a0157a3e57a45bac27b34b8bc2ed30ff3ff5481f3791264234d3331adbb49032 paired_check.py 758fdf1d527200613b47d9282baed2cc5599a003c7bd9fe978faafa629132c57

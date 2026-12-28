@@ -1,0 +1,50 @@
+D141-v verifier prereg SHA256 6f818f4a9942d9c87633ff18b891785401edccf2cb2df3d2c07066114ec19932 start weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D141 source PREREG.md f881e43973837c971b6d79410c420a1817578176743dda17f230db5e4495aa55
+D141 source analyze.py 4da1d39939c759ec6d8f11a41ea7ca4c126ef148bc4aa650b6535ba53f3cc53a
+D141 source brief.md 7ce7ebbf14f23cc0eec9b8e68c522a63a3bd5c654a7f06ec85943cc3a5b54f4a
+D141 source cells.tsv.gz edac1dada87e358d8df3359c91b1331cb150b85ffb628784d98cd56ea43c5700
+D141 source checks.py d9504d62cd2f34c2a4432da169794f67734764581d6dc4738c39e36635a4bccc
+D141 source controls.tsv 3d70a1a0a2d589f39921e622eb0a17c8bdea9fcf696785397f6c681835ccde5b
+D141 source design.py 3d6b70633aff27f3a5ad09bbdea4de534961da1d92b59cc65c2089be9eef2347
+D141 source followups.json ec12dcfd56bab0d05635cc9904bca71973f9558983aeee13122bc6dc00146419
+D141 source index_line.txt aabc9ddf3848d0061b9e85d75927e62f239da0cdef1e59203c2c714912ae34dd
+D141 source output.txt 934b87f52fecd78eadcf33745756153404b137f2e9f4601f87e7da58ef727c53
+D141 source poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+archive ../20261225-burn-D91/poems.jsonl.gz bac3d3b6e907ac813a3d3291fd44b9887891e960469cf10a0f261552edb1d7fe
+archive ../20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+Daughter stock 2.16.0+cpu cpu torch.float64 threads 1 nice 15
+D91 91000001..91000256: stock ~ plus 24 characters then ~. D53 53000001..53290000: 290000 stock lines; one draw required after suffix.
+C你愛 n 256 distinct histories 256 last seed 91000256
+C我愛 n 256 distinct histories 256 last seed 91000256
+C你也愛 n 256 distinct histories 256 last seed 91000256
+C我也愛 n 256 distinct histories 256 last seed 91000256
+C你疼 n 256 distinct histories 256 last seed 91000256
+C我疼 n 256 distinct histories 256 last seed 91000256
+N你愛 n 384 distinct histories 381 last seed 53008709
+N我愛 n 384 distinct histories 382 last seed 53001438
+N你也愛 n 384 distinct histories 380 last seed 53008624
+N我也愛 n 384 distinct histories 378 last seed 53001963
+N你疼 n 384 distinct histories 384 last seed 53221909
+N我疼 n 384 distinct histories 384 last seed 53076315
+N unique selected seeds 2012 overlap of natural 愛 sets 29
+stock generate 5/5 and poem.txt seed 20261227 identical "~月生來何歲？有一字何人？\n一字何共我？\n月。\n我來。\n我在聽見你了，來不來。\n我問你。\n我聽見你時愛。\n愛你。\n春來何人？\n有夢的一天。\n可給你。\n可給你。\n你"
+8.30s all selected + archive check seeds 2271 stock token mismatches 0 of 181680
+descriptor differences [2, 3, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127]
+bias 你−我 -0.28024
+TWR 0=你 1=我, 8 cells. Component lengths [[0.3245367399811993, 0.35555755729830035, 0.7990010376409182], [0.33978172350737096, 0.379123982509143, 0.7860825352638777]] first attention divisor 0.10262653636552906
+63 joint rotations seed 141001, max component length/total length/midpoint/delta Gram/pair-distance error 8.881784197001252e-16
+11.68s C你愛 N 256 stock vs bilinear reader max err 7.105427357601002e-15
+15.31s C我愛 N 256 stock vs bilinear reader max err 7.105427357601002e-15
+20.45s C你也愛 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+25.78s C我也愛 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+29.34s C你疼 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+33.09s C我疼 N 256 stock vs bilinear reader max err 7.993605777301127e-15
+39.85s N你愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+45.63s N我愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+54.47s N你也愛 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+61.96s N我也愛 N 384 stock vs bilinear reader max err 8.881784197001252e-15
+68.46s N你疼 N 384 stock vs bilinear reader max err 8.881784197001252e-15
+74.81s N我疼 N 384 stock vs bilinear reader max err 7.993605777301127e-15
+Real rows both modes 61440 rotated cell readouts both modes 774144 largest stock/bilinear error 8.881784197001252e-15
+end weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D141 files and both prereg locks unchanged
+74.81s REPLAY PASS

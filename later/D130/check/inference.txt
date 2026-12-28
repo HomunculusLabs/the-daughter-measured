@@ -1,0 +1,32 @@
+=== INFERENCE ===
+Whole-poem draw: B 2000 seed 13027, repeated sites travel together, includes poems with no sites. Intervals 99%, direct vs displayed rounding recorded below.
+my-source 你的 → 我的 P(名) 30.345% 39.761% N +9.416 +9.127 +9.698 S +10.633 +10.346 +10.927
+your-source 你的 → 我的 P(名) 25.604% 34.615% N +9.011 +8.743 +9.234 S +11.424 +11.140 +11.699
+pooled 你的 → 我的 P(名) 27.820% 37.020% N +9.200 +9.001 +9.385 S +11.054 +10.834 +11.278
+first 你的 → 我的 P(名) 25.853% 35.529% N +9.676 +9.334 +10.010 S +12.288 +11.900 +12.661
+no_prior_名 你的 → 我的 P(名) 25.806% 34.914% N +9.108 +8.832 +9.368 S +11.674 +11.372 +11.971
+unmatched = equal-source pronoun + histories +14.157 +9.213 +4.944 no prior 名 +9.108
+pooled O 77.440% 79.775% S 63.839% 74.893% wider S +10.146 log ratios 歌聲心月 +0.471504 +0.779092 +0.432157 +0.020448 P(月) shift +0.455
+Shapley pp O G S total +0.890 +3.481 +4.830 +9.200
+poem sign flips seed 13029, null vs +0.04, (pooled, plus source-normal checks) [(0, 0), (2000, 2000)] of 2000 scale only. Actual half widths NOGS 0.0019208413927222709 0.0016459072362539021 0.0016571104238188687 0.002224781320964306
+L0H0 V:O N S, K:S, V2:S +1.236 -0.592 -0.110 +0.053 -0.706
+L0H1 V:O N S, K:S, V2:S +3.096 +3.749 +3.974 +0.064 +3.099
+L1H0 V:O N S, K:S, V2:S -1.109 +3.968 +5.783 +0.224 +1.470
+L1H1 V:O N S, K:S, V2:S -1.070 -0.895 -0.560 +0.034 -0.350
+L1H0 V S inserted 我 gain then 你 loss +5.772 +5.794 U +1.798 VKU +7.862
+Exploratory strict punctuation only 。？！ and comma, not whitespace or ~, L1H0 V insert 我, loss inserting 你, and mirrored pp
++1.049 +0.943 +1.161
++0.926 +0.813 +1.045
++0.988 +0.879 +1.103
+L0H0.V -0.110 -0.158 -0.064 beat 2/64 signed call 0 99% lower vs other head, earlier slot: -4.021 -0.645
+L0H0.K +0.053 +0.001 +0.106 beat 64/64 signed call 0 99% lower vs other head, earlier slot: -0.063 -1.328
+L1H0.V +5.783 +5.688 +5.870 beat 64/64 signed call 1 99% lower vs other head, earlier slot: +5.124 +4.228
+L1H0.K +0.224 +0.215 +0.233 beat 59/64 signed call 0 99% lower vs other head, earlier slot: +0.181 -1.141
+L0H0 opening-only False mean intact-cut S O, remaining text S +15.073 -8.193 +12.764
+L1H0 opening-only False mean intact-cut S O, remaining text S +11.726 +3.531 +3.435
+brief semantics, all decimals match with supplied unit conversion: 67 direct single-rounding alternatives: [('+11.278', '+11.279'), ('+1.470', '+1.469'), ('+7.862', '+7.861')]
+index 27.820 37.020 +11.054 +5.783 +0.224 -0.110 and followup decimal checked
+Raw checks 1763 {'endpoints': 170, 'bootstraps': 330, 'site shares': 20, 'Shapley': 12, 'precision': 4, 'intervention': 480, 'mirror/source/sensitivity': 648, 'patch log ratios': 48, 'direction/control': 44, 'C contrasts': 6, 'C ratio': 1} max abs discrepancy to 6 places 4.995367117112577e-07
+A B C D [True, True, False, False] PARTIALLY SUPPORTED 2/4; all reported decision calls reproduced.
+weights and verifier registration final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 df254099e787d5e3807c49d9bf75047d7437e964c71004b3c6f2db34e17951ba
+STATISTICAL AUDIT PASS

@@ -1,0 +1,217 @@
+D39-repl daughter-eim1 runner-astra 20261225-burn-D39-repl original 20261224-wave5-D39 2026-12-25T22:09:28.294393-05:00
+start weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 13c5721848fc1119b4d3dba744eeef1f8c278447beb1208d972a19a8955758e2 analyze.py sha256 2399cffa9d44a9ccd8d6bd36034547888d9805455aa6a74da27feb4e44581637
+original D39 published output sha256 4628c43c438d353dc3c5309e462df301d657fb9d8f000c8b0a8a59f37ef0f0d3
+daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+CPU torch 2.16.0+cpu threads 1 nice 15 dtype torch.float64
+Deviation before model run: NumPy unavailable at import; torch.Generator instead of default_rng, unchanged seeds and procedure (deviations.md).
+Identical descriptors: ~。⏎？！ / ，␣ / 裏裡 characters= 9 of 384
+memory edit D descriptors only; disjoint from stock
+memory edit C bias only; disjoint from stock
+memory edit S input.word,output.word only; disjoint from stock
+memory edit avg input.word,output.word only; disjoint from stock
+
+PHASE 1 — replicate D39 anchor from weights, then compare text. Stock reader.
+anchor-stock stock generate exact 2/2; first seeds 3900001 3900002
+anchor-stock prompt=~ T=0.85 seeds 3900001..3902000 2000 poems x 80 = 160000 draws; uncompressed sha256 729499b6ee309699abe62a635da614642c2024304f0b53925aeae93fce637311
+anchor-noC stock generate exact 2/2; first seeds 3900001 3900002
+anchor-noC prompt=~ T=0.85 seeds 3900001..3902000 2000 poems x 80 = 160000 draws; uncompressed sha256 7b43e939c76ae0618348955009dbb050ec6d20fdf0b7ed860c063185c3b586d3
+anchor-stock corpus-intact.txt.gz file sha256 3845832c96243d963a57d750862deb67d368915f326ceb535c1dc9b5e0c86462 raw uncompressed bytes equal True decoded poem matches 2000/2000 token differences 0
+anchor-noC corpus-census.txt.gz file sha256 9b3c9b562344a667a99e6792844ab5c6768680450cc08996877f1208b60d2e5c raw uncompressed bytes equal True decoded poem matches 2000/2000 token differences 0
+anchor independent vs stock stock max |ΔlnP| 8.882e-15 max mass error 6.661e-16 positions 240
+anchor independent vs stock D max |ΔlnP| 5.329e-15 max mass error 5.551e-16 positions 240
+anchor independent vs stock C max |ΔlnP| 8.882e-15 max mass error 8.882e-16 positions 240
+anchor independent vs stock S max |ΔlnP| 1.243e-14 max mass error 6.661e-16 positions 240
+anchor independent vs stock avg max |ΔlnP| 1.066e-14 max mass error 6.661e-16 positions 240
+
+anchor N 2000 tokens 160000 T1 threshold 50.0%; T2/T3 threshold 1.5
+D 77524 48.452500% (48.5%)
+C 54650 34.156250% (34.2%)
+S 24820 15.512500% (15.5%)
+none 3006 1.878750% (1.9%)
+tie 0 0.000000% (0.0%)
+open 9187 S 1036 11.2768% (11.3%) D 2824 30.7391% (30.7%)
+late 116388 S 19725 16.9476% (16.9%) D 58520 50.2801% (50.3%)
+love 14705 S 125 0.8501% (0.9%) D 6879 46.7800% (46.8%)
+other 145295 S 24695 16.9965% (17.0%) D 70645 48.6218% (48.6%)
+tilde 7269 S 6494 89.3383% (89.3%) D 327 4.4986% (4.5%)
+nl 3589 S 2924 81.4712% (81.5%) D 117 3.2600% (3.3%)
+sign 45636 S 16281 35.6758% (35.7%) D 8786 19.2523% (19.3%)
+word 114364 S 8539 7.4665% (7.5%) D 68738 60.1046% (60.1%)
+opening C 5241 57.0480% signs hold 65.6% of S
+mean hurt D +1.0374727 (+1.037) nats
+mean hurt C +0.7760468 (+0.776) nats
+mean hurt S +0.5192521 (+0.519) nats
+avg twin cost on tilde +2.707246 (+2.707) nats
+avg twin cost on nl +2.525123 (+2.525) nats
+D at masked argmax 82318 51.4487% (51.4%) match emitted 45.6200%
+T2 0.665391 (0.67) T3 0.050013 (0.05)
+free 愛你 aini 3018 / 2000 = 1.509000 (1.509) per poem
+free 愛你 aini_Coff 6 / 2000 = 0.003000 (0.003) per poem
+free 愛你 reduction 99.8012%
+ANCHOR exact stock text PASS
+ANCHOR exact noC text PASS
+ANCHOR identical descriptor sets PASS
+ANCHOR ties=0 PASS
+ANCHOR T2=0.67 PASS
+ANCHOR T3=0.05 PASS
+ANCHOR twin cost +2.707 PASS
+ANCHOR D=48.5% PASS
+ANCHOR C=34.2% PASS
+ANCHOR S=15.5% PASS
+ANCHOR none=1.9% PASS
+ANCHOR open=9187 PASS
+ANCHOR late=116388 PASS
+ANCHOR love=14705 PASS
+ANCHOR tilde=7269 PASS
+ANCHOR nl=3589 PASS
+ANCHOR tilde S=89.3% PASS
+ANCHOR nl S=81.5% PASS
+ANCHOR aini=1.509 PASS
+ANCHOR aini_Coff=0.003 PASS
+ANCHOR checks 20/20
+PHASE 1 ANCHOR PASS
+
+POWER — cluster bootstrap shifted means; calibration on anchor only, 10000 replicates; seed 39177
+n 40 error pp [-2.64000, +2.73500] SE 1.39235
+n 40 center 48.5% classify below 0.2139 above 0.0013 undecided 0.7848
+n 40 center 50.0% classify below 0.0247 above 0.0245 undecided 0.9508
+n 40 center 51.5% classify below 0.0014 above 0.1777 undecided 0.8209
+n 4096 error pp [-0.26891, +0.27340] SE 0.13791
+n 4096 center 48.5% classify below 1.0000 above 0.0000 undecided 0.0000
+n 4096 center 50.0% classify below 0.0250 above 0.0250 undecided 0.9500
+n 4096 center 51.5% classify below 0.0000 above 1.0000 undecided 0.0000
+POWER gate PASS
+
+PHASE 2 — fresh seeds, own gate-factorized reader. 95% percentile intervals, 4000 draws, seed 39025.
+fresh-stock stock generate exact 2/2; first seeds 73952001 73952002
+fresh-stock prompt=~ T=0.85 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 e642f795a2a91d1b26fd70e59787a6341fe2618602cacb4807a7ef708eac13e0
+fresh-noC stock generate exact 2/2; first seeds 73952001 73952002
+fresh-noC prompt=~ T=0.85 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 0559b3e40dc911f1714f9879d4ea5f2d9090fe5b396e2741266638abf210105d
+fresh independent vs stock stock max |ΔlnP| 8.882e-15 max mass error 1.11e-15 positions 240
+fresh independent vs stock D max |ΔlnP| 4.885e-15 max mass error 4.441e-16 positions 240
+fresh independent vs stock C max |ΔlnP| 9.77e-15 max mass error 4.441e-16 positions 240
+fresh independent vs stock S max |ΔlnP| 7.994e-15 max mass error 4.441e-16 positions 240
+fresh independent vs stock avg max |ΔlnP| 8.882e-15 max mass error 5.551e-16 positions 240
+
+fresh N 4096 tokens 327680 T1 threshold 50.0%; T2/T3 threshold 1.5
+D 158762 48.450317% (48.5%)
+C 111725 34.095764% (34.1%)
+S 50876 15.526123% (15.5%)
+none 6317 1.927795% (1.9%)
+tie 0 0.000000% (0.0%)
+open 19133 S 2304 12.0420% (12.0%) D 5710 29.8437% (29.8%)
+late 236696 S 39996 16.8976% (16.9%) D 119241 50.3773% (50.4%)
+love 29498 S 218 0.7390% (0.7%) D 13600 46.1048% (46.1%)
+other 298182 S 50658 16.9890% (17.0%) D 145162 48.6823% (48.7%)
+tilde 15247 S 13711 89.9259% (89.9%) D 627 4.1123% (4.1%)
+nl 7014 S 5764 82.1785% (82.2%) D 177 2.5235% (2.5%)
+sign 93269 S 33228 35.6260% (35.6%) D 17752 19.0331% (19.0%)
+word 234411 S 17648 7.5287% (7.5%) D 141010 60.1550% (60.2%)
+opening C 10909 57.0167% signs hold 65.3% of S
+mean hurt D +1.0385437 (+1.039) nats
+mean hurt C +0.7775216 (+0.778) nats
+mean hurt S +0.5168033 (+0.517) nats
+avg twin cost on tilde +2.708002 (+2.708) nats
+avg twin cost on nl +2.516856 (+2.517) nats
+D at masked argmax 168665 51.4725% (51.5%) match emitted 45.5334%
+T2 0.712646 (0.71) T3 0.043501 (0.04)
+free 愛你 aini 5996 / 4096 = 1.463867 (1.464) per poem
+free 愛你 aini_Coff 11 / 4096 = 0.002686 (0.003) per poem
+free 愛你 reduction 99.8165%
+
+Fresh primary, percentages or ratios; differences in percentage points (pp)
+D % 48.4503 [48.1885, 48.7177]
+C % 34.0958 [33.8782, 34.3137]
+S % 15.5261 [15.3497, 15.7016]
+none % 1.9278 [1.8783, 1.9797]
+D minus C pp 14.3546 [13.9084, 14.8123]
+D minus S pp 32.9242 [32.5329, 33.3261]
+T2 open/late 0.7126 [0.6848, 0.7407]
+T3 愛+你/other 0.0435 [0.0373, 0.0498]
+D39 T1/T2/T3 False False False passes 0/3
+tilde self % 89.9259 [89.2617, 90.5331]
+nl self % 82.1785 [81.0857, 83.2468]
+sign self % 35.6260 [35.2720, 35.9779]
+word self % 7.5287 [7.3599, 7.6965]
+S fraction in signs % 65.3117 [64.6838, 65.9236]
+word dictionary % 60.1550 [59.8729, 60.4336]
+tilde twin cost nats 2.7080 [2.6828, 2.7334]
+free stock 愛你/poem 1.463867 [1.414789, 1.514160]
+free noC 愛你/poem 0.002686 [0.001221, 0.004395]
+free 愛你 reduction % 99.8165 [99.6988, 99.9166]
+REPLICATION D>C>S, below 50.0% PASS
+REPLICATION D upper <50.0% PASS
+REPLICATION D>C lower PASS
+REPLICATION D>S lower PASS
+REPLICATION T2 upper <1 PASS
+REPLICATION T3 upper <1 PASS
+REPLICATION tilde S within 4 pp PASS
+REPLICATION newline S within 4 pp PASS
+REPLICATION tilde twin cost >2 PASS
+REPLICATION free 愛你 reduction >95% PASS
+REPLICATION adequate power PASS
+REPLICATION D within 1 pp PASS
+REPLICATION C within 1 pp PASS
+REPLICATION S within 1 pp PASS
+REPLICATION checks 14/14
+Primary replication decision (pending final gates) REPLICATED
+
+Control: unrelated targets, rotated one poem within each 64 at each step, unchanged marginals
+shifted D C S nobody ties % 10.4593 70.2643 6.8570 12.4194 0.0000
+shifted rank and nonmajority alone pass False coincident labels (same character) % 5.3461
+real minus shifted D pp (block bootstrap) 37.9910 [37.6757, 38.3167]
+real minus shifted D hurt nats (block bootstrap) 2.0816 [2.0719, 2.0910]
+mean shifted D hurt nats -1.04308
+specificity (not replication gate) PASS
+
+Target choice: on T=0.85 histories, expectation sums all permitted candidates. Same raw ablations.
+argmax D % 51.4725 [51.1291, 51.8152]
+expected D %, T=0.85 on stock 48.5331 [48.3165, 48.7479]
+realized minus expected pp -0.0828 [-0.2172, 0.0573]
+argmax minus expected stock pp 2.9394 [2.7741, 3.1021]
+expected D %, T=0.50 on stock 50.8649 [50.5789, 51.1504]
+draw calibration within 0.5 pp True argmax >50 and expected stock <50 True
+
+Temperature secondary, paired seeds: T=0.50 free
+cold-stock stock generate exact 2/2; first seeds 73952001 73952002
+cold-stock prompt=~ T=0.50 seeds 73952001..73956096 4096 poems x 80 = 327680 draws; uncompressed sha256 4c2123021ed3fbb6faa5fe4895b5c7a554d051a053469ce777cdadcdad822e6a
+cold independent vs stock stock max |ΔlnP| 8.882e-15 max mass error 5.551e-16 positions 240
+cold independent vs stock D max |ΔlnP| 7.105e-15 max mass error 4.441e-16 positions 240
+cold independent vs stock C max |ΔlnP| 7.105e-15 max mass error 4.441e-16 positions 240
+cold independent vs stock S max |ΔlnP| 8.882e-15 max mass error 5.551e-16 positions 240
+cold independent vs stock avg max |ΔlnP| 1.243e-14 max mass error 6.661e-16 positions 240
+
+cold N 4096 tokens 327680 T1 threshold 50.0%; T2/T3 threshold 1.5
+D 228790 69.821167% (69.8%)
+C 54820 16.729736% (16.7%)
+S 42440 12.951660% (13.0%)
+none 1630 0.497437% (0.5%)
+tie 0 0.000000% (0.0%)
+open 20357 S 611 3.0014% (3.0%) D 5377 26.4135% (26.4%)
+late 232970 S 34879 14.9715% (15.0%) D 172122 73.8816% (73.9%)
+love 30133 S 52 0.1726% (0.2%) D 21701 72.0174% (72.0%)
+other 297547 S 42388 14.2458% (14.2%) D 207089 69.5988% (69.6%)
+tilde 16438 S 15056 91.5927% (91.6%) D 1240 7.5435% (7.5%)
+nl 4983 S 4598 92.2737% (92.3%) D 119 2.3881% (2.4%)
+sign 97099 S 34270 35.2939% (35.3%) D 44070 45.3867% (45.4%)
+word 230581 S 8170 3.5432% (3.5%) D 184720 80.1107% (80.1%)
+opening C 14359 70.5359% signs hold 80.7% of S
+mean hurt D +1.0405420 (+1.041) nats
+mean hurt C +0.5236524 (+0.524) nats
+mean hurt S +0.3686955 (+0.369) nats
+avg twin cost on tilde +2.654351 (+2.654) nats
+avg twin cost on nl +2.578537 (+2.579) nats
+D at masked argmax 237997 72.6309% (72.6%) match emitted 82.1573%
+T2 0.200476 (0.20) T3 0.012114 (0.01)
+free 愛你 aini 9579 / 4096 = 2.338623 (2.339) per poem
+choice pp 2.3318 [2.2437, 2.4231]
+history pp 19.0385 [18.5853, 19.4779]
+total pp 21.3703 [20.9412, 21.7727]
+coldE % 69.9034 [69.5276, 70.2785]
+coldD % 69.8212 [69.4326, 70.2143]
+observed_change pp 21.3708 [20.9149, 21.8100]
+choice + history = total expected shift; maximum bootstrap gap pp 9.33e-14
+Stock poem seed 20261225 T=0.85 ~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。␣我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+unchanged in-memory stock vs fresh load 31 tensors
+end weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 13c5721848fc1119b4d3dba744eeef1f8c278447beb1208d972a19a8955758e2 analyze.py sha256 2399cffa9d44a9ccd8d6bd36034547888d9805455aa6a74da27feb4e44581637
+VERDICT REPLICATED elapsed seconds 1826.9

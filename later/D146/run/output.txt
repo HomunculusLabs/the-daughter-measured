@@ -1,0 +1,234 @@
+START 2026-12-27T12:34:20-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 f3758107ab2d2f563b2a28d52f5a1905ef05f7e36438e94052d88c8f44af5138 analyze.py sha256 64165b71db95115176bc372c0e64c4ec684a8800e97419e10f30b67cd1680a69
+D146, D39 & D96 | CPU 2.16.0+cpu threads 1 nice 15 tensors 31
+planning from D39-repl: projected 95% halfwidth 0.4321 pp, projected power >0.99 for a 1.5 pp departure at marginal 99%; see size.py
+D shape 128 x 384; rank 128, orthogonal complement dimension 256, min singular 0.0377029993, basis/Q/SVD/idempotence max error 3.33e-14
+exact identical descriptor group ~。⏎？！ ids [0, 2, 6, 18, 90] pair max 0.0
+input minimum norm stationarity, independent joint shift and P linear/orthogonal max error 4.47e-14; joint norm² 67.1056893→58.8506066 saved=12.301614%
+  R input ||K||F=13.85507643 ||S||F=7.31406310 K·S=16.759293513 K²/T²=0.6880960 pair_err=2.78e-17 S_low_max=0 bitwise_total=True ordinary_total_err=0
+  N input ||K||F=14.34149356 ||S||F=6.66351273 K·S=14.448204679 K²/T²=0.7372588 pair_err=1.39e-17 S_low_max=1.39e-17 bitwise_total=True ordinary_total_err=3.61e-16
+  P input ||K||F=15.45555706 ||S||F=6.33269333 K·S=0.000000000 K²/T²=0.8562499 pair_err=5.15e-15 S_low_max=1.39e-17 bitwise_total=True ordinary_total_err=5.07e-15
+  pair input ~。 norm=0.86705142
+  pair input ~⏎ norm=0.71225196
+  pair input 。⏎ norm=0.87277427
+  pair input ~？ norm=0.89974378
+  pair input 。？ norm=0.51997056
+  pair input ⏎？ norm=0.89822902
+  pair input ~！ norm=0.80559218
+  pair input 。！ norm=0.56048273
+  pair input ⏎！ norm=0.77425756
+  pair input ？！ norm=0.53324521
+output minimum norm stationarity, independent joint shift and P linear/orthogonal max error 3.43e-14; joint norm² 53.3310657→48.4378475 saved=9.175174%
+  R output ||K||F=11.55397637 ||S||F=6.72820277 K·S=19.560384726 K²/T²=0.6126859 pair_err=1.39e-17 S_low_max=0 bitwise_total=True ordinary_total_err=0
+  N output ||K||F=12.60391238 ||S||F=6.15227197 K·S=10.587397076 K²/T²=0.7290977 pair_err=2.78e-17 S_low_max=1.39e-17 bitwise_total=True ordinary_total_err=2.5e-16
+  P output ||K||F=13.53687430 ||S||F=5.88531104 K·S=0.000000000 K²/T²=0.8410305 pair_err=3.77e-15 S_low_max=6.94e-18 bitwise_total=True ordinary_total_err=3.41e-15
+  pair output ~。 norm=0.84762990
+  pair output ~⏎ norm=0.55432339
+  pair output 。⏎ norm=0.81376861
+  pair output ~？ norm=0.88876504
+  pair output 。？ norm=0.66359904
+  pair output ⏎？ norm=0.79321993
+  pair output ~！ norm=0.88362724
+  pair output 。！ norm=0.56149664
+  pair output ⏎！ norm=0.78324203
+  pair output ？！ norm=0.77891559
+N combined saved joint squared norm 10.917183%
+fresh stock: 1536 poems x 80 draws = 122880 targets; seeds 146827001..146828536, prompt ~, T=0.85 ＊ blocked. raw stock scoring T=1, ＊ included, copy on
+fast writer vs stock generate: first and last two seeds 4/4 exact; growing-page check max abs log error 1.07e-14; corpus UTF8 ⏎=newline ␣=space sha256 18e9b6c6d7938bf0ad58ec4394316c54d3e7a1bfa8ece4e88c9d8ec1ba07e502
+BEFORE ABLATION R bitwise exact stock log probabilities 47185920/47185920, max |ΔlnP|=0; ordinary independent reconstruction max |ΔlnP|=0, top changes=0
+BEFORE ABLATION N bitwise exact stock log probabilities 47185920/47185920, max |ΔlnP|=0; ordinary independent reconstruction max |ΔlnP|=1.066e-14, top changes=0
+BEFORE ABLATION P bitwise exact stock log probabilities 47185920/47185920, max |ΔlnP|=0; ordinary independent reconstruction max |ΔlnP|=1.172e-13, top changes=0
+STOCK GATES PASSED. Now forming edits. All effective edits share unchanged stock W including bias.
+matched input global Frobenius=6.33269333; per-column common Frobenius=6.29168386, min=0.16048145 max=0.54196742
+matched output global Frobenius=5.88531104; per-column common Frobenius=5.78770602, min=0.04140421 max=0.53993057
+full and size-matched effective edit max dose error 1.11e-16
+center R max table discrepancy 5.55e-17
+center N max table discrepancy 5.55e-17
+center P max table discrepancy 2.84e-15
+center perturbation Frobenius in/out 1.07279862 1.08293012 19 signed shams: Gram/zero-sum/column error max 1.8e-16
+all raw log-probabilities census independent max error 1.4211e-14
+all raw log-probabilities center.R independent max error 8.8818e-15
+all raw log-probabilities center.N independent max error 1.0658e-14
+all raw log-probabilities center.P independent max error 5.862e-14
+R full K and S cuts bitwise identical to native zero paths on all fresh prefixes
+ledger: counts & loss sums per poem; n columns 719
+poem_stats.tsv sha256 c43642e4f5f682aa0b835e7e8b057f44d1aa876f63657d66b8111da574b0aa01
+top eligible emitted 55817 45.4240%
+
+D146 | D96 coordinates x D39 vote | tables R=released N=minimum-joint-norm P=orthogonal projection
+99% marginal whole-poem paired percentile intervals, 5000 resamples seed 146010. Fractions in % except ratios. K dictionary / C benchmark census / S self / O nobody / T tie. Positive wins only, tie band 1e-9.
+N per group: all=122880 five=30849 rest=92031 seven=34937 words=87943 ~=5538 。=21489 ⏎=2875 ？=858 ！=89 ，=2471 ␣=1617 open=7003 late=89540 love=11295 nonlove=111585
+
+MODE full emitted targets
+full.R K=59628(48.5254%) C=41844(34.0527%) S=19113(15.5542%) O=2295(1.8677%) T=0(0.0000%)
+full.R K 48.5254% [47.9785, 49.0951] C 34.0527% [33.6206, 34.5191] S 15.5542% [15.1636, 15.9416] K−C pp 14.4727 [13.5432, 15.4020] K−S pp 32.9712 [32.1313, 33.8118] bar 50.0% below
+full.R S% five 36.0692 [35.2468, 36.8608] rest 8.6775 [8.3009, 9.1065] ratio 4.1566 [3.9340, 4.3737] ~ 89.3102 [87.8109, 90.6568] ⏎ 81.4261 [78.9576, 83.7203]
+full.R S% of seven 35.9132 [35.1361, 36.6436] of words 7.4662 [7.1230, 7.8671] seven hold % of S 65.6464 [64.1784, 66.9951] five hold % of S 58.2169 [56.6155, 59.7349]
+full.R mean hurt nats K 1.032601 [1.020694, 1.043900] C 0.774400 [0.765064, 0.783330] S 0.513176 [0.502008, 0.524308] K−S 0.519425 [0.506471, 0.531665]
+full.R mean five hurt nats K 0.294224 [0.279618, 0.308876] S 0.932074 [0.911961, 0.952613]
+full.R open / late S 0.6974 [0.6368, 0.7634] 愛你 / rest S 0.0457 [0.0330, 0.0594] original ratio bar 1.5
+full.R point T1 K >=50%: False K largest: True
+full.R group five n 30849 K/C/S % 18.3734 44.4326 36.0692 S % CI 36.0692 [35.2468, 36.8608] K/C/S cost 0.294224 0.973457 0.932074
+full.R group rest n 92031 K/C/S % 58.6324 30.5734 8.6775 S % CI 8.6775 [8.3009, 9.1065] K/C/S cost 1.280107 0.707676 0.372761
+full.R group seven n 34937 K/C/S % 18.9341 44.0250 35.9132 S % CI 35.9132 [35.1361, 36.6436] K/C/S cost 0.325196 0.960319 0.951232
+full.R group words n 87943 K/C/S % 60.2811 30.0911 7.4662 S % CI 7.4662 [7.1230, 7.8671] K/C/S cost 1.313631 0.700540 0.339150
+full.R group ~ n 5538 K/C/S % 4.6948 5.4171 89.3102 S % CI 89.3102 [87.8109, 90.6568] K/C/S cost 0.614824 1.068775 2.528655
+full.R group 。 n 21489 K/C/S % 22.6441 59.7748 16.3153 S % CI 16.3153 [15.3842, 17.3389] K/C/S cost 0.120897 1.047532 0.326024
+full.R group ⏎ n 2875 K/C/S % 2.7826 14.7826 81.4261 S % CI 81.4261 [78.9576, 83.7203] K/C/S cost 0.645831 0.476806 2.313234
+full.R group ？ n 858 K/C/S % 48.4848 15.8508 34.6154 S % CI 34.6154 [30.4203, 39.0750] K/C/S cost 1.275962 0.336491 1.158053
+full.R group ！ n 89 K/C/S % 51.6854 1.1236 41.5730 S % CI 41.5730 [29.5773, 54.6512] K/C/S cost 1.372255 -0.658914 1.121070
+full.R group ， n 2471 K/C/S % 25.8600 62.6872 9.9555 S % CI 9.9555 [8.3022, 11.6041] K/C/S cost 0.304734 1.149096 0.460569
+full.R group ␣ n 1617 K/C/S % 19.0476 7.7304 72.6036 S % CI 72.6036 [68.5252, 76.4921] K/C/S cost 0.947349 0.421208 2.066514
+full.R K vs S, no census vote K=80897(65.8341%) C=0(0.0000%) S=31656(25.7617%) O=10327(8.4041%) T=0(0.0000%) K % 65.8341 [65.3515, 66.2834] S% five/rest/~ /⏎ 60.9355 13.9714 90.3214 90.6783
+full.R eligible top-1 K=63241(51.4657%) C=39691(32.3006%) S=19682(16.0173%) O=266(0.2165%) T=0(0.0000%) K % 51.4657 [50.7283, 52.1476]
+full.R mismatched K=12494(10.1676%) C=87018(70.8154%) S=8459(6.8840%) O=14909(12.1330%) T=0(0.0000%) S% five/rest/~ /⏎ 9.5757 5.9817 17.8404 10.7130 K/C/S cost -1.049494 0.909862 -0.522029
+full.N K=62933(51.2150%) C=38683(31.4803%) S=19353(15.7495%) O=1911(1.5552%) T=0(0.0000%)
+full.N K 51.2150% [50.6722, 51.7497] C 31.4803% [31.0628, 31.9092] S 15.7495% [15.3629, 16.1287] K−C pp 19.7347 [18.8216, 20.6283] K−S pp 35.4655 [34.6557, 36.2761] bar 50.0% above
+full.N S% five 40.1407 [39.2916, 40.9628] rest 7.5735 [7.2412, 7.9344] ratio 5.3001 [5.0348, 5.5650] ~ 89.4727 [87.9842, 90.8727] ⏎ 81.9478 [79.5073, 84.2461]
+full.N S% of seven 38.3977 [37.5901, 39.2131] of words 6.7521 [6.4317, 7.1111] seven hold % of S 69.3174 [67.9603, 70.5570] five hold % of S 63.9849 [62.5330, 65.2870]
+full.N mean hurt nats K 1.177280 [1.164674, 1.189837] C 0.774400 [0.765064, 0.783330] S 0.542822 [0.531949, 0.553789] K−S 0.634458 [0.621465, 0.647373]
+full.N mean five hurt nats K 0.202664 [0.185341, 0.220300] S 1.020848 [1.000461, 1.041138]
+full.N open / late S 0.8588 [0.7927, 0.9297] 愛你 / rest S 0.0549 [0.0402, 0.0702] original ratio bar 1.5
+full.N point T1 K >=50%: True K largest: True
+full.N group five n 30849 K/C/S % 14.9989 43.7226 40.1407 S % CI 40.1407 [39.2916, 40.9628] K/C/S cost 0.202664 0.973457 1.020848
+full.N group rest n 92031 K/C/S % 63.3547 27.3766 7.5735 S % CI 7.5735 [7.2412, 7.9344] K/C/S cost 1.503974 0.707676 0.382587
+full.N group seven n 34937 K/C/S % 17.5287 42.9945 38.3977 S % CI 38.3977 [37.5901, 39.2131] K/C/S cost 0.265726 0.960319 1.018146
+full.N group words n 87943 K/C/S % 64.5975 26.9061 6.7521 S % CI 6.7521 [6.4317, 7.1111] K/C/S cost 1.539412 0.700540 0.353991
+full.N group ~ n 5538 K/C/S % 4.6948 5.3088 89.4727 S % CI 89.4727 [87.9842, 90.8727] K/C/S cost 0.719865 1.068775 2.571538
+full.N group 。 n 21489 K/C/S % 17.6649 58.9418 22.0764 S % CI 22.0764 [21.0376, 23.1564] K/C/S cost -0.070017 1.047532 0.437049
+full.N group ⏎ n 2875 K/C/S % 2.8870 14.1565 81.9478 S % CI 81.9478 [79.5073, 84.2461] K/C/S cost 0.829953 0.476806 2.339718
+full.N group ？ n 858 K/C/S % 51.6317 13.9860 33.5664 S % CI 33.5664 [29.3123, 37.8976] K/C/S cost 1.452284 0.336491 1.192068
+full.N group ！ n 89 K/C/S % 50.5618 1.1236 44.9438 S % CI 44.9438 [32.9411, 58.3333] K/C/S cost 1.547985 -0.658914 1.232821
+full.N group ， n 2471 K/C/S % 28.3691 56.8191 14.0834 S % CI 14.0834 [12.1842, 16.0249] K/C/S cost 0.327520 1.149096 0.588458
+full.N group ␣ n 1617 K/C/S % 49.2270 7.9777 42.3006 S % CI 42.3006 [38.1499, 46.4544] K/C/S cost 1.374388 0.421208 1.623214
+full.N K vs S, no census vote K=80798(65.7536%) C=0(0.0000%) S=33200(27.0182%) O=8882(7.2282%) T=0(0.0000%) K % 65.7536 [65.2889, 66.2150] S% five/rest/~ /⏎ 69.5258 12.7696 90.5742 91.1304
+full.N eligible top-1 K=66009(53.7183%) C=36426(29.6436%) S=20222(16.4567%) O=223(0.1815%) T=0(0.0000%) K % 53.7183 [52.9874, 54.4157]
+full.N mismatched K=13698(11.1475%) C=84747(68.9673%) S=10615(8.6385%) O=13820(11.2467%) T=0(0.0000%) S% five/rest/~ /⏎ 11.7962 7.5801 18.5807 11.3391 K/C/S cost -1.057447 0.909862 -0.472317
+full.P K=66099(53.7915%) C=37243(30.3084%) S=17779(14.4686%) O=1759(1.4315%) T=0(0.0000%)
+full.P K 53.7915% [53.2438, 54.3262] C 30.3084% [29.8828, 30.7414] S 14.4686% [14.0893, 14.8552] K−C pp 23.4831 [22.5505, 24.4019] K−S pp 39.3229 [38.4635, 40.1465] bar 50.0% above
+full.P S% five 40.3546 [39.5174, 41.1483] rest 5.7915 [5.5117, 6.1320] ratio 6.9679 [6.5469, 7.3666] ~ 87.7934 [86.2593, 89.2348] ⏎ 80.9391 [78.3606, 83.1973]
+full.P S% of seven 37.9369 [37.0944, 38.7473] of words 5.1454 [4.8628, 5.4888] seven hold % of S 74.5486 [73.1000, 75.8244] five hold % of S 70.0208 [68.5164, 71.3341]
+full.P mean hurt nats K 1.307235 [1.293604, 1.320623] C 0.774400 [0.765064, 0.783330] S 0.491822 [0.481308, 0.502329] K−S 0.815413 [0.801267, 0.828908]
+full.P mean five hurt nats K 0.297764 [0.277765, 0.317366] S 1.062432 [1.042340, 1.083028]
+full.P open / late S 0.8425 [0.7746, 0.9139] 愛你 / rest S 0.0234 [0.0143, 0.0337] original ratio bar 1.5
+full.P point T1 K >=50%: True K largest: True
+full.P group five n 30849 K/C/S % 16.5710 42.1375 40.3546 S % CI 40.3546 [39.5174, 41.1483] K/C/S cost 0.297764 0.973457 1.062432
+full.P group rest n 92031 K/C/S % 66.2679 26.3433 5.7915 S % CI 5.7915 [5.5117, 6.1320] K/C/S cost 1.645612 0.707676 0.300552
+full.P group seven n 34937 K/C/S % 19.7212 41.4460 37.9369 S % CI 37.9369 [37.0944, 38.7473] K/C/S cost 0.389107 0.960319 1.047112
+full.P group words n 87943 K/C/S % 67.3266 25.8838 5.1454 S % CI 5.1454 [4.8628, 5.4888] K/C/S cost 1.671979 0.700540 0.271223
+full.P group ~ n 5538 K/C/S % 6.5728 5.1101 87.7934 S % CI 87.7934 [86.2593, 89.2348] K/C/S cost 1.069201 1.068775 2.585871
+full.P group 。 n 21489 K/C/S % 18.9167 56.7593 23.2724 S % CI 23.2724 [22.2607, 24.3299] K/C/S cost -0.068936 1.047532 0.487217
+full.P group ⏎ n 2875 K/C/S % 4.4174 13.6348 80.9391 S % CI 80.9391 [78.3606, 83.1973] K/C/S cost 1.084933 0.476806 2.385408
+full.P group ？ n 858 K/C/S % 59.2075 14.6853 25.8741 S % CI 25.8741 [22.1975, 30.0962] K/C/S cost 1.718937 0.336491 1.187275
+full.P group ！ n 89 K/C/S % 53.9326 1.1236 41.5730 S % CI 41.5730 [29.2925, 55.0732] K/C/S cost 1.706029 -0.658914 1.212189
+full.P group ， n 2471 K/C/S % 33.1445 54.7147 11.4933 S % CI 11.4933 [9.7480, 13.3037] K/C/S cost 0.592745 1.149096 0.575437
+full.P group ␣ n 1617 K/C/S % 59.3074 7.9777 32.2202 S % CI 32.2202 [29.0804, 35.6710] K/C/S cost 1.820557 0.421208 1.475607
+full.P K vs S, no census vote K=83504(67.9557%) C=0(0.0000%) S=30997(25.2254%) O=8379(6.8188%) T=0(0.0000%) K % 67.9557 [67.4764, 68.4221] S% five/rest/~ /⏎ 69.7916 10.2868 88.9130 89.4957
+full.P eligible top-1 K=68765(55.9611%) C=34656(28.2031%) S=19299(15.7056%) O=160(0.1302%) T=0(0.0000%) K % 55.9611 [55.2042, 56.6700]
+full.P mismatched K=14492(11.7936%) C=83938(68.3089%) S=11105(9.0373%) O=13345(10.8602%) T=0(0.0000%) S% five/rest/~ /⏎ 12.5482 7.8604 18.9057 11.4087 K/C/S cost -1.086105 0.909862 -0.416737
+full R→N flips 10871 8.8468% [8.5864, 9.1252] five flips 9.6113% [9.1661, 10.0567] ΔK pp 2.6896 [2.4251, 2.9761] ΔS pp 0.1953 [-0.0016, 0.3931]
+full R→N label flow KCSOT rows to KCSOT cols [[56918, 1340, 1266, 104, 0], [3142, 37100, 1602, 0, 0], [2472, 243, 16291, 107, 0], [401, 0, 194, 1700, 0], [0, 0, 0, 0, 0]]
+full R→P flips 14460 11.7676% [11.4917, 12.0711] five flips 12.3797% [11.8457, 12.9036] ΔK pp 5.2661 [4.9715, 5.5762] ΔS pp -1.0856 [-1.3208, -0.8529]
+full R→P label flow KCSOT rows to KCSOT cols [[57019, 1419, 1033, 157, 0], [4322, 35499, 2023, 0, 0], [4268, 325, 14410, 110, 0], [490, 0, 313, 1492, 0], [0, 0, 0, 0, 0]]
+full N→P flips 7254 5.9033% [5.7145, 6.0905] five flips 5.9905% [5.6053, 6.3730] ΔK pp 2.5765 [2.4080, 2.7393] ΔS pp -1.2809 [-1.4266, -1.1320]
+full N→P label flow KCSOT rows to KCSOT cols [[61608, 875, 323, 127, 0], [1888, 35976, 819, 0, 0], [2431, 392, 16470, 60, 0], [172, 0, 167, 1572, 0], [0, 0, 0, 0, 0]]
+
+MODE global emitted targets
+global.R K=22259(18.1144%) C=66217(53.8875%) S=29879(24.3156%) O=4525(3.6825%) T=0(0.0000%)
+global.R K 18.1144% [17.7002, 18.5303] C 53.8875% [53.3756, 54.3685] S 24.3156% [23.8786, 24.7404] K−C pp -35.7731 [-36.5658, -34.9626] K−S pp -6.2012 [-6.9385, -5.4687] bar 50.0% below
+global.R S% five 37.0417 [36.1722, 37.8680] rest 20.0498 [19.5615, 20.5695] ratio 1.8475 [1.7785, 1.9126] ~ 90.9715 [89.6472, 92.2454] ⏎ 78.4000 [75.8756, 80.6750]
+global.R S% of seven 37.6106 [36.7821, 38.3833] of words 19.0339 [18.5693, 19.5264] seven hold % of S 43.9774 [42.8228, 45.0678] five hold % of S 38.2443 [37.0354, 39.3726]
+global.R mean hurt nats K 0.246407 [0.241725, 0.250982] C 0.774400 [0.765064, 0.783330] S 0.400324 [0.391288, 0.409266] K−S -0.153917 [-0.162795, -0.145284]
+global.R mean five hurt nats K -0.122828 [-0.128714, -0.116935] S 0.761860 [0.745149, 0.778568]
+global.R open / late S 0.7531 [0.7035, 0.8042] 愛你 / rest S 0.0793 [0.0643, 0.0962] original ratio bar 1.5
+global.R K vs S, no census vote K=52352(42.6042%) C=0(0.0000%) S=54966(44.7314%) O=15562(12.6644%) T=0(0.0000%) K % 42.6042 [42.1322, 43.0680] S% five/rest/~ /⏎ 78.0544 33.5615 92.9939 92.6609
+global.N K=21798(17.7393%) C=61758(50.2588%) S=35495(28.8859%) O=3829(3.1160%) T=0(0.0000%)
+global.N K 17.7393% [17.3177, 18.1739] C 50.2588% [49.7550, 50.7471] S 28.8859% [28.4562, 29.3246] K−C pp -32.5195 [-33.3138, -31.6902] K−S pp -11.1466 [-11.9043, -10.4053] bar 50.0% below
+global.N S% five 44.4779 [43.5803, 45.3815] rest 23.6594 [23.1675, 24.2056] ratio 1.8799 [1.8195, 1.9390] ~ 92.1271 [90.8562, 93.2599] ⏎ 82.1217 [79.8343, 84.2200]
+global.N S% of seven 44.6289 [43.8074, 45.4763] of words 22.6317 [22.1552, 23.1360] seven hold % of S 43.9273 [42.9064, 44.8391] five hold % of S 38.6561 [37.6089, 39.6495]
+global.N mean hurt nats K 0.240680 [0.236050, 0.245233] C 0.774400 [0.765064, 0.783330] S 0.498717 [0.488529, 0.508908] K−S -0.258037 [-0.267784, -0.248458]
+global.N mean five hurt nats K -0.157980 [-0.164304, -0.151867] S 0.957126 [0.937857, 0.976048]
+global.N open / late S 0.8511 [0.8062, 0.8990] 愛你 / rest S 0.2374 [0.2123, 0.2623] original ratio bar 1.5
+global.N K vs S, no census vote K=47656(38.7826%) C=0(0.0000%) S=61919(50.3898%) O=13305(10.8276%) T=0(0.0000%) K % 38.7826 [38.3439, 39.2293] S% five/rest/~ /⏎ 82.1485 39.7442 93.5356 93.3565
+global.P K=21871(17.7987%) C=61177(49.7860%) S=36219(29.4751%) O=3613(2.9403%) T=0(0.0000%)
+global.P K 17.7987% [17.3836, 18.2162] C 49.7860% [49.2830, 50.2677] S 29.4751% [29.0169, 29.9219] K−C pp -31.9873 [-32.7751, -31.1832] K−S pp -11.6764 [-12.4129, -10.9244] bar 50.0% below
+global.P S% five 48.9319 [47.9787, 49.8566] rest 22.9531 [22.4219, 23.5150] ratio 2.1318 [2.0603, 2.2007] ~ 92.4521 [91.2086, 93.5278] ⏎ 84.0348 [81.7224, 86.0739]
+global.P S% of seven 48.8136 [47.9691, 49.6337] of words 21.7925 [21.2678, 22.3528] seven hold % of S 47.0858 [46.0410, 48.0481] five hold % of S 41.6770 [40.5043, 42.6640]
+global.P mean hurt nats K 0.237379 [0.232781, 0.242010] C 0.774400 [0.765064, 0.783330] S 0.491822 [0.481308, 0.502329] K−S -0.254443 [-0.264880, -0.243990]
+global.P mean five hurt nats K -0.168829 [-0.175097, -0.162716] S 1.062432 [1.042340, 1.083028]
+global.P open / late S 0.8707 [0.8253, 0.9192] 愛你 / rest S 0.1042 [0.0881, 0.1213] original ratio bar 1.5
+global.P K vs S, no census vote K=49145(39.9943%) C=0(0.0000%) S=61321(49.9032%) O=12414(10.1025%) T=0(0.0000%) K % 39.9943 [39.5239, 40.4500] S% five/rest/~ /⏎ 85.3934 38.0068 93.8967 93.5304
+global R→N flips 11005 8.9559% [8.7158, 9.1878] five flips 8.5222% [8.0321, 8.9712] ΔK pp -0.3752 [-0.5558, -0.2002] ΔS pp 4.5703 [4.3587, 4.7876]
+global R→N label flow KCSOT rows to KCSOT cols [[19238, 666, 2245, 110, 0], [997, 60769, 4451, 0, 0], [1081, 323, 28312, 163, 0], [482, 0, 487, 3556, 0], [0, 0, 0, 0, 0]]
+global R→P flips 14566 11.8538% [11.5641, 12.1452] five flips 12.9858% [12.4143, 13.5794] ΔK pp -0.3158 [-0.5534, -0.0976] ΔS pp 5.1595 [4.8641, 5.4525]
+global R→P label flow KCSOT rows to KCSOT cols [[18508, 1134, 2380, 237, 0], [812, 59549, 5856, 0, 0], [2210, 494, 27028, 147, 0], [341, 0, 955, 3229, 0], [0, 0, 0, 0, 0]]
+global N→P flips 8457 6.8823% [6.6463, 7.1395] five flips 5.5204% [5.1552, 5.8831] ΔK pp 0.0594 [-0.1481, 0.2393] ΔS pp 0.5892 [0.3621, 0.8423]
+global N→P label flow KCSOT rows to KCSOT cols [[19596, 987, 919, 296, 0], [359, 59119, 2280, 0, 0], [1849, 1071, 32483, 92, 0], [67, 0, 537, 3225, 0], [0, 0, 0, 0, 0]]
+
+MODE column emitted targets
+column.R K=21492(17.4902%) C=65480(53.2878%) S=31551(25.6763%) O=4357(3.5457%) T=0(0.0000%)
+column.R K 17.4902% [17.0760, 17.8931] C 53.2878% [52.7775, 53.7663] S 25.6763% [25.2214, 26.1174] K−C pp -35.7975 [-36.5796, -35.0041] K−S pp -8.1860 [-8.8818, -7.4650] bar 50.0% below
+column.R S% five 38.5847 [37.6883, 39.4358] rest 21.3493 [20.8677, 21.8630] ratio 1.8073 [1.7420, 1.8670] ~ 91.3868 [90.0705, 92.5818] ⏎ 78.4348 [75.9810, 80.6621]
+column.R S% of seven 39.1276 [38.2990, 39.9145] of words 20.3325 [19.8512, 20.8326] seven hold % of S 43.3267 [42.2525, 44.3674] five hold % of S 37.7262 [36.5659, 38.7874]
+column.R mean hurt nats K 0.251613 [0.246484, 0.256655] C 0.774400 [0.765064, 0.783330] S 0.439944 [0.430089, 0.449493] K−S -0.188331 [-0.197486, -0.179410]
+column.R mean five hurt nats K -0.113950 [-0.120423, -0.107372] S 0.837314 [0.818561, 0.856553]
+column.R open / late S 0.8084 [0.7602, 0.8582] 愛你 / rest S 0.2130 [0.1875, 0.2401] original ratio bar 1.5
+column.R K vs S, no census vote K=49060(39.9251%) C=0(0.0000%) S=59084(48.0827%) O=14736(11.9922%) T=0(0.0000%) K % 39.9251 [39.4702, 40.3735] S% five/rest/~ /⏎ 78.6379 37.8405 93.1383 92.8348
+column.N K=22719(18.4888%) C=63439(51.6268%) S=33053(26.8986%) O=3669(2.9858%) T=0(0.0000%)
+column.N K 18.4888% [18.0762, 18.9217] C 51.6268% [51.1271, 52.1029] S 26.8986% [26.4632, 27.3316] K−C pp -33.1380 [-33.9331, -32.2713] K−S pp -8.4098 [-9.1195, -7.6505] bar 50.0% below
+column.N S% five 42.6497 [41.7860, 43.5607] rest 21.6188 [21.1309, 22.1525] ratio 1.9728 [1.9050, 2.0373] ~ 92.1632 [90.8843, 93.3087] ⏎ 82.9565 [80.6235, 85.0643]
+column.N S% of seven 42.6568 [41.8406, 43.5047] of words 20.6384 [20.1749, 21.1429] seven hold % of S 45.0882 [44.0605, 46.0598] five hold % of S 39.8058 [38.6848, 40.8459]
+column.N mean hurt nats K 0.252050 [0.247078, 0.257107] C 0.774400 [0.765064, 0.783330] S 0.463757 [0.453469, 0.473786] K−S -0.211707 [-0.221484, -0.202104]
+column.N mean five hurt nats K -0.163384 [-0.170234, -0.156533] S 0.939449 [0.920211, 0.958701]
+column.N open / late S 0.9188 [0.8696, 0.9717] 愛你 / rest S 0.1792 [0.1550, 0.2030] original ratio bar 1.5
+column.N K vs S, no census vote K=49980(40.6738%) C=0(0.0000%) S=59975(48.8078%) O=12925(10.5184%) T=0(0.0000%) K % 40.6738 [40.2336, 41.1385] S% five/rest/~ /⏎ 81.4581 37.8633 93.5356 93.3913
+column.P K=22471(18.2869%) C=62768(51.0807%) S=34164(27.8027%) O=3477(2.8296%) T=0(0.0000%)
+column.P K 18.2869% [17.8947, 18.6906] C 51.0807% [50.5745, 51.5674] S 27.8027% [27.3576, 28.2275] K−C pp -32.7938 [-33.5726, -31.9930] K−S pp -9.5158 [-10.2263, -8.7850] bar 50.0% below
+column.P S% five 45.7875 [44.8859, 46.6871] rest 21.7742 [21.2372, 22.3160] ratio 2.1028 [2.0291, 2.1723] ~ 92.4521 [91.1924, 93.5150] ⏎ 83.9304 [81.6212, 85.9740]
+column.P S% of seven 45.6822 [44.8437, 46.4772] of words 20.6998 [20.1836, 21.2320] seven hold % of S 46.7158 [45.5965, 47.7176] five hold % of S 41.3447 [40.1537, 42.4042]
+column.P mean hurt nats K 0.251444 [0.246393, 0.256597] C 0.774400 [0.765064, 0.783330] S 0.461859 [0.451777, 0.471993] K−S -0.210414 [-0.220301, -0.200613]
+column.P mean five hurt nats K -0.171829 [-0.178759, -0.164996] S 0.988696 [0.969798, 1.007878]
+column.P open / late S 0.8797 [0.8320, 0.9300] 愛你 / rest S 0.1250 [0.1052, 0.1457] original ratio bar 1.5
+column.P K vs S, no census vote K=50228(40.8757%) C=0(0.0000%) S=60393(49.1479%) O=12259(9.9764%) T=0(0.0000%) K % 40.8757 [40.4460, 41.3232] S% five/rest/~ /⏎ 83.8309 37.5221 94.0412 93.5652
+column R→N flips 8497 6.9149% [6.7082, 7.1281] five flips 5.6371% [5.2628, 6.0135] ΔK pp 0.9985 [0.8260, 1.1662] ΔS pp 1.2223 [1.0457, 1.4038]
+column R→N label flow KCSOT rows to KCSOT cols [[19604, 474, 1283, 131, 0], [1202, 62154, 2124, 0, 0], [1379, 811, 29224, 137, 0], [534, 0, 422, 3401, 0], [0, 0, 0, 0, 0]]
+column R→P flips 12227 9.9504% [9.6842, 10.2295] five flips 8.9047% [8.4349, 9.3716] ΔK pp 0.7967 [0.5770, 1.0083] ΔS pp 2.1265 [1.8563, 2.4178]
+column R→P label flow KCSOT rows to KCSOT cols [[18753, 820, 1701, 218, 0], [980, 60851, 3649, 0, 0], [2366, 1097, 27939, 149, 0], [372, 0, 875, 3110, 0], [0, 0, 0, 0, 0]]
+column N→P flips 7000 5.6966% [5.4834, 5.9261] five flips 4.3697% [4.0393, 4.6878] ΔK pp -0.2018 [-0.3898, -0.0399] ΔS pp 0.9041 [0.6925, 1.1466]
+column N→P label flow KCSOT rows to KCSOT cols [[20677, 832, 920, 290, 0], [272, 61271, 1896, 0, 0], [1449, 665, 30842, 97, 0], [73, 0, 506, 3090, 0], [0, 0, 0, 0, 0]]
+
+CENTER: average just five signs; raw log-probability hurt = any of five + conditional which, in nats. On nonsign targets the last split is not interpreted.
+center both all total 0.262727 [0.254185, 0.271306] 
+center both rest total -0.051297 [-0.054772, -0.047812] 
+center both five total 1.199547 [1.180144, 1.219748] any 0.858109 [0.840969, 0.875105] which 0.341438 [0.334040, 0.348458]
+center both ~ total 2.706493 [2.646068, 2.765247] any 1.743940 [1.711664, 1.775139] which 0.962553 [0.926925, 0.997226]
+center both 。 total 0.637151 [0.627394, 0.646833] any 0.503297 [0.495136, 0.511459] which 0.133854 [0.128831, 0.138602]
+center both ⏎ total 2.489934 [2.402735, 2.573778] any 2.016486 [1.940758, 2.090183] which 0.473447 [0.443950, 0.502987]
+center both ？ total 1.226427 [1.095512, 1.364626] any 0.192857 [0.163387, 0.223142] which 1.033570 [0.902588, 1.177725]
+center both ！ total 1.277634 [0.974768, 1.626794] any 0.400677 [0.314715, 0.491399] which 0.876956 [0.545654, 1.237539]
+center in all total 0.106449 [0.099286, 0.113550] 
+center in rest total -0.004814 [-0.008307, -0.001296] 
+center in five total 0.438378 [0.418222, 0.458687] any 0.386820 [0.370054, 0.402967] which 0.051558 [0.046345, 0.056871]
+center in ~ total 1.031489 [1.007932, 1.055047] any 0.976733 [0.953509, 1.000574] which 0.054756 [0.042430, 0.066981]
+center in 。 total 0.100250 [0.095860, 0.104706] any 0.089559 [0.084871, 0.094319] which 0.010691 [0.008612, 0.012780]
+center in ⏎ total 1.958154 [1.875601, 2.036208] any 1.590958 [1.520150, 1.658697] which 0.367196 [0.338540, 0.396801]
+center in ？ total 0.024370 [0.010396, 0.038325] any 0.022449 [0.009353, 0.035674] which 0.001920 [-0.008514, 0.012582]
+center in ！ total 0.070236 [0.006581, 0.135628] any 0.068138 [0.020958, 0.122937] which 0.002098 [-0.067935, 0.063503]
+center out all total 0.121708 [0.118537, 0.124873] 
+center out rest total -0.062173 [-0.063414, -0.060982] 
+center out five total 0.670276 [0.655896, 0.684398] any 0.444599 [0.435267, 0.454018] which 0.225677 [0.218431, 0.232661]
+center out ~ total 1.332673 [1.281535, 1.386460] any 0.746246 [0.721703, 0.772352] which 0.586426 [0.555613, 0.618886]
+center out 。 total 0.526584 [0.516227, 0.536339] any 0.411303 [0.403665, 0.418867] which 0.115281 [0.110720, 0.119686]
+center out ⏎ total 0.293412 [0.261096, 0.329885] any 0.195303 [0.178101, 0.213609] which 0.098109 [0.071383, 0.127059]
+center out ？ total 1.202800 [1.072488, 1.340817] any 0.176386 [0.153558, 0.201281] which 1.026414 [0.895374, 1.165661]
+center out ！ total 1.187253 [0.886581, 1.525214] any 0.352635 [0.286303, 0.426572] which 0.834618 [0.510440, 1.189678]
+signed direction controls on five (nats): -0.118304 -0.053168 -0.067406 0.034481 -0.086582 0.050208 0.152201 0.010283 -0.042403 -0.044832 -0.015173 -0.005327 0.052315 0.105505 -0.022105 -0.060720 0.003870 -0.038341 -0.071158
+center five 1.199547 vs shams median -0.022105 max 0.152201; beat 19/19
+joint minus sum of separate costs (not path shares), five 0.090893 [0.085957, 0.095532]
+P1 each R/N/P: ratio vs 2, ~ and ⏎ vs 50% ['above', 'above', 'above', 'above', 'above', 'above', 'above', 'above', 'above'] pass True
+P2 R below half but at least one N/P above {'R': 'below', 'N': 'above', 'P': 'above'} pass True
+P3 sign center ~, ⏎ vs 1 nat, conditional vs 0 ['above', 'above', 'above'] rank gate True pass True
+D146 verdict SUPPORTED 3/3
+ritual stock seed 20261227, T=0.85, unedited except display ⏎ ␣: ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+31/31 loaded tensors and stock effective tables unchanged, bias included
+END 2026-12-27T12:39:04-05:00 weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md sha256 f3758107ab2d2f563b2a28d52f5a1905ef05f7e36438e94052d88c8f44af5138 analyze.py sha256 64165b71db95115176bc372c0e64c4ec684a8800e97419e10f30b67cd1680a69
+ALL GATES PASS. elapsed seconds 284.06

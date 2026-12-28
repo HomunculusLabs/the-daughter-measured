@@ -1,0 +1,6 @@
+[
+  {
+    "title": "Does normalization reverse which half of a word appears sufficient?",
+    "goal": "D37-repl found a bare-readout reversal for 歲→月: projection-only vs learned-only 23.157% vs 31.431% with usual normalization, 12.545% vs 8.728% with the intact RMS divisor. Freeze other pairs from fresh-pairs.tsv before generating held-out poems. For each pair, remove each half of the cue separately and compare the sign of the log-odds gap using native vs intact divisors. Separate the layer-free result from a full-model trace holding the intact RMS at each site, then release input and final normalizations one at a time. Test whether reversals exceed frequency- and component-length-matched alternative targets and whether they survive excluding near ties. No training or weight writes."
+  }
+]

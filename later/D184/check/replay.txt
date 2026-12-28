@@ -1,0 +1,24 @@
+D184-v REPLAY initial weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd
+threads 1 nice 15 torch 2.16.0+cpu torch.float64 device cpu vocab 384 temp 0.85 mask 1; draws 80
+stock generate exact 8/8 first eval seeds; ritual seed 20261227 reproduced
+calibration F,starts,B exact within tolerance 2953 unique lines; eligible lexical starts 70314 max B deviation 4.440892098500626e-16
+eligible other strings 166 factor 2 / 0.15 close count 0 [] minimum F=12 starts=40
+panel [('月兒', [580, 2790, 0.4353793200185314]), ('月影', [431, 2790, 0.2552443467496068]), ('我也', [343, 19647, 0.27340158262815206]), ('一年', [277, 3595, 0.25276688735976127])]
+exact categorical draws calibration 4096 texts 327680 draws; elapsed 16.08
+evaluation F,starts,B exact within tolerance 7215 unique lines; eligible lexical starts 281066 max B deviation 4.551914400963142e-15
+panel [('月兒', [2114, 10520, 0.4399373704530036]), ('月影', [1606, 10520, 0.2535020550461549]), ('我也', [1445, 79894, 0.2739859358341538]), ('一年', [1012, 13129, 0.2536213494943731])]
+exact categorical draws evaluation 16384 texts 1310720 draws; elapsed 80.43
+exact categorical draws G 16384 texts 1310720 draws; elapsed 136.8
+exact categorical draws T 1210 texts 96800 draws; elapsed 141.24
+exact categorical draws R 1210 texts 96800 draws; elapsed 145.51
+月兒 T opportunities, target budget, sham-on-own-prefix overlap, removed 2926 220.436579 96.572934 220.436579
+月影 T opportunities, target budget, sham-on-own-prefix overlap, removed 1196 78.642842 37.494835 78.642842
+我也 T opportunities, target budget, sham-on-own-prefix overlap, removed 847 154.167909 94.113484 154.167909
+一年 T opportunities, target budget, sham-on-own-prefix overlap, removed 1214 199.589015 141.290769 199.589015
+月兒 R opportunities, target budget, sham-on-own-prefix overlap, removed 2469 217.756917 104.649616 217.756917
+月影 R opportunities, target budget, sham-on-own-prefix overlap, removed 1150 92.057129 46.939801 92.057129
+我也 R opportunities, target budget, sham-on-own-prefix overlap, removed 796 161.549360 106.539582 161.549360
+一年 R opportunities, target budget, sham-on-own-prefix overlap, removed 1134 229.090257 172.959838 229.090257
+extra.jsonl counter check: max |difference| 3.1086244689504383e-15 max absolute arc mass mismatch 3.3306690738754696e-16 no sign removal. T overlap counter is counterfactual sham on T pages.
+ALL REPLAY PASS {'calibration': 4096, 'evaluation': 16384, 'G': 16384, 'T': 1210, 'R': 1210} total texts 39284 draws 3142720 mismatches 0
+Replay final weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG f2067409176f8bc5de76bab70ff00794e8df70337ab257699025bdeada6c02cd

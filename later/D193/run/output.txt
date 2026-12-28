@@ -1,0 +1,179 @@
+D193 | Daughter EIM-1 | Does copying select histories that later look unanimous?
+weight before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG before c62f7beb8f803952abee1d605798d89fcb44975cad0ab0b88334fbd4f8d8f142
+analyze.py 5eaeaefb59a00ef4e9d9ce85a55c68bfbca6f871f6e2164f2bd936b859483947 daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+torch 2.16.0+cpu threads 1 device cpu dtype torch.float64
+fresh bare ~ temperature 0.85 seeds from 193270001 target 6144 limit 12288 batch 96
+stop q=12..40 first eligible Han second hit, A Han gap=6..20. bridge 清霜照舊橋寒燈隨舟遠 reverse halves 寒燈隨舟遠清霜照舊橋 bridge length 10 second gap 12
+A natural; B from ~X vocabulary with exclusions. B and two SHUF seed offsets 1930000000 2930000000 3930000000
+progress: screened 1920 eligible 1518
+progress: screened 3840 eligible 3022
+progress: screened 5760 eligible 4545
+progress: screened 7680 eligible 6024
+screened 7857 last_seed 193277857 stops 6144 bridge_blocked 614 no_stop_by_qmax 1099
+unique prefixes 6144 unique cues 224
+cells before support cut 1106 primary cells 104 primary stops 3944 primary excluded 2200
+progress: scored q through 14 probe pages 10632
+progress: scored q through 21 probe pages 30808
+progress: scored q through 28 probe pages 41304
+progress: scored q through 35 probe pages 46728
+trace.tsv (CSV tab dialect, prefix_json is JSON) rows 6144 sha256 9e34ada2f68e19067c4c1a2c4e76b34869467b2b25e1774958e3850b03c63807
+primary N 3944 n_strata 104 cues 12 distinct prefixes 3944 cell size range 12 202
+cue counts {'我': 1440, '你': 831, '的': 452, '愛': 336, '也': 327, '來': 201, '年': 103, '一': 92, '聽': 80, '月': 55, '是': 14, '名': 13}
+gap counts {6: 505, 7: 479, 8: 415, 9: 411, 10: 359, 11: 355, 12: 296, 13: 252, 14: 198, 15: 168, 16: 124, 17: 125, 18: 106, 19: 87, 20: 64}
+q range 12 40 third range 24 52
+First retained prefix (not selected by scores) {"seed": 193270001, "p": 5, "q": 13, "gap": 8, "X": "我", "A": "不", "text": "~來的花。我不知道。\n又是我", "B": "的", "sham": "你", "third": 25, "cell_n": 159, "primary": 1, "on": 0.013711124866333928, "voc": 0.002173002731777621, "shuf": 0.0046629255921821445, "shuf2": 0.004678604983496671, "uniform": 0.004460511832182824, "swap": 0.004645196695101194, "g2": 0.044429274289588525, "slot": 0.013949603256588715, "copyA": 0.013949603256588715, "raw_match": 0.017453670899482132, "shuf_tv": 0.02915054898679473, "swap_tv": 0.010425549090636524, "AA": 0.1578301452385238, "AB": 0.20374479492090064, "BB": 0.2591952054293847, "BA": 0.21300169275789185, "H": 0.18078747007971221, "H4": 0.20844295958667522, "D": -0.04591464968237685, "mirror": 0.046193512671492826, "Dstar": 0.0001394314945579872, "absD": 0.04591464968237685, "absDstar": 0.0001394314945579872, "flip": 1.0, "Hrev": 0.11627985698877458, "Hsham": 0.11347166437817849, "old": 0.007030162611979198, "recent": 0.036610170343735766, "noP": 0.174985327876458, "noQ": 0.14967654822242143, "noPQ": 0.14342353915682582}
+ON/VOC/SHUF/SWAP early, late AA/AB/BB/BA, first retained in % on=1.3711 voc=0.2173 shuf=0.4663 swap=0.4645 AA=15.7830 AB=20.3745 BB=25.9195 BA=21.3002
+ESS on       match 2123.48 other 3612.36
+ESS voc      match 1526.23 other 3666.32
+ESS shuf     match 1746.07 other 3777.46
+ESS swap     match 1701.54 other 3768.51
+ESS shuf2    match 1746.05 other 3777.47
+ESS uniform  match 1723.77 other 3765.08
+permutation within cells R=1999 S_on null mean -0.0023 pp central95 [-0.1909, +0.1976] pp one-sided p=0.00050
+PRIMARY Exact X and first gap; fixed second gap. n_s/N standardization; whole seeds paired within cells.
+Point, [95% percentile], bootstrap SD, rough 80% MDE. All ×100: % levels, pp differences.
+bootstrap R=3000 seed=1932001; null seed=1932002; MDE=2.802 SD.
+M,N: match,other weighted levels of H (unless labelled by outcome); S: M-N; L: ON gap for given outcome.
+K: stock denominator covariance. K_route=ON-SWAP; K_rest=SWAP-SHUF. D=AA-AB; Dstar=balanced; W=(M_D+N_D)/2; T=M_AA-N_AB.
+on                   +22.4965 [+21.9404, +23.0476] SD 0.2875 MDE 0.8055
+voc                  +14.6212 [+14.1260, +15.1401] SD 0.2600 MDE 0.7284
+shuf                 +13.2813 [+12.8537, +13.7299] SD 0.2211 MDE 0.6196
+swap                 +13.7544 [+13.3136, +14.2112] SD 0.2295 MDE 0.6431
+shuf2                +13.2816 [+12.8539, +13.7299] SD 0.2211 MDE 0.6196
+uniform              +13.5768 [+13.1379, +14.0360] SD 0.2268 MDE 0.6356
+H                    +17.5053 [+17.3370, +17.6703] SD 0.0849 MDE 0.2378
+g2                   +15.5780 [+15.3001, +15.8575] SD 0.1419 MDE 0.3976
+slot                 +7.6757 [+7.4761, +7.8839] SD 0.1036 MDE 0.2904
+copyA                +8.3447 [+8.1166, +8.5759] SD 0.1174 MDE 0.3289
+D                    +0.3387 [+0.2497, +0.4246] SD 0.0454 MDE 0.1272
+mirror               -0.3169 [-0.4040, -0.2276] SD 0.0456 MDE 0.1278
+Dstar                +0.0109 [+0.0051, +0.0168] SD 0.0030 MDE 0.0084
+absD                 +1.9571 [+1.8987, +2.0186] SD 0.0307 MDE 0.0861
+absDstar             +0.1257 [+0.1211, +0.1305] SD 0.0024 MDE 0.0067
+flip                 +96.9067 [+96.3742, +97.4391] SD 0.2661 MDE 0.7456
+shuf_tv              +14.3365 [+14.0449, +14.6491] SD 0.1523 MDE 0.4268
+swap_tv              +9.0000 [+8.7554, +9.2502] SD 0.1264 MDE 0.3541
+M_on                 +18.1693 [+17.9393, +18.3835] SD 0.1136 MDE 0.3183
+N_on                 +17.3049 [+17.1363, +17.4843] SD 0.0888 MDE 0.2487
+S_on                 +0.8645 [+0.6633, +1.0313] SD 0.0939 MDE 0.2630
+K_on                 +0.8645 [+0.6633, +1.0313] SD 0.0939 MDE 0.2630
+L_H                  +0.8645 [+0.6633, +1.0313] SD 0.0939 MDE 0.2630
+L_D                  +1.0126 [+0.8953, +1.0930] SD 0.0499 MDE 0.1397
+M_D                  +1.0800 [+0.9654, +1.1706] SD 0.0531 MDE 0.1488
+N_D                  +0.0674 [-0.0210, +0.1712] SD 0.0499 MDE 0.1399
+L_AA                 +1.3707 [+1.1444, +1.5462] SD 0.1022 MDE 0.2862
+M_AA                 +18.7093 [+18.4520, +18.9355] SD 0.1224 MDE 0.3430
+N_AA                 +17.3386 [+17.1600, +17.5327] SD 0.0953 MDE 0.2669
+L_AB                 +0.3582 [+0.1681, +0.5296] SD 0.0918 MDE 0.2572
+M_AB                 +17.6293 [+17.4105, +17.8453] SD 0.1106 MDE 0.3100
+N_AB                 +17.2711 [+17.1011, +17.4461] SD 0.0891 MDE 0.2495
+L_H4                 +0.4863 [+0.2992, +0.6475] SD 0.0885 MDE 0.2481
+L_Hrev               +0.8331 [+0.6749, +0.9439] SD 0.0694 MDE 0.1946
+L_Hsham              -0.0118 [-0.1988, +0.1836] SD 0.0992 MDE 0.2780
+L_noP                +0.3604 [+0.1936, +0.5222] SD 0.0847 MDE 0.2373
+L_noQ                +0.8178 [+0.6280, +0.9708] SD 0.0877 MDE 0.2459
+L_noPQ               +0.2449 [+0.0905, +0.3968] SD 0.0797 MDE 0.2232
+L_old                +0.6172 [+0.5119, +0.6853] SD 0.0435 MDE 0.1219
+L_recent             +0.0901 [+0.0084, +0.1664] SD 0.0406 MDE 0.1138
+L_g2                 +4.1062 [+3.5715, +4.3332] SD 0.1968 MDE 0.5514
+L_slot               +4.5904 [+4.1658, +4.7213] SD 0.1400 MDE 0.3922
+L_copyA              +5.6018 [+5.0451, +5.7669] SD 0.1845 MDE 0.5171
+M_voc                +18.2060 [+17.9265, +18.4487] SD 0.1330 MDE 0.3725
+N_voc                +17.3904 [+17.2088, +17.5717] SD 0.0916 MDE 0.2567
+S_voc                +0.8156 [+0.5559, +1.0361] SD 0.1220 MDE 0.3419
+K_voc                +0.5736 [+0.4017, +0.7301] SD 0.0837 MDE 0.2346
+M_shuf               +18.1217 [+17.8784, +18.3567] SD 0.1211 MDE 0.3394
+N_shuf               +17.4186 [+17.2435, +17.5951] SD 0.0889 MDE 0.2490
+S_shuf               +0.7031 [+0.4977, +0.8996] SD 0.1024 MDE 0.2870
+K_shuf               +0.4886 [+0.3461, +0.6201] SD 0.0703 MDE 0.1969
+M_swap               +18.1744 [+17.9200, +18.4130] SD 0.1247 MDE 0.3495
+N_swap               +17.4043 [+17.2318, +17.5830] SD 0.0884 MDE 0.2477
+S_swap               +0.7701 [+0.5600, +0.9707] SD 0.1066 MDE 0.2986
+K_swap               +0.5545 [+0.4035, +0.6940] SD 0.0741 MDE 0.2075
+M_shuf2              +18.1217 [+17.8788, +18.3567] SD 0.1211 MDE 0.3394
+N_shuf2              +17.4186 [+17.2436, +17.5952] SD 0.0889 MDE 0.2490
+S_shuf2              +0.7031 [+0.4973, +0.8999] SD 0.1024 MDE 0.2870
+K_shuf2              +0.4887 [+0.3461, +0.6202] SD 0.0703 MDE 0.1969
+M_uniform            +18.1351 [+17.8895, +18.3706] SD 0.1220 MDE 0.3420
+N_uniform            +17.4143 [+17.2393, +17.5910] SD 0.0892 MDE 0.2499
+S_uniform            +0.7208 [+0.5103, +0.9203] SD 0.1044 MDE 0.2924
+K_uniform            +0.5035 [+0.3581, +0.6398] SD 0.0723 MDE 0.2026
+W                    +0.5737 [+0.4826, +0.6588] SD 0.0451 MDE 0.1263
+T                    +1.4382 [+1.2072, +1.6238] SD 0.1080 MDE 0.3027
+on_minus_shuf        +0.1614 [+0.0505, +0.2574] SD 0.0541 MDE 0.1517
+on_minus_voc         +0.0488 [-0.0756, +0.1919] SD 0.0680 MDE 0.1905
+on_minus_swap        +0.0943 [-0.0175, +0.1833] SD 0.0517 MDE 0.1449
+K_route              +0.3099 [+0.2045, +0.3943] SD 0.0480 MDE 0.1344
+K_rest               +0.0659 [+0.0318, +0.1006] SD 0.0175 MDE 0.0489
+main_minus_sham      +0.8763 [+0.6343, +1.0753] SD 0.1132 MDE 0.3171
+drop_p_cost          +0.5041 [+0.4198, +0.5577] SD 0.0351 MDE 0.0982
+drop_q_cost          +0.0467 [-0.0197, +0.1093] SD 0.0330 MDE 0.0926
+S_minus_D            +0.5258 [+0.3089, +0.7086] SD 0.1027 MDE 0.2877
+S_minus_Dstar        +0.8536 [+0.6534, +1.0193] SD 0.0940 MDE 0.2635
+S_minus_W            +0.2907 [+0.0756, +0.4704] SD 0.1001 MDE 0.2804
+match_gain_shuf      +9.2152 [+8.9405, +9.4872] SD 0.1399 MDE 0.3921
+match_gain_voc       +7.8753 [+7.6251, +8.1330] SD 0.1324 MDE 0.3709
+ADDITIONAL standardizations; descriptive points in pp, always starting from primary rows.
+cells pooled min_n 1 count 1 N 3944 S_on=+3.4559 S_voc=+2.9149 S_shuf=+2.2400 K_route=+1.9203 D=+0.3387 Dstar=+0.0109 T=+4.1641 W=+0.7082
+cells X+gap+A min_n 4 count 217 N 2123 S_on=-0.0451 S_voc=-0.0449 S_shuf=-0.1013 K_route=+0.0010 D=+0.9490 Dstar=-0.0073 T=+0.9457 W=+0.9908
+cells X+gap+q min_n 4 count 281 N 2070 S_on=+0.5727 S_voc=+0.6733 S_shuf=+0.6581 K_route=+0.0664 D=+0.2139 Dstar=+0.0462 T=+1.0427 W=+0.4700
+cells X+gap+q+A min_n 4 count 69 N 368 S_on=+0.1118 S_voc=+0.1877 S_shuf=+0.1846 K_route=-0.1286 D=+1.7312 Dstar=+0.0549 T=+1.8921 W=+1.7803
+Design: at SD=0.15 n=4096 detection size 0.0065672, SD=0.05 0.0021891
+Scale only: D76 output.txt log1p_distinct_followers -0.167696044 one vs two unclipped term +6.7995 pp
+D124 motivated the Dstar mirror; no D124 outputs re-estimated. Agreement injection test: +1.0000 pp.
+Bars material lower S_on > +1.0000 pp, ON minus VOC and SHUF and K_route > 0, permutation p < 0.05.
+Bars sufficiency lower S_on and T > 0, W and Dstar intervals inside [-1.0000,+1.0000] pp (strict).
+VERDICTS material targeting: UNRESOLVED ; selection suffices at 1 pp: SUPPORTED
+individual gates {'S_on': 'uncertain', 'on_minus_shuf': 'pass', 'on_minus_voc': 'uncertain', 'K_route': 'pass'}
+stock ritual seed 20261227 poem.txt sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+checks {'cached_draw_rows': 177490, 'literal_stops': 4, 'generation_seeds_including_batch_extras': 7872, 'stock_readout_pages': 55520, 'variants_shuf': 133346, 'variants_shuf2': 133346, 'variants_swap': 133346, 'probe_pages': 49152}
+maximum absolute errors; tolerance 1e-09
+T_equals_S_plus_W              4.864e-15
+common_denominator             6.106e-16
+constant_propensity            9.605e-17
+draw_vs_stock                  7.772e-16
+exact_uniform_raw_shuf         1.110e-16
+exact_uniform_raw_shuf2        5.551e-17
+explicit_weight_on             1.561e-17
+explicit_weight_shuf           8.674e-19
+explicit_weight_shuf2          7.806e-18
+explicit_weight_swap           4.337e-18
+explicit_weight_uniform        1.735e-18
+explicit_weight_voc            0.000e+00
+gate_vs_stock                  1.887e-15
+generator_draw                 3.220e-15
+generator_raw                  2.887e-15
+injected_agreement             1.908e-17
+late_slot_removal              1.554e-15
+merge_vs_stock                 9.992e-16
+normalization                  1.776e-15
+normalized_draw_shuf           1.776e-15
+normalized_draw_shuf2          1.776e-15
+normalized_draw_swap           1.665e-15
+potential_balance              3.955e-15
+slot_vs_stock                  2.220e-15
+unchanged_budget_shuf          3.331e-16
+unchanged_budget_shuf2         3.331e-16
+unchanged_budget_swap          3.331e-16
+unit_weight                    3.331e-16
+vocab_only                     3.331e-16
+weight after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PREREG after c62f7beb8f803952abee1d605798d89fcb44975cad0ab0b88334fbd4f8d8f142
+PASS: stock checks, layouts, conservation, conditional weights and decomposition. Weights and registration unchanged during run.
+
+POST HOC descriptive support check only (POSTHOC.md, conditioning.py). No change to registered findings.
+Base output SHA256 125222323d61b5532d2e7e56a069414b9ce59700dfa5f129ea5273073fd6dcaa
+Conditioning on the SAME seeds before and after adding A or q. Values in percentage points.
+Original retained N=3944 S_on=+0.8645 S_voc=+0.8156 S_shuf=+0.7031
+add A: N=2123 outer cells=86 inner cells=217 seeds in outer cells with multiple inner groups=1685
+  S_on same support: cue+gap +0.2898 vs cue+gap+A -0.0451
+  S_voc same support: cue+gap +0.2483 vs cue+gap+A -0.0449
+  S_shuf same support: cue+gap +0.1992 vs cue+gap+A -0.1013
+  S_on covariance split, fixed cue+gap denominators: within A -0.0646, between A +0.3544, sum +0.2898
+add q: N=2070 outer cells=76 inner cells=281 seeds in outer cells with multiple inner groups=1909
+  S_on same support: cue+gap +0.6862 vs cue+gap+q +0.5727
+  S_voc same support: cue+gap +0.7996 vs cue+gap+q +0.6733
+  S_shuf same support: cue+gap +0.7855 vs cue+gap+q +0.6581
+  S_on covariance split, fixed cue+gap denominators: within q +0.5837, between q +0.1025, sum +0.6862
+Finite-sample split, affected by noisy inner means. Within is not the re-normalized inner gap. Same-support arithmetic PASS.

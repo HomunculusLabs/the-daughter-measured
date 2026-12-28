@@ -1,0 +1,158 @@
+D182-v audit, same model, independent code
+2026-12-27 EST. First replay stopped at my extra exact-equality assertion for (descriptors.T @ input.meaning.T) + input.word.T against stock. Its reversed matrix multiplication order differs by 1.1102230246251565e-16. Keep that check as a numerical cross-check and test bit equality in stock's original multiplication order as well. The protocol, model, interventions, endpoint tolerance and samples do not change. No measurements ran past the embedding check in this attempt.
+
+2026-12-27 EST. The independent replay then completed. The first run of the statistics checker reproduced its numerical comparisons, then stopped at the literal crosswalk: the model tag in the brief frontmatter was not mapped. Added its explicit reference to the EIM-1 header; no change to the token or measurement tests.
+
+replay.py sha256 20529fde215aae2c5fe9a357fdfe3fa1d3a8a645827d9b81d0ff05f0bff4de1d audit.py sha256 1cb54d2e4511e1921d1e3b98f065e2ee13990f6e90b28d4b42753908be6d73d3
+D182-v start e94a0f36c0296e65c44f060d832ee755b7488e03738858bd3de3fc4a1a149e8a model sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+SHA256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb ~/Projects/daughter-eim1/daughter.py
+SHA256 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092 ~/Projects/daughter-eim1/weights/daughter-eim1/config.json
+SHA256 8d99c095344111b742d4878f6d02c580d24c4d5b58a8fee8e0436a605ddeb53f ../20261227-burn-D182/analyze.py
+SHA256 1939f1235a86fe9a8cbef57317c49dd02e3dfcdd4736c3a06fe8e9cb69f42cd8 ../20261227-burn-D182/summarize.py
+SHA256 73c3b1d518a0e878748b746caee9d296eaf53696ee8f57da8c4cc0007eee3fd4 ../20261227-burn-D182/measurement.log
+SHA256 b210766657a4c40df9684b6ae1042941576126ac520481cb9af3008135835d46 ../20261227-burn-D182/PREREG.md
+SHA256 0faa1556c6cd16474d53bc68f693d4ee704051cbeb3802bc07ef0510f137be69 ../20261227-burn-D182/sites.tsv
+SHA256 98d1c4c1cc59e4eac5886a924f9c2db0983739aca2772910b50abe51a04b0ff6 ../20261227-burn-D182/geometry.tsv
+SHA256 3dce1b1065e229fa7802ea0abbda41f3ac3141dbb9a4333d7465fbae8502afe0 ../20261227-burn-D182/counts.tsv
+SHA256 a748464895ef06fe82596998013a5d178fe41b4b88537525ed172123feb40326 ../20261227-burn-D182/holdout.jsonl
+SHA256 75867fed82b76e072b0caec21391311192e5341d5310c280bb3e5708f2dd9c4d ../20261227-burn-D182/pool.tsv
+SHA256 83e8a303bbbbab64e6d1dcfd8016f7885de0d806a2d88067b9653358c4dbfab1 ../20261227-burn-D182/resamples.tsv
+SHA256 d8ec6f022da133a58b1ac5bc4c2926794e9ab81bc9b211e878d5429c14f6a635 ../20261227-burn-D182/splits.tsv.gz
+SHA256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee ../20261227-burn-D182/poem.txt
+SHA256 772ae9a6d5df91c0ea7f2193c4c6fbc33af0297c876f4b5697fe5548bf908c69 ../20261227-burn-D113/holdout.jsonl
+SHA256 3f12c50655e3acac3c4ae996f5e4f9f348cc82f38ccc5e5f67845d5970cc1106 ../20261227-burn-D113/trace.tsv
+SHA256 c346733f7440bfd88c400cb0734266a55624d7999fd1dcfd328a602fdc48b698 ../20261227-burn-D113/frozen.tsv
+SHA256 5e776bd0ea23af682e078cc1abfb973b40608b42aa538a00be5f94db111accba ../20261227-burn-D113/analyze.py
+D113 panel 48 pairs 44 cues anchor 歲月
+CHECK transposed product vs embedding cells 5632 max_abs 1.11022e-16 limit 1e-12
+CHECK stock product vs embedding cells 5632 max_abs 0 limit 0
+CHECK geometry.tsv cells 308 max_abs 3.33067e-16 limit 1e-12
+P longer 44/44 L gain larger 44
+E basis dimensions 58 previous 89.69437% energy 90.07993%
+Draws 199 seed 18202 max errors sum/norm/perp/membership/dot 2.776e-17 3.331e-16 1.11e-16 0 1.665e-16
+Draws 199 seed 18203 max errors sum/norm/perp/membership/dot 2.776e-17 3.331e-16 8.153e-16 8.639e-16 1.943e-16
+CHECK recombined bare all tokens cells 6741504 max_abs 4.996e-16 limit 1e-09
+CHECK D113 bare cells 245 max_abs 4.996e-16 limit 1e-09
+CHECK splits.tsv.gz bare cells 78204 max_abs 1.77636e-15 limit 1e-09
+bare margin 0.00 actual F R T 20 0 20/48 pairs 給我 愛你 回來 千年 梨花 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+bare margin 0.10 actual F R T 19 0 19/48 pairs 給我 愛你 回來 千年 月兒 記得 風聲 聽見 歲歲 的名 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+bare A mean 5.739 F R 1122 20 1122/1142 98.25% empty 0 max 11
+bare E mean 6.377 F R 1249 20 1249/1269 98.42% empty 0 max 13
+bare margin 0.25 actual F R T 16 0 16/48 pairs 給我 回來 月兒 記得 風聲 聽見 歲歲 夢裏 名字 如初 那麼 輕輕 月影 枝上 人間 多少
+generate() exact [0, 1, 2, 511, 1023, 1535, 2047] including worker 3/3 and ritual seed 20261227
+seed 18201 cap 160 sites.tsv exact 6784 sites from 2048 poems
+archive all distinct sites 50519 matched 0 panels 1
+archive pages 32 elapsed 0.3 s
+archive pages 256 elapsed 1.9 s
+archive pages 512 elapsed 3.8 s
+archive pages 768 elapsed 5.8 s
+archive pages 1024 elapsed 7.7 s
+archive pages 1280 elapsed 9.6 s
+archive pages 1536 elapsed 11.5 s
+archive pages 1792 elapsed 13.4 s
+archive pages 2048 elapsed 15.3 s
+archive intact all-token errors, unsampled / paired [3.1086244689504383e-15, 0.0] seeded draws exact 0
+CHECK D113 counts cells 98 max_abs 0 limit 0
+CHECK D113 full cells 245 max_abs 2.10942e-15 limit 1e-09
+D113 archive full margin 0.00 actual F R T 13 0 13/48 pairs 回來 梨花 風聲 聽見 夢裏 名字 與君 時候 那麼 花開 枝上 長長 兩兩
+D113 archive full margin 0.10 actual F R T 9 0 9/48 pairs 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 長長
+D113 archive full margin 0.25 actual F R T 3 0 3/48 pairs 聽見 那麼 花開
+fresh all distinct sites 51208 matched 6784 panels 399
+fresh pages 32 elapsed 4.1 s
+fresh pages 256 elapsed 30.5 s
+fresh pages 512 elapsed 59.9 s
+fresh pages 768 elapsed 93.1 s
+fresh pages 1024 elapsed 126.8 s
+fresh pages 1280 elapsed 162.0 s
+fresh pages 1536 elapsed 195.3 s
+fresh pages 1792 elapsed 236.6 s
+fresh pages 2048 elapsed 267.5 s
+fresh intact all-token errors, unsampled / paired [2.7200464103316335e-15, 2.1094237467877974e-15] seeded draws exact 163840
+Paired resampling seed 18204, min weighted exposure 25.0
+CHECK pool.tsv counts cells 196 max_abs 0 limit 0
+CHECK pool.tsv probabilities cells 343 max_abs 2.22045e-16 limit 1e-09
+CHECK paired intact means cells 19551 max_abs 3.33067e-16 limit 1e-09
+CHECK splits.tsv.gz full cells 78204 max_abs 4.996e-16 limit 1e-09
+full margin 0.00 actual F R T 11 0 11/48 pairs 梨花 風聲 聽見 夢裏 名字 時候 那麼 花開 枝上 長長 兩兩
+full margin 0.10 actual F R T 8 0 8/48 pairs 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上
+full A mean 0.357 F R 71 0 71/71 100.00% empty 143 max 2
+full E mean 0.799 F R 159 0 159/159 100.00% empty 78 max 4
+full margin 0.25 actual F R T 5 0 5/48 pairs 聽見 夢裏 那麼 花開 枝上
+full pool margin 0.00 actual F R T 11 0 11/48 pairs 梨花 風聲 聽見 夢裏 名字 時候 那麼 花開 枝上 長長 兩兩
+full pool margin 0.10 actual F R T 8 0 8/48 pairs 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上
+full pool margin 0.25 actual F R T 4 0 4/48 pairs 聽見 那麼 花開 枝上
+聽見 intact H_P H_L N_P N_L 34.2402% 10.9395% 4.0672% 18.3013% 27.4909% E mean 34.2402% 15.9312% 2.7804% 27.5205% 11.5006%
+CHECK resamples.tsv F and R cells 319200 max_abs 0 limit 0
+95% stability A positive 400/400 6.61 9.65
+95% stability E positive 400/400 6.14 9.19
+D182-v end e94a0f36c0296e65c44f060d832ee755b7488e03738858bd3de3fc4a1a149e8a model sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+INDEPENDENT REPLAY PASS
+Original ordered panel matches D37-repl fresh-pairs.tsv 48 D113 self 8 anchor excluded 歲月
+counts.tsv all columns 798 rows, largest discrepancy 0
+MC comparisons: one-sided fraction <= 0.0125 tail uses (1+exceedances)/(1+199), discrete ties counted against excess
+bare A margin 0.00 actual=20/48 mean 7.467 central 95% [3.00, 12.00] MCSE 0.169 pooled=1448/1486 97.44% >=actual 0/199 add one=0.005
+bare E margin 0.00 actual=20/48 mean 7.784 central 95% [3.95, 13.00] MCSE 0.172 pooled=1503/1549 97.03% >=actual 0/199 add one=0.005
+bare A margin 0.10 actual=19/48 mean 5.739 central 95% [2.00, 10.00] MCSE 0.156 pooled=1122/1142 98.25% >=actual 0/199 add one=0.005
+  marginal CP 95% [0.00000, 0.01837] critical 11 empty 0 one-way 179/199 joint 0/199 LOO 1/199 +4 78/199 +8 181/199
+bare E margin 0.10 actual=19/48 mean 6.377 central 95% [2.00, 11.00] MCSE 0.162 pooled=1249/1269 98.42% >=actual 0/199 add one=0.005
+  marginal CP 95% [0.00000, 0.01837] critical 13 empty 0 one-way 179/199 joint 0/199 LOO 1/199 +4 35/199 +8 160/199
+bare A margin 0.25 actual=16/48 mean 3.513 central 95% [1.00, 7.00] MCSE 0.124 pooled=699/699 100.00% >=actual 0/199 add one=0.005
+bare E margin 0.25 actual=16/48 mean 4.256 central 95% [1.00, 8.00] MCSE 0.129 pooled=846/847 99.88% >=actual 0/199 add one=0.005
+bare nearest clear threshold distance in nats across all pair endpoints 2.0564114634163966e-05
+full A margin 0.00 actual=11/48 mean 0.784 central 95% [0.00, 3.00] MCSE 0.064 pooled=155/156 99.36% >=actual 0/199 add one=0.005
+full E margin 0.00 actual=11/48 mean 1.437 central 95% [0.00, 4.00] MCSE 0.078 pooled=286/286 100.00% >=actual 0/199 add one=0.005
+full A margin 0.10 actual=8/48 mean 0.357 central 95% [0.00, 2.00] MCSE 0.044 pooled=71/71 100.00% >=actual 0/199 add one=0.005
+  marginal CP 95% [0.00000, 0.01837] critical 3 empty 143 one-way 56/56 joint 0/199 LOO 0/199 +4 199/199 +8 199/199
+full E margin 0.10 actual=8/48 mean 0.799 central 95% [0.00, 3.00] MCSE 0.057 pooled=159/159 100.00% >=actual 0/199 add one=0.005
+  marginal CP 95% [0.00000, 0.01837] critical 5 empty 78 one-way 121/121 joint 0/199 LOO 2/199 +4 121/199 +8 199/199
+full A margin 0.25 actual=5/48 mean 0.106 central 95% [0.00, 1.00] MCSE 0.022 pooled=21/21 100.00% >=actual 0/199 add one=0.005
+full E margin 0.25 actual=5/48 mean 0.352 central 95% [0.00, 1.05] MCSE 0.039 pooled=70/70 100.00% >=actual 0/199 add one=0.005
+full nearest clear threshold distance in nats across all pair endpoints 3.493226454727438e-05
+SUPPORTED 2/2 direction 4/4
+D113 full clear 9 survived on all fresh and matched 梨花 風聲 聽見 夢裏 名字 那麼 花開 枝上 lost 長長
+長長 full H/N gaps archive 0.11170934644655223 -0.25212913722634994 matched 0.07526360677370665 -0.35983472756086593
+Full all sites 0.00 11/48
+Full all sites 0.10 8/48
+Full all sites 0.25 4/48
+overlaps
+real 6 6
+A 0.21105527638190955 0.21105527638190955
+E 0.4271356783919598 0.4271356783919598
+Bootstrap observed mean 8.65 95% [7.00, 10.00]
+paired bootstrap difference A +8.187 95% [6.61, 9.65] 400/400
+paired bootstrap difference E +7.724 95% [6.14, 9.19] 400/400
+Original candidate line -> supporting original output line, each literal checked at source; includes identifiers.
+brief.md L2 1@1
+brief.md L4 D182@1
+brief.md L6 8/48@93
+brief.md L10 44/44@17
+brief.md L12 0.10@57
+brief.md L14 48@10 D113@10 2048@25 160@30 6784@30
+brief.md L16 58@13 90.07993%@13 199@14
+brief.md L18 48@10 95%@57 95%@57
+brief.md L20 19/48@67 5.739@69 2.00@69 10.00@69 6.377@76 2.00@69 11.00@76
+brief.md L21 8/48@93 0.357@95 0.00@95 2.00@95 0.799@102 0.00@95 3.00@102
+brief.md L23 0/199@69 2/2@325 0.005@69 0.0125@57 95%@69 0.00000@71 0.01837@71
+brief.md L24 98.25%@70 98.42%@77 71/71@96 159/159@103 143@98 78@105
+brief.md L25 51208@30 D113@24 9@24 400@125 400/400@126 95%@125 6.61@126 9.65@126 6.14@127 9.19@127 0.25@83 16/48@83 5/48@109 4/48@61
+brief.md L27 3.33e-16@15 2.78e-17@15 5e-16@19 1.78e-15@40 3/3@26
+brief.md L31 10.9395%@199 4.0672%@199 18.3013%@199 27.4909%@199 27.5205%@199 11.5006%@199 34.2402%@197
+literal coverage brief.md 69/69 8981a010b121973e1bbab59c7c557658c95d1b2dfa5f001306ddff38fefbc5d2
+index_line.txt L1 D182@1 19/48@67 5.739@69 6.377@76 8/48@93 0.357@95 0.799@102 71/71@96 159/159@103
+literal coverage index_line.txt 9/9 4138c90e68ecef87fbf833020cbe2f2c31ea630623fc879001eb430800d9dcd0
+followups.json L4 D182@1 D113@1
+literal coverage followups.json 2/2 158ea643cc8df6051c55b9a263766e4fb51496655d44af07983c0911e12263ba
+Valid followup records 1 topic Can a single target contrast explain why the real split reverses more often?
+Written-out numbers: two rules H/N, two layers and five divisors (stock forward, daughter.py:46-70; D182 analyze.py:146-181); one cue split per draw (70-98,224-244); two controls, each full mean less than one (95,102).
+Worker arithmetic-specific gate maxima — original output lines (not estimated anew from rounding of endpoints).
+source 15 GATE geometry A seed 18202 splits 8756 max errors S=2.78e-17 normP=3.33e-16 normL=2.78e-16 orthogonality=1.25e-16 radius=1.11e-16 parallel=3.02e-16 dotPL=1.94e-16 subspace=0
+source 16 GATE geometry E seed 18203 splits 8756 max errors S=2.78e-17 normP=3.33e-16 normL=3.33e-16 orthogonality=2.53e-16 radius=2.22e-16 parallel=3.33e-16 dotPL=2.78e-16 subspace=7.84e-16
+source 19 GATE bare reconstructed intact all rows and symbols; max probability error 5e-16
+source 26 GATE stock generation 3/3 stock all distributions 163840 max abs error 2.44e-15
+source 28 GATE slow prefix replays t [1, 9, 17, 26, 34, 44, 53, 61, 70, 79] real A E x P L max errors intact/divisor/H/N/stock_native 1.05e-15 5.55e-17 6.66e-16 8.33e-16 7.77e-16
+source 40 GATE fresh intact vs stock full, all output symbols: actual sites 51208 plus matched sites x panels 2706816 max abs error 1.78e-15 real cuts in batch vs solo 1.11e-15
+SHA256 candidate output 58c6805cc69f22258d2cb1cfd7987b67a66917d1ecb67a8afde3bc0350f8afa2
+source timestamp order prespecification -> measurement files -> output -> prose consistent; not a third-party timestamp
+End weights and verifier PREREG unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 e94a0f36c0296e65c44f060d832ee755b7488e03738858bd3de3fc4a1a149e8a
+VERIFIER CHECKS PASS

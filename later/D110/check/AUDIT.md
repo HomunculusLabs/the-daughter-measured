@@ -1,0 +1,20 @@
+# D110-v — PASS (same-model verification)
+
+File the original unchanged as PARTIALLY SUPPORTED. PASS concerns the reliability of the brief, not full support for the targeting hypothesis. This is a fresh worker checking the same seeds, not a different model or a fresh-sample replication.
+
+## Independent checks
+
+From this folder, invoke the assigned dpy wrapper on `rebuild.py`, then `audit.py`. The former writes `engine.log` and a regenerable `stats.pt` of per-prefix scalars, not weights; the latter writes `output.txt`. Neither imports the original worker's code. The verifier builds unshifted keys and splits the pointer into prior and local scores, replays the whole sample with stock forward, and obtains OFF by disabling pointer logits. It implements rotation by circularly indexing the prior term and cooling the distinct copied character bins plus the denominator contribution of the untouched vocabulary. Label swaps transfer probability directly between output bins. Newton iteration in multiplier space replaces bisection in log space. Prefix parsing and matching use the actual character sequences and (position, visible count) tuples. Intervals aggregate centered contributions by seed, including within-cell centering for fixed overlap weights.
+
+Both corpus fingerprints and all 40960 calibration and 245760 test draws matched. The 42568 eligible full stops have a next draw; the 555 test poems ending on a full stop do not contribute that last position. Both match tables agree in all keys, counts and weights to storage precision. The ritual poem replayed exactly. Weight and registration pins held. The sequence of file times and the primary-output hash in the addendum agree with the declared chronology; these are local consistency checks, not an external timestamp.
+
+The line-by-line crosswalk in `output.txt` covers 158 numeric occurrences in the brief, 8 in the index and 1 in the follow-up. The independent calculation matched 147 displayed result rows at published precision (ignoring signed zeros). The post hoc complement and matched accounting agree with full-precision prefix calculations within their declared tolerances. The proposed crossed swap in `followups.json` is a new control, not another claim about these data.
+
+## Attempts to break the conclusion
+
+- Uniform and position-only delivery both clear the 0.05 conditional opening-share gate and reverse the young effect at the actual sampler. Uniform does not show the same sign before sampling adjustments. Rotation was run over 1689531 nonzero shifts, not a single shuffle. Opening-share losses were only +0.00079 and +0.02116 in the registered populations. The gate fails even allowing for the uncertainty; this is weak disruption, not evidence against predecessor dependence.
+- Matching passes the count floor. The stock excess over distance is lower, not higher, in the young group relative to the older group (-0.02195). No age randomization is implied. The stricter overlap cannot establish a positive young mean.
+- Both swap populations clear the size and displacement gates. The main residual +0.09946 [-0.14128, +0.34020] pp is unresolved, not zero. The local Gaussian 80% detection scale is 0.344119 pp, so the test can distinguish point-scale reversals, not very small ones. With another earlier 。~ visible, the residual +0.97599 [+0.66804, +1.28393] pp contradicts a required negative mean. Shams use the same donor and prefix, not equal displaced mass; the older mark is not randomized. The brief keeps this distinction.
+- Swapping delivery neither deletes a mark from the history nor proves which older slot caused a residual. The separately calibrated alternative actually sets delivery from the latest internal mark to zero, with the same +6.6977 pp gain because tilde mass pools by character. That shows sufficiency of an alternative readout, not native rerouting. The brief explicitly leaves attribution of the native residual open and does not extrapolate to free writing.
+
+No deviations from the verification plan. No filing, shared-state changes or edits to D110.

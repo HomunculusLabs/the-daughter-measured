@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Does the first character after a mark remember which mark it was?",
+    "goal": "D119's exploratory sign→word→L1H0 value patch moved LF +1.7234 pp and ~ +4.7441 by removing just the immediately preceding mark's write. On new stock prefixes with both 。LF and 。~ already available, keep literal characters, both heads’ attention weights, pointer keys and all other paths fixed. At the first character of the current clause only, exchange the L0H0 one-back value among 。, LF, ~ and a pooled sign value; pass the change only through the L1H0 value read at the closing 。. Cross with equalizing the one-back attention coefficient separately. Test mark identity via LF:~ odds versus a common boundary effect via their combined mass, pointer on and off. Include a different word position and word-value swaps as controls."
+  },
+  {
+    "title": "Why does the past-by-current newline interaction reverse when a copy is available?",
+    "goal": "D119: after 。 the LF interaction switches from -0.5283 pp without a previous LF to +2.2387 with one. Recompute the four arms on fixed fresh pages. On pages with an LF, redirect copied LF labels to a dummy non-break only at aggregation, leaving every score and the copy budget identical. Compare interaction in vocabulary mass vs copied mass. Then replace each joint vocabulary logit and copy-slot score by its additive counterfactual (past only plus current only minus stock) before the shared softmax. Separate nonlinearity of the readout alone from actual interaction in scores, and split the latter into query × key products and upstream state changes. Include ~ and non-break controls; pair within page rather than attributing a between-history contrast to LF presence."
+  }
+]

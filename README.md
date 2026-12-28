@@ -176,7 +176,7 @@ A verdict is about the preregistered prediction. A refuted brief can still hold 
 
 ## Status
 
-As of 25 December 2026: the main text above covers the first release. Everything done since is in [the hub](later/README.md), with a note there on how far to trust it. Some of those results correct or narrow earlier briefs.
+As of 28 December 2026: the main text above covers the first release. Everything done since is in [the hub](later/README.md), with a note there on how far to trust it. Some of those results correct or narrow earlier briefs; its audits list where, and the briefs here have not been changed to match yet.
 
 ## Credits
 

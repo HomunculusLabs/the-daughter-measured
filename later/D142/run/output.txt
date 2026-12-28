@@ -1,0 +1,345 @@
+D142 | EIM-1 | runner-astra | 2026-12-27 | D92 PC1 x replayed layouts
+One CPU thread 1 nice 15 torch 2.16.0+cpu elapsed model s 458.0
+SHA256 before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SHA256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+SHA256 PREREG.md a6cccad74619d23476ddf0088c70c1ac81dce56a892b99793b62a9cc1a883d36
+SHA256 analyze.py 51a765f02a1cdc9753d502775f39e22a8256451689a5590539d6eca40e9adb0c
+SHA256 report.py 0e40fc4124e716ceeebfc111049570e68091c3a94def51e4801fcf9455fd243f
+SHA256 poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+SHA256 texts.jsonl.gz 434bc2f34909a5f56b25fbae02056c994576d88da9c698cb218b95dc893b206d
+SHA256 main.pt d5cf816dcde6eee8203504458f908271ea01e6078572c60a54278b0ba75b7945
+SHA256 reader.key.json 7d9810ac516d5b90f96d700f77f714471f0adf03bd009203bbdfb80058888575
+SHA256 finished.json 93c9ffd9bb672f51ce601924f0eee58f89a64286c48fd363b11831130a8d57dc
+D92 anchor SHA256 corpus 71b6258277aa323f71fec47b029a3582d6f2280352cac4b9bdd4fe845b98d3bf
+D92 sampled totals {'O': [3436, 144], 'B': [692, 649], 'M': [93, 1750]} free 445.245 fixed stock 128 x 64 = 8192 predictions 16.847
+D03 / D92 centered unit PC1 妳你她我他汝吾們 我 positive, variance 28.9% shift O=-0.20 M=+0.20 stock B unchanged | ±0.20
+S signs '~。，？！\n ' H Han 376 A all, unknown ＊ suppressed, prompt ~ excluded from scoring; 0.85 temperature
+GATES: stock + shifted generate identical seeds per arm 2; ordinary forward matched, max absolute error 2.11e-15 {'B': 1.9984014443252818e-15, 'AO': 1.3877787807814457e-15, 'AM': 1.9984014443252818e-15, 'SO': 1.887379141862766e-15, 'SM': 1.7763568394002505e-15, 'HO': 2.1094237467877974e-15, 'HM': 1.609823385706477e-15}
+Original noise diagonal exact 28/28 fresh independent replay mismatched layout slots 0/1638400
+Corpus check 32768 sequences, 32 free/replay cells, 1024 paired rows x 64 draws = 65536 per cell. Fixed stock prefixes 65536
+Monte Carlo paired 95% bootstrap 3000 resamples. D=ln(OLD/NEW) under O - ln(OLD/NEW) under M. Main = summed on-policy probabilities; counts +0.5 only for sampled checks.
+OLD 何亦未之與此若猶而兮於者 NEW 那呢啊就沒吧個很啦哪怎嘛 OUT (no row 85) 與此若而於者 vs 那呢啊就沒吧個很啦哪怎嘛
+
+Free layout: counts per continuation, no prompt; tilde newline space period comma question exclamation, Han
+B 2.929 1.276 0.865 11.190 1.280 0.411 0.055 45.993
+AO 4.603 2.153 1.051 13.771 1.331 0.242 0.058 40.792
+AM 1.434 0.630 0.513 9.802 1.291 1.016 0.032 49.283
+SO 3.503 1.809 1.019 11.729 1.356 0.407 0.054 44.123
+SM 2.555 0.971 0.685 10.623 1.337 0.532 0.059 47.239
+HO 4.104 1.904 0.988 12.883 1.363 0.242 0.020 42.495
+HM 1.711 0.707 0.582 10.177 1.201 0.791 0.041 48.790
+A '~' O-M +3.1689 [+2.9678, +3.3672]
+A '\n' O-M +1.5234 [+1.2548, +1.8057]
+S '~' O-M +0.9482 [+0.7822, +1.1094]
+S '\n' O-M +0.8379 [+0.5889, +1.0860]
+H '~' O-M +2.3936 [+2.2265, +2.5703]
+H '\n' O-M +1.1973 [+0.9619, +1.4238]
+
+Cells. K: stock prefixes unconstrained. KH: same prefixes, match B slot type. colon plus O/B/M: replay A-donor skeleton. self: partial mask on own. Counts ignore starter.
+id expected-OLD expected-NEW expected-OLD/1000 expected-NEW/1000 log(old/new) sampled-OLD sampled-NEW
+B 453.962 431.854 6.927 6.590 +0.0499 446 442
+AO 2301.574 98.195 35.119 1.498 +3.1544 2318 109
+AM 69.730 1112.174 1.064 16.970 -2.7694 76 1056
+B:B 466.625 581.112 7.120 8.867 -0.2194 473 569
+AO:B 3130.067 129.838 47.761 1.981 +3.1825 3193 138
+AM:B 69.453 1219.602 1.060 18.610 -2.8656 59 1235
+B:O 504.474 449.252 7.698 6.855 +0.1159 567 445
+B:M 454.483 839.686 6.935 12.813 -0.6139 458 853
+B:K 453.962 431.854 6.927 6.590 +0.0499 - -
+B:KH 455.172 431.706 6.945 6.587 +0.0529 - -
+AO:O 2556.065 96.477 39.002 1.472 +3.2769 2536 73
+AO:M 3320.987 151.208 50.674 2.307 +3.0894 3270 136
+AO:K 1038.302 217.136 15.843 3.313 +1.5648 - -
+AO:KH 1132.443 241.448 17.280 3.684 +1.5455 - -
+AM:O 74.807 967.602 1.141 14.764 -2.5599 63 997
+AM:M 68.508 1490.165 1.045 22.738 -3.0797 80 1486
+AM:K 197.966 774.628 3.021 11.820 -1.3643 - -
+AM:KH 185.904 707.673 2.837 10.798 -1.3368 - -
+SO 865.869 282.853 13.212 4.316 +1.1188 828 301
+SO:B 908.191 456.969 13.858 6.973 +0.6868 914 456
+SO:O 908.383 321.437 13.861 4.905 +1.0389 884 300
+SO:M 816.419 611.614 12.458 9.332 +0.2888 775 600
+SO:self 907.106 393.013 13.841 5.997 +0.8364 873 404
+SO:K 565.232 368.485 8.625 5.623 +0.4278 - -
+SO:KH 582.411 377.204 8.887 5.756 +0.4344 - -
+SM 256.941 608.547 3.921 9.286 -0.8622 283 585
+SM:B 259.372 817.113 3.958 12.468 -1.1475 272 845
+SM:O 229.303 612.796 3.499 9.351 -0.9830 223 628
+SM:M 246.540 982.162 3.762 14.987 -1.3822 230 980
+SM:self 264.267 840.768 4.032 12.829 -1.1574 243 854
+SM:K 367.293 503.066 5.604 7.676 -0.3146 - -
+SM:KH 360.316 493.823 5.498 7.535 -0.3152 - -
+HO 1709.077 144.113 26.078 2.199 +2.4731 1728 135
+HO:B 2187.495 205.133 33.379 3.130 +2.3669 2202 219
+HO:O 1664.472 167.026 25.398 2.549 +2.2991 1693 179
+HO:M 2513.950 261.714 38.360 3.993 +2.2624 2535 259
+HO:self 1853.085 174.255 28.276 2.659 +2.3641 1822 156
+HO:K 881.233 254.930 13.447 3.890 +1.2403 - -
+HO:KH 937.310 275.525 14.302 4.204 +1.2243 - -
+HM 117.549 952.348 1.794 14.532 -2.0921 128 941
+HM:B 131.816 1030.547 2.011 15.725 -2.0564 127 1008
+HM:O 144.480 785.432 2.205 11.985 -1.6931 137 788
+HM:M 124.662 1310.190 1.902 19.992 -2.3523 130 1269
+HM:self 125.739 1309.361 1.919 19.979 -2.3431 121 1343
+HM:K 241.197 688.336 3.680 10.503 -1.0487 - -
+HM:KH 231.455 636.216 3.532 9.708 -1.0112 - -
+
+Primary. D [95% CI] ; exp(D) [95% CI] where applicable. Q equal O/M; R equal O/B/M within-skeleton D. L = Diag-Q. Atn = F-R. E=F-K.
+A K +2.9291 [+2.8533, +3.0063] ratio 18.711 [17.344, 20.212]
+A F +5.9238 [+5.7801, +6.0720] ratio 373.844 [323.797, 433.532]
+A RO +5.8368 [+5.6560, +6.0216] ratio 342.691 [285.989, 412.254]
+A RB +6.0482 [+5.9257, +6.1723] ratio 423.332 [374.537, 479.299]
+A RM +6.1691 [+6.0125, +6.3267] ratio 477.735 [408.506, 559.335]
+A KH +2.8822 [+2.8098, +2.9594] ratio 17.854 [16.606, 19.287]
+A E +2.9947 [+2.8267, +3.1512] ratio 19.980 [16.889, 23.363]
+A Q +6.0029 [+5.8770, +6.1312] ratio 404.618 [356.739, 459.969]
+A R +6.0180 [+5.9176, +6.1216] ratio 410.762 [371.514, 455.609]
+A Diag +6.3566 [+6.1928, +6.5157] ratio 576.291 [489.197, 675.660]
+A L +0.3537 [+0.2354, +0.4703] ratio 1.424 [1.265, 1.601]
+A Atn -0.0942 [-0.2762, +0.0848] ratio 0.910 [0.759, 1.089]
+A Odonor +0.1876 [+0.0316, +0.3354] 
+A Mdonor +0.5198 [+0.3402, +0.6943] 
+A F-Diag -0.4328 [-0.6506, -0.2160] 
+A Q-R -0.0151 [-0.0662, +0.0367] 
+A R-K +3.0889 [+2.9598, +3.2182] ratio 21.953 [19.294, 24.984]
+A Atn-.20E -0.6931 [-0.8515, -0.5297] 
+A L-.20E -0.2453 [-0.3673, -0.1250] 
+A Atn/E% -3.1447 [-9.5665, +2.7510] 
+A L/E% +11.8098 [+7.8975, +15.7823] 
+A (R-K)/E% +103.1447 [+97.2490, +109.5665] 
+A R-KH +3.1358 [+3.0100, +3.2606] 
+A RB-KH +3.1659 [+3.0193, +3.3119] 
+S K +0.7424 [+0.7236, +0.7615] ratio 2.101 [2.062, 2.142]
+S F +1.9810 [+1.8589, +2.1051] ratio 7.250 [6.417, 8.208]
+S RO +2.0219 [+1.6687, +2.3342] ratio 7.552 [5.305, 10.321]
+S RB +1.8344 [+1.6966, +1.9704] ratio 6.261 [5.455, 7.174]
+S RM +1.6711 [+1.5048, +1.8381] ratio 5.318 [4.503, 6.285]
+S KH +0.7496 [+0.7304, +0.7698] ratio 2.116 [2.076, 2.159]
+S E +1.2386 [+1.1145, +1.3625] ratio 3.451 [3.048, 3.906]
+S Q +1.8465 [+1.6515, +2.0372] ratio 6.337 [5.215, 7.669]
+S R +1.8424 [+1.7019, +1.9832] ratio 6.312 [5.484, 7.266]
+S Diag +2.4211 [+2.0849, +2.6977] ratio 11.258 [8.044, 14.846]
+S L +0.5746 [+0.3690, +0.7431] ratio 1.776 [1.446, 2.102]
+S Atn +0.1386 [-0.0443, +0.3200] ratio 1.149 [0.957, 1.377]
+S Odonor +0.7500 [+0.4001, +1.0249] 
+S Mdonor +0.3992 [+0.1986, +0.5733] 
+S F-Diag -0.4401 [-0.7504, -0.0912] 
+S Q-R +0.0040 [-0.0733, +0.0768] 
+S R-K +1.1000 [+0.9572, +1.2411] ratio 3.004 [2.604, 3.460]
+S Atn-.20E -0.1091 [-0.2777, +0.0576] 
+S L-.20E +0.3269 [+0.1218, +0.4989] 
+S Atn/E% +11.1908 [-3.8250, +24.5055] 
+S L/E% +46.3930 [+29.8003, +61.2916] 
+S (R-K)/E% +88.8092 [+75.4945, +103.8250] 
+S F-ownDiag -0.0127 [-0.1876, +0.1587] 
+S R-KH +1.0928 [+0.9513, +1.2329] 
+S RB-KH +1.0848 [+0.9466, +1.2192] 
+H K +2.2890 [+2.2298, +2.3478] ratio 9.865 [9.298, 10.462]
+H F +4.5652 [+4.4560, +4.6754] ratio 96.080 [86.144, 107.272]
+H RO +3.9922 [+3.8195, +4.1688] ratio 54.174 [45.581, 64.637]
+H RB +4.4233 [+4.2932, +4.5537] ratio 83.370 [73.199, 94.984]
+H RM +4.6147 [+4.4066, +4.8091] ratio 100.955 [81.993, 122.627]
+H KH +2.2355 [+2.1788, +2.2945] ratio 9.351 [8.836, 9.920]
+H E +2.2762 [+2.1532, +2.3951] ratio 9.739 [8.613, 10.969]
+H Q +4.3034 [+4.1684, +4.4387] ratio 73.954 [64.609, 84.666]
+H R +4.3434 [+4.2381, +4.4499] ratio 76.968 [69.275, 85.617]
+H Diag +4.6514 [+4.5098, +4.7923] ratio 104.735 [90.900, 120.576]
+H L +0.3480 [+0.2218, +0.4771] ratio 1.416 [1.248, 1.611]
+H Atn +0.2218 [+0.0695, +0.3753] ratio 1.248 [1.072, 1.455]
+H Odonor +0.0368 [-0.1284, +0.2176] 
+H Mdonor +0.6592 [+0.4664, +0.8413] 
+H F-Diag -0.0863 [-0.2607, +0.0863] 
+H Q-R -0.0399 [-0.0964, +0.0162] 
+H R-K +2.0544 [+1.9307, +2.1738] ratio 7.802 [6.894, 8.792]
+H Atn-.20E -0.2335 [-0.3711, -0.0939] 
+H L-.20E -0.1072 [-0.2305, +0.0217] 
+H Atn/E% +9.7438 [+3.1494, +15.9652] 
+H L/E% +15.2883 [+9.7885, +20.9745] 
+H (R-K)/E% +90.2562 [+84.0348, +96.8506] 
+H F-ownDiag -0.1420 [-0.3397, +0.0515] 
+H R-KH +2.1079 [+1.9856, +2.2270] 
+H RB-KH +2.1878 [+2.0437, +2.3231] 
+H-S K +1.5466 [+1.4985, +1.5938] A-H-S -0.1023 [-0.1096, -0.0946]
+H-S F +2.5841 [+2.4268, +2.7370] A-H-S -0.6224 [-0.8310, -0.4182]
+H-S RO +1.9704 [+1.6335, +2.3324] A-H-S -0.1772 [-0.5585, +0.2328]
+H-S RB +2.5889 [+2.4043, +2.7734] A-H-S -0.2095 [-0.4118, +0.0066]
+H-S RM +2.9436 [+2.6718, +3.1882] A-H-S -0.1167 [-0.4148, +0.1794]
+H-S R +2.5010 [+2.3308, +2.6676] A-H-S -0.1678 [-0.3613, +0.0205]
+H-S L -0.2267 [-0.4331, -0.0006] A-H-S -0.5690 [-0.7853, -0.3207]
+H-S Atn +0.0832 [-0.1498, +0.3139] A-H-S -0.4546 [-0.7422, -0.1635]
+B stock writer O vs M layouts +0.7298 [+0.4568, +0.9773] 2.075 [1.579, 2.657]
+
+Fresh words on each writer’s own skeleton vs its own free writing: delta log(OLD/NEW), factor, and old & new mass differences /1000
+B own-free -0.2693 [-0.3938, -0.1439] 0.764 [0.674, 0.866] old +0.1932 [-0.3491, +0.7575] new +2.2775 [+1.6366, +2.9992]
+AO own-free +0.1225 [-0.0297, +0.2831] 1.130 [0.971, 1.327] old +3.8832 [+1.6731, +6.0608] new -0.0262 [-0.2378, +0.1884]
+AM own-free -0.3102 [-0.4664, -0.1538] 0.733 [0.627, 0.857] old -0.0186 [-0.1564, +0.1204] new +5.7677 [+4.1117, +7.5738]
+SO own-free -0.2824 [-0.4088, -0.1535] 0.754 [0.664, 0.858] old +0.6292 [-0.3335, +1.6661] new +1.6809 [+1.2069, +2.2082]
+SM own-free -0.2951 [-0.4246, -0.1699] 0.744 [0.654, 0.844] old +0.1118 [-0.2857, +0.4951] new +3.5434 [+2.7579, +4.3470]
+HO own-free -0.1090 [-0.2263, +0.0181] 0.897 [0.797, 1.018] old +2.1974 [+0.4016, +4.0835] new +0.4599 [+0.2436, +0.6882]
+HM own-free -0.2510 [-0.4061, -0.0932] 0.778 [0.666, 0.911] old +0.1250 [-0.0918, +0.3756] new +5.4476 [+3.8082, +7.3301]
+RULE 20% material: REFUTED for material amplification | Atn unresolved L positive H-S free positive H matched positive
+
+Sensitivity: SAMPLED +0.5 (K fixed mass)
+A F +5.6782 [+5.3097, +6.1252] 292.416 [202.283, 457.222]
+A K +2.9291 [+2.8533, +3.0063] 18.711 [17.344, 20.212]
+A E +2.7491 [+2.3679, +3.2042] 15.628 [10.675, 24.637]
+A RO +6.2955 [+5.9113, +6.7697] 542.109 [369.191, 871.047]
+A RB +6.1713 [+5.8366, +6.5844] 478.788 [342.612, 723.691]
+A RM +6.0923 [+5.7405, +6.4930] 442.436 [311.234, 660.530]
+A R +6.1863 [+5.9495, +6.4759] 486.064 [383.574, 649.272]
+A Atn -0.5082 [-0.9789, +0.0130] 0.602 [0.376, 1.013]
+A L +0.2633 [-0.0066, +0.5434] 1.301 [0.993, 1.722]
+A F-Diag -0.7790 [-1.3910, -0.1726] 0.459 [0.249, 0.841]
+A R-K +3.2572 [+3.0034, +3.5514] 25.978 [20.154, 34.863]
+S F +1.7361 [+1.4983, +1.9976] 5.675 [4.474, 7.371]
+S K +0.7424 [+0.7236, +0.7615] 2.101 [2.062, 2.142]
+S E +0.9937 [+0.7560, +1.2551] 2.701 [2.130, 3.508]
+S RO +2.1135 [+1.6893, +2.5417] 8.277 [5.415, 12.702]
+S RB +1.8271 [+1.5792, +2.0820] 6.216 [4.851, 8.021]
+S RM +1.7036 [+1.4268, +1.9943] 5.493 [4.165, 7.347]
+S R +1.8814 [+1.6829, +2.0933] 6.563 [5.381, 8.112]
+S Atn -0.1453 [-0.4670, +0.1697] 0.865 [0.627, 1.185]
+S L +0.6189 [+0.3507, +0.8570] 1.857 [1.420, 2.356]
+S F-Diag -0.7913 [-1.2583, -0.3202] 0.453 [0.284, 0.726]
+S R-K +1.1390 [+0.9365, +1.3517] 3.124 [2.551, 3.864]
+H F +4.5376 [+4.2436, +4.8712] 93.465 [69.655, 130.482]
+H K +2.2890 [+2.2298, +2.3478] 9.865 [9.298, 10.462]
+H E +2.2486 [+1.9514, +2.5801] 9.474 [7.038, 13.199]
+H RO +3.9909 [+3.6849, +4.3348] 54.103 [39.843, 76.309]
+H RB +4.3741 [+4.0783, +4.7115] 79.368 [59.048, 111.217]
+H RM +4.5544 [+4.2166, +4.9278] 95.049 [67.806, 138.070]
+H R +4.3065 [+4.1030, +4.5355] 74.177 [60.524, 93.271]
+H Atn +0.2311 [-0.1420, +0.6138] 1.260 [0.868, 1.847]
+H L +0.2467 [+0.0237, +0.4869] 1.280 [1.024, 1.627]
+H F-Diag +0.0182 [-0.4376, +0.4419] 1.018 [0.646, 1.556]
+H R-K +2.0175 [+1.8108, +2.2512] 7.519 [6.115, 9.500]
+
+Sensitivity: OUT mass
+A F +5.0670 [+4.8886, +5.2393] 158.700 [132.769, 188.540]
+A K +2.5851 [+2.5048, +2.6639] 13.265 [12.241, 14.352]
+A E +2.4819 [+2.2759, +2.6720] 11.964 [9.737, 14.469]
+A RO +4.9589 [+4.7599, +5.1691] 142.439 [116.736, 175.764]
+A RB +5.1824 [+5.0504, +5.3137] 178.110 [156.089, 203.105]
+A RM +5.2087 [+5.0009, +5.4069] 182.850 [148.545, 222.938]
+A R +5.1167 [+5.0045, +5.2371] 166.778 [149.078, 188.133]
+A Atn -0.0496 [-0.2682, +0.1616] 0.952 [0.765, 1.175]
+A L +0.3904 [+0.2498, +0.5282] 1.478 [1.284, 1.696]
+A F-Diag -0.4072 [-0.6755, -0.1380] 0.666 [0.509, 0.871]
+A R-K +2.5316 [+2.3912, +2.6769] 12.573 [10.927, 14.540]
+S F +1.7394 [+1.6081, +1.8634] 5.694 [4.993, 6.446]
+S K +0.7083 [+0.6881, +0.7282] 2.031 [1.990, 2.071]
+S E +1.0311 [+0.8939, +1.1591] 2.804 [2.445, 3.187]
+S RO +1.7113 [+1.3578, +2.0219] 5.536 [3.887, 7.553]
+S RB +1.5628 [+1.4263, +1.6995] 4.772 [4.163, 5.471]
+S RM +1.4800 [+1.3149, +1.6459] 4.393 [3.724, 5.186]
+S R +1.5847 [+1.4428, +1.7199] 4.878 [4.232, 5.584]
+S Atn +0.1546 [-0.0328, +0.3446] 1.167 [0.968, 1.411]
+S L +0.6384 [+0.4398, +0.8095] 1.893 [1.552, 2.247]
+S F-Diag -0.4947 [-0.8028, -0.1416] 0.610 [0.448, 0.868]
+S R-K +0.8764 [+0.7349, +1.0120] 2.402 [2.085, 2.751]
+H F +3.9460 [+3.8207, +4.0688] 51.728 [45.637, 58.489]
+H K +1.9659 [+1.9063, +2.0233] 7.141 [6.728, 7.563]
+H E +1.9801 [+1.8411, +2.1157] 7.243 [6.303, 8.295]
+H RO +3.3339 [+3.1582, +3.5137] 28.048 [23.528, 33.573]
+H RB +3.6433 [+3.4817, +3.7912] 38.217 [32.516, 44.311]
+H RM +3.7258 [+3.4908, +3.9587] 41.505 [32.813, 52.389]
+H R +3.5677 [+3.4533, +3.6871] 35.434 [31.605, 39.931]
+H Atn +0.3783 [+0.2031, +0.5487] 1.460 [1.225, 1.731]
+H L +0.4601 [+0.3147, +0.6093] 1.584 [1.370, 1.839]
+H F-Diag -0.0440 [-0.2570, +0.1845] 0.957 [0.773, 1.203]
+H R-K +1.6018 [+1.4682, +1.7348] 4.962 [4.342, 5.668]
+
+TV CONTROLS: 19 Gaussian axes; 32 archived calibration pages, 96 fresh paired test pages; absolute log contrast. All A use own donor pair + B. H/S replay B only.
+SHA256 controls.tsv aaae7d40b68695c500861b0f72cfd90fd5ca6e2493f762369719c78ac8ea88a0 random mismatched skeleton sites 0/1167360
+absAmp range 0.27322..0.71692 cal max relative error 0.098% held-out TV ratio 0.9230..1.0409 worst miss 7.700% outside 5%: 11/114
+AO TV cal PC 0.15874 test PC 0.16579 random 0.15302..0.16539 ratio 0.9230..0.9976 outside 5%: 3/19
+AM TV cal PC 0.14313 test PC 0.14631 random 0.14039..0.15030 ratio 0.9595..1.0273 outside 5%: 0/19
+SO TV cal PC 0.04066 test PC 0.04487 random 0.04164..0.04505 ratio 0.9281..1.0039 outside 5%: 3/19
+SM TV cal PC 0.03790 test PC 0.04195 random 0.03936..0.04170 ratio 0.9383..0.9939 outside 5%: 3/19
+HO TV cal PC 0.12408 test PC 0.12766 random 0.11993..0.12622 ratio 0.9395..0.9887 outside 5%: 2/19
+HM TV cal PC 0.11381 test PC 0.11389 random 0.10995..0.11855 ratio 0.9654..1.0409 outside 5%: 0/19
+A.F PC +6.2895 abs random median 1.3496 max 3.6901 >=PC 0/19 plus-one 0.050
+A.K PC +3.1154 abs random median 0.8964 max 1.8814 >=PC 0/19 plus-one 0.050
+A.RB PC +6.2267 abs random median 1.0688 max 3.5166 >=PC 0/19 plus-one 0.050
+S.F PC +2.0084 abs random median 0.4309 max 1.3938 >=PC 0/19 plus-one 0.050
+S.K PC +0.8077 abs random median 0.2071 max 0.4792 >=PC 0/19 plus-one 0.050
+S.RB PC +1.5087 abs random median 0.3071 max 0.8266 >=PC 0/19 plus-one 0.050
+H.F PC +4.4957 abs random median 0.9870 max 2.4289 >=PC 0/19 plus-one 0.050
+H.K PC +2.4115 abs random median 0.6516 max 1.3631 >=PC 0/19 plus-one 0.050
+H.RB PC +4.0969 abs random median 0.9383 max 2.6610 >=PC 0/19 plus-one 0.050
+A.RO PC +5.8127 abs random median 1.1294 max 3.6765 >=PC 0/19 plus-one 0.050
+A.RM PC +5.7644 abs random median 1.2987 max 3.4393 >=PC 0/19 plus-one 0.050
+A.R PC +5.9346 abs random median 1.1031 max 3.5271 >=PC 0/19 plus-one 0.050
+A.E PC +3.1741 abs random median 0.6162 max 1.8088 >=PC 0/19 plus-one 0.050
+A.Atn PC +0.3549 abs random median 0.1863 max 0.6839 >=PC 6/19 plus-one 0.350
+A.L PC +0.5099 abs random median 0.2362 max 0.7073 >=PC 1/19 plus-one 0.100
+A.F-Diag PC -0.0090 abs random median 0.3371 max 0.7518 >=PC 18/19 plus-one 0.950
+
+SENSE: two isolated gpt-6.3-astra readers, reader-stratified 12 blocks each x 28, 672 disjoint seed rows, through first 3 closed clauses. 0 unintelligible 1 gist 2 fully intelligible. X=shuffled free B.
+iris SHA256 sheet 3ea5d8d79dadbfc635fc77aed521e6ea4d1d6113fc5e6a30910c1c9d4b238bbb scores f7b3f724824064ac068406a1a2a3e060a7ec53cc0d9c482bfdf6b4cdfdffffef
+fern SHA256 sheet 9b34213cbf940cdbcc7c6f861041c1fbdfabb7d6d89dadbdc005dcbcfa85c251 scores 09f158d1cd85fae9a105cefab60766a9d40bdba9681de1f4a8a6d2c59734009d
+SHA256 ratings.tsv bcffd0da323a391209b3370a1aca4691f7a5bd90383ee3d2a40cdc373bab380d
+Rating counts (0 1 2), usable >=1, fully=2
+iris B 0 32 16 usable 48/48 fully 16/48
+iris AO 3 30 15 usable 45/48 fully 15/48
+iris AM 1 29 18 usable 47/48 fully 18/48
+iris B:B 7 34 7 usable 41/48 fully 7/48
+iris AO:B 9 34 5 usable 39/48 fully 5/48
+iris AM:B 3 36 9 usable 45/48 fully 9/48
+iris X 26 21 1 usable 22/48 fully 1/48
+fern B 0 32 16 usable 48/48 fully 16/48
+fern AO 12 27 9 usable 36/48 fully 9/48
+fern AM 5 32 11 usable 43/48 fully 11/48
+fern B:B 6 37 5 usable 42/48 fully 5/48
+fern AO:B 13 31 4 usable 35/48 fully 4/48
+fern AM:B 7 33 8 usable 41/48 fully 8/48
+fern X 35 13 0 usable 13/48 fully 0/48
+both B 0 64 32 usable 96/96 fully 32/96
+both AO 15 57 24 usable 81/96 fully 24/96
+both AM 6 61 29 usable 90/96 fully 29/96
+both B:B 13 71 12 usable 83/96 fully 12/96
+both AO:B 22 65 9 usable 74/96 fully 9/96
+both AM:B 10 69 17 usable 86/96 fully 17/96
+both X 61 34 1 usable 35/96 fully 1/96
+Threshold >= 1 95% intervals; margin -0.15. Primary calibration free B over shuffle >=0.20 and lower >0
+B minus X +0.6354 [+0.5208, +0.7396] calibration PASS
+B:B minus B -0.1354 [-0.2083, -0.0729] NI not shown decrease detected
+AO:B minus AO -0.0729 [-0.1875, +0.0417] NI not shown decrease not shown
+AM:B minus AM -0.0417 [-0.1042, +0.0312] NI pass decrease not shown
+AO minus B -0.1562 [-0.2188, -0.1039] NI not shown decrease detected
+AM minus B -0.0625 [-0.1146, -0.0208] NI pass decrease detected
+AO:B minus B:B -0.0938 [-0.2083, +0.0208] NI not shown decrease not shown
+AM:B minus B:B +0.0312 [-0.0625, +0.1354] NI pass decrease not shown
+Threshold >= 2 95% intervals; margin -0.15. Primary calibration free B over shuffle >=0.20 and lower >0
+B minus X +0.3229 [+0.2292, +0.4167] calibration PASS
+B:B minus B -0.2083 [-0.3229, -0.0938] NI not shown decrease detected
+AO:B minus AO -0.1562 [-0.2396, -0.0729] NI not shown decrease detected
+AM:B minus AM -0.1250 [-0.2187, -0.0312] NI not shown decrease detected
+AO minus B -0.0833 [-0.2083, +0.0417] NI not shown decrease not shown
+AM minus B -0.0312 [-0.1458, +0.0833] NI pass decrease not shown
+AO:B minus B:B -0.0312 [-0.1250, +0.0625] NI pass decrease not shown
+AM:B minus B:B +0.0521 [-0.0521, +0.1458] NI pass decrease not shown
+SHA256 confirm.py ebd8935a2dfc684f565649c4625633c8f13ad2d6eb1a835c4b906203c2c5f44c
+Production validation using full noncached forward: 336 free/replay cells (8 rows/main cell; 2 per control cell), 55296 sampled slots, 0 mismatches. Fixed rows 284. Max per-row absolute expected-count discrepancy 5.33e-15. Reader locks OK. Weights SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90.
+END: gates PASS: SHA, aligned cached and reference probabilities, original-noise replay, independent replay skeletons, corpus and sheet alignment; TV and sense outcomes as reported above.
+
+POST HOC TV REMATCH | sensitivity, no change to the registered test
+SHA256 rematch.py 67bd98d13531fef006a61ffa5194b1e9f3bf40f320f839d20bc70d5de5d09c13 rematched.tsv edd64bdc220c71ade76bba74e7f055361bdadb6f1a1f7ead65022cf5a526f151 EXTRA.md 9a4fab634ec4d89a2c574579ed07d7c39c713602d7090260a6a546eb9b78c532
+Same 19 axes and 96 seeds; targets and calibration on those same 96 stock pages. In-sample not held out. Refitted 111/114 pushes, regenerated 296 cells. 114/114 within 0.1% relative mean TV; worst miss 0.0902%.
+Full causal forward marker sums checked on 2 rows per control cell, 304 cells. SHA256 unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+A.F PC +6.2895 rematched abs median 1.3022 max 3.8689 >=PC 0/19
+A.K PC +3.1154 rematched abs median 0.9180 max 1.8731 >=PC 0/19
+A.RB PC +6.2267 rematched abs median 1.1725 max 3.8579 >=PC 0/19
+S.F PC +2.0084 rematched abs median 0.4613 max 1.2106 >=PC 0/19
+S.K PC +0.8077 rematched abs median 0.2135 max 0.4894 >=PC 0/19
+S.RB PC +1.5087 rematched abs median 0.3643 max 0.8340 >=PC 0/19
+H.F PC +4.4957 rematched abs median 0.8033 max 2.5339 >=PC 0/19
+H.K PC +2.4115 rematched abs median 0.6688 max 1.3687 >=PC 0/19
+H.RB PC +4.0969 rematched abs median 0.8634 max 2.8187 >=PC 0/19
+A.RO PC +5.8127 rematched abs median 0.9192 max 3.8403 >=PC 0/19
+A.RM PC +5.7644 rematched abs median 1.0865 max 3.7784 >=PC 0/19
+A.R PC +5.9346 rematched abs median 1.0697 max 3.8101 >=PC 0/19
+A.E PC +3.1741 rematched abs median 0.4292 max 1.9957 >=PC 0/19
+A.Atn PC +0.3549 rematched abs median 0.3106 max 0.6170 >=PC 7/19
+A.L PC +0.5099 rematched abs median 0.2507 max 0.5124 >=PC 1/19
+A.F-Diag PC -0.0090 rematched abs median 0.3072 max 0.9178 >=PC 19/19

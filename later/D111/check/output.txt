@@ -1,0 +1,132 @@
+D111-v independent generation replay. PREREG SHA256 4bb1a692b67e120dae80730b871ebb8740cfa7031bc3b6d721fcf659dd75fa37
+CPU torch 2.16.0+cpu threads 1 nice 15, torch.float64; weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D34 verifier archive sha256 3d5097ad13b8b852dd194b9c6bf2fb61cef4223d08843462fa893f788e447ec7. First 8/8 ON + CUT pairs replayed exactly, 80 draws.
+Ritual stock seed 20261227 matches D111 poem.txt SHA256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732.
+First 8 plus last fresh seed 111270336: stock sampler, ~ prompt T=0.85; ON, CUT both exact, at 80 and 96 draws separately.
+Full causal replay on every stored prefix, fresh ON/CUT with pointer, separate L0H0 stop-to-opener mask: 64512/64512 exact draws over 336/336 candidate pairs. Ledger SHA256 99f66a559f0ca18b3dc42e4a7dc8dd2009e0abe6477f7c4389a3ac4864a1a472.
+Weights SHA256 after 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90; elapsed 10.14 s.
+D111-v document, provenance and independent stats audit; D111 output hash e8674ad44e6a4cf7c027af57aeea9febb6bacc41ebb355522f7f9643383d1194
+D111 PREREG sha256 ab4cfc7a3d974f725f77e660cb46c9e29e5c408554a4e3887fddbe82c899be21 precedes generation. Registered output is byte prefix. Generation log, source versions and table hashes match.
+generation.lock 2026-12-27T11:33:31.302-05:00 8 hashes valid
+g.book.lock 2026-12-27T11:33:44.850-05:00 24 hashes valid
+grades.lock 2026-12-27T11:38:10.450-05:00 29 hashes valid
+i.book.lock 2026-12-27T11:38:30.688-05:00 25 hashes valid
+guesses.lock 2026-12-27T11:41:39.983-05:00 29 hashes valid
+ga final answer mtime order [1, 2, 3, 4] span 83.162 s UTC 2026-12-27T16:34:44.850809+00:00 2026-12-27T16:35:16.723139+00:00 2026-12-27T16:35:36.487206+00:00 2026-12-27T16:36:08.012655+00:00
+gb final answer mtime order [1, 3, 4, 2] span 76.023 s UTC 2026-12-27T16:34:30.010860+00:00 2026-12-27T16:35:46.033855+00:00 2026-12-27T16:35:11.918542+00:00 2026-12-27T16:35:46.033467+00:00
+gc final answer mtime order [1, 2, 3, 4] span 0.210 s UTC 2026-12-27T16:38:02.016501+00:00 2026-12-27T16:38:02.091238+00:00 2026-12-27T16:38:02.156142+00:00 2026-12-27T16:38:02.226804+00:00
+gd final answer mtime order [1, 2, 3, 4] span 52.077 s UTC 2026-12-27T16:36:46.045452+00:00 2026-12-27T16:37:02.619742+00:00 2026-12-27T16:37:17.211984+00:00 2026-12-27T16:37:38.122729+00:00
+ia final answer mtime order [1, 2, 3, 4] span 47.002 s UTC 2026-12-27T16:38:54.507654+00:00 2026-12-27T16:39:07.564557+00:00 2026-12-27T16:39:26.840050+00:00 2026-12-27T16:39:41.509615+00:00
+ib final answer mtime order [1, 2, 3, 4] span 43.709 s UTC 2026-12-27T16:38:57.806841+00:00 2026-12-27T16:39:12.234336+00:00 2026-12-27T16:39:24.477375+00:00 2026-12-27T16:39:41.516206+00:00
+ic final answer mtime order [1, 2, 3, 4] span 58.783 s UTC 2026-12-27T16:40:26.683807+00:00 2026-12-27T16:40:42.020584+00:00 2026-12-27T16:41:01.268880+00:00 2026-12-27T16:41:25.466727+00:00
+id final answer mtime order [1, 2, 3, 4] span 59.304 s UTC 2026-12-27T16:40:24.240819+00:00 2026-12-27T16:40:41.906753+00:00 2026-12-27T16:41:02.705574+00:00 2026-12-27T16:41:23.544878+00:00
+115 hash references, 8 session banners, peak 2 grade lock before identification books before guess lock before joined table. No read trace; time metadata cannot prove page-opening order or subjective blindness.
+Process caveat: grade BRIEFs request writing each answer before reading the next page. gb final files out of order; gc final files very closely spaced. Rewrites or batching cannot be distinguished. This is not the registered global two-stage lock.
+OK D34 sheet1: n=240 displayed mean=73.0292 median=73.0 range=59..80; nearest integer mean = 73
+OK D34-reread historical, not fresh: shorter identifies CUT 71/106
+OK Fresh consecutive seeds 111270001 through 111270336 candidates 336 excluded by divergence only 144 retained 192 extended beyond 96 draws 0
+OK Internal ~ in raw draws ON / CUT 776 1097
+OK ON R mean 73.7031 min 63 max 80 V mean 73.0000 V-R mean -0.7031 V shorter/same/longer 115 13 64 removed/added code points 392 257
+OK R slashes total 77 terminal slash 0 mean non-punctuation non-layout 56.6146
+OK V slashes total 79 terminal slash 0 mean non-punctuation non-layout 56.0625
+OK CUT R mean 72.4323 min 59 max 80 V mean 73.0000 V-R mean +0.5677 V shorter/same/longer 81 19 92 removed/added code points 238 347
+OK R slashes total 84 terminal slash 0 mean non-punctuation non-layout 55.3438
+OK V slashes total 89 terminal slash 1 mean non-punctuation non-layout 55.7396
+OK both texts identical between formats 4 at least one changed 188
+1113427 assignment, all role pages and key exactly recovered. 4 graders + 4 guessers; each session 48 R + 48 V, 24 per side by format, 12 R + 12 V per page, no repeated seed. 2 cohorts of 96. All 4 side patterns 12 times per cohort by direction.
+joined.tsv 384 rows x 21 fields exact. Grades 768 preferences 384 guesses 384 cue excerpts exact 384
+OK joined.tsv sha256 6a09c8973389a55fe06b78e0d0aab62b0ffe7ff90f783288d3afdab07628f3a4
+FORMAT R
+OK ON marks 2/1/0 16 109 67 top 16/192 = 8.33% [5.19, 13.11]
+OK CUT marks 2/1/0 18 107 67 top 18/192 = 9.38% [6.01, 14.33]
+OK top-mark change CUT minus ON +1.04 pp [-4.69, +6.25] gains 15 losses 13 same 164 excludes -5 pp loss True
+OK preference CUT 93/192 = 48.44% [41.47, 55.47] ON 99 ties 0 reasons {'r': 24, 's': 69, 'h': 99}
+OK forced identification CUT correct 129/192 = 67.19% [60.27, 73.43] cue counts {'l': 137, 's': 43, 'o': 6, 'u': 5, 'r': 1}
+OK prefer A among decisions 105/192 = 54.69% [47.62, 61.57] guess A 87/192 = 45.31% [38.43, 52.38]
+OK R P3 PASS (lower > -0.15: True decisions and preference upper >= 0.5: True ) ID HIGH
+OK R stress: zero CUT top marks, actual ON; change -8.33 pp [-12.50, -4.69] passes lower > -15 pp True
+OK sheet a n 48 ON/CUT top 4 2 CUT wins / ties / right IDs / reported length 24 0 29 28
+OK sheet b n 48 ON/CUT top 3 6 CUT wins / ties / right IDs / reported length 21 0 33 34
+OK sheet c n 48 ON/CUT top 6 4 CUT wins / ties / right IDs / reported length 20 0 32 38
+OK sheet d n 48 ON/CUT top 3 6 CUT wins / ties / right IDs / reported length 28 0 35 37
+OK shorter = CUT 111/158 = 70.25% [62.71, 76.83] shorter = ON 47 equal lengths 34 tie-half score 128/192
+OK shorter guessed CUT 146/158 = 92.41% [87.19, 95.60] shorter preferred 76/158 = 48.10% [40.45, 55.84]
+Shorter cue eligible 158 top-mark -15 pp and preference 0.5 P3 rule; always-1 always-A insensitive grade also passes: True
+FORMAT V
+OK ON marks 2/1/0 12 120 60 top 12/192 = 6.25% [3.61, 10.61]
+OK CUT marks 2/1/0 15 105 72 top 15/192 = 7.81% [4.79, 12.49]
+OK top-mark change CUT minus ON +1.56 pp [-3.65, +7.29] gains 15 losses 12 same 165 excludes -5 pp loss True
+OK preference CUT 97/192 = 50.52% [43.51, 57.51] ON 95 ties 0 reasons {'r': 22, 's': 75, 'h': 95}
+OK forced identification CUT correct 112/192 = 58.33% [51.26, 65.08] cue counts {'u': 4, 's': 166, 'r': 7, 'o': 15}
+OK prefer A among decisions 99/192 = 51.56% [44.53, 58.53] guess A 88/192 = 45.83% [38.94, 52.89]
+OK V P3 PASS (lower > -0.15: True decisions and preference upper >= 0.5: True ) ID HIGH
+OK V stress: zero CUT top marks, actual ON; change -6.25 pp [-9.90, -3.12] passes lower > -15 pp True
+OK sheet a n 48 ON/CUT top 2 4 CUT wins / ties / right IDs / reported length 27 0 26 0
+OK sheet b n 48 ON/CUT top 4 2 CUT wins / ties / right IDs / reported length 23 0 25 0
+OK sheet c n 48 ON/CUT top 2 4 CUT wins / ties / right IDs / reported length 28 0 31 0
+OK sheet d n 48 ON/CUT top 4 5 CUT wins / ties / right IDs / reported length 19 0 30 0
+Shorter cue eligible 0 top-mark -15 pp and preference 0.5 P3 rule; always-1 always-A insensitive grade also passes: True
+OK D111 P3 persistence: BOTH PASS | R identification HIGH | V identification HIGH
+OK correct n 192 both 0 46 R only 34 V only 17 both 1 95 agree 141 change -8.85 pp [-16.15, -1.56] p=0.024093
+OK win n 192 both 0 86 R only 9 V only 13 both 1 84 agree 170 change +2.08 pp [-2.60, +6.77] p=0.523467
+OK Holm p: identification 0.048186 preference 0.523467
+OK top-rate gap V minus R +0.52 pp [-4.17, +5.21]
+OK Winners agree 170/192; forced ID correct in both 95/192.
+OK 111270004 R ON 70 。我的名字。是你的說。我的名字。也愛 CUT 75 給你。我還給你。我聽你唱。我唱我也愛 winner CUT ID correct 0
+OK 111270004 V ON 73 名字。是你的說。我的名字。也愛我。我 CUT 73 我還給你。我還給你。我聽你唱。我唱我 winner CUT ID correct 0
+OK 111270005 R ON 79 時候。月影。歌。我聽你聽你聽了。你的 CUT 73 你教我也愛你。我的。我愛你。我愛你。 winner CUT ID correct 1
+OK 111270005 V ON 73 。你知道你的時候。月影。歌。我聽你聽 CUT 73 你教我也愛你。我的。我愛你。我愛你。 winner CUT ID correct 1
+OK 111270006 R ON 72 新。我也聽見你。衣為我如初。風聲為君 CUT 67 。音。音。音。枝絲兩為我如初。風聲。 winner ON ID correct 1
+OK 111270006 V ON 73 。我也聽見你。衣為我如初。風聲為君。 CUT 73 。枝絲兩為我如初。風聲。我們的花。我 winner ON ID correct 1
+OK R shorter CUT 111 105 73 51 58 1 2
+OK R shorter ON 47 6 21 22 20 1 0
+OK R shorter tie 34 18 18 20 19 0 1
+OK R reader a 48 29 25 24 23 -2 -2
+OK R reader b 48 33 26 21 27 3 2
+OK R reader c 48 32 30 20 19 -2 1
+OK R reader d 48 35 31 28 28 3 2
+OK R reader ab 96 62 51 45 50 1 0
+OK R reader cd 96 67 61 48 47 1 3
+OK n 192 high Wilson flag >= 110
+OK high ID flag probability if true 0.55: 0.2864
+OK high ID flag probability if true 0.60: 0.7998
+OK high ID flag probability if true 0.65: 0.9889
+OK paired exact two-sided power at discordance 0.25 abs change 0.05: 0.2399
+OK paired exact two-sided power at discordance 0.25 abs change 0.10: 0.7683
+OK paired exact two-sided power at discordance 0.25 abs change 0.15: 0.9896
+OK paired exact two-sided power at discordance 0.50 abs change 0.05: 0.1409
+OK paired exact two-sided power at discordance 0.50 abs change 0.10: 0.4628
+OK paired exact two-sided power at discordance 0.50 abs change 0.15: 0.8204
+OK top mark gap approximate 95% halfwidth if discordance 38/120 at null: 0.0796
+brief.md 9aab9ecc1519fa73dc8a0d351c791296ee703927b5ef934283096ee26beefc15 numeric tokens 83/83, none missing: 1 111 34 0 0 1097 776 192 80 16/192 18/192 +1.04 -4.69 +6.25 93/192 129/192 73 12/192 15/192 +1.56 -3.65 +7.29 97/192 112/192 67.19% 60.27 73.43 58.33% 51.26 65.08 34 17 -8.85 -16.15 -1.56 0.048186 +2.08 -2.60 +6.77 0.523467 170/192 9 13 +0.52 -4.17 +5.21 111/158 34 146/158 76/158 0.85 192 336 40 96 73 34 48 48 24 2 1 0 95% 34 3 -15 0.5 48.44% 41.47 55.47 50.52% 43.51 57.51 -12.50 -9.90 5 72 60 3 188 111270006 166
+index_line.txt 4101a775f8792d90ace4366ac14b99d5d7dd27a04d538cfa1605baac0ce38bae numeric tokens 16/16, none missing: 111 34 3 80 73 129/192 112/192 -8.85 0.048186 93/192 97/192 +2.08 -2.60 +6.77 15 12
+followups.json b59cb010d3068a933f5a49ba7258d5f941b8c9a41c7369796d9ce399a8d95155 numeric tokens 7/7, none missing: 111 73 0 0 112/192 166 34
+Additional checks (not registered D111 outcomes):
+R identification sharp no-cue null conditional on session A totals; two-sided exact balanced-side p=2.6787931e-06
+R grade sensitivity: a,d only (not matched across formats); n 96 top delta +1.04 pp [-6.25, +7.29] preference 52/96 = 54.17% [44.23, 63.78] P3 True
+R paired subset if dropping pages after first in b,c: n 48 top delta +0.00 pp [-12.50, +12.50] preference 25/48 = 52.08% [38.33, 65.53] P3 True
+V identification sharp no-cue null conditional on session A totals; two-sided exact balanced-side p=0.028433458
+V grade sensitivity: a,d only (not matched across formats); n 96 top delta +3.12 pp [-5.21, +11.46] preference 46/96 = 47.92% [38.20, 57.80] P3 True
+V paired subset if dropping pages after first in b,c: n 48 top delta -2.08 pp [-14.58, +10.42] preference 28/48 = 58.33% [44.28, 71.15] P3 True
+Paired subset V-R preference +6.25 pp [+0.00, +14.58] not a replacement analysis.
+D111-v original computational checks completed. D111-v deviations: none. Weights SHA256 final 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+D111-v filing receipts | source 20261227-burn-D111 | check 20261227-burn-D111-v
+D34-reread prior sheet 1 CUT wins 65/120 discordant top ratings 38/120
+R mean displayed across arms 73.0677
+R different slash counts within pair 51 cited length correct 99/137 including 1 length ties
+V different slash counts within pair 52 cited length correct 0/0 including 0 length ties
+Byte-identical verified companion candidates.jsonl 99f66a559f0ca18b3dc42e4a7dc8dd2009e0abe6477f7c4389a3ac4864a1a472
+Byte-identical verified companion key.json 2424b9f5a91ec61228ac2dbd5e478450cb8d88027465dbe35cd690961e00bc01
+Byte-identical verified companion joined.tsv 6a09c8973389a55fe06b78e0d0aab62b0ffe7ff90f783288d3afdab07628f3a4
+Byte-identical verified companion poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+Byte-identical verified companion followups.json b59cb010d3068a933f5a49ba7258d5f941b8c9a41c7369796d9ce399a8d95155
+Corrected scope note verified_artifacts/NOTES.md 36059969374f40fdf43588dbb9ff3d982af3829c710775cc803e1394a5864d14
+Reporting correction only. Original ratings and original registered P3 and identification results retained. Page-level ordering unverified; no evidence of early identification disclosure.
+brief.md 540c18b880208d6052c383995210f06a7e2124d2e75c29c8830880474f7c45f4 all 91 numeric tokens present in original and verifier outputs; structure OK.
+corrected_index_line.txt 44b4d60a901bef700bcce37b290ddc509a5853d940e58f1adcf637561810aa52 all 16 numeric tokens present in original and verifier outputs; structure OK.
+VERDICT.json FIX schema and numbers OK 365a43e8c51a7aef738d4601b8a92b45546919d0c3e3d660a2e727dbe1d2c259
+verifier code replay.py 59ba925fdff90eb75ffd88b482efc0573802d1825c8f6f5ef50d196c047e61e5
+verifier code audit.py bdd2cdd57f648e7b5bcf75c6814d4c75f3f81dc82e932b76847ea1ff0babb752
+verifier code receipts.py d8d7806fd5d2b6c131ee474cd5a58a6cf516b9f9650dca10638c37048a5dcd1e
+Weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

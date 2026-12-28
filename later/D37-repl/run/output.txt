@@ -1,0 +1,179 @@
+RUN START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+RUN START PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+D37-repl | replicating 20261224-wave4-D37 | flags: ['--resume-anchor']
+Code hashes analyze.py:08cd00ee788f2bd3060b233fdd73b045c76670395c513d4bf7ba73e7150fd5b4 anchor_raw.py:81fc200e271306e3aba0896e35442ef102dd3f6f3e035029516c48edd296550e contrasts.py:38bffbb6ecc390c4e41d4a58e78d3e76c61d8c708a3b382ae164bd8f6cab3d71 engine.py:410f8c39d414ee66cb960c3f24ab66c747886ac2ef604977ed70e901f310918b measures.py:bbf3c87cbf0c0708ad470ef73a114a7dbc356bdf15674214ee5d64d8871516ec setup_d37.py:bfdcf2e210923676f97d274704de5c6313e97c00a28af7a53f55807096c02f5a
+ANCHOR START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+ANCHOR START PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+D37-repl | Daughter EIM-1 | Original runs/20261224-wave4-D37 | CPU threads=1 torch 2.16.0+cpu nice 15
+Reference source sha256 f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+Prompt ~ draws 80 temperature 0.85 mask ＊ in sampler only. Score T=1 full vocabulary before masking.
+ANCHOR archive path 20261224-wave4-D37 seeds 3700001..3704000
+Archive intact 1b4d1962af1d1895ee3327de61eb88352df52c41ef23fcbc22270e70dab98ffc stock generated matches 3/3 2.2s
+Archive table b54119d0fc65a91b4f2d714f3827c15d92a874f808b50fef179c9f6783a8a7e1 stock generated matches 3/3 3.3s
+Archive m0 cf833b0c9d11e51ff2cd4659b021bf6169a353e0eb9538c4fe0d292c9d664507 stock generated matches 3/3 4.3s
+Archive m1 b6cb3b10c6e2ba917254d57c81c4cafff2d023ef12c81878e0ace80f2fff9c0d stock generated matches 3/3 6.6s
+Archive ptr b3ad02c3131831b3f82f9b7391e5716545b290af2c2f9d1d2cec0e44543df83c stock generated matches 3/3 7.9s
+Replayed through 40 of 4000 10.7s
+Replayed through 400 of 4000 35.0s
+Replayed through 800 of 4000 65.6s
+Replayed through 1200 of 4000 98.5s
+Replayed through 1600 of 4000 151.9s
+Replayed through 2000 of 4000 194.5s
+Replayed through 2400 of 4000 235.8s
+Replayed through 2800 of 4000 271.7s
+Replayed through 3200 of 4000 308.4s
+Replayed through 3600 of 4000 349.2s
+Replayed through 4000 of 4000 397.4s
+All archived generated characters verified by stock seeded causal replay [320000, 320000, 320000, 320000, 320000] total 1600000 mismatches 0
+ANCHOR REPLAY END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+ANCHOR REPLAY END PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+Anchor sufficient statistics saved, no weights. 397.6s
+
+anchor-stats.pt 29095ed11baeb886c30125073d4efd830a652bca891d0a32919e2a387c3b376a
+
+ANCHOR on 4000 poems / 320000 positions, 3700001 to 3704000
+Intervals: 95% paired percentile | 2000 seed-level replicates | RNG 20261224
+Fixed sites: mean P(月) and 1−ratio loss on intact text; sampler = ＊ mask and 0.85.
+pool n=10323 | poems=3070 | intact 5.78% [5.48, 6.08] | table 1.87% loss 67.7% [66.8, 68.6] | m0 5.90% loss -2.1% [-3.6, -0.7] | m1 5.45% loss 5.7% [4.6, 6.8] | ptr 6.39% loss -10.6% [-11.8, -9.5] | a0 9.50% loss -64.3% [-70.0, -58.9] | sampler 6.67% [6.30, 7.04]
+歲 n=2042 | poems=1079 | intact 22.76% [21.63, 23.89] | table 7.08% loss 68.9% [67.9, 69.9] | m0 19.66% loss 13.6% [12.5, 14.6] | m1 21.24% loss 6.7% [5.2, 8.1] | ptr 25.48% loss -12.0% [-13.3, -10.7] | a0 37.77% loss -66.0% [-73.2, -59.1] | sampler 27.85% [26.43, 29.27]
+夜 n=283 | poems=228 | intact 2.57% [2.21, 2.92] | table 1.17% loss 54.4% [46.8, 61.0] | m0 3.78% loss -47.0% [-53.8, -40.8] | m1 1.99% loss 22.7% [19.0, 25.8] | ptr 2.74% loss -6.4% [-8.2, -4.5] | a0 1.73% loss 32.9% [23.2, 40.7] | sampler 3.15% [2.64, 3.64]
+年 n=7609 | poems=2668 | intact 1.58% [1.51, 1.66] | table 0.55% loss 65.1% [62.9, 67.3] | m0 2.54% loss -60.3% [-63.4, -57.5] | m1 1.56% loss 1.5% [-0.3, 3.3] | ptr 1.67% loss -5.6% [-7.9, -3.3] | a0 2.61% loss -65.0% [-71.3, -59.1] | sampler 1.41% [1.34, 1.49]
+我是 n=389 | poems=272 | intact 1.10% [1.02, 1.21] | table 0.74% loss 32.5% [28.1, 36.4] | m0 0.92% loss 16.4% [13.5, 19.6] | m1 1.20% loss -9.3% [-13.1, -5.0] | ptr 1.17% loss -5.8% [-14.3, 3.7] | a0 1.36% loss -23.2% [-27.5, -18.8] | sampler 0.83% [0.75, 0.94]
+冬 n=303 | poems=212 | intact 36.04% [33.01, 38.81] | table 4.18% loss 88.4% [86.7, 89.9] | m0 37.39% loss -3.7% [-6.0, -1.6] | m1 27.74% loss 23.0% [22.2, 23.9] | ptr 38.30% loss -6.3% [-9.3, -3.4] | a0 29.36% loss 18.5% [13.9, 22.7] | sampler 48.33% [44.29, 51.94]
+明 n=905 | poems=667 | intact 12.66% [12.03, 13.34] | table 11.92% loss 5.8% [0.1, 11.7] | m0 14.56% loss -15.0% [-17.6, -12.4] | m1 18.45% loss -45.7% [-49.3, -42.3] | ptr 13.27% loss -4.8% [-8.1, -1.3] | a0 9.20% loss 27.3% [25.0, 29.6] | sampler 12.48% [11.70, 13.34]
+歲歲 n=341 | poems=241 | intact 6.03% [5.63, 6.42] | table 1.87% loss 68.9% [65.3, 72.5] | m0 8.37% loss -39.0% [-43.3, -34.7] | m1 5.91% loss 1.9% [0.2, 3.4] | ptr 7.08% loss -17.5% [-22.9, -11.7] | a0 38.64% loss -541.3% [-578.4, -508.3] | sampler 6.46% [5.94, 6.98]
+年歲 n=110 | poems=106 | intact 13.01% [12.11, 13.93] | table 6.47% loss 50.3% [45.4, 55.1] | m0 18.48% loss -42.0% [-50.6, -34.1] | m1 11.70% loss 10.0% [8.1, 12.2] | ptr 16.70% loss -28.4% [-32.5, -24.8] | a0 45.58% loss -250.3% [-275.1, -228.6] | sampler 15.08% [13.82, 16.41]
+other→歲 n=1591 | poems=1017 | intact 27.02% [25.61, 28.45] | table 8.24% loss 69.5% [68.5, 70.6] | m0 22.16% loss 18.0% [17.0, 18.9] | m1 25.18% loss 6.8% [5.3, 8.3] | ptr 30.03% loss -11.1% [-12.5, -10.0] | a0 37.05% loss -37.1% [-43.1, -31.6] | sampler 33.32% [31.53, 35.09]
+Fixed table loss minus competitor falls (percentage points):
+table vs m0 69.8 pp [68.3, 71.4]
+table vs m1 62.0 pp [60.6, 63.5]
+table vs ptr 78.3 pp [76.8, 79.8]
+Fixed order by loss: table > m1 > m0 > ptr
+Free: counts 月 / opportunities, standardizing to intact cue weights; kept 歲 夜 年 我是
+intact 歲 611/2042 夜 13/283 年 96/7609 我是 2/389 | weighted 6.99% [6.42, 7.55] loss 0.0% [0.0, 0.0] | 歲 alone 29.92% [27.46, 32.42]
+table 歲 88/1110 夜 6/409 年 17/3856 我是 0/110 | weighted 1.93% [1.58, 2.31] loss 72.4% [66.7, 77.3] | 歲 alone 7.93% [6.35, 9.58]
+m0 歲 547/2489 夜 16/191 年 186/7136 我是 5/477 | weighted 6.54% [5.96, 7.13] loss 6.5% [-3.5, 15.8] | 歲 alone 21.98% [19.88, 24.28]
+m1 歲 773/2435 夜 12/405 年 138/7356 我是 0/165 | weighted 7.74% [7.10, 8.35] loss -10.7% [-20.1, -1.7] | 歲 alone 31.75% [29.55, 34.05]
+ptr 歲 758/2078 夜 11/306 年 116/7324 我是 2/315 | weighted 8.51% [7.87, 9.15] loss -21.6% [-31.4, -12.7] | 歲 alone 36.48% [34.23, 38.86]
+Free weighted table−intact: -5.06 pp [-5.67, -4.43]
+D37 criteria: P1=True P2=False P3=True P4=True 3/4
+Layer-free 歲→月 | full, projected only, learned only (each with own RMS): 42.16% 23.16% 31.43%
+Bare minus intact 19.40 pp [18.26, 20.52] | ratio 1.853
+Bare vs stock, both blocks and pointer disabled on every input: 3.61e-16
+Top 月 cues with ≥100 reads: 冬 36.04% (303) 歲 22.76% (2042) 明 12.66% (905) 隨 9.92% (105) 玉 7.80% (442)
+E2 rank rho +0.865 eligible 195
+S7 qualifying other targets 47 median loss 71.2% median bare/full 1.15
+S7 pairs: 給我 愛你 也愛 回來 真的 我也 千年 那一 到了 梨花 月兒 都是 記得 還在 不知 風聲 聽見 歲歲 還記 中有 的名 夢裏 名字 與君 青青 寫給 昨日 時候 早早 如初 那麼 知道 輕輕 花開 晚晚 麼多 月影 聲音 枝上 葉落 長長 盈盈 人間 多久 白髮 多少 風吹
+
+Current-slot tests. All earlier tokens and copy identities stay put.
+歲 sites 2000 current-slot identity max 1.22e-15 stock substitution 12 max 4.16e-16
+descriptor / learned input: 歲/歲 22.82% 歲/年 8.59% 年/歲 14.57% 年/年 3.73% none/歲 9.77%
+After 歲 current-only loss 57.2% [56.1, 58.3] | log odds gap 2.032 | learned share 64.7% [64.2, 65.1] rounded 65%
+年 sites 2000 current-slot identity max 4.23e-16 stock substitution 12 max 1.39e-16
+descriptor / learned input: 歲/歲 13.59% 歲/年 3.39% 年/歲 8.18% 年/年 1.63% none/年 0.56%
+After 年 current-only loss 65.8% [63.1, 68.2] | log odds gap 2.248 | learned share 70.7% [70.0, 71.5] rounded 71%
+Phase 1 headline groups 16/16 PASS
+Matched: all 40 cue counts, pooled n, fixed means, fixed losses, free means, free losses, P1..4, S1 cues, 歲 loss, E2 bare trio, 冬 strongest, E2 rho, S7 count and median, 歲 learned share, S5 current cut, 年 learned share
+PHASE 1 END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PHASE 1 END PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+PHASE 2 START weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PHASE 2 START PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+
+Independent generation and scoring (fused Q/K/OV, cached causal writes).
+intact initial checks; max probability gap 7.77e-16 cached vs anchor 5/5
+table initial checks; max probability gap 1.22e-15 cached vs anchor 5/5
+m0 initial checks; max probability gap 6.66e-16 cached vs anchor 5/5
+m1 initial checks; max probability gap 7.77e-16 cached vs anchor 5/5
+ptr initial checks; max probability gap 8.88e-16 cached vs anchor 5/5
+a0 initial checks; max probability gap 8.33e-16 read only
+Fresh bare-~ draws; seeds 174392001..174396000 | matched arms 5 | weights CPU float64
+Fresh paired draws through 160 83.5s
+Fresh paired draws through 640 207.0s
+Fresh paired draws through 1280 331.7s
+Fresh paired draws through 1920 471.5s
+Fresh paired draws through 2560 635.1s
+Fresh paired draws through 3200 754.2s
+Fresh paired draws through 3840 923.8s
+Fresh paired draws through 4000 955.6s
+Fresh intact stock generate identical 3/3 gzip sha256 cc65a5e4d3ba74801821cc33141377de82c2635fc72cc93e41667de530e158f5
+Fresh table stock generate identical 3/3 gzip sha256 794c9d9634da2b6759bcb93c62bf1f549f968b5ec14cc2daebac946a75296d37
+Fresh m0 stock generate identical 3/3 gzip sha256 8a2c2618e2125f93a7991cec96200040a59d856181a5d4c9f99252978f0d8c6c
+Fresh m1 stock generate identical 3/3 gzip sha256 0aacc57934b4971ed93c8954156f2cce97c111c2b7d1cee9eee09def832cca8a
+Fresh ptr stock generate identical 3/3 gzip sha256 09b6518db3aeb8364c29a3902bbd705c339f5927d7b4529299114051464a470e
+intact fresh read vs stock on 8 pages, max |ΔP| 8.88e-16 1013.0s
+table fresh read vs stock on 8 pages, max |ΔP| 6.66e-16 1062.4s
+m0 fresh read vs stock on 8 pages, max |ΔP| 1.05e-15 1098.9s
+m1 fresh read vs stock on 8 pages, max |ΔP| 9.99e-16 1122.2s
+ptr fresh read vs stock on 8 pages, max |ΔP| 6.66e-16 1141.8s
+a0 fresh read vs stock on 8 pages, max |ΔP| 7.77e-16 1188.3s
+FRESH RAW END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+FRESH RAW END PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+fresh-stats.pt 144fd649bb19aa1812db1ed291707dd9c6af6a5fb2c0e8d6af2dd61853995114
+
+FRESH on 4000 poems / 320000 positions, 174392001 to 174396000
+Intervals: 95% paired percentile | 2000 seed-level replicates | RNG 17439997
+Fixed sites: mean P(月) and 1−ratio loss on intact text; sampler = ＊ mask and 0.85.
+pool n=10512 | poems=3107 | intact 5.90% [5.58, 6.20] | table 1.96% loss 66.7% [65.7, 67.7] | m0 5.95% loss -0.9% [-2.4, 0.3] | m1 5.63% loss 4.4% [3.2, 5.5] | ptr 6.56% loss -11.3% [-12.8, -9.9] | a0 9.80% loss -66.2% [-72.1, -60.8] | sampler 6.80% [6.42, 7.17]
+歲 n=2212 | poems=1112 | intact 22.06% [20.85, 23.26] | table 7.29% loss 66.9% [65.8, 68.1] | m0 19.02% loss 13.8% [12.8, 14.8] | m1 20.89% loss 5.3% [3.9, 6.7] | ptr 24.94% loss -13.0% [-14.8, -11.5] | a0 37.06% loss -68.0% [-75.5, -61.3] | sampler 26.96% [25.42, 28.53]
+夜 n=306 | poems=237 | intact 2.40% [2.11, 2.72] | table 1.25% loss 47.8% [40.6, 54.6] | m0 3.63% loss -51.3% [-57.5, -44.8] | m1 1.92% loss 19.9% [17.0, 22.5] | ptr 2.43% loss -1.1% [-6.4, 4.8] | a0 1.81% loss 24.4% [16.8, 31.4] | sampler 2.83% [2.44, 3.27]
+年 n=7633 | poems=2663 | intact 1.58% [1.50, 1.66] | table 0.50% loss 68.1% [66.1, 69.9] | m0 2.50% loss -58.0% [-61.3, -54.7] | m1 1.58% loss 0.2% [-1.5, 2.1] | ptr 1.66% loss -4.9% [-8.0, -1.7] | a0 2.62% loss -65.9% [-71.8, -59.8] | sampler 1.41% [1.33, 1.50]
+我是 n=361 | poems=246 | intact 1.05% [0.97, 1.17] | table 0.78% loss 25.7% [20.7, 30.5] | m0 0.88% loss 16.5% [13.9, 19.7] | m1 1.16% loss -10.5% [-13.4, -7.2] | ptr 1.15% loss -9.2% [-17.2, 0.5] | a0 1.33% loss -26.6% [-30.9, -21.9] | sampler 0.79% [0.70, 0.90]
+冬 n=305 | poems=232 | intact 36.29% [34.42, 38.01] | table 3.71% loss 89.8% [88.9, 90.7] | m0 38.71% loss -6.7% [-8.8, -4.6] | m1 27.91% loss 23.1% [22.2, 24.0] | ptr 39.25% loss -8.2% [-9.9, -6.6] | a0 28.87% loss 20.4% [17.2, 23.6] | sampler 48.81% [46.30, 51.07]
+明 n=849 | poems=604 | intact 13.14% [12.44, 13.89] | table 11.75% loss 10.5% [5.1, 15.6] | m0 14.69% loss -11.8% [-14.6, -9.3] | m1 18.57% loss -41.3% [-44.6, -38.0] | ptr 13.84% loss -5.4% [-8.5, -2.3] | a0 9.12% loss 30.5% [28.0, 33.2] | sampler 13.17% [12.30, 14.12]
+歲歲 n=383 | poems=261 | intact 5.93% [5.59, 6.28] | table 1.84% loss 68.9% [65.5, 72.3] | m0 8.26% loss -39.3% [-44.1, -34.9] | m1 5.92% loss 0.1% [-1.4, 1.5] | ptr 7.31% loss -23.3% [-27.7, -19.0] | a0 37.22% loss -528.0% [-559.3, -497.3] | sampler 6.29% [5.83, 6.76]
+年歲 n=119 | poems=105 | intact 13.82% [12.34, 15.18] | table 8.22% loss 40.5% [33.6, 47.4] | m0 19.06% loss -38.0% [-48.1, -30.1] | m1 12.77% loss 7.6% [5.4, 10.2] | ptr 16.90% loss -22.3% [-29.5, -16.4] | a0 45.41% loss -228.6% [-265.2, -201.1] | sampler 16.12% [14.25, 17.80]
+other→歲 n=1710 | poems=1048 | intact 26.25% [24.85, 27.71] | table 8.45% loss 67.8% [66.7, 68.9] | m0 21.43% loss 18.4% [17.4, 19.3] | m1 24.80% loss 5.5% [4.0, 6.9] | ptr 29.45% loss -12.2% [-14.0, -10.6] | a0 36.44% loss -38.8% [-44.7, -33.5] | sampler 32.35% [30.58, 34.22]
+Fixed table loss minus competitor falls (percentage points):
+table vs m0 67.6 pp [66.2, 69.2]
+table vs m1 62.3 pp [60.8, 63.7]
+table vs ptr 78.0 pp [76.2, 79.9]
+Fixed order by loss: table > m1 > m0 > ptr
+Free: counts 月 / opportunities, standardizing to intact cue weights; kept 歲 夜 年 我是
+intact 歲 592/2212 夜 6/306 年 110/7633 我是 2/361 | weighted 6.75% [6.19, 7.32] loss 0.0% [0.0, 0.0] | 歲 alone 26.76% [24.35, 29.22]
+table 歲 75/1084 夜 9/455 年 11/4039 我是 1/100 | weighted 1.75% [1.40, 2.14] loss 74.2% [67.9, 79.4] | 歲 alone 6.92% [5.44, 8.69]
+m0 歲 537/2222 夜 15/280 年 179/6841 我是 1/432 | weighted 7.15% [6.54, 7.77] loss -5.9% [-17.0, 3.9] | 歲 alone 24.17% [22.04, 26.33]
+m1 歲 760/2311 夜 10/450 年 145/7177 我是 4/160 | weighted 8.54% [7.85, 9.23] loss -26.4% [-38.6, -15.3] | 歲 alone 32.89% [30.83, 34.96]
+ptr 歲 699/2018 夜 10/330 年 100/7438 我是 4/299 | weighted 8.40% [7.71, 9.09] loss -24.4% [-36.0, -13.9] | 歲 alone 34.64% [32.39, 36.78]
+Free weighted table−intact: -5.01 pp [-5.65, -4.36]
+D37 criteria: P1=True P2=False P3=True P4=True 3/4
+Layer-free 歲→月 | full, projected only, learned only (each with own RMS): 42.16% 23.16% 31.43%
+Bare minus intact 20.09 pp [18.90, 21.31] | ratio 1.911
+Bare vs stock, both blocks and pointer disabled on every input: 3.61e-16
+Top 月 cues with ≥100 reads: 冬 36.29% (305) 歲 22.06% (2212) 明 13.14% (849) 玉 7.65% (445) 日 6.53% (1090)
+E2 rank rho +0.878 eligible 189
+S7 qualifying other targets 48 median loss 70.4% median bare/full 1.18
+S7 pairs: 給我 愛你 也愛 回來 真的 我也 千年 那一 到了 梨花 月兒 都是 記得 還在 不知 風聲 何時 聽見 歲歲 中有 的名 夢裏 名字 與君 青青 昨日 時候 如初 那麼 知道 輕輕 花開 晚晚 麼多 月影 聲音 枝上 可可 葉落 長長 盈盈 這樣 人間 多久 白髮 兩兩 多少 風吹
+
+Current-slot tests. All earlier tokens and copy identities stay put.
+歲 sites 2212 current-slot identity max 9.44e-16 stock substitution 12 max 3.33e-16
+descriptor / learned input: 歲/歲 22.06% 歲/年 8.46% 年/歲 14.14% 年/年 3.72% none/歲 9.50%
+After 歲 current-only loss 57.0% [55.9, 58.1] | log odds gap 1.992 | learned share 64.5% [64.0, 65.0] rounded 64%
+年 sites 7633 current-slot identity max 1.22e-15 stock substitution 12 max 2.78e-16
+descriptor / learned input: 歲/歲 13.58% 歲/年 3.33% 年/歲 8.06% 年/年 1.58% none/年 0.54%
+After 年 current-only loss 66.1% [64.5, 67.6] | log odds gap 2.282 | learned share 70.4% [70.1, 70.8] rounded 70%
+Fresh results A True B (bare, full and loss) True B (swaps and current-only) True
+
+C: alternative descriptor directions, same projected length. Other Han donors 375 length error 1.11e-16
+Sample: 17439998 RNG, 256 sites from 224 poems. Han identity 歲 is not in donor set.
+Panel identity check max 9.44e-16 stock substitution 12 max 3.33e-16
+bare identity 42.158% deleted 31.431% median donor 5.475% advantage +36.683 pp beats 372/375 (99.20%) q95 27.235%
+Leading donors: 日 57.531% 冬 56.605% 夏 55.541% 螢 41.643% 次 40.328% 明 38.048% 秋 38.012% 盞 35.614%
+full identity 22.459% deleted 9.892% median donor 4.840% advantage +17.619 pp beats 369/375 (98.40%) q95 17.934%
+Leading donors: 冬 30.582% 日 28.327% 夏 28.039% 於 25.663% 秋 24.750% 從 23.503% 次 22.336% 盞 21.898%
+C finite donor panel vs 95% in both + 5 pp full: PASS
+
+Diagnostic: bare 歲→月 with projection/learned input separated; output side and census always intact.
+both RMS divisor 0.081371 own 42.158% fixed divisor 42.158% difference +0.000 pp
+projection RMS divisor 0.059363 own 23.157% fixed divisor 12.545% difference +10.612 pp
+learned RMS divisor 0.041836 own 31.431% fixed divisor 8.728% difference +22.703 pp
+bias_only RMS divisor 0.001000 own 1.275% fixed divisor 1.275% difference +0.000 pp
+All real Han inputs: 376 歲 rank 1/376 other inputs giving at least 42%: 0/375
+Highest actual bare Han inputs: 冬 29.50% 日 27.07% 輪 26.03% 明 18.18% 夏 15.50% 把 14.86%
+
+Replication tests. Anchor True A True B True C True
+D37-repl VERDICT REPLICATED
+Poem ~ 80 draws, seed 20261225. Ritual only, excluded from analyses.
+~色是有。有你~天間有誰。也來了。一生你說我也有你的。千年才知晚。 我的名字。~我愛你。~年年來。歌聲之誰。年年。都是我的名字。一生，喜是你的。愛你。的年來。愛你
+RUN END weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+RUN END PREREG sha256 12f9375a3c17c9d4bf4c61569f3e4095f0bcbeb4a7adcbf973e156bb31d34084
+PREREG and weights unchanged. Elapsed driver time 1422.9s

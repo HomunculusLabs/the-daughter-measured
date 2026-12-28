@@ -1,0 +1,229 @@
+[0.0s] D159 premise 2026-12-27T12:54:49-05:00 torch 2.16.0+cpu threads 1 nice 15 CPU T 0.85 draws 80 top-200 vs full
+[0.0s] START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.0s] START sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+source analyze.py sha256 e4cf8c77be15543838e1f988dd580d13210ef2d61d6a1cd38b528fe46bae16d9
+stock torch.float64 chars 384 unmasked count 383
+[0.0s] D159 EIM-1 premise first: 20261225-burn-D52-repl.cut1 limited audit (also reported by 20261225-burn-D52-repl)
+archive output.txt sha256 24fd657c3d1855f9f20f69b9d6e86843a93112f5b0bbed7731f245e53379ac10
+archive fresh_trace.pt sha256 1f5c9332927b1c291b37c14a49f31deee827197c374813f5cba7c06770c32add
+trace poems 12000 at risk 959947 top-200 visits (archived rank) 5 locations [(852521681, 6), (852521862, 4), (852527980, 9), (852528312, 11), (852530214, 5)]
+seed 852521681 draw 6 actual '過' stock.generate entire row matched
+[0.2s] STOCK prefix-by-prefix prior-852521681 '~金枝上來的貓' draws 6 ranks [33, 14, 1, 8, 5, 199] k 199 max_ancestor 33 cat_rank 199 raw_cat_rank 200 largest_tie 1
+[0.2s] path prior-852521681 top 199 product 2.016979866e-12 log10 -11.6952984 last_q 0.000146805710206
+[0.2s] path prior-852521681 top 200 product 2.01418453071e-12 log10 -11.6959007 last_q 0.00014678502817
+  at k-1 = 198 unsupported draws [6] '貓'
+seed 852521862 draw 4 actual '名' stock.generate entire row matched
+[0.4s] STOCK prefix-by-prefix prior-852521862 '~兒過的貓' draws 4 ranks [181, 94, 3, 194] k 194 max_ancestor 181 cat_rank 194 raw_cat_rank 195 largest_tie 1
+[0.4s] path prior-852521862 top 194 product 4.24921611051e-12 log10 -11.3716912 last_q 0.000116542553851
+[0.4s] path prior-852521862 top 200 product 4.22945943485e-12 log10 -11.3737151 last_q 0.000116463782113
+  at k-1 = 193 unsupported draws [4] '貓'
+seed 852527980 draw 9 actual '心' stock.generate entire row matched
+[0.5s] STOCK prefix-by-prefix prior-852527980 '~一年。我衣上住的貓' draws 9 ranks [4, 1, 2, 3, 91, 2, 107, 5, 191] k 191 max_ancestor 107 cat_rank 191 raw_cat_rank 192 largest_tie 1
+[0.5s] path prior-852527980 top 191 product 2.0634720081e-16 log10 -15.6854014 last_q 0.000123169790018
+[0.5s] path prior-852527980 top 200 product 2.03000643922e-16 log10 -15.6925026 last_q 0.000123039145227
+  at k-1 = 190 unsupported draws [9] '貓'
+seed 852528312 draw 11 actual '一' stock.generate entire row matched
+[0.6s] STOCK prefix-by-prefix prior-852528312 '~寫一一年。一年先來的貓' draws 11 ranks [97, 17, 14, 2, 1, 3, 1, 56, 1, 5, 197] k 197 max_ancestor 97 cat_rank 197 raw_cat_rank 198 largest_tie 1
+[0.6s] path prior-852528312 top 197 product 2.4148808052e-19 log10 -18.6171043 last_q 8.10216490147e-05
+[0.6s] path prior-852528312 top 200 product 2.40408079738e-19 log10 -18.6190509 last_q 8.10023072499e-05
+  at k-1 = 196 unsupported draws [11] '貓'
+seed 852530214 draw 5 actual '來' stock.generate entire row matched
+[0.7s] STOCK prefix-by-prefix prior-852530214 '~衣上來的貓' draws 5 ranks [8, 2, 9, 4, 200] k 200 max_ancestor 9 cat_rank 200 raw_cat_rank 201 largest_tie 1
+[0.7s] path prior-852530214 top 200 product 7.64650141113e-10 log10 -9.1165372 last_q 0.00017062378787
+  at k-1 = 199 unsupported draws [5] '貓'
+[0.7s] PREMISE PASS 5/5; worst ranks [199, 194, 191, 197, 200] best 191 actual 貓 at these draws 0 no draft rate adopted
+[0.7s] END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.7s] END sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+[0.7s] premise complete
+[0.0s] D159 search 2026-12-27T12:57:33-05:00 torch 2.16.0+cpu threads 1 nice 15 CPU T 0.85 draws 80 top-200 vs full
+[0.0s] START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.0s] START sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+source analyze.py sha256 e4cf8c77be15543838e1f988dd580d13210ef2d61d6a1cd38b528fe46bae16d9
+source reader.py sha256 8e0037f79e318dcd0855b4275886f317cb139bde3dfa4c8a1b711f2fbb7a06ec
+source optimize.py sha256 86afdeb3922f038b6b0ceaf7a1c01470c1b6425833d9bbe274768834f0c9d5dd
+stock torch.float64 chars 384 unmasked count 383
+[0.2s] reader PASS vs stock.forward: 640 steps max |dlogp| 7.105e-15 48 的 branches 3.553e-15 max |dq| 9.992e-16 cutoff tie unit PASS
+[0.2s] tree depth 0 parents 1 surviving mass 1 direct support 0 mass 0 via 的 support 0 mass 0
+[0.3s] tree depth 1 parents 200 surviving mass 1 direct support 0 mass 0 via 的 support 0 mass 0
+[7.3s] tree depth 2 parents 40000 surviving mass 1 direct support 0 mass 0 via 的 support 10 mass 1.59005804275e-10
+[7.3s] exact early top-200 貓: first 3 draws plus 的 part of draw 4 1.59005804275e-10
+[7.5s] STOCK prefix-by-prefix short-tree '~穿住的貓' draws 4 ranks [183, 125, 5, 192] k 192 max_ancestor 183 cat_rank 192 raw_cat_rank 193 largest_tie 1
+[7.5s] path short-tree top 192 product 3.29386506405e-12 log10 -11.4822942 last_q 0.000180929503464
+  per-draw probabilities 0.0005349388894 0.0008401908043 0.0405055298 0.0001809295035
+[7.5s] path short-tree top 200 product 3.26032476397e-12 log10 -11.4867391 last_q 0.000180691630518
+  at k-1 = 191 unsupported draws [4] '貓'
+[11.4s] beam depth 20 states so far 67849
+[19.8s] beam depth 40 states so far 98569
+[31.3s] beam depth 60 states so far 129289
+[46.1s] search seed 1592701 states 158473 trial 的 states 156937 beam parents <=48 children <=32
+[46.1s] STOCK prefix-by-prefix beam '~衣過還住的貓' draws 6 ranks [8, 78, 150, 137, 8, 163] k 163 max_ancestor 150 cat_rank 163 raw_cat_rank 164 largest_tie 1
+[46.1s] path beam top 163 product 1.70249993032e-17 log10 -16.7689129 last_q 0.000163896535138
+  per-draw probabilities 0.02157977983 0.0009390019157 0.0007343467615 0.0003422766569 0.02039507831 0.0001638965351
+[46.1s] path beam top 200 product 1.60341657281e-17 log10 -16.7949536 last_q 0.000163104680399
+  at k-1 = 162 unsupported draws [6] '貓'
+[56.8s] refinement rounds 24 candidates 12288 token cost 304529 (before causal batch padding)
+[56.9s] STOCK prefix-by-prefix final-search '~曾穿住曾穿多曾曾穿曾曾曾曾曾曾穿穿日穿穿穿曾相曾穿曾曾曾穿穿曾穿穿穿曾衣穿住幾還去的貓' draws 43 ranks [138, 118, 129, 112, 1, 43, 9, 7, 1, 8, 3, 2, 2, 2, 2, 1, 26, 137, 5, 3, 1, 5, 29, 15, 1, 2, 4, 2, 1, 2, 2, 1, 1, 1, 2, 79, 5, 14, 136, 136, 41, 16, 139] k 139 max_ancestor 138 cat_rank 139 raw_cat_rank 140 largest_tie 1
+[56.9s] path final-search top 139 product 6.68910028717e-73 log10 -72.1746323 last_q 0.000204661460926
+  per-draw probabilities 0.001035873595 0.0007247783442 0.0007375810144 0.0004429785099 0.2821298805 0.002041264965 0.01775914487 0.02397689275 0.5227325006 0.04557866875 0.03530464768 0.0508761092 0.08288555681 0.1171586185 0.1488860456 0.329421342 0.00436023984 0.0003268162543 0.02533646744 0.09375132746 0.275426151 0.04971949534 0.002766517418 0.01092601814 0.3303574772 0.1356088783 0.0435035022 0.08522290096 0.5245082071 0.1878024758 0.190295969 0.6699405991 0.3181789028 0.496877 0.1471351915 0.0002759707689 0.05790197555 0.01366288168 0.0001021158208 0.0004162490113 0.001101582794 0.003836031022 0.0002046614609
+[56.9s] path final-search top 200 product 4.14057436539e-73 log10 -72.3829394 last_q 0.000202923717571
+  at k-1 = 138 unsupported draws [43] '貓'
+[56.9s] S SUPPORTED bar <=160; <=40 found? False verified upper bound 139 prior 191 improvement 52
+[56.9s] END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[56.9s] END sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+[56.9s] search complete
+[0.0s] D159 sample 2026-12-27T12:58:40-05:00 torch 2.16.0+cpu threads 1 nice 15 CPU T 0.85 draws 80 top-200 vs full
+[0.0s] START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.0s] START sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+source analyze.py sha256 e4cf8c77be15543838e1f988dd580d13210ef2d61d6a1cd38b528fe46bae16d9
+source reader.py sha256 8e0037f79e318dcd0855b4275886f317cb139bde3dfa4c8a1b711f2fbb7a06ec
+source sampling.py sha256 a5103222b8be510e34e9cf280ff043c8d9736cb6c8645afec24b29c8e02811b8
+stock torch.float64 chars 384 unmasked count 383
+[0.2s] reader PASS vs stock.forward: 640 steps max |dlogp| 7.105e-15 48 的 branches 3.553e-15 max |dq| 9.992e-16 cutoff tie unit PASS
+[0.2s] policy and no-target trajectories; no stored prefixes used, inverse CDF, seed 1592800 + arm number
+[0.2s] FRESH 1 seed 1592801 月 policy full conditioned True B 128 n 1536
+[15.4s] arm 1 stock replay 12 paths 960 CDF draws match; target/survival max error 6.661e-16 identity max 1.1102230246251565e-15 estimate/plain 0.563436495682 min_target_rank 1 sha256 3ea46f6bcbf600e643dab19c9dfae8aa5cf49139822baacb63f9fdc09fa81f0e
+[15.4s] FRESH 2 seed 1592802 月 policy 200 conditioned True B 128 n 1536
+[31.5s] arm 2 stock replay 12 paths 960 CDF draws match; target/survival max error 6.106e-16 identity max 1.3322676295501878e-15 estimate/plain 0.566784303877 min_target_rank 1 sha256 4bef8ce872f8df8c0cada7679f0f200a1a392326aa86f46f72fa79d1d8e2648a
+[31.5s] FRESH 3 seed 1592803 月 policy full conditioned False B 128 n 1536
+[46.1s] arm 3 stock replay 12 paths 960 CDF draws match; target/survival max error 2.776e-16 identity max direct estimate/plain 0.547526041667 min_target_rank 1 sha256 92ea94a58001cae2a5ede0a67e834661769b5a31ed8b2a5e72b01e82aa04edfb
+[46.1s] FRESH 4 seed 1592804 月 policy 200 conditioned False B 128 n 1536
+[60.4s] arm 4 stock replay 12 paths 960 CDF draws match; target/survival max error 7.772e-16 identity max direct estimate/plain 0.572916666667 min_target_rank 1 sha256 d75426299b875a8cd7e91f39b6d9c06e3f1d3220acbf5e0c22a10ab6c5d3be9e
+[60.4s] FRESH 5 seed 1592805 幸 policy full conditioned True B 128 n 3072
+[79.2s] arm 5 progress 2048 of 3072
+[88.7s] arm 5 stock replay 12 paths 960 CDF draws match; target/survival max error 1.129e-15 identity max 1.5543122344752192e-15 estimate/plain 0.000152323780878 min_target_rank 106 sha256 08121d1dbb929f311ed98012f48f8c3180fa38853f3ad37e757102890489614a
+[88.7s] FRESH 6 seed 1592806 幸 policy 200 conditioned True B 128 n 6144
+[109.8s] arm 6 progress 2048 of 6144
+[129.1s] arm 6 progress 4096 of 6144
+[147.1s] arm 6 progress 6144 of 6144
+[147.2s] arm 6 stock replay 12 paths 960 CDF draws match; target/survival max error 0 identity max 1.1102230246251565e-16 estimate/plain 1.77776455389e-06 min_target_rank 107 sha256 d89c5a4a3648449d1d139d92c27099aca84d73b227c4745f381f144ee63e5405
+[147.2s] FRESH 7 seed 1592807 貓 policy full conditioned True B 128 n 3072
+[165.1s] arm 7 progress 2048 of 3072
+[173.4s] arm 7 stock replay 12 paths 960 CDF draws match; target/survival max error 6.14e-16 identity max 1.4432899320127035e-15 estimate/plain 0.00017963971921 min_target_rank 188 sha256 9a627234a0555f2943ac6fb6ae1382ed77146e5943fd0739f0faed37506fe8dc
+[173.4s] FRESH 8 seed 1592808 貓 policy 200 conditioned True B 128 n 16384
+[175.6s] arm 8 progress 128 of 16384
+[214.4s] arm 8 progress 2048 of 16384
+[255.5s] arm 8 progress 4096 of 16384
+[303.4s] arm 8 progress 6144 of 16384
+[337.0s] arm 8 progress 8192 of 16384
+[383.2s] arm 8 progress 10240 of 16384
+[429.1s] arm 8 progress 12288 of 16384
+[462.9s] arm 8 progress 14336 of 16384
+[497.8s] arm 8 progress 16384 of 16384
+[497.8s] same 的 branch as sampled next context: 48104 overlap max |dq| 0.0
+[497.9s] stock PASS positive candidates, plain + legal lookahead (overlap counted twice) 42 best k in these 179 max |dq| 4.441e-16
+[497.9s] arm 8 stock replay 12 paths 960 CDF draws match; target/survival max error 0 identity max 0.0 estimate/plain 1.68739263153e-08 min_target_rank 180 sha256 4e2492ca271cec6ae0e2450be9796a3e5a2f68b1e2cf0f6a7aadc99d390b452d
+[497.9s] DONE trajectory count 34816 draws 2785280 additional 的 evaluations 1294336
+[497.9s] END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[497.9s] END sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+[497.9s] sample complete
+[0.0s] D159 stats 2026-12-27T13:07:07-05:00 torch 2.16.0+cpu threads 1 nice 15 CPU T 0.85 draws 80 top-200 vs full
+[0.0s] START sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.0s] START sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+source analyze.py sha256 e4cf8c77be15543838e1f988dd580d13210ef2d61d6a1cd38b528fe46bae16d9
+source summary.py sha256 cb6f7799717c8f9c581139fc5fc1fcb9853e34c57961d8dc2d01e1c367a56646
+stock torch.float64 chars 384 unmasked count 383
+witness.tsv stock PASS 43 of 43 sha256 389ab6f4cac7595752acdbda6e65ae4366733daf4e05a67a8e88a2b24bc2eebb text ~曾穿住曾穿多曾曾穿曾曾曾曾曾曾穿穿日穿穿穿曾相曾穿曾曾曾穿穿曾穿穿穿曾衣穿住幾還去的貓 k 139 path probability 6.6891e-73
+[0.1s] Monte Carlo. 2000 whole-path percentile bootstrap replicates; seed 1592999. Approximate 95% intervals conditional on observed variation, not guarantees for unobserved tails.
+
+ arm1.pt sha256 3ea46f6bcbf600e643dab19c9dfae8aa5cf49139822baacb63f9fdc09fa81f0e
+  positive hazard visits 122880 of 122880 after 的 4776 mass fraction after 的 4.60043%
+  draw 1..20 vs 21..80 means 0.2826831 0.2807534
+arm 1 月 full plain N 1536 mean 0.5634364957 SE 0.00498924 95% [0.553574, 0.573011] compact 0.563436 percent 56.3436% per-million 563436 [553574, 573011]
+arm 1 月 full plain nonzero paths 1536 of 1536 max share 0.11554% mass ESS 1370.99 RSE 0.8855% observed only
+
+ arm2.pt sha256 4bef8ce872f8df8c0cada7679f0f200a1a392326aa86f46f72fa79d1d8e2648a
+  positive hazard visits 121953 of 122880 after 的 4574 mass fraction after 的 4.45449%
+  draw 1..20 vs 21..80 means 0.28718063 0.27960368
+arm 2 月 top-200 plain N 1536 mean 0.5667843039 SE 0.00504421 95% [0.557045, 0.576938] compact 0.566784 percent 56.6784% per-million 566784 [557045, 576938]
+arm 2 月 top-200 plain nonzero paths 1536 of 1536 max share 0.11486% mass ESS 1369.50 RSE 0.8900% observed only
+
+ arm3.pt sha256 92ea94a58001cae2a5ede0a67e834661769b5a31ed8b2a5e72b01e82aa04edfb
+  direct hits 841 of 1536
+arm 3 月 full direct N 1536 mean 0.5475260417 SE 0.0127041 95% [0.523438, 0.572917] compact 0.547526 percent 54.7526% per-million 547526 [523438, 572917]
+arm 3 月 full direct nonzero paths 841 of 1536 max share 0.11891% mass ESS 841.00 RSE 2.3203% observed only
+
+ arm4.pt sha256 d75426299b875a8cd7e91f39b6d9c06e3f1d3220acbf5e0c22a10ab6c5d3be9e
+  direct hits 880 of 1536
+arm 4 月 top-200 direct N 1536 mean 0.5729166667 SE 0.0126255 95% [0.548161, 0.597005] compact 0.572917 percent 57.2917% per-million 572917 [548161, 597005]
+arm 4 月 top-200 direct nonzero paths 880 of 1536 max share 0.11364% mass ESS 880.00 RSE 2.2037% observed only
+
+ arm5.pt sha256 08121d1dbb929f311ed98012f48f8c3180fa38853f3ad37e757102890489614a
+  positive hazard visits 245760 of 245760 after 的 8482 mass fraction after 的 1.60410%
+  draw 1..20 vs 21..80 means 5.9046644e-05 9.3277137e-05
+arm 5 幸 full plain N 3072 mean 0.0001523237809 SE 1.28453e-06 95% [0.000149853, 0.000154867] compact 0.000152324 percent 0.0152324% per-million 152.324 [149.853, 154.867]
+arm 5 幸 full plain nonzero paths 3072 of 3072 max share 0.16276% mass ESS 2521.36 RSE 0.8433% observed only
+
+ arm6.pt sha256 d89c5a4a3648449d1d139d92c27099aca84d73b227c4745f381f144ee63e5405
+  positive hazard visits 165 of 491520 after 的 0 mass fraction after 的 0.00000%
+  draw 1..20 vs 21..80 means 4.9795224e-07 1.2798123e-06
+arm 6 幸 top-200 plain N 6144 mean 1.777764554e-06 SE 1.77875e-07 95% [1.4332e-06, 2.13671e-06] compact 1.77776e-06 percent 0.000177776% per-million 1.77776 [1.4332, 2.13671]
+arm 6 幸 top-200 plain nonzero paths 133 of 6144 max share 2.82799% mass ESS 98.31 RSE 10.0056% observed only
+
+ arm7.pt sha256 9a627234a0555f2943ac6fb6ae1382ed77146e5943fd0739f0faed37506fe8dc
+verification supplement arm 7 incidental terminal ranks <191 checked stock prefix-by-prefix 1 whole <191 1 (not optimized; overlapping branches possible) max |dq| 6.234e-19 incidental-7.tsv a168e6c4bf4855d296e9a241a646af0a6664fa39545ff2a3d07bbc61e2c43271
+  positive hazard visits 245760 of 245760 after 的 8655 mass fraction after 的 24.80755%
+  draw 1..20 vs 21..80 means 6.499648e-05 0.00011464324
+arm 7 貓 full plain N 3072 mean 0.0001796397192 SE 1.16277e-06 95% [0.000177275, 0.000181722] compact 0.00017964 percent 0.017964% per-million 179.64 [177.275, 181.722]
+arm 7 貓 full plain nonzero paths 3072 of 3072 max share 0.08966% mass ESS 2721.80 RSE 0.6473% observed only
+
+ arm8.pt sha256 4e2492ca271cec6ae0e2450be9796a3e5a2f68b1e2cf0f6a7aadc99d390b452d
+verification supplement arm 8 incidental terminal ranks <191 checked stock prefix-by-prefix 6 whole <191 6 (not optimized; overlapping branches possible) max |dq| 6.939e-18 incidental-8.tsv c3968a5c696e155f0016ee21cad4097978bd7768d4ddebf808e8bf3daba816bc
+  positive hazard visits 3 of 1310720 after 的 3 mass fraction after 的 100.00000%
+  draw 1..20 vs 21..80 means 1.2462162e-08 4.4117647e-09
+  cutoff 200 positive plain hazards by draw [(6, 1), (16, 1), (27, 1)]
+  legal positive 的 lookaheads 39 of 1294336 draws 5..80 39
+  by cat draw [(5, 4), (6, 3), (7, 5), (8, 1), (9, 4), (10, 3), (11, 3), (12, 1), (13, 1), (14, 3), (16, 3), (19, 1), (22, 1), (23, 1), (24, 1), (27, 1), (40, 1), (59, 1), (60, 1)]
+arm 8 貓 top-200 plain N 16384 mean 1.687392632e-08 SE 9.99884e-09 95% [0, 3.73865e-08] compact 1.68739e-08 percent 1.68739e-06% per-million 0.0168739 [0, 0.0373865]
+arm 8 貓 top-200 plain nonzero paths 3 of 16384 max share 44.02859% mass ESS 2.85 RSE 59.2562% SPARSE/CONCENTRATED
+貓 top-200 PRIMARY integrated N 16384 mean 8.466590195e-09 SE 2.47014e-09 95% [4.30767e-09, 1.37396e-08] compact 8.46659e-09 percent 8.46659e-07% per-million 0.00846659 [0.00430767, 0.0137396]
+integrated, subtract fixed constant nonzero paths 39 of 16384 max share 19.78633% mass ESS 11.30 RSE 29.7335% SPARSE/CONCENTRATED
+貓 via 的, draws 5..80 N 16384 mean 8.307584391e-09 SE 2.47014e-09 95% [4.14867e-09, 1.35806e-08] compact 8.30758e-09 percent 8.30758e-07% per-million 0.00830758 [0.00414867, 0.0135806]
+的 after exact region nonzero paths 39 of 16384 max share 19.78633% mass ESS 11.30 RSE 29.7335% SPARSE/CONCENTRATED
+other, draws 4..80 nonzero paths 0 of 16384 one-sided 95% upper on positive PROPOSAL path frequency 0.000182828272 NOT a bound of zero risk
+貓 non-的, draws 4..80 N 16384 mean 0 SE 0 95% [0, 0] compact 0 percent 0% per-million 0 [0, 0]
+paired integrated minus plain N 16384 mean -8.40733612e-09 SE 8.97264e-09 95% [-2.73139e-08, 6.8747e-09] compact -8.40734e-09 percent -8.40734e-07% per-million -0.00840734 [-0.0273139, 0.0068747]
+plain SE / integrated SE 4.0479
+  fixed early 1.59005804e-10 fraction 1.8780% estimated 的 fraction incl. exact 100.0000%
+  cat draws 1..4 1.590058e-10 1.878% positive MC paths 0
+  cat draws 5..10 2.448957e-09 28.925% positive MC paths 20
+  cat draws 11..20 5.175801e-09 61.132% positive MC paths 12
+  cat draws 21..40 5.435972e-10 6.420% positive MC paths 5
+  cat draws 41..80 1.392295e-10 1.644% positive MC paths 2
+  cat draws 1..20 7.783764e-09 91.935% positive MC paths 32
+  cat draws 21..80 6.828267e-10 8.065% positive MC paths 7
+  primary independent block means 4.10553e-09 3.54881e-09 7.55589e-09 5.66016e-10 2.81448e-08 9.83471e-09 5.73098e-10 1.34038e-08
+
+Control: 月 survival vs independent direct. Need |z| <= 3, SE <= 0.02; omitted survival |z| > 5
+月 full weighted 0.563436 direct 0.547526 combined SE 0.013649 abs z 1.166 unweighted 0.879386 unweighted combined SE 0.018192 abs z 18.242 PASS
+月 top-200 weighted 0.566784 direct 0.572917 combined SE 0.013596 abs z 0.451 unweighted 0.901710 unweighted combined SE 0.018937 abs z 17.363 PASS
+
+Ratios of independent panel means top-200 / full. 月 controls are separate; no direct ghost count used.
+月 ratio 1.005942 [0.981965, 1.03068] percent 100.594% [98.1965, 103.068] loss -0.594177%
+幸 ratio 0.01167096 [0.00939278, 0.0140394] percent 1.1671% [0.939278, 1.40394] loss 98.8329%
+貓 plain ratio 9.393205e-05 [0, 0.000208103] percent 0.0093932% [0, 0.0208103] loss 99.9906%
+貓 PRIMARY ratio 4.713095e-05 [2.39091e-05, 7.6519e-05] percent 0.00471309% [0.00239091, 0.0076519] loss 99.9953%
+幸 retention minus 貓 retention 0.01162383 [0.00933305, 0.0139875] pp 1.16238 [0.933305, 1.39875]
+R: 貓 retention <1% SUPPORTED ; 幸 retention larger SUPPORTED ; bootstrap criterion, can miss unsampled tail.
+Approximate per 100 million poems (means only): 5=15232.4 6=177.776 7=17964 8=1.68739 9=0.846659
+[0.9s] stats PASS total independent trajectories 34816 of which direct controls 3072 control gate True
+[1.0s] outside panels stock.generate ritual seed 20261227 poem.txt sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+[1.1s] END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[1.1s] END sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852
+[1.1s] stats complete
+D159 display only: rounded from logged summary, source SHA256 644f4d785d29c2ce7242a386cbb391f217e1c8c9e62c07970fd905c4198c2fa4
+arm 7 貓 full P 0.00018 per billion 179,640 [177,275, 181,722]
+貓 top-200 PRIMARY P 8.47e-09 per billion 8.5 [4.3, 13.7]
+arm 8 貓 top-200 P 1.69e-08 per billion 16.9 [0.0, 37.4]
+arm 5 幸 full P 0.000152 per billion 152,324 [149,853, 154,867]
+arm 6 幸 top-200 P 1.78e-06 per billion 1,778 [1,433, 2,137]
+貓 PRIMARY retained 0.0047% [0.0024%, 0.0077%]
+幸 retained 1.17% [0.94%, 1.40%]
+月 full weighted estimate 56.34% direct 54.75% omit survival 87.94%
+月 top-200 weighted estimate 56.68% direct 57.29% omit survival 90.17%
+largest share excluding exact constant 19.8%
+exact part alone 1.59e-10
+first 20 draws share 91.9%
+verified alternative: sampled stem + hypothetical last 貓 ~今天還來的貓 ranks [43, 5, 3, 5, 8, 180] k 180
+outside stats: display only; counts per billion are rescaled estimates, not a billion draws.
+[0.0s] DISPLAY END sha256 model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+[0.0s] DISPLAY END sha256 PREREG.md 42a755c7f732043f173d6cfc42789c5eaf5456b31a07edc192193aec55f18852

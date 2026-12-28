@@ -1,0 +1,75 @@
+D36-repl 20261225-burn-D36-repl / phase 1: Opus runs/20261224-wave4-D36 / Astra exact replay of main, not extra.py
+time start 2026-12-25T22:05:16-0500 PREREG.md sha256 before cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+model.safetensors before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+original main sha256 dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500 reference full stdout sha256 732972979defbbde3d358bc851be940bc465254b1ab3dc32ea9588dad124172a
+time end replay 2026-12-25T22:39:15-0500 elapsed s 2039.4
+main exact excluding elapsed seconds: True lines 418 normalized sha256 ce8925054d7471a02f666731b1353c7a0d3390cff6e78ce0a762bdb19f714c8e
+byte-identical displacement.tsv True 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+byte-identical fake-pairs.json True 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+D19=49, Han=376, judged=368, low=29 (唱妳青白她姊久頭妹髮老女識絲很小兮寸燈戲夕貓情漢草換姐繡幸), high=4 (個酒杯滴), doubtful=11, in line=324
+replayed read/place 妹 8/49 place 139
+replayed read/place 姊 19/58 place 128
+replayed read/place 白 68/163 place 57
+replayed read/place 髮 17/47 place 144
+replayed read/place 貓 0/18 place 259
+replayed read/place 幸 0/9 place 377
+replayed read/place 酒 30/20 place 242
+Selected lines from replay.txt: exploratory refit and simulations, NOT the failed initial model
+L6 order of sheet.tsv = order of config.json: 384 of 384
+L7 counts from the `bias` tensor = sheet.tsv minus 1: 384 of 384 rows; sum 57,330, `~` 1,689, ＊ 1,864
+L15   floor: 2,673 more characters (D19's number); source at least 60,003; share missing at least 0.0445
+L17   characters with a gap: 279 of 376; places where the count rises: 151 of 381 steps
+L254 368 characters (the eight commonest, 我你愛來的也年一, left out)
+L255 in line: variance 0.0575 x S + (0.0522 x S)^2, so a count of 14 scatters with variance / mean 0.0956; share too rare 0.123, too common 0.014
+L256 too rare here = more of it in the source: 29 characters at 0.9 or more; expected false among them 0.28
+L287 too common here = more of it in the training text: 4 characters at 0.9 or more; expected false 0.06
+L293 D19's 49: 25 called (妳白她妹姊髮頭老兮絲貓久識寸女燈戲幸夕漢情姐換草繡), 6 more between 0.5 and 0.9; called but not in D19's list: 唱青很小
+L294 in line: 324 characters; of the 219 in the tail, 127 lie within 1 of the source count the model finds
+L295 surplus words the counts show, on the training text's own scale: too rare here 987 [861, 1,353] characters, too common here 41 [34, 69] (median, 90% interval)
+L298   noise variance doubled: too rare 19 (妳白她姊頭妹髮老絲兮寸燈戲夕貓情漢姐幸), too common 2 (酒滴); 唱 too rare with probability 0.671
+L299   noise variance times four: too rare 11 (白姊頭妹髮老絲兮貓漢幸), too common 0 (none); 唱 too rare with probability 0.354
+L306 400 fake pairs: the source has 0 to 8% random passages of its own and up to 5,000 characters of theme passages, the training text 0 to 8% of its own (none in half of the pairs)
+L307 scatter of a count of 14 follows the share the two texts do not have in common: Spearman +0.957
+L315 as tidy as her list (0.0956, within a factor of 1.2): 99 pairs, 48 of them with a source that contains the whole training text
+L320 only the 51 where both texts have passages of their own (R4 rules the others out):
+L321   in one text only: 4,847 [3,570, 6,452] characters, 8.5% [6.2, 11.3] of the training text's length
+L322   only in the source (the missing passages): 3,478 [383, 5,980] characters, or 102 [11, 176] passages of her usual length
+L323   length of the source: 59,278 [54,169, 62,966] characters
+L326 calls in the 101 pairs without a theme (random passages only): too rare 2.06 per pair (most 55), too common 0.37 (most 6); her list has 29 and 4
+L327   the 22 of them as tidy as hers: too rare 0.73 (most 14), too common 0.18 (most 2)
+L328   could chance have dropped every 貓? The commonest character of the source that is absent from the training text stands there 2 times at most in these 101 pairs; 貓 about 18
+L334 in the 186 fake pairs where it does: characters called too common per pair 0.005, most in one pair 1; her list has 4 (個酒杯滴)
+L335 fit of 'both have passages of their own' over 'the source contains everything', log likelihood: her list 79.9; 48 fake supersets as tidy as hers 10.0, most 16.1
+L342   in the 51 fake pairs as tidy as hers where both have their own: too common 0.14 per pair, most 2
+L348 93 rows; mean probability of 'too rare here' against 20,000 shuffles within eighths; pass below 0.00052
+L349   row  7  girls and women, children                      members  9  mean 0.67  p 0.00005  PASS   姊19/58* 妹8/49* 姐4/10* 妳234/346* 她90/132* 女33/46* 兒543/573 娘42/43 童12/12
+L350   row 88  living beings (people and a cat)               members 14  mean 0.44  p 0.00015  PASS   姊19/58* 貓0/18* 妹8/49* 姐4/10* 她90/132* 女33/46* 兒543/573 君201/208 子15/16
+L370   after peeling 1 row(s) none passes; strongest left: row 30 clothes p 0.0007; row 8 youth p 0.0038; row 39 light p 0.0071; row 21 long and slow, late p 0.0270
+L375 false alarms: any row passes in 7 of 101 pairs without a theme (6.9%)
+L377     2,000 theme characters: true row first in 48, in the top three in 50, passes in 49 of 50
+L400 training counts plus a few characters moved by hand? Without all 44 odd ones (probability 0.5 or more) the count still rises at 119 of 331 steps (it should never rise)
+L408 P1 women: holds (row 7 p 0.00005)
+L409 P2 white hair: holds (白 1.000, 髮 1.000, 老 1.000)
+L415 by the letter of the rule: SUPPORTED
+original high-count test >=4, all simulated nested 0/186 maximum 1
+original high-count test >=4, all simulated both 2/214 maximum 6
+weights sha256 after replay 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 PREREG.md after replay cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+PHASE 1 ANCHOR PASS 23 of 23
+
+D36-repl phase 2 / independent method, fresh seeds, no inherited parameter estimates
+start 2026-12-25T22:39:25-0500 PREREG.md cd001e6346f6e308ee2b23f57ee39e7f9b5dd1c0227d7fb27fc47b4f6b04180d
+weights before 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 config 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+analysis sha256 36927cd32bd0bb926c90d2b25dd4f820d5904a6753a511240b4be9af1c80d2ef simulation sha256 41aad20c8767db0683d3684f3d1df18de2c9ccfaae5dc2a7d2848c134d081800
+torch 2.16.0+cpu threads 1 device cpu nice 15
+D17 convention: subtract 1 from pseudocounts; min scaled to 1; stored-bias roundtrip mismatches 12800 of 49152
+Traceback (most recent call last):
+  File "runs/20261225-burn-D36-repl/analyze.py", line 231, in <module>
+    report()
+  File "runs/20261225-burn-D36-repl/analyze.py", line 210, in report
+    han,values,tags=read_bias(m)
+                    ^^^^^^^^^^^^
+  File "runs/20261225-burn-D36-repl/analyze.py", line 62, in read_bias
+    assert errors==0
+           ^^^^^^^^^
+AssertionError
+INCOMPLETE. model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

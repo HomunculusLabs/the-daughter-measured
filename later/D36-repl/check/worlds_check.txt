@@ -1,0 +1,59 @@
+World audit — 12000 rows; histogram from flat token buffers; H and Q recomputed in Python. Threads 1 nice 15
+Observed 1.212678125181665 0.027422786104283853
+poems=1536 pieces=5934 volume=124320 maxpiece=81 theme_pieces=716
+Bank fresh sha 052a1eb263e386fa456597bd3804a6c7433456d12aa315a8317af3de93662a67
+fresh N 4% seed=703610 actual=4.026% nHan=375 H=[0.000000, 0.000000, 0.250000] pH=0.002494 Q=[0.004568, 0.006933, 0.009053]
+fresh R 4% seed=703611 actual=4.055% nHan=375 H=[0.223607, 0.301511, 0.554700] pH=0.002494 Q=[0.004818, 0.007093, 0.009645]
+fresh N 6.2% seed=703612 actual=6.222% nHan=375 H=[0.000000, 0.229416, 0.288675] pH=0.002494 Q=[0.007940, 0.010991, 0.013804]
+fresh R 6.2% seed=703613 actual=6.250% nHan=375 H=[0.277098, 0.458831, 0.667150] pH=0.002494 Q=[0.008775, 0.011608, 0.015055]
+fresh N 8.5% seed=703614 actual=8.519% nHan=375 H=[0.223607, 0.267261, 0.378321] pH=0.002494 Q=[0.011373, 0.014501, 0.018223]
+source pieces with exact match 2638/2742 -> 0/2742; same S histogram 384/384, T untouched, fixed tie keys imply same order H Q
+fresh R 8.5% seed=703615 actual=8.556% nHan=375 H=[0.333333, 0.554700, 0.816885] pH=0.002494 Q=[0.012049, 0.015692, 0.020221]
+fresh N 11.3% seed=703616 actual=11.320% nHan=376 H=[0.258199, 0.359211, 0.500000] pH=0.002494 Q=[0.014907, 0.018928, 0.023547]
+fresh R 11.3% seed=703617 actual=11.352% nHan=375 H=[0.471405, 0.670820, 0.949022] pH=0.002494 Q=[0.015787, 0.020377, 0.026921]
+fresh N 16% seed=703618 actual=16.023% nHan=376 H=[0.365148, 0.516398, 0.639625] pH=0.002494 Q=[0.018864, 0.025628, 0.032187]
+fresh R 16% seed=703619 actual=16.053% nHan=375 H=[0.603023, 0.833054, 1.146836] pH=0.009975 Q=[0.021992, 0.028840, 0.037383]
+fresh N 25% seed=703620 actual=25.020% nHan=376 H=[0.534522, 0.707107, 0.898189] pH=0.002494 Q=[0.029056, 0.037342, 0.048557]
+fresh R 25% seed=703621 actual=25.055% nHan=375 H=[0.834058, 1.109400, 1.455214] pH=0.249377 Q=[0.034504, 0.045123, 0.057752]
+fresh D 8.5% seed=703622 actual=8.519% nHan=375 H=[0.204124, 0.267261, 0.408248] pH=0.002494 Q=[0.011992, 0.015415, 0.019322]
+fresh D targeted characters (length of selected passages) [2437.000000, 2454.000000, 2503.025000]
+All theme-matching volume (including incidental backfill) as share of added volume: [0.496429, 0.502355, 0.512700]
+fresh F 8.5% seed=703623 actual=8.613% nHan=375 H=[0.680174, 1.069045, 1.500189] pH=0.403990 Q=[0.013036, 0.016725, 0.020802]
+Injected 16+10+6+5 = 37 per F, independently checked every identity and count, H >= observation 161/400
+fresh U 200% seed=703624 actual=200.051% nHan=375 H=[3.061862, 3.880570, 4.819825] pH=1.000000 Q=[0.258708, 0.340718, 0.445192]
+fresh independent table matches 6000 including top 4 with ties allowed
+fresh control threshold H=0.371391 (strict >); split-half first cut=0.384900 heldout false N=6/200 D=4/200
+fresh H over cut: N=11/400 (2.75%) D=18/400 (4.50%) R=376/400 (94.00%) F=400/400 (100.00%)
+fresh nested p max=0.002494; C=True R_power_bar=True
+8.5% random two-sided at least observed H: 0/400 ; 16% p = 0.009975
+fresh Q R nearest=16% inside central bands=[16] U above=True D_gate=False
+poems=5000 pieces=19100 volume=404702 maxpiece=81 theme_pieces=2401
+Bank D19 sha 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+D19 N 4% seed=703630 actual=4.021% nHan=374 H=[0.000000, 0.000000, 0.242722] pH=0.002494 Q=[0.004530, 0.006779, 0.009276]
+D19 R 4% seed=703631 actual=4.055% nHan=374 H=[0.213201, 0.301511, 0.493367] pH=0.002494 Q=[0.004823, 0.007060, 0.009396]
+D19 N 6.2% seed=703632 actual=6.222% nHan=375 H=[0.000000, 0.223607, 0.301511] pH=0.002494 Q=[0.008068, 0.010673, 0.014005]
+D19 R 6.2% seed=703633 actual=6.257% nHan=374 H=[0.267261, 0.447214, 0.670820] pH=0.002494 Q=[0.008244, 0.011417, 0.015314]
+D19 N 8.5% seed=703634 actual=8.523% nHan=375 H=[0.204124, 0.258199, 0.377964] pH=0.002494 Q=[0.011149, 0.014358, 0.018044]
+source pieces with exact match 2599/2717 -> 0/2717; same S histogram 384/384, T untouched, fixed tie keys imply same order H Q
+D19 R 8.5% seed=703635 actual=8.557% nHan=374 H=[0.333333, 0.534522, 0.800669] pH=0.002494 Q=[0.011906, 0.015465, 0.019736]
+D19 N 11.3% seed=703636 actual=11.322% nHan=374 H=[0.250000, 0.333333, 0.500177] pH=0.002494 Q=[0.014909, 0.018785, 0.023948]
+D19 R 11.3% seed=703637 actual=11.351% nHan=374 H=[0.471090, 0.662131, 0.970143] pH=0.002494 Q=[0.015473, 0.020564, 0.026464]
+D19 N 16% seed=703638 actual=16.023% nHan=375 H=[0.353553, 0.485071, 0.654654] pH=0.002494 Q=[0.019855, 0.025477, 0.032510]
+D19 R 16% seed=703639 actual=16.051% nHan=374 H=[0.557086, 0.827023, 1.154701] pH=0.017456 Q=[0.022413, 0.029242, 0.037203]
+D19 N 25% seed=703640 actual=25.022% nHan=375 H=[0.554700, 0.707107, 0.872872] pH=0.002494 Q=[0.029574, 0.037961, 0.047707]
+D19 R 25% seed=703641 actual=25.056% nHan=374 H=[0.801784, 1.092153, 1.500189] pH=0.251870 Q=[0.034972, 0.045799, 0.060123]
+D19 D 8.5% seed=703642 actual=8.517% nHan=374 H=[0.213084, 0.258199, 0.417263] pH=0.002494 Q=[0.012158, 0.015414, 0.019316]
+D19 D targeted characters (length of selected passages) [2437.000000, 2456.000000, 2504.025000]
+All theme-matching volume (including incidental backfill) as share of added volume: [0.496558, 0.502462, 0.512480]
+D19 F 8.5% seed=703643 actual=8.622% nHan=374 H=[0.670490, 1.113717, 1.581139] pH=0.428928 Q=[0.012799, 0.016624, 0.021613]
+Injected 16+10+6+5 = 37 per F, independently checked every identity and count, H >= observation 171/400
+D19 U 200% seed=703644 actual=200.056% nHan=374 H=[3.138412, 4.106771, 5.487157] pH=1.000000 Q=[0.277085, 0.352422, 0.441068]
+D19 independent table matches 6000 including top 4 with ties allowed
+D19 control threshold H=0.353553 (strict >); split-half first cut=0.353553 heldout false N=8/200 D=12/200
+D19 H over cut: N=18/400 (4.50%) D=19/400 (4.75%) R=381/400 (95.25%) F=400/400 (100.00%)
+D19 nested p max=0.002494; C=True R_power_bar=True
+8.5% random two-sided at least observed H: 0/400 ; 16% p = 0.017456
+D19 Q R nearest=16% inside central bands=[16] U above=True D_gate=False
+12,000/12,000 simulated histograms rescored; A and B per audit.txt; C passes, R power passes 80% in both, D fails.
+D36-repl A=True B=True C=True general_R_power=True D=False VERDICT PARTIALLY
+weights at end 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90

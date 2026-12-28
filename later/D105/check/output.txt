@@ -1,0 +1,184 @@
+snapshot ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+snapshot ~/Projects/daughter-eim1/weights/daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+snapshot ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+snapshot ../20261225-burn-D100/corpus.jsonl 5ba3be6f237ba78a67a89ca45f943660f198b949f3f902ca08ddc843552abe20
+snapshot ../20261225-burn-D100/panel.jsonl 0b44bca68878a9c1fca33d5848926da4d9d6fe44e91b87b16f4906033ba1dc4a
+snapshot ../20261225-wave7-D53/poems.jsonl.gz fba3be7c1d77f2e0d7f32e5ca6f3966054b08d95fbebdb59dddadf861ab5f5cf
+snapshot ../20261227-burn-D105/PREREG.md 9852682a32f6e8509096c4dacba63dc4efbe1893e2954ecded522a76f9eb239a
+snapshot ../20261227-burn-D105/analyze.py b72efe1f089d46e56b9d71c454cb76dff6d20eb70558cf4f1658d081940fc50e
+snapshot ../20261227-burn-D105/brief.md 44e45249ac9c03de8d93e412980e030276889116cf259d35afbf30d801de0c06
+snapshot ../20261227-burn-D105/distances.tsv.gz f559423f9ecd791579eb43b64cffd540bd81a0ac3ca1801cbc64909fc5e216f5
+snapshot ../20261227-burn-D105/explore.py a2c8da1c9c06fdf8ae79ed65e7a0cab0f7043dfbecede5635ebaf6965b93bcbc
+snapshot ../20261227-burn-D105/followups.json 7e57a2e73bd5dd780f714c086ce1d58fcb41752a65d734d705d6cacb2e01d88b
+snapshot ../20261227-burn-D105/index_line.txt c5b7a97d133e640fd39ca2735ccba72defbb0850999d03ba9bf084a7d10fd8ac
+snapshot ../20261227-burn-D105/output.txt 8d489bdc047e2369c847afc1fccab9475d80dc37223ff28239e5dba4733b2c9d
+snapshot ../20261227-burn-D105/panel.jsonl b2e990e1259dcd492b7531b50886003a06c99cb1c2d0ebdd5c9306251ec77c85
+snapshot ../20261227-burn-D105/paths.tsv.gz 0d54c78cbcc9930e030780e08491c6c1a588833da4926f366d5652bd89e4b088
+snapshot ../20261227-burn-D105/poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+snapshot ../20261227-burn-D105/receipts.py 8fadcc5ae70080b36c7350d35d0a099819a26ffce386aa3c59f5104ab34ed6fd
+snapshot ../20261227-burn-D105/scores.tsv.gz 8eba9cd5d218764f06724285113d29798551bb3bf8469f37ffa42df042144487
+snapshot ../20261227-burn-D105/support.tsv 8ed03ce260d9b1d843c5dbfeaadb3afb372381b0703f92345250c4fb7aa9e74b
+snapshot PREREG.md 64e68c6273e46857483c196c62a0aa88c3da566cb8868121bc1e518d40d649b1
+mtime order consistent with registration and labeled post hoc addendum; not proof of unseen work
+D100: benchmark 想 separation 0.033951 rank 1/84 member cross-minus-within 不:+0.079416 沒:+0.043801 別:+0.092770 distinctive True top trio 不沒別
+D100: benchmark six verbs separation 0.033680 rank 6/84 member cross-minus-within 不:+0.053791 沒:+0.048293 別:+0.040312 distinctive False top trio 也又只
+D100: poems 8192 draws 655360 batches 64 batch_size 128 seed 1001225
+D53: corpus: 290000 poems, seeds 53000001..53290000, prompt ~, 80 characters each, temperature 0.85; 23200000 characters
+Follow-up {'title': '不想的 — what comes after the extra 的?', 'goal': 'D105 found post hoc that 的 was the largest contribution to the negative trio’s separation after 想 against the original modifiers, but not against the second list. On disjoint backgrounds preregister joint paths to 的 plus a stop, time expression, noun or other word, versus continuations conditional on supplied 的. Contrast 不/沒/別, both modifier sets and blank across 想 and other verbs; test whether this is a general ending, a noun-phrase continuation or specific to 想. Check with direct copy removed and audit spontaneous continuations for ambiguous parses, including 的時候. Do not equate a following noun with a grammatical judgment.'}
+lexical receipts brief.md 2 1
+lexical receipts brief.md 4 D105
+lexical receipts brief.md 8 2/3 31.37% 15.01% 0.82% 0.78%
+lexical receipts brief.md 10 512 D100 1
+lexical receipts brief.md 16 35.13% 11.28% 24.83% 32.11% 55.08%
+lexical receipts brief.md 17 21.64% 9.52% 30.65% 31.27% 58.78%
+lexical receipts brief.md 18 16.39% 13.46% 45.00% 31.41% 56.43%
+lexical receipts brief.md 19 21.38% 11.91% 35.82% 35.76% 62.90%
+lexical receipts brief.md 20 19.81% 11.63% 37.16% 32.81% 59.37%
+lexical receipts brief.md 21 23.47% 12.55% 35.85% 30.40% 58.25%
+lexical receipts brief.md 22 27.25% 9.67% 26.64% 29.05% 54.75%
+lexical receipts brief.md 24 0.005
+lexical receipts brief.md 28 1/84 2/84
+lexical receipts brief.md 29 2/84 1/84
+lexical receipts brief.md 30 1/84 1/84
+lexical receipts brief.md 31 2/84 1/84
+lexical receipts brief.md 32 75/84 9/84
+lexical receipts brief.md 34 +0.033763 5000/5000 904 924 0/924
+lexical receipts brief.md 36 +12.33 -15.32 +0.35 +10.52 +1.31 +1.18 +1.44 -5.19 +9.15 -0.03 +1.44 +1.33 +1.55 99%
+lexical receipts brief.md 38 1/84 21/84 2/84 20/84 26/84
+lexical receipts brief.md 42 280000 D53 0.85 757/850 19.95% 20.79%
+lexical receipts brief.md 44 23320 15.81% 7.42% 140 4 0
+lexical receipts brief.md 46 13.59% +0.012401 0.08902 0.04421 4/84
+lexical receipts brief.md 48 3072
+literal grep incl IDs brief.md mentions 98 missing 0
+lexical receipts index_line.txt 1 D105 2/3 1/84 75/84 31.37% 15.01% 0.82% 0.78% 757/850
+literal grep incl IDs index_line.txt mentions 9 missing 0
+lexical receipts followups.json 4 D105
+literal grep incl IDs followups.json mentions 1 missing 0
+D105 matched selection independently identical: 512 candidate counts {'你': 2231, '我': 6840} strata Counter({'我': 256, '你': 256}) old prefixes 0
+length range 12 60 boundary Counter({'。': 304, '~': 97, '，': 61, '\n': 50})
+spontaneous audit 280000 poems, temperature 0.85
+ALL support.tsv data checked 252 rows; 58576 想 sites, including overlaps and censoring
+('想', 'ALL') {'sites': 58576, 'P': 23622, 'P的': 3687, 'A': 5407, 'PZ': 14320, 'else': 18632, 'PA': 1731, '起': 3591, 'Z': 6356, 'Pelse': 3582, 'end': 743, '要': 225, 'Pend': 302}
+('想要', 'ALL') {'sites': 225, 'P': 73, 'Pelse': 8, 'A': 27, 'else': 69, 'PZ': 36, 'P的': 20, 'Z': 34, '要': 21, 'Pend': 2, 'PA': 7, 'end': 1}
+('想起', 'ALL') {'sites': 3591, 'P': 801, 'PZ': 360, 'A': 850, 'Z': 1095, 'P的': 207, 'else': 768, 'PA': 73, '起': 41, 'Pelse': 156, 'end': 35, 'Pend': 5, '要': 1}
+('想', 'boundaryS不') {'sites': 140, 'else': 60, 'P': 38, 'PZ': 21, 'Z': 24, 'A': 14, 'Pelse': 9, 'P的': 6, '起': 4, 'PA': 1, 'Pend': 1}
+('想', 'boundaryS沒') {'sites': 4, 'Z': 1, 'P': 1, 'PZ': 1, 'else': 2}
+('想', 'boundaryS別') {}
+fixed local extracts in source order verified: 66
+literal 我想你。 4689
+literal 我想你來。 190
+literal 想你的聲音。 55
+literal 我想唱你名字。 1
+literal 我不想叫了。 1
+literal 想起來了。 133
+after 想P uncensored 23320 P的 3687/23320 15.81% PA 1731/23320 7.42%
+spontaneous 想起 A starts that are 來 757/850
+boundary + subject + 不/沒/別 + 想 [140, 4, 0]
+Exact stock.generate replays at T=0.85: 80 D53 seeds including all excerpt poems, plus separate poem.txt seed 20261227. 0 mismatches.
+source stage PASS; hashes unchanged
+D105-v independent replay. P 我你妳她他君汝吾 A 唱聽說寫走去來看見回喚問 C 也還又只真再 B 都就很曾總更 negative 不沒別
+Stock samples per archived test, readouts including repeated prefixes 3072 ; max absolute error tree stock 9.992007221626409e-16 tree vocabulary only 1.0547118733938987e-15 copy subtraction vs live suppression 8.881784197001252e-16
+packed tree independent probabilities shape [frame,readout,X,S,slot,vocab] [8, 2, 512, 2, 16, 384] frames ['', '想', '想要', '想起', '要', '起', '想O', '想唱'] max abs norm error 1.5543122344752192e-15
+Paired resampling 5000 draws seed 10527; 99% marginal, stratified by realized S, each X carries both supplied S and every slot.
+recomputed scores.tsv.gz every label and number 163840 rows 1966080 numeric entries, max abs error 1.2212453270876722e-15
+recomputed paths.tsv.gz every label and number 32768 rows 458752 numeric entries, max abs error 6.661338147750939e-16
+panel-grid 想 stock Q pass 0/924 top4 32 rank1 2 rank range 1 80 score range -0.016593 0.057477
+qualifying trios 想 stock Q C 4 ['不還只', '沒又真', '沒真再', '也還只']
+rank 想 stock Q C score=-0.015196 75/84 margins -0.00795 -0.00843 +0.01487 pass False best 沒又真  99%score=[-0.015597, -0.014782] boot_pass=0/5000 boot_rank1=0/5000
+qualifying trios 想 stock Q B 4 ['沒別都', '沒別就', '很曾總', '很曾更']
+rank 想 stock Q B score=+0.023824 9/84 margins -0.03105 +0.06608 +0.02556 pass False best 很曾更  99%score=[+0.022240, +0.025361] boot_pass=0/5000 boot_rank1=0/5000
+panel-grid 想 stock full pass 908/924 top4 908 rank1 469 rank range 1 7 score range 0.021540 0.075849
+qualifying trios 想 stock full C 4 ['不沒別', '不別還', '也還只', '也又只']
+rank 想 stock full C score=+0.033763 1/84 margins +0.07900 +0.04390 +0.09304 pass True best 不沒別  99%score=[+0.033073, +0.034477] boot_pass=5000/5000 boot_rank1=5000/5000
+qualifying trios 想 stock full B 4 ['不沒別', '不很更', '都就總', '都曾總']
+rank 想 stock full B score=+0.058823 2/84 margins +0.07057 +0.07078 +0.10116 pass True best 都就總  99%score=[+0.057582, +0.060076] boot_pass=5000/5000 boot_rank1=0/5000
+panel-grid 想 stock Han pass 920/924 top4 920 rank1 685 rank range 1 7 score range 0.022547 0.071646
+qualifying trios 想 stock Han C 3 ['不沒別', '不別還', '也還只']
+rank 想 stock Han C score=+0.037064 2/84 margins +0.07712 +0.03865 +0.09835 pass True best 也還只  99%score=[+0.036481, +0.037655] boot_pass=5000/5000 boot_rank1=0/5000
+qualifying trios 想 stock Han B 3 ['不沒別', '都就總', '很曾更']
+rank 想 stock Han B score=+0.055375 1/84 margins +0.05420 +0.05791 +0.10046 pass True best 不沒別  99%score=[+0.054245, +0.056503] boot_pass=5000/5000 boot_rank1=5000/5000
+panel-grid 想 off Q pass 0/924 top4 36 rank1 2 rank range 1 82 score range -0.017606 0.059988
+qualifying trios 想 off Q C 4 ['不還只', '沒又真', '沒真再', '也還只']
+rank 想 off Q C score=-0.016182 75/84 margins -0.01172 -0.01019 +0.01336 pass False best 沒又真  99%score=[-0.016551, -0.015830] boot_pass=0/5000 boot_rank1=0/5000
+qualifying trios 想 off Q B 4 ['沒別都', '沒別就', '很曾總', '很曾更']
+rank 想 off Q B score=+0.026044 9/84 margins -0.03614 +0.07060 +0.02749 pass False best 很曾更  99%score=[+0.024728, +0.027369] boot_pass=0/5000 boot_rank1=0/5000
+panel-grid 想 off full pass 912/924 top4 912 rank1 558 rank range 1 7 score range 0.021743 0.075367
+qualifying trios 想 off full C 4 ['不沒別', '不別還', '也還只', '也又只']
+rank 想 off full C score=+0.036008 1/84 margins +0.08101 +0.04072 +0.09673 pass True best 不沒別  99%score=[+0.035493, +0.036509] boot_pass=5000/5000 boot_rank1=5000/5000
+qualifying trios 想 off full B 4 ['不沒別', '不很更', '都就總', '都曾總']
+rank 想 off full B score=+0.058228 1/84 margins +0.06716 +0.06689 +0.10413 pass True best 不沒別  99%score=[+0.057362, +0.059106] boot_pass=5000/5000 boot_rank1=3688/5000
+panel-grid 想 off Han pass 917/924 top4 917 rank1 685 rank range 1 8 score range 0.022624 0.073449
+qualifying trios 想 off Han C 3 ['不沒別', '不別還', '也還只']
+rank 想 off Han C score=+0.038379 2/84 margins +0.07927 +0.03673 +0.10008 pass True best 也還只  99%score=[+0.037880, +0.038859] boot_pass=5000/5000 boot_rank1=0/5000
+qualifying trios 想 off Han B 2 ['不沒別', '都就總']
+rank 想 off Han B score=+0.056497 1/84 margins +0.05613 +0.05950 +0.10353 pass True best 不沒別  99%score=[+0.055533, +0.057472] boot_pass=5000/5000 boot_rank1=5000/5000
+rank 想 T=.85 full C score=+0.039072 2/84 margins +0.09489 +0.05556 +0.10597 pass True best 也又只
+rank 想 T=.85 full B score=+0.074340 1/84 margins +0.09033 +0.09228 +0.11875 pass True best 不沒別
+rank 想要 stock Q C score=+0.000987 33/84 margins -0.00109 +0.00031 +0.00938 pass False best 也還只
+rank 想要 stock Q B score=+0.010662 5/84 margins +0.00219 +0.00379 +0.02290 pass False best 很曾總
+rank 想要 stock full C score=+0.018146 1/84 margins +0.03434 +0.02566 +0.03749 pass True best 不沒別
+rank 想要 stock full B score=+0.031593 1/84 margins +0.03925 +0.03506 +0.05165 pass True best 不沒別
+rank 想要 stock Han C score=+0.024545 2/84 margins +0.03743 +0.02441 +0.04539 pass True best 也只真
+rank 想要 stock Han B score=+0.038870 1/84 margins +0.04505 +0.03461 +0.05780 pass True best 不沒別
+rank 想要 off Q C score=+0.000790 35/84 margins -0.00222 +0.00030 +0.00962 pass False best 別又再
+rank 想要 off Q B score=+0.011900 5/84 margins +0.00146 +0.00480 +0.02481 pass False best 很曾總
+rank 想要 off full C score=+0.002924 21/84 margins +0.01664 +0.01481 +0.01634 pass False best 不只真
+rank 想要 off full B score=+0.012247 2/84 margins +0.01849 +0.02047 +0.03016 pass True best 都就總
+rank 想要 off Han C score=+0.005118 9/84 margins +0.01495 +0.00933 +0.01895 pass False best 別又再
+rank 想要 off Han B score=+0.013537 1/84 margins +0.01849 +0.01661 +0.03039 pass True best 不沒別
+rank 想要 T=.85 full C score=+0.024848 1/84 margins +0.04694 +0.03297 +0.04790 pass True best 不沒別
+rank 想要 T=.85 full B score=+0.043207 1/84 margins +0.05502 +0.04546 +0.06831 pass True best 不沒別
+rank 想起 stock Q C score=-0.005652 61/84 margins -0.00119 -0.00266 -0.00422 pass False best 沒也只
+rank 想起 stock Q B score=+0.010244 12/84 margins +0.01462 +0.00018 +0.02932 pass False best 很曾總
+rank 想起 stock full C score=+0.002217 20/84 margins +0.01419 -0.00369 +0.02184 pass False best 不只真
+rank 想起 stock full B score=+0.004812 26/84 margins +0.02066 +0.00822 +0.03256 pass False best 沒曾更
+rank 想起 stock Han C score=+0.001249 27/84 margins -0.00167 +0.00152 +0.00560 pass False best 別還再
+rank 想起 stock Han B score=+0.010643 9/84 margins +0.00139 -0.00280 +0.02259 pass False best 不別就
+rank 想起 off Q C score=-0.005573 58/84 margins -0.00100 -0.00228 -0.00289 pass False best 沒也只
+rank 想起 off Q B score=+0.011923 12/84 margins +0.01328 +0.00163 +0.03155 pass False best 很曾總
+rank 想起 off full C score=+0.001374 25/84 margins +0.01666 +0.00273 +0.02395 pass False best 不只真
+rank 想起 off full B score=+0.004839 24/84 margins +0.02272 +0.01266 +0.03536 pass False best 沒曾更
+rank 想起 off Han C score=-0.001411 49/84 margins +0.00103 +0.00442 +0.00671 pass False best 別還再
+rank 想起 off Han B score=+0.009217 11/84 margins +0.00297 +0.00001 +0.02531 pass False best 不別就
+rank 想起 T=.85 full C score=+0.002000 23/84 margins +0.01939 -0.00372 +0.02586 pass False best 不只真
+rank 想起 T=.85 full B score=+0.004696 26/84 margins +0.02942 +0.01406 +0.03923 pass False best 沒曾更
+recomputed distances.tsv.gz every label and number 9216 rows 967680 numeric entries, max abs error 1.0824674490095276e-15
+| Full distribution | 1/84 | 2/84 |
+| Condition on Han characters only | 2/84 | 1/84 |
+| Remove direct copying on the same text | 1/84 | 1/84 |
+| Both restrictions | 2/84 | 1/84 |
+| Person vs action choice alone | 75/84 | 9/84 |
+all four TV tests pass 904 of 924 Q pass stock/off 0 0
+rank homogeneous unplanted C score=+0.000000 84/84 margins +0.00000 +0.00000 +0.00000 pass False best 不沒別
+rank homogeneous unplanted B score=+0.000000 84/84 margins +0.00000 +0.00000 +0.00000 pass False best 不沒別
+rank homogeneous +5% new shared outcome C score=+0.050000 1/84 margins +0.05000 +0.05000 +0.05000 pass True best 不沒別
+rank homogeneous +5% new shared outcome B score=+0.050000 1/84 margins +0.05000 +0.05000 +0.05000 pass True best 不沒別
+rank positive stock 想 +5% new shared outcome C score=+0.058647 1/84 margins +0.10671 +0.07367 +0.12100 pass True best 不沒別
+rank positive stock 想 +5% new shared outcome B score=+0.083700 1/84 margins +0.10029 +0.09896 +0.12866 pass True best 不沒別
+Q power: unrelated control-only trios clearing joint common bar vs residual C/B and empty 7 of 220 ['又真再', '又真都', '又真就', '又再都', '又再就', '真再都', '真再就']
+D105 masked T=1. Columns P,A,Q(想), Q(想要), Q(想起). Each ratio before averaging.
+| Nothing | 35.13% | 11.28% | 24.83% | 32.11% | 55.08% |
+| 不 | 21.64% | 9.52% | 30.65% | 31.27% | 58.78% |
+| 沒 | 16.39% | 13.46% | 45.00% | 31.41% | 56.43% |
+| 別 | 21.38% | 11.91% | 35.82% | 35.76% | 62.90% |
+| Trio | 19.81% | 11.63% | 37.16% | 32.81% | 59.37% |
+| C | 23.47% | 12.55% | 35.85% | 30.40% | 58.25% |
+| B | 27.25% | 9.67% | 26.64% | 29.05% | 54.75% |
+我想 to 我不想 (你) 31.37% → 15.01% paired Δ -0.16364 [-0.16730, -0.15981]
+我想 to 我不想 (唱) 0.82% → 0.78% paired Δ -0.00036 [-0.00053, -0.00016]
+G3 Q pp vs empty stock N +12.33 [+12.09, +12.57] 不 +5.83 [+5.62, +6.03] 沒 +20.17 [+19.84, +20.48] 別 +10.99 [+10.72, +11.27] pass True
+absolute P N minus blank pp -15.32
+absolute A N minus blank pp +0.35
+G3 Q pp vs C stock N +1.31 [+1.18, +1.44] 不 -5.19 [-5.33, -5.05] 沒 +9.15 [+8.94, +9.36] 別 -0.03 [-0.21, +0.16] pass False
+G3 Q pp vs B stock N +10.52 [+10.31, +10.73] 不 +4.02 [+3.86, +4.19] 沒 +18.36 [+18.07, +18.64] 別 +9.18 [+8.93, +9.43] pass True
+G3 Q pp vs empty off N +13.06 [+12.89, +13.23] 不 +6.16 [+5.98, +6.33] 沒 +21.22 [+20.97, +21.46] 別 +11.82 [+11.62, +12.01] pass True
+G3 Q pp vs C off N +1.44 [+1.33, +1.55] 不 -5.47 [-5.59, -5.34] 沒 +9.59 [+9.40, +9.78] 別 +0.19 [+0.05, +0.33] pass False
+G3 Q pp vs B off N +11.13 [+10.98, +11.28] 不 +4.23 [+4.10, +4.35] 沒 +19.29 [+19.06, +19.52] 別 +9.89 [+9.70, +10.07] pass True
+Verifier diagnostic only: average two-order substitution of P/A into Q; N minus blank pp through P/A +12.0105 +0.3175 total +12.3280
+post hoc remove 來 from A blank after 想起 19.95%
+post hoc remove 來 from A blank after 想要 20.79%
+signed score decomposition C total +0.033763 P+A share 13.59% leader 的 +0.012401 0.08902 0.04421
+condition out 的 C 4/84 +0.023260 True
+signed score decomposition B total +0.058823 P+A share 28.66% leader 你 +0.015121 0.09941 0.15932
+G1 replication, G2 survival, G3 common action shift [True, True, False] 2/3 PARTIALLY SUPPORTED
+End SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D105 directory, inputs, verifier registration unchanged. Numeric audit complete.

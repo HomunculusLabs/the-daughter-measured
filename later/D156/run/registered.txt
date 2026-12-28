@@ -1,0 +1,302 @@
+D156. Paired crossover of D36 vs cut1; original D36-repl is a separate follow-through. No historical direction assumed.
+PRE /PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+PRE daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+PRE daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+PRE 20261224-wave4-D36/analyze.py dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500
+PRE 20261224-wave4-D36/fake-pairs.json 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+PRE 20261224-wave4-D36/displacement.tsv 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+PRE 20261225-burn-D36-repl.cut1/worlds.py e3eeb6aaae69e7b65a5a89e76870597760ac86b8d4e08a9861d3116b4abaa835
+PRE 20261225-burn-D36-repl.cut1/fresh.py 5cb10e5f2279e7c5f8c4ef84301d07109d6ab08832017b4c0fd7dd8e293905f8
+PRE 20261225-burn-D36-repl.cut1/scale.tsv 80d755a8d693a758265caae50029a344ce4c1169cd9500d9b486ca6e224b3672
+PRE 20261224-wave3-D19/corpus-T1-star.txt.gz 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+simulate.py fa55a04684fc10720f2e924bdedc195f3c721032fc8855cacb525885aaaf430a
+Census: all 384 signs x 128 bias rows exact; training length 57,330 = 57330; Han 376; V skips 8, Q takes last 256 (gaps 1, 2, 3). CPU 2.16.0+cpu threads 1 nice 15
+native g++ -std=c++17 -O3 -ffp-contract=off -fPIC -shared scatter.cpp -o scatter.so source 0f2e00fe7d9c0c29a0f06ce9bdc3085a15e146369afbb68f17d4a06bf755c6a4
+Observed V at count 14: archive 3-start [0.09560964083175805, -2030.7408159903316, 0.057499999999999996, 0.052173913043478265, 0.1226258661902225, 0.014294787675795523, 0.0] fit_safe [0.09560964083175805, -2030.7408159903316, 0.057499999999999996, 0.052173913043478265, 0.1226258661902225, 0.014294787675795523, 0.0] V,ll,eps,dl,pl,ph,extended passes
+Observed anchor V=0.0956, fair V=0.09560964, trimmed Q=0.02742279 raw 0.027422786104283853
+D bank D19 poems 5000 stanzas 19100 eligible rare theme rows 90
+D36 private lengths match 400/400; fitted V checked 29 max |V error| 0.0 max |log likelihood error| 2.2737367544323206e-13
+D36 R3 archive two-sided only, factor 1.2: 51 matches, 8.5% [6.2, 11.3] of fixed N. Raw median 8.454561%.
+D anchor wall 7.48s cpu 7.46s
+fresh generation seed 36012503 poems 2048 draws per poem 80 T=1 unmasked ＊ count 7650 blocks 7856 mean length inc ~ 21.100
+stock.forward prefix checks 56 max |Δ log P| 5.33e-15 poem stream utf8 sha256 0b30e5c97efe1c27c15aaffaee8879b3e37f6a04cf6077f973b6b73ad8e4f607
+background 貓 0 幸 2
+P private fixtures from D36 vs cut1 exact; applied positive signs 29 mass 871 negative signs 4 mass 37
+U private fixtures from D36 vs cut1 exact; applied positive signs 2 mass 2 negative signs 0 mass 0
+cut1 P regeneration matches 4000/4000 Q and both private lengths; nearest 150/3000: 12.29% [9.96, 15.28], raw median 12.288505%; held out 958/1000 = 95.8% MdAE 0.645 pp
+PREMISE PASS: 12.29% is from 20261225-burn-D36-repl.cut1 only. Separate checked D36-repl used another grid (16%); not the comparison here.
+P anchor wall 24.08s cpu 23.97s
+Repaired extreme case 侯 T 65 S 5: original fit_safe ll nan; extended retries 438 V 0.8400402239390782 ll -2440.2888364998166 log-space check -2440.2888364998207 abs error 4.092726157978177e-12
+Identical-order witness at 8.5%: gross 4873 (8.49991%), B=1100 C=3773 shared=56230, cancel 45.15%, touched types=282, L1=2673, T=57330 S=60003; free ties using vocabulary order, reserved pair fixed.
+Identical-order witness at 12.29%: gross 7045 (12.28851%), B=2186 C=4859 shared=55144, cancel 62.06%, touched types=282, L1=2673, T=57330 S=60003; free ties using vocabulary order, reserved pair fixed.
+Starting D fit seed 1562700
+D fit accepted 200 wall 70.17s cpu 69.86s
+D fit accepted 400 wall 114.59s cpu 114.08s
+D fit accepted 600 wall 160.22s cpu 159.50s
+drawn 1747 accepted D fit [(4, 96), (6, 96), (8, 96), (10, 96), (12, 96), (14, 96), (16, 96)]
+block complete wall 172.92s cpu 172.14s
+Starting D test seed 1562701
+D test accepted 200 wall 323.82s cpu 322.25s
+D test accepted 400 wall 406.51s cpu 404.55s
+drawn 1294 accepted D test [(4, 80), (6, 80), (8, 80), (10, 80), (12, 80), (14, 80), (16, 80)]
+block complete wall 449.10s cpu 446.90s
+Starting P fit seed 1562710
+P fit accepted 200 wall 479.54s cpu 473.77s
+P fit accepted 400 wall 507.18s cpu 501.26s
+P fit accepted 600 wall 536.85s cpu 530.55s
+drawn 969 accepted P fit [(4, 96), (6, 96), (8, 96), (10, 96), (12, 96), (14, 96), (16, 96)]
+block complete wall 547.15s cpu 540.80s
+Starting P test seed 1562711
+P test accepted 200 wall 679.39s cpu 671.14s
+P test accepted 400 wall 753.83s cpu 744.68s
+drawn 780 accepted P test [(4, 80), (6, 80), (8, 80), (10, 80), (12, 80), (14, 80), (16, 80)]
+block complete wall 776.22s cpu 766.94s
+Starting U test seed 1562721
+U test accepted 200 wall 811.68s cpu 802.25s
+U test accepted 400 wall 847.10s cpu 837.48s
+drawn 871 accepted U test [(4, 80), (6, 80), (8, 80), (10, 80), (12, 80), (14, 80), (16, 80)]
+block complete wall 878.38s cpu 868.58s
+worlds.tsv b314d05a6180932e51068da6fd1ca118288256c5965de9ccdcc97317e92342c4
+Prior successful prefix 259 max abs V change 0.0
+used extended at least once natural 8 of 3024
+used extended at least once low 0 of 560
+used extended at least once high 0 of 560
+Invariants checked: nonnegative A,B,C,T,S, L1=gross*(1-r); each low/natural/high triple has identical T, u=B+C by sign, B and C lengths, S Han support and tie coins.
+stock ritual seed 20261227, poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+POST /PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+POST daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+POST daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+POST 20261224-wave4-D36/analyze.py dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500
+POST 20261224-wave4-D36/fake-pairs.json 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+POST 20261224-wave4-D36/displacement.tsv 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+POST 20261225-burn-D36-repl.cut1/worlds.py e3eeb6aaae69e7b65a5a89e76870597760ac86b8d4e08a9861d3116b4abaa835
+POST 20261225-burn-D36-repl.cut1/fresh.py 5cb10e5f2279e7c5f8c4ef84301d07109d6ab08832017b4c0fd7dd8e293905f8
+POST 20261225-burn-D36-repl.cut1/scale.tsv 80d755a8d693a758265caae50029a344ce4c1169cd9500d9b486ca6e224b3672
+POST 20261224-wave3-D19/corpus-T1-star.txt.gz 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+SIMULATION COMPLETE, weights and PREREG unchanged wall 878.64s cpu 868.84s
+analyze.py 76236d613ec5bee548396ca6d49de50f847c0d8b64db4761919f761f85291727
+Read-back 4144 paired V,Q rows; 3024 distinct natural ranked-count vectors; 560 stress triples with T and full B+C identity checks.
+D = two-sided D36, P = planted cut1, U = withheld unplanted cut1. G = gross private % of fixed 57,330; r = fraction canceling; all values synthetic except the observed pair.
+Actual T range and G denominator discrepancy (max abs pp)
+D 57331 57481 0.04173
+P 57330 57330 0.00000
+U 57330 57330 0.00000
+
+FACTORIAL real inversion: G in percent of T; nearest 60 / 672, equal weight; calibration bin prior equal on [4,18); central 95% ranges NOT bounds.
+D:V 8.77% [6.93, 10.27] (median 8.771149)
+D:Q 14.71% [11.44, 17.74] (median 14.710448)
+D:J 11.55% [9.35, 15.59] (median 11.554160)
+P:V 11.47% [9.44, 13.95] (median 11.466074)
+P:Q 12.27% [9.76, 14.98] (median 12.273679)
+P:J 11.42% [9.13, 14.24] (median 11.424211)
+Same matched bins, 1000 paired within-bin bootstrap resamples. Changes in percentage points (pp); central 95% Monte Carlo only.
+generation (P-D): +0.13 pp [-0.45, +0.55]
+statistic (Q-V): +3.37 pp [+2.87, +3.79]
+dominance |gen|-|stat|: -3.24 pp [-3.64, -2.52]
+interaction: -5.13 pp [-6.20, -4.27]
+P:Q minus D:V: +3.50 pp [+2.59, +4.10]
+P-D at V: +2.69 pp [+2.23, +3.29]
+P-D at Q: -2.44 pp [-3.41, -1.82]
+Q-V on D: +5.94 pp [+5.47, +6.47]
+Q-V on P: +0.81 pp [-0.10, +1.43]
+Archived raw median difference +3.83 pp, minus matched diagonal = +0.33 pp (includes changed prior, selection and simulation noise). Larger lever: STATISTIC.
+Paired synthetic targets on natural held-out worlds: median difference in inferred pp (NOT difference of medians).
+D P-D +0.46 Q-V -1.64 abs diff -0.84 interaction -3.71 diagonal -1.25
+P P-D +0.28 Q-V +1.56 abs diff -1.11 interaction -3.79 diagonal +1.98
+U P-D +0.58 Q-V -2.19 abs diff -1.42 interaction -3.66 diagonal -1.84
+
+RECOVERY central 95% inverse ranges. Gate >=85% coverage, MdAE <=2 pp, |median bias| <=1.5 pp, median width <=8 pp.
+arm calibration -> target metric (V=fitted Q=trimmed J=joint) k/n, coverage Wilson95 conditional on calibration, signed median error, median absolute error, width, inside [6,16) and edge coverage
+natural D->D V 510/560 91.1% [88.4, 93.2] bias +0.06 MdAE 0.76 width 4.31 interior 92.5% edge 87.5% pass
+natural D->D Q 504/560 90.0% [87.2, 92.2] bias +0.01 MdAE 0.93 width 4.85 interior 92.5% edge 83.8% pass
+natural D->D J 508/560 90.7% [88.0, 92.8] bias +0.05 MdAE 0.84 width 4.10 interior 93.2% edge 84.4% pass
+natural P->D V 302/560 53.9% [49.8, 58.0] bias +2.20 MdAE 2.23 width 4.89 interior 55.8% edge 49.4% FAIL
+natural P->D Q 377/560 67.3% [63.3, 71.1] bias -1.28 MdAE 1.33 width 4.24 interior 67.2% edge 67.5% FAIL
+natural P->D J 491/560 87.7% [84.7, 90.1] bias +0.56 MdAE 1.02 width 4.89 interior 90.5% edge 80.6% pass
+low D->D V 128/280 45.7% [40.0, 51.6] bias +2.50 MdAE 2.74 width 4.65 interior 40.0% edge 60.0% FAIL
+low D->D Q 107/280 38.2% [32.7, 44.0] bias +3.03 MdAE 3.03 width 4.11 interior 31.0% edge 56.2% FAIL
+low D->D J 107/280 38.2% [32.7, 44.0] bias +2.89 MdAE 2.89 width 4.08 interior 28.5% edge 62.5% FAIL
+low P->D V 88/280 31.4% [26.3, 37.1] bias +4.15 MdAE 4.15 width 4.07 interior 25.0% edge 47.5% FAIL
+low P->D Q 122/280 43.6% [37.9, 49.4] bias +2.26 MdAE 2.35 width 3.37 interior 32.5% edge 71.2% FAIL
+low P->D J 90/280 32.1% [26.9, 37.8] bias +3.32 MdAE 3.32 width 3.53 interior 24.5% edge 51.2% FAIL
+high D->D V 85/280 30.4% [25.3, 36.0] bias -3.96 MdAE 3.96 width 2.25 interior 20.0% edge 56.2% FAIL
+high D->D Q 94/280 33.6% [28.3, 39.3] bias -3.43 MdAE 3.43 width 2.36 interior 24.0% edge 57.5% FAIL
+high D->D J 87/280 31.1% [25.9, 36.7] bias -3.73 MdAE 3.73 width 2.31 interior 20.5% edge 57.5% FAIL
+high P->D V 101/280 36.1% [30.7, 41.8] bias -2.44 MdAE 2.75 width 2.94 interior 32.5% edge 45.0% FAIL
+high P->D Q 65/280 23.2% [18.7, 28.5] bias -4.18 MdAE 4.18 width 1.96 interior 11.0% edge 53.8% FAIL
+high P->D J 95/280 33.9% [28.6, 39.7] bias -3.28 MdAE 3.28 width 2.47 interior 23.5% edge 60.0% FAIL
+natural D->P V 326/560 58.2% [54.1, 62.2] bias -1.94 MdAE 1.94 width 4.11 interior 49.5% edge 80.0% FAIL
+natural D->P Q 442/560 78.9% [75.4, 82.1] bias +1.19 MdAE 1.28 width 4.25 interior 76.5% edge 85.0% FAIL
+natural D->P J 529/560 94.5% [92.2, 96.1] bias -0.18 MdAE 0.73 width 4.46 interior 96.0% edge 90.6% pass
+natural P->P V 521/560 93.0% [90.6, 94.9] bias +0.05 MdAE 0.67 width 4.25 interior 94.8% edge 88.8% pass
+natural P->P Q 519/560 92.7% [90.2, 94.6] bias +0.05 MdAE 0.65 width 4.33 interior 95.2% edge 86.2% pass
+natural P->P J 524/560 93.6% [91.2, 95.3] bias +0.02 MdAE 0.65 width 4.04 interior 95.0% edge 90.0% pass
+low D->P V 137/280 48.9% [43.1, 54.8] bias +2.63 MdAE 2.64 width 4.65 interior 39.0% edge 73.8% FAIL
+low D->P Q 98/280 35.0% [29.7, 40.8] bias +3.08 MdAE 3.08 width 4.11 interior 25.0% edge 60.0% FAIL
+low D->P J 113/280 40.4% [34.8, 46.2] bias +3.15 MdAE 3.15 width 4.14 interior 29.0% edge 68.8% FAIL
+low P->P V 99/280 35.4% [30.0, 41.1] bias +3.77 MdAE 3.77 width 3.87 interior 27.5% edge 55.0% FAIL
+low P->P Q 105/280 37.5% [32.0, 43.3] bias +2.61 MdAE 2.61 width 3.37 interior 24.5% edge 70.0% FAIL
+low P->P J 91/280 32.5% [27.3, 38.2] bias +3.65 MdAE 3.65 width 3.53 interior 21.5% edge 60.0% FAIL
+high D->P V 68/280 24.3% [19.6, 29.6] bias -3.51 MdAE 3.83 width 2.25 interior 12.0% edge 55.0% FAIL
+high D->P Q 103/280 36.8% [31.4, 42.6] bias -2.93 MdAE 2.93 width 2.41 interior 27.5% edge 60.0% FAIL
+high D->P J 92/280 32.9% [27.6, 38.6] bias -2.97 MdAE 3.39 width 2.28 interior 22.0% edge 60.0% FAIL
+high P->P V 104/280 37.1% [31.7, 42.9] bias -2.31 MdAE 2.82 width 2.59 interior 28.5% edge 58.8% FAIL
+high P->P Q 66/280 23.6% [19.0, 28.9] bias -3.83 MdAE 3.83 width 2.00 interior 13.0% edge 50.0% FAIL
+high P->P J 97/280 34.6% [29.3, 40.4] bias -2.85 MdAE 3.19 width 2.32 interior 25.5% edge 57.5% FAIL
+natural D->U V 525/560 93.8% [91.4, 95.5] bias -0.13 MdAE 0.80 width 4.27 interior 95.2% edge 90.0% pass
+natural D->U Q 504/560 90.0% [87.2, 92.2] bias -0.67 MdAE 0.91 width 4.67 interior 92.8% edge 83.1% pass
+natural D->U J 521/560 93.0% [90.6, 94.9] bias -0.41 MdAE 0.78 width 4.41 interior 95.5% edge 86.9% pass
+natural P->U V 321/560 57.3% [53.2, 61.4] bias +2.07 MdAE 2.07 width 4.89 interior 60.0% edge 50.6% FAIL
+natural P->U Q 266/560 47.5% [43.4, 51.6] bias -2.06 MdAE 2.06 width 3.60 interior 42.5% edge 60.0% FAIL
+natural P->U J 519/560 92.7% [90.2, 94.6] bias +0.17 MdAE 0.91 width 4.90 interior 96.0% edge 84.4% pass
+pass all natural {'V': False, 'Q': False, 'J': True} pass all cancellation stresses {'V': False, 'Q': False, 'J': False}
+
+JOINT FORWARD REGIONS: p>0.05, 5th neighbor vs independent test distances with plus-one. Per cell only; no multiple-testing or posterior interpretation.
+bin, n reference/test, natural medians of G r V Q, IQR-scaled joint p, acceptance. U split only for forward check.
+D all [4,6) 96/80 y=5.12036 r=0.35206 v=0.05079 q=0.00902 p=0.02469 out
+D far-bin confusion: [16,18) accepted by [4,6): 0/80 = 0.0%
+D all [6,8) 96/80 y=7.08181 r=0.54230 v=0.07315 q=0.01317 p=0.02469 out
+D all [8,10) 96/80 y=8.96302 r=0.48330 v=0.10002 q=0.01694 p=0.01235 out
+D all [10,12) 96/80 y=11.03000 r=0.62474 v=0.12461 q=0.02102 p=0.03704 out
+D all [12,14) 96/80 y=13.02459 r=0.69851 v=0.14644 q=0.02370 p=0.01235 out
+D all [14,16) 96/80 y=14.81859 r=0.66837 v=0.17459 q=0.02743 p=0.04938 out
+D all [16,18) 96/80 y=16.93267 r=0.66770 v=0.20087 q=0.03087 p=0.02469 out
+D far-bin confusion: [4,6) accepted by [16,18): 0/80 = 0.0%
+D all jointly typical G: none sparse: none
+D r<0.50 [4,6) 60/46 y=5.06890 r=0.22156 v=0.05104 q=0.00921 p=0.04255 out
+D r<0.50 [6,8) 46/34 y=7.02250 r=0.25581 v=0.07134 q=0.01305 p=0.05714 IN
+D r<0.50 [8,10) 53/39 y=8.90284 r=0.33175 v=0.09940 q=0.01655 p=0.02500 out
+D r<0.50 [10,12) 28/28 y=10.96110 r=0.32422 v=0.11759 q=0.02093 p=0.03448 out
+D r<0.50 [12,14) 31/20 y=13.09088 r=0.30545 v=0.14557 q=0.02326 p=0.04762 out
+D r<0.50 [14,16) 25/24 y=14.58748 r=0.31924 v=0.16112 q=0.02550 p=0.08000 IN
+D r<0.50 [16,18) 27/23 y=16.89342 r=0.37891 v=0.20010 q=0.03039 p=0.04167 out
+D r<0.50 jointly typical G: [6,8) [14,16) sparse: none
+D r>=0.50 [4,6) 36/34 y=5.17443 r=0.68753 v=0.05079 q=0.00892 p=0.02857 out
+D r>=0.50 [6,8) 50/46 y=7.10099 r=0.69698 v=0.07425 q=0.01321 p=0.02128 out
+D r>=0.50 [8,10) 43/41 y=8.98134 r=0.68898 v=0.10002 q=0.01711 p=0.02381 out
+D r>=0.50 [10,12) 68/52 y=11.03785 r=0.72232 v=0.13234 q=0.02105 p=0.05660 IN
+D r>=0.50 [12,14) 65/60 y=12.97924 r=0.77431 v=0.14850 q=0.02391 p=0.01639 out
+D r>=0.50 [14,16) 71/56 y=14.88575 r=0.74839 v=0.18552 q=0.02807 p=0.05263 IN
+D r>=0.50 [16,18) 69/57 y=16.95186 r=0.71135 v=0.20234 q=0.03114 p=0.03448 out
+D r>=0.50 jointly typical G: [10,12) [14,16) sparse: none
+P all [4,6) 96/80 y=5.03837 r=0.29020 v=0.02352 q=0.00963 p=0.01235 out
+P far-bin confusion: [16,18) accepted by [4,6): 0/80 = 0.0%
+P all [6,8) 96/80 y=6.93093 r=0.41451 v=0.04454 q=0.01502 p=0.01235 out
+P all [8,10) 96/80 y=8.98046 r=0.42502 v=0.06720 q=0.01963 p=0.09877 IN
+P all [10,12) 96/80 y=10.88871 r=0.45047 v=0.08775 q=0.02399 p=0.27160 IN
+P all [12,14) 96/80 y=12.91034 r=0.43693 v=0.11680 q=0.02970 p=0.25926 IN
+P all [14,16) 96/80 y=14.95029 r=0.44783 v=0.14213 q=0.03511 p=0.09877 IN
+P all [16,18) 96/80 y=17.04343 r=0.47367 v=0.17360 q=0.04112 p=0.02469 out
+P far-bin confusion: [4,6) accepted by [16,18): 0/80 = 0.0%
+P all jointly typical G: [8,10) [10,12) [12,14) [14,16) sparse: none
+P r<0.50 [4,6) 87/71 y=4.95290 r=0.27475 v=0.02322 q=0.00945 p=0.01389 out
+P r<0.50 [6,8) 64/51 y=6.83935 r=0.26634 v=0.04488 q=0.01490 p=0.01923 out
+P r<0.50 [8,10) 64/49 y=8.90808 r=0.29315 v=0.06640 q=0.01958 p=0.12000 IN
+P r<0.50 [10,12) 51/48 y=10.91575 r=0.21835 v=0.09099 q=0.02425 p=0.57143 IN
+P r<0.50 [12,14) 68/40 y=12.82836 r=0.28159 v=0.11563 q=0.02941 p=0.46341 IN
+P r<0.50 [14,16) 56/43 y=14.97296 r=0.25334 v=0.14203 q=0.03527 p=0.18182 IN
+P r<0.50 [16,18) 55/36 y=17.00506 r=0.26195 v=0.17360 q=0.04107 p=0.13514 IN
+P r<0.50 jointly typical G: [8,10) [10,12) [12,14) [14,16) [16,18) sparse: none
+P r>=0.50 [4,6) 9/9 sparse
+P r>=0.50 [6,8) 32/29 y=7.20391 r=0.58220 v=0.04429 q=0.01521 p=0.03333 out
+P r>=0.50 [8,10) 32/31 y=9.15402 r=0.59721 v=0.07009 q=0.01977 p=0.06250 IN
+P r>=0.50 [10,12) 45/32 y=10.85993 r=0.64670 v=0.08714 q=0.02387 p=0.42424 IN
+P r>=0.50 [12,14) 28/40 y=13.04029 r=0.63941 v=0.11810 q=0.02999 p=0.14634 IN
+P r>=0.50 [14,16) 40/37 y=14.92412 r=0.64295 v=0.14362 q=0.03499 p=0.10526 IN
+P r>=0.50 [16,18) 41/44 y=17.09053 r=0.66304 v=0.17534 q=0.04129 p=0.02222 out
+P r>=0.50 jointly typical G: [8,10) [10,12) [12,14) [14,16) sparse: [4,6)
+U all [4,6) 40/40 y=4.76801 r=0.50706 v=0.05008 q=0.00817 p=0.02439 out
+U far-bin confusion: [16,18) accepted by [4,6): 0/40 = 0.0%
+U all [6,8) 40/40 y=6.84894 r=0.50824 v=0.07260 q=0.01211 p=0.02439 out
+U all [8,10) 40/40 y=8.80255 r=0.53667 v=0.09364 q=0.01515 p=0.02439 out
+U all [10,12) 40/40 y=11.11634 r=0.49314 v=0.12117 q=0.01912 p=0.02439 out
+U all [12,14) 40/40 y=13.14582 r=0.52017 v=0.14482 q=0.02144 p=0.02439 out
+U all [14,16) 40/40 y=14.98605 r=0.41469 v=0.16468 q=0.02483 p=0.02439 out
+U all [16,18) 40/40 y=16.90215 r=0.42225 v=0.20010 q=0.02904 p=0.02439 out
+U far-bin confusion: [4,6) accepted by [16,18): 0/40 = 0.0%
+U all jointly typical G: none sparse: none
+Common region D,P: none D,P,U: none far <20% for D,P: True
+
+CANCELLATION: randomized concentrated vs max r on first 40 per test bin, paired (same T, lengths, gross histogram and tie coins).
+D all 280 medians low / natural / high
+  R 0.00506 0.62769 0.67254 paired median high-low +0.65615; decreased 0/280 (0.0%)
+  V 0.18008 0.12042 0.04118 paired median high-low -0.11737; decreased 277/280 (98.9%)
+  Q 0.04368 0.02065 0.00806 paired median high-low -0.03050; decreased 276/280 (98.6%)
+D [4,6) 40 medians low / natural / high
+  R 0.00530 0.38147 0.42617 paired median high-low +0.40201; decreased 0/40 (0.0%)
+  V 0.06867 0.05108 0.02854 paired median high-low -0.04525; decreased 40/40 (100.0%)
+  Q 0.01365 0.00929 0.00523 paired median high-low -0.00750; decreased 40/40 (100.0%)
+D [6,8) 40 medians low / natural / high
+  R 0.01416 0.53397 0.57003 paired median high-low +0.51548; decreased 0/40 (0.0%)
+  V 0.11676 0.07366 0.03787 paired median high-low -0.07911; decreased 39/40 (97.5%)
+  Q 0.02192 0.01306 0.00684 paired median high-low -0.01438; decreased 38/40 (95.0%)
+D [8,10) 40 medians low / natural / high
+  R 0.00510 0.57717 0.61829 paired median high-low +0.61319; decreased 0/40 (0.0%)
+  V 0.17526 0.10002 0.04595 paired median high-low -0.13769; decreased 40/40 (100.0%)
+  Q 0.03376 0.01741 0.00897 paired median high-low -0.02549; decreased 39/40 (97.5%)
+D [10,12) 40 medians low / natural / high
+  R 0.00486 0.69586 0.73565 paired median high-low +0.72934; decreased 0/40 (0.0%)
+  V 0.25473 0.12341 0.03130 paired median high-low -0.22751; decreased 39/40 (97.5%)
+  Q 0.04825 0.02167 0.00677 paired median high-low -0.04193; decreased 39/40 (97.5%)
+D [12,14) 40 medians low / natural / high
+  R 0.00407 0.70485 0.74674 paired median high-low +0.72203; decreased 0/40 (0.0%)
+  V 0.32156 0.14503 0.03850 paired median high-low -0.29894; decreased 40/40 (100.0%)
+  Q 0.05952 0.02366 0.00738 paired median high-low -0.05233; decreased 40/40 (100.0%)
+D [14,16) 40 medians low / natural / high
+  R 0.00354 0.66349 0.69519 paired median high-low +0.69156; decreased 0/40 (0.0%)
+  V 0.24812 0.17840 0.06455 paired median high-low -0.18750; decreased 40/40 (100.0%)
+  Q 0.07750 0.02739 0.01023 paired median high-low -0.06638; decreased 40/40 (100.0%)
+D [16,18) 40 medians low / natural / high
+  R 0.00294 0.65526 0.67946 paired median high-low +0.66696; decreased 0/40 (0.0%)
+  V 0.23013 0.20029 0.08755 paired median high-low -0.14139; decreased 39/40 (97.5%)
+  Q 0.08213 0.03068 0.01256 paired median high-low -0.06941; decreased 40/40 (100.0%)
+P all 280 medians low / natural / high
+  R 0.02507 0.43039 0.62909 paired median high-low +0.59636; decreased 0/280 (0.0%)
+  V 0.30707 0.08842 0.03282 paired median high-low -0.21439; decreased 268/280 (95.7%)
+  Q 0.04545 0.02319 0.00880 paired median high-low -0.03023; decreased 277/280 (98.9%)
+P [4,6) 40 medians low / natural / high
+  R 0.03588 0.29887 0.68066 paired median high-low +0.58401; decreased 0/40 (0.0%)
+  V 0.05300 0.02408 0.01462 paired median high-low -0.03580; decreased 40/40 (100.0%)
+  Q 0.01153 0.00939 0.00338 paired median high-low -0.00742; decreased 40/40 (100.0%)
+P [6,8) 40 medians low / natural / high
+  R 0.02487 0.42867 0.65992 paired median high-low +0.63623; decreased 0/40 (0.0%)
+  V 0.14947 0.04432 0.02116 paired median high-low -0.11043; decreased 40/40 (100.0%)
+  Q 0.02365 0.01567 0.00641 paired median high-low -0.01673; decreased 40/40 (100.0%)
+P [8,10) 40 medians low / natural / high
+  R 0.03384 0.44349 0.59983 paired median high-low +0.56262; decreased 0/40 (0.0%)
+  V 0.20523 0.06506 0.03663 paired median high-low -0.16282; decreased 39/40 (97.5%)
+  Q 0.03415 0.01982 0.00827 paired median high-low -0.02526; decreased 39/40 (97.5%)
+P [10,12) 40 medians low / natural / high
+  R 0.02639 0.48743 0.61018 paired median high-low +0.59478; decreased 0/40 (0.0%)
+  V 0.30609 0.08699 0.04878 paired median high-low -0.23263; decreased 37/40 (92.5%)
+  Q 0.04803 0.02344 0.00992 paired median high-low -0.03848; decreased 40/40 (100.0%)
+P [12,14) 40 medians low / natural / high
+  R 0.02130 0.48989 0.65681 paired median high-low +0.62799; decreased 0/40 (0.0%)
+  V 0.38612 0.11724 0.05472 paired median high-low -0.28916; decreased 34/40 (85.0%)
+  Q 0.06663 0.02894 0.01137 paired median high-low -0.05606; decreased 39/40 (97.5%)
+P [14,16) 40 medians low / natural / high
+  R 0.02097 0.45237 0.51708 paired median high-low +0.50430; decreased 0/40 (0.0%)
+  V 0.47078 0.14283 0.08294 paired median high-low -0.36937; decreased 40/40 (100.0%)
+  Q 0.07938 0.03460 0.01762 paired median high-low -0.06236; decreased 40/40 (100.0%)
+P [16,18) 40 medians low / natural / high
+  R 0.02027 0.59148 0.61553 paired median high-low +0.58637; decreased 0/40 (0.0%)
+  V 0.61658 0.17483 0.07320 paired median high-low -0.50464; decreased 38/40 (95.0%)
+  Q 0.10607 0.04215 0.01435 paired median high-low -0.08957; decreased 39/40 (97.5%)
+Registered cancellation prediction (r increase >=0.20, both median shifts negative in both families): True
+
+DECISION: larger lever STATISTIC ; cancellation SUPPORTED
+Transfer to all natural generators requires one method to pass all natural gates, shared region and far controls; stress adds a veto for broader claims.
+Eligible natural [] eligible incl stress []
+D156 transfer REFUTED ; no unconditional historical size identified.
+predictions.tsv 8a8fde8740feee5a80ab16d7f4878f8c82da5d2067dcee957e9d4373e3e96ff6 witness.tsv 45349836aca523408f525da099493b63281953e8d4b03ab59274ea431027e58c observed.json 8d02a89e0f68542429329b9777bde90cfa59ae5f5a50096cbbaf5e02da16a17f
+FINAL /PREREG.md 0994ce799df22b9ce4f1186dfa6ea20b651d15979b63c1f5030eb52f59e9735f
+FINAL daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+FINAL daughter-eim1/config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+FINAL 20261224-wave4-D36/analyze.py dacdf143866dc50fd5161931359a42da96a5a45ea86f654b94e664d6b99f4500
+FINAL 20261224-wave4-D36/fake-pairs.json 628bfa33aba5ac0db9d68c7374bb32fa2feb659a25f06bc4c337676de9646c60
+FINAL 20261224-wave4-D36/displacement.tsv 577799c6c05e285283cee411745d1ad869c78df30a5a87689f0dd0b0a917b7bc
+FINAL 20261225-burn-D36-repl.cut1/worlds.py e3eeb6aaae69e7b65a5a89e76870597760ac86b8d4e08a9861d3116b4abaa835
+FINAL 20261225-burn-D36-repl.cut1/fresh.py 5cb10e5f2279e7c5f8c4ef84301d07109d6ab08832017b4c0fd7dd8e293905f8
+FINAL 20261225-burn-D36-repl.cut1/scale.tsv 80d755a8d693a758265caae50029a344ce4c1169cd9500d9b486ca6e224b3672
+FINAL 20261224-wave3-D19/corpus-T1-star.txt.gz 24f01220b18b7a09c5c760d80603218bbb9a278da5c15c4603e141837e221f01
+END D156

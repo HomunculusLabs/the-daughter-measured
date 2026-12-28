@@ -1,0 +1,40 @@
+D154-v | independent stock-forward replay | old cut1 then fresh | units bits; copy removed, T=1, unmasked. 2026-12-27
+before daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+before 20261227-burn-D154/PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+before 20261227-burn-D154-v/PREREG.md 6ced9e2c318b74b4aa1f817bfad7f3aea1546828aca88c68148f0d1b7d03c7f3
+before 20261227-burn-D154/analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+before 20261227-burn-D154/output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+before 20261225-burn-D26-repl.cut1/donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+before 20261225-burn-D26-repl.cut1/fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+torch 2.16.0+cpu torch.float64 cpu threads 1 nice 15
+anchor stock.generate 8/8, batch replay T=0.85, ~ plus 15; final test position 16; 626260001 626260724 724 seeds; eligible 512/512 JSONL exact; unique 512 strict 484
+descriptor row 79 >0.30 excluding 愛: 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 shared tags 10 and 11 for 疼愛 only among cards
+PERSON 18 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE 16 '~。，？！\n 了嗎呢啊呀嘛吧啦麼' K 350
+norm matched 0.3728291911065029 max residual 5.551115123125783e-17
+anchor finished intact arms 48 elapsed for block 11.0s
+anchor finished 疼 arms 96 elapsed for block 11.7s
+anchor identity errors restore self partition 3.191891195797325e-16 0.0 2.220446049250313e-16
+source-only implementation check: vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 51 arms x 8 prefixes, max abs 8.881784197001252e-16
+fresh stock.generate 8/8, batch replay T=0.85, ~ plus 15; final test position 16; 154270001 154270724 724 seeds; eligible 512/512 JSONL exact; unique 512 strict 481
+descriptor row 79 >0.30 excluding 愛: 47 唱聽夢得在知見記忘問給候想等答喚為聞喜識思寫留疼看念望親尋叫別隨戀信待讓醉原謝憶許教戴告怕帶吻 shared tags 10 and 11 for 疼愛 only among cards
+PERSON 18 你妳我他她吾汝君自人誰兒女童姊姐娘妹 CLOSE 16 '~。，？！\n 了嗎呢啊呀嘛吧啦麼' K 350
+norm matched 0.3728291911065029 max residual 5.551115123125783e-17
+fresh finished intact arms 48 elapsed for block 11.3s
+fresh finished 疼 arms 96 elapsed for block 12.5s
+fresh finished 愛 arms 144 elapsed for block 12.4s
+fresh finished 給 arms 192 elapsed for block 13.3s
+fresh finished 喚 arms 240 elapsed for block 12.9s
+fresh finished 叫 arms 288 elapsed for block 13.0s
+fresh finished 教 arms 336 elapsed for block 13.5s
+fresh finished 讓 arms 384 elapsed for block 13.2s
+fresh identity errors restore self partition 3.0531133177191805e-16 0.0 1.1102230246251565e-16
+source-only implementation check: vocabulary reader vs stock forward subtract copy, intact + donor and zero controls: 69 arms x 8 prefixes, max abs 7.771561172376096e-16
+ritual poem seed 20261227, 80 new tokens, exact source match 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+after daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+after 20261227-burn-D154/PREREG.md 9428d7bbdbe39ab7e69b28bfdb3581e903ca32886035cc87baa51c98731c121f
+after 20261227-burn-D154-v/PREREG.md 6ced9e2c318b74b4aa1f817bfad7f3aea1546828aca88c68148f0d1b7d03c7f3
+after 20261227-burn-D154/analyze.py 6be940450d7178210bc0bf8ddc08452adc97d81a94e66b10b8ca563e7ef340d5
+after 20261227-burn-D154/output.txt de1d6633acf58e46f6a4782581e456f5fd152a5f8ed81599403d174cb81bd113
+after 20261225-burn-D26-repl.cut1/donors.tsv 19297cd0bd693bdcfe4ab22a594ab25046981bb9a7bd165a804f32dbbbe1049f
+after 20261225-burn-D26-repl.cut1/fresh.jsonl.gz 264c750041f4932abaeb0031cf40c02da61f1ccf26e8b13f70395baa29e4a123
+Measurement replay finished

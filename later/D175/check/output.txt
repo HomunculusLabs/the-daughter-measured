@@ -1,0 +1,200 @@
+D175-v same-model checker, separate implementation | PREREG.md sha256 c0d86db674406b69c7a7d10b91fa7fd174f36717372d22814c7f7692b0437120
+D175 source file snapshot before verification:
+PREREG.md 7d33fafed9ae16450a964bd7450f60b24da0e391862a9ecf8ce6d04891353ee4
+analyze.py f5d0f53c0289ebb88e44a9057bc5de8f1d767782cfcc3fe5ad6f74e1f0974a4e
+brief.md 22c12bb44305cf501f8d985861d838f8e3a2b17da114e1432535e8e7dda9092a
+check_receipts.py 25a6bb3dbaaac7d788c79b8d9633d30635def17730544c953fdbaac67d3710bb
+followups.json 1cd9e1d11e3d681bd02a72f55f26cdf3b94bb5fcd63d0c5cc91149fa4260c6a6
+index_line.txt f358d6526f01ab569e5128bcfd171122c35d07801879fc00872c4fb8705a4878
+leads.jsonl e732de8c7abcbfaadebce1bcff41870938cf843a0c1bd845c77f7917543ccc45
+output.txt b5997e879485d59ed8f952a258f68d8fd70c9652cd31feb6b12df332d88b5c9a
+poem.txt 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+probe-before-fix.txt 74a81387401176d790e0b47b66c9739368601f11d38162fb61fede1fe0446a76
+weights start sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D106 leads 8993fe98f89489d3552ccdf626c26042cadd2147d3c84144a69dc00a12ee7deb stock daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+D106 58 on vs off +0.014056 [+0.006617, +0.022011] positive swaps=14/36 by key mean paired swap differential (over 8 comparisons): -0.066288 -0.027928 +0.031173 +0.014534 +0.603443 -0.044994 -0.165128 -0.042518 -0.049289
+Pre-note registration matches failed probe pin exactly: 850119d1202aaa559136eb869a60e3d8f2d71931b6a803fa574cc81e3dac5b58
+Pre-note program matches after undoing only prereg pin and local59 expected H: .875 -> 1 49b2c2475890bd3a9c00c1315b175e0ca8d48f59b20f408b0b912bbdefbfba89
+Dated fixture note verified against chronology within archived files (not an external timestamp).
+brief.md:2 1@1
+brief.md:4 D175@1
+brief.md:10 160@26 58@12 59@13 0.85@10
+brief.md:14 58@39 8/8@97 +0.592220@39,99 +0.564518@99 +0.619773@99 +0.603443@25 D106@1,25 +0.006656@39,98 -0.000582@98 +0.014067@98 125@63 +0.603037@63
+brief.md:16 58@12 58@12
+brief.md:18 +4.430582@69 +5.022801@67 +0.592220@99
+brief.md:19 +4.200710@70 +4.744133@68 +0.543424@100
+brief.md:21 +0.048796@101 +0.045433@101 +0.052272@101 0.082395@102 +0.062609@222 +0.013813@218
+brief.md:25 58@12
+brief.md:27 +0.261368@105
+brief.md:28 -0.115220@107
+brief.md:29 +0.313101@109
+brief.md:30 +0.132971@111
+brief.md:32 0.441336@106 +0.146148@115,134 +0.446072@117,136 +0.017751@121 0.186579@150 0.195193@150 +0.008614@142,150 -0.000047@142 +0.017666@142
+brief.md:34 58@12 +0.031843@212 5/8@211 4/8@211 59@13 +0.018493@213 +0.013892@213 +0.022967@213 0.10@280 +0.120996@215 +0.046224@228 +0.025752@226
+brief.md:36 58@12 +0.057154@267 +0.404158@254 +0.386477@254 +0.421801@254 7/7@261 +0.794475@260 +0.189348@260 59@13,255 +0.423054@255 +0.436616@250
+brief.md:38 -0.002977@54 +0.068768@55 +1.358521@56 +0.944567@57 +3.235156@34 +0.611127@48
+brief.md:40 D106@1,25 +0.014056@25 +0.603443@25 360@272 6.10623e-16@272 95%@27 3000@27
+brief.md:44 +4.125979@37
+brief.md:48 +0.774292@261 +0.574468@261
+Mapped numeric occurrences (including IDs) brief.md 85
+index_line.txt:1 D175@1 +0.592220@99 +0.048796@101 0.10@280 +0.146148@115 +0.446072@117 +0.423054@255 -0.002977@54
+Mapped numeric occurrences (including IDs) index_line.txt 8
+followups.json:2 D175@1 58@12,54,55,56,57 -0.002977@54 +0.068768@55 +1.358521@56 +0.944567@57 58@12,54,55,56,57
+followups.json:3 D175@1 58@12 +0.774292@261 +0.574468@261 39@235 58@12 39@235 39@235 59@13,235
+Mapped numeric occurrences (including IDs) followups.json 16
+Total numeric occurrences mapped to D175/output.txt: 109 missing 0
+D175 registered cutoffs: Rules: replication S lower>0.30, 6/8 positive, abs gap change<0.10; shared j & i lowers>0.10, 6/8 counters and outputs positive j, alternate j>0; majority H lower>0.15 and H-S/2 lower>0 with replication, rejected if upper<0; residual P and Poff lowers>0.15 and beats 6/7 with replication.
+D175 verdicts | replication SUPPORTED | shared unit boost NOT SUPPORTED | majority from output 59 on 月 REFUTED | selective residual SUPPORTED
+Verifier scripts: 01ac1feee336485cfd3c973395ddcc2ce5425d386921cb54cdd7371f9e135296 dd0b411942e0352c1c857c137c2ac6a7fe23216e189c215a70debb3e78714fcc
+Stock CPU float64, threads=1. Conditional scoring T=0.85. No pointer; id 1 blocked.
+row 39 月明日白光星燈亮螢照珠盞火 off -0.0402792096
+row 58 一千多每幾十兩萬少百三二次四七半雙 off -0.0706515685
+row 59 年月聲時歲日人天點夜個朵寸句里次片分刻盞輪遍滴 off -0.0798327178
+Bridge controls (count / active tags): [('個', 63, 1, '沒', 71, 1), ('朵', 37, 2, '新', 33, 2), ('盞', 7, 2, '喊', 7, 2), ('滴', 14, 2, '蝶', 14, 2), ('輪', 10, 1, '訴', 11, 1), ('片', 18, 1, '然', 19, 1), ('句', 27, 3, '走', 27, 3), ('杯', 22, 3, '醉', 21, 3), ('雙', 9, 2, '終', 8, 2)]
+MATCH foil 月:735:11:0.8552 花:566:5:0.8384 愛:1558:10:0.6748
+MATCH foil 人:156:7:0.8335 君:201:5:0.9495 今:187:7:0.7669
+MATCH foil 年:1163:6:0.8748 兒:543:7:1.0465 唱:573:7:0.7608
+MATCH foil 時:315:5:0.8590 歌:307:6:0.6850 知:328:5:0.7657
+MATCH foil 歲:307:4:0.8338 字:266:3:1.0207 說:271:4:0.7125
+MATCH foil 日:164:7:0.8849 青:135:6:0.6968 今:187:7:0.7669
+MATCH foil 天:129:6:0.9813 衣:127:5:0.8317 等:124:6:0.6676
+MATCH foil 夜:87:6:0.8596 梨:72:5:0.7355 她:90:6:0.7467
+Han, unmarked, pool, alternate 376 337 303 愛今唱知說今等她
+MATCH 14 Output 59 dose (marked minus mean off), in T order: +0.603023 +0.755929 +0.816497 +0.894427 +1.000000 +0.755929 +0.816497 +0.816497
+MATCH 7 GATE synthetic uniform shared S H P +1.000000 +0.000000 +0.000000 +0.000000
+MATCH 8 GATE synthetic local59 shared S H P +0.000000 +0.875000 +1.000000 +0.000000
+MATCH 9 GATE synthetic selective shared S H P +0.000000 +1.000000 +0.000000 +1.000000
+Nuisance row and column shifts cancel. Local59: intact 人 cancels one exchange; muting 月 alone leaves 人 intact.
+20261227-burn-D106 regenerated exact leads 160 unique 160 seeds 106270001 to 106270160
+MATCH 25 GATE D106 re-score old leads=160 full gap change +0.014056 reference +0.014056; mean 輪月 joint swap change +0.603443 reference +0.603443
+20261227-burn-D175 regenerated exact leads 160 unique 160 seeds 175270001 to 175270160
+Overlap 0 clean 125
+Stock poem exact 20261227 n=80 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee
+No-layer maximum log probability shift 0
+MATCH 38 bare +2.075815 +4.927444 +4.820089 +0.107354 -0.599074 +0.071436 +0.898131 +0.215165 +2.323718 +2.365290 +0.391796 -0.937015
+Paired bootstrap: 3000 draws, 40 of each length, seed 17527, 95% percentile by whole opening.
+MATCH 39 N 58 restore +0.006656 +0.592220 +0.543424 +0.048796 +0.031843 +0.018493 +0.114821 +0.083823 +0.404158 +0.423054 +0.008614 +0.261368
+MATCH 54 一 58 restore -0.087280 -0.002977 +0.001396 -0.004373 +0.145105 +0.024875 +0.073111 +0.019020 +0.073964 +0.072270 -0.051542 -0.254600
+MATCH 59 lead length 8 +0.011811 +0.610820 +0.556879 +0.053941 +0.020950 +0.009849 +0.106202 +0.082067 +0.419148 +0.440037 +0.018999 +0.287999
+MATCH 55 兩 58 restore -0.074394 +0.068768 +0.051907 +0.016861 -0.034050 -0.039597 -0.067139 -0.017024 +0.098274 +0.104803 -0.100963 -0.444285
+MATCH 60 lead length 12 +0.011040 +0.605036 +0.557949 +0.047088 +0.039227 +0.018620 +0.119665 +0.081663 +0.412730 +0.430964 +0.018321 +0.280439
+MATCH 56 三 58 restore +0.182561 +1.358521 +1.246910 +0.111610 +0.006541 -0.028266 +0.348996 +0.121162 +0.726284 +0.769504 +0.102202 +0.814917
+MATCH 61 lead length 16 +0.002032 +0.577924 +0.527938 +0.049986 +0.019608 +0.018021 +0.114996 +0.084944 +0.390460 +0.409817 +0.000383 +0.266379
+MATCH 57 四 58 restore +0.005735 +0.944567 +0.873480 +0.071086 +0.009776 +0.116962 +0.104315 +0.212135 +0.718109 +0.745636 +0.084758 +0.929439
+MATCH 62 lead length 20 +0.001740 +0.575098 +0.530929 +0.044170 +0.047586 +0.027483 +0.118419 +0.086619 +0.394292 +0.411396 -0.003248 +0.210654
+MATCH 58 without 一 +0.037968 +0.790618 +0.724099 +0.066519 -0.005911 +0.016366 +0.128724 +0.105424 +0.514222 +0.539981 +0.028666 +0.433357
+MATCH 63 clean leads 125 +0.009753 +0.603037 +0.552797 +0.050240 +0.036359 +0.019129 +0.121852 +0.086393 +0.409719 +0.429174 +0.012092 +0.283364
+MATCH 32 N stock +1.596027 +5.022801 +4.744133 +0.278668 +0.242751 -0.093449 +1.896233 +0.279642 +2.276592 +2.384504 +0.195193 -1.853822
+MATCH 33 N 58off +1.589372 +4.430582 +4.200710 +0.229872 +0.210908 -0.111942 +1.781412 +0.195819 +1.872434 +1.961450 +0.186579 -2.115190
+MATCH 34 C stock +1.335150 +3.235156 +3.122365 +0.112791 +0.356201 -0.156099 +1.377351 -0.005091 +1.399447 +1.443125 +0.113298 -2.470891
+MATCH 35 C 58added +1.403584 +3.846283 +3.683380 +0.162904 +0.371108 -0.123188 +1.614915 +0.094914 +1.770114 +1.833197 +0.133252 -2.337486
+MATCH 36 demonstrative +1.744545 +4.713185 +4.588408 +0.124777 +0.796252 +0.300338 +2.246541 +0.467395 +2.142516 +2.190835 +0.593714 -0.542660
+MATCH 37 no starter +1.600373 +4.125979 +3.925483 +0.200496 +0.265380 -0.059485 +1.616509 +0.208947 +1.796655 +1.874295 +0.271362 -1.581445
+MATCH 40 N minus C +0.260877 +1.787645 +1.621768 +0.165877 -0.113451 +0.062650 +0.518881 +0.284733 +0.877144 +0.941379 +0.081895 +0.617069
+MATCH 46 N minus 這那 -0.148518 +0.309616 +0.155726 +0.153891 -0.553501 -0.393787 -0.350308 -0.187753 +0.134076 +0.193669 -0.398521 -1.311163
+MATCH 47 N minus none -0.004345 +0.896823 +0.818650 +0.078172 -0.022630 -0.033965 +0.279724 +0.070695 +0.479937 +0.510209 -0.076170 -0.272377
+MATCH 48 C add58 +0.068434 +0.611127 +0.561014 +0.050113 +0.014907 +0.032912 +0.237564 +0.100005 +0.370667 +0.390073 +0.019954 +0.133405
+MATCH 67 N1 output59=1 +3.218174 -0.474126 +0.195193 +0.008335 -1.853822 -5.784048 +5.022801 +1.596027 +2.276592
+MATCH 68 N1 output59=0 +3.009305 -0.404327 +0.165063 +0.008263 -2.022038 -5.714183 +4.744133 +1.565064 +1.997924
+MATCH 69 N0 output59=1 +2.868050 -0.112380 +0.186579 +0.009778 -2.115190 -5.470947 +4.430582 +1.589372 +1.872434
+MATCH 70 N0 output59=0 +2.721790 -0.028768 +0.162015 +0.009773 -2.225219 -5.387336 +4.200710 +1.563830 +1.642562
+MATCH 73 C output59=1 +1.803682 +0.045201 +0.113298 +0.013638 -2.470891 -4.961982 +3.235156 +1.335150 +1.399447
+MATCH 74 C output59=0 +1.807485 +0.161794 +0.109765 +0.014325 -2.462479 -4.846108 +3.122365 +1.322618 +1.286657
+MATCH 71 C+58 output59=1 +2.033732 -0.469547 +0.133252 +0.010181 -2.337486 -5.378299 +3.846283 +1.403584 +1.770114
+MATCH 72 C+58 output59=0 +1.962839 -0.377536 +0.121904 +0.010331 -2.393640 -5.286451 +3.683380 +1.385484 +1.607211
+MATCH 105 A +輪月 +0.261368 [+0.218981, +0.304485]
+MATCH 106 A +輪月 signed share=+0.441336 [+0.382272, +0.496825]
+MATCH 107 B -輪_rival -0.115220 [-0.137792, -0.092812]
+MATCH 109 C -other_月 +0.313101 [+0.280223, +0.346366]
+MATCH 111 D +other_key +0.132971 [+0.111117, +0.155515]
+MATCH 113 B+C+D remaining +0.330852 [+0.303643, +0.357186]
+MATCH 115 A+B at 輪 +0.146148 [+0.110267, +0.184000]
+MATCH 116 A+B at 輪 signed share=+0.246780 [+0.194597, +0.298721]
+MATCH 117 C+D away +0.446072 [+0.425783, +0.465607]
+MATCH 118 C+D away signed share=+0.753220 [+0.701279, +0.805403]
+MATCH 119 A+C 月 column +0.574468 [+0.544922, +0.606498]
+MATCH 121 B+D rival columns +0.017751 [-0.006395, +0.040886]
+MATCH 124 A +輪月 +0.348412 [+0.306630, +0.393375]
+MATCH 125 A +輪月 signed share=+0.588315 [+0.537748, +0.639247]
+MATCH 126 B -輪_rival -0.202264 [-0.215805, -0.189610]
+MATCH 128 C -other_月 +0.250364 [+0.229925, +0.269668]
+MATCH 130 D +other_key +0.195708 [+0.186969, +0.204813]
+MATCH 132 B+C+D remaining +0.243808 [+0.219663, +0.266602]
+MATCH 134 A+B at 輪 +0.146148 [+0.110267, +0.184000]
+MATCH 135 A+B at 輪 signed share=+0.246780 [+0.194597, +0.298721]
+MATCH 136 C+D away +0.446072 [+0.425783, +0.465607]
+MATCH 137 C+D away signed share=+0.753220 [+0.701279, +0.805403]
+MATCH 138 A+C 月 column +0.598775 [+0.568523, +0.629852]
+MATCH 140 B+D rival columns -0.006556 [-0.017071, +0.003067]
+Positive exchanges 8/8
+MATCH 98 ordinary gap gain +0.006656 [-0.000582, +0.014067]
+MATCH 99 S intact +0.592220 [+0.564518, +0.619773]
+MATCH 100 S with output 59 off on 月 only +0.543424 [+0.518491, +0.568718]
+MATCH 101 H attributable interaction S-Soff +0.048796 [+0.045433, +0.052272]
+MATCH 102 H/S signed share=+0.082395 [+0.078298, +0.086408]
+MATCH 103 H-S/2 -0.247314 [-0.259051, -0.235785]
+MATCH 142 P(月|N輪) 58 on minus off +0.008614 [-0.000047, +0.017666]
+MATCH 143 P(月|N輪) 58 on minus off without 月59 +0.003048 [-0.004505, +0.010874]
+MATCH 144 P(月|Nother) 58 on minus off -0.001443 [-0.001701, -0.001194]
+positive j excluding 輪: counters=5/8 targets=4/8
+MATCH 212 non-輪 j +0.031843 [+0.023870, +0.039285]
+MATCH 213 non-輪 i +0.018493 [+0.013892, +0.022967]
+MATCH 214 non-輪 joff +0.013350 [+0.006180, +0.020166]
+MATCH 215 non-輪 alternate j +0.120996 [+0.105971, +0.136134]
+MATCH 216 non-輪 j vs all unmarked Han +0.110053 [+0.098515, +0.121976]
+MATCH 217 non-輪 月 j -0.361746 [-0.380285, -0.342305]
+MATCH 218 non-輪 月 i +0.013813 [+0.010376, +0.017154]
+MATCH 219 輪 j +0.114821 [+0.101600, +0.128314]
+MATCH 220 輪 i +0.083823 [+0.078777, +0.088902]
+MATCH 221 輪 月 j +0.350124 [+0.314523, +0.385919]
+MATCH 222 輪 月 i +0.062609 [+0.058840, +0.066403]
+MATCH 223 輪 minus non-輪 mean j +0.082978 [+0.072396, +0.093800]
+MATCH 224 輪 minus non-輪 mean i +0.065330 [+0.060827, +0.069983]
+MATCH 225 all counters j +0.041063 [+0.032832, +0.048667]
+MATCH 226 all counters i +0.025752 [+0.021356, +0.029999]
+MATCH 227 all noncounter bridges j +0.114050 [+0.104525, +0.123050]
+MATCH 228 all noncounter bridges i +0.046224 [+0.040834, +0.051310]
+MATCH 229 paired non-輪 minus their noncounter bridges j -0.084674 [-0.090057, -0.079323]
+MATCH 230 paired non-輪 minus their noncounter bridges i -0.027865 [-0.030328, -0.025316]
+MATCH 232 non-輪 mean 59=+0.013813 above=52/93 min=-0.195722 median=+0.006176 max=+0.173603 maxrow 28
+MATCH 233 輪 minus others 59=+0.048796 above=80/93 min=-0.097801 median=+0.004190 max=+0.104452 maxrow 20
+MATCH 247 R(月) +0.574468 [+0.544922, +0.606498]
+MATCH 248 R(Z) mean +0.170311 [+0.148886, +0.193289]
+MATCH 249 R(U) mean +0.137853 [+0.119439, +0.156825]
+MATCH 250 R(月) minus R(U) +0.436616 [+0.413056, +0.460289]
+MATCH 251 R(月) minus R(alt) +0.583695 [+0.548659, +0.619035]
+MATCH 252 R(月) minus all unmarked Han +0.592787 [+0.561968, +0.624441]
+MATCH 253 R(月) minus R(花) +0.711870 [+0.688213, +0.735585]
+MATCH 254 P intact +0.404158 [+0.386477, +0.421801]
+MATCH 255 Poff own 59 off each target +0.423054 [+0.404436, +0.441707]
+MATCH 256 P-Poff dose differences only -0.018896 [-0.020242, -0.017594]
+MATCH 257 S-P rival-set remainder +0.188062 [+0.175853, +0.200727]
+MATCH 258 P/S (relative replacement contrast) signed share=+0.682446 [+0.672343, +0.692494]
+MATCH 259 R among T: 月人年時歲日天夜 +0.574468 -0.220006 +0.385120 -0.154473 +0.321657 +0.244272 +0.286370 +0.329237
+MATCH 260 R(月) minus each Z: 人年時歲日天夜 +0.794475 +0.189348 +0.728942 +0.252812 +0.330197 +0.288099 +0.245232
+MATCH Moon R beats 7/7 other tagged; Han rank 2/376. Top by R: 亮:+0.774292 月:+0.574468 影:+0.521777 字:+0.477957 兒:+0.439965 照:+0.437094 光:+0.403389 火:+0.393765 盞:+0.386822 年:+0.385120 候:+0.384974 珠:+0.375263
+MATCH 263 個 -0.187836 -0.164016 +0.244990 +0.245415
+MATCH 264 朵 -0.536538 -0.558551 +0.593692 +0.639950
+MATCH 265 盞 -0.112550 -0.067504 +0.169704 +0.148903
+MATCH 266 滴 -0.331536 -0.335231 +0.388691 +0.416630
+MATCH 267 輪 +0.057154 +0.081399 +0.000000 +0.000000
+MATCH 268 片 -0.191968 -0.177920 +0.249123 +0.259319
+MATCH 269 句 -0.445724 -0.468423 +0.502879 +0.549822
+MATCH 270 杯 -0.558371 -0.534640 +0.615526 +0.616039
+MATCH 271 雙 -0.411503 -0.426950 +0.468657 +0.508349
+Replication, shared boost, majority, residual: True False no True
+Post-hoc precision diagnostic: normal-approximation 80% detectable shift for a single two-sided 5% test about a fixed boundary (2.802 SE); no power claim for the composite decision or other vocabularies.
+S stratified SE 0.0143427 detectable shift 0.0401882
+gap stratified SE 0.0037688 detectable shift 0.0105602
+H stratified SE 0.0017726 detectable shift 0.0049667
+H-S/2 stratified SE 0.0060425 detectable shift 0.0169310
+j stratified SE 0.0039156 detectable shift 0.0109714
+i stratified SE 0.0022913 detectable shift 0.0064202
+P stratified SE 0.0091974 detectable shift 0.0257713
+Poff stratified SE 0.0096342 detectable shift 0.0269951
+direct probability stratified SE 0.0045560 detectable shift 0.0127659
+Stock minus copy: checks 360 max 6.10623e-16 source: GATE checks of stock forward minus cached copy, one prompt per length/family/readout, not global: 360 max probability error 6.10623e-16
+Ordered signed six-decimal comparisons: 1425 in 218 distinct source lines. Mismatches 0.
+All 10 source files unchanged. In-memory stock tables unchanged. PREREG pin held.
+Weights end sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+D175-v complete; all computational checks passed.

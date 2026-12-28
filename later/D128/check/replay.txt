@@ -1,0 +1,53 @@
+D128-v independent replay | own prereg d7231428c03caeb3626cb3aed2327d2d34c19814e89ed2bfdf34cc8e0a301dc1 code 18e8c0bd12b73781aaeb398031c2de88780fcfec8d3f6b5f28b4bd2b00814f8e
+start weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 archive D68 d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+CPU threads=1 float64 numpy 2.5.5 torch 2.16.0+cpu
+exclusion D30 corpus-new.txt.gz 4000 237f6ddc1f5daedcd49e191e9aa9dcdf10707ff1ce5dd1932f2af0ddffa72882
+exclusion D30 corpus-off.txt.gz 10000 6552f292393fbc05b28dc2d45530fde987f3aec34dc38f08be91bca375628030
+exclusion D30 corpus-on.txt.gz 20000 573f251abc9d461ca27703e77f6cba2d2ecbbe6f28684a9e89f3a9d4aea85ceb
+exclusion D37 corpus-intact.txt.gz 4000 1b4d1962af1d1895ee3327de61eb88352df52c41ef23fcbc22270e70dab98ffc
+exclusion D37 corpus-m0.txt.gz 4000 cf833b0c9d11e51ff2cd4659b021bf6169a353e0eb9538c4fe0d292c9d664507
+exclusion D37 corpus-m1.txt.gz 4000 b6cb3b10c6e2ba917254d57c81c4cafff2d023ef12c81878e0ace80f2fff9c0d
+exclusion D37 corpus-own.txt.gz 4000 13b910ebd0a9ce77f775384533d31a9245b0681b21e4d9df93ebc2fa2b0b9d21
+exclusion D37 corpus-ptr.txt.gz 4000 b3ad02c3131831b3f82f9b7391e5716545b290af2c2f9d1d2cec0e44543df83c
+exclusion D37 corpus-table.txt.gz 4000 b54119d0fc65a91b4f2d714f3827c15d92a874f808b50fef179c9f6783a8a7e1
+D68 stock 40000 seeds 68000001..68040000 lengths 81; excluded full-text overlaps D30/D37 3 [68008168, 68014993, 68015610]
+regenerated stock bare ~ + 80 @0.85: 7 matched [0, 128, 802, 14896, 20000, 31001, 39999]
+ritual seed 20261227 exact a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+origin ~ eligible 145440 chosen 2048
+origin 的 eligible 112561 chosen 2048
+broad sites 4096 poems 3873 distinct stems 4061
+natural_all sites 11982 poems 8381 distinct stems 11745
+natural_core sites 5993 poems 5114 distinct stems 5923
+overlap sites 91 poems 91 distinct stems 91
+union sites 9998 poems 8383 distinct stems 9875
+packed-tree intact vs stock 月; same diverse test endings 80 max errors by readout [5.551115123125783e-16, 4.996003610813204e-16, 7.771561172376096e-16, 6.661338147750939e-16]
+progress 2002 of 9998 seconds 11.98
+progress 4021 of 9998 seconds 21.87
+progress 6021 of 9998 seconds 33.35
+progress 8017 of 9998 seconds 46.06
+packed tree complete 9998 sites 3199360 probabilities
+D128 artifact 380545f2546e50ba11548e3fd9bfdc7e3710dc38cb06813dbfa352fb525a5209
+exact marks (4,) ['~', '的', '。', '一']
+exact cues (2,) ['冬', '歲']
+exact cuts (10,) ['intact', 'V', 'K', 'E', 'Eeq', 'Vh0', 'Vh1', 'Vmean', 'Vswap', 'KV']
+exact reads (4,) ['raw', 'mute', 'write', 'writeMute']
+exact diagnostic_labels (4,) ['normV', 'normE', 'a0prev', 'a1prev']
+exact seed (9998,) OK
+exact t (9998,) OK
+exact broad (9998,) OK
+exact selected (9998,) OK
+exact original_cue (9998,) OK
+exact original_prev (9998,) OK
+exact natural_seed (11982,) OK
+exact natural_t (11982,) OK
+exact natural_prev (11982,) OK
+exact natural_cue (11982,) OK
+exact natural_next_moon (11982,) OK
+exact j (9998,) OK
+independent probabilities (9998, 4, 2, 10, 4) max abs 1.887379141862766e-15
+independent diagnostics (9998, 4, 2, 4) max abs 4.440892098500626e-16
+independent natural_probs (11982, 4) max abs 1.2212453270876722e-15
+natural core vs direct stock n= 5993 D128 max_abs=2.11e-15 own 1.44e-15
+independent validation PASS, all 20 arrays. Bounds, archiving, earlier matching and controls checked.
+end weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 elapsed 79.61
+REPLAY PASS

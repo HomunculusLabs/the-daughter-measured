@@ -1,0 +1,293 @@
+D103-v independent verification; O: numbers refer to lines in the adjacent D103/output.txt.
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+src runs/20261227-burn-D103
+Study file brief.md f780bb6fbb5134999ba702a8fd8a4676cf50f3c84bbb01828c94b156d8743441
+Study file index_line.txt c2e4e06d52bfb444447d3b8f6b9b073dd73481793cb53e7df0ddd8e593b20b9a
+Study file followups.json 0a5b4be5ba6d18eb5f52ee8d5e132453bfd20a0e76b4f2e889e520d9f3f9055b
+Study file output.txt aebdc969bfc30024ac1f45f57b4084fe9ca2f0a0dadeb0a58bb55ce45e631fa6
+Study file receipts.py 1318052f11c1d8ba0effd6a17747ca59506f0b1117683992ada7a9ff5438c093
+Study file sample.txt 6d63da368c64e98d68a6c39e2268f68c73c09261345dbed59edd83702db573f3
+Verification file replay.py 375a8740c610d1a93bd7fe2bcde2d312bfd102dfaa218c9afa581cb95e719e70
+Verification file analyze.py 52036a6b29539f2c2818f42b06c52144c623c1e1497e59f6afe205c7ad21391d
+Verification file audit.py b78578a120d9a6ac73e21cfeb8289d0a63bc75b14e3d9f358a7b009639d94102
+Verification file independent.json a2c48d564fc550a00350b03f8fb003c50626a83cd649cb765d51c2002640f020
+Study time sequence (mtime):
+PREREG.md 2026-12-27T11:12:01.233497-05:00
+sample.py 2026-12-27T11:12:50.470963-05:00
+fresh.jsonl 2026-12-27T11:13:58.546946-05:00
+sample.txt 2026-12-27T11:13:58.669408-05:00
+analyze.py 2026-12-27T11:16:48.715086-05:00
+blocks.tsv 2026-12-27T11:17:46.423337-05:00
+tokens.tsv 2026-12-27T11:17:46.514336-05:00
+POSTHOC.md 2026-12-27T11:18:47.389485-05:00
+explain.py 2026-12-27T11:19:23.415444-05:00
+patch_terms.tsv 2026-12-27T11:19:52.473190-05:00
+output.txt 2026-12-27T11:19:52.483190-05:00
+brief.md 2026-12-27T11:21:37.130311-05:00
+
+replay.txt
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+study pin matches model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+study pin matches config.json 36905e2a909714a867c95c0b68c1d2563d7e7048c81532bddb2acd359bc80092
+study pin matches daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+study pin matches PREREG.md 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+study pin matches sample.py 26f86f2c29db2b5ef8d3253af8dd904211ccff675e213f459e15fbcf815942d1
+study pin matches analyze.py d65ce1f94f1ae02a4da41edb5eda29a43a29b296a9515eba2ab9f6233c824d7f
+study pin matches fresh.jsonl 3e225c1bdb3eb638a18821ab23fa9c6a61247637260e23a6ce53128d786898e6
+study pin matches poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+study pin matches blocks.tsv 03bb05b02c6df70aa90febca082f2a075e6eb174e69db04c2b32df1fe258a501
+study pin matches tokens.tsv 7093f109ce2d30d60a52fae9c95e37c1098123dc52508c43f74e0245a745b78f
+study pin matches patch_terms.tsv 8e1c8a6adb7a3ad4d49911bbfca45b7fca411061aa73dd71ebc51eac4aff3337
+study pin matches explain.py cd44a6ece7fa16cea3e9f7fe4fae465d1cbcbf35796a4201de3e13962c91f5d3
+study pin matches POSTHOC.md 956dbd274fa99a63a281a8a847328408d910e54bf5db7cf7fe39e3d0c4fa498e
+primary output through registered verdict SHA 4230668cd7ca72b4f557e56a8a8d0edd2742378d7651e15501fb07d052b34544
+torch 2.16.0+cpu torch.float64 cpu threads 1 interop 1 nice 15
+D103 stock sampler replay 1032719001 .. 1032719480 temperature 0.85 ~ + 80 no overlap with D07-repl 1..100 / 737102501..737102800
+matched 80 elapsed 9.68
+matched 160 elapsed 19.29
+matched 240 elapsed 28.96
+matched 320 elapsed 38.69
+matched 400 elapsed 48.4
+matched 480 elapsed 58.14
+JSONL matched 480 of 480 unique texts 480 positions 38880 stops 6703 most frequent [('。', 6703), ('我', 2992), ('你', 2423), ('~', 2213), ('的', 1397), ('來', 1099), ('也', 1057), ('愛', 1034), ('一', 924), ('\n', 908)]
+Outside-sample poem.txt ritual 20261227 exact a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+REPLAY PASS
+
+
+grid.txt
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+torch 2.16.0+cpu torch.float64 cpu threads 1 interop 1 nice 15
+Study 20261227-burn-D103 D103 independent grid. Top count IDs [2, 3, 4, 0, 9, 7, 10, 5, 12, 6]
+computed block 1 elapsed 1.56 s
+computed block 8 elapsed 9.87 s
+computed block 16 elapsed 19.29 s
+computed block 24 elapsed 29.36 s
+computed block 32 elapsed 40.17 s
+computed block 40 elapsed 50.54 s
+computed block 48 elapsed 63.23 s
+rotations 432 natural sites 38880 other-prefix endpoints 349920 literal stock checks 900 donor-equality matches 22148
+planted sham: use target natural for all hybrids, minimum peak error 4.099641568706886
+actual replacements incl duplicate masks, 32 per block, per rotation, per family: 41472
+stock natural self rotation max error 3.33066907e-15
+unchanged donor max error 3.10862447e-15
+literal hybrid block 0 max error 1.77635684e-15
+pair conservation max error 2.77555756e-17
+PR trace vs ordered rows max error 1.42108547e-14
+per-character sum max error 2.77555756e-17
+full-stop ledger identity max error 2.77555756e-17
+SVD max error 1.42108547e-14
+preserve length direction-only max error 3.55271368e-15
+take length length-only max error 3.55271368e-15
+all natural max error 1.42108547e-14
+dot restore max error 0.00000000e+00
+same directions across RMS max error 1.11022302e-16
+posthoc mismatch base max error 0.00000000e+00
+mixed split max error 4.28259858e-18
+rebuilt patch PR max error 7.10542736e-15
+literal hybrid block 47 max error 2.66453526e-15
+blocks.tsv matches 48 blocks x 207 columns, finite 9920 paired NA 16 max absolute error, block index and key (8.526512829121202e-14, 37, 'post_N_energy')
+patch_terms.tsv matches 48 blocks x 19 columns, finite 912 paired NA 0 max absolute error, block index and key (2.4868995751603507e-14, 7, 'M_PR')
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+INDEPENDENT GRID PASS
+
+Fresh generation and protocol receipts:
+O:013 fresh seeds 1032719001..1032719480 480 poems. prompt ~ + 80 draws, temp 0.85; stock per-seed RNG
+O:040 SUMMARIES | 95% paired percentile intervals, 10000 whole-block bootstrap resamples seed 1032720001
+O:041 Masks: seed 1032720000 32 draws/block per family. Per-column selection counts checked. Random may include stops; strict trims both arms.
+O:042 48 blocks x 10 poems x 81 positions = 38880 natural rows, 810 rows/cloud. 9 shifts per block = 432 rotated clouds, 349920 branch endpoints.
+O:043 prompt included; incidental token agreements 22148 of 349920
+O:044 stops 6703 of 38880, 17.2402%; strict kept 6675 (99.5823%), random overlap 26.0224%
+O:237 stock natural pages 480 literal hybrids 450, positions 0 1 8 40 80 all 9 shifts; donor derangements and aligned ids checked
+O:225 stock literal branch 1.7764e-15
+O:238 wrong-reader control: substituting target natural states for hybrid final states; min over blocks of peak error 4.099642 >1e-6
+Literal gate: first-block stock checks match study at display precision. Extra last-block cases belong to verifier only.
+Follow-up only, not counted as a result: Does the stanza mark need just its predecessor to keep its direction?
+Predecessor (D07-repl) control, not part of verifier data:
+input natural minus rotated, % of natural (95% CI): -0.00000 [-0.00000, -0.00000]
+L0 natural minus rotated, % of natural (95% CI): 0.50722 [-0.09747, 1.04958]
+L1 natural minus rotated, % of natural (95% CI): -1.72330 [-2.31059, -1.16477]
+final natural minus rotated, % of natural (95% CI): -5.74348 [-6.30454, -5.20422]
+
+Independent estimates and percentile intervals agree at these study output lines:
+O:049 natural PR                                    14.202751 [14.008998, 14.402227]
+O:050 mismatched PR                                 14.464248 [14.270415, 14.665212]
+O:051 natural minus mismatch % of natural           -1.85859 [-2.40531, -1.41108]
+O:052 positive G % natural                          1.858591 [1.411083, 2.405306]
+O:053 M - N raw PR                                  0.261497 [0.199758, 0.333958]
+O:054 blocks with M > N 44 of 48
+O:056 Q       N 0.070573425 M 0.069301963 delta 0.001271462 [0.000964013, 0.001646525]; %net 100.0000 [100.0000, 100.0000]
+O:057 DD      N 0.014181452 M 0.014924504 delta -0.000743052 [-0.000868173, -0.000620977]; %net -58.4408 [-79.5546, -43.9917]
+O:058 DO      N 0.017561701 M 0.019667016 delta -0.002105315 [-0.002243062, -0.001972741]; %net -165.5822 [-223.0433, -127.8473]
+O:059 OO      N 0.038830272 M 0.034710443 delta 0.004119829 [0.003779306, 0.004591674]; %net 324.0230 [273.8428, 400.3067]
+O:060 diagD   N 0.000220422 M 0.000242641 delta -0.000022219 [-0.000024950, -0.000019668]; %net -1.7475 [-2.3229, -1.3624]
+O:061 diagO   N 0.001082284 M 0.001069615 delta 0.000012669 [0.000010086, 0.000015380]; %net 0.9964 [0.6947, 1.4190]
+O:062 DDoff   N 0.013961030 M 0.014681863 delta -0.000720833 [-0.000843921, -0.000600569]; %net -56.6932 [-77.2422, -42.6100]
+O:063 OOoff   N 0.037747988 M 0.033640828 delta 0.004107160 [0.003767816, 0.004579990]; %net 323.0265 [273.1652, 398.9631]
+O:065 energy    N 3.21784355 M 3.05604242 N-M 0.16180113 [0.15383605, 0.17094171]
+O:066 eD        N 0.17196028 M 0.18045240 N-M -0.00849211 [-0.00941887, -0.00762286]
+O:067 wDD       N 0.47890478 M 0.45773012 N-M 0.02117466 [0.01812933, 0.02437124]
+O:068 rawcos    N 0.76658552 M 0.75604602 N-M 0.01053950 [0.00850333, 0.01259340]
+O:069 rawcos2   N 0.59770099 M 0.58304558 N-M 0.01465541 [0.01166714, 0.01766589]
+O:070 ctrcos    N 0.68372107 M 0.66876273 N-M 0.01495833 [0.01264150, 0.01731335]
+O:071 ctrcos2   N 0.48497863 M 0.46702602 N-M 0.01795261 [0.01498460, 0.02097429]
+O:072 normD     N 2.08274685 M 2.08306872 N-M -0.00032187 [-0.00441488, 0.00347085]
+O:073 normO     N 1.84672499 M 1.78252861 N-M 0.06419639 [0.06152217, 0.06739796]
+O:074 ddEnergy contribution to DD change            -0.001391727 [-0.001531186, -0.001255125]
+O:075 ddAngle contribution to DD change             0.000648675 [0.000555007, 0.000745095]
+O:076 mean |paired length differences|              0.1950003798 [0.1906876799, 0.2003441300]
+O:078 all PR direct N directions 13.9378000 N lengths 15.1735291 both 14.2027508
+O:079 all  direction first     % of natural 3.70476465 [3.40191213, 4.00471591]; %G 199.33185 [154.12109, 254.08225]
+O:080 all  direction last      % of natural 6.84126540 [6.27468091, 7.61157002]; %G 368.08873 [311.01705, 453.82747]
+O:081 all  length first        % of natural -4.98267400 [-5.34003008, -4.65503172]; %G -268.08873 [-353.82747, -211.01705]
+O:082 all  length last         % of natural -1.84617325 [-2.24096676, -1.27766482]; %G -99.33185 [-154.08225, -54.12109]
+O:083 all  symmetric direction % of natural 5.27301502 [4.91947366, 5.68081435]; %G 283.71029 [234.08129, 352.79489]
+O:084 all  symmetric length    % of natural -3.41442363 [-3.64083047, -3.17362850]; %G -183.71029 [-252.79489, -134.08129]
+O:085 all  both                % of natural 1.85859140 [1.41108261, 2.40530641]; %G 100.00000 [100.00000, 100.00000]
+O:086 dot PR direct N directions 14.4498726 N lengths 14.3835291 both 14.5093000
+O:087 dot  direction first     % of natural 0.09363725 [-0.12093015, 0.32253551]; %G 5.03808 [-6.98239, 17.68056]
+O:088 dot  direction last      % of natural -0.89341749 [-1.12354543, -0.65275317]; %G -48.06960 [-69.60021, -32.12511]
+O:089 dot  length first        % of natural 0.57511669 [0.38313447, 0.75799584]; %G 30.94369 [19.50926, 45.07759]
+O:090 dot  length last         % of natural -0.41193804 [-0.59188013, -0.24820763]; %G -22.16399 [-35.24251, -12.70841]
+O:091 dot  symmetric direction % of natural -0.39989012 [-0.61951743, -0.17062890]; %G -21.51576 [-37.15099, -8.68430]
+O:092 dot  symmetric length    % of natural 0.08158932 [-0.09929957, 0.25028378]; %G 4.38985 [-5.49207, 13.89829]
+O:093 dot  both                % of natural -0.31830080 [-0.57907400, -0.05956520]; %G -17.12592 [-34.20688, -2.99662]
+O:094 dot absolute-PR recovery %                    -17.228595 [-34.635565, -3.002616]
+O:097 natural PR                                    16.328757 [16.111143, 16.547544]
+O:098 mismatched PR                                 17.284508 [17.052653, 17.519581]
+O:099 natural minus mismatch % of natural           -5.86022 [-6.33638, -5.45654]
+O:100 positive G % natural                          5.860217 [5.456537, 6.336377]
+O:101 M - N raw PR                                  0.955750 [0.890159, 1.030857]
+O:102 blocks with M > N 48 of 48
+O:104 Q       N 0.061374837 M 0.057993665 delta 0.003381172 [0.003153714, 0.003652025]; %net 100.0000 [100.0000, 100.0000]
+O:105 DD      N 0.010003792 M 0.009585392 delta 0.000418401 [0.000361078, 0.000476504]; %net 12.3744 [10.4811, 14.3538]
+O:106 DO      N 0.013338825 M 0.014132293 delta -0.000793469 [-0.000874986, -0.000712303]; %net -23.4673 [-26.3867, -20.6690]
+O:107 OO      N 0.038032220 M 0.034275980 delta 0.003756240 [0.003503115, 0.004050013]; %net 111.0928 [108.2313, 114.0278]
+O:108 diagD   N 0.000146539 M 0.000145481 delta 0.000001058 [0.000000316, 0.000001793]; %net 0.0313 [0.0091, 0.0546]
+O:109 diagO   N 0.001111562 M 0.001111351 delta 0.000000211 [-0.000000716, 0.000001145]; %net 0.0063 [-0.0220, 0.0333]
+O:110 DDoff   N 0.009857254 M 0.009439910 delta 0.000417343 [0.000360404, 0.000475161]; %net 12.3432 [10.4681, 14.3095]
+O:111 OOoff   N 0.036920658 M 0.033164629 delta 0.003756028 [0.003503391, 0.004050075]; %net 111.0866 [108.2329, 114.0143]
+O:113 energy    N 114.43450950 M 114.75523516 N-M -0.32072567 [-0.37262540, -0.26332211]
+O:114 eD        N 0.14284535 M 0.14233021 N-M 0.00051514 [0.00015265, 0.00087656]
+O:115 wDD       N 0.48991126 M 0.47236993 N-M 0.01754133 [0.01469392, 0.02045090]
+O:116 rawcos    N 0.76658552 M 0.75604602 N-M 0.01053950 [0.00850333, 0.01259340]
+O:117 rawcos2   N 0.59770099 M 0.58304558 N-M 0.01465541 [0.01166714, 0.01766589]
+O:118 ctrcos    N 0.68640292 M 0.67234844 N-M 0.01405448 [0.01178863, 0.01637024]
+O:119 ctrcos2   N 0.48857057 M 0.47171382 N-M 0.01685675 [0.01392724, 0.01983554]
+O:120 normD     N 11.31353879 M 11.31353895 N-M -0.00000016 [-0.00000076, 0.00000040]
+O:121 normO     N 11.31348626 M 11.31346709 N-M 0.00001918 [0.00001837, 0.00002020]
+O:122 ddEnergy contribution to DD change            0.000071915 [0.000022382, 0.000121173]
+O:123 ddAngle contribution to DD change             0.000346486 [0.000290924, 0.000402216]
+O:124 mean |paired length differences|              0.0000487405 [0.0000477247, 0.0000500120]
+O:126 all PR direct N directions 16.3287443 N lengths 17.2845494 both 16.3287575
+O:127 all  direction first     % of natural 5.86029753 [5.45663604, 6.33642405]; %G 100.00137 [100.00073, 100.00183]
+O:128 all  direction last      % of natural 5.86047241 [5.45679292, 6.33664059]; %G 100.00435 [100.00403, 100.00470]
+O:129 all  length first        % of natural -0.00025511 [-0.00026616, -0.00024435]; %G -0.00435 [-0.00470, -0.00403]
+O:130 all  length last         % of natural -0.00008024 [-0.00010262, -0.00004552]; %G -0.00137 [-0.00183, -0.00073]
+O:131 all  symmetric direction % of natural 5.86038497 [5.45671448, 6.33653232]; %G 100.00286 [100.00242, 100.00324]
+O:132 all  symmetric length    % of natural -0.00016767 [-0.00018066, -0.00015098]; %G -0.00286 [-0.00324, -0.00242]
+O:133 all  both                % of natural 5.86021729 [5.45653717, 6.33637749]; %G 100.00000 [100.00000, 100.00000]
+O:134 dot PR direct N directions 17.3847939 N lengths 17.2845061 both 17.3847955
+O:135 dot  direction first     % of natural -0.62169673 [-0.78732546, -0.44744904]; %G -10.60877 [-13.82304, -7.49005]
+O:136 dot  direction last      % of natural -0.62171645 [-0.78734507, -0.44746839]; %G -10.60910 [-13.82339, -7.49038]
+O:137 dot  length first        % of natural 0.00001007 [0.00000608, 0.00001398]; %G 0.00017 [0.00010, 0.00024]
+O:138 dot  length last         % of natural -0.00000965 [-0.00001352, -0.00000595]; %G -0.00016 [-0.00023, -0.00010]
+O:139 dot  symmetric direction % of natural -0.62170659 [-0.78733527, -0.44745871]; %G -10.60893 [-13.82322, -7.49022]
+O:140 dot  symmetric length    % of natural 0.00000021 [-0.00000362, 0.00000391]; %G 0.00000 [-0.00006, 0.00007]
+O:141 dot  both                % of natural -0.62170638 [-0.78733671, -0.44746077]; %G -10.60893 [-13.82318, -7.49020]
+O:142 dot absolute-PR recovery %                    -10.493100 [-13.740435, -7.372831]
+O:144 unit N 16.32884388 unit M 17.28463386 unit dot repair 17.38492303
+O:145 unit G % natural                              5.860430 [5.456756, 6.336590]
+O:146 unit dot recovery %                           -10.608631 [-13.822758, -7.490082]
+O:149 dotBoth    PR 17.384796 [17.158079, 17.615501]; %G -10.60893 [-13.82318, -7.49020]; raw-PR recovery % -10.49310 [-13.74043, -7.37283]
+O:150 random     PR 17.280892 [17.049985, 17.515453]; %G 0.39143 [-0.91587, 1.59751]; raw-PR recovery % 0.37835 [-0.92423, 1.57162]
+O:151 trimD      PR 17.384858 [17.157837, 17.615404]; %G -10.61266 [-13.80064, -7.53711]; raw-PR recovery % -10.49965 [-13.70104, -7.40643]
+O:152 trimO      PR 17.228949 [16.995013, 17.467330]; %G 5.90170 [4.59990, 7.13425]; raw-PR recovery % 5.81315 [4.50356, 7.05288]
+O:153 randomContrast pp of gap                      -11.00036 [-13.56883, -8.35515]
+O:154 randomContrast raw PR                         -0.103904 [-0.127537, -0.078609]
+O:155 randomContrast better blocks 5 of 48
+O:156 strictContrast pp of gap                      -16.51436 [-19.99985, -13.00806]
+O:157 strictContrast raw PR                         -0.155910 [-0.186874, -0.122501]
+O:158 strictContrast better blocks 3 of 48
+O:159 random across 32 aligned mask draws: min-max %G -2.22399 to 2.54395 (range, not CI)
+O:160 trimD across 32 aligned mask draws: min-max %G -10.75750 to -10.38168 (range, not CI)
+O:161 trimO across 32 aligned mask draws: min-max %G 4.09804 to 8.03010 (range, not CI)
+O:164 post G minus pre G                            4.001626 [3.741777, 4.255993]
+O:165 post minus pre direction term                 0.587370 [0.438865, 0.736486]
+O:166 post minus pre length term                    3.414256 [3.173477, 3.640655]
+Verifier sensitivity (not original hypotheses):
+DD share leave-one-block-out percent range 12.068358 12.770846 paired numerator minus half denominator (own units) 95% CI ['-0.001272185', '-0.001417038', '-0.001144396']
+recovery leave-one-block-out percent range -11.210907 -10.073043 paired numerator minus half denominator (own units) 95% CI ['-0.035518150', '-0.038086763', '-0.033154746']
+Matched-order-average decomposition: percent widening due to length-term difference ['85.3217', '81.8622', '88.7646'] (depends on symmetric allocation)
+Prerequisite passed. A (alignment and repair), B (DD majority), C (repair majority + both controls): [False, False, False] majorities excluded [True, True] pre-length offset separately supported.
+O:210 PREREGISTERED TESTS | 95% lower bounds >0 unless noted
+O:211 prerequisite post G True pre G positive True amplification positive True
+O:212 A shared direction False B DD >50% net Q False C >50% PR recovery and both controls False
+O:213 DD upper <50% True recovery upper <50% True
+O:214 separate pre length offset True
+O:244 D103 REFUTED 0/3
+Posthoc: M vs P only. No change to the primary decision.
+O:255 PR        M 17.284507687 P 17.384795512 P-M 0.100287826 [0.072020991, 0.127394860]
+O:256 Q         M 0.057993665 P 0.057646665 P-M -0.000347000 [-0.000438314, -0.000250004]
+O:257 DD        M 0.009585392 P 0.009842641 P-M 0.000257250 [0.000215132, 0.000301150]
+O:258 DO        M 0.014132293 P 0.013605424 P-M -0.000526870 [-0.000574651, -0.000477559]
+O:259 OO        M 0.034275980 P 0.034198600 P-M -0.000077380 [-0.000099123, -0.000055091]
+O:260 eD        M 0.142330214 P 0.141928317 P-M -0.000401896 [-0.000587925, -0.000213990]
+O:261 weight    M 0.243971125 P 0.243386166 P-M -0.000584959 [-0.000852469, -0.000316276]
+O:262 cos2      M 0.057893284 P 0.055877652 P-M -0.002015631 [-0.002238581, -0.001784742]
+O:263 weightPart of P-M DO                          -0.000033942 [-0.000049282, -0.000018586]
+O:264 cosinePart of P-M DO                          -0.000492928 [-0.000548434, -0.000434858]
+
+All character records; independently attribute ordered row-pair sums to first endpoints.
+pre ordered types 367 top four ~ 你 字 了 total shares 100.00000
+O:190   0 "~"    2213 0.000486995  14.4031    10.56293 0.110273 0.211051 18.1969 48
+O:191  13 "了"     686 0.000255376   7.5529    17.86887    
+O:192   9 "的"    1397 0.000215788   6.3821     7.41435 0.075258 0.127178 1.5907 48
+O:193  46 "字"     423 0.000198357   5.8665    22.50864    
+post ordered types 367 top four ~ 了 的 字 total shares 100.00000
+tokens.tsv 734 rows matched; max absolute unrounded field error 6.821210263296962e-13 ; rounded common-token statistics and missing cells exact.
+
+Claim → pinned D103 receipt crosswalk. Sign on a decrease given as a magnitude in prose is checked on its signed line. Metadata digits counted.
+brief.md 2 -> [1] : 1
+brief.md 4 -> [1] : 103
+brief.md 8 -> [244] : 0 3
+brief.md 10 -> [13, 40, 42, 44] : 480 0.85 1032719001 1032719480 48 10 81 38880 6703 9 95 10000
+brief.md 16 -> [49, 50, 51] : 14.202751 14.464248 -1.85859 -2.40531 -1.41108
+brief.md 17 -> [97, 98, 99] : 16.328757 17.284508 -5.86022 -6.33638 -5.45654
+brief.md 19 -> [212] : 50
+brief.md 23 -> [149] : 17.384796 -10.60893 -13.82318 -7.49020
+brief.md 24 -> [150] : 17.280892 0.39143 -0.91587 1.59751
+brief.md 25 -> [151] : 17.384858 -10.61266 -13.80064 -7.53711
+brief.md 26 -> [152] : 17.228949 5.90170 4.59990 7.13425
+brief.md 28 -> [41, 44, 153, 156] : 26.0224 99.5823 32 -11.00036 -13.56883 -8.35515 -16.51436 -19.99985 -13.00806
+brief.md 34 -> [57, 105] : -0.000743052 0.000418401 12.3744 10.4811 14.3538
+brief.md 35 -> [58, 106] : -0.002105315 -0.000793469 -23.4673 -26.3867 -20.6690
+brief.md 36 -> [59, 107] : 0.004119829 0.003756240 111.0928 108.2313 114.0278
+brief.md 37 -> [56, 104] : 0.001271462 0.003381172 100.0000
+brief.md 39 -> [116, 119, 135] : 0.76658552 0.75604602 0.48857057 0.47171382 -10.60877 -13.82304 -7.49005
+brief.md 41 -> [83, 84, 131, 132, 145] : 5.27301502 -3.41442363 5.86038497 -0.00016767 5.860430 5.456756 6.336590
+brief.md 43 -> [225, 237] : 450 1.7764e-15
+brief.md 49 -> [256, 257, 258, 259] : 0.000257250 0.000526870 -0.000077380 -0.000347000
+brief.md 51 -> [190, 191, 192, 193] : 14.4031 7.5529 6.3821 5.8665 18.1969
+brief.md all numeric tokens 95 missing 0
+index_line.txt 1 -> [244, 97, 98, 149, 150, 105, 107] : 103 0 3 16.328757 17.284508 -10.60893 -13.82318 -7.49020 0.39143 12.3744 111.0928
+index_line.txt all numeric tokens 11 missing 0
+followups.json 4 -> [1, 190] : 103 14.4031 18.1969
+followups.json all numeric tokens 3 missing 0
+Matched study lines with displayed independent numbers or checked protocol/decision: 134
+Evidence notes: no use of token/rotation independence for CIs; control masks are balanced by column on each shift, not by identity, direction, or size of row movement. The ordinary random comparison allows overlap; the trimmed one does not. The precision resolves the majority bars, not equivalence to zero for random masks. D103 explicitly separates the posthoc mechanism accounting and exploratory token ranking from registered votes. PR interpretation is a statement about effective spread of this sampled cloud, not a literal rank, a network trajectory under repair, or predictive quality.
+Order and hashes consistent with registration; no undisclosed change to threshold, sample, preprocessing, CI unit, patch definition, or endpoint identified. No corrected brief or artifact needed.
+daughter-eim1 model.safetensors sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+20261227-burn-D103 PREREG.md sha256 655be588fbccd81d3bfadc444bbd2085f12b879552e5740fa48d93ae82aef149
+20261227-burn-D103-v PREREG.md sha256 bb55f872db7bb3d92d05d25e6058ca9b74668185e29018f316e85f17cda51fa5
+D103-v verification PASS

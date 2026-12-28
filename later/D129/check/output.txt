@@ -1,0 +1,202 @@
+D129-v | Same-model verifier | PASS: original may be filed unchanged
+All 91/91 numeric citations mapped and checked in context; 32/32 spread stock replays including the original set; 9,294 unpadded prefixes re-scored, full placebo panel included in the additional control replay. 20/20 D129 files match the initial receipts. Model SHA256 unchanged: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+Protocol and scope:
+The preregistration's on-disk chronology, hash trail from generation onward, frozen measurement manifest, saved assignments and registered votes agree. The sampler import adjustment keeps the pinned D81 Writer unchanged. The additional higher-precision and non-opening analyses are labeled post hoc, and do not determine the vote. Earlier overwritten output is not needed to reconstruct the registered estimates. The forecast of a sub-1.01 effect was wrong; it was not the preregistered rule for declaring transfer.
+
+The verification recomputed the intervention from the weights (replace descriptor subvector before the input projection; compute the heads, MLPs and pointer separately; leave other occurrences and all copy labels alone). No imports from D129. All mass entries agree with the stored readouts. Recount uses the verified masses, direct row resampling and cross-products. Seen-only averages of log gains are restricted to pages with both groups present; pooling masses is a separate check. The readout power check detects the stipulated shift, not a learned rhyme rule. The same-family edit is small, but there are also norm-matched shifts and coherent controls. The latter are a diagnostic rank, not a randomization test.
+
+The matched analysis is conditional on the selected blocks. It finds a small raw end premium but misses the required unseen comparison with the unrelated control; ordinary resampling imprecision does not rescue the conjunction in either the longer original check or my fresh draws. NOT ESTABLISHED is appropriate, not evidence that the premium is exactly absent. Slots are retrospective; the measured effect is on relative family probabilities, not realized endings, end timing, general rhyming or the cause of D81's association. The proposed follow-up is a question, and its row-asymmetry premise agrees with the absolute mass changes.
+
+Verifier execution notes:
+2026-12-27 EST — verification implementation notes (PREREG unchanged)
+
+The first verifier launch (model.log) stopped before model load: my chronology check used the closing mtime of sample.log as if it were the opening time. Stat showed the log opened before the compressed sample and closed after it. Changed the assertion to use closing times throughout and reran. This is a check-script error, not a problem in D129. The Torch environment warns about absent NumPy; these scripts use only torch and the standard library.
+
+The second launch (model2.log) stopped after the stock check. My additional full-mark cross-check incorrectly expected literal 1s in raw weights. marks.py shows they are rescaled. Use literal 1s only in D15's recovered sheet and compare every family with the raw argmax (er separate per protocol) and D81. The intervention uses the unmodified raw descriptors.
+
+The corrected measurement run is model3.log. The first statistics launch (stats.log) flagged an omitted entry in my manual numeric crosswalk (the row identifier in Open questions, brief line 43); added that line and reran. No changed estimands or verdict criteria.
+
+The next statistics launch (stats2.log) reached the calibration and stopped at an integer by double matrix product. Cast sign draws to the outcome dtype for that product, preserving random seeds and draws.
+
+Measurement log:
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D129-v stock, design and measurement audit 2026-12-27 12:17:35 EST
+SHA256 before {'model.safetensors': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', '20261227-burn-D129-v/PREREG.md': '4908305855598b2fed02d37803523596d894c645c3b261aa95973d04a709abb9', '20261225-burn-D81/prepare.py': '4e8ee7872cfdff98d25ce4ab95ff3ac0e3cd79f344800fb7c23a563e5627a912', '20261227-burn-D129/PREREG.md': '01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a', '20261227-burn-D129/sample.py': '0915462cccd4b4f25a239b53dd4132c563d94187dd12f704429a2382ed843d4f', '20261227-burn-D129/stock.jsonl.gz': '7b70d9a2e8f3826676a635fd23953bce804b643c04845b3873564f03f9f1d89e', '20261227-burn-D129/measures.json.gz': '82be542231ae6b39cb66d9f3a57d507563acd8d6f34a89c9a4ab806cdcb199ea', '20261227-burn-D129/analyze.py': 'a3eadd2be6bd1c946241b6d8a7510adff9aaedf132057818d4e630a0e7543fd0', '20261227-burn-D129/display.py': 'c761aa3d02a2d3651d90d06799ed1add14db1dc689a11bd3a99568974bf4cbff', '20261227-burn-D129/poem.txt': 'a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732', '20261227-burn-D129/output.txt': 'b9061759cc4875c60c21657e0e48c6b1f70dca6ec96cadaa9736b2c5071a4ddf'}
+D81 exact source: PRIMARY 108: H=775 (775) E=495.680531 (495.68 rounded, 495.68) tilt=1.563507 = 1.564 nominal 95% [1.465, 1.668] se_log=0.033112 Bonferroni [1.414, 1.728]
+D81 exact source: 108 far: eligible 26643/26661, next 2.909% (775), alternative 2.671%, next/alt 1.089 [1.017, 1.166]
+Seed disjoint from D81 81000001..81103000, D15-repl 151225001..151234600, D107 1071227001 .. 1071272056
+D129 last write PREREG.md 2026-12-27 12:00:51 EST
+D129 last write sample.log 2026-12-27 12:04:11 EST
+D129 last write measure.log 2026-12-27 12:07:25 EST
+D129 last write measure.lock 2026-12-27 12:07:25 EST
+D129 last write DEVIATIONS.md 2026-12-27 12:09:20 EST
+D129 last write output.txt 2026-12-27 12:10:07 EST
+D129 last write brief.md 2026-12-27 12:11:08 EST
+torch 2.16.0+cpu threads 1 device cpu nice 15
+original stock generate() equality 16/16 offsets [0, 1092, 2184, 3276, 4368, 5461, 6553, 7645, 8737, 9829, 10922, 12014, 13106, 14198, 15290, 16383]
+additional stock generate() equality 16/16 offsets [1, 16037, 15371, 15905, 15258, 165, 358, 14768, 5996, 9809, 16072, 6307, 4232, 9617, 12559, 4664]
+Stock JSONL 16,384 seeds 1291227001 .. 1291243384 starter ~, length 81, 80 draws T=0.85; ritual poem 20261227 exact
+D81 unique full mark 96 21 花嗎呀她那答啊吧髮下家啦哪夏華價他嘛怕把話
+D81 unique full mark 97 28 我的了得歌說昨麼這多何過呢可落著樂個朵若所做色者荷和刻火
+D81 unique full mark 98 15 也月夜葉雪寫別學越謝頁蝶姐皆覺
+D81 unique full mark 99 32 你一妳記裏衣亦梨起已幾喜及裡以離兮第戲意夕里憶依七寂寄期地昔滴季
+D81 unique full mark 100 25 是知時字日枝之姊十此識絲思只似世遲自次四子詩至直紙
+D81 unique full mark 101 11 去雨玉與女句餘於許欲曲
+D81 unique full mark 102 19 如不初故無汝吾處出入珠樹路訴復木住呼午
+D81 unique full mark 103 17 愛來還在白開再買百待太賣才戴帶懷債
+D81 unique full mark 104 23 歲誰給歸會每回未為沒妹水吹最隨美醉飛微杯淚碎睡
+D81 unique full mark 105 23 晚喚暖歡看萬三穿山然返滿完寒漢藍慢換喊搬盞半敢
+D81 unique full mark 106 21 年見千天點願前間遠念戀原邊片弦言煙面遍眼先
+D81 unique full mark 107 19 春問人們真聞很寸身深怎甚塵什分門魂輪吻
+D81 unique full mark 108 12 君今心音新盡雲親尋金信琴
+D81 unique full mark 109 24 唱忘相想上長樣像光娘兩望亮當霜讓將香響窗方黃江雙
+D81 unique full mark 110 13 夢聲生風等曾更疼成能燈冷逢
+D81 unique full mark 111 16 聽名明青輕影盈星螢清情經鈴醒行幸
+D81 unique full mark 112 12 冬中同紅空從總共永童重終
+D81 unique full mark 113 20 早道要好到老少小叫朝貓照笑桃教宵潮告草橋
+D81 unique full mark 114 21 有又候都就久秋頭留後流手猶走舟酒舊侯夠袖繡
+Rebuilt slots and donors exact: completed same-stanza adjacencies 172301 eligible 12025 Counter({110: 6822, 108: 5203}) selected 7,036 ['3,000', '4,036']
+Match algorithm exact; disjoint pairs 2,258 available [1383, 1903] by direction Counter({1: 1307, 0: 951}) prev exact 936 non-openings 1952
+Panel assignments exact 39 distinct row pairs; 384 per direction, total 768
+Example from actual seed 1291227002 '~我也愛你去時之來。七夕歸來也。你來也。~千年千花，有人問我的的聲音。知' cross/same 疼新 observed 音
+D129 validation replay: doubled stock forward, independent rebuild 20 prefixes incl 10 repeated; max abs error 1.33e-15
+INDEPENDENT FORWARD all 9294 exact-length prefixes, 4 arms; counts all/seen/unseen exact; max stock error vs stock code across 77 lengths = 1.2212453270876722e-15
+Max mass errors raw, vocab, temperature, 2-exclusion [1.1657341758564144e-15, 1.3322676295501878e-15, 1.3322676295501878e-15, 1.1657341758564144e-15] all scalar checks 892224 TV max 1.762479051592436e-15 max abs log mass error 1.5276668818842154e-13 unseen vocab-only log ratio max error 1.7763568394002505e-15 elapsed 37.47818284999812
+Full coherent placebo replay, 768 pages, 39 directions with reversal; max panel mass error 1.5543122344752192e-15 max across all log masses 1.5276668818842154e-13 norm error 5.551115123125783e-17 model probe rows 67128
+All per-page counts, zero patterns, TVs, four readouts and coherent panel verified. Elapsed seconds 61.42579799098894
+After: model and registration SHA256 intact; input, output and all weight tensors unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a 4908305855598b2fed02d37803523596d894c645c3b261aa95973d04a709abb9
+MODEL AND DATA CHECKS PASS
+
+Statistics log:
+~/Projects/daughter-eim1/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:376: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+D129-v, independent scalar and resampling checks 2026-12-27 12:20:49 EST
+brief.md:2 1@1
+brief.md:4 129@1
+brief.md:12 16,384@281 0.85@27 7,036@281 96@7 114@7 108@8 110@9
+brief.md:16 95%@100 3000@101
+brief.md:20 108@282 110@282 +5.66%@282 +5.86%@291 +2.04%@294
+brief.md:21 110@286 108@286 +4.65%@286 +4.84%@292 +1.59%@295
+brief.md:23 1.0515228@115 1.0502336@115 1.0528689@115 1.01@136 768@75 0@273 39@75
+brief.md:25 519@153 3,000@282 580@174 4,036@286 1.0304905@154 1.0143346@175
+brief.md:27 108@282 110@282 2.6006%@283 2.6357%@283 1.5693%@284 1.4862%@284 1.8461%@287 1.9017%@287 2.1279%@288 2.0976%@288 108@282
+brief.md:31 2,258@281 +6.27%@297 +5.95%@297 1.0030187@297 1.0008736@237 1.0052231@237 1.0026922@243 0.9998859@243 1.0056004@243 30000@301
+brief.md:33 936@231 1.0026255@255 0.9994726@255 1.0058521@255 1952@302 1.0018513@307 0.9994910@307 1.0042465@307
+brief.md:35 16@28 16@28 20@61 10@61 1.33e-15@61
+brief.md:39 81@44
+brief.md:43 108@8
+brief.md numeric occurrences 70/70 (token@D129-output-line)
+index_line.txt:1 129@1 7,036@281 +5.66%@282 108@282 110@282 +4.65%@286 +5.86%@291 +4.84%@292 2,258@281 +6.27%@297 +5.95%@297 1.0026922@243 0.9998859@243 1.0056004@243
+index_line.txt numeric occurrences 14/14 (token@D129-output-line)
+followups.json:3 108@8
+followups.json:4 129@1 108@8 96@7 114@7 108@8 110@9
+followups.json numeric occurrences 7/7 (token@D129-output-line)
+All numeric citations linked to contextual receipts: 91
+recomputed END 108->110 all n=3000 cross/stock=1.0565935 [1.0544971, 1.0587062] 99% [1.0539026, 1.0593906] cross/same=1.0563796 [1.0542965, 1.0584905] cross/unrelated=1.0550006 [1.0524614, 1.0575332]
+recomputed END 108->110 all n=3000 same/stock=1.0002025 [1.0001812, 1.0002239] unrelated/stock=1.0015098 [1.0000423, 1.0029815]
+recomputed CAL END 108->110 all n=3000 n=3000 sd_log=0.0560702 se_log=0.0010237 approx_80pct_99ci=1.0035046 null_above_1.96SE=28/1000 power_plant_1.01=1000/1000
+all 108->110 n=3,000 odds=1.0565935x = +5.66%
+with one-sided pages: 108->110 all pooled odds gain 1.0701091 both 3000 of 3,000
+108->110 donor mean mass % 2.6006% to 2.6357%, change +0.0351 pp
+108->110 original mean mass % 1.5693% to 1.4862%, change -0.0830 pp
+recomputed END 110->108 all n=4036 cross/stock=1.0464764 [1.0450685, 1.0480084] 99% [1.0445911, 1.0483821] cross/same=1.0464577 [1.0450539, 1.0479815] cross/unrelated=1.0466389 [1.0447894, 1.0485846]
+recomputed END 110->108 all n=4036 same/stock=1.0000179 [0.9999905, 1.0000469] unrelated/stock=0.9998448 [0.9986554, 1.0010236]
+recomputed CAL END 110->108 all n=4036 n=4036 sd_log=0.0452194 se_log=0.0007118 approx_80pct_99ci=1.0024355 null_above_1.96SE=19/1000 power_plant_1.01=1000/1000
+all 110->108 n=4,036 odds=1.0464764x = +4.65%
+with one-sided pages: 110->108 all pooled odds gain 1.0450082 both 4036 of 4,036
+110->108 donor mean mass % 1.8461% to 1.9017%, change +0.0556 pp
+110->108 original mean mass % 2.1279% to 2.0976%, change -0.0303 pp
+recomputed END balanced all cross/stock=1.0515228 [1.0502336, 1.0528689] 99% [1.0499318, 1.0532309] cross/same=1.0514069 [1.0501234, 1.0527439] cross/unrelated=1.0508114 [1.0492496, 1.0524497]
+recomputed END balanced all same/stock=1.0001102 [1.0000928, 1.0001282] unrelated/stock=1.0006770 [0.9997465, 1.0015980]
+recomputed END 108->110 unseen n=3000 cross/stock=1.0585866 [1.0563350, 1.0607631] 99% [1.0556319, 1.0614112] cross/same=1.0583810 [1.0561288, 1.0605417] cross/unrelated=1.0562907 [1.0536928, 1.0588350]
+recomputed END 108->110 unseen n=3000 same/stock=1.0001942 [1.0001724, 1.0002158] unrelated/stock=1.0021735 [1.0007536, 1.0035832]
+recomputed CAL END 108->110 unseen n=3000 n=3000 sd_log=0.0578560 se_log=0.0010563 approx_80pct_99ci=1.0036164 null_above_1.96SE=17/1000 power_plant_1.01=1000/1000
+unseen 108->110 n=3,000 odds=1.0585866x = +5.86%
+with one-sided pages: 108->110 unseen pooled odds gain 1.0886914 both 3000 of 3,000
+recomputed END 110->108 unseen n=4036 cross/stock=1.0483870 [1.0469136, 1.0499096] 99% [1.0465084, 1.0504117] cross/same=1.0483667 [1.0468954, 1.0498816] cross/unrelated=1.0487725 [1.0469505, 1.0506595]
+recomputed END 110->108 unseen n=4036 same/stock=1.0000194 [0.9999889, 1.0000484] unrelated/stock=0.9996325 [0.9984777, 1.0008260]
+recomputed CAL END 110->108 unseen n=4036 n=4036 sd_log=0.0463714 se_log=0.0007299 approx_80pct_99ci=1.0024976 null_above_1.96SE=31/1000 power_plant_1.01=1000/1000
+unseen 110->108 n=4,036 odds=1.0483870x = +4.84%
+with one-sided pages: 110->108 unseen pooled odds gain 1.0570192 both 4036 of 4,036
+recomputed END balanced unseen cross/stock=1.0534745 [1.0521721, 1.0547980] 99% [1.0516306, 1.0552011] cross/same=1.0533619 [1.0520688, 1.0546733] cross/unrelated=1.0525249 [1.0508874, 1.0541182]
+recomputed END balanced unseen same/stock=1.0001068 [1.0000883, 1.0001250] unrelated/stock=1.0009022 [0.9999863, 1.0018044]
+recomputed END 108->110 seen n=519 cross/stock=1.0204420 [1.0167776, 1.0242659] 99% [1.0158416, 1.0255060] cross/same=1.0203324 [1.0166640, 1.0241650] cross/unrelated=1.0184730 [1.0140275, 1.0230700]
+recomputed END 108->110 seen n=519 same/stock=1.0001074 [1.0000696, 1.0001471] unrelated/stock=1.0019334 [0.9989418, 1.0049205]
+seen 108->110 n=519 odds=1.0204420x = +2.04%
+with one-sided pages: 108->110 seen pooled odds gain 1.0304905 both 519 of 3,000
+recomputed END 110->108 seen n=580 cross/stock=1.0158871 [1.0125483, 1.0194193] 99% [1.0114329, 1.0205572] cross/same=1.0158706 [1.0125207, 1.0194229] cross/unrelated=1.0148731 [1.0107357, 1.0189554]
+recomputed END 110->108 seen n=580 same/stock=1.0000163 [0.9999665, 1.0000674] unrelated/stock=1.0009992 [0.9978149, 1.0040741]
+seen 110->108 n=580 odds=1.0158871x = +1.59%
+with one-sided pages: 110->108 seen pooled odds gain 1.0143346 both 580 of 4,036
+recomputed END balanced seen cross/stock=1.0181620 [1.0155993, 1.0207459] 99% [1.0147875, 1.0217960] cross/same=1.0180991 [1.0155463, 1.0206735] cross/unrelated=1.0166714 [1.0136102, 1.0197494]
+recomputed END balanced seen same/stock=1.0000619 [1.0000298, 1.0000935] unrelated/stock=1.0014662 [0.9993136, 1.0036586]
+Reciprocal decision: 12 of 12 positive lower 95% bounds across 2 directions x 2 endpoints x 3 controls; SUPPORTED
+Minimum cross/stock lower 99% 1.0445911 maximum upper 1.0614112 prediction under 1.01 fails in all 4 cells: True
+recomputed matched 108->110 all n=951 end=1.0703813 [1.0663494, 1.0742632] inside=1.0642656 [1.0605531, 1.0678782]
+recomputed matched 108->110 all n=951 premium cross/stock=1.0057464 [1.0023474, 1.0092416] 99% [1.0013110, 1.0106862] cross/same=1.0057250 [1.0023345, 1.0092143] cross/unrelated=1.0076337 [1.0033452, 1.0120913]
+recomputed matched 110->108 all n=1307 end=1.0551255 [1.0523347, 1.0579163] inside=1.0548108 [1.0520163, 1.0577102]
+recomputed matched 110->108 all n=1307 premium cross/stock=1.0002984 [0.9977746, 1.0026986] 99% [0.9968641, 1.0034366] cross/same=1.0002875 [0.9977682, 1.0026725] cross/unrelated=0.9992336 [0.9959734, 1.0025067]
+recomputed matched balanced all end=1.0627260 [1.0602984, 1.0651648] inside=1.0595276 [1.0572411, 1.0618377]
+recomputed matched balanced all premium cross/stock=1.0030187 [1.0008736, 1.0052231] 99% [1.0001984, 1.0058715] cross/same=1.0030026 [1.0008603, 1.0052155] cross/unrelated=1.0034248 [1.0006756, 1.0061249]
+Pooled raw gains over stock all end=+6.27% inside=+5.95%
+recomputed matched 108->110 unseen n=951 end=1.0727797 [1.0684973, 1.0772784] inside=1.0671077 [1.0634250, 1.0708770]
+recomputed matched 108->110 unseen n=951 premium cross/stock=1.0053154 [1.0015798, 1.0092331] 99% [1.0006876, 1.0105256] cross/same=1.0053010 [1.0015921, 1.0092430] cross/unrelated=1.0064928 [1.0019174, 1.0113339]
+recomputed matched 110->108 unseen n=1307 end=1.0579642 [1.0551785, 1.0609437] inside=1.0571875 [1.0542658, 1.0600160]
+recomputed matched 110->108 unseen n=1307 premium cross/stock=1.0007347 [0.9982802, 1.0032718] 99% [0.9975845, 1.0041180] cross/same=1.0007218 [0.9982820, 1.0032443] cross/unrelated=0.9989060 [0.9956938, 1.0022294]
+recomputed matched balanced unseen end=1.0653462 [1.0628143, 1.0680532] inside=1.0621360 [1.0599135, 1.0644671]
+recomputed matched balanced unseen premium cross/stock=1.0030224 [1.0007960, 1.0053435] 99% [1.0001904, 1.0059983] cross/same=1.0030088 [1.0007848, 1.0053217] cross/unrelated=1.0026922 [0.9998859, 1.0056004]
+Pooled raw gains over stock unseen end=+6.53% inside=+6.21%
+recomputed matched 108->110 seen n=28 end=1.0358400 [1.0175208, 1.0547115] inside=1.0218708 [1.0080474, 1.0358991]
+recomputed matched 108->110 seen n=28 premium cross/stock=1.0136703 [0.9918084, 1.0373018] 99% [0.9857943, 1.0435406] cross/same=1.0137500 [0.9917935, 1.0374438] cross/unrelated=1.0133354 [0.9850168, 1.0447084]
+recomputed matched 110->108 seen n=27 end=1.0031906 [0.9962300, 1.0093433] inside=1.0138175 [1.0031571, 1.0264892]
+recomputed matched 110->108 seen n=27 premium cross/stock=0.9895180 [0.9757772, 1.0015809] 99% [0.9724926, 1.0048397] cross/same=0.9897158 [0.9759289, 1.0018690] cross/unrelated=0.9937174 [0.9740110, 1.0116516]
+recomputed matched balanced seen end=1.0193846 [1.0097896, 1.0291257] inside=1.0178362 [1.0094329, 1.0268412]
+recomputed matched balanced seen premium cross/stock=1.0015213 [0.9889512, 1.0146083] 99% [0.9855071, 1.0185424] cross/same=1.0016609 [0.9890974, 1.0148056] cross/unrelated=1.0034785 [0.9867328, 1.0211874]
+recomputed prevExact 108->110 all n=370 end=1.0869473 [1.0802799, 1.0938703] inside=1.0837571 [1.0770812, 1.0906150]
+recomputed prevExact 108->110 all n=370 premium cross/stock=1.0029436 [0.9977357, 1.0080001] 99% [0.9965898, 1.0096992] cross/same=1.0029576 [0.9977705, 1.0080054] cross/unrelated=1.0034043 [0.9968932, 1.0098138]
+recomputed prevExact 110->108 all n=566 end=1.0686151 [1.0638442, 1.0731921] inside=1.0661550 [1.0613794, 1.0708493]
+recomputed prevExact 110->108 all n=566 premium cross/stock=1.0023074 [0.9986750, 1.0059718] 99% [0.9977754, 1.0071067] cross/same=1.0022660 [0.9986274, 1.0059366] cross/unrelated=1.0059200 [1.0017029, 1.0103004]
+recomputed prevExact balanced all end=1.0777422 [1.0737955, 1.0817819] inside=1.0749200 [1.0708742, 1.0789675]
+recomputed prevExact balanced all premium cross/stock=1.0026255 [0.9994726, 1.0058521] 99% [0.9985372, 1.0067868] cross/same=1.0026117 [0.9994666, 1.0058433] cross/unrelated=1.0046614 [1.0007875, 1.0085609]
+recomputed prevExact 108->110 unseen n=370 end=1.0903033 [1.0836208, 1.0978335] inside=1.0858473 [1.0794650, 1.0926728]
+recomputed prevExact 108->110 unseen n=370 premium cross/stock=1.0041038 [0.9986784, 1.0095328] 99% [0.9971343, 1.0112248] cross/same=1.0041082 [0.9986952, 1.0095135] cross/unrelated=1.0020502 [0.9954145, 1.0088564]
+recomputed prevExact 110->108 unseen n=566 end=1.0725921 [1.0681773, 1.0774448] inside=1.0690650 [1.0644444, 1.0738300]
+recomputed prevExact 110->108 unseen n=566 premium cross/stock=1.0032992 [0.9998175, 1.0068143] 99% [0.9989114, 1.0078759] cross/same=1.0032554 [0.9997665, 1.0067776] cross/unrelated=1.0055488 [1.0012754, 1.0099734]
+recomputed prevExact balanced unseen end=1.0814115 [1.0775066, 1.0858333] inside=1.0774235 [1.0734031, 1.0815557]
+recomputed prevExact balanced unseen premium cross/stock=1.0037014 [1.0005706, 1.0070245] 99% [0.9993808, 1.0079766] cross/same=1.0036817 [1.0005414, 1.0070058] cross/unrelated=1.0037980 [0.9998389, 1.0079690]
+recomputed prevExact 108->110 seen n=8 end=1.0187760 [1.0009753, 1.0346254] inside=1.0273306 [1.0143239, 1.0392399]
+recomputed prevExact 108->110 seen n=8 premium cross/stock=0.9916729 [0.9682865, 1.0148322] 99% [0.9605006, 1.0222699] cross/same=0.9917882 [0.9683820, 1.0154700] cross/unrelated=0.9750899 [0.9512775, 0.9993432]
+recomputed prevExact 110->108 seen n=10 end=0.9932708 [0.9822462, 1.0025112] inside=1.0109265 [0.9971594, 1.0295282]
+recomputed prevExact 110->108 seen n=10 premium cross/stock=0.9825352 [0.9652155, 0.9982959] 99% [0.9607644, 1.0023805] cross/same=0.9825306 [0.9654529, 0.9982002] cross/unrelated=0.9866221 [0.9541379, 1.0158526]
+recomputed prevExact balanced seen end=1.0059426 [0.9958023, 1.0155286] inside=1.0190956 [1.0092357, 1.0298318]
+recomputed prevExact balanced seen premium cross/stock=0.9870935 [0.9729662, 1.0010392] 99% [0.9675496, 1.0048701] cross/same=0.9871486 [0.9729512, 1.0011646] cross/unrelated=0.9808391 [0.9614486, 0.9992370]
+Line-end enhancement NOT ESTABLISHED: matched direction sizes [951, 1307, 951, 1307] all raw signs positive True pooled tests missed [('unseen', 'cross/unrelated')] of 6
+Pooled raw cross/stock premium excludes 1.01 at 95%: True at 99%: True negative at 95%: False
+post hoc 30000 redraws unseen vs unrelated 1.0026922x = +0.27% [0.9997882, 1.0055558]
+post hoc 1952 non-openings 1.0018513x = +0.19% [0.9994910, 1.0042465]
+Verifier sensitivity, 10000 fresh paired draws; not a new vote
+all cross/stock 1.0030187 [1.0008699, 1.0051714] analytic log SE 0.0011061 centered +1% detection at 1.96SE 1.0000
+all cross/same 1.0030026 [1.0008488, 1.0051484] analytic log SE 0.0011042 centered +1% detection at 1.96SE 1.0000
+all cross/unrelated 1.0034248 [1.0007646, 1.0061252] analytic log SE 0.0013932 centered +1% detection at 1.96SE 1.0000
+unseen cross/stock 1.0030224 [1.0007858, 1.0052636] analytic log SE 0.0011596 centered +1% detection at 1.96SE 1.0000
+unseen cross/same 1.0030088 [1.0007761, 1.0052484] analytic log SE 0.0011576 centered +1% detection at 1.96SE 1.0000
+unseen cross/unrelated 1.0026922 [0.9998133, 1.0055409] analytic log SE 0.0014621 centered +1% detection at 1.96SE 1.0000
+recomputed all n=[384, 384] actual=1.0495550 actual_log=+0.0483663 absolute_rank=1/40 matched_or_beaten=0/39 max_abs_unrelated_log=0.0416116
+Coherent controls all all fixed axes checked 39 over 768 pages
+recomputed unseen n=[384, 384] actual=1.0515731 actual_log=+0.0502872 absolute_rank=1/40 matched_or_beaten=0/39 max_abs_unrelated_log=0.0454526
+Coherent controls unseen all fixed axes checked 39 over 768 pages
+Cue-specific gains checked 25 cue types. Recomputed example raw gain 1.2152096
+Time 2026-12-27 12:20:51 EST weight SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D129 PREREG 01f6e0bb2a9767dab9e2ba5154bd206b8e97aada4e89b602663526a167ab422a verifier PREREG 4908305855598b2fed02d37803523596d894c645c3b261aa95973d04a709abb9
+STATISTICS AND RECEIPTS PASS
+
+Verifier SHA256:
+0fd83eb4c022586dd51f467b82cdcd0dbc325badc981ef0b7ace752c7bf48d53 verify.py
+40a8fd48011fc207989824fb2c828ee9fa06765321726f60e76fbaff96d53443 recount.py
+e93b267204c3b2f2d254281d6b19edad16823e8b89484da111a3e5d5b85db5f4 model3.log
+1765c07ab143ff9d7ad7295efa2c978616388014e1caaf492d3832c4921cff97 stats3.log
+4908305855598b2fed02d37803523596d894c645c3b261aa95973d04a709abb9 PREREG.md
+4e96a550c799ea700e942484a5f1f581a2a7a515383a7a61cfeabcc3c424d4c7 EXECUTION.md
+efdbcf62bfbfa5b14a5abbf5da9b3595e7f8eab44e53a6f4d4e041efdc4341a1 receipt.py
+D129-v complete: PASS

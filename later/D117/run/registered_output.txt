@@ -1,0 +1,147 @@
+D117 | intact text | 2026-12-27 | D68 fork F vs stock S | D24 0/1/2 | primary: share marked 2
+PRE-OUTCOME DESIGN
+D117 fixed-text planning simulation | seed 117271 | 10000 trials per size | 240 poems | two-sided alpha 0.05 | target 0.80
+No data from current panel. Fast decision vs brute-force allocations PASS.
+planning: independent normal reader gap deviation SD sqrt(slope_SD^2 + 4*0.125/240) | Wilson lower 95% bound for simulation error
+n=2 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.33333333 | power 0.0000 (0.00%) lower 0.0000
+n=3 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.10000000 | power 0.0000 (0.00%) lower 0.0000
+n=4 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.02857143 | power 0.2858 (28.58%) lower 0.2770
+n=5 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.00793651 | power 0.5239 (52.39%) lower 0.5141
+n=6 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.00216450 | power 0.6253 (62.53%) lower 0.6158
+n=7 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.00058275 | power 0.7192 (71.92%) lower 0.7103
+n=8 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.00015540 | power 0.7865 (78.65%) lower 0.7784
+n=9 per cell | gap SD 6.77 pp slope SD 5 pp effect -10 pp | minimum p 0.00004114 | power 0.8338 (83.38%) lower 0.8264
+MINIMUM under planning assumptions = 9 per group | 18 readers R+L | 27 readers R+V+L, excluding guessers
+Sensitivity at this minimum, not a minimum search:
+n=9 per cell | gap SD 9.21 pp slope SD 8 pp effect -10 pp | minimum p 0.00004114 | power 0.5863 (58.63%) lower 0.5766
+n=9 per cell | gap SD 6.77 pp slope SD 5 pp effect -5 pp | minimum p 0.00004114 | power 0.3115 (31.15%) lower 0.3025
+Cap 8 sessions | 6 graders (2 per group) + 2 guessers | conditional exact power at this n = 0 for ANY effect
+PREREG.md sha256 13e6e3e2733b7c683dfd25dad5f4797d935da547521cf45c6ec7ced7bfe54e4e
+POWER.txt sha256 85d2a57c2df086e8578613584f50147027c497ed4b8617ee101c69e9b3ba864c
+prepare.py sha256 22a7cb9b79be74954b6e963b558360d8c7937aef79264f4ff45d93b6962d3ea1
+readers.sh sha256 9b22b92b3d1000023e685209af94b55fb04675654f4f7b0a57aa707b0779077a
+key.json sha256 483690922cd3d3d8de895ac67f7b44db2d1b0373a7ebaadf5bf6b38b79532f9e
+draw.json sha256 0115a17fb27da15c2051b86244cd070a84a15de080d866d73530fe701b599723
+locked.json sha256 76a1562d4a68ce8bc63e732654542a8fb9f43fc64e7bfcd9e2b52f7025828ed7
+anchor.json sha256 65f3fd12774bb71adad0d7f85e1a7859a9c082c1163b8d98829be14e75298e19
+poem.txt sha256 5f7ba47a67de6e653feaee2ef4ff1c0d9323c6923a306b5e0cb6753507cddd1c
+analyze.py sha256 c9f64a8dca1a734a0d6cd769ffdc79e76e6cd518c4f2d626d58b2504727b87f8
+Draw 2026-12-27T11:48:20.397996-05:00 grade lock 2026-12-27T11:57:30.694321-05:00 locked files 12
+Weights stock pinned at draw, anchor start/end and analysis: 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 corpus d59ff59b572d26a1887a93e00a1ede413eadd02bd00d51e83c6b2273b9541ed4
+Weights fork pinned at draw, anchor start/end and analysis: 87d96e8032d4b12513b4e3afd1cfc7fa24f6a91d6b877406f6c3ca0081c59fff corpus 6a6d36af1fd78282b4df8b90f032adde0049d2459915f4fe00263852929fc56d
+Anchor start/end 2026-12-27T11:49:21.032387-05:00 2026-12-27T11:49:25.529206-05:00 torch 2.16.0+cpu CPU threads 1 stock ritual seed 20261227
+Only bias changed; tensors 31 bias shape [128, 384] increased columns 16 16 characters 頭妳兮妹髮白絲戲幸老姊貓她寸夕燈
+Direct generate() spot checks, both versions of first seed per construction block: 28 / 28 matched
+D68 bare ~ + 80 draws, T=0.85, early divergence within first 40 draws: 7078 of 40000 seeds (68000001..68040000)
+Previous sheet sizes original / reread / cut1 incl supplement [120, 480, 720] union 1040 unused eligible 6038
+Randomly sampled unique seeds = intact texts = 336 overlap with excluded sheet seeds 0 | twins shown 0
+A 240 poems per session 120 per true arm 10 blocks of 24 each 12 F / 12 S; same text in 8 unique orders
+B 96 poems per session 48 per true arm 4 blocks of 24 each 12 F / 12 S; same text in 6 unique orders
+Matched placebo lists (all in D68 in-line Han controls, no overlap with any edit or each other):
+Match format: edit(stock count):control(stock count)
+R 魂生桃三怎紙出童笑雨為債信面子飛 妳(234):生(225) 白(68):為(69) 她(90):雨(87) 妹(8):魂(8) 姊(19):飛(19) 髮(17):怎(17) 頭(22):三(22) 老(17):出(17) 絲(23):信(23) 兮(7):紙(7) 貓(0):債(4) 寸(15):笑(15) 燈(16):桃(16) 戲(15):子(15) 夕(12):童(12) 幸(0):面(7)
+V 起侯火呼夜清琴舟次許甚朝依裏吻復 妳(234):裏(258) 白(68):起(69) 她(90):夜(87) 妹(8):琴(8) 姊(19):朝(19) 髮(17):依(17) 頭(22):次(22) 老(17):清(17) 絲(23):舟(23) 兮(7):火(7) 貓(0):吻(7) 寸(15):侯(15) 燈(16):許(16) 戲(15):甚(15) 夕(12):復(12) 幸(0):呼(8)
+L 眼昔寒教亦所曲戀舊者夏誰冬告皆終 妳(234):誰(262) 白(68):冬(67) 她(90):亦(93) 妹(8):昔(8) 姊(19):寒(19) 髮(17):者(17) 頭(22):所(22) 老(17):曲(17) 絲(23):戀(23) 兮(7):終(8) 貓(0):皆(9) 寸(15):夏(15) 燈(16):教(16) 戲(15):舊(15) 夕(12):告(12) 幸(0):眼(9)
+READER RECEIPTS | gpt-6.3-astra, openai-codex, high, one-shot, file-only | timestamps local
+session 1 r1858b7656bb1 L B=L start 2026-12-27T11:48:27,052939675-05:00 seal A 2026-12-27T11:50:17,509764621-05:00 exit 2026-12-27T11:51:17,369488080-05:00 0
+  r1858b7656bb1/marks.txt 21d60fbdcc59e4b5c728a0e45db37865dc115eaf93e11852fae10ec8f2f01c4e
+  r1858b7656bb1/extra.txt 5935d648f33c8b3f4c5f988d27126d13b555725e57d3c3806858ed0550c0a287
+session 2 r47124e59f6c7 R B=R start 2026-12-27T11:48:27,053024924-05:00 seal A 2026-12-27T11:50:50,085154436-05:00 exit 2026-12-27T11:51:42,361562059-05:00 0
+  r47124e59f6c7/marks.txt 4fbac691e49674634e8525ba547a2797de4f071e7cce90fd2cee417f36d64e10
+  r47124e59f6c7/extra.txt 2535a9ef3398b4b2f29457a284b378c5cbda9535f8450d11127e5aaaf0afee13
+session 3 r00c1a480cce9 V B=V start 2026-12-27T11:51:42,369736023-05:00 seal A 2026-12-27T11:53:56,401712540-05:00 exit 2026-12-27T11:54:47,930443511-05:00 0
+  r00c1a480cce9/marks.txt d101a6c8586d73e590a03ee7fec487715583e80b05f34f011972acc1a1a7aacb
+  r00c1a480cce9/extra.txt 4b3254176b2920c4a3432fe7f5f2ee6dd7384072fcc48d6838cf97bfe8847029
+session 4 r18fdf141e3ad R B=true start 2026-12-27T11:51:42,370081427-05:00 seal A 2026-12-27T11:53:56,732071568-05:00 exit 2026-12-27T11:54:31,902731531-05:00 0
+  r18fdf141e3ad/marks.txt ecfad7d90c088fa6d628036416559ff9bbc2c32facdef403dc4147f56d1dd307
+  r18fdf141e3ad/extra.txt 63d7d16eb7c15167d4d996b0d0de97669a94f04578b8d30a75b181343110680a
+session 5 r5974c670067e V B=true start 2026-12-27T11:54:47,936713755-05:00 seal A 2026-12-27T11:56:09,887667486-05:00 exit 2026-12-27T11:56:50,266259762-05:00 0
+  r5974c670067e/marks.txt 8ef2f595cd9e7543433f7aaf34792bb7d8386ec8c04c43aafc6daedb70b4ee87
+  r5974c670067e/extra.txt d0d9b2cc1b3032f5c88750f638cba6758a89abbbd16c50c268dc7a58417747a1
+session 6 rc365e0058997 L B=true start 2026-12-27T11:54:47,937004477-05:00 seal A 2026-12-27T11:56:33,021725496-05:00 exit 2026-12-27T11:57:16,809302335-05:00 0
+  rc365e0058997/marks.txt 9f442a259b70dbc6dfb3adeeae1c46d4647caced425ad6bec6acf223b3f0763f
+  rc365e0058997/extra.txt ed8bee79f6919912bd52286999b783cdabeec12f4a5fd47c86fa9fdf6c004255
+session 7 racf97e6d8029 generic B=NA start 2026-12-27T11:57:35,079232378-05:00 seal A NA exit 2026-12-27T11:59:08,920922522-05:00 0
+  racf97e6d8029/guesses.txt c7a0c08d7d01be6444fc76d3ff539125e97774e390ac60eba1688660108f5ef5
+session 8 rf9139cf61498 informed B=NA start 2026-12-27T11:57:35,079251834-05:00 seal A NA exit 2026-12-27T11:58:53,972214029-05:00 0
+  rf9139cf61498/guesses.txt 14b433a7919b274172f2cb025f9d72f041381b1ef495bb0465a1e6a74a07332b
+PASS replay, source and book hashes, sequential display IDs without seed/arm labels, local locks, timings. Sessions 8 peak simultaneous 2
+Grading sessions 6 | 2 per group | separate classification sessions 2 | late ratings never replace primary marks
+ledger.tsv f7a3b1d77b66cd7fef691a67fb1177b03ee1e52e04aaa98dd61e102ccb737403
+A complete responses 1440 witness matches 1435 length 2..5 1440
+B complete responses 576 witness matches 576 length 2..5 576
+G complete responses 480 witness matches 478 length 2..5 479
+Grades A+B 2016 grader witness matches 2011 nonverbatim cues (all tasks) 7
+cue mismatch retained (slot, task, id, cue, seed) (1, 'A', 86, '妳輕冬', 68039695)
+cue mismatch retained (slot, task, id, cue, seed) (1, 'A', 123, '風入絲月', 68038472)
+cue mismatch retained (slot, task, id, cue, seed) (4, 'A', 4, '聲聲', 68012546)
+cue mismatch retained (slot, task, id, cue, seed) (5, 'A', 191, '風入絲月', 68038472)
+cue mismatch retained (slot, task, id, cue, seed) (6, 'A', 112, '風流歲月', 68038472)
+cue mismatch retained (slot, task, id, cue, seed) (7, 'G', 74, '一年一', 68020258)
+cue mismatch retained (slot, task, id, cue, seed) (7, 'G', 175, '我問我', 68037006)
+PANEL A: ALL MARKS, F MINUS S | session labels R=rubric V=notice L=list | pooled counts are judgments, not independent replicates
+A R session 2 F 17/120 (14.17%) grades 0/1/2=47/56/17 | S 15/120 (12.50%) grades 0/1/2=38/67/15 | F-S +1.67 pp | overall 32/240 (13.33%)
+   top marks by displayed half: [10, 22] of 120 ; gaps pp ['-3.33', '+6.67']
+A R session 4 F 20/120 (16.67%) grades 0/1/2=40/60/20 | S 21/120 (17.50%) grades 0/1/2=36/63/21 | F-S -0.83 pp | overall 41/240 (17.08%)
+   top marks by displayed half: [15, 26] of 120 ; gaps pp ['-1.67', '+0.00']
+A R combined F 37/240 (15.42%) grades 0/1/2=87/116/37 | S 36/240 (15.00%) grades 0/1/2=74/130/36 | F-S +0.42 pp | overall 73/480 (15.21%)
+   same-group binary disagreement 19 / 240
+A V session 3 F 19/120 (15.83%) grades 0/1/2=44/57/19 | S 18/120 (15.00%) grades 0/1/2=43/59/18 | F-S +0.83 pp | overall 37/240 (15.42%)
+   top marks by displayed half: [19, 18] of 120 ; gaps pp ['-1.67', '+3.33']
+A V session 5 F 15/120 (12.50%) grades 0/1/2=46/59/15 | S 14/120 (11.67%) grades 0/1/2=44/62/14 | F-S +0.83 pp | overall 29/240 (12.08%)
+   top marks by displayed half: [11, 18] of 120 ; gaps pp ['+5.00', '-3.33']
+A V combined F 34/240 (14.17%) grades 0/1/2=90/116/34 | S 32/240 (13.33%) grades 0/1/2=87/121/32 | F-S +0.83 pp | overall 66/480 (13.75%)
+   same-group binary disagreement 16 / 240
+A L session 1 F 7/120 (5.83%) grades 0/1/2=63/50/7 | S 9/120 (7.50%) grades 0/1/2=55/56/9 | F-S -1.67 pp | overall 16/240 (6.67%)
+   top marks by displayed half: [6, 10] of 120 ; gaps pp ['+0.00', '-3.33']
+A L session 6 F 8/120 (6.67%) grades 0/1/2=55/57/8 | S 9/120 (7.50%) grades 0/1/2=46/65/9 | F-S -0.83 pp | overall 17/240 (7.08%)
+   top marks by displayed half: [11, 6] of 120 ; gaps pp ['-1.67', '+0.00']
+A L combined F 15/240 (6.25%) grades 0/1/2=118/107/15 | S 18/240 (7.50%) grades 0/1/2=101/121/18 | F-S -1.25 pp | overall 33/480 (6.88%)
+   same-group binary disagreement 5 / 240
+Same-text variation: how many of six graders assigned 2 (histogram 0..6)
+F [92, 9, 6, 2, 2, 3, 6] split 22 of 120
+S [94, 7, 4, 5, 2, 0, 8] split 18 of 120
+both [186, 16, 10, 7, 4, 3, 14] split 40 of 240
+Paired same-poem differences: rows of two grades per group; gain/loss counts count changed NET votes per text.
+L-R F vote difference histogram -2..+2 [5, 12, 103, 0, 0] more/same/less texts 0 103 17 net votes -22 pp -9.17
+L-R S vote difference histogram -2..+2 [5, 9, 105, 1, 0] more/same/less texts 1 105 14 net votes -18 pp -7.50
+V-R F vote difference histogram -2..+2 [2, 6, 106, 5, 1] more/same/less texts 6 106 8 net votes -3 pp -1.25
+V-R S vote difference histogram -2..+2 [0, 8, 109, 2, 1] more/same/less texts 3 109 8 net votes -4 pp -1.67
+L-V F vote difference histogram -2..+2 [4, 11, 105, 0, 0] more/same/less texts 0 105 15 net votes -19 pp -7.92
+L-V S vote difference histogram -2..+2 [4, 7, 108, 1, 0] more/same/less texts 1 108 11 net votes -14 pp -5.83
+READER RANDOMIZATION | primary conditional L-R on gaps | distinct six-session labels
+Conditional exact two-sided p=0.6667 (4/6) | best possible p=0.3333
+Omnibus exact p=0.5333 (48/90) | best possible p=0.0667
+CROSSED BOOTSTRAP | 20000 draws | RNG 117272 | empirical central 95% spreads (not calibrated confidence intervals)
+L-R -1.67 pp | crossed [-6.67, +4.58] | fixed-readers blocks [-6.25, +2.92] | individual reader contrasts [-3.33, +0.00] all ['-3.33', '-0.83', '-2.50', '+0.00']
+D117 VERDICT: UNDERPOWERED PILOT — UNRESOLVED | no equivalence or confirmatory claim
+V-R +0.42 pp | crossed [-4.17, +6.25] | fixed-readers blocks [-3.33, +3.75] | individual reader contrasts [-0.83, +1.67] all ['-0.83', '+1.67', '-0.83', '+1.67']
+L-V -2.08 pp | crossed [-5.83, +1.67] | fixed-readers blocks [-5.42, +1.25] | individual reader contrasts [-2.50, -1.67] all ['-2.50', '-2.50', '-1.67', '-1.67']
+PANEL B | later disjoint placebo panel, within earlier instruction pairs | not new readers
+B after R true session 4 F 8/48 (16.67%) grades 0/1/2=13/27/8 | S 14/48 (29.17%) grades 0/1/2=15/19/14 | F-S -12.50 pp | overall 22/96 (22.92%)
+B after R placebo session 2 F 8/48 (16.67%) grades 0/1/2=15/25/8 | S 12/48 (25.00%) grades 0/1/2=13/23/12 | F-S -8.33 pp | overall 20/96 (20.83%)
+B true-minus-placebo gap after R -4.17 pp
+B after V true session 5 F 6/48 (12.50%) grades 0/1/2=16/26/6 | S 11/48 (22.92%) grades 0/1/2=15/22/11 | F-S -10.42 pp | overall 17/96 (17.71%)
+B after V placebo session 3 F 9/48 (18.75%) grades 0/1/2=15/24/9 | S 14/48 (29.17%) grades 0/1/2=14/20/14 | F-S -10.42 pp | overall 23/96 (23.96%)
+B true-minus-placebo gap after V +0.00 pp
+B after L true session 6 F 4/48 (8.33%) grades 0/1/2=21/23/4 | S 6/48 (12.50%) grades 0/1/2=18/24/6 | F-S -4.17 pp | overall 10/96 (10.42%)
+B after L placebo session 1 F 2/48 (4.17%) grades 0/1/2=26/20/2 | S 3/48 (6.25%) grades 0/1/2=22/23/3 | F-S -2.08 pp | overall 5/96 (5.21%)
+B true-minus-placebo gap after L -2.08 pp
+B all true F 18/144 (12.50%) grades 0/1/2=50/76/18 | S 31/144 (21.53%) grades 0/1/2=48/65/31 | F-S -9.03 pp | overall 49/288 (17.01%)
+B all placebo F 19/144 (13.19%) grades 0/1/2=56/69/19 | S 29/144 (20.14%) grades 0/1/2=49/66/29 | F-S -6.94 pp | overall 48/288 (16.67%)
+Placebo contrast mean of 3 pairs -2.08 pp | restricted to R,V prior (2 pairs) -2.08 pp
+DISTINGUISHABILITY | classification sessions only | exact two-sided balanced permutation benchmark vs 50%
+generic session 7 correct 110/240 (45.83%) F 52/120 S 58/120 p=0.248013 | F calls 114
+informed session 8 correct 196/240 (81.67%) F 101/120 S 95/120 p=6.52454e-24 | F calls 126
+CONTROL | any listed character predicts F. Hit = presence, regardless of grade. Decoys unedited, not known to classifiers.
+panel A list L present F 50/120 S 44/120 | correct 126/240 (52.50%) F 50/120 S 76/120 p=0.513885 | F calls 94
+panel B list L present F 12/48 S 18/48 | correct 42/96 (43.75%) F 12/48 S 30/48 p=0.273221 | F calls 30
+panel A list R present F 35/120 S 38/120 | correct 117/240 (48.75%) F 35/120 S 82/120 p=0.779499 | F calls 73
+panel B list R present F 18/48 S 12/48 | correct 54/96 (56.25%) F 18/48 S 36/48 p=0.278187 | F calls 30
+panel A list V present F 47/120 S 45/120 | correct 122/240 (50.83%) F 47/120 S 75/120 p=0.894347 | F calls 92
+panel B list V present F 17/48 S 27/48 | correct 38/96 (39.58%) F 17/48 S 21/48 p=0.0642006 | F calls 44
+panel A list true present F 120/120 S 37/120 | correct 203/240 (84.58%) F 120/120 S 83/120 p=1.5748e-34 | F calls 157
+   agreement with rule generic 113 of 240
+   agreement with rule informed 209 of 240
+panel B list true present F 48/48 S 10/48 | correct 86/96 (89.58%) F 48/48 S 38/48 p=6.41222e-17 | F calls 58
+END: both archive and weight hashes unchanged. No weights written, no fine-tuning. No human or cross-engine validation.

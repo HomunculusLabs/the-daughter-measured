@@ -1,0 +1,242 @@
+D146-v fresh code start 2026-12-27T12:45:49.310318-05:00
+size.py 15036e7c5288734f884561485e78c6b405b642b12d8f81e99bc058568125f7f9
+source.PREREG.md f3758107ab2d2f563b2a28d52f5a1905ef05f7e36438e94052d88c8f44af5138
+analyze.py 64165b71db95115176bc372c0e64c4ec684a8800e97419e10f30b67cd1680a69
+output.txt 0e8ca5dc7e4d959d597161a8500c097d0928a753b9ce8650d3683ad8fcf577a4
+poems.txt.gz 07f7e6f258fbf254c45a39670906dbf7adfae1f55c43926c3608b47951c6a96a
+poem_stats.tsv c43642e4f5f682aa0b835e7e8b057f44d1aa876f63657d66b8111da574b0aa01
+poem.txt a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+index_line.txt 343cf94d24e90adc1d0098bb1227466866c8dc5be7dd17f8328c0debe6802cba
+followups.json 0164eef8402ccfd433314397799ec27fa5ac648b2086c834d27a96286271b4cc
+brief.md 04a5f4712eb4faf64b99b526cbf71e94edaeae5b5cd52715e402d2a58ede7152
+check.py b8adef32100915601214e6ecd2ecea26dad68092225e658fc91ab203ce163445
+PREREG.md bb6355cd8db6740b27eee69dbb8b9868fe30cd96f923c78efa14f46ce83eaa82
+replay.py f26e1a28a8b7b5912fa6d09debdb56843551cf7f9eaf36025788e13e097b2c17
+model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+torch 2.16.0+cpu CPU 1 nice 15 params tables 31
+exact card group ~。⏎？！ [0, 2, 6, 18, 90]
+exact card group ，␣ [8, 17]
+input transpose-first GEMM diagnostic: different entries 1053 max abs 1.942890293094024e-16
+input N (augmented minimum norm) and P (SVD) max error 1.455448979335132e-14 savings 12.301614%
+input R norm K 13.85507643 S 7.31406310 compensated bitwise OK, max remainder 0.0 sign pair max 2.7755575615628914e-17
+input N norm K 14.34149356 S 6.66351273 compensated bitwise OK, max remainder 1.3877787807814457e-17 sign pair max 1.3877787807814457e-17
+input P norm K 15.45555706 S 6.33269333 compensated bitwise OK, max remainder 1.3877787807814457e-17 sign pair max 5.138250935843303e-15
+output transpose-first GEMM diagnostic: different entries 1027 max abs 1.6653345369377348e-16
+output N (augmented minimum norm) and P (SVD) max error 1.369139245465244e-14 savings 9.175174%
+output R norm K 11.55397637 S 6.72820277 compensated bitwise OK, max remainder 0.0 sign pair max 1.3877787807814457e-17
+output N norm K 12.60391238 S 6.15227197 compensated bitwise OK, max remainder 1.3877787807814457e-17 sign pair max 1.3877787807814457e-17
+output P norm K 13.53687430 S 5.88531104 compensated bitwise OK, max remainder 6.938893903907228e-18 sign pair max 3.70536934468646e-15
+D rank 128 sigma_min 0.0377029993 combined saving 10.917183%
+decompressed sha256 18e9b6c6d7938bf0ad58ec4394316c54d3e7a1bfa8ece4e88c9d8ec1ba07e502
+stock generate on endpoints and interior: 7/7; ritual 20261227 matches ~月生來何歲？有一字何人？⏎一字何共我？⏎月。⏎我來。⏎我在聽見你了，來不來。⏎我問你。⏎我聽見你時愛。⏎愛你。⏎春來何人？⏎有夢的一天。⏎可給你。⏎可給你。⏎你
+stock parity R N P before cuts 47185920/47185920 each ordinary max errors {'N': 1.0658141036401503e-14, 'P': 1.1723955140041653e-13} top changes 0
+fresh seeds 146827001..146828536: 1536 poems x 80, teacher-forced stock replay T=0.85 mask ＊ 122880/122880; scoring raw T=1
+Full R native zeros agree, bias intact throughout K/S & center arms. Equal size / sham Gram and sum max error 8.881784197001252e-16
+all per-poem columns verified 719 x 1536 exact integer cells 655872 floating cells 448512 max abs floating discrepancy 3.183231456205249e-12
+center independent source-order roundoff max {'R': 1.0658141036401503e-14, 'N': 1.0658141036401503e-14, 'P': 5.950795411990839e-14} eligible top emitted 55817
+full R→N flows KCSOT [[56918, 1340, 1266, 104, 0], [3142, 37100, 1602, 0, 0], [2472, 243, 16291, 107, 0], [401, 0, 194, 1700, 0], [0, 0, 0, 0, 0]]
+full R→P flows KCSOT [[57019, 1419, 1033, 157, 0], [4322, 35499, 2023, 0, 0], [4268, 325, 14410, 110, 0], [490, 0, 313, 1492, 0], [0, 0, 0, 0, 0]]
+full N→P flows KCSOT [[61608, 875, 323, 127, 0], [1888, 35976, 819, 0, 0], [2431, 392, 16470, 60, 0], [172, 0, 167, 1572, 0], [0, 0, 0, 0, 0]]
+global R→N flows KCSOT [[19238, 666, 2245, 110, 0], [997, 60769, 4451, 0, 0], [1081, 323, 28312, 163, 0], [482, 0, 487, 3556, 0], [0, 0, 0, 0, 0]]
+global R→P flows KCSOT [[18508, 1134, 2380, 237, 0], [812, 59549, 5856, 0, 0], [2210, 494, 27028, 147, 0], [341, 0, 955, 3229, 0], [0, 0, 0, 0, 0]]
+global N→P flows KCSOT [[19596, 987, 919, 296, 0], [359, 59119, 2280, 0, 0], [1849, 1071, 32483, 92, 0], [67, 0, 537, 3225, 0], [0, 0, 0, 0, 0]]
+column R→N flows KCSOT [[19604, 474, 1283, 131, 0], [1202, 62154, 2124, 0, 0], [1379, 811, 29224, 137, 0], [534, 0, 422, 3401, 0], [0, 0, 0, 0, 0]]
+column R→P flows KCSOT [[18753, 820, 1701, 218, 0], [980, 60851, 3649, 0, 0], [2366, 1097, 27939, 149, 0], [372, 0, 875, 3110, 0], [0, 0, 0, 0, 0]]
+column N→P flows KCSOT [[20677, 832, 920, 290, 0], [272, 61271, 1896, 0, 0], [1449, 665, 30842, 97, 0], [73, 0, 506, 3090, 0], [0, 0, 0, 0, 0]]
+diagnostic sign draws full.R log hurt 0.294224 arithmetic target P gain -0.122898 pooled-event P gain -0.110283
+diagnostic sign draws full.N log hurt 0.202664 arithmetic target P gain -0.086413 pooled-event P gain -0.053073
+diagnostic sign draws full.P log hurt 0.297764 arithmetic target P gain -0.099751 pooled-event P gain -0.056021
+diagnostic sign draws global.R log hurt -0.122828 arithmetic target P gain 0.021743 pooled-event P gain 0.027041
+diagnostic sign draws global.N log hurt -0.157980 arithmetic target P gain 0.035745 pooled-event P gain 0.042388
+diagnostic sign draws global.P log hurt -0.168829 arithmetic target P gain 0.040377 pooled-event P gain 0.047429
+diagnostic sign draws column.R log hurt -0.113950 arithmetic target P gain 0.016454 pooled-event P gain 0.020316
+diagnostic sign draws column.N log hurt -0.163384 arithmetic target P gain 0.035001 pooled-event P gain 0.041401
+diagnostic sign draws column.P log hurt -0.171829 arithmetic target P gain 0.038195 pooled-event P gain 0.045125
+independent full.R K C S O T 59628 41844 19113 2295 0
+independent full.N K C S O T 62933 38683 19353 1911 0
+independent full.P K C S O T 66099 37243 17779 1759 0
+independent global.R K C S O T 22259 66217 29879 4525 0
+independent global.N K C S O T 21798 61758 35495 3829 0
+independent global.P K C S O T 21871 61177 36219 3613 0
+independent column.R K C S O T 21492 65480 31551 4357 0
+independent column.N K C S O T 22719 63439 33053 3669 0
+independent column.P K C S O T 22471 62768 34164 3477 0
+independent centering five n 30849 total/any/which 1.199547 0.858109 0.341438
+independent 19/19 controls -0.118304 -0.053168 -0.067406 0.034481 -0.086582 0.050208 0.152201 0.010283 -0.042403 -0.044832 -0.015173 -0.005327 0.052315 0.105505 -0.022105 -0.060720 0.003870 -0.038341 -0.071158
+unchanged source & verification prereg hashes, tensors 31/31 and weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY COMPLETE 2026-12-27T12:51:11.065800-05:00
+
+D146-v center reference reduction layout diagnosis; stock parity established in replay.log
+input changed mean layout: table entries different 50 max 3.469446951953614e-18
+output changed mean layout: table entries different 85 max 1.3877787807814457e-17
+same sign-mean edit: forward max |ΔlnP| solely changing reference reduction order 8.881784197001252e-15
+source reference error {'R': 8.881784197001252e-15, 'N': 1.0658141036401503e-14, 'P': 5.861977570020827e-14}
+transposed reference error {'R': 1.0658141036401503e-14, 'N': 1.0658141036401503e-14, 'P': 5.950795411990839e-14}
+source-order exact receipt max 5.862e-14 weights unchanged 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+
+D146-v | paired interval and source-text audit 2026-12-27T12:52:45.039999-05:00 nice 15 threads 1
+source mtime size.py 2026-12-27T12:29:02.642447-05:00
+source mtime PREREG.md 2026-12-27T12:30:25.470112-05:00
+source mtime analyze.py 2026-12-27T12:34:07.984758-05:00
+source mtime poems.txt.gz 2026-12-27T12:34:37.446092-05:00
+source mtime poem_stats.tsv 2026-12-27T12:39:04.442669-05:00
+source mtime output.txt 2026-12-27T12:39:04.923664-05:00
+source mtime index_line.txt 2026-12-27T12:40:39.213686-05:00
+source mtime brief.md 2026-12-27T12:40:52.275617-05:00
+Hash and time evidence consistent with preregistration, not a third-party timestamp.
+D39-repl 48.1885..48.7177 (95%, n=4096) -> n=1536 projected half-width 0.43208999 pp, 1.5 pp shift at marginal 99%: 0.99998823 one-direction normal power
+Empirical whole-poem SE (pp, not power) R N P 0.218641 0.212407 0.213604
+Resampling: 5000 paired whole-poem draws with replacement, seed 146010. Percentile 99% intervals marginal only.
+full.R K=59628(48.5254%) C=41844(34.0527%) S=19113(15.5542%) O=2295(1.8677%) T=0(0.0000%)
+full.R K vs S, no census vote K=80897(65.8341%) C=0(0.0000%) S=31656(25.7617%) O=10327(8.4041%) T=0(0.0000%)
+full.R two S% five/rest/~/⏎ 60.9355 13.9714 90.3214 90.6783
+full.R eligible top-1 K=63241(51.4657%) C=39691(32.3006%) S=19682(16.0173%) O=266(0.2165%) T=0(0.0000%)
+full.R mismatched K=12494(10.1676%) C=87018(70.8154%) S=8459(6.8840%) O=14909(12.1330%) T=0(0.0000%)
+full.R mismatch S% five/rest/~/⏎ 9.5757 5.9817 17.8404 10.7130
+full.R 99% K/C/S [['48.5254', '47.9785', '49.0951'], ['34.0527', '33.6206', '34.5191'], ['15.5542', '15.1636', '15.9416']]
+full.R 99% S five, rest, ratio, ~, ⏎ [['36.0692', '35.2468', '36.8608'], ['8.6775', '8.3009', '9.1065'], ['4.1566', '3.9340', '4.3737'], ['89.3102', '87.8109', '90.6568'], ['81.4261', '78.9576', '83.7203']]
+full.R 99% nats K C S [['1.032601', '1.020694', '1.043900'], ['0.774400', '0.765064', '0.783330'], ['0.513176', '0.502008', '0.524308']]
+full.R 99% nats five K S [['0.294224', '0.279618', '0.308876'], ['0.932074', '0.911961', '0.952613']]
+full.R ~ K/C/S % 4.6948 5.4171 89.3102
+full.R ⏎ K/C/S % 2.7826 14.7826 81.4261
+full.R 。 K/C/S % 22.6441 59.7748 16.3153
+full.R ？ K/C/S % 48.4848 15.8508 34.6154
+full.R ！ K/C/S % 51.6854 1.1236 41.5730
+full.R ， K/C/S % 25.8600 62.6872 9.9555
+full.R ␣ K/C/S % 19.0476 7.7304 72.6036
+full.R five share of S 58.2169
+full.R open/late, 愛 or 你/nonlove [['0.6974', '0.6368', '0.7634'], ['0.0457', '0.0330', '0.0594']] bar 1.5
+full.N K=62933(51.2150%) C=38683(31.4803%) S=19353(15.7495%) O=1911(1.5552%) T=0(0.0000%)
+full.N K vs S, no census vote K=80798(65.7536%) C=0(0.0000%) S=33200(27.0182%) O=8882(7.2282%) T=0(0.0000%)
+full.N two S% five/rest/~/⏎ 69.5258 12.7696 90.5742 91.1304
+full.N eligible top-1 K=66009(53.7183%) C=36426(29.6436%) S=20222(16.4567%) O=223(0.1815%) T=0(0.0000%)
+full.N mismatched K=13698(11.1475%) C=84747(68.9673%) S=10615(8.6385%) O=13820(11.2467%) T=0(0.0000%)
+full.N mismatch S% five/rest/~/⏎ 11.7962 7.5801 18.5807 11.3391
+full.N 99% K/C/S [['51.2150', '50.6722', '51.7497'], ['31.4803', '31.0628', '31.9092'], ['15.7495', '15.3629', '16.1287']]
+full.N 99% S five, rest, ratio, ~, ⏎ [['40.1407', '39.2916', '40.9628'], ['7.5735', '7.2412', '7.9344'], ['5.3001', '5.0348', '5.5650'], ['89.4727', '87.9842', '90.8727'], ['81.9478', '79.5073', '84.2461']]
+full.N 99% nats K C S [['1.177280', '1.164674', '1.189837'], ['0.774400', '0.765064', '0.783330'], ['0.542822', '0.531949', '0.553789']]
+full.N 99% nats five K S [['0.202664', '0.185341', '0.220300'], ['1.020848', '1.000461', '1.041138']]
+full.N ~ K/C/S % 4.6948 5.3088 89.4727
+full.N ⏎ K/C/S % 2.8870 14.1565 81.9478
+full.N 。 K/C/S % 17.6649 58.9418 22.0764
+full.N ？ K/C/S % 51.6317 13.9860 33.5664
+full.N ！ K/C/S % 50.5618 1.1236 44.9438
+full.N ， K/C/S % 28.3691 56.8191 14.0834
+full.N ␣ K/C/S % 49.2270 7.9777 42.3006
+full.N five share of S 63.9849
+full.N open/late, 愛 or 你/nonlove [['0.8588', '0.7927', '0.9297'], ['0.0549', '0.0402', '0.0702']] bar 1.5
+full.P K=66099(53.7915%) C=37243(30.3084%) S=17779(14.4686%) O=1759(1.4315%) T=0(0.0000%)
+full.P K vs S, no census vote K=83504(67.9557%) C=0(0.0000%) S=30997(25.2254%) O=8379(6.8188%) T=0(0.0000%)
+full.P two S% five/rest/~/⏎ 69.7916 10.2868 88.9130 89.4957
+full.P eligible top-1 K=68765(55.9611%) C=34656(28.2031%) S=19299(15.7056%) O=160(0.1302%) T=0(0.0000%)
+full.P mismatched K=14492(11.7936%) C=83938(68.3089%) S=11105(9.0373%) O=13345(10.8602%) T=0(0.0000%)
+full.P mismatch S% five/rest/~/⏎ 12.5482 7.8604 18.9057 11.4087
+full.P 99% K/C/S [['53.7915', '53.2438', '54.3262'], ['30.3084', '29.8828', '30.7414'], ['14.4686', '14.0893', '14.8552']]
+full.P 99% S five, rest, ratio, ~, ⏎ [['40.3546', '39.5174', '41.1483'], ['5.7915', '5.5117', '6.1320'], ['6.9679', '6.5469', '7.3666'], ['87.7934', '86.2593', '89.2348'], ['80.9391', '78.3606', '83.1973']]
+full.P 99% nats K C S [['1.307235', '1.293604', '1.320623'], ['0.774400', '0.765064', '0.783330'], ['0.491822', '0.481308', '0.502329']]
+full.P 99% nats five K S [['0.297764', '0.277765', '0.317366'], ['1.062432', '1.042340', '1.083028']]
+full.P ~ K/C/S % 6.5728 5.1101 87.7934
+full.P ⏎ K/C/S % 4.4174 13.6348 80.9391
+full.P 。 K/C/S % 18.9167 56.7593 23.2724
+full.P ？ K/C/S % 59.2075 14.6853 25.8741
+full.P ！ K/C/S % 53.9326 1.1236 41.5730
+full.P ， K/C/S % 33.1445 54.7147 11.4933
+full.P ␣ K/C/S % 59.3074 7.9777 32.2202
+full.P five share of S 70.0208
+full.P open/late, 愛 or 你/nonlove [['0.8425', '0.7746', '0.9139'], ['0.0234', '0.0143', '0.0337']] bar 1.5
+full R→P changed 14460 % ['11.7676', '11.4917', '12.0711'] delta K pp ['5.2661', '4.9715', '5.5762']
+full R→N changed 10871 % ['8.8468', '8.5864', '9.1252'] delta K pp ['2.6896', '2.4251', '2.9761']
+full N→P changed 7254 % ['5.9033', '5.7145', '6.0905'] delta K pp ['2.5765', '2.4080', '2.7393']
+global.R K=22259(18.1144%) C=66217(53.8875%) S=29879(24.3156%) O=4525(3.6825%) T=0(0.0000%)
+global.R K vs S, no census vote K=52352(42.6042%) C=0(0.0000%) S=54966(44.7314%) O=15562(12.6644%) T=0(0.0000%)
+global.R two S% five/rest/~/⏎ 78.0544 33.5615 92.9939 92.6609
+global.R 99% K/C/S [['18.1144', '17.7002', '18.5303'], ['53.8875', '53.3756', '54.3685'], ['24.3156', '23.8786', '24.7404']]
+global.R 99% S five, rest, ratio, ~, ⏎ [['37.0417', '36.1722', '37.8680'], ['20.0498', '19.5615', '20.5695'], ['1.8475', '1.7785', '1.9126'], ['90.9715', '89.6472', '92.2454'], ['78.4000', '75.8756', '80.6750']]
+global.R 99% nats K C S [['0.246407', '0.241725', '0.250982'], ['0.774400', '0.765064', '0.783330'], ['0.400324', '0.391288', '0.409266']]
+global.R 99% nats five K S [['-0.122828', '-0.128714', '-0.116935'], ['0.761860', '0.745149', '0.778568']]
+global.N K=21798(17.7393%) C=61758(50.2588%) S=35495(28.8859%) O=3829(3.1160%) T=0(0.0000%)
+global.N K vs S, no census vote K=47656(38.7826%) C=0(0.0000%) S=61919(50.3898%) O=13305(10.8276%) T=0(0.0000%)
+global.N two S% five/rest/~/⏎ 82.1485 39.7442 93.5356 93.3565
+global.N 99% K/C/S [['17.7393', '17.3177', '18.1739'], ['50.2588', '49.7550', '50.7471'], ['28.8859', '28.4562', '29.3246']]
+global.N 99% S five, rest, ratio, ~, ⏎ [['44.4779', '43.5803', '45.3815'], ['23.6594', '23.1675', '24.2056'], ['1.8799', '1.8195', '1.9390'], ['92.1271', '90.8562', '93.2599'], ['82.1217', '79.8343', '84.2200']]
+global.N 99% nats K C S [['0.240680', '0.236050', '0.245233'], ['0.774400', '0.765064', '0.783330'], ['0.498717', '0.488529', '0.508908']]
+global.N 99% nats five K S [['-0.157980', '-0.164304', '-0.151867'], ['0.957126', '0.937857', '0.976048']]
+global.P K=21871(17.7987%) C=61177(49.7860%) S=36219(29.4751%) O=3613(2.9403%) T=0(0.0000%)
+global.P K vs S, no census vote K=49145(39.9943%) C=0(0.0000%) S=61321(49.9032%) O=12414(10.1025%) T=0(0.0000%)
+global.P two S% five/rest/~/⏎ 85.3934 38.0068 93.8967 93.5304
+global.P 99% K/C/S [['17.7987', '17.3836', '18.2162'], ['49.7860', '49.2830', '50.2677'], ['29.4751', '29.0169', '29.9219']]
+global.P 99% S five, rest, ratio, ~, ⏎ [['48.9319', '47.9787', '49.8566'], ['22.9531', '22.4219', '23.5150'], ['2.1318', '2.0603', '2.2007'], ['92.4521', '91.2086', '93.5278'], ['84.0348', '81.7224', '86.0739']]
+global.P 99% nats K C S [['0.237379', '0.232781', '0.242010'], ['0.774400', '0.765064', '0.783330'], ['0.491822', '0.481308', '0.502329']]
+global.P 99% nats five K S [['-0.168829', '-0.175097', '-0.162716'], ['1.062432', '1.042340', '1.083028']]
+global R→P changed 14566 % ['11.8538', '11.5641', '12.1452'] delta K pp ['-0.3158', '-0.5534', '-0.0976']
+global R→N changed 11005 % ['8.9559', '8.7158', '9.1878'] delta K pp ['-0.3752', '-0.5558', '-0.2002']
+global N→P changed 8457 % ['6.8823', '6.6463', '7.1395'] delta K pp ['0.0594', '-0.1481', '0.2393']
+column.R K=21492(17.4902%) C=65480(53.2878%) S=31551(25.6763%) O=4357(3.5457%) T=0(0.0000%)
+column.R K vs S, no census vote K=49060(39.9251%) C=0(0.0000%) S=59084(48.0827%) O=14736(11.9922%) T=0(0.0000%)
+column.R two S% five/rest/~/⏎ 78.6379 37.8405 93.1383 92.8348
+column.R 99% K/C/S [['17.4902', '17.0760', '17.8931'], ['53.2878', '52.7775', '53.7663'], ['25.6763', '25.2214', '26.1174']]
+column.R 99% S five, rest, ratio, ~, ⏎ [['38.5847', '37.6883', '39.4358'], ['21.3493', '20.8677', '21.8630'], ['1.8073', '1.7420', '1.8670'], ['91.3868', '90.0705', '92.5818'], ['78.4348', '75.9810', '80.6621']]
+column.R 99% nats K C S [['0.251613', '0.246484', '0.256655'], ['0.774400', '0.765064', '0.783330'], ['0.439944', '0.430089', '0.449493']]
+column.R 99% nats five K S [['-0.113950', '-0.120423', '-0.107372'], ['0.837314', '0.818561', '0.856553']]
+column.N K=22719(18.4888%) C=63439(51.6268%) S=33053(26.8986%) O=3669(2.9858%) T=0(0.0000%)
+column.N K vs S, no census vote K=49980(40.6738%) C=0(0.0000%) S=59975(48.8078%) O=12925(10.5184%) T=0(0.0000%)
+column.N two S% five/rest/~/⏎ 81.4581 37.8633 93.5356 93.3913
+column.N 99% K/C/S [['18.4888', '18.0762', '18.9217'], ['51.6268', '51.1271', '52.1029'], ['26.8986', '26.4632', '27.3316']]
+column.N 99% S five, rest, ratio, ~, ⏎ [['42.6497', '41.7860', '43.5607'], ['21.6188', '21.1309', '22.1525'], ['1.9728', '1.9050', '2.0373'], ['92.1632', '90.8843', '93.3087'], ['82.9565', '80.6235', '85.0643']]
+column.N 99% nats K C S [['0.252050', '0.247078', '0.257107'], ['0.774400', '0.765064', '0.783330'], ['0.463757', '0.453469', '0.473786']]
+column.N 99% nats five K S [['-0.163384', '-0.170234', '-0.156533'], ['0.939449', '0.920211', '0.958701']]
+column.P K=22471(18.2869%) C=62768(51.0807%) S=34164(27.8027%) O=3477(2.8296%) T=0(0.0000%)
+column.P K vs S, no census vote K=50228(40.8757%) C=0(0.0000%) S=60393(49.1479%) O=12259(9.9764%) T=0(0.0000%)
+column.P two S% five/rest/~/⏎ 83.8309 37.5221 94.0412 93.5652
+column.P 99% K/C/S [['18.2869', '17.8947', '18.6906'], ['51.0807', '50.5745', '51.5674'], ['27.8027', '27.3576', '28.2275']]
+column.P 99% S five, rest, ratio, ~, ⏎ [['45.7875', '44.8859', '46.6871'], ['21.7742', '21.2372', '22.3160'], ['2.1028', '2.0291', '2.1723'], ['92.4521', '91.1924', '93.5150'], ['83.9304', '81.6212', '85.9740']]
+column.P 99% nats K C S [['0.251444', '0.246393', '0.256597'], ['0.774400', '0.765064', '0.783330'], ['0.461859', '0.451777', '0.471993']]
+column.P 99% nats five K S [['-0.171829', '-0.178759', '-0.164996'], ['0.988696', '0.969798', '1.007878']]
+column R→P changed 12227 % ['9.9504', '9.6842', '10.2295'] delta K pp ['0.7967', '0.5770', '1.0083']
+column R→N changed 8497 % ['6.9149', '6.7082', '7.1281'] delta K pp ['0.9985', '0.8260', '1.1662']
+column N→P changed 7000 % ['5.6966', '5.4834', '5.9261'] delta K pp ['-0.2018', '-0.3898', '-0.0399']
+center both five total, any, which [['1.199547', '1.180144', '1.219748'], ['0.858109', '0.840969', '0.875105'], ['0.341438', '0.334040', '0.348458']]
+center both ~ total, any, which [['2.706493', '2.646068', '2.765247'], ['1.743940', '1.711664', '1.775139'], ['0.962553', '0.926925', '0.997226']]
+center both 。 total, any, which [['0.637151', '0.627394', '0.646833'], ['0.503297', '0.495136', '0.511459'], ['0.133854', '0.128831', '0.138602']]
+center both ⏎ total, any, which [['2.489934', '2.402735', '2.573778'], ['2.016486', '1.940758', '2.090183'], ['0.473447', '0.443950', '0.502987']]
+center both ？ total, any, which [['1.226427', '1.095512', '1.364626'], ['0.192857', '0.163387', '0.223142'], ['1.033570', '0.902588', '1.177725']]
+center both ！ total, any, which [['1.277634', '0.974768', '1.626794'], ['0.400677', '0.314715', '0.491399'], ['0.876956', '0.545654', '1.237539']]
+center in five total, any, which [['0.438378', '0.418222', '0.458687'], ['0.386820', '0.370054', '0.402967'], ['0.051558', '0.046345', '0.056871']]
+center in ~ total, any, which [['1.031489', '1.007932', '1.055047'], ['0.976733', '0.953509', '1.000574'], ['0.054756', '0.042430', '0.066981']]
+center in 。 total, any, which [['0.100250', '0.095860', '0.104706'], ['0.089559', '0.084871', '0.094319'], ['0.010691', '0.008612', '0.012780']]
+center in ⏎ total, any, which [['1.958154', '1.875601', '2.036208'], ['1.590958', '1.520150', '1.658697'], ['0.367196', '0.338540', '0.396801']]
+center in ？ total, any, which [['0.024370', '0.010396', '0.038325'], ['0.022449', '0.009353', '0.035674'], ['0.001920', '-0.008514', '0.012582']]
+center in ！ total, any, which [['0.070236', '0.006581', '0.135628'], ['0.068138', '0.020958', '0.122937'], ['0.002098', '-0.067935', '0.063503']]
+center out five total, any, which [['0.670276', '0.655896', '0.684398'], ['0.444599', '0.435267', '0.454018'], ['0.225677', '0.218431', '0.232661']]
+center out ~ total, any, which [['1.332673', '1.281535', '1.386460'], ['0.746246', '0.721703', '0.772352'], ['0.586426', '0.555613', '0.618886']]
+center out 。 total, any, which [['0.526584', '0.516227', '0.536339'], ['0.411303', '0.403665', '0.418867'], ['0.115281', '0.110720', '0.119686']]
+center out ⏎ total, any, which [['0.293412', '0.261096', '0.329885'], ['0.195303', '0.178101', '0.213609'], ['0.098109', '0.071383', '0.127059']]
+center out ？ total, any, which [['1.202800', '1.072488', '1.340817'], ['0.176386', '0.153558', '0.201281'], ['1.026414', '0.895374', '1.165661']]
+center out ！ total, any, which [['1.187253', '0.886581', '1.525214'], ['0.352635', '0.286303', '0.426572'], ['0.834618', '0.510440', '1.189678']]
+P1 sign gates [True, True, True, True, True, True, True, True, True] P2 majority bands [[48.525390625, 47.97848307291667, 49.09505615234375], [51.21500651041667, 50.67219645182292, 51.749682617187496], [53.79150390625001, 53.243798828125, 54.32617187499999]] P3 gates [True, True, True, True] controls beat 19/19 max 0.152201
+D146 SUPPORTED 3/3
+Original arithmetic order, reported precision: max ordinary 1.172e-13 max centered 5.862e-14
+brief.md:2 1
+brief.md:4 146
+brief.md:8 48.5254 51.2150 53.7915 3 3
+brief.md:10 39 39
+brief.md:12 99 5000
+brief.md:16 48.5254 47.9785 49.0951 34.0527 15.5542 1.8677 89.3102 81.4261
+brief.md:17 51.2150 50.6722 51.7497 31.4803 15.7495 1.5552 89.4727 81.9478
+brief.md:18 53.7915 53.2438 54.3262 30.3084 14.4686 1.4315 87.7934 80.9391
+brief.md:20 14460 11.7676 5.2661 4.9715 5.5762 4322 1419 0.774400 65.8341 65.7536 67.9557 51.4657
+brief.md:22 39 1.5 0.6974 0.8588 0.8425 0.0457 0.0549 0.0234
+brief.md:24 36.0692 40.1407 40.3546 4.1566 5.3001 6.9679 70.0208 56.7593 12.5482 7.8604 18.9057 11.7936
+brief.md:26 2.706493 2.489934 30849 1.199547 1.180144 1.219748 19 19 0.152201
+brief.md:28 0.858109 0.341438 0.334040 0.348458 1.958154 0.293412 0.024370 1.202800
+brief.md:30 17.4902 18.4888 18.2869 49.1479 40.8757 9.9764 0.461859 0.251444 1.8475 1.8073
+brief.md:34 96 10.917183
+brief.md:36 72.6036 32.2202
+brief.md:40 1536 0.85 80 146827001 146828536 122880 1 47185920 47185920 1.172e-13 5.862e-14 31 31
+brief.md 111 numeric mentions, all located and in expected sequence
+index_line.txt 12 numeric mentions, all located and in expected sequence
+followups.json 7 numeric mentions, all located and in expected sequence
+Numeric mentions checked: 111 + 12 + 7 = 130 including identifiers and metadata.
+Index: D146 — SUPPORTED 3/3: with identical intact predictions, dictionary wins on 122880 emitted characters rose from 48.5254% released to 51.2150% minimum-norm and 53.7915% card-span. Self still won 87.7934% of `~` and 80.9391% of newlines in the card-span split; erasing only the differences among five same-card signs cost 1.199547 nats per sign vs 0.152201 at most for 19 matched controls.
+Followups: valid two-object title/goal array, values 146 72.6036 32.2202 80.9391 146 -0.168829 +0.297764
+Receipt audit complete. Source, preregistration and weights fingerprints as in replay.log.

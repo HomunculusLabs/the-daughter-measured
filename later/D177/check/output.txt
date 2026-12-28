@@ -1,0 +1,533 @@
+D177-v / 20261227-burn-D177-v | fresh same-model reproduction of D177, no D177 code executed
+Order: dpy check_model.py ; dpy check_stats.py ; dpy audit.py. New files only here. Source receipts below use D177/output.txt line numbers.
+SHA256 verification inputs:
+PREREG.md 055ae2aea07832a943ec23a3377614c3d662a75fab00439134a360b92cd1bc92
+WORDING.md 2b9e9c8875467b19ec255bcd53fbeb9cffd3df42add7bee7f596ddc2ec941f7b
+check_model.py a82eed5e9ce8d7742c1e383eea0a60d5dccb9ed9edb2aad5ed37b3bab595d80c
+check_stats.py b7b77ed680c69b9c090d968b87cba836041ccf7165e69a69f798aa5bbfa7eab0
+audit.py 314b8f8bb2a1ebd107c6a0ead18e740302a02f09ecc0da331e40c7793ecc0585
+model.log 73d40f2f837c4a120def4af976b5b3f53acc50562fceb8f997d049a242aee93f
+stats.log 56c80ffeeb1ddbd99ae464fabe3f3a441cabdadf3550436b7b23a5f8c423fc9d
+source PRECISION.md 2026-12-27T13:11:11.975602-05:00 sha256 2325b26f0a5fc193882255552745ae1ba35f10b7fb8abb1d311c313d883b1e06 matches source log
+source PREREG.md 2026-12-27T13:02:55.771384-05:00 sha256 6c99017bdea0a8dbba3f43ff9cb89446c763f77bbec2b8a95f6d52d6c24a3f0c matches source log
+source README.md 2026-12-27T13:12:55.472286-05:00 sha256 12b9024b0cc40dac1a0f59ac31636111d7795086922ebdbc0903c5d86124c0d0 archived here
+source analyze.py 2026-12-27T13:06:25.898609-05:00 sha256 226d2f2cf568d99b1a270d95f33409f7afa02467570e6100553b6edfb64191b8 matches source log
+source brief.md 2026-12-27T13:13:26.918006-05:00 sha256 fcfd32484922fe5e076122f08c0e8ef4f9bfa88afc79d31829a9e21c090f1053 archived here
+source fit.tsv.gz 2026-12-27T13:06:55.634120-05:00 sha256 5ba64f8fa08cec9ccec472f3b2a1fb172161ef2a6b9baa8fff90cf8257643f47 matches source log
+source followups.json 2026-12-27T13:12:55.463712-05:00 sha256 3c3e52db387b19ac4bf94859a0677ce53dd26b44f83cf2bf941e7d0116e6f179 archived here
+source generate.log 2026-12-27T13:05:19.494936-05:00 sha256 616b7f4661e08f10811b173c60a97bc9bb354b43836c1bcb423c6b2fa29bf1c4 matches source log
+source index_line.txt 2026-12-27T13:13:11.583568-05:00 sha256 87fe6e1e5a00ea40f4f865630b9f0169a41193b0364f197a0690ae982da84e4d archived here
+source measure.log 2026-12-27T13:10:06.705493-05:00 sha256 2c221a66a7ee08e08015973e1e62749c63d9b7555b06a848d2e805666c0ac423 matches source log
+source output.txt 2026-12-27T13:11:49.289615-05:00 sha256 e9c0d7e634f829f9abb813eefffb7a5f01f3a0b37bdb52e211968f573830d8e7 archived here
+source pairs.tsv.gz 2026-12-27T13:10:06.697493-05:00 sha256 4868af87f1b41c1c9c3445ab4bfff0008d9358e70892f544f0e5859884de83e9 matches source log
+source poem.txt 2026-12-27T13:05:19.487446-05:00 sha256 42e2dec31da13cbd552aa5a7874c2f155dafbd170fc93de12c6b35a2516c93ee matches source log
+source precision.py 2026-12-27T13:11:35.142812-05:00 sha256 133cfff27df5c6f15850d9c2f50f451e2b154646f20349ddc7ebf0178c77dcb4 matches source log
+source prefixes.txt.gz 2026-12-27T13:05:19.333937-05:00 sha256 fddc98cfebd9fa2048a20b443bc9ad44571a0304910565d9160819e88c879a75 matches source log
+source receipts.py 2026-12-27T13:13:11.574397-05:00 sha256 707045d431468eb00a602f8b1415ba30d891a30215bb9c8b1d08b07213707759 archived here
+source sample.py 2026-12-27T13:03:57.394081-05:00 sha256 2cf5c7fc12a1b75929adfc72e99ddc3dee383eb304e132edb62e92f78e37d56a matches source log
+source stats.py 2026-12-27T13:08:33.806109-05:00 sha256 768c751a476291e351fe61f93c335dc5d2f65e30606d9cc739c0b3d76db4671a matches source log
+source test.tsv.gz 2026-12-27T13:07:24.191878-05:00 sha256 bf6f8255f52d93052b6fb641108665759acbfd34fbdda3d0924e62c3e12a7c72 matches source log
+six-stage pins match ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+six-stage pins match ~/Projects/daughter-eim1/daughter.py f1afeb0d0acbd0552134c7456c0be9619642d320530636df6fdfe314b4d35dfb
+six-stage pins match ../../tools/common.py 99b8ab5645c1c93a8c4d10b030f6e2fb8fce088603328debcd12e6d91d8e6cc5
+six-stage pins match ../20261225-burn-D15-repl/sampler.py e0bc1fb1928bae892f683474da8a3bcc267a56f01ba3e1e88b131994f87238ad
+six-stage pins match ../20261225-burn-D15-repl/measures.py 162b71892b12d759f14f276c4d9093b296167537de50eebc031331fce1f4056e
+six-stage pins match ../20261225-burn-D15-repl/fresh.txt.gz 48a27de6123d9a57c804cacef04f1bf690e46aea5e21bc0685f5b32d131a016a
+six-stage pins match ../20261224-wave2-D15/pinyin.tsv 5a6cb1ba354017c251602adb167e820b626a2e15c5e1c64c1408162f1c8e509a
+six-stage pins match ../20261227-burn-D107/fit.tsv.gz e62bbead5fecac7637f9ab88942d8fcb0b20849d47dc6f83088600a67e3be039
+six-stage pins match ../20261227-burn-D107/test.tsv.gz 93bd397382a51ec50459af3a506cf9b1966e29e850c7cae970dda99e609bbf44
+six-stage pins match ../20261227-burn-D107/prefixes.txt.gz d86fe19ed4001f66ba1500d7266961ebbf12a427300546843cd0036b1ec35f97
+six-stage pins match ../20261227-burn-D177/PREREG.md 6c99017bdea0a8dbba3f43ff9cb89446c763f77bbec2b8a95f6d52d6c24a3f0c
+six-stage pins match ../20261227-burn-D177/sample.py 2cf5c7fc12a1b75929adfc72e99ddc3dee383eb304e132edb62e92f78e37d56a
+Primary results prior to appendix SHA256 4399379a1c35d5f86501c10bceb183f44c83ddb28d76370d5ccb9c8b109215e4 exactly pinned in PRECISION.md
+Chronology consistent: PREREG before generation; same through all logged gates; primary PASS before the post hoc precision note; no contemporaneous external timestamp claim.
+Numeral crosswalk: D177 / brief, index, follow-up → worker output lines. Identifiers eim1, D177 and D107 are not measurements.
+brief.md:2 1@15
+brief.md:4 177@15
+brief.md:12 96@62 114@62
+brief.md:14 45056@15 0.85@15 80@15 29885@64 1.0021958@146 1.0050954@147 0.9971151@148 0.9964513@148 0.9978047@148
+brief.md:18 36084@73 11198@63 20@123
+brief.md:20 57.26%@473 36.44%@473 83.21%@473 -8.60%@474 65.86%@476 45.86%@476 92.68%@476 -0.0012347@157 -0.0020753@157 -0.0004140@157 47.39%@475
+brief.md:21 14942@66 6312@66 2292@66 4020@66 0.9969683@178 0.9956123@178 0.9983235@178 62.26%@479 37.88%@479 113.28%@479 13.73%@480
+brief.md:25 8630@66 6@69
+brief.md:31 1.0029077@300 1.0052304@301
+brief.md:32 1.0058031@302 1.0058993@303
+brief.md:34 -0.0023133@309 -0.0000956@310
+brief.md:36 59.56%@502 49.80%@502 67.86%@502 40.44%@503 32.14%@503 50.20%@503 34.88%@504 24.68%@505
+brief.md:37 61.28%@295 8619@295 43.73%@512 21.47%@512 1.0022914@389 1.0064325@392 69.37%@513 63.37%@513 75.48%@513 62.18%@515 53.24%@515 74.47%@515
+brief.md:38 8029@328 -0.0012501@329 0.0008530@330 -0.0010516@331 -0.0012991@331 -0.0007859@331
+brief.md:40 -0.0005696@314 -0.0011538@314 0.0000101@314 40000@525 -0.001128433@525 -0.000009807@525
+brief.md:42 95%@121 2000@121 107@122 207120@90 1.7763568394002505e-15@90
+brief.md 83 numeric occurrences, absent 0
+index_line.txt:1 177@15 57.26%@473 -8.60%@474 62.26%@479 8630@66 34.88%@504 62.18%@515 8029@328 -0.0012501@329 0.0008530@330
+index_line.txt 10 numeric occurrences, absent 0
+followups.json:4 177@15 -0.0012501@329 0.0008530@330
+followups.json 3 numeric occurrences, absent 0
+All numeric occurrences checked 96 absent 0
+Selected original D177 output for traceability (not additional measurements)
+D177 source 15 2026-12-27T13:04:09-05:00 stage_seconds=0.02 D177 fresh seeds 1771227001 through 1771272056 poems 45056 fit 12288 test 32768 bare ~, temperature 0.85, up to 80 draws, id 1 suppressed
+D177 source 16 GATE sampler vs stock n-probs 1314048 max_abs 1.4988010832439613e-15
+D177 source 28 GATE stock generate exact prefixes 12 of 12 [1771227001, 1771227056, 1771227178, 1771229068, 1771239288, 1771239289, 1771239290, 1771240021, 1771249529, 1771271455, 1771272055, 1771272056]
+D177 source 62 D15-repl frozen donors count>=5 342 input sound rows 96–114; raw probability over 384 labels, no temperature or mask
+D177 source 63 fit seeds 1771227001 to 1771239288 n 12288 missing 39 single 1051 eligible 11198
+D177 source 64 test seeds 1771239289 to 1771272056 n 32768 missing 92 single 2791 eligible 29885
+D177 source 65 GATE distinct streams from D107, D15-repl and each other; shared strings not excluded
+D177 source 66 match RNG 17703: E candidates 14942 P candidates 14943 pairs 8630 retained E 57.76% unmatched E 6312 no support 2292 exhaustion 4020 no strict longer interior 8663
+D177 source 69 donor RNGs 17701 fit, 17702 test, 17704 matched and edited pairs; panel size 6
+D177 source 70 GATE truncated stock + rebuilt single-occurrence donors vs custom n-pages 13 including repeated cue 4 max_abs 6.661338147750939e-16
+D177 source 73 saved fit.tsv.gz sha256 5ba64f8fa08cec9ccec472f3b2a1fb172161ef2a6b9baa8fff90cf8257643f47 slots 36084 TV 0.019890695 positive 36084
+D177 source 81 GATE collapsed baseline B 0.0 S 0.013308333675742495 collapsed change B 0.0040268084045799145 S 0.0 planted 0.25 B 0.0 S 0.23254157954014187
+D177 source 89 saved pairs.tsv.gz sha256 4868af87f1b41c1c9c3445ab4bfff0008d9358e70892f544f0e5859884de83e9 pairs 8630 edited pairs 8029 edit cells zero if ineligible
+D177 source 90 GATE all diagonal reconstructions vs direct softmax/scatter matched arms 207120 max abs 1.7763568394002505e-15 all native/donor/edited slot-arms 720774 max abs 1.9984014443252818e-15
+D177 source 105 2026-12-27T13:10:06-05:00 stage_seconds=204.09 MEASURE PASS
+D177 source 121 2026-12-27T13:10:19-05:00 stage_seconds=0.01 D177 estimates with 95% percentile intervals; 2000 independent bootstrap refits by poem, crossovers by whole disjoint pair, RNG 17705
+D177 source 122 GATE old D107 rows only: actual ratio, lag-only, Pprev/D, Pcue/D 0.9966416 1.0000312 0.5531720 0.0241141
+D177 source 123 2026-12-27T13:10:20-05:00 stage_seconds=0.75 FRESH composition prediction. Interior fit only; additive weight 20 lag-mean slots; topbin width 0.10. No test sound outcomes in predictors.
+D177 source 146 all actual final lift: 1.0021958 [1.0016702, 1.0027497]
+D177 source 147 all actual penultimate lift: 1.0050954 [1.0045957, 1.0055521]
+D177 source 148 all actual ratio: 0.9971151 [0.9964513, 0.9978047]
+D177 source 157 all prev residual log D-P: -0.0012347 [-0.0020753, -0.0004140]
+D177 source 178 unmatched-E actual ratio: 0.9969683 [0.9956123, 0.9983235]
+D177 source 293 D177 composition verdict all True unmatched-E True
+D177 source 295 GATE panel links, native peaks, lags, cues and disjoint pairs PASS 8630 pairs; non-ties 8619 E higher 5282 P higher 3337 ties 11 E higher among non-ties 61.28%
+D177 source 300 E/P lift 00: 1.0029077 [1.0023918, 1.0034240]
+D177 source 301 E/P lift 01: 1.0052304 [1.0047875, 1.0056488]
+D177 source 302 E/P lift 10: 1.0058031 [1.0053763, 1.0062284]
+D177 source 303 E/P lift 11: 1.0058993 [1.0054476, 1.0063380]
+D177 source 309 E/P simple score base0: -0.0023133 [-0.0027431, -0.0018683]
+D177 source 310 E/P simple score base1: -0.0000956 [-0.0005123, 0.0002790]
+D177 source 314 E/P B-S = exchanged log gap: -0.0005696 [-0.0011538, 0.0000101]
+D177 source 326 E/P mechanism verdict: mixed/unresolved
+D177 source 328 PREDECESSOR E/P pairs 8029 different Han immediately preceding, native baselines held fixed
+D177 source 329 E/P pre-edit S: -0.0012501 [-0.0015853, -0.0009116]
+D177 source 330 E/P swapped-prev S: 0.0008530 [0.0005360, 0.0011588]
+D177 source 331 E/P previous contribution (S-Sswap)/2: -0.0010516 [-0.0012991, -0.0007859]
+D177 source 389 H/L lift 00: 1.0022914 [1.0017199, 1.0028966]
+D177 source 392 H/L lift 11: 1.0064325 [1.0060213, 1.0068499]
+D177 source 415 H/L mechanism verdict: baseline, specifically shape
+D177 source 451 D177 matched mechanism: E/P mixed/unresolved ; H/L baseline, specifically shape ; E-P peak positive True ; general peaked-end account supported False
+D177 source 466 2026-12-27T13:10:25-05:00 stage_seconds=5.92 D177 END PASS: integrity gates and calculations. See separate prediction and mechanism votes above.
+D177 source 473 all prev share P/D (%): 57.26% [36.44%, 83.21%]
+D177 source 474 all cue share P/D (%): -8.60% [-18.92%, -0.00%]
+D177 source 475 all topbin share P/D (%): 47.39% [31.18%, 70.13%]
+D177 source 476 all prev minus cue share (%): 65.86% [45.86%, 92.68%]
+D177 source 479 unmatched-E prev share P/D (%): 62.26% [37.88%, 113.28%]
+D177 source 480 unmatched-E cue share P/D (%): 13.73% [0.53%, 33.43%]
+D177 source 502 E/P B/G (%): 59.56% [49.80%, 67.86%]
+D177 source 503 E/P S/G (%): 40.44% [32.14%, 50.20%]
+D177 source 504 E/P shape/G (%): 34.88% [27.84%, 44.39%]
+D177 source 505 E/P labels/G (%): 24.68% [8.92%, 35.57%]
+D177 source 512 H/L mean peaks 43.73% 21.47%
+D177 source 513 H/L B/G (%): 69.37% [63.37%, 75.48%]
+D177 source 515 H/L shape/G (%): 62.18% [53.24%, 74.47%]
+D177 source 525 E/P B-S seed 17706 whole-pair 40000 resamples: -0.000569634 [-0.001128433, -0.000009807]
+
+Independent replay: model.log
+D177-v verification using stock forward, no imported D177 code. cpu threads 1 nice 15
+sha256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D177 6c99017bdea0a8dbba3f43ff9cb89446c763f77bbec2b8a95f6d52d6c24a3f0c D177-v 055ae2aea07832a943ec23a3377614c3d662a75fab00439134a360b92cd1bc92
+D15-repl Han 376 classes 18 frozen donor ids seen >=5 times 342
+fit range 1771227001 1771239288 no complete pair 39 one Han 1051 eligible 11198
+test range 1771239289 1771272056 no complete pair 92 one Han 2791 eligible 29885
+RNG 17703 E 14942 P 14943 pairs 8630 unmatched 6312 no counterpart 2292 depleted 4020 strictly unsupported 8663
+separate ranges D15-repl 151225001..151234600, D107 1071227001..1071272056 < D177 1771227001
+Per-seed stock teacher-forced multinomial match temperature 0.85, all prefixes 45056 draws 589385
+Stock free replay sample exact 21 plus separate ritual seed 20261227
+table fit.tsv.gz records/columns 36084 17
+Exact metadata, RNG 17701 donors and inclusion flags fit slots 36084
+fit M X native peak TV compared 144336 max abs 1.3322676295501878e-15 over tolerance 0
+fit TV mean 0.019890695 nonzero 36084
+table test.tsv.gz records/columns 59770 17
+Exact metadata, RNG 17702 donors and inclusion flags test slots 59770
+test M X native peak TV compared 239080 max abs 1.3895135042574225e-15 over tolerance 0
+test TV mean 0.017624071 nonzero 59770
+table pairs.tsv.gz records/columns 8630 50
+All pair and panel metadata verified. RNG 17704. 6 donor pairs each. edit eligible 8029
+Control common baseline B -8.673617379884035e-19 common change S 0.0 planted +0.25 B/S 0.0 0.23781311323382648 noncollapsed 0.011330156317286587 -0.018017355588534484
+pairs complete 1600 seconds 13.29
+pairs complete 3200 seconds 33.88
+pairs complete 4800 seconds 61.16
+pairs complete 6400 seconds 98.97
+pairs complete 8000 seconds 152.41
+peak/TV pairs compared 34520 max abs 1.3322676295501878e-15 over tolerance 0
+all shape × ranking × change × mass cells compared 138080 max abs 5.551115123125783e-16 over tolerance 0
+both original baselines × exchanged changes × mass cells incl ineligible zeros compared 69040 max abs 3.885780586188048e-16 over tolerance 0
+Recombined donor predictions vs independent stock (ratio reconstruction) 207120 my maximum absolute error 1.7763568394002505e-15
+sha256 weights 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 D177 6c99017bdea0a8dbba3f43ff9cb89446c763f77bbec2b8a95f6d52d6c24a3f0c D177-v 055ae2aea07832a943ec23a3377614c3d662a75fab00439134a360b92cd1bc92
+MODEL CHECK PASS
+
+Independent replay: stats.log
+D177-v, separate code, same RNG 17705 to check 2000 draws of 95% percentile intervals, whole page refits and disjoint pair resampling.
+D177/output.txt:122 reproduced GATE old D107 rows only: actual ratio, lag-only, Pprev/D, Pcue/D 0.9966416 1.0000312 0.5531720 0.0241141
+Fit 11198 poems 36084 nonfinal Han. Test 29885 poems. Bins capped at 10; per-cell shrinkage 20 lag mean slots.
+D177/output.txt:142 reproduced fit interior lag slot counts 2..9 10+ [9498, 8600, 5931, 3472, 2055, 1410, 1109, 817, 3192]
+D177/output.txt:124 reproduced fit prev nonempty 1814 of 3456
+D177/output.txt:125 reproduced all prev unseen final/pen 820 521 of 29885 each; fraction 0.022436
+D177/output.txt:126 reproduced unmatched-E prev unseen final/pen 215 125 of 6312 each; fraction 0.026933
+D177/output.txt:127 reproduced matched-E prev unseen final/pen 188 130 of 8630 each; fraction 0.018424
+D177/output.txt:128 reproduced no-P-support prev unseen final/pen 105 76 of 2292 each; fraction 0.039485
+D177/output.txt:129 reproduced no-strict-interior prev unseen final/pen 397 208 of 8663 each; fraction 0.034919
+D177/output.txt:130 reproduced fit cue nonempty 2050 of 3456
+D177/output.txt:131 reproduced all cue unseen final/pen 832 598 of 29885 each; fraction 0.023925
+D177/output.txt:132 reproduced unmatched-E cue unseen final/pen 338 253 of 6312 each; fraction 0.046816
+D177/output.txt:133 reproduced matched-E cue unseen final/pen 60 38 of 8630 each; fraction 0.005678
+D177/output.txt:134 reproduced no-P-support cue unseen final/pen 319 244 of 2292 each; fraction 0.122818
+D177/output.txt:135 reproduced no-strict-interior cue unseen final/pen 392 286 of 8663 each; fraction 0.039132
+D177/output.txt:136 reproduced fit topbin nonempty 88 of 90
+D177/output.txt:137 reproduced all topbin unseen final/pen 0 0 of 29885 each; fraction 0.000000
+D177/output.txt:138 reproduced unmatched-E topbin unseen final/pen 0 0 of 6312 each; fraction 0.000000
+D177/output.txt:139 reproduced matched-E topbin unseen final/pen 0 0 of 8630 each; fraction 0.000000
+D177/output.txt:140 reproduced no-P-support topbin unseen final/pen 0 0 of 2292 each; fraction 0.000000
+D177/output.txt:141 reproduced no-strict-interior topbin unseen final/pen 0 0 of 8663 each; fraction 0.000000
+D177/output.txt:144 reproduced FORECAST all n 29885 within-poem end/penultimate, original donors
+D177/output.txt:145 reproduced all mean peak E P 0.3767472 0.2545230
+D177/output.txt:471 reproduced all mean peaks 37.67% 25.45%
+D177/output.txt:146 reproduced all actual final lift: 1.0021958 [1.0016702, 1.0027497]
+D177/output.txt:147 reproduced all actual penultimate lift: 1.0050954 [1.0045957, 1.0055521]
+D177/output.txt:148 reproduced all actual ratio: 0.9971151 [0.9964513, 0.9978047]
+D177/output.txt:149 reproduced all D observed log gap: -0.0028891 [-0.0035550, -0.0021977]
+D177/output.txt:150 reproduced all lag predicted ratio: 1.0002835 [1.0000446, 1.0005234]
+D177/output.txt:151 reproduced all lag P log gap: 0.0002835 [0.0000446, 0.0005232]
+D177/output.txt:152 reproduced all lag residual log D-P: -0.0031726 [-0.0038726, -0.0024376]
+D177/output.txt:153 reproduced all lag residual ratio: 0.9968324 [0.9961349, 0.9975654]
+D177/output.txt:154 reproduced all lag share P/D: -0.0981277 [-0.1934275, -0.0154343]
+D177/output.txt:472 reproduced all lag share P/D (%): -9.81% [-19.34%, -1.54%]
+D177/output.txt:155 reproduced all prev predicted ratio: 0.9983470 [0.9978049, 0.9989135]
+D177/output.txt:156 reproduced all prev P log gap: -0.0016544 [-0.0021975, -0.0010871]
+D177/output.txt:157 reproduced all prev residual log D-P: -0.0012347 [-0.0020753, -0.0004140]
+D177/output.txt:158 reproduced all prev residual ratio: 0.9987660 [0.9979268, 0.9995860]
+D177/output.txt:159 reproduced all prev share P/D: 0.5726201 [0.3644028, 0.8321303]
+D177/output.txt:473 reproduced all prev share P/D (%): 57.26% [36.44%, 83.21%]
+D177/output.txt:160 reproduced all cue predicted ratio: 1.0002484 [1.0000001, 1.0005082]
+D177/output.txt:161 reproduced all cue P log gap: 0.0002484 [0.0000001, 0.0005081]
+D177/output.txt:162 reproduced all cue residual log D-P: -0.0031375 [-0.0038395, -0.0024029]
+D177/output.txt:163 reproduced all cue residual ratio: 0.9968674 [0.9961679, 0.9976000]
+D177/output.txt:164 reproduced all cue share P/D: -0.0859814 [-0.1891585, -0.0000431]
+D177/output.txt:474 reproduced all cue share P/D (%): -8.60% [-18.92%, -0.00%]
+D177/output.txt:165 reproduced all topbin predicted ratio: 0.9986319 [0.9982188, 0.9990552]
+D177/output.txt:166 reproduced all topbin P log gap: -0.0013691 [-0.0017828, -0.0009453]
+D177/output.txt:167 reproduced all topbin residual log D-P: -0.0015200 [-0.0023065, -0.0007043]
+D177/output.txt:168 reproduced all topbin residual ratio: 0.9984811 [0.9976962, 0.9992960]
+D177/output.txt:169 reproduced all topbin share P/D: 0.4738769 [0.3117660, 0.7012659]
+D177/output.txt:475 reproduced all topbin share P/D (%): 47.39% [31.18%, 70.13%]
+D177/output.txt:170 reproduced all prev minus cue log forecast: -0.0019028 [-0.0024002, -0.0013941]
+D177/output.txt:171 reproduced all prev minus cue share: 0.6586015 [0.4585809, 0.9268497]
+D177/output.txt:476 reproduced all prev minus cue share (%): 65.86% [45.86%, 92.68%]
+D177/output.txt:172 reproduced forecast gate all True cutoffs 0.30 and 0.20
+D177/output.txt:174 reproduced FORECAST unmatched-E n 6312 within-poem end/penultimate, original donors
+D177/output.txt:175 reproduced unmatched-E mean peak E P 0.3844757 0.2628581
+D177/output.txt:477 reproduced unmatched-E mean peaks 38.45% 26.29%
+D177/output.txt:176 reproduced unmatched-E actual final lift: 1.0027842 [1.0017375, 1.0037572]
+D177/output.txt:177 reproduced unmatched-E actual penultimate lift: 1.0058336 [1.0048274, 1.0068585]
+D177/output.txt:178 reproduced unmatched-E actual ratio: 0.9969683 [0.9956123, 0.9983235]
+D177/output.txt:179 reproduced unmatched-E D observed log gap: -0.0030363 [-0.0043974, -0.0016779]
+D177/output.txt:180 reproduced unmatched-E lag predicted ratio: 0.9997533 [0.9994687, 1.0000445]
+D177/output.txt:181 reproduced unmatched-E lag P log gap: -0.0002467 [-0.0005315, 0.0000445]
+D177/output.txt:182 reproduced unmatched-E lag residual log D-P: -0.0027896 [-0.0042104, -0.0014283]
+D177/output.txt:183 reproduced unmatched-E lag residual ratio: 0.9972143 [0.9957985, 0.9985727]
+D177/output.txt:184 reproduced unmatched-E lag share P/D: 0.0812545 [-0.0140205, 0.2137888]
+D177/output.txt:478 reproduced unmatched-E lag share P/D (%): 8.13% [-1.40%, 21.38%]
+D177/output.txt:185 reproduced unmatched-E prev predicted ratio: 0.9981114 [0.9975143, 0.9986790]
+D177/output.txt:186 reproduced unmatched-E prev P log gap: -0.0018904 [-0.0024888, -0.0013219]
+D177/output.txt:187 reproduced unmatched-E prev residual log D-P: -0.0011459 [-0.0026019, 0.0002307]
+D177/output.txt:188 reproduced unmatched-E prev residual ratio: 0.9988547 [0.9974015, 1.0002307]
+D177/output.txt:189 reproduced unmatched-E prev share P/D: 0.6225927 [0.3787823, 1.1328246]
+D177/output.txt:479 reproduced unmatched-E prev share P/D (%): 62.26% [37.88%, 113.28%]
+D177/output.txt:190 reproduced unmatched-E cue predicted ratio: 0.9995832 [0.9992051, 0.9999804]
+D177/output.txt:191 reproduced unmatched-E cue P log gap: -0.0004169 [-0.0007952, -0.0000196]
+D177/output.txt:192 reproduced unmatched-E cue residual log D-P: -0.0026194 [-0.0040944, -0.0012541]
+D177/output.txt:193 reproduced unmatched-E cue residual ratio: 0.9973840 [0.9959140, 0.9987467]
+D177/output.txt:194 reproduced unmatched-E cue share P/D: 0.1373075 [0.0052829, 0.3343151]
+D177/output.txt:480 reproduced unmatched-E cue share P/D (%): 13.73% [0.53%, 33.43%]
+D177/output.txt:195 reproduced unmatched-E topbin predicted ratio: 0.9984444 [0.9980473, 0.9988480]
+D177/output.txt:196 reproduced unmatched-E topbin P log gap: -0.0015568 [-0.0019546, -0.0011526]
+D177/output.txt:197 reproduced unmatched-E topbin residual log D-P: -0.0014795 [-0.0028874, -0.0001084]
+D177/output.txt:198 reproduced unmatched-E topbin residual ratio: 0.9985216 [0.9971167, 0.9998916]
+D177/output.txt:199 reproduced unmatched-E topbin share P/D: 0.5127384 [0.3213502, 0.9352123]
+D177/output.txt:481 reproduced unmatched-E topbin share P/D (%): 51.27% [32.14%, 93.52%]
+D177/output.txt:200 reproduced unmatched-E prev minus cue log forecast: -0.0014735 [-0.0020217, -0.0009253]
+D177/output.txt:201 reproduced unmatched-E prev minus cue share: 0.4852852 [0.2781806, 0.9389071]
+D177/output.txt:482 reproduced unmatched-E prev minus cue share (%): 48.53% [27.82%, 93.89%]
+D177/output.txt:202 reproduced forecast gate unmatched-E True cutoffs 0.30 and 0.20
+D177/output.txt:204 reproduced FORECAST matched-E n 8630 within-poem end/penultimate, original donors
+D177/output.txt:205 reproduced matched-E mean peak E P 0.3717553 0.2487652
+D177/output.txt:483 reproduced matched-E mean peaks 37.18% 24.88%
+D177/output.txt:206 reproduced matched-E actual final lift: 1.0019233 [1.0008240, 1.0030222]
+D177/output.txt:207 reproduced matched-E actual penultimate lift: 1.0039019 [1.0029060, 1.0048692]
+D177/output.txt:208 reproduced matched-E actual ratio: 0.9980291 [0.9966721, 0.9994079]
+D177/output.txt:209 reproduced matched-E D observed log gap: -0.0019729 [-0.0033334, -0.0005923]
+D177/output.txt:210 reproduced matched-E lag predicted ratio: 1.0006400 [1.0003528, 1.0009414]
+D177/output.txt:211 reproduced matched-E lag P log gap: 0.0006398 [0.0003528, 0.0009409]
+D177/output.txt:212 reproduced matched-E lag residual log D-P: -0.0026127 [-0.0040040, -0.0012226]
+D177/output.txt:213 reproduced matched-E lag residual ratio: 0.9973907 [0.9960040, 0.9987782]
+D177/output.txt:214 reproduced matched-E lag share P/D: -0.3242929 [-1.0455125, -0.1397780]
+D177/output.txt:484 reproduced matched-E lag share P/D (%): -32.43% [-104.55%, -13.98%]
+D177/output.txt:215 reproduced matched-E prev predicted ratio: 0.9984430 [0.9977703, 0.9991526]
+D177/output.txt:216 reproduced matched-E prev P log gap: -0.0015582 [-0.0022322, -0.0008478]
+D177/output.txt:217 reproduced matched-E prev residual log D-P: -0.0004147 [-0.0018822, 0.0010615]
+D177/output.txt:218 reproduced matched-E prev residual ratio: 0.9995854 [0.9981196, 1.0010621]
+D177/output.txt:219 reproduced matched-E prev share P/D: 0.7898083 [0.3633311, 2.3672202]
+D177/output.txt:485 reproduced matched-E prev share P/D (%): 78.98% [36.33%, 236.72%]
+D177/output.txt:220 reproduced matched-E cue predicted ratio: 1.0007236 [1.0003784, 1.0010838]
+D177/output.txt:221 reproduced matched-E cue P log gap: 0.0007234 [0.0003783, 0.0010832]
+D177/output.txt:222 reproduced matched-E cue residual log D-P: -0.0026962 [-0.0041300, -0.0012967]
+D177/output.txt:223 reproduced matched-E cue residual ratio: 0.9973074 [0.9958786, 0.9987041]
+D177/output.txt:224 reproduced matched-E cue share P/D: -0.3666479 [-1.2117033, -0.1544403]
+D177/output.txt:486 reproduced matched-E cue share P/D (%): -36.66% [-121.17%, -15.44%]
+D177/output.txt:225 reproduced matched-E topbin predicted ratio: 0.9988608 [0.9983315, 0.9994107]
+D177/output.txt:226 reproduced matched-E topbin P log gap: -0.0011399 [-0.0016699, -0.0005894]
+D177/output.txt:227 reproduced matched-E topbin residual log D-P: -0.0008330 [-0.0022786, 0.0006840]
+D177/output.txt:228 reproduced matched-E topbin residual ratio: 0.9991673 [0.9977240, 1.0006842]
+D177/output.txt:229 reproduced matched-E topbin share P/D: 0.5777768 [0.2440107, 1.9522424]
+D177/output.txt:487 reproduced matched-E topbin share P/D (%): 57.78% [24.40%, 195.22%]
+D177/output.txt:230 reproduced matched-E prev minus cue log forecast: -0.0022816 [-0.0029531, -0.0016460]
+D177/output.txt:231 reproduced matched-E prev minus cue share: 1.1564563 [0.6134391, 3.5243982]
+D177/output.txt:488 reproduced matched-E prev minus cue share (%): 115.65% [61.34%, 352.44%]
+D177/output.txt:232 reproduced forecast gate matched-E True cutoffs 0.30 and 0.20
+D177/output.txt:234 reproduced FORECAST no-P-support n 2292 within-poem end/penultimate, original donors
+D177/output.txt:235 reproduced no-P-support mean peak E P 0.3730751 0.2673415
+D177/output.txt:489 reproduced no-P-support mean peaks 37.31% 26.73%
+D177/output.txt:236 reproduced no-P-support actual final lift: 1.0036905 [1.0021584, 1.0052075]
+D177/output.txt:237 reproduced no-P-support actual penultimate lift: 1.0065074 [1.0048679, 1.0080916]
+D177/output.txt:238 reproduced no-P-support actual ratio: 0.9972013 [0.9951524, 0.9991695]
+D177/output.txt:239 reproduced no-P-support D observed log gap: -0.0028027 [-0.0048593, -0.0008309]
+D177/output.txt:240 reproduced no-P-support lag predicted ratio: 0.9997790 [0.9996303, 0.9999272]
+D177/output.txt:241 reproduced no-P-support lag P log gap: -0.0002210 [-0.0003697, -0.0000728]
+D177/output.txt:242 reproduced no-P-support lag residual log D-P: -0.0025816 [-0.0046588, -0.0006282]
+D177/output.txt:243 reproduced no-P-support lag residual ratio: 0.9974217 [0.9953520, 0.9993720]
+D177/output.txt:244 reproduced no-P-support lag share P/D: 0.0788630 [0.0213951, 0.2449942]
+D177/output.txt:490 reproduced no-P-support lag share P/D (%): 7.89% [2.14%, 24.50%]
+D177/output.txt:245 reproduced no-P-support prev predicted ratio: 0.9984047 [0.9978884, 0.9988782]
+D177/output.txt:246 reproduced no-P-support prev P log gap: -0.0015966 [-0.0021139, -0.0011224]
+D177/output.txt:247 reproduced no-P-support prev residual log D-P: -0.0012060 [-0.0033145, 0.0007890]
+D177/output.txt:248 reproduced no-P-support prev residual ratio: 0.9987947 [0.9966910, 1.0007893]
+D177/output.txt:249 reproduced no-P-support prev share P/D: 0.5696781 [0.2948824, 1.6786818]
+D177/output.txt:491 reproduced no-P-support prev share P/D (%): 56.97% [29.49%, 167.87%]
+D177/output.txt:250 reproduced no-P-support cue predicted ratio: 0.9997681 [0.9994024, 1.0001404]
+D177/output.txt:251 reproduced no-P-support cue P log gap: -0.0002319 [-0.0005978, 0.0001404]
+D177/output.txt:252 reproduced no-P-support cue residual log D-P: -0.0025707 [-0.0046714, -0.0005451]
+D177/output.txt:253 reproduced no-P-support cue residual ratio: 0.9974326 [0.9953395, 0.9994551]
+D177/output.txt:254 reproduced no-P-support cue share P/D: 0.0827544 [-0.0607583, 0.3681307]
+D177/output.txt:492 reproduced no-P-support cue share P/D (%): 8.28% [-6.08%, 36.81%]
+D177/output.txt:255 reproduced no-P-support topbin predicted ratio: 0.9988280 [0.9985113, 0.9991142]
+D177/output.txt:256 reproduced no-P-support topbin P log gap: -0.0011727 [-0.0014898, -0.0008862]
+D177/output.txt:257 reproduced no-P-support topbin residual log D-P: -0.0016300 [-0.0036963, 0.0003770]
+D177/output.txt:258 reproduced no-P-support topbin residual ratio: 0.9983714 [0.9963105, 1.0003771]
+D177/output.txt:259 reproduced no-P-support topbin share P/D: 0.4184204 [0.2273829, 1.2013576]
+D177/output.txt:493 reproduced no-P-support topbin share P/D (%): 41.84% [22.74%, 120.14%]
+D177/output.txt:260 reproduced no-P-support prev minus cue log forecast: -0.0013647 [-0.0019523, -0.0007825]
+D177/output.txt:261 reproduced no-P-support prev minus cue share: 0.4869236 [0.2223769, 1.4435750]
+D177/output.txt:494 reproduced no-P-support prev minus cue share (%): 48.69% [22.24%, 144.36%]
+D177/output.txt:262 reproduced forecast gate no-P-support True cutoffs 0.30 and 0.20
+D177/output.txt:264 reproduced FORECAST no-strict-interior n 8663 within-poem end/penultimate, original donors
+D177/output.txt:265 reproduced no-strict-interior mean peak E P 0.3715235 0.2518997
+D177/output.txt:495 reproduced no-strict-interior mean peaks 37.15% 25.19%
+D177/output.txt:266 reproduced no-strict-interior actual final lift: 1.0018106 [1.0008147, 1.0027825]
+D177/output.txt:267 reproduced no-strict-interior actual penultimate lift: 1.0056074 [1.0047011, 1.0065436]
+D177/output.txt:268 reproduced no-strict-interior actual ratio: 0.9962244 [0.9949133, 0.9974837]
+D177/output.txt:269 reproduced no-strict-interior D observed log gap: -0.0037828 [-0.0050997, -0.0025195]
+D177/output.txt:270 reproduced no-strict-interior lag predicted ratio: 0.9999828 [0.9997786, 1.0001838]
+D177/output.txt:271 reproduced no-strict-interior lag P log gap: -0.0000172 [-0.0002214, 0.0001838]
+D177/output.txt:272 reproduced no-strict-interior lag residual log D-P: -0.0037655 [-0.0050805, -0.0024736]
+D177/output.txt:273 reproduced no-strict-interior lag residual ratio: 0.9962416 [0.9949324, 0.9975295]
+D177/output.txt:274 reproduced no-strict-interior lag share P/D: 0.0045568 [-0.0508228, 0.0625917]
+D177/output.txt:496 reproduced no-strict-interior lag share P/D (%): 0.46% [-5.08%, 6.26%]
+D177/output.txt:275 reproduced no-strict-interior prev predicted ratio: 0.9981513 [0.9976586, 0.9986388]
+D177/output.txt:276 reproduced no-strict-interior prev P log gap: -0.0018504 [-0.0023442, -0.0013621]
+D177/output.txt:277 reproduced no-strict-interior prev residual log D-P: -0.0019323 [-0.0032957, -0.0006250]
+D177/output.txt:278 reproduced no-strict-interior prev residual ratio: 0.9980695 [0.9967097, 0.9993752]
+D177/output.txt:279 reproduced no-strict-interior prev share P/D: 0.4891709 [0.3237751, 0.7630678]
+D177/output.txt:497 reproduced no-strict-interior prev share P/D (%): 48.92% [32.38%, 76.31%]
+D177/output.txt:280 reproduced no-strict-interior cue predicted ratio: 0.9998722 [0.9996030, 1.0001494]
+D177/output.txt:281 reproduced no-strict-interior cue P log gap: -0.0001278 [-0.0003971, 0.0001494]
+D177/output.txt:282 reproduced no-strict-interior cue residual log D-P: -0.0036549 [-0.0049457, -0.0023695]
+D177/output.txt:283 reproduced no-strict-interior cue residual ratio: 0.9963517 [0.9950665, 0.9976333]
+D177/output.txt:284 reproduced no-strict-interior cue share P/D: 0.0337867 [-0.0415984, 0.1179614]
+D177/output.txt:498 reproduced no-strict-interior cue share P/D (%): 3.38% [-4.16%, 11.80%]
+D177/output.txt:285 reproduced no-strict-interior topbin predicted ratio: 0.9986299 [0.9982831, 0.9989598]
+D177/output.txt:286 reproduced no-strict-interior topbin P log gap: -0.0013710 [-0.0017184, -0.0010407]
+D177/output.txt:287 reproduced no-strict-interior topbin residual log D-P: -0.0024117 [-0.0037452, -0.0011010]
+D177/output.txt:288 reproduced no-strict-interior topbin residual ratio: 0.9975912 [0.9962618, 0.9988997]
+D177/output.txt:289 reproduced no-strict-interior topbin share P/D: 0.3624403 [0.2447953, 0.5580317]
+D177/output.txt:499 reproduced no-strict-interior topbin share P/D (%): 36.24% [24.48%, 55.80%]
+D177/output.txt:290 reproduced no-strict-interior prev minus cue log forecast: -0.0017226 [-0.0022381, -0.0012349]
+D177/output.txt:291 reproduced no-strict-interior prev minus cue share: 0.4553842 [0.3013533, 0.7345286]
+D177/output.txt:500 reproduced no-strict-interior prev minus cue share (%): 45.54% [30.14%, 73.45%]
+D177/output.txt:292 reproduced forecast gate no-strict-interior True cutoffs 0.30 and 0.20
+D177/output.txt:293 reproduced D177 composition verdict all True unmatched-E True
+D177/output.txt:295 reproduced GATE panel links, native peaks, lags, cues and disjoint pairs PASS 8630 pairs; non-ties 8619 E higher 5282 P higher 3337 ties 11 E higher among non-ties 61.28%
+D177/output.txt:298 reproduced E/P peak0-peak1: 0.0915948 [0.0853720, 0.0977843]
+D177/output.txt:299 reproduced E/P mean peaks 0 1 and TV 0 1 0.3717553 0.2801605 0.0161527 0.0167182
+D177/output.txt:501 reproduced E/P mean peaks 37.18% 28.02%
+D177/output.txt:300 reproduced E/P lift 00: 1.0029077 [1.0023918, 1.0034240]
+D177/output.txt:301 reproduced E/P lift 01: 1.0052304 [1.0047875, 1.0056488]
+D177/output.txt:302 reproduced E/P lift 10: 1.0058031 [1.0053763, 1.0062284]
+D177/output.txt:303 reproduced E/P lift 11: 1.0058993 [1.0054476, 1.0063380]
+D177/output.txt:305 reproduced E/P observed ratio: 0.9970259 [0.9964028, 0.9976960]
+D177/output.txt:306 reproduced E/P G: -0.0029785 [-0.0036037, -0.0023067]
+D177/output.txt:307 reproduced E/P simple baseline changes0: -0.0028829 [-0.0035030, -0.0022527]
+D177/output.txt:308 reproduced E/P simple baseline changes1: -0.0006652 [-0.0012381, -0.0001124]
+D177/output.txt:309 reproduced E/P simple score base0: -0.0023133 [-0.0027431, -0.0018683]
+D177/output.txt:310 reproduced E/P simple score base1: -0.0000956 [-0.0005123, 0.0002790]
+D177/output.txt:311 reproduced E/P interaction: -0.0022177 [-0.0027390, -0.0016578]
+D177/output.txt:312 reproduced E/P B baseline: -0.0017741 [-0.0022941, -0.0012442]
+D177/output.txt:313 reproduced E/P S score change: -0.0012044 [-0.0015249, -0.0008824]
+D177/output.txt:314 reproduced E/P B-S = exchanged log gap: -0.0005696 [-0.0011538, 0.0000101]
+D177/output.txt:315 reproduced E/P exchanged ratio: 0.9994305 [0.9988469, 1.0000101]
+D177/output.txt:316 reproduced E/P shape: -0.0010389 [-0.0012071, -0.0008769]
+D177/output.txt:317 reproduced E/P labels: -0.0007352 [-0.0012247, -0.0002252]
+D177/output.txt:318 reproduced E/P shape-labels: -0.0003037 [-0.0008432, 0.0002177]
+D177/output.txt:319 reproduced E/P B/G: 0.5956246 [0.4980379, 0.6785620]
+D177/output.txt:502 reproduced E/P B/G (%): 59.56% [49.80%, 67.86%]
+D177/output.txt:320 reproduced E/P S/G: 0.4043754 [0.3214380, 0.5019621]
+D177/output.txt:503 reproduced E/P S/G (%): 40.44% [32.14%, 50.20%]
+D177/output.txt:321 reproduced E/P shape/G: 0.3488007 [0.2783627, 0.4438687]
+D177/output.txt:504 reproduced E/P shape/G (%): 34.88% [27.84%, 44.39%]
+D177/output.txt:322 reproduced E/P labels/G: 0.2468239 [0.0892470, 0.3556878]
+D177/output.txt:505 reproduced E/P labels/G (%): 24.68% [8.92%, 35.57%]
+D177/output.txt:326 reproduced E/P mechanism verdict: mixed/unresolved
+D177/output.txt:323 reproduced E/P B-S location shift -0.002 sensitivity 100.00%
+D177/output.txt:324 reproduced E/P B-S location shift +0.002 sensitivity 100.00%
+D177/output.txt:325 reproduced E/P sensitivity >=80% both ways True centered 95% [-0.0005842, 0.0005797]
+D177/output.txt:328 reproduced PREDECESSOR E/P pairs 8029 different Han immediately preceding, native baselines held fixed
+D177/output.txt:329 reproduced E/P pre-edit S: -0.0012501 [-0.0015853, -0.0009116]
+D177/output.txt:330 reproduced E/P swapped-prev S: 0.0008530 [0.0005360, 0.0011588]
+D177/output.txt:331 reproduced E/P previous contribution (S-Sswap)/2: -0.0010516 [-0.0012991, -0.0007859]
+D177/output.txt:332 reproduced E/P remainder (S+Sswap)/2: -0.0001985 [-0.0003879, -0.0000052]
+D177/output.txt:333 reproduced E/P negative predecessor contribution True
+Verifier wording check on 8029 edited pairs: post hoc, fixed original page baselines, same 2000 whole-pair draws; 95% conditional intervals, not additional votes.
+Verifier E/P before S: -0.0012501 [-0.0015853, -0.0009116] (plain named-column totals: -0.001250070150)
+Verifier E/P before full diagonal gap: -0.0031455 [-0.0038545, -0.0024184] (plain named-column totals: -0.003145494245)
+Verifier E/P before simple score on E: -0.0024245 [-0.0028780, -0.0019778] (plain named-column totals: -0.002424513619)
+Verifier E/P before simple score on P: -0.0000756 [-0.0004828, 0.0003456] (plain named-column totals: -0.000075626682)
+Verifier E/P after S: 0.0008530 [0.0005360, 0.0011588] (plain named-column totals: 0.000853049746)
+Verifier E/P after full diagonal gap: -0.0011287 [-0.0016914, -0.0005642] (plain named-column totals: -0.001128749355)
+Verifier E/P after simple score on E: 0.0014791 [0.0010687, 0.0018783] (plain named-column totals: 0.001479063948)
+Verifier E/P after simple score on P: 0.0002270 [-0.0001808, 0.0006291] (plain named-column totals: 0.000227035544)
+D177/output.txt:336 reproduced E/P-same-prev peak0-peak1: 0.0190258 [0.0058029, 0.0327272]
+D177/output.txt:337 reproduced E/P-same-prev mean peaks 0 1 and TV 0 1 0.2832528 0.2642270 0.0181508 0.0177731
+D177/output.txt:506 reproduced E/P-same-prev mean peaks 28.33% 26.42%
+D177/output.txt:338 reproduced E/P-same-prev lift 00: 1.0089193 [1.0070787, 1.0110020]
+D177/output.txt:339 reproduced E/P-same-prev lift 01: 1.0089101 [1.0071651, 1.0109175]
+D177/output.txt:340 reproduced E/P-same-prev lift 10: 1.0093103 [1.0073997, 1.0115326]
+D177/output.txt:341 reproduced E/P-same-prev lift 11: 1.0084084 [1.0067312, 1.0103103]
+D177/output.txt:343 reproduced E/P-same-prev observed ratio: 1.0005066 [0.9989850, 1.0021066]
+D177/output.txt:344 reproduced E/P-same-prev G: 0.0005065 [-0.0010155, 0.0021043]
+D177/output.txt:345 reproduced E/P-same-prev simple baseline changes0: -0.0003874 [-0.0018291, 0.0008125]
+D177/output.txt:346 reproduced E/P-same-prev simple baseline changes1: 0.0004974 [-0.0006255, 0.0016337]
+D177/output.txt:347 reproduced E/P-same-prev simple score base0: 0.0000091 [-0.0012396, 0.0012928]
+D177/output.txt:348 reproduced E/P-same-prev simple score base1: 0.0008939 [-0.0004981, 0.0023300]
+D177/output.txt:349 reproduced E/P-same-prev interaction: -0.0008848 [-0.0020497, 0.0001310]
+D177/output.txt:350 reproduced E/P-same-prev B baseline: 0.0000550 [-0.0010657, 0.0011126]
+D177/output.txt:351 reproduced E/P-same-prev S score change: 0.0004515 [-0.0007476, 0.0016722]
+D177/output.txt:352 reproduced E/P-same-prev B-S = exchanged log gap: -0.0003965 [-0.0021607, 0.0012454]
+D177/output.txt:353 reproduced E/P-same-prev exchanged ratio: 0.9996036 [0.9978416, 1.0012462]
+D177/output.txt:354 reproduced E/P-same-prev shape: -0.0004317 [-0.0008652, -0.0000529]
+D177/output.txt:355 reproduced E/P-same-prev labels: 0.0004866 [-0.0006351, 0.0015339]
+D177/output.txt:356 reproduced E/P-same-prev shape-labels: -0.0009183 [-0.0021582, 0.0003078]
+D177/output.txt:357 reproduced E/P-same-prev G unresolved; no shares
+D177/output.txt:360 reproduced E/P-diff-prev peak0-peak1: 0.0948088 [0.0881916, 0.1010760]
+D177/output.txt:361 reproduced E/P-diff-prev mean peaks 0 1 and TV 0 1 0.3756749 0.2808661 0.0160642 0.0166714
+D177/output.txt:507 reproduced E/P-diff-prev mean peaks 37.57% 28.09%
+D177/output.txt:362 reproduced E/P-diff-prev lift 00: 1.0026572 [1.0021272, 1.0032031]
+D177/output.txt:363 reproduced E/P-diff-prev lift 01: 1.0050769 [1.0046350, 1.0055457]
+D177/output.txt:364 reproduced E/P-diff-prev lift 10: 1.0056525 [1.0052187, 1.0061015]
+D177/output.txt:365 reproduced E/P-diff-prev lift 11: 1.0057915 [1.0053226, 1.0062788]
+D177/output.txt:367 reproduced E/P-diff-prev observed ratio: 0.9968838 [0.9962052, 0.9976166]
+D177/output.txt:368 reproduced E/P-diff-prev G: -0.0031211 [-0.0038020, -0.0023863]
+D177/output.txt:369 reproduced E/P-diff-prev simple baseline changes0: -0.0029829 [-0.0036247, -0.0023513]
+D177/output.txt:370 reproduced E/P-diff-prev simple baseline changes1: -0.0007107 [-0.0012876, -0.0001108]
+D177/output.txt:371 reproduced E/P-diff-prev simple score base0: -0.0024104 [-0.0028351, -0.0019636]
+D177/output.txt:372 reproduced E/P-diff-prev simple score base1: -0.0001382 [-0.0005428, 0.0002943]
+D177/output.txt:373 reproduced E/P-diff-prev interaction: -0.0022722 [-0.0028198, -0.0017370]
+D177/output.txt:374 reproduced E/P-diff-prev B baseline: -0.0018468 [-0.0024175, -0.0012913]
+D177/output.txt:375 reproduced E/P-diff-prev S score change: -0.0012743 [-0.0015941, -0.0009384]
+D177/output.txt:376 reproduced E/P-diff-prev B-S = exchanged log gap: -0.0005725 [-0.0011635, 0.0000051]
+D177/output.txt:377 reproduced E/P-diff-prev exchanged ratio: 0.9994277 [0.9988371, 1.0000051]
+D177/output.txt:378 reproduced E/P-diff-prev shape: -0.0010637 [-0.0012441, -0.0008912]
+D177/output.txt:379 reproduced E/P-diff-prev labels: -0.0007830 [-0.0013081, -0.0002543]
+D177/output.txt:380 reproduced E/P-diff-prev shape-labels: -0.0002807 [-0.0008238, 0.0002865]
+D177/output.txt:381 reproduced E/P-diff-prev B/G: 0.5917130 [0.4991658, 0.6765286]
+D177/output.txt:508 reproduced E/P-diff-prev B/G (%): 59.17% [49.92%, 67.65%]
+D177/output.txt:382 reproduced E/P-diff-prev S/G: 0.4082870 [0.3234714, 0.5008342]
+D177/output.txt:509 reproduced E/P-diff-prev S/G (%): 40.83% [32.35%, 50.08%]
+D177/output.txt:383 reproduced E/P-diff-prev shape/G: 0.3408237 [0.2699161, 0.4387943]
+D177/output.txt:510 reproduced E/P-diff-prev shape/G (%): 34.08% [26.99%, 43.88%]
+D177/output.txt:384 reproduced E/P-diff-prev labels/G: 0.2508893 [0.0991283, 0.3646032]
+D177/output.txt:511 reproduced E/P-diff-prev labels/G (%): 25.09% [9.91%, 36.46%]
+D177/output.txt:387 reproduced H/L peak0-peak1: 0.2226316 [0.2184701, 0.2267416]
+D177/output.txt:388 reproduced H/L mean peaks 0 1 and TV 0 1 0.4373116 0.2146800 0.0153925 0.0174373
+D177/output.txt:512 reproduced H/L mean peaks 43.73% 21.47%
+D177/output.txt:389 reproduced H/L lift 00: 1.0022914 [1.0017199, 1.0028966]
+D177/output.txt:390 reproduced H/L lift 01: 1.0046888 [1.0042325, 1.0051769]
+D177/output.txt:391 reproduced H/L lift 10: 1.0062953 [1.0059215, 1.0066757]
+D177/output.txt:392 reproduced H/L lift 11: 1.0064325 [1.0060213, 1.0068499]
+D177/output.txt:394 reproduced H/L observed ratio: 0.9958854 [0.9952057, 0.9965712]
+D177/output.txt:395 reproduced H/L G: -0.0041231 [-0.0048058, -0.0034347]
+D177/output.txt:396 reproduced H/L simple baseline changes0: -0.0039867 [-0.0046039, -0.0033488]
+D177/output.txt:397 reproduced H/L simple baseline changes1: -0.0017340 [-0.0022679, -0.0011633]
+D177/output.txt:398 reproduced H/L simple score base0: -0.0023891 [-0.0028608, -0.0019321]
+D177/output.txt:399 reproduced H/L simple score base1: -0.0001364 [-0.0004869, 0.0002105]
+D177/output.txt:400 reproduced H/L interaction: -0.0022527 [-0.0027650, -0.0017156]
+D177/output.txt:401 reproduced H/L B baseline: -0.0028604 [-0.0033814, -0.0023080]
+D177/output.txt:402 reproduced H/L S score change: -0.0012627 [-0.0015850, -0.0009521]
+D177/output.txt:403 reproduced H/L B-S = exchanged log gap: -0.0015977 [-0.0021443, -0.0010323]
+D177/output.txt:404 reproduced H/L exchanged ratio: 0.9984036 [0.9978580, 0.9989682]
+D177/output.txt:405 reproduced H/L shape: -0.0025637 [-0.0027261, -0.0024048]
+D177/output.txt:406 reproduced H/L labels: -0.0002967 [-0.0008034, 0.0002387]
+D177/output.txt:407 reproduced H/L shape-labels: -0.0022670 [-0.0028338, -0.0017412]
+D177/output.txt:408 reproduced H/L B/G: 0.6937453 [0.6337424, 0.7548296]
+D177/output.txt:513 reproduced H/L B/G (%): 69.37% [63.37%, 75.48%]
+D177/output.txt:409 reproduced H/L S/G: 0.3062547 [0.2451704, 0.3662576]
+D177/output.txt:514 reproduced H/L S/G (%): 30.63% [24.52%, 36.63%]
+D177/output.txt:410 reproduced H/L shape/G: 0.6217853 [0.5324299, 0.7446796]
+D177/output.txt:515 reproduced H/L shape/G (%): 62.18% [53.24%, 74.47%]
+D177/output.txt:411 reproduced H/L labels/G: 0.0719600 [-0.0682719, 0.1722744]
+D177/output.txt:516 reproduced H/L labels/G (%): 7.20% [-6.83%, 17.23%]
+D177/output.txt:415 reproduced H/L mechanism verdict: baseline, specifically shape
+D177/output.txt:412 reproduced H/L B-S location shift -0.002 sensitivity 100.00%
+D177/output.txt:413 reproduced H/L B-S location shift +0.002 sensitivity 100.00%
+D177/output.txt:414 reproduced H/L sensitivity >=80% both ways True centered 95% [-0.0005466, 0.0005653]
+D177/output.txt:417 reproduced PREDECESSOR H/L pairs 8029 different Han immediately preceding, native baselines held fixed
+D177/output.txt:418 reproduced H/L pre-edit S: -0.0013625 [-0.0016929, -0.0010143]
+D177/output.txt:419 reproduced H/L swapped-prev S: 0.0013679 [0.0010689, 0.0016867]
+D177/output.txt:420 reproduced H/L previous contribution (S-Sswap)/2: -0.0013652 [-0.0016325, -0.0010985]
+D177/output.txt:421 reproduced H/L remainder (S+Sswap)/2: 0.0000027 [-0.0002008, 0.0002102]
+D177/output.txt:422 reproduced H/L negative predecessor contribution True
+D177/output.txt:425 reproduced H/L-topgap>=0.20 peak0-peak1: 0.4117139 [0.4064566, 0.4171801]
+D177/output.txt:426 reproduced H/L-topgap>=0.20 mean peaks 0 1 and TV 0 1 0.6271223 0.2154084 0.0119603 0.0167128
+D177/output.txt:517 reproduced H/L-topgap>=0.20 mean peaks 62.71% 21.54%
+D177/output.txt:427 reproduced H/L-topgap>=0.20 lift 00: 0.9986656 [0.9978543, 0.9994470]
+D177/output.txt:428 reproduced H/L-topgap>=0.20 lift 01: 1.0019309 [1.0011701, 1.0026728]
+D177/output.txt:429 reproduced H/L-topgap>=0.20 lift 10: 1.0055655 [1.0050706, 1.0060600]
+D177/output.txt:430 reproduced H/L-topgap>=0.20 lift 11: 1.0065414 [1.0059544, 1.0071481]
+D177/output.txt:432 reproduced H/L-topgap>=0.20 observed ratio: 0.9921753 [0.9911597, 0.9931332]
+D177/output.txt:433 reproduced H/L-topgap>=0.20 G: -0.0078554 [-0.0088796, -0.0068905]
+D177/output.txt:434 reproduced H/L-topgap>=0.20 simple baseline changes0: -0.0068854 [-0.0077820, -0.0060054]
+D177/output.txt:435 reproduced H/L-topgap>=0.20 simple baseline changes1: -0.0045911 [-0.0055259, -0.0037167]
+D177/output.txt:436 reproduced H/L-topgap>=0.20 simple score base0: -0.0032643 [-0.0039526, -0.0025780]
+D177/output.txt:437 reproduced H/L-topgap>=0.20 simple score base1: -0.0009700 [-0.0015255, -0.0004386]
+D177/output.txt:438 reproduced H/L-topgap>=0.20 interaction: -0.0022943 [-0.0031140, -0.0014409]
+D177/output.txt:439 reproduced H/L-topgap>=0.20 B baseline: -0.0057383 [-0.0065880, -0.0049441]
+D177/output.txt:440 reproduced H/L-topgap>=0.20 S score change: -0.0021172 [-0.0025922, -0.0016565]
+D177/output.txt:441 reproduced H/L-topgap>=0.20 B-S = exchanged log gap: -0.0036211 [-0.0044627, -0.0027824]
+D177/output.txt:442 reproduced H/L-topgap>=0.20 exchanged ratio: 0.9963854 [0.9955473, 0.9972215]
+D177/output.txt:443 reproduced H/L-topgap>=0.20 shape: -0.0045300 [-0.0048441, -0.0042492]
+D177/output.txt:444 reproduced H/L-topgap>=0.20 labels: -0.0012083 [-0.0020189, -0.0004383]
+D177/output.txt:445 reproduced H/L-topgap>=0.20 shape-labels: -0.0033217 [-0.0042122, -0.0024483]
+D177/output.txt:446 reproduced H/L-topgap>=0.20 B/G: 0.7304848 [0.6840401, 0.7794261]
+D177/output.txt:518 reproduced H/L-topgap>=0.20 B/G (%): 73.05% [68.40%, 77.94%]
+D177/output.txt:447 reproduced H/L-topgap>=0.20 S/G: 0.2695152 [0.2205739, 0.3159599]
+D177/output.txt:519 reproduced H/L-topgap>=0.20 S/G (%): 26.95% [22.06%, 31.60%]
+D177/output.txt:448 reproduced H/L-topgap>=0.20 shape/G: 0.5766705 [0.5104402, 0.6613445]
+D177/output.txt:520 reproduced H/L-topgap>=0.20 shape/G (%): 57.67% [51.04%, 66.13%]
+D177/output.txt:449 reproduced H/L-topgap>=0.20 labels/G: 0.1538143 [0.0599769, 0.2315760]
+D177/output.txt:521 reproduced H/L-topgap>=0.20 labels/G (%): 15.38% [6.00%, 23.16%]
+D177/output.txt:451 reproduced D177 matched mechanism: E/P mixed/unresolved ; H/L baseline, specifically shape ; E-P peak positive True ; general peaked-end account supported False
+D177/output.txt:524 reproduced paired influence SE 0.000285800 approximate 95% normal [-0.001129801, -0.000009466]
+D177/output.txt:525 reproduced E/P B-S seed 17706 whole-pair 40000 resamples: -0.000569634 [-0.001128433, -0.000009807]
+Exact point/interval rows including percentage conversions 291 all reproduced lines 358
+STATS PASS
+Total saved floating-point cells rechecked 625056 worst absolute difference 1.3895135042574225e-15 tolerance 1e-10
+Identity error in the worker is specific to its unnormalized-mass path (source line 90); independent replay uses normalized ratios. It need not have identical roundoff.
+Final weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 subject PREREG sha256 6c99017bdea0a8dbba3f43ff9cb89446c763f77bbec2b8a95f6d52d6c24a3f0c review PREREG sha256 055ae2aea07832a943ec23a3377614c3d662a75fab00439134a360b92cd1bc92
+D177-v receipts complete

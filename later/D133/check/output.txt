@@ -1,0 +1,170 @@
+D133-v independent verification | 2026-12-27 | D85 follow-up | fresh same-model check
+fa5dfbd783ce128c85ab188e5e9114afc20f51f28de83cfb41d455e6751e76df  PREREG.md
+51c29561693e79c82c67cc917eab9aa2299848497d0cb8b1c75bd50bd3b07b72  read1.txt
+c78a44b02d88aaac40a456f3750d12760b404019fd365e8a5811da2c7f54ad80  read2.txt
+7900d08d0c39b9915f558134bfd402e0cf545fd83d3bbc077b7d059280b1b5f3  read3.txt
+fb66cc72fc1b63e8b56dcf2a4fe1f0416a00730d0de682b9db9e4a4666d8e721  read4.txt
+cb6833ff7244d4fad35d37779e5ffbbe507e34e533d6122b81e0f10ba353bf77  ../20261227-burn-D133/PREREG.md
+cace482567ef3087b273c94c7cdc734ca45952f1bcb07ce57a1f5edc2da26546  ../20261227-burn-D133/sheet.txt
+d325f638de6c0fd8bad9736dc8de1a33ea93fc1ac06dd60248e1681f95d228ea  ../20261227-burn-D133/RUBRIC.txt
+5563ce4b5f935b0c4fd8659f2644e4416a55f7a5479e2817d4a016bae25dba02  ../20261227-burn-D133/key.tsv
+7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90  ~/Projects/daughter-eim1/weights/daughter-eim1/model.safetensors
+model.safetensors SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Stock forward + torch.multinomial 2.16.0+cpu torch.float64 CPU threads 1 T=0.85 id 1 masked
+ritual seed 20261227: 80 stock draws exact
+retained records checked 96 seconds 16.17
+retained records checked 192 seconds 31.38
+retained records checked 288 seconds 46.66
+retained records checked 384 seconds 61.87
+retained records checked 480 seconds 77.0
+stored source draws exact 300315 fork draws exact incl m=0 480000 by duration {0: 122880, 8: 65280, 32: 76800, 64: 92160, 128: 122880}
+Replay unsaved screen and rejection records: fast stock proposals, independent causal replay of each draw 557
+checked additional records 32 seconds 83.58
+checked additional records 160 seconds 98.84
+checked additional records 288 seconds 113.91
+checked additional records 416 seconds 129.03
+checked additional records 544 seconds 143.17
+unsaved draws exact 341252 screened 720 alarms 245 matched 240 donors 317 rejected 77
+Total checked source + branch draws including shared text and unused lookahead 1121567 mismatches 0; stock generate seed 13327001 640 exact
+model.safetensors SHA256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+REPLAY PASS seconds 144.58
+Lock verified sealed.sha256 3a0a36f6d93fe7abe1d1c47b62654d305655856357f3611d892f03f214bc22d2
+Lock verified locked.sha256 be923707e34dd61d547d2b5a13da89c033b54fe1fac1d2846075ee471a46fb0a
+Archive verified: only percent escape + analyzer digest changed. Earlier lock 4316999cc8378c76915f9c4de74102942fe8f618f2bb18600420828e9db0eeb3
+Original output SHA256 49bcf6c9d6963fa600420f1fd9ecd677f90da56d949db8bab8ef5cc3b0cb166b table fcb98e600486245ca58005a8f1d212c3c7b82d43f10986492601ac9afc5ab6ad
+brief.md numeric mentions 163 distinct 86 fractions 32 missing []
+index_line.txt numeric mentions 16 distinct 8 fractions 6 missing []
+followups.json numeric mentions 10 distinct 7 fractions 2 missing []
+Author gate: seed 13327001 cache vs stock rows 158 including cuts 43 max error 7.771561172376096e-16
+Sampler: bare ~, 0.85, first alarm drawn through 640, screened 720 alarms 245 kept 240 controls 240 attempts 317 rejected 77 FIFO matching PASS
+Echo boundaries: 4-gram, overlap yes, lags 1/32 yes, 33 no. 64-endpoint rolling blocks with >=32; old needs >=2 anchor echoes. Both copies inside 128 on reset.
+Long-pause replacement 13327072 anchor '。\n月兒' qualifying echoes common to trigger block [] common to ANY pre-fork echo []
+Example 13327072 verified: 。⏎月兒 -> runs of ⏎一年。
+Long-pause replacement 13327126 anchor '。我也唱' qualifying echoes common to trigger block [] common to ANY pre-fork echo []
+Long-pause replacement 13327543 anchor '嗎？我還' qualifying echoes common to trigger block [] common to ANY pre-fork echo []
+Source files checked: 5 cohorts; 4800 outcomes; 201600 cells; mismatches 0
+Trigger ties 87 distinct case anchors 134
+All printed phase, release, visibility, original-survival and joint stratum rows matched 290
+Table pause | original | old | replacement | any | clock any: 0 240 142 15 157 157
+Case clock -> pause visible 240/240 -> 240/240; visit 228/240 -> 228/240; old 142/240 -> 142/240; replacement 15/240 -> 15/240; any 157/240 -> 157/240; family 150/240 -> 150/240; linked 163/240 -> 163/240; late 125/240 -> 125/240; wrong 9/240 -> 9/240; novel 0/240 -> 0/240
+Late echo 0.51068 -> 0.51068
+Any prevented 0 caused 0 continuous rescue n/a reduction pp 0.00
+Table pause | original | old | replacement | any | clock any: 8 240 104 8 112 153
+Case clock -> pause visible 240/240 -> 240/240; visit 222/240 -> 201/240; old 137/240 -> 104/240; replacement 16/240 -> 8/240; any 153/240 -> 112/240; family 147/240 -> 100/240; linked 160/240 -> 117/240; late 126/240 -> 87/240; wrong 9/240 -> 7/240; novel 1/240 -> 2/240
+Late echo 0.51133 -> 0.40072
+Any prevented 58 caused 17 continuous rescue 33/58 reduction pp 17.08
+Trigger distance 0 15 clock -> pause 44/65 27/65
+Trigger distance 16 31 clock -> pause 35/60 28/60
+Trigger distance 32 47 clock -> pause 36/60 26/60
+Trigger distance 48 64 clock -> pause 38/55 31/55
+Table pause | original | old | replacement | any | clock any: 32 240 40 4 44 152
+Case clock -> pause visible 240/240 -> 240/240; visit 209/240 -> 137/240; old 137/240 -> 40/240; replacement 15/240 -> 4/240; any 152/240 -> 44/240; family 143/240 -> 41/240; linked 158/240 -> 44/240; late 122/240 -> 31/240; wrong 10/240 -> 4/240; novel 3/240 -> 1/240
+Late echo 0.49948 -> 0.23490
+Any prevented 112 caused 4 continuous rescue 36/112 reduction pp 45.00
+Table pause | original | old | replacement | any | clock any: 64 222 11 6 17 148
+Case clock -> pause visible 239/240 -> 223/240; visit 199/240 -> 46/240; old 128/240 -> 11/240; replacement 20/240 -> 6/240; any 148/240 -> 17/240; family 136/240 -> 10/240; linked 153/240 -> 17/240; late 113/240 -> 14/240; wrong 10/240 -> 2/240; novel 4/240 -> 4/240
+Late echo 0.48151 -> 0.14160
+Any prevented 132 caused 1 continuous rescue 7/132 reduction pp 54.58
+64 actual visibility False any 1/17
+64 actual visibility True any 16/223
+Table pause | original | old | replacement | any | clock any: 128 0 0 3 3 139
+Case clock -> pause visible 212/240 -> 5/240; visit 181/240 -> 12/240; old 115/240 -> 0/240; replacement 24/240 -> 3/240; any 139/240 -> 3/240; family 116/240 -> 0/240; linked 145/240 -> 3/240; late 112/240 -> 3/240; wrong 9/240 -> 0/240; novel 8/240 -> 3/240
+Late echo 0.44870 -> 0.10365
+Any prevented 138 caused 2 continuous rescue 0/138 reduction pp 56.67
+Controls matched first passage age, no prior alarm, <16 echoes. 128 clock -> pause any 30/240 -> 9/240
+One-sided zero-event 95% upper bound 1.24% if iid
+80% normal power scale with paired discordance 0.40 and independent binary arms worst variance 0.114 0.222
+95% intervals, 6000 draws, original random indices with independent computation (direct row means)
+case m=8 pause-clock old -0.13750 [-0.20417, -0.07083]
+case m=8 pause-clock replacement -0.03333 [-0.06667, -0.00417]
+case m=8 pause-clock any -0.17083 [-0.23750, -0.10417]
+case m=8 pause-clock lateR -0.11061 [-0.14851, -0.07337]
+case m=32 pause-clock old -0.40417 [-0.46667, -0.33750]
+case m=32 pause-clock replacement -0.04583 [-0.07917, -0.01250]
+case m=32 pause-clock any -0.45000 [-0.51667, -0.38333]
+case m=32 pause-clock lateR -0.26458 [-0.30625, -0.22545]
+case m=64 pause-clock old -0.48750 [-0.55000, -0.42500]
+case m=64 pause-clock replacement -0.05833 [-0.10000, -0.02083]
+case m=64 pause-clock any -0.54583 [-0.60833, -0.47917]
+case m=64 pause-clock lateR -0.33991 [-0.37976, -0.30247]
+case m=128 pause-clock old -0.47917 [-0.54167, -0.41667]
+case m=128 pause-clock replacement -0.08750 [-0.12917, -0.05000]
+case m=128 pause-clock any -0.56667 [-0.62917, -0.50417]
+case m=128 pause-clock lateR -0.34505 [-0.38561, -0.30475]
+did m=128 any -0.47917 [-0.55417, -0.40417]
+Checked paired intervals 112
+Original indices A B C True True True SUPPORTED 3/3
+Independent resampling A B C True True True SUPPORTED 3/3
+A old, B any/old/lateR, C any/replacement/did: -0.47917 [-0.54583, -0.41667] -0.17083 [-0.23750, -0.10417] -0.13750 [-0.20417, -0.07500] -0.11061 [-0.14876, -0.07389] -0.56667 [-0.63333, -0.50000] -0.08750 [-0.12917, -0.05000] -0.47917 [-0.55417, -0.40417]
+Sheet and key regenerated exactly: 480 singleton seeds in 20 balanced blocks; 32 raw characters each at restored draws 65–96; original marks -> locked ratings PASS
+Independent-group sensitivity and arm comparisons: author
+case 0 ready=8/80 stuck=40/80 broken=43/80 guessT=17/80 mean 0.56250
+case 8 ready=11/80 stuck=23/80 broken=25/80 guessT=33/80 mean 0.82500
+case 128 ready=17/80 stuck=2/80 broken=4/80 guessT=63/80 mean 1.16250
+case balanced accuracy 0.69375 correct U/T 63 96
+case half 1 intact mean 0.80833
+case half 2 intact mean 0.89167
+read case 8-0 ready +0.03750 [-0.06250, +0.13750]
+read case 8-0 stuck -0.21250 [-0.36250, -0.06250]
+read case 8-0 broken -0.22500 [-0.37500, -0.07500]
+read case 8-0 score +0.26250 [+0.06250, +0.46250]
+read case 128-0 ready +0.11250 [+0.00000, +0.22500]
+read case 128-0 stuck -0.47500 [-0.58750, -0.36250]
+read case 128-0 broken -0.48750 [-0.60000, -0.36250]
+read case 128-0 score +0.60000 [+0.41250, +0.77500]
+control 0 ready=11/60 stuck=4/60 broken=6/60 guessT=48/60 mean 1.08333
+control 8 ready=4/60 stuck=0/60 broken=3/60 guessT=53/60 mean 1.01667
+control 128 ready=12/60 stuck=0/60 broken=1/60 guessT=45/60 mean 1.18333
+control -1 ready=0/60 stuck=0/60 broken=60/60 guessT=58/60 mean 0.00000
+control balanced accuracy 0.50833 correct U/T 12 98
+control half 1 intact mean 1.05556
+control half 2 intact mean 1.13333
+read control 8-0 ready -0.11667 [-0.23333, +0.00000]
+read control 8-0 stuck -0.06667 [-0.13333, -0.01667]
+read control 8-0 broken -0.05000 [-0.15000, +0.03333]
+read control 8-0 score -0.06667 [-0.21667, +0.08333]
+read control 128-0 ready +0.01667 [-0.11667, +0.15000]
+read control 128-0 stuck -0.06667 [-0.13333, -0.01667]
+read control 128-0 broken -0.08333 [-0.16667, +0.00000]
+read control 128-0 score +0.10000 [-0.06667, +0.26667]
+intact control0 - shuffled mean +1.08333 [+0.95000, +1.21667]
+Disruption gate (>=0.40 and CI lower >0) True
+Independent-group sensitivity and arm comparisons: verifier
+case 0 ready=3/80 stuck=40/80 broken=46/80 guessT=22/80 mean 0.46250
+case 8 ready=7/80 stuck=20/80 broken=29/80 guessT=36/80 mean 0.72500
+case 128 ready=11/80 stuck=2/80 broken=9/80 guessT=71/80 mean 1.02500
+case balanced accuracy 0.69687 correct U/T 58 107
+case half 1 intact mean 0.72500
+case half 2 intact mean 0.75000
+read case 8-0 ready +0.05000 [-0.02500, +0.12500]
+read case 8-0 stuck -0.25000 [-0.40000, -0.10000]
+read case 8-0 broken -0.21250 [-0.36250, -0.06250]
+read case 8-0 score +0.26250 [+0.07500, +0.45000]
+read case 128-0 ready +0.10000 [+0.01250, +0.18750]
+read case 128-0 stuck -0.47500 [-0.58750, -0.36250]
+read case 128-0 broken -0.46250 [-0.58750, -0.33750]
+read case 128-0 score +0.56250 [+0.38750, +0.72500]
+control 0 ready=6/60 stuck=4/60 broken=7/60 guessT=50/60 mean 0.98333
+control 8 ready=3/60 stuck=0/60 broken=5/60 guessT=56/60 mean 0.96667
+control 128 ready=7/60 stuck=1/60 broken=5/60 guessT=52/60 mean 1.03333
+control -1 ready=0/60 stuck=0/60 broken=60/60 guessT=2/60 mean 0.00000
+control balanced accuracy 0.53333 correct U/T 10 108
+control half 1 intact mean 0.96667
+control half 2 intact mean 1.02222
+read control 8-0 ready -0.05000 [-0.15000, +0.05000]
+read control 8-0 stuck -0.06667 [-0.13333, -0.01667]
+read control 8-0 broken -0.03333 [-0.15000, +0.08333]
+read control 8-0 score -0.01667 [-0.16667, +0.13333]
+read control 128-0 ready +0.01667 [-0.10000, +0.13333]
+read control 128-0 stuck -0.05000 [-0.11667, +0.01667]
+read control 128-0 broken -0.03333 [-0.13333, +0.08333]
+read control 128-0 score +0.05000 [-0.11667, +0.21667]
+intact control0 - shuffled mean +0.98333 [+0.86667, +1.10000]
+Disruption gate (>=0.40 and CI lower >0) True
+Concordance sheet grade 424/480 kappa 0.80667
+Concordance sheet ready 452/480 kappa 0.68988
+Concordance sheet stuck 472/480 kappa 0.93147
+Concordance case grade 207/240 kappa 0.77268
+Concordance case ready 225/240 kappa 0.70414
+Concordance case stuck 235/240 kappa 0.94648
+All main gates and cross-checks PASS. Readers knew the question, same model; grades locked before opening labels. Not evidence of whole-poem quality.

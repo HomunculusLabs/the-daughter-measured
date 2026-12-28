@@ -1,0 +1,355 @@
+D158 pre {'weights': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'PREREG': '5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4', 'generate': '3cdbb37700f93aeff9134c289c06e9dc48774fcbbc21ed3a34a46420d7e39a33'}
+CPU threads 1 nice 15 torch 2.16.0+cpu dtype torch.float64
+Premise D47-repl.cut1 (NOT the later redo) archived stock sha256 bc490048a2c79ea3882c1e703c98c625e1303dae2ef8b824f83b50f1c43f9ae6 seeds 847310001 .. 847322000
+cut1 natural stock generate spot check 4/4 [0, 601, 6200, 11999]
+cut1 drop-first-nonempty 0 eligible 24986 mixed 4002 weight 2818.3893 I 39.35% O 44.01% diff -4.66 pp RR 0.8941
+cut1 drop-first-nonempty 1 eligible 18307 mixed 2666 weight 1782.7357 I 39.01% O 43.19% diff -4.18 pp RR 0.9032
+cut1 log + independently parsed archive: PASS vs task 0.8941 0.9032
+D47 images 51 月花春青日白風天輕晚夜枝雨落冬梨秋葉水雪光紅流朵吹雲空星霜舟冷山飛寒夏塵依荷桃香淚蝶漢潮樹煙草木橋江滴 persons 4 我你妳君 other words 321
+fresh source poems 4096 seeds 1582700001 .. 1582704096 stock starter ~ steps 80 temperature 0.85 id 1 masked; intervention RNG 15827027 cap 40 incl draw one
+planning (no clustering, neutral pairing) n=18000 simultaneous 80% MDE 1.7053 pp
+incremental writer stock forward max abs 2.3315e-15 stock generate agreement 5/5
+sources 128 elapsed 2.99
+sources 1024 elapsed 11.61
+sources 2048 elapsed 20.50
+sources 3072 elapsed 29.50
+sources 4096 elapsed 39.02
+fresh starts including any final ~ 19069 elapsed 39.07
+through mark position 0 prefixes 4096 elapsed 48.50
+through mark position 5 prefixes 4734 elapsed 50.29
+through mark position 10 prefixes 5827 elapsed 54.76
+through mark position 15 prefixes 6863 elapsed 60.18
+through mark position 20 prefixes 7854 elapsed 66.16
+through mark position 25 prefixes 8862 elapsed 74.06
+through mark position 30 prefixes 9824 elapsed 82.49
+through mark position 35 prefixes 10773 elapsed 92.59
+through mark position 40 prefixes 11746 elapsed 105.76
+through mark position 45 prefixes 12676 elapsed 120.07
+through mark position 50 prefixes 13616 elapsed 133.05
+through mark position 55 prefixes 14526 elapsed 147.16
+through mark position 60 prefixes 15444 elapsed 162.16
+through mark position 65 prefixes 16348 elapsed 180.48
+through mark position 70 prefixes 17267 elapsed 197.18
+through mark position 75 prefixes 18177 elapsed 215.33
+through mark position 80 prefixes 19069 elapsed 231.35
+stock path replay, prefixes 16 4 arms, score checks 460 max abs 8.88178e-16
+poem.txt stock seed 20261227 sha256 a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732
+generation PASS elapsed 233.18 s post {'weights': '7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90', 'PREREG': '5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4', 'generate': '3cdbb37700f93aeff9134c289c06e9dc48774fcbbc21ed3a34a46420d7e39a33'}
+D158 analysis CPU threads 1 nice 15 analyze.py sha256 8e52d2e3dfe26076c31bac6a1c9837c6f3e1414c33198d7f9ac6bef80ff65d85
+verified local receipt {'generation.log': 'f0f873d51068751dcb3bfea57e3cab76be6880970d82b95d101fedd5ab839240', 'poems.jsonl.gz': '093f4b0db54d1d091bdd805215e424122c9ce3e0c03f02d0fcf0bb330c615f62', 'trials.jsonl.gz': '033446216dc72d625ff64be91f16bafc6025c8c72323498f7c4d825eb9859edf', 'poem.txt': 'a8131d31b2ecaa52ff8c22a908755fc4d7dbf81701e813b5f4720d4669116732'}
+Primary family: 3 predictions, paired cluster percentile 98.333% intervals (Bonferroni), bootstrap whole source poems 2000 seed 15827200
+Hand checks PASS: empty units, spaces, ~, person both clauses, cap before/inside, late/stop hazards, zero room.
+Prefix accounting PASS: all ~ in stock source, each once, 19069 starts per arm; 76276 trials total; 14973 internal; 179 at last source position.
+Per-prefix split: O sorted by local probability; 1 fair allocation per adjacent pair; independent terminal coin if odd; A/B disjoint tested.
+draws I unique 51 top 月:6069 花:1939 風:1799 春:1185 雨:887 枝:825 輕:799 梨:720 青:422 冬:378
+draws O unique 303 top 愛:1496 一:1491 來:1105 聲:767 歲:745 聽:719 知:668 明:513 年:485 衣:462
+draws A unique 303 top 愛:1536 一:1518 來:1106 聲:791 聽:765 歲:700 知:648 年:504 衣:481 明:472
+draws B unique 300 top 一:1477 愛:1435 來:1099 聲:756 聽:736 歲:685 知:680 明:534 年:493 衣:488
+
+GROUP all all-trial denominators per arm 19069
+PRIMARY total I 33.903% O 36.032% I-O pp -2.129 [-2.923, -1.307] negative RR 0.9409 bootstrap SE 0.334 pp estimated 80% MDE 1.080 pp
+PLACEBO total A 35.733% B 36.200% A-B pp -0.467 [-1.250, +0.317] undecided difference-in-differences -1.662 [-2.791, -0.482] negative
+PRIMARY openRB I 29.075% O 30.404% I-O pp -1.329 [-1.563, -1.108] negative RR 0.9563 bootstrap SE 0.095 pp estimated 80% MDE 0.308 pp
+PLACEBO openRB A 30.461% B 30.510% A-B pp -0.049 [-0.272, +0.201] undecided difference-in-differences -1.281 [-1.601, -0.951] negative
+PRIMARY forced4open I 33.303% O 32.959% I-O pp +0.345 [+0.159, +0.523] positive RR 1.0105 bootstrap SE 0.076 pp estimated 80% MDE 0.247 pp
+PLACEBO forced4open A 32.852% B 32.947% A-B pp -0.095 [-0.287, +0.089] undecided difference-in-differences +0.439 [+0.176, +0.703] positive
+Registered verdict PARTIAL 2/3 reversed 1 placebo flags none
+Exact ledger: n total openAll lateAll tailAll reach finished ended capBefore capInside capHit unknown firstP firstPtotal firstPended firstPcap finFirstP elig eligHit finHit firstN secondN personCount
+I 19069 6465 4325 2140 18 15335 15328 3726 8 7 1 14 1316 568 376 0 940 14388 5896 6464 54009 48979 8176
+I recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6115 14665 1307 231 14206 5884 13359 5377
+O 19069 6871 4311 2560 35 14568 14553 4480 21 15 3 33 4602 1940 1384 4 3214 11339 4929 6868 59569 48214 8695
+O recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6442 13884 1388 203 13417 6239 10525 4512
+A 19069 6814 4301 2513 32 14493 14481 4540 36 12 4 44 4582 1806 1458 8 3116 11365 5007 6810 59785 47807 8658
+A recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6401 13802 1404 223 13356 6178 10549 4581
+B 19069 6903 4330 2573 44 14576 14562 4473 20 14 3 31 4570 1932 1385 6 3179 11383 4969 6900 59357 48401 8777
+B recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 6490 13895 1383 224 13429 6266 10560 4544
+I vs O, descriptive: rates in %, differences in pp and 95% pointwise intervals
+total                       33.903   36.032 -2.129 [-2.785, -1.502]
+openAll                     22.681   22.607 +0.073 [-0.369, +0.498]
+lateAll                     11.222   13.425 -2.203 [-2.802, -1.615]
+tailAll                      0.094    0.184 -0.089 [-0.158, -0.016]
+reach                       80.418   76.396 +4.022 [+3.410, +4.640]
+ended                       19.540   23.494 -3.954 [-4.578, -3.334]
+capBefore                    0.042    0.110 -0.068 [-0.125, -0.016]
+capInside                    0.037    0.079 -0.042 [-0.089, +0.000]
+capHit                       0.005    0.016 -0.010 [-0.032, +0.006]
+unknown                      0.073    0.173 -0.100 [-0.171, -0.032]
+upper                       33.977   36.205 -2.229 [-2.890, -1.593]
+finished                    80.382   76.318 +4.064 [+3.449, +4.693]
+firstP                       6.901   24.133 -17.232 [-17.865, -16.583]
+firstPtotal                  2.979   10.174 -7.195 [-7.642, -6.753]
+elig                        75.452   59.463 +15.989 [+15.189, +16.731]
+eligHit                     30.919   25.848 +5.071 [+4.338, +5.769]
+openDraw                    28.203   29.592 -1.389 [-1.942, -0.835]
+openRB                      29.075   30.404 -1.329 [-1.514, -1.146]
+anyGivenReach               42.158   47.165 -5.007 [-5.785, -4.195]
+laterGivenStartNoP          19.437   24.959 -5.522 [-6.523, -4.498]
+hitGivenFinish              42.171   47.193 -5.022 [-5.802, -4.215]
+hitGivenEligible            40.979   43.469 -2.491 [-3.399, -1.580]
+hitGivenFinishAlready       60.426   60.330 +0.096 [-3.451, +3.410]
+hitGivenFirstP              43.161   42.156 +1.006 [-1.951, +3.887]
+hitGivenNoFirstP            33.217   34.084 -0.868 [-1.647, -0.114]
+reachGivenFirstP            71.429   69.904 +1.524 [-1.164, +3.985]
+reachGivenNoFirstP          81.085   78.461 +2.624 [+1.910, +3.328]
+personPerWord               16.693   18.034 -1.341 [-1.663, -0.992]
+forced1open                 21.901   23.688 -1.787 [-1.907, -1.660]
+forced4open                 33.303   32.959 +0.345 [+0.188, +0.493]
+forced4by4                  52.680   55.505 -2.825 [-3.181, -2.476]
+zeroRoom                     0.939    0.939 +0.000 [+0.000, +0.000]
+shortTotal                  32.068   33.783 -1.715 [-2.379, -1.078]
+shortReach                  76.905   72.809 +4.096 [+3.473, +4.722]
+shortCens                    6.854    7.279 -0.425 [-0.647, -0.215]
+shortCensHit                 1.211    1.065 +0.147 [-0.010, +0.308]
+shortFin                    74.498   70.360 +4.138 [+3.537, +4.759]
+shortElig                   70.056   55.194 +14.862 [+14.068, +15.597]
+shortHitFin                 41.419   46.501 -5.082 [-5.946, -4.230]
+shortHitEligible            40.250   42.869 -2.619 [-3.579, -1.661]
+openerProb                   3.378    2.484 +0.894 [+0.777, +1.014]
+classMass                   19.802   53.892 -34.090 [-34.352, -33.825]
+Worst-case interval for observed sample eventual I-O (assign all unresolved adversarially) [-2.302, -2.056] pp
+Sampling uncertainty for bounds separately -2.302 [-2.960, -1.676] -2.056 [-2.724, -1.426]
+Count means: first clause per trial, second per reached / per finished, person count C2 per trial; opener surprise nats
+firstN                       2.832    3.124 -0.292 [-0.331, -0.256]
+secondN                      3.194    3.310 -0.116 [-0.153, -0.078]
+secondNfin                   3.179    3.289 -0.110 [-0.143, -0.076]
+personCount                  0.429    0.456 -0.027 [-0.036, -0.018]
+openerNLL                    4.196    4.729 -0.532 [-0.568, -0.498]
+RR total +0.9409 [+0.9231, +0.9582]
+RR anyGivenReach +0.8939 [+0.8782, +0.9104]
+RR hitGivenFinish +0.8936 [+0.8778, +0.9101]
+RR hitGivenEligible +0.9427 [+0.9222, +0.9632]
+RR shortHitEligible +0.9389 [+0.9175, +0.9605]
+change in I-O (pp) restricting total to anyGivenReach -2.877 [-3.220, -2.536]
+change in I-O (pp) restricting anyGivenReach to hitGivenFinish -0.015 [-0.044, +0.013]
+change in I-O (pp) restricting hitGivenFinish to hitGivenEligible +2.531 [+2.057, +3.021]
+change in I-O (pp) restricting total to hitGivenEligible -0.362 [-0.946, +0.229]
+change in I-O (pp) restricting shortHitFin to shortHitEligible +2.462 [+1.977, +2.949]
+A vs B placebo diagnostic, %, pp
+total                       35.733   36.200 -0.467 [-1.106, +0.177]
+reach                       76.003   76.438 -0.435 [-1.079, +0.222]
+firstP                      24.029   23.966 +0.063 [-0.714, +0.859]
+openDraw                    29.676   29.706 -0.030 [-0.623, +0.567]
+openRB                      30.461   30.510 -0.049 [-0.238, +0.153]
+forced1open                 23.665   23.732 -0.067 [-0.215, +0.082]
+forced4open                 32.852   32.947 -0.095 [-0.251, +0.061]
+forced4by4                  55.332   55.435 -0.103 [-0.471, +0.262]
+openerProb                   2.337    2.350 -0.013 [-0.090, +0.065]
+classMass                   26.918   26.975 -0.057 [-0.137, +0.023]
+hitGivenEligible            44.056   43.653 +0.403 [-0.623, +1.334]
+openerNLL                    4.733    4.745 -0.012 [-0.043, +0.018]
+Natural C2 risk after k person-free words: raw counts and % per at-risk decision, conditional person % per word. k=6+ pooled, all=all k pooled.
+risk 1 I at risk / person / stop / cap / other 11010 1056 1269 0 8685 ; rates person stop cap P|word 9.591 11.526 0.000 10.841
+risk 1 O at risk / person / stop / cap / other 10257 1287 1238 2 7730 ; rates person stop cap P|word 12.548 12.070 0.019 14.273
+hazP1                        9.591   12.548 -2.956 [-3.740, -2.202]
+hazStop1                    11.526   12.070 -0.544 [-1.286, +0.211]
+hazCut1                      0.000    0.019 -0.019 [-0.049, +0.000]
+condP1                      10.841   14.273 -3.432 [-4.326, -2.582]
+risk 2 I at risk / person / stop / cap / other 8685 594 3741 0 4350 ; rates person stop cap P|word 6.839 43.074 0.000 12.015
+risk 2 O at risk / person / stop / cap / other 7730 735 2757 0 4238 ; rates person stop cap P|word 9.508 35.666 0.000 14.780
+hazP2                        6.839    9.508 -2.669 [-3.468, -1.857]
+hazStop2                    43.074   35.666 +7.408 [+6.127, +8.729]
+hazCut2                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP2                      12.015   14.780 -2.765 [-4.073, -1.396]
+risk 3 I at risk / person / stop / cap / other 4350 316 1734 0 2300 ; rates person stop cap P|word 7.264 39.862 0.000 12.080
+risk 3 O at risk / person / stop / cap / other 4238 329 1548 0 2361 ; rates person stop cap P|word 7.763 36.527 0.000 12.230
+hazP3                        7.264    7.763 -0.499 [-1.560, +0.608]
+hazStop3                    39.862   36.527 +3.335 [+1.480, +5.334]
+hazCut3                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP3                      12.080   12.230 -0.151 [-1.900, +1.606]
+risk 4 I at risk / person / stop / cap / other 2300 119 1292 0 889 ; rates person stop cap P|word 5.174 56.174 0.000 11.806
+risk 4 O at risk / person / stop / cap / other 2361 135 1316 0 910 ; rates person stop cap P|word 5.718 55.739 0.000 12.919
+hazP4                        5.174    5.718 -0.544 [-1.729, +0.705]
+hazStop4                    56.174   55.739 +0.435 [-2.254, +3.215]
+hazCut4                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP4                      11.806   12.919 -1.113 [-3.712, +1.611]
+risk 5 I at risk / person / stop / cap / other 889 37 514 0 338 ; rates person stop cap P|word 4.162 57.818 0.000 9.867
+risk 5 O at risk / person / stop / cap / other 910 39 483 0 388 ; rates person stop cap P|word 4.286 53.077 0.000 9.133
+hazP5                        4.162    4.286 -0.124 [-1.940, +1.692]
+hazStop5                    57.818   53.077 +4.741 [+0.333, +9.152]
+hazCut5                      0.000    0.000 +0.000 [+0.000, +0.000]
+condP5                       9.867    9.133 +0.733 [-3.293, +4.577]
+risk 6+ I at risk / person / stop / cap / other 984 18 314 6 646 ; rates person stop cap P|word 1.829 31.911 0.610 2.711
+risk 6+ O at risk / person / stop / cap / other 1178 35 343 10 790 ; rates person stop cap P|word 2.971 29.117 0.849 4.242
+hazP6                        1.829    2.971 -1.142 [-2.495, +0.286]
+hazStop6                    31.911   29.117 +2.793 [-4.792, +10.639]
+hazCut6                      0.610    0.849 -0.239 [-0.776, +0.306]
+condP6                       2.711    4.242 -1.532 [-3.615, +0.718]
+risk all I at risk / person / stop / cap / other 28218 2140 8864 6 17208 ; rates person stop cap P|word 7.584 31.413 0.021 11.061
+risk all O at risk / person / stop / cap / other 26674 2560 7685 12 16417 ; rates person stop cap P|word 9.597 28.811 0.045 13.490
+hazP7                        7.584    9.597 -2.014 [-2.452, -1.551]
+hazStop7                    31.413   28.811 +2.602 [+2.032, +3.214]
+hazCut7                      0.021    0.045 -0.024 [-0.053, +0.003]
+condP7                      11.061   13.490 -2.429 [-3.062, -1.770]
+Accounting through 6 words plus observed later first hits: average over 24 orders, no mediation assumption.
+Shapley (pp) reach +1.789 [+1.511, +2.066]
+Shapley (pp) first drawn -0.850 [-1.188, -0.510]
+Shapley (pp) later continuation -0.829 [-1.031, -0.634]
+Shapley (pp) later person|word -2.150 [-2.676, -1.595]
+Shapley (pp) beyond word six -0.089 [-0.158, -0.016]
+accounting: opening and later lexical -3.000 [-3.577, -2.370] reach and continuation +0.960 [+0.607, +1.316] sum incl tail -2.129 [-2.785, -1.502]
+
+GROUP internal all-trial denominators per arm 14973
+Exact ledger: n total openAll lateAll tailAll reach finished ended capBefore capInside capHit unknown firstP firstPtotal firstPended firstPcap finFirstP elig eligHit finHit firstN secondN personCount
+I 14973 5170 3496 1674 10 12064 12057 2904 5 7 1 11 1039 448 303 0 736 11321 4721 5169 41813 38091 6547
+I recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 4820 11394 1304 231 10935 4589 10292 4202
+O 14973 5516 3501 2015 20 11516 11504 3444 13 12 3 22 3796 1627 1095 4 2697 8807 3887 5513 45978 37617 6990
+O recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 5087 10832 1377 203 10368 4884 7993 3470
+A 14973 5427 3485 1942 25 11487 11477 3463 23 10 3 30 3837 1518 1176 6 2655 8822 3908 5424 46293 37390 6936
+A recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 5014 10796 1389 222 10352 4792 8006 3482
+B 14973 5521 3522 1999 28 11538 11527 3426 9 11 3 17 3814 1634 1130 5 2679 8848 3885 5518 45828 37781 7031
+B recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 179 5108 10857 1369 224 10394 4884 8025 3460
+I vs O, descriptive: rates in %, differences in pp and 95% pointwise intervals
+total                       34.529   36.840 -2.311 [-3.031, -1.571]
+openAll                     23.349   23.382 -0.033 [-0.520, +0.436]
+lateAll                     11.180   13.458 -2.277 [-2.971, -1.631]
+tailAll                      0.067    0.134 -0.067 [-0.134, +0.000]
+reach                       80.572   76.912 +3.660 [+2.968, +4.366]
+ended                       19.395   23.001 -3.606 [-4.303, -2.913]
+capBefore                    0.033    0.087 -0.053 [-0.112, +0.000]
+capInside                    0.047    0.080 -0.033 [-0.087, +0.020]
+capHit                       0.007    0.020 -0.013 [-0.040, +0.007]
+unknown                      0.073    0.147 -0.073 [-0.149, +0.000]
+upper                       34.602   36.987 -2.384 [-3.102, -1.641]
+finished                    80.525   76.832 +3.693 [+2.998, +4.404]
+firstP                       6.939   25.352 -18.413 [-19.158, -17.653]
+firstPtotal                  2.992   10.866 -7.874 [-8.355, -7.378]
+elig                        75.609   58.819 +16.790 [+15.862, +17.621]
+eligHit                     31.530   25.960 +5.570 [+4.779, +6.356]
+openDraw                    28.979   30.401 -1.422 [-2.031, -0.821]
+openRB                      29.731   31.212 -1.482 [-1.681, -1.292]
+anyGivenReach               42.855   47.899 -5.044 [-5.948, -4.144]
+laterGivenStartNoP          19.538   25.140 -5.603 [-6.777, -4.438]
+hitGivenFinish              42.871   47.922 -5.051 [-5.950, -4.157]
+hitGivenEligible            41.701   44.135 -2.434 [-3.446, -1.384]
+hitGivenFinishAlready       60.870   60.289 +0.580 [-3.296, +4.240]
+hitGivenFirstP              43.118   42.861 +0.257 [-3.043, +3.471]
+hitGivenNoFirstP            33.888   34.795 -0.906 [-1.808, -0.040]
+reachGivenFirstP            70.837   71.128 -0.290 [-3.308, +2.423]
+reachGivenNoFirstP          81.298   78.876 +2.421 [+1.651, +3.197]
+personPerWord               17.188   18.582 -1.394 [-1.750, -1.019]
+forced1open                 23.110   24.255 -1.145 [-1.286, -1.011]
+forced4open                 33.826   33.874 -0.048 [-0.190, +0.094]
+forced4by4                  53.331   56.115 -2.783 [-3.187, -2.395]
+zeroRoom                     1.195    1.195 +0.000 [+0.000, +0.000]
+shortTotal                  32.191   33.974 -1.783 [-2.490, -1.090]
+shortReach                  76.097   72.344 +3.753 [+3.080, +4.424]
+shortCens                    8.709    9.197 -0.488 [-0.764, -0.222]
+shortCensHit                 1.543    1.356 +0.187 [-0.013, +0.392]
+shortFin                    73.031   69.245 +3.787 [+3.063, +4.469]
+shortElig                   68.737   53.383 +15.354 [+14.476, +16.151]
+shortHitFin                 41.966   47.106 -5.140 [-6.062, -4.200]
+shortHitEligible            40.828   43.413 -2.585 [-3.661, -1.477]
+openerProb                   3.316    2.821 +0.494 [+0.351, +0.640]
+classMass                   18.115   53.483 -35.368 [-35.699, -35.030]
+Worst-case interval for observed sample eventual I-O (assign all unresolved adversarially) [-2.458, -2.237] pp
+Sampling uncertainty for bounds separately -2.458 [-3.179, -1.717] -2.237 [-2.960, -1.505]
+Count means: first clause per trial, second per reached / per finished, person count C2 per trial; opener surprise nats
+firstN                       2.793    3.071 -0.278 [-0.320, -0.240]
+secondN                      3.157    3.266 -0.109 [-0.150, -0.067]
+secondNfin                   3.138    3.242 -0.104 [-0.139, -0.068]
+personCount                  0.437    0.467 -0.030 [-0.040, -0.020]
+openerNLL                    4.231    4.630 -0.399 [-0.443, -0.359]
+RR total +0.9373 [+0.9183, +0.9569]
+RR anyGivenReach +0.8947 [+0.8772, +0.9129]
+RR hitGivenFinish +0.8946 [+0.8768, +0.9125]
+RR hitGivenEligible +0.9448 [+0.9226, +0.9681]
+RR shortHitEligible +0.9405 [+0.9168, +0.9653]
+change in I-O (pp) restricting total to anyGivenReach -2.733 [-3.136, -2.350]
+change in I-O (pp) restricting anyGivenReach to hitGivenFinish -0.007 [-0.042, +0.027]
+change in I-O (pp) restricting hitGivenFinish to hitGivenEligible +2.617 [+2.121, +3.168]
+change in I-O (pp) restricting total to hitGivenEligible -0.123 [-0.757, +0.524]
+change in I-O (pp) restricting shortHitFin to shortHitEligible +2.555 [+2.025, +3.115]
+Accounting through 6 words plus observed later first hits: average over 24 orders, no mediation assumption.
+Shapley (pp) reach +1.656 [+1.343, +1.971]
+Shapley (pp) first drawn -0.872 [-1.244, -0.509]
+Shapley (pp) later continuation -0.842 [-1.067, -0.622]
+Shapley (pp) later person|word -2.187 [-2.788, -1.559]
+Shapley (pp) beyond word six -0.067 [-0.134, +0.000]
+accounting: opening and later lexical -3.059 [-3.728, -2.352] reach and continuation +0.815 [+0.424, +1.190] sum incl tail -2.311 [-3.031, -1.571]
+
+GROUP prompt all-trial denominators per arm 4096
+Exact ledger: n total openAll lateAll tailAll reach finished ended capBefore capInside capHit unknown firstP firstPtotal firstPended firstPcap finFirstP elig eligHit finHit firstN secondN personCount
+I 4096 1295 829 466 8 3271 3271 822 3 0 0 3 277 120 73 0 204 3067 1175 1295 12196 10888 1629
+I recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 0 1295 3271 3 0 3271 1295 3067 1175
+O 4096 1355 810 545 15 3052 3049 1036 8 3 0 11 806 313 289 0 517 2532 1042 1355 13591 10597 1705
+O recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 0 1355 3052 11 0 3049 1355 2532 1042
+A 4096 1387 816 571 7 3006 3004 1077 13 2 1 14 745 288 282 2 461 2543 1099 1386 13492 10417 1722
+A recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 0 1387 3006 15 1 3004 1386 2543 1099
+B 4096 1382 808 574 16 3038 3035 1047 11 3 0 14 756 298 255 1 500 2535 1084 1382 13529 10620 1746
+B recut ledger: zeroRoom shortTotal shortReach shortCens shortCensHit shortFin shortFinHit shortElig shortEligHit 0 1382 3038 14 0 3035 1382 2535 1084
+I vs O, descriptive: rates in %, differences in pp and 95% pointwise intervals
+total                       31.616   33.081 -1.465 [-3.003, +0.049]
+openAll                     20.239   19.775 +0.464 [-0.611, +1.538]
+lateAll                     11.377   13.306 -1.929 [-3.271, -0.537]
+tailAll                      0.195    0.366 -0.171 [-0.391, +0.049]
+reach                       79.858   74.512 +5.347 [+3.833, +6.934]
+ended                       20.068   25.293 -5.225 [-6.812, -3.710]
+capBefore                    0.073    0.195 -0.122 [-0.269, +0.024]
+capInside                    0.000    0.073 -0.073 [-0.171, +0.000]
+capHit                       0.000    0.000 +0.000 [+0.000, +0.000]
+unknown                      0.073    0.269 -0.195 [-0.366, -0.024]
+upper                       31.689   33.350 -1.660 [-3.198, -0.098]
+finished                    79.858   74.438 +5.420 [+3.906, +7.007]
+firstP                       6.763   19.678 -12.915 [-14.209, -11.548]
+firstPtotal                  2.930    7.642 -4.712 [-5.615, -3.833]
+elig                        74.878   61.816 +13.062 [+11.328, +14.795]
+eligHit                     28.687   25.439 +3.247 [+1.685, +4.785]
+openDraw                    25.344   26.540 -1.196 [-2.612, +0.172]
+openRB                      26.656   27.355 -0.699 [-1.204, -0.193]
+anyGivenReach               39.590   44.397 -4.807 [-6.693, -2.874]
+laterGivenStartNoP          19.083   24.309 -5.226 [-7.422, -2.950]
+hitGivenFinish              39.590   44.441 -4.850 [-6.733, -2.915]
+hitGivenEligible            38.311   41.153 -2.842 [-4.924, -0.831]
+hitGivenFinishAlready       58.824   60.542 -1.718 [-9.415, +5.838]
+hitGivenFirstP              43.321   38.834 +4.488 [-1.675, +10.932]
+hitGivenNoFirstP            30.767   31.672 -0.905 [-2.585, +0.807]
+reachGivenFirstP            73.646   64.144 +9.502 [+3.807, +15.042]
+reachGivenNoFirstP          80.309   77.052 +3.257 [+1.666, +4.946]
+personPerWord               14.961   16.089 -1.128 [-1.870, -0.387]
+forced1open                 17.483   21.615 -4.132 [-4.450, -3.798]
+forced4open                 31.392   29.613 +1.779 [+1.327, +2.245]
+forced4by4                  50.301   53.278 -2.977 [-3.852, -2.090]
+zeroRoom                     0.000    0.000 +0.000 [+0.000, +0.000]
+shortTotal                  31.616   33.081 -1.465 [-3.003, +0.049]
+shortReach                  79.858   74.512 +5.347 [+3.833, +6.934]
+shortCens                    0.073    0.269 -0.195 [-0.366, -0.024]
+shortCensHit                 0.000    0.000 +0.000 [+0.000, +0.000]
+shortFin                    79.858   74.438 +5.420 [+3.906, +7.007]
+shortElig                   74.878   61.816 +13.062 [+11.328, +14.795]
+shortHitFin                 39.590   44.441 -4.850 [-6.733, -2.915]
+shortHitEligible            38.311   41.153 -2.842 [-4.924, -0.831]
+openerProb                   3.605    1.252 +2.353 [+2.242, +2.462]
+classMass                   25.968   55.387 -29.419 [-29.419, -29.419]
+Worst-case interval for observed sample eventual I-O (assign all unresolved adversarially) [-1.733, -1.392] pp
+Sampling uncertainty for bounds separately -1.733 [-3.271, -0.195] -1.392 [-2.954, +0.146]
+Count means: first clause per trial, second per reached / per finished, person count C2 per trial; opener surprise nats
+firstN                       2.978    3.318 -0.341 [-0.441, -0.244]
+secondN                      3.329    3.472 -0.144 [-0.239, -0.056]
+secondNfin                   3.329    3.465 -0.136 [-0.228, -0.050]
+personCount                  0.398    0.416 -0.019 [-0.040, +0.003]
+openerNLL                    4.071    5.090 -1.019 [-1.079, -0.959]
+RR total +0.9557 [+0.9121, +1.0015]
+RR anyGivenReach +0.8917 [+0.8524, +0.9339]
+RR hitGivenFinish +0.8909 [+0.8515, +0.9331]
+RR hitGivenEligible +0.9309 [+0.8835, +0.9797]
+RR shortHitEligible +0.9309 [+0.8835, +0.9797]
+change in I-O (pp) restricting total to anyGivenReach -3.342 [-4.195, -2.526]
+change in I-O (pp) restricting anyGivenReach to hitGivenFinish -0.044 [-0.102, +0.000]
+change in I-O (pp) restricting hitGivenFinish to hitGivenEligible +2.008 [+1.074, +2.925]
+change in I-O (pp) restricting total to hitGivenEligible -1.377 [-2.589, -0.190]
+change in I-O (pp) restricting shortHitFin to shortHitEligible +2.008 [+1.074, +2.925]
+Accounting through 6 words plus observed later first hits: average over 24 orders, no mediation assumption.
+Shapley (pp) reach +2.225 [+1.587, +2.886]
+Shapley (pp) first drawn -0.728 [-1.589, +0.105]
+Shapley (pp) later continuation -0.809 [-1.252, -0.389]
+Shapley (pp) later person|word -1.982 [-3.153, -0.725]
+Shapley (pp) beyond word six -0.171 [-0.391, +0.049]
+accounting: opening and later lexical -2.710 [-4.122, -1.237] reach and continuation +1.416 [+0.646, +2.204] sum incl tail -1.465 [-3.003, +0.049]
+PASS partitions, risk sets, by-cap hit identities and Shapley reconstruction in every bootstrap replicate and group.
+Post weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90 prereg sha256 5ae4ebad03d0d57d2e29534ab36bd0ba599d2b8423bcc06d125704e7b2c13ab4
+
+Supplementary mechanical checks (check.py)
+All raw paths counted with separate regex: exact ledger totals and endpoint means PASS for 76276 arms
+Direct stock forward + scalar CDF replay PASS: 123 prefixes; 492 openers, 3220 natural and 2952 forced draws. Max conditional score error 9.43689570931383e-16
+Post-check weights sha256 7a1e5c2a1074104870392f6f1f6995eb4e647aa276b9835d286857a66c36ba90
+Receipts PASS
